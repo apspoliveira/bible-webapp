@@ -17,25 +17,47 @@
       <h1 class="h2 mb-1">Explorador de referências cruzadas</h1>
       <p class="text-secondary mb-0">Percorra as ligações do Treasury of Scripture Knowledge a partir de qualquer versículo.</p>
     </div>
-    <a class="btn btn-outline-secondary btn-sm" href="index.html"><i class="bi bi-arrow-left" aria-hidden="true"></i> Voltar à prática bíblica</a>
+    <div class="d-flex flex-wrap gap-2">
+      <a id="returnToStudy" class="btn btn-outline-primary btn-sm d-none">Voltar aos livros de estudo</a>
+      <a class="btn btn-outline-primary btn-sm" href="index.html?tab=memo" id="headerMemoLink"><i class="bi bi-bookmark-heart" aria-hidden="true"></i> Lista de memorização (<span class="memo-list-count">0</span>)</a>
+      <a class="btn btn-outline-primary btn-sm" href="tcr-chain.html"><i class="bi bi-diagram-3" aria-hidden="true"></i> Cadeia Thompson</a>
+      <a class="btn btn-outline-secondary btn-sm" href="index.html"><i class="bi bi-arrow-left" aria-hidden="true"></i> Voltar à prática bíblica</a>
+    </div>
   </header>
 
   <section class="card shadow-sm mb-4" aria-labelledby="settingsHeading">
     <div class="card-body">
-      <h2 class="h5 mb-3" id="settingsHeading">Versículo e parâmetros da exploração</h2>
+      <h2 class="h5 mb-3" id="settingsHeading">Passagem inicial e parâmetros da exploração</h2>
       <form id="exploreForm">
         <div class="row g-3">
-          <div class="col-12 col-md-4">
+          <div class="col-12 col-md-3">
             <label class="form-label" for="bookSelect">Livro</label>
             <select class="form-select" id="bookSelect" required></select>
           </div>
           <div class="col-6 col-md-2">
-            <label class="form-label" for="chapterSelect">Capítulo</label>
+            <label class="form-label" for="chapterSelect">Capítulo inicial</label>
             <select class="form-select" id="chapterSelect" required></select>
           </div>
           <div class="col-6 col-md-2">
-            <label class="form-label" for="verseSelect">Versículo</label>
+            <label class="form-label" for="verseSelect">Versículo inicial</label>
             <select class="form-select" id="verseSelect" required></select>
+          </div>
+          <div class="col-6 col-md-2">
+            <label class="form-label" for="endChapterSelect">Capítulo final</label>
+            <select class="form-select" id="endChapterSelect" required></select>
+          </div>
+          <div class="col-6 col-md-2">
+            <label class="form-label" for="endVerseSelect">Versículo final</label>
+            <select class="form-select" id="endVerseSelect" required></select>
+          </div>
+          <div class="col-12">
+            <div class="form-check">
+              <input class="form-check-input" id="wholeChapterCheck" type="checkbox">
+              <label class="form-check-label fw-semibold" for="wholeChapterCheck">
+                Explorar o capítulo inicial inteiro
+              </label>
+              <div class="form-text">Para um intervalo, escolha os capítulos e versículos inicial e final. A opção inclui todos os versículos do capítulo selecionado.</div>
+            </div>
           </div>
           <div class="col-6 col-md-2">
             <label class="form-label" for="depthInput">Profundidade</label>
@@ -43,9 +65,9 @@
             <div class="form-text">Número de ligações a percorrer (1–1000).</div>
           </div>
           <div class="col-6 col-md-2">
-            <label class="form-label" for="totalLimitInput">Máximo de referências</label>
-            <input class="form-control" id="totalLimitInput" type="number" min="10" max="100000000" step="10" value="200" required>
-            <div class="form-text">Limite total da lista (10–100 000 000).</div>
+            <label class="form-label" for="totalLimitInput">Máximo de ligações listadas</label>
+            <input class="form-control" id="totalLimitInput" type="number" min="1" max="100000000" step="1" value="200" required>
+            <div class="form-text">Limite de ocorrências na lista (1–100 000 000). A exploração pára quando o atinge, mesmo que a profundidade pedida seja maior.</div>
           </div>
           <div class="col-12 col-md-4">
             <label class="form-label" for="perVerseLimitInput">Máximo de ligações por versículo explorado</label>
@@ -58,7 +80,68 @@
               <option value="depth">Em profundidade — seguir cada ramo primeiro</option>
             </select>
           </div>
-          <div class="col-12 col-md-4 d-flex align-items-end">
+          <div class="col-12 col-md-4">
+            <label class="form-label" for="testamentSelect">Testamento das referências</label>
+            <select class="form-select" id="testamentSelect">
+              <option value="both">Antigo e Novo Testamento</option>
+              <option value="old">Só Antigo Testamento</option>
+              <option value="new">Só Novo Testamento</option>
+            </select>
+          </div>
+          <div class="col-12 col-md-4">
+            <label class="form-label" for="scopeSelect">Âmbito dos livros</label>
+            <select class="form-select" id="scopeSelect">
+              <option value="all">Todos os livros</option>
+              <option value="same">Só o mesmo livro do versículo de origem</option>
+              <option value="other">Só outros livros</option>
+              <option value="selected">Grupos e livros selecionados</option>
+            </select>
+            <div class="form-text">Combine várias categorias e livros; basta marcar as opções que pretende incluir.</div>
+          </div>
+          <div class="col-12">
+            <details id="scopeOptions" class="scope-options">
+              <summary>Escolher grupos e livros</summary>
+              <div class="pt-3">
+                <div class="d-flex flex-wrap gap-2 mb-2">
+                  <input class="form-control form-control-sm scope-search" id="scopeSearch" type="search" placeholder="Filtrar grupos e livros…" aria-label="Filtrar grupos e livros">
+                  <button class="btn btn-outline-secondary btn-sm" id="scopeSelectVisible" type="button">Selecionar visíveis</button>
+                  <button class="btn btn-outline-secondary btn-sm" id="scopeClear" type="button">Limpar seleção</button>
+                </div>
+                <p class="form-text mb-2" id="scopeSelectionSummary">Pode combinar categorias e livros. Os resultados incluem qualquer livro marcado; o filtro por testamento continua a ser aplicado.</p>
+                <div id="scopeOptionsList" class="scope-options-list"></div>
+              </div>
+            </details>
+          </div>
+          <div class="col-12 col-md-4">
+            <label class="form-label" for="prioritySelect">Prioridade de exploração</label>
+            <select class="form-select" id="prioritySelect">
+              <option value="source">Ordem original do TSK</option>
+              <option value="connected">Versículos com mais ligações próprias</option>
+              <option value="sparse">Versículos com menos ligações próprias</option>
+            </select>
+            <div class="form-text">Controla quais ligações são seguidas quando há um limite por versículo.</div>
+          </div>
+          <div class="col-12 col-md-4">
+            <label class="form-label" for="sortSelect">Ordenação dos resultados</label>
+            <select class="form-select" id="sortSelect">
+              <option value="relevance">Relevância na rede explorada</option>
+              <option value="closest">Mais próximos do versículo inicial</option>
+              <option value="incoming">Mais ligações recebidas</option>
+              <option value="outgoing">Mais ligações próprias</option>
+              <option value="canonical">Ordem bíblica</option>
+            </select>
+            <div class="form-text">As métricas contam apenas as ligações e versículos explorados nesta pesquisa.</div>
+          </div>
+          <div class="col-12">
+            <div class="form-check">
+              <input class="form-check-input" id="includeRangesCheck" type="checkbox" checked>
+              <label class="form-check-label fw-semibold" for="includeRangesCheck">
+                Incluir referências cruzadas que abrangem vários versículos
+              </label>
+              <div class="form-text">Este filtro aplica-se às ligações encontradas, não ao intervalo inicial escolhido acima.</div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4 ms-auto d-flex align-items-end">
             <button class="btn btn-primary w-100" id="exploreButton" type="submit">
               <i class="bi bi-diagram-3" aria-hidden="true"></i> Explorar referências
             </button>
@@ -76,7 +159,7 @@
           </div>
         </div>
       </form>
-      <div class="form-text mt-3">A lista contém referências únicas encontradas no TSK; as referências de intervalo mantêm-se agrupadas.</div>
+      <div class="form-text mt-3">Cada ligação de origem pode gerar uma linha: o mesmo versículo aparece novamente quando é referenciado por outra passagem. As referências de intervalo são apresentadas agrupadas.</div>
     </div>
   </section>
 
@@ -89,10 +172,31 @@
           <h2 class="h5 mb-1" id="resultsHeading">Referências cruzadas</h2>
           <p class="small text-secondary mb-0" id="resultsSummary"></p>
         </div>
-        <div class="d-flex gap-2">
+        <div class="d-flex flex-wrap gap-2">
+          <button class="btn btn-outline-primary btn-sm" id="saveAllMemoButton" type="button"><i class="bi bi-bookmark-plus" aria-hidden="true"></i> Guardar todos na lista</button>
           <button class="btn btn-outline-secondary btn-sm" id="copyButton" type="button"><i class="bi bi-clipboard" aria-hidden="true"></i> Copiar lista</button>
           <button class="btn btn-outline-secondary btn-sm" id="downloadButton" type="button"><i class="bi bi-download" aria-hidden="true"></i> Descarregar .txt</button>
         </div>
+      </div>
+      <div class="reference-mark-tools mb-3">
+        <div class="mb-2">
+          <span class="form-label d-block mb-1">Cor da marcação</span>
+          <div id="markColorPalette" class="color-palette" role="group" aria-label="Cor da marcação"></div>
+        </div>
+        <div class="d-flex flex-wrap gap-2 align-items-center">
+          <div class="d-flex flex-wrap gap-2" role="group" aria-label="Estilos de marcação">
+            <button type="button" class="btn btn-outline-secondary btn-sm mark-style active" data-style="highlight" aria-pressed="true">Realçar</button>
+            <button type="button" class="btn btn-outline-secondary btn-sm mark-style" data-style="underline" aria-pressed="false">Sublinhar</button>
+            <button type="button" class="btn btn-outline-secondary btn-sm mark-style" data-style="circle" aria-pressed="false">Circundar</button>
+            <button type="button" class="btn btn-outline-secondary btn-sm mark-style" data-style="bold" aria-pressed="false">Negrito</button>
+            <button type="button" class="btn btn-outline-secondary btn-sm mark-style" data-style="italic" aria-pressed="false">Itálico</button>
+            <button type="button" class="btn btn-outline-secondary btn-sm mark-style" data-style="wavy" aria-pressed="false">Linha ondulada</button>
+          </div>
+          <button class="btn btn-outline-danger btn-sm" id="eraseMarksButton" type="button" aria-pressed="false">Apagar</button>
+          <button class="btn btn-primary btn-sm" id="applySelectionButton" type="button" disabled>Marcar frase selecionada</button>
+          <button class="btn btn-outline-secondary btn-sm" id="undoMarksButton" type="button" disabled>Desfazer</button>
+        </div>
+        <p id="markSelectionHelp" class="small text-secondary mt-2 mb-0">Clique numa palavra ou selecione uma frase para a marcar. As marcações são partilhadas com a página «Marcar palavras»; capítulos completos são arquivados automaticamente.</p>
       </div>
       <ol class="reference-list mb-0" id="referenceList"></ol>
     </div>
@@ -114,6 +218,9 @@
 <script src="data/bible_pt.js"></script>
 <script src="dataloader.js?v=16"></script>
 <script src="tsk.js"></script>
-<script src="crossrefs.js?v=16"></script>
+<script src="mark-archive.js"></script>
+<script src="memoList.js"></script>
+<script src="study-return.js"></script>
+<script src="crossrefs.js?v=24"></script>
 </body>
 </html>

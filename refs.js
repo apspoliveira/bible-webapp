@@ -35,6 +35,29 @@ window.BibleRefs = (function () {
   ABBR.forEach(function (a, i) { BOOK_IDX[a.toLowerCase()] = i; });
   Object.keys(EXTRA).forEach(function (k) { BOOK_IDX[k] = BOOK_IDX[EXTRA[k].toLowerCase()]; });
   Object.keys(NAMES).forEach(function (k) { BOOK_IDX[k] = NAMES[k]; });
+  var PORTUGUESE_NAMES = {};
+  (window.BIBLE_PT || []).forEach(function (b, i) {
+    PORTUGUESE_NAMES[b.name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()] = i;
+  });
+  PORTUGUESE_NAMES.salmo = 18;
+  [
+    'gn', 'ex', 'lv', 'nm', 'dt', 'js', 'jz', 'rt', '1 sm', '2 sm', '1 rs', '2 rs',
+    '1 cr', '2 cr', 'ed', 'ne', 'et', 'jo', 'sl', 'pv', 'ec', 'ct', 'is', 'jr', 'lm',
+    'ez', 'dn', 'os', 'jl', 'am', 'ob', 'jn', 'mq', 'na', 'hc', 'sf', 'ag', 'zc', 'ml',
+    'mt', 'mc', 'lc', 'jo', 'at', 'rm', '1 co', '2 co', 'gl', 'ef', 'fp', 'cl',
+    '1 ts', '2 ts', '1 tm', '2 tm', 'tt', 'fm', 'hb', 'tg', '1 pe', '2 pe',
+    '1 jo', '2 jo', '3 jo', 'jd', 'ap'
+  ].forEach(function (name, i) { if (i !== 17) PORTUGUESE_NAMES[name] = i; });
+  PORTUGUESE_NAMES['i tim'] = 53;
+  PORTUGUESE_NAMES['ii tim'] = 54;
+  PORTUGUESE_NAMES.mal = 38;
+
+  function portugueseBookIndex(name) {
+    if (name.toLowerCase() === 'jó') return 17;
+    var normalized = name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+      .replace(/^([1-3])\s*/, '$1 ').replace(/\s+/g, ' ');
+    return PORTUGUESE_NAMES[normalized];
+  }
 
   function esc(t) {
     return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -79,6 +102,34 @@ window.BibleRefs = (function () {
       last = m.index + m[0].length;
     }
     return out + esc(text.slice(last));
+  }
+
+  var PT_BOOKS = Object.keys(PORTUGUESE_NAMES)
+    .sort(function (a, b) { return b.length - a.length; })
+    .map(function (name) { return name.replace(/^([1-3]) /, '$1\\s*').replace(/ /g, '\\s+'); })
+    .join('|');
+  var PT_REF = new RegExp(
+    '(?:^|[^a-z0-9])(' + PT_BOOKS + ')\\.?\\s+(\\d{1,3})[.:](\\d{1,3})(?:\\s*[-–]\\s*(?:(\\d{1,3})[.:])?(\\d{1,3}))?',
+    'gi'
+  );
+  function linkifyPortuguese(text) {
+    var original = text.normalize('NFC');
+    var normalized = original.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    var out = '', last = 0, m;
+    PT_REF.lastIndex = 0;
+    while ((m = PT_REF.exec(normalized))) {
+      var start = m.index + m[0].indexOf(m[1]);
+      var end = m.index + m[0].length;
+      var bi = portugueseBookIndex(original.slice(start, start + m[1].length));
+      var ch = +m[2], vs = +m[3], lastCh = m[4] ? +m[4] : ch, lastVs = m[5] ? +m[5] : vs;
+      if (bi === undefined || !verseCount(bi, ch) || vs < 1 || vs > verseCount(bi, ch) ||
+          lastCh < ch || !verseCount(bi, lastCh) || lastVs < 1 || lastVs > verseCount(bi, lastCh) ||
+          (lastCh === ch && lastVs < vs)) continue;
+      out += esc(original.slice(last, start));
+      out += link(bi, ch, vs, lastCh === ch ? lastVs : vs, original.slice(start, end));
+      last = end;
+    }
+    return out + esc(original.slice(last));
   }
 
   // Text carrying exact links as [[book.chapter.vStart.vEnd|label]] markers
@@ -177,5 +228,8 @@ window.BibleRefs = (function () {
     if (e.key === 'Escape' && card && !card.classList.contains('d-none')) close();
   });
 
-  return { linkify: linkify, renderMarked: renderMarked, link: link };
+  return {
+    linkify: linkify, linkifyPortuguese: linkifyPortuguese, renderMarked: renderMarked, link: link,
+    portugueseNames: PORTUGUESE_NAMES, portugueseBookIndex: portugueseBookIndex
+  };
 })();

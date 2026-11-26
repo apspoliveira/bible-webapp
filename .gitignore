@@ -5,3 +5,5 @@ __pycache__/
 data/md_files.js
 data/egw_index.js
 data/*.pdf
+data/commentary/
+data/study-books/

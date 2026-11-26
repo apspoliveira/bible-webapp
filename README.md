@@ -6,13 +6,314 @@ estudo e exploração de referências cruzadas.
 ## Executar localmente
 
 1. Instale Python 3 e PyMuPDF (`python -m pip install pymupdf`).
-2. Execute `start_server.bat`.
+2. Execute `start_server.bat` (o browser só abre depois de o servidor responder; feche uma instância antiga antes de iniciar outra).
 3. Abra <http://localhost:8791/>. O explorador de referências está em
-   <http://localhost:8791/crossrefs.html>.
+   <http://localhost:8791/crossrefs.html> e a cadeia Thompson em
+   <http://localhost:8791/tcr-chain.html>.
+
+Após atualizar o servidor, feche a instância antiga antes de executar
+`start_server.bat` novamente. Se a porta 8791 estiver ocupada por uma versão
+antiga, o arranque informa que é necessário fechá-la.
 
 O servidor só aceita ligações do próprio computador. A extração de excertos de
 *The Desire of Ages* usa o PDF `en_DA.pdf` em `Downloads` e só é feita quando
 se abre um excerto.
+
+### Tradução local dos excertos
+
+Nos livros de estudo (pesquisa por versículo) e nos comentários dos versículos,
+ative «Traduzir automaticamente» para ver a tradução portuguesa ao lado do
+original. O processamento ocorre no próprio computador, sem enviar o texto a
+serviços externos; a primeira tradução pode demorar e a tradução automática
+pode conter erros. As marcações do original e da tradução são independentes.
+As introduções, páginas originais e leitura integral não são traduzidas.
+
+A opção requer Argos Translate e o modelo inglês–português instalados no mesmo
+Python que inicia o servidor. Se faltarem, instale-os uma vez com:
+
+```
+python -m pip install argostranslate
+python -c "import argostranslate.package as p; p.update_package_index(); p.install_from_path(next(x for x in p.get_available_packages() if x.from_code == 'en' and x.to_code == 'pt').download())"
+```
+
+O descarregamento inicial do modelo requer Internet, mas a tradução funciona
+localmente depois de instalado. Reinicie o servidor após atualizar a aplicação.
+
+No explorador de referências cruzadas pode escolher o testamento e o âmbito dos
+livros, incluir ou excluir referências em intervalo, limitar as ligações por
+versículo, percorrer a rede em largura ou profundidade e ordenar/priorizar os
+resultados por proximidade, ligações recebidas ou ligações próprias. A exploração
+pára ao atingir o máximo de ligações listadas, mesmo que a profundidade pedida
+seja maior; os resultados indicam o nível alcançado e o aviso informa quando esse
+limite interrompe a pesquisa. As métricas de ligações recebidas contam apenas os
+versículos alcançados na exploração.
+O ponto de partida pode ser um versículo, um intervalo no mesmo capítulo ou
+entre capítulos, ou o capítulo inicial inteiro. Para intervalos, escolha os
+capítulos e versículos inicial e final; a opção «Explorar o capítulo inicial
+inteiro» inclui todos os versículos desse capítulo. O filtro «Incluir referências
+cruzadas que abrangem vários versículos» continua a controlar as ligações
+encontradas, não o intervalo de partida.
+Uma passagem é listada uma vez por cada versículo de origem distinto que a
+referencia, mostrando as ligações repetidas e a respetiva origem.
+O âmbito dos livros permite combinar grupos canónicos e temáticos (por exemplo,
+Pentateuco, livros históricos, profetas maiores/menores, Evangelhos, cartas e
+literatura apocalíptica) ou selecionar livros individuais; a pesquisa pode
+filtrar essa lista por nome.
+O ficheiro de resultados descarregado recebe o nome do versículo inicial, por
+exemplo, `lucas 1-1.txt` (o `:` é substituído por `-` para ser compatível com
+nomes de ficheiro no Windows).
+
+Na página «Cadeia Thompson», escolha um versículo, intervalo no mesmo capítulo,
+intervalo entre capítulos ou o capítulo inicial inteiro para seguir em
+profundidade os tópicos Thompson associados e as passagens citadas por esses
+tópicos. Quando o módulo contém cabeçalhos internos, a cadeia usa-os para
+restringir o percurso a subdivisões mais específicas (por exemplo,
+«Future, The» → «The Glory will be Endless»). As referências sob títulos
+descritivos são agregadas ao respetivo cabeçalho numerado, para que uma passagem
+encontrada numa subdivisão não oculte as outras referências desse tópico (por
+exemplo, «Guidance» → «Promised to the Obedient»). A profundidade e o máximo de
+versículos limitam a dimensão da exploração. O percurso é feito nível a nível:
+ao aumentar a profundidade, os versículos já encontrados nos níveis anteriores
+mantêm-se e conservam o seu nível mais próximo. Cada resultado apresenta também
+o texto do versículo de origem, além do texto do próprio versículo encontrado.
+Pode filtrar as referências por testamento e por livros, e ordenar os resultados
+por nível, tópico Thompson, número de tópicos associados ou ordem bíblica. Os
+filtros de livros e testamento também se aplicam aos passos seguintes da cadeia.
+Esta funcionalidade é independente do explorador de referências cruzadas TSK.
+Nos resultados da cadeia pode marcar palavras e frases dos versículos e dos
+respetivos textos de origem, com as mesmas cores e estilos das referências
+cruzadas. As marcações ACF são partilhadas entre as páginas.
+
+Na página «Comentário adventista», escolha um livro, capítulo e versículo de
+Gênesis a Apocalipse para ver o texto bíblico ACF e os comentários em inglês,
+lidos de ficheiros JSON locais organizados por documento, capítulo e versículo.
+As referências bíblicas reconhecidas
+nos comentários estão ligadas aos respetivos versículos ACF; podem não ser
+identificadas todas as abreviaturas ou referências implícitas. Os atalhos na
+prática bíblica e nos resultados da cadeia Thompson abrem o versículo escolhido.
+Nem todos os versículos têm um comentário numerado; nesse caso pode consultar o
+texto extraído das páginas do capítulo. Também pode percorrer o texto de todas
+as páginas, incluindo introduções, notas adicionais e listas de referências a
+Ellen G. White. Imagens e páginas digitalizadas sem texto extraível não são
+incluídas; a formatação e a ordem do texto podem diferir do PDF.
+O PDF de Êxodo numera por engano o comentário de 4:3 como «13»; a aplicação
+associa-o a 4:3 e assinala a discrepância.
+O PDF de 2 Reis numera por engano o comentário de 24:13 como «3»; a aplicação
+associa-o a 24:13 e assinala igualmente a discrepância.
+No PDF dos Salmos, um cabeçalho prematuro de Salmo 53 precede uma duplicação
+do comentário do Salmo 52; essa duplicação é ignorada na extração.
+O PDF de Lucas numera por engano o comentário de 17:14 como «4»; a aplicação
+associa-o a 17:14 e assinala a discrepância.
+O PDF de 2 Coríntios numera por engano o comentário de 11:14 como «1»;
+a aplicação associa-o a 11:14 e assinala a discrepância.
+O PDF de Filemom numera o comentário de 1:14 como «4»; a aplicação associa-o
+a 1:14 e assinala a discrepância. Os comentários de 2 e 3 João são extraídos
+separadamente do PDF que contém ambos os livros.
+Em Gênesis 50, uma referência a «chapter 23» isolada numa linha é tratada
+como texto, não como cabeçalho de capítulo.
+Pode marcar palavras e frases do versículo, dos versículos citados e do texto
+inglês (incluindo a introdução). As marcas bíblicas são partilhadas com
+«Marcar palavras» e as referências cruzadas; as marcas do comentário são
+guardadas separadamente no navegador. As ligações a referências permanecem
+clicáveis e não são palavras marcáveis.
+
+Os dados gerados estão em `data/commentary/` e estão excluídos do Git; faça
+uma cópia de segurança antes de apagar os PDFs. O leitor usa estes ficheiros,
+sem precisar dos PDFs ou de PyMuPDF para extrair comentários em cada consulta.
+O servidor da aplicação continua a precisar de PyMuPDF para outras funções.
+Os dados não são guardados na cache offline e requerem o servidor local.
+Verifique os direitos antes de redistribuir o conteúdo.
+
+Para gerar ou voltar a gerar os JSON, instale PyMuPDF e coloque os 77 PDFs em
+`Downloads/SdaBibleCommentary1980/`, com os
+nomes `SdaBc-1 (00) Introduction.pdf`, `SdaBc-1 (01) Genesis.pdf`,
+`SdaBc-1 (02) Exodus.pdf`, `SdaBc-1 (03) Leviticus.pdf`,
+`SdaBc-1 (04) Numbers.pdf`, `SdaBc-1 (05) Deuteronomy.pdf`,
+`SdaBc-2 (00) The Ancient World (c.1400-586bc), Heb. Calendar (OT), Bible Chronology; Exodus to Exile.pdf`,
+`SdaBc-2 (06) Joshua.pdf`, `SdaBc-2 (07) Judges.pdf`, `SdaBc-2 (08) Ruth.pdf`,
+`SdaBc-2 (09) 1-Samuel.pdf`, `SdaBc-2 (10) 2-Samuel.pdf`,
+`SdaBc-2 (11) 1-Kings.pdf`, `SdaBc-2 (12) 2-Kings.pdf`,
+`SdaBc-3 (00a) Poetry and Music in the Bible.pdf`,
+`SdaBc-3 (00b) The Ancient World (c.586-400bc).pdf`,
+`SdaBc-3 (13) 1-Chronicles.pdf`, `SdaBc-3 (14) 2-Chronicles.pdf`,
+`SdaBc-3 (15) Ezra.pdf`, `SdaBc-3 (16) Nehemiah.pdf`,
+`SdaBc-3 (17) Esther.pdf`, `SdaBc-3 (18) Job.pdf`,
+`SdaBc-3 (19) Psalms.pdf`, `SdaBc-3 (20) Proverbs (COMPLETE).pdf`,
+`SdaBc-3 (21) Ecclesiastes.pdf`, `SdaBc-3 (22) The Song of Solomon.pdf`,
+`SdaBc-4 (00) Chronology of Old Testament Prophets.pdf`,
+`SdaBc-4 (23) Isaiah.pdf`, `SdaBc-4 (24) Jeremiah.pdf`,
+`SdaBc-4 (25) Lamentations of Jeremiah.pdf`, `SdaBc-4 (26) Ezekiel.pdf`,
+`SdaBc-4 (27) Daniel.pdf`, `SdaBc-4 (28) Hosea.pdf`, `SdaBc-4 (29) Joel.pdf`,
+`SdaBc-4 (30) Amos.pdf`, `SdaBc-4 (31) Obadiah.pdf`, `SdaBc-4 (32) Jonah.pdf`,
+`SdaBc-4 (33) Micah.pdf`, `SdaBc-4 (34) Nahum.pdf`, `SdaBc-4 (35) Habakkuk.pdf`,
+`SdaBc-4 (36) Zephaniah.pdf`, `SdaBc-4 (37) Haggai.pdf`,
+`SdaBc-4 (38) Zechariah.pdf`, `SdaBc-4 (39) Malachi.pdf`,
+`SdaBc-5 (00a) Between the Testaments ; 1st Cent. Jews ; Ancient Jewish Lit. ; NT Languages, Mss and Canon ; Bible Criticism.pdf`,
+`SdaBc-5 (00b) Fourfold Gospel Narrative ; NT Chronology.pdf`,
+`SdaBc-5 (40) Matthew.pdf`, `SdaBc-5 (41) Mark.pdf`,
+`SdaBc-5 (42) Luke.pdf`, `SdaBc-5 (43) John.pdf`,
+`SdaBc-6 (00a) The Early Christian Church.pdf`,
+`SdaBc-6 (00b) Roman History in New Testament Times.pdf`,
+`SdaBc-6 (00c) Chronology of the Acts and Pauline Epistles.pdf`,
+`SdaBc-6 (44) Acts.pdf`, `SdaBc-6 (45) Romans.pdf`,
+`SdaBc-6 (46) 1 Corinthians.pdf`, `SdaBc-6 (47) 2 Corinthians.pdf`,
+`SdaBc-6 (48) Galatians.pdf`, `SdaBc-6 (49) Ephesians.pdf`,
+`SdaBc-7 (00a) The Medieval Church.pdf`,
+`SdaBc-7 (00b) John and the Isle of Patmos.pdf`,
+`SdaBc-7 (50) Phillippians.pdf`, `SdaBc-7 (51) Colossians.pdf`,
+`SdaBc-7 (52) 1 Thessalonians.pdf`, `SdaBc-7 (53) 2 Thessalonians.pdf`,
+`SdaBc-7 (54) 1 Timothy.pdf`, `SdaBc-7 (55) 2 Timothy.pdf`,
+`SdaBc-7 (56) Titus.pdf`, `SdaBc-7 (57) Philemon.pdf`,
+`SdaBc-7 (58) Hebrews.pdf`, `SdaBc-7 (59) James.pdf`,
+`SdaBc-7 (60) 1 Peter.pdf`, `SdaBc-7 (61) 2 Peter.pdf`,
+`SdaBc-7 (62) 1 John.pdf`, `SdaBc-7 (63-64) 2-3 John.pdf`,
+`SdaBc-7 (65) Jude.pdf` e `SdaBc-7 (66) Revelation.pdf`. Execute
+`python build_commentary_data.py`; para substituir dados gerados anteriormente,
+execute `python build_commentary_data.py --force`. O comando verifica os ficheiros,
+escreve um JSON por documento e indica quantas páginas não têm texto extraível.
+Antes de apagar os PDFs, verifique os resultados e conserve uma cópia dos
+originais se precisar das imagens ou da apresentação original.
+
+Na página «Marcar palavras», escolha um livro e capítulo da Almeida Corrigida
+Fiel (ACF), selecione uma cor e combine realce, sublinhado, círculo, negrito,
+itálico e linha ondulada em palavras ou frases selecionadas. Pode procurar
+palavras e frases no capítulo, desfazer a última ação, e exportar/importar uma
+cópia das marcações. Pode carregar uma cópia de marcações para a interface, ou
+importar uma cópia JSON do arquivo de capítulos; cada capítulo arquivado também
+pode ser carregado individualmente no editor, sem remover a cópia do arquivo.
+Capítulos já existentes são ignorados ao importar, sem substituir o arquivo
+local. O tema, tipo e tamanho de letra, espaçamento, cor, estilos,
+livro/capítulo e âmbito de impressão escolhidos ficam guardados localmente no
+navegador, juntamente com as marcações. «Imprimir / Guardar PDF» prepara o
+capítulo selecionado, o livro selecionado ou a Bíblia completa; a fonte, o
+tamanho, o espaçamento e a disposição de leitura escolhidos também se aplicam
+ao documento impresso. Na janela de impressão, escolha «Guardar como PDF». Os
+dados pessoais não são enviados para um servidor. Ao marcar todas as palavras
+de um capítulo, as marcas podem ser arquivadas automaticamente no IndexedDB
+local (opção configurável) e removidas das marcas ativas. Também é possível
+arquivar manualmente as marcas do capítulo atual, mesmo que esteja incompleto.
+O arquivo fica disponível na mesma página e pode ser descarregado como cópia
+JSON; não tem limite definido pela aplicação, mas está sujeito à quota de
+armazenamento do navegador e do dispositivo. A aplicação
+solicita armazenamento persistente ao navegador para reduzir o risco de remoção
+automática dos dados.
+Na página «Livros de estudo» é possível ler *Symposium on Revelation — Book 1*,
+*Divorce and Remarriage*, as fontes selecionadas de *Love and Respect* e
+*Highly Effective Marriage* por secção e parte, ou escolher um versículo bíblico
+para encontrar linhas que contenham uma referência explícita reconhecida. A
+pesquisa pode abranger o livro selecionado ou todos os livros de estudo; os
+seletores apresentam apenas livros, capítulos e versículos indexados no âmbito
+escolhido. Cada resultado identifica o livro e inclui uma ligação para ler no contexto. As referências bíblicas
+no texto são clicáveis, e as palavras do livro e do versículo podem ser
+marcadas; as marcas do livro são independentes das do comentário adventista.
+O versículo selecionado pode ser guardado na lista de memorização, praticado
+ou aberto nas referências cruzadas e no comentário adventista. Nestas páginas,
+«Voltar aos livros de estudo» retoma a seleção e a página de resultados.
+
+A indexação reconhece nomes e abreviaturas inglesas suportadas pela aplicação
+seguidos de capítulo e versículo, incluindo intervalos reconhecidos. Nos livros
+OCR portugueses, também reconhece os nomes bíblicos portugueses completos e
+referências como `1Tessalonicenses 4.6`. Não
+infere referências implícitas, menções só de capítulos nem todos os formatos
+de listas; uma menção não é necessariamente uma interpretação do versículo.
+O texto completo continua disponível na leitura. A separação automática de
+secções identifica linhas como `Chapter I` e `Appendix A`, bem como os formatos
+dos três livros acrescentados. Em *Love and Respect*, a fonte é uma transcrição
+de páginas selecionadas, não necessariamente o livro completo; as secções
+seguem as imagens identificadas na transcrição.
+
+Para gerar os dados deste livro novamente, execute
+`node build_study_book.js symposium-revelation-1 "C:\Users\apspo\Documents\Code\KindleBookExporter\Books\Revelation.md" "Symposium on Revelation — Book 1"`.
+O comando não substitui ficheiros existentes. Os JSON em `data/study-books/`
+são locais, excluídos do Git e da cache offline; faça uma cópia de segurança
+e verifique os direitos antes de os redistribuir. A leitura requer o servidor
+local, mas não o ficheiro Markdown original. Para outros livros, o exportador
+aceita um ID, o caminho do Markdown e um título; é também necessário acrescentar
+o ID e título ao catálogo `study-books.js` e verificar as secções e referências.
+Para os restantes ficheiros fornecidos, use:
+
+```
+node build_study_book.js divorce-remarriage "C:\Users\apspo\Documents\Code\KindleBookExporter\Divorce.md" "Divorce and Remarriage"
+node build_study_book.js love-and-respect "C:\Users\apspo\Documents\Code\KindleBookExporter\LoveRespect.md" "Love and Respect — fontes selecionadas"
+node build_study_book.js highly-effective-marriage "C:\Users\apspo\Documents\Code\KindleBookExporter\Effective Marriage.md" "Highly Effective Marriage"
+```
+
+### Livros em PDFs de capturas de ecrã
+
+Os livros identificados com «OCR» foram reconhecidos localmente a partir de
+capturas, não de uma camada de texto. Cada secção corresponde a uma captura do
+PDF, normalmente com duas páginas do livro. A leitura preserva a ordem das
+capturas e das colunas, mas pode conter erros, cabeçalhos da interface, texto
+ausente ou mal ordenado; imagens e formatação não são preservadas. Uma captura
+sem texto reconhecido é assinalada. O PDF pode também conter apenas parte do
+livro, e o índice pode não reconhecer algumas referências ou incluir falsos
+positivos. A tradução inglês–português não é aplicada aos livros em português.
+As versões PDF de livros já importados em Markdown são entradas separadas e
+mantêm marcações independentes.
+
+Para processar outro PDF semelhante, instale PyMuPDF e o Tesseract OCR com os
+dados de idioma `eng` ou `por`. Execute, por exemplo:
+
+```
+python ocr_study_book.py "C:\caminho\livro.pdf" "C:\caminho\ocr-livro.json" --tesseract "C:\Program Files\Tesseract-OCR\tesseract.exe"
+node build_study_book.js --ocr livro-pdf "C:\caminho\ocr-livro.json" "Livro (PDF)"
+```
+
+Para português use `--language por` e, se necessário, `--tessdata` com a pasta
+que contém `por.traineddata`. Para capturas com uma única página centrada use
+`--layout single`; o padrão divide a imagem em duas colunas. O modelo português
+pode ser obtido do projeto oficial
+[tessdata_fast](https://github.com/tesseract-ocr/tessdata_fast). O comando OCR
+não substitui resultados existentes e informa sobre capturas sem texto; o
+segundo comando também não substitui JSON existentes. Depois acrescente o ID e
+título a `study-books.js`. Os JSON intermédios também contêm texto e devem ser
+protegidos. Guarde uma cópia dos dados e confirme a qualidade e completude antes
+de considerar apagar os PDFs; conserve os originais se precisar das imagens.
+
+### Espírito de Profecia
+
+Em <http://localhost:8791/study-library.html?collection=prophecy> estão
+disponíveis *The Desire of Ages*, *Profetas e Reis*, *Atos dos Apóstolos*,
+*Conselhos sobre Mordomia*, *O Grande Conflito*, *Orientação da Criança* e
+*Serviço Cristão*, bem como *A Ciência do Bom Viver*, *Caminho a Cristo*,
+*Fundamentos do Lar Cristão*, *O Lar Adventista*, *Mensagens aos Jovens* e
+*Testemunhos sobre Conduta Sexual, Adultério e Divórcio*. Pode ler por capítulos,
+pesquisar referências num livro ou em todos os treze, marcar palavras, memorizar o versículo e abrir referências
+cruzadas ou comentário, regressando à pesquisa. A tradução automática é oferecida
+para os excertos ingleses, não para os livros já em português.
+
+Os textos foram extraídos das camadas de texto dos PDFs, agrupados por blocos e
+organizados pelos marcadores de capítulos disponíveis. A formatação e imagens
+não são preservadas, e algumas páginas não têm texto extraível; o leitor
+identifica-as. A pesquisa reconhece referências explícitas inglesas ou
+portuguesas, incluindo abreviaturas comuns como `At` e `1Co`, intervalos e
+algumas listas. Referências implícitas ou outros formatos podem não ser
+encontrados; uma referência não é necessariamente um comentário ao versículo.
+
+Para regenerar um livro, instale PyMuPDF e execute, por exemplo:
+
+```
+python extract_study_pdf.py "C:\Users\apspo\Downloads\pt_AA(AA).pdf" "C:\caminho\atos-extraido.json" --language por
+node build_study_book.js --pdf egw-atos-apostolos "C:\caminho\atos-extraido.json" "Atos dos Apóstolos"
+```
+
+Para *The Desire of Ages* use `--language eng`. Os dois comandos não substituem
+ficheiros existentes. Tanto os JSON intermédios como os finais contêm o texto
+dos livros; guarde-os localmente, faça cópias de segurança e verifique os
+direitos antes de os redistribuir. Confirme a extração antes de apagar os PDFs.
+
+As divisões e títulos das perícopes vêm do conjunto inglês BSB de
+[Clear Bible/Biblelib](https://github.com/Clear-Bible/Biblelib/blob/main/biblelib/pericope/pericopes_eng_BSB.tsv)
+e são traduzidos para português para esta aplicação; são divisões editoriais
+BSB, não títulos da tradução ACF. A licença de dados do Biblelib é CC BY 4.0
+([LICENSE.md](https://github.com/Clear-Bible/Biblelib/blob/main/LICENSE.md));
+o repositório [BSB-publishing/bsb2usfm](https://github.com/BSB-publishing/bsb2usfm/blob/main/LICENSING_INFO.md)
+identifica o texto BSB como domínio público.
+
+No editor de ficheiros, o download usa o livro, capítulo e versículo reconhecidos
+na linha atual (por exemplo, `Lucas 1-1.md`). O `:` da referência é substituído
+por `-` para compatibilidade com nomes de ficheiro no Windows; sem referência
+reconhecida, mantém-se o nome original.
 
 ## Dados locais e atribuição
 

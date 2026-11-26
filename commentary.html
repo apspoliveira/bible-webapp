@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comentário bíblico adventista</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="crossrefs.css">
+</head>
+<body>
+<main class="container py-4">
+  <header class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+    <div>
+      <p class="eyebrow mb-1">Estudo bíblico</p>
+      <h1 class="h2 mb-1">Comentário bíblico adventista</h1>
+      <p class="text-secondary mb-0">Volumes 1 a 7: introduções e comentários de Gênesis a Apocalipse, em inglês.</p>
+    </div>
+    <div class="d-flex flex-wrap gap-2">
+      <a id="returnToStudy" class="btn btn-outline-primary btn-sm d-none">Voltar aos livros de estudo</a>
+      <a class="btn btn-outline-secondary btn-sm" href="tcr-chain.html">Cadeia Thompson</a>
+      <a class="btn btn-outline-secondary btn-sm" href="study-library.html">Livros de estudo</a>
+      <a class="btn btn-outline-secondary btn-sm" href="index.html">Prática bíblica</a>
+    </div>
+  </header>
+  <section class="card shadow-sm mb-3">
+    <div class="card-body">
+      <div class="row g-3 align-items-end">
+        <div class="col-12 col-md-4">
+          <label class="form-label" for="commentaryBook">Documento</label>
+          <select class="form-select" id="commentaryBook">
+            <option value="intro">Volume 1 — Introdução geral</option>
+            <option value="genesis">Gênesis</option>
+            <option value="exodus">Êxodo</option>
+            <option value="leviticus">Levítico</option>
+            <option value="numbers">Números</option>
+            <option value="deuteronomy">Deuteronômio</option>
+            <option value="intro2">Volume 2 — O mundo antigo, calendário e cronologia</option>
+            <option value="joshua">Josué</option>
+            <option value="judges">Juízes</option>
+            <option value="ruth">Rute</option>
+            <option value="1samuel">1 Samuel</option>
+            <option value="2samuel">2 Samuel</option>
+            <option value="1kings">1 Reis</option>
+            <option value="2kings">2 Reis</option>
+            <option value="intro3a">Volume 3 — Poesia e música na Bíblia</option>
+            <option value="intro3b">Volume 3 — O mundo antigo (586–400 a.C.)</option>
+            <option value="1chronicles">1 Crônicas</option>
+            <option value="2chronicles">2 Crônicas</option>
+            <option value="ezra">Esdras</option>
+            <option value="nehemiah">Neemias</option>
+            <option value="esther">Ester</option>
+            <option value="job">Jó</option>
+            <option value="psalms">Salmos</option>
+            <option value="proverbs">Provérbios</option>
+            <option value="ecclesiastes">Eclesiastes</option>
+            <option value="songofsolomon">Cantares</option>
+            <option value="intro4">Volume 4 — Cronologia dos profetas do Antigo Testamento</option>
+            <option value="isaiah">Isaías</option>
+            <option value="jeremiah">Jeremias</option>
+            <option value="lamentations">Lamentações</option>
+            <option value="ezekiel">Ezequiel</option>
+            <option value="daniel">Daniel</option>
+            <option value="hosea">Oséias</option>
+            <option value="joel">Joel</option>
+            <option value="amos">Amós</option>
+            <option value="obadiah">Obadias</option>
+            <option value="jonah">Jonas</option>
+            <option value="micah">Miquéias</option>
+            <option value="nahum">Naum</option>
+            <option value="habakkuk">Habacuque</option>
+            <option value="zephaniah">Sofonias</option>
+            <option value="haggai">Ageu</option>
+            <option value="zechariah">Zacarias</option>
+            <option value="malachi">Malaquias</option>
+            <option value="intro5a">Volume 5 — Entre os Testamentos, literatura e texto do Novo Testamento</option>
+            <option value="intro5b">Volume 5 — Os quatro Evangelhos e cronologia do Novo Testamento</option>
+            <option value="matthew">Mateus</option>
+            <option value="mark">Marcos</option>
+            <option value="luke">Lucas</option>
+            <option value="john">João</option>
+            <option value="intro6a">Volume 6 — A Igreja Cristã primitiva</option>
+            <option value="intro6b">Volume 6 — História romana nos tempos do Novo Testamento</option>
+            <option value="intro6c">Volume 6 — Cronologia de Atos e das epístolas paulinas</option>
+            <option value="acts">Atos</option>
+            <option value="romans">Romanos</option>
+            <option value="1corinthians">1 Coríntios</option>
+            <option value="2corinthians">2 Coríntios</option>
+            <option value="galatians">Gálatas</option>
+            <option value="ephesians">Efésios</option>
+            <option value="intro7a">Volume 7 — A Igreja medieval</option>
+            <option value="intro7b">Volume 7 — João e a ilha de Patmos</option>
+            <option value="philippians">Filipenses</option>
+            <option value="colossians">Colossenses</option>
+            <option value="1thessalonians">1 Tessalonicenses</option>
+            <option value="2thessalonians">2 Tessalonicenses</option>
+            <option value="1timothy">1 Timóteo</option>
+            <option value="2timothy">2 Timóteo</option>
+            <option value="titus">Tito</option>
+            <option value="philemon">Filemom</option>
+            <option value="hebrews">Hebreus</option>
+            <option value="james">Tiago</option>
+            <option value="1peter">1 Pedro</option>
+            <option value="2peter">2 Pedro</option>
+            <option value="1john">1 João</option>
+            <option value="2john">2 João</option>
+            <option value="3john">3 João</option>
+            <option value="jude">Judas</option>
+            <option value="revelation">Apocalipse</option>
+          </select>
+        </div>
+        <div class="col-6 col-md-4">
+          <label class="form-label" for="commentaryChapter">Capítulo</label>
+          <select class="form-select" id="commentaryChapter"></select>
+        </div>
+        <div class="col-6 col-md-4">
+          <label class="form-label" for="commentaryVerse">Versículo</label>
+          <select class="form-select" id="commentaryVerse"></select>
+        </div>
+      </div>
+      <p class="form-text mb-0 mt-2">Os comentários em inglês são lidos dos ficheiros locais extraídos. As referências bíblicas reconhecidas aparecem abaixo com o texto em português.</p>
+    </div>
+  </section>
+  <div id="commentaryStatus" class="alert alert-info d-none" role="status" aria-live="polite"></div>
+  <div id="markStatus" class="alert d-none" role="status" aria-live="polite"></div>
+  <div id="wordMarkTools"></div>
+  <div class="form-check mb-3">
+    <input id="autoTranslate" class="form-check-input" type="checkbox">
+    <label class="form-check-label" for="autoTranslate">Traduzir automaticamente os comentários dos versículos para português (localmente)</label>
+  </div>
+  <div id="translationStatus" class="alert d-none" role="status" aria-live="polite"></div>
+  <section id="introSection" class="card shadow-sm mb-3 d-none">
+    <div class="card-body">
+      <h2 class="h5"><span id="introHeading">Introdução geral</span> <span class="text-secondary small">(inglês)</span></h2>
+      <div class="d-flex flex-wrap align-items-end gap-2 mb-3">
+        <div>
+          <label for="introPage" class="form-label">Página original</label>
+          <select id="introPage" class="form-select"></select>
+        </div>
+        <button id="introPrevious" class="btn btn-outline-secondary" type="button">Página anterior</button>
+        <button id="introNext" class="btn btn-outline-secondary" type="button">Página seguinte</button>
+      </div>
+      <div id="introText" style="white-space: pre-wrap"></div>
+    </div>
+  </section>
+  <section id="verseSection" class="card shadow-sm mb-3 d-none">
+    <div class="card-body">
+      <h2 class="h5" id="verseHeading"></h2>
+      <p id="verseText" class="mb-0"></p>
+      <a id="studyVerseLink" class="small" href="study-library.html">Procurar este versículo nos livros de estudo</a>
+    </div>
+  </section>
+  <section id="commentarySection" class="card shadow-sm mb-3 d-none">
+    <div class="card-body">
+      <h2 class="h5">Comentário do versículo <span class="text-secondary small">(inglês)</span></h2>
+      <div id="commentaryText"></div>
+    </div>
+  </section>
+  <section id="citationsSection" class="card shadow-sm mb-3 d-none">
+    <div class="card-body">
+      <h2 class="h5">Versículos citados reconhecidos <span class="text-secondary small">(ACF)</span></h2>
+      <div id="citations"></div>
+      <p class="form-text mb-0">A identificação automática pode não reconhecer todas as abreviaturas ou referências implícitas. Consulte o texto original em caso de dúvida.</p>
+    </div>
+  </section>
+  <details id="sourceDetails" class="card shadow-sm mb-3 d-none">
+    <summary class="card-body">Consultar texto das páginas originais</summary>
+    <div class="card-body pt-0">
+      <div class="d-flex flex-wrap align-items-end gap-2 mb-3">
+        <div>
+          <label for="sourcePage" class="form-label">Página original</label>
+          <select id="sourcePage" class="form-select"></select>
+        </div>
+        <button id="sourcePrevious" class="btn btn-outline-secondary" type="button">Página anterior</button>
+        <button id="sourceNext" class="btn btn-outline-secondary" type="button">Página seguinte</button>
+      </div>
+      <div id="sourceText" style="white-space: pre-wrap"></div>
+    </div>
+  </details>
+</main>
+<script src="data/bible_pt.js"></script>
+<script src="refs.js"></script>
+<script src="mark-archive.js"></script>
+<script src="word-marks.js"></script>
+<script src="commentary-books.js"></script>
+<script src="study-return.js"></script>
+<script src="local-translation.js"></script>
+<script src="commentary.js"></script>
+</body>
+</html>

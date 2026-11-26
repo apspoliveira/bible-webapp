@@ -1,7 +1,10 @@
-"""Loopback-only dev server for the webapp and local DA PDF page extraction."""
+"""Loopback-only dev server for the webapp and local PDF resources."""
 import http.server
 import json
+import re
 import socketserver
+import threading
+from functools import lru_cache
 from pathlib import Path
 from urllib.parse import urlsplit, parse_qs
 
@@ -9,10 +12,300 @@ import pymupdf
 
 PDF_PATH = Path.home() / "Downloads" / "en_DA.pdf"
 PDF_DOCUMENT = None
+COMMENTARY_DIR = Path.home() / "Downloads" / "SdaBibleCommentary1980"
+COMMENTARY_FILES = {
+    "intro": "SdaBc-1 (00) Introduction.pdf",
+    "genesis": "SdaBc-1 (01) Genesis.pdf",
+    "exodus": "SdaBc-1 (02) Exodus.pdf",
+    "leviticus": "SdaBc-1 (03) Leviticus.pdf",
+    "numbers": "SdaBc-1 (04) Numbers.pdf",
+    "deuteronomy": "SdaBc-1 (05) Deuteronomy.pdf",
+    "intro2": "SdaBc-2 (00) The Ancient World (c.1400-586bc), Heb. Calendar (OT), Bible Chronology; Exodus to Exile.pdf",
+    "joshua": "SdaBc-2 (06) Joshua.pdf",
+    "judges": "SdaBc-2 (07) Judges.pdf",
+    "ruth": "SdaBc-2 (08) Ruth.pdf",
+    "1samuel": "SdaBc-2 (09) 1-Samuel.pdf",
+    "2samuel": "SdaBc-2 (10) 2-Samuel.pdf",
+    "1kings": "SdaBc-2 (11) 1-Kings.pdf",
+    "2kings": "SdaBc-2 (12) 2-Kings.pdf",
+    "intro3a": "SdaBc-3 (00a) Poetry and Music in the Bible.pdf",
+    "intro3b": "SdaBc-3 (00b) The Ancient World (c.586-400bc).pdf",
+    "1chronicles": "SdaBc-3 (13) 1-Chronicles.pdf",
+    "2chronicles": "SdaBc-3 (14) 2-Chronicles.pdf",
+    "ezra": "SdaBc-3 (15) Ezra.pdf",
+    "nehemiah": "SdaBc-3 (16) Nehemiah.pdf",
+    "esther": "SdaBc-3 (17) Esther.pdf",
+    "job": "SdaBc-3 (18) Job.pdf",
+    "psalms": "SdaBc-3 (19) Psalms.pdf",
+    "proverbs": "SdaBc-3 (20) Proverbs (COMPLETE).pdf",
+    "ecclesiastes": "SdaBc-3 (21) Ecclesiastes.pdf",
+    "songofsolomon": "SdaBc-3 (22) The Song of Solomon.pdf",
+    "intro4": "SdaBc-4 (00) Chronology of Old Testament Prophets.pdf",
+    "isaiah": "SdaBc-4 (23) Isaiah.pdf",
+    "jeremiah": "SdaBc-4 (24) Jeremiah.pdf",
+    "lamentations": "SdaBc-4 (25) Lamentations of Jeremiah.pdf",
+    "ezekiel": "SdaBc-4 (26) Ezekiel.pdf",
+    "daniel": "SdaBc-4 (27) Daniel.pdf",
+    "hosea": "SdaBc-4 (28) Hosea.pdf",
+    "joel": "SdaBc-4 (29) Joel.pdf",
+    "amos": "SdaBc-4 (30) Amos.pdf",
+    "obadiah": "SdaBc-4 (31) Obadiah.pdf",
+    "jonah": "SdaBc-4 (32) Jonah.pdf",
+    "micah": "SdaBc-4 (33) Micah.pdf",
+    "nahum": "SdaBc-4 (34) Nahum.pdf",
+    "habakkuk": "SdaBc-4 (35) Habakkuk.pdf",
+    "zephaniah": "SdaBc-4 (36) Zephaniah.pdf",
+    "haggai": "SdaBc-4 (37) Haggai.pdf",
+    "zechariah": "SdaBc-4 (38) Zechariah.pdf",
+    "malachi": "SdaBc-4 (39) Malachi.pdf",
+    "intro5a": "SdaBc-5 (00a) Between the Testaments ; 1st Cent. Jews ; Ancient Jewish Lit. ; NT Languages, Mss and Canon ; Bible Criticism.pdf",
+    "intro5b": "SdaBc-5 (00b) Fourfold Gospel Narrative ; NT Chronology.pdf",
+    "matthew": "SdaBc-5 (40) Matthew.pdf",
+    "mark": "SdaBc-5 (41) Mark.pdf",
+    "luke": "SdaBc-5 (42) Luke.pdf",
+    "john": "SdaBc-5 (43) John.pdf",
+    "intro6a": "SdaBc-6 (00a) The Early Christian Church.pdf",
+    "intro6b": "SdaBc-6 (00b) Roman History in New Testament Times.pdf",
+    "intro6c": "SdaBc-6 (00c) Chronology of the Acts and Pauline Epistles.pdf",
+    "acts": "SdaBc-6 (44) Acts.pdf",
+    "romans": "SdaBc-6 (45) Romans.pdf",
+    "1corinthians": "SdaBc-6 (46) 1 Corinthians.pdf",
+    "2corinthians": "SdaBc-6 (47) 2 Corinthians.pdf",
+    "galatians": "SdaBc-6 (48) Galatians.pdf",
+    "ephesians": "SdaBc-6 (49) Ephesians.pdf",
+    "intro7a": "SdaBc-7 (00a) The Medieval Church.pdf",
+    "intro7b": "SdaBc-7 (00b) John and the Isle of Patmos.pdf",
+    "philippians": "SdaBc-7 (50) Phillippians.pdf",
+    "colossians": "SdaBc-7 (51) Colossians.pdf",
+    "1thessalonians": "SdaBc-7 (52) 1 Thessalonians.pdf",
+    "2thessalonians": "SdaBc-7 (53) 2 Thessalonians.pdf",
+    "1timothy": "SdaBc-7 (54) 1 Timothy.pdf",
+    "2timothy": "SdaBc-7 (55) 2 Timothy.pdf",
+    "titus": "SdaBc-7 (56) Titus.pdf",
+    "philemon": "SdaBc-7 (57) Philemon.pdf",
+    "hebrews": "SdaBc-7 (58) Hebrews.pdf",
+    "james": "SdaBc-7 (59) James.pdf",
+    "1peter": "SdaBc-7 (60) 1 Peter.pdf",
+    "2peter": "SdaBc-7 (61) 2 Peter.pdf",
+    "1john": "SdaBc-7 (62) 1 John.pdf",
+    "2john": "SdaBc-7 (63-64) 2-3 John.pdf",
+    "3john": "SdaBc-7 (63-64) 2-3 John.pdf",
+    "jude": "SdaBc-7 (65) Jude.pdf",
+    "revelation": "SdaBc-7 (66) Revelation.pdf",
+}
+COMMENTARY_INTRODUCTIONS = frozenset((
+    "intro", "intro2", "intro3a", "intro3b", "intro4", "intro5a", "intro5b",
+    "intro6a", "intro6b", "intro6c", "intro7a", "intro7b",
+))
+
+SINGLE_CHAPTER_STARTS = {
+    "philemon": "1. Paul.",
+    "2john": "1. Elder.",
+    "3john": "1. The elder.",
+    "jude": "1. Jude.",
+}
+
+TRANSLATION_LOCK = threading.Lock()
+
+
+@lru_cache(maxsize=256)
+def translate_excerpt(text):
+    try:
+        import argostranslate.translate as argos
+        import argostranslate.settings as argos_settings
+    except ImportError as error:
+        raise RuntimeError("O tradutor local Argos Translate não está instalado.") from error
+    if argos_settings.model_provider != argos_settings.ModelProvider.OPENNMT:
+        raise RuntimeError("O Argos Translate não está configurado para usar um modelo local.")
+    languages = {language.code: language for language in argos.get_installed_languages()}
+    if "en" not in languages or "pt" not in languages:
+        raise RuntimeError("O modelo local de tradução inglês–português não está instalado.")
+    translation = languages["en"].get_translation(languages["pt"])
+    if translation is None:
+        raise RuntimeError("O modelo local de tradução inglês–português não está instalado.")
+    return translation.translate(text)
+
+
+def commentary_chapter(path, text, book, page_number):
+    if (book == "genesis" and page_number == 276 and text == "chapter 23."):
+        return None
+    if book in SINGLE_CHAPTER_STARTS and text.startswith(SINGLE_CHAPTER_STARTS[book]):
+        return 1
+    if Path(path).name == COMMENTARY_FILES.get("obadiah") and text.startswith("1. The vision."):
+        return 1
+    if book == "1john" and text == "CHATER 2":
+        return 2
+    match = re.fullmatch(r"C\s*HAPTER\s+(\d+)\.?", text, re.I)
+    if not match and Path(path).name == COMMENTARY_FILES.get("psalms"):
+        match = re.match(r"^PSALM\s+(\d+)(?:\s*$|(?=INTRODUCTION\b))", text, re.I)
+    return int(match.group(1)) if match else None
+
+
+def duplicated_psalm_53_heading(path, page_number, text):
+    # This first heading precedes a duplicated Psalm 52; Psalm 53 starts on the next page.
+    return (Path(path).name == COMMENTARY_FILES.get("psalms") and page_number == 139
+            and text == "PSALM 53")
+
+
+@lru_cache(maxsize=80)
+def commentary_index(path, modified_ns, size, book):
+    with pymupdf.open(path) as document:
+        chapters = {}
+        for page_number, page in enumerate(document, 1):
+            for line in page.get_text().splitlines():
+                text = line.strip()
+                if duplicated_psalm_53_heading(path, page_number, text):
+                    continue
+                chapter = commentary_chapter(path, text, book, page_number)
+                if chapter is not None:
+                    chapters.setdefault(chapter, page_number)
+        return {"pages": document.page_count, "chapters": chapters}
+
+
+@lru_cache(maxsize=66)
+def commentary_verses(path, modified_ns, size, book):
+    entries = {}
+    chapter = None
+    current = None
+    with pymupdf.open(path) as document:
+        for page_number, page in enumerate(document, 1):
+            for block in page.get_text("dict")["blocks"]:
+                paragraph = []
+
+                def flush():
+                    if current is not None and paragraph:
+                        current["paragraphs"].append(" ".join(paragraph))
+                    paragraph.clear()
+
+                for line in block.get("lines", []):
+                    spans = line["spans"]
+                    text = "".join(span["text"] for span in spans).strip()
+                    if not text:
+                        continue
+                    if duplicated_psalm_53_heading(path, page_number, text):
+                        flush()
+                        chapter = None
+                        current = None
+                        continue
+                    chapter_number = commentary_chapter(path, text, book, page_number)
+                    if chapter_number is not None:
+                        flush()
+                        chapter = chapter_number
+                        current = None
+                        if not re.match(r"^\d+\.", text):
+                            continue
+                    if re.match(r"^(?:ELLEN G\. WHITE COMMENTS|ADDITIONAL NOTES?\b)", text, re.I):
+                        flush()
+                        current = None
+                        chapter = None
+                        continue
+                    if chapter is None:
+                        continue
+                    heading = None
+                    if spans and spans[0]["flags"] & 18 == 18:
+                        heading = re.match(r"^(\d+)(?:\.\s+|\s+)\S", text)
+                    if heading:
+                        flush()
+                        verse = int(heading.group(1))
+                        current = {"page": page_number, "paragraphs": []}
+                        if (Path(path).name == COMMENTARY_FILES.get("exodus") and chapter == 4
+                                and page_number == 23 and text.startswith("13. It became a serpent.")):
+                            verse = 3
+                            current["source_note"] = (
+                                "O PDF numera este comentário como 13, mas o seu texto corresponde a Êxodo 4:3."
+                            )
+                        if (Path(path).name == COMMENTARY_FILES.get("2kings") and chapter == 24
+                                and page_number == 131 and text.startswith("3. All the treasures.")):
+                            verse = 13
+                            current["source_note"] = (
+                                "O PDF numera este comentário como 3, mas o seu texto corresponde a 2 Reis 24:13."
+                            )
+                        if (Path(path).name == COMMENTARY_FILES.get("luke") and chapter == 17
+                                and page_number == 185 and text.startswith("4. Shew yourselves.")):
+                            verse = 14
+                            current["source_note"] = (
+                                "O PDF numera este comentário como 4, mas o seu texto corresponde a Lucas 17:14."
+                            )
+                        if (Path(path).name == COMMENTARY_FILES.get("2corinthians") and chapter == 11
+                                and page_number == 100 and text.startswith("1. Satan.")):
+                            verse = 14
+                            current["source_note"] = (
+                                "O PDF numera este comentário como 1, mas o seu texto corresponde a 2 Coríntios 11:14."
+                            )
+                        if (book == "philemon" and page_number == 8 and text.startswith("4. Mind.")):
+                            verse = 14
+                            current["source_note"] = (
+                                "O PDF numera este comentário como 4, mas o seu texto corresponde a Filemom 1:14."
+                            )
+                        entries.setdefault(chapter, {}).setdefault(verse, []).append(current)
+                    if current is not None:
+                        paragraph.append(text)
+                flush()
+    return entries
+
 
 class Handler(http.server.SimpleHTTPRequestHandler):
+    def translation_response(self, status, payload):
+        body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+        self.send_response(status)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
+
+    def do_POST(self):
+        if urlsplit(self.path).path != "/translate":
+            self.send_error(404)
+            return
+        host = self.headers.get("Host", "")
+        if urlsplit("http://" + host).hostname not in ("127.0.0.1", "localhost"):
+            self.translation_response(403, {"error": "Servidor local não autorizado."})
+            return
+        origin = self.headers.get("Origin")
+        if origin:
+            parsed = urlsplit(origin)
+            if parsed.scheme != "http" or parsed.netloc != host:
+                self.translation_response(403, {"error": "Origem não autorizada."})
+                return
+        if self.headers.get_content_type() != "application/json":
+            self.translation_response(415, {"error": "O pedido deve conter JSON."})
+            return
+        length = self.headers.get("Content-Length", "")
+        if not length.isdigit() or not 1 <= int(length) <= 32768:
+            self.translation_response(400, {"error": "Tamanho do pedido inválido."})
+            return
+        try:
+            request = json.loads(self.rfile.read(int(length)).decode("utf-8"))
+        except (UnicodeDecodeError, json.JSONDecodeError):
+            self.translation_response(400, {"error": "JSON inválido."})
+            return
+        if not isinstance(request, dict) or not isinstance(request.get("text"), str) or not request["text"].strip() or len(request["text"]) > 16000:
+            self.translation_response(400, {"error": "Excerto vazio ou demasiado longo para tradução."})
+            return
+        try:
+            with TRANSLATION_LOCK:
+                translated = translate_excerpt(request["text"])
+            if not isinstance(translated, str) or not translated.strip():
+                raise RuntimeError("O tradutor devolveu um resultado vazio.")
+        except (OSError, RuntimeError, ValueError) as error:
+            self.log_error("Local translation failed: %s", error)
+            self.translation_response(503, {"error": str(error)})
+            return
+        self.translation_response(200, {"text": translated})
+
     def do_GET(self):
         request = urlsplit(self.path)
+        if request.path == "/app-health":
+            payload = json.dumps({"service": "biblia-webapp", "version": 8}).encode("utf-8")
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json; charset=utf-8")
+            self.send_header("Content-Length", str(len(payload)))
+            self.end_headers()
+            self.wfile.write(payload)
+            return
+        if request.path in ("/commentary-index", "/commentary-pdf", "/commentary-verse", "/commentary-page"):
+            self.serve_commentary(request)
+            return
         if request.path != "/da-page":
             return super().do_GET()
 
@@ -48,10 +341,121 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(payload)
 
+    def serve_commentary(self, request):
+        book = parse_qs(request.query).get("book", [""])[0]
+        filename = COMMENTARY_FILES.get(book)
+        if not filename:
+            self.send_error(400, "Unknown commentary book")
+            return
+        path = COMMENTARY_DIR / filename
+        if not path.is_file():
+            self.send_error(404, "Commentary PDF not found in Downloads/SdaBibleCommentary1980")
+            return
+        try:
+            if request.path == "/commentary-page":
+                page_number = parse_qs(request.query).get("page", [""])[0]
+                if not page_number.isdigit() or int(page_number) < 1:
+                    self.send_error(400, "A valid PDF page is required")
+                    return
+                with pymupdf.open(path) as document:
+                    if int(page_number) > document.page_count:
+                        self.send_error(404, "Commentary page not found")
+                        return
+                    payload = json.dumps(
+                        {"text": document[int(page_number) - 1].get_text().strip()},
+                        ensure_ascii=False,
+                    ).encode("utf-8")
+                self.send_response(200)
+                self.send_header("Content-Type", "application/json; charset=utf-8")
+                self.send_header("Content-Length", str(len(payload)))
+                self.end_headers()
+                self.wfile.write(payload)
+            elif request.path == "/commentary-verse":
+                params = parse_qs(request.query)
+                chapter = params.get("chapter", [""])[0]
+                verse = params.get("verse", [""])[0]
+                if book in COMMENTARY_INTRODUCTIONS or not chapter.isdigit() or not verse.isdigit() or not (1 <= int(chapter) <= 150 and 1 <= int(verse) <= 176):
+                    self.send_error(400, "A valid chapter and verse are required")
+                    return
+                stat = path.stat()
+                index = commentary_index(str(path), stat.st_mtime_ns, stat.st_size, book)
+                if int(chapter) not in index["chapters"]:
+                    self.send_error(404, "Commentary chapter not found")
+                    return
+                entries = commentary_verses(str(path), stat.st_mtime_ns, stat.st_size, book)
+                payload = json.dumps(
+                    {"entries": entries.get(int(chapter), {}).get(int(verse), [])},
+                    ensure_ascii=False,
+                ).encode("utf-8")
+                self.send_response(200)
+                self.send_header("Content-Type", "application/json; charset=utf-8")
+                self.send_header("Content-Length", str(len(payload)))
+                self.end_headers()
+                self.wfile.write(payload)
+            elif request.path == "/commentary-index":
+                stat = path.stat()
+                index = commentary_index(str(path), stat.st_mtime_ns, stat.st_size, book)
+                payload = json.dumps(index).encode("utf-8")
+                self.send_response(200)
+                self.send_header("Content-Type", "application/json; charset=utf-8")
+                self.send_header("Content-Length", str(len(payload)))
+                self.end_headers()
+                self.wfile.write(payload)
+            else:
+                self.serve_commentary_pdf(path)
+        except (OSError, RuntimeError, ValueError) as error:
+            self.log_error("Could not read commentary PDF %s: %s", filename, error)
+            self.send_error(500, "Could not read commentary PDF")
+
+    def serve_commentary_pdf(self, path):
+        with path.open("rb") as pdf:
+            size = path.stat().st_size
+            start, end = 0, size - 1
+            range_header = self.headers.get("Range")
+            if range_header:
+                match = re.fullmatch(r"bytes=(\d*)-(\d*)", range_header.strip())
+                if not match or not (match.group(1) or match.group(2)):
+                    self.send_error(416, "Invalid byte range")
+                    return
+                if not match.group(1):
+                    suffix = int(match.group(2))
+                    start = max(0, size - suffix)
+                else:
+                    start = int(match.group(1))
+                    if match.group(2):
+                        end = min(end, int(match.group(2)))
+                if start >= size or start > end:
+                    self.send_response(416)
+                    self.send_header("Content-Range", "bytes */%s" % size)
+                    self.send_header("Content-Length", "0")
+                    self.end_headers()
+                    return
+            self.send_response(206 if range_header else 200)
+            self.send_header("Content-Type", "application/pdf")
+            self.send_header("Accept-Ranges", "bytes")
+            self.send_header("Content-Length", str(end - start + 1))
+            if range_header:
+                self.send_header("Content-Range", "bytes %s-%s/%s" % (start, end, size))
+            self.end_headers()
+            pdf.seek(start)
+            remaining = end - start + 1
+            while remaining:
+                chunk = pdf.read(min(65536, remaining))
+                if not chunk:
+                    break
+                self.wfile.write(chunk)
+                remaining -= len(chunk)
+
     def end_headers(self):
         self.send_header("Cache-Control", "no-store")
         super().end_headers()
 
-socketserver.TCPServer.allow_reuse_address = True
-with socketserver.TCPServer(("127.0.0.1", 8791), Handler) as httpd:
-    httpd.serve_forever()
+
+class ThreadingTCPServer(socketserver.ThreadingMixIn, socketserver.TCPServer):
+    daemon_threads = True
+    allow_reuse_address = False
+
+
+if __name__ == "__main__":
+    with ThreadingTCPServer(("127.0.0.1", 8791), Handler) as httpd:
+        httpd.serve_forever()

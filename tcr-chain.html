@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cadeia de versículos Thompson</title>
+<meta name="theme-color" content="#0d6efd">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="crossrefs.css">
+</head>
+<body>
+<main class="container py-4">
+  <header class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+    <div>
+      <p class="eyebrow mb-1">Estudo bíblico</p>
+      <h1 class="h2 mb-1">Cadeia de versículos Thompson</h1>
+      <p class="text-secondary mb-0">Siga em profundidade os tópicos e as suas subdivisões ligados ao versículo escolhido.</p>
+    </div>
+    <div class="d-flex flex-wrap gap-2">
+      <a class="btn btn-outline-primary btn-sm" href="index.html?tab=memo" id="headerMemoLink"><i class="bi bi-bookmark-heart" aria-hidden="true"></i> Lista de memorização (<span class="memo-list-count">0</span>)</a>
+      <a class="btn btn-outline-secondary btn-sm" href="crossrefs.html"><i class="bi bi-diagram-3" aria-hidden="true"></i> Referências cruzadas</a>
+      <a class="btn btn-outline-secondary btn-sm" href="commentary.html">Comentário adventista</a>
+      <a class="btn btn-outline-secondary btn-sm" href="index.html"><i class="bi bi-arrow-left" aria-hidden="true"></i> Prática bíblica</a>
+    </div>
+  </header>
+
+  <section class="card shadow-sm mb-4" aria-labelledby="settingsHeading">
+    <div class="card-body">
+      <h2 class="h5 mb-3" id="settingsHeading">Versículo inicial e parâmetros</h2>
+      <form id="chainForm">
+        <div class="row g-3 align-items-end">
+          <div class="col-12 col-md-4">
+            <label class="form-label" for="bookSelect">Livro</label>
+            <select class="form-select" id="bookSelect" required></select>
+          </div>
+          <div class="col-6 col-md-2">
+            <label class="form-label" for="chapterSelect">Capítulo inicial</label>
+            <select class="form-select" id="chapterSelect" required></select>
+          </div>
+          <div class="col-6 col-md-2">
+            <label class="form-label" for="verseSelect">Versículo inicial</label>
+            <select class="form-select" id="verseSelect" required></select>
+          </div>
+          <div class="col-6 col-md-2">
+            <label class="form-label" for="endChapterSelect">Capítulo final</label>
+            <select class="form-select" id="endChapterSelect" required></select>
+          </div>
+          <div class="col-6 col-md-2">
+            <label class="form-label" for="endVerseSelect">Versículo final</label>
+            <select class="form-select" id="endVerseSelect" required></select>
+          </div>
+          <div class="col-12">
+            <div class="form-check">
+              <input class="form-check-input" id="wholeChapterCheck" type="checkbox">
+              <label class="form-check-label fw-semibold" for="wholeChapterCheck">
+                Explorar o capítulo inicial inteiro
+              </label>
+              <div class="form-text">Para explorar um intervalo, escolha os capítulos e versículos inicial e final. A opção inclui todos os versículos do capítulo inicial.</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-2">
+            <label class="form-label" for="depthInput">Profundidade máxima</label>
+            <input class="form-control" id="depthInput" type="number" min="1" max="20" value="3" required>
+          </div>
+          <div class="col-6 col-md-2">
+            <label class="form-label" for="limitInput">Máximo de versículos</label>
+            <input class="form-control" id="limitInput" type="number" min="1" max="100000000" value="500" required>
+          </div>
+          <div class="col-12 col-md-4">
+            <label class="form-label" for="prioritySelect">Prioridade dos resultados</label>
+            <select class="form-select" id="prioritySelect">
+              <option value="level">Nível da cadeia — mais próximos primeiro</option>
+              <option value="topic">Tópico Thompson — ordem alfabética</option>
+              <option value="topics">Mais tópicos Thompson associados</option>
+              <option value="canonical">Ordem bíblica</option>
+            </select>
+            <div class="form-text">A ordenação altera a lista apresentada, não o percurso por níveis.</div>
+          </div>
+          <div class="col-12 col-md-4">
+            <label class="form-label" for="testamentSelect">Testamento das referências</label>
+            <select class="form-select" id="testamentSelect">
+              <option value="both">Antigo e Novo Testamento</option>
+              <option value="old">Só Antigo Testamento</option>
+              <option value="new">Só Novo Testamento</option>
+            </select>
+          </div>
+          <div class="col-12">
+            <details id="bookOptions" class="scope-options">
+              <summary>Escolher livros das referências</summary>
+              <div class="pt-3">
+                <div class="d-flex flex-wrap gap-2 mb-2">
+                  <input class="form-control form-control-sm scope-search" id="bookSearch" type="search" placeholder="Filtrar livros…" aria-label="Filtrar livros">
+                  <button class="btn btn-outline-secondary btn-sm" id="selectVisibleBooks" type="button">Selecionar visíveis</button>
+                  <button class="btn btn-outline-secondary btn-sm" id="selectAllBooks" type="button">Selecionar todos</button>
+                  <button class="btn btn-outline-secondary btn-sm" id="clearBooks" type="button">Limpar seleção</button>
+                </div>
+                <p class="form-text mb-2" id="bookSelectionSummary">Todos os livros selecionados.</p>
+                <div id="bookOptionsList" class="scope-options-list"></div>
+              </div>
+            </details>
+          </div>
+          <div class="col-12">
+            <p class="form-text mb-0">Cada nível segue as subdivisões dos tópicos Thompson e as respetivas passagens. O testamento e os livros escolhidos filtram as referências e os versículos que continuam a cadeia.</p>
+          </div>
+          <div class="col-12 col-md-3 ms-auto">
+            <button class="btn btn-primary w-100" id="exploreButton" type="submit">
+              <i class="bi bi-diagram-3" aria-hidden="true"></i> Explorar cadeia
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <div id="statusMessage" class="alert d-none" role="status" aria-live="polite"></div>
+  <section id="resultsSection" class="card shadow-sm d-none" aria-labelledby="resultsHeading">
+    <div class="card-body">
+      <div class="mb-3">
+        <h2 class="h5 mb-1" id="resultsHeading">Versículos na cadeia</h2>
+        <p class="small text-secondary mb-0" id="resultsSummary"></p>
+      </div>
+      <div class="d-flex flex-wrap justify-content-end gap-2 mb-3">
+        <button class="btn btn-outline-primary btn-sm" id="saveAllMemoButton" type="button">
+          <i class="bi bi-bookmark-plus" aria-hidden="true"></i> Guardar todos na lista
+        </button>
+        <a class="btn btn-outline-secondary btn-sm" href="index.html?tab=memo">
+          <i class="bi bi-bookmark-heart" aria-hidden="true"></i> Ver lista (<span class="memo-list-count">0</span>)
+        </a>
+        <button class="btn btn-outline-secondary btn-sm" id="downloadButton" type="button">
+          <i class="bi bi-download" aria-hidden="true"></i> Descarregar .txt
+        </button>
+      </div>
+      <div id="startTopics" class="mb-3"></div>
+      <div id="wordMarkTools"></div>
+      <ol class="reference-list mb-0" id="referenceList"></ol>
+    </div>
+  </section>
+</main>
+<script src="data/bible_pt.js"></script>
+<script src="dataloader.js"></script>
+<script src="refs.js"></script>
+<script src="memoList.js"></script>
+<script src="mark-archive.js"></script>
+<script src="word-marks.js"></script>
+<script src="commentary-books.js"></script>
+<script src="tcr-chain.js?v=14"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Livros de estudo</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="crossrefs.css">
+</head>
+<body>
+<main class="container py-4">
+  <header class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+    <div>
+      <p class="eyebrow mb-1">Estudo bíblico</p>
+      <h1 id="studyPageTitle" class="h2 mb-1">Livros de estudo</h1>
+      <p class="text-secondary mb-0">Leia os livros ou encontre passagens com referências bíblicas explícitas.</p>
+    </div>
+    <div class="d-flex flex-wrap gap-2">
+      <a class="btn btn-outline-secondary btn-sm" href="commentary.html">Comentário adventista</a>
+      <a id="otherStudyCollection" class="btn btn-outline-secondary btn-sm" href="study-library.html?collection=prophecy">Espírito de Profecia</a>
+      <a class="btn btn-outline-secondary btn-sm" href="index.html">Prática bíblica</a>
+    </div>
+  </header>
+  <section class="card shadow-sm mb-3"><div class="card-body">
+    <label class="form-label" for="studyBook">Livro de estudo</label>
+    <select id="studyBook" class="form-select mb-3"></select>
+    <div class="d-flex flex-wrap gap-2">
+      <button id="readerMode" class="btn btn-primary" type="button" aria-pressed="true">Ler o livro</button>
+      <button id="referenceMode" class="btn btn-outline-primary" type="button" aria-pressed="false">Procurar por versículo</button>
+    </div>
+  </div></section>
+  <div id="studyStatus" class="alert alert-info d-none" role="status" aria-live="polite"></div>
+  <div id="studyOcrWarning" class="alert alert-warning d-none" role="status"></div>
+  <div id="memoStatus" class="alert d-none" role="status" aria-live="polite"></div>
+  <div id="markStatus" class="alert d-none" role="status" aria-live="polite"></div>
+  <div id="wordMarkTools"></div>
+  <section id="readerControls" class="card shadow-sm mb-3"><div class="card-body">
+    <label class="form-label" for="studySection">Capítulo ou secção do livro</label>
+    <select id="studySection" class="form-select mb-3"></select>
+    <div class="d-flex flex-wrap align-items-center gap-2">
+      <button id="readerPrevious" class="btn btn-outline-secondary" type="button">Parte anterior</button>
+      <span id="readerPosition"></span>
+      <button id="readerNext" class="btn btn-outline-secondary" type="button">Parte seguinte</button>
+    </div>
+  </div></section>
+  <section id="referenceControls" class="card shadow-sm mb-3 d-none"><div class="card-body">
+    <label class="form-label" for="referenceScope">Pesquisar em</label>
+    <select id="referenceScope" class="form-select mb-3">
+      <option value="book">Livro selecionado</option>
+      <option id="allStudyBooks" value="all">Todos os livros de estudo</option>
+    </select>
+    <div class="row g-3">
+      <div class="col-md-6"><label class="form-label" for="bibleBook">Livro bíblico</label><select id="bibleBook" class="form-select"></select></div>
+      <div class="col-6 col-md-3"><label class="form-label" for="bibleChapter">Capítulo</label><select id="bibleChapter" class="form-select"></select></div>
+      <div class="col-6 col-md-3"><label class="form-label" for="bibleVerse">Versículo</label><select id="bibleVerse" class="form-select"></select></div>
+    </div>
+    <p class="form-text mb-0 mt-2">Os seletores incluem apenas referências reconhecidas nos livros escolhidos. Podem faltar referências implícitas ou outros formatos. Uma menção não é necessariamente um comentário ao versículo.</p>
+    <div class="form-check mt-3">
+      <input id="autoTranslate" class="form-check-input" type="checkbox">
+      <label class="form-check-label" for="autoTranslate">Traduzir automaticamente os excertos para português (localmente)</label>
+    </div>
+  </div></section>
+  <div id="translationStatus" class="alert d-none" role="status" aria-live="polite"></div>
+  <section id="selectedVerse" class="card shadow-sm mb-3 d-none"><div class="card-body">
+    <h2 id="selectedVerseTitle" class="h5"></h2><p id="selectedVerseText" class="mb-0"></p>
+    <div class="d-flex flex-wrap gap-2 mt-3">
+      <button id="saveStudyVerse" class="btn btn-outline-primary btn-sm" type="button" aria-pressed="false">Memorizar</button>
+      <a id="practiceStudyVerse" class="btn btn-outline-secondary btn-sm">Praticar</a>
+      <a id="crossrefsStudyVerse" class="btn btn-outline-secondary btn-sm">Referências cruzadas</a>
+      <a id="commentaryStudyVerse" class="btn btn-outline-secondary btn-sm">Comentário do versículo</a>
+      <a class="btn btn-outline-secondary btn-sm" href="index.html?tab=memo">Lista de memorização</a>
+    </div>
+  </div></section>
+  <section class="card shadow-sm mb-3"><div class="card-body">
+    <h2 id="studyHeading" class="h5"></h2>
+    <div id="studyContent"></div>
+    <div id="resultPager" class="d-flex flex-wrap align-items-center gap-2 mt-3 d-none">
+      <button id="resultPrevious" class="btn btn-outline-secondary" type="button">Resultados anteriores</button>
+      <span id="resultPosition"></span>
+      <button id="resultNext" class="btn btn-outline-secondary" type="button">Resultados seguintes</button>
+    </div>
+  </div></section>
+</main>
+<script src="data/bible_pt.js"></script>
+<script src="refs.js"></script>
+<script src="mark-archive.js"></script>
+<script src="word-marks.js"></script>
+<script src="memoList.js"></script>
+<script src="commentary-books.js"></script>
+<script src="study-books.js"></script>
+<script src="study-reference-options.js"></script>
+<script src="local-translation.js"></script>
+<script src="study-library.js"></script>
+</body>
+</html>

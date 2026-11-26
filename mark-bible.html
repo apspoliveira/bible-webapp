@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0d6efd">
+<title>Marcar palavras — Bíblia ACF</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap">
+<link rel="stylesheet" href="mark-bible.css">
+</head>
+<body>
+<a class="skip-to-text" id="keyboardStart" href="#verseList">Ir para o texto bíblico</a>
+<main id="appShell" class="container py-4">
+  <header class="d-flex flex-wrap justify-content-between align-items-start gap-3 mb-4">
+    <div>
+      <p class="eyebrow mb-1">Estudo bíblico · Almeida Corrigida Fiel</p>
+      <h1 class="h2 mb-1">Marcar palavras para imprimir</h1>
+      <p class="text-secondary mb-0">Crie um sistema visual de estudo: escolha estilos e cores, marque palavras ou frases e imprima para PDF.</p>
+    </div>
+    <a class="btn btn-outline-secondary btn-sm" href="index.html">Voltar à prática bíblica</a>
+  </header>
+
+  <section class="card shadow-sm mb-3" aria-labelledby="controlsHeading">
+    <div class="card-body">
+      <h2 class="h5 mb-3" id="controlsHeading">Escolha onde estudar</h2>
+      <div class="row g-3 align-items-end">
+        <div class="col-12 col-md-5">
+          <label class="form-label" for="bookSelect">Livro</label>
+          <select class="form-select" id="bookSelect"></select>
+        </div>
+        <div class="col-6 col-md-2">
+          <label class="form-label" for="chapterSelect">Capítulo para marcar</label>
+          <select class="form-select" id="chapterSelect"></select>
+        </div>
+        <div class="col-12">
+          <label class="form-label d-block">Cor da marcação</label>
+          <div id="colorPalette" class="color-palette" role="group" aria-label="Cor da marcação"></div>
+        </div>
+        <div class="col-12">
+          <label class="form-label d-block">Estilos (pode combinar vários)</label>
+          <div class="d-flex flex-wrap gap-2" role="group" aria-label="Estilos de marcação">
+            <button type="button" class="btn btn-outline-secondary mark-style active" data-style="highlight" aria-pressed="true">Realçar</button>
+            <button type="button" class="btn btn-outline-secondary mark-style" data-style="underline" aria-pressed="false">Sublinhar</button>
+            <button type="button" class="btn btn-outline-secondary mark-style" data-style="circle" aria-pressed="false">Circundar</button>
+            <button type="button" class="btn btn-outline-secondary mark-style" data-style="bold" aria-pressed="false">Negrito</button>
+            <button type="button" class="btn btn-outline-secondary mark-style" data-style="italic" aria-pressed="false">Itálico</button>
+            <button type="button" class="btn btn-outline-secondary mark-style" data-style="wavy" aria-pressed="false">Linha ondulada</button>
+            <button type="button" class="btn btn-outline-danger" id="eraseTool" aria-pressed="false">Apagar</button>
+          </div>
+        </div>
+        <div class="col-12 d-flex flex-wrap gap-2 align-items-center">
+          <button class="btn btn-primary" id="applySelectionButton" type="button">Marcar frase selecionada</button>
+          <button class="btn btn-outline-secondary" id="undoButton" type="button" disabled>Desfazer</button>
+          <span id="selectionHelp" class="small text-secondary">Selecione uma frase com o rato e use «Marcar frase selecionada».</span>
+        </div>
+        <div class="col-12 col-lg-7">
+          <label class="form-label" for="searchInput">Procurar palavra ou frase neste capítulo</label>
+          <input class="form-control" id="searchInput" type="search" placeholder="Ex.: amor, fé, reino de Deus">
+          <div id="searchSummary" class="small text-secondary mt-1" aria-live="polite"></div>
+        </div>
+        <div class="col-12">
+          <details class="appearance-settings">
+            <summary class="fw-semibold">Personalizar a leitura</summary>
+            <div class="row g-3 pt-3">
+              <div class="col-12 col-sm-4">
+                <label class="form-label" for="readingTheme">Tema</label>
+                <select class="form-select" id="readingTheme">
+                  <option value="paper">Papel claro</option>
+                  <option value="sepia">Sépia</option>
+                  <option value="night">Noite</option>
+                </select>
+              </div>
+              <div class="col-12 col-sm-4">
+                <label class="form-label" for="readingFont">Tipo de letra</label>
+                <select class="form-select" id="readingFont">
+                  <option value="georgia">Serifada (Georgia)</option>
+                  <option value="literata">Leitura (Literata)</option>
+                  <option value="system">Padrão do sistema</option>
+                  <option value="mono">Monoespaçada</option>
+                </select>
+              </div>
+              <div class="col-12 col-sm-4">
+                <label class="form-label" for="readingLayout">Disposição do texto</label>
+                <select class="form-select" id="readingLayout">
+                  <option value="verses">Versículos em parágrafos</option>
+                  <option value="continuous">Leitura corrida</option>
+                  <option value="columns">Duas colunas</option>
+                </select>
+              </div>
+              <div class="col-12 col-sm-4">
+                <label class="form-label" for="readingSize">Tamanho <span id="readingSizeValue">18 px</span></label>
+                <input class="form-range" id="readingSize" type="range" min="14" max="30" value="18">
+              </div>
+              <div class="col-12 col-sm-4">
+                <label class="form-label" for="readingSpacing">Espaçamento <span id="readingSpacingValue">2.0</span></label>
+                <input class="form-range" id="readingSpacing" type="range" min="1.4" max="3" step="0.1" value="2">
+              </div>
+            </div>
+            <p class="small text-secondary mb-0">O tema, a letra, o tamanho, o espaçamento, a disposição do texto e a ferramenta selecionada ficam guardados neste navegador e também são usados ao imprimir.</p>
+          </details>
+        </div>
+        <div class="col-12 d-flex flex-wrap gap-2 align-items-end">
+          <div>
+            <label class="form-label" for="printScope">Preparar PDF</label>
+            <select class="form-select" id="printScope">
+              <option value="chapter">Capítulo selecionado</option>
+              <option value="book">Livro selecionado</option>
+              <option value="bible">Bíblia completa</option>
+            </select>
+          </div>
+          <button class="btn btn-primary" id="printButton" type="button">Imprimir / Guardar PDF</button>
+          <button class="btn btn-primary" id="archiveChapterButton" type="button">Arquivar capítulo agora</button>
+          <button class="btn btn-outline-secondary" id="clearChapterButton" type="button">Limpar marcações deste capítulo</button>
+          <button class="btn btn-outline-secondary" id="exportMarksButton" type="button">Exportar marcações</button>
+          <button class="btn btn-outline-secondary" id="importMarksButton" type="button">Carregar ficheiro de marcações</button>
+          <input id="importMarksInput" type="file" accept="application/json,.json" hidden>
+        </div>
+      </div>
+      <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-3">
+        <p class="small text-secondary mb-0">Para usar só o teclado: prima Tab e depois Enter em «Ir para o texto bíblico». Use ←/→ para percorrer as palavras e Espaço/Enter para marcar ou apagar a palavra focada. Também pode clicar numa palavra. As marcas ficam apenas neste navegador; exporte uma cópia para as transferir ou guardar.</p>
+        <span id="markSummary" class="badge text-bg-light">0 palavras marcadas</span>
+      </div>
+      <details class="appearance-settings mt-3" id="markArchivePanel">
+        <summary class="fw-semibold">Arquivo de capítulos <span id="markArchiveCount" class="badge text-bg-light ms-1">0</span></summary>
+        <div class="pt-3">
+          <p class="small text-secondary">Pode arquivar manualmente as marcações do capítulo atual, mesmo que esteja incompleto. O arquivamento automático só é feito quando todas as palavras do capítulo estão marcadas. O arquivo fica neste navegador; descarregue uma cópia para o guardar noutro local. A capacidade depende do espaço permitido pelo navegador.</p>
+          <div class="form-check mb-2">
+            <input class="form-check-input" id="autoArchiveCompletedCheck" type="checkbox">
+            <label class="form-check-label" for="autoArchiveCompletedCheck">Arquivar automaticamente quando todas as palavras do capítulo estiverem marcadas</label>
+          </div>
+          <p class="small text-secondary mb-2">Importe um arquivo JSON descarregado anteriormente. Os capítulos são adicionados ao arquivo atual; os que já existirem são ignorados.</p>
+          <button class="btn btn-outline-primary btn-sm mb-2" id="importMarkArchiveButton" type="button">Importar arquivo de capítulos</button>
+          <input id="importMarkArchiveInput" type="file" accept="application/json,.json" hidden>
+          <button class="btn btn-outline-secondary btn-sm mb-2" id="downloadMarkArchiveButton" type="button" disabled>Descarregar cópia do arquivo</button>
+          <ol id="markArchiveList" class="small mb-0"></ol>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <div id="statusMessage" class="alert d-none" role="status" aria-live="polite"></div>
+  <section class="card shadow-sm" aria-labelledby="previewHeading">
+    <div class="card-body">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+        <h2 class="h4 mb-0" id="previewHeading"></h2>
+        <div class="d-flex align-items-center gap-2">
+          <span class="small text-secondary" id="immersiveHelp" hidden>Tab/Shift+Tab ou ←/→ percorrem palavras e saltam stopwords · PageUp/PageDown mudam de versículo · Enter/Espaço marca · Esc sai</span>
+          <button class="btn btn-outline-secondary btn-sm" id="immersiveButton" type="button" aria-pressed="false">Leitura imersiva</button>
+        </div>
+      </div>
+      <p class="pericope-source">Divisões de perícopes BSB, com títulos traduzidos para português; texto bíblico ACF. Títulos editoriais, não oficiais da ACF.</p>
+      <section id="immersiveControls" class="immersive-controls" aria-label="Leitura guiada">
+        <div class="immersive-navigation">
+          <button class="btn btn-outline-secondary btn-sm" id="immersivePrevious" type="button">← Versículo anterior</button>
+          <div class="immersive-progress">
+            <output id="immersiveProgressText" aria-live="polite"></output>
+            <progress id="immersiveProgressBar" value="1" max="1" aria-label="Progresso no capítulo"></progress>
+          </div>
+          <button class="btn btn-outline-secondary btn-sm" id="immersiveNext" type="button">Próximo versículo →</button>
+        </div>
+        <div class="immersive-panels">
+          <details class="immersive-panel" id="immersiveContextPanel">
+            <summary>Ver contexto</summary>
+            <div id="immersiveContextContent" class="pt-2"></div>
+          </details>
+          <details class="immersive-panel" id="immersiveReflectionPanel">
+            <summary>Refletir sobre este versículo</summary>
+            <div class="pt-2">
+              <label class="form-label" for="immersiveNote">Que palavra ou ideia chama a sua atenção? Que relação tem com os versículos vizinhos?</label>
+              <textarea class="form-control" id="immersiveNote" rows="3" maxlength="2000" placeholder="Registe uma observação ou pergunta…"></textarea>
+              <p class="small text-secondary mt-2 mb-0" id="immersiveNoteStatus" aria-live="polite">A reflexão é guardada neste navegador, separadamente das marcações.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+      <div id="verseList" class="verse-list"></div>
+    </div>
+  </section>
+</main>
+
+<section id="printContent" aria-label="Conteúdo preparado para impressão"></section>
+<script src="data/bible_pt.js"></script>
+<script src="mark-archive.js"></script>
+<script src="mark-bible.js"></script>
+</body>
+</html>

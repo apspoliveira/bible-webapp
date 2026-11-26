@@ -17,7 +17,8 @@
     saveTimer: null,
     lastSavedText: null,
     savePending: false,
-    saveQueued: false
+    saveQueued: false,
+    downloadReference: null
   };
 
   var els = {};
@@ -197,6 +198,7 @@
 
     state.currentFile = entry;
     state.lastSavedText = text;
+    state.downloadReference = null;
     els.currentFilePath.textContent = entry.path;
     els.insertRandomRefBtn.disabled = false;
     els.downloadFileBtn.disabled = false;
@@ -305,6 +307,7 @@
     AC.removeGhost(els.fileEditor);
     var offset = AC.getCaretOffset(els.fileEditor);
     var fullText = AC.stripCaretAnchors(els.fileEditor.textContent);
+    state.downloadReference = null;
     AC.rebuildHighlightedWindow(els.fileEditor, fullText, offset, 100);
     var lineInfo = computeLineOffsets(fullText);
     var lineIndex = lineIndexForOffset(lineInfo.offsets, offset);
@@ -325,6 +328,11 @@
       return;
     }
 
+    state.downloadReference = {
+      bookName: verseInfo.bookName,
+      chapter: refCtx.chapter,
+      verse: refCtx.verse
+    };
     var anchorOffset = lineInfo.offsets[lineIndex] + refCtx.matchEnd;
     var context = { words: verseInfo.words, anchorOffset: anchorOffset };
     var result = AC.computeSuggestion(fullText, offset, context, state.lenient, state.wordCount);
@@ -366,6 +374,11 @@
     }).join(' ');
   }
 
+  function getDownloadFilename(path, reference) {
+    if (!reference) return path.split('/').pop();
+    return reference.bookName + ' ' + reference.chapter + '-' + reference.verse + '.md';
+  }
+
   // ---------- Insert random reference ----------
 
   function pickRandomVerseRef() {
@@ -403,7 +416,7 @@
     var url = URL.createObjectURL(blob);
     var a = document.createElement('a');
     a.href = url;
-    a.download = state.currentFile.path.split('/').pop();
+    a.download = getDownloadFilename(state.currentFile.path, state.downloadReference);
     document.body.appendChild(a);
     a.click();
     a.remove();

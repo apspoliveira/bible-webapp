@@ -15,6 +15,49 @@ body {
   border-color: #e4e8ee;
 }
 
+.scope-options {
+  border: 1px solid #dee2e6;
+  border-radius: .375rem;
+  padding: .65rem .8rem;
+}
+
+.scope-options summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.scope-search {
+  flex: 1 1 14rem;
+  max-width: 24rem;
+}
+
+.scope-options-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: .75rem;
+  max-height: 24rem;
+  overflow: auto;
+  padding: .25rem;
+}
+
+.scope-group {
+  border: 1px solid #edf0f4;
+  border-radius: .375rem;
+  padding: .65rem .75rem;
+}
+
+.scope-group h3 {
+  font-size: .9rem;
+  font-weight: 700;
+  margin: 0 0 .45rem;
+}
+
+.scope-group label {
+  display: block;
+  margin: .25rem 0;
+  font-size: .875rem;
+}
+
 .reference-list {
   columns: 1;
   padding-left: 2.25rem;
@@ -48,7 +91,7 @@ body {
   margin-left: .5rem;
   color: #6c757d;
   font-size: .75rem;
-  white-space: nowrap;
+  white-space: normal;
 }
 
 .reference-text {
@@ -60,8 +103,119 @@ body {
   white-space: pre-line;
 }
 
+.reference-mark-tools {
+  border: 1px solid #e4e8ee;
+  border-radius: .375rem;
+  padding: .75rem;
+}
+
+.reference-mark-tools .form-label {
+  font-size: .875rem;
+  font-weight: 600;
+}
+
+.word {
+  cursor: pointer;
+  border-radius: .2em;
+  padding: 0 .08em;
+}
+
+.word:hover {
+  background: #fff3cd;
+}
+
+.word.mark-underline,
+.word.mark-wavy {
+  text-decoration-line: underline;
+  text-decoration-color: var(--mark-color, #b02a37);
+  text-decoration-thickness: 2px;
+  text-underline-offset: .12em;
+}
+
+.word.mark-wavy {
+  text-decoration-style: wavy;
+}
+
+.word.mark-highlight {
+  background-color: var(--mark-bg, #fff1a8);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  border-radius: .16em;
+}
+
+.word.mark-circle {
+  box-shadow: inset 0 0 0 1.5px var(--mark-color, #b02a37);
+  border-radius: 50%;
+  padding: 0 .2em;
+}
+
+.word.mark-bold {
+  font-weight: 700;
+}
+
+.word.mark-italic {
+  font-style: italic;
+}
+
+.color-palette {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+}
+
+.color-swatch {
+  align-items: center;
+  background: var(--swatch-color);
+  border: 2px solid rgba(0, 0, 0, .14);
+  border-radius: 50%;
+  display: inline-flex;
+  height: 1.9rem;
+  justify-content: center;
+  padding: 0;
+  width: 1.9rem;
+}
+
+.color-swatch.active {
+  box-shadow: 0 0 0 2px #fff, 0 0 0 4px #344054;
+}
+
+.color-swatch span {
+  color: #27303a;
+  font-size: .7rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.mark-style.active {
+  background: #273f54;
+  border-color: #273f54;
+  color: #fff;
+}
+
+.mark-style.active::before {
+  content: "✓ ";
+}
+
+.mark-style:focus-visible,
+.color-swatch:focus-visible,
+.word:focus-visible {
+  outline: 3px solid #0d6efd;
+  outline-offset: 3px;
+}
+
 .reference-list li::marker {
   color: #6c757d;
+}
+
+.reference-actions {
+  flex-shrink: 0;
+}
+
+.btn-xs {
+  padding: .15rem .45rem;
+  font-size: .75rem;
+  line-height: 1.3;
+  border-radius: .25rem;
 }
 
 @media (min-width: 700px) {
@@ -96,6 +250,18 @@ body {
   }
 
   .reference-list li {
+    border-color: #3a404a;
+  }
+
+  .scope-options {
+    border-color: #4a515d;
+  }
+
+  .scope-group {
+    border-color: #3a404a;
+  }
+
+  .reference-mark-tools {
     border-color: #3a404a;
   }
 

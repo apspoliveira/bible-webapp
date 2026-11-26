@@ -25,6 +25,11 @@
     <h1 class="h3 mb-0">Prática de Memorização Bíblica</h1>
     <div class="d-flex gap-2">
       <a class="btn btn-outline-primary btn-sm" href="crossrefs.html"><i class="bi bi-diagram-3" aria-hidden="true"></i> Explorar referências</a>
+      <a class="btn btn-outline-primary btn-sm" href="tcr-chain.html"><i class="bi bi-diagram-3" aria-hidden="true"></i> Cadeia Thompson</a>
+      <a class="btn btn-outline-primary btn-sm" href="commentary.html">Comentário adventista</a>
+      <a class="btn btn-outline-primary btn-sm" href="study-library.html">Livros de estudo</a>
+      <a class="btn btn-outline-primary btn-sm" href="study-library.html?collection=prophecy">Espírito de Profecia</a>
+      <a class="btn btn-outline-primary btn-sm" href="mark-bible.html">Marcar palavras</a>
       <button id="panelToggle" class="btn btn-outline-secondary btn-sm" type="button" title="Mostrar/ocultar painel de estudo" aria-controls="eastonPopup" aria-expanded="false"><i class="bi bi-book" aria-hidden="true"></i> Estudo</button>
       <div class="dropdown">
         <button id="settingsBtn" class="btn btn-outline-secondary btn-sm" type="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" title="Definições" aria-label="Definições"><i class="bi bi-gear" aria-hidden="true"></i></button>
@@ -72,6 +77,11 @@
     <li class="nav-item" role="presentation">
       <button class="nav-link" id="tab-file-btn" data-bs-toggle="tab" data-bs-target="#tab-file" type="button" role="tab">Ficheiro .md</button>
     </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="tab-memo-btn" data-bs-toggle="tab" data-bs-target="#tab-memo" type="button" role="tab">
+        <i class="bi bi-bookmark-heart" aria-hidden="true"></i> Lista de memorização <span id="memoCountBadge" class="badge text-bg-secondary ms-1">0</span>
+      </button>
+    </li>
   </ul>
 
   <div class="tab-content flex-fill-area">
@@ -113,7 +123,13 @@
         <div class="card-body">
           <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
             <h2 id="referenceLabel" class="h4 mb-0 text-primary"></h2>
-            <div id="timerLabel" class="text-muted small">00:00</div>
+            <div class="d-flex align-items-center gap-2">
+              <a id="commentaryVerseLink" class="btn btn-outline-secondary btn-sm d-none">Comentário do versículo</a>
+              <button id="saveMemoBtn" class="btn btn-outline-primary btn-sm" type="button" aria-pressed="false" title="Guardar ou remover da lista de memorização">
+                <i class="bi bi-bookmark-plus" aria-hidden="true"></i> Memorizar
+              </button>
+              <div id="timerLabel" class="text-muted small">00:00</div>
+            </div>
           </div>
 
           <div id="verseDisplay" class="verse-display mb-3" aria-live="polite"></div>
@@ -238,6 +254,43 @@
 
     </div>
 
+    <!-- ===================== TAB 3: LISTA DE MEMORIZAÇÃO ===================== -->
+    <div class="tab-pane fade" id="tab-memo" role="tabpanel">
+
+      <div class="card mb-3 flex-shrink-0">
+        <div class="card-body">
+          <div class="row g-2 align-items-center">
+            <div class="col-12 col-md-4">
+              <input id="memoSearchInput" type="search" class="form-control form-control-sm" placeholder="Filtrar por referência, texto ou nota de prazer…">
+            </div>
+            <div class="col-6 col-md-3">
+              <select id="memoFilterSelect" class="form-select form-select-sm" aria-label="Filtrar estado">
+                <option value="all">Todos os versículos</option>
+                <option value="learning">Em prática (por gravar)</option>
+                <option value="mastered">Gravados na mente</option>
+              </select>
+            </div>
+            <div class="col-6 col-md-5 d-flex flex-wrap gap-2 justify-content-md-end">
+              <button id="memoNextReviewBtn" class="btn btn-primary btn-sm" type="button">
+                <i class="bi bi-play-fill" aria-hidden="true"></i> Rever próximo
+              </button>
+              <button id="memoRandomReviewBtn" class="btn btn-outline-primary btn-sm" type="button">
+                <i class="bi bi-shuffle" aria-hidden="true"></i> Rever aleatório
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card mb-3 flex-fill-card">
+        <div class="card-body overflow-auto">
+          <p id="memoSummaryText" class="small text-secondary mb-3"></p>
+          <div id="memoListContainer" class="d-flex flex-column gap-3"></div>
+        </div>
+      </div>
+
+    </div>
+
   </div>
 
 </div>
@@ -272,6 +325,8 @@
 <script src="autocomplete.js"></script>
 <script src="editorSettings.js"></script>
 <script src="fileStorage.js"></script>
+<script src="memoList.js"></script>
+<script src="commentary-books.js"></script>
 <script src="app.js"></script>
 <script src="fileapp.js"></script>
 <script>

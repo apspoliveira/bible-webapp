@@ -2,11 +2,31 @@
 // whenever any listed file's content changes (including the data/*.js
 // bundles after re-running their build scripts) so clients pick up the new
 // version instead of serving stale cached assets forever.
-var CACHE_NAME = 'biblia-app-v15';
+var CACHE_NAME = 'biblia-app-v67';
 
 var ASSETS = [
   './',
   'index.html',
+  'crossrefs.html',
+  'tcr-chain.html',
+  'commentary.html',
+  'study-library.html',
+  'mark-bible.html',
+  'crossrefs.css',
+  'crossrefs.js',
+  'tcr-chain.js',
+  'commentary.js',
+  'commentary-books.js',
+  'study-library.js',
+  'study-books.js',
+  'study-reference-options.js',
+  'study-return.js',
+  'local-translation.js',
+  'mark-bible.css',
+  'mark-bible.js',
+  'mark-archive.js',
+  'word-marks.js',
+  'memoList.js',
   'manifest.json',
   'style.css',
   'app.js',
@@ -31,6 +51,7 @@ var ASSETS = [
   'data/bdb_refs.js',
   'data/bible_kjv.js',
   'data/bible_pt.js',
+  'data/pericopes_pt_BSB.tsv',
   'data/bible_pt_ms.js',
   'data/easton.js',
   'data/easton_pt.js',
@@ -74,18 +95,29 @@ self.addEventListener('activate', function (event) {
 self.addEventListener('fetch', function (event) {
   if (event.request.method !== 'GET') return;
 
+  var url = new URL(event.request.url);
+  if (url.origin === self.location.origin &&
+      (url.pathname.indexOf('/data/commentary/') !== -1 || url.pathname.indexOf('/data/study-books/') !== -1 ||
+       url.pathname === '/app-health' || url.pathname === '/commentary-index' || url.pathname === '/commentary-pdf' ||
+       url.pathname === '/commentary-verse' || url.pathname === '/commentary-page')) {
+    return;
+  }
+
   // Page navigations: try the network first (so an online reload always
   // gets the latest index.html), fall back to cache when offline.
   if (event.request.mode === 'navigate') {
     event.respondWith(
-      fetch(event.request).catch(function () { return caches.match('index.html'); })
+      fetch(event.request).catch(function () {
+        return caches.match(event.request, { ignoreSearch: true }).then(function (cached) {
+          return cached || caches.match('index.html');
+        });
+      })
     );
     return;
   }
 
   // App code (small same-origin js/css): network first so edits show up on
   // the next reload, falling back to the cache when offline.
-  var url = new URL(event.request.url);
   if (url.origin === self.location.origin && /\.(js|css)$/.test(url.pathname) && url.pathname.indexOf('/data/') === -1) {
     event.respondWith(
       fetch(event.request, { cache: 'no-cache' }).then(function (response) {
@@ -94,7 +126,7 @@ self.addEventListener('fetch', function (event) {
           caches.open(CACHE_NAME).then(function (cache) { cache.put(event.request, copy); });
         }
         return response;
-      }).catch(function () { return caches.match(event.request); })
+      }).catch(function () { return caches.match(event.request, { ignoreSearch: true }); })
     );
     return;
   }
@@ -103,7 +135,7 @@ self.addEventListener('fetch', function (event) {
   // content-addressed-by-rebuild assets -- serve from cache instantly when
   // present, and only hit the network on a cache miss.
   event.respondWith(
-    caches.match(event.request).then(function (cached) {
+    caches.match(event.request, { ignoreSearch: true }).then(function (cached) {
       return cached || fetch(event.request).then(function (response) {
         if (response.ok) {
           var copy = response.clone();

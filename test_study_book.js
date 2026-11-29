@@ -30,13 +30,14 @@ test('indexes Portuguese names, accents and chapter-verse separators', function 
   assert.deepEqual(findReferences('At 2:38, 39; 4:32 e 1Co 13:1-2; Jó 1:1 e Jo 3:16; II Tim 2:1', 'por'), [
     '43.2.38', '43.2.39', '43.4.32', '45.13.1', '45.13.2', '17.1.1', '42.3.16', '54.2.1'
   ]);
+  assert.deepEqual(findReferences('A árvore Árvore João 3:16.', 'por'), ['42.3.16']);
   assert.deepEqual(findReferences('Isaiah 14:13, 14; 15:1 and John 3:16'), [
     '22.14.13', '22.14.14', '22.15.1', '42.3.16'
   ]);
 });
 
 test('links Portuguese names and abbreviations to the corresponding verses', function () {
-  const linked = global.BibleRefs.linkifyPortuguese('Jó 1:1; Jo 3:16 e At 2:38-39 <x>');
+  const linked = global.BibleRefs.linkifyPortuguese('Árvore alta; Jó 1:1; Jo 3:16 e At 2:38-39 <x>');
   assert.match(linked, /data-ref="17\.1\.1\.1"/);
   assert.match(linked, /data-ref="42\.3\.16\.16"/);
   assert.match(linked, /data-ref="43\.2\.38\.39"/);

@@ -54,7 +54,9 @@ window.BibleRefs = (function () {
 
   function portugueseBookIndex(name) {
     if (name.toLowerCase() === 'jó') return 17;
-    var normalized = name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+    var normalized = name.replace(/[À-ÿ]/g, function (character) {
+      return character.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    }).toLowerCase()
       .replace(/^([1-3])\s*/, '$1 ').replace(/\s+/g, ' ');
     return PORTUGUESE_NAMES[normalized];
   }
@@ -114,7 +116,9 @@ window.BibleRefs = (function () {
   );
   function linkifyPortuguese(text) {
     var original = text.normalize('NFC');
-    var normalized = original.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    var normalized = original.replace(/[À-ÿ]/g, function (character) {
+      return character.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    });
     var out = '', last = 0, m;
     PT_REF.lastIndex = 0;
     while ((m = PT_REF.exec(normalized))) {

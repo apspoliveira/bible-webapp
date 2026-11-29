@@ -21,15 +21,9 @@
 <body>
 <div class="container-fluid py-4 px-3 px-md-4 page-layout">
 
-  <header class="d-flex justify-content-between align-items-center mb-3">
+  <header class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
     <h1 class="h3 mb-0">Prática de Memorização Bíblica</h1>
-    <div class="d-flex gap-2">
-      <a class="btn btn-outline-primary btn-sm" href="crossrefs.html"><i class="bi bi-diagram-3" aria-hidden="true"></i> Explorar referências</a>
-      <a class="btn btn-outline-primary btn-sm" href="tcr-chain.html"><i class="bi bi-diagram-3" aria-hidden="true"></i> Cadeia Thompson</a>
-      <a class="btn btn-outline-primary btn-sm" href="commentary.html">Comentário adventista</a>
-      <a class="btn btn-outline-primary btn-sm" href="study-library.html">Livros de estudo</a>
-      <a class="btn btn-outline-primary btn-sm" href="study-library.html?collection=prophecy">Espírito de Profecia</a>
-      <a class="btn btn-outline-primary btn-sm" href="mark-bible.html">Marcar palavras</a>
+    <div class="d-flex gap-2 ms-auto" aria-label="Controlos da aplicação">
       <button id="panelToggle" class="btn btn-outline-secondary btn-sm" type="button" title="Mostrar/ocultar painel de estudo" aria-controls="eastonPopup" aria-expanded="false"><i class="bi bi-book" aria-hidden="true"></i> Estudo</button>
       <div class="dropdown">
         <button id="settingsBtn" class="btn btn-outline-secondary btn-sm" type="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" title="Definições" aria-label="Definições"><i class="bi bi-gear" aria-hidden="true"></i></button>
@@ -70,12 +64,47 @@
     </div>
   </header>
 
+  <nav class="study-tools mb-3" aria-label="Ferramentas de estudo">
+    <h2 class="visually-hidden">Ferramentas de estudo</h2>
+    <div class="row row-cols-2 row-cols-lg-4 g-2">
+      <div class="col">
+        <section class="study-tool-group h-100" aria-labelledby="studyToolsReferences">
+          <h3 class="study-tool-heading" id="studyToolsReferences">Referências bíblicas</h3>
+          <a class="study-tool-link" href="crossrefs.html"><i class="bi bi-diagram-3" aria-hidden="true"></i> Explorar referências</a>
+          <a class="study-tool-link" href="daily-crossrefs.html"><i class="bi bi-lightning" aria-hidden="true"></i> Maratona TSK</a>
+          <a class="study-tool-link" href="tcr-chain.html"><i class="bi bi-signpost-split" aria-hidden="true"></i> Cadeia Thompson</a>
+        </section>
+      </div>
+      <div class="col">
+        <section class="study-tool-group h-100" aria-labelledby="studyToolsCommentary">
+          <h3 class="study-tool-heading" id="studyToolsCommentary">Comentários</h3>
+          <a class="study-tool-link" href="commentary.html"><i class="bi bi-journal-text" aria-hidden="true"></i> Comentário adventista</a>
+          <a class="study-tool-link" href="commentary-ranking.html"><i class="bi bi-sort-down" aria-hidden="true"></i> Versículos mais comentados</a>
+        </section>
+      </div>
+      <div class="col">
+        <section class="study-tool-group h-100" aria-labelledby="studyToolsLibrary">
+          <h3 class="study-tool-heading" id="studyToolsLibrary">Biblioteca</h3>
+          <a class="study-tool-link" href="study-library.html"><i class="bi bi-bookshelf" aria-hidden="true"></i> Livros de estudo</a>
+          <a class="study-tool-link" href="study-library.html?collection=prophecy"><i class="bi bi-book" aria-hidden="true"></i> Espírito de Profecia</a>
+        </section>
+      </div>
+      <div class="col">
+        <section class="study-tool-group h-100" aria-labelledby="studyToolsWords">
+          <h3 class="study-tool-heading" id="studyToolsWords">Palavras e memorização</h3>
+          <a class="study-tool-link" href="mark-bible.html"><i class="bi bi-highlighter" aria-hidden="true"></i> Marcar palavras</a>
+          <a class="study-tool-link" href="highlight-ranking.html"><i class="bi bi-palette" aria-hidden="true"></i> Ranking ponderado de palavras a cores</a>
+        </section>
+      </div>
+    </div>
+  </nav>
+
   <ul class="nav nav-tabs mb-3" id="modeTabs" role="tablist">
     <li class="nav-item" role="presentation">
       <button class="nav-link active" id="tab-single-btn" data-bs-toggle="tab" data-bs-target="#tab-single" type="button" role="tab">Verso único</button>
     </li>
     <li class="nav-item" role="presentation">
-      <button class="nav-link" id="tab-file-btn" data-bs-toggle="tab" data-bs-target="#tab-file" type="button" role="tab">Ficheiro .md</button>
+      <button class="nav-link" id="tab-file-btn" data-bs-toggle="tab" data-bs-target="#tab-file" type="button" role="tab">Ficheiro .md / prática livre</button>
     </li>
     <li class="nav-item" role="presentation">
       <button class="nav-link" id="tab-memo-btn" data-bs-toggle="tab" data-bs-target="#tab-memo" type="button" role="tab">
@@ -88,6 +117,20 @@
 
     <!-- ===================== TAB 1: VERSO ÚNICO ===================== -->
     <div class="tab-pane fade show active" id="tab-single" role="tabpanel">
+
+      <details class="card mb-3 flex-shrink-0">
+        <summary class="card-header" style="cursor: pointer">Encontrar um versículo para este momento</summary>
+        <div class="card-body">
+          <label class="form-label small" for="needTopic">Escolha o que procura</label>
+          <select id="needTopic" class="form-select form-select-sm mb-2">
+            <option value="">Escolher um tema…</option>
+          </select>
+          <p class="small text-muted mb-2">Sugestões por tema; os versículos já consultados nesta página aparecem primeiro. O histórico fica neste navegador.</p>
+          <div id="needResults" aria-live="polite"></div>
+          <div id="needHistoryStatus" class="small text-warning" role="status"></div>
+          <button id="clearNeedHistory" class="btn btn-link btn-sm px-0" type="button">Apagar histórico de sugestões</button>
+        </div>
+      </details>
 
       <div class="card mb-3 flex-shrink-0">
         <div class="card-body">
@@ -188,12 +231,15 @@
       <div class="card mb-3 flex-shrink-0">
         <div class="card-body">
           <div class="d-flex flex-wrap gap-2 align-items-center">
+            <button id="openFreePracticeBtn" class="btn btn-primary btn-sm" type="button">Prática livre (sem ficheiro)</button>
+            <a class="btn btn-outline-primary btn-sm" href="highlight-ranking.html">Ranking ponderado de palavras a cores</a>
             <button id="openFolderBtn" class="btn btn-primary btn-sm" type="button"><i class="bi bi-folder2-open" aria-hidden="true"></i> Abrir pasta Bíblia</button>
             <span id="folderStatus" class="text-muted small"></span>
             <button id="toggleFileBrowserBtn" class="btn btn-outline-secondary btn-sm ms-auto d-none" type="button">
               Mostrar lista de ficheiros
             </button>
           </div>
+          <p class="small text-muted mt-2 mb-0">Na prática livre, escreva uma referência por linha, seguida do versículo. Use Tab para completar palavras. O texto fica guardado neste navegador.</p>
 
           <div id="fsaUnsupported" class="alert alert-warning small d-none">
             O seu navegador não suporta a File System Access API (necessária para ler/escrever ficheiros locais).
@@ -223,14 +269,14 @@
           <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
             <div>
               <div id="currentFilePath" class="fw-semibold text-primary">Nenhum ficheiro aberto</div>
-              <div id="detectedReference" class="small text-muted">Abra um ficheiro para começar</div>
+              <div id="detectedReference" class="small text-muted">Escolha prática livre ou abra um ficheiro para começar</div>
               <div id="keywordPreview" class="verse-display small mt-1"></div>
             </div>
             <div id="saveStatus" class="text-muted small"></div>
           </div>
 
-          <div id="fileEditor" class="form-control editable-area file-editor edit-screen mb-2" contenteditable="true"
-            data-placeholder="O conteúdo do ficheiro aparece aqui. Escreva uma referência (ex: 1 Coríntios 12:4) e continue a escrever o versículo — Tab autocompleta a palavra."
+          <div id="fileEditor" class="form-control editable-area file-editor edit-screen mb-2" contenteditable="false"
+            data-placeholder="Escolha prática livre ou um ficheiro. Escreva uma referência (ex: 1 Coríntios 12:4) e continue a escrever o versículo — Tab autocompleta a palavra."
             spellcheck="false"></div>
 
           <div class="d-flex flex-wrap gap-2 align-items-center flex-shrink-0">
@@ -248,6 +294,7 @@
             <button id="insertRandomRefBtn" class="btn btn-outline-primary btn-sm" type="button" disabled>
               <i class="bi bi-shuffle" aria-hidden="true"></i> Inserir referência aleatória
             </button>
+            <button id="clearFreePracticeBtn" class="btn btn-outline-danger btn-sm d-none" type="button">Limpar prática livre</button>
           </div>
         </div>
       </div>
@@ -327,6 +374,7 @@
 <script src="fileStorage.js"></script>
 <script src="memoList.js"></script>
 <script src="commentary-books.js"></script>
+<script src="verse-suggestions.js"></script>
 <script src="app.js"></script>
 <script src="fileapp.js"></script>
 <script>

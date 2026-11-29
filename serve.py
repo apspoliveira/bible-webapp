@@ -13,6 +13,8 @@ import pymupdf
 PDF_PATH = Path.home() / "Downloads" / "en_DA.pdf"
 PDF_DOCUMENT = None
 COMMENTARY_DIR = Path.home() / "Downloads" / "SdaBibleCommentary1980"
+STUDY_BOOK_DIR = Path(__file__).resolve().parent / "data" / "study-books"
+RESOURCE_BOOK_CATALOG = STUDY_BOOK_DIR / "resource-books.json"
 COMMENTARY_FILES = {
     "intro": "SdaBc-1 (00) Introduction.pdf",
     "genesis": "SdaBc-1 (01) Genesis.pdf",
@@ -106,10 +108,45 @@ SINGLE_CHAPTER_STARTS = {
 }
 
 TRANSLATION_LOCK = threading.Lock()
+TRANSLATION_CONDITION = threading.Condition(TRANSLATION_LOCK)
+EXCERPT_WAITERS = 0
+MAX_BOOK_TRANSLATION_CHARS = 1_000_000
 
 
-@lru_cache(maxsize=256)
-def translate_excerpt(text):
+def _split_translation_chunks(text, max_chars=1500):
+    if len(text) <= max_chars:
+        return [text]
+    chunks = []
+    current = []
+    current_len = 0
+    for block in re.split(r"(\n\s*\n)", text):
+        if not block:
+            continue
+        if len(block) > max_chars:
+            if current:
+                chunks.append("".join(current))
+                current = []
+                current_len = 0
+            for line in block.splitlines(keepends=True):
+                if current_len + len(line) > max_chars and current:
+                    chunks.append("".join(current))
+                    current = []
+                    current_len = 0
+                current.append(line)
+                current_len += len(line)
+            continue
+        if current_len + len(block) > max_chars and current:
+            chunks.append("".join(current))
+            current = []
+            current_len = 0
+        current.append(block)
+        current_len += len(block)
+    if current:
+        chunks.append("".join(current))
+    return chunks
+
+
+def translate_local(text):
     try:
         import argostranslate.translate as argos
         import argostranslate.settings as argos_settings
@@ -124,6 +161,25 @@ def translate_excerpt(text):
     if translation is None:
         raise RuntimeError("O modelo local de tradução inglês–português não está instalado.")
     return translation.translate(text)
+
+
+@lru_cache(maxsize=256)
+def translate_excerpt(text):
+    return translate_local(text)
+
+
+@lru_cache(maxsize=2)
+def translate_book(text):
+    parts = []
+    for chunk in _split_translation_chunks(text):
+        if not chunk.strip():
+            parts.append(chunk)
+            continue
+        with TRANSLATION_CONDITION:
+            while EXCERPT_WAITERS > 0:
+                TRANSLATION_CONDITION.wait()
+            parts.append(translate_local(chunk))
+    return "".join(parts)
 
 
 def commentary_chapter(path, text, book, page_number):
@@ -254,7 +310,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.wfile.write(body)
 
     def do_POST(self):
-        if urlsplit(self.path).path != "/translate":
+        request_path = urlsplit(self.path).path
+        if request_path not in ("/translate", "/translate-book"):
             self.send_error(404)
             return
         host = self.headers.get("Host", "")
@@ -271,7 +328,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             self.translation_response(415, {"error": "O pedido deve conter JSON."})
             return
         length = self.headers.get("Content-Length", "")
-        if not length.isdigit() or not 1 <= int(length) <= 32768:
+        max_body = 5 * 1024 * 1024 if request_path == "/translate-book" else 32768
+        if not length.isdigit() or not 1 <= int(length) <= max_body:
             self.translation_response(400, {"error": "Tamanho do pedido inválido."})
             return
         try:
@@ -279,12 +337,23 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         except (UnicodeDecodeError, json.JSONDecodeError):
             self.translation_response(400, {"error": "JSON inválido."})
             return
-        if not isinstance(request, dict) or not isinstance(request.get("text"), str) or not request["text"].strip() or len(request["text"]) > 16000:
-            self.translation_response(400, {"error": "Excerto vazio ou demasiado longo para tradução."})
+        max_chars = MAX_BOOK_TRANSLATION_CHARS if request_path == "/translate-book" else 16000
+        if (not isinstance(request, dict) or not isinstance(request.get("text"), str) or
+                not request["text"].strip() or len(request["text"]) > max_chars):
+            self.translation_response(400, {"error": "Texto vazio ou demasiado longo para tradução."})
             return
         try:
-            with TRANSLATION_LOCK:
-                translated = translate_excerpt(request["text"])
+            if request_path == "/translate-book":
+                translated = translate_book(request["text"])
+            else:
+                global EXCERPT_WAITERS
+                with TRANSLATION_CONDITION:
+                    EXCERPT_WAITERS += 1
+                    try:
+                        translated = translate_excerpt(request["text"])
+                    finally:
+                        EXCERPT_WAITERS -= 1
+                        TRANSLATION_CONDITION.notify_all()
             if not isinstance(translated, str) or not translated.strip():
                 raise RuntimeError("O tradutor devolveu um resultado vazio.")
         except (OSError, RuntimeError, ValueError) as error:
@@ -296,12 +365,15 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def do_GET(self):
         request = urlsplit(self.path)
         if request.path == "/app-health":
-            payload = json.dumps({"service": "biblia-webapp", "version": 8}).encode("utf-8")
+            payload = json.dumps({"service": "biblia-webapp", "version": 9}).encode("utf-8")
             self.send_response(200)
             self.send_header("Content-Type", "application/json; charset=utf-8")
             self.send_header("Content-Length", str(len(payload)))
             self.end_headers()
             self.wfile.write(payload)
+            return
+        if request.path == "/resource-books":
+            self.serve_resource_books()
             return
         if request.path in ("/commentary-index", "/commentary-pdf", "/commentary-verse", "/commentary-page"):
             self.serve_commentary(request)
@@ -335,6 +407,44 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             self.send_error(500, "Could not extract the requested PDF page")
             return
 
+        self.send_response(200)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(payload)))
+        self.end_headers()
+        self.wfile.write(payload)
+
+    def serve_resource_books(self):
+        if not RESOURCE_BOOK_CATALOG.is_file():
+            books = []
+        else:
+            try:
+                with RESOURCE_BOOK_CATALOG.open(encoding="utf-8") as source:
+                    catalog = json.load(source)
+                if not isinstance(catalog, dict) or catalog.get("version") != 1 or not isinstance(catalog.get("books"), list):
+                    raise ValueError("Invalid resource book catalog")
+                books = []
+                seen = set()
+                for item in catalog["books"]:
+                    if not isinstance(item, dict):
+                        raise ValueError("Invalid resource book catalog entry")
+                    book_id = item.get("id")
+                    match = re.fullmatch(r"resource-book-(202[1-7])", book_id) if isinstance(book_id, str) else None
+                    if (not match or book_id in seen or not isinstance(item.get("title"), str) or
+                            item.get("language") not in ("eng", "por") or
+                            not (STUDY_BOOK_DIR / (book_id + ".json")).is_file()):
+                        raise ValueError("Invalid or missing resource book data")
+                    seen.add(book_id)
+                    books.append({
+                        "id": book_id,
+                        "title": item["title"],
+                        "language": item["language"],
+                    })
+            except (OSError, json.JSONDecodeError, ValueError) as error:
+                self.log_error("Could not read resource book catalog: %s", error)
+                self.send_error(500, "Could not read resource book catalog")
+                return
+
+        payload = json.dumps(books, ensure_ascii=False).encode("utf-8")
         self.send_response(200)
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Content-Length", str(len(payload)))

@@ -76,6 +76,7 @@
     daSummary: document.getElementById('daResultsSummary'),
     daList: document.getElementById('daReferenceList'),
     copy: document.getElementById('copyButton'),
+    copyReferences: document.getElementById('copyReferencesButton'),
     download: document.getElementById('downloadButton'),
     saveAllMemo: document.getElementById('saveAllMemoButton'),
     markPalette: document.getElementById('markColorPalette'),
@@ -87,6 +88,7 @@
   var currentReferences = [];
   var currentDaReferences = [];
   var currentStart = null;
+  var colorDensityByVerse = null;
   var markStorageKey = 'bibleWordMarksACF.v1';
   var markPrefsKey = 'bibleMarkUiPrefs.v1';
   var markColors = [
@@ -219,6 +221,9 @@
   function refreshWord(key) {
     (wordElements[key] || []).forEach(function (word) {
       word.className = 'word';
+      if (word.dataset.colored === 'true') {
+        word.classList.add('keyword-color', 'keyword-underline');
+      }
       word.style.removeProperty('--mark-bg');
       word.style.removeProperty('--mark-color');
       applyMarkClasses(word, marks[key]);
@@ -235,12 +240,16 @@
       number.textContent = verse + '. ';
       container.appendChild(number);
     }
+    var tokens = text.match(/\S+|\s+/g) || [];
+    var words = text.match(/\S+/g) || [];
+    var keywordStyles = window.BibleHighlight.computeSpans(words);
     var wordIdx = 0;
-    (text.match(/\S+|\s+/g) || []).forEach(function (token) {
+    tokens.forEach(function (token) {
       if (/^\s+$/.test(token)) {
         container.appendChild(document.createTextNode(token));
         return;
       }
+      var keywordStyle = keywordStyles[wordIdx];
       var word = document.createElement('span');
       word.className = 'word';
       word.textContent = token;
@@ -251,6 +260,12 @@
       word.dataset.chapter = String(item.chapter - 1);
       word.dataset.verse = String(verse - 1);
       word.dataset.word = String(wordIdx);
+      word.dataset.colored = String(Boolean(keywordStyle));
+      if (keywordStyle) {
+        word.classList.add('keyword-color', 'keyword-underline');
+        word.style.setProperty('--keyword-color', keywordStyle.color);
+        word.style.setProperty('--keyword-background', keywordStyle.backgroundColor);
+      }
       var key = wordKeyFromElement(word);
       if (!wordElements[key]) wordElements[key] = [];
       wordElements[key].push(word);
@@ -572,6 +587,50 @@
     if (!Array.isArray(refs) || !refs.length) {
       throw new Error('Os dados de referências cruzadas não estão disponíveis.');
     }
+    if (options.priority === 'colored' || options.sort === 'colored') {
+      if (!window.HighlightRankingData || !window.BibleHighlight) {
+        throw new Error('O ranking de palavras coloridas não está disponível.');
+      }
+      if (!colorDensityByVerse) {
+        var ranking = window.HighlightRankingData.buildRecords(books, window.BibleHighlight);
+        colorDensityByVerse = Object.create(null);
+        ranking.records.forEach(function (record) {
+          var wordCount = record.text.split(/\s+/).filter(Boolean).length;
+          var wordsPerPoint = wordCount ? 1 / wordCount : 0;
+          colorDensityByVerse[nodeKey(record.bookIdx, record.chapter, record.verse)] = {
+            scorePerWord: record.score * wordsPerPoint,
+            coloredWordsPerWord: record.coloredWords * wordsPerPoint,
+            divineTermsPerWord: record.divineTerms.length * wordsPerPoint
+          };
+        });
+      }
+    }
+
+    function averageColorDensity(bookIdx, chapter, verseStart, verseEnd) {
+      if (!colorDensityByVerse) return null;
+      var total = { scorePerWord: 0, coloredWordsPerWord: 0, divineTermsPerWord: 0 };
+      var verseCount = 0;
+      for (var verse = verseStart; verse <= verseEnd; verse++) {
+        var density = colorDensityByVerse[nodeKey(bookIdx, chapter, verse)];
+        if (!density) throw new Error('Não foi possível calcular a densidade colorida do intervalo.');
+        total.scorePerWord += density.scorePerWord;
+        total.coloredWordsPerWord += density.coloredWordsPerWord;
+        total.divineTermsPerWord += density.divineTermsPerWord;
+        verseCount++;
+      }
+      if (!verseCount) throw new Error('O intervalo não contém versículos para calcular a densidade colorida.');
+      return {
+        scorePerWord: total.scorePerWord / verseCount,
+        coloredWordsPerWord: total.coloredWordsPerWord / verseCount,
+        divineTermsPerWord: total.divineTermsPerWord / verseCount
+      };
+    }
+
+    function compareColorDensity(a, b) {
+      return b.scorePerWord - a.scorePerWord ||
+        b.coloredWordsPerWord - a.coloredWordsPerWord ||
+        b.divineTermsPerWord - a.divineTermsPerWord;
+    }
 
     var outgoingCounts = Object.create(null);
     function countOutgoing(bookIdx, chapter, verse) {
@@ -596,6 +655,11 @@
     }
 
     function compareConnections(a, b) {
+      if (options.priority === 'colored') {
+        return compareColorDensity(a.colorDensity, b.colorDensity) ||
+          a.ref[0] - b.ref[0] || a.ref[1] - b.ref[1] || a.ref[2] - b.ref[2] ||
+          a.index - b.index;
+      }
       if (options.priority === 'connected') return b.outgoing - a.outgoing;
       if (options.priority === 'sparse') return a.outgoing - b.outgoing;
       return a.index - b.index;
@@ -649,7 +713,12 @@
         for (var targetVerse = target[2]; targetVerse <= target[3]; targetVerse++) {
           outgoing += countOutgoing(target[0], target[1], targetVerse);
         }
-        targets.push({ ref: target, outgoing: outgoing, index: i });
+        targets.push({
+          ref: target,
+          outgoing: outgoing,
+          colorDensity: averageColorDensity(target[0], target[1], target[2], target[3]),
+          index: i
+        });
       }
       targets.sort(compareConnections);
       targets = targets.slice(0, options.perVerseLimit);
@@ -672,6 +741,7 @@
             verseStart: target[2],
             verseEnd: target[3],
             outgoingCount: targetItem.outgoing,
+            colorDensity: targetItem.colorDensity,
             incomingCount: 0,
             incomingSources: Object.create(null),
             incomingReferences: []
@@ -729,6 +799,7 @@
           verseEnd: item.verseEnd,
           depth: incoming.depth,
           outgoingCount: item.outgoingCount,
+          colorDensity: item.colorDensity,
           incomingCount: item.incomingCount,
           from: incoming.from
         });
@@ -738,6 +809,9 @@
       return a.bookIdx - b.bookIdx || a.chapter - b.chapter || a.verseStart - b.verseStart;
     };
     occurrences.sort(function (a, b) {
+      if (options.sort === 'colored') {
+        return compareColorDensity(a.colorDensity, b.colorDensity) || canonical(a, b);
+      }
       if (options.sort === 'closest') return a.depth - b.depth || b.incomingCount - a.incomingCount || canonical(a, b);
       if (options.sort === 'incoming') return b.incomingCount - a.incomingCount || a.depth - b.depth || canonical(a, b);
       if (options.sort === 'outgoing') return b.outgoingCount - a.outgoingCount || a.depth - b.depth || canonical(a, b);
@@ -974,6 +1048,11 @@
       level.className = 'reference-level';
       level.textContent = 'nível ' + item.depth + ' · ligação a partir de ' + item.from +
         ' · ' + item.incomingCount + ' origens na rede · ' + item.outgoingCount + ' ligações TSK';
+      if (options.priority === 'colored' || options.sort === 'colored') {
+        level.textContent += ' · densidade ponderada: ' +
+          item.colorDensity.scorePerWord.toLocaleString('pt', { maximumFractionDigits: 3 }) +
+          ' pontos/palavra';
+      }
       titleGroup.appendChild(reference);
       titleGroup.appendChild(level);
 
@@ -1066,6 +1145,26 @@
       });
     }
     return lines.join('\n\n');
+  }
+
+  function referenceOnlyLines() {
+    return currentReferences.map(function (item) { return item.reference; }).join('\n');
+  }
+
+  function copyToClipboard(text, successMessage) {
+    if (!text) {
+      showStatus('Não há referências para copiar.', 'warning');
+      return;
+    }
+    if (!navigator.clipboard || !navigator.clipboard.writeText) {
+      showStatus('A cópia automática não está disponível neste navegador. Descarregue o ficheiro .txt.', 'warning');
+      return;
+    }
+    navigator.clipboard.writeText(text).then(function () {
+      showStatus(successMessage, 'success');
+    }, function () {
+      showStatus('Não foi possível copiar a lista. Descarregue o ficheiro .txt.', 'danger');
+    });
   }
 
   function downloadFilename() {
@@ -1271,16 +1370,10 @@
     showStatus('Última alteração desfeita.', 'info');
   });
   els.copy.addEventListener('click', function () {
-    var text = referenceLines();
-    if (!navigator.clipboard || !navigator.clipboard.writeText) {
-      showStatus('A cópia automática não está disponível neste navegador. Descarregue o ficheiro .txt.', 'warning');
-      return;
-    }
-    navigator.clipboard.writeText(text).then(function () {
-      showStatus('Lista de referências copiada.', 'success');
-    }, function () {
-      showStatus('Não foi possível copiar a lista. Descarregue o ficheiro .txt.', 'danger');
-    });
+    copyToClipboard(referenceLines(), 'Lista de referências copiada.');
+  });
+  els.copyReferences.addEventListener('click', function () {
+    copyToClipboard(referenceOnlyLines(), 'Lista de versículos sem texto copiada.');
   });
   els.download.addEventListener('click', function () {
     var blob = new Blob([referenceLines()], { type: 'text/plain;charset=utf-8' });

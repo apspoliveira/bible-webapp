@@ -7,6 +7,7 @@
   var SKIP_DIRS = new Set(['snippets_by_verse', '.git', '.vscode', 'node_modules', 'webapp']);
   var SAVE_DEBOUNCE_MS = 600;
   var DEFAULT_TITLE = document.title;
+  var FREE_PRACTICE_KEY = 'bibleFreePractice.v1';
 
   var state = {
     rootHandle: null,
@@ -16,8 +17,8 @@
     wordCount: 1,
     saveTimer: null,
     lastSavedText: null,
-    savePending: false,
-    saveQueued: false,
+    savePromise: null,
+    switching: false,
     downloadReference: null
   };
 
@@ -26,6 +27,7 @@
   function $(id) { return document.getElementById(id); }
 
   function cacheEls() {
+    els.openFreePracticeBtn = $('openFreePracticeBtn');
     els.openFolderBtn = $('openFolderBtn');
     els.folderStatus = $('folderStatus');
     els.fsaUnsupported = $('fsaUnsupported');
@@ -42,6 +44,7 @@
     els.fileWordCountInput = $('fileWordCountInput');
     els.insertRandomRefBtn = $('insertRandomRefBtn');
     els.downloadFileBtn = $('downloadFileBtn');
+    els.clearFreePracticeBtn = $('clearFreePracticeBtn');
   }
 
   function loadScript(src) {
@@ -192,27 +195,71 @@
   // ---------- File open / save ----------
 
   async function openFile(entry) {
-    // entry.read() already normalises CRLF/LF -- the rest of this editor
-    // assumes a single '\n' per line throughout.
-    var text = await entry.read();
+    if (state.switching || state.currentFile === entry) return;
+    state.switching = true;
+    els.fileEditor.contentEditable = 'false';
+    els.insertRandomRefBtn.disabled = true;
+    els.downloadFileBtn.disabled = true;
+    els.clearFreePracticeBtn.disabled = true;
+    try {
+      if (state.saveTimer) {
+        clearTimeout(state.saveTimer);
+        state.saveTimer = null;
+      }
+      if (state.currentFile && !(await saveNow())) return;
+      var text = await entry.read();
 
-    state.currentFile = entry;
-    state.lastSavedText = text;
-    state.downloadReference = null;
-    els.currentFilePath.textContent = entry.path;
-    els.insertRandomRefBtn.disabled = false;
-    els.downloadFileBtn.disabled = false;
-    setSaveStatus('');
-    document.title = entry.path.split('/').pop();
+      state.currentFile = entry;
+      state.lastSavedText = text;
+      state.downloadReference = null;
+      els.currentFilePath.textContent = entry.backend === 'free' ? 'Prática livre (neste navegador)' : entry.path;
+      els.insertRandomRefBtn.disabled = false;
+      els.downloadFileBtn.disabled = false;
+      setSaveStatus(entry.backend === 'free' ? 'Guardado neste navegador' : '');
+      document.title = entry.path.split('/').pop();
 
-    AC.removeGhost(els.fileEditor);
-    els.fileEditor.textContent = text;
-    AC.setCaretOffset(els.fileEditor, AC.endOfContentOffset(text));
+      AC.removeGhost(els.fileEditor);
+      els.fileEditor.textContent = text;
+      AC.setCaretOffset(els.fileEditor, AC.endOfContentOffset(text));
 
-    renderFileList(els.fileFilter.value);
-    setFileBrowserCollapsed(true);
-    updateFileAutocomplete();
+      renderFileList(els.fileFilter.value);
+      setFileBrowserCollapsed(true);
+      updateFileAutocomplete();
+    } catch (e) {
+      setSaveStatus('Erro ao abrir: ' + e.message, true);
+    } finally {
+      els.fileEditor.contentEditable = state.currentFile ? 'true' : 'false';
+      els.insertRandomRefBtn.disabled = !state.currentFile;
+      els.downloadFileBtn.disabled = !state.currentFile;
+      els.clearFreePracticeBtn.classList.toggle('d-none', state.currentFile !== freePractice);
+      els.clearFreePracticeBtn.disabled = false;
+      state.switching = false;
+      els.fileEditor.focus();
+    }
+  }
+
+  var freePractice = {
+    path: 'Prática livre.md',
+    backend: 'free',
+    read: function () { return Promise.resolve().then(function () { return window.localStorage.getItem(FREE_PRACTICE_KEY) || ''; }); },
+    write: function (text) { window.localStorage.setItem(FREE_PRACTICE_KEY, text); }
+  };
+
+  function clearFreePractice() {
+    if (state.switching || state.currentFile !== freePractice) return;
+    if (!window.confirm('Limpar toda a prática livre guardada neste navegador? Esta ação não pode ser desfeita.')) return;
+    try {
+      freePractice.write('');
+    } catch (e) {
+      setSaveStatus('Erro ao limpar a prática livre: ' + e.message, true);
+      return;
+    }
+    state.lastSavedText = '';
+    els.fileEditor.textContent = '';
     els.fileEditor.focus();
+    AC.setCaretOffset(els.fileEditor, 0);
+    updateFileAutocomplete();
+    setSaveStatus('Prática livre limpa');
   }
 
   function placeCaretAtEnd(el) {
@@ -231,13 +278,21 @@
 
   function scheduleSave() {
     if (!state.currentFile) return;
+    if (state.currentFile.backend === 'free') {
+      saveNow();
+      return;
+    }
     setSaveStatus('A escrever...');
     if (state.saveTimer) clearTimeout(state.saveTimer);
-    state.saveTimer = setTimeout(saveNow, SAVE_DEBOUNCE_MS);
+    state.saveTimer = setTimeout(function () {
+      state.saveTimer = null;
+      saveNow();
+    }, SAVE_DEBOUNCE_MS);
   }
 
   async function saveNow() {
-    if (!state.currentFile) return;
+    if (!state.currentFile) return true;
+    while (state.savePromise) await state.savePromise;
     // The ghost suggestion span is part of the DOM but must never reach disk —
     // strip it before reading textContent (removing it doesn't move the real caret).
     AC.removeGhost(els.fileEditor);
@@ -247,38 +302,40 @@
     updateFileAutocomplete();
 
     if (text === state.lastSavedText) {
-      setSaveStatus('Guardado');
-      return;
+      setSaveStatus(state.currentFile.backend === 'free' ? 'Guardado neste navegador' : 'Guardado');
+      return true;
     }
 
-    // createWritable()/write()/close() can take a while (cloud-synced folders
-    // especially), and each call targets whatever `text` was current at that
-    // moment. If a second save started (from a keystroke during that wait) and
-    // its write finished BEFORE this older one, this call would go on to
-    // overwrite the file with its now-stale snapshot — a lost-update race that
-    // looks like a "revert" (or worse, an OLD in-flight write from another
-    // still-open tab clobbering this tab's newer content). Queue instead of
-    // overlapping: only one write is ever in flight, and the moment it
-    // finishes, if a newer edit is waiting, that save runs immediately with a
-    // freshly-read `text`, never with data captured before the wait.
-    if (state.savePending) {
-      state.saveQueued = true;
-      return;
+    if (state.currentFile.backend === 'free') {
+      try {
+        state.currentFile.write(text);
+        state.lastSavedText = text;
+        setSaveStatus('Guardado neste navegador');
+        return true;
+      } catch (e) {
+        setSaveStatus('Erro ao guardar: ' + e.message, true);
+        return false;
+      }
     }
-    state.savePending = true;
+
     setSaveStatus('A guardar…');
+    var entry = state.currentFile;
+    state.savePromise = Promise.resolve().then(function () { return entry.write(text); }).then(function () {
+      return { ok: true };
+    }, function (error) {
+      return { ok: false, error: error };
+    });
     try {
-      await state.currentFile.write(text);
+      var result = await state.savePromise;
+      if (!result.ok) throw result.error || new Error('Falha ao escrever o ficheiro');
       state.lastSavedText = text;
       setSaveStatus('Guardado ' + new Date().toLocaleTimeString());
+      return true;
     } catch (e) {
       setSaveStatus('Erro ao guardar: ' + e.message, true);
+      return false;
     } finally {
-      state.savePending = false;
-      if (state.saveQueued) {
-        state.saveQueued = false;
-        saveNow();
-      }
+      state.savePromise = null;
     }
   }
 
@@ -455,6 +512,8 @@
   // ---------- Wiring ----------
 
   function bindEvents() {
+    els.openFreePracticeBtn.addEventListener('click', function () { openFile(freePractice); });
+    els.clearFreePracticeBtn.addEventListener('click', clearFreePractice);
     els.openFolderBtn.addEventListener('click', openFolder);
     els.downloadFileBtn.addEventListener('click', downloadCurrentFile);
 

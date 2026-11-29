@@ -145,6 +145,8 @@
 
     updateAutocomplete();
     updateSaveMemoBtn();
+    window.VerseSuggestions.record(state.bookIdx, state.chapterIdx + 1, state.verseIdx + 1);
+    window.VerseSuggestions.render(dataset());
     els.typingArea.focus();
     saveState();
   }
@@ -823,6 +825,16 @@
 
     bindEvents();
     loadVerse();
+    window.VerseSuggestions.init(function (bookIdx, chapter, verse) {
+      var book = dataset()[bookIdx];
+      if (!book || !book.chapters[chapter - 1] || !book.chapters[chapter - 1][verse - 1]) return;
+      state.bookIdx = bookIdx;
+      state.chapterIdx = chapter - 1;
+      state.verseIdx = verse - 1;
+      populateChapterSelect();
+      populateVerseSelect();
+      loadVerse();
+    }, dataset(), [state.bookIdx, state.chapterIdx + 1, state.verseIdx + 1]);
     renderMemoList();
 
     if (params.get('tab') === 'memo') {

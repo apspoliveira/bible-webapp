@@ -68,12 +68,39 @@ class CommentaryServerTests(unittest.TestCase):
     def test_index_and_unknown_or_missing_files(self):
         status, _, body = self.request("/app-health")
         self.assertEqual(status, 200)
-        self.assertEqual(json.loads(body), {"service": "biblia-webapp", "version": 8})
+        self.assertEqual(json.loads(body), {"service": "biblia-webapp", "version": 9})
+        with patch.object(serve, "RESOURCE_BOOK_CATALOG", self.directory / "missing-resource-books.json"):
+            self.assertEqual(self.request("/resource-books")[0], 200)
+            self.assertEqual(json.loads(self.request("/resource-books")[2]), [])
         status, _, body = self.request("/commentary-index?book=test")
         self.assertEqual(status, 200)
         self.assertEqual(json.loads(body), {"pages": 3, "chapters": {"1": 2, "2": 3}})
         self.assertEqual(self.request("/commentary-index?book=../test")[0], 400)
         self.assertEqual(self.request("/commentary-index?book=missing")[0], 404)
+
+    def test_lists_imported_resource_books_without_serving_their_text(self):
+        catalog_path = self.directory / "resource-books.json"
+        data_dir = self.directory / "study-books"
+        data_dir.mkdir()
+        (data_dir / "resource-book-2021.json").write_text("{}", encoding="utf-8")
+        catalog_path.write_text(json.dumps({
+            "version": 1,
+            "books": [{
+                "id": "resource-book-2021",
+                "title": "Family Ministries Resource Book 2021",
+                "language": "por",
+                "source": "https://family.adventist.org/resources/resource-book/2021rb/",
+            }],
+        }), encoding="utf-8")
+        with patch.object(serve, "RESOURCE_BOOK_CATALOG", catalog_path), \
+                patch.object(serve, "STUDY_BOOK_DIR", data_dir):
+            status, _, body = self.request("/resource-books")
+        self.assertEqual(status, 200)
+        self.assertEqual(json.loads(body), [{
+            "id": "resource-book-2021",
+            "title": "Family Ministries Resource Book 2021",
+            "language": "por",
+        }])
 
     def test_local_translation_and_request_validation(self):
         def post(body, headers):
@@ -97,6 +124,35 @@ class CommentaryServerTests(unittest.TestCase):
             self.assertEqual(post('{"text":"x"}', {**headers, "Host": "example.invalid"})[0], 403)
         with patch.object(serve, "translate_excerpt", side_effect=RuntimeError("Modelo não instalado.")):
             self.assertEqual(post('{"text":"x"}', headers), (503, {"error": "Modelo não instalado."}))
+
+    def test_full_book_translation_uses_one_local_translation_request(self):
+        def post(body, headers):
+            connection = http.client.HTTPConnection("127.0.0.1", self.server.server_address[1])
+            connection.request("POST", "/translate-book", body=body, headers=headers)
+            response = connection.getresponse()
+            result = response.status, json.loads(response.read())
+            connection.close()
+            return result
+
+        headers = {"Content-Type": "application/json"}
+        text = "Chapter 1\nGod is love.\nChapter 2\nLove one another."
+        with patch.object(serve, "translate_book", return_value="Capítulo 1\nDeus é amor.\nCapítulo 2\nAmai-vos.") as translate:
+            status, body = post(json.dumps({"text": text}), headers)
+            self.assertEqual((status, body), (200, {"text": "Capítulo 1\nDeus é amor.\nCapítulo 2\nAmai-vos."}))
+            translate.assert_called_once_with(text)
+            self.assertEqual(post(json.dumps({"text": "x" * 1_000_001}), headers)[0], 400)
+            self.assertEqual(post(json.dumps({"text": "x"}), {**headers, "Origin": "http://example.invalid"})[0], 403)
+
+    def test_translate_book_splits_into_chunks(self):
+        first = "Paragraph one. " * 80
+        second = "Paragraph two. " * 80
+        text = first + "\n\n" + second
+        serve.translate_book.cache_clear()
+        with patch.object(serve, "translate_local", side_effect=lambda chunk: chunk.upper()) as translate:
+            result = serve.translate_book(text)
+        self.assertEqual(result, text.upper())
+        self.assertEqual(translate.call_count, 2)
+        serve.translate_book.cache_clear()
 
     def test_remote_argos_provider_is_never_used(self):
         package = types.ModuleType("argostranslate")

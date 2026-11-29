@@ -1,0 +1,14 @@
+.ranking-position {
+  color: #667085;
+  font-variant-numeric: tabular-nums;
+}
+
+.ranking-count {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.table td,
+.table th {
+  padding: .65rem .75rem;
+}

@@ -16,6 +16,11 @@
   var markStatus = document.getElementById('markStatus');
   var memoStatus = document.getElementById('memoStatus');
   var memoButton = document.getElementById('saveStudyVerse');
+  var bookTranslationControls = document.getElementById('bookTranslationControls');
+  var bookTranslationStatus = document.getElementById('bookTranslationStatus');
+  var bookTranslationPanel = document.getElementById('bookTranslationPanel');
+  var bookTranslationText = document.getElementById('bookTranslationText');
+  var translateWholeBookButton = document.getElementById('translateWholeBook');
   var data = null;
   var searchBooks = [];
   var loadedBooks = Object.create(null);
@@ -26,6 +31,9 @@
   var mode = 'reader';
   var readerPage = 0;
   var resultPage = 0;
+  var bookTranslationController = null;
+  var bookTranslationGeneration = 0;
+  var bookTranslationVisible = false;
   var params = new URLSearchParams(location.search);
   var prophecy = params.get('collection') === 'prophecy';
   var catalogue = window.STUDY_BOOKS.filter(function (item) {
@@ -99,6 +107,32 @@
     return 0;
   }
 
+  function excerptContext(source, line) {
+    var lines = [line];
+    var sectionStart = source.sections[sectionForLine(source, line)].start;
+    var nextSection = source.sections[sectionForLine(source, line) + 1];
+    var sectionEnd = nextSection ? nextSection.start : source.lines.length;
+    var contextPerSide = 3;
+    function isContentLine(index) {
+      return source.lines[index].trim() &&
+        !/^Página do PDF \d+$/.test(source.lines[index]) &&
+        source.lines[index] !== '[Sem texto extraível nesta página.]' &&
+        source.lines[index] !== '[Sem texto reconhecido nesta captura.]';
+    }
+    [-1, 1].forEach(function (direction) {
+      var found = 0;
+      for (var index = line + direction;
+           index >= sectionStart && index < sectionEnd && found < contextPerSide;
+           index += direction) {
+        if (isContentLine(index)) {
+          lines.push(index);
+          found++;
+        }
+      }
+    });
+    return lines.sort(function (a, b) { return a - b; });
+  }
+
   function renderLine(container, source, line) {
     var p = document.createElement('p');
     p.id = 'study-line-' + source.id + '-' + line;
@@ -113,6 +147,78 @@
       p.innerHTML = '&nbsp;';
     }
     container.appendChild(p);
+  }
+
+  function updateBookTranslation() {
+    var supported = data && data.language !== 'por';
+    bookTranslationControls.classList.toggle('d-none', mode !== 'reader' || !supported);
+    bookTranslationPanel.classList.toggle(
+      'd-none', mode !== 'reader' || !supported || !data.translatedText || !bookTranslationVisible
+    );
+    translateWholeBookButton.disabled = !!bookTranslationController;
+    translateWholeBookButton.textContent = data && data.translatedText
+      ? 'Mostrar tradução integral'
+      : 'Traduzir o livro completo para português (localmente)';
+    if (data && data.translatedText) bookTranslationText.textContent = data.translatedText;
+  }
+
+  function translateWholeBook() {
+    if (!data || data.language === 'por') return;
+    if (data.translatedText) {
+      bookTranslationVisible = true;
+      updateBookTranslation();
+      bookTranslationPanel.scrollIntoView({ block: 'start' });
+      return;
+    }
+
+    var source = data;
+    var text = source.lines.join('\n');
+    if (!text.trim()) {
+      bookTranslationStatus.className = 'alert alert-danger mt-2 mb-0';
+      bookTranslationStatus.textContent = 'Este livro não contém texto para traduzir.';
+      return;
+    }
+    if (text.length > 1000000) {
+      bookTranslationStatus.className = 'alert alert-danger mt-2 mb-0';
+      bookTranslationStatus.textContent = 'O livro excede o limite local de tradução integral (1 milhão de caracteres).';
+      return;
+    }
+
+    var current = ++bookTranslationGeneration;
+    bookTranslationController = new AbortController();
+    bookTranslationStatus.className = 'alert alert-info mt-2 mb-0';
+    bookTranslationStatus.textContent = 'A traduzir o livro completo localmente. O original continua disponível; a tradução aparecerá inteira quando terminar.';
+    translateWholeBookButton.disabled = true;
+    fetch('translate-book', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ text: text }),
+      signal: bookTranslationController.signal
+    }).then(function (response) {
+      return response.json().then(function (result) {
+        if (!response.ok) throw new Error(result.error || 'Erro HTTP ' + response.status);
+        if (!result || typeof result.text !== 'string' || !result.text.trim()) {
+          throw new Error('O tradutor devolveu um resultado inválido.');
+        }
+        return result.text;
+      });
+    }).then(function (translated) {
+      if (current !== bookTranslationGeneration || source !== data) return;
+      source.translatedText = translated;
+      bookTranslationVisible = true;
+      bookTranslationStatus.className = 'alert alert-info mt-2 mb-0';
+      bookTranslationStatus.textContent = 'Tradução integral concluída. Confirme o sentido no original.';
+      updateBookTranslation();
+      bookTranslationPanel.scrollIntoView({ block: 'start' });
+    }).catch(function (error) {
+      if (current !== bookTranslationGeneration || error.name === 'AbortError') return;
+      bookTranslationStatus.className = 'alert alert-danger mt-2 mb-0';
+      bookTranslationStatus.textContent = 'Não foi possível traduzir o livro completo: ' + error.message + ' O texto original continua disponível.';
+    }).finally(function () {
+      if (current !== bookTranslationGeneration) return;
+      bookTranslationController = null;
+      translateWholeBookButton.disabled = false;
+    });
   }
 
   function switchMode(next) {
@@ -171,10 +277,19 @@
     link.href = url.href;
   }
 
+  function addLineTranslation(container, source, lineIndex) {
+    if (source.language !== 'por') {
+      translator.add(container, source.lines[lineIndex], function (paragraph) {
+        marks.commentary(paragraph, ['study-pt', source.id, lineIndex].join('.'));
+      });
+    }
+  }
+
   function render() {
     if (!data) return;
     translator.reset();
     marks.reset();
+    updateBookTranslation();
     memoStatus.classList.add('d-none');
     content.replaceChildren();
     status.classList.add('d-none');
@@ -202,10 +317,14 @@
       var count = Math.max(1, Math.ceil((end - start) / pageSize));
       var from = start + readerPage * pageSize;
       heading.textContent = data.sections[index].title;
-      for (var n = from; n < Math.min(from + pageSize, end); n++) renderLine(content, data, n);
+      for (var n = from; n < Math.min(from + pageSize, end); n++) {
+        renderLine(content, data, n);
+        addLineTranslation(content, data, n);
+      }
       document.getElementById('readerPosition').textContent = 'Parte ' + (readerPage + 1) + ' de ' + count;
       document.getElementById('readerPrevious').disabled = readerPage === 0;
       document.getElementById('readerNext').disabled = readerPage >= count - 1;
+      translator.start();
       return;
     }
 
@@ -261,25 +380,10 @@
       var title = document.createElement('strong');
       title.textContent = source.title + (source.ocr ? ' (OCR)' : '') + ' — ' + source.sections[sectionForLine(source, line)].title;
       block.appendChild(title);
-      var excerptLines = [line];
-      if (source.pdf && source.lines[line].length < 100) {
-        [line - 1, line + 1].forEach(function (nearby) {
-          if (nearby >= 0 && nearby < source.lines.length &&
-              sectionForLine(source, nearby) === sectionForLine(source, line) &&
-              !/^Página do PDF \d+$/.test(source.lines[nearby]) &&
-              source.lines[nearby] !== '[Sem texto extraível nesta página.]') {
-            excerptLines.push(nearby);
-          }
-        });
-        excerptLines.sort(function (a, b) { return a - b; });
-      }
+      var excerptLines = excerptContext(source, line);
       excerptLines.forEach(function (excerptLine) {
         renderLine(block, source, excerptLine);
-        if (source.language !== 'por') {
-          translator.add(block, source.lines[excerptLine], function (paragraph) {
-            marks.commentary(paragraph, ['study-pt', source.id, excerptLine].join('.'));
-          });
-        }
+        addLineTranslation(block, source, excerptLine);
       });
       var link = document.createElement('button');
       link.type = 'button';
@@ -319,6 +423,12 @@
 
   function loadBook() {
     var current = ++requestNumber;
+    bookTranslationGeneration++;
+    if (bookTranslationController) bookTranslationController.abort();
+    bookTranslationController = null;
+    bookTranslationVisible = false;
+    bookTranslationStatus.classList.add('d-none');
+    bookTranslationStatus.textContent = '';
     translator.reset();
     var restoring = firstLoad;
     var previous = firstLoad
@@ -327,6 +437,7 @@
     var requireMatch = firstLoad ? params.has('bibleBook') : !!previous.book;
     firstLoad = false;
     data = null;
+    updateBookTranslation();
     document.getElementById('studyOcrWarning').classList.add('d-none');
     memoStatus.classList.add('d-none');
     document.getElementById('selectedVerse').classList.add('d-none');
@@ -346,6 +457,7 @@
         if (current !== requestNumber) return;
         searchBooks = loaded;
         data = loadedBooks[selectedId];
+        bookTranslationVisible = !!data.translatedText;
         referenceTree = window.StudyReferenceOptions.buildMany(searchBooks, window.BIBLE_PT);
         populateReferences(previous.book, previous.chapter, previous.verse, requireMatch);
         populateSections();
@@ -364,10 +476,6 @@
       });
   }
 
-  catalogue.forEach(function (item) { option(book, item.id, item.title); });
-  if (catalogue.some(function (item) { return item.id === params.get('studyBook'); })) {
-    book.value = params.get('studyBook');
-  }
   if (params.get('scope') === 'all') scope.value = 'all';
   if (params.has('bibleBook')) mode = 'reference';
   ['crossrefsStudyVerse', 'commentaryStudyVerse'].forEach(function (id) {
@@ -405,7 +513,32 @@
   bibleVerse.addEventListener('change', function () { missingRequestedReference = false; resultPage = 0; render(); });
   document.getElementById('readerPrevious').addEventListener('click', function () { readerPage--; render(); });
   document.getElementById('readerNext').addEventListener('click', function () { readerPage++; render(); });
+  translateWholeBookButton.addEventListener('click', translateWholeBook);
+  document.getElementById('hideBookTranslation').addEventListener('click', function () {
+    bookTranslationVisible = false;
+    updateBookTranslation();
+  });
   document.getElementById('resultPrevious').addEventListener('click', function () { resultPage--; render(); });
   document.getElementById('resultNext').addEventListener('click', function () { resultPage++; render(); });
-  loadBook();
+  fetch('resource-books', { cache: 'no-store' }).then(function (response) {
+    if (!response.ok) throw new Error('HTTP ' + response.status);
+    return response.json();
+  }).then(function (resourceBooks) {
+    if (!Array.isArray(resourceBooks)) throw new Error('Catálogo inválido.');
+    resourceBooks.forEach(function (item) {
+      if (!item || !/^resource-book-202[1-7]$/.test(item.id) ||
+          typeof item.title !== 'string' || !['eng', 'por'].includes(item.language)) {
+        throw new Error('Entrada inválida no catálogo local.');
+      }
+    });
+    if (!prophecy) catalogue = catalogue.concat(resourceBooks);
+    catalogue.forEach(function (item) { option(book, item.id, item.title); });
+    if (catalogue.some(function (item) { return item.id === params.get('studyBook'); })) {
+      book.value = params.get('studyBook');
+    }
+    loadBook();
+  }).catch(function (error) {
+    status.className = 'alert alert-danger';
+    status.textContent = 'Não foi possível carregar o catálogo local de livros: ' + error.message;
+  });
 })();

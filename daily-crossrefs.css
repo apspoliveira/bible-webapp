@@ -1,0 +1,62 @@
+body {
+  min-height: 100vh;
+  background: #f5f7fa;
+}
+
+.eyebrow {
+  color: #0d6efd;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.card {
+  border-color: #e4e8ee;
+}
+
+.reference-list {
+  padding-left: 2rem;
+}
+
+.reference-list li {
+  padding: .8rem .5rem;
+  border-bottom: 1px solid #edf0f4;
+  break-inside: avoid;
+}
+
+.source-reference {
+  color: #0d6efd;
+  font-weight: 700;
+}
+
+.source-text {
+  margin: .25rem 0 .4rem;
+  color: #495057;
+  line-height: 1.5;
+}
+
+.target-list {
+  color: #344054;
+  font-size: .9rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.quiz-card {
+  min-height: 10rem;
+  padding: 1rem;
+  border: 1px solid #e4e8ee;
+  border-radius: .5rem;
+  background: #fbfcfe;
+}
+
+.quiz-reference {
+  color: #0d6efd;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.progress {
+  height: .85rem;
+}

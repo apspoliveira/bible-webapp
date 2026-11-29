@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Versículos com mais comentário bíblico adventista</title>
+<meta name="theme-color" content="#0d6efd">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="crossrefs.css">
+<link rel="stylesheet" href="commentary-ranking.css">
+</head>
+<body>
+<main class="container py-4">
+  <header class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+    <div>
+      <p class="eyebrow mb-1">Estudo bíblico</p>
+      <h1 class="h2 mb-1">Versículos com mais comentário</h1>
+      <p class="text-secondary mb-0">Ranking dos versículos com maior volume de comentário bíblico adventista associado.</p>
+    </div>
+    <div class="d-flex flex-wrap gap-2">
+      <a class="btn btn-outline-primary btn-sm" href="commentary.html">Abrir comentário bíblico</a>
+      <a class="btn btn-outline-secondary btn-sm" href="index.html">Prática bíblica</a>
+    </div>
+  </header>
+
+  <section class="card shadow-sm mb-4">
+    <div class="card-body">
+      <p class="mb-2"><strong>Como é calculado:</strong> soma das palavras dos parágrafos extraídos para cada versículo; se houver mais de uma entrada, todas são somadas. Empates são ordenados pelo número de entradas e depois pela ordem bíblica.</p>
+      <p class="text-secondary mb-0">Isto mede o volume de texto associado, não a importância do versículo. Só entram comentários numerados por versículo presentes nos dados locais.</p>
+    </div>
+  </section>
+
+  <div id="rankingStatus" class="alert alert-info" role="status" aria-live="polite">A carregar o índice de comentários…</div>
+
+  <section id="rankingPanel" class="d-none">
+    <section class="card shadow-sm mb-4" aria-labelledby="summaryHeading">
+      <div class="card-body">
+        <h2 class="h5 mb-1" id="summaryHeading">Cobertura e ritmo</h2>
+        <p class="mb-1" id="datasetSummary"></p>
+        <p class="small text-secondary mb-0" id="paceSummary"></p>
+      </div>
+    </section>
+
+    <section class="card shadow-sm mb-3" aria-labelledby="filterHeading">
+      <div class="card-body">
+        <h2 class="h5 mb-3" id="filterHeading">Filtrar a lista</h2>
+        <div class="row g-3 align-items-end">
+          <div class="col-12 col-md-3">
+            <label class="form-label" for="bookFilter">Livro</label>
+            <select class="form-select" id="bookFilter">
+              <option value="all">Todos os livros</option>
+            </select>
+          </div>
+          <div class="col-12 col-md-2">
+            <label class="form-label" for="chapterFilter">Capítulo</label>
+            <select class="form-select" id="chapterFilter" disabled>
+              <option value="all">Selecione um livro</option>
+            </select>
+          </div>
+          <div class="col-12 col-md-4">
+            <label class="form-label" for="searchInput">Pesquisar referência</label>
+            <input class="form-control" id="searchInput" type="search" placeholder="Ex.: João 3:16">
+          </div>
+          <div class="col-12 col-md-3">
+            <button class="btn btn-outline-primary w-100" id="downloadButton" type="button">Descarregar ranking CSV</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card shadow-sm" aria-labelledby="resultsHeading">
+      <div class="card-body">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+          <h2 class="h5 mb-0" id="resultsHeading">Ordem decrescente de comentário</h2>
+          <span class="small text-secondary" id="resultCount"></span>
+        </div>
+        <div class="table-responsive">
+          <table class="table table-hover align-middle mb-0">
+            <thead>
+              <tr>
+                <th scope="col">Posição</th>
+                <th scope="col">Versículo</th>
+                <th scope="col" class="text-end">Palavras</th>
+                <th scope="col" class="text-end">Entradas</th>
+              </tr>
+            </thead>
+            <tbody id="rankingRows"></tbody>
+          </table>
+        </div>
+        <div class="d-flex justify-content-between align-items-center gap-2 mt-3">
+          <button class="btn btn-outline-secondary btn-sm" id="previousPage" type="button">Anterior</button>
+          <span class="small text-secondary" id="pageSummary"></span>
+          <button class="btn btn-outline-secondary btn-sm" id="nextPage" type="button">Seguinte</button>
+        </div>
+      </div>
+    </section>
+  </section>
+</main>
+<script src="data/bible_pt.js"></script>
+<script src="commentary-books.js"></script>
+<script src="commentary-ranking-data.js"></script>
+<script src="commentary-ranking.js"></script>
+</body>
+</html>

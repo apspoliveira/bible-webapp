@@ -19,6 +19,7 @@
     </div>
     <div class="d-flex flex-wrap gap-2">
       <a id="returnToStudy" class="btn btn-outline-primary btn-sm d-none">Voltar aos livros de estudo</a>
+      <a class="btn btn-outline-primary btn-sm" href="daily-crossrefs.html"><i class="bi bi-lightning" aria-hidden="true"></i> Maratona TSK</a>
       <a class="btn btn-outline-primary btn-sm" href="index.html?tab=memo" id="headerMemoLink"><i class="bi bi-bookmark-heart" aria-hidden="true"></i> Lista de memorização (<span class="memo-list-count">0</span>)</a>
       <a class="btn btn-outline-primary btn-sm" href="tcr-chain.html"><i class="bi bi-diagram-3" aria-hidden="true"></i> Cadeia Thompson</a>
       <a class="btn btn-outline-secondary btn-sm" href="index.html"><i class="bi bi-arrow-left" aria-hidden="true"></i> Voltar à prática bíblica</a>
@@ -118,8 +119,9 @@
               <option value="source">Ordem original do TSK</option>
               <option value="connected">Versículos com mais ligações próprias</option>
               <option value="sparse">Versículos com menos ligações próprias</option>
+              <option value="colored">Versículos melhor classificados no ranking de palavras coloridas</option>
             </select>
-            <div class="form-text">Controla quais ligações são seguidas quando há um limite por versículo.</div>
+            <div class="form-text">Controla quais ligações são seguidas quando há um limite por versículo. A pontuação é normalizada pelo número de palavras; em intervalos, usa-se a média por versículo.</div>
           </div>
           <div class="col-12 col-md-4">
             <label class="form-label" for="sortSelect">Ordenação dos resultados</label>
@@ -128,9 +130,10 @@
               <option value="closest">Mais próximos do versículo inicial</option>
               <option value="incoming">Mais ligações recebidas</option>
               <option value="outgoing">Mais ligações próprias</option>
+              <option value="colored">Ranking ponderado de palavras coloridas</option>
               <option value="canonical">Ordem bíblica</option>
             </select>
-            <div class="form-text">As métricas contam apenas as ligações e versículos explorados nesta pesquisa.</div>
+            <div class="form-text">As métricas contam apenas as ligações e versículos explorados nesta pesquisa. A pontuação é normalizada pelo número de palavras; em intervalos, usa-se a média por versículo.</div>
           </div>
           <div class="col-12">
             <div class="form-check">
@@ -175,6 +178,7 @@
         <div class="d-flex flex-wrap gap-2">
           <button class="btn btn-outline-primary btn-sm" id="saveAllMemoButton" type="button"><i class="bi bi-bookmark-plus" aria-hidden="true"></i> Guardar todos na lista</button>
           <button class="btn btn-outline-secondary btn-sm" id="copyButton" type="button"><i class="bi bi-clipboard" aria-hidden="true"></i> Copiar lista</button>
+          <button class="btn btn-outline-secondary btn-sm" id="copyReferencesButton" type="button"><i class="bi bi-link-45deg" aria-hidden="true"></i> Copiar só referências</button>
           <button class="btn btn-outline-secondary btn-sm" id="downloadButton" type="button"><i class="bi bi-download" aria-hidden="true"></i> Descarregar .txt</button>
         </div>
       </div>
@@ -221,6 +225,9 @@
 <script src="mark-archive.js"></script>
 <script src="memoList.js"></script>
 <script src="study-return.js"></script>
-<script src="crossrefs.js?v=24"></script>
+<script src="data/highlight_words.js"></script>
+<script src="highlight.js"></script>
+<script src="highlight-ranking-data.js"></script>
+<script src="crossrefs.js?v=30"></script>
 </body>
 </html>

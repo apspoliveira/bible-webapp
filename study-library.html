@@ -42,6 +42,17 @@
       <span id="readerPosition"></span>
       <button id="readerNext" class="btn btn-outline-secondary" type="button">Parte seguinte</button>
     </div>
+    <div id="bookTranslationControls" class="mt-3">
+      <button id="translateWholeBook" class="btn btn-outline-primary btn-sm" type="button">Traduzir o livro completo para português (localmente)</button>
+      <div id="bookTranslationStatus" class="alert d-none mt-2 mb-0" role="status" aria-live="polite"></div>
+    </div>
+  </div></section>
+  <section id="bookTranslationPanel" class="card shadow-sm mb-3 d-none"><div class="card-body">
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+      <h2 class="h5 mb-0">Tradução integral automática (português)</h2>
+      <button id="hideBookTranslation" class="btn btn-outline-secondary btn-sm" type="button">Ocultar tradução</button>
+    </div>
+    <pre id="bookTranslationText" class="mb-0 text-wrap" style="max-height: 70vh; overflow: auto; white-space: pre-wrap;"></pre>
   </div></section>
   <section id="referenceControls" class="card shadow-sm mb-3 d-none"><div class="card-body">
     <label class="form-label" for="referenceScope">Pesquisar em</label>
@@ -55,9 +66,11 @@
       <div class="col-6 col-md-3"><label class="form-label" for="bibleVerse">Versículo</label><select id="bibleVerse" class="form-select"></select></div>
     </div>
     <p class="form-text mb-0 mt-2">Os seletores incluem apenas referências reconhecidas nos livros escolhidos. Podem faltar referências implícitas ou outros formatos. Uma menção não é necessariamente um comentário ao versículo.</p>
-    <div class="form-check mt-3">
+  </div></section>
+  <section class="card shadow-sm mb-3"><div class="card-body py-2">
+    <div class="form-check mb-0">
       <input id="autoTranslate" class="form-check-input" type="checkbox">
-      <label class="form-check-label" for="autoTranslate">Traduzir automaticamente os excertos para português (localmente)</label>
+      <label class="form-check-label" for="autoTranslate">Traduzir automaticamente o texto inglês para português (localmente)</label>
     </div>
   </div></section>
   <div id="translationStatus" class="alert d-none" role="status" aria-live="polite"></div>

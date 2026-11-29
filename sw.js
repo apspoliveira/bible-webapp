@@ -2,18 +2,30 @@
 // whenever any listed file's content changes (including the data/*.js
 // bundles after re-running their build scripts) so clients pick up the new
 // version instead of serving stale cached assets forever.
-var CACHE_NAME = 'biblia-app-v67';
+var CACHE_NAME = 'biblia-app-v86';
 
 var ASSETS = [
   './',
   'index.html',
   'crossrefs.html',
+  'daily-crossrefs.html',
+  'commentary-ranking.html',
+  'highlight-ranking.html',
   'tcr-chain.html',
   'commentary.html',
   'study-library.html',
   'mark-bible.html',
   'crossrefs.css',
   'crossrefs.js',
+  'daily-crossrefs.css',
+  'daily-crossrefs-data.js',
+  'daily-crossrefs.js',
+  'commentary-ranking.css',
+  'commentary-ranking-data.js',
+  'commentary-ranking.js',
+  'highlight-ranking.css',
+  'highlight-ranking-data.js',
+  'highlight-ranking.js',
   'tcr-chain.js',
   'commentary.js',
   'commentary-books.js',
@@ -27,6 +39,7 @@ var ASSETS = [
   'mark-archive.js',
   'word-marks.js',
   'memoList.js',
+  'verse-suggestions.js',
   'manifest.json',
   'style.css',
   'app.js',
@@ -99,7 +112,8 @@ self.addEventListener('fetch', function (event) {
   if (url.origin === self.location.origin &&
       (url.pathname.indexOf('/data/commentary/') !== -1 || url.pathname.indexOf('/data/study-books/') !== -1 ||
        url.pathname === '/app-health' || url.pathname === '/commentary-index' || url.pathname === '/commentary-pdf' ||
-       url.pathname === '/commentary-verse' || url.pathname === '/commentary-page')) {
+       url.pathname === '/commentary-verse' || url.pathname === '/commentary-page' ||
+       url.pathname === '/resource-books')) {
     return;
   }
 

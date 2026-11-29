@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maratona de referências cruzadas</title>
+<meta name="theme-color" content="#0d6efd">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="daily-crossrefs.css">
+</head>
+<body>
+<main class="container py-4">
+  <header class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+    <div>
+      <p class="eyebrow mb-1">Estudo bíblico</p>
+      <h1 class="h2 mb-1">Maratona de referências cruzadas</h1>
+      <p class="text-secondary mb-0">Consulte todo o índice TSK e pratique a memorização por passagem de origem.</p>
+    </div>
+    <a class="btn btn-outline-secondary btn-sm" href="crossrefs.html"><i class="bi bi-arrow-left" aria-hidden="true"></i> Explorador</a>
+  </header>
+
+  <section class="card shadow-sm mb-4">
+    <div class="card-body">
+      <p class="mb-2"><strong>O que está incluído:</strong> o índice Treasury of Scripture Knowledge (TSK) local desta aplicação, não uma lista universal de todas as ligações possíveis entre versículos.</p>
+      <p class="mb-0 text-secondary">O conjunto contém <span id="datasetSummary">a carregar...</span>. Decorar tudo num só dia é uma meta extremamente exigente; use os filtros e o modo de cartões para avançar por partes. O progresso fica guardado neste navegador.</p>
+    </div>
+  </section>
+
+  <div id="statusMessage" class="alert d-none" role="status" aria-live="polite"></div>
+
+  <section id="workspace" class="d-none">
+    <section class="card shadow-sm mb-4" aria-labelledby="progressHeading">
+      <div class="card-body">
+        <div class="d-flex flex-wrap justify-content-between gap-2 align-items-center">
+          <div>
+            <h2 class="h5 mb-1" id="progressHeading">Progresso da memorização</h2>
+            <p class="mb-0" id="progressSummary"></p>
+          </div>
+          <button class="btn btn-outline-danger btn-sm" id="resetProgress" type="button">Apagar progresso</button>
+        </div>
+        <div class="progress mt-3" role="progressbar" aria-label="Progresso global" aria-valuemin="0" aria-valuemax="100">
+          <div id="progressBar" class="progress-bar" style="width: 0%"></div>
+        </div>
+        <p class="small text-secondary mt-2 mb-0" id="paceSummary"></p>
+      </div>
+    </section>
+
+    <section class="card shadow-sm mb-4" aria-labelledby="filterHeading">
+      <div class="card-body">
+        <h2 class="h5 mb-3" id="filterHeading">Encontrar referências</h2>
+        <div class="row g-3 align-items-end">
+          <div class="col-12 col-md-3">
+            <label class="form-label" for="bookFilter">Livro de origem</label>
+            <select class="form-select" id="bookFilter">
+              <option value="all">Todos os livros</option>
+            </select>
+          </div>
+          <div class="col-12 col-md-2">
+            <label class="form-label" for="chapterFilter">Capítulo</label>
+            <select class="form-select" id="chapterFilter" disabled>
+              <option value="all">Selecione um livro</option>
+            </select>
+          </div>
+          <div class="col-12 col-md-4">
+            <label class="form-label" for="searchInput">Pesquisar origem ou destino</label>
+            <input class="form-control" id="searchInput" type="search" placeholder="Ex.: João 3:16, Salmos ou Romanos">
+          </div>
+          <div class="col-12 col-md-3">
+            <button class="btn btn-outline-primary w-100" id="downloadButton" type="button"><i class="bi bi-download" aria-hidden="true"></i> Descarregar lista completa</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="d-flex flex-wrap gap-2 mb-3" role="group" aria-label="Modo de estudo">
+      <button class="btn btn-primary mode-button" id="catalogMode" type="button" aria-pressed="true">Catálogo completo</button>
+      <button class="btn btn-outline-primary mode-button" id="quizMode" type="button" aria-pressed="false">Cartões de memorização</button>
+    </div>
+
+    <section id="catalogPanel" class="card shadow-sm" aria-labelledby="catalogHeading">
+      <div class="card-body">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+          <h2 class="h5 mb-0" id="catalogHeading">Catálogo</h2>
+          <span class="small text-secondary" id="catalogCount"></span>
+        </div>
+        <ol id="catalogList" class="reference-list mb-0"></ol>
+        <div class="d-flex justify-content-between align-items-center gap-2 mt-3">
+          <button class="btn btn-outline-secondary btn-sm" id="previousPage" type="button">Anterior</button>
+          <span class="small text-secondary" id="pageSummary"></span>
+          <button class="btn btn-outline-secondary btn-sm" id="nextPage" type="button">Seguinte</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="quizPanel" class="card shadow-sm d-none" aria-labelledby="quizHeading">
+      <div class="card-body">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+          <h2 class="h5 mb-0" id="quizHeading">Cartão de memorização</h2>
+          <span class="small text-secondary" id="quizCount"></span>
+        </div>
+        <article id="quizCard" class="quiz-card" aria-live="polite"></article>
+        <div class="d-flex flex-wrap gap-2 mt-3" id="quizActions"></div>
+      </div>
+    </section>
+  </section>
+</main>
+<script src="data/bible_pt.js"></script>
+<script src="dataloader.js"></script>
+<script src="daily-crossrefs-data.js"></script>
+<script src="daily-crossrefs.js"></script>
+</body>
+</html>

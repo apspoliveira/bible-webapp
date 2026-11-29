@@ -8,12 +8,31 @@ estudo e exploração de referências cruzadas.
 1. Instale Python 3 e PyMuPDF (`python -m pip install pymupdf`).
 2. Execute `start_server.bat` (o browser só abre depois de o servidor responder; feche uma instância antiga antes de iniciar outra).
 3. Abra <http://localhost:8791/>. O explorador de referências está em
-   <http://localhost:8791/crossrefs.html> e a cadeia Thompson em
+<http://localhost:8791/crossrefs.html>, a maratona TSK em
+<http://localhost:8791/daily-crossrefs.html> e a cadeia Thompson em
    <http://localhost:8791/tcr-chain.html>.
 
 Após atualizar o servidor, feche a instância antiga antes de executar
 `start_server.bat` novamente. Se a porta 8791 estiver ocupada por uma versão
 antiga, o arranque informa que é necessário fechá-la.
+
+Na prática de versículo único, abra «Encontrar um versículo para este momento»
+e escolha um tema para ler sugestões na tradução atual ou iniciar a prática.
+As sugestões são uma seleção fixa, não uma avaliação das suas necessidades:
+os versículos desse tema já consultados na prática aparecem primeiro, por ordem
+de consulta. O histórico começa com as novas consultas após esta atualização,
+fica apenas no navegador e pode ser apagado no próprio painel. A lista de
+memorização e os restantes dados não são apagados.
+
+No separador «Ficheiro .md / prática livre», escolha «Prática livre (sem
+ficheiro)» para escrever versículos de vários livros, uma referência por linha
+(por exemplo, `João 3:16 ` e `Romanos 8:28 `). Tal como no editor de ficheiros,
+Tab completa as palavras a partir da Bíblia ACF e Enter inicia outra linha. O
+rascunho é guardado neste navegador, mesmo ao mudar para um ficheiro; pode voltar
+a abri-lo pelo mesmo botão ou descarregá-lo como Markdown. «Limpar prática
+livre» apaga o rascunho depois de confirmar, sem alterar ficheiros. Limpar os
+dados do navegador também elimina o rascunho, pelo que deve descarregá-lo para
+uma cópia externa.
 
 O servidor só aceita ligações do próprio computador. A extração de excertos de
 *The Desire of Ages* usa o PDF `en_DA.pdf` em `Downloads` e só é feita quando
@@ -21,12 +40,13 @@ se abre um excerto.
 
 ### Tradução local dos excertos
 
-Nos livros de estudo (pesquisa por versículo) e nos comentários dos versículos,
-ative «Traduzir automaticamente» para ver a tradução portuguesa ao lado do
-original. O processamento ocorre no próprio computador, sem enviar o texto a
-serviços externos; a primeira tradução pode demorar e a tradução automática
-pode conter erros. As marcações do original e da tradução são independentes.
-As introduções, páginas originais e leitura integral não são traduzidas.
+Nos livros de estudo e no Espírito de Profecia, ative «Traduzir automaticamente»
+na pesquisa por versículo para ver em português o excerto e o contexto próximo,
+ao lado do original. Também se aplica aos comentários dos versículos. A leitura
+integral dos livros não é traduzida. O processamento ocorre no próprio
+computador, sem enviar o texto a serviços externos; a primeira tradução pode
+demorar e a tradução automática pode conter erros. As marcas do original e da
+tradução são independentes.
 
 A opção requer Argos Translate e o modelo inglês–português instalados no mesmo
 Python que inicia o servidor. Se faltarem, instale-os uma vez com:
@@ -63,6 +83,32 @@ O ficheiro de resultados descarregado recebe o nome do versículo inicial, por
 exemplo, `lucas 1-1.txt` (o `:` é substituído por `-` para ser compatível com
 nomes de ficheiro no Windows).
 
+Na página «Maratona TSK» (`daily-crossrefs.html`), pode percorrer ou descarregar
+todo o índice TSK incluído na aplicação, pesquisar referências de origem e
+destino, filtrar por livro e capítulo e praticar com cartões. O catálogo é
+paginado; a memorização é marcada por passagem de origem e guardada no navegador.
+O índice contém milhares de ligações e não pretende ser uma lista universal de
+todas as relações bíblicas.
+
+No «Explorador de referências cruzadas» (`crossrefs.html`), pode priorizar a
+exploração ou ordenar os resultados pela pontuação do ranking ponderado de
+palavras coloridas, normalizada pelo número de palavras de cada versículo. Para
+referências que abrangem vários versículos, usa-se a média destas densidades.
+Nos textos apresentados, as palavras coloridas são exibidas com as respetivas
+cores e sublinhado. A lista pode ser copiada com o texto dos versículos ou
+apenas com as referências.
+
+Na opção «Ranking ponderado de palavras a cores» da prática `.md`, o ranking
+(`highlight-ranking.html`) percorre todos os versículos ACF e conta as palavras
+destacadas pelas mesmas regras de `highlight.js`; frases coloridas contam cada
+palavra. Cada ocorrência de Jesus, Espírito (com E maiúsculo), Cristo, Senhor ou
+Deus acrescenta um ponto, mesmo quando não está colorida; se também estiver
+colorida, vale dois pontos. A lista ordena pela pontuação ponderada, depois pelo
+número de palavras coloridas e pela ordem bíblica. Inclui todos os versículos,
+mesmo os sem destaques ou termos valorizados. Pode filtrar por livro e capítulo,
+abrir um versículo diretamente na prática de memorização ou descarregar o
+ranking em CSV.
+
 Na página «Cadeia Thompson», escolha um versículo, intervalo no mesmo capítulo,
 intervalo entre capítulos ou o capítulo inicial inteiro para seguir em
 profundidade os tópicos Thompson associados e as passagens citadas por esses
@@ -83,6 +129,14 @@ Esta funcionalidade é independente do explorador de referências cruzadas TSK.
 Nos resultados da cadeia pode marcar palavras e frases dos versículos e dos
 respetivos textos de origem, com as mesmas cores e estilos das referências
 cruzadas. As marcações ACF são partilhadas entre as páginas.
+
+Na página «Versículos com mais comentário» (`commentary-ranking.html`), os
+versículos com comentário numerado são ordenados pela soma de palavras extraídas
+dos seus comentários; empates usam o número de entradas e a ordem bíblica. Pode
+filtrar por livro e capítulo, abrir o comentário de cada versículo ou descarregar
+o ranking em CSV.
+O índice `data/commentary/verse-stats.json` é gerado junto com os dados do
+comentário e usa uma contagem de palavras separadas por espaços.
 
 Na página «Comentário adventista», escolha um livro, capítulo e versículo de
 Gênesis a Apocalipse para ver o texto bíblico ACF e os comentários em inglês,
@@ -170,7 +224,8 @@ nomes `SdaBc-1 (00) Introduction.pdf`, `SdaBc-1 (01) Genesis.pdf`,
 `SdaBc-7 (65) Jude.pdf` e `SdaBc-7 (66) Revelation.pdf`. Execute
 `python build_commentary_data.py`; para substituir dados gerados anteriormente,
 execute `python build_commentary_data.py --force`. O comando verifica os ficheiros,
-escreve um JSON por documento e indica quantas páginas não têm texto extraível.
+escreve um JSON por documento, gera o índice compacto para o ranking e indica
+quantas páginas não têm texto extraível.
 Antes de apagar os PDFs, verifique os resultados e conserve uma cópia dos
 originais se precisar das imagens ou da apresentação original.
 
@@ -221,6 +276,35 @@ secções identifica linhas como `Chapter I` e `Appendix A`, bem como os formato
 dos três livros acrescentados. Em *Love and Respect*, a fonte é uma transcrição
 de páginas selecionadas, não necessariamente o livro completo; as secções
 seguem as imagens identificadas na transcrição.
+
+### Resource Books do Ministério da Família
+
+A página oficial [Resource Book](https://family.adventist.org/resources/resource-book/)
+disponibiliza edições de 2021 a 2027, com PDFs em português em vários anos e
+inglês como alternativa. Descarregue os PDFs pretendidos para uma pasta local e
+use nomes que indiquem o ano e o idioma, por exemplo `2025-por.pdf` ou
+`2027-eng.pdf`. Se houver português e inglês do mesmo ano, o importador escolhe
+português. Confirme o idioma real do PDF, especialmente em 2027, cuja página
+apresenta um rótulo de transferência inconsistente.
+
+Com PyMuPDF e Node.js instalados, execute:
+
+```
+python import_resource_books.py "C:\Users\utilizador\Downloads\ResourceBooks"
+```
+
+O importador extrai e indexa localmente os PDFs disponíveis, gera um JSON por
+edição em `data/study-books/` e atualiza o catálogo local. Os livros importados
+aparecem na lista de estudo após atualizar a página. O conteúdo e o catálogo
+gerados estão excluídos do Git; não são enviados a serviços externos. Confirme
+os direitos antes de redistribuir os JSON ou o texto extraído.
+
+Na leitura de um livro em inglês, «Traduzir o livro completo para português»
+envia o texto inteiro numa única operação ao Argos Translate local e só mostra
+a tradução quando estiver concluída, em vez de a apresentar parágrafo a
+parágrafo. O resultado fica em cache enquanto o servidor estiver ativo;
+traduções integrais podem demorar conforme o tamanho do livro e estão limitadas
+a um milhão de caracteres.
 
 Para gerar os dados deste livro novamente, execute
 `node build_study_book.js symposium-revelation-1 "C:\Users\apspo\Documents\Code\KindleBookExporter\Books\Revelation.md" "Symposium on Revelation — Book 1"`.

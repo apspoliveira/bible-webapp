@@ -120,8 +120,21 @@ body {
   padding: 0 .08em;
 }
 
+.word.keyword-color {
+  color: var(--keyword-color, currentColor);
+  background-color: var(--keyword-background, transparent);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .18);
+}
+
 .word:hover {
   background: #fff3cd;
+}
+
+.word.keyword-underline {
+  text-decoration-line: underline;
+  text-decoration-color: var(--keyword-color, currentColor);
+  text-decoration-thickness: 2px;
+  text-underline-offset: .12em;
 }
 
 .word.mark-underline,

@@ -9,6 +9,12 @@ require('./data/bible_pt.js');
 require('./refs.js');
 
 const portugueseNames = window.BibleRefs.portugueseNames;
+
+function stripAccents(text) {
+  return text.replace(/[À-ÿ]/g, function (character) {
+    return character.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  });
+}
 const portuguesePattern = new RegExp(
   '(?:^|[^a-z0-9])(' + Object.keys(portugueseNames)
     .sort(function (a, b) { return b.length - a.length; })
@@ -21,7 +27,7 @@ function findReferences(text, language) {
   const found = new Set();
   const isPortuguese = language === 'por';
   const original = isPortuguese ? text.normalize('NFC') : text;
-  const source = isPortuguese ? original.normalize('NFD').replace(/[\u0300-\u036f]/g, '') : original;
+  const source = isPortuguese ? stripAccents(original) : original;
   const pattern = isPortuguese ? portuguesePattern :
     /\b((?:[1-3]\s*)?[A-Z][a-z]{1,13})\.?\s+(\d{1,3}):(\d{1,3})(?:\s*[-–]\s*(?:(\d{1,3}):)?(\d{1,3}))?/g;
   for (const match of source.matchAll(pattern)) {

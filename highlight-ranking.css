@@ -1,0 +1,18 @@
+.keyword-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2rem;
+  min-width: 12rem;
+}
+
+.keyword-token {
+  display: inline-block;
+  border-radius: .2rem;
+  padding: .08rem .25rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.practice-link {
+  white-space: nowrap;
+}

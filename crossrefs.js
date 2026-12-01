@@ -63,8 +63,24 @@
     button: document.getElementById('exploreButton'),
     status: document.getElementById('statusMessage'),
     results: document.getElementById('resultsSection'),
+    heading: document.getElementById('resultsHeading'),
     summary: document.getElementById('resultsSummary'),
     list: document.getElementById('referenceList'),
+    markTools: document.querySelector('.reference-mark-tools'),
+    includeCommentary: document.getElementById('includeCommentaryCheck'),
+    commentaryResults: document.getElementById('commentaryResultsSection'),
+    commentarySummary: document.getElementById('commentaryResultsSummary'),
+    commentaryList: document.getElementById('commentaryReferenceList'),
+    includeProphecy: document.getElementById('includeProphecyCheck'),
+    prophecyBooksOptions: document.getElementById('prophecyBooksOptions'),
+    prophecyBooksSummary: document.getElementById('prophecyBooksSummary'),
+    prophecyBooksSearch: document.getElementById('prophecyBooksSearch'),
+    prophecyBooksList: document.getElementById('prophecyBooksList'),
+    prophecyBooksSelectAll: document.getElementById('prophecyBooksSelectAll'),
+    prophecyBooksClear: document.getElementById('prophecyBooksClear'),
+    prophecyResults: document.getElementById('prophecyResultsSection'),
+    prophecySummary: document.getElementById('prophecyResultsSummary'),
+    prophecyList: document.getElementById('prophecyReferenceList'),
     includeDa: document.getElementById('includeDaCheck'),
     scope: document.getElementById('scopeSelect'),
     scopeOptions: document.getElementById('scopeOptionsList'),
@@ -77,6 +93,7 @@
     daList: document.getElementById('daReferenceList'),
     copy: document.getElementById('copyButton'),
     copyReferences: document.getElementById('copyReferencesButton'),
+    exportLimit: document.getElementById('exportLimitInput'),
     download: document.getElementById('downloadButton'),
     saveAllMemo: document.getElementById('saveAllMemoButton'),
     markPalette: document.getElementById('markColorPalette'),
@@ -86,9 +103,21 @@
     undoMarks: document.getElementById('undoMarksButton')
   };
   var currentReferences = [];
+  var currentCommentaryReferences = [];
+  var currentCommentaryOnlyExport = false;
+  var currentProphecyReferences = [];
+  var currentProphecyOnlyExport = false;
   var currentDaReferences = [];
   var currentStart = null;
+  var commentaryDocumentRequests = Object.create(null);
+  var prophecyBookRequests = Object.create(null);
+  var prophecyBooks = (window.STUDY_BOOKS || []).filter(function (item) {
+    return item.collection === 'prophecy';
+  });
+  var selectedRanges = [];
   var colorDensityByVerse = null;
+  var colorDensityWeightsKey = '';
+  var weightsStorageKey = 'crossrefsWeights.v1';
   var markStorageKey = 'bibleWordMarksACF.v1';
   var markPrefsKey = 'bibleMarkUiPrefs.v1';
   var markColors = [
@@ -429,15 +458,21 @@
     var startChapter = Number(els.chapter.value);
     var endChapter = Number(els.endChapter.value);
     var firstVerse = endChapter === startChapter ? Number(els.verse.value) : 0;
+    var previousEndVerse = Number(els.endVerse.value);
     var verses = book.chapters[endChapter];
     els.endVerse.innerHTML = verses.slice(firstVerse).map(function (_, offset) {
       return '<option value="' + (firstVerse + offset) + '">' + (firstVerse + offset + 1) + '</option>';
     }).join('');
     if (endChapter > startChapter) {
-      els.endVerse.value = String(verses.length - 1);
+      els.endVerse.value = Number.isFinite(previousEndVerse) && previousEndVerse >= 0 && previousEndVerse < verses.length
+        ? String(previousEndVerse)
+        : String(verses.length - 1);
+    } else if (Number.isFinite(previousEndVerse) && previousEndVerse >= firstVerse && previousEndVerse < verses.length) {
+      els.endVerse.value = String(previousEndVerse);
     } else {
       els.endVerse.value = String(firstVerse);
     }
+    updateRangeSummary();
   }
 
   function updateRangeControls() {
@@ -445,6 +480,95 @@
     els.verse.disabled = wholeChapter;
     els.endChapter.disabled = wholeChapter;
     els.endVerse.disabled = wholeChapter;
+    updateRangeSummary();
+  }
+
+  function currentDropdownRange() {
+    var bookIdx = Number(els.book.value);
+    var chapter = Number(els.chapter.value) + 1;
+    var endChapter = els.wholeChapter.checked ? chapter : Number(els.endChapter.value) + 1;
+    var verse = els.wholeChapter.checked ? 1 : Number(els.verse.value) + 1;
+    var endVerse = els.wholeChapter.checked
+      ? books[bookIdx].chapters[chapter - 1].length
+      : Number(els.endVerse.value) + 1;
+    return {
+      bookIdx: bookIdx,
+      chapter: chapter,
+      verse: verse,
+      endChapter: endChapter,
+      endVerse: endVerse,
+      wholeChapter: els.wholeChapter.checked
+    };
+  }
+
+  function renderSelectedRanges() {
+    var container = document.getElementById('multiRangesContainer');
+    var list = document.getElementById('multiRangesList');
+    var clearBtn = document.getElementById('clearRangesButton');
+    if (!container || !list) return;
+    list.replaceChildren();
+    container.classList.toggle('d-none', !selectedRanges.length);
+    if (clearBtn) clearBtn.classList.toggle('d-none', !selectedRanges.length);
+
+    selectedRanges.forEach(function (range, index) {
+      var badge = document.createElement('span');
+      badge.className = 'badge text-bg-light border d-inline-flex align-items-center gap-1 py-1 px-2';
+      var label = document.createElement('span');
+      label.textContent = formatSelectionReference(range);
+      var removeBtn = document.createElement('button');
+      removeBtn.type = 'button';
+      removeBtn.className = 'btn-close';
+      removeBtn.style.fontSize = '0.6rem';
+      removeBtn.setAttribute('aria-label', 'Remover ' + label.textContent);
+      removeBtn.addEventListener('click', function () {
+        selectedRanges.splice(index, 1);
+        renderSelectedRanges();
+        updateRangeSummary();
+      });
+      badge.appendChild(label);
+      badge.appendChild(removeBtn);
+      list.appendChild(badge);
+    });
+  }
+
+  function updateRangeSummary() {
+    var summaryEl = document.getElementById('rangeSelectionSummary');
+    if (!summaryEl || !books.length) return;
+    if (selectedRanges.length) {
+      var nodes = window.CrossrefsUtils
+        ? window.CrossrefsUtils.expandPassagesToNodes(selectedRanges, books)
+        : [];
+      var labels = selectedRanges.map(formatSelectionReference).join('; ');
+      summaryEl.textContent = 'Lista ativa (' + selectedRanges.length + ' ' +
+        (selectedRanges.length === 1 ? 'intervalo' : 'intervalos') + ', ' +
+        nodes.length + (nodes.length === 1 ? ' versículo' : ' versículos') + '): ' + labels;
+      return;
+    }
+    var current = currentDropdownRange();
+    var count = 0;
+    for (var ch = current.chapter; ch <= current.endChapter; ch++) {
+      var firstV = ch === current.chapter ? current.verse : 1;
+      var lastV = ch === current.endChapter ? current.endVerse : books[current.bookIdx].chapters[ch - 1].length;
+      if (lastV >= firstV) count += (lastV - firstV + 1);
+    }
+    var refLabel = formatSelectionReference(current);
+    summaryEl.textContent = 'Selecionado: ' + refLabel + ' (' + count + (count === 1 ? ' versículo' : ' versículos') + ').';
+  }
+
+  function applyParsedPassage(parsed) {
+    if (!parsed) return false;
+    els.book.value = String(parsed.bookIdx);
+    populateChapters();
+    els.chapter.value = String(parsed.chapter - 1);
+    populateVerses();
+    els.verse.value = String(parsed.verse - 1);
+    populateEndChapters();
+    els.endChapter.value = String(parsed.endChapter - 1);
+    populateEndVerses();
+    els.endVerse.value = String(parsed.endVerse - 1);
+    els.wholeChapter.checked = !!parsed.wholeChapter;
+    updateRangeControls();
+    return true;
   }
 
   function escapeHtml(value) {
@@ -551,6 +675,49 @@
     });
   }
 
+  function populateProphecyBooks() {
+    els.prophecyBooksList.replaceChildren();
+    prophecyBooks.forEach(function (item) {
+      var label = document.createElement('label');
+      label.className = 'prophecy-book-choice';
+      var checkbox = document.createElement('input');
+      checkbox.type = 'checkbox';
+      checkbox.className = 'form-check-input prophecy-book-input';
+      checkbox.value = item.id;
+      checkbox.checked = true;
+      var title = document.createElement('span');
+      title.textContent = item.title;
+      label.appendChild(checkbox);
+      label.appendChild(title);
+      els.prophecyBooksList.appendChild(label);
+    });
+    updateProphecyBookSummary();
+  }
+
+  function selectedProphecyBooks() {
+    var selectedIds = Object.create(null);
+    els.prophecyBooksList.querySelectorAll('.prophecy-book-input:checked').forEach(function (checkbox) {
+      selectedIds[checkbox.value] = true;
+    });
+    return prophecyBooks.filter(function (item) { return selectedIds[item.id]; });
+  }
+
+  function updateProphecyBookSummary() {
+    var count = selectedProphecyBooks().length;
+    els.prophecyBooksSummary.textContent = count === prophecyBooks.length
+      ? 'Todos os livros do Espírito de Profecia selecionados (' + count + ')'
+      : count
+        ? count + ' de ' + prophecyBooks.length + ' livros selecionados'
+        : 'Nenhum livro selecionado';
+  }
+
+  function filterProphecyBooks() {
+    var query = normalizeSearchText(els.prophecyBooksSearch.value.trim());
+    els.prophecyBooksList.querySelectorAll('.prophecy-book-choice').forEach(function (choice) {
+      choice.hidden = query && normalizeSearchText(choice.textContent).indexOf(query) === -1;
+    });
+  }
+
   function nodeKey(bookIdx, chapter, verse) {
     return bookIdx + ':' + chapter + ':' + verse;
   }
@@ -560,6 +727,141 @@
     if (!book) return '';
     return book.name + ' ' + chapter + ':' + verseStart +
       (verseEnd > verseStart ? '-' + verseEnd : '');
+  }
+
+  function fetchCommentaryDocument(bookIdx) {
+    var ids = window.COMMENTARY_BOOK_IDS || [];
+    var id = ids[bookIdx];
+    if (!id) return Promise.reject(new Error('Não existe comentário adventista para ' + (books[bookIdx] && books[bookIdx].name || 'este livro') + '.'));
+    if (!commentaryDocumentRequests[id]) {
+      commentaryDocumentRequests[id] = fetch('data/commentary/' + encodeURIComponent(id) + '.json', { cache: 'no-cache' })
+        .then(function (response) {
+          if (!response.ok) throw new Error('Não foi possível carregar o comentário adventista de ' + id + ' (HTTP ' + response.status + ').');
+          return response.json();
+        }).then(function (data) {
+          if (data.version !== 1 || !data.entries || !data.index || !data.index.chapters) {
+            throw new Error('Os dados do comentário adventista de ' + id + ' são inválidos.');
+          }
+          return data;
+        }).catch(function (error) {
+          delete commentaryDocumentRequests[id];
+          throw error;
+        });
+    }
+    return commentaryDocumentRequests[id];
+  }
+
+  function collectCommentaryReferences(start, maxDepth, totalLimit) {
+    return window.CommentaryReferences.collect(start.nodes, maxDepth, totalLimit, function (source) {
+      return fetchCommentaryDocument(source.bookIdx).then(function (data) {
+        var chapterEntries = data.entries[source.chapter];
+        var entries = chapterEntries && chapterEntries[source.verse] || [];
+        return entries.reduce(function (paragraphs, entry) {
+          return paragraphs.concat(entry.paragraphs || []);
+        }, []);
+      });
+    }, formatReference);
+  }
+
+  function fetchProphecyBook(item) {
+    if (!prophecyBookRequests[item.id]) {
+      prophecyBookRequests[item.id] = fetch('data/study-books/' + encodeURIComponent(item.id) + '.json', { cache: 'no-cache' })
+        .then(function (response) {
+          if (!response.ok) throw new Error('HTTP ' + response.status);
+          return response.json();
+        }).then(function (data) {
+          if (data.version !== 1 || data.id !== item.id || !Array.isArray(data.lines) ||
+              !Array.isArray(data.sections) || !data.sections.length || !data.references) {
+            throw new Error('dados inválidos');
+          }
+          window.StudyReferenceOptions.build(data.references, books, data.lines.length);
+          data.title = data.title || item.title;
+          return data;
+        }).catch(function (error) {
+          delete prophecyBookRequests[item.id];
+          throw new Error('Não foi possível carregar «' + item.title + '»: ' + error.message);
+        });
+    }
+    return prophecyBookRequests[item.id];
+  }
+
+  function collectProphecyReferences(start, maxDepth, totalLimit, selectedBooks) {
+    return Promise.all(selectedBooks.map(fetchProphecyBook)).then(function (loadedBooks) {
+      return window.ProphecyReferences.collect(
+        start.nodes, maxDepth, totalLimit, loadedBooks, formatReference
+      );
+    });
+  }
+
+  function rankReferencedVerses(start, result, options) {
+    var utils = window.CrossrefsUtils;
+    if (!utils || !window.HighlightRankingData || !window.BibleHighlight) {
+      throw new Error('Os dados necessários para ordenar os versículos citados não estão disponíveis.');
+    }
+
+    var weights = utils.normalizeWeights(options.weights);
+    var weightsKey = weights.coloredWord + ':' + weights.divineTerm;
+    if (!colorDensityByVerse || colorDensityWeightsKey !== weightsKey) {
+      var ranking = window.HighlightRankingData.buildRecords(books, window.BibleHighlight);
+      colorDensityByVerse = Object.create(null);
+      colorDensityWeightsKey = weightsKey;
+      ranking.records.forEach(function (record) {
+        colorDensityByVerse[nodeKey(record.bookIdx, record.chapter, record.verse)] =
+          utils.computeVerseDensity(record, weights);
+      });
+    }
+
+    var sourceTexts = start.nodes.map(function (node) {
+      return books[node.bookIdx].chapters[node.chapter - 1][node.verse - 1] || '';
+    });
+    var sourceWords = utils.buildSourceWordSet(sourceTexts);
+    var strongSources = {
+      hebrew: window.BDB_VERSE_STRONGS,
+      greek: window.THAYER_VERSE_STRONGS,
+      lxx: window.LXX_VERSE_STRONGS
+    };
+    var sourceStrongCodes = weights.strong > 0
+      ? utils.buildSourceStrongSet(start.nodes, strongSources)
+      : Object.create(null);
+
+    result.references.forEach(function (item) {
+      var densityTotal = {
+        contentWordCount: 0,
+        scorePerWord: 0,
+        coloredWordsPerWord: 0,
+        divineTermsPerWord: 0
+      };
+      var verseCount = 0;
+      for (var verse = item.verseStart; verse <= item.verseEnd; verse++) {
+        var density = colorDensityByVerse[nodeKey(item.bookIdx, item.chapter, verse)];
+        if (!density) throw new Error('Não foi possível calcular a valorização de ' + item.reference + '.');
+        densityTotal.contentWordCount += density.contentWordCount;
+        densityTotal.scorePerWord += density.scorePerWord;
+        densityTotal.coloredWordsPerWord += density.coloredWordsPerWord;
+        densityTotal.divineTermsPerWord += density.divineTermsPerWord;
+        verseCount++;
+      }
+      item.colorDensity = {
+        contentWordCount: densityTotal.contentWordCount / verseCount,
+        scorePerWord: densityTotal.scorePerWord / verseCount,
+        coloredWordsPerWord: densityTotal.coloredWordsPerWord / verseCount,
+        divineTermsPerWord: densityTotal.divineTermsPerWord / verseCount
+      };
+      var lexical = utils.computeTargetLexicalMetrics(
+        sourceWords, sourceStrongCodes, item.bookIdx, item.chapter,
+        item.verseStart, item.verseEnd, books, strongSources, weights
+      );
+      item.synonymMatchCount = lexical.synonymMatchCount;
+      item.synonymPerWord = lexical.synonymPerWord;
+      item.strongMatchCount = lexical.strongMatchCount;
+      item.strongPerWord = lexical.strongPerWord;
+      item.incomingCount = item.sources.length;
+      item.weightedScore = utils.computeWeightedScore(item, weights);
+      item.text = getReferenceText(item.bookIdx, item.chapter, item.verseStart, item.verseEnd);
+    });
+
+    window.CommentaryReferences.sortReferences(result.references, options.sort);
+    return result;
   }
 
   function formatSelectionReference(start) {
@@ -587,32 +889,66 @@
     if (!Array.isArray(refs) || !refs.length) {
       throw new Error('Os dados de referências cruzadas não estão disponíveis.');
     }
+
+    var utils = window.CrossrefsUtils;
+    var weights = utils ? utils.normalizeWeights(options.weights) : {
+      coloredWord: 1, divineTerm: 1, synonym: 1, strong: 1, incoming: 1
+    };
+    var strongSources = {
+      hebrew: window.BDB_VERSE_STRONGS,
+      greek: window.THAYER_VERSE_STRONGS,
+      lxx: window.LXX_VERSE_STRONGS
+    };
+    var sourceTexts = [];
+    start.nodes.forEach(function (node) {
+      var chapter = books[node.bookIdx] && books[node.bookIdx].chapters[node.chapter - 1];
+      if (chapter && chapter[node.verse - 1]) {
+        sourceTexts.push(chapter[node.verse - 1]);
+      }
+    });
+    var sourceContentWords = (utils && weights.synonym > 0)
+      ? utils.buildSourceWordSet(sourceTexts)
+      : Object.create(null);
+    var sourceStrongCodes = (utils && weights.strong > 0)
+      ? utils.buildSourceStrongSet(start.nodes, strongSources)
+      : Object.create(null);
+
+    var sourceColoredWords = Object.create(null);
+    var weightsKey = weights.coloredWord + ':' + weights.divineTerm;
     if (options.priority === 'colored' || options.sort === 'colored') {
       if (!window.HighlightRankingData || !window.BibleHighlight) {
         throw new Error('O ranking de palavras coloridas não está disponível.');
       }
-      if (!colorDensityByVerse) {
+      if (!colorDensityByVerse || colorDensityWeightsKey !== weightsKey) {
         var ranking = window.HighlightRankingData.buildRecords(books, window.BibleHighlight);
         colorDensityByVerse = Object.create(null);
+        colorDensityWeightsKey = weightsKey;
         ranking.records.forEach(function (record) {
-          var wordCount = record.text.split(/\s+/).filter(Boolean).length;
-          var wordsPerPoint = wordCount ? 1 / wordCount : 0;
-          colorDensityByVerse[nodeKey(record.bookIdx, record.chapter, record.verse)] = {
-            scorePerWord: record.score * wordsPerPoint,
-            coloredWordsPerWord: record.coloredWords * wordsPerPoint,
-            divineTermsPerWord: record.divineTerms.length * wordsPerPoint
-          };
+          colorDensityByVerse[nodeKey(record.bookIdx, record.chapter, record.verse)] = utils
+            ? utils.computeVerseDensity(record, weights)
+            : (function () {
+                var wordCount = record.text.split(/\s+/).filter(Boolean).length;
+                var wordsPerPoint = wordCount ? 1 / wordCount : 0;
+                return {
+                  contentWordCount: wordCount,
+                  scorePerWord: record.score * wordsPerPoint,
+                  coloredWordsPerWord: record.coloredWords * wordsPerPoint,
+                  divineTermsPerWord: record.divineTerms.length * wordsPerPoint
+                };
+              })();
         });
       }
+      extractSourceColoredWords();
     }
 
     function averageColorDensity(bookIdx, chapter, verseStart, verseEnd) {
       if (!colorDensityByVerse) return null;
-      var total = { scorePerWord: 0, coloredWordsPerWord: 0, divineTermsPerWord: 0 };
+      var total = { contentWordCount: 0, scorePerWord: 0, coloredWordsPerWord: 0, divineTermsPerWord: 0 };
       var verseCount = 0;
       for (var verse = verseStart; verse <= verseEnd; verse++) {
         var density = colorDensityByVerse[nodeKey(bookIdx, chapter, verse)];
         if (!density) throw new Error('Não foi possível calcular a densidade colorida do intervalo.');
+        total.contentWordCount += density.contentWordCount || 0;
         total.scorePerWord += density.scorePerWord;
         total.coloredWordsPerWord += density.coloredWordsPerWord;
         total.divineTermsPerWord += density.divineTermsPerWord;
@@ -620,16 +956,52 @@
       }
       if (!verseCount) throw new Error('O intervalo não contém versículos para calcular a densidade colorida.');
       return {
+        contentWordCount: total.contentWordCount / verseCount,
         scorePerWord: total.scorePerWord / verseCount,
         coloredWordsPerWord: total.coloredWordsPerWord / verseCount,
         divineTermsPerWord: total.divineTermsPerWord / verseCount
       };
     }
 
-    function compareColorDensity(a, b) {
+    function compareColorDensity(a, b, aSynPerWord, bSynPerWord, aStrongPerWord, bStrongPerWord) {
+      if (utils) return utils.compareColorDensity(a, b, aSynPerWord, bSynPerWord, aStrongPerWord, bStrongPerWord, weights);
       return b.scorePerWord - a.scorePerWord ||
         b.coloredWordsPerWord - a.coloredWordsPerWord ||
         b.divineTermsPerWord - a.divineTermsPerWord;
+    }
+    function extractSourceColoredWords() {
+      for (var n = 0; n < start.nodes.length; n++) {
+        var node = start.nodes[n];
+        var chapter = books[node.bookIdx] && books[node.bookIdx].chapters[node.chapter - 1];
+        if (!chapter) continue;
+        var text = chapter[node.verse - 1] || '';
+        var words = text.split(/\s+/).filter(Boolean);
+        var spans = window.BibleHighlight.computeSpans(words);
+        spans.forEach(function (style, idx) {
+          if (style && words[idx]) {
+            var normalized = window.BibleHighlight.stripAccents ?
+              window.BibleHighlight.stripAccents(words[idx]).toLocaleLowerCase('pt') :
+              words[idx].toLocaleLowerCase('pt');
+            sourceColoredWords[normalized] = true;
+          }
+        });
+      }
+    }
+
+    function countMatchingColoredWords(text) {
+      if (!Object.keys(sourceColoredWords).length) return 0;
+      var words = text.split(/\s+/).filter(Boolean);
+      var spans = window.BibleHighlight.computeSpans(words);
+      var matches = 0;
+      spans.forEach(function (style, idx) {
+        if (style && words[idx]) {
+          var normalized = window.BibleHighlight.stripAccents ?
+            window.BibleHighlight.stripAccents(words[idx]).toLocaleLowerCase('pt') :
+            words[idx].toLocaleLowerCase('pt');
+          if (sourceColoredWords[normalized]) matches++;
+        }
+      });
+      return matches;
     }
 
     var outgoingCounts = Object.create(null);
@@ -643,12 +1015,15 @@
       return outgoingCounts[key];
     }
 
+    var startBookSet = Object.create(null);
+    start.nodes.forEach(function (node) { startBookSet[node.bookIdx] = true; });
+
     function targetAllowed(target) {
       var bookIdx = target[0];
       if (options.testament === 'old' && bookIdx >= 39) return false;
       if (options.testament === 'new' && bookIdx < 39) return false;
-      if (options.scope === 'same' && bookIdx !== start.bookIdx) return false;
-      if (options.scope === 'other' && bookIdx === start.bookIdx) return false;
+      if (options.scope === 'same' && !startBookSet[bookIdx]) return false;
+      if (options.scope === 'other' && startBookSet[bookIdx]) return false;
       if (options.scope === 'selected' && !options.scopeBooks[bookIdx]) return false;
       if (!options.includeRanges && target[2] !== target[3]) return false;
       return true;
@@ -656,13 +1031,27 @@
 
     function compareConnections(a, b) {
       if (options.priority === 'colored') {
-        return compareColorDensity(a.colorDensity, b.colorDensity) ||
+        return compareColorDensity(
+          a.colorDensity, b.colorDensity,
+          a.synonymPerWord, b.synonymPerWord,
+          a.strongPerWord, b.strongPerWord
+        ) ||
           a.ref[0] - b.ref[0] || a.ref[1] - b.ref[1] || a.ref[2] - b.ref[2] ||
           a.index - b.index;
       }
-      if (options.priority === 'connected') return b.outgoing - a.outgoing;
-      if (options.priority === 'sparse') return a.outgoing - b.outgoing;
-      return a.index - b.index;
+      if (options.priority === 'connected') {
+        return b.outgoing - a.outgoing ||
+          b.strongPerWord - a.strongPerWord ||
+          b.synonymPerWord - a.synonymPerWord;
+      }
+      if (options.priority === 'sparse') {
+        return a.outgoing - b.outgoing ||
+          b.strongPerWord - a.strongPerWord ||
+          b.synonymPerWord - a.synonymPerWord;
+      }
+      return (b.strongPerWord * weights.strong + b.synonymPerWord * weights.synonym) -
+        (a.strongPerWord * weights.strong + a.synonymPerWord * weights.synonym) ||
+        a.index - b.index;
     }
 
     var queue = start.nodes.map(function (node) {
@@ -713,10 +1102,29 @@
         for (var targetVerse = target[2]; targetVerse <= target[3]; targetVerse++) {
           outgoing += countOutgoing(target[0], target[1], targetVerse);
         }
+        var targetText = getReferenceText(target[0], target[1], target[2], target[3]);
+        var lexical = utils
+          ? utils.computeTargetLexicalMetrics(
+              sourceContentWords, sourceStrongCodes,
+              target[0], target[1], target[2], target[3],
+              books, strongSources, weights
+            )
+          : {
+              synonymMatchCount: 0, synonymPairs: [], synonymPerWord: 0,
+              strongMatchCount: 0, strongCodes: [], strongPerWord: 0
+            };
         targets.push({
           ref: target,
+          text: targetText,
           outgoing: outgoing,
           colorDensity: averageColorDensity(target[0], target[1], target[2], target[3]),
+          sourceMatchCount: (options.priority === 'colored' || options.sort === 'colored') ? countMatchingColoredWords(targetText) : 0,
+          synonymMatchCount: lexical.synonymMatchCount,
+          synonymPairs: lexical.synonymPairs,
+          synonymPerWord: lexical.synonymPerWord,
+          strongMatchCount: lexical.strongMatchCount,
+          strongCodes: lexical.strongCodes,
+          strongPerWord: lexical.strongPerWord,
           index: i
         });
       }
@@ -735,13 +1143,20 @@
         if (!item) {
           item = {
             reference: reference,
-            text: getReferenceText(target[0], target[1], target[2], target[3]),
+            text: targetItem.text,
             bookIdx: target[0],
             chapter: target[1],
             verseStart: target[2],
             verseEnd: target[3],
             outgoingCount: targetItem.outgoing,
             colorDensity: targetItem.colorDensity,
+            sourceMatchCount: targetItem.sourceMatchCount,
+            synonymMatchCount: targetItem.synonymMatchCount,
+            synonymPairs: targetItem.synonymPairs,
+            synonymPerWord: targetItem.synonymPerWord,
+            strongMatchCount: targetItem.strongMatchCount,
+            strongCodes: targetItem.strongCodes,
+            strongPerWord: targetItem.strongPerWord,
             incomingCount: 0,
             incomingSources: Object.create(null),
             incomingReferences: []
@@ -800,6 +1215,13 @@
           depth: incoming.depth,
           outgoingCount: item.outgoingCount,
           colorDensity: item.colorDensity,
+          sourceMatchCount: item.sourceMatchCount,
+          synonymMatchCount: item.synonymMatchCount,
+          synonymPairs: item.synonymPairs,
+          synonymPerWord: item.synonymPerWord,
+          strongMatchCount: item.strongMatchCount,
+          strongCodes: item.strongCodes,
+          strongPerWord: item.strongPerWord,
           incomingCount: item.incomingCount,
           from: incoming.from
         });
@@ -810,13 +1232,28 @@
     };
     occurrences.sort(function (a, b) {
       if (options.sort === 'colored') {
-        return compareColorDensity(a.colorDensity, b.colorDensity) || canonical(a, b);
+        if (a.colorDensity && b.colorDensity) {
+          var densityCompare = compareColorDensity(
+            a.colorDensity, b.colorDensity,
+            a.synonymPerWord, b.synonymPerWord,
+            a.strongPerWord, b.strongPerWord
+          );
+          if (densityCompare !== 0) return densityCompare;
+        }
+        return canonical(a, b);
       }
-      if (options.sort === 'closest') return a.depth - b.depth || b.incomingCount - a.incomingCount || canonical(a, b);
-      if (options.sort === 'incoming') return b.incomingCount - a.incomingCount || a.depth - b.depth || canonical(a, b);
-      if (options.sort === 'outgoing') return b.outgoingCount - a.outgoingCount || a.depth - b.depth || canonical(a, b);
+      if (options.sort === 'closest') return a.depth - b.depth || b.strongPerWord - a.strongPerWord || b.synonymPerWord - a.synonymPerWord || b.incomingCount - a.incomingCount || canonical(a, b);
+      if (options.sort === 'incoming') return b.incomingCount - a.incomingCount || b.strongPerWord - a.strongPerWord || b.synonymPerWord - a.synonymPerWord || a.depth - b.depth || canonical(a, b);
+      if (options.sort === 'outgoing') return b.outgoingCount - a.outgoingCount || b.strongPerWord - a.strongPerWord || b.synonymPerWord - a.synonymPerWord || a.depth - b.depth || canonical(a, b);
       if (options.sort === 'canonical') return canonical(a, b);
-      return b.incomingCount - a.incomingCount || b.outgoingCount - a.outgoingCount ||
+      var aRelevance = utils
+        ? utils.computeRelevanceScore(a, weights)
+        : (a.incomingCount + (a.synonymPerWord || 0) + (a.strongPerWord || 0));
+      var bRelevance = utils
+        ? utils.computeRelevanceScore(b, weights)
+        : (b.incomingCount + (b.synonymPerWord || 0) + (b.strongPerWord || 0));
+      return bRelevance - aRelevance || b.strongPerWord - a.strongPerWord ||
+        b.synonymPerWord - a.synonymPerWord || b.outgoingCount - a.outgoingCount ||
         a.depth - b.depth || canonical(a, b);
     });
 
@@ -1026,10 +1463,144 @@
       : 'Todas as passagens desta lista já estavam guardadas para memorização.', 'success');
   }
 
-  function render(result, source, start, includeDa, options) {
+  function renderCommentaryReferences(result, included) {
+    currentCommentaryReferences = result ? result.references : [];
+    els.commentaryList.replaceChildren();
+    els.commentaryResults.classList.toggle('d-none', !included);
+    if (!included) return;
+
+    els.commentarySummary.textContent = result && result.error
+      ? 'Não foi possível carregar os comentários: ' + result.error
+      : currentCommentaryReferences.length
+      ? currentCommentaryReferences.length + ' referências únicas encontradas até ao nível ' +
+        result.maxDepthReached + (result.truncated ? ' (limite atingido).' : '.')
+      : 'Não foram encontradas referências nos comentários para esta exploração.';
+
+    currentCommentaryReferences.forEach(function (item) {
+      var li = document.createElement('li');
+      var heading = document.createElement('div');
+      heading.className = 'd-flex flex-wrap align-items-baseline justify-content-between gap-2';
+      var name = document.createElement('strong');
+      name.className = 'reference-name';
+      name.textContent = item.reference;
+      var level = document.createElement('span');
+      level.className = 'reference-level';
+      level.textContent = 'nível ' + item.depth + ' · citado em ' + item.sources.join(', ') +
+        ' · pontuação ponderada: ' +
+        item.weightedScore.toLocaleString('pt', { maximumFractionDigits: 3 }) +
+        ' · ' + item.incomingCount + (item.incomingCount === 1 ? ' ligação na rede' : ' ligações na rede');
+      heading.appendChild(name);
+      heading.appendChild(level);
+      var verseText = document.createElement('p');
+      verseText.className = 'reference-text mb-1';
+      verseText.textContent = item.text || 'Texto indisponível nesta tradução.';
+      li.appendChild(heading);
+      li.appendChild(verseText);
+      var link = document.createElement('a');
+      link.className = 'small';
+      link.href = 'commentary.html?book=' + encodeURIComponent(window.COMMENTARY_BOOK_IDS[item.bookIdx]) +
+        '&chapter=' + item.chapter + '&verse=' + item.verseStart;
+      link.textContent = 'Ver comentário';
+      li.appendChild(link);
+      els.commentaryList.appendChild(li);
+    });
+
+    if (!currentCommentaryReferences.length && !(result && result.error)) {
+      var empty = document.createElement('li');
+      empty.textContent = 'Não foram encontradas referências citadas no comentário adventista.';
+      els.commentaryList.appendChild(empty);
+    }
+  }
+
+  function renderProphecyReferences(result, included) {
+    currentProphecyReferences = result ? result.references : [];
+    els.prophecyList.replaceChildren();
+    els.prophecyResults.classList.toggle('d-none', !included);
+    if (!included) return;
+
+    els.prophecySummary.textContent = result && result.error
+      ? 'Não foi possível carregar os livros: ' + result.error
+      : currentProphecyReferences.length
+        ? currentProphecyReferences.length + ' referências únicas encontradas até ao nível ' +
+          result.maxDepthReached + (result.truncated ? ' (limite atingido).' : '.')
+        : 'Não foram encontradas referências nos livros selecionados para esta exploração.';
+
+    currentProphecyReferences.forEach(function (item) {
+      var li = document.createElement('li');
+      var heading = document.createElement('div');
+      heading.className = 'd-flex flex-wrap align-items-baseline justify-content-between gap-2';
+      var name = document.createElement('strong');
+      name.className = 'reference-name';
+      name.textContent = item.reference;
+      var level = document.createElement('span');
+      level.className = 'reference-level';
+      level.textContent = 'nível ' + item.depth + ' · citado a partir de ' + item.sources.join(', ') +
+        ' · pontuação ponderada: ' +
+        item.weightedScore.toLocaleString('pt', { maximumFractionDigits: 3 }) +
+        ' · ' + item.incomingCount + (item.incomingCount === 1 ? ' ligação na rede' : ' ligações na rede');
+      heading.appendChild(name);
+      heading.appendChild(level);
+
+      var verseText = document.createElement('p');
+      verseText.className = 'reference-text mb-2';
+      verseText.textContent = item.text || 'Texto indisponível nesta tradução.';
+      li.appendChild(heading);
+      li.appendChild(verseText);
+
+      if (item.evidence.length) {
+        var details = document.createElement('details');
+        details.className = 'prophecy-evidence';
+        var summary = document.createElement('summary');
+        summary.textContent = 'Ver ocorrências no Espírito de Profecia (' + item.evidenceCount + ')';
+        details.appendChild(summary);
+        item.evidence.forEach(function (evidence) {
+          var entry = document.createElement('div');
+          entry.className = 'prophecy-evidence-entry';
+          var source = document.createElement('a');
+          source.href = 'study-library.html?collection=prophecy&studyBook=' +
+            encodeURIComponent(evidence.bookId) + '&sourceLine=' + evidence.line;
+          source.textContent = evidence.bookTitle + ' · ' + evidence.sectionTitle +
+            ' · linha ' + (evidence.line + 1);
+          entry.appendChild(source);
+          var excerpt = document.createElement('p');
+          excerpt.className = 'mb-0 mt-1';
+          excerpt.textContent = evidence.excerpt;
+          entry.appendChild(excerpt);
+          details.appendChild(entry);
+        });
+        li.appendChild(details);
+      }
+
+      els.prophecyList.appendChild(li);
+    });
+
+    if (!currentProphecyReferences.length && !(result && result.error)) {
+      var empty = document.createElement('li');
+      empty.textContent = 'Não foram encontradas referências citadas nos livros do Espírito de Profecia.';
+      els.prophecyList.appendChild(empty);
+    }
+  }
+
+  function render(result, source, start, includeDa, options, commentaryResult, includeCommentary,
+      prophecyResult, includeProphecy) {
     currentStart = start;
-    currentReferences = result.references;
+    currentReferences = includeCommentary || includeProphecy ? [] : result.references;
+    currentCommentaryOnlyExport = includeCommentary;
+    currentProphecyOnlyExport = includeProphecy;
+    var citationOnly = includeCommentary || includeProphecy;
+    els.heading.textContent = citationOnly ? 'Resultados da pesquisa' : 'Referências cruzadas';
+    els.summary.classList.toggle('d-none', citationOnly);
+    els.list.classList.toggle('d-none', citationOnly);
+    els.markTools.classList.toggle('d-none', citationOnly);
+    els.saveAllMemo.classList.toggle('d-none', citationOnly);
+    els.copyReferences.innerHTML = includeCommentary
+      ? '<i class="bi bi-link-45deg" aria-hidden="true"></i> Copiar só referências do comentário'
+      : includeProphecy
+        ? '<i class="bi bi-link-45deg" aria-hidden="true"></i> Copiar só referências do Espírito de Profecia'
+        : '<i class="bi bi-link-45deg" aria-hidden="true"></i> Copiar só referências';
     els.list.innerHTML = '';
+    renderCommentaryReferences(commentaryResult, includeCommentary);
+    renderProphecyReferences(prophecyResult, includeProphecy);
     wordElements = Object.create(null);
     selectedWordKeys = [];
     els.applySelection.disabled = true;
@@ -1049,9 +1620,30 @@
       level.textContent = 'nível ' + item.depth + ' · ligação a partir de ' + item.from +
         ' · ' + item.incomingCount + ' origens na rede · ' + item.outgoingCount + ' ligações TSK';
       if (options.priority === 'colored' || options.sort === 'colored') {
+        var displayScore = window.CrossrefsUtils
+          ? window.CrossrefsUtils.effectiveColoredScore(
+              item.colorDensity, item.synonymPerWord, item.strongPerWord, options.weights
+            )
+          : item.colorDensity.scorePerWord;
         level.textContent += ' · densidade ponderada: ' +
-          item.colorDensity.scorePerWord.toLocaleString('pt', { maximumFractionDigits: 3 }) +
+          displayScore.toLocaleString('pt', { maximumFractionDigits: 3 }) +
           ' pontos/palavra';
+      }
+      if (item.synonymMatchCount > 0) {
+        var previewPairs = (item.synonymPairs || []).slice(0, 3).map(function (pair) {
+          return pair.source + '↔' + pair.target;
+        }).join(', ');
+        level.textContent += ' · ' + item.synonymMatchCount +
+          (item.synonymMatchCount === 1 ? ' sinónimo' : ' sinónimos') +
+          ' (' + item.synonymPerWord.toLocaleString('pt', { maximumFractionDigits: 3 }) + '/pal.' +
+          (previewPairs ? ': ' + previewPairs : '') + ')';
+      }
+      if (item.strongMatchCount > 0) {
+        var previewStrongs = (item.strongCodes || []).slice(0, 4).join(', ');
+        level.textContent += ' · ' + item.strongMatchCount +
+          (item.strongMatchCount === 1 ? ' Strong' : ' Strongs') +
+          ' (' + item.strongPerWord.toLocaleString('pt', { maximumFractionDigits: 3 }) + '/pal.' +
+          (previewStrongs ? ': ' + previewStrongs : '') + ')';
       }
       titleGroup.appendChild(reference);
       titleGroup.appendChild(level);
@@ -1100,41 +1692,93 @@
     });
     if (includeDa) renderDaReferences(start, result);
     els.results.classList.remove('d-none');
-    var testamentLabel = options.testament === 'old' ? 'Antigo Testamento'
-      : options.testament === 'new' ? 'Novo Testamento' : 'Antigo e Novo Testamento';
-    var scopeLabel = options.scope === 'same' ? 'mesmo livro'
-      : options.scope === 'other' ? 'outros livros'
-        : options.scope === 'selected' ? Object.keys(options.scopeBooks).length + ' livros selecionados'
-          : 'todos os livros';
-    els.summary.textContent = source + ' · ' + currentReferences.length + ' ligações listadas (' +
-      result.uniqueReferenceCount + ' referências únicas) · ' + result.exploredVerses +
-      ' versículos explorados · ' +
-      (options.strategy === 'breadth' ? 'em largura' : 'em profundidade') + ' · ' +
-      'profundidade alcançada: ' + result.maxDepthReached + ' de ' + options.depth + ' · ' +
-      testamentLabel + ' · ' + scopeLabel + ' · ' +
-      (options.includeRanges ? 'intervalos incluídos' : 'sem intervalos');
-    if (!currentReferences.length) {
+    if (!citationOnly) {
+      var testamentLabel = options.testament === 'old' ? 'Antigo Testamento'
+        : options.testament === 'new' ? 'Novo Testamento' : 'Antigo e Novo Testamento';
+      var scopeLabel = options.scope === 'same' ? 'mesmo livro'
+        : options.scope === 'other' ? 'outros livros'
+          : options.scope === 'selected' ? Object.keys(options.scopeBooks).length + ' livros selecionados'
+            : 'todos os livros';
+      els.summary.textContent = source + ' · ' + currentReferences.length + ' ligações listadas (' +
+        result.uniqueReferenceCount + ' referências únicas) · ' + result.exploredVerses +
+        ' versículos explorados · ' +
+        (options.strategy === 'breadth' ? 'em largura' : 'em profundidade') + ' · ' +
+        'profundidade alcançada: ' + result.maxDepthReached + ' de ' + options.depth + ' · ' +
+        testamentLabel + ' · ' + scopeLabel + ' · ' +
+        (options.includeRanges ? 'intervalos incluídos' : 'sem intervalos');
+    }
+    if (!citationOnly && !currentReferences.length) {
       var li = document.createElement('li');
       li.textContent = 'Não foram encontradas referências com estes parâmetros.';
       els.list.appendChild(li);
     }
-    if (result.truncated) {
+    if (commentaryResult && commentaryResult.error) {
+      showStatus('Não foi possível pesquisar as referências do comentário adventista: ' +
+        commentaryResult.error, 'danger');
+    } else if (prophecyResult && prophecyResult.error) {
+      showStatus('Não foi possível pesquisar os livros do Espírito de Profecia: ' +
+        prophecyResult.error, 'danger');
+    } else if (!citationOnly && result.truncated) {
       showStatus(
         'A exploração parou ao atingir o limite de ' + options.totalLimit +
         ' ligações listadas, no nível ' + result.maxDepthReached + ' de ' + options.depth +
         ' pedido(s). Aumente o limite de ligações para continuar a pesquisa.',
         'warning'
       );
+    } else if (commentaryResult && commentaryResult.truncated) {
+      showStatus('A pesquisa do comentário adventista atingiu o limite de ' + options.totalLimit +
+        ' referências únicas. Aumente o máximo de ligações para continuar.', 'warning');
+    } else if (prophecyResult && prophecyResult.truncated) {
+      showStatus('A pesquisa do Espírito de Profecia atingiu o limite de ' + options.totalLimit +
+        ' referências únicas. Aumente o máximo de ligações para continuar.', 'warning');
     } else {
       showStatus('Exploração concluída.', 'success');
     }
   }
 
-  function referenceLines() {
-    var lines = currentReferences.map(function (item) {
+  function referencesForExport(references, limit) {
+    return limit === null ? references : references.slice(0, limit);
+  }
+
+  function getExportLimit() {
+    var value = els.exportLimit.value.trim();
+    if (!value) return null;
+    var limit = Number(value);
+    if (!Number.isSafeInteger(limit) || limit < 1) {
+      showStatus('Indique um número inteiro maior do que zero para limitar a exportação.', 'warning');
+      return false;
+    }
+    return limit;
+  }
+
+  function referenceLines(limit) {
+    if (currentCommentaryOnlyExport) {
+      return referencesForExport(currentCommentaryReferences, limit).map(function (item) {
+        return item.reference + ' (nível ' + item.depth + '; citado em ' + item.sources.join(', ') + ')' +
+          (item.text ? '\n' + item.text : '');
+      }).join('\n\n');
+    }
+    if (currentProphecyOnlyExport) {
+      return referencesForExport(currentProphecyReferences, limit).map(function (item) {
+        var evidence = item.evidence.map(function (entry) {
+          return entry.bookTitle + ' · ' + entry.sectionTitle + ' · linha ' +
+            (entry.line + 1) + '\n' + entry.excerpt;
+        });
+        return item.reference + ' (nível ' + item.depth + '; citado a partir de ' +
+          item.sources.join(', ') + ')' + (item.text ? '\n' + item.text : '') +
+          (evidence.length ? '\n' + evidence.join('\n\n') : '');
+      }).join('\n\n');
+    }
+    var lines = referencesForExport(currentReferences, limit).map(function (item) {
       return item.reference + ' (nível ' + item.depth + '; ligação a partir de ' + item.from + ')' +
         (item.text ? '\n' + item.text : '');
     });
+    if (currentCommentaryReferences.length) {
+      lines.push('COMENTÁRIO BÍBLICO ADVENTISTA');
+      currentCommentaryReferences.forEach(function (item) {
+        lines.push(item.reference + ' (nível ' + item.depth + '; citado em ' + item.sources.join(', ') + ')');
+      });
+    }
     if (currentDaReferences.length) {
       lines.push('ESPÍRITO DE PROFECIA — THE DESIRE OF AGES');
       currentDaReferences.forEach(function (item) {
@@ -1147,8 +1791,16 @@
     return lines.join('\n\n');
   }
 
-  function referenceOnlyLines() {
-    return currentReferences.map(function (item) { return item.reference; }).join('\n');
+  function referenceOnlyLines(limit) {
+    return window.CommentaryReferences.exportReferences(
+      referencesForExport(currentReferences, limit),
+      referencesForExport(
+        currentProphecyOnlyExport ? currentProphecyReferences : currentCommentaryReferences,
+        limit
+      ),
+      currentCommentaryOnlyExport || currentProphecyOnlyExport,
+      limit
+    );
   }
 
   function copyToClipboard(text, successMessage) {
@@ -1174,50 +1826,114 @@
       .replace(/[. ]+$/g, '') + '.txt';
   }
 
+  function readUiWeights() {
+    var raw = {
+      coloredWord: document.getElementById('weightColoredInput').value,
+      divineTerm: document.getElementById('weightDivineInput').value,
+      synonym: document.getElementById('weightSynonymInput').value,
+      strong: document.getElementById('weightStrongInput').value,
+      incoming: document.getElementById('weightIncomingInput').value
+    };
+    return window.CrossrefsUtils ? window.CrossrefsUtils.normalizeWeights(raw) : raw;
+  }
+
+  function applyWeightsToInputs(weights) {
+    var w = window.CrossrefsUtils ? window.CrossrefsUtils.normalizeWeights(weights) : weights;
+    document.getElementById('weightColoredInput').value = w.coloredWord;
+    document.getElementById('weightDivineInput').value = w.divineTerm;
+    document.getElementById('weightSynonymInput').value = w.synonym;
+    document.getElementById('weightStrongInput').value = w.strong;
+    document.getElementById('weightIncomingInput').value = w.incoming;
+  }
+
+  function loadSavedWeights() {
+    try {
+      var saved = window.localStorage.getItem(weightsStorageKey);
+      if (saved) applyWeightsToInputs(JSON.parse(saved));
+    } catch (e) { /* ignore storage errors */ }
+  }
+
+  function saveUiWeights() {
+    try {
+      window.localStorage.setItem(weightsStorageKey, JSON.stringify(readUiWeights()));
+    } catch (e) { /* ignore storage errors */ }
+  }
+
   function onSubmit(event) {
     event.preventDefault();
     var depth = Number(document.getElementById('depthInput').value);
     var totalLimit = Number(document.getElementById('totalLimitInput').value);
     var perVerseLimit = Number(document.getElementById('perVerseLimitInput').value);
     if (!els.form.reportValidity()) return;
+    var includeCommentary = els.includeCommentary.checked;
+    var includeProphecy = els.includeProphecy.checked;
     var scopeSelection = selectedScopeBooks();
     var scope = els.scope.value;
-    if (scope === 'selected' && !scopeSelection.count) {
+    if (!includeCommentary && !includeProphecy && scope === 'selected' && !scopeSelection.count) {
       showStatus('Selecione pelo menos um grupo ou livro, ou escolha outro âmbito de livros.', 'warning');
       return;
     }
-    var bookIdx = Number(els.book.value);
-    var chapter = Number(els.chapter.value) + 1;
-    var endChapter = els.wholeChapter.checked
-      ? chapter : Number(els.endChapter.value) + 1;
-    var verse = els.wholeChapter.checked ? 1 : Number(els.verse.value) + 1;
-    var endVerse = els.wholeChapter.checked
-      ? books[bookIdx].chapters[chapter - 1].length
-      : Number(els.endVerse.value) + 1;
-    if (endChapter < chapter || (endChapter === chapter && endVerse < verse)) {
-      showStatus('O fim do intervalo deve ser igual ou posterior ao início.', 'warning');
+    var selectedBooks = includeProphecy ? selectedProphecyBooks() : [];
+    if (includeProphecy && !selectedBooks.length) {
+      showStatus('Selecione pelo menos um livro do Espírito de Profecia.', 'warning');
       return;
     }
-    var nodes = [];
-    for (var rangeChapter = chapter; rangeChapter <= endChapter; rangeChapter++) {
-      var firstVerse = rangeChapter === chapter ? verse : 1;
-      var lastVerse = rangeChapter === endChapter
-        ? endVerse : books[bookIdx].chapters[rangeChapter - 1].length;
-      for (var rangeVerse = firstVerse; rangeVerse <= lastVerse; rangeVerse++) {
-        nodes.push({ bookIdx: bookIdx, chapter: rangeChapter, verse: rangeVerse });
+    var start;
+    if (selectedRanges.length) {
+      var multiNodes = window.CrossrefsUtils
+        ? window.CrossrefsUtils.expandPassagesToNodes(selectedRanges, books)
+        : [];
+      if (!multiNodes.length) {
+        showStatus('Os intervalos selecionados não contêm versículos válidos.', 'warning');
+        return;
       }
+      var firstRange = selectedRanges[0];
+      start = {
+        bookIdx: firstRange.bookIdx,
+        chapter: firstRange.chapter,
+        verse: firstRange.verse,
+        endChapter: firstRange.endChapter,
+        endVerse: firstRange.endVerse,
+        wholeChapter: false,
+        nodes: multiNodes,
+        reference: selectedRanges.map(formatSelectionReference).join('; ')
+      };
+    } else {
+      var bookIdx = Number(els.book.value);
+      var chapter = Number(els.chapter.value) + 1;
+      var endChapter = els.wholeChapter.checked
+        ? chapter : Number(els.endChapter.value) + 1;
+      var verse = els.wholeChapter.checked ? 1 : Number(els.verse.value) + 1;
+      var endVerse = els.wholeChapter.checked
+        ? books[bookIdx].chapters[chapter - 1].length
+        : Number(els.endVerse.value) + 1;
+      if (endChapter < chapter || (endChapter === chapter && endVerse < verse)) {
+        showStatus('O fim do intervalo deve ser igual ou posterior ao início.', 'warning');
+        return;
+      }
+      var nodes = [];
+      for (var rangeChapter = chapter; rangeChapter <= endChapter; rangeChapter++) {
+        var firstVerse = rangeChapter === chapter ? verse : 1;
+        var lastVerse = rangeChapter === endChapter
+          ? endVerse : books[bookIdx].chapters[rangeChapter - 1].length;
+        for (var rangeVerse = firstVerse; rangeVerse <= lastVerse; rangeVerse++) {
+          nodes.push({ bookIdx: bookIdx, chapter: rangeChapter, verse: rangeVerse });
+        }
+      }
+      start = {
+        bookIdx: bookIdx,
+        chapter: chapter,
+        verse: verse,
+        endChapter: endChapter,
+        endVerse: endVerse,
+        wholeChapter: els.wholeChapter.checked,
+        nodes: nodes
+      };
+      start.reference = formatSelectionReference(start);
     }
-    var start = {
-      bookIdx: bookIdx,
-      chapter: chapter,
-      verse: verse,
-      endChapter: endChapter,
-      endVerse: endVerse,
-      wholeChapter: els.wholeChapter.checked,
-      nodes: nodes
-    };
-    start.reference = formatSelectionReference(start);
 
+    var weights = readUiWeights();
+    saveUiWeights();
     var options = {
       depth: depth,
       totalLimit: totalLimit,
@@ -1228,27 +1944,62 @@
       scopeBooks: scopeSelection.books,
       priority: document.getElementById('prioritySelect').value,
       sort: document.getElementById('sortSelect').value,
-      includeRanges: document.getElementById('includeRangesCheck').checked
+      includeRanges: document.getElementById('includeRangesCheck').checked,
+      weights: weights
     };
 
     els.button.disabled = true;
     els.button.innerHTML = '<span class="spinner-border spinner-border-sm" aria-hidden="true"></span> A carregar referências…';
-    showStatus('A carregar as referências cruzadas…', 'info');
-    var includeDa = els.includeDa.checked;
-    var groups = includeDa ? ['tsk', 'egw', 'da_pages'] : ['tsk'];
-    window.DataLoader.loadMany(groups).then(function (loaded) {
-      els.button.disabled = false;
-      els.button.innerHTML = '<i class="bi bi-diagram-3" aria-hidden="true"></i> Explorar referências';
-      if (!loaded) {
+    showStatus(includeProphecy
+      ? 'A carregar os livros do Espírito de Profecia…'
+      : includeCommentary
+        ? 'A carregar referências do comentário adventista…'
+      : 'A carregar as referências cruzadas…', 'info');
+    var includeDa = els.includeDa.checked && !includeCommentary && !includeProphecy;
+    var groups = includeCommentary || includeProphecy ? [] : includeDa ? ['tsk', 'egw', 'da_pages'] : ['tsk'];
+    if (weights.strong > 0) {
+      groups = groups.concat(['hebrew_refs', 'greek_refs', 'lxx_refs']);
+    }
+    var loadPromise = groups.length ? window.DataLoader.loadMany(groups) : Promise.resolve(true);
+    loadPromise.then(function (loaded) {
+      if (!includeCommentary && !includeProphecy && !loaded) {
+        els.button.disabled = false;
+        els.button.innerHTML = '<i class="bi bi-diagram-3" aria-hidden="true"></i> Explorar referências';
         showStatus(includeDa
           ? 'Faltam dados locais: instale um índice EGW autorizado em data/egw_index.js e gere o mapa com python build_da_pages.py. O PDF en_DA.pdf deve estar em Downloads.'
-          : 'Não foi possível carregar os dados TSK. Verifique a ligação ao servidor e tente novamente.', 'danger');
+          : includeCommentary
+            ? 'Não foi possível carregar os dados necessários para valorizar os versículos citados.'
+            : 'Não foi possível carregar os dados TSK. Verifique a ligação ao servidor e tente novamente.', 'danger');
         return;
       }
       try {
-        var result = explore(start, options);
-        render(result, start.reference, start, includeDa, options);
+        var result = includeCommentary || includeProphecy ? null : explore(start, options);
+        var commentaryPromise = includeCommentary
+          ? collectCommentaryReferences(start, depth, totalLimit).then(function (commentaryResult) {
+              return rankReferencedVerses(start, commentaryResult, options);
+            })
+          : Promise.resolve(null);
+        var prophecyPromise = includeProphecy
+          ? collectProphecyReferences(start, depth, totalLimit, selectedBooks).then(function (prophecyResult) {
+              return rankReferencedVerses(start, prophecyResult, options);
+            })
+          : Promise.resolve(null);
+        Promise.all([commentaryPromise, prophecyPromise]).then(function (citationResults) {
+          els.button.disabled = false;
+          els.button.innerHTML = '<i class="bi bi-diagram-3" aria-hidden="true"></i> Explorar referências';
+          render(result, start.reference, start, includeDa, options, citationResults[0], includeCommentary,
+            citationResults[1], includeProphecy);
+        }).catch(function (error) {
+          els.button.disabled = false;
+          els.button.innerHTML = '<i class="bi bi-diagram-3" aria-hidden="true"></i> Explorar referências';
+          var errorResult = { references: [], error: error.message || 'erro desconhecido' };
+          render(result, start.reference, start, includeDa, options,
+            includeCommentary ? errorResult : null, includeCommentary,
+            includeProphecy ? errorResult : null, includeProphecy);
+        });
       } catch (error) {
+        els.button.disabled = false;
+        els.button.innerHTML = '<i class="bi bi-diagram-3" aria-hidden="true"></i> Explorar referências';
         showStatus(error.message || 'Ocorreu um erro ao explorar as referências.', 'danger');
       }
     }).catch(function (error) {
@@ -1265,8 +2016,116 @@
   });
   els.verse.addEventListener('change', populateEndVerses);
   els.endChapter.addEventListener('change', populateEndVerses);
+  els.endVerse.addEventListener('change', updateRangeSummary);
   els.wholeChapter.addEventListener('change', updateRangeControls);
+  var quickRefInput = document.getElementById('quickRefInput');
+  var applyQuickRefButton = document.getElementById('applyQuickRefButton');
+  var addRangeButton = document.getElementById('addRangeButton');
+  var clearRangesButton = document.getElementById('clearRangesButton');
+  function handleQuickRefApply() {
+    if (!quickRefInput || !window.CrossrefsUtils) return;
+    var parsedList = window.CrossrefsUtils.parseMultiplePassages(quickRefInput.value, books);
+    if (!parsedList || !parsedList.length) {
+      showStatus('Não foi possível interpretar a referência. Use formatos como "João 3:16-18; Romanos 8:28-30" ou "Salmos 23".', 'warning');
+      return;
+    }
+    if (parsedList.length === 1) {
+      selectedRanges = [];
+      renderSelectedRanges();
+      applyParsedPassage(parsedList[0]);
+    } else {
+      selectedRanges = parsedList;
+      applyParsedPassage(parsedList[0]);
+      renderSelectedRanges();
+      updateRangeSummary();
+    }
+    els.status.className = 'alert d-none';
+  }
+  if (addRangeButton) {
+    addRangeButton.addEventListener('click', function () {
+      var range = currentDropdownRange();
+      if (range.endChapter < range.chapter || (range.endChapter === range.chapter && range.endVerse < range.verse)) {
+        showStatus('O fim do intervalo deve ser igual ou posterior ao início.', 'warning');
+        return;
+      }
+      var label = formatSelectionReference(range);
+      var duplicate = selectedRanges.some(function (existing) {
+        return formatSelectionReference(existing) === label;
+      });
+      if (!duplicate) {
+        selectedRanges.push(range);
+        renderSelectedRanges();
+        updateRangeSummary();
+      }
+    });
+  }
+  if (clearRangesButton) {
+    clearRangesButton.addEventListener('click', function () {
+      selectedRanges = [];
+      renderSelectedRanges();
+      updateRangeSummary();
+    });
+  }
+  if (applyQuickRefButton) {
+    applyQuickRefButton.addEventListener('click', handleQuickRefApply);
+  }
+  if (quickRefInput) {
+    quickRefInput.addEventListener('keydown', function (event) {
+      if (event.key === 'Enter') {
+        event.preventDefault();
+        handleQuickRefApply();
+      }
+    });
+  }
+  ['weightColoredInput', 'weightDivineInput', 'weightSynonymInput', 'weightStrongInput', 'weightIncomingInput'].forEach(function (id) {
+    var input = document.getElementById(id);
+    if (input) input.addEventListener('change', saveUiWeights);
+  });
+  var resetWeightsBtn = document.getElementById('resetWeightsButton');
+  if (resetWeightsBtn) {
+    resetWeightsBtn.addEventListener('click', function () {
+      if (window.CrossrefsUtils) applyWeightsToInputs(window.CrossrefsUtils.DEFAULT_WEIGHTS);
+      saveUiWeights();
+    });
+  }
+  loadSavedWeights();
   els.form.addEventListener('submit', onSubmit);
+  els.includeProphecy.addEventListener('change', function () {
+    els.prophecyBooksOptions.classList.toggle('d-none', !els.includeProphecy.checked);
+    els.prophecyBooksOptions.open = els.includeProphecy.checked;
+    if (els.includeProphecy.checked) {
+      els.includeCommentary.checked = false;
+      els.includeDa.checked = false;
+    }
+  });
+  els.includeCommentary.addEventListener('change', function () {
+    if (!els.includeCommentary.checked) return;
+    els.includeProphecy.checked = false;
+    els.prophecyBooksOptions.classList.add('d-none');
+    els.prophecyBooksOptions.open = false;
+    els.includeDa.checked = false;
+  });
+  els.includeDa.addEventListener('change', function () {
+    if (!els.includeDa.checked) return;
+    els.includeCommentary.checked = false;
+    els.includeProphecy.checked = false;
+    els.prophecyBooksOptions.classList.add('d-none');
+    els.prophecyBooksOptions.open = false;
+  });
+  els.prophecyBooksList.addEventListener('change', updateProphecyBookSummary);
+  els.prophecyBooksSearch.addEventListener('input', filterProphecyBooks);
+  els.prophecyBooksSelectAll.addEventListener('click', function () {
+    els.prophecyBooksList.querySelectorAll('.prophecy-book-input').forEach(function (checkbox) {
+      checkbox.checked = true;
+    });
+    updateProphecyBookSummary();
+  });
+  els.prophecyBooksClear.addEventListener('click', function () {
+    els.prophecyBooksList.querySelectorAll('.prophecy-book-input').forEach(function (checkbox) {
+      checkbox.checked = false;
+    });
+    updateProphecyBookSummary();
+  });
   els.scopeOptions.addEventListener('change', function (event) {
     if (!event.target.classList.contains('scope-choice-input')) return;
     els.scope.value = 'selected';
@@ -1370,13 +2229,17 @@
     showStatus('Última alteração desfeita.', 'info');
   });
   els.copy.addEventListener('click', function () {
-    copyToClipboard(referenceLines(), 'Lista de referências copiada.');
+    var limit = getExportLimit();
+    if (limit !== false) copyToClipboard(referenceLines(limit), 'Lista de referências copiada.');
   });
   els.copyReferences.addEventListener('click', function () {
-    copyToClipboard(referenceOnlyLines(), 'Lista de versículos sem texto copiada.');
+    var limit = getExportLimit();
+    if (limit !== false) copyToClipboard(referenceOnlyLines(limit), 'Lista de versículos sem texto copiada.');
   });
   els.download.addEventListener('click', function () {
-    var blob = new Blob([referenceLines()], { type: 'text/plain;charset=utf-8' });
+    var limit = getExportLimit();
+    if (limit === false) return;
+    var blob = new Blob([referenceLines(limit)], { type: 'text/plain;charset=utf-8' });
     var url = URL.createObjectURL(blob);
     var link = document.createElement('a');
     link.href = url;
@@ -1394,6 +2257,7 @@
     button.setAttribute('aria-pressed', String(selected));
   });
   buildMarkPalette();
+  populateProphecyBooks();
   populateScopeOptions();
   updateScopeSelection();
   populateBooks();

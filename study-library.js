@@ -11,6 +11,96 @@
   var bibleVerse = document.getElementById('bibleVerse');
   var readerMode = document.getElementById('readerMode');
   var referenceMode = document.getElementById('referenceMode');
+  var searchMode = document.getElementById('searchMode');
+  var tocFilter = document.getElementById('tocFilter');
+  var tocList = document.getElementById('tocList');
+  var textSearchScope = document.getElementById('textSearchScope');
+  var textSearchInput = document.getElementById('textSearchInput');
+  var textSearchButton = document.getElementById('textSearchButton');
+  var chapterPrevious = document.getElementById('chapterPrevious');
+  var chapterNext = document.getElementById('chapterNext');
+  var focusModeCheck = document.getElementById('focusModeCheck');
+  var dedupeChapterCheck = document.getElementById('dedupeChapterCheck');
+  var highlightKeywordsCheck = document.getElementById('highlightKeywordsCheck');
+  var resultBookFilter = document.getElementById('resultBookFilter');
+  var meditationModeBtn = document.getElementById('meditationModeBtn');
+  var audioReadBtn = document.getElementById('audioReadBtn');
+  var saveChapterTreasureBtn = document.getElementById('saveChapterTreasureBtn');
+  var journalGodInput = document.getElementById('journalGodInput');
+  var journalPromiseInput = document.getElementById('journalPromiseInput');
+  var journalPrayerInput = document.getElementById('journalPrayerInput');
+  var journalStatus = document.getElementById('journalStatus');
+  var treasuresCount = document.getElementById('treasuresCount');
+  var treasuresList = document.getElementById('treasuresList');
+  var PROGRESS_KEY = 'studyReadingProgress.v1';
+  var JOURNAL_KEY = 'studyDevotionalJournal.v1';
+  var TREASURES_KEY = 'studyTreasures.v1';
+  var MEDITATION_KEY = 'studyMeditationMode.v1';
+  var focusIndex = 0;
+  var currentFocusCount = 0;
+  var contextExpansion = Object.create(null);
+  var audioSpeaking = false;
+
+  var PROPHECY_AXES = [
+    {
+      title: 'Contemplar a Cristo e a Salvação',
+      books: ['egw-desire-of-ages', 'egw-caminho-a-cristo']
+    },
+    {
+      title: 'História da Redenção e Esperança',
+      books: ['egw-profetas-e-reis', 'egw-atos-apostolos', 'egw-grande-conflito']
+    },
+    {
+      title: 'Vida Diária, Lar e Santificação',
+      books: [
+        'egw-ciencia-bom-viver', 'egw-lar-adventista', 'egw-fundamentos-lar-cristao',
+        'egw-orientacao-crianca', 'egw-mensagens-jovens', 'egw-servico-cristao',
+        'egw-conselhos-mordomia', 'egw-testemunhos-conduta-sexual'
+      ]
+    }
+  ];
+
+  var PROPHECY_THEMES = [
+    { label: 'Oração e Comunhão', query: 'oração' },
+    { label: 'Paz na Aflição', query: 'paz' },
+    { label: 'O Amor de Deus', query: 'amor de Deus' },
+    { label: 'O Espírito Santo', query: 'Espírito Santo' },
+    { label: 'O Céu e a Nova Terra', query: 'nova terra' },
+    { label: 'Fé e Confiança', query: 'fé' }
+  ];
+
+  var DAILY_QUOTES = [
+    {
+      text: '«A natureza e a revelação dão testemunho do amor de Deus. Nosso Pai celestial é a fonte de vida, sabedoria e alegria.»',
+      source: 'Caminho a Cristo',
+      bookId: 'egw-caminho-a-cristo'
+    },
+    {
+      text: '«Nada temos a temer quanto ao futuro, a menos que esqueçamos a maneira como o Senhor nos tem guiado no passado.»',
+      source: 'O Grande Conflito / Vida e Ensinos',
+      bookId: 'egw-grande-conflito'
+    },
+    {
+      text: '«A oração é o abrir do coração a Deus como a um amigo. Não é que seja necessária a fim de fazer Deus saber o que somos, mas para nos habilitar a recebê-Lo.»',
+      source: 'Caminho a Cristo',
+      bookId: 'egw-caminho-a-cristo'
+    },
+    {
+      text: '«O Salvador deseja manifestar Sua graça e estampar Seu caráter sobre todo o mundo. Ele comprou o mundo com Seu sangue.»',
+      source: 'Atos dos Apóstolos',
+      bookId: 'egw-atos-apostolos'
+    },
+    {
+      text: '«O verdadeiro sucesso em qualquer ramo de trabalho não é resultado do acaso ou do destino; é a execução do propósito de Deus, o galardão da fé e da prudência.»',
+      source: 'Profetas e Reis',
+      bookId: 'egw-profetas-e-reis'
+    },
+    {
+      text: '«Aquele que pôs as estrelas em ordem nos céus conta os nossos passos e conhece cada necessidade da alma que Nele confia.»',
+      source: 'A Ciência do Bom Viver',
+      bookId: 'egw-ciencia-bom-viver'
+    }
+  ];
   var content = document.getElementById('studyContent');
   var status = document.getElementById('studyStatus');
   var markStatus = document.getElementById('markStatus');
@@ -35,16 +125,29 @@
   var bookTranslationGeneration = 0;
   var bookTranslationVisible = false;
   var params = new URLSearchParams(location.search);
-  var prophecy = params.get('collection') === 'prophecy';
+  var collection = ['prophecy', 'magazine'].indexOf(params.get('collection')) !== -1 ? params.get('collection') : '';
+  var prophecy = collection === 'prophecy';
+  var magazine = collection === 'magazine';
   var catalogue = window.STUDY_BOOKS.filter(function (item) {
-    return prophecy ? item.collection === 'prophecy' : item.collection !== 'prophecy';
+    return prophecy ? item.collection === 'prophecy' : !magazine && item.collection !== 'prophecy';
   });
-  if (prophecy) {
-    document.title = 'Espírito de Profecia';
-    document.getElementById('studyPageTitle').textContent = 'Espírito de Profecia';
-    document.getElementById('allStudyBooks').textContent = 'Todos os livros do Espírito de Profecia';
+  if (collection) {
+    var collectionLabels = {
+      prophecy: { title: 'Espírito de Profecia', all: 'Todos os livros do Espírito de Profecia' },
+      magazine: { title: 'Revistas', all: 'Todos os números das revistas' }
+    }[collection];
+    document.title = collectionLabels.title;
+    document.getElementById('studyPageTitle').textContent = collectionLabels.title;
+    document.getElementById('allStudyBooks').textContent = collectionLabels.all;
+    document.getElementById('allSearchBooks').textContent = collectionLabels.all;
     document.getElementById('otherStudyCollection').textContent = 'Livros de estudo';
     document.getElementById('otherStudyCollection').href = 'study-library.html';
+    if (magazine) {
+      document.getElementById('studyPageIntro').textContent =
+        'Leia os artigos das revistas importadas ou encontre os que citam uma passagem bíblica.';
+      document.getElementById('magazineCollection').textContent = 'Espírito de Profecia';
+      document.getElementById('magazineCollection').href = 'study-library.html?collection=prophecy';
+    }
   }
   var marks = window.BibleWordMarks.create({
     root: document.querySelector('main'),
@@ -107,42 +210,85 @@
     return 0;
   }
 
-  function excerptContext(source, line) {
+  function excerptContext(source, line, extraBefore, extraAfter) {
     var lines = [line];
-    var sectionStart = source.sections[sectionForLine(source, line)].start;
+    var sectionStart = extraBefore > 0 ? 0 : source.sections[sectionForLine(source, line)].start;
     var nextSection = source.sections[sectionForLine(source, line) + 1];
-    var sectionEnd = nextSection ? nextSection.start : source.lines.length;
-    var contextPerSide = 3;
+    var sectionEnd = extraAfter > 0 ? source.lines.length : (nextSection ? nextSection.start : source.lines.length);
+    var beforeLimit = 3 + (extraBefore || 0);
+    var afterLimit = 3 + (extraAfter || 0);
     function isContentLine(index) {
       return source.lines[index].trim() &&
         !/^Página do PDF \d+$/.test(source.lines[index]) &&
         source.lines[index] !== '[Sem texto extraível nesta página.]' &&
         source.lines[index] !== '[Sem texto reconhecido nesta captura.]';
     }
-    [-1, 1].forEach(function (direction) {
+    var hasMoreBefore = false;
+    var hasMoreAfter = false;
+    [
+      { direction: -1, limit: beforeLimit, bound: 0 },
+      { direction: 1, limit: afterLimit, bound: source.lines.length }
+    ].forEach(function (cfg) {
       var found = 0;
-      for (var index = line + direction;
-           index >= sectionStart && index < sectionEnd && found < contextPerSide;
-           index += direction) {
+      var limitStart = cfg.direction === -1 ? sectionStart : sectionEnd;
+      for (var index = line + cfg.direction;
+           cfg.direction === -1 ? index >= limitStart : index < limitStart;
+           index += cfg.direction) {
         if (isContentLine(index)) {
-          lines.push(index);
-          found++;
+          if (found < cfg.limit) {
+            lines.push(index);
+            found++;
+          } else {
+            if (cfg.direction === -1) hasMoreBefore = true;
+            else hasMoreAfter = true;
+            break;
+          }
+        }
+      }
+      if (cfg.direction === -1 && !hasMoreBefore && sectionStart > 0) {
+        for (var j = sectionStart - 1; j >= 0; j--) {
+          if (isContentLine(j)) { hasMoreBefore = true; break; }
+        }
+      }
+      if (cfg.direction === 1 && !hasMoreAfter && sectionEnd < source.lines.length) {
+        for (var k = sectionEnd; k < source.lines.length; k++) {
+          if (isContentLine(k)) { hasMoreAfter = true; break; }
         }
       }
     });
-    return lines.sort(function (a, b) { return a - b; });
+    return {
+      lines: lines.sort(function (a, b) { return a - b; }),
+      hasMoreBefore: hasMoreBefore,
+      hasMoreAfter: hasMoreAfter
+    };
   }
 
-  function renderLine(container, source, line) {
+  function applyKeywordHighlights(paragraph) {
+    if (!highlightKeywordsCheck || !highlightKeywordsCheck.checked) return;
+    if (!window.BibleHighlight || typeof window.BibleHighlight.computeSpans !== 'function') return;
+    var wordEls = paragraph.querySelectorAll('.word');
+    if (!wordEls.length) return;
+    var words = Array.prototype.map.call(wordEls, function (el) { return el.textContent; });
+    var spans = window.BibleHighlight.computeSpans(words);
+    spans.forEach(function (style, idx) {
+      if (!style || !wordEls[idx]) return;
+      wordEls[idx].classList.add('keyword-color', 'keyword-underline');
+      wordEls[idx].style.setProperty('--keyword-color', style.color);
+      wordEls[idx].style.setProperty('--keyword-background', style.backgroundColor);
+    });
+  }
+
+  function renderLine(container, source, line, isMatched) {
     var p = document.createElement('p');
     p.id = 'study-line-' + source.id + '-' + line;
-    p.className = 'mb-1';
+    p.className = 'mb-1' + (isMatched ? ' matched-reference-line' : '');
     p.style.whiteSpace = 'pre-wrap';
     if (source.lines[line]) {
       p.innerHTML = source.language === 'por'
         ? window.BibleRefs.linkifyPortuguese(source.lines[line])
         : window.BibleRefs.linkify(source.lines[line]);
       marks.commentary(p, ['study', source.id, line].join('.'));
+      applyKeywordHighlights(p);
     } else {
       p.innerHTML = '&nbsp;';
     }
@@ -221,22 +367,349 @@
     });
   }
 
+  function normalizeSearch(value) {
+    return String(value || '').toLocaleLowerCase('pt').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  }
+
+  function saveReadingProgress() {
+    if (!data || !data.id) return;
+    try {
+      var saved = JSON.parse(window.localStorage.getItem(PROGRESS_KEY) || '{}');
+      if (!saved || typeof saved !== 'object' || Array.isArray(saved)) saved = {};
+      var secIdx = Number(section.value) || 0;
+      saved[data.id] = {
+        section: secIdx,
+        page: readerPage,
+        sectionTitle: data.sections[secIdx] ? data.sections[secIdx].title : '',
+        totalSections: data.sections.length,
+        bookTitle: data.title,
+        updatedAt: Date.now()
+      };
+      saved._lastBookId = data.id;
+      window.localStorage.setItem(PROGRESS_KEY, JSON.stringify(saved));
+      renderContinueReadingCard();
+    } catch (e) { /* ignore storage errors */ }
+  }
+
+  function currentJournalKey() {
+    if (!data) return 'global';
+    return data.id + ':' + (Number(section.value) || 0);
+  }
+
+  function loadJournalEntry() {
+    if (!journalGodInput) return;
+    try {
+      var all = JSON.parse(window.localStorage.getItem(JOURNAL_KEY) || '{}');
+      var entry = all[currentJournalKey()] || {};
+      journalGodInput.value = entry.god || '';
+      journalPromiseInput.value = entry.promise || '';
+      journalPrayerInput.value = entry.prayer || '';
+      journalStatus.textContent = entry.updatedAt
+        ? 'Última nota guardada neste capítulo.'
+        : 'Escreva aqui as suas reflexões e orações para este capítulo.';
+    } catch (e) {
+      journalStatus.textContent = '';
+    }
+  }
+
+  function saveJournalEntry() {
+    if (!journalGodInput) return;
+    try {
+      var all = JSON.parse(window.localStorage.getItem(JOURNAL_KEY) || '{}');
+      if (!all || typeof all !== 'object' || Array.isArray(all)) all = {};
+      all[currentJournalKey()] = {
+        god: journalGodInput.value,
+        promise: journalPromiseInput.value,
+        prayer: journalPrayerInput.value,
+        updatedAt: Date.now()
+      };
+      window.localStorage.setItem(JOURNAL_KEY, JSON.stringify(all));
+      journalStatus.textContent = 'Guardado no diário espiritual.';
+    } catch (e) {
+      journalStatus.textContent = 'Não foi possível guardar a nota: ' + e.message;
+    }
+  }
+
+  function readTreasures() {
+    try {
+      var parsed = JSON.parse(window.localStorage.getItem(TREASURES_KEY) || '[]');
+      return Array.isArray(parsed) ? parsed : [];
+    } catch (e) {
+      return [];
+    }
+  }
+
+  function writeTreasures(items) {
+    try {
+      window.localStorage.setItem(TREASURES_KEY, JSON.stringify(items));
+    } catch (e) { /* ignore storage errors */ }
+  }
+
+  function toggleTreasure(entry) {
+    var items = readTreasures();
+    var idx = items.findIndex(function (t) { return t.key === entry.key; });
+    if (idx >= 0) items.splice(idx, 1);
+    else items.unshift(entry);
+    writeTreasures(items);
+    renderTreasures();
+    updateChapterTreasureButton();
+  }
+
+  function hasTreasure(key) {
+    return readTreasures().some(function (t) { return t.key === key; });
+  }
+
+  function updateChapterTreasureButton() {
+    if (!saveChapterTreasureBtn || !data) return;
+    var secIdx = Number(section.value) || 0;
+    var key = data.id + ':sec:' + secIdx;
+    var saved = hasTreasure(key);
+    saveChapterTreasureBtn.classList.toggle('btn-warning', saved);
+    saveChapterTreasureBtn.classList.toggle('btn-outline-warning', !saved);
+    saveChapterTreasureBtn.textContent = saved ? '★ Tesouro guardado' : 'Guardar nos Tesouros';
+  }
+
+  function renderTreasures() {
+    if (!treasuresList || !treasuresCount) return;
+    var items = readTreasures();
+    treasuresCount.textContent = String(items.length);
+    treasuresList.replaceChildren();
+    if (!items.length) {
+      var empty = document.createElement('p');
+      empty.className = 'small text-secondary mb-0';
+      empty.textContent = 'Ainda não guardou nenhuma passagem nos Tesouros.';
+      treasuresList.appendChild(empty);
+      return;
+    }
+    items.forEach(function (item) {
+      var row = document.createElement('div');
+      row.className = 'border-bottom pb-2 mb-2';
+      var header = document.createElement('div');
+      header.className = 'd-flex justify-content-between align-items-baseline gap-2';
+      var title = document.createElement('strong');
+      title.className = 'small';
+      title.textContent = item.bookTitle + ' — ' + item.sectionTitle;
+      var btns = document.createElement('div');
+      btns.className = 'd-flex gap-2';
+      var openBtn = document.createElement('button');
+      openBtn.type = 'button';
+      openBtn.className = 'btn btn-link btn-sm p-0';
+      openBtn.textContent = 'Abrir';
+      openBtn.addEventListener('click', function () {
+        var catItem = catalogue.find(function (c) { return c.id === item.bookId; });
+        if (!catItem) return;
+        fetchBook(catItem).then(function (loaded) {
+          openContext(loaded, item.line);
+        });
+      });
+      var delBtn = document.createElement('button');
+      delBtn.type = 'button';
+      delBtn.className = 'btn btn-link btn-sm p-0 text-danger';
+      delBtn.textContent = 'Remover';
+      delBtn.addEventListener('click', function () { toggleTreasure(item); });
+      btns.appendChild(openBtn);
+      btns.appendChild(delBtn);
+      header.appendChild(title);
+      header.appendChild(btns);
+      var excerpt = document.createElement('p');
+      excerpt.className = 'small mb-0 mt-1 text-secondary';
+      excerpt.textContent = item.excerpt;
+      row.appendChild(header);
+      row.appendChild(excerpt);
+      treasuresList.appendChild(row);
+    });
+  }
+
+  function renderContinueReadingCard() {
+    var summaryEl = document.getElementById('continueReadingSummary');
+    var barWrap = document.getElementById('continueReadingProgressWrap');
+    var barEl = document.getElementById('continueReadingProgressBar');
+    var btnEl = document.getElementById('continueReadingBtn');
+    if (!summaryEl || !prophecy) return;
+    try {
+      var saved = JSON.parse(window.localStorage.getItem(PROGRESS_KEY) || '{}');
+      var lastId = saved._lastBookId;
+      var entry = lastId && saved[lastId];
+      if (!entry || !catalogue.some(function (c) { return c.id === lastId; })) return;
+      var pct = entry.totalSections ? Math.round(((entry.section + 1) / entry.totalSections) * 100) : 0;
+      summaryEl.textContent = (entry.bookTitle || lastId) + ' · ' + (entry.sectionTitle || ('Cap. ' + (entry.section + 1))) +
+        ' (' + (entry.section + 1) + '/' + (entry.totalSections || '?') + ')';
+      barWrap.classList.remove('d-none');
+      barEl.style.width = pct + '%';
+      btnEl.classList.remove('d-none');
+      btnEl.onclick = function () {
+        book.value = lastId;
+        mode = 'reader';
+        loadBook();
+      };
+    } catch (e) { /* ignore */ }
+  }
+
+  function initProphecyHub() {
+    var hub = document.getElementById('prophecyHub');
+    if (!hub || !prophecy) return;
+    hub.classList.remove('d-none');
+
+    var now = new Date();
+    var dayOfYear = Math.floor((now - new Date(now.getFullYear(), 0, 0)) / 86400000);
+    var quote = DAILY_QUOTES[dayOfYear % DAILY_QUOTES.length];
+    document.getElementById('dailyQuoteText').textContent = quote.text;
+    document.getElementById('dailyQuoteSource').textContent = quote.source;
+    document.getElementById('dailyQuoteOpenBtn').addEventListener('click', function () {
+      if (catalogue.some(function (c) { return c.id === quote.bookId; })) {
+        book.value = quote.bookId;
+        mode = 'reader';
+        loadBook();
+      }
+    });
+
+    var axesList = document.getElementById('prophecyAxesList');
+    axesList.replaceChildren();
+    PROPHECY_AXES.forEach(function (axis) {
+      var col = document.createElement('div');
+      col.className = 'col-12 col-md-4';
+      var box = document.createElement('div');
+      box.className = 'border rounded p-2 h-100';
+      var heading = document.createElement('div');
+      heading.className = 'small fw-semibold mb-2';
+      heading.textContent = axis.title;
+      box.appendChild(heading);
+      var btnGroup = document.createElement('div');
+      btnGroup.className = 'd-flex flex-wrap gap-1';
+      axis.books.forEach(function (bookId) {
+        var cat = catalogue.find(function (c) { return c.id === bookId; });
+        if (!cat) return;
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'btn btn-outline-secondary btn-sm py-0 px-2';
+        b.textContent = cat.title;
+        b.addEventListener('click', function () {
+          book.value = cat.id;
+          mode = 'reader';
+          loadBook();
+        });
+        btnGroup.appendChild(b);
+      });
+      box.appendChild(btnGroup);
+      col.appendChild(box);
+      axesList.appendChild(col);
+    });
+
+    var themesList = document.getElementById('prophecyThemesList');
+    themesList.replaceChildren();
+    PROPHECY_THEMES.forEach(function (theme) {
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'btn btn-outline-primary btn-sm';
+      btn.textContent = theme.label;
+      btn.addEventListener('click', function () {
+        textSearchScope.value = 'all';
+        textSearchInput.value = theme.query;
+        resultPage = 0;
+        mode = 'search';
+        loadBook();
+      });
+      themesList.appendChild(btn);
+    });
+
+    renderContinueReadingCard();
+  }
+
+  function stopAudioReading() {
+    if (window.speechSynthesis) window.speechSynthesis.cancel();
+    audioSpeaking = false;
+    if (audioReadBtn) {
+      audioReadBtn.textContent = 'Ouvir leitura';
+      audioReadBtn.setAttribute('aria-pressed', 'false');
+    }
+  }
+
+  function toggleAudioReading() {
+    if (!window.speechSynthesis || typeof SpeechSynthesisUtterance !== 'function') {
+      status.className = 'alert alert-warning';
+      status.textContent = 'A síntese de voz não está disponível neste navegador.';
+      return;
+    }
+    if (audioSpeaking) {
+      stopAudioReading();
+      return;
+    }
+    var paragraphs = Array.prototype.map.call(content.querySelectorAll('p'), function (p) {
+      return p.textContent.trim();
+    }).filter(Boolean).join('. ');
+    if (!paragraphs) return;
+    window.speechSynthesis.cancel();
+    var utter = new SpeechSynthesisUtterance(paragraphs);
+    utter.lang = data && data.language === 'por' ? 'pt-PT' : 'en-US';
+    utter.rate = 0.95;
+    utter.onend = stopAudioReading;
+    utter.onerror = stopAudioReading;
+    audioSpeaking = true;
+    audioReadBtn.textContent = 'Parar áudio';
+    audioReadBtn.setAttribute('aria-pressed', 'true');
+    window.speechSynthesis.speak(utter);
+  }
+
+  function restoreReadingProgress(bookId) {
+    try {
+      var saved = JSON.parse(window.localStorage.getItem(PROGRESS_KEY) || '{}');
+      var entry = saved && saved[bookId];
+      if (!entry || !data || !Array.isArray(data.sections)) return false;
+      var secIdx = Math.max(0, Math.min(data.sections.length - 1, Number(entry.section) || 0));
+      section.value = String(secIdx);
+      var start = data.sections[secIdx].start;
+      var end = secIdx + 1 < data.sections.length ? data.sections[secIdx + 1].start : data.lines.length;
+      var maxPage = Math.max(0, Math.ceil((end - start) / pageSize) - 1);
+      readerPage = Math.max(0, Math.min(maxPage, Number(entry.page) || 0));
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function renderToc() {
+    if (!tocList || !data) return;
+    var query = normalizeSearch(tocFilter ? tocFilter.value.trim() : '');
+    var activeIdx = Number(section.value);
+    tocList.replaceChildren();
+    data.sections.forEach(function (item, idx) {
+      if (query && normalizeSearch(item.title).indexOf(query) === -1) return;
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'list-group-item list-group-item-action py-1 px-2 small' + (idx === activeIdx ? ' active' : '');
+      btn.textContent = item.title;
+      btn.addEventListener('click', function () {
+        section.value = String(idx);
+        readerPage = 0;
+        saveReadingProgress();
+        render();
+      });
+      tocList.appendChild(btn);
+    });
+  }
+
   function switchMode(next) {
     mode = next;
     var reading = mode === 'reader';
+    var refMode = mode === 'reference';
+    var searching = mode === 'search';
     readerMode.className = 'btn ' + (reading ? 'btn-primary' : 'btn-outline-primary');
-    referenceMode.className = 'btn ' + (reading ? 'btn-outline-primary' : 'btn-primary');
+    referenceMode.className = 'btn ' + (refMode ? 'btn-primary' : 'btn-outline-primary');
+    searchMode.className = 'btn ' + (searching ? 'btn-primary' : 'btn-outline-primary');
     readerMode.setAttribute('aria-pressed', String(reading));
-    referenceMode.setAttribute('aria-pressed', String(!reading));
+    referenceMode.setAttribute('aria-pressed', String(refMode));
+    searchMode.setAttribute('aria-pressed', String(searching));
     document.getElementById('readerControls').classList.toggle('d-none', !reading);
-    document.getElementById('referenceControls').classList.toggle('d-none', reading);
-    document.getElementById('selectedVerse').classList.toggle('d-none', reading || !data);
+    document.getElementById('referenceControls').classList.toggle('d-none', !refMode);
+    document.getElementById('searchControls').classList.toggle('d-none', !searching);
+    document.getElementById('selectedVerse').classList.toggle('d-none', !refMode || !data);
     render();
   }
 
   function populateSections() {
     section.replaceChildren();
     data.sections.forEach(function (item, i) { option(section, i, item.title); });
+    renderToc();
   }
 
   function openContext(source, line) {
@@ -246,6 +719,7 @@
     var index = sectionForLine(source, line);
     section.value = String(index);
     readerPage = Math.floor((line - data.sections[index].start) / pageSize);
+    saveReadingProgress();
     switchMode('reader');
     var target = document.getElementById('study-line-' + source.id + '-' + line);
     if (target) target.scrollIntoView({ block: 'center' });
@@ -271,10 +745,82 @@
       resultPage: String(resultPage),
       scroll: String(Math.round(window.scrollY))
     });
-    if (prophecy) state.set('collection', 'prophecy');
+    if (collection) state.set('collection', collection);
     var url = new URL(destination, location.href);
     url.searchParams.set('studyReturn', state.toString());
     link.href = url.href;
+  }
+
+  function renderMatchCard(match) {
+    var source = match.source, line = match.line;
+    var cardKey = source.id + ':' + line;
+    var expansion = contextExpansion[cardKey] || { before: 0, after: 0 };
+    var block = document.createElement('div');
+    block.className = 'border-bottom mb-3 pb-2';
+    var title = document.createElement('strong');
+    title.className = 'd-block mb-1';
+    title.textContent = source.title + (source.ocr ? ' (OCR)' : '') + ' — ' + source.sections[sectionForLine(source, line)].title;
+    block.appendChild(title);
+
+    var ctx = excerptContext(source, line, expansion.before, expansion.after);
+    if (ctx.hasMoreBefore) {
+      var topActions = document.createElement('div');
+      topActions.className = 'mb-1';
+      var moreBefore = document.createElement('button');
+      moreBefore.type = 'button';
+      moreBefore.className = 'btn btn-link btn-sm p-0 text-secondary';
+      moreBefore.textContent = '+ Parágrafo anterior';
+      moreBefore.addEventListener('click', function () {
+        contextExpansion[cardKey] = { before: expansion.before + 2, after: expansion.after };
+        render();
+      });
+      topActions.appendChild(moreBefore);
+      block.appendChild(topActions);
+    }
+
+    ctx.lines.forEach(function (excerptLine) {
+      renderLine(block, source, excerptLine, excerptLine === line);
+      addLineTranslation(block, source, excerptLine);
+    });
+
+    var bottomActions = document.createElement('div');
+    bottomActions.className = 'd-flex flex-wrap gap-3 align-items-center mt-1';
+    if (ctx.hasMoreAfter) {
+      var moreAfter = document.createElement('button');
+      moreAfter.type = 'button';
+      moreAfter.className = 'btn btn-link btn-sm p-0 text-secondary';
+      moreAfter.textContent = '+ Parágrafo seguinte';
+      moreAfter.addEventListener('click', function () {
+        contextExpansion[cardKey] = { before: expansion.before, after: expansion.after + 2 };
+        render();
+      });
+      bottomActions.appendChild(moreAfter);
+    }
+    var link = document.createElement('button');
+    link.type = 'button';
+    link.className = 'btn btn-link btn-sm p-0';
+    link.textContent = 'Ler no contexto';
+    link.addEventListener('click', function () { openContext(source, line); });
+    bottomActions.appendChild(link);
+    var treasureKey = source.id + ':line:' + line;
+    var treasureBtn = document.createElement('button');
+    treasureBtn.type = 'button';
+    treasureBtn.className = 'btn btn-link btn-sm p-0 text-warning';
+    treasureBtn.textContent = hasTreasure(treasureKey) ? '★ Tesouro guardado' : '☆ Guardar nos Tesouros';
+    treasureBtn.addEventListener('click', function () {
+      toggleTreasure({
+        key: treasureKey,
+        bookId: source.id,
+        bookTitle: source.title,
+        sectionTitle: source.sections[sectionForLine(source, line)].title,
+        line: line,
+        excerpt: (source.lines[line] || '').slice(0, 220)
+      });
+      treasureBtn.textContent = hasTreasure(treasureKey) ? '★ Tesouro guardado' : '☆ Guardar nos Tesouros';
+    });
+    bottomActions.appendChild(treasureBtn);
+    block.appendChild(bottomActions);
+    content.appendChild(block);
   }
 
   function addLineTranslation(container, source, lineIndex) {
@@ -287,9 +833,12 @@
 
   function render() {
     if (!data) return;
+    stopAudioReading();
     translator.reset();
     marks.reset();
     updateBookTranslation();
+    loadJournalEntry();
+    updateChapterTreasureButton();
     memoStatus.classList.add('d-none');
     content.replaceChildren();
     status.classList.add('d-none');
@@ -321,9 +870,53 @@
         renderLine(content, data, n);
         addLineTranslation(content, data, n);
       }
-      document.getElementById('readerPosition').textContent = 'Parte ' + (readerPage + 1) + ' de ' + count;
-      document.getElementById('readerPrevious').disabled = readerPage === 0;
-      document.getElementById('readerNext').disabled = readerPage >= count - 1;
+      saveReadingProgress();
+      renderToc();
+      document.getElementById('readerPosition').textContent = 'Parte ' + (readerPage + 1) + ' de ' + count +
+        ' · Cap. ' + (index + 1) + '/' + data.sections.length;
+      document.getElementById('readerPrevious').disabled = index === 0 && readerPage === 0;
+      document.getElementById('readerNext').disabled = index >= data.sections.length - 1 && readerPage >= count - 1;
+      chapterPrevious.disabled = index === 0;
+      chapterNext.disabled = index >= data.sections.length - 1;
+      translator.start();
+      return;
+    }
+
+    if (mode === 'search') {
+      document.getElementById('selectedVerse').classList.add('d-none');
+      var queryText = textSearchInput.value.trim();
+      var normalizedQuery = normalizeSearch(queryText);
+      if (!normalizedQuery || normalizedQuery.length < 2) {
+        heading.textContent = 'Pesquisa no texto';
+        pager.classList.add('d-none');
+        status.className = 'alert alert-info';
+        status.textContent = 'Escreva pelo menos 2 caracteres para pesquisar nos livros.';
+        return;
+      }
+      var targets = textSearchScope.value === 'all' ? searchBooks : [data];
+      var textMatches = [];
+      targets.forEach(function (source) {
+        for (var i = 0; i < source.lines.length; i++) {
+          var lineText = source.lines[i];
+          if (lineText && normalizeSearch(lineText).indexOf(normalizedQuery) !== -1) {
+            textMatches.push({ source: source, line: i });
+          }
+        }
+      });
+      heading.textContent = 'Resultados para «' + queryText + '» (' + textMatches.length + ')';
+      if (!textMatches.length) {
+        status.className = 'alert alert-info';
+        status.textContent = 'Não foram encontradas ocorrências para esta pesquisa.';
+        pager.classList.add('d-none');
+        return;
+      }
+      var textResultCount = Math.ceil(textMatches.length / resultSize);
+      resultPage = Math.min(resultPage, textResultCount - 1);
+      textMatches.slice(resultPage * resultSize, (resultPage + 1) * resultSize).forEach(renderMatchCard);
+      pager.classList.toggle('d-none', textResultCount <= 1);
+      document.getElementById('resultPosition').textContent = 'Página ' + (resultPage + 1) + ' de ' + textResultCount;
+      document.getElementById('resultPrevious').disabled = resultPage === 0;
+      document.getElementById('resultNext').disabled = resultPage >= textResultCount - 1;
       translator.start();
       return;
     }
@@ -357,46 +950,70 @@
       setReturnLink(commentaryLink, commentaryLink.dataset.destination);
     }
     var key = [bi, c, v].join('.');
-    var matches = [];
+    var allMatches = [];
+    var booksWithMatches = Object.create(null);
     searchBooks.forEach(function (source) {
-      (source.references[key] || []).forEach(function (line) {
-        matches.push({ source: source, line: line });
+      var linesForVerse = source.references[key] || [];
+      if (linesForVerse.length) booksWithMatches[source.id] = source.title;
+      linesForVerse.forEach(function (line) {
+        allMatches.push({ source: source, line: line });
       });
     });
-    heading.textContent = 'Passagens com referências reconhecidas (' + matches.length + ')';
+
+    var previousFilter = resultBookFilter.value;
+    resultBookFilter.replaceChildren();
+    option(resultBookFilter, 'all', 'Todos os livros com resultados (' + Object.keys(booksWithMatches).length + ')');
+    Object.keys(booksWithMatches).forEach(function (id) {
+      option(resultBookFilter, id, booksWithMatches[id]);
+    });
+    resultBookFilter.value = booksWithMatches[previousFilter] ? previousFilter : 'all';
+
+    var matches = allMatches.filter(function (match) {
+      return resultBookFilter.value === 'all' || match.source.id === resultBookFilter.value;
+    });
+    if (dedupeChapterCheck && dedupeChapterCheck.checked) {
+      var seenChapters = Object.create(null);
+      matches = matches.filter(function (match) {
+        var chapterKey = match.source.id + ':' + sectionForLine(match.source, match.line);
+        if (seenChapters[chapterKey]) return false;
+        seenChapters[chapterKey] = true;
+        return true;
+      });
+    }
+
+    var isFocus = focusModeCheck && focusModeCheck.checked;
+    currentFocusCount = isFocus ? matches.length : 0;
+    heading.textContent = 'Passagens com referências reconhecidas (' + matches.length +
+      (matches.length !== allMatches.length ? ' de ' + allMatches.length : '') + ')';
     if (!matches.length) {
       status.className = 'alert alert-info';
       status.textContent = 'Não foram encontradas referências explícitas reconhecidas para este versículo.';
       pager.classList.add('d-none');
       return;
     }
-    var resultCount = Math.ceil(matches.length / resultSize);
-    resultPage = Math.min(resultPage, resultCount - 1);
-    var selected = matches.slice(resultPage * resultSize, (resultPage + 1) * resultSize);
-    selected.forEach(function (match) {
-      var source = match.source, line = match.line;
-      var block = document.createElement('div');
-      block.className = 'border-bottom mb-3 pb-2';
-      var title = document.createElement('strong');
-      title.textContent = source.title + (source.ocr ? ' (OCR)' : '') + ' — ' + source.sections[sectionForLine(source, line)].title;
-      block.appendChild(title);
-      var excerptLines = excerptContext(source, line);
-      excerptLines.forEach(function (excerptLine) {
-        renderLine(block, source, excerptLine);
-        addLineTranslation(block, source, excerptLine);
-      });
-      var link = document.createElement('button');
-      link.type = 'button';
-      link.className = 'btn btn-link btn-sm p-0';
-      link.textContent = 'Ler no contexto';
-      link.addEventListener('click', function () { openContext(source, line); });
-      block.appendChild(link);
-      content.appendChild(block);
-    });
-    pager.classList.toggle('d-none', resultCount <= 1);
-    document.getElementById('resultPosition').textContent = 'Página ' + (resultPage + 1) + ' de ' + resultCount;
-    document.getElementById('resultPrevious').disabled = resultPage === 0;
-    document.getElementById('resultNext').disabled = resultPage >= resultCount - 1;
+
+    var selected;
+    var pageTotal;
+    var activePage;
+    if (isFocus) {
+      focusIndex = Math.max(0, Math.min(matches.length - 1, focusIndex));
+      selected = [matches[focusIndex]];
+      pageTotal = matches.length;
+      activePage = focusIndex;
+    } else {
+      pageTotal = Math.ceil(matches.length / resultSize);
+      resultPage = Math.min(resultPage, pageTotal - 1);
+      selected = matches.slice(resultPage * resultSize, (resultPage + 1) * resultSize);
+      activePage = resultPage;
+    }
+
+    selected.forEach(renderMatchCard);
+    pager.classList.toggle('d-none', pageTotal <= 1);
+    document.getElementById('resultPrevious').textContent = isFocus ? 'Passagem anterior' : 'Resultados anteriores';
+    document.getElementById('resultNext').textContent = isFocus ? 'Passagem seguinte' : 'Resultados seguintes';
+    document.getElementById('resultPosition').textContent = (isFocus ? 'Passagem ' : 'Página ') + (activePage + 1) + ' de ' + pageTotal;
+    document.getElementById('resultPrevious').disabled = activePage === 0;
+    document.getElementById('resultNext').disabled = activePage >= pageTotal - 1;
     translator.start();
   }
 
@@ -450,8 +1067,9 @@
     status.className = 'alert alert-info';
     status.textContent = 'A carregar os livros…';
     var selectedId = book.value;
+    var activeScope = mode === 'search' ? textSearchScope.value : scope.value;
     var requested = catalogue.filter(function (item) {
-      return scope.value === 'all' || item.id === selectedId;
+      return activeScope === 'all' || item.id === selectedId;
     });
     Promise.all(requested.map(fetchBook)).then(function (loaded) {
         if (current !== requestNumber) return;
@@ -462,11 +1080,23 @@
         populateReferences(previous.book, previous.chapter, previous.verse, requireMatch);
         populateSections();
         readerPage = 0;
+        if (!restoring || !params.has('bibleBook')) {
+          restoreReadingProgress(selectedId);
+        }
         var savedPage = params.get('resultPage');
         resultPage = restoring && /^\d+$/.test(savedPage || '') ? Number(savedPage) : 0;
         switchMode(mode);
+        var sourceLine = params.get('sourceLine');
+        if (restoring && sourceLine !== null) {
+          if (/^\d+$/.test(sourceLine) && Number(sourceLine) < data.lines.length) {
+            openContext(data, Number(sourceLine));
+          } else {
+            status.className = 'alert alert-warning';
+            status.textContent = 'A linha de origem recebida é inválida para este livro.';
+          }
+        }
         var savedScroll = params.get('scroll');
-        if (restoring && /^\d+$/.test(savedScroll || '')) {
+        if (restoring && sourceLine === null && /^\d+$/.test(savedScroll || '')) {
           requestAnimationFrame(function () { window.scrollTo(0, Number(savedScroll)); });
         }
       }).catch(function (error) {
@@ -507,35 +1137,161 @@
   });
   readerMode.addEventListener('click', function () { switchMode('reader'); });
   referenceMode.addEventListener('click', function () { resultPage = 0; switchMode('reference'); });
+  searchMode.addEventListener('click', function () { resultPage = 0; switchMode('search'); });
+  tocFilter.addEventListener('input', renderToc);
+  textSearchScope.addEventListener('change', function () { resultPage = 0; loadBook(); });
+  textSearchButton.addEventListener('click', function () { resultPage = 0; render(); });
+  textSearchInput.addEventListener('keydown', function (event) {
+    if (event.key === 'Enter') {
+      event.preventDefault();
+      resultPage = 0;
+      render();
+    }
+  });
   section.addEventListener('change', function () { readerPage = 0; render(); });
-  bibleBook.addEventListener('change', function () { missingRequestedReference = false; populateChapters(); resultPage = 0; render(); });
-  bibleChapter.addEventListener('change', function () { missingRequestedReference = false; populateVerses(); resultPage = 0; render(); });
-  bibleVerse.addEventListener('change', function () { missingRequestedReference = false; resultPage = 0; render(); });
-  document.getElementById('readerPrevious').addEventListener('click', function () { readerPage--; render(); });
-  document.getElementById('readerNext').addEventListener('click', function () { readerPage++; render(); });
+  bibleBook.addEventListener('change', function () { missingRequestedReference = false; populateChapters(); resultPage = 0; focusIndex = 0; contextExpansion = Object.create(null); render(); });
+  bibleChapter.addEventListener('change', function () { missingRequestedReference = false; populateVerses(); resultPage = 0; focusIndex = 0; contextExpansion = Object.create(null); render(); });
+  bibleVerse.addEventListener('change', function () { missingRequestedReference = false; resultPage = 0; focusIndex = 0; contextExpansion = Object.create(null); render(); });
+  document.getElementById('readerPrevious').addEventListener('click', function () {
+    if (readerPage > 0) {
+      readerPage--;
+    } else if (Number(section.value) > 0) {
+      var prevIdx = Number(section.value) - 1;
+      section.value = String(prevIdx);
+      var start = data.sections[prevIdx].start;
+      var end = data.sections[prevIdx + 1].start;
+      readerPage = Math.max(0, Math.ceil((end - start) / pageSize) - 1);
+    }
+    render();
+  });
+  document.getElementById('readerNext').addEventListener('click', function () {
+    var idx = Number(section.value);
+    var start = data.sections[idx].start;
+    var end = idx + 1 < data.sections.length ? data.sections[idx + 1].start : data.lines.length;
+    var count = Math.max(1, Math.ceil((end - start) / pageSize));
+    if (readerPage + 1 < count) {
+      readerPage++;
+    } else if (idx + 1 < data.sections.length) {
+      section.value = String(idx + 1);
+      readerPage = 0;
+    }
+    render();
+  });
+  chapterPrevious.addEventListener('click', function () {
+    var idx = Number(section.value);
+    if (idx > 0) {
+      section.value = String(idx - 1);
+      readerPage = 0;
+      render();
+    }
+  });
+  chapterNext.addEventListener('click', function () {
+    var idx = Number(section.value);
+    if (data && idx + 1 < data.sections.length) {
+      section.value = String(idx + 1);
+      readerPage = 0;
+      render();
+    }
+  });
   translateWholeBookButton.addEventListener('click', translateWholeBook);
   document.getElementById('hideBookTranslation').addEventListener('click', function () {
     bookTranslationVisible = false;
     updateBookTranslation();
   });
-  document.getElementById('resultPrevious').addEventListener('click', function () { resultPage--; render(); });
-  document.getElementById('resultNext').addEventListener('click', function () { resultPage++; render(); });
-  fetch('resource-books', { cache: 'no-store' }).then(function (response) {
+  document.getElementById('resultPrevious').addEventListener('click', function () {
+    if (focusModeCheck && focusModeCheck.checked && mode === 'reference') {
+      if (focusIndex > 0) focusIndex--;
+    } else {
+      resultPage--;
+    }
+    render();
+  });
+  document.getElementById('resultNext').addEventListener('click', function () {
+    if (focusModeCheck && focusModeCheck.checked && mode === 'reference') {
+      if (focusIndex + 1 < currentFocusCount) focusIndex++;
+    } else {
+      resultPage++;
+    }
+    render();
+  });
+  focusModeCheck.addEventListener('change', function () { focusIndex = 0; render(); });
+  dedupeChapterCheck.addEventListener('change', function () { focusIndex = 0; resultPage = 0; render(); });
+  highlightKeywordsCheck.addEventListener('change', render);
+  resultBookFilter.addEventListener('change', function () { focusIndex = 0; resultPage = 0; render(); });
+  document.addEventListener('keydown', function (event) {
+    if (mode !== 'reference' || !focusModeCheck || !focusModeCheck.checked) return;
+    var tag = event.target && event.target.tagName;
+    if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA' ||
+        (event.target && event.target.isContentEditable)) return;
+    if (event.key === 'ArrowLeft' && focusIndex > 0) {
+      event.preventDefault();
+      focusIndex--;
+      render();
+    } else if (event.key === 'ArrowRight' && focusIndex + 1 < currentFocusCount) {
+      event.preventDefault();
+      focusIndex++;
+      render();
+    }
+  });
+  if (meditationModeBtn) {
+    var savedMeditation = window.localStorage.getItem(MEDITATION_KEY) === 'true';
+    if (savedMeditation) {
+      document.body.classList.add('meditation-mode');
+      meditationModeBtn.setAttribute('aria-pressed', 'true');
+      meditationModeBtn.textContent = 'Sair do Modo Meditação';
+    }
+    meditationModeBtn.addEventListener('click', function () {
+      var active = document.body.classList.toggle('meditation-mode');
+      meditationModeBtn.setAttribute('aria-pressed', String(active));
+      meditationModeBtn.textContent = active ? 'Sair do Modo Meditação' : 'Modo Meditação';
+      try { window.localStorage.setItem(MEDITATION_KEY, String(active)); } catch (e) { /* ignore */ }
+    });
+  }
+  if (audioReadBtn) audioReadBtn.addEventListener('click', toggleAudioReading);
+  if (saveChapterTreasureBtn) {
+    saveChapterTreasureBtn.addEventListener('click', function () {
+      if (!data) return;
+      var secIdx = Number(section.value) || 0;
+      var sec = data.sections[secIdx];
+      var line = sec ? sec.start : 0;
+      toggleTreasure({
+        key: data.id + ':sec:' + secIdx,
+        bookId: data.id,
+        bookTitle: data.title,
+        sectionTitle: sec ? sec.title : 'Secção',
+        line: line,
+        excerpt: (data.lines[line] || data.lines[line + 1] || '').slice(0, 220)
+      });
+    });
+  }
+  [journalGodInput, journalPromiseInput, journalPrayerInput].forEach(function (el) {
+    if (el) el.addEventListener('input', saveJournalEntry);
+  });
+  renderTreasures();
+  fetch(magazine ? 'magazines' : 'resource-books', { cache: 'no-store' }).then(function (response) {
     if (!response.ok) throw new Error('HTTP ' + response.status);
     return response.json();
-  }).then(function (resourceBooks) {
-    if (!Array.isArray(resourceBooks)) throw new Error('Catálogo inválido.');
-    resourceBooks.forEach(function (item) {
-      if (!item || !/^resource-book-202[1-7]$/.test(item.id) ||
+  }).then(function (localBooks) {
+    if (!Array.isArray(localBooks)) throw new Error('Catálogo inválido.');
+    var idPattern = magazine ? /^magazine-[a-z0-9]+(?:-[a-z0-9]+)*$/ : /^resource-book-202[1-7]$/;
+    localBooks.forEach(function (item) {
+      if (!item || !idPattern.test(item.id) ||
           typeof item.title !== 'string' || !['eng', 'por'].includes(item.language)) {
         throw new Error('Entrada inválida no catálogo local.');
       }
     });
-    if (!prophecy) catalogue = catalogue.concat(resourceBooks);
+    if (!prophecy) catalogue = catalogue.concat(localBooks);
+    if (magazine && !catalogue.length) {
+      status.className = 'alert alert-info';
+      status.textContent = 'Ainda não há revistas importadas. Descarregue os PDFs para uma pasta e execute: ' +
+        'python import_magazine_pdfs.py <pasta> --magazine "Elders\' Digest" --language eng';
+      return;
+    }
     catalogue.forEach(function (item) { option(book, item.id, item.title); });
     if (catalogue.some(function (item) { return item.id === params.get('studyBook'); })) {
       book.value = params.get('studyBook');
     }
+    initProphecyHub();
     loadBook();
   }).catch(function (error) {
     status.className = 'alert alert-danger';

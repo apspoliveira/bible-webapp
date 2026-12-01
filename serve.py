@@ -15,6 +15,7 @@ PDF_DOCUMENT = None
 COMMENTARY_DIR = Path.home() / "Downloads" / "SdaBibleCommentary1980"
 STUDY_BOOK_DIR = Path(__file__).resolve().parent / "data" / "study-books"
 RESOURCE_BOOK_CATALOG = STUDY_BOOK_DIR / "resource-books.json"
+MAGAZINE_CATALOG = STUDY_BOOK_DIR / "magazines.json"
 COMMENTARY_FILES = {
     "intro": "SdaBc-1 (00) Introduction.pdf",
     "genesis": "SdaBc-1 (01) Genesis.pdf",
@@ -375,6 +376,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         if request.path == "/resource-books":
             self.serve_resource_books()
             return
+        if request.path == "/magazines":
+            self.serve_magazines()
+            return
         if request.path in ("/commentary-index", "/commentary-pdf", "/commentary-verse", "/commentary-page"):
             self.serve_commentary(request)
             return
@@ -445,6 +449,45 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 return
 
         payload = json.dumps(books, ensure_ascii=False).encode("utf-8")
+        self.send_response(200)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(payload)))
+        self.end_headers()
+        self.wfile.write(payload)
+
+    def serve_magazines(self):
+        issues = []
+        if MAGAZINE_CATALOG.is_file():
+            try:
+                with MAGAZINE_CATALOG.open(encoding="utf-8") as source:
+                    catalog = json.load(source)
+                if not isinstance(catalog, dict) or catalog.get("version") != 1 or not isinstance(catalog.get("issues"), list):
+                    raise ValueError("Invalid magazine catalog")
+                seen = set()
+                for item in catalog["issues"]:
+                    if not isinstance(item, dict):
+                        raise ValueError("Invalid magazine catalog entry")
+                    issue_id = item.get("id")
+                    if (not isinstance(issue_id, str) or
+                            not re.fullmatch(r"magazine-[a-z0-9]+(?:-[a-z0-9]+)*", issue_id) or
+                            issue_id in seen or not isinstance(item.get("title"), str) or
+                            not isinstance(item.get("magazine"), str) or
+                            item.get("language") not in ("eng", "por") or
+                            not (STUDY_BOOK_DIR / (issue_id + ".json")).is_file()):
+                        raise ValueError("Invalid or missing magazine data")
+                    seen.add(issue_id)
+                    issues.append({
+                        "id": issue_id,
+                        "title": item["title"],
+                        "magazine": item["magazine"],
+                        "language": item["language"],
+                    })
+            except (OSError, json.JSONDecodeError, ValueError) as error:
+                self.log_error("Could not read magazine catalog: %s", error)
+                self.send_error(500, "Could not read magazine catalog")
+                return
+
+        payload = json.dumps(issues, ensure_ascii=False).encode("utf-8")
         self.send_response(200)
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Content-Length", str(len(payload)))

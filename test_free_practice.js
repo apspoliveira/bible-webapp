@@ -96,6 +96,17 @@ test('free practice is saved immediately and restored without opening a file', a
   assert.equal(next.elements.fileEditor.textContent, text);
 });
 
+test('CRLF drafts are loaded with LF only (lone CRs became blank lines in the windowed rebuild)', async () => {
+  const app = setup();
+  app.storage['bibleFreePractice.v1'] = 'João 3:16 Porque\r\nRomanos 8:28 E\r\n\nSalmos 1:1';
+  app.elements.openFreePracticeBtn.trigger('click');
+  await settle();
+  assert.equal(app.elements.fileEditor.textContent, 'João 3:16 Porque\nRomanos 8:28 E\n\nSalmos 1:1');
+  // Any edit writes the normalized text back without adding or removing lines.
+  app.elements.fileEditor.trigger('input');
+  assert.equal(app.storage['bibleFreePractice.v1'], 'João 3:16 Porque\nRomanos 8:28 E\n\nSalmos 1:1');
+});
+
 test('switching from a file waits for its save and preserves the free draft', async () => {
   let release;
   let saved = 'original';
@@ -228,4 +239,87 @@ test('failed clearing preserves the draft and reports the error', async () => {
   assert.equal(app.elements.fileEditor.textContent, 'João 3:16');
   assert.equal(app.storage['bibleFreePractice.v1'], 'João 3:16');
   assert.match(app.elements.saveStatus.textContent, /sem acesso/);
+});
+
+function setupWithDom() {
+  const elements = {};
+  const get = id => {
+    if (!elements[id]) {
+      elements[id] = new Element();
+      elements[id].children = [];
+      elements[id].appendChild = child => { elements[id].children.push(child); };
+      elements[id].replaceChildren = (...nodes) => { elements[id].children = nodes; };
+    }
+    return elements[id];
+  };
+  const storage = {};
+  let init;
+  const document = {
+    title: 'Prática',
+    head: { appendChild() {} },
+    getElementById: get,
+    createElement: () => {
+      const el = new Element();
+      el.children = [];
+      el.appendChild = child => { el.children.push(child); };
+      return el;
+    },
+    addEventListener: (name, callback) => { if (name === 'DOMContentLoaded') init = callback; }
+  };
+  const window = {
+    BIBLE_PT: [],
+    BibleAutocomplete: {
+      normalizeLoose: value => value.toLowerCase(), removeGhost() {},
+      stripCaretAnchors: text => text, getCaretOffset: el => el.textContent.length,
+      rebuildHighlightedWindow() {}, findReferenceContext: () => null,
+      endOfContentOffset: text => text.length, setCaretOffset() {}
+    },
+    FileStorage: { hasFSA: false },
+    StudyPanel: { hide() {} },
+    confirm: () => true,
+    prompt: (_msg, def) => def + ' editada',
+    localStorage: {
+      getItem: key => storage[key] ?? null,
+      setItem: (key, value) => { storage[key] = value; },
+      removeItem: key => { delete storage[key]; }
+    },
+    addEventListener() {}
+  };
+  vm.runInNewContext(fs.readFileSync(require.resolve('./fileapp.js'), 'utf8'), {
+    window, document, location: { protocol: 'http:' }, console, setTimeout, clearTimeout
+  });
+  init();
+  return { elements, window, storage };
+}
+
+test('supports creating, switching, renaming, and deleting multiple free practice tabs', async () => {
+  const app = setupWithDom();
+  app.elements.openFreePracticeBtn.trigger('click');
+  await settle();
+  app.elements.fileEditor.textContent = 'João 3:16 Porque Deus';
+  app.elements.fileEditor.trigger('input');
+
+  app.elements.newFreePracticeTabBtn.trigger('click');
+  await settle();
+  assert.equal(app.elements.freePracticeTabsList.children.length, 2);
+  assert.equal(app.elements.fileEditor.textContent, '');
+  assert.match(app.elements.currentFilePath.textContent, /Aba 2/);
+
+  app.elements.fileEditor.textContent = 'Salmos 23:1 O Senhor';
+  app.elements.fileEditor.trigger('input');
+
+  app.elements.renameFreePracticeTabBtn.trigger('click');
+  assert.match(app.elements.currentFilePath.textContent, /Aba 2 editada/);
+
+  app.elements.freePracticeTabsList.children[0].trigger('click');
+  await settle();
+  assert.equal(app.elements.fileEditor.textContent, 'João 3:16 Porque Deus');
+
+  app.elements.freePracticeTabsList.children[1].trigger('click');
+  await settle();
+  assert.equal(app.elements.fileEditor.textContent, 'Salmos 23:1 O Senhor');
+  app.elements.deleteFreePracticeTabBtn.trigger('click');
+  await settle();
+  assert.equal(app.elements.freePracticeTabsList.children.length, 1);
+  assert.equal(app.elements.fileEditor.textContent, 'João 3:16 Porque Deus');
 });

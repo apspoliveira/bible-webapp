@@ -129,20 +129,30 @@ window.BibleAutocomplete = (function () {
     var preRange = range.cloneRange();
     preRange.selectNodeContents(root);
     preRange.setEnd(range.endContainer, range.endOffset);
-    return preRange.toString().length;
+    return stripCaretAnchors(preRange.toString()).length;
   }
 
+  // `offset` is in caret-anchor-stripped text units (what every caller computes
+  // from stripCaretAnchors(textContent)), so zero-width anchors are skipped here
+  // too — otherwise any anchor still in the DOM shifts the returned position.
   function getRangeAtOffset(root, offset) {
     var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
     var node;
-    var remaining = offset;
+    var remaining = Math.max(0, offset);
     var last = null;
     while ((node = walker.nextNode())) {
       last = node;
-      var len = node.nodeValue.length;
+      var value = node.nodeValue;
+      var len = stripCaretAnchors(value).length;
       if (remaining <= len) {
+        var domIdx = 0;
+        var seen = 0;
+        while (domIdx < value.length && seen < remaining) {
+          if (value.charAt(domIdx) !== CARET_ANCHOR_CHAR) seen++;
+          domIdx++;
+        }
         var range = document.createRange();
-        range.setStart(node, Math.max(0, remaining));
+        range.setStart(node, domIdx);
         range.collapse(true);
         return range;
       }
@@ -170,16 +180,29 @@ window.BibleAutocomplete = (function () {
   // the string offsets callers pass in (which don't), corrupting
   // rebuildHighlightedWindow's window boundaries after enough edits pile up
   // in a long-lived document. Only one anchor is ever needed at a time.
+  //
+  // Typing right after an anchor puts the new characters *inside* the anchor's
+  // text node (e.g. "​abc"), so an exact-match check misses it and the
+  // zero-width space lingers forever. In long documents that leftover shifted
+  // rebuildHighlightedWindow's DOM range against its string offsets, which
+  // duplicated the newline at the window's end — blank lines that kept
+  // reappearing ~100 lines further down after being deleted. Strip the char
+  // from every text node, dropping nodes that end up empty.
   function removeStaleCaretAnchors(root) {
     var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
-    var node, toRemove = [];
+    var node, dirty = [];
     while ((node = walker.nextNode())) {
-      if (node.nodeValue === CARET_ANCHOR_CHAR) toRemove.push(node);
+      if (node.nodeValue.indexOf(CARET_ANCHOR_CHAR) !== -1) dirty.push(node);
     }
-    for (var i = 0; i < toRemove.length; i++) toRemove[i].remove();
+    for (var i = 0; i < dirty.length; i++) {
+      var cleaned = stripCaretAnchors(dirty[i].nodeValue);
+      if (cleaned) dirty[i].nodeValue = cleaned;
+      else dirty[i].remove();
+    }
   }
 
   function setCaretOffset(root, offset) {
+    removeStaleCaretAnchors(root);
     var range = getRangeAtOffset(root, offset);
 
     // If the caret would land exactly at the end of a text node whose last
@@ -194,7 +217,6 @@ window.BibleAutocomplete = (function () {
     var container = range.startContainer;
     if (container.nodeType === 3 && range.startOffset === container.nodeValue.length &&
         container.nodeValue.charAt(container.nodeValue.length - 1) === '\n') {
-      removeStaleCaretAnchors(root);
       var anchor = document.createTextNode(CARET_ANCHOR_CHAR);
       container.parentNode.insertBefore(anchor, container.nextSibling);
       range = document.createRange();
@@ -223,6 +245,7 @@ window.BibleAutocomplete = (function () {
   function rebuildHighlightedContent(root, text, caretOffset) {
     if (!window.BibleHighlight) return;
     text = stripCaretAnchors(text);
+    removeStaleCaretAnchors(root);
     root.innerHTML = window.BibleHighlight.buildHighlightedHtml(text);
     setCaretOffset(root, caretOffset);
   }
@@ -237,6 +260,7 @@ window.BibleAutocomplete = (function () {
     if (!window.BibleHighlight) return;
     if (!radiusLines || radiusLines < 1) radiusLines = 100;
     text = stripCaretAnchors(text);
+    removeStaleCaretAnchors(root);
 
     var lines = text.split('\n');
     var lineOffsets = [];
@@ -351,14 +375,10 @@ window.BibleAutocomplete = (function () {
   }
 
   function insertPlainText(text) {
-    // execCommand('insertText', ..., '\n') is a no-op in Chrome for a bare newline
-    // inside a plain contenteditable — it reports success but inserts nothing.
-    // 'insertLineBreak' is the command actually meant for this and, unlike a
-    // manually-created text node, leaves the caret correctly anchored so the next
-    // character typed lands *after* the newline instead of before it.
+    // Keep line breaks as text nodes so textContent and the saved plain text
+    // retain them after the editor rebuilds its highlighted content.
     if (text === '\n') {
-      var ok = document.execCommand('insertLineBreak');
-      if (!ok) insertNodeAtSelection(text);
+      insertNodeAtSelection(text);
       return;
     }
     if (text.indexOf('\n') !== -1) {

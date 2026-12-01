@@ -16,6 +16,34 @@ Após atualizar o servidor, feche a instância antiga antes de executar
 `start_server.bat` novamente. Se a porta 8791 estiver ocupada por uma versão
 antiga, o arranque informa que é necessário fechá-la.
 
+### Gemini Notebook (pré-visualização)
+
+Em «Biblioteca → Gemini Notebook» pode listar, criar e renomear cadernos,
+adicionar ligações HTTPS públicas e consultar o estado das fontes. Esta API não
+disponibiliza ainda resumos, transcrições ou respostas. O utilizador escolhe cada
+ligação: não são enviados automaticamente livros, textos ou ficheiros locais.
+As fontes são guardadas na conta Google; respeite os direitos dos conteúdos.
+
+Para configurar:
+
+1. Use uma conta Google pessoal e inicie sessão uma vez em
+   <https://notebook.google.com>. Contas Workspace não são suportadas na prévia.
+2. Crie ou selecione um projeto Google Cloud e ative a
+   [Gemini Notebook API](https://console.cloud.google.com/apis/library/notebook.googleapis.com).
+3. Configure o ecrã de consentimento OAuth, incluindo o âmbito
+   `https://www.googleapis.com/auth/notebook`. Se a aplicação estiver em teste,
+   adicione a conta pessoal como utilizador de teste.
+4. Crie um cliente OAuth do tipo **aplicação Web** e adicione a origem exata
+   da app, por exemplo `http://localhost:8791`, às origens JavaScript autorizadas.
+   Introduza o ID do cliente na página e escolha «Ligar ao Google».
+
+O token temporário permanece apenas na memória da página e os pedidos são feitos
+diretamente ao Google. Fechar a página ou terminar sessão elimina o token local;
+para revogar a autorização, utilize as definições da conta Google. É necessária
+Internet. A API é gratuita durante a pré-visualização, sujeita a
+[limites e quotas](https://developers.google.com/notebook/docs/rate-limits);
+as condições podem mudar posteriormente.
+
 Na prática de versículo único, abra «Encontrar um versículo para este momento»
 e escolha um tema para ler sugestões na tradução atual ou iniciar a prática.
 As sugestões são uma seleção fixa, não uma avaliação das suas necessidades:
@@ -94,9 +122,10 @@ No «Explorador de referências cruzadas» (`crossrefs.html`), pode priorizar a
 exploração ou ordenar os resultados pela pontuação do ranking ponderado de
 palavras coloridas, normalizada pelo número de palavras de cada versículo. Para
 referências que abrangem vários versículos, usa-se a média destas densidades.
-Nos textos apresentados, as palavras coloridas são exibidas com as respetivas
-cores e sublinhado. A lista pode ser copiada com o texto dos versículos ou
-apenas com as referências.
+Referências que contêm palavras coloridas também presentes no versículo de
+origem recebem prioridade significativa na ordenação. Nos textos apresentados,
+as palavras coloridas são exibidas com as respetivas cores e sublinhado.
+A lista pode ser copiada com o texto dos versículos ou apenas com as referências.
 
 Na opção «Ranking ponderado de palavras a cores» da prática `.md`, o ranking
 (`highlight-ranking.html`) percorre todos os versículos ACF e conta as palavras
@@ -299,6 +328,26 @@ aparecem na lista de estudo após atualizar a página. O conteúdo e o catálogo
 gerados estão excluídos do Git; não são enviados a serviços externos. Confirme
 os direitos antes de redistribuir os JSON ou o texto extraído.
 
+### Revistas (ex.: Elders' Digest)
+
+A coleção «Revistas» (`study-library.html?collection=magazine`, também na
+secção Biblioteca da página inicial) mostra números de revistas importados a
+partir de PDFs locais, com cada artigo como secção e as referências bíblicas
+indexadas para a pesquisa por passagem. O site
+[Elders' Digest](https://www.eldersdigest.org/en/2025/) usa uma verificação
+Cloudflare que impede descargas automáticas: descarregue os PDFs no navegador
+para uma pasta (um PDF por número; o nome do ficheiro passa a ser o nome do
+número) e execute:
+
+```
+python import_magazine_pdfs.py "C:\Users\utilizador\Downloads\EldersDigest2025" --magazine "Elders' Digest" --language eng --source https://www.eldersdigest.org/en/2025/
+```
+
+Os artigos vêm dos marcadores do PDF; se não houver, são detetados pelo texto
+em letra maior de cada página. Voltar a executar só importa PDFs novos. Os JSON
+e o catálogo `data/study-books/magazines.json` ficam fora do Git; o servidor
+local disponibiliza o catálogo em `/magazines`.
+
 Na leitura de um livro em inglês, «Traduzir o livro completo para português»
 envia o texto inteiro numa única operação ao Argos Translate local e só mostra
 a tradução quando estiver concluída, em vez de a apresentar parágrafo a
@@ -356,15 +405,13 @@ de considerar apagar os PDFs; conserve os originais se precisar das imagens.
 
 ### Espírito de Profecia
 
-Em <http://localhost:8791/study-library.html?collection=prophecy> estão
-disponíveis *The Desire of Ages*, *Profetas e Reis*, *Atos dos Apóstolos*,
-*Conselhos sobre Mordomia*, *O Grande Conflito*, *Orientação da Criança* e
-*Serviço Cristão*, bem como *A Ciência do Bom Viver*, *Caminho a Cristo*,
-*Fundamentos do Lar Cristão*, *O Lar Adventista*, *Mensagens aos Jovens* e
-*Testemunhos sobre Conduta Sexual, Adultério e Divórcio*. Pode ler por capítulos,
-pesquisar referências num livro ou em todos os treze, marcar palavras, memorizar o versículo e abrir referências
-cruzadas ou comentário, regressando à pesquisa. A tradução automática é oferecida
-para os excertos ingleses, não para os livros já em português.
+Em <http://localhost:8791/study-library.html?collection=prophecy> pode ler os
+livros da coleção, pesquisar referências num livro ou em todos, marcar palavras,
+memorizar o versículo e abrir referências cruzadas ou comentário, regressando à
+pesquisa. O catálogo inclui edições distintas, como *Caminho a Cristo (nova
+edição)*, *O Grande Conflito (condensado)* e *O Desejado de Todas as Nações* em
+português, além de *The Desire of Ages* em inglês. A tradução automática é
+oferecida para os excertos ingleses, não para os livros já em português.
 
 Os textos foram extraídos das camadas de texto dos PDFs, agrupados por blocos e
 organizados pelos marcadores de capítulos disponíveis. A formatação e imagens

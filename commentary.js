@@ -90,24 +90,6 @@
     sourceNext.disabled = page >= documentData.pages.length;
   }
 
-  function linkifyContext(text, bookIdx, chapterNumber) {
-    var pattern = /\b(?:vv?\.|vs\.|verses?\s+|ch\.)\s*(\d+)(?::(\d+))?(?:\s*[-–]\s*(\d+))?/gi;
-    var output = '', last = 0, match;
-    while ((match = pattern.exec(text))) {
-      output += window.BibleRefs.linkify(text.slice(last, match.index));
-      var isChapter = /^ch\./i.test(match[0]);
-      var c = isChapter ? Number(match[1]) : chapterNumber;
-      var v = isChapter ? Number(match[2]) : Number(match[1]);
-      if (!v) {
-        output += window.BibleRefs.linkify(match[0]);
-      } else {
-        output += window.BibleRefs.link(bookIdx, c, v, Number(match[3]) || v, match[0]);
-      }
-      last = pattern.lastIndex;
-    }
-    return output + window.BibleRefs.linkify(text.slice(last));
-  }
-
   function renderEntries(entries, bookIdx, chapterNumber) {
     commentaryText.replaceChildren();
     citations.replaceChildren();
@@ -131,7 +113,7 @@
       }
       entry.paragraphs.forEach(function (paragraph, paragraphIndex) {
         var p = document.createElement('p');
-        p.innerHTML = linkifyContext(paragraph, bookIdx, chapterNumber);
+        p.innerHTML = window.CommentaryReferences.linkifyContext(paragraph, bookIdx, chapterNumber);
         p.querySelectorAll('a.ref').forEach(function (anchor) {
           var parts = anchor.dataset.ref.split('.').map(Number);
           var citedBook = books[parts[0]];

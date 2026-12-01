@@ -2,7 +2,7 @@
 // whenever any listed file's content changes (including the data/*.js
 // bundles after re-running their build scripts) so clients pick up the new
 // version instead of serving stale cached assets forever.
-var CACHE_NAME = 'biblia-app-v86';
+var CACHE_NAME = 'biblia-app-v111';
 
 var ASSETS = [
   './',
@@ -14,9 +14,13 @@ var ASSETS = [
   'tcr-chain.html',
   'commentary.html',
   'study-library.html',
+  'gemini-notebook.html',
   'mark-bible.html',
   'crossrefs.css',
+  'crossrefs-utils.js',
   'crossrefs.js',
+  'commentary-references.js',
+  'prophecy-references.js',
   'daily-crossrefs.css',
   'daily-crossrefs-data.js',
   'daily-crossrefs.js',
@@ -30,6 +34,7 @@ var ASSETS = [
   'commentary.js',
   'commentary-books.js',
   'study-library.js',
+  'gemini-notebook.js',
   'study-books.js',
   'study-reference-options.js',
   'study-return.js',
@@ -62,6 +67,7 @@ var ASSETS = [
   'tsk.js',
   'data/bdb_lexicon.js',
   'data/bdb_refs.js',
+  'data/lxx_refs.js',
   'data/bible_kjv.js',
   'data/bible_pt.js',
   'data/pericopes_pt_BSB.tsv',
@@ -109,6 +115,7 @@ self.addEventListener('fetch', function (event) {
   if (event.request.method !== 'GET') return;
 
   var url = new URL(event.request.url);
+  if (url.hostname === 'notebook.googleapis.com' || url.hostname === 'accounts.google.com') return;
   if (url.origin === self.location.origin &&
       (url.pathname.indexOf('/data/commentary/') !== -1 || url.pathname.indexOf('/data/study-books/') !== -1 ||
        url.pathname === '/app-health' || url.pathname === '/commentary-index' || url.pathname === '/commentary-pdf' ||

@@ -58,6 +58,21 @@ body {
   font-size: .875rem;
 }
 
+.prophecy-book-choice {
+  display: flex;
+  align-items: flex-start;
+  gap: .55rem;
+  border: 1px solid #edf0f4;
+  border-radius: .375rem;
+  padding: .5rem .65rem;
+  font-size: .875rem;
+}
+
+.prophecy-book-choice .form-check-input {
+  flex: 0 0 auto;
+  margin-top: .15rem;
+}
+
 .reference-list {
   columns: 1;
   padding-left: 2.25rem;
@@ -77,6 +92,51 @@ body {
 .da-quote summary {
   cursor: pointer;
   list-style-position: outside;
+}
+
+.matched-reference-line {
+  background: #fff9db;
+  border-left: 3px solid #0d6efd;
+  padding: .35rem .55rem;
+  border-radius: .25rem;
+}
+
+.study-verse-sticky {
+  position: sticky;
+  top: .75rem;
+  z-index: 15;
+  background: #fff;
+}
+
+body.meditation-mode {
+  background: #f6f0e2;
+  color: #2c2419;
+}
+
+body.meditation-mode .card {
+  background: #fbf7ee;
+  border-color: #e5dac3;
+}
+
+body.meditation-mode #studyContent {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.15rem;
+  line-height: 1.85;
+  max-width: 46rem;
+  margin: 0 auto;
+}
+
+body.meditation-mode #studyHeading {
+  font-family: Georgia, 'Times New Roman', serif;
+  text-align: center;
+  margin-bottom: 1.25rem;
+}
+
+body.meditation-mode #prophecyHub,
+body.meditation-mode #wordMarkTools,
+body.meditation-mode #bookTranslationControls,
+body.meditation-mode #tocPanel {
+  display: none !important;
 }
 
 .da-quote summary::marker {
@@ -101,6 +161,27 @@ body {
   font-variant-numeric: normal;
   line-height: 1.55;
   white-space: pre-line;
+}
+
+.prophecy-evidence {
+  border-left: 3px solid #b9d4f7;
+  margin: .6rem 0 .1rem;
+  padding: .35rem .65rem;
+  background: #f8faff;
+  border-radius: 0 .375rem .375rem 0;
+  font-size: .85rem;
+}
+
+.prophecy-evidence summary {
+  cursor: pointer;
+  color: #495057;
+  font-weight: 600;
+}
+
+.prophecy-evidence-entry {
+  border-top: 1px solid #e4eaf2;
+  margin-top: .45rem;
+  padding-top: .45rem;
 }
 
 .reference-mark-tools {
@@ -268,6 +349,23 @@ body {
 
   .scope-options {
     border-color: #4a515d;
+  }
+
+  .prophecy-book-choice {
+    border-color: #3a404a;
+  }
+
+  .prophecy-evidence {
+    background: #242a33;
+    border-left-color: #527da9;
+  }
+
+  .prophecy-evidence summary {
+    color: #c4cbd4;
+  }
+
+  .prophecy-evidence-entry {
+    border-top-color: #3a404a;
   }
 
   .scope-group {

@@ -8,11 +8,14 @@
   var SAVE_DEBOUNCE_MS = 600;
   var DEFAULT_TITLE = document.title;
   var FREE_PRACTICE_KEY = 'bibleFreePractice.v1';
+  var FREE_PRACTICE_TABS_KEY = 'bibleFreePracticeTabs.v1';
 
   var state = {
     rootHandle: null,
     files: [],           // {path, handle}
     currentFile: null,    // {path, handle}
+    freeTabs: [],
+    activeFreeTabId: 'default',
     lenient: true,
     wordCount: 1,
     saveTimer: null,
@@ -25,6 +28,16 @@
   var els = {};
 
   function $(id) { return document.getElementById(id); }
+
+  // Text pasted from Windows apps (and older free-practice drafts saved from
+  // such pastes) carries "\r\n" line endings. The highlighted-window rebuild
+  // re-parses a slice of the editor as HTML, and the HTML parser turns a lone
+  // "\r" left at the slice's end into "\n" — so each edit converted one more
+  // "\r\n" just past the window into "\n\n", producing blank lines that kept
+  // reappearing further down. The editor therefore only ever holds "\n".
+  function normalizeNewlines(text) {
+    return text.replace(/\r\n?/g, '\n');
+  }
 
   function cacheEls() {
     els.openFreePracticeBtn = $('openFreePracticeBtn');
@@ -45,6 +58,11 @@
     els.insertRandomRefBtn = $('insertRandomRefBtn');
     els.downloadFileBtn = $('downloadFileBtn');
     els.clearFreePracticeBtn = $('clearFreePracticeBtn');
+    els.freePracticeTabsBar = $('freePracticeTabsBar');
+    els.freePracticeTabsList = $('freePracticeTabsList');
+    els.newFreePracticeTabBtn = $('newFreePracticeTabBtn');
+    els.renameFreePracticeTabBtn = $('renameFreePracticeTabBtn');
+    els.deleteFreePracticeTabBtn = $('deleteFreePracticeTabBtn');
   }
 
   function loadScript(src) {
@@ -207,12 +225,23 @@
         state.saveTimer = null;
       }
       if (state.currentFile && !(await saveNow())) return;
-      var text = await entry.read();
+      var rawText = await entry.read();
+      var text = normalizeNewlines(rawText);
 
       state.currentFile = entry;
-      state.lastSavedText = text;
+      // Keep the raw text here so the first save after any edit writes the
+      // normalized line endings back.
+      state.lastSavedText = rawText;
       state.downloadReference = null;
-      els.currentFilePath.textContent = entry.backend === 'free' ? 'Prática livre (neste navegador)' : entry.path;
+      if (entry.backend === 'free' && entry.id) {
+        state.activeFreeTabId = entry.id;
+        saveFreeTabsState();
+      }
+      els.currentFilePath.textContent = entry.backend === 'free'
+        ? (state.freeTabs.length > 1 || entry.id !== 'default'
+            ? 'Prática livre · ' + (entry.name || 'Aba 1') + ' (neste navegador)'
+            : 'Prática livre (neste navegador)')
+        : entry.path;
       els.insertRandomRefBtn.disabled = false;
       els.downloadFileBtn.disabled = false;
       setSaveStatus(entry.backend === 'free' ? 'Guardado neste navegador' : '');
@@ -223,33 +252,165 @@
       AC.setCaretOffset(els.fileEditor, AC.endOfContentOffset(text));
 
       renderFileList(els.fileFilter.value);
+      renderFreePracticeTabs();
       setFileBrowserCollapsed(true);
       updateFileAutocomplete();
     } catch (e) {
       setSaveStatus('Erro ao abrir: ' + e.message, true);
     } finally {
+      var isFree = !!(state.currentFile && state.currentFile.backend === 'free');
       els.fileEditor.contentEditable = state.currentFile ? 'true' : 'false';
       els.insertRandomRefBtn.disabled = !state.currentFile;
       els.downloadFileBtn.disabled = !state.currentFile;
-      els.clearFreePracticeBtn.classList.toggle('d-none', state.currentFile !== freePractice);
+      els.clearFreePracticeBtn.classList.toggle('d-none', !isFree);
       els.clearFreePracticeBtn.disabled = false;
+      if (els.freePracticeTabsBar) els.freePracticeTabsBar.classList.toggle('d-none', !isFree);
       state.switching = false;
       els.fileEditor.focus();
     }
   }
 
-  var freePractice = {
-    path: 'Prática livre.md',
-    backend: 'free',
-    read: function () { return Promise.resolve().then(function () { return window.localStorage.getItem(FREE_PRACTICE_KEY) || ''; }); },
-    write: function (text) { window.localStorage.setItem(FREE_PRACTICE_KEY, text); }
-  };
+  function storageKeyForFreeTab(tabId) {
+    return tabId === 'default' ? FREE_PRACTICE_KEY : FREE_PRACTICE_KEY + ':' + tabId;
+  }
+
+  function createFreePracticeEntry(tab) {
+    var key = storageKeyForFreeTab(tab.id);
+    return {
+      id: tab.id,
+      name: tab.name,
+      path: tab.name + '.md',
+      backend: 'free',
+      read: function () { return Promise.resolve().then(function () { return window.localStorage.getItem(key) || ''; }); },
+      write: function (text) { window.localStorage.setItem(key, text); }
+    };
+  }
+
+  function loadFreeTabsState() {
+    var fallback = [{ id: 'default', name: 'Aba 1' }];
+    try {
+      var raw = window.localStorage.getItem(FREE_PRACTICE_TABS_KEY);
+      if (!raw) {
+        state.freeTabs = fallback;
+        state.activeFreeTabId = 'default';
+        return;
+      }
+      var parsed = JSON.parse(raw);
+      if (parsed && Array.isArray(parsed.tabs) && parsed.tabs.length) {
+        state.freeTabs = parsed.tabs.filter(function (t) {
+          return t && typeof t.id === 'string' && typeof t.name === 'string' && t.name.trim();
+        });
+      }
+      if (!state.freeTabs.length) state.freeTabs = fallback;
+      var activeExists = state.freeTabs.some(function (t) { return t.id === parsed.activeId; });
+      state.activeFreeTabId = activeExists ? parsed.activeId : state.freeTabs[0].id;
+    } catch (e) {
+      state.freeTabs = fallback;
+      state.activeFreeTabId = 'default';
+    }
+  }
+
+  function saveFreeTabsState() {
+    try {
+      window.localStorage.setItem(FREE_PRACTICE_TABS_KEY, JSON.stringify({
+        activeId: state.activeFreeTabId,
+        tabs: state.freeTabs
+      }));
+    } catch (e) { /* ignore storage errors */ }
+  }
+
+  function getActiveFreeTabEntry() {
+    if (!state.freeTabs.length) loadFreeTabsState();
+    var tab = state.freeTabs.find(function (t) { return t.id === state.activeFreeTabId; }) || state.freeTabs[0];
+    return createFreePracticeEntry(tab);
+  }
+
+  function renderFreePracticeTabs() {
+    if (!els.freePracticeTabsBar || !els.freePracticeTabsList) return;
+    var isFree = !!(state.currentFile && state.currentFile.backend === 'free');
+    els.freePracticeTabsBar.classList.toggle('d-none', !isFree);
+    if (els.deleteFreePracticeTabBtn) {
+      els.deleteFreePracticeTabBtn.classList.toggle('d-none', !isFree || state.freeTabs.length <= 1);
+    }
+    if (!isFree || typeof document.createElement !== 'function') return;
+
+    if (typeof els.freePracticeTabsList.replaceChildren === 'function') {
+      els.freePracticeTabsList.replaceChildren();
+    } else {
+      els.freePracticeTabsList.innerHTML = '';
+    }
+    state.freeTabs.forEach(function (tab) {
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      var active = state.currentFile && state.currentFile.id === tab.id;
+      btn.className = 'btn btn-sm ' + (active ? 'btn-primary' : 'btn-outline-secondary');
+      btn.textContent = tab.name;
+      btn.addEventListener('click', function () {
+        if (!state.currentFile || state.currentFile.id !== tab.id) {
+          openFile(createFreePracticeEntry(tab));
+        }
+      });
+      els.freePracticeTabsList.appendChild(btn);
+    });
+  }
+
+  function createNewFreePracticeTab() {
+    if (state.switching) return;
+    if (!state.freeTabs.length) loadFreeTabsState();
+    var nextNumber = state.freeTabs.length + 1;
+    var existingNames = Object.create(null);
+    state.freeTabs.forEach(function (t) { existingNames[t.name] = true; });
+    while (existingNames['Aba ' + nextNumber]) nextNumber++;
+    var newTab = {
+      id: 'tab-' + Date.now() + '-' + nextNumber,
+      name: 'Aba ' + nextNumber
+    };
+    state.freeTabs.push(newTab);
+    state.activeFreeTabId = newTab.id;
+    saveFreeTabsState();
+    openFile(createFreePracticeEntry(newTab));
+  }
+
+  function renameCurrentFreePracticeTab() {
+    if (state.switching || !state.currentFile || state.currentFile.backend !== 'free') return;
+    var tab = state.freeTabs.find(function (t) { return t.id === state.currentFile.id; });
+    if (!tab) return;
+    var nextName = window.prompt('Nome da aba de prática livre:', tab.name);
+    if (!nextName || !nextName.trim()) return;
+    tab.name = nextName.trim();
+    state.currentFile.name = tab.name;
+    state.currentFile.path = tab.name + '.md';
+    saveFreeTabsState();
+    els.currentFilePath.textContent = 'Prática livre · ' + tab.name + ' (neste navegador)';
+    document.title = state.currentFile.path;
+    renderFreePracticeTabs();
+  }
+
+  function deleteCurrentFreePracticeTab() {
+    if (state.switching || !state.currentFile || state.currentFile.backend !== 'free') return;
+    if (state.freeTabs.length <= 1) return;
+    var idx = state.freeTabs.findIndex(function (t) { return t.id === state.currentFile.id; });
+    if (idx < 0) return;
+    var tab = state.freeTabs[idx];
+    if (!window.confirm('Apagar a aba "' + tab.name + '" e o seu conteúdo?')) return;
+    try {
+      var key = storageKeyForFreeTab(tab.id);
+      if (typeof window.localStorage.removeItem === 'function') window.localStorage.removeItem(key);
+      else window.localStorage.setItem(key, '');
+    } catch (e) { /* ignore storage errors */ }
+    state.freeTabs.splice(idx, 1);
+    var nextTab = state.freeTabs[Math.min(idx, state.freeTabs.length - 1)];
+    state.activeFreeTabId = nextTab.id;
+    saveFreeTabsState();
+    state.currentFile = null;
+    openFile(createFreePracticeEntry(nextTab));
+  }
 
   function clearFreePractice() {
-    if (state.switching || state.currentFile !== freePractice) return;
-    if (!window.confirm('Limpar toda a prática livre guardada neste navegador? Esta ação não pode ser desfeita.')) return;
+    if (state.switching || !state.currentFile || state.currentFile.backend !== 'free') return;
+    if (!window.confirm('Limpar toda a prática livre guardada nesta aba? Esta ação não pode ser desfeita.')) return;
     try {
-      freePractice.write('');
+      state.currentFile.write('');
     } catch (e) {
       setSaveStatus('Erro ao limpar a prática livre: ' + e.message, true);
       return;
@@ -364,6 +525,13 @@
     AC.removeGhost(els.fileEditor);
     var offset = AC.getCaretOffset(els.fileEditor);
     var fullText = AC.stripCaretAnchors(els.fileEditor.textContent);
+    if (fullText.indexOf('\r') !== -1) {
+      // A "\r" got in some other way (drag-and-drop, etc.) — normalize the
+      // whole editor before the windowed rebuild can turn it into a blank line.
+      offset -= (fullText.slice(0, offset).match(/\r(?=\n)/g) || []).length;
+      fullText = normalizeNewlines(fullText);
+      els.fileEditor.textContent = fullText;
+    }
     state.downloadReference = null;
     AC.rebuildHighlightedWindow(els.fileEditor, fullText, offset, 100);
     var lineInfo = computeLineOffsets(fullText);
@@ -512,8 +680,11 @@
   // ---------- Wiring ----------
 
   function bindEvents() {
-    els.openFreePracticeBtn.addEventListener('click', function () { openFile(freePractice); });
+    els.openFreePracticeBtn.addEventListener('click', function () { openFile(getActiveFreeTabEntry()); });
     els.clearFreePracticeBtn.addEventListener('click', clearFreePractice);
+    if (els.newFreePracticeTabBtn) els.newFreePracticeTabBtn.addEventListener('click', createNewFreePracticeTab);
+    if (els.renameFreePracticeTabBtn) els.renameFreePracticeTabBtn.addEventListener('click', renameCurrentFreePracticeTab);
+    if (els.deleteFreePracticeTabBtn) els.deleteFreePracticeTabBtn.addEventListener('click', deleteCurrentFreePracticeTab);
     els.openFolderBtn.addEventListener('click', openFolder);
     els.downloadFileBtn.addEventListener('click', downloadCurrentFile);
 
@@ -541,7 +712,7 @@
       // convention has no use for it. Collapse runs of blank lines down to a single
       // newline rather than dropping them outright, so a paste landing mid-line
       // never fuses unrelated content together for lack of any separator at all.
-      var cleaned = text.replace(/\n{2,}/g, '\n');
+      var cleaned = normalizeNewlines(text).replace(/\n{2,}/g, '\n');
       AC.insertPlainText(cleaned);
       updateFileAutocomplete();
       scheduleSave();

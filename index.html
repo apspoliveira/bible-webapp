@@ -87,6 +87,8 @@
           <h3 class="study-tool-heading" id="studyToolsLibrary">Biblioteca</h3>
           <a class="study-tool-link" href="study-library.html"><i class="bi bi-bookshelf" aria-hidden="true"></i> Livros de estudo</a>
           <a class="study-tool-link" href="study-library.html?collection=prophecy"><i class="bi bi-book" aria-hidden="true"></i> Espírito de Profecia</a>
+          <a class="study-tool-link" href="study-library.html?collection=magazine"><i class="bi bi-newspaper" aria-hidden="true"></i> Revistas</a>
+          <a class="study-tool-link" href="gemini-notebook.html"><i class="bi bi-journal" aria-hidden="true"></i> Gemini Notebook</a>
         </section>
       </div>
       <div class="col">
@@ -266,6 +268,18 @@
 
       <div class="card mb-3 flex-fill-card">
         <div class="card-body">
+          <div id="freePracticeTabsBar" class="d-flex flex-wrap align-items-center gap-1 mb-2 d-none" aria-label="Abas de prática livre">
+            <div id="freePracticeTabsList" class="d-flex flex-wrap gap-1"></div>
+            <button id="newFreePracticeTabBtn" class="btn btn-outline-primary btn-sm" type="button" title="Criar nova aba de prática livre">
+              <i class="bi bi-plus-lg" aria-hidden="true"></i> Nova aba
+            </button>
+            <button id="renameFreePracticeTabBtn" class="btn btn-outline-secondary btn-sm" type="button" title="Renomear aba atual">
+              <i class="bi bi-pencil" aria-hidden="true"></i>
+            </button>
+            <button id="deleteFreePracticeTabBtn" class="btn btn-outline-danger btn-sm d-none" type="button" title="Apagar aba atual">
+              <i class="bi bi-x-lg" aria-hidden="true"></i>
+            </button>
+          </div>
           <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
             <div>
               <div id="currentFilePath" class="fw-semibold text-primary">Nenhum ficheiro aberto</div>
@@ -369,7 +383,7 @@
 <script src="bdbTranslate.js"></script>
 <script src="eastonPopup.js"></script>
 <script src="studypanel.js"></script>
-<script src="autocomplete.js"></script>
+<script src="autocomplete.js?v=2"></script>
 <script src="editorSettings.js"></script>
 <script src="fileStorage.js"></script>
 <script src="memoList.js"></script>

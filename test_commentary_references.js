@@ -100,6 +100,22 @@ test('exports only commentary references when commentary mode is enabled', () =>
   assert.equal(api.exportReferences(tskReferences, commentaryReferences, false, 2), 'Génesis 1:1\nJoão 3:16');
 });
 
+test('expands verse ranges to one verse per line when exporting references', () => {
+  const api = loadApi();
+  const references = [
+    { reference: 'João 3:16-18' },
+    { reference: '1 Coríntios 12:4' },
+    { reference: 'João 3:17' },
+    { reference: 'Salmos 23:1–3' }
+  ];
+
+  assert.equal(
+    api.exportReferences(references, [], false),
+    'João 3:16\nJoão 3:17\nJoão 3:18\n1 Coríntios 12:4\nSalmos 23:1\nSalmos 23:2\nSalmos 23:3'
+  );
+  assert.equal(api.exportReferences(references, [], false, 1), 'João 3:16\nJoão 3:17\nJoão 3:18');
+});
+
 test('orders commentary references by weighted score for relevance', () => {
   const api = loadApi();
   const references = [
@@ -175,4 +191,33 @@ test('John 3:1-10 commentary results exclude TSK-only references', async () => {
 
   assert.equal(references.includes('Mateus 22:29'), false);
   assert.equal(references.includes('João 6:52'), false);
+});
+
+test('Romans 2:1 drops "vs. 18–32", which does not exist in Romans 2', async () => {
+  const window = loadRealApi();
+  const ids = window.COMMENTARY_BOOK_IDS;
+  const bible = window.BIBLE_PT;
+  const romans = ids.indexOf('romans');
+  const data = JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'commentary', 'romans.json'), 'utf8'));
+  const formatReference = (bookIdx, chapter, first, last) =>
+    bible[bookIdx].name + ' ' + chapter + ':' + first + (last > first ? '-' + last : '');
+  const isValidTarget = (bookIdx, chapter, first, last) => {
+    const verses = bible[bookIdx] && bible[bookIdx].chapters[chapter - 1];
+    return !!verses && first >= 1 && last >= first && last <= verses.length;
+  };
+  const result = await window.CommentaryReferences.collect(
+    [{ bookIdx: romans, chapter: 2, verse: 1 }],
+    1,
+    200,
+    source => Promise.resolve((data.entries[source.chapter][source.verse] || [])
+      .flatMap(entry => entry.paragraphs || [])),
+    formatReference,
+    isValidTarget
+  );
+  const references = result.references.map(item => item.reference);
+
+  assert.equal(references.includes('Romanos 2:18-32'), false);
+  assert.ok(references.includes('Romanos 1:18-32'));
+  result.references.forEach(item =>
+    assert.ok(isValidTarget(item.bookIdx, item.chapter, item.verseStart, item.verseEnd), item.reference));
 });

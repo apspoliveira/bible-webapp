@@ -760,7 +760,11 @@
           return paragraphs.concat(entry.paragraphs || []);
         }, []);
       });
-    }, formatReference);
+    }, formatReference, function (bookIdx, chapter, verseStart, verseEnd) {
+      var book = books[bookIdx];
+      var verses = book && book.chapters[chapter - 1];
+      return !!verses && verseStart >= 1 && verseEnd >= verseStart && verseEnd <= verses.length;
+    });
   }
 
   function fetchProphecyBook(item) {

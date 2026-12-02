@@ -34,7 +34,11 @@ window.CommentaryReferences = (function () {
     return references;
   }
 
-  function collect(startNodes, maxDepth, totalLimit, loadParagraphs, formatReference) {
+  // isValidTarget(bookIdx, chapter, verseStart, verseEnd), optional: rejects
+  // references that do not exist in the Bible. A "vs. 18–32" in the Romans 2:1
+  // note means Romans 1, but is read in the current chapter as Romans 2:18-32,
+  // which has no verses 30-32.
+  function collect(startNodes, maxDepth, totalLimit, loadParagraphs, formatReference, isValidTarget) {
     return new Promise(function (resolve, reject) {
       var queue = startNodes.map(function (node) {
         return { bookIdx: node.bookIdx, chapter: node.chapter, verse: node.verse, depth: 0 };
@@ -72,6 +76,7 @@ window.CommentaryReferences = (function () {
             if (truncated) return;
             extract(paragraph, source.bookIdx, source.chapter).forEach(function (target) {
               if (truncated) return;
+              if (isValidTarget && !isValidTarget(target[0], target[1], target[2], target[3])) return;
               var reference = formatReference(target[0], target[1], target[2], target[3]);
               if (startReferences[reference]) return;
               var key = target.join('.');
@@ -127,7 +132,33 @@ window.CommentaryReferences = (function () {
       return true;
     });
     if (limit !== undefined && limit !== null) uniqueReferences = uniqueReferences.slice(0, limit);
-    return uniqueReferences.map(function (item) { return item.reference; }).join('\n');
+    // One verse per line: "João 3:16-18" becomes three lines, so pasting into
+    // free practice gives one reference per verse. Repeated verses are dropped.
+    var seenVerses = Object.create(null);
+    var lines = [];
+    uniqueReferences.forEach(function (item) {
+      expandRange(item.reference).forEach(function (line) {
+        if (seenVerses[line]) return;
+        seenVerses[line] = true;
+        lines.push(line);
+      });
+    });
+    return lines.join('\n');
+  }
+
+  // "Livro 3:16-18" (or "3:16–18") -> ["Livro 3:16", "Livro 3:17", "Livro 3:18"].
+  // Anything that isn't a same-chapter range is returned unchanged.
+  function expandRange(reference) {
+    var match = /^(.*\s)(\d+):(\d+)\s*[-–]\s*(\d+)$/.exec(String(reference).trim());
+    if (!match) return [reference];
+    var start = Number(match[3]);
+    var end = Number(match[4]);
+    if (!(end > start) || end - start > 200) return [reference];
+    var out = [];
+    for (var verse = start; verse <= end; verse++) {
+      out.push(match[1] + match[2] + ':' + verse);
+    }
+    return out;
   }
 
   function sortReferences(references, strategy) {
@@ -151,6 +182,7 @@ window.CommentaryReferences = (function () {
     extract: extract,
     collect: collect,
     exportReferences: exportReferences,
+    expandRange: expandRange,
     sortReferences: sortReferences
   };
 })();

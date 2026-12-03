@@ -1,0 +1,451 @@
+# Canais do YouTube a importar: python import_youtube_channel.py --channels data\youtube\channels.txt
+3ABN Australia Radio - https://www.youtube.com/@3abnaustraliaradio885
+3ABN Português - https://www.youtube.com/@3ABNPortugu%C3%AAs
+3ABN Sabbath School Panel - https://www.youtube.com/@3ABNSabbathSchoolPanelOfficial
+11:11 Ministries - https://www.youtube.com/@e11evenMinistries
+A Bíblia Comentada - https://www.youtube.com/@abibliacomentadaoficial
+A Voz do Terceiro Anjo - Viva com Esperança! - https://www.youtube.com/@AVozdoTerceiroAnj0
+ACCESS Training Center - https://www.youtube.com/@accesstrainingcenter2337
+Advent Hub - https://www.youtube.com/@Advent-Hub
+Advent Ministries - https://www.youtube.com/@AdventMinistriesIntl
+Advent-band Ministry - https://www.youtube.com/@AdventbandMinistry
+Adventist Digital Library - https://www.youtube.com/@adventistdigitallibrary
+Adventist History Project - https://www.youtube.com/@AdventistHistory
+Adventist Pioneer Library - EN - https://www.youtube.com/@adventistpioneerlibrary-en4770
+Adventist Pioneer Library - PT - https://www.youtube.com/@adventistpioneerlibrary-pt5897
+Adventistas 706 Sul - https://www.youtube.com/@adventistas706sul
+Adventistas Aracaju - https://www.youtube.com/@adventistasaracaju_
+Adventistas Arruda - https://www.youtube.com/@AdventistasArruda
+Adventistas Barreiro - https://www.youtube.com/@ia7dbarreiro
+Adventistas Belém - https://www.youtube.com/@adventistasbelem
+Adventistas Bessa - https://www.youtube.com/@adventistasbessa
+Adventistas Bonifácio - https://www.youtube.com/@AdventistasBonifacio
+Adventistas Botafogo - https://www.youtube.com/@AdventistasBotafogo
+Adventistas Campos - https://www.youtube.com/@AdventistasCampos
+Adventistas Capão Redondo - https://www.youtube.com/@adventistascapaoredondo
+Adventistas Central Brasília - https://www.youtube.com/@adventistascentralbrasilia
+Adventistas Central de Hortolândia - https://www.youtube.com/@adventistascentralhortolandia
+Adventistas Central de Natal - https://www.youtube.com/@adventistascentraldenatal
+Adventistas Central de Santo André - https://www.youtube.com/@iasdsantoandre
+Adventistas Central do Bairro Brasil - https://www.youtube.com/@adventistacentralbairrobrasil
+Adventistas Central Fortaleza - https://www.youtube.com/@AdventistasCentralFortaleza
+Adventistas Central Itabuna - https://www.youtube.com/@AdventistasCentralItabuna
+Adventistas Esperança - https://www.youtube.com/@AdventistasEsperan%C3%A7a
+Adventistas Esplanada - https://www.youtube.com/@AdventistasEsplanadaSJC
+Adventistas Esteio - https://www.youtube.com/@AdventistasEsteio
+Adventistas Ilha do Governador - https://www.youtube.com/@igrejaadventistadosetimodi9434
+Adventistas Itaboraí - https://www.youtube.com/@AdventistasItabora%C3%AD
+Adventistas Jacarandá - https://www.youtube.com/@adventistasjacaranda5939
+Adventistas Jardim da Penha - https://www.youtube.com/@adventistasjardimdapenha
+Adventistas Lago Sul - https://www.youtube.com/@adventistaslagosul
+Adventistas Lauro de Freitas - https://www.youtube.com/@adventistaslaurodefreitas
+Adventistas Londrina - https://www.youtube.com/@DepComIASDLondrinaCentral
+Adventistas Macaé - https://www.youtube.com/@AdventistasMacae
+Adventistas Matosinhos - https://www.youtube.com/@IASDMatosinhos
+Adventistas Petrolina - https://www.youtube.com/@AdventistasPetrolina
+Adventistas Porto - https://www.youtube.com/@AdventistasPorto
+Adventistas Riacho Grande - https://www.youtube.com/@adventistasriachogrande
+Adventistas Setúbal - https://www.youtube.com/@IASD.Setubal
+Adventistas Siqueira Campos - https://www.youtube.com/@iasdsiqueiracampos
+Adventistas Sudoeste - https://www.youtube.com/@adventistassudoeste
+Adventistas Vila Velha - https://www.youtube.com/@AdventistasVilaVelha
+Adventistas · Central de Goiânia - https://www.youtube.com/@AdventistasGoiania
+Adventists for Jesus - Brad Rea - https://www.youtube.com/@SDAfansofJesus
+AFCOE Europe - https://www.youtube.com/@AfcoeEurope
+Agape’ Seventh Day Adventist Church - https://www.youtube.com/@agapeseventhdayadventistch5310
+Allentown Seventh-day Adventist Church - https://www.youtube.com/@allentownseventh-dayadvent5102
+Amazing Discoveries - https://www.youtube.com/@AmazingDiscoveriesOfficial
+Amazing Facts Youth - https://www.youtube.com/@AFYLive
+AmazingFacts - https://www.youtube.com/@AmazingFacts
+AMEN SDA - https://www.youtube.com/@AMENSDA2026
+Andrews Memorial S.D.A. Church - https://www.youtube.com/@AndrewsMemorialSDAChurch
+Andrews University - https://www.youtube.com/@AndrewsUniversity
+Aneko Press - Christian Audiobooks - https://www.youtube.com/@Anekopress
+Aprendiendo de Jesús - https://www.youtube.com/@aprendiendodejesus8091
+Armin Kritzinger - https://www.youtube.com/@ArminKritzinger
+ASI Europe - https://www.youtube.com/@ASIEurope
+ASI Ministries - https://www.youtube.com/@asiministries
+ASI Portugal - https://www.youtube.com/@asiportugal8947
+Atholton Seventh-day Adventist Church - https://www.youtube.com/@AtholtonSDA
+Atlanta Belvedere Seventh-day Adventist Church - https://www.youtube.com/@atlantabelvedere
+Audio Adventista - https://www.youtube.com/@audioadventista
+Autumn Leaves NZ - https://www.youtube.com/@autumnleavesnz
+Avondale Memorial Seventh-day Adventist Church - https://www.youtube.com/@avondalememorialseventh-da4857
+Azure Hills Seventh-day Adventist Church - https://www.youtube.com/@AzurehillsOrg
+Barrie Seventh-day Adventist Church - https://www.youtube.com/@barrieadventistchurch
+Beacon of HOPE Seventh-day Adventist Church - https://www.youtube.com/@beaconofhopeseventh-dayadv4257
+Bellville Seventh-day Adventist Church - https://www.youtube.com/@bellvillesda
+Benjamin Ng - https://www.youtube.com/@BenjaminNg
+Berea Boston Seventh-day Adventist Church - https://www.youtube.com/@bereabostonsdachurch
+Bethany Seventh-day Adventist Church - https://www.youtube.com/@bethanyseventh-dayadventis2310
+Bethesda Seventh-day Adventist Church - https://www.youtube.com/@bethesdaseventh-dayadventi5831
+Bethlehem Seventh-Day Adventist Church - https://www.youtube.com/@bethlehemseventh-dayadvent5416
+BeYeSeparate (2Cor.6:14-18) - https://www.youtube.com/@BeYeSeparate
+BibleProject - https://www.youtube.com/@bibleproject
+Biblia Falada Voice - https://www.youtube.com/@BibliaFaladaVoice
+Braeton Seventh-day Adventist Church - https://www.youtube.com/@BraetonSeventh-dayAdventist
+Brampton Seventh-day Adventist Church - https://www.youtube.com/@BramptonSDAChurch
+Bridgeland Seventh-day Adventist Church - https://www.youtube.com/@bridgelandsdachurch
+Buff Bay Seventh Day Adventist Church - https://www.youtube.com/@buffbayseventhdayadventist7897
+Bíblia JFA Offline - https://www.youtube.com/@bibliajfaoficial
+Bíblia o Ano Todo - https://www.youtube.com/@B%C3%ADblia-o-ano-todo
+Bíblia Sagrada 24h - https://www.youtube.com/@BibliaSagrada24h
+Cacoa Seventh-day Adventist Church - https://www.youtube.com/@cacoaseventh-dayadventistc8019
+Calhoun Seventh-Day Adventist Church - https://www.youtube.com/@calhounseventh-dayadventist
+Camelback Seventh-day Adventist Church - https://www.youtube.com/@CamelbackSDAChurch
+Capitol Hill Seventh-Day Adventist Church - https://www.youtube.com/@chcsda
+Casa Publicadora Brasileira - https://www.youtube.com/@casapublicadora
+Centerville Seventh-day Adventist Church - https://www.youtube.com/@csda
+Central Filipino Church of Seventh-day Adventists - https://www.youtube.com/@centralfilipinochurchofsda777
+Centralia Seventh-day Adventist Church - https://www.youtube.com/@centraliaseventh-dayadvent8937
+Centreville Seventh-day Adventist Church - https://www.youtube.com/@centrevillesda242
+Centro White - https://www.youtube.com/@CentroWhite7
+Chainama Seventh-day Adventist Church - https://www.youtube.com/@chainamaseventh-dayadventi9624
+Chapel Oaks Seventh-day Adventist Church - https://www.youtube.com/@ChapelOaks-SDA-KC
+Charleston Shiloh Seventh Day Adventist Church - https://www.youtube.com/@charlestonshilohseventhday2287
+CharMalaj - https://www.youtube.com/@CharMalaj
+Chesapeake Seventh Day Adventist Church - https://www.youtube.com/@chesapeakeseventhdayadvent6636
+Chestatee Seventh-day Adventist Church - https://www.youtube.com/@ChestateeSDAChurch
+Christ The Way Seventh-day Adventist Church - https://www.youtube.com/@christthewayadventist
+Christian Library - https://www.youtube.com/@PeterJohnParisis
+Christian Sermons and Audio Books - https://www.youtube.com/@ChristisLord
+City Seventh-day Adventist Church - https://www.youtube.com/@cityseventh-dayadventistch7556
+Clash Of Minds - https://www.youtube.com/@ClashOfMinds1
+Cleburne First Seventh Day Adventist - https://www.youtube.com/@cleburnefirstseventhdayadv8226
+Cloverdale SDA Church - https://www.youtube.com/@cloverdalesda
+Clovis Seventh-Day Adventist Church - https://www.youtube.com/@ClovisSDAChurch
+Conroe Seventh-day Adventist Church - https://www.youtube.com/@ConroeSDAChurch
+Consultorio de Familia - https://www.youtube.com/@ConsultoriodeFamilia
+Conyers SDA Church - https://www.youtube.com/@ConyersSDAChurchTV
+Corona Seventh-day Adventist Church - NY New - https://www.youtube.com/@coronaseventh-dayadventist5855
+Croydon SDA Church - https://www.youtube.com/@CroydonSDAChurch
+Dalton Seventh-day Adventist Church - https://www.youtube.com/@daltonadventist
+David Asscherick - https://www.youtube.com/@DavidAsscherick
+David Guzik - https://www.youtube.com/@DavidGuzikEnduringWord
+Denilson Callisaya | Adventista del 7º Día - https://www.youtube.com/@DenilsonCallisaya-g7l
+Denver Park Hill Seventh-day Adventist Church - https://www.youtube.com/@denverparkhillseventh-daya4585
+Devonshire Seventh-Day Adventist Church Bermuda - https://www.youtube.com/@DCLBDA
+Downers Grove Seventh-day Adventist Church - https://www.youtube.com/@dgsda
+Downey Seventh-day Adventist Church - https://www.youtube.com/@DowneyChurch1
+Duluth Seventh-Day Adventist Church - https://www.youtube.com/@duluthsdachurch1869
+Earth Last Day - https://www.youtube.com/@earthlastdaybiblechannel
+East Market Seventh-day Adventist Church - https://www.youtube.com/@EMSDACHURCH
+East Pasco Seventh-day Adventist Church - https://www.youtube.com/@EastPascoSDA
+East Wenatchee Seventh-Day Adventist Church - https://www.youtube.com/@EastWenatcheeSDAChurch
+Edinburgh Seventh-day Adventist Church - https://www.youtube.com/@EdinburghSDAChurch
+Edmond Seventh-day Adventist Church - https://www.youtube.com/@EdmondAdventist
+EllenWhiteAudio - English - https://www.youtube.com/@EllenWhiteAudioEnglish
+EllenWhiteAudio - Português - https://www.youtube.com/@EllenWhiteAudioPortugu%C3%AAs
+Emmaus Seventh-day Adventist Church, Kirinya - https://www.youtube.com/@sdaemmaus
+Entre Família - https://www.youtube.com/@entrefamiliant
+Escola Madison - https://www.youtube.com/@EscolaMadison
+Europe4Jesus - https://www.youtube.com/@Europe4Jesus
+European Adventist Agriculture Conference - ADAGRA - https://www.youtube.com/@adagra-europe
+Expósitus - https://www.youtube.com/@expositus
+Filipino Seventh-Day Adventist Church - https://www.youtube.com/@pinoysda
+First Seventh-day Adventist Church - https://www.youtube.com/@FirstSDAChurch
+Five Rivers Seventh-day Adventist Church - https://www.youtube.com/@FRSDAChurch
+Forest Hill Seventh-Day Adventist Church - https://www.youtube.com/@foresthillsdachurch
+Fort Wayne Seventh-day Adventist Church - https://www.youtube.com/@FortWayneAdventistAV
+Fountainview Academy Orchestra & Singers - https://www.youtube.com/@fountainviewacademy
+FREEPORT SEVENTH-DAY ADVENTIST CHURCH - https://www.youtube.com/@freeportseventh-dayadventi8426
+Fresno Central Seventh-day Adventist Church - https://www.youtube.com/@fresnocentralsda
+Gaborone Central Seventh-Day Adventist Church - https://www.youtube.com/@gaboronecentralsdachurch
+GAiN – Global Adventist Internet Network - https://www.youtube.com/@GAiNAdventist
+GALINA SEVENTH-DAY ADVENTIST CHURCH JAMAICA - https://www.youtube.com/@galinaseventh-dayadventist2125
+Full Guide - https://www.youtube.com/@GamesMomentsShorts
+General Conference of Seventh-day Adventists - https://www.youtube.com/@gcadventistchurch
+Adventists GenSan Center - https://www.youtube.com/@GSCSeventhDayAdventist
+gimission - https://www.youtube.com/@gimission8135
+Glendale Seventh-day Adventist Church - https://www.youtube.com/@glendaleseventh-dayadventi5345
+GMI TV (Gospel Ministries International TV) - https://www.youtube.com/@gmi-tv
+Grace Pointe Seventh-day Adventist Church - https://www.youtube.com/@gracepointesdachurch
+Grand Concourse Seventh-Day Adventist Church - https://www.youtube.com/@gcsdat
+Granite Bay Hilltop SDA Church - https://www.youtube.com/@GraniteBayChurch
+GYC - https://www.youtube.com/@GYC_International
+GYC Brasil - https://www.youtube.com/@GYCBrasil
+GYC Europe - https://www.youtube.com/@GYCEurope
+GYC Music - https://www.youtube.com/@GYCMusic
+Hamilton Seventh-day Adventist Church - Bermuda - https://www.youtube.com/@hamiltonseventh-dayadventi3587
+Handsworth Seventh-day Adventist Church - https://www.youtube.com/@handsworthsda
+Hebron Seventh Day Adventist Church of Miami, Fl. - https://www.youtube.com/@Hebronsda
+Hemet Seventh-day Adventist Church - https://www.youtube.com/@HemetSda
+Hendersonville Seventh-day Adventist Church - https://www.youtube.com/@hendersonvillesdachurch
+Hillcrest Seventh Day Adventist Church - https://www.youtube.com/@hillcrestseventhdayadventi5343
+Hinsdale Fil-Am Seventh-day Adventist Church - https://www.youtube.com/@HinsdaleFilAm
+Historic Homilies - https://www.youtube.com/@historic-homilies
+Hollister Seventh-day Adventist Church - https://www.youtube.com/@HollisterSDAChurch89
+Hope Channel International - https://www.youtube.com/@HopeChannelInternational
+Hope Sabbath School - Official - https://www.youtube.com/@HopeSabbathSchool
+Hope Seventh-day Adventist Church - Jamaica - https://www.youtube.com/@hope_sda
+HopeLives365 - https://www.youtube.com/@HL365
+Hot Springs Seventh-day Adventist Church - https://www.youtube.com/@HotSpringsSDA
+Hyde Park Seventh-day Adventist Church MA. - https://www.youtube.com/@hydeparkseventh-dayadventi554
+Hymns of Grace - https://www.youtube.com/@hymnsofgrace
+IASD Alto da Boa Vista - https://www.youtube.com/@iasdabv
+IASD Amadora - https://www.youtube.com/@IASDAmadora
+IASD Aveiro - https://www.youtube.com/@IASDAveiro
+IASD Avintes - VivaVoz - https://www.youtube.com/@vivavozwebtv
+IASD Caldas da Rainha - https://www.youtube.com/@iasdcaldasdarainha
+IASD Central Florianópolis - https://www.youtube.com/@Iasdcentralflorianopolis
+IASD Coimbra - https://www.youtube.com/@IASDCoimbra
+IASD Espinho - https://www.youtube.com/@IASDEspinho
+IASD Figueira da Foz - https://www.youtube.com/@iasdfigueiradafoz
+IASD Guimarães - https://www.youtube.com/@iasdguimaraes
+IASD Lisboa Central - https://www.youtube.com/@IASDLisboaCentral
+IASD Mangueiras - https://www.youtube.com/@IASDMangueiras
+Adventistas Odivelas - https://www.youtube.com/@adventistasodivelas
+IASD Oliveira do Douro - https://www.youtube.com/@IASDOliveiradoDouro
+IASD SACAVÉM - https://www.youtube.com/@IASDSACAV%C3%89M
+IASD Sangalhos - https://www.youtube.com/@iasdsangalhos518
+IASD Tomar - https://www.youtube.com/@IASDTomar
+IASD Touregas - https://www.youtube.com/@iasdtouregas9841
+IASD Valença do Minho - Portugal - https://www.youtube.com/@iasdvalencadominho-portuga7839
+IASD Vila Franca de Xira - https://www.youtube.com/@iasdvilafrancadexira9527
+Adventistas Vila São José - https://www.youtube.com/@Adventistasvilasaojose
+IASDVNM - https://www.youtube.com/@IASDVNM
+Igreja Adventista 7 de Setembro - https://www.youtube.com/@igrejaadventista7desetembro
+Igreja Adventista Brasileira de Dallas - https://www.youtube.com/@IASDDallasBrazilian
+Igreja adventista central de Califórnia - https://www.youtube.com/@adventistascentraldecalifo5654
+Igreja Adventista Central de Guarapuava - https://www.youtube.com/@adventistasguarapuava
+Igreja Adventista Central de Niterói - https://www.youtube.com/@IASDCentraldeNiter%C3%B3i
+Igreja Adventista Central de Porto Alegre - https://www.youtube.com/@IASDPOA
+Igreja Adventista Central de São Gabriel da Palha - https://www.youtube.com/@adventistascentralsgp
+Igreja Adventista Central de Taguatinga - https://www.youtube.com/@T7Adventista
+Igreja Adventista Central Novo Hamburgo - https://www.youtube.com/@iasdnh
+Igreja Adventista da Floresta - Porto Alegre - https://www.youtube.com/@IasdFloresta
+Igreja Adventista de São Luís - https://www.youtube.com/@igrejaadventistadesaoluis
+Igreja Adventista de Washington - WBSDA - https://www.youtube.com/@adventistaswashington
+Igreja Adventista do Sétimo Dia - https://www.youtube.com/@igrejaadventistamundo
+Igreja Adventista do Sétimo Dia - Funchal - https://www.youtube.com/@igrejaadventistafunchal
+Igreja Adventista do Sétimo Dia - Leiria - https://www.youtube.com/@IASDLeiria
+Adventistas Marco - https://www.youtube.com/@adventistasmarco
+Igreja Adventista do Sétimo Dia - Portugal - https://www.youtube.com/@igrejaadventistapt
+Igreja Adventista do Sétimo Dia Central Cianorte - https://www.youtube.com/@IASDCentralCianorte
+Igreja Adventista do Sétimo dia Central de Curitiba - https://www.youtube.com/@adventistascuritiba
+Igreja Adventista do Sétimo Dia Central de Dourados - https://www.youtube.com/@iasdcentraldourados
+Igreja Adventista do Sétimo Dia Central de JF - https://www.youtube.com/@IgrejaCentralJF
+Igreja Adventista do Sétimo Dia Central de Vitória - https://www.youtube.com/@adventistasvitoria
+Igreja Adventista do Sétimo Dia de Madureira - https://www.youtube.com/@iasdmadureirasermoes
+Igreja Adventista do Sétimo Dia de Santarém - https://www.youtube.com/@iasdsantarem
+Igreja Adventista do Sétimo dia de Viseu - https://www.youtube.com/@adventistasviseu
+Igreja Adventista do Sétimo Dia Iguatemi - https://www.youtube.com/@adventistas_iguatemi
+Igreja Adventista do Sétimo Dia Juvevê - https://www.youtube.com/@TVJuvev%C3%AA
+Igreja Adventista do Sétimo Dia Piracicaba Central - https://www.youtube.com/@adventistaspiracentral
+Igreja Adventista do Sétimo Dia | Portão Curitiba - https://www.youtube.com/@AdventistasPort%C3%A3o
+Igreja Adventista Monte Castelo - https://www.youtube.com/@iasdmontecastelo
+Igreja Unasp SP - https://www.youtube.com/@igrejaunaspsplive
+Indianapolis Capitol City Seventh-day Adventist - https://www.youtube.com/@indianapoliscapitolcitysev1119
+It Is Written - https://www.youtube.com/@itiswritten
+Jackson SDA Church - https://www.youtube.com/@JacksonSDAChurchBarbados
+Jamaica Seventh-Day Adventist Church - https://www.youtube.com/@jasdachurch
+Joshua Seventh-day Adventist Church - https://www.youtube.com/@joshuasda
+Jupiter Seventh-day Adventist Church - https://www.youtube.com/@jupitersdachurch
+JUST ADVENTIST - https://www.youtube.com/@justadventist
+Kailua Seventh-day Adventist Church - https://www.youtube.com/@kailuasdachurch
+Killeen Seventh-day Adventist Church - https://www.youtube.com/@killeenseventh-dayadventist
+King Street Seventh-day Adventist Church - https://www.youtube.com/@kingstreetsda
+Kings Seventh-day Adventist Cayman - https://www.youtube.com/@kingsseventh-dayadventistc2742
+Kingscliff Church - https://www.youtube.com/@KingscliffChurch
+Kitson Town Seventh-day Adventist Church - https://www.youtube.com/@kitsontownseventh-dayadven2541
+Korobosea Seventh-Day Adventist Church - https://www.youtube.com/@koroboseaseventh-dayadvent2932
+Lacey Seventh-day Adventist Church - https://www.youtube.com/@LaceySDA
+Lancaster Seventh-day Adventist Church - https://www.youtube.com/@lancasterseventh-dayadvent9902
+Langa Seventh-day Adventist Church - https://www.youtube.com/@langaseventh-dayadventistc8590
+Lasalle New Life Seventh-Day Adventist Church - https://www.youtube.com/@LasalleNewLife
+Lauderhill Seventh-day Adventist Church - https://www.youtube.com/@lauderhillseventh-dayadven5552
+Laventille Seventh-day Adventist Church Trinidad - https://www.youtube.com/@LoveuntilSdaChurchTrinidad
+Leeds Central Seventh-Day Adventist Church - https://www.youtube.com/@LeedsCentralSDAChurch
+Leicester Central Seventh-day Adventist Church - https://www.youtube.com/@LeicesterCentralSDA
+Light Bearers - https://www.youtube.com/@Light_Bearers
+Lighthouse Seventh-day Adventist Church - https://www.youtube.com/@LighthouseSDAFL
+Linden Seventh-day Adventist Church - https://www.youtube.com/@LindenSDAChurch
+Lineage Journey - https://www.youtube.com/@LineageJourney
+Little Rock Seventh-day Adventist Church - https://www.youtube.com/@lrsda
+Living Hope Seventh-day Adventist Church - https://www.youtube.com/@LivingHopeSDA
+Living Springs Retreat - https://www.youtube.com/@LivingSpringsRetreat
+Living Water - https://www.youtube.com/@RefreshYourSpiritualLife
+Loma Linda University Health - https://www.youtube.com/@LLUHealth
+Los Alamitos Seventh-day Adventist Church - https://www.youtube.com/@losalamitosseventh-dayadve1869
+Luton Central Seventh-Day Adventist Church - https://www.youtube.com/@LutonCentralSDA
+Macon-Bethany SDA Church - https://www.youtube.com/@MaconBethany
+Malton Seventh-day Adventist Church - https://www.youtube.com/@maltonsda
+Mandeville SDA Church - https://www.youtube.com/@MandevilleSDA
+Manila Center Seventh-day Adventist Church - https://www.youtube.com/@manilacenterseventh-dayadv6156
+Mason Hall Seventh-Day Adventist Church JA - https://www.youtube.com/@masonhallseventh-dayadvent1717
+Matheus Rizzo - https://www.youtube.com/@MatheusRizzo
+MedMissionary - https://www.youtube.com/@medmissionaryteam
+Memphis Raleigh Seventh-day Adventist Church - https://www.youtube.com/@MemphisRaleighSDAChurch
+Mentone Seventh-day Adventist Church - https://www.youtube.com/@MentoneChurch
+Messengers of Present Truth Ministry International - https://www.youtube.com/@mopt_ministry
+Metropolitan Seventh Day Adventist Church (The MetSDA Church) - https://www.youtube.com/@TheMetSDAChurch
+Metropolitan Seventh-day Adventist Church - https://www.youtube.com/@metrosdachurch
+Metropolitan Seventh-day Adventist Church - https://www.youtube.com/@metrosda
+Michelson Borges - https://www.youtube.com/@michelsonborges
+Michigan Conference of Seventh-day Adventists - https://www.youtube.com/@miconf
+Midland Seventh-day Adventist Church - https://www.youtube.com/@midlandtxsda
+Midvale Park Seventh-day Adventist Church - https://www.youtube.com/@midvaleparkseventh-dayadve5222
+Mile and A Quarter Seventh-day Adventist Church - https://www.youtube.com/@maqsda
+Mississauga Seventh-day Adventist Church - https://www.youtube.com/@mississaugasda
+Moncton Seventh-day Adventist Church - https://www.youtube.com/@monctonseventh-dayadventis5729
+Mountain View Seventh-day Adventist Church | YYC - https://www.youtube.com/@MountainViewAdventist
+MOVIMIENTO ADVENTISTA HISTORICISTA - https://www.youtube.com/@amadomiguel1
+Nashville First Seventh-Day Adventist Church - https://www.youtube.com/@nfsdachurch
+Nelson Sparks. - https://www.youtube.com/@nelsonsparks.4134
+New Haven Seventh-day Adventist Church - https://www.youtube.com/@newhavenseventh-dayadventi1885
+New Life Seventh-day Adventist Church (Oshawa) - https://www.youtube.com/@NewLifeAdventist
+New Providence Seventh-Day Adventist Church - https://www.youtube.com/@newprovidenceseventh-dayad1944
+Newlife Seventh-Day Adventist Church Berlin - https://www.youtube.com/@newlifesdachurchberlin
+NEWSTART - https://www.youtube.com/@NEWSTARTNOW
+Normandy S.D.A - Seventh Day Adventist Church - https://www.youtube.com/@normandysda
+North Lake Seventh-Day Adventist Church - https://www.youtube.com/@north_lake_sda_church
+North-West Brampton Seventh-day Adventist Church - https://www.youtube.com/@NWBSDA
+Northern New England Conference - https://www.youtube.com/@nnecsda
+Norwalk Seventh-Day Adventist Church - https://www.youtube.com/@NSDA101
+Novo Tempo - Tema - https://www.youtube.com/channel/UCbre7rFiD2GvQ6jGSG_RBTQ
+Novo Tom - https://www.youtube.com/@novotom
+Ocho Rios Seventh-Day Adventist - https://www.youtube.com/@OchoRiosSeventhDayAdventist
+Omega Seventh-day Adventist Church - https://www.youtube.com/@omegaseventh-dayadventistc5828
+Ontario Seventh Day Adventist Church - https://www.youtube.com/@ontariosdachurch
+Origens NT - https://www.youtube.com/@OrigensNT
+Ottawa East Seventh-day Adventist Church - https://www.youtube.com/@ottawaeastsda
+Ottawa Seventh-day Adventist Church - https://www.youtube.com/@SeventhDayAdventistChurchOtt
+Palm Bay Seventh-Day Adventist Church - https://www.youtube.com/@PalmBaySDAC
+Palm Springs Seventh-day Adventist Church FL - https://www.youtube.com/@PalmSpringsSDAChurchFL
+Pasadena Seventh-day Adventist Church - https://www.youtube.com/@pasadenaseventh-dayadventi4862
+Pasig Central Seventh-day Adventist Church - https://www.youtube.com/@PasigCentralSDAChurch
+Pastor Bullón em Português - Canal Oficial - https://www.youtube.com/@PastorBullonBR
+pathwayofpromise - https://www.youtube.com/@pathwayofpromiseinc
+Paz en Jesús - https://www.youtube.com/@pazenjesus
+Peckham Seventh-day Adventist Church - https://www.youtube.com/@peckhamseventh-dayadventist
+Peter's Rest Seventh-day Adventist Church - https://www.youtube.com/@petersrestseventh-dayadven9203
+Petersburg, VA Seventh Day Adventist Church - https://www.youtube.com/@petersburgvaseventhdayadve3629
+Philadelphia Seventh-day Adventist Church - https://www.youtube.com/@phillysda
+Pioneer Memorial Church - https://www.youtube.com/@pioneermemorialchurch
+Pittsburg Seventh-day Adventist Church - https://www.youtube.com/@PittsburgSDAChurch
+Pregação Adventista - https://www.youtube.com/@pregacaoadventista
+Prentis Park Seventh-day Adventist Church - https://www.youtube.com/@prentisparkseventh-dayadve9187
+Puna Seventh-day Adventist Church - https://www.youtube.com/@punasda
+Rapid City Seventh-day Adventist Church - https://www.youtube.com/@rapidcitysda
+Reavivados pela Palavra - https://www.youtube.com/@reavivadospelapalavra
+Reavivados Por Sua Palavra - https://www.youtube.com/@reavivadospsp
+Reavivados por Sua Palavra - Oficial - https://www.youtube.com/@reavivadosporsuapalavraoficial
+Reavivados por Sua Palavra NT - https://www.youtube.com/@ReavivadosporSuaPalavraNT
+Red Bluff Seventh-day Adventist Church - https://www.youtube.com/@RBSDA
+Redding Seventh-day Adventist Church - https://www.youtube.com/@ReddingSDAChurch
+Rede Novo Tempo de Comunicação - https://www.youtube.com/@novotempo
+Redemption Seventh-day Adventist Church - https://www.youtube.com/@redemptionsda
+Reedy Creek Seventh-day Adventist Church - https://www.youtube.com/@ReedyCreekSDAChurch
+Renewed Seventh-Day Adventist Church - https://www.youtube.com/@renewedsda
+Review and Herald - https://www.youtube.com/@ReviewandHerald
+Revival and Reformation - https://www.youtube.com/@revival_and_reformation
+Richland Seventh-day Adventist Church - https://www.youtube.com/@MyrichlandchurchOrg
+Riverside Seventh-day Adventist Church - https://www.youtube.com/@riversideseventh-dayadvent4697
+Riverview Community Seventh-day Adventist Church - https://www.youtube.com/@riverviewcommunitysda
+Rockhampton Seventh-day Adventist Church - https://www.youtube.com/@rockhamptonsda
+Rodrigo Silva Arqueologia - https://www.youtube.com/@RodrigoSilvaArqueologia
+Rodrigo Silva | Em busca de evidências - https://www.youtube.com/@NTEvidencias
+Ruth Seventh-day Adventist Church - https://www.youtube.com/@RuthSeventhdayAdventistChurch
+Sacramento Central Seventh-day Adventist Church - https://www.youtube.com/@SaccentralOrgSDA
+Saldo Extra - https://www.youtube.com/@SaldoExtra
+Salem Haitian Seventh-Day Adventist Church - NJ - https://www.youtube.com/@salemsdanj
+San Diego 31st Street Seventh-day Adventist Church - https://www.youtube.com/@31sda
+San Ildefonso Seventh-day Adventist Church - https://www.youtube.com/@sanildefonsoseventh-dayadv5236
+Sandy Seventh-day Adventist Church - https://www.youtube.com/@SandyAdventistChurch
+Sangre Grande Seventh-day Adventist Church - https://www.youtube.com/@sangregrandesda
+Savannah Seventh-day Adventist Church - https://www.youtube.com/@savannahseventh-dayadventist
+Scarborough Seventh-day Adventist Church - https://www.youtube.com/@scarboroughseventh-dayadve9659
+scholia audio - https://www.youtube.com/@scholiaaudio
+Scott Ritsema - Belt of Truth - https://www.youtube.com/@Scott_Ritsema
+Scroll Reader - Christian Audiobooks - https://www.youtube.com/@scrollreaderaudio
+SDA Burgas - https://www.youtube.com/@sdaburgas
+SDAMCI - Seventh Day Adventist Mother Church India - https://www.youtube.com/@SDAMCI
+Seashore Seventh-day Adventist Church - https://www.youtube.com/@SeashoreSDAChurchNJ
+SEAUMN - https://www.youtube.com/@SEAUMN
+SecondComing.org - https://www.youtube.com/@SecondComingorg
+Seeking What They Sought - https://www.youtube.com/@seekingwhattheysought
+Sem Tabus - https://www.youtube.com/@SemTabus
+Seventh Day Adventist Central Church Kowdiar - https://www.youtube.com/@sdacentralchurchkowdiar
+SEVENTH DAY ADVENTIST CHURCH NUZVID - https://www.youtube.com/@seventhdayadventistchurchn9046
+Seventh-day Adventist Church - https://www.youtube.com/@AdventistOrgChurch
+Seventh-day Adventist Church - Doha International - https://www.youtube.com/@adventistdohaintl
+Seventh-day Adventist Church - South Brisbane - https://www.youtube.com/@sda-church-sb
+Seventh-day Adventist Church - St. Catharines - https://www.youtube.com/@st.catharinesadventist
+Seventh-day Adventist Church - Tubuan - https://www.youtube.com/@Adventist.Tubuan
+Adventists Antipolo City - https://www.youtube.com/@Antipolo_SDA
+Seventh-Day Adventist Church Copse - https://www.youtube.com/@C.S.D.A.C
+Seventh-day Adventist Church Harrison - https://www.youtube.com/@seventh-dayadventistchurch5935
+Seventh-day Adventist Church Newlife, Nairobi - https://www.youtube.com/@newlifesdachurchnairobi
+Seventh-day Adventist Church Surat - https://www.youtube.com/@seventh-dayadventistchurch2955
+Seventh-day Adventist Church, Shillong - https://www.youtube.com/@seventh-dayadventistchurch6087
+Sharon Seventh-Day Adventist Church (Mt Vernon NY) - https://www.youtube.com/@sharonsdachurch
+Sharon Seventh-Day Adventist Church of Tyler - https://www.youtube.com/@sharonseventh-dayadventist837
+Shekina French SDA Church - https://www.youtube.com/@ShekinaFrenchSDAChurch
+Shiloh Petersburg - Seventh Day Adventist Church - https://www.youtube.com/@shilohpetersburg
+Shiloh Seventh-Day Adventist Church - https://www.youtube.com/@chicagoshiloh
+Simi Valley Seventh-day Adventist Church - https://www.youtube.com/@SimiValleySDAChurch
+Sligo Seventh-day Adventist Church - https://www.youtube.com/@SligoSeventhdayAdventistChurch
+Solid Rock Seventh-day Adventist Church - https://www.youtube.com/@SolidRockAdventistChurch
+Somerset Seventh-day Adventist Church (Somerset Church) - https://www.youtube.com/@SomersetSDAChurch
+South Caribbean Conference - https://www.youtube.com/@SouthCaribbeanConference
+South Flint Seventh-day Adventist Church - https://www.youtube.com/@southflintseventh-dayadven8659
+Southampton Seventh-day Adventist Church UK - https://www.youtube.com/@southamptonadventistchurch
+Southside Seventh-day Adventist Church Indianapolis Indiana - https://www.youtube.com/@southsideseventh-dayadvent5588
+Southview Seventh-Day Adventist Church - https://www.youtube.com/@SouthviewSDA
+Spartanburg Seventh-day Adventist Church - https://www.youtube.com/@SpartanburgSDA
+Spencerville Church - https://www.youtube.com/@SpencervilleSDA
+SpiritLift - https://www.youtube.com/@SpiritLift-f7i
+Spring Meadows Seventh-day Adventist Church - https://www.youtube.com/@SpringMeadowsSDA
+Springfield Seventh-day Adventist Church - https://www.youtube.com/@springfieldadventist
+St Albans Seventh-day Adventist Church - https://www.youtube.com/@stalbansadventist
+St. John's NL Seventh-day Adventist Church (stjohnssda) - https://www.youtube.com/@stjohnssda
+St. John's Seventh-day Adventist Church - https://www.youtube.com/@stjohnsadventist
+Stadium Community Seventh-day Adventist Church - https://www.youtube.com/@StadCommSDA
+Still As Life - https://www.youtube.com/@StillAsLife
+Storyline Church - https://www.youtube.com/@StorylineAdventist
+SUMtv - https://www.youtube.com/@SecretsUnsealedMinistry
+Sunnyside Seventh-day Adventist Church - https://www.youtube.com/@SunnysideadventistOrg
+Tabernacle Seventh-Day Adventist Church - https://www.youtube.com/@tabsda
+Takoma Park SDA Church - https://www.youtube.com/@TakomaParkSDA
+Temple City Seventh-day Adventist Church - https://www.youtube.com/@Temple-City-SDA-Church
+Tent City SDA Church - https://www.youtube.com/@TentCitySDAChurch
+Terceiro Anjo - https://www.youtube.com/@TerceiroAnjo
+The Good Christian - https://www.youtube.com/@thegoodchristian
+The Narrow Way Seventh-Day Adventist Church - https://www.youtube.com/@TheNarrowWaySDA
+Thompsonville Seventh-day Adventist Church - https://www.youtube.com/@tvsdac
+Three Angels Broadcasting Network (3ABN) - https://www.youtube.com/@3abn
+Three Angels Seventh-day Adventist Church - https://www.youtube.com/@3angelschurchsc
+TM91~books - https://www.youtube.com/@tm91books42
+Triadelphia Seventh-day Adventist Church - https://www.youtube.com/@TriadelphiaSDA
+Troy Seventh-day Adventist Church - https://www.youtube.com/@Troysda
+TRUE ADVENTIST AUDIOBOOKS - https://www.youtube.com/@trueadventistaudiobooks
+Tryon Seventh-Day Adventist Church - https://www.youtube.com/@tryonseventh-dayadventistc5737
+TV IASD CANELAS - https://www.youtube.com/@TVIASDCANELAS
+TVNOVOTEMPO - https://www.youtube.com/@TVNOVOTEMPO
+Umatilla Seventh-day Adventist Church - https://www.youtube.com/@umatillaseventh-dayadventi5147
+UNASP - https://www.youtube.com/@UNASPLAY
+University City Seventh-day Adventist Church - https://www.youtube.com/@universitycity-SDAC
+Upper Columbia Conference - https://www.youtube.com/@UpperColumbiaConference
+Victorville Seventh-day Adventist Church - https://www.youtube.com/@victorvilleseventh-dayadve9365
+VICTORY SEVENTH-DAY ADVENTIST CHURCH. BRONX. NY - https://www.youtube.com/@myvictorysdany
+Vida e Saúde NT - https://www.youtube.com/@VidaeSaudeNT
+Village Seventh-day Adventist Church - https://www.youtube.com/@villagemediaministry
+Voice of Prophecy - https://www.youtube.com/@voiceofprophecy
+Warren Seventh-day Adventist Church - https://www.youtube.com/@WarrenSDA
+Warwick Seventh-day Adventist Church Bermuda - https://www.youtube.com/@warwicksdabda
+Wayne Seventh-day Adventist Church - https://www.youtube.com/@WaynesdaOrg
+Wenatchee Seventh-day Adventist church - https://www.youtube.com/@wenatcheeseventh-dayadvent8199
+Werribee Seventh Day Adventist Church - https://www.youtube.com/@werribeeadventist.church
+West Croydon Seventh-day Adventist Church - https://www.youtube.com/@WestCroydonSDA
+Whittier Seventh-day Adventist Church - https://www.youtube.com/@whittiersdachurch
+Wichita South Seventh-day Adventist Church - https://www.youtube.com/@WACA_Church
+Wildwood Health - https://www.youtube.com/@Wildwoodhealth
+Willesden Seventh-day Adventist Church - https://www.youtube.com/@WillesdenSDA
+Williamsburg Seventh Day Adventist Church - https://www.youtube.com/@williamsburgseventhdayadve146
+Williamsport Seventh-Day Adventist Church - https://www.youtube.com/@WilliamsportSDA
+Willowdale Seventh-day Adventist Church - https://www.youtube.com/@Willowdale
+Windsor Seventh-day Adventist Church - https://www.youtube.com/@WindsorAdventist
+Wolverhampton Central Seventh-Day Adventist Church - https://www.youtube.com/@WolverhamptonCentralSDA
+Written in the Book - https://www.youtube.com/@Writteninthebook
+Yakima Seventh-day Adventist Church - https://www.youtube.com/@YakimaSDA
+zorrounit - https://www.youtube.com/@zorrounit

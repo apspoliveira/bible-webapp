@@ -14,6 +14,11 @@ import pymupdf
 
 def extract_region(page, rect, language, tessdata, executable):
     pix = page.get_pixmap(matrix=pymupdf.Matrix(2, 2), clip=rect, alpha=False)
+    return recognize_png(pix.tobytes("png"), language, tessdata, executable)
+
+
+def recognize_png(png, language, tessdata, executable):
+    """Paragraphs Tesseract reads in one PNG image."""
     env = os.environ.copy()
     env["OMP_THREAD_LIMIT"] = "1"
     command = [executable, "stdin", "stdout", "-l", language, "--psm", "3"]
@@ -21,7 +26,7 @@ def extract_region(page, rect, language, tessdata, executable):
         command.extend(["--tessdata-dir", str(tessdata)])
     command.extend(["-c", "tessedit_create_tsv=1"])
     result = subprocess.run(
-        command, input=pix.tobytes("png"), stdout=subprocess.PIPE,
+        command, input=png, stdout=subprocess.PIPE,
         stderr=subprocess.PIPE, check=True, env=env,
     )
     paragraphs = []

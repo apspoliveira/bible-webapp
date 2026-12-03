@@ -125,16 +125,24 @@
   var bookTranslationGeneration = 0;
   var bookTranslationVisible = false;
   var params = new URLSearchParams(location.search);
-  var collection = ['prophecy', 'magazine'].indexOf(params.get('collection')) !== -1 ? params.get('collection') : '';
+  var collection = ['prophecy', 'magazine', 'dissertation', 'youtube'].indexOf(params.get('collection')) !== -1 ? params.get('collection') : '';
   var prophecy = collection === 'prophecy';
   var magazine = collection === 'magazine';
+  var dissertation = collection === 'dissertation';
+  var youtube = collection === 'youtube';
+  var localOnly = magazine || dissertation || youtube;
   var catalogue = window.STUDY_BOOKS.filter(function (item) {
-    return prophecy ? item.collection === 'prophecy' : !magazine && item.collection !== 'prophecy';
+    return prophecy ? item.collection === 'prophecy' : !localOnly && item.collection !== 'prophecy';
   });
+  // YouTube: thousands of videos, so one channel at a time ("all" = all of its videos).
+  var youtubeVideos = [];
+  var youtubeChannel = document.getElementById('youtubeChannel');
   if (collection) {
     var collectionLabels = {
       prophecy: { title: 'Espírito de Profecia', all: 'Todos os livros do Espírito de Profecia' },
-      magazine: { title: 'Revistas', all: 'Todos os números das revistas' }
+      magazine: { title: 'Revistas', all: 'Todos os números das revistas' },
+      dissertation: { title: 'Dissertações', all: 'Todas as dissertações' },
+      youtube: { title: 'YouTube', all: 'Todos os vídeos deste canal' }
     }[collection];
     document.title = collectionLabels.title;
     document.getElementById('studyPageTitle').textContent = collectionLabels.title;
@@ -147,6 +155,21 @@
         'Leia os artigos das revistas importadas ou encontre os que citam uma passagem bíblica.';
       document.getElementById('magazineCollection').textContent = 'Espírito de Profecia';
       document.getElementById('magazineCollection').href = 'study-library.html?collection=prophecy';
+    } else if (youtube) {
+      document.getElementById('studyPageIntro').textContent =
+        'Leia as transcrições dos vídeos dos canais importados, encontre os que citam uma passagem bíblica e abra o vídeo no momento exato.';
+      document.getElementById('youtubeCollection').textContent = 'Espírito de Profecia';
+      document.getElementById('youtubeCollection').href = 'study-library.html?collection=prophecy';
+      document.getElementById('youtubeChannelField').classList.remove('d-none');
+      document.getElementById('studyBookLabel').textContent = 'Vídeo';
+    } else if (dissertation) {
+      document.getElementById('studyPageIntro').textContent =
+        'Leia dissertações do Seminário Teológico Adventista (Andrews University) ou encontre as que citam uma passagem bíblica.';
+      var disColBtn = document.getElementById('dissertationCollection');
+      if (disColBtn) {
+        disColBtn.textContent = 'Espírito de Profecia';
+        disColBtn.href = 'study-library.html?collection=prophecy';
+      }
     }
   }
   var marks = window.BibleWordMarks.create({
@@ -278,6 +301,11 @@
     });
   }
 
+  function formatClock(seconds) {
+    var h = Math.floor(seconds / 3600), m = Math.floor(seconds / 60) % 60, s = seconds % 60;
+    return (h ? h + ':' + String(m).padStart(2, '0') : String(m)) + ':' + String(s).padStart(2, '0');
+  }
+
   function renderLine(container, source, line, isMatched) {
     var p = document.createElement('p');
     p.id = 'study-line-' + source.id + '-' + line;
@@ -286,7 +314,21 @@
     if (source.lines[line]) {
       p.innerHTML = source.language === 'por'
         ? window.BibleRefs.linkifyPortuguese(source.lines[line])
-        : window.BibleRefs.linkify(source.lines[line]);
+        : source.language === 'spa'
+          ? window.BibleRefs.linkifySpanish(source.lines[line])
+          : window.BibleRefs.linkify(source.lines[line]);
+      if (source.youtube && Number.isInteger(source.youtube.starts[line])) {
+        var seconds = source.youtube.starts[line];
+        var stamp = document.createElement('a');
+        stamp.className = 'video-timestamp';
+        stamp.href = 'https://www.youtube.com/watch?v=' + encodeURIComponent(source.youtube.videoId) + '&t=' + seconds + 's';
+        stamp.target = '_blank';
+        stamp.rel = 'noopener';
+        stamp.title = 'Abrir o vídeo neste momento';
+        stamp.textContent = '▶ ' + formatClock(seconds);
+        p.insertBefore(document.createTextNode(' '), p.firstChild);
+        p.insertBefore(stamp, p.firstChild);
+      }
       marks.commentary(p, ['study', source.id, line].join('.'));
       applyKeywordHighlights(p);
     } else {
@@ -296,7 +338,8 @@
   }
 
   function updateBookTranslation() {
-    var supported = data && data.language !== 'por';
+    // The local translator only has the English–Portuguese model.
+    var supported = data && data.language === 'eng';
     bookTranslationControls.classList.toggle('d-none', mode !== 'reader' || !supported);
     bookTranslationPanel.classList.toggle(
       'd-none', mode !== 'reader' || !supported || !data.translatedText || !bookTranslationVisible
@@ -308,8 +351,26 @@
     if (data && data.translatedText) bookTranslationText.textContent = data.translatedText;
   }
 
+  async function translateCurrentSectionFallback(source, signal) {
+    if (!window.LocalTranslation || typeof window.LocalTranslation.translateText !== 'function') {
+      throw new Error('A tradução automática requer o servidor local no computador.');
+    }
+    var idx = Number(section.value) || 0;
+    var sec = source.sections[idx];
+    var start = sec ? sec.start : 0;
+    var end = idx + 1 < source.sections.length ? source.sections[idx + 1].start : source.lines.length;
+    var sectionText = source.lines.slice(start, end).join('\n').trim();
+    if (!sectionText) throw new Error('Esta secção não tem texto para traduzir.');
+    var clipped = sectionText.slice(0, 12000);
+    var translated = await window.LocalTranslation.translateText(clipped, signal);
+    if (sectionText.length > 12000) {
+      translated += '\n\n[Nota: No telemóvel a tradução automática traduz até 12 000 caracteres do capítulo atual.]';
+    }
+    return translated;
+  }
+
   function translateWholeBook() {
-    if (!data || data.language === 'por') return;
+    if (!data || data.language !== 'eng') return;
     if (data.translatedText) {
       bookTranslationVisible = true;
       updateBookTranslation();
@@ -333,33 +394,50 @@
     var current = ++bookTranslationGeneration;
     bookTranslationController = new AbortController();
     bookTranslationStatus.className = 'alert alert-info mt-2 mb-0';
-    bookTranslationStatus.textContent = 'A traduzir o livro completo localmente. O original continua disponível; a tradução aparecerá inteira quando terminar.';
+    bookTranslationStatus.textContent = 'A traduzir localmente. O original continua disponível; a tradução aparecerá quando terminar.';
     translateWholeBookButton.disabled = true;
     fetch('translate-book', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ text: text }),
       signal: bookTranslationController.signal
-    }).then(function (response) {
-      return response.json().then(function (result) {
-        if (!response.ok) throw new Error(result.error || 'Erro HTTP ' + response.status);
-        if (!result || typeof result.text !== 'string' || !result.text.trim()) {
-          throw new Error('O tradutor devolveu um resultado inválido.');
-        }
-        return result.text;
-      });
+    }).then(async function (response) {
+      var ct = (response.headers.get('content-type') || '').toLowerCase();
+      if (!ct.includes('application/json')) {
+        bookTranslationStatus.textContent = 'Sem servidor local ativo — a traduzir o capítulo atual via serviço online…';
+        return translateCurrentSectionFallback(source, bookTranslationController.signal);
+      }
+      var raw = await response.text();
+      var result;
+      try {
+        result = JSON.parse(raw);
+      } catch (e) {
+        bookTranslationStatus.textContent = 'Sem servidor local ativo — a traduzir o capítulo atual via serviço online…';
+        return translateCurrentSectionFallback(source, bookTranslationController.signal);
+      }
+      if (!response.ok) throw new Error(result.error || 'Erro HTTP ' + response.status);
+      if (!result || typeof result.text !== 'string' || !result.text.trim()) {
+        throw new Error('O tradutor devolveu um resultado inválido.');
+      }
+      return result.text;
+    }).catch(function (error) {
+      if (error.name !== 'AbortError' && /Failed to fetch|NetworkError|Load failed/i.test(error.message || '')) {
+        bookTranslationStatus.textContent = 'Sem servidor local ativo — a traduzir o capítulo atual via serviço online…';
+        return translateCurrentSectionFallback(source, bookTranslationController.signal);
+      }
+      throw error;
     }).then(function (translated) {
       if (current !== bookTranslationGeneration || source !== data) return;
       source.translatedText = translated;
       bookTranslationVisible = true;
       bookTranslationStatus.className = 'alert alert-info mt-2 mb-0';
-      bookTranslationStatus.textContent = 'Tradução integral concluída. Confirme o sentido no original.';
+      bookTranslationStatus.textContent = 'Tradução concluída. Confirme o sentido no original.';
       updateBookTranslation();
       bookTranslationPanel.scrollIntoView({ block: 'start' });
     }).catch(function (error) {
       if (current !== bookTranslationGeneration || error.name === 'AbortError') return;
       bookTranslationStatus.className = 'alert alert-danger mt-2 mb-0';
-      bookTranslationStatus.textContent = 'Não foi possível traduzir o livro completo: ' + error.message + ' O texto original continua disponível.';
+      bookTranslationStatus.textContent = 'Não foi possível traduzir: ' + error.message + ' O texto original continua disponível.';
     }).finally(function () {
       if (current !== bookTranslationGeneration) return;
       bookTranslationController = null;
@@ -640,7 +718,7 @@
     if (!paragraphs) return;
     window.speechSynthesis.cancel();
     var utter = new SpeechSynthesisUtterance(paragraphs);
-    utter.lang = data && data.language === 'por' ? 'pt-PT' : 'en-US';
+    utter.lang = { por: 'pt-PT', spa: 'es-ES' }[data && data.language] || 'en-US';
     utter.rate = 0.95;
     utter.onend = stopAudioReading;
     utter.onerror = stopAudioReading;
@@ -824,7 +902,7 @@
   }
 
   function addLineTranslation(container, source, lineIndex) {
-    if (source.language !== 'por') {
+    if (source.language === 'eng') {
       translator.add(container, source.lines[lineIndex], function (paragraph) {
         marks.commentary(paragraph, ['study-pt', source.id, lineIndex].join('.'));
       });
@@ -1268,26 +1346,190 @@
     if (el) el.addEventListener('input', saveJournalEntry);
   });
   renderTreasures();
-  fetch(magazine ? 'magazines' : 'resource-books', { cache: 'no-store' }).then(function (response) {
+  var catalogEndpoint = magazine ? 'magazines' : dissertation ? 'dissertations' : youtube ? 'youtube' : 'resource-books';
+  fetch(catalogEndpoint, { cache: 'no-store' }).then(function (response) {
     if (!response.ok) throw new Error('HTTP ' + response.status);
     return response.json();
   }).then(function (localBooks) {
     if (!Array.isArray(localBooks)) throw new Error('Catálogo inválido.');
-    var idPattern = magazine ? /^magazine-[a-z0-9]+(?:-[a-z0-9]+)*$/ : /^resource-book-202[1-7]$/;
+    var idPattern = youtube ? /^youtube-[a-z0-9]+(?:-[a-z0-9]+)*$/ : magazine ? /^magazine-[a-z0-9]+(?:-[a-z0-9]+)*$/ :
+      dissertation ? /^dissertation-[a-z0-9]+(?:-[a-z0-9]+)*$/ : /^resource-book-202[1-7]$/;
     localBooks.forEach(function (item) {
       if (!item || !idPattern.test(item.id) ||
-          typeof item.title !== 'string' || !['eng', 'por'].includes(item.language)) {
+          typeof item.title !== 'string' || !['eng', 'por', 'spa'].includes(item.language)) {
         throw new Error('Entrada inválida no catálogo local.');
       }
     });
+    if (youtube) {
+      youtubeVideos = localBooks;
+      localBooks = [];
+    }
     if (!prophecy) catalogue = catalogue.concat(localBooks);
-    if (magazine && !catalogue.length) {
+    if (localOnly && !catalogue.length && !youtubeVideos.length) {
       status.className = 'alert alert-info';
-      status.textContent = 'Ainda não há revistas importadas. Descarregue os PDFs para uma pasta e execute: ' +
-        'python import_magazine_pdfs.py <pasta> --magazine "Elders\' Digest" --language eng';
+      status.textContent = magazine
+        ? 'Ainda não há revistas importadas. Descarregue os PDFs para uma pasta e execute: python import_magazine_pdfs.py <pasta> --magazine "Elders\' Digest" --language eng'
+        : youtube
+          ? 'Ainda não há vídeos importados. Execute: python import_youtube_channel.py --channels data\\youtube\\channels.txt'
+          : 'Ainda não há dissertações importadas.';
       return;
     }
-    catalogue.forEach(function (item) { option(book, item.id, item.title); });
+    if (youtube) {
+      var counts = Object.create(null);
+      youtubeVideos.forEach(function (item) { counts[item.channel] = (counts[item.channel] || 0) + 1; });
+      var channels = Object.keys(counts).sort(function (a, b) { return a.localeCompare(b, 'pt'); });
+      channels.forEach(function (name) { option(youtubeChannel, name, name + ' (' + counts[name] + ' vídeos)'); });
+      var wanted = youtubeVideos.find(function (item) { return item.id === params.get('studyBook'); });
+      youtubeChannel.value = wanted ? wanted.channel : (params.get('channel') && counts[params.get('channel')] ? params.get('channel') : channels[0]);
+      catalogue = youtubeVideos.filter(function (item) { return item.channel === youtubeChannel.value; });
+      youtubeChannel.addEventListener('change', function () {
+        catalogue = youtubeVideos.filter(function (item) { return item.channel === youtubeChannel.value; });
+        populateBookCatalogue(catalogue);
+        loadBook();
+      });
+    }
+    function jtlSortKey(id) {
+      if (id === 'lib-en-jtlin') return 0;
+      var m = /^lib-en-jtl(\d+)$/.exec(id);
+      return m ? Number(m[1]) : 999;
+    }
+
+    function classifyBookGroup(item) {
+      var id = item.id;
+      if (dissertation) {
+        var t = item.title || '';
+        if (/old testament|pentateuch|genesis|exodus|leviticus|numbers|deuteronomy|joshua|judges|samuel|kings|chronicles|isaiah|jeremiah|ezekiel|daniel|psalm|proverbs|job|hebrew|torah|dead sea|ancient near/i.test(t)) {
+          return 'Antigo Testamento e Línguas Bíblicas';
+        }
+        if (/new testament|gospel|matthew|mark|luke|john|acts|romans|corinthians|galatians|ephesians|philippians|colossians|thessalonians|timothy|hebrews|peter|revelation|apocalypse|paul|greek|jesus/i.test(t)) {
+          return 'Novo Testamento e Estudos Paulinos / Apocalípticos';
+        }
+        if (/ellen.*white|adventist|sabbath|sanctuary|eschatolog|reformation|church history|historical/i.test(t)) {
+          return 'Teologia Adventista, Santuário, Sábado e História';
+        }
+        if (/mission|ministry|pastoral|preaching|homiletic|leadership|family|youth|discipleship|evangelism|counseling/i.test(t)) {
+          return 'Ministério, Missão, Liderança e Família';
+        }
+        return 'Teologia Sistemática, Ética e Hermenêutica';
+      }
+      if (youtube) {
+        var vy = /^(\d{4})/.exec(item.date || '');
+        return vy ? vy[1] : 'Sem data';
+      }
+      if (magazine) {
+        var ym = /\b(19\d\d|20\d\d)\b/.exec(item.title);
+        var year = ym ? Number(ym[1]) : 0;
+        var mag = item.magazine || 'Revistas';
+        if (mag === 'Adventist Review') {
+          return year >= 2024 ? 'Adventist Review (2024–2026)' : 'Adventist Review (2019–2023)';
+        }
+        if (year >= 2020) return mag + ' (2020–2025)';
+        if (year >= 2010) return mag + ' (2010–2019)';
+        if (year >= 2000) return mag + ' (2000–2009)';
+        return mag + ' (1994–1999)';
+      }
+      if (prophecy) {
+        if (/^egw-en-\d*mr|^egw-en-mr/.test(id)) return 'Inglês — Manuscript Releases (MR)';
+        if (/^egw-sda-bible-commentary|^egw-en-\d*a?bc$/.test(id)) return 'Inglês — Comentário Bíblico (SDA BC EGW)';
+        if (/^egw-en-(?:t\d+|ph\d+|spt)/.test(id)) return 'Inglês — Testimonies, Pamphlets & Special Testimonies';
+        if (/^egw-(?:the-spirit-of-prophecy|spiritual-gifts|from-|the-great-controversy-1888)|^egw-en-(?:1911gc|1888)/.test(id)) {
+          return 'Inglês — Série Conflito, Spirit of Prophecy & Spiritual Gifts';
+        }
+        if (/^egw-en-(?:yi|aucr|becho|advocate|augleaner|bulletin|canvasser|caterer|centraladvance|collegerecord|echoes|educationalmessenger|gazette|gleaner|messenger|minnworker|missworker|nebrep|nirec|npugleaner|nureaper|outlook|sfecho|stj|visitor|wimessenger|wmherald)/.test(id)) {
+          return 'Inglês — Periódicos e Artigos';
+        }
+        if (/^egw-en-|^egw-a-call-|^egw-a-sketch-|^egw-a-solemn-|^egw-an-appeal-|^egw-christian-|^egw-colporteur-|^egw-confrontation$|^egw-counsels-|^egw-darkness-|^egw-gospel-workers|^egw-healthful-|^egw-heaven$|^egw-help-|^egw-historical-|^egw-life-sketches|^egw-manual-|^egw-ministry-|^egw-pastoral-|^egw-peters-|^egw-prayer$|^egw-sketches-|^egw-special-|^egw-supplement-|^egw-testimonies-|^egw-testimony-|^egw-the-|^egw-desire-of-ages$/.test(id)) {
+          return 'Inglês — Outras Obras de Ellen G. White';
+        }
+        if (/^egw-(?:patriarcas|profetas|o-desejado|atos|grande-conflito|caminho-a-cristo|o-maior-discurso|parabolas|historia-da-redencao|eventos-finais|primeiros-escritos)/.test(id)) {
+          return 'Português — Série Conflito dos Séculos e Principais';
+        }
+        if (/^egw-(?:testemunhos|mensagens-escolhidas|mente-carater)/.test(id)) {
+          return 'Português — Testemunhos e Mensagens';
+        }
+        if (/^egw-(?:cristo-triunfante|e-recebereis|este-dia|exaltai|filhos-e-filhas|foi-por-voce|jesus-meu-modelo|maranata|minha-consagracao|nossa-alta|o-cuidado|olhando-para|para-conhece|refletindo|vidas-que-falam|a-fe-pela-qual|a-maravilhosa|nos-lugares)/.test(id)) {
+          return 'Português — Devocionais';
+        }
+        return 'Português — Família, Saúde, Educação e Serviço';
+      }
+      if (/^fm-planbook-|^resource-book-|divorce|marriage|love-and-respect|created-for-connection|smart-love/.test(id)) {
+        return 'Família, Casamento e Ministérios da Família';
+      }
+      if (/^lib-en-jtl/.test(id)) return 'Série My Journey to Life (29 lições)';
+      if (/^lib-en-.*-sg$/.test(id)) return 'Guias de Estudo (EGW Estate)';
+      if (/^lib-en-(?:\d+bio|fbom|hop|how|hrsc|ltjmb|bhotv|log|ceesdah|atjejw|ijhk|hpegww|rwoi|egw|wdegwb|wbegw|pborwew|swhite|erow)/.test(id)) {
+        return 'Biografias e História da Igreja';
+      }
+      if (/^lib-en-/.test(id)) return 'Outros Autores e Documentos';
+      return 'Estudo Bíblico, Teologia e Vida Cristã';
+    }
+
+    function populateBookCatalogue(items) {
+      book.replaceChildren();
+      var groupOrder = [];
+      var groups = Object.create(null);
+      items.forEach(function (item) {
+        var label = classifyBookGroup(item);
+        if (!groups[label]) {
+          groups[label] = [];
+          groupOrder.push(label);
+        }
+        groups[label].push(item);
+      });
+      if (prophecy) {
+        var preferred = [
+          'Português — Série Conflito dos Séculos e Principais',
+          'Português — Testemunhos e Mensagens',
+          'Português — Devocionais',
+          'Português — Família, Saúde, Educação e Serviço',
+          'Inglês — Série Conflito, Spirit of Prophecy & Spiritual Gifts',
+          'Inglês — Comentário Bíblico (SDA BC EGW)',
+          'Inglês — Manuscript Releases (MR)',
+          'Inglês — Testimonies, Pamphlets & Special Testimonies',
+          'Inglês — Periódicos e Artigos',
+          'Inglês — Outras Obras de Ellen G. White'
+        ];
+        groupOrder.sort(function (a, b) {
+          var ia = preferred.indexOf(a);
+          var ib = preferred.indexOf(b);
+          return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+        });
+      } else if (youtube) {
+        groupOrder.sort(function (a, b) { return b.localeCompare(a); });
+      } else if (!magazine) {
+        var genPreferred = [
+          'Estudo Bíblico, Teologia e Vida Cristã',
+          'Família, Casamento e Ministérios da Família',
+          'Série My Journey to Life (29 lições)',
+          'Guias de Estudo (EGW Estate)',
+          'Biografias e História da Igreja',
+          'Outros Autores e Documentos'
+        ];
+        groupOrder.sort(function (a, b) {
+          var ia = genPreferred.indexOf(a);
+          var ib = genPreferred.indexOf(b);
+          return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+        });
+      }
+      groupOrder.forEach(function (label) {
+        var list = groups[label];
+        if (label === 'Série My Journey to Life (29 lições)') {
+          list.sort(function (a, b) { return jtlSortKey(a.id) - jtlSortKey(b.id); });
+        } else if (youtube) {
+          list.sort(function (a, b) { return (b.date || '').localeCompare(a.date || ''); });
+        } else if (magazine) {
+          list.sort(function (a, b) { return b.title.localeCompare(a.title, 'en'); });
+        } else {
+          list.sort(function (a, b) { return a.title.localeCompare(b.title, 'pt'); });
+        }
+        var optgroup = document.createElement('optgroup');
+        optgroup.label = label + ' (' + list.length + ')';
+        list.forEach(function (item) { option(optgroup, item.id, item.title); });
+        book.appendChild(optgroup);
+      });
+    }
+
+    populateBookCatalogue(catalogue);
     if (catalogue.some(function (item) { return item.id === params.get('studyBook'); })) {
       book.value = params.get('studyBook');
     }

@@ -16,6 +16,8 @@ COMMENTARY_DIR = Path.home() / "Downloads" / "SdaBibleCommentary1980"
 STUDY_BOOK_DIR = Path(__file__).resolve().parent / "data" / "study-books"
 RESOURCE_BOOK_CATALOG = STUDY_BOOK_DIR / "resource-books.json"
 MAGAZINE_CATALOG = STUDY_BOOK_DIR / "magazines.json"
+YOUTUBE_CATALOG = STUDY_BOOK_DIR / "youtube.json"
+DISSERTATION_CATALOG = STUDY_BOOK_DIR / "dissertations.json"
 COMMENTARY_FILES = {
     "intro": "SdaBc-1 (00) Introduction.pdf",
     "genesis": "SdaBc-1 (01) Genesis.pdf",
@@ -379,6 +381,12 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         if request.path == "/magazines":
             self.serve_magazines()
             return
+        if request.path == "/dissertations":
+            self.serve_dissertations()
+            return
+        if request.path == "/youtube":
+            self.serve_youtube()
+            return
         if request.path in ("/commentary-index", "/commentary-pdf", "/commentary-verse", "/commentary-page"):
             self.serve_commentary(request)
             return
@@ -472,7 +480,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                             not re.fullmatch(r"magazine-[a-z0-9]+(?:-[a-z0-9]+)*", issue_id) or
                             issue_id in seen or not isinstance(item.get("title"), str) or
                             not isinstance(item.get("magazine"), str) or
-                            item.get("language") not in ("eng", "por") or
+                            item.get("language") not in ("eng", "por", "spa") or
                             not (STUDY_BOOK_DIR / (issue_id + ".json")).is_file()):
                         raise ValueError("Invalid or missing magazine data")
                     seen.add(issue_id)
@@ -488,6 +496,76 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 return
 
         payload = json.dumps(issues, ensure_ascii=False).encode("utf-8")
+        self.send_response(200)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(payload)))
+        self.end_headers()
+        self.wfile.write(payload)
+
+    def serve_youtube(self):
+        """Catalogue of imported video transcripts (import_youtube_channel.py)."""
+        videos = []
+        if YOUTUBE_CATALOG.is_file():
+            try:
+                with YOUTUBE_CATALOG.open(encoding="utf-8") as source:
+                    catalog = json.load(source)
+                if not isinstance(catalog, dict) or catalog.get("version") != 1 or not isinstance(catalog.get("videos"), list):
+                    raise ValueError("Invalid YouTube catalog")
+                seen = set()
+                for item in catalog["videos"]:
+                    if (not isinstance(item, dict) or not isinstance(item.get("id"), str) or
+                            not re.fullmatch(r"youtube-[a-z0-9]+(?:-[a-z0-9]+)*", item["id"]) or
+                            item["id"] in seen or not isinstance(item.get("title"), str) or
+                            not isinstance(item.get("channel"), str) or
+                            not re.fullmatch(r"[A-Za-z0-9_-]{11}", str(item.get("videoId"))) or
+                            item.get("language") not in ("eng", "por", "spa")):
+                        raise ValueError("Invalid YouTube catalog entry")
+                    seen.add(item["id"])
+                    videos.append({key: item.get(key) for key in
+                                   ("id", "title", "channel", "language", "videoId", "date", "duration")})
+            except (OSError, json.JSONDecodeError, ValueError) as error:
+                self.log_error("Could not read YouTube catalog: %s", error)
+                self.send_error(500, "Could not read YouTube catalog")
+                return
+
+        payload = json.dumps(videos, ensure_ascii=False).encode("utf-8")
+        self.send_response(200)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(payload)))
+        self.end_headers()
+        self.wfile.write(payload)
+
+    def serve_dissertations(self):
+        dissertations = []
+        if DISSERTATION_CATALOG.is_file():
+            try:
+                with DISSERTATION_CATALOG.open(encoding="utf-8") as source:
+                    catalog = json.load(source)
+                if not isinstance(catalog, dict) or catalog.get("version") != 1 or not isinstance(catalog.get("dissertations"), list):
+                    raise ValueError("Invalid dissertation catalog")
+                seen = set()
+                for item in catalog["dissertations"]:
+                    if not isinstance(item, dict):
+                        raise ValueError("Invalid dissertation catalog entry")
+                    dis_id = item.get("id")
+                    if (not isinstance(dis_id, str) or
+                            not re.fullmatch(r"dissertation-[a-z0-9]+(?:-[a-z0-9]+)*", dis_id) or
+                            dis_id in seen or not isinstance(item.get("title"), str) or
+                            item.get("language") not in ("eng", "por") or
+                            not (STUDY_BOOK_DIR / (dis_id + ".json")).is_file()):
+                        raise ValueError("Invalid or missing dissertation data")
+                    seen.add(dis_id)
+                    dissertations.append({
+                        "id": dis_id,
+                        "title": item["title"],
+                        "language": item["language"],
+                    })
+            except (OSError, json.JSONDecodeError, ValueError) as error:
+                self.log_error("Could not read dissertation catalog: %s", error)
+                self.send_error(500, "Could not read dissertation catalog")
+                return
+
+        payload = json.dumps(dissertations, ensure_ascii=False).encode("utf-8")
         self.send_response(200)
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Content-Length", str(len(payload)))

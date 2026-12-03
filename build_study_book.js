@@ -8,33 +8,41 @@ global.document = { addEventListener: function () {} };
 require('./data/bible_pt.js');
 require('./refs.js');
 
-const portugueseNames = window.BibleRefs.portugueseNames;
+const LANGUAGES = ['eng', 'por', 'spa'];
 
 function stripAccents(text) {
   return text.replace(/[À-ÿ]/g, function (character) {
     return character.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   });
 }
-const portuguesePattern = new RegExp(
-  '(?:^|[^a-z0-9])(' + Object.keys(portugueseNames)
-    .sort(function (a, b) { return b.length - a.length; })
-    .map(function (name) { return name.replace(/^([1-3]) /, '$1\\s*').replace(/ /g, '\\s+'); })
-    .join('|') + ')\\.?\\s+(\\d{1,3})[.:](\\d{1,3})(?:\\s*[-–]\\s*(?:(\\d{1,3})[.:])?(\\d{1,3}))?',
-  'gi'
-);
+function namePattern(names) {
+  return new RegExp(
+    '(?:^|[^a-z0-9])(' + Object.keys(names)
+      .sort(function (a, b) { return b.length - a.length; })
+      .map(function (name) { return name.replace(/^([1-3]) /, '$1\\s*').replace(/ /g, '\\s+'); })
+      .join('|') + ')\\.?\\s+(\\d{1,3})[.:](\\d{1,3})(?:\\s*[-–]\\s*(?:(\\d{1,3})[.:])?(\\d{1,3}))?',
+    'gi'
+  );
+}
+// Book names written out (Portuguese, Spanish): accents ignored, '.' or ':' between chapter and verse.
+const namedBooks = {
+  por: { pattern: namePattern(window.BibleRefs.portugueseNames), index: window.BibleRefs.portugueseBookIndex },
+  spa: { pattern: namePattern(window.BibleRefs.spanishNames), index: window.BibleRefs.spanishBookIndex },
+};
 
 function findReferences(text, language) {
   const found = new Set();
-  const isPortuguese = language === 'por';
+  const named = namedBooks[language];
+  const isPortuguese = !!named;
   const original = isPortuguese ? text.normalize('NFC') : text;
   const source = isPortuguese ? stripAccents(original) : original;
-  const pattern = isPortuguese ? portuguesePattern :
+  const pattern = isPortuguese ? named.pattern :
     /\b((?:[1-3]\s*)?[A-Z][a-z]{1,13})\.?\s+(\d{1,3}):(\d{1,3})(?:\s*[-–]\s*(?:(\d{1,3}):)?(\d{1,3}))?/g;
   for (const match of source.matchAll(pattern)) {
     let book;
     if (isPortuguese) {
       const start = match.index + match[0].indexOf(match[1]);
-      book = window.BibleRefs.portugueseBookIndex(original.slice(start, start + match[1].length));
+      book = named.index(original.slice(start, start + match[1].length));
     } else {
       const link = window.BibleRefs.linkify(match[1] + ' ' + match[2] + ':' + match[3]);
       const ref = /data-ref="(\d+)\.\d+\.\d+\.\d+"/.exec(link);
@@ -81,7 +89,7 @@ function findReferences(text, language) {
 }
 
 function buildOcrBook(id, title, source) {
-  if (!source || !['eng', 'por'].includes(source.language) || !Array.isArray(source.pages) ||
+  if (!source || !LANGUAGES.includes(source.language) || !Array.isArray(source.pages) ||
       !source.pages.length || !source.pages.every(function (page) {
         return Array.isArray(page) && page.every(function (line) { return typeof line === 'string' && line.trim(); });
       }) || !source.pages.some(function (page) { return page.length; })) {
@@ -107,7 +115,7 @@ function buildOcrBook(id, title, source) {
 }
 
 function buildPdfBook(id, title, source) {
-  if (!source || !['eng', 'por'].includes(source.language) || !Array.isArray(source.pages) ||
+  if (!source || !LANGUAGES.includes(source.language) || !Array.isArray(source.pages) ||
       !source.pages.length || !source.pages.every(function (page) {
         return Array.isArray(page) && page.every(function (line) { return typeof line === 'string' && line.trim(); });
       }) || !source.pages.some(function (page) { return page.length; }) || !Array.isArray(source.bookmarks)) {
@@ -144,6 +152,40 @@ function buildPdfBook(id, title, source) {
     });
   });
   return { version: 1, id, title, language: source.language, pdf: { emptyPages }, lines, sections, references };
+}
+
+// A video transcript: one line per paragraph, each with the second it starts at,
+// so the reader can link the line back to that moment in the video.
+function buildTranscriptBook(id, title, source) {
+  if (!source || !LANGUAGES.includes(source.language) || typeof source.videoId !== 'string' ||
+      !/^[A-Za-z0-9_-]{11}$/.test(source.videoId) || !Array.isArray(source.paragraphs) ||
+      !source.paragraphs.length || !source.paragraphs.every(function (item) {
+        return item && Number.isInteger(item.start) && item.start >= 0 &&
+          typeof item.text === 'string' && item.text.trim();
+      })) {
+    throw new Error('Invalid transcript data.');
+  }
+  const sectionSeconds = Number.isInteger(source.sectionSeconds) && source.sectionSeconds > 0 ? source.sectionSeconds : 300;
+  function clock(seconds) {
+    const h = Math.floor(seconds / 3600), m = Math.floor(seconds / 60) % 60, s = seconds % 60;
+    return (h ? h + ':' + String(m).padStart(2, '0') : String(m)) + ':' + String(s).padStart(2, '0');
+  }
+  const lines = [], starts = [], sections = [], references = {};
+  let nextSection = 0;
+  source.paragraphs.forEach(function (item) {
+    if (item.start >= nextSection || !sections.length) {
+      sections.push({ title: clock(sections.length ? Math.floor(item.start / sectionSeconds) * sectionSeconds : 0), start: lines.length });
+      nextSection = (Math.floor(item.start / sectionSeconds) + 1) * sectionSeconds;
+    }
+    const lineNumber = lines.length;
+    lines.push(item.text.trim());
+    starts.push(item.start);
+    findReferences(item.text, source.language).forEach(function (ref) {
+      if (!references[ref]) references[ref] = [];
+      references[ref].push(lineNumber);
+    });
+  });
+  return { version: 1, id, title, language: source.language, youtube: { videoId: source.videoId, starts }, lines, sections, references };
 }
 
 function buildBook(id, title, source) {
@@ -207,10 +249,11 @@ if (require.main === module) {
   const args = process.argv.slice(2);
   const ocr = args[0] === '--ocr';
   const pdf = args[0] === '--pdf';
-  if (ocr || pdf) args.shift();
+  const transcript = args[0] === '--transcript';
+  if (ocr || pdf || transcript) args.shift();
   const [id, input, title] = args;
   if (!id || !/^[a-z0-9-]+$/.test(id) || !input || !title) {
-    console.error('Usage: node build_study_book.js [--ocr|--pdf] <id> <source> <title>');
+    console.error('Usage: node build_study_book.js [--ocr|--pdf|--transcript] <id> <source> <title>');
     process.exit(1);
   }
   const output = path.join(__dirname, 'data', 'study-books', id + '.json');
@@ -220,11 +263,12 @@ if (require.main === module) {
   }
   const source = fs.readFileSync(input, 'utf8');
   const data = ocr ? buildOcrBook(id, title, JSON.parse(source)) :
-    pdf ? buildPdfBook(id, title, JSON.parse(source)) : buildBook(id, title, source);
+    pdf ? buildPdfBook(id, title, JSON.parse(source)) :
+      transcript ? buildTranscriptBook(id, title, JSON.parse(source)) : buildBook(id, title, source);
   fs.mkdirSync(path.dirname(output), { recursive: true });
   fs.writeFileSync(output, JSON.stringify(data), { encoding: 'utf8', flag: 'wx' });
   const restored = JSON.parse(fs.readFileSync(output, 'utf8'));
-  if (ocr || pdf ? JSON.stringify(restored) !== JSON.stringify(data) :
+  if (ocr || pdf || transcript ? JSON.stringify(restored) !== JSON.stringify(data) :
     restored.lines.join('\n') !== source.replace(/\r\n?/g, '\n')) {
     throw new Error('Source text verification failed.');
   }
@@ -232,4 +276,4 @@ if (require.main === module) {
     ' sections and ' + Object.keys(data.references).length + ' referenced verses.');
 }
 
-module.exports = { findReferences, buildBook, buildOcrBook, buildPdfBook };
+module.exports = { findReferences, buildBook, buildOcrBook, buildPdfBook, buildTranscriptBook };

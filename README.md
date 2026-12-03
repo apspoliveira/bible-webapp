@@ -344,9 +344,63 @@ python import_magazine_pdfs.py "C:\Users\utilizador\Downloads\EldersDigest2025" 
 ```
 
 Os artigos vêm dos marcadores do PDF; se não houver, são detetados pelo texto
-em letra maior de cada página. Voltar a executar só importa PDFs novos. Os JSON
+em letra maior de cada página.
+
+Revistas académicas que publicam um PDF por artigo — o
+[JATS](https://digitalcommons.andrews.edu/jats/) e a
+[DavarLogos](https://publicaciones.uap.edu.ar/index.php/davarlogos) — são
+descarregadas e juntadas num PDF por número (um marcador por artigo) com
+`download_journal_pdfs.py`. No JATS, a lista de números e a ordem dos artigos
+vêm do Digital Commons (que recusa descargas automáticas dos PDFs) e os PDFs
+vêm do arquivo da própria sociedade em atsjats.org, associados pelo título. Na
+DavarLogos, os artigos são separados pelo idioma do texto (`spa`, `eng`,
+`por`), uma pasta por idioma:
+
+```
+python download_journal_pdfs.py jats
+python import_magazine_pdfs.py data\magazines\jats --magazine JATS --language eng --source https://digitalcommons.andrews.edu/jats/
+python download_journal_pdfs.py davarlogos
+python import_magazine_pdfs.py data\magazines\davarlogos\spa --magazine DavarLogos --language spa --source https://publicaciones.uap.edu.ar/index.php/davarlogos
+python import_magazine_pdfs.py data\magazines\davarlogos\eng --magazine DavarLogos --language eng --source https://publicaciones.uap.edu.ar/index.php/davarlogos
+```
+
+A coleção «YouTube» (`study-library.html?collection=youtube`) mostra as
+transcrições de vídeos: escolhe-se o canal e depois o vídeo; cada parágrafo
+tem um botão «▶ m:ss» que abre o vídeo nesse momento, e as referências
+bíblicas ditas no vídeo ficam indexadas para a pesquisa por passagem. As
+transcrições são as legendas do próprio canal ou, na falta delas, as legendas
+automáticas do YouTube no idioma original do vídeo (português, inglês ou
+espanhol; vídeos noutras línguas ou sem legendas são ignorados). Requer o
+`yt-dlp` (`python -m pip install yt-dlp`). A lista de canais está em
+`data/youtube/channels.txt` (uma linha «Nome - URL» por canal):
+
+```
+python import_youtube_channel.py --channels data\youtube\channels.txt --wait-on-limit 30
+python import_youtube_channel.py https://www.youtube.com/@3abnaustraliaradio885 --limit 50
+```
+
+O YouTube limita o número de pedidos (erro 429). Sem `--wait-on-limit` o
+comando termina e basta voltar a executá-lo mais tarde; com essa opção espera
+os minutos indicados e continua. Cada execução retoma onde parou: vídeos já
+importados não são repetidos e vídeos sem transcrição ficam registados em
+`data/youtube/<canal>/no-transcript.json` (`--retry-skipped` tenta-os de
+novo). Com centenas de canais, a importação completa demora dias. O registo
+da execução em segundo plano fica em `data/youtube/import.log`.
+
+Nos números em espanhol (`spa`), as referências bíblicas com nomes espanhóis
+(«Gén 1:1», «1 Rey 3:4», «Apoc 14:6») ficam ligadas e a leitura em voz alta
+usa `es-ES`; a tradução local só existe para inglês, por isso não aparece. Voltar a executar só importa PDFs novos. Os JSON
 e o catálogo `data/study-books/magazines.json` ficam fora do Git; o servidor
 local disponibiliza o catálogo em `/magazines`.
+
+Tradução automática inglês→português, por ordem de preferência: na app
+Android, o Google ML Kit traduz no próprio telemóvel (gratuito, sem limite e
+offline; o modelo de português, ~30 MB, é descarregado uma vez); no
+computador, o Argos Translate através do servidor local; em navegadores que o
+tenham, o tradutor integrado do navegador; por fim, o serviço online
+MyMemory, que tem uma quota diária gratuita (quando acaba, a app avisa e só
+volta a tentar no dia seguinte). As traduções feitas ficam guardadas no
+aparelho e não são pedidas de novo.
 
 Na leitura de um livro em inglês, «Traduzir o livro completo para português»
 envia o texto inteiro numa única operação ao Argos Translate local e só mostra

@@ -91,15 +91,94 @@ def detect_article_bookmarks(document):
     return [item for item in found if repeats[item["title"].casefold()] <= MAX_REPEATS]
 
 
-def extract_issue(path, language):
+COMMON_WORDS = {
+    "eng": {"the", "of", "and", "to", "in", "is", "that", "a", "for", "with", "as", "this", "be", "by", "on", "not"},
+    "por": {"o", "a", "os", "as", "de", "do", "da", "que", "e", "em", "um", "uma", "para", "com", "não", "se"},
+    "spa": {"el", "la", "los", "las", "de", "del", "que", "y", "en", "un", "una", "para", "con", "no", "se", "por"},
+}
+OCR_MIN_WORDS = 40
+OCR_MIN_COMMON_SHARE = 0.12
+
+
+def text_score(paragraphs, language):
+    """(common words, words): how much of a page reads as real text."""
+    words = re.findall(r"[^\W\d_]+", " ".join(paragraphs).casefold())
+    return sum(word in COMMON_WORDS[language] for word in words), len(words)
+
+
+def needs_ocr(paragraphs, language):
+    """Scans often carry no text, or a garbled text layer ('iiiiEiiii siisE')."""
+    common, words = text_score(paragraphs, language)
+    return words < OCR_MIN_WORDS or common < words * OCR_MIN_COMMON_SHARE
+
+
+def find_tesseract(language):
+    """The Tesseract executable, if it is installed with this language's model."""
+    candidates = [shutil.which("tesseract"), r"C:\Program Files\Tesseract-OCR\tesseract.exe"]
+    for executable in filter(None, candidates):
+        if not Path(executable).is_file():
+            continue
+        try:
+            result = subprocess.run([executable, "--list-langs"], capture_output=True, text=True, check=True)
+        except (OSError, subprocess.CalledProcessError):
+            continue
+        if language in result.stdout.split():
+            return executable
+    return None
+
+
+def ocr_poor_pages(path, extracted, language, tesseract):
+    """Replace the text of pages without a usable text layer with Tesseract's reading."""
+    from concurrent.futures import ThreadPoolExecutor
+    import pymupdf
+    from ocr_study_book import recognize_png
+
+    pages = extracted["pages"]
+    candidates = [index for index, paragraphs in enumerate(pages) if needs_ocr(paragraphs, language)]
+    if not candidates:
+        return 0
+    print(f"{path.name}: OCR de {len(candidates)} de {len(pages)} páginas…", flush=True)
+    with pymupdf.open(path) as document:
+        images = {index: document[index].get_pixmap(matrix=pymupdf.Matrix(2, 2), alpha=False).tobytes("png")
+                  for index in candidates}
+    with ThreadPoolExecutor(max_workers=max(1, (os.cpu_count() or 2) - 1)) as pool:
+        readings = dict(zip(candidates, pool.map(
+            lambda index: recognize_png(images[index], language, None, tesseract), candidates)))
+    replaced = 0
+    for index, paragraphs in readings.items():
+        if text_score(paragraphs, language) > text_score(pages[index], language):
+            pages[index] = paragraphs
+            replaced += 1
+    return replaced
+
+
+def extract_issue(path, language, tesseract=None):
     import pymupdf
     from extract_study_pdf import extract_pdf
 
-    extracted = extract_pdf(path, language)
+    extracted = extract_pdf_or_blank(path, language) if tesseract else extract_pdf(path, language)
+    if tesseract:
+        ocr_poor_pages(path, extracted, language, tesseract)
+        if not any(extracted["pages"]):
+            raise ValueError(f"No text in {path}, even with OCR")
     if not extracted["bookmarks"]:
         with pymupdf.open(path) as document:
             extracted["bookmarks"] = detect_article_bookmarks(document)
     return extracted
+
+
+def extract_pdf_or_blank(path, language):
+    """extract_pdf, but a PDF of scans without any text layer is not an error (OCR follows)."""
+    import pymupdf
+    from extract_study_pdf import extract_pdf
+
+    try:
+        return extract_pdf(path, language)
+    except ValueError:
+        with pymupdf.open(path) as document:
+            bookmarks = [{"page": page, "title": title} for level, title, page in document.get_toc()
+                         if level <= 2 and 1 <= page <= document.page_count and title.strip()]
+            return {"language": language, "pages": [[] for _ in document], "bookmarks": bookmarks}
 
 
 def read_manifest():
@@ -114,7 +193,7 @@ def read_manifest():
         if (not isinstance(issue, dict) or not isinstance(issue.get("id"), str) or
                 not ID_PATTERN.fullmatch(issue["id"]) or issue["id"] in seen or
                 not isinstance(issue.get("title"), str) or not isinstance(issue.get("magazine"), str) or
-                issue.get("language") not in ("eng", "por")):
+                issue.get("language") not in ("eng", "por", "spa")):
             raise ValueError(f"Catálogo de revistas inválido: {MANIFEST_PATH}")
         seen.add(issue["id"])
     return manifest["issues"]
@@ -128,7 +207,7 @@ def write_manifest(issues):
     os.replace(temporary, MANIFEST_PATH)
 
 
-def import_issues(pdf_paths, magazine, language, source_url=None):
+def import_issues(pdf_paths, magazine, language, source_url=None, tesseract=None):
     node = shutil.which("node")
     if not node:
         raise RuntimeError("Node.js não está disponível no PATH.")
@@ -149,7 +228,7 @@ def import_issues(pdf_paths, magazine, language, source_url=None):
         if output_path.exists():
             raise FileExistsError(f"{output_path.name} já existe; não será substituído.")
         title = f"{magazine} — {issue_label(pdf_path)}"
-        extracted = extract_issue(pdf_path, language)
+        extracted = extract_issue(pdf_path, language, tesseract)
         with tempfile.TemporaryDirectory(prefix="magazine-") as temporary_dir:
             source_path = Path(temporary_dir) / "extracted.json"
             source_path.write_text(json.dumps(extracted, ensure_ascii=False), encoding="utf-8")
@@ -178,8 +257,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("pdf_directory", type=Path, help="pasta com os PDFs da revista (um PDF por número)")
     parser.add_argument("--magazine", default="Elders' Digest", help="nome da revista (predefinição: Elders' Digest)")
-    parser.add_argument("--language", choices=["eng", "por"], default="eng", help="idioma dos PDFs")
+    parser.add_argument("--language", choices=["eng", "por", "spa"], default="eng", help="idioma dos PDFs")
     parser.add_argument("--source", help="URL de onde os PDFs foram descarregados (guardado no catálogo)")
+    parser.add_argument("--ocr", choices=["auto", "off"], default="auto",
+                        help="ler com o Tesseract as páginas digitalizadas sem texto utilizável (predefinição: auto)")
     args = parser.parse_args()
     if not args.pdf_directory.is_dir():
         parser.error(f"Pasta de PDFs não encontrada: {args.pdf_directory}")
@@ -187,7 +268,10 @@ def main():
     if not pdfs:
         parser.error(f"Não há PDFs em {args.pdf_directory}")
     try:
-        imported = import_issues(pdfs, args.magazine.strip(), args.language, args.source)
+        tesseract = find_tesseract(args.language) if args.ocr == "auto" else None
+        if args.ocr == "auto" and not tesseract:
+            print(f"Aviso: Tesseract com o idioma {args.language} não encontrado; páginas digitalizadas ficam sem texto.")
+        imported = import_issues(pdfs, args.magazine.strip(), args.language, args.source, tesseract)
     except (OSError, RuntimeError, ValueError, subprocess.CalledProcessError) as error:
         parser.error(str(error))
     for issue in imported:

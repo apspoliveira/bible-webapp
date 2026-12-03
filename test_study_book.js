@@ -36,6 +36,17 @@ test('indexes Portuguese names, accents and chapter-verse separators', function 
   ]);
 });
 
+test('indexes and links Spanish names and abbreviations', function () {
+  assert.deepEqual(findReferences('Véase Génesis 1:1; 1 Rey 3:4; Apoc. 14:6 y Juan 3.16-17; Hch 2:38', 'spa'), [
+    '0.1.1', '10.3.4', '65.14.6', '42.3.16', '42.3.17', '43.2.38',
+  ]);
+  assert.deepEqual(findReferences('Jn 1:1 y Job 1:1', 'spa'), ['42.1.1', '17.1.1']);
+  assert.deepEqual(findReferences('Juan 3.99', 'spa'), []);
+  const linked = window.BibleRefs.linkifySpanish('Mateo 5:3 <x>');
+  assert.match(linked, /data-ref="39\.5\.3\.3"/);
+  assert.match(linked, /&lt;x&gt;/);
+});
+
 test('links Portuguese names and abbreviations to the corresponding verses', function () {
   const linked = global.BibleRefs.linkifyPortuguese('Árvore alta; Jó 1:1; Jo 3:16 e At 2:38-39 <x>');
   assert.match(linked, /data-ref="17\.1\.1\.1"/);

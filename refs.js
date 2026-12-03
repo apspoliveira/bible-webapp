@@ -52,6 +52,33 @@ window.BibleRefs = (function () {
   PORTUGUESE_NAMES['ii tim'] = 54;
   PORTUGUESE_NAMES.mal = 38;
 
+  // Spanish names and the abbreviations of RVR/NVI-style references
+  // ("Gén 1:1", "1 Rey 3:4", "Apoc 14:6"), without accents, lower case.
+  var SPANISH_NAMES = {};
+  [
+    ['genesis', 'gen', 'gn'], ['exodo', 'ex', 'exo', 'exod'], ['levitico', 'lev', 'lv'], ['numeros', 'num', 'nm'],
+    ['deuteronomio', 'deut', 'dt'], ['josue', 'jos'], ['jueces', 'jue', 'jc'], ['rut', 'rt'],
+    ['1 samuel', '1 sam', '1 s'], ['2 samuel', '2 sam', '2 s'], ['1 reyes', '1 rey', '1 r'], ['2 reyes', '2 rey', '2 r'],
+    ['1 cronicas', '1 cron', '1 cr'], ['2 cronicas', '2 cron', '2 cr'], ['esdras', 'esd'], ['nehemias', 'neh'],
+    ['ester', 'est'], ['job'], ['salmos', 'salmo', 'sal', 'sl'], ['proverbios', 'prov', 'pr'],
+    ['eclesiastes', 'ecl', 'ec'], ['cantares', 'cantar de los cantares', 'cant', 'cnt'], ['isaias', 'isa', 'is'],
+    ['jeremias', 'jer'], ['lamentaciones', 'lam'], ['ezequiel', 'ezeq', 'ez'], ['daniel', 'dan', 'dn'],
+    ['oseas', 'os'], ['joel', 'jl'], ['amos', 'am'], ['abdias', 'abd'], ['jonas', 'jon'], ['miqueas', 'miq'],
+    ['nahum', 'nah'], ['habacuc', 'hab'], ['sofonias', 'sof'], ['hageo', 'hag'], ['zacarias', 'zac'],
+    ['malaquias', 'mal'], ['mateo', 'mat', 'mt'], ['marcos', 'mar', 'mc', 'mr'], ['lucas', 'luc', 'lc'],
+    ['juan', 'jn'], ['hechos', 'hech', 'hch'], ['romanos', 'rom', 'ro'], ['1 corintios', '1 cor', '1 co'],
+    ['2 corintios', '2 cor', '2 co'], ['galatas', 'gal', 'ga'], ['efesios', 'ef'], ['filipenses', 'fil', 'flp'],
+    ['colosenses', 'col'], ['1 tesalonicenses', '1 tes', '1 ts'], ['2 tesalonicenses', '2 tes', '2 ts'],
+    ['1 timoteo', '1 tim', '1 ti'], ['2 timoteo', '2 tim', '2 ti'], ['tito', 'tit'], ['filemon', 'flm'],
+    ['hebreos', 'heb'], ['santiago', 'sant', 'stg'], ['1 pedro', '1 ped', '1 p'], ['2 pedro', '2 ped', '2 p'],
+    ['1 juan', '1 jn'], ['2 juan', '2 jn'], ['3 juan', '3 jn'], ['judas', 'jud'], ['apocalipsis', 'apoc', 'ap']
+  ].forEach(function (names, i) { names.forEach(function (name) { SPANISH_NAMES[name] = i; }); });
+
+  function spanishBookIndex(name) {
+    return SPANISH_NAMES[name.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+      .replace(/^([1-3])\s*/, '$1 ').replace(/\s+/g, ' ')];
+  }
+
   function portugueseBookIndex(name) {
     if (name.toLowerCase() === 'jó') return 17;
     var normalized = name.replace(/[À-ÿ]/g, function (character) {
@@ -106,35 +133,41 @@ window.BibleRefs = (function () {
     return out + esc(text.slice(last));
   }
 
-  var PT_BOOKS = Object.keys(PORTUGUESE_NAMES)
-    .sort(function (a, b) { return b.length - a.length; })
-    .map(function (name) { return name.replace(/^([1-3]) /, '$1\\s*').replace(/ /g, '\\s+'); })
-    .join('|');
-  var PT_REF = new RegExp(
-    '(?:^|[^a-z0-9])(' + PT_BOOKS + ')\\.?\\s+(\\d{1,3})[.:](\\d{1,3})(?:\\s*[-–]\\s*(?:(\\d{1,3})[.:])?(\\d{1,3}))?',
-    'gi'
-  );
-  function linkifyPortuguese(text) {
-    var original = text.normalize('NFC');
-    var normalized = original.replace(/[À-ÿ]/g, function (character) {
-      return character.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-    });
-    var out = '', last = 0, m;
-    PT_REF.lastIndex = 0;
-    while ((m = PT_REF.exec(normalized))) {
-      var start = m.index + m[0].indexOf(m[1]);
-      var end = m.index + m[0].length;
-      var bi = portugueseBookIndex(original.slice(start, start + m[1].length));
-      var ch = +m[2], vs = +m[3], lastCh = m[4] ? +m[4] : ch, lastVs = m[5] ? +m[5] : vs;
-      if (bi === undefined || !verseCount(bi, ch) || vs < 1 || vs > verseCount(bi, ch) ||
-          lastCh < ch || !verseCount(bi, lastCh) || lastVs < 1 || lastVs > verseCount(bi, lastCh) ||
-          (lastCh === ch && lastVs < vs)) continue;
-      out += esc(original.slice(last, start));
-      out += link(bi, ch, vs, lastCh === ch ? lastVs : vs, original.slice(start, end));
-      last = end;
-    }
-    return out + esc(original.slice(last));
+  // Linker for book names written out in Portuguese or Spanish ("Gên 1.1",
+  // "1 Rey 3:4"): accents are ignored and '.' may separate chapter and verse.
+  function nameLinker(names, bookIndex) {
+    var PT_BOOKS = Object.keys(names)
+      .sort(function (a, b) { return b.length - a.length; })
+      .map(function (name) { return name.replace(/^([1-3]) /, '$1\\s*').replace(/ /g, '\\s+'); })
+      .join('|');
+    var PT_REF = new RegExp(
+      '(?:^|[^a-z0-9])(' + PT_BOOKS + ')\\.?\\s+(\\d{1,3})[.:](\\d{1,3})(?:\\s*[-–]\\s*(?:(\\d{1,3})[.:])?(\\d{1,3}))?',
+      'gi'
+    );
+    return function (text) {
+      var original = text.normalize('NFC');
+      var normalized = original.replace(/[À-ÿ]/g, function (character) {
+        return character.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      });
+      var out = '', last = 0, m;
+      PT_REF.lastIndex = 0;
+      while ((m = PT_REF.exec(normalized))) {
+        var start = m.index + m[0].indexOf(m[1]);
+        var end = m.index + m[0].length;
+        var bi = bookIndex(original.slice(start, start + m[1].length));
+        var ch = +m[2], vs = +m[3], lastCh = m[4] ? +m[4] : ch, lastVs = m[5] ? +m[5] : vs;
+        if (bi === undefined || !verseCount(bi, ch) || vs < 1 || vs > verseCount(bi, ch) ||
+            lastCh < ch || !verseCount(bi, lastCh) || lastVs < 1 || lastVs > verseCount(bi, lastCh) ||
+            (lastCh === ch && lastVs < vs)) continue;
+        out += esc(original.slice(last, start));
+        out += link(bi, ch, vs, lastCh === ch ? lastVs : vs, original.slice(start, end));
+        last = end;
+      }
+      return out + esc(original.slice(last));
+    };
   }
+  var linkifyPortuguese = nameLinker(PORTUGUESE_NAMES, portugueseBookIndex);
+  var linkifySpanish = nameLinker(SPANISH_NAMES, spanishBookIndex);
 
   // Text carrying exact links as [[book.chapter.vStart.vEnd|label]] markers
   // (Nave's Topical Bible, see build_topics.py): escape, then turn each
@@ -233,7 +266,8 @@ window.BibleRefs = (function () {
   });
 
   return {
-    linkify: linkify, linkifyPortuguese: linkifyPortuguese, renderMarked: renderMarked, link: link,
-    portugueseNames: PORTUGUESE_NAMES, portugueseBookIndex: portugueseBookIndex
+    linkify: linkify, linkifyPortuguese: linkifyPortuguese, linkifySpanish: linkifySpanish, renderMarked: renderMarked, link: link,
+    portugueseNames: PORTUGUESE_NAMES, portugueseBookIndex: portugueseBookIndex,
+    spanishNames: SPANISH_NAMES, spanishBookIndex: spanishBookIndex
   };
 })();

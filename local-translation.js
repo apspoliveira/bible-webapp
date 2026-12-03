@@ -2,6 +2,186 @@
   'use strict';
 
   var preferenceKey = 'bibleLocalTranslation.v1';
+  var cacheKey = 'bibleTranslationCache.v1';
+  var emailKey = 'bibleTranslationEmail.v1';
+  var quotaKey = 'bibleTranslationQuotaUntil.v1';
+  var CACHE_LIMIT = 1500;
+
+  // Translations already made stay on the device, so reading the same text
+  // again never spends the online service's daily allowance.
+  function readCache() {
+    try { return JSON.parse(localStorage.getItem(cacheKey) || '{}') || {}; } catch (e) { return {}; }
+  }
+  function cached(text) {
+    var entry = readCache()[text];
+    return entry ? entry.t : null;
+  }
+  function remember(text, translated) {
+    try {
+      var cache = readCache();
+      cache[text] = { t: translated, at: Date.now() };
+      var keys = Object.keys(cache);
+      if (keys.length > CACHE_LIMIT) {
+        keys.sort(function (a, b) { return cache[a].at - cache[b].at; })
+          .slice(0, keys.length - CACHE_LIMIT).forEach(function (key) { delete cache[key]; });
+      }
+      localStorage.setItem(cacheKey, JSON.stringify(cache));
+    } catch (e) { /* storage full: the translation is still shown */ }
+  }
+
+  function quotaExceeded() {
+    try { return Number(localStorage.getItem(quotaKey) || 0) > Date.now(); } catch (e) { return false; }
+  }
+  function translationEmail() {
+    try { return localStorage.getItem(emailKey) || ''; } catch (e) { return ''; }
+  }
+
+  function QuotaError() {
+    var error = new Error('Acabou a quota diária gratuita do serviço de tradução online (MyMemory). ' +
+      'As traduções já feitas ficam guardadas neste aparelho; as novas voltam a estar disponíveis amanhã' +
+      (translationEmail() ? '.' : ', ou já hoje com um limite maior se indicar um email abaixo.'));
+    error.name = 'QuotaError';
+    return error;
+  }
+
+  // Android app: Google ML Kit translates on the phone itself — free, offline
+  // and without a daily limit. The Portuguese model (~30 MB) is downloaded once.
+  var mlKitModelReady = null;
+  function mlKitPlugin() {
+    var cap = root.Capacitor;
+    if (!cap || typeof cap.isNativePlatform !== 'function' || !cap.isNativePlatform()) return null;
+    if (typeof cap.isPluginAvailable === 'function' && !cap.isPluginAvailable('Translation')) return null;
+    return cap.Plugins && cap.Plugins.Translation ? cap.Plugins.Translation : null;
+  }
+  async function translateWithMlKit(text) {
+    var plugin = mlKitPlugin();
+    if (!plugin) return null;
+    if (!mlKitModelReady) {
+      mlKitModelReady = plugin.downloadModel({ language: 'pt' }).catch(function (error) {
+        mlKitModelReady = null;
+        throw new Error('Para traduzir no telemóvel é preciso internet uma única vez, para descarregar o modelo de português (~30 MB). ' +
+          (error && error.message ? '(' + error.message + ')' : ''));
+      });
+    }
+    await mlKitModelReady;
+    var parts = splitChunks(text, 2000);
+    var out = [];
+    for (var i = 0; i < parts.length; i++) {
+      var result = await plugin.translate({ text: parts[i], sourceLanguage: 'en', targetLanguage: 'pt' });
+      out.push(result && typeof result.text === 'string' ? result.text : '');
+    }
+    return out.join(' ').trim() || null;
+  }
+
+  // On-device translator of recent Chromium browsers: offline and without limits.
+  async function translateOnDevice(text) {
+    var Translator = root.Translator;
+    if (!Translator || typeof Translator.create !== 'function') return null;
+    try {
+      if (typeof Translator.availability === 'function') {
+        var state = await Translator.availability({ sourceLanguage: 'en', targetLanguage: 'pt' });
+        if (state === 'unavailable') return null;
+      }
+      var translator = await Translator.create({ sourceLanguage: 'en', targetLanguage: 'pt' });
+      return await translator.translate(text);
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function splitChunks(text, limit) {
+    var chunks = [];
+    var remaining = String(text || '').trim();
+    while (remaining.length > limit) {
+      var cut = remaining.lastIndexOf('. ', limit);
+      if (cut < limit * 0.4) cut = remaining.lastIndexOf(' ', limit);
+      if (cut <= 0) cut = limit;
+      else cut += 1;
+      chunks.push(remaining.slice(0, cut).trim());
+      remaining = remaining.slice(cut).trim();
+    }
+    if (remaining) chunks.push(remaining);
+    return chunks;
+  }
+
+  async function translateViaMyMemory(text, signal) {
+    var onDevice = await translateOnDevice(text);
+    if (onDevice) return onDevice;
+    if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+      throw new Error('Sem ligação à internet e sem servidor local ativo.');
+    }
+    if (quotaExceeded()) throw QuotaError();
+    var email = translationEmail();
+    var chunks = splitChunks(text, 450);
+    var out = [];
+    for (var i = 0; i < chunks.length; i++) {
+      var url = 'https://api.mymemory.translated.net/get?q=' +
+        encodeURIComponent(chunks[i]) + '&langpair=en|pt-PT' +
+        (email ? '&de=' + encodeURIComponent(email) : '');
+      var res = await fetch(url, { signal: signal });
+      var ct = (res.headers.get('content-type') || '').toLowerCase();
+      if (!ct.includes('application/json')) {
+        throw new Error('Serviço de tradução indisponível.');
+      }
+      var data = JSON.parse(await res.text());
+      var translated = data && data.responseData && data.responseData.translatedText;
+      var details = String((data && data.responseDetails) || '') + ' ' + String(translated || '');
+      if (res.status === 429 || data.responseStatus === 429 || /USED ALL AVAILABLE FREE TRANSLATIONS|QUOTA/i.test(details)) {
+        var tomorrow = new Date();
+        tomorrow.setHours(24, 0, 0, 0);
+        try { localStorage.setItem(quotaKey, String(tomorrow.getTime())); } catch (e) { /* ignore */ }
+        throw QuotaError();
+      }
+      if (!res.ok || !translated) {
+        throw new Error((data && data.responseDetails) || 'Limite de tradução atingido.');
+      }
+      out.push(translated);
+    }
+    return out.join(' ');
+  }
+
+  async function translateText(text, signal) {
+    var known = cached(text);
+    if (known) return known;
+    var translated = await translateUncached(text, signal);
+    remember(text, translated);
+    return translated;
+  }
+
+  async function translateUncached(text, signal) {
+    var onPhone = await translateWithMlKit(text);
+    if (onPhone) return onPhone;
+    try {
+      var response = await fetch('translate', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ text: text }),
+        signal: signal
+      });
+      var contentType = (response.headers.get('content-type') || '').toLowerCase();
+      if (!contentType.includes('application/json')) {
+        return await translateViaMyMemory(text, signal);
+      }
+      var raw = await response.text();
+      var result;
+      try {
+        result = JSON.parse(raw);
+      } catch (e) {
+        return await translateViaMyMemory(text, signal);
+      }
+      if (!response.ok) throw new Error(result.error || 'Erro HTTP ' + response.status);
+      if (!result || typeof result.text !== 'string' || !result.text.trim()) {
+        throw new Error('O tradutor devolveu um resultado inválido.');
+      }
+      return result.text;
+    } catch (error) {
+      if (error.name === 'AbortError' || error.name === 'QuotaError') throw error;
+      if (error.message && /Failed to fetch|NetworkError|Load failed/i.test(error.message)) {
+        return await translateViaMyMemory(text, signal);
+      }
+      throw error;
+    }
+  }
 
   function create(checkbox, status, onChange) {
     var pending = [];
@@ -12,6 +192,24 @@
     } catch (error) {
       status.className = 'alert alert-warning';
       status.textContent = 'Não foi possível ler a preferência de tradução: ' + error.message;
+    }
+
+    function emailButton() {
+      var button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'btn btn-sm btn-outline-secondary d-block mt-2';
+      button.textContent = 'Indicar email para aumentar o limite';
+      button.addEventListener('click', function () {
+        var email = root.prompt('O MyMemory permite cerca de 50 000 caracteres por dia (em vez de 5 000) a quem indica um email. ' +
+          'O email fica guardado só neste aparelho e é enviado apenas ao MyMemory com cada pedido de tradução.');
+        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) return;
+        try {
+          localStorage.setItem(emailKey, email.trim());
+          localStorage.removeItem(quotaKey);
+        } catch (e) { return; }
+        onChange();
+      });
+      return button;
     }
 
     function reset() {
@@ -46,38 +244,27 @@
       var signal = controller.signal;
       for (var i = 0; i < items.length; i++) {
         status.className = 'alert alert-info';
-        status.textContent = 'A traduzir localmente (' + (i + 1) + ' de ' + items.length + ')…';
+        status.textContent = 'A traduzir (' + (i + 1) + ' de ' + items.length + ')…';
         items[i].paragraph.textContent = 'A traduzir…';
         try {
-          var response = await fetch('translate', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ text: items[i].text }),
-            signal: signal
-          });
-          if (!response.ok && !(response.headers.get('content-type') || '').includes('application/json')) {
-            throw new Error('HTTP ' + response.status + '. Reinicie o servidor local atualizado.');
-          }
-          var result = await response.json();
-          if (!response.ok) throw new Error(result.error || 'Erro HTTP ' + response.status);
-          if (!result || typeof result.text !== 'string' || !result.text.trim()) {
-            throw new Error('O tradutor devolveu um resultado inválido.');
-          }
+          var translatedText = await translateText(items[i].text, signal);
           if (current !== generation) return;
-          items[i].paragraph.textContent = result.text;
+          items[i].paragraph.textContent = translatedText;
           if (items[i].mark) items[i].mark(items[i].paragraph);
         } catch (error) {
           if (current !== generation || error.name === 'AbortError') return;
           for (var j = i; j < items.length; j++) items[j].paragraph.textContent = 'Tradução indisponível.';
-          status.className = 'alert alert-danger';
-          status.textContent = 'Não foi possível traduzir localmente: ' + error.message + ' O texto original continua disponível.';
+          status.className = error.name === 'QuotaError' ? 'alert alert-warning' : 'alert alert-danger';
+          status.textContent = (error.name === 'QuotaError' ? '' : 'Não foi possível traduzir: ') +
+            error.message + ' O texto original continua disponível.';
+          if (error.name === 'QuotaError' && !translationEmail()) status.appendChild(emailButton());
           return;
         }
       }
       if (current === generation) {
         controller = null;
         status.className = 'alert alert-info';
-        status.textContent = 'Tradução automática local concluída; confirme o sentido no original.';
+        status.textContent = 'Tradução automática concluída; confirme o sentido no original.';
       }
     }
 
@@ -102,5 +289,5 @@
     return { reset: reset, add: add, start: start };
   }
 
-  root.LocalTranslation = { create: create };
+  root.LocalTranslation = { create: create, translateText: translateText };
 })(window);

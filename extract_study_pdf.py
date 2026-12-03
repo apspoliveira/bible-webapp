@@ -37,7 +37,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", type=Path)
     parser.add_argument("output", type=Path)
-    parser.add_argument("--language", choices=["eng", "por"], required=True)
+    parser.add_argument("--language", choices=["eng", "por", "spa"], required=True)
     args = parser.parse_args()
     if args.output.exists():
         parser.error(f"Output already exists: {args.output}")

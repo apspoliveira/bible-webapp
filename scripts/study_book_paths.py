@@ -1,0 +1,48 @@
+"""Where each study-book JSON lives under data/study-books/ (one folder per collection).
+
+Mirrors study-book-paths.js — keep both in step. Catalogue files
+(magazines.json, youtube.json, …) stay at the top of data/study-books/.
+"""
+
+from pathlib import Path
+import re
+import unicodedata
+
+STUDY_BOOK_DIR = Path(__file__).resolve().parent / "data" / "study-books"
+MAGAZINES = ("adventist-review", "elders-digest", "jats", "davarlogos")
+
+
+def slugify(text):
+    normalized = unicodedata.normalize("NFKD", str(text or "").casefold())
+    normalized = "".join(char for char in normalized if not unicodedata.combining(char))
+    return "-".join(re.findall(r"[a-z0-9]+", normalized))
+
+
+def folder(book_id, item=None):
+    if book_id.startswith("egw-"):
+        return "ellen-white"
+    if book_id.startswith("dissertation-"):
+        return "dissertacoes"
+    if book_id.startswith("lib-"):
+        return "biblioteca"
+    if book_id.startswith("poetry-"):
+        return "poesia"
+    if book_id.startswith("music-"):
+        return "musica"
+    if book_id.startswith(("resource-book-", "fm-planbook-")):
+        return "familia"
+    if book_id.startswith("magazine-"):
+        rest = book_id[len("magazine-"):]
+        name = next((slug for slug in MAGAZINES if rest.startswith(slug + "-")), rest.split("-")[0])
+        return "revistas/" + name
+    if book_id.startswith("youtube-"):
+        channel = slugify((item or {}).get("channel"))
+        return "youtube/" + (channel or "outros")
+    return "livros"
+
+
+def book_path(book_id, item=None, base=STUDY_BOOK_DIR):
+    """The JSON file of a study book (the old flat location if it was not moved yet)."""
+    path = Path(base) / folder(book_id, item) / f"{book_id}.json"
+    legacy = Path(base) / f"{book_id}.json"
+    return legacy if not path.exists() and legacy.exists() else path

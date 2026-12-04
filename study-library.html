@@ -5,9 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Livros de estudo</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
-<link rel="stylesheet" href="crossrefs.css?v=2">
-<link rel="stylesheet" href="app-shell.css">
-<script src="app-shell.js"></script>
+<link rel="stylesheet" href="src/css/crossrefs.css?v=2">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="src/css/app-shell.css">
+<script src="src/js/app-shell.js"></script>
 </head>
 <body>
 <main class="container py-4">
@@ -23,10 +24,37 @@
       <a id="magazineCollection" class="btn btn-outline-secondary btn-sm" href="study-library.html?collection=magazine">Revistas</a>
       <a id="dissertationCollection" class="btn btn-outline-secondary btn-sm" href="study-library.html?collection=dissertation">Dissertações</a>
       <a id="youtubeCollection" class="btn btn-outline-secondary btn-sm" href="study-library.html?collection=youtube">YouTube</a>
+      <a id="poetryCollection" class="btn btn-outline-secondary btn-sm" href="study-library.html?collection=poetry">Poesia</a>
+      <a id="musicCollection" class="btn btn-outline-secondary btn-sm" href="study-library.html?collection=music">Letras de músicas</a>
       <button id="meditationModeBtn" class="btn btn-outline-dark btn-sm" type="button" aria-pressed="false">Modo Meditação</button>
       <a class="btn btn-outline-secondary btn-sm" href="index.html">Prática bíblica</a>
     </div>
   </header>
+  <section id="licensedMusic" class="card shadow-sm mb-3 d-none"><div class="card-body">
+    <h2 class="h5">Pesquisar letras na Musixmatch</h2>
+    <p class="form-text">Pesquisa online por artista ou título. A disponibilidade depende da licença e do país; não são guardadas letras offline. A visualização envia um registo de utilização à Musixmatch.</p>
+    <form id="licensedMusicForm" class="row g-2 align-items-end">
+      <div class="col-md-4"><label class="form-label" for="licensedArtist">Artista</label><input id="licensedArtist" class="form-control" maxlength="150"></div>
+      <div class="col-md-4"><label class="form-label" for="licensedTitle">Música</label><input id="licensedTitle" class="form-control" maxlength="150"></div>
+      <div class="col-md-4"><button class="btn btn-primary" type="submit">Pesquisar letras</button></div>
+    </form>
+    <p id="licensedMusicStatus" class="mt-2 mb-0" role="status" aria-live="polite"></p>
+    <div id="licensedMusicResults" class="list-group mt-2"></div>
+    <div id="licensedMusicPages" class="d-none mt-2">
+      <button id="licensedPrevious" class="btn btn-outline-secondary btn-sm" type="button">Página anterior</button>
+      <span id="licensedPage" class="mx-2"></span>
+      <button id="licensedNext" class="btn btn-outline-secondary btn-sm" type="button">Página seguinte</button>
+    </div>
+    <div id="licensedLyric" class="d-none mt-3">
+      <h3 id="licensedLyricTitle" class="h5"></h3>
+      <div id="licensedLyricText" style="white-space: pre-wrap"></div>
+      <p id="licensedLyricCopyright" class="small text-secondary mt-3" style="white-space: pre-wrap"></p>
+      <a id="licensedLyricSource" target="_blank" rel="noopener noreferrer">
+        <span>Letras fornecidas por </span><img id="licensedBrand" alt="Musixmatch" style="max-width: 130px; background: white; padding: 3px">
+      </a>
+      <img id="licensedTracking" alt="" width="1" height="1">
+    </div>
+  </div></section>
   <section id="prophecyHub" class="d-none mb-3">
     <div class="row g-3 mb-3">
       <div class="col-12 col-lg-7">
@@ -70,6 +98,11 @@
       <label class="form-label" for="youtubeChannel">Canal</label>
       <select id="youtubeChannel" class="form-select mb-3"></select>
     </div>
+    <div id="bookFilterField" class="d-none mb-2">
+      <label class="form-label" for="bookFilter">Encontrar um livro</label>
+      <input id="bookFilter" class="form-control" type="search" placeholder="Pesquisar pelo título…">
+      <div id="bookFilterStatus" class="form-text" role="status" aria-live="polite"></div>
+    </div>
     <label id="studyBookLabel" class="form-label" for="studyBook">Livro de estudo</label>
     <select id="studyBook" class="form-select mb-3"></select>
     <div class="d-flex flex-wrap gap-2">
@@ -84,15 +117,11 @@
   <div id="markStatus" class="alert d-none" role="status" aria-live="polite"></div>
   <div id="wordMarkTools"></div>
   <section id="readerControls" class="card shadow-sm mb-3"><div class="card-body">
-    <label class="form-label" for="studySection">Capítulo ou secção do livro</label>
-    <select id="studySection" class="form-select mb-2"></select>
-    <details id="tocPanel" class="mb-3">
-      <summary class="small text-primary" style="cursor: pointer;">Índice rápido de capítulos</summary>
-      <div class="pt-2">
-        <input id="tocFilter" class="form-control form-control-sm mb-2" type="search" placeholder="Filtrar capítulos pelo título ou número…">
-        <div id="tocList" class="list-group list-group-flush border rounded" style="max-height: 240px; overflow: auto;"></div>
-      </div>
-    </details>
+    <label class="form-label" for="tocFilter">Encontrar capítulo ou secção</label>
+    <input id="tocFilter" class="form-control mb-2" type="search" placeholder="Filtrar pelo título ou número…">
+    <label class="form-label" for="studySection">Capítulos e secções do livro</label>
+    <select id="studySection" class="form-select" size="7" aria-describedby="tocStatus"></select>
+    <p id="tocStatus" class="form-text mb-3" role="status" aria-live="polite"></p>
     <div class="d-flex flex-wrap align-items-center gap-2">
       <button id="chapterPrevious" class="btn btn-outline-secondary btn-sm" type="button">Capítulo anterior</button>
       <button id="readerPrevious" class="btn btn-outline-secondary" type="button">Parte anterior</button>
@@ -166,7 +195,7 @@
         </div>
       </div>
     </div>
-    <p class="form-text mb-0 mt-2">Os seletores incluem apenas referências reconhecidas nos livros escolhidos. Podem faltar referências implícitas ou outros formatos. Uma menção não é necessariamente um comentário ao versículo.</p>
+    <p id="referenceHelp" class="form-text mb-0 mt-2">Os seletores incluem apenas referências reconhecidas nos livros escolhidos. Podem faltar referências implícitas ou outros formatos. Uma menção não é necessariamente um comentário ao versículo.</p>
   </div></section>
   <section class="card shadow-sm mb-3"><div class="card-body py-2">
     <div class="form-check mb-0">
@@ -188,6 +217,13 @@
   <section class="card shadow-sm mb-3"><div class="card-body">
     <h2 id="studyHeading" class="h5"></h2>
     <div id="studyContent"></div>
+    <nav id="readerBottomNav" class="d-none flex-wrap align-items-center gap-2 mt-3" aria-label="Navegação da leitura">
+      <button id="bottomChapterPrevious" class="btn btn-outline-secondary btn-sm" type="button">Capítulo anterior</button>
+      <button id="bottomReaderPrevious" class="btn btn-outline-secondary btn-sm" type="button">Parte anterior</button>
+      <span id="bottomReaderPosition" class="small"></span>
+      <button id="bottomReaderNext" class="btn btn-outline-secondary btn-sm" type="button">Parte seguinte</button>
+      <button id="bottomChapterNext" class="btn btn-outline-secondary btn-sm" type="button">Capítulo seguinte</button>
+    </nav>
     <div id="resultPager" class="d-flex flex-wrap align-items-center gap-2 mt-3 d-none">
       <button id="resultPrevious" class="btn btn-outline-secondary" type="button">Resultados anteriores</button>
       <span id="resultPosition"></span>
@@ -222,16 +258,18 @@
   </div></section>
 </main>
 <script src="data/bible_pt.js"></script>
-<script src="refs.js"></script>
-<script src="mark-archive.js"></script>
-<script src="word-marks.js"></script>
-<script src="memoList.js"></script>
-<script src="commentary-books.js"></script>
-<script src="study-books.js"></script>
-<script src="study-reference-options.js"></script>
+<script src="src/js/refs.js"></script>
+<script src="src/js/mark-archive.js"></script>
+<script src="src/js/word-marks.js"></script>
+<script src="src/js/memoList.js"></script>
+<script src="src/js/commentary-books.js"></script>
+<script src="src/js/study-book-paths.js"></script>
+<script src="src/js/study-books.js"></script>
+<script src="src/js/study-reference-options.js"></script>
 <script src="data/highlight_words.js"></script>
-<script src="highlight.js"></script>
-<script src="local-translation.js"></script>
-<script src="study-library.js?v=3"></script>
+<script src="src/js/highlight.js"></script>
+<script src="src/js/local-translation.js"></script>
+<script src="src/js/study-library.js?v=4"></script>
+<script src="src/js/music-licensed.js"></script>
 </body>
 </html>

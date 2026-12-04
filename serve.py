@@ -9,14 +9,17 @@ from pathlib import Path
 from urllib.parse import urlsplit, parse_qs
 
 import pymupdf
+import musixmatch
 
 PDF_PATH = Path.home() / "Downloads" / "en_DA.pdf"
 PDF_DOCUMENT = None
 COMMENTARY_DIR = Path.home() / "Downloads" / "SdaBibleCommentary1980"
 STUDY_BOOK_DIR = Path(__file__).resolve().parent / "data" / "study-books"
+from study_book_paths import book_path  # noqa: E402  (one folder per collection)
 RESOURCE_BOOK_CATALOG = STUDY_BOOK_DIR / "resource-books.json"
 MAGAZINE_CATALOG = STUDY_BOOK_DIR / "magazines.json"
 YOUTUBE_CATALOG = STUDY_BOOK_DIR / "youtube.json"
+POETRY_CATALOG = STUDY_BOOK_DIR / "poetry.json"
 DISSERTATION_CATALOG = STUDY_BOOK_DIR / "dissertations.json"
 COMMENTARY_FILES = {
     "intro": "SdaBc-1 (00) Introduction.pdf",
@@ -308,13 +311,14 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
         self.send_response(status)
         self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Cache-Control", "no-store")
         self.send_header("Content-Length", str(len(body)))
         self.end_headers()
         self.wfile.write(body)
 
     def do_POST(self):
         request_path = urlsplit(self.path).path
-        if request_path not in ("/translate", "/translate-book"):
+        if request_path not in ("/translate", "/translate-book", "/musixmatch/search", "/musixmatch/lyrics"):
             self.send_error(404)
             return
         host = self.headers.get("Host", "")
@@ -339,6 +343,22 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             request = json.loads(self.rfile.read(int(length)).decode("utf-8"))
         except (UnicodeDecodeError, json.JSONDecodeError):
             self.translation_response(400, {"error": "JSON inválido."})
+            return
+        if request_path.startswith("/musixmatch/"):
+            if not isinstance(request, dict):
+                self.translation_response(400, {"error": "Pedido inválido."})
+                return
+            try:
+                if request_path == "/musixmatch/search":
+                    result = musixmatch.search_tracks(request.get("artist", ""), request.get("title", ""),
+                                                      request.get("page", 1))
+                else:
+                    result = musixmatch.get_lyrics(request.get("id"))
+            except musixmatch.MusixmatchError as error:
+                self.log_error("Musixmatch request failed: %s", error)
+                self.translation_response(error.status, {"error": str(error)})
+                return
+            self.translation_response(200, result)
             return
         max_chars = MAX_BOOK_TRANSLATION_CHARS if request_path == "/translate-book" else 16000
         if (not isinstance(request, dict) or not isinstance(request.get("text"), str) or
@@ -386,6 +406,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             return
         if request.path == "/youtube":
             self.serve_youtube()
+            return
+        if request.path == "/poetry":
+            self.serve_poetry()
             return
         if request.path in ("/commentary-index", "/commentary-pdf", "/commentary-verse", "/commentary-page"):
             self.serve_commentary(request)
@@ -443,7 +466,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                     match = re.fullmatch(r"resource-book-(202[1-7])", book_id) if isinstance(book_id, str) else None
                     if (not match or book_id in seen or not isinstance(item.get("title"), str) or
                             item.get("language") not in ("eng", "por") or
-                            not (STUDY_BOOK_DIR / (book_id + ".json")).is_file()):
+                            not book_path(book_id, item, STUDY_BOOK_DIR).is_file()):
                         raise ValueError("Invalid or missing resource book data")
                     seen.add(book_id)
                     books.append({
@@ -481,7 +504,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                             issue_id in seen or not isinstance(item.get("title"), str) or
                             not isinstance(item.get("magazine"), str) or
                             item.get("language") not in ("eng", "por", "spa") or
-                            not (STUDY_BOOK_DIR / (issue_id + ".json")).is_file()):
+                            not book_path(issue_id, item, STUDY_BOOK_DIR).is_file()):
                         raise ValueError("Invalid or missing magazine data")
                     seen.add(issue_id)
                     issues.append({
@@ -535,6 +558,35 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(payload)
 
+    def serve_poetry(self):
+        """Catalogue of the poetry collections (import_poetry.py): one study book per hymnal or author."""
+        books = []
+        if POETRY_CATALOG.is_file():
+            try:
+                with POETRY_CATALOG.open(encoding="utf-8") as source:
+                    catalog = json.load(source)
+                if not isinstance(catalog, dict) or catalog.get("version") != 1 or not isinstance(catalog.get("books"), list):
+                    raise ValueError("Invalid poetry catalog")
+                seen = set()
+                for item in catalog["books"]:
+                    if (not isinstance(item, dict) or not isinstance(item.get("id"), str) or
+                            not re.fullmatch(r"poetry-[a-z0-9]+(?:-[a-z0-9]+)*", item["id"]) or
+                            item["id"] in seen or not isinstance(item.get("title"), str) or
+                            item.get("language") not in ("eng", "por", "spa")):
+                        raise ValueError("Invalid poetry catalog entry")
+                    seen.add(item["id"])
+                    books.append({key: item.get(key) for key in ("id", "title", "language", "group", "poems")})
+            except (OSError, json.JSONDecodeError, ValueError) as error:
+                self.log_error("Could not read poetry catalog: %s", error)
+                self.send_error(500, "Could not read poetry catalog")
+                return
+        payload = json.dumps(books, ensure_ascii=False).encode("utf-8")
+        self.send_response(200)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(payload)))
+        self.end_headers()
+        self.wfile.write(payload)
+
     def serve_dissertations(self):
         dissertations = []
         if DISSERTATION_CATALOG.is_file():
@@ -552,7 +604,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                             not re.fullmatch(r"dissertation-[a-z0-9]+(?:-[a-z0-9]+)*", dis_id) or
                             dis_id in seen or not isinstance(item.get("title"), str) or
                             item.get("language") not in ("eng", "por") or
-                            not (STUDY_BOOK_DIR / (dis_id + ".json")).is_file()):
+                            not book_path(dis_id, item, STUDY_BOOK_DIR).is_file()):
                         raise ValueError("Invalid or missing dissertation data")
                     seen.add(dis_id)
                     dissertations.append({

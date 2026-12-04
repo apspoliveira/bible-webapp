@@ -364,6 +364,15 @@ python import_magazine_pdfs.py data\magazines\davarlogos\spa --magazine DavarLog
 python import_magazine_pdfs.py data\magazines\davarlogos\eng --magazine DavarLogos --language eng --source https://publicaciones.uap.edu.ar/index.php/davarlogos
 ```
 
+Os JSON dos livros ficam em `data/study-books/`, numa pasta por coleção
+(regras em `study-book-paths.js` e `study_book_paths.py`, que devem ser
+iguais): `ellen-white/`, `dissertacoes/`, `biblioteca/`, `familia/`,
+`livros/`, `revistas/<revista>/` e `youtube/<canal>/`. Os catálogos
+(`magazines.json`, `youtube.json`, `dissertations.json`,
+`resource-books.json`) ficam na raiz. Para um APK mais pequeno, deixe
+coleções de fora: `node prepare-www.js --sem dissertacoes,revistas/jats`
+(na pasta `biblia-android`).
+
 A coleção «YouTube» (`study-library.html?collection=youtube`) mostra as
 transcrições de vídeos: escolhe-se o canal e depois o vídeo; cada parágrafo
 tem um botão «▶ m:ss» que abre o vídeo nesse momento, e as referências
@@ -386,6 +395,28 @@ importados não são repetidos e vídeos sem transcrição ficam registados em
 `data/youtube/<canal>/no-transcript.json` (`--retry-skipped` tenta-os de
 novo). Com centenas de canais, a importação completa demora dias. O registo
 da execução em segundo plano fica em `data/youtube/import.log`.
+
+Com vários canais, cada volta importa `--per-round` vídeos de cada canal (10
+por omissão). Entre vídeos há uma pausa de `--pause` segundos (20 por
+omissão), que aumenta depois de cada erro 429. Só pode correr uma importação
+de cada vez (`data/youtube/import.lock`).
+
+**Transcrição local com o Whisper.** A opção `--whisper quando-falhar` ouve o
+áudio no próprio computador nos vídeos sem legendas e durante 30 minutos
+sempre que o YouTube recusa as legendas (429). Com `--whisper sempre` usa o
+Whisper em todos os vídeos. É descarregada apenas a faixa de áudio original,
+na qualidade mais baixa, para uma pasta temporária, e apagada no fim. O
+modelo por omissão é o `base`: num Ryzen 5 de 4 núcleos transcreve cerca de 4
+a 6 vezes mais depressa do que o tempo real, ou seja, uma hora de vídeo leva
+10 a 15 minutos. Com `--whisper-model small` a qualidade é melhor, mas é
+cerca de 3 vezes mais lento. Vídeos com mais de `--whisper-max-minutes`
+minutos (180 por omissão) não são transcritos. No catálogo, cada vídeo indica
+`"transcript": "legendas"` ou `"whisper"`. Requer:
+
+```
+python -m pip install faster-whisper "av<16"
+python import_youtube_channel.py --channels data\youtube\channels.txt --wait-on-limit 30 --whisper quando-falhar
+```
 
 Nos números em espanhol (`spa`), as referências bíblicas com nomes espanhóis
 («Gén 1:1», «1 Rey 3:4», «Apoc 14:6») ficam ligadas e a leitura em voz alta
@@ -425,6 +456,110 @@ node build_study_book.js love-and-respect "C:\Users\apspo\Documents\Code\KindleB
 node build_study_book.js highly-effective-marriage "C:\Users\apspo\Documents\Code\KindleBookExporter\Effective Marriage.md" "Highly Effective Marriage"
 ```
 
+### Poesia
+
+A coleção «Poesia» (`study-library.html?collection=poetry`) funciona como os
+livros de estudo e o Espírito de Profecia. Cada autor é um livro e cada poema
+é um capítulo. Referências citadas no texto ou nos comentários são
+identificadas separadamente das sugestões automáticas por semelhança, que não
+são confirmações de inspiração bíblica. O leitor permite tradução para
+português e pesquisa por passagem. Não há áudio nem comentários.
+
+Os poemas importados ficam em `data/poesia/<coleção>.json`, que guarda também
+os comentários usados para escolher os versículos e não entra no APK. A partir
+daí são criados os livros `data/study-books/poesia/poetry-*.json` e o catálogo
+`data/study-books/poetry.json`, que o `serve.py` serve em `/poetry`. Para os
+criar:
+
+```
+python import_poetry.py                        # todas as coleções
+python import_poetry.py --colecao practicapoetica
+```
+
+- **practicapoetica**: as páginas de practicapoetica.com obtidas pela API
+  pública do WordPress. Só ficam os poemas com pelo menos um comentário.
+- **pioneiros**: *Poems: with a Sketch of the Life and Experience of Annie R.
+  Smith* (1871), com poemas de Rebekah, Annie R. e Uriah Smith. É domínio
+  público (Project Gutenberg n.º 34752). A cópia descarregada fica em
+  `data/poesia/fontes/`, que não entra no APK. Este livro não tem
+  comentários.
+
+### Letras de músicas
+
+Em `study-library.html?collection=music` encontram-se os conjuntos identificados
+como hinários ou canções da Practica Poetica, sem duplicar os ficheiros. Os
+grupos ambíguos permanecem em Poesia. A seleção é feita na aplicação e
+mantém-se quando se regenera o catálogo de poesia.
+
+O hinário *Hymns for Second Advent Believers* (1852) é importado de
+[Advent Hymnals](https://www.adventhymnals.org/hymns-for-second-advent-believers/).
+Cada página tem de indicar «Public Domain»; as restantes são excluídas. A
+letra, a fonte, os créditos disponíveis e as passagens indicadas são
+conservados. Correspondências automáticas com a Bíblia KJV são sugestões baseadas em
+palavras e podem não ter relação temática; não são referências confirmadas.
+A aplicação não importa áudio nem partituras.
+As indicações de domínio público devem ser verificadas na jurisdição de
+distribuição; edições, traduções e arranjos posteriores podem ter outros direitos.
+
+```
+python import_hymns.py
+```
+
+O importador usa `scikit-learn` para sugestões e grava o catálogo
+`data/study-books/music.json` e o livro em `data/study-books/musica/`. O APK
+precisa de ser novamente preparado e compilado para incorporar os dados novos.
+
+#### Pesquisa online Musixmatch
+
+Na mesma página, «Pesquisar letras na Musixmatch» procura por artista ou título.
+Não identifica automaticamente quais músicas são adventistas e não garante
+cobertura completa. As letras são consultadas individualmente, sem download
+em massa, cache, indexação bíblica ou tradução automática; fechar ou mudar de
+letra limpa o texto apresentado. A visualização carrega o pixel de utilização
+da Musixmatch e mostra os respetivos créditos e ligação.
+
+É necessária uma chave e uma licença Musixmatch que autorizem este uso;
+consulte os [termos](https://about.musixmatch.com/apiterms) e as
+[orientações de integração](https://docs.musixmatch.com/implementation-guidelines).
+Confirme também eventuais autorizações adicionais, limites territoriais,
+aprovação para disponibilização pública e restrições de utilização com IA.
+O fornecedor pode não disponibilizar letras para certas obras ou países.
+Não introduza a chave na página, no código, no APK ou em conversas.
+
+No computador onde corre o servidor, depois de obter a licença, feche a
+instância antiga e execute em PowerShell na pasta da aplicação:
+
+```powershell
+$segredo = Read-Host "Chave Musixmatch" -AsSecureString
+$ptr = [Runtime.InteropServices.Marshal]::SecureStringToBSTR($segredo)
+try { $env:MUSIXMATCH_API_KEY = [Runtime.InteropServices.Marshal]::PtrToStringBSTR($ptr) }
+finally { [Runtime.InteropServices.Marshal]::ZeroFreeBSTR($ptr) }
+$env:MUSIXMATCH_LICENSE_CONFIRMED = "1"
+python serve.py
+```
+
+O servidor fica acessível apenas no próprio computador. A integração usa as
+restrições aplicadas pelo serviço ao IP do servidor; letras com regras
+territoriais específicas recebidas na resposta são recusadas, pois esta
+integração não determina o país do utilizador. Não a exponha na rede como
+serviço multiutilizador. O APK autónomo não inclui o servidor Python e ainda
+não suporta esta pesquisa online; a coleção histórica continua disponível.
+
+Os versículos de cada poema vêm de três fontes, por esta ordem:
+
+1. as referências escritas no poema ou no título;
+2. as referências escritas nos comentários;
+3. os versículos da KJV mais próximos do texto (TF-IDF). O mais próximo entra
+   sempre que nada é citado; os outros só entram se a semelhança for de pelo
+   menos 0,2.
+
+Versículos seguidos juntam-se num intervalo, por exemplo `Isaiah 41:10-13`.
+
+Spectrum e Adventist Today também publicam poesia. Ficaram de fora porque os
+sites só autorizam usar o conteúdo como referência (`Content-Signal:
+use=reference` no robots.txt) e não expõem os comentários. Os poemas do
+Adventist Record são poucos e estão misturados com notícias.
+
 ### Livros em PDFs de capturas de ecrã
 
 Os livros identificados com «OCR» foram reconhecidos localmente a partir de
@@ -462,7 +597,14 @@ de considerar apagar os PDFs; conserve os originais se precisar das imagens.
 Em <http://localhost:8791/study-library.html?collection=prophecy> pode ler os
 livros da coleção, pesquisar referências num livro ou em todos, marcar palavras,
 memorizar o versículo e abrir referências cruzadas ou comentário, regressando à
-pesquisa. O catálogo inclui edições distintas, como *Caminho a Cristo (nova
+pesquisa. Filtre o catálogo pelo título e selecione um capítulo ou secção no
+índice visível; os botões no fim da leitura permitem avançar sem regressar ao
+topo. Na pesquisa por versículo, o modo foco apresenta uma passagem de cada
+vez e pode ser desativado. No explorador de referências, as ocorrências
+disponíveis são apresentadas uma de cada vez; o total encontrado pode ser
+superior ao número de excertos disponíveis. Ao voltar pelo navegador, estas
+duas páginas procuram restaurar as respetivas seleções e resultados.
+O catálogo inclui edições distintas, como *Caminho a Cristo (nova
 edição)*, *O Grande Conflito (condensado)* e *O Desejado de Todas as Nações* em
 português, além de *The Desire of Ages* em inglês. A tradução automática é
 oferecida para os excertos ingleses, não para os livros já em português.

@@ -1,15 +1,455 @@
 3ABN Australia Radio: 2744 vídeos no canal
-2 já importados, 0 sem transcrição, 2742 por importar
-! https://www.youtube.com/@3abnaustraliaradio885: HTTP Error 429: Too Many Requests
-3ABN Português: 145 vídeos no canal
-0 já importados, 0 sem transcrição, 145 por importar
-[1/145] importado: Saúde e Você com Dr. César Vasconcelos | Como Melhorar o Casamento no Dia a Dia
-[2/145] importado: “Autoridade e Relevância Profética”|Painel da Escola Sabatina da 3ABN–Lição 10, 4º Trimestre de 2026
-[3/145] importado: Relativismo Parte 1 | 3ABN Capela de Fé
-! https://www.youtube.com/@3ABNPortugu%C3%AAs: HTTP Error 429: Too Many Requests
-3ABN Sabbath School Panel: 91 vídeos no canal
-0 já importados, 0 sem transcrição, 91 por importar
-! https://www.youtube.com/@3ABNSabbathSchoolPanelOfficial: HTTP Error 429: Too Many Requests
+21 já importados, 6 sem transcrição, 10 por importar
+[1/10] importado: Inspiring Hymns & Songs to Strengthen Your Faith | Songs of Praise
+[2/10] importado: Sabbath School Lesson 3 Summary – Old Testament Prophets | Q4 2026
+[3/10] importado: Unshakable Faith: Step Out of Your Comfort Zone for Jesus
+[4/10] erro (tenta de novo na próxima execução): ('Connection aborted.', ConnectionResetError(10054, 'Uma ligação existente foi forçada a fechar pelo anfitrião remoto', None, 10054, None))
+ERROR: [youtube] 5rD0QVLpeRY: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed)"))
+[5/10] sem transcrição: Garden Fork Through the Foot: Christian Testimony of God's Perfect Timing
+[6/10] importado: Sabbath School Lesson 2 Summary – The Call of a Prophet | Q4 2026
+[7/10] importado: Trust in the Lord with All Your Heart: Breaking Free From Pride
 3ABN Australia Radio: 2744 vídeos no canal
-2 já importados, 0 sem transcrição, 2742 por importar
-O YouTube limitou os pedidos; nova tentativa daqui a 30 min.
+26 já importados, 6 sem transcrição, 10 por importar
+3ABN Australia Radio: 2744 vídeos no canal
+26 já importados, 0 sem transcrição, 10 por importar
+[1/10] importado (Whisper): Christian Miracle Story: God Protected Us Camping in a Cyclone
+[2/10] importado (Whisper): Answered Prayer Testimony: God Gave Me a Car After 4 Years of Praying
+[3/10] importado (Whisper): Answered Prayer Testimony: Lost in Melbourne Traffic, God Sent a Taxi Driver
+[4/10] importado (Whisper): Healing Testimony: Doctors Said He Wouldn’t Last, Then We Prayed
+[5/10] importado (Whisper): God Answers Prayer: True Testimony of a Bulldozer Miracle
+[6/10] importado (Whisper): Christian Depression Testimony: God's Way of Escape
+[7/10] importado: Inspiring Christian Music & Sacred Songs | Songs of Praise
+[8/10] importado (Whisper): Garden Fork Through the Foot: Christian Testimony of God's Perfect Timing
+[9/10] importado (Whisper): The Invisible Car: A Christian Testimony of God's Protection in a Car Accident
+[10/10] importado: Uplifting Worship Music & Hymns | Songs of Praise
+3ABN Português: 145 vídeos no canal
+19 já importados, 0 sem transcrição, 10 por importar
+  legendas recusadas pelo YouTube (429): Whisper durante 30 min
+[1/10] importado (Whisper): “O Criador Fala” | Painel da Escola Sabatina da 3ABN – Lição 1, 4º Trimestre de 2026
+[2/10] importado (Whisper): Saúde e Você com Dr. César Vasconcelos | Educação dos Filhos: Princípios para a Vida
+[3/10] importado (Whisper): “Graça, Amor e Comunhão” | Painel da Escola Sabatina da 3ABN – Lição 13, 3º Trimestre de 2026
+[4/10] importado (Whisper): Apocalipse - Parte 1  | 3ABN Capela de Fé
+[5/10] importado (Whisper): “Lidando com Falsos Mestres” | Painel da Escola Sabatina da 3ABN – Lição 12, 3º Trimestre de 2026
+[6/10] importado: Saúde e Você com Dr. César Vasconcelos | Esquizofrenia: Sintomas, Tratamento e Esperança
+[7/10] importado: “Mordomia e Missão” | Painel da Escola Sabatina da 3ABN – Lição 11, 3º Trimestre de 2026
+[8/10] importado: Espiritualismo | 3ABN Capela de Fé
+[9/10] importado: “Ministério Cristão Autêntico” | Painel da Escola Sabatina da 3ABN – Lição 10, 3º Trimestre de 2026
+[10/10] importado: Saúde e Você com Dr. César Vasconcelos | Gravidez na Adolescência: Realidade e Impactos
+3ABN Sabbath School Panel: 91 vídeos no canal
+1 já importados, 0 sem transcrição, 10 por importar
+[1/10] importado (Whisper): Prophetic Authority and Relevance | 3ABN Sabbath School Panel Case Studies
+[2/10] importado (Whisper): Hebrews 4:12 Explained | Prophetic Authority & Relevance | 3ABN Sabbath School Panel
+[3/10] importado (Whisper): “Prophetic Authority and Relevance” | Sabbath School Panel by 3ABN - Lesson 10 Q4 2026
+[4/10] importado (Whisper): Prophetic Authority and Relevance | 3ABN Sabbath School Panel Takeaways
+[5/10] importado (Whisper): Testing the Prophets | 3ABN Sabbath School Panel Case Studies
+[6/10] importado (Whisper): Testing the Prophets (1 John 4:1) | How to “Test the Spirits” | 3ABN Sabbath School Panel
+ERROR: [download] Got error: HTTPSConnection(host='rr4---sn-1vo-apns.googlevideo.com', port=443): Failed to resolve 'rr4---sn-1vo-apns.googlevideo.com' ([Errno 11001] getaddrinfo failed)
+[7/10] erro (tenta de novo na próxima execução): ERROR: [download] Got error: HTTPSConnection(host='rr4---sn-1vo-apns.googlevideo.com', port=443): Failed to resolve 'rr4---sn-1vo-apns.googlevideo.com' ([Errno 11001] getaddrinfo failed)
+ERROR: [youtube] w-ucc564ne8: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed)"))
+[8/10] erro (tenta de novo na próxima execução): ERROR: [youtube] w-ucc564ne8: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed)"))
+ERROR: [youtube] u8sA8dAhJN4: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed)"))
+[9/10] erro (tenta de novo na próxima execução): ERROR: [youtube] u8sA8dAhJN4: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed)"))
+ERROR: [youtube] wJSKpPCnO0k: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed)"))
+[10/10] erro (tenta de novo na próxima execução): ERROR: [youtube] wJSKpPCnO0k: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed)"))
+11:11 Ministries: 772 vídeos no canal
+12 já importados, 0 sem transcrição, 10 por importar
+ERROR: [youtube] UT98GskGAdA: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed)"))
+[1/10] erro (tenta de novo na próxima execução): ERROR: [youtube] UT98GskGAdA: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed)"))
+ERROR: [youtube] 0Gw3YNQpE0E: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed)"))
+[2/10] erro (tenta de novo na próxima execução): ERROR: [youtube] 0Gw3YNQpE0E: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed)"))
+ERROR: [youtube] LsMgwY1Rhzs: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed)"))
+[3/10] erro (tenta de novo na próxima execução): ERROR: [youtube] LsMgwY1Rhzs: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed)"))
+ERROR: [youtube] BpkKQudamjA: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed)"))
+[4/10] erro (tenta de novo na próxima execução): ERROR: [youtube] BpkKQudamjA: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed)"))
+ERROR: [youtube] lJ-Ie8yZjh0: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed)"))
+[5/10] erro (tenta de novo na próxima execução): ERROR: [youtube] lJ-Ie8yZjh0: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed)"))
+ERROR: [youtube] w3M2BuEfdgY: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed)"))
+[6/10] erro (tenta de novo na próxima execução): ERROR: [youtube] w3M2BuEfdgY: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed)"))
+ERROR: [youtube] dQ13lq2p2J8: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed)"))
+[7/10] erro (tenta de novo na próxima execução): ERROR: [youtube] dQ13lq2p2J8: Unable to download API page: HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed) (caused by TransportError("HTTPSConnection(host='www.youtube.com', port=443): Failed to resolve 'www.youtube.com' ([Errno 11001] getaddrinfo failed)"))
+[8/10] importado (Whisper): Babylon, AI & Prophecy - Doug Batchelor
+[9/10] importado: A Caveman's View of Evolution - Doug Batchelor
+[10/10] importado: Creation or Evolution? - Walter Veith
+A Bíblia Comentada: 573 vídeos no canal
+16 já importados, 0 sem transcrição, 10 por importar
+[1/10] importado: Jesus errou ao dizer que o tempo estava próximo? com Rodrigo Silva
+[2/10] importado: A política de Jesus com Rodrigo Silva
+[3/10] importado: O reavivamento da Igreja vem de um governo? com Rodrigo Silva
+[4/10] importado: Por que Jesus chamou Herodes de raposa? com Rodrigo Silva
+[5/10] importado: A moeda de Pilatos era uma ofensa para os judeus com Rodrigo Silva
+[6/10] importado: Como era a política na época de Jesus? com Rodrigo Silva
+[7/10] importado: Como pode um Deus onipotente sentir dor? com Rodrigo Silva
+[8/10] importado: Deus fica ofendido quando você questiona o sofrimento? com Rodrigo Silv
+[9/10] importado: O inimigo no livro de Jó não é exatamente quem você pensa com Rodrigo Silva
+[10/10] importado: Deus fez uma aposta usando Jó? com Rodrigo Silva
+A Voz do Terceiro Anjo - Viva com Esperança!: 983 vídeos no canal
+1 já importados, 0 sem transcrição, 10 por importar
+[1/10] importado: Os sinais dos tempos, o pré-teste e o teste final - Pr. Jeremiah Davis
+[2/10] sem transcrição: Até que Jesus venha (Coreano) - 01-01-2011
+[3/10] importado (Whisper): Um desafio aos jovens: 40 dias sem estímulos carnais - Pr. Daniel Spencer
+[4/10] importado: Tambores, música e dança, o falso cristianismo e a vinda do falso cristo - Pr. Daniel Spencer
+[5/10] importado: A música, a forma de adoração e a doutrina do santuário - Pr. Daniel Spencer
+[6/10] importado: Música com pimenta (rock & roll), emoções & prazeres e o estratagema de Satanás - Pr. Daniel Spencer
+[7/10] importado: Bateria, rock, manual da igreja e a profetizada decadência do mundo cristão - Pr. Daniel Spencer
+  legendas recusadas pelo YouTube (429): Whisper durante 30 min
+[8/10] importado (Whisper): As características do rock, a estrutura da bateria e o complexo de Caim - Pr. Daniel Spencer
+[9/10] importado (Whisper): Uso de tambores na adoração e louvor e a contrafação do cristianismo - Pr. Daniel Spencer
+[10/10] importado (Whisper): A revolução musical dos anos 60 e a inversão da estrutura rítmica - Pr. Daniel Spencer
+ACCESS Training Center: 16 vídeos no canal
+0 já importados, 0 sem transcrição, 10 por importar
+[1/10] sem transcrição: 14. Benjamin / Вениамин
+ERROR: [download] Got error: HTTPSConnectionPool(host='rr1---sn-ovn-apnr.googlevideo.com', port=443): Read timed out.
+[2/10] erro (tenta de novo na próxima execução): ERROR: [download] Got error: HTTPSConnectionPool(host='rr1---sn-ovn-apnr.googlevideo.com', port=443): Read timed out.
+[3/10] sem transcrição: 12. Завулон / Zabulon
+[4/10] sem transcrição: 11. Исахар / Issachar
+[5/10] sem transcrição: 10. Левит / Levi
+[6/10] sem transcrição: 09. Симеон / Simeon
+[7/10] sem transcrição: 08. Манасия / Manasseh
+[8/10] sem transcrição: 07. Нефталим / Nephthalim
+[9/10] sem transcrição: 06. Асир / Asher
+[10/10] sem transcrição: 05. Гад / Gad
+Advent Hub: 10 vídeos no canal
+0 já importados, 0 sem transcrição, 10 por importar
+[1/10] sem transcrição: Rest Your Soul: Peaceful Instrumental Music
+[2/10] importado (Whisper): When The Conflict Closes: Hope Through Global Conflict
+[3/10] sem transcrição: Still Standing: A Song of Hope Through Trials | Advent Hub
+[4/10] importado (Whisper): Religious Liberty and the 2nd Coming | Pr. Ron Kelly
+[5/10] importado (Whisper): Project 2025 & Church/State | J. Zirkle, Esq.
+[6/10] importado: Conscience, Courage and the Cost of Silence | Elder G. Erbes | Village SDA Religious Liberty 2026
+[7/10] importado (Whisper): True and Free Adventists | Dr. Conrad Vine | Village SDA Religious Liberty 2026
+[8/10] importado: WHO Pandemic Treaty & Conscience | Dr. A. Hoffman | Village SDA Religious Liberty 2026
+[9/10] importado: Religious Liberty in Canadian Law | B. Bussey, Esq. | Village SDA Religious Liberty 2026
+[10/10] importado: Sabbath School Lesson 8 | Giants of Faith: Caleb and Joshua #sabbathschool #sabbathschoollesson
+Advent Ministries: 18 vídeos no canal
+0 já importados, 0 sem transcrição, 10 por importar
+[1/10] importado: Unpopular Truth S1E10 :  What does the Bible say about the Holy Spirit?
+[2/10] importado: Unpopular Truth S1E9
+[3/10] importado: General Conference and the Shaking
+[4/10] importado: Born Again (Part One)
+[5/10] importado: The Seal of God
+[6/10] importado: Ted Wilson Fact Check
+[7/10] importado: Ted Wilson teaches Spiritualism
+[8/10] importado: Unpopular Truth: New Age Movement S1E7
+[9/10] importado: Unpopular Truth: Pagan Origin of Trinity Part Two [S1E5]
+[10/10] importado: Pagan Origin of Trinity: Part One (S1E4)
+Advent-band Ministry: 4366 vídeos no canal
+0 já importados, 0 sem transcrição, 10 por importar
+[1/10] sem transcrição: Mary Did You Know
+[2/10] sem transcrição: I AM | DFW Fil-Am Seventh-day Adventist Church Choir | Texas Conference Camp Meeting 2026
+[3/10] importado: The Everlasting Gospel | The Three Angels' Call
+[4/10] importado (Whisper): They Mocked His God—Then a Miracle Happened! | Pr. Artur Stele's Testimony
+ERROR: [download] Got error: HTTPSConnectionPool(host='rr8---sn-ovn-apne.googlevideo.com', port=443): Read timed out.
+[5/10] erro (tenta de novo na próxima execução): ERROR: [download] Got error: HTTPSConnectionPool(host='rr8---sn-ovn-apne.googlevideo.com', port=443): Read timed out.
+[6/10] importado (Whisper): Lesson 11 || Stewardship and Mission (Q3 2026)
+[7/10] importado: OneVoice27 Launch 09.05.26
+[8/10] importado: OneVoice27 Theme Song #onevoice27
+[9/10] importado (Whisper): Sabbath School Lesson 10 || Authentic Christian Ministry || 1st  & 2nd Corinthians (Q3 2026)
+[10/10] importado (Whisper): SDA Sermon || Whose Son is He? || Is Jesus the Literal Son of God?
+Adventist Digital Library: 419 vídeos no canal
+0 já importados, 0 sem transcrição, 10 por importar
+[1/10] importado: [Cassette tape] Sanctuary in Revelation | AC002623-5
+[2/10] importado: [Cassette tape] Sanctuary in the Gospel of John | AC002623-4
+[3/10] importado: [Cassette tape] Sanctuary in Daniel | AC002623-3
+[4/10] importado: [Cassette tape] Sanctuary in Zechariah | AC002623-2
+[5/10] importado: [Cassette tape] Sanctuary in Leviticus | AC002623-1
+[6/10] importado: [Cassette tape] Ellen White's role in the development of the Adventist doctrine of the Trinity | AC
+[7/10] importado: [Cassette tape] Why October 22? | AC001612-9
+[8/10] importado: [Cassette tape] Casting out devils, part II. | AC002178-8
+[9/10] importado: [Cassette tape] Casting out devils, part I | AC002178-7
+[10/10] importado: [Cassette tape] The accused, accuser, and the avenger | AC002178-6
+Adventist History Project: 228 vídeos no canal
+0 já importados, 0 sem transcrição, 10 por importar
+[1/10] importado (Whisper): Episode 2: Ellen White's Life in Portland, Maine
+[2/10] importado: "Apocalyptic Abolitionism" - A Conversation with Dr. Kevin Burton
+[3/10] importado: Adventist History Book Breaks New Ground
+[4/10] importado (Whisper): Pilgrimage: The Cost of Conscience (with Gary Kulik)
+[5/10] importado: Merritt Kellogg Gravesite Dedication with Jim Wibberding
+[6/10] importado: Chatting with Dr. Kevin Burton at #GCS25 (Adventist History Extra)
+[7/10] importado: West Coast Adventism (ft. Jim Wibberding)
+[8/10] importado: Man in the Middle: A Conversation with Dr. Roy Adams
+[9/10] importado: Desmond Ford, Walter Martin, Omega, Women's Ordination, and more! (Epilogue)
+[10/10] importado: History Is Contagious (ft. Phillip Warfield)
+Adventist Pioneer Library - EN: 21 vídeos no canal
+0 já importados, 0 sem transcrição, 10 por importar
+[1/10] importado: Uriel Vidal - Adventist History 13 –  Back to the Wilderness
+[2/10] importado: Uriel Vidal - Adventist History 12 –  The Beginning of the Loud Cry
+[3/10] importado: Uriel Vidal - Adventist History 11 –  The Early Years
+[4/10] importado: Uriel Vidal - Adventist History 9  – The Disappointment Explained
+[5/10] importado: Uriel Vidal - Adventist History 8  – The Message of the Advent Part 1
+[6/10] importado: Uriel Vidal - Adventist History 7  – The Messengers of the Advent Part 2
+[7/10] importado: Uriel Vidal - Adventist History 7  – The Messengers of the Advent Part 1
+[8/10] importado: Uriel Vidal - Adventist History 6  – What Is the Little Book
+[9/10] importado: Uriel Vidal - Adventist History 5  – The Trumpets and the Little Book Part 3
+[10/10] importado: Uriel Vidal - Adventist History 5 –  The Trumpets and the Little Book Part 2
+Adventist Pioneer Library - PT: 51 vídeos no canal
+0 já importados, 0 sem transcrição, 10 por importar
+[1/10] importado: Lineage - T1 E48 – A Reforma Acabou
+[2/10] importado: Lineage - T1 E47 – Mary Jones & Missões Mundiais
+[3/10] importado: Lineage - T1 E46 – John Wesley & George Whitfield
+[4/10] importado: Lineage - T1 E45 – A Humilde Origem do Metodismo
+[5/10] importado: Lineage - T1 E44 – Marie Durand Resistência justa
+[6/10] importado: Lineage - T1 E43 – Os Valdenses Massacre no Castelluzo
+[7/10] importado: Lineage - T1 E42 – Martinho Lutero O Protesto Não Acabou
+[8/10] importado: Lineage - T1 E41 – O Mayflower
+[9/10] importado: Lineage - T1 E40 – A Trama da Pólvora
+[10/10] importado: Lineage - T1 E39 – A Armada Espanhola
+Adventistas 706 Sul: 401 vídeos no canal
+0 já importados, 0 sem transcrição, 10 por importar
+[1/10] importado: Síntese do evangelho | Pr. Keliston Caio
+[2/10] importado: CULTO DO PODER | Quarta-feira 02/12/2026
+[3/10] importado: Ep. 6 FRUTOS DIGNOS DE ARREPENDIMENTO | Jedaías | Série:  João Batista
+[4/10] importado: As 3 mensagens Angélicas | Pr. Luis Claudio
+[5/10] importado: Ep. 5 O QUE DEVEMOS FAZER? | Marcio Ricardo | Série:  João Batista
+[6/10] importado: CULTO DO PODER | Quarta-feira 25/11/2026
+[7/10] importado: Fé para recomençar | Evelen
+[8/10] importado: Nossa verdadeira comunhão | Jedaías
+[9/10] importado (Whisper): Ep. 4 ESPERAR SEM ABANDONAR A MISSÃO | Berilo Lopes | Série:  João Batista
+[10/10] importado: CULTO DO PODER | Quarta-feira 18/11/2026
+Adventistas Aracaju: 538 vídeos no canal
+0 já importados, 0 sem transcrição, 10 por importar
+  legendas recusadas pelo YouTube (429): Whisper durante 30 min
+[1/10] importado (Whisper): Jesus, o Novo Moisés: o Libertador Maior | Pr. Samuel Bastos
+[2/10] importado (Whisper): Você ama Jesus, mas rejeita o povo dEle? Eclesiologia | Pr. Samuel Bastos
+  legendas recusadas pelo YouTube (429): Whisper durante 30 min
+[3/10] importado (Whisper): Liberdade verdadeira em Cristo: João 8:30-36 | Pr. Wilson
+[4/10] importado (Whisper): Jesus, o Novo Templo: a presença de Deus entre nós | Pr. Samuel Bastos
+[5/10] importado (Whisper): De Geração em Geração: transmita a fé aos seus filhos | Pr. Luan Souza
+[6/10] importado (Whisper): Mensagem | Fé | Pr. José Coelho
+[7/10] importado (Whisper): Mensagem | O VAZIO QUE NADA PODE PREENCHER: Jesus e os Dois Vazios da Alma | Brício Melo
+[8/10] importado (Whisper): Mensagem | Serie Jesus Um Novo Começo: Jesus, O Novo Israel | Pr. Samuel Bastos
+[9/10] importado: Mensagem | Serie Jesus Um Novo Começo: O Segundo Adão | Pr. Samuel Bastos
+[10/10] importado: Mensagem | É TEMPO DE RESTAURAR A SUA FÉ: O Deus que Reconstrói Altares | Pr. Luan Souza
+Adventistas Arruda: 185 vídeos no canal
+0 já importados, 0 sem transcrição, 10 por importar
+node:internal/modules/cjs/loader:1520
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\Users\apspo\Documents\Code\webapp\build_study_book.js'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1517:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1122:12)
+    at Module._load (node:internal/modules/cjs/loader:1294:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v24.19.0
+! https://www.youtube.com/@AdventistasArruda: Command '['C:\\Program Files\\nodejs\\node.EXE', 'C:\\Users\\apspo\\Documents\\Code\\webapp\\build_study_book.js', '--transcript', 'youtube-adventistas-arruda-qt7nloqyvba', 'C:\\Users\\apspo\\AppData\\Local\\Temp\\youtube-0z8s65ne\\transcript.json', 'Anúncios 18/07/2026', 'C:\\Users\\apspo\\Documents\\Code\\webapp\\data\\study-books\\youtube\\adventistas-arruda\\youtube-adventistas-arruda-qt7nloqyvba.json']' returned non-zero exit status 1.
+Adventistas | Barreiro: 1616 vídeos no canal
+0 já importados, 0 sem transcrição, 10 por importar
+node:internal/modules/cjs/loader:1520
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\Users\apspo\Documents\Code\webapp\build_study_book.js'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1517:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1122:12)
+    at Module._load (node:internal/modules/cjs/loader:1294:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v24.19.0
+! https://www.youtube.com/@ia7dbarreiro: Command '['C:\\Program Files\\nodejs\\node.EXE', 'C:\\Users\\apspo\\Documents\\Code\\webapp\\build_study_book.js', '--transcript', 'youtube-adventistas-barreiro-o9obnshm1i4', 'C:\\Users\\apspo\\AppData\\Local\\Temp\\youtube-vgthf94p\\transcript.json', 'PALAVRAS CRUZADAS EP.9 // TESTANDO OS PROFETAS', 'C:\\Users\\apspo\\Documents\\Code\\webapp\\data\\study-books\\youtube\\adventistas-barreiro\\youtube-adventistas-barreiro-o9obnshm1i4.json']' returned non-zero exit status 1.
+Adventistas Belém : 7 vídeos no canal
+0 já importados, 0 sem transcrição, 7 por importar
+node:internal/modules/cjs/loader:1520
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\Users\apspo\Documents\Code\webapp\build_study_book.js'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1517:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1122:12)
+    at Module._load (node:internal/modules/cjs/loader:1294:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v24.19.0
+! https://www.youtube.com/@adventistasbelem: Command '['C:\\Program Files\\nodejs\\node.EXE', 'C:\\Users\\apspo\\Documents\\Code\\webapp\\build_study_book.js', '--transcript', 'youtube-adventistas-belem-wwzpsshfcng', 'C:\\Users\\apspo\\AppData\\Local\\Temp\\youtube-duk391ei\\transcript.json', 'Prepare se para viver momentos de louvor e adoração a Deus l ADORAI 2026', 'C:\\Users\\apspo\\Documents\\Code\\webapp\\data\\study-books\\youtube\\adventistas-belem\\youtube-adventistas-belem-wwzpsshfcng.json']' returned non-zero exit status 1.
+Adventistas Bessa: 354 vídeos no canal
+0 já importados, 0 sem transcrição, 10 por importar
+node:internal/modules/cjs/loader:1520
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\Users\apspo\Documents\Code\webapp\build_study_book.js'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1517:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1122:12)
+    at Module._load (node:internal/modules/cjs/loader:1294:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v24.19.0
+! https://www.youtube.com/@adventistasbessa: Command '['C:\\Program Files\\nodejs\\node.EXE', 'C:\\Users\\apspo\\Documents\\Code\\webapp\\build_study_book.js', '--transcript', 'youtube-adventistas-bessa-px1n5bf4jpm', 'C:\\Users\\apspo\\AppData\\Local\\Temp\\youtube-upkps0z1\\transcript.json', 'Batismo 25 01 2025', 'C:\\Users\\apspo\\Documents\\Code\\webapp\\data\\study-books\\youtube\\adventistas-bessa\\youtube-adventistas-bessa-px1n5bf4jpm.json']' returned non-zero exit status 1.
+Adventistas Bonifácio: 2739 vídeos no canal
+0 já importados, 0 sem transcrição, 10 por importar
+node:internal/modules/cjs/loader:1520
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\Users\apspo\Documents\Code\webapp\build_study_book.js'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1517:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1122:12)
+    at Module._load (node:internal/modules/cjs/loader:1294:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v24.19.0
+! https://www.youtube.com/@AdventistasBonifacio: Command '['C:\\Program Files\\nodejs\\node.EXE', 'C:\\Users\\apspo\\Documents\\Code\\webapp\\build_study_book.js', '--transcript', 'youtube-adventistas-bonifacio-e2-c5otzujm', 'C:\\Users\\apspo\\AppData\\Local\\Temp\\youtube-exbrulp4\\transcript.json', 'QUEBRANDO O SILÊNCIO 2025 | Mensagem Telma Brenha', 'C:\\Users\\apspo\\Documents\\Code\\webapp\\data\\study-books\\youtube\\adventistas-bonifacio\\youtube-adventistas-bonifacio-e2-c5otzujm.json']' returned non-zero exit status 1.
+Botafogo-Rio SDA Church: 575 vídeos no canal
+0 já importados, 0 sem transcrição, 10 por importar
+node:internal/modules/cjs/loader:1520
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\Users\apspo\Documents\Code\webapp\build_study_book.js'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1517:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1122:12)
+    at Module._load (node:internal/modules/cjs/loader:1294:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v24.19.0
+! https://www.youtube.com/@AdventistasBotafogo: Command '['C:\\Program Files\\nodejs\\node.EXE', 'C:\\Users\\apspo\\Documents\\Code\\webapp\\build_study_book.js', '--transcript', 'youtube-botafogo-rio-sda-church-tqdji1mqzu4', 'C:\\Users\\apspo\\AppData\\Local\\Temp\\youtube-n2o_rz88\\transcript.json', 'RODRIGO SILVA | SERMÃO PODEROSO: NÃO FRUSTRE OS PLANOS DE DEUS PARA VOCÊ', 'C:\\Users\\apspo\\Documents\\Code\\webapp\\data\\study-books\\youtube\\botafogo-rio-sda-church\\youtube-botafogo-rio-sda-church-tqdji1mqzu4.json']' returned non-zero exit status 1.
+Adventistas Campos: 72 vídeos no canal
+0 já importados, 0 sem transcrição, 10 por importar
+node:internal/modules/cjs/loader:1520
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\Users\apspo\Documents\Code\webapp\build_study_book.js'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1517:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1122:12)
+    at Module._load (node:internal/modules/cjs/loader:1294:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v24.19.0
+! https://www.youtube.com/@AdventistasCampos: Command '['C:\\Program Files\\nodejs\\node.EXE', 'C:\\Users\\apspo\\Documents\\Code\\webapp\\build_study_book.js', '--transcript', 'youtube-adventistas-campos-nbykwf6wmba', 'C:\\Users\\apspo\\AppData\\Local\\Temp\\youtube-1rb4w0m1\\transcript.json', 'Parte 1 - A ORAÇÃO E OS MILAGRES | Pr. Moisés Oliveira', 'C:\\Users\\apspo\\Documents\\Code\\webapp\\data\\study-books\\youtube\\adventistas-campos\\youtube-adventistas-campos-nbykwf6wmba.json']' returned non-zero exit status 1.
+Adventistas Capão Redondo: 37 vídeos no canal
+0 já importados, 0 sem transcrição, 10 por importar
+node:internal/modules/cjs/loader:1520
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\Users\apspo\Documents\Code\webapp\build_study_book.js'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1517:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1122:12)
+    at Module._load (node:internal/modules/cjs/loader:1294:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v24.19.0
+! https://www.youtube.com/@adventistascapaoredondo: Command '['C:\\Program Files\\nodejs\\node.EXE', 'C:\\Users\\apspo\\Documents\\Code\\webapp\\build_study_book.js', '--transcript', 'youtube-adventistas-capao-redondo-tl0drmp7yv0', 'C:\\Users\\apspo\\AppData\\Local\\Temp\\youtube-cbdv16mv\\transcript.json', '"TROMBETAS" - Pr. GIDEÃO SANTIAGO - IASD Capão Redondo', 'C:\\Users\\apspo\\Documents\\Code\\webapp\\data\\study-books\\youtube\\adventistas-capao-redondo\\youtube-adventistas-capao-redondo-tl0drmp7yv0.json']' returned non-zero exit status 1.
+Adventistas Central Brasília: 330 vídeos no canal
+0 já importados, 0 sem transcrição, 10 por importar
+  legendas recusadas pelo YouTube (429): Whisper durante 30 min
+node:internal/modules/cjs/loader:1520
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\Users\apspo\Documents\Code\webapp\build_study_book.js'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1517:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1122:12)
+    at Module._load (node:internal/modules/cjs/loader:1294:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v24.19.0
+! https://www.youtube.com/@adventistascentralbrasilia: Command '['C:\\Program Files\\nodejs\\node.EXE', 'C:\\Users\\apspo\\Documents\\Code\\webapp\\build_study_book.js', '--transcript', 'youtube-adventistas-central-brasilia-onz9wz4mtgk', 'C:\\Users\\apspo\\AppData\\Local\\Temp\\youtube-xwl3b1sr\\transcript.json', 'Em quem Jesus votaria? | Pr. Lucas Alves | Corte do sermão', 'C:\\Users\\apspo\\Documents\\Code\\webapp\\data\\study-books\\youtube\\adventistas-central-brasilia\\youtube-adventistas-central-brasilia-onz9wz4mtgk.json']' returned non-zero exit status 1.
+Adventistas Central de Hortolândia: 226 vídeos no canal
+0 já importados, 0 sem transcrição, 10 por importar
+node:internal/modules/cjs/loader:1520
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\Users\apspo\Documents\Code\webapp\build_study_book.js'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1517:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1122:12)
+    at Module._load (node:internal/modules/cjs/loader:1294:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v24.19.0
+! https://www.youtube.com/@adventistascentralhortolandia: Command '['C:\\Program Files\\nodejs\\node.EXE', 'C:\\Users\\apspo\\Documents\\Code\\webapp\\build_study_book.js', '--transcript', 'youtube-adventistas-central-de-hortolandia-mdudfxvbdfu', 'C:\\Users\\apspo\\AppData\\Local\\Temp\\youtube-4fpxz25h\\transcript.json', 'Retrospectiva 2025', 'C:\\Users\\apspo\\Documents\\Code\\webapp\\data\\study-books\\youtube\\adventistas-central-de-hortolandia\\youtube-adventistas-central-de-hortolandia-mdudfxvbdfu.json']' returned non-zero exit status 1.
+Adventistas Central de Natal: 291 vídeos no canal
+0 já importados, 0 sem transcrição, 10 por importar
+node:internal/modules/cjs/loader:1520
+  throw err;
+  ^
+
+Error: Cannot find module 'C:\Users\apspo\Documents\Code\webapp\build_study_book.js'
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1517:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1122:12)
+    at Module._load (node:internal/modules/cjs/loader:1294:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+
+Node.js v24.19.0
+! https://www.youtube.com/@adventistascentraldenatal: Command '['C:\\Program Files\\nodejs\\node.EXE', 'C:\\Users\\apspo\\Documents\\Code\\webapp\\build_study_book.js', '--transcript', 'youtube-adventistas-central-de-natal-vz-5iw-g5g4', 'C:\\Users\\apspo\\AppData\\Local\\Temp\\youtube-56sd2j5v\\transcript.json', 'Cópia de Parte 2 - Escola Sabatina e Culto Divino | Um Sábado Com Jesus - IASD Central de Natal', 'C:\\Users\\apspo\\Documents\\Code\\webapp\\data\\study-books\\youtube\\adventistas-central-de-natal\\youtube-adventistas-central-de-natal-vz-5iw-g5g4.json']' returned non-zero exit status 1.
+Adventistas Central de Santo André: 278 vídeos no canal
+0 já importados, 0 sem transcrição, 10 por importar

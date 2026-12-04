@@ -7,9 +7,9 @@
 <meta name="theme-color" content="#0d6efd">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-<link rel="stylesheet" href="crossrefs.css?v=2">
-<link rel="stylesheet" href="app-shell.css">
-<script src="app-shell.js"></script>
+<link rel="stylesheet" href="src/css/crossrefs.css?v=3">
+<link rel="stylesheet" href="src/css/app-shell.css">
+<script src="src/js/app-shell.js"></script>
 </head>
 <body>
 <main class="container py-4">
@@ -30,9 +30,12 @@
 
   <section class="card shadow-sm mb-4" aria-labelledby="settingsHeading">
     <div class="card-body">
-      <h2 class="h5 mb-3" id="settingsHeading">Passagem inicial e parâmetros da exploração</h2>
+      <h2 class="h5 mb-1" id="settingsHeading">Configurar exploração de referências</h2>
+      <p class="small text-secondary mb-3">Escolha a passagem bíblica, selecione as fontes que pretende cruzar e ajuste os filtros de profundidade e ordenação.</p>
       <form id="exploreForm">
-        <div class="row g-3">
+        <div class="crossref-step mb-4">
+          <h3 class="crossref-step-title"><span class="crossref-step-badge">1</span> Passagem inicial</h3>
+          <div class="row g-3">
           <div class="col-12">
             <label class="form-label" for="quickRefInput">Referência rápida ou vários intervalos (opcional)</label>
             <div class="input-group input-group-sm">
@@ -77,6 +80,95 @@
               <button class="btn btn-outline-secondary btn-sm d-none" id="clearRangesButton" type="button">Limpar lista</button>
             </div>
           </div>
+          </div>
+        </div>
+
+        <div class="crossref-step mb-4">
+          <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-2">
+            <h3 class="crossref-step-title mb-0"><span class="crossref-step-badge">2</span> Fontes de referências</h3>
+            <span class="small text-secondary">Pode combinar várias fontes na mesma pesquisa.</span>
+          </div>
+          <div class="source-grid">
+            <label class="source-card" for="includeTskCheck">
+              <input class="form-check-input" id="includeTskCheck" type="checkbox" checked>
+              <span>
+                <strong class="d-block">TSK (Treasury of Scripture Knowledge)</strong>
+                <span class="small text-secondary">Ligações bíblicas cruzadas clássicas.</span>
+              </span>
+            </label>
+            <label class="source-card" for="includeThompsonCheck">
+              <input class="form-check-input" id="includeThompsonCheck" type="checkbox">
+              <span>
+                <strong class="d-block">Cadeia Thompson</strong>
+                <span class="small text-secondary">Tópicos temáticos e respetivas subdivisões.</span>
+              </span>
+            </label>
+            <label class="source-card" for="includeCommentaryCheck">
+              <input class="form-check-input" id="includeCommentaryCheck" type="checkbox">
+              <span>
+                <strong class="d-block">Comentário Bíblico Adventista</strong>
+                <span class="small text-secondary">Passagens citadas nos comentários.</span>
+              </span>
+            </label>
+            <label class="source-card" for="includeProphecyCheck">
+              <input class="form-check-input" id="includeProphecyCheck" type="checkbox">
+              <span>
+                <strong class="d-block">Espírito de Profecia</strong>
+                <span class="small text-secondary">Citações nos livros de Ellen G. White.</span>
+              </span>
+            </label>
+            <label class="source-card" for="includeStudyBooksCheck">
+              <input class="form-check-input" id="includeStudyBooksCheck" type="checkbox">
+              <span>
+                <strong class="d-block">Livros de estudo</strong>
+                <span class="small text-secondary">Livros teológicos, hermenêutica e família.</span>
+              </span>
+            </label>
+            <label class="source-card" for="includeMagazinesCheck">
+              <input class="form-check-input" id="includeMagazinesCheck" type="checkbox">
+              <span>
+                <strong class="d-block">Revistas</strong>
+                <span class="small text-secondary">Adventist Review, Elders' Digest, JATS, DavarLogos.</span>
+              </span>
+            </label>
+            <label class="source-card" for="includeDissertationsCheck">
+              <input class="form-check-input" id="includeDissertationsCheck" type="checkbox">
+              <span>
+                <strong class="d-block">Dissertações</strong>
+                <span class="small text-secondary">Teses e dissertações académicas importadas.</span>
+              </span>
+            </label>
+            <label class="source-card" for="includeYoutubeCheck">
+              <input class="form-check-input" id="includeYoutubeCheck" type="checkbox">
+              <span>
+                <strong class="d-block">YouTube</strong>
+                <span class="small text-secondary">Transcrições dos canais bíblicos importados.</span>
+              </span>
+            </label>
+            <label class="source-card" for="includeDaCheck">
+              <input class="form-check-input" id="includeDaCheck" type="checkbox">
+              <span>
+                <strong class="d-block">The Desire of Ages (PDF local)</strong>
+                <span class="small text-secondary">Páginas do índice EGW e excerto de <em>en_DA.pdf</em>.</span>
+              </span>
+            </label>
+          </div>
+          <details id="prophecyBooksOptions" class="scope-options mt-3 d-none">
+            <summary id="prophecyBooksSummary">Todos os livros do Espírito de Profecia selecionados</summary>
+            <div class="pt-3">
+              <div class="d-flex flex-wrap gap-2 mb-2">
+                <input class="form-control form-control-sm scope-search" id="prophecyBooksSearch" type="search" placeholder="Filtrar livros…" aria-label="Filtrar livros do Espírito de Profecia">
+                <button class="btn btn-outline-secondary btn-sm" id="prophecyBooksSelectAll" type="button">Selecionar todos</button>
+                <button class="btn btn-outline-secondary btn-sm" id="prophecyBooksClear" type="button">Limpar seleção</button>
+              </div>
+              <div id="prophecyBooksList" class="scope-options-list" aria-label="Livros do Espírito de Profecia"></div>
+            </div>
+          </details>
+        </div>
+
+        <div class="crossref-step">
+          <h3 class="crossref-step-title"><span class="crossref-step-badge">3</span> Profundidade, filtros e ordenação</h3>
+          <div class="row g-3">
           <div class="col-6 col-md-2">
             <label class="form-label" for="depthInput">Profundidade</label>
             <input class="form-control" id="depthInput" type="number" min="1" max="1000" value="2" required>
@@ -194,54 +286,14 @@
               <div class="form-text">Este filtro aplica-se às ligações encontradas, não ao intervalo inicial escolhido acima.</div>
             </div>
           </div>
-          <div class="col-12">
-            <div class="form-check">
-              <input class="form-check-input" id="includeCommentaryCheck" type="checkbox">
-              <label class="form-check-label fw-semibold" for="includeCommentaryCheck">
-                Mostrar apenas referências citadas no comentário bíblico adventista
-              </label>
-              <div class="form-text">Segue as citações dos comentários até à profundidade escolhida. Quando marcada, a lista e as exportações mostram apenas essas referências; os filtros TSK e a opção «The Desire of Ages» não se aplicam.</div>
-            </div>
-          </div>
-          <div class="col-12">
-            <div class="form-check">
-              <input class="form-check-input" id="includeProphecyCheck" type="checkbox">
-              <label class="form-check-label fw-semibold" for="includeProphecyCheck">
-                Mostrar apenas referências citadas nos livros do Espírito de Profecia
-              </label>
-              <div class="form-text">Segue referências bíblicas explícitas no texto e até três linhas próximas, dentro da mesma secção, nos livros selecionados. Quando marcada, mostra só estas referências; os filtros TSK e «The Desire of Ages» não se aplicam.</div>
-            </div>
-            <details id="prophecyBooksOptions" class="scope-options mt-2 d-none">
-              <summary id="prophecyBooksSummary">Todos os livros do Espírito de Profecia selecionados</summary>
-              <div class="pt-3">
-                <div class="d-flex flex-wrap gap-2 mb-2">
-                  <input class="form-control form-control-sm scope-search" id="prophecyBooksSearch" type="search" placeholder="Filtrar livros…" aria-label="Filtrar livros do Espírito de Profecia">
-                  <button class="btn btn-outline-secondary btn-sm" id="prophecyBooksSelectAll" type="button">Selecionar todos</button>
-                  <button class="btn btn-outline-secondary btn-sm" id="prophecyBooksClear" type="button">Limpar seleção</button>
-                </div>
-                <div id="prophecyBooksList" class="scope-options-list" aria-label="Livros do Espírito de Profecia"></div>
-              </div>
-            </details>
-          </div>
           <div class="col-12 col-md-4 ms-auto d-flex align-items-end">
             <button class="btn btn-primary w-100" id="exploreButton" type="submit">
               <i class="bi bi-diagram-3" aria-hidden="true"></i> Explorar referências
             </button>
           </div>
-          <div class="col-12">
-            <div class="form-check">
-              <input class="form-check-input" id="includeDaCheck" type="checkbox">
-              <label class="form-check-label fw-semibold" for="includeDaCheck">
-                Incluir referências e excertos de <em>The Desire of Ages</em>
-              </label>
-              <div class="form-text">
-                Requer o índice EGW instalado localmente e o ficheiro en_DA.pdf em Downloads. A correspondência entre as páginas do índice e do PDF é aproximada.
-              </div>
-            </div>
           </div>
         </div>
       </form>
-      <div class="form-text mt-3">Nas referências TSK, cada ligação de origem pode gerar uma linha e as referências de intervalo são apresentadas agrupadas.</div>
     </div>
   </section>
 
@@ -293,6 +345,11 @@
         <p id="markSelectionHelp" class="small text-secondary mt-2 mb-0">Clique numa palavra ou selecione uma frase para a marcar. As marcações são partilhadas com a página «Marcar palavras»; capítulos completos são arquivados automaticamente.</p>
       </div>
       <ol class="reference-list mb-0" id="referenceList"></ol>
+      <section id="thompsonResultsSection" class="mt-4 d-none" aria-labelledby="thompsonResultsHeading">
+        <h3 class="h6 mb-1" id="thompsonResultsHeading">Cadeia de versículos Thompson</h3>
+        <p class="small text-secondary mb-2" id="thompsonResultsSummary"></p>
+        <ol class="reference-list mb-0" id="thompsonReferenceList"></ol>
+      </section>
       <section id="commentaryResultsSection" class="mt-4 d-none" aria-labelledby="commentaryResultsHeading">
         <h3 class="h6 mb-1" id="commentaryResultsHeading">Referências citadas no comentário adventista</h3>
         <p class="small text-secondary mb-2" id="commentaryResultsSummary"></p>
@@ -302,6 +359,26 @@
         <h3 class="h6 mb-1" id="prophecyResultsHeading">Referências citadas nos livros do Espírito de Profecia</h3>
         <p class="small text-secondary mb-2" id="prophecyResultsSummary"></p>
         <ol class="reference-list prophecy-reference-list mb-0" id="prophecyReferenceList"></ol>
+      </section>
+      <section id="studyBooksResultsSection" class="mt-4 d-none" aria-labelledby="studyBooksResultsHeading">
+        <h3 class="h6 mb-1" id="studyBooksResultsHeading">Referências citadas nos livros de estudo</h3>
+        <p class="small text-secondary mb-2" id="studyBooksResultsSummary"></p>
+        <ol class="reference-list prophecy-reference-list mb-0" id="studyBooksReferenceList"></ol>
+      </section>
+      <section id="magazinesResultsSection" class="mt-4 d-none" aria-labelledby="magazinesResultsHeading">
+        <h3 class="h6 mb-1" id="magazinesResultsHeading">Referências citadas nas revistas</h3>
+        <p class="small text-secondary mb-2" id="magazinesResultsSummary"></p>
+        <ol class="reference-list prophecy-reference-list mb-0" id="magazinesReferenceList"></ol>
+      </section>
+      <section id="dissertationsResultsSection" class="mt-4 d-none" aria-labelledby="dissertationsResultsHeading">
+        <h3 class="h6 mb-1" id="dissertationsResultsHeading">Referências citadas nas dissertações</h3>
+        <p class="small text-secondary mb-2" id="dissertationsResultsSummary"></p>
+        <ol class="reference-list prophecy-reference-list mb-0" id="dissertationsReferenceList"></ol>
+      </section>
+      <section id="youtubeResultsSection" class="mt-4 d-none" aria-labelledby="youtubeResultsHeading">
+        <h3 class="h6 mb-1" id="youtubeResultsHeading">Referências citadas no YouTube</h3>
+        <p class="small text-secondary mb-2" id="youtubeResultsSummary"></p>
+        <ol class="reference-list prophecy-reference-list mb-0" id="youtubeReferenceList"></ol>
       </section>
     </div>
   </section>
@@ -320,21 +397,22 @@
   </section>
 </main>
 <script src="data/bible_pt.js"></script>
-<script src="refs.js"></script>
-<script src="commentary-references.js?v=2"></script>
-<script src="commentary-books.js"></script>
-<script src="study-books.js"></script>
-<script src="study-reference-options.js"></script>
-<script src="prophecy-references.js?v=1"></script>
-<script src="dataloader.js?v=16"></script>
-<script src="tsk.js"></script>
-<script src="mark-archive.js"></script>
-<script src="memoList.js"></script>
-<script src="study-return.js"></script>
+<script src="src/js/refs.js"></script>
+<script src="src/js/commentary-references.js?v=2"></script>
+<script src="src/js/commentary-books.js"></script>
+<script src="src/js/study-book-paths.js"></script>
+<script src="src/js/study-books.js"></script>
+<script src="src/js/study-reference-options.js"></script>
+<script src="src/js/prophecy-references.js?v=1"></script>
+<script src="src/js/dataloader.js?v=16"></script>
+<script src="src/js/tsk.js"></script>
+<script src="src/js/mark-archive.js"></script>
+<script src="src/js/memoList.js"></script>
+<script src="src/js/study-return.js"></script>
 <script src="data/highlight_words.js"></script>
-<script src="highlight.js"></script>
-<script src="highlight-ranking-data.js"></script>
-<script src="crossrefs-utils.js?v=4"></script>
-<script src="crossrefs.js?v=49"></script>
+<script src="src/js/highlight.js"></script>
+<script src="src/js/highlight-ranking-data.js"></script>
+<script src="src/js/crossrefs-utils.js?v=4"></script>
+<script src="src/js/crossrefs.js?v=50"></script>
 </body>
 </html>

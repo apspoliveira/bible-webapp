@@ -2,7 +2,7 @@
 // whenever any listed file's content changes (including the data/*.js
 // bundles after re-running their build scripts) so clients pick up the new
 // version instead of serving stale cached assets forever.
-var CACHE_NAME = 'biblia-app-v111';
+var CACHE_NAME = 'biblia-app-v119';
 
 var ASSETS = [
   './',
@@ -14,7 +14,6 @@ var ASSETS = [
   'tcr-chain.html',
   'commentary.html',
   'study-library.html',
-  'gemini-notebook.html',
   'mark-bible.html',
   'crossrefs.css',
   'crossrefs-utils.js',
@@ -34,8 +33,9 @@ var ASSETS = [
   'commentary.js',
   'commentary-books.js',
   'study-library.js',
-  'gemini-notebook.js',
+  'music-licensed.js',
   'study-books.js',
+  'study-book-paths.js',
   'study-reference-options.js',
   'study-return.js',
   'local-translation.js',
@@ -93,6 +93,13 @@ var ASSETS = [
   'https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js'
 ];
 
+ASSETS = ASSETS.map(function (asset) {
+  if (/^[^/]+\.js$/.test(asset)) return 'src/js/' + asset;
+  if (/^[^/]+\.css$/.test(asset)) return 'src/css/' + asset;
+  return asset;
+});
+ASSETS.push('src/js/app-shell.js', 'src/css/app-shell.css');
+
 self.addEventListener('install', function (event) {
   event.waitUntil(
     caches.open(CACHE_NAME)
@@ -120,7 +127,8 @@ self.addEventListener('fetch', function (event) {
       (url.pathname.indexOf('/data/commentary/') !== -1 || url.pathname.indexOf('/data/study-books/') !== -1 ||
        url.pathname === '/app-health' || url.pathname === '/commentary-index' || url.pathname === '/commentary-pdf' ||
        url.pathname === '/commentary-verse' || url.pathname === '/commentary-page' ||
-       url.pathname === '/resource-books')) {
+       url.pathname === '/resource-books' || url.pathname === '/magazines' ||
+       url.pathname === '/dissertations' || url.pathname === '/youtube' || url.pathname === '/poetry')) {
     return;
   }
 

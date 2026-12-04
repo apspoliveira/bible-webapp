@@ -16,9 +16,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="app-shell.css">
-<script src="app-shell.js"></script>
+<link rel="stylesheet" href="src/css/style.css">
+<link rel="stylesheet" href="src/css/app-shell.css">
+<script src="src/js/app-shell.js"></script>
 </head>
 <body>
 <div class="container-fluid py-4 px-3 px-md-4 page-layout">
@@ -66,7 +66,11 @@
     </div>
   </header>
 
-  <nav class="study-tools mb-3" aria-label="Ferramentas de estudo">
+  <nav id="appStories" class="mb-1" aria-label="Coleções"></nav>
+
+  <details class="study-tools-drawer mb-2">
+    <summary class="small fw-semibold text-secondary" style="cursor: pointer;">Todas as ferramentas de estudo</summary>
+    <nav class="study-tools mt-2" aria-label="Ferramentas de estudo">
     <h2 class="visually-hidden">Ferramentas de estudo</h2>
     <div class="row row-cols-2 row-cols-lg-4 g-2">
       <div class="col">
@@ -92,7 +96,8 @@
           <a class="study-tool-link" href="study-library.html?collection=magazine"><i class="bi bi-newspaper" aria-hidden="true"></i> Revistas</a>
           <a class="study-tool-link" href="study-library.html?collection=dissertation"><i class="bi bi-mortarboard" aria-hidden="true"></i> Dissertações</a>
           <a class="study-tool-link" href="study-library.html?collection=youtube"><i class="bi bi-youtube" aria-hidden="true"></i> YouTube</a>
-          <a class="study-tool-link" href="gemini-notebook.html"><i class="bi bi-journal" aria-hidden="true"></i> Gemini Notebook</a>
+          <a class="study-tool-link" href="study-library.html?collection=poetry"><i class="bi bi-feather" aria-hidden="true"></i> Poesia</a>
+          <a class="study-tool-link" href="study-library.html?collection=music"><i class="bi bi-music-note-list" aria-hidden="true"></i> Letras de músicas</a>
         </section>
       </div>
       <div class="col">
@@ -104,6 +109,7 @@
       </div>
     </div>
   </nav>
+  </details>
 
   <ul class="nav nav-tabs mb-3" id="modeTabs" role="tablist">
     <li class="nav-item" role="presentation">
@@ -191,6 +197,7 @@
             data-placeholder="Escreva o versículo de memória aqui... (Tab autocompleta a palavra)"
             spellcheck="false"></div>
 
+          <button id="completeBtn" class="btn btn-outline-primary btn-sm mb-2" type="button" disabled>Completar sugestão</button>
           <div id="statusMsg" class="small text-muted mb-2"></div>
         </div>
       </div>
@@ -245,7 +252,7 @@
               Mostrar lista de ficheiros
             </button>
           </div>
-          <p class="small text-muted mt-2 mb-0">Na prática livre, escreva uma referência por linha, seguida do versículo. Use Tab para completar palavras. O texto fica guardado neste navegador.</p>
+          <p class="small text-muted mt-2 mb-0">Na prática livre, escreva uma referência por linha, seguida do versículo. Use Tab, toque na sugestão ou no botão para completar palavras. O texto fica guardado neste navegador.</p>
 
           <div id="fsaUnsupported" class="alert alert-warning small d-none">
             O seu navegador não suporta a File System Access API (necessária para ler/escrever ficheiros locais).
@@ -298,6 +305,7 @@
             spellcheck="false"></div>
 
           <div class="d-flex flex-wrap gap-2 align-items-center flex-shrink-0">
+            <button id="fileCompleteBtn" class="btn btn-outline-primary btn-sm" type="button" disabled>Completar sugestão</button>
             <label class="small mb-0" for="fileWordCountInput">Palavras por Tab</label>
             <input type="number" class="form-control form-control-sm" id="fileWordCountInput" min="1" max="10" value="1" style="width:70px">
             <div class="form-check ms-2">
@@ -373,28 +381,28 @@
 <script src="data/bible_pt.js"></script>
 <script src="data/bible_kjv.js"></script>
 <script src="data/highlight_words.js"></script>
-<script src="highlight.js"></script>
+<script src="src/js/highlight.js"></script>
 <script src="data/easton_pt.js"></script>
-<script src="dataloader.js"></script>
-<script src="easton.js"></script>
-<script src="dicts.js"></script>
-<script src="bdb.js"></script>
-<script src="thayer.js"></script>
-<script src="tsk.js"></script>
-<script src="topics.js"></script>
-<script src="refs.js"></script>
-<script src="concordance.js"></script>
-<script src="bdbTranslate.js"></script>
-<script src="eastonPopup.js"></script>
-<script src="studypanel.js"></script>
-<script src="autocomplete.js?v=2"></script>
-<script src="editorSettings.js"></script>
-<script src="fileStorage.js"></script>
-<script src="memoList.js"></script>
-<script src="commentary-books.js"></script>
-<script src="verse-suggestions.js"></script>
-<script src="app.js"></script>
-<script src="fileapp.js"></script>
+<script src="src/js/dataloader.js"></script>
+<script src="src/js/easton.js"></script>
+<script src="src/js/dicts.js"></script>
+<script src="src/js/bdb.js"></script>
+<script src="src/js/thayer.js"></script>
+<script src="src/js/tsk.js"></script>
+<script src="src/js/topics.js"></script>
+<script src="src/js/refs.js"></script>
+<script src="src/js/concordance.js"></script>
+<script src="src/js/bdbTranslate.js"></script>
+<script src="src/js/eastonPopup.js"></script>
+<script src="src/js/studypanel.js"></script>
+<script src="src/js/autocomplete.js?v=2"></script>
+<script src="src/js/editorSettings.js"></script>
+<script src="src/js/fileStorage.js"></script>
+<script src="src/js/memoList.js"></script>
+<script src="src/js/commentary-books.js"></script>
+<script src="src/js/verse-suggestions.js"></script>
+<script src="src/js/app.js"></script>
+<script src="src/js/fileapp.js"></script>
 <script>
   // Registers the offline/installable service worker. Not loaded on file://
   // (service workers require http/https) -- start_server.bat or any static

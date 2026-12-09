@@ -255,7 +255,10 @@ class TranscriptDownloader:
 
             # Get transcript
             try:
-                transcript_list = YouTubeTranscriptApi.get_transcript(video_id)
+                api = YouTubeTranscriptApi()
+                transcript = api.fetch(video_id, languages=['en', 'pt', 'pt-BR'])
+                # Convert FetchedTranscript to list of dicts
+                transcript_list = transcript.to_raw_data() if hasattr(transcript, 'to_raw_data') else list(transcript)
             except TranscriptsDisabled:
                 self.logger.warn(f"      ⊘ Transcripts disabled")
                 return None

@@ -1,0 +1,5 @@
+[2026-12-09 18:00:26] INFO: ============================================================
+[2026-12-09 18:00:26] INFO: YouTube Sermon Transcripts Downloader
+[2026-12-09 18:00:26] INFO: ============================================================
+[2026-12-09 18:00:26] ERROR: Required dependencies missing!
+[2026-12-09 18:00:26] INFO: Install: pip install -r requirements-egw.txt

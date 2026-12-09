@@ -1,0 +1,21 @@
+# EGW Integration Requirements
+# Install with: pip install -r requirements-egw.txt
+
+# YouTube transcript extraction
+youtube-transcript-api>=0.6.1
+
+# YouTube channel video discovery and metadata
+yt-dlp>=2023.11.16
+
+# PDF parsing (for egw-index-scripture.pdf)
+pymupdf>=1.23.0
+
+# Optional: for better HTTP handling
+requests>=2.31.0
+
+# Optional: for data processing
+pandas>=2.0.0
+
+# Optional: for web scraping fallback
+beautifulsoup4>=4.12.0
+lxml>=4.9.0

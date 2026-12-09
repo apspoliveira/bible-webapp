@@ -1,0 +1,225 @@
+/**
+ * EGW Cross-references Panel Styles
+ * 
+ * Styles for displaying Spirit of Prophecy cross-references
+ * in the Bible study interface.
+ */
+
+.egw-crossrefs-panel {
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 0.375rem;
+  background-color: #f9f7f4;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Light mode */
+@media (prefers-color-scheme: light) {
+  .egw-crossrefs-panel {
+    background-color: #faf8f5;
+    border-color: #e0ddd8;
+  }
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  .egw-crossrefs-panel {
+    background-color: #2a2824;
+    border-color: #4a4540;
+  }
+}
+
+.egw-panel-title {
+  margin: 0 0 0.75rem 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.egw-panel-title::before {
+  content: '✦';
+  color: #8b4513;
+  font-size: 1.1em;
+}
+
+@media (prefers-color-scheme: dark) {
+  .egw-panel-title {
+    color: #e8e6e1;
+  }
+
+  .egw-panel-title::before {
+    color: #d2b48c;
+  }
+}
+
+.egw-refs-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.egw-ref-item {
+  margin-bottom: 0.75rem;
+  padding: 0.75rem;
+  background-color: white;
+  border-left: 3px solid #8b4513;
+  border-radius: 0.25rem;
+  transition: background-color 0.2s ease;
+}
+
+@media (prefers-color-scheme: dark) {
+  .egw-ref-item {
+    background-color: #3a3530;
+    border-left-color: #d2b48c;
+  }
+}
+
+.egw-ref-item:hover {
+  background-color: #fef5f0;
+}
+
+@media (prefers-color-scheme: dark) {
+  .egw-ref-item:hover {
+    background-color: #4a4540;
+  }
+}
+
+/* Type-specific styling */
+.egw-ref-youtube {
+  border-left-color: #ff0000;
+}
+
+.egw-ref-egw {
+  border-left-color: #8b4513;
+}
+
+.egw-ref-study-book {
+  border-left-color: #4169e1;
+}
+
+.egw-ref-item a {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #0066cc;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+@media (prefers-color-scheme: dark) {
+  .egw-ref-item a {
+    color: #64b5f6;
+  }
+}
+
+.egw-ref-item a:hover {
+  text-decoration: underline;
+}
+
+.egw-type-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.25rem;
+  height: 1.25rem;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+.egw-ref-text {
+  flex: 1;
+  word-wrap: break-word;
+}
+
+.egw-ref-snippet {
+  margin-top: 0.4rem;
+  margin-left: 1.75rem;
+  font-size: 0.875rem;
+  color: #666;
+  font-style: italic;
+  line-height: 1.4;
+  max-height: 2.8em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+@media (prefers-color-scheme: dark) {
+  .egw-ref-snippet {
+    color: #999;
+  }
+}
+
+.egw-ref-more {
+  padding: 0.5rem 0.75rem;
+  color: #666;
+  font-size: 0.875rem;
+  text-align: center;
+  font-style: italic;
+}
+
+@media (prefers-color-scheme: dark) {
+  .egw-ref-more {
+    color: #999;
+  }
+}
+
+.egw-no-refs {
+  margin: 0;
+  color: #999;
+  font-size: 0.875rem;
+  text-align: center;
+  padding: 0.5rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .egw-no-refs {
+    color: #666;
+  }
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .egw-crossrefs-panel {
+    padding: 0.75rem;
+  }
+
+  .egw-panel-title {
+    font-size: 0.95rem;
+  }
+
+  .egw-ref-item {
+    margin-bottom: 0.5rem;
+    padding: 0.5rem;
+  }
+
+  .egw-ref-snippet {
+    margin-left: 1.5rem;
+    font-size: 0.8rem;
+  }
+}
+
+/* Print styles */
+@media print {
+  .egw-crossrefs-panel {
+    break-inside: avoid;
+    border: 1px solid #000;
+    background-color: white;
+  }
+
+  .egw-ref-item a {
+    color: #000;
+  }
+
+  .egw-ref-item a::after {
+    content: ' [' attr(href) ']';
+    font-size: 0.8em;
+  }
+}

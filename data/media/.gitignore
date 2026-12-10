@@ -1,0 +1,3 @@
+# Download logs and half-written files
+*.log
+*.tmp

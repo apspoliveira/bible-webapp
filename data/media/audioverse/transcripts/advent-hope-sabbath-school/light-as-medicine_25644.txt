@@ -1,0 +1,780 @@
+[00:00:00] Well, welcome everyone.
+[00:00:01] Thank you for being here.
+[00:00:04] It's good to be here at Advent Hope.
+[00:00:06] As it turns out, they called me last night to see if I could fill in.
+[00:00:11] I've got...
+[00:00:13] I just finished rounding in the ICU, so everyone's put to bed.
+[00:00:17] Hopefully we don't have any emergencies.
+[00:00:23] Today's, the title of today's talk is Light as Medicine.
+[00:00:29] Now I'm a pulmonary and critical care physician.
+[00:00:32] I'm also a sleep specialist.
+[00:00:33] And so when I tell you this, that what I'm about to tell you today, I can guarantee you most of you in this room have never heard of this.
+[00:00:43] Even physicians who are in this room have probably never heard of it.
+[00:00:46] I'm a sleep physician and some of this stuff was new to me.
+[00:00:50] But as I started to learn it, I started to become excited because what I'm about to tell you could change your life.
+[00:00:59] What I'm about to tell you and what I'm about to show you may explain why the United States has 4% of the world's population but has 25% of COVID-19 cases.
+[00:01:14] We may think here in developed countries that we're better off than our brothers and sisters in Africa, the subcontinent.
+[00:01:24] But what I'm about to tell you may change your mind.
+[00:01:26] I think you'll see it by the end of this talk that number 1, Ellen White was a genius, or she was inspired by someone who was a genius.
+[00:01:38] And maybe you should start paying attention to what she says a little bit more carefully.
+[00:01:44] That's number 1.
+[00:01:45] And number 2, you may realize that you may be prisoners of your own success.
+[00:01:52] The very first words out of God's mouth was what?
+[00:01:57] Let there be light.
+[00:01:59] I won't get into the quantum mechanics of light because if you study quantum mechanics, you start to realize how little we really know.
+[00:02:07] That you can actually observe light, and by observing light you can change the properties of light.
+[00:02:14] I see if I see my old physics TA up there nodding his head.
+[00:02:17] He knows better than I do.
+[00:02:21] Let's talk about light.
+[00:02:22] All right, there's gonna be a lot of information in this talk, and we're gonna try to condense it as much as we possibly can, but it's gonna be mind-blowing.
+[00:02:30] So just put your seatbelts on and get ready.
+[00:02:32] When God said, let there be light, and he said, and the light was good, he wasn't kidding.
+[00:02:38] Light is more than what you just see.
+[00:02:40] It's more than a beautiful day.
+[00:02:43] Light interacts with humans in 2 different ways.
+[00:02:46] There is the light that comes into our eye that we see, that we visualize, it goes back to the occipital cortex of the brain and we can visualize light, but light interacts with our bodies in a way that we have no idea about.
+[00:02:57] Until now, we are now just starting to understand that we have receptors for light in the mitochondria of our bodies, and that has a major impact on our health.
+[00:03:08] Let's talk about both of those.
+[00:03:09] First of all, let's set the scene here.
+[00:03:10] Let's talk about mitochondria.
+[00:03:12] For those of you that are not in the medical field or understand this, I will try to boil it down for you.
+[00:03:17] Everyone laughs when I say this, but mitochondria are the powerhouse of the cell, okay?
+[00:03:25] So that is the mitochondria.
+[00:03:27] We're gonna open up God's second book today.
+[00:03:30] I think everybody in the world needs to understand the information that I'm gonna present today.
+[00:03:35] I think it's more important at this time than anything else.
+[00:03:37] So let's buckle up and let's pray for the word of God and for the Holy Spirit.
+[00:03:42] Dear Lord, please be with us today as we open up your word.
+[00:03:45] And the second book, which is Nature, help us to understand exactly what it is that's going on, and help us to understand more about you.
+[00:03:53] In thy name, Amen.
+[00:03:55] So the mitochondria are like engines in your cars, like, you know, internal combustion engines, not the Tesla engines.
+[00:04:01] Those internal combustion engines, the purpose of those engines is to make locomotion.
+[00:04:07] But as a byproduct of that, it makes heat.
+[00:04:10] And if you're not careful with that heat, it could shut down the engine.
+[00:04:13] You need a good cooling system.
+[00:04:15] And the same thing happens in the mitochondria without getting into 2 technicalities, and I could do that if you want.
+[00:04:19] We could talk about glucose, going to glucose 6-phosphate, going to fructose 6-phosphate, fructose 1, 6-bisphosphate, going to 3-glyceraldehyde 3-phosphate, 3-phosphoglycerate, 2-phosphoglycerate, phosphoenolpyruvate and 9-pyruvate, and then going to acetyl-CoA, going into the matrix of the mitochondria, combining with oxaloacetate to make citrate, going to isocitrate, alpha-ketoglutarate, succinyl-CoA, malate, fumarate, oxaloacetate, and making electrons and all that sort of stuff, right?
+[00:04:47] Okay, it's all there.
+[00:04:50] But the point is, no, no, don't clap.
+[00:04:53] It's taking up neurons that I can't free up.
+[00:05:00] The electrons that come from the food that you eat whether it's glucose protein or fats Goes through the electron transport chain and from that it leverages these high-energy electrons to make ATP Which is the energy of the cell in the process of doing that which is the locomotion?
+[00:05:16] Unfortunately it has to pass those electrons off to something.
+[00:05:20] In this case, it's oxygen.
+[00:05:22] So oxygen is what, that's the reason why you breathe.
+[00:05:24] That's the reason why you need oxygen.
+[00:05:26] Without oxygen, you would not be able to do electron transport chain.
+[00:05:28] You would have to do anaerobic metabolism and you would die very quickly.
+[00:05:32] Okay?
+[00:05:33] So the point is is that oxygen needs to accept those 4 electrons to make water.
+[00:05:37] Now sometimes it doesn't happen well and you make hydroxy radicals, hydrogen peroxide, super oxides.
+[00:05:45] These are very dangerous molecules.
+[00:05:47] They only have to travel very short distances, maybe a few angstroms, before they oxidize the proteins next to them and they destroy it.
+[00:05:55] It's heat in the engine.
+[00:05:56] If you don't deal with that heat in the engine, it'll seize the engine and the whole thing will fail.
+[00:06:01] So the big problem is oxidative stress in the mitochondria.
+[00:06:04] This is the power plant of the cell, this is where heat is created, and unless you have something there in the mitochondria to absorb those hydroxy radicals, you shut the whole thing down.
+[00:06:15] Now you say, well this is just mitochondria, Dr.
+[00:06:18] Seheult.
+[00:06:19] What's wrong with that?
+[00:06:20] Well, if you go to the Cleveland Clinic's website, you will see that mitochondrial dysfunction has been linked to poor health, inflammation, cancer, dementia, diabetes, even learning disabilities like autism.
+[00:06:35] And I will submit to you today, it's the majority of COVID-19.
+[00:06:40] This is extremely important.
+[00:06:42] So how did God put these, basically, these nuclear reactors inside of ourselves?
+[00:06:49] He must have given us a way to deal with it.
+[00:06:53] What's the cooling system of the body?
+[00:06:55] And he came up with a two-part system.
+[00:06:58] Something that happens at night, and something that happens during the day.
+[00:07:01] Now we are very familiar, most of us, some of us, are what happens during the night.
+[00:07:06] You may not be aware of this.
+[00:07:08] But in the nighttime, which is what we discovered first because it's easy to figure out because it's in the blood, the brain, through the pineal gland, stimulates the secretion of melatonin, which goes into the bloodstream, that gets taken up by the cells and actively transported into the mitochondria.
+[00:07:23] Melatonin is the most powerful antioxidant that we know of.
+[00:07:30] It itself upregulates glutathione.
+[00:07:32] It's twice as powerful as vitamin E.
+[00:07:34] It is a super antioxidant.
+[00:07:36] And at night, when you're in bed, inactive, the backup system is melatonin.
+[00:07:45] What about during the day?
+[00:07:47] This is the part that I'm sure most of you are not aware of.
+[00:07:50] But the sun itself, sunlight through near infrared radiation, penetrates through your skin and actually illuminates the mitochondria.
+[00:08:02] There's a protein in the electron transport chain called cytochrome C oxidase, which is a receptor for this light, and it stimulates the production of melatonin right there on site.
+[00:08:15] We're talking about intramitochondrial melatonin, and that is what cools the body down during the day.
+[00:08:20] So, think about this.
+[00:08:22] What happens as you get older?
+[00:08:23] What happens as your car gets older?
+[00:08:25] Your cooling system doesn't work so well, right?
+[00:08:28] What happens if you start to run your engine without a cooling system?
+[00:08:33] It starts to break down, And all of those things that we just talked about start to happen.
+[00:08:38] So, real quickly, what shuts down melatonin production at night?
+[00:08:42] Light.
+[00:08:46] Light, okay?
+[00:08:48] Flipping on the lights at night, after the sun goes down, after 9 o'clock at night, flipping on, we know this now in the last 10, 20 years.
+[00:08:55] Watching television, looking at your iPhone, reading your iPad, All of that shuts down melatonin production.
+[00:09:02] Are you getting near-infrared radiation from the sun at nighttime?
+[00:09:06] No.
+[00:09:08] Are you getting melatonin from your pineal gland at nighttime when you leave the lights on?
+[00:09:12] No.
+[00:09:13] Your water pump just broke, and it's breaking every night.
+[00:09:18] What about during the daytime?
+[00:09:20] Are you getting melatonin when you're out at work?
+[00:09:22] No, because light is hitting your eyes.
+[00:09:24] Are you outside getting near-infrared radiation?
+[00:09:28] Here's a statistic.
+[00:09:30] Do you know how much average time an American spends outside?
+[00:09:34] 7 percent of their waking hours.
+[00:09:39] Do you know how much it used to be back in the 1800s?
+[00:09:42] 50 percent.
+[00:09:45] There's more to come.
+[00:09:46] This, I believe, is the major factor as to why the United States has 25% of the cases, even though we only have 4% of the population.
+[00:09:55] Let's take a look at the spectrum of light.
+[00:09:57] From the Sun, only 39% of the energy from the Sun is in the visible spectrum.
+[00:10:03] 54% of the energy is coming from the infrared spectrum.
+[00:10:08] Specifically, we're going to talk about IRA or near-infrared.
+[00:10:12] This is the wavelength from 760 to 1400.
+[00:10:15] This is really important to understand.
+[00:10:16] We'll talk about this again.
+[00:10:18] But you ever have those teenagers pull up next to you at the stoplight and they're blaring that thing they call music?
+[00:10:26] Right?
+[00:10:26] What do you hear?
+[00:10:27] You don't hear the music.
+[00:10:28] All you hear is boom, boom, boom, boom, boom, right?
+[00:10:31] And your steering wheel's vibrating, right?
+[00:10:34] That's because it's a low frequency energy.
+[00:10:36] It's penetrating not only their car, but your car, and it's vibrating your steering wheel.
+[00:10:43] That's because high wavelength or long wavelength, infrared is very good at penetrating through things.
+[00:10:51] Whereas on the other end of the extreme, ultraviolet B, ultraviolet A, not very good.
+[00:10:56] For the ultraviolet light to come through, the sun has to be pretty high in the sky, so that there's less atmosphere for it to penetrate.
+[00:11:04] Whereas when the Sun is rising or the Sun is setting, there's a lot more atmosphere has to go through.
+[00:11:09] You don't get a lot of ultraviolet light.
+[00:11:11] That's why people who live at high latitudes in the winter time, they don't get enough ultraviolet light, they don't get enough vitamin D.
+[00:11:18] But they get plenty of infrared.
+[00:11:20] It can penetrate.
+[00:11:23] It would be a mistake for you to think that because you're not getting enough sunlight, you can just take vitamin D capsules.
+[00:11:31] That would be a mistake.
+[00:11:34] I'm not saying don't take vitamin D.
+[00:11:35] I take vitamin D capsules.
+[00:11:37] But it would be a mistake, a major mistake as you'll see, to think that just because you're on vitamin D, you don't need to go out in the sun.
+[00:11:46] Do you think we can take God's creation and condense it into a capsule?
+[00:11:54] So why is this important?
+[00:11:55] We're not going to talk a lot about what happens during the day because I think a lot of you understand that.
+[00:11:59] You know that the suprachiasmatic nucleus in the brain is like the conductor.
+[00:12:03] It's the master clock.
+[00:12:05] You have to start all the instruments in your body at the right time for everything to sort of work in conjunction.
+[00:12:11] So there's certain times of the day that things have to happen.
+[00:12:16] You eat during the day, you don't eat at night.
+[00:12:17] It's like going to Disneyland.
+[00:12:19] In Disneyland, during the day, all the rides are working, everything's going.
+[00:12:23] At night, there's just as much activity happening, but it's all the employees getting ready for the next day.
+[00:12:28] That's the same thing that happens to your body.
+[00:12:31] Certain things have to happen at night for you to be ready to do what you need to do the next day.
+[00:12:36] And it's all timed on this master clock.
+[00:12:39] So this is what happens.
+[00:12:40] This is the backup system.
+[00:12:42] You're in bed, you're sleeping, the sun is not there, you're not getting near infrared radiation, You've got no coolant system on your mitochondria.
+[00:12:50] And so what happens here is light goes into the eye, and it hits these receptors.
+[00:12:56] These are not rods and cones, these are something called intrinsically photosensitive retinal ganglion cells.
+[00:13:01] And they are in the retina, and they project, they're predominantly in the lower part of the retina, and they project back, and they go to 2 places that have nothing to do with vision.
+[00:13:12] This is subconscious light that you're seeing.
+[00:13:15] This is light that your body is detecting and you don't see it.
+[00:13:19] Okay, I want you to think about that.
+[00:13:21] It goes to the suprachiasmatic nucleus.
+[00:13:23] If there is light going to the suprachiasmatic nucleus, the brain says, Aha!
+[00:13:27] It's daytime.
+[00:13:29] We don't need melatonin.
+[00:13:30] Melatonin is the body's way of telling all the cells in the body, it's time to sleep.
+[00:13:37] It's time to sleep.
+[00:13:38] Intravenous melatonin tells the body it's time to sleep.
+[00:13:45] You understand what I'm saying?
+[00:13:47] So it shuts down melatonin production.
+[00:13:50] So now, if, so in other words, if you are not, if you are at night and there is no sun and you're putting a light on your eyes, you have no melatonin production, you're running your engines hot.
+[00:14:03] You're not taking care of your mitochondria.
+[00:14:06] So it's really important to understand that.
+[00:14:09] All these things on this page that I'm listing here are regulated by the circadian rhythm.
+[00:14:13] Peripheral clocks, feeding and fasting rhythms, cholecystokine and leptin, ghrelin, that has to do with appetite.
+[00:14:21] Body temperature, pancreas, glucose metabolism, vasopressin, acetyl choline, cortisol, insulin, these are all the things that the scientists have looked at in the last 20-30 years.
+[00:14:30] And you know what?
+[00:14:31] They're coming up with conclusions that are identical to the conclusions that we knew in this church over a hundred years ago.
+[00:14:39] And it's taking us, we're giving it up to the scientists to tell us what to do when we've got the answer book.
+[00:14:47] It's amazing.
+[00:14:49] I'll show you more here.
+[00:14:50] So we've studied this in rodents, we've studied this in humans.
+[00:14:54] If you mess up their circadian rhythm so it's not timed correctly, then you're going to have problems.
+[00:15:00] Problems with immunity, problems with tumor development, problems with appetite, problems with insulin resistance, diabetes, problems with inflammation.
+[00:15:10] You've got to have your circadian rhythm timed right.
+[00:15:13] Your circadian rhythm is your internal clock that tells you when you should be sleeping and when you should be awake.
+[00:15:17] And if it's not timed with reality, you're gonna have problems.
+[00:15:22] So this is your circadian rhythm up top.
+[00:15:24] You can see here in this case that the darkness is lined up perfectly with reality.
+[00:15:30] So you can see here that the blue, that's when your body is saying you should be asleep, is perfectly lined up with night, your day is perfectly lined up with day, and your night is lined up with night.
+[00:15:41] This is perfect.
+[00:15:41] This is you living on a desert island.
+[00:15:44] Okay?
+[00:15:45] No electronics, no stress.
+[00:15:49] When the sun goes down, there's no more light.
+[00:15:52] And the body loves that.
+[00:15:55] Now let's introduce American society.
+[00:15:59] Social media, addiction, looking at lights, specifically blue lights, okay?
+[00:16:06] You have to realize that you are hardwired to look at light and say, if we see light, that must be day.
+[00:16:12] So here's the circadian rhythm working perfectly and all of a sudden at night after the sun goes down, you turn on the television, you turn on the computer, it's saying, oh, there's light.
+[00:16:21] But I thought day was over here.
+[00:16:23] Oh, light's over here.
+[00:16:25] We need to delay the circadian rhythm to incorporate that time of night for day.
+[00:16:30] And so what you get is a delaying, watch what happens here, you get a delaying of the circadian rhythm when you expose your eyes to bright light at night.
+[00:16:38] It delays it.
+[00:16:40] Notice what happens as a result of that.
+[00:16:42] Here, it's night time, and you should be going to sleep, but because you've exposed your eyes to bright light at night, your body is not ready to go to sleep.
+[00:16:53] That's called insomnia.
+[00:16:56] Insomnia is a big problem in the United States.
+[00:16:58] It's not a big problem.
+[00:17:00] You go over to Africa and interview people, do you have problems sleeping?
+[00:17:04] People who are 60, 70 years old, do you have problems sleeping?
+[00:17:08] No, why would I have problems sleeping?
+[00:17:11] You ask adults and elderly people in the United States, 25% incidence of insomnia.
+[00:17:19] Conversely, if you look at the other end of the day, look at this, the sun comes up, and what does our circadian rhythm say?
+[00:17:26] We ought to be sleeping still.
+[00:17:27] How many have a problem with this?
+[00:17:30] And what does this lead to?
+[00:17:32] Starbucks stock going up.
+[00:17:36] That's what it leads to.
+[00:17:38] All of the problems of the society that we're seeing are right here on this screen.
+[00:17:43] And it's because We're looking at stuff at night.
+[00:17:46] We're looking at these things.
+[00:17:49] Now, some of us have to do it, right?
+[00:17:50] We're on call.
+[00:17:51] But remember I said that the intrinsically photosensitive retinal ganglion cells are in the inferior portion of our retina.
+[00:17:59] We have any eye doctors in here?
+[00:18:01] If it's in the inferior portion of our retina, what part of our visual field is that?
+[00:18:06] The superior part of our visual field.
+[00:18:08] That means light that's up above, when it gets to the lens, it gets flipped around, and it hits the bottom of our retina.
+[00:18:14] So light that is high up in the sky is going to be very good at regulating our circadian rhythm.
+[00:18:20] Isn't that interesting?
+[00:18:21] That's where the sun is in the sky.
+[00:18:23] Isn't that interesting?
+[00:18:25] So if you have to look at something, my recommendation would be hold it low, hold it far away from you because irradiance is 1 over the radius squared or the distance squared, right?
+[00:18:35] You know that from physics.
+[00:18:37] So if you hold it twice as far away, it's going to be a quarter of the intensity.
+[00:18:41] And then holding it deep down, sort of low.
+[00:18:43] So something you might want to consider in your house is dimming down the lights as much as possible at night and maybe putting lights around the bottom, okay, sort of plug-ins and then getting them on a dimmer.
+[00:18:55] And I think what you'll notice is you'll sleep a lot better at night and you'll feel better rested in the morning.
+[00:19:00] The other thing you can do to shift the circadian rhythm back the other way is you can expose your eyes to bright light early in the morning.
+[00:19:08] Does this sound familiar to you?
+[00:19:10] Getting up early, going outside.
+[00:19:12] Is this sounding familiar to you?
+[00:19:14] Isn't it interesting How we're coming up with very similar things.
+[00:19:17] So don't do this, okay?
+[00:19:19] So light after sunset tends to delay your circadian rhythm by suppressing melatonin production in the pineal gland.
+[00:19:24] This causes your body to delay sleep onset.
+[00:19:28] But light early on when you wake up tends to advance your circadian rhythm, but requires more intensity given that the IPRGCs, that's the intrinsically photosensitive retinal ganglion cells, are less sensitive at the beginning of the day, so you need more light.
+[00:19:41] Going outside, really good.
+[00:19:44] So We talked about how intrinsically photosensitive retinal ganglion cells go to the suprachiasmatic nucleus.
+[00:19:51] Guess what?
+[00:19:51] There's another place that they go.
+[00:19:53] That's not the occipital lobe where you have vision.
+[00:19:56] It goes to something called the perihabenular nucleus.
+[00:19:59] There's going to be a test on this at the end?
+[00:20:04] This has to do with mood.
+[00:20:06] Do you know that 5% of the population have something called SAD, seasonal affective disorder?
+[00:20:12] They're not outside and it's worse in the wintertime, Obviously because the Sun is lower.
+[00:20:17] They've seen that if this perihepenidin nucleus doesn't get input, there can be real problems.
+[00:20:23] And there's been some studies that have shown that people who get exposed to bright light, their depression goes away, people with bipolar depression, that goes away.
+[00:20:33] Take a look at this.
+[00:20:34] This is a wonderful graph.
+[00:20:36] This is an e-reader at night.
+[00:20:39] Now, you can't hardly see it, but do you see this graph right here?
+[00:20:42] This is a histogram of the wavelength of the amount of light hitting the eye from an e-reader at night.
+[00:20:49] As opposed to turning on a light and reading a book.
+[00:20:53] You can't even see it, but it's down there at the bottom.
+[00:20:55] Can you see that there a little bit?
+[00:20:57] That's the difference in the amount of irradiation that's hitting the eye.
+[00:21:01] My recommendation would be to toss your e-reader at night.
+[00:21:06] Pull out a regular, good old-fashioned book.
+[00:21:09] Maybe a read book.
+[00:21:11] Actually, Ellen White says what we shouldn't be reading at night.
+[00:21:14] It pulls too much blood to the brain, she says, when the brain needs to be going to sleep.
+[00:21:20] So they looked at those, they did a study, and it showed that people who did e-readers took them longer to go to sleep than those that read regular books.
+[00:21:31] So what should you do in the morning?
+[00:21:32] Sunlight before 9 a.m.
+[00:21:34] 30 seconds to 30 minutes.
+[00:21:36] It's better if you go outside.
+[00:21:37] It's better if you're in full sun.
+[00:21:38] Don't wear sunglasses.
+[00:21:40] Don't wear blue blockers.
+[00:21:42] If you can't do this or if you're when you're getting up in the morning, it's dark, buy 1 of those SAD lamps or SAD lamps, seasonal affective disorder lamps.
+[00:21:50] They give you about 10, 000 lux.
+[00:21:52] Do it for about 20 to 30 minutes, about 11 to 15 inches from the light box.
+[00:21:56] You can buy these light boxes online.
+[00:21:58] Okay, you're gonna notice that you're gonna feel a lot better.
+[00:22:01] What do you do in the evening?
+[00:22:04] Limit light as much as possible after sunset, specifically after 9 p.m.
+[00:22:09] It should be dim, it should be low in the visual field, and it should be away from the blue spectrum.
+[00:22:15] Red is better.
+[00:22:17] What about in the evening?
+[00:22:18] So put your Mac and iPhones on night shift.
+[00:22:21] PC tablets, get your FLUX, which is a free program.
+[00:22:25] All of these things, try to mitigate as much as possible.
+[00:22:28] Try to avoid it as much as possible, okay?
+[00:22:32] All right, That's the review.
+[00:22:34] That's the stuff that you should know about already because everybody knows about that stuff, right?
+[00:22:38] If you just...any kind of knowledge on this.
+[00:22:40] This is the next part I almost guarantee you that nobody knows this in this room.
+[00:22:45] Get ready to be blown away.
+[00:22:47] There's the mitochondria.
+[00:22:49] We talked about the mitochondria.
+[00:22:51] We talked about the oxidative stress.
+[00:22:52] We talked about the learning disabilities.
+[00:22:54] We talked about night and day.
+[00:22:55] We know about the backup system at night, which is from the pineal gland in the brain.
+[00:23:00] It's easy for us to have figured this out because you just have to measure melatonin in the blood.
+[00:23:06] It's extremely difficult and very technical to be able to measure intra mitochondrial melatonin.
+[00:23:12] You know how difficult that is?
+[00:23:14] Not only are you going into the cell, you're going into an organelle of the cell.
+[00:23:18] So you need very sophisticated techniques.
+[00:23:21] But we know now that near-infrared radiation from the Sun excites and stimulates the mitochondria to make its own melatonin, orders of magnitude higher than what the pineal gland makes.
+[00:23:35] This is an amazing review.
+[00:23:36] I highly recommend you guys read this.
+[00:23:39] This is required reading.
+[00:23:41] In fact, a lot of my presentations could be based on this paper.
+[00:23:45] It was actually written by a professor and a light engineer.
+[00:23:48] What I'm about to show you is going to completely revolutionize your thought about going outside into the sun, or at least going outside.
+[00:23:56] OK?
+[00:23:56] Melatonin and Optics of the Human Body, written by Scott Zimmerman and Russell Ryder.
+[00:24:02] This is what they say in the paper, that melatonin is produced within the mitochondria in response to sunlight, and provides targeted protection for mitochondria from reactive oxygen species.
+[00:24:13] Accordingly, melatonin is protective against a range of diseases characterized by mitochondrial dysfunction, including cancer, neurodegenerative diseases, cardiovascular diseases, and diabetes.
+[00:24:24] Folks, you don't see these diseases in Africa.
+[00:24:30] You see them here in the United States.
+[00:24:32] It may have a role in prevention on the treatment of Alzheimer's disease Parkinson's Even kovat 19 which we'll talk about so what they say this is a quote from their paper It has now been shown that mitochondria produce melatonin in many cells in quantities which are orders of magnitude higher than produced in the pineal gland.
+[00:24:51] This sub-cellular melatonin does not necessarily fluctuate with our circadian clock or release into the circadian rhythm, but instead has been proposed to be consumed locally in response to free radical density within each cell, in particular in response to near-infrared exposure.
+[00:25:07] 95% of the body's melatonin is in the mitochondria.
+[00:25:11] They go on, based on the optical and biological review of the literature, It is proposed that near-infrared portion of the natural sunlight stimulates an excess of antioxidants in each of our healthy cells and that the cumulative effect of its antioxidant reservoir is to enhance the body's ability to Rapidly and locally deal with changing conditions throughout the day in this approach the role of circulatory melatonin from the pineal gland is to provide an efficient method of delivering supplemental melatonin during periods of low cellular activity, and that the solar stimulus to be, sorry, and solio stimulus to damaged or aging cells in both diurnal and nocturnal animals.
+[00:25:50] So what they're saying here is that circulatory melatonin from the pineal gland is the hormone of darkness, but that subcellular melatonin produced in the Mitochondria is the hormone of daylight.
+[00:26:03] And you've got coverage on both ends.
+[00:26:05] If you have light when you shouldn't have light, melatonin goes down.
+[00:26:09] If you don't have light when you should have light, melatonin goes down.
+[00:26:13] When it's dark, it should be dark.
+[00:26:15] When it's light, you should be outside in the sun.
+[00:26:18] Do you understand what I'm saying?
+[00:26:20] Okay.
+[00:26:21] Do I remember some quotes about how every day we ought to go out into the light and work outside?
+[00:26:29] But What is society telling us?
+[00:26:31] If we want to work out, we go to the?
+[00:26:34] With the fluorescent lights that have no near-infrared radiation whatsoever.
+[00:26:42] LEDs?
+[00:26:42] Forget about it.
+[00:26:46] So this near-infrared radiation is around 760 to 1400 nanometers, can penetrate into the epidermis, dermis, subcutaneous tissue.
+[00:26:56] There are some studies, as you'll see, it could even, they say, penetrate up to 8 centimeters.
+[00:27:03] So this is what comes from the Sun.
+[00:27:05] This red envelope here, you can see between these 2 black lines, this is the amount of energy that is in the visible spectrum.
+[00:27:12] Everything to the right of that is near-infrared radiation.
+[00:27:15] The majority of the energy coming from the sun is in the near-infrared spectrum.
+[00:27:19] Do you want to know what it feels like?
+[00:27:21] Go outside with a t-shirt on and put your back to the sun.
+[00:27:25] What do you feel?
+[00:27:27] That's near-infrared radiation.
+[00:27:30] And the reason why you can feel it is because it's penetrating your clothes, it's penetrating your epidermis, your dermis, and it's going deep down to where the heat receptors are in your back, and it's exciting them, and that's why you feel warmth.
+[00:27:42] And it's going right past them, by the way.
+[00:27:47] That's the warmth of the sun.
+[00:27:49] Do I remember a quote from Ellen White saying, go out into the light and warmth of the sun?
+[00:27:58] So this is basically physics, guys.
+[00:28:02] Ultraviolet radiation doesn't penetrate very well.
+[00:28:04] You can put sunscreen on, you can put clothes on, you can protect yourself from ultraviolet radiation if you're concerned about cancer, melanoma, we'll talk about that a little bit.
+[00:28:15] But it's not going to block near infrared.
+[00:28:17] It's going to go right through, which is exactly what you want.
+[00:28:22] Did Ellen White say to go outside naked?
+[00:28:26] She just said go outside because God has already planned it that the sun is going to take care of you.
+[00:28:35] Every day for free.
+[00:28:36] Do you need a diagnosis?
+[00:28:38] Do you need a prescription?
+[00:28:40] Do you need a company to make the medicine?
+[00:28:43] Take a look.
+[00:28:43] It's outside right now.
+[00:28:46] When I started to learn about this, I had this incredible urge to drop everything and just go outside.
+[00:28:52] I'm serious, I did.
+[00:28:55] This is from writer's study.
+[00:28:58] Notice here, There's a lot of reflectance, but notice up to 8 centimeters deep.
+[00:29:03] Now, if you imagine 8 centimeters all around your body, that's a lot of cells, isn't it?
+[00:29:11] So how many of you here are nurses?
+[00:29:15] Do you know that little device that you use to see where the veins are?
+[00:29:18] Right?
+[00:29:19] That's near-infrared.
+[00:29:20] Take a look.
+[00:29:21] So, on the left, visible light reflects off the surface of the skin.
+[00:29:24] The near-infrared goes, penetrates deep into the tissue.
+[00:29:28] It's absorbed by the blood vessels, the veins, and then the rest gets absorbed.
+[00:29:33] So you can see very clearly where the veins are, and now you know where to put the needle.
+[00:29:36] This just proves to you that near infrared penetrates.
+[00:29:40] This is what they came up with.
+[00:29:42] The black line at the top is the number of cells in the human body as you get older and as age.
+[00:29:46] As you can see there, it just confirms exactly what I know, that is, everything is downhill after 20 years.
+[00:29:54] But notice, the red line is the number of cells that are affected by near-infrared radiation.
+[00:30:02] That's the majority of the cells.
+[00:30:05] It's because near-infrared penetrates.
+[00:30:08] Okay, now here comes the mind-blowing part, literally.
+[00:30:11] Near-infrared can penetrate your skull.
+[00:30:16] In fact, this physics professor basically says this.
+[00:30:19] Check this out.
+[00:30:23] Near infrared radiation goes through the skull, and when it hits the cerebral spinal fluid that surrounds the brain, it diffuses the light all the way around the brain, and then the sulci and the gyri capture, with using reflectance, that light deep down into the sulci and the gyri of the brain, exciting and stimulating the Gray matter of the brain.
+[00:30:47] Do you know that for over 100 years we have known that students that are in natural light perform better, they think better, they're less aggressive, to the point that we have standards in this country that go back over 100 years that dictate the size of the windows in schoolrooms.
+[00:31:07] We know that this works.
+[00:31:09] We're just starting to figure out why.
+[00:31:14] How can it be that light penetrates a skull?
+[00:31:16] That doesn't sound right.
+[00:31:18] Then I remember back to my physical diagnosis.
+[00:31:23] Right, Thomas?
+[00:31:24] Okay, we used to take a very powerful light, and we used to stick it on the frontal sinus, and it would trans-illuminate the sinus to see if there was obstruction.
+[00:31:34] You can see them doing this here in this YouTube video.
+[00:31:36] We put it on the maxillary sinus and opened the mouth, and we could see the light shining through the bone inside the mouth.
+[00:31:42] That's visible light.
+[00:31:45] Just think how much more near-infrared radiation penetrates bone.
+[00:31:53] You ready for your mind to be blown?
+[00:31:55] Okay, it gets better.
+[00:31:57] Guess what is the number 1 thing that really helps with reflectance of near-infrared radiation.
+[00:32:04] Trees, leaves, and grass.
+[00:32:08] Wouldn't you know it?
+[00:32:09] In fact, that's what this slide shows, is that these are like powerful reflectors.
+[00:32:14] When the sun hits the leaves, they absorb the information and the energy that they need, but they're very good at reflecting near-infrared radiation.
+[00:32:23] Such to the point, here's a near-infrared photograph.
+[00:32:25] Look at the trees and leaves.
+[00:32:27] They look like they have snow on them.
+[00:32:29] It's because they're highly reflective.
+[00:32:31] What does this mean?
+[00:32:31] Folks, you don't need to go out into the direct sunlight.
+[00:32:35] You have to be just outside.
+[00:32:38] And not in a concrete jungle, but in trees and nature.
+[00:32:45] Are you guys getting what I'm saying here?
+[00:32:46] Are you putting the dots together?
+[00:32:48] Ellen White was given very clear instruction where to build the sanitariums.
+[00:32:53] There has to be trees.
+[00:32:56] Here's another view of Central Park.
+[00:32:58] Look at that.
+[00:33:00] Here's the contrast, Central Park.
+[00:33:01] You've got buildings.
+[00:33:02] What color are the buildings?
+[00:33:04] Black.
+[00:33:05] They are not reflecting any near infrared.
+[00:33:08] Look at the trees.
+[00:33:10] Isn't that beautiful?
+[00:33:12] We have had reams of environmental research that have showed this.
+[00:33:15] The health benefits of the great outdoors, a systematic review and meta-analysis of green space exposure and health outcomes.
+[00:33:21] Quote, we find that spending time in or living close to natural green spaces is associated with diverse and significant health benefits.
+[00:33:30] It reduces the...
+[00:33:32] Tell me if this list of diseases sound familiar to you.
+[00:33:35] It reduces the risk of type 2 diabetes, cardiovascular disease, premature death, preterm birth, increases sleep duration.
+[00:33:43] People living closer to nature also had reduced diastolic blood pressure, heart rate, stress.
+[00:33:48] In fact, 1 of the really interesting things we found is that exposure to green space significantly reduces people's levels of salivary cortisol, a physiological marker of stress.
+[00:33:59] Here's the meta-analysis.
+[00:34:01] In every way, when you're living outside, close to green, you're getting—here's the final common pathway.
+[00:34:08] Yes, stress is lower.
+[00:34:09] I believe you get better near-infrared radiation.
+[00:34:13] Here's what the Spirit of Prophecy says.
+[00:34:16] Trees with medicinal properties.
+[00:34:17] The Lord has given me light in regard to many things.
+[00:34:21] He showed me that our sanitarium should be erected on as high an elevation as necessary to secure the best results and that they are to be surrounded by extensive tracts of land beautified by flowers and ornamental trees.
+[00:34:36] These are solar panels for your health.
+[00:34:41] In certain places, preparations were being made to clear the land for erection of a sanitarium.
+[00:34:44] Light was given that there is health in the fragrance of the pine, the cedar and the fir, and that there are several other kinds of trees that have medicinal properties that are health-promoting.
+[00:34:52] There's also other reasons why.
+[00:34:54] It's not just the infrared radiation.
+[00:34:56] Let not such trees be ruthlessly cut down.
+[00:34:58] Let them live.
+[00:35:00] Here's a list of all of the health benefits of natural, as they call it, day lighting.
+[00:35:07] Okay?
+[00:35:08] Look at this.
+[00:35:09] Vitamin D, vision, bone formation, biological clocks, mood, cheerful, student attendance, sleep, learning achievement, learning, math.
+[00:35:18] You want your kids to do really well in school?
+[00:35:20] Have them study outside.
+[00:35:23] Health, what are things that are reduced?
+[00:35:25] Headaches, cancers, stomach ulcers, high blood pressure, stress, all of these things.
+[00:35:30] Here's a study that was done looking at light and they did a number of studies that showed that light, just basically being in sunlight reduced the incidence of diabetes.
+[00:35:43] Here's a great study that was done.
+[00:35:45] They looked at 2 cities in Europe.
+[00:35:47] 1 was in the Netherlands, and the other 1 was in Oxfordshire, Great Britain.
+[00:35:51] And what they did was really interesting.
+[00:35:53] They had a bunch of thousands of people going to get blood tests.
+[00:35:56] And they used the weather information to look at the previous 7 days whenever they got the blood test to see how much sunlight was there in the previous 7 days before the patient got their blood test, because they're getting blood tests done all over the year, right?
+[00:36:10] And they controlled it for season, outdoor temperature, age, sex, percent body fat, all of this.
+[00:36:18] And what they found was that when sunlight was high, there was a improvement in glucose metabolism, in insulin, in LDL cholesterol, and triglycerides across the board in all of these patients.
+[00:36:35] Light is not without its drawbacks though, and we see that reactive oxygen species can be created with light, especially in the ultraviolet area.
+[00:36:48] So ultraviolet light, no question, can cause problems in your skin.
+[00:36:52] But you also need ultraviolet light for vitamin D production.
+[00:36:55] Notice that in the infrared spectrum, there's very little in the way of reactive oxygen species being made.
+[00:37:03] Most of the problem is here in the ultraviolet A and ultraviolet B.
+[00:37:07] OK?
+[00:37:08] Nevertheless, when they do studies to look at sun exposure and mortality from melanoma, look at the things that were associated with a decreased rate of death.
+[00:37:18] Sunburn, high intermittent sun exposure, something called solar elastosis.
+[00:37:22] This just means basically skin damage from sun.
+[00:37:25] When you had that, that means you were in the sun more often you actually had a less chance of dying from melanoma.
+[00:37:32] Here's another 1 from southern Sweden.
+[00:37:34] They looked at over 30, 000 women that were selected at random, and they looked over 20 years which ones died and why they died and what their risk factors were in terms of being out in the sun.
+[00:37:45] And it was very clear that those that were had sun avoiding behavior had higher mortalities than those that had sun avid behaviors.
+[00:37:57] What about multiple sclerosis?
+[00:37:58] So we all know, we've known this for a long time, that people who live at higher latitudes have an increased risk for multiple sclerosis.
+[00:38:05] But what we didn't know, and what was showed here, was that natural light exposure can actually improve the symptoms of multiple sclerosis.
+[00:38:14] What they showed here on these graphs, we have multiple sclerosis patients up top, we have controls at the bottom, and in both of these cases, as we increase the amount of sun exposure, there was an increase in gray matter volume.
+[00:38:28] Kind of goes back to that thing with the brain, right?
+[00:38:30] Sun is coming in, it's being diffused, that light is exciting the mitochondria, it's cooling it down, it's allowing there to be increased metabolism without increasing the heat in the engine.
+[00:38:43] Alright, here's what everyone wants to know about COVID-19.
+[00:38:46] Alright, this is really obvious.
+[00:38:49] You know what this is a picture of?
+[00:38:51] This is not COVID-19, this is the flu.
+[00:38:54] Notice that every winter time, the flu deaths go off the charts, Almost like clockwork.
+[00:39:03] That's why we get the flu shot every October, because we know that it's going to happen in December.
+[00:39:08] So why is that?
+[00:39:09] Is it because of temperature?
+[00:39:13] Is it because of humidity?
+[00:39:15] Or is it because of sunlight?
+[00:39:18] Those are all things that are connected with each other.
+[00:39:21] So check this out.
+[00:39:22] They did a study looking at COVID-19.
+[00:39:26] And they wanted to know, yeah, we knew back in 2020 that there was an increase in surges in Europe.
+[00:39:33] Why don't we take a look to see when was the surge in the cases in Europe and see if it correlated with temperature, humidity, or latitude, which is basically sunlight, correct?
+[00:39:45] This is what they found.
+[00:39:47] In this first graph, they have all the flags here of Europe, you can see them all here, and they said, okay, let's do the inflation date.
+[00:39:53] The inflation date is basically what's the date that happened when things started to go up.
+[00:39:59] And they plotted it with the temperature in that country.
+[00:40:01] What do you see here?
+[00:40:03] You see a completely horizontal line.
+[00:40:04] What does that mean?
+[00:40:05] Absolutely no correlation whatsoever.
+[00:40:08] They did the same thing with humidity in the country, and they found out that, again, totally a flat line.
+[00:40:15] Then they did the same thing with country latitude.
+[00:40:17] Folks, it has nothing to do with temperature, it has nothing to do with humidity, it has to do with latitude.
+[00:40:24] In other words, picking off 1 by 1, the countries that started the surges were in the north first, because they're the ones that lost sunlight first.
+[00:40:32] And then as it started to come down, look what the last country was here in terms of date, Greece.
+[00:40:39] In other words, what seems to be very strong here is it is the average exposure to sunlight, Average exposure to sunlight that determines when things start to fall off the wheels.
+[00:40:55] Now, you could say, well, that's vitamin D.
+[00:40:59] Right, obviously, The more sunlight you have, the more vitamin D you're going to have, and therefore, vitamin D is what we need to have to prevent COVID.
+[00:41:06] Here's the problem.
+[00:41:08] The studies are mixed.
+[00:41:09] There's some studies where you have high vitamin D levels, and it works in some respects, and in other cases, they find that it doesn't work.
+[00:41:18] Maybe vitamin D is a marker of something more that's happening.
+[00:41:24] Does that make sense?
+[00:41:27] Okay, so here's a study that was done.
+[00:41:30] Actually, do I have that study?
+[00:41:32] Let's see.
+[00:41:32] Yeah.
+[00:41:33] So why would that be?
+[00:41:34] Okay, let's talk about this.
+[00:41:38] In the cells, there's something called angiotensin 2.
+[00:41:42] Okay, this is gonna get a little technical, but angiotensin 2 is a pro-oxidant.
+[00:41:48] In other words, it's going to make reactive oxygen species worse.
+[00:41:51] In other words, it's going to heat up your car even more.
+[00:41:56] But the body takes care of this by converting it to something called angiotensin 1-7, which is the opposite.
+[00:42:02] It's an antioxidant.
+[00:42:04] It actually helps cool the car down.
+[00:42:06] Now guess what enzyme does this?
+[00:42:11] ACE2.
+[00:42:13] And here's the connection, because When the virus spike protein hits the ACE2 receptor, it inactivates it.
+[00:42:20] So when the cells get infected with the virus, now you knock out ACE2, what are you going to have?
+[00:42:26] You're going to have a buildup of the pro-oxidant angiotensin 2, and you're going to have a very big reduction in angiotensin 1-7.
+[00:42:34] That means that angiotensin 2 is gonna lead to more reactive oxygen species, and angiotensin 1-7, because there's a lack of it, it's gonna increase reactive oxygen species.
+[00:42:43] But wait, there's more.
+[00:42:46] The virus hits, knocks that out, but the virus also creates more white blood cells, and they have oxidative bursts.
+[00:42:53] And they create more oxygen.
+[00:42:55] So all of this contributes to basically a massive increase in the cell in reactive oxygen species.
+[00:43:02] Folks, if you're driving your car and you're running it hot because your cooling system is suboptimal, and then you come to a hill that says COVID-19, what are the chances you're gonna make it up that hill?
+[00:43:16] You've got to have a good cooling system if you want to make it up COVID hill.
+[00:43:22] Does that make sense, what I'm saying?
+[00:43:24] Okay, so what is your cooling system?
+[00:43:26] You have 2 cooling systems that God has given you.
+[00:43:28] Number 1 is at night for melatonin.
+[00:43:32] And if you decide to shut down your cooling system by exposing your eyes to bright light at night or light at night, well then that's the problem that you have.
+[00:43:40] And I'll tell you where that's happening is in the developed world.
+[00:43:44] We have the money for the iPads.
+[00:43:46] We have the money for the electricity.
+[00:43:47] We have the money for the electricity, we have the money for the houses, and we're a prisoner of our own success.
+[00:43:55] In the day, God has given us a system.
+[00:43:57] It's to get outside, it's to get near infrared radiation.
+[00:44:02] But what do we do?
+[00:44:03] We spend, as Americans, only 7% of our time outside.
+[00:44:07] And so as a result, again, we're victims of our own success.
+[00:44:11] Because we're very successful, we get up early in the morning, we go to work, we stay inside, and then we come home after the sun goes down, and we never get exposed to near infrared radiation, which is exactly the mechanism, the primary mechanism that God gives us to make sure that our mitochondria are running smoothly.
+[00:44:31] Proof.
+[00:44:32] These are COVID patients that were admitted to the hospital.
+[00:44:36] In blue, you can see the antioxidants in the body.
+[00:44:40] Notice as you get older, antioxidants in the blood goes down.
+[00:44:45] Notice that for COVID patients in red, it was even lower.
+[00:44:49] This is definite proof that COVID reduces the antioxidants.
+[00:44:55] Okay, what about oxidative stress?
+[00:44:59] Once again, as you get older in the controls, oxidative stress goes up naturally as you get older.
+[00:45:04] But with COVID, it was even higher.
+[00:45:07] Okay, now what about damage?
+[00:45:09] That's F2-isoprostane.
+[00:45:10] That's a way we have of measuring oxidative damage in the cells.
+[00:45:13] Notice again, controls.
+[00:45:14] We see a much more oxidative damage as you get older in the controls.
+[00:45:18] It's in every single way worse in COVID-19 infections.
+[00:45:24] But again, you say, well maybe this is just vitamin D.
+[00:45:28] This is a...
+[00:45:30] Because what do we see?
+[00:45:31] We saw that patients early on that if they had higher vitamin D levels, they did better.
+[00:45:36] But what if vitamin D is a marker for good sun exposure?
+[00:45:42] So here was a study that was done at the University of Edinburgh, and they looked at the United States.
+[00:45:47] And notice they're on the map in the United States that they've grayed out the bottom part of the United States during the winter of 2020.
+[00:45:53] They wanted to eliminate from their analysis anywhere in the United States where somebody could have gotten enough sunlight to make vitamin D.
+[00:46:02] Because they wanted to completely exclude vitamin D out of the issue.
+[00:46:05] So they looked at just those areas in the northern part of the United States where there's no way you could have gotten enough sunlight to make vitamin D.
+[00:46:12] And you know what they noticed?
+[00:46:14] That it still mattered.
+[00:46:15] The higher the latitude, the worse the mortality outcome.
+[00:46:19] So in other words, there was something about sunlight outside of vitamin D that was causing a benefit in COVID-19.
+[00:46:27] They applied it prospectively to England and also to Italy, and they found exactly the same relationship.
+[00:46:32] Notice they didn't have to block anything out of England and Italy because they're so far north, I guess.
+[00:46:38] Although Italy is kind of in our area.
+[00:46:40] So this is what they concluded.
+[00:46:42] They said, in conclusion, this study is observational and therefore any causal interpretation needs to be taken with caution.
+[00:46:48] However, if the relationship identified proves to be causal, it suggests that optimizing sun exposure may be a possible public health intervention.
+[00:46:58] Wow!
+[00:47:00] Given that the effect appears independent of vitamin D pathway, it suggests possible new COVID-19 therapies.
+[00:47:09] I have news for you folks.
+[00:47:11] It's pretty old therapy.
+[00:47:14] When I can show you black and white photographs of sanitariums and hospitals that have specifically engineered into their building the fact that they can have beds outside and have their patients sun tanning in the sun.
+[00:47:28] They knew even then that exposure to sunlight definitely had benefits.
+[00:47:33] They didn't know why, but they definitely had benefits.
+[00:47:38] I'm sorry, you gotta take a picture of that, go ahead.
+[00:47:42] I mean, look, I mean, it's incredible.
+[00:47:45] Listen, while we're on the topic, I talked to a neurosurgeon and she told me that she trained in Seattle, at the hospital there in Seattle, I forget exactly what the name was, but she said they had a solarium in their hospital, it was that old, it was an old hospital.
+[00:48:00] And they would take the patients down when it was in the wintertime.
+[00:48:03] They had this glass, and the sun would come through, and when it was summer, they would take the glass off so it would be open air.
+[00:48:09] This is what they did.
+[00:48:12] We've gotten rid of all of that.
+[00:48:15] We've got little rooms with dark windows.
+[00:48:18] The feeble 1 should press out into the sunshine as earnestly and naturally as do the shaded plants and vines.
+[00:48:23] The pale and sickly grain blade that has struggled up out of the cold of early spring puts out the natural and healthy deep green after enjoying for a few days the health and life-giving rays of the Sun.
+[00:48:33] Go out into the light and warmth, wow, of the glorious Sun you pale and sickly ones.
+[00:48:49] And share with the vegetation its life-giving, health-dealing power.
+[00:48:54] That's what her advice is for you in the daytime.
+[00:48:57] What is her advice in the nighttime?
+[00:48:59] Remember, we didn't know what the pineal gland was or did or even what melatonin was when she wrote this down in 1888 when she wrote to her secretary these words make it not a make it a habit not to sit up after 09:00 every light should be extinguished This turning night into day is a wretched, health-destroying habit.
+[00:49:23] Start listening to her.
+[00:49:25] This is what it looks like.
+[00:49:26] This is what it looked like 100 years ago.
+[00:49:28] This is an NIR picture of a summer day in a wheat field.
+[00:49:32] This is where our founding fathers grew up in this type of an environment.
+[00:49:36] The picture on the right is a big black square because it's the NIR picture of our homes, schools, and offices, unless we change course.
+[00:49:46] LED lights don't give you near infrared.
+[00:49:48] Incandescents used to, but we got rid of those by mandate.
+[00:49:55] You want a mandate.
+[00:49:57] You know the only other place that you can get near infrared radiation from?
+[00:50:01] A natural fire.
+[00:50:03] Can you do that now in California?
+[00:50:05] Not unless you live above 3, 000 feet.
+[00:50:08] If you want near-infrared radiation, it's not going to happen by accident.
+[00:50:12] You have to do it on purpose.
+[00:50:15] This is what's happened.
+[00:50:16] Look at near-infrared radiation in red.
+[00:50:19] This is 1800, 50% outdoors and campfires.
+[00:50:22] This is 1950, plain glass windows and 25% outdoors.
+[00:50:27] This is 1990, 50% fluorescent bulbs, 50% incandescent bulbs, plain glass windows, 15% outdoors.
+[00:50:34] This is now.
+[00:50:36] 100% visible only, low e-glass.
+[00:50:39] You know what low e-glass is?
+[00:50:41] We'll talk about that.
+[00:50:42] 7% outdoors.
+[00:50:45] We are frogs in a pot that have been boiling very, very slowly.
+[00:50:52] We've got to wake up, and we've got to realize what it is that we're doing to our bodies.
+[00:51:00] Okay, here are bulbs.
+[00:51:03] Here's a LED bulb in red.
+[00:51:05] All of the energy is expended in the visual spectrum.
+[00:51:07] That's why it's so energy efficient.
+[00:51:11] Look at the yellow.
+[00:51:12] This is what you get from an incandescent bulb.
+[00:51:14] Look how much energy is expended in the near-infrared spectrum.
+[00:51:18] Look at, sorry, that's yellow, that's solar, that's light, sorry, that's from the Sun, okay, and then the blue is the incandescent bulb, also very effective in the near-infrared.
+[00:51:28] All right, what about glass?
+[00:51:30] If you want to know whether or not your glass is a low-e glass, just stand behind it when the sun is hitting you.
+[00:51:35] If you feel warmth from the sun, it's not a low-e glass.
+[00:51:39] Check it out.
+[00:51:40] This is regular glass.
+[00:51:41] We're looking at near-infrared here in the red envelope.
+[00:51:46] Okay.
+[00:51:47] Right up top here is clear.
+[00:51:49] That's clear glass.
+[00:51:51] Almost all of near-infrared comes through, no problem.
+[00:51:54] Here is high solar, low-e.
+[00:51:56] Here is moderate solar, low-e.
+[00:51:58] And then here is low solar gain, low-e.
+[00:52:01] So you can have a variable amount of near-infrared radiation coming through that glass.
+[00:52:05] So you're working in an office building, you think you're getting a lot of light, but you're sitting next to a low-e glass, you're not getting it.
+[00:52:10] They specifically design it for that purpose, so they don't have to pump energy in and create a lot of air conditioning.
+[00:52:18] Buildings are designed not for you, they're designed for the energy bill.
+[00:52:27] Okay, sick, have you heard of sick office buildings, sick building syndrome?
+[00:52:31] It's because they want to minimize air flow, they want to minimize air conditioning, and they want to minimize the amount of heat coming into the building.
+[00:52:37] That's why buildings are designed that the way they are.
+[00:52:41] They're not designed with you in mind.
+[00:52:44] Okay?
+[00:52:45] This is what we used to have on the left.
+[00:52:48] This is a visible picture of a campfire think about this campfire red low Dark Infrared radiation, I mean you could not get better.
+[00:53:04] I mean, it's almost as if the fire was designed for us, right?
+[00:53:08] As opposed to on the right, Times Square, bright lights, high up.
+[00:53:16] This is amazing.
+[00:53:17] God has planned out every aspect.
+[00:53:19] Look at this.
+[00:53:20] Near infrared radiation.
+[00:53:22] It comes up linearly.
+[00:53:23] As the sun starts to rise, near infrared starts to come up.
+[00:53:27] And notice, ultraviolet needs to have direct sunlight.
+[00:53:30] So it's between 10 and 2 that you get the most amount of ultraviolet and then just delayed after that is when you get a Lot of these free radicals.
+[00:53:37] So notice what happens the first part of the day is preparation You're gaining that as the Sun starts to come up.
+[00:53:43] You're gaining melatonin melatonin melatonin You've topped off on the melatonin now you're ready for that ultraviolet radiation that's going to come in, but you're protected.
+[00:53:52] Any damage that's been done, now the ultraviolet has gone away.
+[00:53:55] By the way, you need that ultraviolet for vitamin D, so it's not all bad, okay?
+[00:53:59] So protection, protection, but you're filling up protection on melatonin, and now the ultraviolet comes in, you're getting that vitamin D, but you're protected because you've got your stored up.
+[00:54:08] Any damage that's happened, melatonin only now, as the sun goes down, you're all protected.
+[00:54:14] It's a package deal.
+[00:54:16] The timing, how it comes into the body, how it looks, the circadian rhythm, it's all perfectly natural.
+[00:54:23] Look what happens here on the right-hand side.
+[00:54:26] No infrared radiation whatsoever, but because you're Inside, you're getting this low-level amount of UV, HEV photons, and then here's your free radicals.
+[00:54:37] It's a small amount, but it's constant, it's every day, and you have no access to melatonin intramitochondrially, unless you purposely do it.
+[00:54:45] Hi, honey, I'm going to the gym.
+[00:54:47] Inside.
+[00:54:49] You should be going outside on the lawn and mowing the lawn and changing the sprinkler.
+[00:54:55] That would be far more beneficial to you than going to the gym and doing your exercise workout.
+[00:55:00] Do you understand what I'm saying?
+[00:55:02] So we've talked about light.
+[00:55:04] You guys probably knew already how light affects your circadian rhythm, but maybe not this mitochondrial aspect of it, and it's time that we did.
+[00:55:13] So what should we do?
+[00:55:14] We should Get as much natural sunlight as possible.
+[00:55:17] Avoid glass in between with reason after waking.
+[00:55:20] Here's the point.
+[00:55:21] You don't have to go into direct sunlight.
+[00:55:23] You have trees, you have plants, you put clothes on, okay?
+[00:55:27] It can penetrate the clothes.
+[00:55:30] I'm beginning to wonder whether or not that light that surrounded Adam and Eve in the garden was that...
+[00:55:36] Remember, does it talk not about that warmth?
+[00:55:39] There was a warmth glow around Adam and Eve.
+[00:55:42] I'm sure that was infrared radiation and it was constantly bathing them.
+[00:55:47] I'm just a scientist here, okay?
+[00:55:50] Exposure to low-level red light, fire, sunset.
+[00:55:54] The body needs this.
+[00:55:55] It needs this anchoring at sunset time is advisable and then avoiding any type of light exposure after sunset, especially blue light, and especially 1 to 2 hours prior to bedtime.
+[00:56:04] I tell you, I don't want to read all of this, but boy, after learning this, listen to some of these things.
+[00:56:11] This is a letter Ellen White wrote in April 1st, 1871, the health reformer.
+[00:56:16] "'There are but few who realize that in order to enjoy health and cheerfulness, they must have an abundance of sunlight, pure air, and physical exercise.
+[00:56:28] We pity little children who are kept confined indoors when the sun is shining gloriously without.
+[00:56:35] If parents would dress their children for healthfulness instead of according to fashion, they would thoroughly clothe the limbs of their girls as they do their boys." She's telling them to put clothes on.
+[00:56:48] She's talking about sunlight, but she's telling them to put more clothes on their limbs to keep them warm.
+[00:56:53] Why?
+[00:56:54] Because maybe she knows this, or maybe she was shown.
+[00:56:57] Infrared radiation can penetrate those clothes, no problem.
+[00:57:01] And then let them go outdoors in spring, summer, and fall to sport and play as free as the lambs.
+[00:57:09] Do not close your blinds and have your windows draped with 1 or 2 curtains to shut out the beautiful sun that bears health and cheerfulness in its bright beams?
+[00:57:18] Parents, do not close the pleasant rooms in your homes for your children and open them merely to visitors.
+[00:57:24] I've been in many houses where the best rooms were kept closed by blinds and curtains so that not a ray of sunshine could brighten, gladden, and purify the rooms from the commencement of the week to the close.
+[00:57:36] These choice-closed rooms deprived of the health-giving rays of the sun seemed like damp cellars.
+[00:57:42] A chill seemed to penetrate me as I tarried even a short time in these beautiful rooms, held too precious from even the rays of the sun to be admitted." She goes on, I mean, statement after statement after statement about sunlight.
+[00:57:56] So, where do we, I mean, this, there needs to be a complete revolution in our thinking.
+[00:58:03] Because if we just keep going on the way we are, we're not going to get enough near-infrared radiation.
+[00:58:09] I think that is the problem, 1 of the major problems.
+[00:58:13] We know that diet is an issue.
+[00:58:15] We know from studies that a vegetarian diet, as opposed to a low-carbohydrate, high-protein diet, can reduce the incidence of severe COVID by almost fourfold.
+[00:58:26] Okay?
+[00:58:26] But that's not the only issue.
+[00:58:29] We may think that we are rich, but in fact, we are at a disadvantage because of the lifestyle that we have.
+[00:58:36] And so I wanted to bring this to your attention.
+[00:58:39] If you are interested in this, I will let you know that we just published yesterday on my MedCram channel a video that covers all of this.
+[00:58:48] So if you go to our channel and type in light as medicine, you will see about a two-hour presentation of this where we go into a little bit more of the science and you can share that.
+[00:58:57] I think though that this is extremely important And we need to understand this.
+[00:59:03] So let's bow our heads as we close.
+[00:59:05] Dear Heavenly Father, thank you so much for the information that you've provided us and a way that we can be more healthy.
+[00:59:13] As we know that sunshine is a doctor that you have given us, help us to understand it and to use it.
+[00:59:19] In thy name, amen.
+[00:59:21] This media was brought to you by AudioVerse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:59:30] If you would like to know more about Audioverse, or if you

@@ -1,0 +1,777 @@
+[00:00:03] You're about to enjoy a presentation recorded at the 2025 Michigan Conference Camp held at Cedar Lake, Michigan.
+[00:00:12] We pray that the Lord will bless you as you listen.
+[00:00:19] Lord, we thank you for this promise from Jesus.
+[00:00:22] We thank you for his presence in our life.
+[00:00:25] We pray as we open your word today, as we look at different texts, that you'll bless and guide our understanding.
+[00:00:31] In Jesus' name, amen.
+[00:00:33] Alright, remember that we said that the New Testament is the best attested document from the ancient world.
+[00:00:39] If we can know anything from the ancient world, it is the New Testament.
+[00:00:43] And that the original text of the New Testament is still there, even though we do not have the autographs.
+[00:00:50] You remember what the autographs are, right?
+[00:00:52] The autographs are the original documents written by the apostles.
+[00:00:56] They wore out from age.
+[00:00:57] They were copied and copied and copied, and so we don't have them anymore.
+[00:01:02] But we have manuscripts that go back to the 2nd and 3rd century AD Amazing and so much of the New Testament that we have in these early Documents.
+[00:01:13] All right.
+[00:01:14] So What we're talking about now is unintentional variants that slipped in to manuscripts along the way.
+[00:01:21] Now remember, because we have so many manuscripts, when these variants slip in, we can say, well, that's there and this 1 here, but we have these earlier manuscripts that don't have that, so that's probably not the original.
+[00:01:37] We'll talk actually in the next lecture, which we'll start today, we'll talk about how textual scholars make the decisions about which 1 is likely the original text.
+[00:01:49] And so you're going to become textual critics with me today.
+[00:01:54] Now when we use the word critic, we don't mean critical.
+[00:01:57] We mean somebody who applies careful rules, thinks carefully, thinks logically, critical thinking they call it.
+[00:02:05] It does careful thinking, applying important rules and coming up with good answers.
+[00:02:11] That's what we mean.
+[00:02:12] Alright, so you're going to join me with that today, we're going to have fun.
+[00:02:15] Alright, so here's another kind of change that took place with some of our manuscripts.
+[00:02:21] Substitution of a synonym.
+[00:02:24] A word with a similar meaning is substituted for the original word.
+[00:02:28] Now why they did that?
+[00:02:29] Well, I don't know.
+[00:02:31] Sometimes you have people who say, that's not a most, that's not enough high level word, you know, we need a $5 word in there instead of a 25 cent word or something, you know.
+[00:02:41] But they would slip things in.
+[00:02:43] Okay, so, here's 1 Corinthians 5, verse 2, and you are arrogant, ought you not rather to mourn?
+[00:02:50] Let him who has done this be removed from among you.
+[00:02:55] And in some manuscripts, instead we have, and you are arrogant, ought you not rather to mourn?
+[00:03:02] Let him who has practiced this be removed from among you." Well, as you can see, it doesn't make much difference in the interpretation.
+[00:03:10] This 1 is actually probably the original reading.
+[00:03:16] Then we have sometimes variation in the sequence of words.
+[00:03:19] Now this is interesting, a word or phrase is reversed in order.
+[00:03:23] Sometimes this is done for theological reasons.
+[00:03:26] Of course, you see, Greek is different than English.
+[00:03:30] In English we have very set rules of how a sentence has to be constructed.
+[00:03:37] So if I said to you, I went to the store, I couldn't say, I to the store went.
+[00:03:46] Or you would say, oh he doesn't come from the US.
+[00:03:51] Or maybe he's been, maybe he's Yoda, you know, I to the store went.
+[00:03:56] To the store I went, you know, something.
+[00:03:58] We have very strict rules.
+[00:04:00] The subject has to be first, the verb, and then the object of the verb, unless it's a question and then you reverse it.
+[00:04:08] All right, so did you go to the store?
+[00:04:11] We put the verb first instead of the subject.
+[00:04:13] The reason we have to do that in English is because our language is not an inflected language.
+[00:04:19] It doesn't have changes in the cases.
+[00:04:22] The 1 that serves as the subject, the 1 that serves as the object can look exactly the same.
+[00:04:28] So we have to have very strict rules.
+[00:04:30] They didn't have that in Greek because it's a highly inflected language.
+[00:04:34] You could put the subject at the very end of the sentence.
+[00:04:37] You could put the object at the very beginning of the sentence.
+[00:04:40] You might do that for emphasis sake.
+[00:04:42] So they could switch them around.
+[00:04:45] So sometimes we have variations in the sequence of words.
+[00:04:49] Here's an example.
+[00:04:50] I'm showing you the English text.
+[00:04:52] Matthew 4 verse 1, then Jesus was led up into the wilderness by the spirit to be tempted by the devil.
+[00:04:58] Matthew 4 verse 1.
+[00:05:00] But in some manuscripts we have, then Jesus was led by the Spirit into the wilderness to be tempted by the devil.
+[00:05:07] You say, wait a minute, wait a minute.
+[00:05:10] Was that different than the previous 1?
+[00:05:12] Let's go back.
+[00:05:14] Then Jesus was led into the wilderness by the Spirit to be tempted by the devil.
+[00:05:18] Or, then Jesus was led by the Spirit, up by the Spirit into the wilderness to be tempted by the devil.
+[00:05:23] Did you see what changed?
+[00:05:26] You say, no, I didn't see it yet.
+[00:05:30] Yeah, so the phrase led by the Spirit and into the wilderness are reversed.
+[00:05:37] Now, you might ask the question, why would they reverse that?
+[00:05:43] Why would they switch that?
+[00:05:44] Well, It might just be a slip, you know, that they slip the words between like this.
+[00:05:49] But if you look at this 1 here, what is very close to the word spirit here?
+[00:05:57] To be tempted by the devil.
+[00:05:59] You really want to have the Spirit next to the devil.
+[00:06:03] So that might be a theological reason somebody said, let's get the Holy Spirit further away when we talk about the devil.
+[00:06:09] So then Jesus was led by the Spirit into the wilderness, okay, into the wilderness to be tempted by the devil, to be tempted by the devil.
+[00:06:18] So the Spirit of course leading Jesus into the wilderness doesn't mean that the devil has to tempt him there.
+[00:06:23] The devil has to make a choice, and he does.
+[00:06:26] And Jesus beats the devil.
+[00:06:28] Because as we say, as Mark Finley says about the book of Revelation, the message of the book of Revelation is Jesus wins and Satan loses.
+[00:06:38] All right?
+[00:06:39] There's another way to show that book of Revelation.
+[00:06:40] I teach that book too.
+[00:06:41] All right, there's another way to show that.
+[00:06:43] Are you ready for this?
+[00:06:43] This is a great visual.
+[00:06:44] Okay?
+[00:06:45] Are you with me?
+[00:06:45] Are you all looking at this?
+[00:06:47] Okay.
+[00:06:47] So, here's the visual.
+[00:06:49] This is the story of the book of Revelation.
+[00:06:53] Do you wanna see that visual again?
+[00:06:55] Okay, okay, it's like this.
+[00:06:56] The wicked are up now and the righteous are down.
+[00:07:00] And God's gonna reverse it.
+[00:07:02] The wicked are going down, the righteous are going up.
+[00:07:05] My goodness, have you been following the news lately?
+[00:07:08] Our world is a wicked world.
+[00:07:09] There's a lot of terrible things happening in the world.
+[00:07:12] Come, Lord Jesus.
+[00:07:14] I have a little, you know, You can buy these little things that you put around your license plate.
+[00:07:19] So I have, if you see my car out here, there's around it the little holder for the license plate.
+[00:07:28] It says, Come Lord Jesus.
+[00:07:30] The last prayer of the Bible back in Revelation.
+[00:07:32] Okay, we better get back here.
+[00:07:33] What's that?
+[00:07:35] No, it doesn't say strong tower radio, but I'm sure strong tower radio is also saying come Lord Jesus.
+[00:07:41] Amen.
+[00:07:42] All right.
+[00:07:43] So then we have assimilation to other passages.
+[00:07:47] The wording in 1 passage is changed to agree with a parallel passage.
+[00:07:52] This happens often in the synoptic Gospels.
+[00:07:55] Now somebody says synoptic Gospels, what's that?
+[00:07:57] Right, synoptic means, the word synoptic means seen together, all right?
+[00:08:02] So can you guess which Gospels are the synoptic Gospels?
+[00:08:06] Matthew, Mark, and Luke.
+[00:08:09] The Gospel of John is different, it's sweet, but Matthew, Mark, and Luke are very similar.
+[00:08:14] They have similar stories, similar sayings of Jesus, even similar order often in what they say.
+[00:08:20] Okay, so we have here in Matthew 5 verse 44, this is probably the original text, would read like this, but I say to you, love your enemies and pray for those who persecute you.
+[00:08:32] Isn't that an important instruction from Jesus?
+[00:08:35] Right, but if you read the parallel in Luke 6, you'll see that you have some other words as well.
+[00:08:43] And in 1 of our important manuscripts, Minuscule 33, and some other manuscripts, it reads this way, But I say to you, love your enemies, do good to those who hate you, bless those who curse you, and pray for those who persecute you.
+[00:08:57] Well, where did those words come from?
+[00:08:59] Do good to those who hate you, bless those who curse you.
+[00:09:01] It's over in the book of Luke.
+[00:09:03] And see, the scribes were copying these texts all the time.
+[00:09:09] And so they were copying Matthew and they're like, yeah, but Matthew's different than Luke.
+[00:09:13] No, it should be the same.
+[00:09:15] It should be the same.
+[00:09:16] And so they copied the words from Luke and put them into Matthew.
+[00:09:20] Now you say, how do you know that this wasn't original?
+[00:09:24] Because we have lots of manuscripts that don't have it that are earlier, you see.
+[00:09:30] And so we can see that there was a tendency over time to bring the synoptic gospels closer to each other.
+[00:09:39] Right, if you've been reading your Bible carefully, you've noticed in the Gospel of Matthew, for instance, when Jesus goes to the Gadarenes, there's 2 demoniacs that he heals, right?
+[00:09:49] But if you read it in Mark, there's 1.
+[00:09:52] And you're like, well, was it 2 or was it 1?
+[00:09:56] Alright?
+[00:09:57] Now, you see what's interesting is that you have a difference.
+[00:10:04] Why didn't the church say, no we can't have a different like that, they've got to be the same, they've got to be the same.
+[00:10:13] Well, that's what some of the scribes felt And so they, you know, tended to bring them together.
+[00:10:18] Now just in case you're worried about this issue of them having different wording, you know, and sometimes little different details, was Jesus going into Jericho or out of Jericho when he healed Bartimaeus?
+[00:10:32] 1 says 1 thing, 1 says another.
+[00:10:34] Alright, now just think about this for a moment.
+[00:10:37] If you were at a court, you were on a jury, and there had been an accident, a terrible accident.
+[00:10:44] And the accident, there was a crash of cars, and they brought witnesses in who were eyewitnesses of the event.
+[00:10:52] Now if 4 eyewitnesses got up there on the stand and they said all exactly the same thing, what would you think?
+[00:11:02] Yeah, they made it up.
+[00:11:05] They got together.
+[00:11:05] But if 1 says it was a blue car, the other says, no, no, no, it was a black car.
+[00:11:09] 1 says, well, it looked to me like he was going 60.
+[00:11:11] No, I think he was going 25.
+[00:11:13] You know, if you have differences, small differences between them, then you say, that sounds true because people see things a little differently.
+[00:11:22] But why is it when we come to the Bible, we say, oh, it all has to be exactly the same?
+[00:11:27] You see?
+[00:11:28] You get my point?
+[00:11:30] The little differences show you that our gospel writers did not collude with 1 another to make things up.
+[00:11:38] These are true stories.
+[00:11:41] And little differences, it's not a big deal.
+[00:11:44] It actually helps you to see that what these men reported actually took place.
+[00:11:50] Okay, so there's these errors of the mind.
+[00:11:53] Now, those are the unintentional changes.
+[00:11:58] Some of them may be intentional, but, you know, they are we, yeah, errors of the mind.
+[00:12:03] I think now we're coming to the intentional changes.
+[00:12:06] These come in a variety of forms, some much less problematic than others.
+[00:12:11] Spelling and grammar changes, we'll talk about that.
+[00:12:14] Harmonization, well, we've already seen an example of that.
+[00:12:17] Addition of natural complements, clearing up details, conflation, and then the last 1 is the 1 that troubles us, and that's doctrinal changes.
+[00:12:27] There are cases where we have manuscripts where they made changes to the manuscript for doctrinal reasons.
+[00:12:33] All right, we'll look at that, okay?
+[00:12:35] So, intentional changes.
+[00:12:38] We start with the issue of grammar.
+[00:12:41] Now, the book of Revelation is known for grammatical errors where things don't agree like they should in Greek, you know, the way it is.
+[00:12:49] This might be a little encouragement to Greek students who come to college to learn Greek or go to the seminary and they have to study Greek and say, you know, evidently Greek was not John's first language and he made mistakes as well.
+[00:13:03] And they can say, well, at least I'm like John, as I suffer through this class of Greek.
+[00:13:09] So the book of Revelation is known for grammatical errors, and in some manuscripts, these are corrected.
+[00:13:15] They make it, they fix the case to the right case, or they change things around.
+[00:13:22] You say, well, why are there grammatical errors in the book of Revelation when the gospel of John is so smooth like peanut butter?
+[00:13:28] I mean, it's just like Smooth, smooth.
+[00:13:31] Well, the Gospel of John, John probably wrote when he was in Ephesus, and he probably had some people who helped him with the grammar.
+[00:13:39] When he went out to Patmos, he was all alone out there, or you know, he didn't have much people with him to help him, and he writes the thing down and it doesn't sound so good.
+[00:13:48] You know, I don't speak so good, I don't write so good, and so the grammatical errors come through.
+[00:13:57] Written by the same man but without help.
+[00:14:00] Sometimes a quotation in a New Testament book is harmonized with its Old Testament source.
+[00:14:06] Okay?
+[00:14:06] So here we have Romans 13, verse 9.
+[00:14:09] The Apostle Paul is quoting commandments.
+[00:14:12] "'For the commandments, you shall not commit adultery, You shall not murder, you shall not steal, you shall not covet, and any other commandment are summed up in this word, you shall love your neighbor as yourself.
+[00:14:23] Isn't that beautiful?
+[00:14:25] Which commandment is missing?
+[00:14:28] Of the last 6?
+[00:14:31] Which one's missing?
+[00:14:33] You shall not commit adultery, you shall not murder, you shall not steal, you shall not covet.
+[00:14:40] The parents, yeah, the 1 for the parents is missing.
+[00:14:45] You should not bear false witness.
+[00:14:47] And so we have in some manuscripts, Sinaiticus P 048 and others, they included it, they added it in.
+[00:14:57] You shall not commit adultery, you shall not murder, you shall not steal, you shall not bear falsehood.
+[00:15:02] Because they're thinking like, well you gotta have all those commandments, you know, unless the 1 about parents, you know, all these negative ones, that you should not do this, you should not do that, we need to have all of them in there.
+[00:15:12] And so they would add it in.
+[00:15:13] This is probably an intentional change, okay?
+[00:15:17] Sometimes the natural compliment is added onto a statement that does not have it already.
+[00:15:24] Now let me go back to this verse in Romans 13.
+[00:15:29] Is it a problem that Paul doesn't include, you know, you should not bear false witness?
+[00:15:35] That means it's okay to bear false witness?
+[00:15:38] No.
+[00:15:39] Is it a problem that some of them added in the the ninth commandment?
+[00:15:43] Are we going against the Bible here?
+[00:15:46] No.
+[00:15:47] Have they gone against the 10 Commandments?
+[00:15:49] No.
+[00:15:50] I mean, that's probably not what Paul originally wrote.
+[00:15:53] He didn't have that in there, but is it a big deal?
+[00:15:57] Not so much.
+[00:15:58] You know, It's still, we say, oh, we wanna know what Paul wrote.
+[00:16:02] See, that's what we want.
+[00:16:03] We wanna know what did Paul write?
+[00:16:05] What did Mark write?
+[00:16:06] What did John?
+[00:16:06] We don't want additions, we don't want subtractions.
+[00:16:09] Just like it says in Revelation.
+[00:16:11] Don't add to it, or God will add the plagues to you.
+[00:16:15] Oh my goodness.
+[00:16:16] Don't take it away or God will take out your name out of the book of life.
+[00:16:19] You're like, okay, I better be careful with what I do with the text, right?
+[00:16:23] And we saw, we've seen scribes who were careful.
+[00:16:26] You know, they didn't want to change it.
+[00:16:28] They wanted to be careful with it.
+[00:16:29] Of course, There are some that were sloppy, you know, and some that did it for theological reasons.
+[00:16:35] All right, sometimes the natural compliment is added onto a statement that does not have it already.
+[00:16:40] So here we have Matthew 9, verse 13, go and learn what this means.
+[00:16:45] I desire mercy and not sacrifice, for I came not to call the righteous but sinners.
+[00:16:50] Do you see anything missing there?
+[00:16:52] What would you, would you add anything to that?
+[00:16:56] Yes.
+[00:16:59] You would say, for I came not to call the righteous, but sinners to repentance.
+[00:17:04] Perhaps taking it from Luke, this is found in several of our manuscripts, that that they added the natural complement.
+[00:17:11] I called, I'm calling the sinners what?
+[00:17:13] Calling them to repentance.
+[00:17:15] Now is that going against the theology of the Bible?
+[00:17:19] No.
+[00:17:20] All right, so this is an addition.
+[00:17:22] We'd say, you know, if Matthew didn't write it, we don't want to list it there.
+[00:17:27] But it doesn't, like, clash with biblical theology, okay?
+[00:17:33] Clearing up details occurs in some manuscripts where to the scribe it seemed the author or an earlier scribe made a mistake.
+[00:17:44] So here's Mark 1 verse 2.
+[00:17:45] I'm showing you what's likely what Mark actually wrote.
+[00:17:51] As it is written in Isaiah the prophet, Behold, I send my messenger before your face, who will prepare your way, the voice of 1 crying in the wilderness, prepare the way of the Lord, make his path straight." Is there a problem with that statement?
+[00:18:07] Well, if you have a Bible with cross-references, you'll see that This text comes from 3 passages in the Old Testament.
+[00:18:19] It comes from Isaiah, it comes from Malachi, and it comes from Exodus.
+[00:18:28] Wow.
+[00:18:28] It's kind of a conglomeration of these 3 texts, 3 passages.
+[00:18:33] You say, oh, well why did Mark say Isaiah then?
+[00:18:37] So what do some of the scribes do?
+[00:18:40] Okay, they say, as it is written in the prophets, behold I send my message.
+[00:18:45] They saw the problem.
+[00:18:47] They saw the problem and they solved the problem by changing it from Isaiah to in the prophets.
+[00:18:56] All right?
+[00:18:57] Now, if this is what Mark originally wrote, did he make a mistake?
+[00:19:02] Well, no.
+[00:19:04] Because Mark is emphasizing what Isaiah had to say.
+[00:19:11] And Isaiah refers to the way of the Lord.
+[00:19:14] And the book of Mark has this whole pattern of Jesus is on a journey.
+[00:19:18] And you know where he's going?
+[00:19:21] He's going to the cross.
+[00:19:23] Of course, he doesn't end his journey there.
+[00:19:25] He rises from the dead, he ascends to heaven, right?
+[00:19:28] So When Mark emphasizes Isaiah, he has a reason for doing that.
+[00:19:33] Now, Mark knew that he had other texts there, but that's not the ones he wanted to emphasize.
+[00:19:39] So when you go playing with the text and changing it because it looks to you like it's not right, You need to remember that colophon that we saw yesterday.
+[00:19:48] Knave and fool, why must you change the ancient text?
+[00:19:53] Don't fiddle with the text.
+[00:19:54] Leave the ancient reading.
+[00:19:57] All right.
+[00:19:58] So, sometimes we have conflation.
+[00:20:00] This is the adding together of readings from 2 different exemplars.
+[00:20:04] Remember what the exemplar is?
+[00:20:06] Exemplar is the book that you're copying your text from.
+[00:20:12] So you've got this text up here and you're copying it, you're making a new copy.
+[00:20:16] The 1 you're copying from is called the exemplar.
+[00:20:19] Say that word with me, exemplar.
+[00:20:22] Okay, it's the exemplar.
+[00:20:23] It's the example that you're using, you're copying from that.
+[00:20:26] So sometimes scribes had 2 exemplars in front of them, maybe more, 2 exemplars, and the exemplars didn't exactly agree.
+[00:20:39] You know, they had different wording at times.
+[00:20:41] Okay, so sometimes what scribes would do is, you know, which 1 do I choose?
+[00:20:47] I'll do both.
+[00:20:48] I'll use, I'll put both of them into my copy.
+[00:20:51] Okay, so we have this happening sometimes, the adding together of readings from 2 exemplars into the text of a manuscript a scribe is making.
+[00:20:59] So in Luke 24 verse 53, at the end of the book of Luke, some manuscripts refer to the disciples in the temple blessing God.
+[00:21:07] Others have that the disciples are praising God.
+[00:21:11] So what do we get?
+[00:21:12] So in some other cases, we have the disciples are praising and blessing God.
+[00:21:18] Is it blessing or is it praising?
+[00:21:19] And the scribe said yes.
+[00:21:23] We'll put both together.
+[00:21:24] Does this create a problem?
+[00:21:26] Is this a big problem?
+[00:21:28] No, it's a small issue, it's not a big problem.
+[00:21:31] Okay.
+[00:21:32] The most serious type, however, of intentional changes is a doctrinal change.
+[00:21:39] Sometimes this is to clear up an ambiguity, but other times it is to prove a favorite theological doctrine.
+[00:21:48] You say, boy, now this gets a little scary, right?
+[00:21:51] Perhaps the most famous example is 1 John 5, verse 7 and 8, in regards to the Trinity.
+[00:22:00] If you read your King James Version or your New King James Version, this is what you'll read.
+[00:22:05] For there are 3 that bear witness in heaven, the Father, and the Word, and the Holy Spirit, and these 3 are 1.
+[00:22:11] And there are 3 that bear witness on earth, the Spirit, the water, and the blood, and these 3 agree as one." Boy, that's a beautiful text about the Trinity, isn't it?
+[00:22:21] Father, Son, Holy Spirit, and these 3 are 1, 1 God, 3 persons.
+[00:22:26] Sounds like perfect expression of our doctrine of the Trinity.
+[00:22:30] Well, here's what you read in the English Standard Version.
+[00:22:33] There are 3 that testify, the Spirit, and the water, and the blood, and these 3 agree.
+[00:22:38] You're like, oh my goodness, where did the Trinity go?
+[00:22:42] Well, this was added in.
+[00:22:46] This was probably added in.
+[00:22:48] This is what the ESV here is probably what was original.
+[00:22:51] Somebody says, oh my, that's terrible.
+[00:22:53] That undermines our doctrine of the Trinity.
+[00:22:56] Now, you may come from some churches, maybe you've heard this, that there's discussions about the Trinity today in our church.
+[00:23:06] So does this undermine our doctrine of the Trinity?
+[00:23:08] Here's my answer.
+[00:23:09] No.
+[00:23:12] Our doctrines do not depend on any 1 text.
+[00:23:17] Our doctrines do not depend on any 1 text.
+[00:23:20] There are more than 40 passages in the New Testament that teach the Trinity.
+[00:23:25] This is not a small doctrine.
+[00:23:27] This is not just based on 1 verse, and if that verse goes out, we're in trouble.
+[00:23:34] No, the Trinity is found in more than 40 verses.
+[00:23:39] Now, perhaps the most famous, the 1 where there is no question textually what the text says, is in Matthew 28, verses 19 and 20.
+[00:23:48] Therefore go and make disciples of all nations, baptizing them in the name of the Father, the Son, and the Holy Spirit, teaching them to observe all things.
+[00:23:57] And lo, I am with you always, even to the end of the world.
+[00:24:01] There's no textual question about that verse.
+[00:24:03] Now, if you're interested in this question of the Trinity, the Biblical Research Institute, you say, who are they?
+[00:24:11] Well, this is a group of scholars that our Church has hired and kept, good Seventh-day Adventist, hired and kept at the General Conference.
+[00:24:22] And these people are working on biblical issues all the time.
+[00:24:26] They produced a two-volume set of articles on the question of the Trinity, because they know that this is an issue that people fight over in our church today.
+[00:24:39] Now I wrote a chapter for 1 of those books on the question of textual criticism and the question of the Trinity.
+[00:24:48] They wanted me to write that.
+[00:24:49] Actually, my article was the last 1 to get into the book and they were pushing me, get that done, get it done, okay, so we can publish our book.
+[00:24:56] So, but no, we are not undermining our doctrine of the Trinity by saying what we just said.
+[00:25:03] So when you see these details it might be rather troubling.
+[00:25:10] I would rather you meet these issues here in a place of faith rather than hearing them from skeptics.
+[00:25:18] You can go online, maybe you shouldn't go online, you can go online and find all kinds of people who are attacking the Bible and have all these different arguments that they make.
+[00:25:28] I'd rather that you meet the details here so we can talk about them.
+[00:25:33] Like I've said before, I'm going to leave the last 15 minutes of our presentation today for you to ask questions.
+[00:25:38] Feel free to ask any question, okay?
+[00:25:41] Don't be ashamed to ask questions.
+[00:25:42] If you got a question, you say, I was just wondering, you know, but I'm a little shy about asking the point.
+[00:25:49] Don't be shy.
+[00:25:50] If you can't find answers here, where are you gonna find them?
+[00:25:53] All right, so ask the questions here.
+[00:25:56] So there are differences in our manuscripts.
+[00:26:00] Most, far and away, the vast majority are inconsequential.
+[00:26:07] I've actually been showing you the ones that are more consequential.
+[00:26:11] Not the little tiny ones, the little spelling difference, you know, all kinds.
+[00:26:15] Just thousands and thousands of those.
+[00:26:17] You say, why are there thousands and thousands?
+[00:26:19] It's been 1500 years.
+[00:26:20] There's been a lot of scribes.
+[00:26:22] They've been doing it.
+[00:26:23] There are people like you and me that make mistakes.
+[00:26:26] Okay?
+[00:26:26] Now, in case this is troubling you, I want to read you a quotation from Ellen White.
+[00:26:33] I've emphasized certain words in it, okay, so emphasis is added, but it's from the book First Selected Messages, page 16.
+[00:26:41] Some look to us gravely, like this, gravely, and say, don't you think there might have been some mistake in the copyist or in the translators?
+[00:26:53] This is all probable.
+[00:26:58] Ellen White doesn't run away from it.
+[00:27:00] She admits it.
+[00:27:02] This is all probable, and the mind that is so narrow that it will hesitate and stumble over this possibility or probability would be just as ready to stumble over the mysteries of the inspired word because their feeble minds cannot see through the purposes of God.
+[00:27:20] Yes, they would just as easily stumble over plain facts that the common mind will accept and discern the divine, and to which God's utterance is plain and beautiful, full of marrow and fatness." It's like an echo of the biblical text.
+[00:27:37] All the mistakes will not cause trouble to 1 soul or cause any feet to stumble that would not manufacture difficulties from the plainest revealed truth.
+[00:27:49] Nice quote, huh?
+[00:27:51] First Selected Messages, page 16.
+[00:27:54] So, we want to know just what the apostles wrote.
+[00:27:58] That's what we want to know, Not what some scribe added in or cut out.
+[00:28:03] Most scribes were honest and dedicated to faithfully transmitting the text.
+[00:28:08] Where we go in our next session is to study how we can wade through the variants to find what the apostles actually wrote.
+[00:28:17] In this regard, it is reassuring to read what Kurt and Barbara Allen wrote about the New Testament text.
+[00:28:22] I've given some of this quotation before, but I want to emphasize it again.
+[00:28:27] Kurt and Barbara Allen were not Seventh-day Adventists.
+[00:28:32] I don't think they were even conservative Christians.
+[00:28:37] But Curt Allen was 1 of the most famous textual critics, textual scholars of the 20th century.
+[00:28:44] Highly, highly respected.
+[00:28:46] Here's what they said, it is precisely the overwhelming mass of the New Testament textual tradition which provides an assurance of certainty in establishing the original text.
+[00:29:00] You like that?
+[00:29:02] Assurance of certainty.
+[00:29:05] Even apart from the lectionaries, there is still the evidence of more than 3, 000 manuscripts in the New Testament text, not to mention the early versions and the patristic quotations.
+[00:29:16] We can be certain.
+[00:29:20] I like that.
+[00:29:22] We can be certain that among these, there is still a group of witnesses which preserves the original form of the text, despite the pervasive authority of ecclesiastical tradition and the prestige of the later texts.
+[00:29:36] You say, Dr.
+[00:29:37] Shepard, how did God protect His Word?
+[00:29:41] By a multitude of manuscripts And by something that textual critics called tenacity, once a reading got into the textual tradition, it stuck like glue.
+[00:29:56] They couldn't weed it out.
+[00:29:58] They couldn't get rid of it.
+[00:29:59] It stuck like glue.
+[00:30:02] So that's very encouraging actually as to what's possible there.
+[00:30:07] The autographs likely survived for several hundred years.
+[00:30:12] Why?
+[00:30:14] Because they were written on such good paper.
+[00:30:17] That parchment that we showed you, that papyrus that we showed you, that was heavy paper, right?
+[00:30:23] And today we have manuscripts that go back to the second and third century.
+[00:30:28] So papyrus can last a long time.
+[00:30:31] Parchment can last a long time.
+[00:30:34] The autographs likely survived for several hundred years.
+[00:30:36] Our earliest manuscripts go back to the second century.
+[00:30:40] Some could possibly be copied from the autographs themselves.
+[00:30:45] I don't know if that's real likely, but it's still in the range of possibility, right?
+[00:30:50] So the New Testament is the best attested document from the ancient world bar none.
+[00:30:57] If we can know anything from the ancient world, it is the New Testament.
+[00:31:03] Praise the Lord.
+[00:31:05] We have thousands of manuscripts, lectionaries.
+[00:31:09] Now, what are the lectionaries?
+[00:31:11] Remember, those are the books where they copied from those Greek manuscripts, they copied them into a book where they would have readings.
+[00:31:20] Now, maybe most of you grew up in Adventist church, I don't know, but if you grew up in another church like Lutheran church, Catholic church, you know that they have certain passage, the passage you're supposed to preach on that Sabbath or that Sunday?
+[00:31:34] Have you heard about that kind of thing?
+[00:31:36] That's based on a lectionary.
+[00:31:37] That's based out of a passage that they've had for centuries maybe, that they've had, that they follow that kind.
+[00:31:44] That's What a lectionary is.
+[00:31:46] You have this reading.
+[00:31:47] And you'll have some reading from the Old Testament, you'll have some reading from the New Testament's Gospels, some reading from the Apostle Paul, and the pastor's supposed to choose 1 of those passages to preach about.
+[00:31:58] You say, well, maybe that's not such a bad idea.
+[00:32:01] It's not such a bad idea because it helps you to not be a hobby horse preacher.
+[00:32:05] There's any preachers here?
+[00:32:06] Listen in.
+[00:32:08] Not be a hobby horse preacher that all he ever preaches about is this and this and this.
+[00:32:12] Why doesn't he ever preach about...
+[00:32:14] Well, if he was following the lectionary, maybe he would.
+[00:32:16] All right, so lectionaries.
+[00:32:18] Then you have quotations in the Church Fathers.
+[00:32:20] Do you know that if we didn't have any manuscripts of the New Testament, we could probably put together almost the entire New Testament from what the Church Fathers wrote in their writings.
+[00:32:32] And we have books and books and books of the Church Fathers, right?
+[00:32:37] And of course New Testament scholars look closely at the earliest Church Fathers.
+[00:32:41] These are people in the 2nd century, 3rd century, 4th century.
+[00:32:44] People who were writing and were talking about manuscripts, quoting the manuscripts and so forth.
+[00:32:50] Then we also have the early versions.
+[00:32:54] It was translated into Aramaic, I'm sorry, into Armenian, it was translated into Latin, it was translated into Coptic, it was translated into Slavic, there's Ethiopic, There's all these different kinds of translations, and we have like 8, 000 different manuscripts of the versions.
+[00:33:15] So we have lots and lots of witnesses to the New Testament text.
+[00:33:21] We can be sure that the original text is preserved within this vast array of data, we just have to figure out how to find it.
+[00:33:29] That's the fun stuff of textual criticism, That's what we do.
+[00:33:33] Something that has been going on for several centuries actually since the discovery of some of these very early manuscripts and scholars are always very interested when they find a new early manuscript because they want to compare it and put it into all the other ones that they're comparing to make good decisions and good choices about what should be printed in our Bibles.
+[00:33:53] So this is the work of textual critics.
+[00:33:56] Their goal is to recover the original text as written by the Apostles.
+[00:33:59] To do this they use a number of careful rules.
+[00:34:02] Now this is what I teach.
+[00:34:03] I have a class I'll be teaching next spring at the seminary, New Testament Textual Criticism and Canon Formation.
+[00:34:10] And it's 1 of the funnest classes I teach and it's a hard class so the students sweat.
+[00:34:16] But I teach them the principles of classical textual criticism and how to make choices.
+[00:34:22] And then they have to do, I give them, I assign them, each of them has to do a variant, 1 variant that I assign them to.
+[00:34:35] I used to give them a choice.
+[00:34:36] You can choose this.
+[00:34:37] I don't choose any, I let them choose.
+[00:34:39] I might just say this is yours.
+[00:34:41] Unless somebody's really, really like, oh, I just wanted, just, okay, okay.
+[00:34:44] We'll let you do that.
+[00:34:45] So I give them, the first 1 I give them to work on is an easy 1.
+[00:34:49] And that's the 1 that they turn in and turn the assignment and I grade it.
+[00:34:53] Then I pair them up in groups of 2, unless they're doctoral students and then they're still just 1.
+[00:35:00] I pair them up and I say, okay, this 1 you're going to work on and it's a harder 1.
+[00:35:04] And then they have to present it in class.
+[00:35:08] And boy, sweat on that, you know, trying to do that.
+[00:35:11] But I found out that where they really learn about How to do this is when they have to do an assignment and when they have to present it in class.
+[00:35:19] That's when they really learn it.
+[00:35:20] When I just lecture and they just have a lecture and I have to remember it for the test, they remember it for the test and then they forget it.
+[00:35:27] But when I have them actually do an assignment where they have to actually look at the data and they have to, you know, put it together, then they start to learn it better.
+[00:35:36] Okay, so, textual scholars make their decisions about what they believe to be the original text based on 2 sets of data called external evidence and internal evidence.
+[00:35:50] All right, let's say those together.
+[00:35:51] External evidence, come on, say it with me, external evidence and internal evidence.
+[00:35:58] I tell the students, I used to teach a Greek class for the seminar, and I would say to the students, we had a little mantra we said at the beginning of the class.
+[00:36:07] The key to success in this class is to attend consistently, participate enthusiastically, study assiduously, and pray fervently.
+[00:36:20] And we would say that every day, you know.
+[00:36:22] And probably if they didn't remember anything else, they remembered the little mantra that we said.
+[00:36:26] You know, so I always encourage the students, I always encourage the audience to participate enthusiastically.
+[00:36:32] Why?
+[00:36:33] Because you'll remember it better if you participate enthusiastically.
+[00:36:36] I've also learned that if the professor is not enthusiastic about the subject, he cannot expect the students to be enthusiastic about the subject.
+[00:36:45] But enthusiasm is kind of contagious.
+[00:36:48] Have you noticed that?
+[00:36:49] All right.
+[00:36:52] So, external evidence and internal evidence.
+[00:36:54] What are these, anyways?
+[00:36:55] Well, external evidence is the details of manuscript evidence.
+[00:37:02] Which manuscripts have which reading?
+[00:37:05] How many have that?
+[00:37:07] What is the text type of the manuscripts?
+[00:37:10] And what are the dates?
+[00:37:12] So what I do with the students is we put this into a spreadsheet.
+[00:37:16] We have a little spreadsheet, well it's not exactly a spreadsheet, I guess we put it into, it's a Word document, but it's a table.
+[00:37:22] And they have to put in the details and they have to put it in the proper order, or they'll lose points.
+[00:37:28] And you know, they have to, It gives you a visual kind of picture of this evidence.
+[00:37:38] Which manuscripts, how many have it, the text type of the manuscript, we'll talk about that, and the dates of these manuscripts.
+[00:37:46] All right.
+[00:37:48] Internal evidence has to do with arguments related to what is in the text itself, not counting the manuscripts, not dating the manuscripts, not talking about the text, but what's actually written in the text.
+[00:38:00] The writing style of the author, very important.
+[00:38:03] How the author builds the argument or story.
+[00:38:06] And how scribes chose to copy from their exemplar to a new copy, right?
+[00:38:13] This is called internal evidence.
+[00:38:16] So, we have thousands of New Testament manuscripts, but they are not all of the same quality.
+[00:38:24] Scholars weigh manuscripts rather than simply count them.
+[00:38:29] You say, well why is that?
+[00:38:33] Well you have to remember that every manuscript we have was copied from some other manuscript, wasn't it?
+[00:38:41] That manuscript it was copied from is its exemplar.
+[00:38:45] But that exemplar also had an exemplar.
+[00:38:49] And that exemplar had an exemplar.
+[00:38:51] And you know, you just go back until you get to the autograph.
+[00:38:56] Right?
+[00:38:57] So if a variant slips in, or the text gets changed some way, that's going to be reflected in later copies, right?
+[00:39:09] That's likely to be reflected in later copies.
+[00:39:11] So if you have a bad exemplar or not as, let's say, maybe not as good, not as good an exemplar, the copies made from it will be not as good, all right?
+[00:39:24] And some other 1 that didn't have those changes.
+[00:39:28] So we don't just say, let's just count all of the manuscripts that have this reading and the ones that has the most, that's the 1 that we'll put in our text.
+[00:39:39] All right?
+[00:39:40] The problem with that is most of our manuscripts, the vast majority of our manuscripts, are later manuscripts And they have more changes in them, and they have smoothed out the grammar, you know, Revelation reads more smoothly and everything like that.
+[00:39:57] And those manuscripts don't have the same kind of characteristics as our earliest manuscripts do, so we weigh the manuscripts rather than simply count them.
+[00:40:09] That is to say, some manuscripts are considered more important for establishing the original text based on their age and their qualities.
+[00:40:19] Okay, so experts have established 5 categories of importance for establishing the original text as follows.
+[00:40:28] And here they are.
+[00:40:30] Category 1, manuscripts of a very special quality, always considered in establishing the original text.
+[00:40:39] Category 2, manuscripts of a special quality, not very special, but special quality, but with some alien influences, important for establishing the original text.
+[00:40:48] Category 3, manuscripts of a distinctive quality, usually important for establishing the original text.
+[00:40:50] Category 3, manuscripts of a distinctive quality, usually important for establishing the original text.
+[00:40:55] Category 4, manuscripts of the Western D category type.
+[00:40:59] You say, what in the world is that?
+[00:41:01] Well, D is a manuscript, particularly of the Gospels, that is a little unusual, and also in the book of Acts.
+[00:41:12] It's like the Gospels and Acts.
+[00:41:14] It's about 10% longer in the book of Acts than the other manuscripts.
+[00:41:21] You say, wow, that's quite different.
+[00:41:24] Yeah, it's called a Western text.
+[00:41:26] It has these special qualities.
+[00:41:28] 1 of the qualities that this manuscript has is kind of anti-Judaism.
+[00:41:33] If you read the book of Luke, chapter 23, this is a text favored for Adventists, that when Jesus died and they buried him, they left the tomb and what did they do?
+[00:41:48] Remember what the text says?
+[00:41:50] They rested on the Sabbath day according to the commandment.
+[00:41:54] Well, that's a good Adventist text, isn't it?
+[00:41:56] Amen?
+[00:41:58] It's not found in manuscript D.
+[00:42:00] You cut it out.
+[00:42:01] Because they didn't like that Judaism stuff, see?
+[00:42:04] So, that doesn't mean that we don't look at that text.
+[00:42:07] It means that we recognize it has some special characteristics, some changes.
+[00:42:12] And the last 1, manuscripts mainly of the Byzantine type, not important for establishing the original text.
+[00:42:17] This is where we have most of our manuscripts is type 5, manuscript type 5.
+[00:42:25] And I will say, it's interesting, now textual scholars are turning and thinking that this category 5 is more important than originally they thought.
+[00:42:36] So that's kind of interesting that they, you know, they're turning to that and say there's some important readings there in the Byzantine text type.
+[00:42:42] So it's not totally ruled out.
+[00:42:44] Yeah, How does Esther fit into the Bible when the manuscripts don't match?
+[00:42:49] Okay, okay.
+[00:42:50] All right, so we talked about the Dead Sea Scrolls yesterday, and maybe that's where a little confusion came.
+[00:42:58] The Dead Sea Scrolls, there are manuscripts that have parts or all of every book of the Bible, the Old Testament, this is Old Testament books, all of the books except the book of Esther.
+[00:43:12] Now that doesn't mean that Esther doesn't belong in the Bible, It just means that that particular group of people, these are the people at Qumran, probably known as Essenes, didn't think Esther belonged in the Bible, and so they didn't copy it.
+[00:43:31] And why not?
+[00:43:32] Well, the probably logical answer is Esther never mentions God, never mentions prayer.
+[00:43:39] And so they thought like it wasn't a religious book.
+[00:43:44] But later people have recognized that God is there in Esther, he's just in the shadows, right?
+[00:43:50] So it's not that Esther doesn't belong or that it doesn't fit with the manuscripts, it's if we don't have it in the manuscript from the Dead Sea Scrolls.
+[00:43:58] We do have it in that oldest Bible that comes from us in, that's called the Aleppo Codex, that has the Old Testament from about AD 1000.
+[00:44:12] And so it is found in all of our Bibles today.
+[00:44:16] We have the book of Esther.
+[00:44:17] Okay, let's go over here.
+[00:44:18] Okay, I'm just wondering about the different denominations in the translations of the Bible, like Adventist trusts this 1 over here, but the Catholics trust this 1 over here.
+[00:44:35] Okay, so it's a question about translations.
+[00:44:37] We're really going to deal with that in our next lecture where we'll talk about how the canon was formed.
+[00:44:47] And the Catholics use what's often they'll use, it's not the only Bible they use, they use the Douay version, or they'll use the Jerusalem Bible.
+[00:44:58] These are both Catholic translations.
+[00:45:02] The Catholics will include what we call the Apocrypha, and that is a number of books that were written in between the Old Testament and the New Testament.
+[00:45:12] They are found in the Septuagint, which is the Old Testament translated into Greek, but they're not found in the Hebrew Bible.
+[00:45:24] So when Protestants came along, the Protestants accepted the Hebrew Bible as their Old Testament and that excluded the Apocrypha.
+[00:45:32] So that's 1 of the major differences between Catholic versions and Protestant versions of the Bible.
+[00:45:38] But we'll talk more about versions of the Bible in coming days.
+[00:45:42] All right, over here.
+[00:45:44] Yes, can you recommend some books on this topic for the layman?
+[00:45:46] Can you recommend some books on this topic for the layman?
+[00:45:48] Can you recommend some books on what you're discussing for the common layman?
+[00:45:53] Oh, books that you could read that would be good on this topic?
+[00:45:56] Yes, sir.
+[00:45:57] Okay.
+[00:45:59] I didn't exactly come prepared to talk about that.
+[00:46:02] Let me think for a moment here.
+[00:46:05] The thing about textual criticism is kind of, as you probably already noticed, it's kind of a technical field.
+[00:46:12] So you have to kind of, you know, be ready for some technical language.
+[00:46:17] There are some books, boy let me answer your question tomorrow, let me go take a look.
+[00:46:24] There are some websites where you can listen to people.
+[00:46:29] 1 of The really good conservative evangelical textual critics, a good teacher, is Daniel Wallace.
+[00:46:40] You can just type into your Google search or go to YouTube and look up Daniel Wallace.
+[00:46:48] He has a number of things where he describes textual criticism, a number of the things I'm describing here, and he goes into some detail about that.
+[00:46:55] That's not a bad place to start, but I'll see if I can give you a couple books as well that won't hopefully overwhelm.
+[00:47:03] I'll look forward to that tomorrow.
+[00:47:05] Thank you.
+[00:47:06] Yeah, okay.
+[00:47:07] Now over here.
+[00:47:09] I wasn't here yesterday so I may have missed out on the answer to any...
+[00:47:13] I have 2 quick questions.
+[00:47:15] First is, who is in possession of all of these thousands of manuscripts?
+[00:47:20] Oh, that's a nice question.
+[00:47:22] All right, that's the first question.
+[00:47:24] The second question relates to what you may be coming upon later with translations, but I've heard that a lot of the modern versions or translations are based on 1 type or set of types of manuscripts versus, say, the King James, which is based on maybe another set of types of manuscripts.
+[00:47:48] Okay, all right.
+[00:47:50] So the first question, where are all these manuscripts, these 3, 000, 5, 000, 13, 000, where are they?
+[00:47:56] They're scattered all over the place.
+[00:47:58] They're in various libraries, okay?
+[00:48:01] And some of them are at the Smithsonian in Washington.
+[00:48:05] We have some right over in Ann Arbor.
+[00:48:07] They have some of the earliest parts of some of the earliest manuscript of P46 that is some of our earliest manuscript of the writings of the Apostle Paul.
+[00:48:19] It was really cool to get to look at that.
+[00:48:22] This is the actual stuff, this is not a copy.
+[00:48:24] You have things that are over in England, you have things that are in various places in Europe, a lot of them are in Europe.
+[00:48:33] Probably Europe, the United States holds most of these, where these manuscripts are.
+[00:48:39] Now, there are online, it's possible, of course you have to learn Greek, but online you can see a lot of these manuscripts.
+[00:48:48] And the people down at Dallas Seminary have a project, a long-term project, to go and photograph these manuscripts with high-quality cameras.
+[00:49:03] They have a whole process that they use.
+[00:49:06] And it's really wonderful to be able to go there.
+[00:49:08] So you can find a lot of them online.
+[00:49:10] How did they become so scattered?
+[00:49:14] Well, Of course, the manuscripts are, how should we say, manuscripts are portable, you know, and so you could have them, they were not all in 1 place.
+[00:49:24] Remember, we have thousands of these manuscripts, so some of them are, and were, ended up in 1 place, another, and it depends on who purchased them, or who had them, and where they went, The history of their travels and everything, we wouldn't be able to determine all of them exactly.
+[00:49:43] How did they end up where they ended up?
+[00:49:45] Because they are portable.
+[00:49:49] Part of the challenge is what we, your question is kind of a question about what we call provenance.
+[00:49:55] Where was it found, right?
+[00:49:58] And some of them we know exactly where it was found and that's very helpful.
+[00:50:01] But others, we don't know.
+[00:50:03] And so we can say, all right, we got this manuscript.
+[00:50:06] We have people who are specialists who look at the way that the letters are written and they'll say, and they'll test it, you know, against other manuscripts from a certain time period and they say, this probably comes from such and such a time period.
+[00:50:21] So some of it is really specialized stuff.
+[00:50:24] You need people that this is their life work.
+[00:50:28] All they do is study this stuff.
+[00:50:30] And it's kind of tedious, but it's also kind of cool.
+[00:50:36] When I go to professional meetings, you'd be surprised, but the room where they're talking about New Testament textual criticism, There's a lot of energy in the room and there's a lot of people who come, you know, that are very interested in this stuff.
+[00:50:50] Okay, who's next?
+[00:50:52] Over here.
+[00:50:53] This is kind of like a two-part question.
+[00:50:56] The first part is...
+[00:50:57] Wait a minute, wait a minute.
+[00:50:58] Did I answer the second part of that question?
+[00:51:00] No, the second part was...
+[00:51:03] Oh, yeah, yeah, yeah.
+[00:51:04] What New Testament...what modern translations are based on and what King James is based on.
+[00:51:09] I'll talk about that in more detail when we talk about translations, and we'll talk in detail about the King James Version and what it was based on and so forth.
+[00:51:17] Okay.
+[00:51:19] Yeah.
+[00:51:19] So kind of a two-part question.
+[00:51:21] First part, for John 8, 1 through 11, the story of the adulterous woman.
+[00:51:27] Say that again.
+[00:51:28] The story of the adulterous woman, John 8, what's the scholarly consensus on whether or not that should be included in modern copies of the Bible?
+[00:51:37] And then the second part is, is there any theories to the origin of that story?
+[00:51:43] Yes.
+[00:51:47] It's an agraphon.
+[00:51:50] All right, so you like, okay, that's a cool answer, but what does it mean?
+[00:51:54] All right, so an agraphon means something that wasn't written.
+[00:52:00] Okay, now, this story, there's a whole book that I can suggest, the other guy over there wanted to, you know, suggested a book.
+[00:52:09] And the title of the book, it's all about that passage.
+[00:52:12] It's a thick book, well, I mean, for talking about 1 passage.
+[00:52:16] It's called To Cast the First Stone.
+[00:52:19] It's written by a couple of famous, well, 1 in particular is quite famous, textual scholars, and it's all about this passage.
+[00:52:26] And, you know, its origin, where's it come from?
+[00:52:29] Was it originally part of the Gospel of John?
+[00:52:33] The answer is probably no.
+[00:52:36] But the story has all the characteristics of something that Jesus went through.
+[00:52:43] The scribes, the way they talked to Him, His answer to them, you know, how things turn out.
+[00:52:49] It all has that ring of Jesus, a story that happened from Jesus.
+[00:52:54] Now what you need to understand is before our gospel writers wrote down the New Testament, they, you know, they didn't write it down for 20 or 30 years after Jesus returned to heaven.
+[00:53:07] So what was happening?
+[00:53:09] What were they doing?
+[00:53:10] Well, they were out preaching.
+[00:53:11] They were out telling people about Jesus.
+[00:53:15] And they were telling their memories of Jesus.
+[00:53:19] Okay?
+[00:53:19] So there were lots of stories about Jesus circulating.
+[00:53:23] This is probably 1 of those stories, right?
+[00:53:26] And it's such a great story, that somebody eventually wrote it down and said, oh, this has gotta be in the Bible.
+[00:53:33] They stuck it into John.
+[00:53:34] It actually appears in John, in John chapter 8.
+[00:53:38] It also sometimes appears, I think, the end of John.
+[00:53:40] Sometimes it's in Book of Luke, right?
+[00:53:43] That they, that different manuscripts have it in different places.
+[00:53:46] So that's 1 of the markers, but we would have to go into detail to really answer your question in more detail, but you might want to read that book, To Cast the First Stone is the title of it.
+[00:53:58] Tommy Wasserman is 1 of the authors of the book, Over here.
+[00:54:02] Yeah, I wasn't familiar with the term Byzantine.
+[00:54:07] Byzantine, yeah.
+[00:54:07] So I googled it in the meantime, and I guess it was when Constantine...
+[00:54:13] Yeah, Byzantine, you see what happened was the Roman Empire, Constantine, when he became the head of the emperor of the Roman Empire, he actually moved the capital of the Roman Empire from Rome over to what became called Constantinople, which is today Istanbul, okay?
+[00:54:36] So he moved the capital.
+[00:54:38] Well, in case you're interested, when he moved the capital, what happened in Rome?
+[00:54:44] Well, there was a power vacuum.
+[00:54:45] Who do you suppose came up into the power vacuum?
+[00:54:49] The Bishop of Rome.
+[00:54:51] The Bishop of Rome.
+[00:54:51] This is the story of the rise of the papacy.
+[00:54:54] And if you read Revelation 13, you notice that it says that The dragon gave his throne and his seat to the beast.
+[00:55:04] Oh my goodness, that's Revelation 13 and that's what happened in the Roman Empire.
+[00:55:09] Okay, so when Constantine moved over there, the Roman Empire, the Western Roman Empire fell, Rome fell in AD 476.
+[00:55:19] But the Eastern Roman Empire went on for another thousand years, and it became a great center of Christianity.
+[00:55:27] It was the Byzantine Empire.
+[00:55:30] And that's where a lot of our manuscripts, not surprising, it became a great center of Christian faith, and that became a kind of a, what should we say, a standardized text of the New Testament there in that Byzantine area.
+[00:55:44] And for a long time, you had this Byzantine empire, and so that's why it's called Byzantine text type.
+[00:55:54] These are typically later.
+[00:55:55] They come like 9th century, 12th, later manuscripts, and they're smoother than the earlier manuscripts that we have.
+[00:56:04] Okay, so we'll talk some more about this as we talk about how do we make these decisions and some of the ways you think about it for a while and you start saying, okay, that makes some sense, you know, that kind of argument.
+[00:56:16] They have to make logical decisions about which text to accept as the original.
+[00:56:22] Okay?
+[00:56:23] Was there another...we'll take 1 more question.
+[00:56:25] Right, brother?
+[00:56:26] So today you shared 2 things that piqued my interest.
+[00:56:30] The first involves the Dead Sea Scrolls and the quality of the autographs.
+[00:56:36] The quality of the autographs?
+[00:56:38] The autographs, yeah.
+[00:56:40] So the Dead Sea Scrolls are stumbled upon, the autographs were high quality.
+[00:56:45] As time goes on, I realize you're not a fortune teller.
+[00:56:50] The possibility of additional high quality scrolls surviving that have not been found that are still out there as far as Kind of possible, high possibility, low possibility.
+[00:57:04] That's my first.
+[00:57:06] Probably not high possibility because the people are always looking, you know.
+[00:57:09] But when something does show up, then everybody's very, very interested in anything that shows up.
+[00:57:17] But there's been, I think, probably a lot of searches made.
+[00:57:21] And so we probably have the majority of what we're going to have.
+[00:57:25] Then my second question is about the autographs.
+[00:57:28] You had mentioned the flow of autographs from John to Revelation and how John flows better.
+[00:57:36] Likely he had people collaborating with him.
+[00:57:40] Only 1 autograph?
+[00:57:42] Or as the people were collaborating, There were multiple autographs that were done within a month or 2 of each other.
+[00:57:49] All right, so we don't have any statement in the Gospel of John.
+[00:57:53] Oh, by the way, I had somebody help me with this.
+[00:57:56] In fact, none of our Gospels name their authors.
+[00:58:00] None of them.
+[00:58:01] The 1 that comes closest, interestingly, is the Gospel of John.
+[00:58:06] And he says, well, it's the beloved disciple.
+[00:58:09] Well, who's that?
+[00:58:10] He never specifies who he is.
+[00:58:13] You know, you get the closest when you're down at the end of the book, and it's like, ah, it's 1 of these 7 guys, you know?
+[00:58:20] But he never specifies, oh, that's me, you know?
+[00:58:23] But the tradition all is that the writer is the Apostle John.
+[00:58:28] That's the tradition of the church for, you know, going back there.
+[00:58:32] So does he have somebody help him?
+[00:58:35] We're assuming he has somebody helping him to make it smooth when he's writing the Gospel of John because the book of Revelation is so different.
+[00:58:46] Now, what you and I are accepting is that the same guy wrote both books.
+[00:58:52] Now how could it be that the same guy, in the book of Revelation, he says, I John, your brother in the Tribulation.
+[00:58:59] So He names himself in the Gospel, in the Book of Revelation.
+[00:59:03] How can the same guy write 2 books when you read the Greek?
+[00:59:07] Man, the 1 is, like I said, it's like smooth like peanut butter, Gospel of John.
+[00:59:11] It's some of the easiest Greek in the New Testament.
+[00:59:13] That's what we have students work with.
+[00:59:16] And the book of Revelation, oh no.
+[00:59:19] It's got grammatical errors, it's like, why did he change his tense here and do this?
+[00:59:23] You know, it's kind of a little funny.
+[00:59:26] So how could the same guy do it?
+[00:59:28] Well the answer is, he probably wrote John first, he was in Ephesus, He has people.
+[00:59:34] It's not that it's not his story I don't want you to get the idea that oh, this is a group of people writing this book No, John is the author but somebody Helped him with the grammar like a copy editor I'm the I'm the author of the new SDA Bible commentary on Gospel of Mark and part of the 1 on 1 Peter.
+[00:59:56] Oh my goodness.
+[00:59:57] Okay, so my document is about Gospel of Mark.
+[01:00:01] It's about, what is it, 185, 000 words I wrote on the Gospel of Mark.
+[01:00:09] Now that's about the size of the document, including the text.
+[01:00:13] Then it had to go to 2 scholars, who gave me feedback and told me what I did wrong.
+[01:00:19] Then I had to correct that.
+[01:00:20] Then it went to 2 more scholars, and they said, well, you gotta correct that, and then I had to work on that.
+[01:00:26] And now it's gone to the copy editors at the Pacific Press, and they wrote back and they said, oh you need to fix this, all right?
+[01:00:33] And so then, you know, so I'm the author, you know, and I have kind of the final say, pretty much, about what goes into that book, but I have help, right?
+[01:00:44] So John's the author of the Gospel of John, but he had some help smoothing it out.
+[01:00:50] When he gets over to Patmos, he probably doesn't have so many people with him because it's like, you know, he's in prison or something, you know.
+[01:00:57] So he writes it the best he can.
+[01:00:59] And it's good.
+[01:00:59] I mean, You can understand the book of Revelation, the Greek is okay, just little things you say, okay, well, you know, and you fix that, but it's all understandable, all right?
+[01:01:09] So we're making the assumption that the same guy wrote both books, and then we have to explain why they're so different.
+[01:01:16] And that's my explanation, is that 1 time he's in Ephesus, he has some copy editors, and the other time he's in Patmos, he doesn't have the copy editors with him, and so he writes it that way.
+[01:01:26] It's obvious that the Gospel, the book of Revelation was written by a person who Greek was not his maiden, his mother tongue.
+[01:01:35] All right, well, that's all for today.
+[01:01:38] Tomorrow we'll continue this discussion, this fascinating topic of how do we decide what goes into our Bibles, okay?
+[01:01:45] And I'll give you more time for questions, all right?
+[01:01:47] Because I think your questions are important to answer, okay?
+[01:01:50] Thanks for coming today.
+[01:01:51] Let's close with prayer.
+[01:01:53] Lord, we thank you for your word.
+[01:01:54] We thank you that it's secure, that it's a beautiful document that comes to us from the ancient world.
+[01:01:59] There's so many witnesses that we can be sure the original is still there.
+[01:02:05] Help us, Lord, to continue to trust you, trust your word, and find translations that will be very helpful to us.
+[01:02:13] We thank you in Jesus' name, Amen.
+[01:02:16] To listen to more of these presentations, you may visit audioverse.org or search for Michigan Conference Camp Meeting wherever you

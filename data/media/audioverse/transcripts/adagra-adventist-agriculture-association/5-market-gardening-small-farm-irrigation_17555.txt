@@ -1,0 +1,766 @@
+[00:00:00] So we're going to continue on with small farm irrigation.
+[00:00:04] I'm going to be doing, I think I have that written in here.
+[00:00:08] Okay.
+[00:00:10] Yes.
+[00:00:11] I'm going to be so we're going to be looking at basically the overview specs of what you need to be thinking about So that you can have enough water to be able to irrigate your farm adequately, okay?
+[00:00:23] So our metric here is going to be 1 acre, okay?
+[00:00:27] Everyone clear?
+[00:00:28] We're talking about 1 acre of vegetable production So if you're doing a quarter acre, divide it by 4.
+[00:00:33] If you're doing half an acre, divide it by half.
+[00:00:35] If you're doing 2 acres, multiply it once, right?
+[00:00:38] So this is our metric.
+[00:00:41] Now, we're going to be talking about overuse specifications that we need.
+[00:00:48] As far as infield irrigations like drip line and overhead and things like that, I'm going to be at my booth if anyone has any questions for me.
+[00:00:57] In the exhibit hall it says irrigation consulting.
+[00:01:00] It kind of seems weird that I'm doing this, but you know, I have some ideas and we can talk back and forth and maybe you have some ideas.
+[00:01:07] So anyways, I have my booth there and then also I'm going to Seminar 6 for the main conference.
+[00:01:16] So it's the last class on Friday, on the poolside room, which is way over there.
+[00:01:22] I'm gonna be.
+[00:01:23] Actually, it's over there.
+[00:01:25] Is it not over there?
+[00:01:26] Actually, it's over there.
+[00:01:27] Anyways, look at your map, look at your map.
+[00:01:31] We're directionally compromised here.
+[00:01:33] So I'll be having a seminar there going more into the specifics of those things and different types of irrigation as far as above ground infield irrigation.
+[00:01:44] And then I have worked for the past year with a company called Irrigation Mark.
+[00:01:52] They're in south central Louisiana, I believe.
+[00:01:55] That can't yeah.
+[00:01:57] And they are awesome.
+[00:02:00] I've been working with them and there's a few guys that they're just really experts in their fields and if you're looking at These are going to be overall specifications.
+[00:02:09] We talked about they are going to be able to say look.
+[00:02:12] What's your water source?
+[00:02:13] Where is it?
+[00:02:14] How much is it and they'll be able to help you design a system specifically for your area.
+[00:02:20] The information that you have to need to design a system from the ground up is beyond the scope of this class.
+[00:02:27] But I just want to put them down there.
+[00:02:29] They're awesome, Great customer service.
+[00:02:32] I wish they could have been here.
+[00:02:33] They sent some catalogs that you can pick up at the information booth.
+[00:02:39] Yeah, at Agra info booth.
+[00:02:42] Resource table, that's what it's called, in the exhibit hall.
+[00:02:45] So just want to point that out.
+[00:02:52] So these, like I was saying, these are specs that I've learned putting our system together that I'm going to share with you today.
+[00:02:58] Unfortunately this system has not operated, Actually it hasn't operated yet.
+[00:03:03] So this is information that I'm giving you from working with Irrigation Mart, if that makes sense.
+[00:03:08] And I will come next year and confirm what they said, okay?
+[00:03:13] So, how much water do you need for 1 acre?
+[00:03:17] The rough estimates is 15 to 25 gallons per minute per acre minimum.
+[00:03:23] If you're asking me, I wouldn't go below 25 per acre.
+[00:03:28] I think you're going to need it, but there is some fudge factor there, but you don't want to go below 15.
+[00:03:34] You're just not going to have enough water.
+[00:03:37] And these numbers are calculated basically saying, like the minimum is calculated saying, I'm going to run my irrigation 24-7 day and night and it's going to keep up with this.
+[00:03:48] See that's not, that's like pushing a system to its limits and we don't want to do that and I'll talk a little bit about that later.
+[00:03:55] So I would stick more with the 25 gallons personally.
+[00:03:58] And 15 psi for drip line If you're just doing drip irrigation you can easily get away with 15 psi, but if you're trying to use any type of overhead, which in a mixed vegetable production I believe is a must, you're really looking at 35 plus.
+[00:04:14] And I say plus is because the higher that the 35 is in my opinion the minimum the higher you get the more variety of heads you can use and the more variety of throw patterns and Some of these things won't work under you know let's say 45 psi so you can increase the your you can increase your variety of irrigation equipment with higher PSI.
+[00:04:39] Okay?
+[00:04:41] So design factors in your system.
+[00:04:45] Build the system for the most water demanding period of the year.
+[00:04:48] So that would, in Texas, that would probably be mid-July, August, and to mid-September.
+[00:04:56] That's going to be when you're going to meet the most demands and you want to make sure that you have enough water to meet that time of the year.
+[00:05:03] Some people might say, well, you know, I get a lot of rain.
+[00:05:06] Well, when do you get a lot of rain?
+[00:05:08] Is that when you're actually going to be growing your product?
+[00:05:10] You really want, you don't want to run out of water when you get to that demand, okay?
+[00:05:16] Build a cushion into your system.
+[00:05:17] Now this is what I was talking about.
+[00:05:19] When you're down at 15 gallons per minute, in my opinion, you're kind of...
+[00:05:24] And of course, this will depend on, you know, the time of year.
+[00:05:27] But remember, we're building our system for the driest, the most extreme possible situation.
+[00:05:32] Not possible, but the most regularly extreme situation that we have to deal with, we want to be able to build a cushion into our system so that we have water in excess.
+[00:05:43] And what I mean by this is, Let's say that you calculate your water needs based on watering day and night, okay?
+[00:05:51] What if your system breaks down and this happens?
+[00:05:53] What if you have a major line break or what if you have a pump that goes out and you need to order it, okay?
+[00:06:00] You'll never catch up You have you you you're you've pushed your system to its limits that you don't have the water that even if you got a pump, you know, in a day, you would already be a day off of that irrigation cycle and your plants could die in an extreme time of the year.
+[00:06:16] So, and that's the difference between making or breaking an operation.
+[00:06:19] So building cushion into your system like that is is a really important thing having flex.
+[00:06:25] And my rule of thumb that I use for my farm and I'm not saying that you'd need to go to this extreme but I want to be able to irrigate my entire 2.3 acres, I guess is what it turns out to, I want to be able to irrigate that entire area within 12 hour period, and that's averaging a 45 minute irrigation time going over and over.
+[00:06:45] So 45 minutes here, 45 minutes there, 45 minutes there, 45 minutes there.
+[00:06:49] Because if a pump goes down, it's going to take me at least a day and a half to 2 days to get it.
+[00:06:54] I want to be able to have enough time built into that system so when I get that pump in back and installed, and believe me, I will be scrambling to get that pump.
+[00:07:03] I'll do whatever it takes to get that pump.
+[00:07:05] I have a buffer time that when I get that pump operational again, I can catch up.
+[00:07:10] Does that make sense?
+[00:07:12] So when you are in control of your own waterworks, when you're doing an acre plus production here, and that's kind of what you're looking at as a small scale production, if it goes down, you don't call the water service and say, hey, my water's out.
+[00:07:28] You're the 1 in charge of this.
+[00:07:30] You have to think about the buffers you're building into your own system.
+[00:07:34] I need to hurry up here.
+[00:07:36] Plan for expandability.
+[00:07:38] Don't skimp.
+[00:07:39] A lot of people say, oh, well, I'm just going to use this much area and then next year I'll add this on And they're putting pipe in the ground and they don't realize that that pipe can only carry a certain amount of volume of water.
+[00:07:50] So you want to make sure that within reason you're building your system with pipe sizes that are going to give you a degree of expandability.
+[00:08:00] Because you don't want to go back in and dig up that line and have to add a different, entirely different main line in.
+[00:08:06] So it's cheaper, in my opinion, to do it right the first time than to skimp and then be like, oh, I need to re-spin that money.
+[00:08:16] You'll have to cost, you know, draw the cost on that for yourself, but in my opinion, it's best to give yourself an expandability option for this.
+[00:08:26] Okay, plan on large enough pump house for possible water treatment and additional tech.
+[00:08:33] A lot of pump houses that I've observed, they build them kind of small, maybe a 4 by 4 room.
+[00:08:41] And then it's heated so that your pump doesn't freeze or your water, you can have a pressure tank in there.
+[00:08:45] Well, the reality of the matter is that you are going to most likely be adding in extra things, whether it's going to be water treatment, whether it's going to be adding and manipulating the chemistry in your water as far as a fertility additive, or you're going to be adding in things like meters and things that you might not foresee right now that you need.
+[00:09:10] You might need space for them.
+[00:09:13] And so I would factor in, at least for our operation, our dimensions are, it's 14 by, 14 by 16 foot pump house room.
+[00:09:28] And I have a wall where I can bring in extra tech in the future, cut into my line and splice in meters, water treatment, and I know I'm not, I'm going to need to do this for our water condition.
+[00:09:39] So having the room is going to be very important.
+[00:09:43] So we're just going to give you, those are those kind of the overall things that I can think about.
+[00:09:48] If you need more specifics, come to the booth and I'm willing to talk about your particular situation and kind of make, think a little bit more in detail about maybe what this looks like for you.
+[00:09:59] So this is our farm again and our pump house is right in the center.
+[00:10:05] This might not be the option for everyone, but in our case we were able to put it right in the center.
+[00:10:09] And the nice thing about that is that everything goes out from a center location, and if anything breaks it's right there.
+[00:10:16] It just keeps it nice and convenient.
+[00:10:18] I've almost thought, I'm not quite sold on this maybe right now, but I've almost thought about if you had a well, let's say, off the farm and you wanted to bring it in, it would almost be worth making a little pump house over there where the well is and then bringing the water all the way to your center pad, bringing it above the ground so that you can add in, let's say, like I said, tech, possible water chemistry, manipulation, a room where you can do all that and then go back in the ground and run it out to all your fields because you don't want to have to, if you ever have to do water treatment, you don't want to have to do it at each of your individual fields.
+[00:10:53] That increased cost.
+[00:10:54] You want to have a main hub area where you can accomplish all that and then send it out to your fields.
+[00:11:01] So centralization is kind of what it comes down to.
+[00:11:03] So, our system is broken into 4.
+[00:11:07] We have the northeast, southeast, northwest, southwest, 3 inch section valves.
+[00:11:15] We have a 3 inch main line, and the reason to break it into 4 components there is that if anything breaks on any of those arms of the system, we want to be able to section that off so that our entire system doesn't go down at once.
+[00:11:31] And of course, you can overthink this and put way too much in.
+[00:11:35] I felt like this was a good design to give us a little bit.
+[00:11:38] This is what I'm talking about cushion here.
+[00:11:40] Add in places so that if something does break, everything downstream can be turned off and your whole system doesn't die and you're not like freaking out.
+[00:11:51] So that's what that's for.
+[00:11:57] This is our pump house, which was the hoop house, which was the seat house, which was the wash house, and now is the pump house.
+[00:12:04] That's what it looks like now.
+[00:12:06] This is inside.
+[00:12:07] And if you want more particulars about what's going on in there, that's my grandpa over to the right hand corner there.
+[00:12:15] So getting back, so that's what the wash house, that's what the center building looks like.
+[00:12:19] And then it feeds out, and this is as much irrigation we've put in, we've actually put in irrigation to only 8 of the 8 center fields here, and then 1 off to this side.
+[00:12:28] And the reason for that is you have to count your costs and have a budget and that's how much our budget could put in.
+[00:12:36] So that's what we're doing and we're developing those center 8 fields in that 1.
+[00:12:40] In the future though, those are the valve boxes.
+[00:12:44] So there's 4 valve boxes per each of these field areas and the reason I have it broken up like that is because when you're doing a large small scale mixed vegetable production what happens is that you have a lot of different crop varieties that might need specific needs like watering needs or fertility needs and I wanted to break my system up into sections that I felt like in the future when I expand I might be able to put 1 crop variety in there and then hone in on the specific watering and nutritional needs for it.
+[00:13:16] So that's why I have, maybe some people think it's too much.
+[00:13:19] It might be, we'll see.
+[00:13:20] But in the future, we're gonna hopefully have 4 of these valve boxes, and that's what they look like.
+[00:13:26] And we just used a piece of plate steel and 1 of those 55 gallon drums, blue drums, cut the bottom off of it.
+[00:13:33] That's what we're using for our valve boxes.
+[00:13:37] And then of course we have a 2 inch line going in there.
+[00:13:42] And so that's what that looks like and then We're going to connect into that up into our fields.
+[00:13:47] So in the future, this is possibly what it will look like.
+[00:13:51] We might have to manipulate the system a bit more, but you kind of see the overall flow.
+[00:13:56] And also you can see that we are, we're sharing the 3 inch line on the south side of the fields here and then there's just 1 on the on the backside the idea is that we didn't want to run up this road and put it on the front side of those fields because that would even be farther away from our center so trying to pull everything as close as possible We're going to be going into that a little bit more in detail.
+[00:14:19] So that's the overview on irrigation.
+[00:14:21] Aubrey, we're going to roll in right to our next.
+[00:14:24] So write your questions down if you have any on that.
+[00:14:26] We're going to roll into our next 1 real quick.
+[00:14:29] Just a notification, a heads up.
+[00:14:31] Tomorrow there are going to be 2 class periods dedicated completely to this concept.
+[00:14:38] So we're just going to touch on a couple things that kind of stand out in our minds.
+[00:14:42] Then tomorrow, if Matt Deely is going to be doing 1, his first seminar in the activity center conference room, which is a little room at the front part of the gym.
+[00:14:52] When you walk in the front doors, it's just to the right.
+[00:14:55] Leaning and increasing efficiency on the farm, and then seminar 2, which is in the same place, is gonna be the farmer round table, leaning and efficiency, and it's gonna be more like a discussion.
+[00:15:05] That's, yeah, so more of a discussion, interactive kind of a thing.
+[00:15:08] So we're just going to hit a couple things.
+[00:15:11] We'll probably go into it a lot more in depth tomorrow.
+[00:15:15] And it's something that we're still really trying to figure out ourselves So we're just gonna share with you what we kind of know at this point We get the ideas from a couple couple areas the lean farm It's a book by Ben Hartman and then the market gardener Yes, that agribus should have both of those books available.
+[00:15:37] Well worth it.
+[00:15:38] It's well worth the read.
+[00:15:39] And there's kind of 1 very strong concept that comes from both of these books, and that's the concept of growing better, not bigger.
+[00:15:50] We were actually up at Gene Marteen's farm a few years back, and he just kept going on and on about, that's the guy who wrote the Market Gardener book, and he kept going on and on about like, I don't understand why people feel like they keep, they need to get bigger in order to make this work for them.
+[00:16:08] He goes, the whole idea is to get smaller and become better at what you're doing, which I think you mentioned that just a little bit earlier, Larry, So that's something we're really trying to put into play because it is very easy to yield to the temptation to become bigger and think that that's a good idea.
+[00:16:27] But in reality there's quite a few downsides Especially when you're doing small intensive growing Yeah, the saying goes is that if you can't manage a 1 16th of an acre Well, you don't have any business doing an acre So and that's why even on our farm, even though we're going to be sizing up to 2 acres in the future, we're starting out with like a quarter.
+[00:16:51] Okay?
+[00:16:52] So even when you have more acreage and you're seeing the whole design I have, I'm not developing that all at once.
+[00:16:58] This will be an incremental grow and we're going to grow into that farm, it's not starting out that way.
+[00:17:04] Yeah.
+[00:17:05] So we make, like my dad says, this is 1 of his favorite sayings, make your mistakes small.
+[00:17:13] And it's a really, really good idea.
+[00:17:16] Yes.
+[00:17:17] Thank you, Dad.
+[00:17:18] It's a really good idea to make your mistakes small.
+[00:17:21] I actually have that philosophy when it comes to houses, but we won't go into that right now.
+[00:17:26] Okay, so...
+[00:17:28] Why are you looking at me?
+[00:17:29] No, I just happened to think of it.
+[00:17:32] Yeah, OK.
+[00:17:33] So unideal and ideal.
+[00:17:35] This is kind of a scale in my mind.
+[00:17:38] It's kind of a bit of a gradient.
+[00:17:41] I'll tell you a story real quick.
+[00:17:43] Yeah, gradient, yeah.
+[00:17:45] I'll tell you a nice story about an unideal scenario.
+[00:17:51] We were doing a farm tour of the northeast a few years ago.
+[00:17:55] That's actually when we stopped and saw you guys.
+[00:17:58] This is not a story about you.
+[00:18:01] And so we stopped at this farm along the way and this guy, I mean he's amazing and the fact that he was actually doing it and surviving was amazing, but I think he had about 5 acres or so and he was spread to the winds like Like so we were helping 1 morning we were there for a couple days We were helping 1 morning harvest and we're out in this field that's just like there's fields this way, and there's fields this way, and over there, and yonder, and then like over the river and through the woods.
+[00:18:39] Literally, I'm not kidding.
+[00:18:41] So we get our harvest bins, and we load it up, like 3 or 4 harvest bins.
+[00:18:45] And they're like, OK, take this to the wash house, which is at the very front of the farm.
+[00:18:50] And so we're like, okay.
+[00:18:52] They put it on this golf cart, a golf cart.
+[00:18:55] They put it on this golf cart and they're like, okay, so what you're going to do is you're going to go, go past the turkeys and then you're going to take a right by the pigs, then you're going to go around the barn and then you're going to go down this kind of, this grade and you'll go through the woods for a while, over the river and through the woods, and then you're going to go around the orchard and then you should hit the road and then take the road and you'll get back to the wash house.
+[00:19:18] And I was like you gotta be kidding.
+[00:19:21] Okay so mom and I get in and we're going it like we're out in the middle of nowhere like with these totes and trying to get to the wash house and we finally get there like 10 minutes later and I'm like this I just don't like how is he doing this like this is an ideal scenario this is an ideal scenario I think he has sensed really tried to change how he does things, but that's...
+[00:19:42] He read the books we recommended.
+[00:19:44] Yeah, maybe so.
+[00:19:45] So that's kind of an unideal scenario.
+[00:19:47] And we kind of like to think of, I mean, after seeing multiple different farms, and after reading some of these books, and after experimenting for the last 5 years, we like to think that Better Together Farm is moving towards the ideal scenario.
+[00:20:04] And there's 2 kind of primary principles to keep in mind.
+[00:20:10] And there's more than that, but what we're gonna be covering right now is 2, centralize and standardize.
+[00:20:17] So centralize, why centralize?
+[00:20:20] Like what's the importance of centralizing?
+[00:20:22] Well, the main importance, and Larry touched on this, but it's worth definitely repeating again, is the idea that if I have to, if I, for whatever reason, forget a tool, you know, or if I need to use the bathroom, I don't want it to be a half an hour jaunt there and a half an hour back, or 15 minutes there, 15 minutes back.
+[00:20:41] You want to spend as much time actually doing what you're needing to do instead of in transit between the locations.
+[00:20:48] So centralized helps pull that together so that you're not spending so much of your time walking around, you're actually working at what you need.
+[00:20:59] Walking does not make you money.
+[00:21:00] It's what you're doing when you get to those, not in farming.
+[00:21:04] But that would be kind of interesting, like walk for, no never mind, okay.
+[00:21:10] You want to explain the hub, spokes, and rims concept?
+[00:21:14] Okay, I'll explain the hub, spokes, and rim concept.
+[00:21:18] Hub, spokes, and rim.
+[00:21:19] So when you're thinking about centralizing, you want to think from the inside out.
+[00:21:24] In some ways, it's kind of like a version of the golden circle that we were talking about this morning with your Y at the center and then your how and your what.
+[00:21:32] That's kind of like the same idea except in.
+[00:21:35] Hub spokes rim.
+[00:21:36] Yeah, hub spokes rim.
+[00:21:37] So this is kind of interesting how.
+[00:21:39] Bicycle language.
+[00:21:41] Yeah, bicycle language.
+[00:21:42] So you wanna build your farm.
+[00:21:44] I was thinking more like wagons, but anyway.
+[00:21:45] Wagons like a bicycle.
+[00:21:47] So what does that mean?
+[00:21:48] What is a hub?
+[00:21:49] Hub is where your main activity goes on.
+[00:21:54] So at Better Together Farm, it's the area in the red circle.
+[00:22:01] So that has our wash house, our pump house, our seed house, our shop, and currently that's also where we're living inside a fifth wheel and a bumper pool camper.
+[00:22:13] But you'll have to wait until Friday morning to hear my parents version of that story.
+[00:22:20] We're still debating whether or not that's good for long-term living.
+[00:22:23] I mean, obviously we won't live right there long-term, because that's supposed to be, like, your really nice shop 1 day.
+[00:22:30] But that's the hub.
+[00:22:32] And then spokes are the areas, high maintenance crops.
+[00:22:40] So, yeah, that's what I have in the notes.
+[00:22:43] It's the spokes?
+[00:22:47] Okay, okay, go ahead.
+[00:22:49] Yeah, high maintenance crops, your irrigation, roadways and access ways.
+[00:22:58] These are kind of, these are your spokes.
+[00:23:00] So this is what you want to be closer to your hub.
+[00:23:02] So in Better Together Farm, the blue lines represent where we have our irrigation running.
+[00:23:09] And notice we have the irrigation running on the inside of our fields, so it's closer together.
+[00:23:14] It could be running on the outsides of the fields, but then you'd be really far away.
+[00:23:19] So we try to really tighten it, keep it close.
+[00:23:23] And then our roadways are in the green, so they run like a tic-tac-toe board kind of.
+[00:23:31] And then our access ways that are smaller.
+[00:23:36] About 12 feet wide.
+[00:23:38] Yeah.
+[00:23:38] Yeah.
+[00:23:38] The roadways are 20 feet wide.
+[00:23:40] Do we have that in there?
+[00:23:41] No, that's okay.
+[00:23:42] I think it's I think it comes just a little bit later And then you have your rim.
+[00:23:46] So we've done our hub, we've done our spokes, now we have the rim.
+[00:23:49] Those are, whoops, sorry, audio verse.
+[00:23:51] The rim is your low maintenance crops and your fruit trees and then things that you don't really need to access that often because you're not gonna be going out there so it can be further away from you.
+[00:24:03] So does that make sense?
+[00:24:04] Obviously, if our farm were a bicycle wheel, it would be a pretty rough ride, because it's a square.
+[00:24:11] But you get the basic idea.
+[00:24:15] Yeah, it's easier to standardize squares in this instance.
+[00:24:19] Speaking of standardized, thank you, David.
+[00:24:22] We'd like to move into the next section, which is standardized, and we're going to play a guessing game.
+[00:24:28] So Does anyone have an idea who this gentleman is?
+[00:24:34] His mother's son.
+[00:24:37] His mother's son, yeah.
+[00:24:40] But as far as his name, any guesses?
+[00:24:42] My dad thought it was Napoleon, But it's not Napoleon.
+[00:24:46] He's missing the hat and the, sorry?
+[00:24:51] Ford?
+[00:24:53] President Ford?
+[00:24:54] No.
+[00:24:55] No, oh, OK.
+[00:24:57] Henry Ford.
+[00:24:58] Henry?
+[00:24:59] Henry.
+[00:24:59] That Henry?
+[00:25:00] It's a very good guess, though, which is it's the same kind of idea that we're trying to get across We should have done Henry Ford.
+[00:25:05] No, you've been too easy.
+[00:25:07] Yeah Thomas Edison no.
+[00:25:09] Okay.
+[00:25:10] I'll you get to tell him this is your idea.
+[00:25:11] You forgot.
+[00:25:12] No, I know who it is I forgot you did.
+[00:25:14] Oh Well, I'm glad this is Eli Whitney Eli Whitney's Okay, so people know who Eli Whitney is.
+[00:25:26] The inventor of the what?
+[00:25:28] Cotton gin.
+[00:25:29] But did you know that Eli Whitney also had a very, very interesting invention.
+[00:25:36] He actually didn't really earn any money off the cotton gin because it was such a valuable piece of equipment.
+[00:25:40] People were making copies and he could never get his patent honored.
+[00:25:45] And so he just lost it.
+[00:25:46] But he actually made a tremendous amount of money in standardizing weaponry, like guns and stuff like that for the military.
+[00:25:54] And he was the first 1 that actually used machining so that every part of the gun was exactly the same as every other part.
+[00:26:02] Basically saying, guns used to be works of art, like bows and arrows and things like this, where you gun breaks, you gotta go to a gunsmith to actually make a specific part.
+[00:26:15] And so, no parts were interchangeable.
+[00:26:18] So on the battlefield, once a weapon was broken, the likelihood of it being able to get fixed was hardly any.
+[00:26:24] But he basically came up with a way of saying, what if we made all the parts interchangeable, so that if a gun breaks, we can take these parts and use them for the nether gun, which makes a lot of sense when you're in the military.
+[00:26:36] So fun trivia for you guys, right?
+[00:26:39] That takes us right into standardizing.
+[00:26:40] So why standardize?
+[00:26:41] We essentially answered our own question.
+[00:26:43] Yeah, go ahead.
+[00:26:44] Okay.
+[00:26:45] Keep it simple.
+[00:26:48] The more you standardize it, the easier it is to keep it simple.
+[00:26:52] We were going to add on another thing there, but we decided to leave it just as keep it simple.
+[00:27:01] So, Alan, go ahead and talk.
+[00:27:02] I think people got it.
+[00:27:04] Talk to us about beds, footpaths, and so on.
+[00:27:07] So, like Larry, all our beds are the same width.
+[00:27:11] They're the same length.
+[00:27:12] I don't know if yours are all the same length.
+[00:27:14] Are they?
+[00:27:15] They should be.
+[00:27:16] Oh, okay.
+[00:27:17] Sorry.
+[00:27:18] I missed that part.
+[00:27:20] I didn't realize.
+[00:27:20] OK.
+[00:27:23] All of the same.
+[00:27:24] OK?
+[00:27:25] All the footpaths are exactly the same.
+[00:27:28] All the blocks, which there are 4 blocks that are made up of 4 beds in each field all those blocks are the same and all the fields are the same dimensions so the idea is I don't know do we have this down here are we oh okay so let me give you the dimensions real quick.
+[00:27:47] So there are 30 inches by 100 feet.
+[00:27:49] The footpaths are 18 inches wide.
+[00:27:52] Which is an upgrade.
+[00:27:54] They used to be a foot wide.
+[00:27:55] We did the Eliot Coleman model, which he says a foot, and we've changed the Jean Martin model.
+[00:28:00] I'm saying, I'm slaughtering probably his name, but which is 18 inches wide.
+[00:28:05] I'm really excited about the 18 inch footpath.
+[00:28:08] We lost a lot of square footage, but I guess, anyways.
+[00:28:16] But the biggest thing to me, the biggest thing to me, I know, I know.
+[00:28:25] The biggest thing for me about the 18 inch footpath is that if you buy a Kubota L3800, which is the little L model.
+[00:28:33] It fits perfectly with the ag tires over these beds.
+[00:28:37] So even though we're giving up a little space, I can also use a tractor to be able to manage my fields, which is a big thing for me because unless you're a young person or fairly physically fit, it's really hard for other people to do things like broad forking on your farm.
+[00:28:54] It's very labor-intensive on a large scale.
+[00:28:56] The tractor levels the playing field, so My grandma could do field prep, which is usually something that, now my grandma's a very strong lady, I'm not saying that she's not.
+[00:29:07] But the idea is that it's just, it wears on your body, and if you're going to be doing this for a long period of time, you have to think of ways that will keep you in the business.
+[00:29:16] And that's a big thing right there.
+[00:29:20] You talked about blocks and you talked about field.
+[00:29:23] Oh, sorry.
+[00:29:24] The block dimensions are 14 and a half feet by 100 feet long.
+[00:29:28] And in the field dimensions, the blocks are separated by 4 feet.
+[00:29:32] And the reason for that is that our blocks are what we're going to be putting our hoop houses over, little caterpillar tunnels, which unless you're going to make them yourself, Jonathan Dysinger has some really good deals.
+[00:29:43] I know he's not here, but He did give me this hat, not to say this, but I have run the numbers on it, and I'm making some things of my own, and that's because I have access to some really inexpensive material, but if you don't have access to people that are willing to give you stuff for really good prices, you really can't beat, you just can't beat it.
+[00:30:09] It's very difficult.
+[00:30:10] And even if you do beat it, you're going to be spending a lot of time.
+[00:30:13] The price, the these little hoop houses, these little caterpillar tunnels.
+[00:30:18] So, but the idea here is that if everything's standardized, then now all your little hoop houses, all your little row covers, all your little, everything is interchangeable, just like these guns.
+[00:30:30] If anything breaks on your irrigation system, the system is the same on every system.
+[00:30:34] So what let's say you have a Section that's empty.
+[00:30:38] What do you do?
+[00:30:38] You go pull it off of here and put it on that 1 The idea is that if anything breaks you have so many others and you can just exchange it Yeah, okay interchangeable irrigation We control fabrics So silage tarps, which I don't know, Larry, did you touch on silage tarps?
+[00:30:57] A little bit.
+[00:30:58] Basically, it's what they use to cover hay from getting wet and stuff.
+[00:31:03] Which silage is cow feed and stuff like that, but you can get them and they, anyways, people use it to cover their fields so weeds don't grow up in them.
+[00:31:14] And it's really effective, highly effective.
+[00:31:16] And in that way it's all the same size because on our old place our fields were all different sizes and our beds were different lengths and we had all these different type sizes of silage tarps and row covers and it's a huge pain, especially once you pick them all up and then you store them for the winter, to pull them out and be like, okay, where's the...
+[00:31:35] Is this the 40 foot 1 or the 50 foot 1?
+[00:31:37] And then you unwrap the whole thing and you're just like, oh man.
+[00:31:41] So, that is not a good situation.
+[00:31:43] Like, come help me fold this back, because you really can't do it 1 person.
+[00:31:47] So to have it all the same you don't have to worry what size it is because it's the same size.
+[00:31:52] Keep it simple and it works real well.
+[00:31:56] Okay fertilizer application using all the same dimensions So all your calculations are going to be for the same square footage.
+[00:32:07] It's simple.
+[00:32:08] It's simple.
+[00:32:09] Okay?
+[00:32:10] Season extension, we went over that.
+[00:32:12] Row covers, all those things are all the same.
+[00:32:15] It's just, it's simple.
+[00:32:16] And whatever you can do to simplify your system, it's just that much more time that you can spend on fine-tuning your system.
+[00:32:24] So.
+[00:32:25] So that takes us to the end of the setup for efficiency.
+[00:32:29] Oh wait, no.
+[00:32:30] We were, well yes.
+[00:32:31] But we were going to talk just briefly about the online market at the end of, during this.
+[00:32:38] So we have a few minutes to briefly touch on this, and then we should have time for questions before the last class.
+[00:32:50] Can we start?
+[00:32:51] Sure.
+[00:32:52] Okay, so Better Together Farms started out as a CSA program.
+[00:32:56] And we were really nervous, like Larry was, on the whole CSA model, because we were new.
+[00:33:02] Yeah.
+[00:33:03] I was nervous.
+[00:33:04] Were you not nervous?
+[00:33:05] Maybe you're like Michelle, where she's like, oh that's my favorite part, and Larry's like, as long as you're not in charge.
+[00:33:11] But I was really nervous, so basically we only said, okay look, we're going to do half a season, We're going to do half a season here, right?
+[00:33:17] And, but we did do a little bit something different when we started out.
+[00:33:22] We decided, see, there are no farmers markets where we are.
+[00:33:26] In Oklahoma, there really isn't a vibrant local food movement.
+[00:33:31] It's, yeah.
+[00:33:32] Well, and then the markets that we do have Yeah, Tulsa, which is like 3 and a half hours from us doesn't make sense right now There is a bit of 1 in the Oklahoma City area But it tends to run on Saturday, which obviously is not a lot of your farmers markets are on Saturday Which is a big no-no so Larry and Michelle are really blessed to be in an area that has that But if you're in an area that doesn't have it really have to get yeah, we have to get creative.
+[00:34:04] I don't know how far you want to go.
+[00:34:06] So basically, we said, OK, look, we don't have this, so what can we do?
+[00:34:10] So that really what kind of steered us into the whole online marketing venture, OK?
+[00:34:15] And the idea was that since we don't have a farmers market, we will put our product up online.
+[00:34:22] Do you want to?
+[00:34:23] Yeah, sell on.
+[00:34:24] OK.
+[00:34:25] And so we started doing that.
+[00:34:27] So our CSA ran through.
+[00:34:29] And we had 2 options.
+[00:34:30] You could either go online and pick out your produce, which we basically said you had to spend a minimum of a certain amount per week, and then you had the option of basically we make up a box for you, right, type of thing.
+[00:34:45] And halfway through the season, we ran out of stuff.
+[00:34:49] I think that was your experience too.
+[00:34:50] Because you're new at this.
+[00:34:51] You don't know how it's going to work.
+[00:34:53] There's so much unknown.
+[00:34:54] And so we decided to say, look, we're going to cancel the CSA and we're just going to purely do it based on people getting whatever we have available.
+[00:35:03] So it went just as well for us.
+[00:35:06] We sold just as much product by giving people free reigns of the options that we did before we had the CSA.
+[00:35:13] And I know the CSA is nice because it gives you upfront capital.
+[00:35:17] A bit of a problem in our own particular area, though, was that we don't live in a very wealthy and lucrative community or area.
+[00:35:26] And so to plunk down $500 is a big thing that people, it's a big financial hurdle for people to get over.
+[00:35:32] And so we, are you going to nod your head?
+[00:35:37] I don't know if I'm saying right.
+[00:35:39] Anyways.
+[00:35:40] No, I mean I think it's, for people who aren't used to the idea of a CSA, I think it can be intimidating because the people that we sell to Are not low-income people Because the people who care about the kind of food that they're eating Generally, you don't find them in the lower income.
+[00:36:02] You find them in the middle class.
+[00:36:05] So my guess is they probably are financially capable, but because they're not used to the culture of CSA, I think it's intimidating to do that.
+[00:36:16] So there might be several reasons.
+[00:36:16] And then they, yeah, so there's multiple reasons why we've explored something different than the traditional CSA model People we've just ended the tricky thing and this is why CSA tends to be popular is because you determine, you determine what it is and you don't have to try to find out what the customer wants.
+[00:36:45] So the process of customization isn't there, because that is a process, and it is extra work.
+[00:36:50] So for example, the way we've done it, and this is why it's a little tricky for me to remember, because every single year we've done it differently, because we're like, well, that worked kind of well, let's try it this way, and then this worked kind of well, let's try it this way.
+[00:37:02] And then this worked kind of well, let's try it this way.
+[00:37:03] So I'm trying to go back through the years of experiments and it gets a little fuzzy.
+[00:37:06] Because last year we didn't do anything at all.
+[00:37:08] We were moving our farm and that was a full-time job.
+[00:37:13] But people really, really valued being able to choose their product.
+[00:37:19] We've done polls on our customers and we did this 1 poll where we offered, where we would build your box, we called it build, we'd farmer pick or you pick something like that.
+[00:37:32] It wasn't you pick because that got confusing with you pick, which is something totally different.
+[00:37:35] You build or something.
+[00:37:36] Yeah, you build, whatever.
+[00:37:38] And we offered that as an option.
+[00:37:40] So like the customer could build their own order or we could build it for them and save them the hassle of going online and ordering it.
+[00:37:48] And we had, I think, 20 customers, and 2 of them chose to actually let us build their order.
+[00:37:57] 18 of them wanted to do their own.
+[00:38:00] And so we're like, OK, so how can we actually make this work?
+[00:38:05] And we're currently in the process of, we're blessed, our cousin is a website developer, and so he generously gives us his time a couple times out of the year to help us build this online structure.
+[00:38:19] Because even though I do media, I don't do websites.
+[00:38:22] That's like a dentist doing brain surgery, like totally different kind of field.
+[00:38:29] Medicine, but totally different kind of field.
+[00:38:32] So he's been generous enough to help us, but technology is getting to the point where it's becoming easier and easier and easier to do it on your own.
+[00:38:40] You can build your own website on your own, you can open your own online market on your own.
+[00:38:45] Yeah, it doesn't have, there's a couple things that I'm still trying to figure out that I really like, like being able to take all your orders and put them into a spreadsheet in a comprehensive way for the farmer to know how to harvest.
+[00:38:58] It gets a little fuzzy here and there, but in general what we're trying to accomplish by our direct to consumer sales is giving the customer the ability to customize their order in a way that we can sustainably keep up with and scale.
+[00:39:18] Because that's the thing.
+[00:39:19] Like, okay, you can do this with 20 people, but can you do this with 40 people?
+[00:39:22] Can you do this with 60 people?
+[00:39:23] Can you do this with 100 people?
+[00:39:25] Can you do this with 150 people?
+[00:39:27] You know, and so trying to figure out that model, which has been this grand and glorious experiment the last 5 years of figuring out what that looks like and how that works so that the customer is still happy and yet we can still do it so that it actually works for us.
+[00:39:41] So I mean we've thought of all kinds of crazy things like, Well, could we ship it to their front door?
+[00:39:48] Could we, you know, what if we did like Amazon, have you seen this thing that Amazon came out with just recently, like Amazon Drop?
+[00:39:56] Where like they put, they're putting these drop areas and they'll actually drop the package there and then you go pick it up so that they don't leave it at your door in case you're in a place where you can't really have it at your door for safety.
+[00:40:08] I mean there's different reasons.
+[00:40:10] So he thought well what if we did something like an Amazon drop, utilizing a local business in our town that would be willing to let us rent a space of their store and we put in a cooler and then we have it there so that the, because there's a couple big things.
+[00:40:24] Choice is 1 and convenience is another thing.
+[00:40:27] We have so many people that would love to buy from us but the, it's not convenient for them.
+[00:40:34] Like they can't.
+[00:40:36] They work nights.
+[00:40:37] They work nights or they have kids.
+[00:40:41] And so their kids get out of school and they have to take them to extracurricular activities and to try to fit us in on their stuff.
+[00:40:46] I mean, there's all kinds of things that in our reality, it's tricky to try to work around and find what works.
+[00:40:57] So we're in the process of figuring that out right now.
+[00:41:00] 1 thing that we're definitely doing this year, Lord willing and cousin permitting, is we're going to start processing all the orders online because what we had in the past was they would reserve their order and I could have it set so it would be COD, so when they came, they paid for it on site.
+[00:41:20] But the problem was, sometimes they couldn't pick up.
+[00:41:24] And then it would become this, like, well, I'm sorry, I missed my order, Or I totally forgot about my order or I mean we try to make it as easy as possible for them to remember Let me just finish my train of thought and so it became a little bit of a Frustration for us.
+[00:41:44] We realize people are busy, but we also realize that, hey, they don't show up, we lose 40 bucks.
+[00:41:49] We lose 60 bucks.
+[00:41:50] We lose however much their order was.
+[00:41:53] And so we have this idea that if we offer them the convenience of ordering it online, as in processing their payment online when they place their order, then we have the order paid for, but then they can send anybody to pick it up.
+[00:42:09] And they don't have to worry about, oh, I need to give you the money so that you can pay for this.
+[00:42:13] Or we can drop it off at a location where they're not there.
+[00:42:15] Or we can drop it off and leave it there.
+[00:42:16] We don't have to worry about them actually meeting up with us and that kind of exchange.
+[00:42:22] So it opens the realms of possibility for us to think, hey, we could actually have it.
+[00:42:28] We drop it at a store and they pick it up tomorrow or the next day or the next day, whenever it's convenient for them, those kinds of things.
+[00:42:35] Okay, that was the end of my thought.
+[00:42:36] No, yeah, very good.
+[00:42:38] Very good.
+[00:42:38] Good 0.1 thing to think about, and I know this is a bit of a thing for us because We really like the personal interaction with our customers.
+[00:42:47] This is very important to us.
+[00:42:49] But the reality of the matter is there's a finite amount of people that are willing to spend that time to actually come and see you, okay?
+[00:42:57] Because, and there's other people outside of that circle which would like to have your product, they just don't have the time to come and see you.
+[00:43:04] And so, since we are finite beings, we're not omnipresent, we have to say, okay, there's going to be a give and take in here.
+[00:43:13] You're only 1 person.
+[00:43:15] And so, how do we have meaningful customer interaction, but also able to reach out beyond that small group of people that are willing to spend that extra time to actually come and physically see us during a window of time every week at a certain time when their schedules might dictate that they might not be able to come.
+[00:43:32] And so we're toying with the idea of maybe if we can go in this direction of having a more hands-off customer experience, which is what it would become, and maybe try to beef up the on-farm experience for people where we might have events maybe 3 times a year where we can invite people to come out and see their farm and where it's grown and really type try to just take out time either during the season or after the season's done to really kind of boost have a meal like Larry said but maybe maybe not once a year farm meal maybe we have it 3 times a year.
+[00:44:07] Things like that where for those people that still wanna have that personal touch, that personal interaction, that we can still meet that and scale our production in a way that's quite honestly just practical.
+[00:44:23] Okay?
+[00:44:25] Yeah, given our location and demographics and such.
+[00:44:30] So that kind of goes into as much as I can remember online, our selling online experience.
+[00:44:38] We have about 16 minutes before we go to a break, so We can go into questions, right?
+[00:44:47] If you have any questions.
+[00:44:49] If not, we could take a break now and then come back and get finished earlier.
+[00:44:57] So if the questions, yes.
+[00:45:00] Yeah, 1 right here.
+[00:45:02] Yeah, about the, your wash house.
+[00:45:04] Yeah.
+[00:45:05] I've seen an article where they use automated wash house.
+[00:45:09] Have you considered that?
+[00:45:11] Like a wash station?
+[00:45:12] Have we considered making an article about how to make?
+[00:45:15] No, he saw an article on an automated wash house.
+[00:45:18] On an automated wash house.
+[00:45:19] I think he's talking about root vegetable washer with a table washer.
+[00:45:23] Like the entire house was automated?
+[00:45:25] Yeah.
+[00:45:26] It moves like a mayor.
+[00:45:29] How much did it cost?
+[00:45:30] No, it's homemade.
+[00:45:31] It's homemade.
+[00:45:33] I mean, I would definitely be willing to look at something like that.
+[00:45:36] I mean, the thing is that you're going to be spending probably the majority of your time washing your crop and getting it presentable for your customers.
+[00:45:44] So whatever you can do to cut down on that time is going to be helpful.
+[00:45:48] But of course, there's always the balance between cost and efficiency.
+[00:45:52] How much does it cost to make this versus the efficiency it's going to give me?
+[00:45:55] And that's something that everyone personally has to weigh out on their own production.
+[00:45:58] But I am not opposed to automation at all.
+[00:46:05] Yes?
+[00:46:08] How does it work if you have a hoop house or a wash house in the middle of the summer?
+[00:46:16] Okay, so how feasible is it to have a wash house in the middle of the summer with plastic on it and being like sweltering Yeah, oh, I thought you were talking about the well-being of the farmer you're talking about the vegetables.
+[00:46:30] She doesn't care about the Okay, so the vegetables This so So there's a few ways to look at this.
+[00:46:39] 1 is that you can use that hoop house structure and put a non-translucent film on it.
+[00:46:45] So there's films that you can get like from farm tech there, you could put metal over it like we did our pump house, you could just have a metal over the top of it, you know, so you're providing shade.
+[00:46:55] We're actually using 8 mil silage tarp, which is what we use for weed protection.
+[00:46:59] Actually, that's a 5 mil for weed, we're using an 8 mil.
+[00:47:02] And it's probably not rated for more than 3 years, but it gets us in the door.
+[00:47:08] Most plastic is not rated for more than 4, but I don't think it's because the plastic breaks down, it's because it gets hazy.
+[00:47:13] Actually, breakdown of plastic is more of a light transmission issue when it comes to clear plastic than longevity in my opinion.
+[00:47:20] We also used shade cloth on our third wash house.
+[00:47:23] And it was under a tree.
+[00:47:25] It was under a tree, which made the big difference.
+[00:47:28] Which we do not have this time.
+[00:47:29] Yeah, we do not have this time.
+[00:47:30] So the shade of the tree actually in the morning covered our entire wash house so we had to literally get everything harvested before noon hit because when noon hit then our Wash tank got in the Sun and so that was a bit of a like hurry You know type of thing Yeah, and try to harvest before the heat of the day.
+[00:47:47] Yeah, you really want to only harvest in the morning That's my opinion what you'd agree with that Larry primary time is in the morning or in the middle of the night Oh really well quality and Yeah, it's it's It really has to do with is your crop even going to look good because if you're trying to harvest, let's say, kale in the middle of the day, maybe it's nutritionally better, but boy, no one's going to buy it because you're not going to get it in time before it wilts.
+[00:48:20] Unless, did you say you use like a magic cooling solution with wilty kale and?
+[00:48:25] Yeah, I wouldn't but you wouldn't.
+[00:48:27] Water solution.
+[00:48:28] You wouldn't sell that kale after it wilted once Would you?
+[00:48:30] No, I would eat it.
+[00:48:31] Oh, you would eat it.
+[00:48:32] Yeah, OK.
+[00:48:33] OK, you would eat it.
+[00:48:33] I would eat it too, but I need this guy back here.
+[00:48:37] Yeah?
+[00:48:38] Do you have any experience with locallygrown.net for online markets?
+[00:48:44] We did look at locallygrown.net.
+[00:48:47] OK, the question was, do we have any experience with locallygrown.net, which is an online basically marketing platform for small-scale farmers.
+[00:49:00] You know, what I remember when we looked at it was it was ugly It was really ugly and unless you know how to You know how to program an HDMI or something like that the the is it is HDMI.
+[00:49:14] No, it's called H.
+[00:49:16] What is it?
+[00:49:17] HTML Yeah, that's this okay Unless you're a good programmer in that, I wouldn't.
+[00:49:26] It's ugly.
+[00:49:27] It's just ugly.
+[00:49:29] The color scheme is off.
+[00:49:32] It's just nasty, in my opinion.
+[00:49:34] I know some people have tried to beef it up, but when you are doing primarily web marketing, you want your website to look amazing.
+[00:49:45] And I don't know, do we have any pictures of?
+[00:49:47] And they might have improved it in the last few years which But I didn't I didn't really like it personally This is another place that we currently have we haven't used but it was something I learned about last year at a farmers market conference in Oklahoma.
+[00:50:05] It's called Agruity.
+[00:50:09] And essentially it's that idea.
+[00:50:11] These guys that were farmers noticed that the farmers market wasn't convenient for everyone.
+[00:50:17] So they wanted to figure out a way to get people's product online.
+[00:50:22] And so I'm not necessarily advertising it.
+[00:50:25] I'm just saying, this is something I looked at about a year ago.
+[00:50:29] And it kind of sort of seemed like it would fit our situation, because you could also select your drop point.
+[00:50:35] So like people would say, hey, I could go get this here.
+[00:50:38] And so it's just a really easy platform to get your products online.
+[00:50:42] I haven't looked at it in about a year.
+[00:50:43] It just popped into my head when He mentioned locally grown.
+[00:50:48] Yeah, and so it might be something to look at and just check it out.
+[00:50:54] They've been actively working on it to improve it.
+[00:50:57] So yeah, check out Agrooty.
+[00:51:01] So that's, is this another question?
+[00:51:04] Was it another question?
+[00:51:05] Sir?
+[00:51:06] No, he's not.
+[00:51:07] No?
+[00:51:07] Mom's pointing at somebody, but.
+[00:51:09] Gentleman in the front had a question.
+[00:51:12] Oh, did you have a question?
+[00:51:14] I was just trying to catch what you were saying about hydro cooling and then putting in the cool bottle or whatever it is, the cooler.
+[00:51:22] And the 24 hours after that is what conditions it to the last figure table, right?
+[00:51:28] Yeah, Larry was talking about that.
+[00:51:29] Yeah, Larry was talking about...
+[00:51:29] Larry, why don't you come up here and answer that question.
+[00:51:33] But I was basically all I was trying to explain was is.
+[00:51:36] Go ahead and repeat the question.
+[00:51:38] Did we repeat it?
+[00:51:38] Oh, as far as the hydro cooling and then refrigerating, why does that work so well?
+[00:51:43] And so basically what you're doing is you're locking in the moisture into the plant.
+[00:51:46] So hydration of the plant is really what's going to cause that plant's longevity.
+[00:51:52] Yeah, it's going to last a lot longer.
+[00:51:53] Because what you're fighting is dehydration.
+[00:51:57] Right, right.
+[00:51:58] So that's going to go into the cooler.
+[00:52:00] In The cooler that's going to basically Hold the moisture, and it's gonna.
+[00:52:04] It's gonna.
+[00:52:04] Lock that moisture in the plant When you take it to market you're gonna lose some of that so what we tell people at market is okay when you take this Home if you're going straight home.
+[00:52:14] It's probably good, but brother Swain would come and he had a CSA with us and sometimes we'd have that CSA sitting there all day and they wouldn't get there to the end of the market and so when he would go home I'd say hey you know the lettuce or the you know if the if the radish tops were wilty I'd say throw them in the sink fill the sink up throw them in the sink let them sit there for about 30 minutes, they'll hydrate, dry them off, throw them back in the bag, put them in the fridge, and they're going to last you, you know, a week, 2 weeks, 3 weeks sometimes, you know, just depending on how you treat them.
+[00:52:41] And so, you know, part of it's informing your customers what they should do with them when they get home as well so that they understand how to actually store their food properly because most people really don't know how to do that.
+[00:52:54] This made me think of something that I just want to mention real quick.
+[00:52:57] I went, has anyone heard of FISMA?
+[00:53:00] Far, No, is that what it's called?
+[00:53:02] It's the Food Modernization Act that's been going through Congress.
+[00:53:05] Well, it's already through.
+[00:53:07] Yeah, so it, well, it's actually something that's, it has a lot of the GAP principles, but it's not necessarily connected.
+[00:53:17] It's a federal thing.
+[00:53:18] And it doesn't necessarily apply to these small-scale things, but I went to a training, and 1 of the things that they are very concerned about is making sure that when you start, if you are using hydrocooling, that needs to be potable water, and you need to change it out often because they don't want Because when you hydrate a crop like that when you put it in water It's gonna it's gonna have some of that water come into it if that water is contaminated It's gonna draw those pathogens into the vegetable and then that's 1 of the reasons why they've had a lot of, you know, things like E.
+[00:53:49] Coli from contaminated water or things like this.
+[00:53:52] So it's really important that as small farmers we do our due diligence because if 1 small farmer gets found out that he's been spreading a pathogen, everyone suffers.
+[00:54:01] And so it's something that we really need to take seriously because People are watching and yeah Bleach soap oh What do we use to clean our wash sinks?
+[00:54:16] We use we can use bleach.
+[00:54:19] We have you slope soap.
+[00:54:20] There are other Maybe more agriculturally friendly products I wouldn't know exactly what their name, but I know that there's some when Brad and Judy Johnson were here last year Well in Florida, they mentioned some stuff that is really good as well for that kind of stuff that might not be as harsh as bleach, but has the same effect.
+[00:54:42] Sean?
+[00:54:47] A sprinkler for my plots?
+[00:54:50] Okay, have I decided on a sprinkler for our plots?
+[00:54:53] Come to my class on Friday, and that's when I'm gonna be talking about most of the overhead irrigation and what we use, and I'll actually have, actually have most of it here.
+[00:55:02] I'll have it at my booth so you can play around with it and stuff like that.
+[00:55:06] So, right.
+[00:55:08] Yes, sir.
+[00:55:10] Sorry about that.
+[00:55:10] So what's the difference between a hoop house and a greenhouse?
+[00:55:13] Structurally speaking, very little difference as far as the main metal structure.
+[00:55:17] The difference is that a greenhouse primarily usually has automated cooling and heating.
+[00:55:23] It's a double layer poly with inflation in between it, which means that there's a dead air space, which means that you actually are heating that structure because you're trying to limit the amount of heat loss from that structure.
+[00:55:34] So it's a much more expensive, and you're spending money in a heater, you're probably going to have fan louvers in that thing.
+[00:55:40] It's going to be more temperature and humidity controlled.
+[00:55:42] It's just a high end, you know, a hoop house is just a single layer, and you're using passive ventilation, which means you have roll-up sides on it, your doors are going to open up.
+[00:55:53] In a greenhouse situation, that will be all pretty much automated, and you'll have extra insulation by creating that dead air space, and then you'll have heating in that house as well.
+[00:56:03] So that's the difference.
+[00:56:04] One's heated and double layered and the other 1 is unheated and a single layer.
+[00:56:09] They use the terms interchangeably often.
+[00:56:11] Right.
+[00:56:12] And it's good because to, yeah, People go back and forth.
+[00:56:16] And when I was saying, look, if you're gonna be using a hoop house for a wash house, I'm saying make it a greenhouse.
+[00:56:21] The reason I'm saying that is because it's gonna be heated.
+[00:56:24] And so in the wintertime, it shouldn't freeze in there if you're heating it.
+[00:56:27] So that's why I said that a hoop house wouldn't be heated, which is fine for spring, summer, fall production, but in the winter time if it freezes, what are you going to do?
+[00:56:36] You know, your pipes are going to break, it's just going to be a big problem.
+[00:56:40] Is ours going to be heated?
+[00:56:41] We're not growing in the winter time.
+[00:56:43] Not yet.
+[00:56:43] Yes.
+[00:56:44] Oh.
+[00:56:46] Aubrey doesn't like the idea.
+[00:56:48] Anyways.
+[00:56:51] That's a great question.
+[00:56:52] So if you have something that's already established, a farm that's already established, what can you do to change it, move?
+[00:56:59] No, just kidding.
+[00:57:02] There are, I mean, obviously it's going to take some cost.
+[00:57:07] And what I would suggest is the first thing, okay, the first thing that I would do, that I would standardize if I was doing these things is I would concentrate on trying to move my fields over to all the same bed lengths, bed widths, those types of things.
+[00:57:25] That's the first thing I would do.
+[00:57:27] Because once you get that established, then your irrigation might be the next thing you change.
+[00:57:34] It will depend on your economics.
+[00:57:36] Do you have the money to do this?
+[00:57:39] Or the landscape.
+[00:57:40] I mean, some people...
+[00:57:41] But you can still make your beds the same size.
+[00:57:44] Yeah.
+[00:57:46] Length.
+[00:57:48] You could.
+[00:57:49] Just make them all small.
+[00:57:50] I would definitely start with the width aspect of it.
+[00:57:53] And then I would try to do the length.
+[00:57:55] And I would probably be pretty vigorous.
+[00:58:00] I mean, I would have to know your situation.
+[00:58:01] I mean, if you're on a crazy slope and there's just like no way to do it, then you might just be stuck or you'll have to move.
+[00:58:09] But go ahead, Larry.
+[00:58:10] I think 1 of the, and this is really key.
+[00:58:13] You can go on Google Maps, Zoom into your property and take a picture of it and draw.
+[00:58:19] Literally just draw on there.
+[00:58:20] How can I, this is what I have?
+[00:58:21] This is where my wash station's at.
+[00:58:23] This is how it's all laid out.
+[00:58:24] How can I change this where it makes more sense, where it's more efficient?
+[00:58:29] Yeah, I mean, they'll measure it for you.
+[00:58:31] You will know exactly what you have to work with.
+[00:58:34] And don't be afraid to change.
+[00:58:36] There's a gentleman, Conor Creekmore, don't get too attached to stuff.
+[00:58:42] When we get too attached to stuff, all of a sudden, it's like that old car that really needs to go but we just can't let go of the car and then your wife ends up broken down in the middle of nowhere because you couldn't get rid of the car you were had this affection towards my wife loves her cat we call it inordinate affection and We need to be able to really throw away systems that aren't working and go to a system that works.
+[00:59:06] Just.
+[00:59:07] And I would recommend changing slowly because you might have this idea that, oh man, this would work so much better.
+[00:59:14] And then You spend all the time and all the money in changing it and you're like, boy, that didn't work near as well as I thought.
+[00:59:20] So start by changing 1 thing and giving it a try.
+[00:59:23] Oh, you know, this works really well.
+[00:59:24] Okay, I think I'm going to do it over here and then, you know, do it.
+[00:59:28] Make me your mistakes small.
+[00:59:31] 1 of the things that we're doing on our farm is that all of our beds are 100 feet, but as far as how those fields are divided, can we get that picture back up on the screen?
+[00:59:42] Basically it's like a rail.
+[00:59:44] This way it can't go anywhere because we have all our main roadways but I can shift my spacing this way so I'm I'm anticipating here let me let me get up here real quick so not that you have a situation like this but you see this this I'm never going to gravel this even though I drive stuff over it I'm never going to do that.
+[01:00:01] Why?
+[01:00:02] Because what if I got this spacing off?
+[01:00:03] What if it isn't the most efficient method?
+[01:00:06] Then what I'm going to do here is I might shift this over.
+[01:00:09] I might shift this entire spacing and I have as we've built this farm.
+[01:00:12] This one's fairly locked in but all of these here they can go this way and they can go this way to change up that spacing.
+[01:00:20] So think about when, even when you are making changes, maybe leave a little extra fudge room where you can make some minor adjustments is another thing.
+[01:00:30] And sir, I'd be happy to look at your place and maybe brainstorm with you a bit on that.
+[01:00:35] Your hand.
+[01:00:36] Should we take 1 more?
+[01:00:38] 2 more and then we'll go to a break.
+[01:00:40] Just a suggestion, we had at our school farm, Here, wait, wait.
+[01:00:43] If you're making a suggestion, you better have it.
+[01:00:45] Just a suggestion, at our school farm, because of space constraints with existing cultivated area we compromise and we made 2 different bedlinks Obviously every piece of land every area is going to have physical limitations.
+[01:01:04] We live in this world and it's just the way it is.
+[01:01:07] But the idea is that whatever we can do to help try to go in that direction, like I'm not going to say, oh, you unrighteous person, you weren't able to change your bed lengths.
+[01:01:15] That's not the point.
+[01:01:16] The idea is to try to strive for these types of things, inefficiencies, yes.
+[01:01:23] Right.
+[01:01:24] Very good.
+[01:01:24] Yeah.
+[01:01:25] So what should someone think about when they are considering the length and width of their beds and these types of spacings.
+[01:01:34] Okay, so here are a few things and maybe Larry would like to speak to this too.
+[01:01:41] 1 of the big things that I think about is that who is this farm for?
+[01:01:46] Is this going to be exclusively or primarily a tractor operation?
+[01:01:50] Am I going to be doing everything mechanically?
+[01:01:52] If so, then my beds need to fit my mechanization and I want to have a standard bed and then hone in all my mechanization for that exact bed top, okay?
+[01:02:01] But what if, what if you're not going to use all mechanization?
+[01:02:04] What if you're a person?
+[01:02:07] What if you're a person?
+[01:02:08] Yeah, this is something you need to question.
+[01:02:12] Yeah, that came across wrong, didn't it?
+[01:02:14] You are Definitely a person, sir.
+[01:02:15] I am not questioning your personhood.
+[01:02:20] But the idea is that what if I'm going to be working and I'm doing primarily a lot of these things.
+[01:02:25] I want to have something that fits my axle width, okay?
+[01:02:29] Which 30 inches is really about as far as you want to go.
+[01:02:34] That's about the average for a human stance, side stance.
+[01:02:39] I didn't say dance, I said stance.
+[01:02:41] Anyways, so That's the width factor on that.
+[01:02:48] As far as length is concerned, this is an interesting thing because I went back and forth on this and I'm not quite sure exactly where I settle on this 1.
+[01:02:58] My biggest thing is, is it all the same?
+[01:03:01] That's the biggest thing to me.
+[01:03:02] Is it standardized?
+[01:03:05] A lot of people that are doing cultivation with tractors, like Larry, the longer your rows are the better.
+[01:03:12] Because once you get on that row with your tractor, you just Go, go, go.
+[01:03:16] If you have it too short, you're always turning around.
+[01:03:19] And so you need to take that into consideration.
+[01:03:21] If you have a lot of mechanization, length is your friend.
+[01:03:27] Now, if you're a small scale grower like ourselves, and we're thinking that we're gonna be using human scale stuff, and I wanna be able to also have break up because I don't want to have to walk all the way down that row and then walk all the way back up.
+[01:03:40] And so here with the way I have it broken up, 50 feet 1 way, 50 feet back.
+[01:03:45] It's just a human metric where I don't want to walk more than that.
+[01:03:49] And when you're dealing with things like silage tarps and these types of things that you're using for weed protection, if it's too long or if it's too wide, 1 person can't move this crazy thing.
+[01:03:59] It's too heavy.
+[01:04:01] And so thinking, yeah, especially when it rains, even 1 person might not even be able to move, I mean, it weighs it down.
+[01:04:07] So you have to think about how many people am I going to have working here?
+[01:04:10] How do I have, what do I have to manage these big pieces of material?
+[01:04:14] I have to make it human scale.
+[01:04:17] So that would be the other consideration.
+[01:04:19] Larry, you want to add anything onto that?
+[01:04:22] I usually do inhuman scales, and I've suffered terribly for it.
+[01:04:29] Yeah, I think when you bend down, the 30-inch bed is a really good bed we have 42 inch bed tops a four-foot bed top when you bend down and you do this you can reach right to the middle of a 30-inch bed on our beds Michelle does this And if you do that for 20-30 years it takes its toll.
+[01:04:50] And so you have to, you know, I can straddle a 42-inch bed like this, you know, which is reasonable for me to sit there and do things like this.
+[01:05:00] But it is, but she gets frustrated with me over that so we've actually considered going to a 60 inch bed top and Putting a walk path down the middle of it So we end up with 30 inch right, but I can still no no no But the point for me is the way for me is the same as you you use your You can use your tractor and now your grandmother can work your beds.
+[01:05:18] I can still work my beds with my tractors.
+[01:05:21] Right.
+[01:05:21] Just by changing the wheel width on my tractors.
+[01:05:24] And that's the beauty and that's that is the reason why we went to the 18 inch footpath instead of the foot.
+[01:05:31] There really isn't appropriate infrastructure made for 2 skinny beds.
+[01:05:37] Beds that are too skinny, they're just nothing to that scale.
+[01:05:41] But the L3800, and I'm sure there's John Deere versions of the same thing, but for us it worked well.
+[01:05:48] It fits right in that so I can use mechanization and I can also use go back to the human scale side of things so it really is a I feel like a really nice middle ground between the 2 so yeah.
+[01:06:04] Okay so break and we'll be back for 15.
+[01:06:07] And if you guys have any questions, we definitely can come up here and ask us questions during the break.
+[01:06:13] This media was Brought to you by AudioVerse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[01:06:23] If you would like to know more about AudioVerse, or if you would like to listen to more sermons, please visit www.audioverse.org

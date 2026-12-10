@@ -1,0 +1,473 @@
+[00:00:05] Welcome to the Brain People podcast, a show where 4 mental health experts team up to bring you practical tools for overcoming mental health challenges.
+[00:00:14] The Brain People don't replace your doctor or therapist, but we will give you some extra tools to help you on your journey.
+[00:00:21] So join us as we fight mental illness, 1 episode at a time.
+[00:00:28] Welcome to the Brain People podcast.
+[00:00:30] I'm your host, Amanda Anguish, licensed marriage and family therapist, and I'm with my co-host.
+[00:00:36] Hi everyone, my name is Dr.
+[00:00:37] Katie Cruz.
+[00:00:38] I'm a licensed clinical psychologist.
+[00:00:40] And today we're talking about something abbreviated CPT, Not something, I do know what we're talking about.
+[00:00:48] But do you want to tell us what that stands for?
+[00:00:51] Yes, and some people might get confused because it sounds very similar to CBT.
+[00:00:57] And that is something we talk about a lot, but we're going to be talking about CPT, cognitive processing therapy.
+[00:01:04] So would you say, just real quick before we kind of get into the why, but would you say that CBT is the umbrella term and then CPT is underneath that along with a lot of others?
+[00:01:17] Yeah.
+[00:01:17] So CBT did come out of CBT.
+[00:01:21] Cognitive processing therapy came out of cognitive behavioral therapy.
+[00:01:26] Yes.
+[00:01:26] Okay.
+[00:01:27] So now that we have that taken care of and people aren't confused, What got you into studying or learning more about and even using CP, PT in your practice?
+[00:01:41] Yeah, so it's a long story, but basically My background was health psychology.
+[00:01:47] So I worked in a lot of hospitals, primary care places, clinics, and such.
+[00:01:53] And in my hospital experience and the primary care experiences, we would start recognizing a lot of comorbid depression, anxiety, and other symptoms and other mental health conditions with physical ailments.
+[00:02:09] And I remember at that time, it was still, it was kind of at the time where they were trying to integrate psychologists more into those settings.
+[00:02:18] But it was still kind of separate.
+[00:02:20] Okay, they struggle with this and they have this physical ailment.
+[00:02:23] And we started realizing, okay, there may be some relationship between diabetes and depression, chronic pain and depression and other things.
+[00:02:33] But I realized, I started to understand that there was a trauma component, the trauma that was connecting the 2.
+[00:02:40] Now, that's not always the case, but a vast majority.
+[00:02:44] And So that started getting me interested in trauma, but it wasn't until I had an experience of working in the VA with veterans that really magnified trauma and then led me to studying and then practicing cognitive processing therapy.
+[00:03:01] So it wasn't until actually explicitly working with trauma that I started using, I was trained to use this treatment and I just fell in love.
+[00:03:12] I was like, 1, trauma is really the root to many of the different difficulties.
+[00:03:18] And then on top of that too, seeing a treatment that really addressed the root of trauma.
+[00:03:24] Because there were different treatments that I was exposed to and trained in, prolonged exposure and so forth.
+[00:03:31] Maybe we could do a whole episode on those different treatments.
+[00:03:34] But to me, CPT addressed some of the roots of the trauma and then the way that they conceptualize the problem and then maps on the solution to that, I thought was just so beautiful.
+[00:03:47] And then when I started doing it with clients, I was astonished to see how well it worked.
+[00:03:53] So you mentioned that you really started getting into it when you're working in the veterans hospital, But, and a lot of people think trauma, whenever we think of trauma, we think of like, oh, military and that sort of thing, but you probably know how much trauma is just related to military versus other types of trauma.
+[00:04:15] Yeah, So you make a good point, and this is often the point I make when talking about complex PTSD, is unfortunately a lot of clients get misdiagnosed with just depression, anxiety, or even times personality disorders, psychotic disorders, and others that are actually better understood as complex PTSD.
+[00:04:37] And why?
+[00:04:38] Because we have an incorrect definition of trauma.
+[00:04:40] We think of trauma being combat.
+[00:04:43] I only, you know, I was in war and that sort of thing, yeah.
+[00:04:46] Combat or even sexual abuse, rape, kind of these really big extreme one-time events.
+[00:04:54] Acute trauma.
+[00:04:55] Acute trauma versus ongoing chronic trauma, and then also it's the difference between type A and type B trauma, right?
+[00:05:03] When we think about, yes, bad things can happen to you, but also the absence of good can really negatively impact someone's mental wellbeing.
+[00:05:12] And so CPT addresses all different types of trauma.
+[00:05:17] Now, of course, in my experience at that time was very focused on combat trauma and others, but linking, because this is often a, there's a link between veterans who experienced combat trauma and already being vulnerable because of their past trauma.
+[00:05:35] And we could have a conversation about how they're led to the military often because they're trying to heal some of their past wounds and so forth.
+[00:05:44] But CPT addresses all kinds of trauma, not just combat trauma.
+[00:05:49] So that's a nice segue, because what is CPT then?
+[00:05:53] So cognitive processing therapy, as we mentioned, came out of CBT, CBT being a very good evidence-based practice for a lot of different disorders.
+[00:06:05] But a lot of times with CBT, when it's so general and it works well for depression, anxiety, and so forth, it doesn't address specifically the trauma roots.
+[00:06:16] And so cognitive processing therapy is specific for trauma.
+[00:06:19] It's an evidence-based practice, about 12 sessions, and it, yeah, it addresses trauma in a very focused way.
+[00:06:27] So what are the components?
+[00:06:29] Because Anytime I want to know about something and I look it up and they're like, oh, generally speaking, this is what it is.
+[00:06:36] I want to know like, no, really, how does it work?
+[00:06:38] So what are the components of CPT?
+[00:06:41] Yeah, and that's a great question that clinicians can ask, but also clients.
+[00:06:47] Yeah, what should I expect if I'm getting trauma therapy, CPT therapy?
+[00:06:53] And asking that from the perspective of them understanding why it works.
+[00:06:58] And so this is 1 thing I love about CPT is actually the very first element of CPT is psychoeducation.
+[00:07:06] So a lot of time is spent in educating clients, what are your symptoms of PTSD, but then also giving them the why they're struggling.
+[00:07:15] So 1 of those elements, I want to go there for a moment because it's really important, is a lot of times people think that trauma or why they have PTSD, why they have complex PTSD or depression, anxiety, whatever the effects of trauma is for that person, they think it's because of the event.
+[00:07:35] The activating event, we would say, in cognitive behavioral therapy.
+[00:07:39] Yes.
+[00:07:40] And so it's this idea, oh, well, I experienced this negative thing, right?
+[00:07:45] That caused my PTSD.
+[00:07:48] 1 of the examples I use for that to help people recognize that it's not the event is 9-11.
+[00:07:55] In 9-11, a lot of people experienced trauma, right?
+[00:08:00] Very traumatic, life-threatening, people actually died, witnessing people dying, people falling from, you know, the skyscrapers and so forth.
+[00:08:09] A lot of different trauma.
+[00:08:10] The people that were there, people that watched it, people that were first responders.
+[00:08:15] And yet, when they have done studies, follow-up studies, they only found about, and I'm rounding up, 5% of individuals, and I think it was about a 7 to 12-month follow-up, who had PTSD symptoms.
+[00:08:29] And that's a common misunderstanding because a lot of people think that the trauma, like you said, automatically means I'm going to have these symptoms and I'm going to be fearful and nightmares and all that stuff.
+[00:08:39] But they show even in the military, people who are at war like daily and monthly and yearly, not every single 1 of them experiences PTSD.
+[00:08:51] So that begs the question, right, if it's not the event, what is it?
+[00:08:56] What sets people up for this?
+[00:08:58] So there's 3 main kind of clusters of symptoms or kind of problem areas of PTSD, there's the intrusions, right?
+[00:09:07] The intrusive memories, the intrusive thoughts, even kind of feelings as well.
+[00:09:12] Well, that would go more so with the second thing of arousal, the feelings that come along with PTSD.
+[00:09:19] And then the third 1 is the memory, the actual memory of the event.
+[00:09:23] So it's not the event itself, but the memory.
+[00:09:26] Now, those are the 3 main things.
+[00:09:29] What happens over time naturally for people, As we cope and we heal from that experience, so let me pause for a second.
+[00:09:39] We cannot diagnose PTSD within for at least 1 month.
+[00:09:44] Yeah.
+[00:09:45] It's just adjustment disorder.
+[00:09:47] Exactly.
+[00:09:47] Because what that's saying is we expect people to have PTSD symptoms.
+[00:09:52] It's normal.
+[00:09:53] It's normal.
+[00:09:54] But what happens after the month, what we call PTSD, a non-recovery diagnosis.
+[00:10:01] Meaning, We would expect people naturally as human beings that are extremely resilient to heal.
+[00:10:09] So what would happen is that the arousal would diminish and the intrusions will also diminish.
+[00:10:17] And so you're left with the memory.
+[00:10:20] So that's healthy healing.
+[00:10:22] That's recovery from trauma.
+[00:10:23] So the question is, what gets in the way?
+[00:10:27] What gets in the way?
+[00:10:28] It's not the trauma itself.
+[00:10:31] What gets in the way that leaves the intrusions and leaves the arousal?
+[00:10:36] I know where you're going with this.
+[00:10:39] So what is it?
+[00:10:39] Avoidance.
+[00:10:40] Mm-hmm.
+[00:10:41] Avoidance gets in the way.
+[00:10:43] So it's another way to conceptualize trauma is grief.
+[00:10:47] We are grieving something when we experience trauma.
+[00:10:50] And if we naturally grieve, we heal from grief.
+[00:10:54] But with trauma, something gets in the way.
+[00:10:56] Often, and this, we'll use the veterans for an example.
+[00:11:00] They start drinking.
+[00:11:02] They come back from combat, they start drinking.
+[00:11:06] To avoid having to think about it.
+[00:11:08] Uh-huh.
+[00:11:09] They engage in risky behaviors and fill in the blank with whatever avoidance it may be.
+[00:11:15] Another key element of PTSD is they avoid any sort of reminders.
+[00:11:20] So I had some Vietnam vets that would really avoid any Asian individual because it reminded them and took them right back.
+[00:11:30] And that could be seen as racism, too.
+[00:11:32] Yes.
+[00:11:33] And they were not intentionally being racist, although there were a few.
+[00:11:38] But it was such a reminder and a fear of it taking them back to that trauma.
+[00:11:44] A trigger.
+[00:11:44] A Trigger, exactly.
+[00:11:46] So knowing that the avoidance gets in the way, which also applies to other disorders, OCD and so forth, avoidance gets in the way of healing.
+[00:11:56] I love that there's a quote that says, we can avoid reality, But we cannot avoid the consequences of avoiding reality.
+[00:12:04] Yeah, it's true.
+[00:12:05] And 1 of those consequences is living in trauma for the rest of your life if you don't heal from it.
+[00:12:13] Yeah, that's very true because you see people living with trauma the rest of their lives when they try to avoid it.
+[00:12:21] And sometimes the reason they're trying to avoid it is because, in a very real sense, they don't know how to deal with it.
+[00:12:27] Or they've never been taught that it's OK to go through this process and feel the feelings and that sort of thing.
+[00:12:34] I think what's helpful for people to understand is what happens in the brain with trauma.
+[00:12:42] When we experience something extremely traumatic, our limbic system, right, the emotional centers of our brain are strengthened.
+[00:12:51] The network in that area of the brain is strengthened and the frontal lobe is weakened.
+[00:12:55] Yeah.
+[00:12:55] So what happens is when our frontal lobe is weakened, most likely we're very vulnerable to creating incorrect cognitions about the trauma.
+[00:13:05] So this is where- Emotional reasoning.
+[00:13:08] Emotional reasoning is a big part of it for sure, because we're going based off of what our limbic system is telling us.
+[00:13:13] I'm fearful, therefore there are a lot of fearful things.
+[00:13:17] There must be a lot of fearful things around me.
+[00:13:19] And now this is, so that happens naturally in our brain and that's really adaptive.
+[00:13:23] So don't hate your brain because that's happening.
+[00:13:26] It's to protect you.
+[00:13:27] Yeah, you need to respond quickly.
+[00:13:29] So you need your limbic system reacting.
+[00:13:31] You need your amygdala to be firing with fear to...
+[00:13:34] And so imagine a veteran in that combat zone, you need to be reacting.
+[00:13:39] You do not need to be paused and, let me think about this for a little bit.
+[00:13:43] Yeah, let me have my frontal lobe thinking.
+[00:13:45] I'm going to have some tea and think about this for a little while.
+[00:13:47] Exactly, so it's very adaptive, but when we experience trauma, and then we create a stronger network in our limbic system and a weakened network in our prefrontal cortex, then what happens is that carries on, but then a big part of CPT, the conceptualization of the problem, is that, oh, and another thing just to, in our limbic system, our amygdala is right next to our hippocampus.
+[00:14:12] And our hippocampus is responsible for memory.
+[00:14:16] Memory, yes.
+[00:14:17] Say, if you saw a hippo on campus, you'd remember, right?
+[00:14:22] That was something that, you know, helped us learn about the brain when we were in school.
+[00:14:26] How come nobody ever taught me that 1?
+[00:14:28] Now you're going to remember it, right?
+[00:14:30] So because the fear centers are right next to memory, which is very adaptive because you want to remember what you're afraid of, then what happens is trauma gets stored in our brain as fragments, especially as sensory fragments.
+[00:14:45] That's why you get triggered by sights, sounds, whatever it may be.
+[00:14:49] But if we afterwards, if we heal, if we approach the trauma, what we do is we put those fragments together into a cohesive narrative.
+[00:14:59] Yeah.
+[00:14:59] But if you avoid it, the trauma gets stored as fragments and remains as fragments, and so you're forever triggered.
+[00:15:08] And I like to think about it in terms of if you have an unresolved, say, a crime or something, you're going to keep thinking about that and thinking about it because you didn't put it away nicely.
+[00:15:19] Exactly.
+[00:15:19] It's always sitting out there in parts and stuff.
+[00:15:22] So it's, you want to put it together and figure it out.
+[00:15:24] Yeah.
+[00:15:25] The example sometimes that they use is, you know, well, I don't know how common this is today, file cabinets, right?
+[00:15:31] You have a folder and let's say I took that folder and trauma happened, and so I scattered all the papers everywhere.
+[00:15:40] That is a mess.
+[00:15:41] And in your brain, there's a mess of different sensory experiences that your brain hasn't understood.
+[00:15:48] And then again, going back to a little bit of what I said earlier, our frontal lobe doesn't, because of avoidance, which addictions and other things.
+[00:15:57] Damage the frontal lobe.
+[00:15:58] Exactly.
+[00:16:00] So it doesn't put together the fragments in a cohesive narrative.
+[00:16:03] What happens instead is it comes up with an incorrect narrative, what we call in CPT, stuck points, cognitions about the trauma that keep you stuck in the trauma.
+[00:16:17] Yeah, it's kind of like my phone right now.
+[00:16:19] I just got a new phone and it keeps coming up and telling me I have to put more information in.
+[00:16:24] I keep swiping it because I don't have time and it keeps bringing that message over and over and over.
+[00:16:30] I'm going to remember after this to take care of it.
+[00:16:32] Yes, exactly.
+[00:16:33] So that's intrusions and our brain is saying, hey, let me heal from this.
+[00:16:37] Let me heal.
+[00:16:37] Let me move on and just do what I want to do today.
+[00:16:40] And so either we completely dismiss it or we snap on kind of a quick little band-aid that's an incorrect cognition that we carry that narrative into the future and it's very damaging.
+[00:16:54] Yeah.
+[00:16:55] So you're educating the person how this all works.
+[00:16:59] What happens after you educate them?
+[00:17:01] Yeah, so 1 of the key first components is we ask them to write an impact statement.
+[00:17:06] And in this impact statement, it's a one-page assignment.
+[00:17:09] Is that part of the education or after?
+[00:17:12] So you give the education, and then their first homework assignment is they write 2 main things.
+[00:17:17] 1, why do you think the trauma happened?
+[00:17:21] And I'll come back to that.
+[00:17:23] And then secondly, how did the trauma impact you in 5 areas of your life?
+[00:17:28] In safety, in control, in intimacy, in trust, and esteem.
+[00:17:34] Okay.
+[00:17:36] And that's to understand that there are, these are the main areas of life that trauma impacts.
+[00:17:43] And esteem is the sense of self?
+[00:17:45] So esteem of how you esteem self, but also how you esteem others.
+[00:17:49] Okay, okay.
+[00:17:50] Yeah.
+[00:17:51] So going back to why you have them right, why they think it happened, is you're trying to look for the stuck points.
+[00:17:58] If you say- Or we would say core beliefs or irrational beliefs or something that keep coming back?
+[00:18:03] Yes, and you can think about them distortions, but specifically to the trauma.
+[00:18:07] So this is where CBT lacks because it's very general.
+[00:18:11] You're just like, hey, let's, you know, here are a list of distortions.
+[00:18:14] How does it apply to your life today?
+[00:18:16] But it's not addressing, these are the roots, these are like the preliminary thoughts, the incorrect cognitions that you created that are keeping you stuck, both in the trauma of the past, but stuck in the present as well.
+[00:18:29] So you're looking for stuck points.
+[00:18:31] So for example, they say, why did the trauma happen?
+[00:18:33] Let's say, let's use the example of sexual abuse.
+[00:18:35] And they're writing about it and they're like, I let it happen.
+[00:18:39] It was my fault.
+[00:18:40] And already as a clinician, it's like, ding, ding, ding, ding.
+[00:18:43] That's something we need to address.
+[00:18:45] Why?
+[00:18:46] Because if they believe that they are to blame for something that happened years ago, if you think about it, they became the perpetrator.
+[00:18:54] Yeah.
+[00:18:55] And they're living with that perpetrator day in, day out.
+[00:18:58] And so later on in regular CBT, you might have distortions about personalization.
+[00:19:03] You might have distortions that are related to just, you know, deprecating self and being hard on self.
+[00:19:10] Yeah.
+[00:19:11] But you could try to heal all that.
+[00:19:13] But if they continue to believe that they are the reason why their abuse happened, it's going to come up again.
+[00:19:20] Yeah, I think I might have even used this example in another podcast.
+[00:19:24] But like the kid who watches the parents fight over them, well, they see them fight in general.
+[00:19:31] But at least 1 of those times they were fighting was something that the kid did.
+[00:19:35] And it wasn't necessarily about what the kid did, but they're fighting with each other about that situation.
+[00:19:42] So the kid believes, oh, I'm the 1 who made mom and dad get divorced.
+[00:19:46] They wouldn't have gotten divorced if it weren't for me.
+[00:19:48] Then they take that belief into all their other relationships that, oh, it didn't work out because something I did or who I am or I'm not good enough or something like that.
+[00:19:58] Yeah.
+[00:19:59] Now, if a healthy individual, that what they would do is they would have a healthy cognition, which we would call an accommodated belief, right?
+[00:20:08] They'd say, oh, they got a divorce for this reason, or what happened was I was abused because that person took advantage of me.
+[00:20:16] And you would heal from trauma.
+[00:20:18] It wouldn't continue to, you know, bother you and cause impairment.
+[00:20:22] But there's other 2 types of stuck points, which is over accommodated and then assimilated.
+[00:20:28] Assimilated is when you change the details, the facts of the trauma itself to fit your view of the world.
+[00:20:37] And 1 of the ways that we do that is we view the world, we call it the just world hypothesis.
+[00:20:42] Bad things happen to bad people, good things happen to good people.
+[00:20:46] So if I hold that belief, and then something bad happened to me, I change that belief to say, well, then I'm bad, because we want to keep our world as neat and orderly as possible.
+[00:20:58] And that's actually, in learning child development, that's a very infantile view of the world too.
+[00:21:04] So to take an infantile view of the world throughout adulthood is not gonna work very well.
+[00:21:10] But you know what's interesting?
+[00:21:11] We all tend to hold onto that belief.
+[00:21:14] It's a desire that we have, and until we all experience some trauma to some degree that ruptures that belief.
+[00:21:22] But some people will rather blame themselves or engage in, have other unhealthy cognitions than to disrupt their view of the world.
+[00:21:31] Or even I would imagine too the opposite extreme is blame everyone else.
+[00:21:36] So that's the over accommodated.
+[00:21:38] So I don't want to be blamed, and you may not be to blame.
+[00:21:44] But then you say, to protect myself, I'm going to keep that just world hypothesis, but I'm going to say, well, all men are untrustworthy.
+[00:21:53] So we identify these stuck points in the impact statement.
+[00:21:57] To be able, we have them do a log and write down all their stuck points.
+[00:22:01] And this is so helpful because at the end of the treatment, they cross 1 off at a time.
+[00:22:06] And it's so beautiful.
+[00:22:07] I had a client today who she read, I'm gonna skip ahead of time, at the end of treatment, we have them write the impact statement again.
+[00:22:14] And she was able to say, I am not to blame.
+[00:22:19] I was present, because she was like, I was not to blame, because I was there.
+[00:22:22] I was present, but I did not want it.
+[00:22:26] My innocence was stolen from me.
+[00:22:29] And her being able to say that was the healing that she needed.
+[00:22:34] And that was something that happened 20 plus years ago, but it was still causing her a lot of pain.
+[00:22:40] And a lot of people don't realize that those stuck points that were created early on, or it can happen in a trauma today, is what's actually causing the distress.
+[00:22:50] It's not the event itself.
+[00:22:52] Yes.
+[00:22:52] It's not just the triggers themselves.
+[00:22:56] It's the avoidance that gets in the way of healing the narrative that you're teaching yourself.
+[00:23:02] Yeah, wow.
+[00:23:02] That's, I can see how that would be very helpful because that's what we're always trying to do is help people change the narrative of what happened, especially when it's a very irrational narrative because It's not based on the facts.
+[00:23:16] And you know, Amanda, the reason why so much of trauma starts in childhood is because if you think about it, children don't have a frontal lobe developed enough to have correct cognitions.
+[00:23:29] Absolutely.
+[00:23:29] Parents and others are supposed to help them, right?
+[00:23:32] If let's say they say, oh, it's my fault.
+[00:23:33] No, it's not your fault.
+[00:23:35] But a lot of times children create this and then they start living based off of it and then they never re-examine.
+[00:23:42] Yeah.
+[00:23:43] So when their frontal lobe is actually developed, they never re-examine these things.
+[00:23:47] And that's why in therapy, that's what we do is say, hey, by the way, that trauma that you experienced long ago, we need to address it and make sure.
+[00:23:56] And so this leads to the next thing that we do is we start challenging those stuck points.
+[00:24:01] We created the log, and then 1 by 1, and this is very similar to the ABCs.
+[00:24:07] Same exact principle of cognitive disputation.
+[00:24:10] You challenge you over and over again.
+[00:24:12] And what I love that- What's the evidence?
+[00:24:14] What's the evidence against?
+[00:24:15] Exactly.
+[00:24:15] And what I love about CPTs, it starts off with saying, okay, how much do you believe this thought?
+[00:24:20] So they actually have a place where they say, I believe it, you know, 95%.
+[00:24:25] And then over and over and over again, and sometimes I'm like, come on, I know the truth.
+[00:24:29] And you can't just tell them, It's not like goodwill hunting, where you just say, you're not to blame, right?
+[00:24:35] Most people won't believe it because they've been telling themselves this for so long.
+[00:24:39] And we are the best person to tell ourselves something if we're gonna believe it.
+[00:24:43] So then it goes from 95 to 80 to 70, stays at 70 for a while, and then finally it comes to 0.
+[00:24:52] Yeah.
+[00:24:52] And that's so rewarding to see because, again, if that's the root of what's keeping you stuck in life, then when you change it, then you're able to have freedom.
+[00:25:04] That's the beauty of it not being the activating event or the trauma in CPT.
+[00:25:10] Because you can't change it.
+[00:25:11] Because you can't change the trauma.
+[00:25:13] You would be perpetually stuck in that place if it were just about the trauma.
+[00:25:18] Yes, very good.
+[00:25:19] So it's like the most hopeful thing to hear that, oh, you mean people go through these things and they come out doing really well?
+[00:25:30] I mean, yeah, there's still the scar or the thought there in the back of their mind.
+[00:25:34] So the memory is always there.
+[00:25:36] Yeah, the memory is there, but it doesn't mean that it has to change the rest of my life, and especially in a downward pattern.
+[00:25:43] Yeah, and that's very hopeful for people because you're right, you cannot change the memory itself.
+[00:25:49] Well, you can't change the actual event, but you can rewrite the narrative of the memory, because a memory of this happened to me versus I'm at fault for it is very different.
+[00:26:01] Yes.
+[00:26:01] But I wanted to highlight a couple of other stuck points so that people can have a better understanding.
+[00:26:06] It might be changing the idea of the actual event.
+[00:26:11] So I'm to blame or over accommodated of Like, you know, all men are untrustworthy.
+[00:26:17] But 1 of the most common ones I see is, I'm powerless.
+[00:26:21] So when negative things happen to us, especially as children, we develop this idea, I'm completely helpless.
+[00:26:28] Now, the truth is, you were helpless as a child, or you were helpless when you got raped.
+[00:26:34] You were.
+[00:26:35] Or in that situation specifically, but not entirely helpless.
+[00:26:38] Yes, and kind of an example that we do as children is, you know, when we see a plane, right?
+[00:26:46] Or let's say you're first taught things that fly in the sky are birds.
+[00:26:50] And so the child is like, okay, bird.
+[00:26:52] And the parent's like, no, that's an airplane.
+[00:26:54] Then the next time the kid sees an airplane, or let's say a helicopter, they're like, it's an airplane.
+[00:27:00] We have very simplistic ways of thinking, but experience, if we allow it to, if we incorporate the new information, then we accommodate.
+[00:27:10] And it's basically the schema theory, how we build schemas of life.
+[00:27:14] But a lot of people, again, never revisited those stuck points to now understand I was helpless at that time, but I'm an adult now.
+[00:27:22] I can say no to people.
+[00:27:24] I can fight back.
+[00:27:25] I can do whatever it is necessary to protect myself.
+[00:27:28] Or if you say the world is a dangerous place, well, it happened and yes, there is an element of truth that the world is dangerous, but it doesn't mean that it's always dangerous at all times, which you could then imagine that's going to reduce hypervigilance by a lot.
+[00:27:43] So it's these stuck...
+[00:27:44] And limit your options in all different circumstances too when you're making a decision.
+[00:27:49] So it's these stuck points, whether it's something specific about the trauma itself or generally about the world, about ourselves, that's kind of similar to core beliefs, that keep us in that.
+[00:28:01] And because of avoidance, we never re-examine them.
+[00:28:04] We never rewrite the narrative.
+[00:28:06] And we're never set free, which reminds me of the Bible verse, you shall know the truth, and the truth sets you free.
+[00:28:13] That's the premise of CPT.
+[00:28:15] You know, another thing I'm thinking about too with this is that if we don't take care of our frontal lobes, it's not just happening in childhood, but we're actually extending our brain childhood if you want to...
+[00:28:27] I don't know what a good way to say that is, but your child brain.
+[00:28:30] We're extending our child brain because we're not giving ourselves the opportunity to grow into an adult brain that can actually separate some of those things.
+[00:28:39] So, okay.
+[00:28:41] So, we have psychoeducation, impact statements, stuck points, any others?
+[00:28:47] Yeah.
+[00:28:47] So, 1 of the other major factors, and not in that order, by the way, it just so happens that we have a good conversational flow, is a trauma account.
+[00:28:57] Okay.
+[00:28:58] Now, if you Think back of what I mentioned of the 3 main clusters of symptoms of arousal, intrusions, and memory.
+[00:29:07] 1 aspect of the treatment that is really important for some, especially if they have high arousal, is a trauma account.
+[00:29:15] So what we do is we have them write 2 main accounts.
+[00:29:19] The first 1 is they write through, you know, what happened.
+[00:29:23] So not the why anymore, but what happened.
+[00:29:25] And you want them to be detailed.
+[00:29:27] You want them to use, to really think and write about sensory experiences.
+[00:29:32] So I remember...
+[00:29:33] So all the 5 senses involved?
+[00:29:36] Yeah.
+[00:29:36] I remember walking into the room.
+[00:29:38] I remember that so-and-so came into the room later, whatever it may be.
+[00:29:43] And the reason why, The idea behind the trauma count is exposure.
+[00:29:49] So if you've been avoiding the memory for so long, in order for the senses to come together and integrate, for the frontal lobe now to be activated to not just change the cognitions, but to actually reduce the sensory triggers is you need to approach it.
+[00:30:06] And so the first 1 is more basic.
+[00:30:09] You just have them focus on the sensory things, what they remember.
+[00:30:13] And what's really important about this, in case some of our listeners do this on their own, is to make sure to pace yourself.
+[00:30:20] Because a flood of emotions can resurface and it can be re-triggering.
+[00:30:24] And I remember when I was training and I first had a patient do this, I was scared.
+[00:30:29] I was like, I'm asking them to talk about their trauma.
+[00:30:32] I'm asking them to relive it.
+[00:30:34] 1 thing important to remind them, you're not reliving it.
+[00:30:37] You have already lived it.
+[00:30:38] The memory is just a memory.
+[00:30:41] Because the thing is with reliving it is you have the emotions and the emotions make you feel as if you're there, you're not.
+[00:30:48] Just like a dream of it too, or a flashback of it.
+[00:30:50] You're not actually living it, but you're remembering it.
+[00:30:54] Yes, and that helps people to cope.
+[00:30:56] And they're like, I'm not, I'm safe, I'm in this room.
+[00:31:01] And then they pace themselves.
+[00:31:02] And what they do is they write a line wherever they have to stop.
+[00:31:05] And that's really good because it tells us clinicians, where's the parts that are most triggering for them.
+[00:31:11] But they start talking about the senses in a way that starts to integrate it.
+[00:31:15] So it's like picking up those pieces of paper and putting it into a file.
+[00:31:18] Then the second 1, and then they read it every single day until your next session.
+[00:31:24] And that also...
+[00:31:25] You get desensitized to it.
+[00:31:26] Exactly.
+[00:31:27] It's a whole idea.
+[00:31:28] In DBT, we call it opposite action.
+[00:31:30] CBT, we talk about exposure prevention therapy.
+[00:31:34] It's if you're afraid of something and you avoid it, you only increase the fear.
+[00:31:38] So you approach it.
+[00:31:39] Then the second trauma account again has them write about it, adds the sensory details, but then also writes their thoughts and feelings about the trauma as they're writing it today.
+[00:31:51] And that helps to then also express the emotions that go along with it to also reduce the arousal and the intrusions.
+[00:31:59] Yeah.
+[00:32:00] And what's so fascinating, Amanda, and we don't have time to talk about EMDR and other forms of therapy, my clients will remember certain details that they said, whoa, I didn't remember that at all until I wrote it.
+[00:32:15] Because it's in sequence or something and then in putting it down on paper does so much more from the memory as well.
+[00:32:21] Now that's not the goal.
+[00:32:23] Like if someone doesn't remember the details, that's fine.
+[00:32:26] So sometimes people are like, I have to remember, like it's okay if you don't.
+[00:32:30] But what it's trying to do is if your brain needs to remember in order to put it together, it'll do that.
+[00:32:37] And then the most beautiful thing is they end up writing it, reading it, and then they get to a point where they're like, it's boring.
+[00:32:45] It's part of my story, but it's chapter 1 or chapter 2 of my story.
+[00:32:51] It doesn't have to be in every single chapter, because that's intrusions.
+[00:32:55] Trauma takes my life.
+[00:32:57] It's not about controlling your life anymore.
+[00:33:00] It just becomes so intrusions become less, arousal becomes less, and what's left is just the memory.
+[00:33:06] I love this because even on a very practical level, if you're not going through each 1 of these steps, I have a client who's doing this, who's writing their story.
+[00:33:16] And as they've gone through the story, there are points where like, I don't feel like writing this.
+[00:33:20] I'm bored by it.
+[00:33:20] I've already lived it so many times.
+[00:33:22] It's like not a big deal.
+[00:33:24] And then other times they get to places where they're like, wow, this brought out so many things that like I didn't, I'm, I'm exhausted or sick.
+[00:33:33] They even get, like, physically ill from it.
+[00:33:36] And so you realize, oh, that's like a powerful point where you're maybe living this, I don't want to say reliving because we say you're not actually living, but you're remembering it and, oh, something new's come up that you didn't address before and now you get to address it now.
+[00:33:53] Yeah, and then the last element where I mentioned before you rewrite the impact statement, What I love to do that CPT doesn't focus on, but I just want to kind of slip it in there for the sake of our viewers, is the idea of post-traumatic growth.
+[00:34:07] Yes.
+[00:34:08] It's not only does the memory become kind of boring or doesn't really have the arousal anymore attached to it, is you then take that memory and you allow it to fuel you for your future.
+[00:34:21] Yeah.
+[00:34:21] And post-traumatic growth is different than resilience in the sense of bouncing back.
+[00:34:27] Yes.
+[00:34:27] Like, I'm just recovering.
+[00:34:29] There's a difference between recovering and then taking that very thing and allowing it to just plummet you into a new way of life.
+[00:34:39] It's like experiences mature you versus I'm just going along and going forward, I'm actually maturing in this.
+[00:34:49] And that reminds me of the story of Jesus.
+[00:34:51] I love this quote.
+[00:34:52] Let me just find it here for a second.
+[00:34:55] That talks about Jesus's death, which is really terrible and traumatic.
+[00:35:00] If you think about trauma, Jesus endured trauma.
+[00:35:04] It would be easy to be like, okay, that's done with.
+[00:35:07] I resurrected and I'm good.
+[00:35:10] But we take that experience, Jesus took that experience and rewrote the narrative to make it not just something of less suffering, but 1 of significant meaning.
+[00:35:22] This is Luke, he's on, he says, "'Terrible day, not terrible life.
+[00:35:27] "'Hard season, but beautiful story.
+[00:35:30] "'Awful chapter, but an amazing book.
+[00:35:33] "'Perspective is everything.
+[00:35:35] "'The day Jesus died was the worst and best day in history.
+[00:35:40] It looked like death, but it gave me life.
+[00:35:43] Your mess matters." Yeah.
+[00:35:45] And I love that because I have seen that in the life of my patients where they don't only heal from trauma, but they take it as an experience that then just allows them to have just significant meaning.
+[00:35:58] It's kind of like the story of Victor Frankl.
+[00:35:59] I quote him a lot because it's beautiful.
+[00:36:01] He says, you know, to live is to suffer, right?
+[00:36:03] He quotes it in his book.
+[00:36:05] But he says, to survive, or I like to say thrive, is to make meaning of that very same suffering.
+[00:36:11] Yeah, those are the best stories too.
+[00:36:13] I'm, I don't wanna say obsessed, but I love stories where people go through very difficult times.
+[00:36:20] There's a lot of them in the Bible, but I love reading books where people who go through difficult times and something arises out of that.
+[00:36:29] And some people call it, you know, beauty from ashes or whatever.
+[00:36:32] But you realize like, wow, that wasn't—what wasn't to kill me actually, like, thrilled me, you know?
+[00:36:41] And so—and even the, you know, Genesis 50 verse 20, what you meant for evil God took and made for good.
+[00:36:48] Yes.
+[00:36:49] And I love, I remember the first time a client told me this.
+[00:36:52] And I've heard it before, but when they said it themselves, they're like, God doesn't waste pain.
+[00:36:59] God can't protect us from all pain.
+[00:37:01] And maybe we can have an episode that talks about why bad things happen.
+[00:37:05] Yeah.
+[00:37:05] Because that is part of the healing journey of understanding that, but God takes the pain, right?
+[00:37:10] He's not the cause of it, but he didn't cause it, but he uses it for a cause.
+[00:37:17] And so I encourage people who have experienced trauma to start viewing their trauma, well, first off, really directly approach it and heal from it, and then start viewing it as a blessing, Not the pain itself, but what can come out of the pain.
+[00:37:34] And that's a hard thing to tell somebody who's not there yet.
+[00:37:38] Yeah, you don't tell them in the moment.
+[00:37:39] No, but it's the promise of if you work through this, even you won't understand now what can happen.
+[00:37:49] I love seeing people get to that place where like, wow, I didn't believe you.
+[00:37:53] I didn't think this was going to work, but I think this is actually helping.
+[00:37:57] Or wow, it's really helped and I see things so differently.
+[00:38:00] It's like taking the blinders off too.
+[00:38:03] So, well, this was an awesome episode.
+[00:38:05] Thank you for explaining to us what CPT is.
+[00:38:09] And I just hope and pray that everyone who's listened that if you have somebody that is, you know, needing that support to go through their trauma experience in a way that shows that there can be some beautiful things that come out of it, that maybe they'll be interested in trying CPT, and you'll have to find a therapist who knows about it too.
+[00:38:33] So if you only take 1 thing away from today's show, remember this, if mental illness is a whole person problem, then it must have a whole person solution.
+[00:38:43] I'm Amanda Anguish.
+[00:38:44] I'm Dr.
+[00:38:45] Katie Kruse.
+[00:38:46] And you've been listening to The Brain People Podcast.
+[00:38:49] ♪ Hey ♪ ♪ Hey ♪ ♪ Hey, hey, hey, hey, hey, hey, hey, hey, hey, hey ♪ Thanks for listening.
+[00:38:57] To hear more episodes, find us on social media, or support us financially, visit thebrainpeoplepodcast.com.
+[00:39:05] ♪♪♪

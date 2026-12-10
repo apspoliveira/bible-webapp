@@ -1,0 +1,626 @@
+[00:00:04] This message was presented at the GYC 2014 conference at the Cross in Phoenix, Arizona.
+[00:00:12] For other resources like this, visit us online at www.gycweb.org.
+[00:00:20] All right, beautiful, beautiful, beautiful.
+[00:00:21] We're going to go ahead and get started.
+[00:00:23] It's 9.02, my computer is telling me, and so we want to begin, because I believe that this seminar concludes at 9.50.
+[00:00:31] And there'll be a second seminar called Unplugged here, also regarding technology at 10 o'clock.
+[00:00:37] You're more than welcome to stay.
+[00:00:39] But there'll just be 2 seminars on that.
+[00:00:42] And we wanted to let you know that the 2 seminars happening this afternoon in this room were going to be on science, but those won't be happening.
+[00:00:49] So those were canceled, but it'll resume with Justin Kim tomorrow.
+[00:00:54] And our entire series of seminars is called Cross and Society, and we're trying to think of different values that the world has that are in opposition to or don't mesh with the values of the cross.
+[00:01:08] And we came up with 3 of them, technology, we came up with science and competition, and again, the science topic will not be addressed because the presenter could not make it, but we'll spend the next couple of hours talking about technology.
+[00:01:24] And I'm assuming that you're here because we know and appreciate technology.
+[00:01:30] It's a part of our everyday life, and we daily interact with it.
+[00:01:33] And so we want to have a conversation, a discussion about technology, and we want to go ahead and ask God to be with us and guide us during our discussion.
+[00:01:43] So let's bow our heads for prayer.
+[00:01:47] Father, I thank you so much for being an awesome, almighty, powerful God.
+[00:01:57] Lord, you established this planet and we are eternally grateful for the opportunity to live, the opportunity to know you.
+[00:02:10] And God I believe that we're not going to be here much longer but Lord we're here, we're stuck, we can't go anywhere and there are certain aspects God of this world that that are just a part of life.
+[00:02:22] And we want to know how to use them for your honor and glory, how to use them wisely.
+[00:02:27] And forgive us, Father, for not always doing that.
+[00:02:30] And we pray that your Holy Spirit would just guide this time.
+[00:02:34] God, I pray that the words that are shared be your words, and that our hearts would be open and prepared to listen to you.
+[00:02:40] And we pray these things in your name.
+[00:02:43] Amen.
+[00:02:44] Amen.
+[00:02:44] Amen.
+[00:02:45] So, as I mentioned on stage, I think we all can agree that we live in a world, 2015, happy new year everyone.
+[00:02:54] Did anyone stay up till midnight?
+[00:02:56] No?
+[00:02:56] A few people?
+[00:02:57] All right.
+[00:02:59] At the age, I'm young, I'm only 27, but by now, the appeal of staying up until midnight has kind of waned.
+[00:03:06] But yeah, happy new year, 2015.
+[00:03:09] We're living in a really, an unprecedented time of life.
+[00:03:15] And what I mean by that is we've really, in a lot of different ways, never been at the spot that we've been in, in culture and society.
+[00:03:23] Technology is a huge part of everything we do.
+[00:03:26] Computer chips are everywhere.
+[00:03:28] I'm amazed when I get in cars that every single new car there is, you can plug into Bluetooth.
+[00:03:34] There is so much wires going in and out of the car.
+[00:03:39] It's amazing.
+[00:03:40] You talk about houses.
+[00:03:42] Smart houses are becoming not just a fantasy, becoming a reality in many people's homes and lives and becoming less expensive.
+[00:03:52] Everywhere there is technology computers.
+[00:03:56] I'm a youth pastor in Southern California and I tell my youth all the time that 1 of the best, and I shouldn't say best, but a promising career if you're a young person and you want to use your talents for God's honor and glory is computer, software engineering, computer work, because that's just a huge part of everything we do.
+[00:04:15] And I, at first, when I, you know, as technology became greater and you're looking at it, you think, man, it's, you know, do we want it?
+[00:04:25] You know, there's so many good things about, you know, I grew up on 11 acres in Tennessee and, you know, going out by the creek and catching crawdads and playing in the mud.
+[00:04:35] It seems like that doesn't happen anymore.
+[00:04:37] You see these kids playing on their phones.
+[00:04:41] I have a little two-and-a-half-year-old nephew.
+[00:04:43] His name is Rowan, and Rowan already, he can barely talk.
+[00:04:47] He's learning words, but he can easily open up the, you know, his mom's smartphone and access pictures and there's 1 educational game she lets him play and that's where, you know, our young people are at.
+[00:05:00] And at first I asked myself, man, is it a good thing?
+[00:05:03] Is it a bad thing?
+[00:05:04] And it seems like, you know, we're kind of caught in the middle.
+[00:05:07] Like we know, okay, we're not going anywhere with it.
+[00:05:09] I mean, we're living in a hyperlinked life.
+[00:05:13] Technology is everywhere.
+[00:05:15] And so we know we can't go anywhere with it and we see the good things about it but we also see some negative aspects.
+[00:05:22] I mean how many of us have been with a group of friends and you look around and everyone is on their smart phone and it's like wait a second you're supposed to come together to talk to each other, right?
+[00:05:32] I, just in the last couple times that I've flown, it's fascinating watching people.
+[00:05:38] And if you ever want to just look at society and culture, man, when you're flying, going to the lobby, I would say 90% of everyone sitting in their seats is on a smartphone or a tablet or some piece of technology.
+[00:05:53] And so our faces are glued into the screen.
+[00:05:57] And man, is that life?
+[00:05:59] Is that really a human connection?
+[00:06:01] So we miss some of those pieces.
+[00:06:02] But then at the same time, there's all these powerful, amazing aspects of technology.
+[00:06:07] So we want to be talking about some of those.
+[00:06:10] And I want to start out just with a little survey.
+[00:06:14] How many of you own a cell phone, just a plain cell phone, alright?
+[00:06:20] Alright, okay I think probably 99% here, okay?
+[00:06:24] How many of you own a smart phone?
+[00:06:28] Okay, about 88, 89, maybe 95%.
+[00:06:32] Okay, you can put your hands down.
+[00:06:34] Well, I was amazed by this statistic, but there are almost as many cell phone subscriptions as there are people on earth.
+[00:06:45] 6.8 billion people own and have a cell phone.
+[00:06:51] I mean, that's phenomenal.
+[00:06:52] When you think about the geography of our world and where some people live out in the middle of the jungle, I saw an article in National Geographic about these nomads in Mongolia who live a very nomad lifestyle, who are on their horses, no electricity, they're out in the middle of nowhere, and each of them have a cell phone.
+[00:07:12] They're able to, each night they have a little solar power panel that they pull out and it's attached to batteries and somehow they have a cell phone.
+[00:07:21] 6.8, that's phenomenal.
+[00:07:24] We've never been at that place in time.
+[00:07:27] And there's also 1.75 billion smartphone users, 1 in every 7 people in the entire world.
+[00:07:34] I was telling this brother here that I did a survey among my youth and it was a Sabbath.
+[00:07:41] We had a number of youth, usually we have about 10 to 15 that are there each Sabbath, but I think we had 25 young people in my room that Sabbath, and out of those 25, 24 of them, these are all high school age kids, owned a smartphone.
+[00:07:57] I was like, man, you know, again, I'm young, 27, but I didn't have a smartphone or a phone, I should say, until I was in college, you know.
+[00:08:06] And so we're just, it's a different world that we're living in.
+[00:08:09] It's a different world.
+[00:08:11] We're connected like never before, and yet at the same time, we're alone.
+[00:08:17] We have friends on Facebook, you know, we have followers on Twitter.
+[00:08:22] We, I'm amazed at, especially I work with junior high young people and Instagram, you know, is a popular, popular thing and how many followers can you get?
+[00:08:34] I was talking to 1 young person, his name is Ryan, he's in middle school and popular kid and everyone, there's a little group and they're talking about how he had a thousand followers on Instagram, you know, pretty cool, you know, and what does that even mean, you know?
+[00:08:51] These people you don't even know, you've never met them in your entire life and yet they're your followers.
+[00:08:56] And the moment that little ding notification comes up, you look at it, ooh, you know, they liked my picture.
+[00:09:04] So again, this tension between the 2.
+[00:09:08] It's amazing what this device can be.
+[00:09:12] This device combines, and this is just a small, small, small picture of what really this device has.
+[00:09:21] But it's a Rode Atlas, all right?
+[00:09:23] You guys remember the Rand McNally Rode Atlases?
+[00:09:25] All right, I'm going to pick on my brother right here.
+[00:09:27] I'm sorry, he knew I was going to.
+[00:09:28] My brother Jonathan is here.
+[00:09:30] And I'm proud of Jonathan for still not owning a smartphone.
+[00:09:34] Be proud of it, okay?
+[00:09:35] He still has a Flip Float, yeah, yeah!
+[00:09:38] All right?
+[00:09:39] And Jonathan still has in his Toyota Corolla a Rand McNally map, you know?
+[00:09:45] And I was looking the other day, like I remember these things.
+[00:09:47] We used to travel across the country.
+[00:09:49] And for us kids, it was a big deal.
+[00:09:50] We'd look at everywhere we were going.
+[00:09:52] Rand McNally map, a camera, all right?
+[00:09:55] And those that I've heard that some of the new Samsung phones have better and stronger cameras than my simple iPhone 4S.
+[00:10:05] But it combines a camera, a telephone, a calculator.
+[00:10:10] Anyone remember the TI-83?
+[00:10:12] Yeah, that was a big thing.
+[00:10:13] We used to try to spell out hello with the numbers.
+[00:10:16] You guys do that?
+[00:10:17] Yeah.
+[00:10:19] So, you know, a scientific calculator, a video camera, all right.
+[00:10:23] You know, those clunky things that your dad used to hold around and follow you everywhere, video camera, dictionary, The amount of information that is on this phone is phenomenal.
+[00:10:35] The amount of words.
+[00:10:36] You know, praise God for the LNY app.
+[00:10:38] Anyone?
+[00:10:39] That's my favorite app, all right?
+[00:10:42] I would say the Bible is my favorite app, but I probably spend more time in the book itself, the Bible.
+[00:10:47] I like turning the pages, et cetera, but when it comes to reading Spirit of Prophecy, man, I love that app.
+[00:10:53] So the dictionary, there's a flashlight in there.
+[00:10:55] You can't use it to hit anyone over the head, but you could try.
+[00:10:58] It's like a brick.
+[00:11:00] CD player, you guys remember a CD player?
+[00:11:03] Yeah, okay.
+[00:11:04] Wasn't that long ago but maybe it was you know the other day we my wife and I am got a cd for for christmas and you know the computer that we have doesn't have a cd-rom drive anymore you know it's all on the cloud and so it's like what do we play this on you know oh yeah our car has a cd player so you know there's there's a even that is is winning but this is a music player.
+[00:11:26] The iPhone's a music player.
+[00:11:27] The iPhone is my bank, all right?
+[00:11:30] The world has condensed an entire building into this.
+[00:11:33] It's phenomenal.
+[00:11:35] Bank of America, take a picture of your check, and man, it's deposited, phenomenal.
+[00:11:41] All of that in this little device here.
+[00:11:45] And so again, wow, amazing.
+[00:11:49] And you know, as I mentioned earlier, what we're doing is unprecedented.
+[00:11:54] This is a blog, a writer by the name of Allison Tate, and she's specifically talking about parenting, all right?
+[00:12:01] So parents out there, maybe you came because you said, you know what, my young person, my child is constantly looking at this screen, I don't know what to do.
+[00:12:09] She in this article struggled with the same thing.
+[00:12:12] She writes, what we're doing is unprecedented.
+[00:12:15] Parenting with technology is unprecedented.
+[00:12:18] No one's really talked about this.
+[00:12:19] There hasn't been a lot of studies done on parenting with a whole lot of technology.
+[00:12:24] This has really only been in the last couple of years.
+[00:12:27] I got my smartphone in 2012.
+[00:12:29] That was kind of on the latter end when people started getting them, but really only in the last 3 years, and even less than that, has this become a big deal.
+[00:12:36] I mean, these days, everyone has 1 of these.
+[00:12:38] What we're doing is unprecedented.
+[00:12:40] No study yet knows exactly what this I childhood, she calls it, will look like when our children are full grown people.
+[00:12:49] Living in a brand new world.
+[00:12:51] Notice this from Barna Group.
+[00:12:53] In the next 24 hours, humans will text 188 billion times.
+[00:12:59] Wow.
+[00:13:00] They'll send 144 billion emails.
+[00:13:04] They'll Google 4.7 billion times.
+[00:13:07] They'll download 30 million apps.
+[00:13:10] They'll Skype for 2 billion minutes, write 2.1 million blog posts, and tweet 400 million times within a 24-hour span, human beings on planet Earth.
+[00:13:23] We live in a hyper-linked life.
+[00:13:28] Notice this.
+[00:13:28] On average, people reach for their phone 150 times a day.
+[00:13:36] And there's actually, there's apps that you can get that count how many times you open up your smartphone.
+[00:13:43] But I found myself, like, driving in the car, and it has to be right there on the seat, you know.
+[00:13:49] And if it's behind in the seat, you know, there's anxiety there.
+[00:13:53] It's, you know, I want to make sure I always, there's been times when I've left this, all right.
+[00:13:59] My wife knows that forgetfulness is a part of my nature, unfortunately, and I've left this at home or at the church.
+[00:14:05] And I remember 1 time recently, I was driving home from the church I was working at.
+[00:14:09] It's about a 30-minute drive home, and I didn't have my smartphone, or I take it back, it was completely dead, and my charger wasn't in the car.
+[00:14:19] I remember just sitting, because usually, you know, like, I'm listening to a sermon or I have the radio playing or I have my headset that I'm talking to someone on the phone, I'm constantly doing something, and I didn't have anything to do.
+[00:14:35] I just, I felt almost empty.
+[00:14:38] And I realized, and that was 1 of the points where I started to realize, man, this is dangerous.
+[00:14:44] Well, What is this becoming in my life?
+[00:14:48] Is this becoming something that God doesn't want it to be?
+[00:14:54] And again, we go back to the positive.
+[00:14:57] There's so many religious things that we use it for.
+[00:15:00] Notice this study here.
+[00:15:02] The top 4 ways that millennials, which is 18 to 29, any millennials here?
+[00:15:08] 18 to 29?
+[00:15:09] All right.
+[00:15:11] I'm a millennial.
+[00:15:12] Top 4 ways millennials are integrating technology and faith.
+[00:15:16] Number 1, 70% of practicing Christian millennials read scripture on a cell phone or on the internet.
+[00:15:24] And we could apply that at Seventh-day Adventist to spirit of prophecy.
+[00:15:28] Number 2, 56% of practicing Christian millennials check out a church, temple, or synagogue website.
+[00:15:39] We get people at our church, the Fallbrook Synthetivus Church, Hey, how did you hear about it?
+[00:15:43] Well, I was visiting.
+[00:15:43] Oh, cool, you're an Adventist.
+[00:15:44] Yeah, I'm from such and such a place.
+[00:15:46] Oh, how'd you find?
+[00:15:46] Well, I looked on Google.
+[00:15:48] I mean, we Google absolutely everything, don't we?
+[00:15:52] How many times have you been in a circle of friends and you're debating a topic, and there's different sides, and it comes down to the point where someone whips out their smartphone and says, let's solve it, you know, and let's ask Google, right?
+[00:16:06] Let's ask Siri and, you know, you look it up and, man, everything, you know, even in preparing for this, I was, I forgot exactly what question I was typing, but now when you type in a question to Google, almost every question gives you the answer in large letters, you know, and it pulls it usually from Wikipedia or something along those lines.
+[00:16:27] And, you know, it happens all the time.
+[00:16:29] How many of us have, You know, looked up on Yelp, right?
+[00:16:33] Praise the Lord for Yelp.
+[00:16:34] Looked at restaurants, right?
+[00:16:36] We were in Vancouver, Washington over Thanksgiving visiting my wife's family.
+[00:16:43] And we looked up a restaurant on Yelp.
+[00:16:46] And you look at how many reviews, alright, 700 people have reviewed this, it's got to be a good restaurant, you know, we look for a cool vegan place or whatever and we use our phones all the time.
+[00:16:58] Number 3, 54% practicing Christian millennials watch online videos about faith or spirituality.
+[00:17:06] And again, we can talk about AudioVerse.
+[00:17:08] How many of you have heard about AudioVerse?
+[00:17:10] Praise God for that ministry.
+[00:17:12] There's actually a new ministry called Palamony Media.
+[00:17:16] I encourage you to go to the exhibit hall and check it out, Palimony Media.
+[00:17:20] And it's similar to AudioVerse.
+[00:17:22] The founder used to work with AudioVerse and he wanted to start a website and ministry that was a little more video-based.
+[00:17:31] And so there's a lot more sermons on there.
+[00:17:33] There's going to be, it's in the beginning stages, but that's a little more video based in regards to sermons rather than audio.
+[00:17:40] Palimony media.
+[00:17:42] Number 4, 59% of practicing Christian Millennials search for spiritual content online.
+[00:17:48] I thought this statistic was interesting.
+[00:17:50] How many millennials are donating?
+[00:17:54] Millennials, 39% of practicing Christian millennials donate to a church or faith organization online, or at least once a month.
+[00:18:02] How many of you do your online giving at Adventistgiving.org?
+[00:18:05] Anyone?
+[00:18:06] Alright, fewer than I thought.
+[00:18:08] Maybe we should talk about tithe here.
+[00:18:09] That's probably a good thing, alright?
+[00:18:12] Young people, you should start tithing, okay?
+[00:18:14] Even your birthday money, whatever you get.
+[00:18:17] But yeah, that's how I give my money.
+[00:18:19] Go online, it's already set up with my bank and my checking account and it's easy.
+[00:18:26] You know, every time that I get my check from my conference office, each, every 2 weeks, go online, make sure, you know, I have my 10%, I have my church budget amount, plug it in and it's done.
+[00:18:38] That's what they're talking about.
+[00:18:41] I thought this was interesting, how millennials listen to the pulpit.
+[00:18:44] Millennials who search to verify something a faith leader or church leader has said.
+[00:18:50] 38% of practicing Christian millennials.
+[00:18:52] Have you guys ever, and I honestly, I was thinking about that, I haven't done that a lot, but has anyone out of CrossFit been listening to a sermon?
+[00:19:00] I don't know about that, and you look it up on your phone, yeah?
+[00:19:02] Okay, for a matter of maybe even a verse, you know, we have our phones out all the time it seems.
+[00:19:12] Here's more statistics, practicing Christians who have donated to a non-profit organization via text.
+[00:19:18] You can text, you know, they'll give you a little number at text and you know, you can donate that way.
+[00:19:24] Christians who have blogged or posted comments about spirituality, 44% of millennials.
+[00:19:30] Christians who have engaged in online conversation about spirituality, 41% millennials.
+[00:19:34] Don't raise your hands, but how many of you guys have been in a vibrant spiritual discussion on Facebook?
+[00:19:39] Yeah?
+[00:19:40] Man, mercy, I stay out of those, I'll be honest.
+[00:19:43] Those things can get heated quickly, and You get all these different comments going either way.
+[00:19:51] Thank you so much.
+[00:19:54] Notice this here.
+[00:19:56] If forced to choose, basically we'll say if forced to choose, two-thirds of college students would choose an internet connection instead of a car.
+[00:20:10] Wow, I thought that was interesting.
+[00:20:13] Two-thirds of college students said, you know what, would you rather have a car or internet, Wi-Fi?
+[00:20:18] Man, Wi-Fi, each time.
+[00:20:20] All right, let's try it here.
+[00:20:22] How many of you guys, right hand if you would prefer a car?
+[00:20:27] Left hand if you prefer internet?
+[00:20:30] Yeah, no shame.
+[00:20:31] Okay.
+[00:20:32] All righty.
+[00:20:34] There we go.
+[00:20:35] About the, well, it's probably switched.
+[00:20:37] 2 3rds 1 of the car here.
+[00:20:39] Maybe that reflects our age.
+[00:20:41] I noticed these statistics.
+[00:20:43] I check my phone first thing in the morning.
+[00:20:46] All right, how many of you guys, first thing you wake up, it's right there at the bed, you check it.
+[00:20:51] Millennials, 56%, all adults, 40%.
+[00:20:54] So 16% higher in that young adult category.
+[00:20:57] When a text message comes in, I usually stop what I'm doing to check and respond.
+[00:21:04] Yeah?
+[00:21:05] 42% of millennials, all adults, 36%.
+[00:21:08] But then notice this, because millennials are also honest.
+[00:21:13] When asked these questions by Barna Group, saying, do you think your personal electronics separate you from other people?
+[00:21:24] Half.
+[00:21:25] He said, you know what, I think they do.
+[00:21:28] Wow.
+[00:21:29] And That was interesting to me, because are these devices that have so many positive things, like we talked about, wow!
+[00:21:38] You know, amazing what God can do through this.
+[00:21:41] Amazing the people that can be reached.
+[00:21:43] It is written.
+[00:21:44] Voice of prophecy.
+[00:21:45] Amazing facts.
+[00:21:46] Used technology.
+[00:21:47] Praise God.
+[00:21:48] But on also a daily basis for each 1 of us, is it causing strains in relationships?
+[00:22:00] I thought that this was interesting.
+[00:22:06] Psychology Today wrote about this.
+[00:22:08] You know that there's a fear of being disconnected from our phones.
+[00:22:12] It's called nomophobia.
+[00:22:15] Nomophone, all right?
+[00:22:17] Seriously, that's how they came with it.
+[00:22:19] Yeah, nomophone, all right?
+[00:22:21] Nomophobia, all right?
+[00:22:23] It was just coined in 2010.
+[00:22:24] Notice what Psychology Today said, Nomophobia is a term describing a growing fear in today's world.
+[00:22:31] The fear of being without a mobile device.
+[00:22:34] Among today's high school and college students, it is on the rise.
+[00:22:38] An increasing number of college students now shower with their cell phone.
+[00:22:45] I don't know how that's possible, because my iPhone, I didn't really understand that 1.
+[00:22:50] I'm not going to ask, all right?
+[00:22:51] But that's what it says, all right?
+[00:22:55] A growing number, all right, percent, is what that's supposed to say, text or tweet instead of actually talking to other people.
+[00:23:05] I know that takes place a lot.
+[00:23:07] It's a lot easier to send a text.
+[00:23:09] It's a lot easier to, hey, we're going to go do this.
+[00:23:12] That way the person can respond when they want to.
+[00:23:15] That way they can have time to think about the decision, but is it also affecting the way that we converse?
+[00:23:22] Is it affecting the way that we deal with conflict?
+[00:23:26] The term was coined in 2010 in a UK study that found that nearly 53% of mobile phone users tend to be anxious when they lose their mobile phone, run out of battery, or have no network coverage.
+[00:23:42] Kind of like what I was talking about earlier, right?
+[00:23:44] Didn't have my phone.
+[00:23:44] Hey, where is it?
+[00:23:45] I use it so much.
+[00:23:47] And I'm becoming so glued to these devices, is it starting to become dangerous?
+[00:23:54] Is it starting to pull away from our relationships with people?
+[00:23:58] Is it starting to pull away from our relationship with God?
+[00:24:03] And that is really what I started realizing in my own self.
+[00:24:10] I praise God that my wife is, I'm going to call you out here, babe, but is not as technological as I am.
+[00:24:20] She does not need and does not appreciate technology.
+[00:24:24] I shouldn't say appreciate.
+[00:24:25] She appreciates it, but I am constantly on my phone.
+[00:24:29] When we were dating, my wife would remind me, hey, don't forget about me.
+[00:24:34] When we're together, we're walking.
+[00:24:35] I remember going on a hike in Loma Linda, you know, I'm on my phone checking something, it's like, hey, we're walking together, like talk to me, right?
+[00:24:43] And You know, I began to notice that.
+[00:24:46] You know, I started to notice that when I was bored or I didn't have something to do that my first reaction, go to my phone.
+[00:24:56] You know, I checked Facebook earlier that day but suddenly you check it again or you check the Instagram or Twitter.
+[00:25:04] I noticed that when things started to get challenging, perhaps at work, let's say that I had a difficult email to write or I had a difficult sermon to attend to or something.
+[00:25:18] I was about to do something really tough.
+[00:25:20] My first reaction, well, I can do that later.
+[00:25:24] And, you know, I'm going to do this real quick.
+[00:25:26] And you start reading blogs.
+[00:25:28] Well, you know, I'm reading spiritual blogs.
+[00:25:31] You know, I'm reading good things.
+[00:25:34] But then it just sucks up time and time and time.
+[00:25:38] And I started realizing that it was taking away from my relationship with God.
+[00:25:45] And that is, that's really what began to frighten me.
+[00:25:49] And as I look at smartphones, as I look at the internet, as I look at social media, as we mentioned, there's a lot of great things.
+[00:26:01] But I also think there's some things that we need to be aware of.
+[00:26:05] There's some things that are unhealthy that we need to talk about and say, you know what, this is not good.
+[00:26:12] This is destroying our friendships.
+[00:26:14] This is getting in the way.
+[00:26:16] And the thing that's frustrating is that it's, you know, we want to hold on, it's like, well, there's that good part of it, you know, but then at the same time there's not.
+[00:26:26] And the dangerous part, I believe, is that you can get so sucked into this and so caught up into it that you don't even realize it and before long, before long your productivity way down.
+[00:26:42] Before long you realize you wasted 3 hours looking at Facebook like what did I just do?
+[00:26:48] You know, and it happened so quickly.
+[00:26:53] And I want to talk about, just in the remaining half of this seminar, about some of those negative aspects that I have seen.
+[00:27:04] As I've looked at people in church, as I've seen my young people, as I've looked at my own walk with God in my own life, and talk about some of those things.
+[00:27:17] What we're gonna do in the second seminar, Unplugged, is we're gonna be looking more at how do we become unplugged?
+[00:27:24] How do we really become good stewards of technology?
+[00:27:29] And for the longest time, the church has talked about that we need to become good stewards of 3 things.
+[00:27:35] All right, we're gonna be talking about those.
+[00:27:38] We need to be good stewards of our talent, right?
+[00:27:40] There's the parable of the talents, we know that.
+[00:27:42] We need to be good stewards of our money, our treasure.
+[00:27:44] There's the 3 Ts, all right?
+[00:27:45] Time, or excuse me, talent, treasure, and time.
+[00:27:49] Talent, treasure, and time.
+[00:27:51] Our gifts, what we do, our money, our treasure, and also our time.
+[00:27:57] But I believe that as we go into 2015, that as churches, as young people, especially because you guys are phenomenally technologically savvy.
+[00:28:09] I mean, you know, how many times your grandma or mom come up to you and say, hey, can you do this for me?
+[00:28:13] You know, I remember not too long ago that my mom didn't know how to send a picture over email.
+[00:28:18] Remember John?
+[00:28:19] That wasn't too long ago.
+[00:28:21] And to us, you know, it's like, it's so simple, you know, I just click this, you know, we've grown up with it, right?
+[00:28:27] And so, you know, it's a part of us and, And there's a lot of good things, but we need to be having these conversations.
+[00:28:34] How do we become good stewards of technology?
+[00:28:38] How do we manage well?
+[00:28:39] How do we use technology with effectiveness and purpose?
+[00:28:45] And so what I want to do for the next few minutes is talk about some of those negative effects that I have seen.
+[00:28:53] And we're going to be talking about 2 of them.
+[00:28:56] And I originally had had a list of about 10, about 10 different negative effects.
+[00:29:02] But as I started going through them, I started realizing, wait a second, these are basically the same, yeah, that's the same, that's the same.
+[00:29:10] And so I was able to lump them down.
+[00:29:12] In my mind, 2 of the greatest negative effects from technology are with relationships and with time and productivity.
+[00:29:22] And to me, those are just the symptoms.
+[00:29:24] And I think there's an underlying cause that we're gonna talk about.
+[00:29:29] And then even below the underlying cause is really what we need to do.
+[00:29:35] And I did a very informal survey on Twitter.
+[00:29:41] I don't use Twitter very often.
+[00:29:42] Any Twitter users in here?
+[00:29:44] A few?
+[00:29:45] To me, it's very difficult to come up with a short pithy statement in 140 characters or less.
+[00:29:52] I'm not very good at that.
+[00:29:54] But there are people that are and people use it.
+[00:29:56] It's amazing, you know, what news you can get.
+[00:29:59] You know, there's a news, something happening, you know, and instantly people are telling you about it.
+[00:30:05] We've never received information like that before.
+[00:30:08] You know, before it was through newspapers, through television, and we had to wait for the information to get to us, but now we have instant information.
+[00:30:19] And not only that, but it's personalized.
+[00:30:21] Before information was for the masses, for the consumers, for everyone.
+[00:30:26] But now through RSS feeds and, you know, there's apps that you can choose exactly what articles you want to read, etc.
+[00:30:34] It's never been like that before.
+[00:30:36] And so in this Twitter survey that I did, as I asked, I just asked, you know, hey, what are you used to, what are the pros and cons of technology?
+[00:30:46] And everything that every person said boiled down to 1 of these 2 things.
+[00:30:53] And so I want to talk for a minute here about relationships.
+[00:31:06] And, you know, the question that I have is, are we really present to what is happening around us?
+[00:31:15] Are we really there?
+[00:31:17] Because how many times have someone around you say, hey, put down your phone.
+[00:31:22] We're there with a group of people.
+[00:31:25] And the smartphone almost becomes kind of a way of escape.
+[00:31:30] Like if the conversation gets awkward, you know, if you're bored, if you just wanna leave, you know, how many times have you put the phone up to your ear and started walking away and you didn't have a phone call?
+[00:31:41] Yeah, you guys ever done that?
+[00:31:43] Be honest, all right.
+[00:31:44] You know, Or you look down and pretend like you're texting someone, but you're not.
+[00:31:50] Because it's a way to get out of there, right?
+[00:31:53] And so these phones are taking us away from people.
+[00:31:58] And at the heart of the Gospel, at the heart of Scripture, is people.
+[00:32:05] You look at Scripture from cover to cover and it's about a God who is wanting to get with His people.
+[00:32:12] He's wanting to have, ironically, FaceTime with His people.
+[00:32:18] He's wanting that.
+[00:32:19] In the very beginning he had that face-to-face interaction with Adam and Eve.
+[00:32:22] At the very end of time, the Bible says, Revelation 22, 4, that God's people will see him face-to-face.
+[00:32:29] These bookends, God wants to be with us, he wants to see us face-to-face, but sin has separated from that.
+[00:32:35] And so at the heart of the gospel is God wanting to be with people.
+[00:32:40] And I believe that people are plan A.
+[00:32:44] People are plan A.
+[00:32:45] That God uses people in powerful ways.
+[00:32:47] How many times has God let me know something in my life that I need to do?
+[00:32:52] He's let me know what His will is.
+[00:32:53] He's let me know how to make a decision through someone else.
+[00:32:56] My brother and I appreciate our father, our dad, as a wise man.
+[00:33:02] And how many times has God used my dad to let me know what to do?
+[00:33:07] Praise God for my wife.
+[00:33:09] She, so many times, has said, you know what, hey, What if we try things this way, in a positive way?
+[00:33:17] God has used my wife to help me grow closer to Jesus.
+[00:33:21] He uses people around us.
+[00:33:23] He uses friends.
+[00:33:24] He uses parents.
+[00:33:25] Young people, I know sometimes your parents can be frustrating, but you'll appreciate them later.
+[00:33:34] And God uses parents, he uses people.
+[00:33:38] And so if this is getting in the way of that and is causing a disconnect, then we need to ask ourselves, hey, you know, do I need to set my phone aside?
+[00:33:52] Do I need to put my phone down?
+[00:33:55] When I'm in the room, perhaps I'm in, you know, Maybe there's a spot, maybe in your living room or your kitchen, you know, at home or if you're a college student, you know, perhaps after a certain time period, say after 9 p.m.
+[00:34:10] Or whatever the case, whenever you're around people, say, you know what, I'm going to intentionally not be on my phone.
+[00:34:15] I'm going to be with a group of people, I'm going to intentionally leave it in the car.
+[00:34:20] I'm going to intentionally leave it at home.
+[00:34:22] Sometimes there's that disconnect and are we really there?
+[00:34:26] And I think that part of the reason we need to do this is because a huge part of communication is body language, right?
+[00:34:37] A huge part of it.
+[00:34:38] And you can't get that through a text message.
+[00:34:41] You can't even get that at times through a phone call, right?
+[00:34:44] You know, what do they say, 30, 70, or something along those lines, that non-verbal communication is almost 70%, 60, 70% of communication, that when we're talking and we use our hands and there's facial expressions, And that can't come across through this.
+[00:35:02] And God knew that.
+[00:35:04] You know, imagine Adam and Eve in the garden when they first met if they're on opposite ends and Adam receives a phone call, hello?
+[00:35:12] No, that wouldn't have been beautiful.
+[00:35:15] What made it beautiful is the fact that they saw each other face to face and says, wow, someone like me, a human being that I can talk to, that I can converse with, humanity.
+[00:35:31] You know, I saw this picture and it really did a number with me.
+[00:35:38] And it has this picture of this boy that has blood wounds.
+[00:35:44] He obviously was injured in something.
+[00:35:47] His mom, maybe his grandma is holding him.
+[00:35:52] There's a bunch of thumbs around this guy.
+[00:35:57] Like.
+[00:35:58] It says liking isn't helping.
+[00:36:03] I think that 1 of the problems, 1 of these negative effects of technology, as I mentioned, is that it's producing a bunch of clicktivists.
+[00:36:13] Maybe you've heard that term before.
+[00:36:15] Clicktivists.
+[00:36:16] Not an activist, a clicktivist.
+[00:36:17] Well, you know what, I did my duty because on Facebook, I liked that picture of that boy who had cancer, and everyone saw it on my homepage that I liked it.
+[00:36:27] And we kind of pat ourselves on the back, like I did a good thing today.
+[00:36:31] No, I didn't do anything, right?
+[00:36:34] Look at this picture, same idea.
+[00:36:37] Little image of a boy, doesn't have a leg, sitting there on a hospital bed with a bunch of thumbs up around him.
+[00:36:45] Liking isn't helping.
+[00:36:47] And I think 1 of the problems with technology is the fact that it is removing us from reality.
+[00:36:59] It's removing us from actually being present and being there.
+[00:37:05] Notice this individual, she wrote a really powerful letter to her boys.
+[00:37:15] And I wanna say 1 thing before I forget, You know, as I was doing the research for this, it's amazing the amount of articles that have come out on technology and how it affects us in 2014.
+[00:37:28] You start looking for these articles in 2013, 2012, and they're not there.
+[00:37:33] I collect these articles, right?
+[00:37:35] If you ever have 1, I'll give you my email, send them to me, all right?
+[00:37:38] I have a list of articles that have to do with technology and how it's affecting us in 2014.
+[00:37:44] And the reason why is because people are realizing it.
+[00:37:46] Never before have this been causing such an issue, because we haven't had this problem, and people are coming to their senses and saying, you know, there's an issue.
+[00:37:54] There's an issue when my little boy is spending every waking moment playing video games or on his phone, or he immediately, when he wants something to do, if he's bored, doesn't go outside and play, but he immediately goes to my tablet.
+[00:38:07] That's a problem.
+[00:38:07] People are realizing that.
+[00:38:09] And in this specific blog, she writes a letter to her boys.
+[00:38:13] It's called A Letter to My Boys, powerful letter.
+[00:38:16] And I want to read something specific to you.
+[00:38:19] She's talking to her boys and basically the point of it is she says, listen boys, the reason that I'm limiting your screen time, she only gives them, I don't know, a small amount of screen time each day.
+[00:38:34] She says, the reason I'm limiting is because I want to see you face to face.
+[00:38:39] I want to be with you.
+[00:38:40] Notice what she says.
+[00:38:40] She says, I want you to grow up knowing the world doesn't revolve around you.
+[00:38:47] Amen?
+[00:38:48] 1 day your wife will thank me.
+[00:38:51] She says, I want you to learn to give selflessly of yourself, to give away your time, your talents, your treasures.
+[00:38:58] If I distract you with electronics when you should be cheering for your brother, well, I'm simply telling you that your happiness is more important than giving your time to someone other than yourself.
+[00:39:11] Wow.
+[00:39:12] Powerful idea.
+[00:39:14] And this desperate plea from a mom to her boy saying, listen, your happiness is not more important than your brother's over here.
+[00:39:23] Spend time.
+[00:39:25] And what caught me is, wow, is that what I'm doing?
+[00:39:27] When I'm on my phone and I'm not engaging with those around me, is this becoming my business?
+[00:39:34] You know I'm busy, I have to do this, my work, my career, you know I really have to text this person, do you?
+[00:39:41] Is it becoming more important than those around me?
+[00:39:49] And you know I'm saying these things and this is for me.
+[00:39:54] This is challenging.
+[00:39:55] These are things that I need to think about and implement into my life.
+[00:40:01] I believe that technology actively affects relationships.
+[00:40:11] There's 1 more area that I believe that it affects And that is that of time and productivity.
+[00:40:18] Isn't it funny that the device that was supposed to help us to be more productive has actually caused us to possibly be less productive?
+[00:40:26] Notice these quick statistics.
+[00:40:29] Barnard Group said that smartphones have become a distraction.
+[00:40:32] 53% said yes.
+[00:40:33] Smartphones have made me more productive, 47%, half and half.
+[00:40:37] So I think that's for all of us.
+[00:40:38] It's like at times we're like, yes, I have my calendar that can remind me of things.
+[00:40:42] I have to write things down or I will forget them.
+[00:40:45] I have to use this.
+[00:40:49] There's no way that I'm going to remember if I don't write it down.
+[00:40:52] So yes, it makes me more productive.
+[00:40:54] Then there's those times that it's like, well, actually it really doesn't, you know?
+[00:40:58] And so it's this tension that, man, is it actually making me more productive and I thought this is interesting they asked were you truly productive yesterday and 74% said yes but then do you wish you could have accomplished more yesterday yes you know it's like well were you really productive or were you not And just looking at the time here, so with these negative effects of relationships and time and productivity, I really think that in a lot of humanities becoming less productive.
+[00:41:32] It's not really helping us.
+[00:41:34] I mean, it's helping us in some areas, but in some areas it's not.
+[00:41:38] And at the heart of these 2 issues where they go to, because initially, not a big deal.
+[00:41:45] You know, initially it affects your relationships, it affects a little bit of your time, but I think that at the root cause and problem of this is an idea found in Genesis 3.
+[00:41:55] So if you have your Bibles, right, take out your smart phones, it's okay, we're talking We're talking about it here.
+[00:42:02] Genesis chapter 3.
+[00:42:10] Genesis chapter 3.
+[00:42:15] And because of time, we're not going to read everything here.
+[00:42:19] But I want to read 1 verse.
+[00:42:21] Genesis chapter 3 and verse 8.
+[00:42:23] Genesis chapter 3 verse 8, the Bible says this.
+[00:42:26] This is Adam and Eve heard the sound of the Lord God walking in the garden in the cool of the day.
+[00:42:36] And Adam and his wife did what?
+[00:42:40] Hid themselves from the presence of the Lord God among the trees of the garden.
+[00:42:48] Adam and Eve hid themselves.
+[00:42:51] When God wanted them to face reality and truth, they escaped.
+[00:43:00] When God said, listen, I want you to deal full on with this problem, to face it, they ran away because it was easier.
+[00:43:11] And I think that in our world today, as I look at myself, I look at the young people in my church that there's an increasing problem with something that I heard Nicole Parker, maybe you've heard some of her sermons on Audioverse, termed escapism.
+[00:43:29] And it's The idea that, you know what, as human beings, we tend to escape to various things.
+[00:43:37] And in the world, we look at other people, and they escape to alcohol, they escape to drugs, they escape to sex, they escape to money and power.
+[00:43:46] And we say as Christians, as Seventh-day Adventists, well, we don't escape to those things.
+[00:43:50] So this is pretty good.
+[00:43:52] But I believe that there are socially acceptable things that we as Adventists are escaping to.
+[00:43:57] Things that, well, it's really not that, but there's a lot of good things.
+[00:44:01] And I think 1 of those is technology.
+[00:44:04] I think that when we're bored, when there's something difficult that we need to do, if we need to face a conversation that it's easier to text them.
+[00:44:14] It's easier to be distracted.
+[00:44:16] You know, I don't have to deal with this right now, so I'm just going to get online, I'm going to immerse myself in this, and I'm going to forget about my problems, and you're escaping from truth and reality.
+[00:44:27] And ultimately, ultimately I think that the largest problem with smartphones and technology is the fact that it pulls us away from time with Jesus Christ.
+[00:44:46] And at times it brings us to, like the Ellen White app.
+[00:44:49] But I want you to ask yourself, is my priority in the morning, if I check my phone first thing in the morning, I would encourage you to ask God to help you to change that.
+[00:45:01] I think that we need to make God a priority.
+[00:45:03] And so that the very first thing that we do in the morning is, you know what, we need to spend time with Jesus.
+[00:45:09] And it's funny because the thing that is supposed to help us, even with some of those spiritual things, it's got a Bible app, it's got all, you know, a spirit of prophecy, It's got devotional apps.
+[00:45:21] It can become so easily distracted by them that we need to put it aside and say, God, I want to choose you first.
+[00:45:31] God, I want to abide with you.
+[00:45:34] And these things can so quickly become idols.
+[00:45:37] And let's look at another passage in Scripture here, Psalm 115.
+[00:45:54] Psalm 115.
+[00:45:56] Psalm 113, starting Psalm 115.
+[00:45:57] Psalm 113, starting in verse 3, it says, But our God is in heaven.
+[00:46:02] He does whatever he pleases.
+[00:46:04] Isn't that a great verse?
+[00:46:05] God does what he wants, all right?
+[00:46:06] He's in heaven, let him do what he wants.
+[00:46:08] Then it says this, verse 4.
+[00:46:09] Their idols, talking about humans, so our.
+[00:46:12] Our idols are silver and gold, the work of whose hands?
+[00:46:16] Men's hands.
+[00:46:17] Verse 5, they have mouths, but they don't speak.
+[00:46:21] They have eyes, but they don't see.
+[00:46:23] They have ears, but they don't hear.
+[00:46:25] They have noses, but they don't smell.
+[00:46:27] Verse 7, they have hands, but they don't handle.
+[00:46:30] They have feet, but they don't walk, nor do they mutter through their throat.
+[00:46:37] Wow!
+[00:46:38] Idols are not human beings.
+[00:46:41] And I thought about that.
+[00:46:41] Isn't that so similar to technology?
+[00:46:44] We can make technology and our smartphones or idols where we're connected to this, all right?
+[00:46:49] It's constantly in our pockets.
+[00:46:50] We have to constantly be holding it.
+[00:46:53] And at the 1 hand, technology has hands and feet and eyes.
+[00:46:58] We can connect to all these people, But at the same time, it's not really people.
+[00:47:02] It's not really a person.
+[00:47:03] It doesn't really replace the one-on-one.
+[00:47:06] But notice verse 8, because I think verse 8 is powerful and convicting.
+[00:47:12] Verse 8 says, "...those who make them..." The human beings who make those idols are like them.
+[00:47:22] So is everyone who trusts in them.
+[00:47:27] And I think that to me, at the heart of what that is saying, The problem is not that the idols become our objects of worship, which they can be.
+[00:47:40] The problem is that the idols become our identity.
+[00:47:45] They become who we are.
+[00:47:46] And I don't want to be known as someone who's constantly disconnected with society.
+[00:47:52] I don't want to be known as someone who's constantly distracted by social media.
+[00:47:58] I don't want to be identified as that person.
+[00:48:00] You know what I want to be identified as?
+[00:48:03] I want to be identified as a child of God.
+[00:48:07] I want to be identified as the disciple of Jesus.
+[00:48:11] And I want to challenge you young people not to throw away technology, alright?
+[00:48:16] There's positive things.
+[00:48:18] But I want you, I think the best way to not be distracted by technology is to fall in love with God, to fall in love with Jesus.
+[00:48:25] The best way to not be distracted is to spend time, so much time in scripture and prayer that you can't help but your first reaction go to him in the morning.
+[00:48:34] Those things begin to happen naturally once you establish those habits and discipline in your life.
+[00:48:43] Because technology doesn't have to become those issues we're talking about.
+[00:48:47] It doesn't have to affect our time and productivity.
+[00:48:49] And we're going to be talking more about how that's going to take place.
+[00:48:53] But I wanted to show you today that we live in a hyperlink life, that there's issues, there's worries, that I have, There's values of technology that are at odds with the values of scripture.
+[00:49:08] I challenge us to not use technology as something to escape to, but rather use technology as a tool.
+[00:49:15] Because that's all it is.
+[00:49:16] Technology is just a tool to honor and glorify God.
+[00:49:19] Money, just a tool to honor and glorify God.
+[00:49:21] Time, just a tool to honor and glorify God.
+[00:49:24] Our talents, just a tool to honor and glorify God.
+[00:49:27] In and of itself, it's not a bad thing.
+[00:49:29] Just a device.
+[00:49:31] Just sits there.
+[00:49:32] But it's how we use it.
+[00:49:35] And the Bible says, whatever you do, work at it heartily as working for who?
+[00:49:40] For God and not for man.
+[00:49:42] So why don't we bow our heads for prayer, and then We'll have about a 8 minute, 7 minute break, and then we'll come back.
+[00:49:49] Let's bow our heads.
+[00:49:51] Father, I thank you so much for this opportunity to talk about something that we live with here on planet Earth.
+[00:50:01] And God, right now, we just want to acknowledge and let you know that we don't want this to consume our lives.
+[00:50:09] We want you to consume our lives, Jesus.
+[00:50:12] We want you to become everything, to become our all in all.
+[00:50:16] We want to depend upon you, not upon Google.
+[00:50:19] Or we want to depend upon you, not our smartphones.
+[00:50:22] We want to be on our knees, we want to engage with people.
+[00:50:26] So God, we just thank you so much for being a God that's worthy of our worship and praise.
+[00:50:33] And God, we want to make You the 1 that we bow down to.
+[00:50:37] We love You and we thank You for this time.
+[00:50:40] In Your name, Amen.
+[00:50:45] This message was recorded at the GYC 2014 conference at the Cross in Phoenix, Arizona.
+[00:50:54] GYC, a supporting ministry of the Seventh-day Adventist Church, seeks to inspire young people to be Bible-based, Christ-centered, and soul-winning Christians.
+[00:51:05] To download or purchase other resources like this, visit us online at www.gycweb.org you

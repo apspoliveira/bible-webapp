@@ -1,0 +1,996 @@
+[00:00:00] Our seminar today is called Fun with Numbers.
+[00:00:04] I call it mental math.
+[00:00:09] We won't use any chalkboard.
+[00:00:12] We won't use the computer screens.
+[00:00:15] We don't need a calculator.
+[00:00:20] Because I want to show you how you can just use your head.
+[00:00:24] I had suggested, I don't know if your parents told you, but in the class description, I suggested that as long as you could do a couple things, everything would be just fine today in the class.
+[00:00:36] As far as being able to do math without a calculator.
+[00:00:41] And to do math in parts of your life that hopefully you'll find interesting or useful in your garden or at your home or your homestead.
+[00:00:51] How many of you here can multiply the numbers 1 through 10?
+[00:00:57] Can you do that?
+[00:00:58] Most people can.
+[00:01:00] You know your times tables.
+[00:01:01] Yeah, You know your times tables, right?
+[00:01:03] Like 3 times 4.
+[00:01:06] You know.
+[00:01:07] The single digits.
+[00:01:09] Now there'll be a couple problems that we might use something like 12, 24, 8, 16.
+[00:01:19] A couple double digits.
+[00:01:20] Might even do some longer digits too, but a lot of those extra digits are gonna be zeros.
+[00:01:28] So it'll be okay.
+[00:01:29] As long as you know your times tables, I think you'd be fine.
+[00:01:32] Everybody know how many seconds there are in a minute?
+[00:01:38] And how many minutes there are in an hour?
+[00:01:40] See, that's not too hard.
+[00:01:41] You can convert from minutes and seconds and things, right?
+[00:01:46] And you know what a dollar is, don't you?
+[00:01:50] Everybody knows what a dollar is?
+[00:01:51] It's 100 pennies.
+[00:01:54] But how many dimes are in a dollar?
+[00:01:58] 10.
+[00:01:59] Right.
+[00:02:01] That's important to know if you pay tithes.
+[00:02:03] So if you get a dollar, how much tithe do you pay?
+[00:02:06] 10 cents.
+[00:02:06] 10 cents.
+[00:02:07] It's so easy.
+[00:02:09] You just change where the 0 is, or the decimal point.
+[00:02:13] That's so simple.
+[00:02:14] You don't need a calculator for that, do you?
+[00:02:16] Nah, we don't need a calculator.
+[00:02:21] What else did I ask for?
+[00:02:23] Time, money, yeah.
+[00:02:24] Oh, quarters.
+[00:02:25] You know how many quarters in a dollar, right?
+[00:02:28] 4.
+[00:02:28] That's what quarter means.
+[00:02:30] A quarter, 1 fourth.
+[00:02:31] Takes 4 of them to make a dollar.
+[00:02:34] So, if none of those things confused you, nothing we talk about today should be out of your reach.
+[00:02:42] Do you feel better now?
+[00:02:43] Like, phew, I was afraid I was going to get a bad grade today.
+[00:02:47] No, it should be really easy.
+[00:02:49] And I'll walk you through how you can handle numbers in your head.
+[00:02:53] So if you don't have a pencil or paper or pen or a teacher, it really won't matter.
+[00:02:59] Because you'll get by just fine.
+[00:03:00] Now the sheet we're going to start with, you have 1 sheet.
+[00:03:04] I tried to make it easy for you.
+[00:03:07] The side we're going to start on first is the 1 with the squares on it.
+[00:03:12] The squares.
+[00:03:14] Not the cubes, but the squares.
+[00:03:17] And at the top it says a couple things.
+[00:03:19] It says areas, squares, volumes, and time.
+[00:03:27] So if you move to the country, yes, a question.
+[00:03:32] You must have come in late.
+[00:03:35] That's okay, I still like you.
+[00:03:38] And my brother doesn't have 1.
+[00:03:40] I like your brother too, so I'm going to give people who came in late some handouts.
+[00:03:45] Who does not have the piece of paper?
+[00:03:48] The passive peeper.
+[00:03:50] Piece of paper.
+[00:03:51] Here you go.
+[00:03:52] You have 1?
+[00:03:54] And raise your hand if you don't have 112345678.
+[00:03:57] I'm going to give you a couple more.
+[00:04:00] We have plenty.
+[00:04:01] Is that everybody?
+[00:04:01] Oh, you got 1 too?
+[00:04:02] Okay.
+[00:04:04] Oh, another latecomer.
+[00:04:05] A lot of latecomers.
+[00:04:06] And you're supposed to be able to duck time if you come to this class.
+[00:04:13] There you go.
+[00:04:14] So 1 of the ideas we're gonna talk about today as we work with numbers is an idea that's referred to as estimation.
+[00:04:23] Anybody know what an estimate is?
+[00:04:25] What is an estimate, young man?
+[00:04:30] He's right, It's an approximation.
+[00:04:32] It's a close, it's something close.
+[00:04:36] Might not be exactly but it's pretty close.
+[00:04:41] In fact close enough.
+[00:04:43] Some people use the phrase close enough for government work.
+[00:04:49] So calculators are great to get you exact answers if and when you need them.
+[00:04:54] But for much of your life, you're not going to need exact answers.
+[00:04:58] And for much of your life, you're going to be able to get exact answers without a calculator anyway.
+[00:05:04] So we're going to learn and give you a little bit of exercise to do that today.
+[00:05:08] Now when you move to the country, what are you usually buying?
+[00:05:11] Maybe mom and dad are going to buy it.
+[00:05:12] You're going to move to the country and buy what?
+[00:05:15] Land.
+[00:05:16] We measure land in what?
+[00:05:18] Acres.
+[00:05:19] And so if you look on your piece of paper, there's a square.
+[00:05:23] There is a picture or a representation of a square acre.
+[00:05:29] Do you happen to know how big a square acre is in feet and if not I put it there for you so you could learn.
+[00:05:35] I had to look it up even though I own acres I couldn't have told you how wide or deep it was I had to look it up.
+[00:05:43] I had a kind of an idea because in the city people often live on a quarter acre lot.
+[00:05:50] That's very common in city planning or layouts.
+[00:05:54] Houses end up being on a quarter acre lot.
+[00:05:57] And how many quarter acres make an acre?
+[00:06:02] 4, That's right.
+[00:06:03] So if you look at that square, there's some letters there, ABCDE, those kind of things, ABCDE, or ABDE, letter.
+[00:06:12] A, how big is A then?
+[00:06:14] If the whole big square is 1 acre, how big is the A?
+[00:06:18] That's a fourth of an acre or a quarter acre.
+[00:06:21] And I gave you the exact value at the top of the page of how big the acre is.
+[00:06:26] You see it up there, 1 acre equals, this is a big number, You don't have to memorize this.
+[00:06:32] But the truth is, 1 acre is 43, 560 square feet.
+[00:06:39] That is 208 feet that away and 208 feet that away.
+[00:06:44] That contains 1 square acre.
+[00:06:48] Do you know why we call it a square?
+[00:06:51] Because it's a square.
+[00:06:53] It's a square.
+[00:06:54] We call it a square because that's what it is.
+[00:06:55] It's a square.
+[00:06:57] And so the value of A square is this side times that side, and that side and this side are the same number.
+[00:07:08] The same number is 208.
+[00:07:10] I don't like remembering 208.
+[00:07:12] Would you prefer to remember 200 Or 208?
+[00:07:17] I find 200 much easier.
+[00:07:19] And 200 is really pretty close to 208.
+[00:07:22] Technically speaking, it is a 4% error.
+[00:07:28] 4%.
+[00:07:30] If you're within 5%, that's pretty good in my book.
+[00:07:32] Is that OK with you?
+[00:07:33] We stick to that?
+[00:07:35] So I put on that paper, if you look at the top of the square, if we're going to consider it a 200-foot area, sorry, length, How far is it from the A till you get to the B?
+[00:07:53] That's 100 feet.
+[00:07:54] That's a half.
+[00:07:56] That was easy, was it not?
+[00:07:58] Can you divide by 2?
+[00:08:01] I bet you can.
+[00:08:01] Can you multiply by 2?
+[00:08:05] Is that the same thing?
+[00:08:08] Are they related?
+[00:08:10] How are they related?
+[00:08:17] How is multiplication and division related?
+[00:08:20] Because if you do 2 times 4, and then you know it's 12, and then 4 is 3.
+[00:08:26] 2 times 4 is what?
+[00:08:27] 2 times 4 is 12, so...
+[00:08:28] No, no, 2 times 4 is not 12.
+[00:08:30] 3 times 4.
+[00:08:31] 3 times 4 is 12, yes.
+[00:08:32] And then...
+[00:08:33] What if you divide 12 by 4?
+[00:08:36] Then you get 3.
+[00:08:37] It's all the same numbers.
+[00:08:39] Right?
+[00:08:39] So, multiplication, if you didn't know, multiplication and division are the reverse things.
+[00:08:48] She took 3, and she multiplied by 4, and she got what?
+[00:08:53] 12.
+[00:08:54] But if you divide 12 by 4, you get 3.
+[00:09:01] And so if you divide something by 2, you double it.
+[00:09:06] But if you half it, what are you doing?
+[00:09:09] You're just going in reverse.
+[00:09:10] You go back to where you were before.
+[00:09:11] And we're going to use that little trick a bit this morning.
+[00:09:15] And so this was the first time we did it.
+[00:09:18] We had an acre that was 200 feet across, and half of that is just 100 feet.
+[00:09:24] 200 feet divided by 2 is 100.
+[00:09:27] That wasn't too hard, was it?
+[00:09:30] Okay, so we looked at the big square, and we looked at the next biggest square, which is the A and the B.
+[00:09:37] Those are quarter acres.
+[00:09:40] I bought 5 acres, that's what I started with.
+[00:09:43] Yeah, So I have 5 of these.
+[00:09:46] Now, look down there at the D and the E.
+[00:09:50] How big are those?
+[00:09:52] And how do you know?
+[00:09:53] 50.
+[00:09:54] 50.
+[00:09:55] It's 50.
+[00:09:56] How do you know that?
+[00:09:57] Because it's half of 100.
+[00:09:59] That's right.
+[00:10:00] Because it's half of 100.
+[00:10:01] And what about the g?
+[00:10:03] How big would the g be?
+[00:10:05] That's right.
+[00:10:06] And how do we know that?
+[00:10:08] Because it's half of the half of the half.
+[00:10:11] See, we can do this, right?
+[00:10:12] All right, so you get the idea.
+[00:10:15] And we're starting with the simple, easy stuff, like 2 or 100.
+[00:10:21] But we'll get a little more complex in a bit.
+[00:10:23] All right?
+[00:10:24] How about 80 miles?
+[00:10:26] We'll get more challenging.
+[00:10:33] Are you ready to look at the first problem?
+[00:10:36] Yes?
+[00:10:37] OK, let's read the first problem, since I don't have my glasses on.
+[00:10:43] The first problem reads, yours is 1 sheet, Mine is 2.
+[00:10:51] It says, what is the area of F?
+[00:10:55] We were just talking about that a little bit ago.
+[00:10:59] F.
+[00:10:59] Do you see where the F is?
+[00:11:01] We have ABC.
+[00:11:04] You know what?
+[00:11:04] My paper has a C and yours doesn't.
+[00:11:07] Good thing we're not talking about C.
+[00:11:09] I'm sorry.
+[00:11:10] Look at the F.
+[00:11:13] Yours doesn't have an F either?
+[00:11:15] Okay, F is the same as D and E.
+[00:11:17] Mine doesn't have an F.
+[00:11:21] F is the same as D and E.
+[00:11:23] Yeah, F is the same as D and E.
+[00:11:25] I'm so sorry.
+[00:11:25] Just write in a D.
+[00:11:26] Write in a D.
+[00:11:27] You can use ADI need a pen.
+[00:11:30] If you want a pen, you can correct that.
+[00:11:31] I'm sorry, we lost some letters there in the photocopying process.
+[00:11:37] How big is that area in F?
+[00:11:42] How big is the area of D, sorry?
+[00:11:45] D, Look at your D.
+[00:11:48] Half of what?
+[00:11:49] Half of B.
+[00:11:50] Which is half of what?
+[00:11:54] Half of 100.
+[00:11:55] Right.
+[00:11:57] Half of 100.
+[00:12:00] So it's 50 feet by how many feet?
+[00:12:05] 50.
+[00:12:06] Or it's square.
+[00:12:09] Okay.
+[00:12:10] How much is 50 times 50?
+[00:12:13] Is that too big for you?
+[00:12:15] It's not.
+[00:12:15] You know why it's not too big for you?
+[00:12:17] Because we're going to think about it in this way.
+[00:12:18] We're going to think of 5 times 5.
+[00:12:21] Is it easier to multiply 5 by 5 or is it easier to multiply 50 by 50?
+[00:12:26] To me, 50 by 50 is a big number.
+[00:12:29] So I would prefer to do the 5 by 5.
+[00:12:32] Do you know how to do 5 times 5?
+[00:12:34] What's 5 times 5?
+[00:12:36] It's 25.
+[00:12:37] Now that's not too hard, is it?
+[00:12:40] So how do we figure out the difference between 5 times 5 and 50 times 50?
+[00:12:45] It's 2, 500.
+[00:12:45] It's 2, 500.
+[00:12:46] Now how did you do that?
+[00:12:48] Add 2 zeros.
+[00:12:49] That's right.
+[00:12:50] Is it hard to add zeros or is it easy?
+[00:12:53] Easy.
+[00:12:53] It's really easy.
+[00:12:54] So that's 1 way you can make estimation work in your advantage.
+[00:12:59] You make, problems are a little bit harder, you can think of them in smaller pieces and then put them back together at the end.
+[00:13:05] So what we did is we thought about 50 times 50 as being the same as 5 times 5, and then adding the zeros after we were done with the work of thinking in our head.
+[00:13:14] What is 5 by 5?
+[00:13:16] Okay, very good.
+[00:13:17] So the total area there of the D or E, you have there D and E, the total area there is 2, 500 square feet.
+[00:13:31] Now, there's another question in number 1.
+[00:13:34] We're going to start to maybe think about making a garden in this little square.
+[00:13:39] Okay?
+[00:13:41] Let's say you're going to plant some stuff there.
+[00:13:44] And 2 feet is kind of a common spacing, at least in my garden.
+[00:13:47] Is it in yours?
+[00:13:48] Space your rows about 2 feet and walk down there.
+[00:13:51] Put your drip line, got a little space to work in and out, pull some weeds, stuff like that.
+[00:13:55] So I picked 2 feet.
+[00:13:57] Besides, I do a lot better with my math in my head if I'm talking about number 2 than 1.75.
+[00:14:05] So let's imagine we have rows that are spaced 2 feet apart.
+[00:14:09] How many rows could we make in our garden if we're going to garden there in that little area D there?
+[00:14:19] D.
+[00:14:19] Let's do D.
+[00:14:20] Let's imagine that mom and dad's house is in A and the garage is over in B and The shed is over in C, the workshop where you keep the tractor or something.
+[00:14:34] I don't know.
+[00:14:35] Maybe dad's got a workshop.
+[00:14:36] He's over there in C.
+[00:14:38] But mom says that you and she are going to do a little garden over there maybe in D or E and you fence it off, you make some rows or whatever.
+[00:14:46] So how many rows of garden can we do in that spot if we're gonna space them 2 feet apart?
+[00:14:55] Well how wide was it?
+[00:14:58] You told me it was 50 feet wide right?
+[00:15:00] It was 50 feet wide, right?
+[00:15:03] And if you're going to do a row every 2 feet, how many rows can you have?
+[00:15:11] Oh, you're not...
+[00:15:12] Is everybody awake?
+[00:15:13] Are you thinking?
+[00:15:16] Here's another tip.
+[00:15:17] Many problems that you encounter in life are not new.
+[00:15:24] You've already had to think about it, you've already had to solve it.
+[00:15:28] I already had you solve this problem earlier today.
+[00:15:32] It's 25.
+[00:15:33] It's half of 50.
+[00:15:37] Because if we divide 50 by 2 we get 25.
+[00:15:43] What if you had 50 cents And you had 2 quarters and you have a brother or a friend.
+[00:15:51] And you're going to divide 50 cents in 2.
+[00:15:53] How many cents do you get?
+[00:15:55] 25!
+[00:15:56] See, it's the same problem.
+[00:15:58] It's the exact same problem.
+[00:16:00] You have 50 of something and you're gonna divide it by 2.
+[00:16:03] So you get half of it.
+[00:16:04] So does that make sense?
+[00:16:06] Do you see how it's actually the same problem, but worded differently?
+[00:16:11] Life is gonna do that to you a lot.
+[00:16:13] You're gonna have problems arise.
+[00:16:16] If you think about it, and Jesus can help you, he'll help you think.
+[00:16:21] He's gonna say, you know what?
+[00:16:22] You've already dealt with something like this before.
+[00:16:24] It's very, very similar.
+[00:16:26] All right, so you're telling me we could do 25 rows in our garden if you plant there in D.
+[00:16:37] But let's say mom and dad had other plans for that spot and they're going to cut you out a little smaller area down in G.
+[00:16:45] That's going to be your plot for you and maybe your friends from church or a sibling.
+[00:16:52] And mom and dad maybe need D for corn or beans or something, I don't know.
+[00:16:57] But they want you to have a spot too, Right?
+[00:17:00] You need to learn some useful labors.
+[00:17:02] They're going to give you g.
+[00:17:04] 12 and 1 half b.
+[00:17:05] That's right.
+[00:17:06] You're going to have space for about 12 rows of whatever you want to do in g.
+[00:17:13] And how did you figure that out?
+[00:17:15] By dividing 25 and 1 half.
+[00:17:17] That's right.
+[00:17:17] You just divided 25 and 1 half, and you got 12 and 1 half.
+[00:17:21] But it's hard to have a half a row, so you can stick with 12.
+[00:17:24] It's another estimate we're going to do today.
+[00:17:27] Did everybody get that?
+[00:17:28] So does everybody see how many rows you can plant in these kind of gardens?
+[00:17:32] Because if you're in charge, if you're going to be the farmhand at your house, and mom and dad say, I need you to plant and figure out our garden, and that's the area we got, you're going to have to be able to tell mom and dad how many seeds you're going to buy, and how far it is, and how much rope or fence you're gonna put around it.
+[00:17:48] This is how you're gonna do it.
+[00:17:52] Do you have a question?
+[00:17:56] Do you have a question?
+[00:17:58] Okay.
+[00:18:00] I have a question.
+[00:18:01] Did everybody understand then how we came to the areas of those garden plots in those sections?
+[00:18:07] Okay.
+[00:18:08] Those, we start easy.
+[00:18:10] It gets harder.
+[00:18:11] It gets harder to stay quiet.
+[00:18:13] I'm gonna say something here.
+[00:18:16] If you talk while I talk, you are robbing the other people of their opportunity to learn.
+[00:18:25] Do we rob from people?
+[00:18:28] We're not supposed to rob money.
+[00:18:30] We're also not supposed to rob time.
+[00:18:34] So if you speak while I'm speaking, you are robbing time from me, and you're robbing time from those around you.
+[00:18:41] And I don't think we want to do that.
+[00:18:43] Okay?
+[00:18:44] Let's learn some more.
+[00:18:46] No hard feelings.
+[00:18:47] I've taught for a long time, and I like students.
+[00:18:50] I like them to be able to learn.
+[00:18:52] But they have to be able to hear.
+[00:18:55] If they cannot hear, they cannot learn.
+[00:18:57] Are you ready for question number 2?
+[00:19:00] It's going to get a little bit harder.
+[00:19:01] And we don't have to finish all these questions.
+[00:19:04] You can take these, you can- you can use a calculator if you want.
+[00:19:06] I'm still your friend.
+[00:19:08] What's most important is not what's on the paper or the answers that you even get.
+[00:19:15] What's important is you.
+[00:19:18] You're what's important.
+[00:19:20] Because you go through life with you.
+[00:19:23] And you want to be able to learn how to handle problems and numbers.
+[00:19:27] And that will help you figure out problems as you go through life, Okay?
+[00:19:31] Does that make sense?
+[00:19:33] Let's look at number 2.
+[00:19:34] Number 2 asks the question that if you plant corn every 12 inches in the row of your little garden, we're gonna stick with the little garden down there in G, okay?
+[00:19:46] Little garden in G, and you plant corn every 12 inches, and they all sprout, all of them, and they all grow, and you get 1 ear of corn off of each of those plants.
+[00:20:00] How much corn will you have?
+[00:20:01] How many ears of corn would that be?
+[00:20:07] Don't say it, but do you have the answer?
+[00:20:09] Do you think you have the answer?
+[00:20:11] Because what I'd like for people to do is talk about how you get the answer.
+[00:20:15] Because if you know how to get the answer, all the questions can change, all the dimensions can change, the seeds, the space can change.
+[00:20:22] But if you know how to get the answer, you can answer all the other questions.
+[00:20:28] And this question really won't matter much anymore.
+[00:20:30] Because what matters is you.
+[00:20:34] You're what matters.
+[00:20:35] People ask me once, why didn't you give the answers on the back or something?
+[00:20:39] I say because the answers don't really matter.
+[00:20:40] What matters is how you get the answers.
+[00:20:45] So how are we going to get the answer on this 1?
+[00:20:48] How do we start thinking about it?
+[00:20:50] Yes?
+[00:20:50] How do you want to think about it?
+[00:20:51] How are we going to do this?
+[00:20:52] 6 rows in the 1 square of G.
+[00:20:54] And then if there's...
+[00:20:56] How many rows in the square of G?
+[00:20:58] Are you sure there were 6?
+[00:21:01] There were 12.
+[00:21:04] Wasn't it 12 feet?
+[00:21:07] 12 rows spaced 2 feet apart that would fit inside a 25 square foot area.
+[00:21:17] So 12 rows.
+[00:21:21] And in each row we have how many seeds?
+[00:21:26] You had 1 seed per what?
+[00:21:30] No, per foot.
+[00:21:32] Every 12 inches.
+[00:21:32] 50, 25, 12.
+[00:21:33] He's right, sorry.
+[00:21:35] He's right.
+[00:21:36] He's right.
+[00:21:43] You want to do the great he corrected me he's correct people you do get to got well He's correcting me, he's correct.
+[00:21:53] Keep going, you're doing good.
+[00:21:53] So you've got 12 times 12.
+[00:21:57] Does anybody here remember what 12 by 12 is in the Bible?
+[00:22:00] 144, 000.
+[00:22:02] Yes, you know your squares.
+[00:22:03] That's good.
+[00:22:04] So that helps you solve this problem.
+[00:22:08] So how many would it be?
+[00:22:11] 144.
+[00:22:12] Well, not 1, 000.
+[00:22:14] That is true in the Bible.
+[00:22:15] But 12 by 12, then, would be 144.
+[00:22:19] That's right.
+[00:22:20] So does everybody see how we did that?
+[00:22:23] Yes?
+[00:22:25] And you know what?
+[00:22:26] There's no harm in...
+[00:22:27] Do you have pencils with you?
+[00:22:29] You can like do little dots on the page to kind of think about how many go this direction, how many go that direction.
+[00:22:36] That can help you.
+[00:22:38] Thanks for the correction Kyle.
+[00:22:39] Because I had, because the F went away, I switched to the G and so it cut my numbers.
+[00:22:46] Thank you.
+[00:22:48] Alright, how many of you like to eat corn?
+[00:22:52] I do, particularly sweet corn, though this year I grew kind of the dent corn for a corn meal.
+[00:22:58] Have you, oh was there a question?
+[00:23:00] Okay.
+[00:23:03] How do you like to preserve corn?
+[00:23:05] Now I like to eat it fresh.
+[00:23:08] I like it in the freezer too.
+[00:23:11] I like the cob too.
+[00:23:12] The cob takes up a lot of space though.
+[00:23:14] Have you noticed that?
+[00:23:16] So have you seen mom or dad like cut the corn off the cob?
+[00:23:20] Yeah?
+[00:23:23] I like to preserve it in my stomach.
+[00:23:25] Me too.
+[00:23:26] It's so much easier.
+[00:23:27] No electricity, don't have to worry about the power goes out.
+[00:23:30] I love that.
+[00:23:31] That's great.
+[00:23:34] If we were to freeze, do you see mom freeze?
+[00:23:36] Sometimes I freeze my sweet corn.
+[00:23:38] Have you ever helped freeze the sweet corn?
+[00:23:42] How do you do that?
+[00:23:43] You cut off the cob, right?
+[00:23:45] Because you don't want the cob to take up space, right?
+[00:23:47] My friend here pointed out it takes up a lot more space.
+[00:23:50] You cut it off and you put it in a ziplock freezer bag, don't you?
+[00:23:55] And you're going to stack it up in the freezer and you save your sweet corn that way.
+[00:23:59] Is it time for that question?
+[00:24:02] Actually, that comes down to question number 5.
+[00:24:04] You want to skip ahead?
+[00:24:05] We're already talking about corn, right?
+[00:24:07] Okay, why don't we talk about this down here in number 5.
+[00:24:12] Let's look at question number 5.
+[00:24:14] I don't know about your house, but my house will take about 3 ears of corn, cut that corn off and put it in the freezer bag and that's how we store it.
+[00:24:21] It takes about 3 years of at least my maybe your corn grows really big or maybe you have those more I don't know but we're going to use 3 and take about 3 ears of corn and I'm gonna put that in a freezer bag.
+[00:24:33] For 3 years?
+[00:24:34] No, 3 ears, not for 3 years of time.
+[00:24:37] But 3 ears of corn in a bag.
+[00:24:40] You could save it for 3 years in the freezer.
+[00:24:44] But then it has to go into the freezer and it starts filling up the freezer.
+[00:24:48] Wow, eventually the freezer might fill up, wouldn't it?
+[00:24:53] If you really like corn like I do, you can fill the whole freezer.
+[00:24:58] How can you decide whether or not you're planting enough corn or maybe too much corn or not enough corn to fill your freezer or feed your family.
+[00:25:09] Some people come from big families and there's like 6 kids to feed.
+[00:25:13] Then there's people like me at my house.
+[00:25:15] I'm the only guy there.
+[00:25:17] Do you think another family might need more corn than me?
+[00:25:21] Yeah, so everybody needs to think about how much food they're going to plant and do they have enough room in the freezer to keep it after they grow it.
+[00:25:32] So, this young man explained that we had 144 years of corn if we do things good in our garden, right?
+[00:25:42] Would you mind if we, instead of thinking 144, would you think about 150 years?
+[00:25:47] Like maybe we got lucky and 6 plants had 2 ears on it.
+[00:25:50] And we got 150 ears of corn.
+[00:25:54] Because if we need 3 ears of corn, wouldn't it be easier to divide 3 into 150 instead of 3 into 144?
+[00:26:02] We can do that in our head.
+[00:26:04] How would we divide 150 by 3?
+[00:26:08] What's that number?
+[00:26:10] What is it?
+[00:26:15] 50.
+[00:26:15] He's right.
+[00:26:16] You want to tell people how you got that so quick and easy?
+[00:26:23] That's right.
+[00:26:23] Remember this is why I asked you if you understood dollars and cents.
+[00:26:26] It's kind of the same thing.
+[00:26:29] If you had 3 50 cent coins and you had 3 of them, how much money would you have?
+[00:26:36] A dollar 50, which is the same numbers as a hundred and 50.
+[00:26:41] So if you can do some things with dollars and cents it's not that hard to do other numbers.
+[00:26:46] That's why I asked you guys to do that ahead of time.
+[00:26:49] So you have 50 bags, so you're telling me we could do 50 bags, 50 freezer cork bags, those ziplock bags, 50 of them, and it would hold all the corn we grew in our garden.
+[00:26:59] That's exactly what it would take.
+[00:27:01] Okay, But has your mom ever sent you out to the garage, maybe, and say, hey, grab us some corn out of the freezer?
+[00:27:09] You've seen that?
+[00:27:09] My freezer's in the house.
+[00:27:10] Oh, your freezer in the house.
+[00:27:11] I'm sorry.
+[00:27:12] My freezer is actually in the garage.
+[00:27:14] You're probably smarter than me.
+[00:27:15] You put your freezer inside the house.
+[00:27:17] Okay.
+[00:27:19] And she says, Go get a bag of corn for us.
+[00:27:24] That we're going to have some corn for supper.
+[00:27:28] How much Or how long would it take for you to eat all that corn?
+[00:27:35] So these are the questions you're going to have to decide when you grow up and have a family and maybe you have 1 kid or 2 kids 3 kids or 4 kids or 8 kids Or 12 kids, I don't know how many kids you're going to have.
+[00:27:50] But if you do this, and you live in the country, and you're trying to grow food for your family, you need to think about how much it's going to take to feed them.
+[00:27:58] And how many are going to come to the table.
+[00:28:01] This young man said we had, what, 50 bags, right?
+[00:28:03] Okay, 50 bags.
+[00:28:05] How many bags of corn are you going to eat for supper?
+[00:28:08] Tell me that.
+[00:28:09] You're going to have 1 bag.
+[00:28:11] Okay, that's an easy 1.
+[00:28:14] Okay, we'll have 3 in a little bit.
+[00:28:15] Well, why don't we start with 1 bag?
+[00:28:18] Let's say you have corn for supper tonight and you're 1 bag down, so you have 49 left.
+[00:28:27] When are you going to run out of corn?
+[00:28:29] Once you eat 50.
+[00:28:31] That's right, Once you eat 50, you're done.
+[00:28:33] How many weeks could you have a bag of corn if you ate once a week?
+[00:28:41] 50.
+[00:28:42] How many weeks are there in a year?
+[00:28:44] 52.
+[00:28:45] So You could almost eat 1 bag of corn every week for a year if you had 1 bag of corn.
+[00:28:53] Now, I like to have corn more often than that.
+[00:28:56] Don't you?
+[00:28:57] And I like to have people come over and eat corn with me.
+[00:29:00] Don't you?
+[00:29:03] Let's say you had 4 people in your family, or you needed 4 bags of corn to eat 1 night.
+[00:29:09] How long of a year are you going to go through before you run out of corn?
+[00:29:19] Yeah, you're eating 4 times as much corn.
+[00:29:23] So how quick will it go away now?
+[00:29:25] It goes away 4 times as quick.
+[00:29:30] You cut the year twice.
+[00:29:32] It's not a half a year, it's a quarter of a year.
+[00:29:35] It's another reason why I gave you the comparison.
+[00:29:37] Yeah, 12 weeks.
+[00:29:39] 12 weeks.
+[00:29:40] Very similar to the 13th Sabbath.
+[00:29:42] You know, 13 Sabbaths and a quarter, kind of like 12.
+[00:29:46] So, if you wanted to eat for the whole year, how much more corn would we need to plant next year?
+[00:29:54] 4 times as much.
+[00:29:56] And if you were in the G, what does that mean?
+[00:29:59] Instead of planting an area like G, what would you plan an area like?
+[00:30:03] D.
+[00:30:04] Does that make sense?
+[00:30:05] Does everybody get that?
+[00:30:05] That was quick.
+[00:30:06] That was very good young man.
+[00:30:08] Very good.
+[00:30:08] Does that make sense to you?
+[00:30:09] As you think about how you plan a garden 1 year and you make decisions the following year based on how things went and you decide maybe I'd like some more, maybe my food needs to last longer, maybe I'm gonna have more friends over to eat with me, or maybe I'm gonna have another couple kids, and they're gonna need to eat.
+[00:30:28] So this is how you need to think through it.
+[00:30:30] Is this making sense?
+[00:30:31] Is it hard?
+[00:30:33] No.
+[00:30:34] I'm trying to keep it easy.
+[00:30:36] I'm trying to keep it easy.
+[00:30:37] It's not too hard.
+[00:30:39] Okay, so we dealt with the corn.
+[00:30:41] Is everybody happy with the corn?
+[00:30:43] You know, I don't know.
+[00:30:44] I wondered if Number 6 was a little hard.
+[00:30:47] The math is not any harder.
+[00:30:49] But yes, you had a question?
+[00:30:51] Is it 29 square inches?
+[00:30:52] It is.
+[00:30:53] So number 6, number 6 reads, how much space do you need in a freezer to hold all that corn if 1 of those quart freezer bags is 7 inches by 7 inches by 1 inch and I actually went to get a ziploc freezer bag out of my cabinet and I took my ruler and I measured it and this is very close to what you're gonna get.
+[00:31:17] But to make it easy for you, because I knew that you were supposed to know your times tables, you could tell me what is 7 times 7?
+[00:31:26] 49.
+[00:31:27] That's good.
+[00:31:29] You could know your squares.
+[00:31:31] If you know 6 times 6 is 36.
+[00:31:34] 5 times 5 is...
+[00:31:36] And we already used that today didn't we?
+[00:31:38] The 5 times the 5?
+[00:31:39] And 4 times 4 is what?
+[00:31:42] You know them all.
+[00:31:42] That's very good.
+[00:31:46] So 7 times 7 is 49.
+[00:31:48] And how I might, if you're like me, might you maybe estimate off of the 49 and turn it into an easier number to do other stuff?
+[00:31:55] I like 50 a lot better than 49, let me tell you.
+[00:31:59] So Let's just say then that we need 50 cubic inches to store 1 of those bags of corn.
+[00:32:09] And if we had, say, a hundred bags of that, How much space would that take up?
+[00:32:20] A lot.
+[00:32:21] A lot!
+[00:32:21] I love it!
+[00:32:22] That's great.
+[00:32:24] 50 cubic inches times 100 is what?
+[00:32:33] Well, you want to start with just the easy numbers?
+[00:32:35] What about 5 times 1?
+[00:32:36] 5.
+[00:32:37] 5.
+[00:32:38] So 50 times 100 is 5 with some 0's.
+[00:32:43] How many 0's would it take?
+[00:32:45] 2.
+[00:32:46] 5, 000.
+[00:32:46] 3.
+[00:32:47] It would take 3 0's.
+[00:32:48] Do you see where we got the zeros from?
+[00:32:51] We got 1 of the zeros from the 50.
+[00:32:55] We got the other 2 from the 100.
+[00:32:59] And so 500 is 5, 000.
+[00:33:03] So you'd need 5, 000 cubic inches to hold the 100 bags of corn.
+[00:33:14] But you know, Have you ever gone to the store and seen, maybe at Lowe's, dad's looking for tools and mom likes to look at maybe the fridge and the freezer because she wants to freeze more corn next year.
+[00:33:25] Have you seen the numbers on the freezers?
+[00:33:30] Do they use inches?
+[00:33:32] This is a 5, 000 cubic inch freezer.
+[00:33:36] They don't use that, do they?
+[00:33:37] They use feet.
+[00:33:38] Or sometimes gallons.
+[00:33:41] Sometimes gallons.
+[00:33:42] What are we doing on time here?
+[00:33:44] OK.
+[00:33:46] So we're going to talk a little bit about volume.
+[00:33:48] We talked about areas.
+[00:33:50] Areas you multiply 2 numbers together to get this way length, that way breadth maybe, and you get an area.
+[00:33:58] Do you know what volume is?
+[00:33:59] Volume takes into consideration not just 2 directions, like over that-a-way and over that-a-way.
+[00:34:05] It takes into consideration 1 other direction.
+[00:34:08] Which direction is that?
+[00:34:12] You know what it is?
+[00:34:14] Height.
+[00:34:15] Height.
+[00:34:15] As we go up, straight, left and right.
+[00:34:20] Did you see that they had a half gallon of soy milk at breakfast the other day?
+[00:34:25] No?
+[00:34:25] Do you know how big a gallon is?
+[00:34:27] Show me with your hands.
+[00:34:28] About how big is a gallon?
+[00:34:31] That's pretty good.
+[00:34:32] Pretty good.
+[00:34:33] A gallon is actually on your sheet.
+[00:34:35] So flip your sheet over from the squares.
+[00:34:37] And there's some other problems that we didn't cover.
+[00:34:38] You can do those on your own.
+[00:34:39] You can come and ask me about them if you want to.
+[00:34:41] But we're just going to keep things in there a lot of time.
+[00:34:44] We're going to talk about volume.
+[00:34:46] So you kind of have an idea about what a gallon is.
+[00:34:48] You've had half a gallon of soy milk, and you've had a gallon of water or something.
+[00:34:52] So you kind of know about what that looks like.
+[00:34:53] Yes, you had a question.
+[00:34:55] A gallon is 231 cubic inches.
+[00:34:59] A gallon is 231 cubic inches.
+[00:35:02] And that's what I put on the picture for you to look at.
+[00:35:07] Look at there, it's right on your picture.
+[00:35:09] Where'd your paper go?
+[00:35:10] Did you lose it?
+[00:35:11] Your friend took your paper?
+[00:35:12] No.
+[00:35:13] Are you sharing?
+[00:35:15] I'll give you 1 of your own if you want.
+[00:35:17] He has an extra.
+[00:35:18] He wants to share with you.
+[00:35:20] I have plenty extra if you want.
+[00:35:23] Well, the shape that that young man made with his hand was just about what you're looking at on your sheet.
+[00:35:26] It's a little more than 6 inches this way, 6 inches this way, and 6 inches that away.
+[00:35:31] 3 directions, about 6 inches.
+[00:35:33] And that's a gallon.
+[00:35:35] And if you multiply those numbers together, 6 times, what was 6 times 6?
+[00:35:40] Thirty-six.
+[00:35:41] If you multiply that 1 more time by the number 6, it gets you up there, up to 231 if you want to be exact.
+[00:35:48] But I like to estimate in round, don't you?
+[00:35:51] We're going to do that.
+[00:35:53] No, no, no, no.
+[00:35:54] Let's talk about rain because we do garden stuff, right?
+[00:35:56] So we need to know how much rain do we need for watering our plants.
+[00:36:00] Sometimes we need how much we need to think about how much water is going to fit in our hot water heater.
+[00:36:05] Sometimes we think about how much water we need to cook with.
+[00:36:09] But a lot of times water comes in the form of rain.
+[00:36:13] A lot of you might have wells.
+[00:36:15] You have wells?
+[00:36:15] I have a well.
+[00:36:17] I wish I caught more rainwater.
+[00:36:19] Do any of you have families that catch rainwater?
+[00:36:23] That's great.
+[00:36:24] I would like to do that, but I haven't got a system yet.
+[00:36:29] Because if you can catch your own water, then you can irrigate when things get dry.
+[00:36:33] Did anybody have a drought this year like I did?
+[00:36:37] I did.
+[00:36:38] What did you do?
+[00:36:39] Did you run out of water?
+[00:36:40] Yes.
+[00:36:41] My well ran out of water.
+[00:36:44] Did you have a well?
+[00:36:45] Should they cut a run out of water?
+[00:36:45] I don't have a well.
+[00:36:46] You don't even have a well.
+[00:36:48] You live in the city.
+[00:36:49] That's okay, you'll get out 1 day, brother.
+[00:36:54] Mine got so slow that nothing came out.
+[00:36:57] So I started thinking to myself, well, If I catch rain, how much rain do I need to catch?
+[00:37:04] I mean, I've thought about, if I want to eat corn once a night for a whole week, and it's 1 bag, how much corn do I need to grow?
+[00:37:12] Then I started thinking about, if I need to water my garden, and my well's dry, how much water am I going to have to hold and keep to do that?
+[00:37:24] So we think about that in gallons.
+[00:37:28] By the way, how much is a quarter gallon?
+[00:37:33] A quarter of a dollar is a quarter.
+[00:37:34] But how much is a quarter gallon?
+[00:37:36] We have another word for that.
+[00:37:37] Does anybody know what that is?
+[00:37:40] What was that?
+[00:37:40] I think I might have heard somebody say it.
+[00:37:43] She said it!
+[00:37:45] A quarter gallon is a quart.
+[00:37:49] That's easy to remember, isn't it?
+[00:37:51] A quart.
+[00:37:52] Seen a quart mason jar?
+[00:37:55] Same volume as those little, very similar to the volume of those Ziploc bags that we talked about.
+[00:38:04] Now, along with the gallon that I showed you on your paper, look at your paper, there's some little teeny cubes there.
+[00:38:12] Do you see them?
+[00:38:14] Little teeny cubes?
+[00:38:16] Did I put 6 of them there?
+[00:38:17] 123456I did that to try to estimate, so you look at what the inches would look like.
+[00:38:25] If you had a bunch of inches, cubic inches, that made up a gallon, that's kind of what they would look like.
+[00:38:32] And have you heard a rain forecast before?
+[00:38:34] When they say there's rain coming?
+[00:38:36] What do they usually describe the rain as far as volume goes?
+[00:38:40] Inches.
+[00:38:40] Inches?
+[00:38:41] That never made sense to me.
+[00:38:42] Does it make sense to you?
+[00:38:44] No.
+[00:38:45] Have you ever taken, when the rain falls, did you ever take your ruler out and go let's measure that raindrop there Oh, that's an that raindrop is 1 inch.
+[00:38:54] I Have never done that So, what does it mean?
+[00:38:58] What does it mean?
+[00:38:59] What's?
+[00:39:04] The little catcher is that what you're gonna tell me what tell me Tell me more about the little catcher.
+[00:39:17] So you've seen these little holders that are clear and that little marker like a ruler on the side and the water can like go up in that and fill it.
+[00:39:28] Did you notice that they don't really tell you this but the truth is not only does it have like the inch marks up the side they set it so that it's 1 inch wide and 1 inch in length and then once you get up 1 inch deep, that's really what an inch of rain is.
+[00:39:51] So when the weatherman says, we're going to have an inch of rain, what he's really saying is that if you have a container that is 1 inch on 1 side and 1 inch on the other side and it fills up 1 inch deep with rain a cubic inch not just a square it's not a square inch it's a cubic inch that's an inch of rain and that would fill up 1 of those little squares that I had on your paper for you to look at.
+[00:40:18] And if you take 231 of those, you put them all together, you have a gallon.
+[00:40:24] So that's the volume.
+[00:40:25] That's volume of rain.
+[00:40:27] Does that make sense now?
+[00:40:28] Do you understand what the weathermen are saying when they say, hey, we're going to have an, we're going to have, like when Helene came through, do you know how many inches of rain my friends in Asheville got in a day?
+[00:40:39] They got 30 inches of rain in a day.
+[00:40:43] Do you know how much rain I get all year in Tennessee where I live?
+[00:40:49] About 50 is the average in my county, about 50 inches of rain.
+[00:40:54] And they got 30 in 1 day.
+[00:40:57] That's more than half of all the rain I get in a year.
+[00:41:01] My cousin Melanie got over in Asheville earlier.
+[00:41:05] A little year ago.
+[00:41:06] So, so do you...
+[00:41:07] The 1 I heard is 4.
+[00:41:08] Yes, yes.
+[00:41:10] So you get a sense of how big a volume an inch of rain is and how big a volume the gallon is.
+[00:41:17] Okay, Now I have a question for you.
+[00:41:19] If we're going to collect rain off of our roof at our homestead, how much rain can we collect in a foot?
+[00:41:30] In just 1 square foot, the rain falls, if it filled up 1 inch, how many cubic inches or how many gallons would that be?
+[00:41:42] So again, this is another example of a problem we've already done together.
+[00:41:47] Because 1 foot is how many inches long?
+[00:41:50] 12 inches this away.
+[00:41:52] If we have a square foot, it's not only 12 inches this away, it's 12 inches that away.
+[00:41:58] And we already know what 12 times 12 is, don't we?
+[00:42:01] What is 12 times 12?
+[00:42:03] 144.
+[00:42:04] So you're telling me that you can get 144 cubic inches of rain on a square foot of roof.
+[00:42:10] Is that what you're saying?
+[00:42:11] You are correct.
+[00:42:12] That's just what you can get.
+[00:42:15] Now, 144 cubic inches is a little more than half of the 231 we need to get a gallon.
+[00:42:22] So if it's okay with you, why don't we just think about it as a half a gallon?
+[00:42:26] Is that okay?
+[00:42:28] Okay, deal.
+[00:42:29] Now, How big a roof do you want to use?
+[00:42:31] That's where we get to problem number 2.
+[00:42:33] Problem 2 says how many gallons could you collect from the roof of say a chicken shed?
+[00:42:37] Anybody here have a chicken shed?
+[00:42:39] My chicken shed, I built it 4 feet wide by 8 feet long.
+[00:42:42] Do you know why I did that?
+[00:42:45] Because at Lowe's, all kinds of stuff comes in in 4-foot lengths and 8-foot lengths, and then there's 12-foot lengths and 16-foot lengths.
+[00:42:51] They go a lot by 4s.
+[00:42:53] So I did a 4 by 8 chicken coop, and I put a roof on it.
+[00:42:58] So how many gallons of water could I get off that roof if I put a big, like, 50-gallon drum at the corner and drip all that rain in there?
+[00:43:07] How could we calculate that out?
+[00:43:10] Well, we need to calculate the area of the roof, which is how big?
+[00:43:16] It's 4 by 8.
+[00:43:17] So what is 4 times 8?
+[00:43:20] 32.
+[00:43:21] 4 times 8 is 32.
+[00:43:23] That's very good.
+[00:43:25] But we said that we'd make life easy.
+[00:43:27] And we said we'd only consider about a half a gallon, about a half a gallon of water every square foot of roof.
+[00:43:36] So if we have 4 times 8, that's what?
+[00:43:39] 32.
+[00:43:39] We have 32 square feet that we can collect rain, and we're only going to get a half a gallon for each 1 of those square feet.
+[00:43:45] How many gallons is that?
+[00:43:48] It's half of 32.
+[00:43:51] 15.
+[00:43:53] Oh, 15 is close.
+[00:43:54] What is it?
+[00:43:54] It's 16.
+[00:43:56] 15 is really pretty close.
+[00:43:57] You did good.
+[00:43:57] That's all right.
+[00:43:58] 16.
+[00:43:59] So we can get 16 gallons of water off our chicken coop if it rains 1 inch of rain.
+[00:44:10] Does that make sense to you?
+[00:44:12] Okay.
+[00:44:12] About how big is 16 gallons?
+[00:44:16] What would that look like?
+[00:44:20] That's pretty good.
+[00:44:21] That's pretty good because it would be about 16 of what you showed me before.
+[00:44:25] It would be about 16 of those.
+[00:44:30] Was that too hard?
+[00:44:31] Did you need a calculator to do it?
+[00:44:33] No.
+[00:44:34] Yes.
+[00:44:34] I don't have 1.
+[00:44:35] Did you?
+[00:44:35] I don't see a calculator.
+[00:44:37] Are you using 1?
+[00:44:38] No.
+[00:44:38] I don't see a calculator.
+[00:44:39] In my head.
+[00:44:40] In your head.
+[00:44:41] That's the 1.
+[00:44:42] That's what you're using.
+[00:44:43] Because what's the most important thing here?
+[00:44:47] You.
+[00:44:48] You.
+[00:44:49] You're the most important thing here.
+[00:44:51] Now, let's say we had something bigger than my chicken shed.
+[00:44:56] What's the next part of the question say?
+[00:44:59] It says, how many gallons could you collect from a river chicken shed if it was 4 by 8?
+[00:45:03] Next question was how many gallons could you do it if you had a little garage?
+[00:45:08] Let's say your little garage wasn't bigger than the chicken shed and it was 8 by 16.
+[00:45:19] What do you think about that problem?
+[00:45:24] Can I give you a secret?
+[00:45:29] It's almost the same problem you just solved.
+[00:45:32] 128?
+[00:45:34] Take a look at the numbers.
+[00:45:37] You just told me what you could do with a roof that was 4x8.
+[00:45:41] Then I asked you the question, what could you do with a roof that's 8x16?
+[00:45:46] How are those numbers related?
+[00:45:48] 128 the first time?
+[00:45:50] The what?
+[00:45:51] 128 the first time?
+[00:45:53] No, no.
+[00:45:54] How would you relate in your mind a roof that is 4 by 8 compared to a roof that's 8 by 16?
+[00:46:03] It's different?
+[00:46:04] It is different, but it's different in a really specific way.
+[00:46:08] It is bigger.
+[00:46:10] How much bigger?
+[00:46:13] It's 2 times as big.
+[00:46:17] Does anybody have a problem with numbers that are twice as big as another or half as big?
+[00:46:21] No, because it's easy.
+[00:46:23] It's easy.
+[00:46:24] So can I show you how to make that problem really quick and really easy?
+[00:46:28] You are?
+[00:46:30] Yes.
+[00:46:30] Tell us how you got 64 so quick and easy.
+[00:46:33] 32 times 2.
+[00:46:35] You did 32 times 2.
+[00:46:38] But how does 32 relate to the 16 gallons you showed me before?
+[00:46:42] What you did was 4 times 8, was it?
+[00:46:47] Yes, we did 4 times 8.
+[00:46:52] You're really close.
+[00:46:54] And yes, what you've said is right.
+[00:46:56] But I'll tell you, we figured out that we were going to get 16 gallons off that roof.
+[00:47:02] But then what did we do?
+[00:47:03] We doubled the length of the roof and we doubled the width of the roof.
+[00:47:09] So what do we do with 16?
+[00:47:11] We double it not once, but twice.
+[00:47:16] So you take 16 times 2, and you get 32.
+[00:47:20] And you take 32, and you multiply it by 2 again, and you get what?
+[00:47:24] 64.
+[00:47:25] And that's how you got the right answer.
+[00:47:27] So you were right.
+[00:47:28] Multiplying 32 by 2 is involved in getting the correct answer.
+[00:47:31] But what you skipped, you didn't tell everybody else.
+[00:47:33] So he started with 16, which was the answer from the last question.
+[00:47:38] And he doubled it twice.
+[00:47:39] That's all he did.
+[00:47:40] He just doubled it twice.
+[00:47:41] Is it hard to double 2 things?
+[00:47:43] No.
+[00:47:44] See, that's what I'm trying to tell you.
+[00:47:45] If you just estimate some things and do some easy math it saves you a bit of time and it's going to be quick and good enough.
+[00:47:53] Alright, so good job.
+[00:47:54] You did very good.
+[00:47:58] Let's do maybe 1 more And then I'll let you ask any questions you might have.
+[00:48:03] Or do you want to ask me questions now?
+[00:48:06] You want 1 more question?
+[00:48:07] I'll give you 1 more question.
+[00:48:10] And we'll leave it a garden question.
+[00:48:11] Let's look at question number 4.
+[00:48:15] It says beans need about 1 inch of rain per week.
+[00:48:18] Did you know that?
+[00:48:19] Do you grow beans?
+[00:48:21] I grow beans.
+[00:48:21] Do you know why I grow beans?
+[00:48:24] Because where I live, well, that's true.
+[00:48:26] Beans are good for me.
+[00:48:27] They're easy to store, because all I have to do is dry them.
+[00:48:31] And then I can soak them.
+[00:48:32] I can cook them overnight and it doesn't take a lot of time and attention for me so I kind of like beans.
+[00:48:38] But another reason why I like beans is beans need about 1 inch of rain per week.
+[00:48:44] Remember what I said what I got for rain where I live?
+[00:48:48] 30 inches a year.
+[00:48:49] No, that was 30 inches in a day over in Asheville.
+[00:48:52] I get about 50.
+[00:48:53] I get about 50 inches of rain a year.
+[00:48:56] And during the summer months, 1 inch a week of rain is really common where I live.
+[00:49:03] And if the amount of water my beans need is already falling out of the sky, what does that mean for me as a farmer or a gardener?
+[00:49:11] It means I got an easy life.
+[00:49:13] I don't have to water them.
+[00:49:15] I don't have to set up the drip tape.
+[00:49:17] I don't have to do the valves or anything and hose that over with my well water.
+[00:49:24] I just plant that stuff in rows and I just walk away.
+[00:49:27] I mean, I'll weed it, but it makes it easy.
+[00:49:31] So let's say we've got our bean garden.
+[00:49:34] Let's say Dr.
+[00:49:35] Coppens has a bean garden, or you can use your bean garden, I don't care.
+[00:49:39] And it is in that square D again.
+[00:49:41] Want to go back to D?
+[00:49:43] D is easy because we already did problems in D.
+[00:49:47] How big was D?
+[00:49:48] Remember D?
+[00:49:51] He's got it.
+[00:49:52] It's 50 feet by 50 feet.
+[00:49:54] That was how big our garden was in D.
+[00:49:56] If we want, or if we need, 1 inch of rain on the beans every week, and I have a drought.
+[00:50:08] How am I going to make up for that?
+[00:50:11] Water.
+[00:50:13] How much?
+[00:50:14] 1 inch.
+[00:50:15] I'm going to test you now, because you've been doing a lot of talking while I've been talking.
+[00:50:18] No laughing.
+[00:50:19] Let's see if you can remember and apply anything that we had said.
+[00:50:24] Tell me how much rain would need to cover D there each week to grow beans.
+[00:50:33] Oh, you haven't been paying attention, have you?
+[00:50:36] Yes, and how big is that area?
+[00:50:42] It's 50 by 50.
+[00:50:43] So what's 50 times 50?
+[00:50:46] 2500.
+[00:50:47] That's right, 2500.
+[00:50:48] 2, 500 feet.
+[00:50:48] That's right, 2, 500.
+[00:50:51] So how many gallons of water am I going to have to store if I make up for what the Lord would rain down on that area for 1 week.
+[00:51:06] You want to think out loud so people can understand how you're approaching the problem?
+[00:51:09] So we know we need an inch of rain over 2, 500 feet.
+[00:51:20] Oh, I like where he's going.
+[00:51:21] Keep talking.
+[00:51:23] About.
+[00:51:23] He's right.
+[00:51:24] So did you see how he's estimating things?
+[00:51:26] You see how much easier life can get if you just kind of estimate?
+[00:51:29] You don't have to use a calculator.
+[00:51:31] You can get really pretty close.
+[00:51:35] All right.
+[00:51:36] You're wearing out on me.
+[00:51:39] I won't tax your minds anymore.
+[00:51:41] Good job.
+[00:51:42] Well done.
+[00:51:43] Do you have some questions about any of the areas, or the squares, or the volumes that we've covered together.
+[00:51:50] And do you see how it would be useful to understand those volumes?
+[00:51:54] When you're talking about rain or rainwater or storing your freezer bags with corn or anything else you want to freeze, the math remains the same.
+[00:52:03] You can figure out how much room you need in the freezer and how soon you're going to run out of your favorite food if you've got it in the freezer and it's going to be a whole year before you can grow more of it.
+[00:52:15] All right, At least at me, I only get to grow my sweet corn about once a year.
+[00:52:19] Because then the bugs come and it makes it hard for me to grow it twice a year.
+[00:52:22] So I do it once a year.
+[00:52:25] Alright.
+[00:52:26] Do you have any questions?
+[00:52:29] Because When you grow up, other things get hard.
+[00:52:31] Some things should remain or get easier.
+[00:52:34] Some things get harder.
+[00:52:35] But I hope the numbers remain easy for you.
+[00:52:38] And there's nothing wrong with using a calculator.
+[00:52:40] You're more than welcome to use a calculator.
+[00:52:42] In fact, most people have them on their phones now.
+[00:52:46] But if you remain well exercised with your basic math, you guys have already learned it at this age.
+[00:52:53] You already know 1 times, all your times table up to 10, maybe even 12.
+[00:52:58] You know your squares, I heard you were giving me squares.
+[00:53:00] That's good.
+[00:53:01] With those basic things, you can solve most all the problems that the garden life is going to throw your way.
+[00:53:07] But you need to think it through.
+[00:53:09] Ask for help if you're a little confused.
+[00:53:11] Talk it over with a friend.
+[00:53:12] Sometimes it's easy to make a mistake, just like Brother Kyle helped me out.
+[00:53:17] I went half on 1 of my squares, my G square and the F square.
+[00:53:21] And I'm sorry you didn't have the F square.
+[00:53:24] I made a mistake, I guess, when I had the photocopies done.
+[00:53:28] The F square, or the C square.
+[00:53:30] The C square was gone too, wasn't it?
+[00:53:32] I'm so sorry.
+[00:53:34] Okay, if there's no other questions, we were supposed to finish at quarter till, so we're about 5 minutes early.
+[00:53:41] All right guys, I hope you enjoy the rest of your conference and that you're not afraid of numbers because they're really not too hard as long as you know your time staples.
+[00:53:51] This media was brought to you by Audioverse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:54:00] If you would like to know more about Audioverse, or if you

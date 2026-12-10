@@ -1,0 +1,396 @@
+[00:00:00] Somebody had a question and I am going to take a moment to address that 1.
+[00:00:08] Cuz, you were asking how you get this done when you have no time.
+[00:00:13] And he was asking about themes and templates.
+[00:00:18] So, remember I told you that the name of the theme that I use, Divi, D-I-V-I.
+[00:00:28] You can find it at elegantthemes.com.
+[00:00:30] It is a WordPress theme.
+[00:00:33] It is a WordPress theme.
+[00:00:35] So it's like buying a template, right?
+[00:00:37] Well, it's buying the theme.
+[00:00:40] So they have all this, the themes that you gave them up there?
+[00:00:43] Yeah.
+[00:00:45] Okay, I'll show you the site.
+[00:00:48] Okay, this is the company that makes Divi.
+[00:00:54] Now, we'll get into the weeds a little bit.
+[00:00:58] If there's something that doesn't make sense, ask, because this is some...
+[00:01:03] If you're on WordPress and you're looking for their themes, are those all premium?
+[00:01:06] You should be able to...
+[00:01:08] No, no, these are all premium themes.
+[00:01:11] Oh, on WordPress.
+[00:01:15] Yes, yes, those are all free themes generally.
+[00:01:19] Unless they're listed, you know, you can get a free 1, but if you buy, if you pay them $97, you can get support.
+[00:01:26] That's a common pricing thing, you know.
+[00:01:28] It's a free theme, but if you want support, you have to pay us something.
+[00:01:33] I would go to a premium theme developer and again this is the 1 I use just because it has so much functionality that I'll never ever run out of, I don't know that I'll ever be able to find something that I can't do with it.
+[00:01:51] So this is the company that makes it.
+[00:01:53] The name is Divi.
+[00:01:54] They have a whole bunch of themes.
+[00:01:57] It's a membership.
+[00:01:59] Looking at that page, if you were to go to plugins, that's where you would get your security?
+[00:02:04] No, they have coded specific plugins.
+[00:02:11] So you don't use DIVI for any of your plugins?
+[00:02:14] No, I do use some of their plugins, but you know what?
+[00:02:20] Let's do this.
+[00:02:21] I'm going to, I was going to do some content stuff, but let's do this first, because this will simplify the process a bit.
+[00:02:34] Yes, the...
+[00:02:40] Wordpress is the engine, they call it the engine, It's a software engine, it's a package of software that, it does database functions and it does the posting and all of the mechanics of it.
+[00:02:55] The theme is the look and feel, the colors, how things are displayed on the page.
+[00:03:03] And then there's gonna be an additional term that I'll throw at you here, but I'm trying to get inside WordPress.
+[00:03:12] Okay, this is my WordPress dashboard for goodnewsadvocates.org.
+[00:03:16] This is a digital design agency that we use, a site that we use for non-profit organizations that aren't necessarily church organizations, religious organizations.
+[00:03:31] So...
+[00:03:31] Religious organizations.
+[00:03:32] So...
+[00:03:35] Is there a way to make WordPress websites functional like at a farm stand or a farm market?
+[00:03:45] Instead of like a new commerce site with the idea of like integrating Square or something else into it or like pulling off of something?
+[00:03:50] Yeah, you could just integrate PayPal into it, and PayPal's got integration set up where you can do it with a tablet and the little square reader.
+[00:04:03] Easily.
+[00:04:05] Alright.
+[00:04:07] So, does it make, do you understand WordPress and theme?
+[00:04:12] WordPress is the frame and the main structure, the database functions, the serving up the page for people to see.
+[00:04:24] The theme is going to be what it looks like.
+[00:04:27] So here's where I can overlay Divi onto WordPress.
+[00:04:37] Right there, everyone goes into the sites right there.
+[00:04:42] Okay, this is.
+[00:04:44] Some have things in the middle, some things in the side.
+[00:04:48] This is what the site looks like to somebody who's visiting the site.
+[00:04:57] This is a theme.
+[00:05:00] The theme makes it look like this with the squares, and so on.
+[00:05:06] Now, this is also a WordPress site.
+[00:05:11] And for some reason, This is a different theme.
+[00:05:20] They're both, well it's a different layout for the theme.
+[00:05:25] I'm still using Divi for both of these sites.
+[00:05:29] But what I'm using different is 2 different child themes.
+[00:05:32] So now there's that new term that I was telling you about.
+[00:05:35] Child themes and this is where what makes it easier.
+[00:05:40] Child themes.
+[00:05:42] Parent, child.
+[00:05:44] Almost.
+[00:05:45] Almost.
+[00:05:50] So Divi is the is the parent theme.
+[00:05:53] You know You can do all of these things with it.
+[00:05:56] You can make the site look like this, or you can make the site look like this, or like many different other things.
+[00:06:04] You can do it from scratch, or you can use a child theme.
+[00:06:07] It's kind of like a template.
+[00:06:10] Now, this other 1 that I was showing you, the farm site that I was showing you, that was a child theme.
+[00:06:18] So that's why it was no nonsense text in there.
+[00:06:24] It's a child theme.
+[00:06:25] It's easy to read, fast, and I can have a hint for something.
+[00:06:29] Now let me show you.
+[00:06:32] So you get WordPress, that's the, you gotta have WordPress, you gotta have a theme.
+[00:06:39] You do not have to have a child theme.
+[00:06:42] You can create everything from scratch in Divi if you want.
+[00:06:46] But if you want a shortcut, you get the child theme.
+[00:06:54] So here we're going to look at, okay, these are child themes.
+[00:07:00] They all use divi, They all use the functions of Divi.
+[00:07:04] And let's see, let me show you a page here so that you have an idea of what...
+[00:07:12] Are they all the same people?
+[00:07:15] No.
+[00:07:15] Different developers will build the different child themes.
+[00:07:21] They build them before getting the theme.
+[00:07:25] Right, right.
+[00:07:26] So as you're looking inside Divi, this is what it looks like.
+[00:07:32] Oh, this is an unmade theme.
+[00:07:35] Well, this is under the hood.
+[00:07:38] No, this one's that's what this page looks.
+[00:07:40] This page right here looks like this inside the editor.
+[00:07:47] See, See these right here, these 4 blocks?
+[00:07:52] That's those right there.
+[00:07:54] And so if I want to edit this non-profit marketing 1, I just open that up and there's my text right there.
+[00:08:10] I could also say I don't want non-profit marketing there, I want non-profit marketing over here.
+[00:08:19] It would, now if I update the page and go over here, you would see storytelling and non-profit marketing switched.
+[00:08:26] And that's another important thing, if you can play with stuff, and it won't do it too well because I can't tell it.
+[00:08:30] Right.
+[00:08:31] You can play with it here.
+[00:08:32] Yeah, I would have to go up here and click update and then it would make the change.
+[00:08:46] No I have to update the page first.
+[00:08:55] Yes, you can preview changes, but being on wireless, This computer does not play nice with wireless stuff sometimes.
+[00:09:09] Alright, we were talking about plug-ins and the plug-ins right there.
+[00:09:19] And the plug-ins right there.
+[00:09:24] Yeah, I need to talk to my web person.
+[00:09:28] She's behind.
+[00:09:31] Is that something you add after it's made?
+[00:09:35] Is that a plug-in?
+[00:09:36] Do you plug it in after it's made?
+[00:09:38] Yes, yes, it's a functionality that's plugged in to the main, it's an extension, an add-on.
+[00:09:49] And so here's Backup Buddy.
+[00:09:50] Backup Buddy clones the site.
+[00:09:52] It copies everything so that I can do a backup of everything, all the settings.
+[00:09:58] Right.
+[00:10:00] Bulletproof Security Pro is what we use.
+[00:10:04] That's why the number is red.
+[00:10:06] Mm-hmm.
+[00:10:06] Somebody did backup in reverse.
+[00:10:09] Yeah, it's.
+[00:10:09] Yeah, I'm gonna know these red plugs and you buy the plug.
+[00:10:16] We bought Bulletproof Security Pro because we're doing this for clients, so we needed to buy something that wasn't just a free thing.
+[00:10:30] So we bought that.
+[00:10:31] I think we bought...
+[00:10:33] A lot of them are free.
+[00:10:37] Yes.
+[00:10:40] Word Fence is, Word Fence has a really good free version and if you want more you can pay them more money.
+[00:10:48] Okay, do you understand the relationship between WordPress and child themes.
+[00:11:02] Are we clear on all that?
+[00:11:15] Yeah.
+[00:11:15] The child themes, all of these are child themes that you can buy.
+[00:11:24] You see there's those $36, $20, sometimes you'll see them for $200, sometimes for $30.
+[00:11:32] Let's take a look at let's take a look at this 1.
+[00:11:43] Yes I've got 6 or 7 on my hard drive that just didn't move me.
+[00:11:52] Okay, this child theme, they have taken Divi and created this formatting for web pages, for the whole website.
+[00:12:00] The home page, the about page, all of those.
+[00:12:05] Now I could go in to Divi and do it from scratch.
+[00:12:09] But it's worth paying the designer $29 to have it done for me.
+[00:12:15] So this is your shortcut.
+[00:12:17] See if there's a good 1 for furniture makers.
+[00:12:22] There aren't any in that 1.
+[00:12:25] I keep up with this site fairly well.
+[00:12:27] But there's, you know, there is 1 for...
+[00:12:30] There is 1 for...
+[00:12:51] This is actually a hotel demo.
+[00:12:57] But again, this is what is done with Divi.
+[00:13:00] A designer has gone into Divi and created this template.
+[00:13:13] And again, I could sit down, you could sit down and you could build this from scratch using Divi without having to use the child theme.
+[00:13:21] But it would take both of us many months to reach this level of ability here.
+[00:13:30] So you pay the designer $36 and now you can now you just load it and let me show you where that happens.
+[00:13:48] Oh, it doesn't show.
+[00:13:49] I forgot they don't.
+[00:13:51] So the trial and grave is basically a template.
+[00:13:55] You can do the same thing and you made a template.
+[00:13:58] Right.
+[00:13:59] It's a lot like you use Microsoft Word, you can type documents, or you can have a template that preformats things for you.
+[00:14:18] So here's Divi theme right here, and then the child theme is overlaid over it.
+[00:14:33] Right.
+[00:14:34] Then there's many child themes And then you can take that child theme and you can customize it.
+[00:14:38] Yeah, or you can customize the theme.
+[00:14:40] Yeah, you can go in and make whatever.
+[00:14:45] What I was showing you a while ago on that page, you know, with the 4 squares and so on, that was a child theme that I was moving things around.
+[00:14:55] Oh, I could delete, I could deactivate the whole thing.
+[00:15:02] Sure.
+[00:15:03] It's just a starting point.
+[00:15:05] You can use it as is, or you can do all kinds of playing with it.
+[00:15:11] It's pretty easy to do.
+[00:15:12] It's, yes, once you pass the initial learning curve.
+[00:15:15] Yes.
+[00:15:16] That's the hurdle.
+[00:15:18] And it can be a hurdle.
+[00:15:21] Now the difference between a child theme and a parent theme is that the parent theme was probably originally built with HTML.
+[00:15:32] Actually, it's got HTML and PHP and JavaScript.
+[00:15:38] Yes.
+[00:15:47] Right.
+[00:15:48] Right.
+[00:15:53] Okay.
+[00:15:59] There was let me look real quick.
+[00:16:01] Let me look real quick.
+[00:16:14] Yes, These are all mobile, you can see right there.
+[00:16:17] Yeah.
+[00:16:18] Oh.
+[00:16:20] So they're all set up for mobile, are they?
+[00:16:23] Yes.
+[00:16:23] They know you're a mobile DFA.
+[00:16:25] Yeah.
+[00:16:25] Yes.
+[00:16:26] Mine is messed up.
+[00:16:27] I mean, if you go on my website, there's a mobile phone that takes you to 1 particular old, long-sighted, I can't figure out why it has to be this.
+[00:16:37] So is it common to get somebody to kind of set you up, and get down to kind of the child theme, and then, you know.
+[00:16:45] I'll tell you, I learned about it when I paid somebody a few hundred dollars.
+[00:16:50] I sat with her and said, here's where I want to go.
+[00:16:52] We worked on that, but I still don't know how to do stuff.
+[00:16:55] And then, Adventist Today came to WordPress.
+[00:17:00] And I had to learn things on MSN, which is a huge, they have the highest level of whatever, I had to do all these things, and I'm like, what if I can do that online?
+[00:17:07] And so I started learning by having, they would send us details, do this, and they click on this, and they do this, and having learned to do it on their dashboard looks pretty similar to my dashboard, I'm like, okay, and I started learning things on my own.
+[00:17:19] And the main thing I learned that I can pass on is that it's fun to be less scared.
+[00:17:24] It just drives me.
+[00:17:26] You can break things, but.
+[00:17:29] That's scary.
+[00:17:31] Don't start that.
+[00:17:32] But.
+[00:17:33] Reinstall.
+[00:17:35] Yeah, I can't tell you how many times I've had to just completely delete the website and start over again and reinstall a backup because I broke it.
+[00:17:44] It's a matter of don't be scared to break it, just use common sense as you're trying to break it.
+[00:17:50] Get in there and play with it.
+[00:17:54] Watch this site.
+[00:17:56] And another really important thing for me, if you have just updated stuff and you start to bleed, it'll come up and say, hey, you did the update.
+[00:18:04] Oh, thank you.
+[00:18:06] Yes, I did want you to go.
+[00:18:07] If you leave, do you want to leave this page?
+[00:18:09] If you leave, things you changed may not be saved.
+[00:18:11] And if my mom has stuff and I don't know what to do, I'll just say yes and leave it.
+[00:18:14] Does it get the power up on you?
+[00:18:15] And then go back to 100 before that.
+[00:18:16] Is it saved?
+[00:18:17] No.
+[00:18:18] Well, I take that back.
+[00:18:21] With Divi, Divi theme auto saves very often.
+[00:18:27] Let's see.
+[00:18:27] What is it?
+[00:18:35] I do too.
+[00:18:36] Having, being out there in the middle of nowhere.
+[00:18:39] Yeah.
+[00:18:42] So, if you look down here, these are all backups that happened.
+[00:18:48] You know, there's a backup that happened.
+[00:18:54] You know, so I can restore from any of those.
+[00:18:59] And.
+[00:19:00] You have to learn new driveways, new new comments.
+[00:19:02] I don't get spam messages like that, but I've gotten some very nice new comments.
+[00:19:06] Not very often, but a lot.
+[00:19:07] I mean, like, point reference stuff.
+[00:19:09] Yeah.
+[00:19:09] You have to be able to listen to the new ones.
+[00:19:13] Okay, where did that, Oh, there it is.
+[00:19:16] We've been talking about mobile-friendly.
+[00:19:20] Okay, do you see how I resize this down?
+[00:19:23] This is a little more like a tablet.
+[00:19:26] But do you notice how all 4 fit?
+[00:19:31] Everything's resized to fit there.
+[00:19:33] Watch.
+[00:19:38] Now I notice that the menu disappeared and now we've got what's called the hamburger menu.
+[00:19:43] So if we click on that, the menu pops up.
+[00:19:47] So it's not disappeared, it's just resized and notice that the phone number is up here.
+[00:19:56] And so see how those elements have stacked now?
+[00:20:02] It automatically did that.
+[00:20:05] Until you get down here and then there's your footer stuff.
+[00:20:09] You know we've got this, this site's kind of screwed up because my site, my screen resolution, I had to change it so that it would display nicely.
+[00:20:18] So it's, this donate button's supposed to be over here.
+[00:20:22] And these are not supposed to be jammed up like that.
+[00:20:25] But, see what happens when I go down to the mobile.
+[00:20:30] See this whole headline and everything changes.
+[00:20:32] Instead of having to scroll from left to right to try to read that headline, everything's resized and stacked.
+[00:20:43] And see this 1 here, we can just click on that and it goes right back up to the top.
+[00:20:48] So instead of having to go, whoop, whoop, whoop, whoop, scrolling so much.
+[00:20:52] There's all kinds of little things that you can do.
+[00:20:57] All right.
+[00:20:58] Did that answer your question about templates and themes?
+[00:21:02] Okay.
+[00:21:03] Does anybody have any other questions about templates and themes?
+[00:21:08] Well, I kind of was asking more like, can you get somebody to kind of set it up and then you, then, you know, like updating it and all that, because it's very hard to do a process that's overwhelming.
+[00:21:21] Yes.
+[00:21:21] Especially when you say stuff that gets fiber and...
+[00:21:27] And you know, actually, I prefer to be able to do it that way, to just set up a site and then let somebody else deal with it.
+[00:21:38] Because here's what happens.
+[00:21:39] If you want me to do it, and you say, Dave, I want you to build the website and I want you to take care of putting the content on it and everything.
+[00:21:50] Now you've got to call me or email me and say, Dave, we need a new page up about the new rocking chair that we're building.
+[00:21:58] All right, do you have any pictures?
+[00:22:00] Well, no, we haven't got any pictures yet.
+[00:22:02] Okay, when can we talk about, tell me about what kind of wood is it made out of?
+[00:22:07] What's special about it?
+[00:22:09] And now we have lots of back and forth, and it adds up, it takes hours and hours to get it done.
+[00:22:16] Instead of saying, okay, here's the keys to your new website.
+[00:22:21] Call me if you've got problems.
+[00:22:22] Now that's what I'm being independent on that.
+[00:22:27] And so let's see here.
+[00:22:32] Let's go to...
+[00:22:46] The CSA style website?
+[00:22:51] Or a CSA manager can pick the produce that they want.
+[00:22:54] Salamander Springs Farm.
+[00:22:56] What is it?
+[00:22:57] We've got Salamander Springs Farm.
+[00:22:59] Or just Salamander Springs.
+[00:23:01] A lot of people in my area, they kind of don't like the CSA.
+[00:23:04] Then you just, oh, maybe they have some.
+[00:23:06] I'm going, I'm going.
+[00:23:07] I would certainly be convinced that their option-driven CSA is what they want.
+[00:23:12] How many people are you showing?
+[00:23:24] What culture is that?
+[00:23:27] That's local harvest, by the way, is a, I think it's an online market garden.
+[00:23:38] Now see here's an interesting case.
+[00:23:42] None of these are Salamander Springs website.
+[00:23:46] These are all other, see this 1.
+[00:24:26] Yeah, I don't see a website.
+[00:24:27] I don't see a website, but that would be an easy functionality to build in.
+[00:24:31] It's just based on a shopping cart.
+[00:24:34] You have to make available what is there.
+[00:24:37] So with WordPress, probably the easiest thing to do would be to use the WooCommerce plugin because WooCommerce is kind of the WordPress shopping cart thing.
+[00:24:52] WooCommerce.
+[00:24:53] Woo, W-O-O, Commerce.
+[00:24:58] Usually it's a push button addition.
+[00:25:01] It's easy to drop in now.
+[00:25:03] Getting it configured to payment and the various items takes a little bit of work, but it's not.
+[00:25:11] I think for us it would be easier to actually sell at CSA.
+[00:25:19] If people could buy it and they can just order online what they want for that week.
+[00:25:21] And if they don't want to order, they forget to order, then they still keep a balance.
+[00:25:24] The balance is good until day number or whatever, a week or whatever.
+[00:25:29] It has such a mobile community of people.
+[00:25:32] Sure.
+[00:25:50] All right.
+[00:25:52] Any more questions about that?
+[00:25:56] We've got a few minutes before lunch and it's not enough time to really start on the content side of things.
+[00:26:06] We've been talking mostly about technical, but there's a whole skill set, Not necessarily skill set, but a whole body of knowledge that you should know about, about what you put on your website.
+[00:26:21] We've been talking a lot about some high level, what to put on your website, but a lot of how to, you know, the themes and so on.
+[00:26:31] And then after lunch, I want to cover how do you know what you put on your website, how do you know what you put on your social media, your Facebook page, how do you know what you put in your emails, those kinds of things.
+[00:26:44] This is the actual how you make sales now using the online technology.
+[00:26:54] So this is what we've been doing is your basic platform.
+[00:26:59] You guys have a relatively good overview now of.
+[00:27:04] Of what you wanna hire somebody to do.
+[00:27:06] Of what you wanna hire somebody to do, yes.
+[00:27:11] And really it's, when they asked me to do this, I wasn't real sure whether, I did this last year at the conference and it was a lot more technical.
+[00:27:23] I was trying to work on search engine placement and so on.
+[00:27:26] There was a lot more technology or technical detail involved.
+[00:27:30] And this year, content has changed.
+[00:27:33] The whole how you get your website ranked in search engine results, how you get traffic, how you get sales, it's all shifted quite a bit in the last 2 years.
+[00:27:45] And so this year, I wanted to try to stay away from things like search engine optimization and how you get in under the hood here and put in keywords and optimize your pictures and all that kind of stuff.
+[00:27:59] It's important, but really if you do what I'm going to show you this afternoon, it's less critical.
+[00:28:09] You will get the bulk of your audience, you'll make the most impact, the best sales, and so on by telling your story and having good content on there.
+[00:28:22] And so I want to go through how you do that and kind of make sure that you have an understanding it's not such a big mystery.
+[00:28:29] How about finding, I don't know if this is what you're going to talk about more later, but tying a website in to something like Etsy or an e-bay store or Craigslist, Amazon, things like that.
+[00:28:47] It's less of a tying them in as much as it is on your Etsy store you have a link to your website.
+[00:29:00] On Craigslist, a link to your website.
+[00:29:03] So there they can go there and they can see those products and if they wanna hear the story and something more, then they can go to your website.
+[00:29:11] Or you can have some incentive for going to the website.
+[00:29:16] Get our free ebook, and this we'll cover, get our free ebook on 14 ways to make sure that your rocking chair lives longer than you do.
+[00:29:30] Something about how do I care for my furniture?
+[00:29:33] I bought an expensive piece of handmade furniture, or an expensive wooden box, or whatever it is.
+[00:29:38] How do I make sure that it stays around forever and doesn't get chewed up by mice, or smashed in a move?
+[00:29:44] Or How do I take care of the things so that I have an heirloom now to pass on?
+[00:29:51] You get people to come to your website and give you their email address.
+[00:29:55] Yeah, pertaining to furniture, I met a guy who, Terryloose.com, I'm not sure if he's at it or not, but anyway, he's a furniture place, and the way he got started was Craigslist.
+[00:30:10] He started making farm tables, we'll talk about that, And he referred them to this website, a very simple website, which contained the story of who's making the tables and kind of what they're doing.
+[00:30:26] But it also had the size of the tables and all the different pictures of some of the tables, them and their.
+[00:30:31] So people could go from fake crates to see what quality was worth, review that, and then they would order right off of Craigslist.
+[00:30:40] And he's got more than he can do.
+[00:30:41] In fact, he was hiring more people to make tables.
+[00:30:45] So that was In a year he's traveled all over the United States just delivering tables that his employees make, and now he's trying to stop that.
+[00:30:53] But it is possible to move from 1 step, using a website as a base, in his case, and he's got more work to do with it.
+[00:31:02] And you've got more work that you can do.
+[00:31:03] And it used to be, we used to think of the website was the thing.
+[00:31:08] Now there's hundreds of channels that we'll talk about, but we'll talk about some of them.
+[00:31:15] But the website now is your platform that you work from and so your goal is in reaching out in through the social media and through other things.
+[00:31:25] You're bringing people into the website so you don't have to repeat the same answers 200 times.
+[00:31:31] So that you… Well, you saw this child theme that we were looking at.
+[00:31:39] They had the most, you know, it used to be that websites would have a frequently asked questions page, FAQ page.
+[00:31:46] You see it right up there in the menu, FAQ.
+[00:31:50] We're moving away from that now and dealing with these, adding these little accordion type boxes often on the page that it's relevant to, Rather than sticking them all in the FAQ page, now we're putting them, you got questions about the CSA?
+[00:32:05] We're gonna put them on the CSA page.
+[00:32:08] And we're not gonna clutter it up by putting them all on there, but we're gonna put them in an accordion box so that you can open it if you want to know.
+[00:32:16] But it's a platform that everything works out from.
+[00:32:22] It's not the only tool anymore.
+[00:32:25] And I was telling you earlier that The online marketing thing used to be low barrier to entry, cheap, all it took was a little bit of time.
+[00:32:37] Now you've got industries where the average person can't hardly compete because the bigger names have moved in and they're spending hundreds of thousands of dollars a month on things like search engine optimization and content marketing and so on.
+[00:32:56] The content marketing thing that we're going to give an overview for this afternoon, somebody who's got a good grasp of that can make 6 figures as an employee because it's in such high demand now.
+[00:33:15] And So the big companies that have the big budgets, they're squeezing out the smaller players.
+[00:33:24] In local, though, you've got an advantage.
+[00:33:30] If you can have a local market, you can tell a story that attracts your local people, and there's ways to reach them that you don't need to try to compete with the big bucks, guys.
+[00:33:42] Yeah, do you want to bother with...
+[00:33:46] That's what I was going to say, do you want to ship something?
+[00:33:57] So your global stuff is Expensive, time consuming, and requires a huge commitment local.
+[00:34:08] Fortunately there's still lots of room for those of us that want to do something locally.
+[00:34:13] You can reach, and I'll show you this afternoon when we talk about social media, how you can target local populations.
+[00:34:21] Not, you know, I'm in Tennessee.
+[00:34:25] And if I want to target somebody, my target area would probably be Cleveland, Chattanooga, maybe up to Knoxville.
+[00:34:35] Forget Memphis.
+[00:34:37] I don't want my ads going to Memphis because I don't want to have to try to say, oh, I'm sorry, I can't deliver my sweet potatoes out there.
+[00:34:45] I can't deliver my squash out to Memphis, you know, too long of a drive.
+[00:34:51] Yeah, it's not local anymore.
+[00:34:53] So there are things that we can do to target local and if you do that then you've got a much better chance of succeeding and competing with the big guys.
+[00:35:04] So that's where the content marketing is going to, again, it takes a little bit of, it's a little specialized knowledge but more time.
+[00:35:15] You know, writing, I've noticed everybody writes at different levels.
+[00:35:20] Everybody creates videos or takes pictures at different levels of competency or speed.
+[00:35:26] So time is more of a factor there.
+[00:35:30] You know, I can knock out a thousand words, 2000 words pretty easily without stopping to take a breath, but there's a lot of people that, well my pathfinders for example, they have to write a hundred and 50 word report on something and it takes them hours, days, 150 words.
+[00:35:52] You know, I can't, I get started and I'm at 150 words before I can even, before I can even think about stopping.
+[00:36:00] You know, It's just, it's there.
+[00:36:03] But so for me, content, creating content is fast and easy.
+[00:36:10] Other people, it takes longer period of time.
+[00:36:13] So time is a bit more of a factor there, but everybody's got a story to tell.
+[00:36:19] And I'll give you some clues, remind me, and I'll give you some clues about how to do content, some shortcuts that actually can improve the quality of your content and make it easier for you so you don't have to spend as much time.
+[00:36:34] This media was brought to you by AudioVerse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:36:43] If you would like to know more about AudioVerse, or if you

@@ -1,0 +1,823 @@
+[00:00:00] My name is Eric Zadok.
+[00:00:01] I am blessed to be here.
+[00:00:09] This started from a conversation I had with Dr.
+[00:00:12] Franklin Kobos 2 years ago here.
+[00:00:15] And I gave an impromptu class because so many people were interested in solar and he asked me to present.
+[00:00:22] And that was a huge blessing in my family's life and I'm very thankful for it.
+[00:00:27] And let's start with a word of prayer, please.
+[00:00:31] Heavenly and gracious Father, we thank you for the opportunity to be here and help us, Lord, through these topics and help this information to be helpful to those who are here.
+[00:00:45] In Jesus' name I pray, amen.
+[00:00:47] Okay.
+[00:00:50] So again, I need to do the introduction and say hello even though most of you are here.
+[00:00:57] I worked in the architecture profession for 17 years.
+[00:00:59] I still do occasionally design homes for people which is still a blessing.
+[00:01:04] It's a fun thing to do.
+[00:01:06] But I mostly work out on our property, on our homestead, and I run a very large YouTube channel called Country Living Experience, where I do gardening and building and a little animal husbandry with chickens and orchards and a lot of different things including building solar power systems.
+[00:01:29] And I built my first system a little over 4 years ago, and I've done several more since then.
+[00:01:36] So, why don't you turn to your neighbor and tell them about, in just 2 minutes, what your plans for your system on your property is going to be.
+[00:02:02] Hey, Fadi, how are you?
+[00:02:10] I have a question for the people at the housing.
+[00:02:21] Do these new ones have to be vented?
+[00:02:26] No.
+[00:02:27] That's a good question.
+[00:02:28] They don't.
+[00:02:29] I was going to, but then I was like, he may have covered it, like he doesn't sleep.
+[00:02:33] But, yeah, I just wondered if these new batteries.
+[00:02:38] And then I had to ask about the dangers of fire, fires.
+[00:02:42] Because we were in Miami Springs, Florida.
+[00:02:45] And the next door neighbor had a Tesla.
+[00:02:49] Oh yeah, did it get wet?
+[00:02:52] I don't know what happened, it was parked in the garage in the house.
+[00:02:59] Even a Tesla car battery is a different chemistry than those.
+[00:03:03] Yeah, these are way more stable.
+[00:03:14] All right.
+[00:03:23] All right, everyone.
+[00:03:25] Good conversations are being had.
+[00:03:27] I know this.
+[00:03:31] Let's get going.
+[00:03:32] All right.
+[00:03:34] Solar connections and calculations for basic systems.
+[00:03:36] Now, there are a lot of different complications.
+[00:03:40] It's like a wristwatch, right?
+[00:03:41] You can add a lot of different complications to it.
+[00:03:44] With a solar system, you can add a lot of different complications to it.
+[00:03:48] This is just the basic stuff here.
+[00:03:51] Why is this topic important?
+[00:03:52] Well, you need to know how to do these calculations to determine how much power your home needs to run.
+[00:04:01] And you need to, which is very important, do these calculations in order to protect your equipment and protect your home to keep you safe, to prevent fires and accidents, determine equipment quantity, and determine equipment size.
+[00:04:22] But again, I was telling the gentleman earlier, this is, it's very difficult to calculate down to the T, down to the penny, essentially.
+[00:04:35] There's gonna be some fluctuation in it, so you might need to build room in your system to add on to it in the future.
+[00:04:42] If you see that your loads in your house that you're using, your system just can't cover it.
+[00:04:50] And right now, if I wanted to live a more lifestyle, like I'm still on the grid, then I would actually need to add another inverter to my house.
+[00:05:04] Because the 2 that I have that produce 12, 000 watts or 12 kilowatts of inverting power sometimes is not enough.
+[00:05:13] So I did shut down my system a couple of weeks ago because I did the laundry, turned on the washer, which turns on the water heater for the hot water of the washer.
+[00:05:26] Then I had a load in the dryer, which is about 5, 000 watts, and then the water heater is about 4, 500 watts.
+[00:05:35] And then I flipped on the microwave, shut the house down.
+[00:05:40] So mine isn't even built up enough yet to cover everything to where I don't have to think about how I'm living.
+[00:05:51] But it will run a ton of stuff if you just think about it.
+[00:05:54] And I can run the toaster oven, and the water kettle, and the microwave, and all the lights in the house and have all the mini splits running with no problem.
+[00:06:05] But if I went in there and did the laundry at that point, I need to think to myself, well I can't do it, okay, I need to wait.
+[00:06:12] So that's just something living with solar that you have to think about.
+[00:06:18] How much does your home use?
+[00:06:20] Okay, every home is different of course, but, and I went over this a little bit in the first 1.
+[00:06:25] You can look at your power bill, but it's really not gonna give you, it goes month by month, it's really tough.
+[00:06:31] It's gonna tell you use more for heating in the winter than it does for cooling in the summer.
+[00:06:36] It's just basic stuff like that.
+[00:06:38] You can get those individual energy monitors that I talked about, the Emporia View, and I have a picture of it, what it looks like.
+[00:06:46] And I really love that thing.
+[00:06:47] I've got the app on my phone.
+[00:06:48] I can pull it up at any 1 point and see what my house is using on 16 different circuits.
+[00:06:55] Many houses have more than 16 circuits, but I can just click this app and look to see what it's doing if it connects this Wi-Fi Yeah, it connected right now my master bedroom AC or the heater.
+[00:07:10] It's a heat pump.
+[00:07:11] My mini split is on it's using 640 watts right now.
+[00:07:16] So this is really really handy to have And I can see the total at the bottom.
+[00:07:22] My whole house right now that's gone is using 1800 watts.
+[00:07:27] So that's, I have the fridge on here, the kitchen lights, different circuits on there.
+[00:07:34] So that's very useful.
+[00:07:41] Okay, yep, I went over that.
+[00:07:44] Oh, You can estimate your house usage based on the average US usage.
+[00:07:52] And I'm going to get into that.
+[00:07:57] This is a really great graphic done by the EIA, the U.S.
+[00:08:06] Energy Information Administration.
+[00:08:08] And it shows you loads on average of how much they use, how much electricity they use.
+[00:08:16] So you can see space heating uses the most.
+[00:08:20] If you're using electricity to heat your home, that's gonna suck up all of your electricity.
+[00:08:28] You can see it compared to cooling at 10.7%.
+[00:08:34] So that'll vary too.
+[00:08:35] Like in Texas here, the cooling load is gonna be higher, of course, especially in the summertime.
+[00:08:43] But your space heating maybe in the north, maybe like I said, back in Michigan, is gonna be higher.
+[00:08:49] So this is gonna fluctuate, these are just the averages.
+[00:08:52] You can see on here, check this out, down here in the bottom left corner, freezers hardly use anything.
+[00:09:02] Yeah, it's a big misconception that you need a big system to, you know, if your power goes out and you need to save everything in your refrigerator and your freezers, you got to have this big system.
+[00:09:12] That's not true.
+[00:09:14] Like I said in the previous class, those may spike up, but a little chest freezer like I have is only going to spike up to maybe 300 watts for just a minute or 2 which is nothing.
+[00:09:27] So yeah keep that in mind.
+[00:09:30] It's all about heating water, heating the space, and cooling the space.
+[00:09:35] And you can see refrigeration next to it is a little bit more because you're not in and out of your chest freezer all the time.
+[00:09:42] You're in and out of your refrigerator a lot.
+[00:09:45] So it'll kick on the compressor even more.
+[00:09:49] But also modern-day appliances are much more efficient, which is fantastic.
+[00:09:57] You can see lighting is negligible.
+[00:10:00] The dryer, although it draws a big load at the beginning, 5, 000 watts for a closed dryer, it's only gonna be on for a short period of time.
+[00:10:11] It's not running the entire day.
+[00:10:13] So that's why that little, up at the top, closed dryer is so small in its energy usage.
+[00:10:21] All right.
+[00:10:24] Oh this is important over here.
+[00:10:26] You see that little pink area on the side?
+[00:10:30] That is furnace fans, boiler circulation, and pumps.
+[00:10:35] So think of well pump and things like that.
+[00:10:39] So you can see how small it is.
+[00:10:42] Because they're kicking on, your well pump, say it's kicking on, and it's repressurizing your tank, your pressure tank, and then it's off.
+[00:10:49] It's not using anything.
+[00:10:52] That pressure tank is taking care of all the pressure.
+[00:10:56] Sorry, we've got to save questions for the end.
+[00:11:02] So then I've just got a sample Duke Energy statement here.
+[00:11:09] It's just telling you that, I was just pointing out that it's telling you kilowatt hours in total.
+[00:11:15] So that's really not going to tell you much.
+[00:11:17] In the little chart, all the energy companies do this.
+[00:11:20] It's just going to tell you per month how many kilowatts you're using.
+[00:11:23] So you can average that.
+[00:11:25] And I'll show you that as well.
+[00:11:28] Here's that Emporia monitor.
+[00:11:30] And that's what you just saw on my phone there in the equipment.
+[00:11:33] It goes in the main electrical panel in your house.
+[00:11:38] And if you need help installing it, yes I do have a video on installing that 1 as well.
+[00:11:46] So I try to film everything that I'm doing, good or bad.
+[00:11:53] A wonderful gentleman on stage last night mentioned, he said, and I want to want to address this, he said, Don't pay attention to YouTubers.
+[00:12:03] Yes, he has a great point, because a lot of the homesteader YouTubers out there, they are showing this glamorous lifestyle of living out in the country.
+[00:12:14] They're not showing you the back end stuff.
+[00:12:16] And what we do on the channel is I show you the bad stuff.
+[00:12:23] Me and honeybees just don't get along very well at all.
+[00:12:29] And Then I consulted with Whitmar on our garden, and he told me to let it lay fallow for a year or give it a Sabbath.
+[00:12:37] And it now is a jungle of grass.
+[00:12:41] So it needs to be completely redone.
+[00:12:43] And I did show that, because It's a huge faith-building challenge for us.
+[00:12:48] OK, this is a fantastic graphic right here from solarreviews.com.
+[00:12:55] This shows the average monthly kilowatt usage per state.
+[00:13:01] You see down here in Texas, we use a lot of electricity.
+[00:13:05] And that's mostly for cooling in the hot summers.
+[00:13:09] Pretty much the whole south here, you can see that.
+[00:13:12] There's some anomalies like New Mexico.
+[00:13:16] But you can see where the weather and temperature is more mild, like California, it's about half the energy usage is here in Texas.
+[00:13:27] So this gives you an idea of how much per month.
+[00:13:31] So 1, 000, almost 1, 100 kilowatt hours per month here in Texas.
+[00:13:38] And you may find these charts for other places in the world.
+[00:13:42] I'm not sure.
+[00:13:45] This from solar.com is the US Energy Information Administration again.
+[00:13:51] This is the average electricity usage per day by home size.
+[00:13:56] So this might help you a bit.
+[00:13:59] In my home fits this really well.
+[00:14:02] The way we live, I have an 1, 800 square foot home so you can see right there in the middle pretty much is 1, 500 to 2, 000 square foot home basically.
+[00:14:15] The average home of that size in the United States uses 30.2 kilowatt hours.
+[00:14:20] And my home uses 28.
+[00:14:23] So it's dead on this chart.
+[00:14:27] So this is very helpful if you're building a home or just also trying to figure out if you've got a home already of a certain size, what kind of in the ballpark of what you're going to need.
+[00:14:41] So you know ballparking it is is important to start with and it's it's hard to drill down into the details unless you sit there for a long period of time and understand how you live.
+[00:14:55] All right, this is the big calculation and the 1 that's the most important is Watt's Law And that is watts equals amps times volts or volts times amps.
+[00:15:07] It doesn't matter.
+[00:15:09] And then you can figure out the, obviously, the amps or the volts by doing the division with the 3 numbers.
+[00:15:19] But this is important for calculating how many inverters you're gonna need, how many panels you can pair with an inverter.
+[00:15:29] And that's kind of what I'm hopefully gonna show out here if I can hobble out there and do it.
+[00:15:38] How to configure your panels, and that's important.
+[00:15:41] So this is the big calculation that we're gonna do today, is how to configure your panels to keep your equipment safe.
+[00:15:48] And because I talked about over voltage, you do not want to send that, send too much voltage into that inverter right there or you will fry it.
+[00:16:02] And then you're out.
+[00:16:04] You know, that 1 I think it's like 500 bucks.
+[00:16:09] And then it's also helpful in calculating how many batteries you're going to need as well.
+[00:16:15] So each inverter, that's this 1 right here, is going to come with a technical specification sheet.
+[00:16:24] And the batteries will come with some tech specs as well, but this is important when you're making those initial connections for this.
+[00:16:32] And I'll show you what I did here in a minute.
+[00:16:36] It's going to have all the numbers on it that you need.
+[00:16:40] I'm going to go over those.
+[00:16:45] Okay, it's going to tell you your minimum operating voltage to get that thing to wake up and turn on with power from your panels, with the sun.
+[00:16:59] And It's also going to tell you the maximum number of volts that that thing can take so that you can keep it safe and not fry the inverter.
+[00:17:12] That is very important.
+[00:17:14] It's called the VOC or voltage volts open circuit.
+[00:17:18] And that 1 you have to pay particularly close attention to.
+[00:17:26] It's also going to show you the input and output amperage on that and that will help you size wire coming out of it.
+[00:17:33] But a lot of the installation manuals for these are well written and they will tell you the recommended wire sizes for them.
+[00:17:43] So that's really nice.
+[00:17:48] It's going to tell you obviously whether it's a split phase or a single phase, whether its output is 120 volts like this 1 or 240 volts split phase.
+[00:18:00] It'll tell you the nominal voltage, whether it's a 48 volt inverter, 24 volt, or a 12 volt.
+[00:18:08] And it's going to, yeah, I already said that 1, tell you recommended wire size.
+[00:18:17] So that's really, really helpful.
+[00:18:20] Now, keep in mind, you can always oversize your wire.
+[00:18:26] Don't ever undersize it because you'll start to heat up the wire too much and you'll cause a fire.
+[00:18:32] But you can oversize your wire.
+[00:18:37] And that is good if you want to upgrade your system at some point.
+[00:18:42] You don't have to purchase the wire again.
+[00:18:47] Say the run from my solar array, my first solar array, into my house is over 100 feet.
+[00:18:55] And if I was to need a bigger wire size, Yeah, that's just, I have to spend the money again.
+[00:19:02] That's not good, so oversize it.
+[00:19:06] These are very common charts to find, and this is a really important chart also.
+[00:19:11] It's gonna help you to understand what wire size and what breaker size, and what wire size goes with what breaker size.
+[00:19:19] And this is a good thing to study and there are several charts.
+[00:19:26] This is 1 of the ones that I like because of its color coding.
+[00:19:31] So you know that your water heater in your home usually runs on a 30 amp circuit breaker.
+[00:19:42] And 30 amp circuit breakers need a 10 gauge wire minimum to go to it.
+[00:19:49] And that will carry the proper amount of amps through it to be safe.
+[00:19:55] If you put smaller wire on that breaker and you run a big load like your water heater, you're going to potentially start a fire in that wire.
+[00:20:05] So you need to size those correctly.
+[00:20:07] You need to size the wire for the equipment properly and then the size the breaker properly for the wire size.
+[00:20:16] And so these charts are incredibly helpful to be able to do that.
+[00:20:22] And there's different ones out there.
+[00:20:25] So your batteries, your battery chemistry is important.
+[00:20:30] Like we spoke about in the first class, most are using the lithium iron phosphate batteries.
+[00:20:37] It's a very safe technology.
+[00:20:41] It's got a lot of systems inside the battery to shut it down.
+[00:20:45] It has a heat sensor in it.
+[00:20:48] So if it senses like wires are getting hot or the cells, the battery cells in there, it'll shut itself off.
+[00:20:54] So they're really a safe, good technology.
+[00:20:58] It's not, you know, Like I said, the battery in the laptop here, or the cell phone, if we've all seen those videos of dogs chewing on cell phones and it starts a fire in the house.
+[00:21:11] Yeah.
+[00:21:15] So Typical batteries of that size down there that I have, those are the called a server rack style battery.
+[00:21:26] They're easy to move around, well they're 100 pounds, they're lighter than the other ones, But they're easier to move around and they have a capacity in them of 5, 120 watt hours or 5.12 kilowatt hours.
+[00:21:44] Same thing.
+[00:21:45] This simply means that you can run, so like my dryer uses 5, 000 watts, I can run my dryer for 1 hour.
+[00:21:55] That's a watt hour.
+[00:21:58] Or, also, I can run a smaller 512 watt load for 10 hours.
+[00:22:06] It's just just that math.
+[00:22:07] You see how that relationship of that math is.
+[00:22:10] So that starts to give you an idea of how many batteries you may need for your house.
+[00:22:18] But that is draining that battery to 0.
+[00:22:20] And I'm going to let me speak about that.
+[00:22:23] This battery chemistry is so is wonderful.
+[00:22:27] You can drain these batteries to 0 and you will not damage the battery.
+[00:22:33] Lead acid batteries, you can only drain them to 50% of their capacity.
+[00:22:39] So if you're thinking about lead acid batteries, you're going to need twice as many of them, twice as much as the capacity, because you can only drain them to 50%.
+[00:22:51] So just keep that in mind when you're looking at different battery chemistries to buy.
+[00:22:56] Now many of the companies will say don't drain these lithium batteries down past 20%.
+[00:23:03] If you do, it's going to void your warranty.
+[00:23:05] That's just their way of protecting themselves.
+[00:23:08] You can drain them to 0.
+[00:23:10] But if you drain them too far, down at 0, Sometimes the little computer brain in there called the BMS, the BMS won't wake back up again.
+[00:23:22] So I never drain mine completely to 0, even though it can be done.
+[00:23:28] Because it could just scramble the computer brain in the battery.
+[00:23:33] So I do do 20%.
+[00:23:35] 1 of my systems I do 15% just because I need a little bit more in there.
+[00:23:40] So just keep that in mind as well.
+[00:23:43] And then how many batteries?
+[00:23:45] Yep.
+[00:23:46] Depends on your loads.
+[00:23:48] It's affected by your usage.
+[00:23:50] It's a challenging calculation.
+[00:23:54] And whenever somebody asks me how many batteries, I say the more the better.
+[00:24:00] That's it.
+[00:24:01] The more the better.
+[00:24:02] If you can buy another 1, save up, buy another 1.
+[00:24:05] Save up, buy another 1.
+[00:24:09] I have enough batteries in our house right now to only run for 2 days without the sun.
+[00:24:17] And I'm saving up for more because it's just easier to do that.
+[00:24:23] I can charge them, like I was telling you in the other class, with something called a charge verter from a gasoline generator.
+[00:24:31] And that does work fine.
+[00:24:32] But I�d rather just have more batteries in the house.
+[00:24:35] But again, you have to weigh cost in your own budgets, right?
+[00:24:40] Is it better for me to buy a chargeverter for 500 bucks and a 10-kilowatt gasoline generator for 1, 000 than to buy another battery?
+[00:24:50] You know, it�s just�and then to buy the gasoline.
+[00:24:54] And then what if you can't get gas?
+[00:24:57] You have to weigh all these things in your own personal systems.
+[00:25:03] Yeah, this is just another example.
+[00:25:06] So this is just a standard electric water heater and they have what's called a recovery rate on them.
+[00:25:13] So if you use all of the, all the water, the hot water out of it, how long will it take to make that water hot again?
+[00:25:22] And it's usually, depending on the model, the higher efficiency models are about 40 gallons per hour.
+[00:25:30] So if you're on your batteries, you are going to be drawing 4, 500 watts for 1 hour to make your water hot again, and that's going to suck dry almost 1 entire battery.
+[00:25:48] So yeah, so that's what these are things to think about when sizing the system and to sizing you know the appliances in your house.
+[00:26:03] You know, there's a strategy to help with that is to get propane, a propane or gas water heater.
+[00:26:13] But then, you know, propane prices fluctuate a lot too.
+[00:26:19] And I'd rather run my water heater from the free sun, right?
+[00:26:25] So you can also put in point source heaters in your�say it�s your bathroom sink.
+[00:26:33] And a lot of other countries do this.
+[00:26:37] My wife's from the Philippines, and on the shower head, there's a machine, I think it's German, and it heats the water in this little machine electronically.
+[00:26:50] They might do it in Brazil too.
+[00:26:53] And you get the hot water and it's just using that small amount of electricity right there at that time and then you shut The shower off and it's done.
+[00:27:01] It's not using any electricity.
+[00:27:03] I don't know what it's called.
+[00:27:04] Yeah It's an instant.
+[00:27:06] Yeah, it's an instant water heater And you can you can find them at Home Depot There's what's the German Bosch?
+[00:27:15] I think Bosch makes some which is a German company and you can find those at Home Depot.
+[00:27:20] Yeah, I think they're about $200, give or take, something like that.
+[00:27:27] But make sure it's grounded.
+[00:27:31] Oh goodness.
+[00:27:31] Make sure it's grounded.
+[00:27:33] I used 1 that wasn't totally grounded.
+[00:27:35] Oh goodness.
+[00:27:36] And got a tingle.
+[00:27:37] Oh!
+[00:27:40] I'm glad it was only a tingle.
+[00:27:42] It's invigorating.
+[00:27:44] That'll invigorate you in the morning, right?
+[00:27:46] Yeah, it's a good massage in the shower.
+[00:27:48] A little electricity shooting through you.
+[00:27:50] Okay, let's go to our panels.
+[00:27:54] Most calculations have to do with the panels.
+[00:27:57] And calculating them correctly, I'm always redundant, you know, because some of these things are really important.
+[00:28:05] Calculating correctly will ensure that the other equipment like the inverter is not damaged.
+[00:28:10] Each panel has a specific wattage, voltage, and amperage and you need to know those 3 numbers.
+[00:28:16] And when we go outside and take a look at those solar panels out there, it has each solar panel you buy has a sticker on the back.
+[00:28:24] And that is a very important little sticker.
+[00:28:27] And if you buy used solar panels, which is you can do, and that sticker is gone, don't buy that panel.
+[00:28:33] You need to know that information.
+[00:28:37] And here is something a lot of people don't know, is that panels are affected by ambient temperature outside.
+[00:28:46] So counterintuitively, when the temperature drops outside, voltage goes up.
+[00:28:55] And so, remember we said we don't want to put too much voltage into that.
+[00:28:59] You need to calculate for cold temperatures when you are putting your arrays up.
+[00:29:05] Not hot, cold.
+[00:29:08] Because you don't want that voltage spiking and damaging that inverter.
+[00:29:11] So usually 10% a spike is good to build into your calculations of how many panels you need.
+[00:29:21] And oddly, hot temperatures lower the efficiency of the panel and lower the voltages.
+[00:29:29] So down here in Texas where it's blazing in the middle of summer, my panels are not even close to being as efficient as they could be.
+[00:29:38] All solar panels are tested at 77 degrees Fahrenheit.
+[00:29:44] Don't ask me why.
+[00:29:44] I have No idea.
+[00:29:47] 77 degrees Fahrenheit, and that's where they test them.
+[00:29:49] If it drops like into the 30s, you're going to get that huge voltage spike.
+[00:29:54] I think it's actually into the 50 degree range, and you'll get a pretty serious voltage spike from your panels.
+[00:30:01] So be careful.
+[00:30:04] Look at that sticker on the back, understand how much you can put into that, balance those 2 numbers, and add that 10% and you should be safe.
+[00:30:15] So here's a big 1.
+[00:30:17] And we're going to go through several different slides after this.
+[00:30:19] I'm going to show you the examples of putting panels together.
+[00:30:24] Panels can be wired in series, in parallel, or in series parallel, which is really helpful because you need to get the proper voltage like I've stated, but also the proper amperage into your inverters.
+[00:30:43] And that's where your individual panel that you buy, and there's thousands of different panel manufacturers and the individual equipment you buy, you're going to have to sit down and kind of figure it out what it is.
+[00:30:56] All right, here's our example.
+[00:30:58] These are 4 500-watt panels.
+[00:31:04] They are 50 volts and 10 amps.
+[00:31:11] So you can see that our math, our watts law is going to work there.
+[00:31:16] 50 times 10 is 500.
+[00:31:18] So you can always check yourself with that math.
+[00:31:23] So I'm going to wire these 2 first panels in blue in series, which means putting their positive, the wire on 1 panel, the positive wire on 1 panel, to the negative wire on the next panel.
+[00:31:39] And then from there, I've got a negative and a positive wire that come out of there.
+[00:31:44] Those 2 are now in series.
+[00:31:45] And when we add in series, or calculate in series, the amps stay the same and the volts add together.
+[00:31:55] So you can see at the bottom now I've got 100 volts coming out of those wires at 10 amps.
+[00:32:02] So you can see the math works again.
+[00:32:05] That's a thousand watts, which is 2 panels.
+[00:32:11] Now we're going to do it the same for its pair next to it.
+[00:32:16] So now we've got 2 strings, we call them.
+[00:32:23] So this is 1 string, and now I've got 2 strings.
+[00:32:28] They're 2 separate strings.
+[00:32:29] They're in series.
+[00:32:31] And when we do that, now we've got the amps and the volts staying together or the same, or sorry, the amps staying the same and the volts adding together on the second string.
+[00:32:45] Now we're gonna parallel them together because I only have 1 input on that little inverter right there for each.
+[00:32:58] Sorry I'm talking a lot.
+[00:33:01] And so that's what these little, you know, combination is here.
+[00:33:14] So as I parallel those together, then our amps add together.
+[00:33:19] When you're paralleling strings together, your amps are going to add and your volts stay the same.
+[00:33:26] Which is really interesting.
+[00:33:28] And you can check it though.
+[00:33:30] You can always check it with the math, with Watt's Law.
+[00:33:33] So you can see that when I parallel them together, the volts stayed the same at 100 volts, but the amps added together at 20.
+[00:33:42] Now I've got 20 amps.
+[00:33:43] Now I've got 2, 000 watts, and that is for 500 watt panels.
+[00:33:49] All the math works out.
+[00:33:52] And it is critical, I put another note there, critical for inverter health to keep that that voltage and wattage correct.
+[00:34:04] Because it also, the inverters also have a max wattage that you can put into them.
+[00:34:11] Okay, wired in parallel.
+[00:34:15] So I've got all my panels, same numbers on all my panels.
+[00:34:20] We're going to add them all up like this, but we're going to parallel all of them together.
+[00:34:27] So all of our positive wires are going to come together and combine.
+[00:34:34] See that?
+[00:34:35] And then all of our negative wires from each 1 are going to come together and combine and go into the inverter.
+[00:34:46] And so I've got 50 volts at 40 amps, which is 2000 watts.
+[00:34:51] The math works out.
+[00:34:53] These are just generic examples.
+[00:34:55] It's going to depend on how much input that can take in terms of volts and amps.
+[00:35:03] Now in this particular example, 50 volts is not enough to wake up that inverter.
+[00:35:12] That inverter takes 120 volts to wake up And I cannot put more than 480 volts into it or I'll damage it.
+[00:35:25] Minus 10% for the cold temperatures.
+[00:35:30] Does that make sense?
+[00:35:32] And yeah, that's just wiring in parallel, wiring in series parallel, and wiring in series.
+[00:35:42] And actually that's the end of that.
+[00:35:46] How am I doing on time, anybody?
+[00:35:49] We have another, it's after 12.
+[00:35:52] 15 minutes?
+[00:35:55] I don't think I'm going to get everything done.
+[00:35:59] Alright.
+[00:36:04] I don't know how far I can walk with this.
+[00:36:07] I wanted to show you this.
+[00:36:13] Uh-oh.
+[00:36:13] Can someone roll this in front for me?
+[00:36:16] I'm not going to go very far.
+[00:36:18] It's taped.
+[00:36:31] So each inverter is going to have an input for your solar PV, photovoltaic lines.
+[00:36:47] These are going to connect to your panels.
+[00:36:51] Each 1 is also going to have an input for AC and an output.
+[00:36:57] So I can actually charge, and that's something I didn't mention earlier.
+[00:37:03] An off-grid inverter, you can charge your batteries from the grid through the inverter.
+[00:37:10] It's called pass-through.
+[00:37:13] And so that is another way, another external way to charge your batteries.
+[00:37:19] So I can plug this into the wall right now and charge that battery through that inverter, which is pretty cool.
+[00:37:26] So just imagine this being just regular electric conductors going back to your main panel in your house to charge that battery if you choose to do it that way.
+[00:37:43] This one's 30, yeah.
+[00:37:45] But each inverter's gonna be different.
+[00:37:48] Some are 50, some are 60.
+[00:37:51] Yeah, yep.
+[00:37:53] So you're going to have to have the right...
+[00:37:55] It'll only draw 20 amps off that line.
+[00:38:02] But when you're doing that, if you're connecting in AC wires, I don't have those in my house because it's buying double the wire.
+[00:38:09] So I have to go back to the panel again from my inverter with more wire to be able to charge through from the AC.
+[00:38:19] So keep that in mind.
+[00:38:20] You'll buy double the wire if you do it that way.
+[00:38:23] So the output here, I just have this small power strip just put on the side.
+[00:38:31] Oh, glue just came off, okay.
+[00:38:33] That's some strong Velcro, pull the glue right off.
+[00:38:36] This right here is your AC out.
+[00:38:40] So imagine this, clip that off, and run that back into your main panel, and that's gonna power your house.
+[00:38:46] These conductors are going to power your house, just like it's powering these outlets right here.
+[00:38:51] And so all of your inverters are going to have at least those types of connections down here.
+[00:39:00] And it's really easy because they're always labeled and they're always, you know, positive, negative, or for your AC lines, it's your hot line and your neutral and your ground, which is important.
+[00:39:17] And so I'm gonna turn this on.
+[00:39:25] Watch, this will be, I've been sitting out in the cold and it won't work.
+[00:39:37] My battery started up, You can see this is charged 100%.
+[00:39:45] And then the power button is down here.
+[00:39:48] There we go.
+[00:39:51] Now we have our little portable solar generator.
+[00:39:55] Yep.
+[00:39:57] And so you saw the panels that my friends put outside for me.
+[00:40:05] That is the number of panels you need for the minimum voltage to charge this, is those 6 panels.
+[00:40:12] Those are 230 watt panels.
+[00:40:16] And I can't remember what the voltage, we can go look at the stickers on them.
+[00:40:20] But so this is, it's, there's a lot here to go through and settings and all that.
+[00:40:29] And that's all contained within the manuals.
+[00:40:31] And I'm not going to go over that because that could take 10 hours in itself.
+[00:40:42] But just as a demonstration This is probably a 1200 watt hair dryer.
+[00:41:05] And these draw a lot of wattage in your house.
+[00:41:09] But you can see it run beautifully.
+[00:41:11] And you see up here, powered straight from the battery.
+[00:41:22] Now, if you wanted to hook this up a little bit more permanently instead of that little power strip you can buy a little load center like this.
+[00:41:36] It just holds a few breakers and it's nice they're making the breakers thinner nowadays.
+[00:41:42] So what you're going to do is just wire in some sort of power outlet right there to get your power out on 1 of these breakers.
+[00:41:53] This is a 20 amp breaker for that and I was going to connect it for y'all but I forgot my 10 gauge wire.
+[00:42:02] So the 10 gauge wire is always orange and I just forgot it on the way here.
+[00:42:07] I was gonna wire it in, this is a 30-amp breaker right here.
+[00:42:11] So we'd wire it in from those outputs that I showed you right there, into this 30-amp breaker, and that will power this little load center.
+[00:42:21] And then that will give you, you can plug in whatever you want to that.
+[00:42:26] A blender.
+[00:42:27] A blender, yep.
+[00:42:29] Toaster oven, whatever you like.
+[00:42:32] Your refrigerator, if you wheel this in the house and do that.
+[00:42:39] So there's a few other things I'm gonna show you.
+[00:42:41] I'm totally gonna run out of time.
+[00:42:46] These are the solar, the PV wires.
+[00:42:50] These will connect your, the positive is the red, the negative is the black.
+[00:42:57] These will connect to those panels out there.
+[00:43:01] And then I just made these little pigtails to go in because it's way easier than trying to wire it in front of you and you can do this.
+[00:43:10] You just make these little pigtails and then plug them in and I think I did that right.
+[00:43:17] And then also this is a PV disconnect switch.
+[00:43:25] This is really good to have if you need to work on your equipment.
+[00:43:31] You're gonna stick it in the middle of your PV lines and if you need to work on your equipment you're just gonna shut it off.
+[00:43:39] Shut those panels off because the panels never shut off.
+[00:43:42] If they're sun out they don't shut off.
+[00:43:44] There's no switch form on the panel.
+[00:43:46] That's this.
+[00:43:47] This is really important to have in any system.
+[00:43:52] And then, PV standing for photovoltaic.
+[00:44:01] PV, yeah.
+[00:44:03] This is a DC breaker.
+[00:44:06] This is, I think it's a hundred amp, 125 amp DC breaker.
+[00:44:11] And this normally would go on this red battery cable if you're in your house.
+[00:44:20] Now, each 1 of these batteries is nice because they already have a built-in 125-amp breaker.
+[00:44:28] Like I said, redundancy is good though, okay?
+[00:44:31] So it's always good to have different means of over voltage and over current protection.
+[00:44:39] This is current, amps are current, over voltage and over current protection in your system.
+[00:44:45] This is over voltage, well no it's not, sorry.
+[00:44:47] This is, yeah, just what I said.
+[00:44:49] Sorry I'm repeating myself.
+[00:44:51] I'm getting a little tired and my back's giving out.
+[00:44:56] When I showed you, When I showed you paralleling, these are little cables.
+[00:45:06] Here, let me open this up.
+[00:45:17] Please.
+[00:45:23] These are little little combiner cables that you can buy to parallel.
+[00:45:28] You can see how they're just combined there.
+[00:45:30] There's a lot of different methods to combining solar strings.
+[00:45:34] You can use something called a combiner box where it has breakers inside of it.
+[00:45:40] Or you can even use, you know, something like this if you don't have that big of a system.
+[00:45:45] So these are these are a nice little tool to have on hand as well.
+[00:45:49] When you're building your system and figuring out how your panels go together, to match those numbers in here.
+[00:45:58] Thank you so much.
+[00:46:02] Okay, yeah, I'm gonna run, we're not gonna have any demonstration outside because that's going to be too difficult.
+[00:46:09] I'm going to show you some of my favorite tools, and then I'll call for questions.
+[00:46:15] Tools are important, and having the proper tools to do this job.
+[00:46:20] Having good quality tools to do the job as well, right?
+[00:46:25] So, a clamp meter, a voltage meter, is really important.
+[00:46:31] Test everything before you touch it.
+[00:46:35] Especially the solar, the PV wires.
+[00:46:38] Having 1 of these is, I can't tell you the importance of it.
+[00:46:44] It's high.
+[00:46:51] Sorry I'm moving around like a mummy here.
+[00:47:02] Yeah.
+[00:47:05] Thanks.
+[00:47:07] All right.
+[00:47:13] These are crimpers.
+[00:47:15] They crimp down different types of connectors to the ends of wires.
+[00:47:21] This is a small crimper.
+[00:47:23] These are important to have for your smaller wires.
+[00:47:26] This is a large manual battery cable crimper.
+[00:47:33] And you can buy like a hydraulic crimper and those are nice, but I've never really needed it.
+[00:47:39] They're expensive.
+[00:47:40] This was like 30 bucks and it works just fine.
+[00:47:45] And this'll crimp your large, large battery cables.
+[00:47:48] I didn't even talk about wire size, that's a whole other topic.
+[00:47:51] My biggest battery cables on my system are 4-0, so 4 slash 0, they're giant.
+[00:47:58] And this crimps them just fine.
+[00:48:02] This is a large battery cable stripper.
+[00:48:06] This one's really good.
+[00:48:07] It's made in Germany.
+[00:48:08] I recommend having a good quality cable stripper.
+[00:48:14] So This 1 is made by Jokari.
+[00:48:17] Again in the videos these are listed below the video so you don't have to write all these down.
+[00:48:22] And then this is a small, this is my favorite and some electricians don't like these I don't know why.
+[00:48:34] The home DIY guy loves these things to strip strip small wires this is 1 of my most important tools this is a battery cut or a cable cutter or a conductor cutter.
+[00:48:48] This 1 is made in Japan.
+[00:48:50] And I've cut cable, thick 4-0 battery cable with this for 4 years, and it is razor sharp still.
+[00:48:58] I highly recommend getting something that's going to last you.
+[00:49:03] Do not go to Harbor Freight for these.
+[00:49:07] You can go to Harbor Freight for some electricians screwdrivers, which are poor insulated screwdrivers.
+[00:49:16] So these are the Doyle from Harbor Freight.
+[00:49:22] Oh, ferrules.
+[00:49:24] So on the ends of small stranded wire, which you can see on here if you come take a look, I have what's called a ferrule.
+[00:49:33] It's like a little sleeve of copper that goes over the end of a little plastic jacket and then you crimp it down with these.
+[00:49:41] And it keeps those strands together so it's easier to put inside of these small connectors in here.
+[00:49:49] Much easier.
+[00:49:50] Yeah, just wire, other wire cutters and things like that.
+[00:50:00] I think that's it.
+[00:50:03] Yeah, the rest is just normal tools.
+[00:50:07] Those are the best ones that I use.
+[00:50:09] Okay, sorry.
+[00:50:10] Sorry we won't make it outside, but I'll take questions now.
+[00:50:15] Anybody have any questions?
+[00:50:17] Yes ma'am.
+[00:50:18] Do the batteries come with a monitor that monitors the discharging percentage?
+[00:50:25] You know the batteries discharge?
+[00:50:27] Mm-hmm.
+[00:50:28] You can, you know, go back to that 1?
+[00:50:31] This will sense it.
+[00:50:32] But some of the more expensive batteries like this 1 have a little screen on it.
+[00:50:38] And that'll tell you too.
+[00:50:39] But also if you connect this to your Wi-Fi in your house and get the application for your phone, yeah, then that'll tell you as well.
+[00:50:50] There's several different ways to monitor it.
+[00:50:54] Yes?
+[00:51:05] If the battery drains to 0, the lithium battery drains to 0, can the BMS be reset?
+[00:51:09] Yes, with great pain.
+[00:51:13] You'll have to sit on the phone with the company that manufactured the battery for quite a while and figure out how to do it if it can be done.
+[00:51:19] Sometimes the battery needs to be sent back to them so it's it's not good to...
+[00:51:24] And that and that is see that that's an interesting thing because the charge curve for lithium iron phosphate chemistry is weird.
+[00:51:35] It's not like this general curve, you know.
+[00:51:39] At the beginning, its voltage looks like flat and then it spikes and then it flattens out again.
+[00:51:46] So when I say 0%, it could not be 0%.
+[00:51:51] It's really strange.
+[00:51:52] So that's why, leave yourself a buffer, if you drain it down that low.
+[00:51:57] Leave yourself a buffer of a few percent.
+[00:51:59] How do you do the buffer?
+[00:52:00] Is that something you program in the inverter that after a certain thing, it does not draw anymore?
+[00:52:05] Yes, yeah, good question.
+[00:52:06] How do you create these buffers of where to charge your battery and all that?
+[00:52:09] All that's contained within the programming that you can do on the inverter and that will come in the instruction manual, whatever you want to do.
+[00:52:16] So 1 thing that I set my system to do is use the solar panel energy first, S solar, then battery, then utility, which is the grid.
+[00:52:30] If I had those, that AC like this, wired into the ones at my home.
+[00:52:36] So it would use this last.
+[00:52:38] It would always use my panels first, my battery second, SBU.
+[00:52:42] That's a setting in most of these.
+[00:52:44] But there's other combinations.
+[00:52:46] You can do, like I said, those Lamborghini and Bentley inverters.
+[00:52:52] You can program and do really anything you want.
+[00:52:55] It's pretty interesting.
+[00:52:57] And stuff that is starting to get like on a computer programming level that I don't really understand myself.
+[00:53:04] So I just go as simple as possible.
+[00:53:08] Yes?
+[00:53:09] How many solar panels would it take to charge that battery?
+[00:53:13] Could you do it without the inverter?
+[00:53:15] You cannot do it.
+[00:53:16] How many solar panels would it take to charge the battery?
+[00:53:18] You cannot do it without the inverter.
+[00:53:21] You can do it without the inverter, but not the charge controller.
+[00:53:25] Remember this is a combination, this has both inside of it.
+[00:53:29] This is an all-in-one unit.
+[00:53:31] So you can charge a battery from a solar panel with just an external charge controller, which the company Victron makes.
+[00:53:42] And some other companies do.
+[00:53:43] I think GrowWatt has an external charge controller.
+[00:53:46] Just that 1 solar panel out there would be enough to?
+[00:53:50] No, it's gonna depend on those numbers that I talked about.
+[00:53:55] Like for this, I need 6 panels.
+[00:53:58] Let's say a smaller charge controller, I might only need 3, I don't know.
+[00:54:03] It depends on the numbers on the charge controller that you have.
+[00:54:07] Yeah.
+[00:54:09] Yes.
+[00:54:10] So, question about battery.
+[00:54:12] Like, you said like, lead acid versus a lithium ion.
+[00:54:16] Like, is the lithium ion more, like, I know there's a price difference.
+[00:54:22] Are they starting to come?
+[00:54:25] Yeah, so is the price, you wanna know the price difference between lithium-ion phosphate batteries and lead acid?
+[00:54:31] It's a lot.
+[00:54:34] But then remember, you can only charge the lead acid to 50% so you need double.
+[00:54:39] So then you need to calculate that in and the price of these are coming down all the time.
+[00:54:44] Yeah And they last longer.
+[00:54:48] So this will last for 6, 000 cycles when many lead acid batteries won't last for maybe 2, 000 to 3, 000 cycles.
+[00:54:57] So then if they're lasting 3, 000 cycles and this lasts 6, you can only charge them.
+[00:55:04] Now you need 4 times as many lead acid batteries to equal 1 of these.
+[00:55:08] Yeah, the initial investment cost is higher, but you get a lot for that, yeah.
+[00:55:16] Yeah, yes ma'am.
+[00:55:17] No problem.
+[00:55:19] I bought about 9 panels.
+[00:55:22] It's been like 3 years ago.
+[00:55:25] And they're still sitting in my yard, my backyard.
+[00:55:28] I have them covered with tarp.
+[00:55:29] OK, good.
+[00:55:31] So does that take away from their life, their shelf life?
+[00:55:38] When they're sitting and not doing, you know, I'm not using them right now.
+[00:55:41] So hopefully I will get them.
+[00:55:42] Good question.
+[00:55:43] Yeah, does it take away from the panel's life if you let them sit around and not use them.
+[00:55:48] Only if you keep them out of the sun.
+[00:55:51] If they're in the sun and they're getting any sun at all, they will degrade.
+[00:56:00] Okay.
+[00:56:01] Okay.
+[00:56:01] They should be okay.
+[00:56:04] Yeah, they should be okay.
+[00:56:07] Yeah.
+[00:56:08] Yeah, As long as they're covered, you should be okay.
+[00:56:13] How do you protect them from severe weather like hail?
+[00:56:18] Good question.
+[00:56:18] How do you protect your panels from severe weather like hail?
+[00:56:23] Most panels are rated for 1 inch hail at 50 miles an hour.
+[00:56:29] So That's pretty good.
+[00:56:31] However, you saw recently down in Houston, I think it was last year, a whole field of solar panels was wiped out.
+[00:56:39] That was some big hail.
+[00:56:41] So it's like with anything, You can't protect anything.
+[00:56:48] 1 inch hail at 50 miles an hour.
+[00:56:49] The glass on them is really tough.
+[00:56:51] It's really tough.
+[00:56:53] Yes?
+[00:56:53] What are your thoughts on bifacial panels?
+[00:56:57] Yeah, great question.
+[00:56:58] What are my thoughts on bifacial panels?
+[00:56:59] I just got my first set of bifacial panels.
+[00:57:02] Love them.
+[00:57:04] And I don't know why they didn't do that to begin with.
+[00:57:08] So a bifacial panel, you're gaining, you know, energy from the front, but also from the back, off the reflection off the ground.
+[00:57:18] So even if you put something like white stone on the ground, it's gonna give you, it can give you up to, say if it's a 500 watt panel, it can give you another 80 to 90 watts out of each 1 of those panels being a bifacial panel.
+[00:57:35] And yeah, that's awesome.
+[00:57:37] How about the angling of it?
+[00:57:40] Have you looked into that?
+[00:57:42] You know, where the sun comes down and hits it?
+[00:57:45] Yeah, you want to be, the ideal angle is your latitude.
+[00:57:49] Yeah, so for here's about 32 degrees.
+[00:57:53] Settlement's close to 32 degrees as you can.
+[00:57:56] Some people have done experiments with them straight up and down And they have decent results, but yeah, they're designed to.
+[00:58:05] How about the rotation of it based on how the sun hits it?
+[00:58:09] Because the max sun, you know what I'm describing?
+[00:58:12] Yeah, so he's asking the rotation of the panels.
+[00:58:17] Due south is best here in the northern hemisphere.
+[00:58:20] Of course, if you're below the equator, then you want to point them north.
+[00:58:27] Asimuth is 180 degrees, I think.
+[00:58:30] What is it?
+[00:58:32] Off Asimuth, 180 degrees off Asimuth is dead due south.
+[00:58:37] 90 degrees.
+[00:58:39] Yeah, I forget my calculations.
+[00:58:42] It's a per second there.
+[00:58:43] But you can, like I mentioned before, you can angle them due south or a little southwesterly.
+[00:58:50] Mine are actually at a, yeah, that's what it is, 105 degrees off 0, which is north.
+[00:58:57] So 105 degrees, So it's due south and then 15 more degrees.
+[00:59:04] And that is a good, that gains you a lot.
+[00:59:09] Yeah, now all the panel rotation devices out there are extremely expensive.
+[00:59:16] You know, they're gonna angle it per the sun, per the time of year and turn and all that.
+[00:59:21] Yeah, that helps with efficiency, but it doesn't overcome the cost in power generation to overcome the cost of the actual rotating device.
+[00:59:30] Those are extremely expensive.
+[00:59:32] So just put them in a good spot to start, you should be good to go.
+[00:59:36] Yes?
+[00:59:37] Just a follow-up question with what you mentioned before.
+[00:59:40] In your current setup, during the day, do you start drawing from, straight from the panels?
+[00:59:46] And you only hit your battery during the day, you exceed what the panel can produce to do at that point?
+[00:59:51] Because you said you could program it to the first of the panel, then the battery, and then the grid, right?
+[00:59:56] Yeah, and I'm sorry I didn't put that slide in from the other slide show that shows that peak demand in the morning.
+[01:00:03] People are waking up, getting ready for work, and using all this stuff, taking showers, so on and so forth.
+[01:00:08] It spikes in the morning, and then it drops in the middle of the day when the sun is the most.
+[01:00:12] So your batteries are charging at that time.
+[01:00:15] So in the morning, my batteries will be, let's just call it, 50%.
+[01:00:20] And I'm still using load.
+[01:00:21] And then that Sun will hit the panels.
+[01:00:23] It's gonna prioritize my loads in the house, whatever those are and then charge the batteries And hopefully they get fully charged by the end of the day because at the end of the day when my wife gets home, she needs to take a shower from the hospital, blah blah blah.
+[01:00:39] You know all this stuff.
+[01:00:40] Kids need to get ready for bed.
+[01:00:42] That demand spike goes way up.
+[01:00:45] And you want your batteries to be fully charged at that point so that you can make it through the night.
+[01:00:51] Can your current panels sustain in the daylight?
+[01:00:55] Sustain all your needs without touching the batteries?
+[01:00:59] Good question.
+[01:00:59] Okay, Yes, now I understand.
+[01:01:01] Can my current panel, number of panels sustain my loads in my house without having to touch the batteries?
+[01:01:06] Yes, yes, and I have about, I think it's 11 1 1 1 1 1 1 kilowatts of panels.
+[01:01:16] So I have 20 445 watt panels and 7 450 watt bifacial panels for the house currently.
+[01:01:27] So a 27 panel array of that size is more than enough for my house.
+[01:01:34] And so I can turn on everything, as long as my inverters can handle it, and still charge the batteries and run everything in the house.
+[01:01:45] Yes sir?
+[01:01:45] Is it better to have your array on the ground, on the stand, or is it better to have a post with a thing and have it up higher?
+[01:01:54] In other words, I don't know, but how do they get damaged?
+[01:02:02] Running into them with a lawnmower.
+[01:02:04] If you have 3 feet of snow and you're on the ground, snow can't slide off.
+[01:02:10] Is it better to have it up or what?
+[01:02:12] Yeah, that's a great question.
+[01:02:15] Your height of your panels.
+[01:02:20] What it needs to be to be safe.
+[01:02:23] Is it dusty up high?
+[01:02:25] No.
+[01:02:29] It really depends on where you live.
+[01:02:30] If you've got 3 feet of snow, get them more than 3 feet off the ground.
+[01:02:34] So that snow's not sitting on there and the other snow can slide off.
+[01:02:39] Or you can clean the panels off easily with the snow.
+[01:02:43] Down here in Texas, it's a common misconception that you have to wash your panels a lot.
+[01:02:47] It really doesn't degrade the power generation that much.
+[01:02:51] Like when we call it, what do we call a spring around here?
+[01:02:57] It's like yellow snow.
+[01:02:59] The pollen from the pine trees is so heavy, that does coat everything.
+[01:03:04] And I do have to just hose them off really quick.
+[01:03:07] But it's really easy to do that.
+[01:03:11] Yes ma'am.
+[01:03:14] What's the average lifespan of the panel?
+[01:03:17] 25 years.
+[01:03:18] And many go beyond that.
+[01:03:20] Most are warrantied for 25 years.
+[01:03:24] So the actual lifespan of the panel is considerable.
+[01:03:30] If you're going to do bifacials, you need to get like 45 feet off the ground minimum.
+[01:03:34] Yeah.
+[01:03:34] To get that reflectivity.
+[01:03:36] Yeah, that's a great- If you put bifacials on a roof, you don't get that much.
+[01:03:39] Yeah, that's a great point.
+[01:03:41] Yeah, height off the ground for bifacials is, The question is, or the comment is, is more important than the regular panels?
+[01:03:51] Because you want that reflection to get up to them.
+[01:03:56] Yes, ma'am.
+[01:03:57] Has anyone in the solar community putting a window film, you know, the kind that you can put on your windows in the house to keep from breaking the glass?
+[01:04:07] Breaking into the house.
+[01:04:08] Do you think that would reduce efficiency in the panels?
+[01:04:13] Have you heard anyone doing that?
+[01:04:15] No.
+[01:04:16] I haven't heard anything like that, sorry.
+[01:04:18] Putting a film on?
+[01:04:20] Yeah, putting a film on it just to make an impact.
+[01:04:24] Oh, I see what you're saying.
+[01:04:26] Putting a film or another coating on the panel to reduce impact damage.
+[01:04:31] I've never heard of anybody doing that.
+[01:04:33] No.
+[01:04:35] Partially because 1 inch hail at 50 miles an hour is a lot.
+[01:04:39] Not many people experience that.
+[01:04:41] And the panels are like $150 a piece so they're really not that expensive.
+[01:04:45] In the grand scheme of things, right?
+[01:04:49] In the grand scheme of solar power systems, you know.
+[01:04:53] If you're spending 10 grand on the system, 150 bucks for replacement panels.
+[01:04:58] It's not negligible, but yeah.
+[01:05:00] Yeah.
+[01:05:01] What's the best reflective material you've found to be for bifacial?
+[01:05:06] I haven't put, what's the best reflective material that I've found, this is the question, for the bifacial panels.
+[01:05:13] I have not put any reflective stuff underneath my panels yet.
+[01:05:19] But people have tried like white rock, which is pretty solid.
+[01:05:26] People try the silage tarp, which has the white side and the black side, and flipping that over and putting the white side under there.
+[01:05:34] I've seen people do that, but I haven't seen the numbers on the efficiency increase or anything like that.
+[01:05:43] Any other questions?
+[01:05:45] Yes, sir?
+[01:05:45] Yes sir?
+[01:05:45] You talked about cleaning up the dust, is that, did you say that there's no efficiency, no efficiency increase?
+[01:05:52] And also if you have to park the car, is that an issue for washing off?
+[01:05:57] No issue, yeah.
+[01:05:59] It's really negligible on the dust that gets on them.
+[01:06:03] Unless you live in just like, say like Arizona, and you get a lot of random dust storms, you probably need to clean them off more.
+[01:06:12] Like me, I'm cleaning them off a lot in the spring.
+[01:06:16] Maybe once a week when it's the yellow snow that we get here.
+[01:06:22] But then the rest of the year I don't touch them.
+[01:06:27] I've never had the experience of, yeah, I'm not sure, sorry, about hard water, stains on them, yeah, I don't know.
+[01:06:38] Sorry, sorry, but I did buy 1 of those RV brushes.
+[01:06:41] So instead of just hosing them down, I have a long RV brush, and I'll give them 1 good pass with the RV brush.
+[01:06:48] Nah, I don't need soap, just the water.
+[01:06:51] Just so I understand some basics on getting started, I'm thinking, and let me know if this is correct, I'm thinking of taking my highest bill for the annual and then calculating the kilowatts into days and then that's what I need as a start.
+[01:07:07] Is that a good baseline?
+[01:07:08] That is, yeah, so to calculate your starting size, taking your power bill is the question and then the highest month usage and then dividing that by 30 days.
+[01:07:21] That is a good way to get you know an overall shot of how or of what you need And it would be the most that you need, right?
+[01:07:35] But each day could be different.
+[01:07:39] You know, you've averaged it over the 30 days.
+[01:07:43] 1 day could be super cold and you're just blasting the heat.
+[01:07:47] And then, you know, there's fluctuation in there.
+[01:07:51] You just have to maybe account for it.
+[01:07:53] Oversize a little bit, yeah.
+[01:07:58] Anybody else?
+[01:08:01] Yes.
+[01:08:02] Doubling up on batteries is what purpose for, what are you, when you purchase a lot of batteries, what are you really doing that for?
+[01:08:11] More days of autonomy.
+[01:08:13] So, the more batteries you have, you know, the worse your weather is.
+[01:08:18] Like in Michigan, where I grew up, is the cloudiest state in the lower 48 states.
+[01:08:27] It has more cloudy days than anywhere else.
+[01:08:29] It's pretty crazy.
+[01:08:31] And so up there, I need way more batteries than I would down here, because you get a storm that lasts, a snowstorm that lasts 2 weeks, and you don't see the sun.
+[01:08:42] You're gonna be running off batteries that whole time, or charging your system from some other source.
+[01:08:49] So do you separate your load or you join everything together because you're joined from that whole load of batteries?
+[01:08:56] So do you have like 2 groups of batteries?
+[01:09:00] No, it all, yeah, it's all coming out of the, just the 1 line out of the main panel.
+[01:09:05] So it's drawn from the same battery bank all the time, all the loads.
+[01:09:08] So if you have 10 batteries, you put in, what type of batteries?
+[01:09:11] Yep, equally from 10 batteries.
+[01:09:13] So yeah, that's the question.
+[01:09:15] Okay, so the, this will regulate how the power is pulled from the house through the batteries.
+[01:09:26] They'll all drop equally the whole time.
+[01:09:30] Yeah, There's no like the first battery you won't drain and then you go to the second battery and it'll drain.
+[01:09:35] Third battery.
+[01:09:36] They all drop at the same percentage the whole time.
+[01:09:40] You just extend them and add more batteries.
+[01:09:43] Correct.
+[01:09:43] Yep.
+[01:09:45] So the cycles, you said 10, 000 cycles each battery.
+[01:09:48] If they only come down, let's say, 50% at night or 20% at night, that doesn't consider a cycle.
+[01:09:56] Correct.
+[01:09:56] That's a great question.
+[01:09:57] Yes, correct.
+[01:09:58] So you can technically can last a lot longer the more batteries you have.
+[01:10:01] Great question, yeah.
+[01:10:02] So if you're only draining your battery, the question or the comment is, if you're only draining your battery a certain percentage, a whole cycle, I said this battery is good for 6, 000 cycles.
+[01:10:14] But if you're only draining it 20% every time, you have to drain it 5 times, or go to that 20% or the 80% 5 times before you've gone 1 cycle.
+[01:10:28] So your battery is going to last way longer.
+[01:10:31] And that's a really nice thing.
+[01:10:33] So if you have more panels and you're charging, you don't let your batteries get below 80% all the time.
+[01:10:41] Those batteries are going to last for 80 years, I don't know, something like that, forever.
+[01:10:48] And then you add more batteries to the system, they're going to drain less.
+[01:10:53] You know, if you've got 100 batteries in your system, not that anybody would, you're only draining them 5% each time, they're going to last indefinitely pretty much.
+[01:11:03] Awesome.
+[01:11:04] Well, thank you guys.
+[01:11:06] This media was brought to you by AudioVerse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[01:11:16] If you would like to know more about Audioverse or if you

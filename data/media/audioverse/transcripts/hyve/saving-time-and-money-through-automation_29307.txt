@@ -1,0 +1,277 @@
+[00:00:02] In the manufacturing world where a lot of automation takes place, they have 4 different types of automation.
+[00:00:07] I think it can easily apply into the business realm, the mission realm as well.
+[00:00:16] The whole point of automation is minimizing human input.
+[00:00:24] The more you understand about someone, the more you're able to interact with them on a personal level.
+[00:00:34] Whatever the step is, the more personalized, the better the reaction and impact it's gonna have for the individual.
+[00:00:45] Welcome to the Hive Podcast.
+[00:00:46] We're taking your missional business to the next level.
+[00:00:49] And today we're talking about automation.
+[00:00:52] You might be using it already.
+[00:00:53] You might have never heard of it before, or you know some things about it and you're not really sure how to use it for your business.
+[00:01:01] Well we're going to talk about this.
+[00:01:03] Lyndon Sweeney is on the show, and he'll give you a great overview of this topic.
+[00:01:07] We'll dive into the details and find out how you can start using automation to A, become more professional, B, save time, and C, focus on what's really important.
+[00:01:18] And I think that's really what we want to do as missional entrepreneurs.
+[00:01:21] We want to use our time that God gives us, our resources that we have efficiently.
+[00:01:28] And that's why automation is powerful, practical, and relevant for us today.
+[00:01:33] So I look forward to this conversation.
+[00:01:35] The first question that I asked Lyndon was, when did he first get in touch with automation?
+[00:01:49] I think my first interaction came with a solution or a service called If This Then That.
+[00:01:57] So it's actually got a website.
+[00:01:59] It's the acronym so IFTTT.
+[00:02:03] I think it's IFTTT or IFTTT, whichever.
+[00:02:06] But the whole concept is if this happens then do that.
+[00:02:10] And I found it fascinating some of the different things that you could do with it.
+[00:02:15] And at this point I'd already started the business, but there was minimal, if any, automation involved.
+[00:02:22] So 1 of the things I did was I set up, I had a smart light.
+[00:02:27] And so anytime a client paid me, my light would flash green.
+[00:02:33] And I thought, this is brilliant.
+[00:02:34] It's absolutely brilliant.
+[00:02:36] At the time it was a hosting company and the problem is people were paying monthly.
+[00:02:40] So you'd just be sitting there and it's randomly flashing green.
+[00:02:42] So I did change the settings to, you know, for a new client.
+[00:02:46] But that was, I think, my first interaction was with a platform called If This Then That.
+[00:02:53] And it's still going, to be fair.
+[00:02:54] So it's more of a personal solution rather than a business solution, but it's still there.
+[00:02:58] I think it's usually free as well.
+[00:03:00] So it's worth checking out.
+[00:03:03] IFTTT.com or IFTTT.com, 1 of the 2.
+[00:03:07] All right.
+[00:03:07] All right.
+[00:03:08] Cool, man.
+[00:03:09] What can you automate these days?
+[00:03:11] And we're talking about automation here.
+[00:03:13] We're talking about missional entrepreneurship.
+[00:03:15] So that means we have some sort of a missional business and Apparently, I mean in times of the internet you can automate stuff.
+[00:03:22] Tell me what can you automate?
+[00:03:24] I Think at this stage is it's what can't you automate?
+[00:03:29] Automations come a long way in terms of how you can interact with it, what you can do with it and so on.
+[00:03:36] I think 1 of the best ways to look at it, there are, in the manufacturing world where a lot of automation takes place, there are 4 different types of automation and I think it can easily apply into the business realm, the mission realm as well.
+[00:03:51] So the 4 different types, fixed automation, programmable automation, flexible automation and integrated automation.
+[00:03:59] So The first 1 in terms of fixed automation, it's where nothing ever changes.
+[00:04:04] The same thing, day in, day out, doesn't really change.
+[00:04:07] A great example of that is a receipt.
+[00:04:09] You know, you buy a product, you get a receipt straight away from services like Stripe and something like that.
+[00:04:15] You didn't do anything, it didn't do anything, no detail change, just boom, here you go.
+[00:04:21] The next 1 is a bit more different, it's called programmable automation.
+[00:04:25] And this is where each time the automation happens, there's a slight change.
+[00:04:31] There's a slight change.
+[00:04:33] A really good example of that that I can think of is where with like with a sales email or something like that.
+[00:04:39] So let's say if someone's filled out an online form and they've typed in their name, their business name and the city.
+[00:04:47] They then receive an email back saying, hey, Linden, we've been working on a lot of different companies similar to Ark Digital Agency, and especially businesses around the area of Leicester.
+[00:05:02] So it's taken the information and made a slight variation to the email, but it's essentially a sales email and many people wouldn't be able to tell the difference between the 2.
+[00:05:12] So you've got like programmable automation where it's slight changes.
+[00:05:16] Then you've got something a bit more integrated, they call it flexible automation.
+[00:05:21] Now this is where you get a set of instructions.
+[00:05:24] So it's close to the if this then that model, if this happens then do this, if this happens then do this, if this happens then do this.
+[00:05:33] So an example of that would be for the Hive event we had entrepreneurs submitting their videos to us to be able to present.
+[00:05:47] Now I needed to check those videos and make sure that they were okay.
+[00:05:51] There was strict criteria to be entered into the pitching competition.
+[00:05:55] And so what I did is I created an automation that allowed people to apply to be part of the program.
+[00:06:03] Once they receive an email to me, they'll automatically receive an email back saying, I need you to give me this.
+[00:06:08] When they sent this to me, I would check it and if it's okay, I change 1 thing, then it'll send an email back saying, you now need to do this.
+[00:06:16] It has an input from a human, but it's very flexible.
+[00:06:22] It changes as and when, and then it follows a set of instructions as and when I need it to do something.
+[00:06:28] The last 1 is what's known as integrator automation, where a machine does the entire process.
+[00:06:35] You imagine a lot of SaaS products so let's go Grammarly for example, my favourite of all applications, 1 that has helped me out several times in terms of my grammar.
+[00:06:47] When you sign up for Grammarly you put in your card details.
+[00:06:49] You then get an email saying, you know, or you get an email saying verify your account, automated.
+[00:06:53] You then verify your account, you put in the card details, you get the receipt, automated.
+[00:06:58] Then gives you access to Grammarly and goes through tutorial video, automated.
+[00:07:01] You then get access to use the Grammarly service, automated.
+[00:07:05] The whole process doesn't need any human interaction in any way, it just does it all itself.
+[00:07:10] And so this gives an example of different types of automation to give you an idea about how vast and how far automation can go, because it can do practically anything and to save you time and effort.
+[00:07:27] I want to go through an example with you because some of the listeners might think, okay, like that sounds really cool, but like, how do I practically do that for my business?
+[00:07:35] How would I even, how would it even be necessary or profitable for my missional business to even consider automation, right?
+[00:07:42] So let's go back to that example.
+[00:07:44] Let's use the events that we had in 2020, the Hive Global Summit, and you were hosting, you were organizing the entire pitch competition, and so you did a lot of automation there.
+[00:07:56] Tell me, what did you do, what services did you use, And yeah, what was the process like?
+[00:08:03] It's a good question.
+[00:08:04] And I would say this is not for the faint-hearted because obviously this is a solution that I created, A, because I didn't have much time and B, because I know the system so well.
+[00:08:13] So although I'm going to explain it, please don't get lost as I do so.
+[00:08:18] So the pitch competition had, the whole idea was you submit a pitch to be able to win the pitching event itself, but to do so we needed several bits of information from you first.
+[00:08:31] So the key thing is you need to upload your business plan, your idea.
+[00:08:36] There's also uploading a video to promote your business idea.
+[00:08:44] So you have 2 minutes to be able to create a video to promote that idea, then if you were successful, you needed to be invited to be able to answer questions from the presenters.
+[00:08:54] So you've got those who are pitching the idea, also you've got the investors who are gonna need to go through the idea, ask questions and so on.
+[00:09:03] It had to be organized the whole thing.
+[00:09:06] So I mainly use 3 different applications to manage the entire process, 3 different applications.
+[00:09:10] So I use a project management tool called ClickUp, the automation tool, the main 1 is called Zapier, and the emails were sent out with MailChimp.
+[00:09:22] So first things first, individuals wanting to attend the pitch event.
+[00:09:25] So the first thing when they said hey I want to be part of the pitch event I had a form that they had to fill in online.
+[00:09:32] They filled out the form, and then once they received the email, MailChimp then sent out an email saying, thank you, we've received your application, we'll be in touch soon.
+[00:09:44] That then went into ClickUp.
+[00:09:46] I would then review their information, and if something in there wasn't right, then I would change the status of the task within ClickUp.
+[00:09:55] And you can change, you know, it's like it's very difficult to explain because it's different status.
+[00:09:59] You can choose like to do, not to do.
+[00:10:01] It can be done, not completed.
+[00:10:03] You can customize the statuses So I change the status and like needs more information when I change the status and click up to say need more information Through Zapier it then tells MailChimp to send them an email saying I need more information.
+[00:10:19] They would then supply the information to me, it then notifies me in ClickUp, I then check and say that's fine.
+[00:10:25] If it's fine, they then receive an email saying, oh yeah, your details are great, We now need a video from you.
+[00:10:32] Now this is where things got more fun.
+[00:10:34] Because of the fact that we needed these videos to make sure that the event was interesting, we had enough.
+[00:10:40] I then set up follow-up emails.
+[00:10:43] So the first email was like, we need a video from you.
+[00:10:45] A week later, they would then get an email and that would say you know I hope everything's okay I haven't seen a video from you yet remember we're looking for this this and this if you need any help let me know.
+[00:10:57] So it's not the same email it's worded a bit differently And then they were then are set to receive another email later down the line saying hey we still received your email I really hope you're still interested.
+[00:11:09] We're really good to be able to have your pitch event at this event Here's my number.
+[00:11:14] So tweaked again slightly Let's know if there's anything I can do to help.
+[00:11:18] And so all of these are they've added to a list to receive all of these different emails automation top tip automation top top tip if you're sending an email never automate an email on the hour or half hour never let end of the 0 end with a random number 12345 anything but never end with a 0 Because otherwise people can work out that it's automated.
+[00:11:42] There's an automation top tip for you there.
+[00:11:45] But yeah, so it's set up in this chain of emails.
+[00:11:47] Now, if at any stage they email me with their video, their presentation video, it then goes into ClickUp and then ClickUp says stop or don't send them any more emails.
+[00:12:03] So once it comes in to me, it goes through Zapier to ClickUp, and then once it's in there, ClickUp automatically tells Zapier don't send them any more automated emails.
+[00:12:12] I then check out the video.
+[00:12:13] If something is missing, at this point I would contact them manually, so I'd call them, I'd do whatever.
+[00:12:17] But at this point I would do it manually just you know because they've got so far and yeah so then once everything's fine I say yes that video is fine it then sends them an email saying great your videos we uploaded there's nothing more we need from you And then when it came now to the presenters, I got the presenters availability.
+[00:12:35] I did do a cheeky bit of automation for the presenters and the investors as well, I can't lie.
+[00:12:40] So when they submitted their availability, my email saying thank you was automated.
+[00:12:45] I think they'll forgive me now if they didn't know that before.
+[00:12:49] And then yes, we have all the availability.
+[00:12:51] I then would send a link out to those individuals to choose when they wanted to have their pitch and Q&A session with the investors.
+[00:12:59] And if they didn't respond, once again, follow up email.
+[00:13:02] Hey, you haven't responded.
+[00:13:03] I really want to get you at the event Are you having trouble with the link?
+[00:13:07] Let me know third email if they don't respond Hey, you said responded some of the spots are already gone.
+[00:13:12] Look.
+[00:13:12] Here's my number if you do get stuck call me I I use Skype and purchased a I think it was a German or US based number that they could call us on.
+[00:13:21] So we had a temporary number for the event, literally to get hold of individuals and so on for them to contact us.
+[00:13:26] And so, yeah, but then once again, if they submitted their availability, ClickUp would then tell MailChimp through Zapier, don't send them any more emails.
+[00:13:38] And so that was 1 of the setup.
+[00:13:40] It's 1 of the more, for many of the listens, I'll say advanced, for some of the listens, I'm like, that's not advanced.
+[00:13:47] But it was 1 of the ones that I did to help with the running of the event to make sure that it gave me more time to do other elements for the program itself.
+[00:13:58] And that ties in perfectly with the last part of the podcast episode here that we want to talk about.
+[00:14:06] And that's really the reason why we even talk about automation, the reason why it's so important for missional entrepreneurs also to consider and implement automation.
+[00:14:15] And we'll be talking about that after the break.
+[00:14:17] So stay with us.
+[00:14:21] Do you know why Hive exists?
+[00:14:24] Do you know that God gave us a calling to reach the cities with missional entrepreneurship?
+[00:14:30] Ellen White called it the Beehive Method.
+[00:14:32] And it's all about full-time mission work, including all talents.
+[00:14:36] Check out our new blog and learn more about the Beehive model and many other topics.
+[00:14:41] Just go to hiveinternational.org.
+[00:14:47] We're back here on the Hive Podcast and we want to talk about automation and how you can practically get started and also why it's super important to actually use automation.
+[00:14:56] Now Lyndon, tell me, we've heard now a little bit about what automation can do as far as certain products, services, events go.
+[00:15:07] Tell us, how can we get started?
+[00:15:09] Like how can we actually use automation for our business?
+[00:15:16] The first thing you have to do is have a process within the business itself, have a process, or as many would call it a customer journey, because some of the automation, if not the majority, is usually around, geared around a customer or a client.
+[00:15:32] So you need to have that process or that customer journey to understand all the different steps that are going to take place.
+[00:15:40] Without that, you're essentially plucking at straws to know, is this effective or not?
+[00:15:46] You know, is it going to work?
+[00:15:47] So you need to understand what your customer journey is, what that looks like, or whatever process is.
+[00:15:54] It doesn't have to be a customer.
+[00:15:55] It could be in a method of internal procedures, whatever it is, an onboarding experience for a team member, whatever it is, have a process set up.
+[00:16:04] Once you have that process set up, you can then look at it from a top view and say, right, what steps can I remove my need for interaction with it?
+[00:16:14] The whole point of automation is minimizing human input.
+[00:16:19] So how can I not be as involved as I need to be in this process?
+[00:16:24] And this can work for whatever process you're looking at.
+[00:16:27] We often use it, like I said, for saving for new clients and so on, But let's look for the onboarding process of a team member.
+[00:16:33] We use some of the stuff that we do in ARC for example.
+[00:16:37] So we will invite them to send us their information, CV, different types of work and so on.
+[00:16:46] There's going to be a data waiver involved in there somewhere.
+[00:16:49] There's going to be an interview process, potentially a second interview.
+[00:16:53] There's going to be an NDA signing.
+[00:16:55] There's going to be creating all their accounts that they need access to.
+[00:16:59] All those different steps.
+[00:17:01] So you look at how you're doing it currently and where can you slot in and how can you change things to be able to make that process automated.
+[00:17:08] So that's the first thing you should look at.
+[00:17:11] Once you've done that and you've assessed that is then looking at the different tools available to you.
+[00:17:16] The 2 most common tools to be able to do automation via the internet is one's called Zapier or Zapier depending on how you pronounce it Zapier, Zapier.
+[00:17:26] The other 1 is Integromat.
+[00:17:29] I would say Zapier is better for those who have literally just started, never done automation before.
+[00:17:37] IntegraMAT is more for individuals who've done some coding, have some idea of programming, and so on in the background, because you'd be able to create more powerful scripts or more powerful automations that way.
+[00:17:52] But essentially choosing your 2 solutions.
+[00:17:54] And once you've chosen those 2 solutions, go in, have a play, see what they do.
+[00:18:00] I'll give an example of some of the automations that we do from a missionals perspective rather than from a church perspective.
+[00:18:06] Let's say you're running a church campaign and you want people to attend your campaign.
+[00:18:11] 1 of the things that you can set up using Zapier, but you can also do it within MailChimp, there's what's called a drip campaign.
+[00:18:19] So when they sign up to your campaign, they get an email saying, hey, thanks for signing up.
+[00:18:28] I really hope you were able to attend, the event's taking place at this, such and such time and date and so on.
+[00:18:33] Then a couple of days later, they get another email saying, I want to introduce you to the speaker.
+[00:18:37] The speaker is going to be this person and he's really great.
+[00:18:40] Hey, ask him a question while you have him.
+[00:18:41] It's going to be awesome.
+[00:18:43] And then let's say the event starts on Friday.
+[00:18:45] They got an email a couple of days later on a Friday saying, hey, a week to go.
+[00:18:48] Are you excited?
+[00:18:49] We are.
+[00:18:50] Make sure you're being a friend.
+[00:18:51] There's going to be refreshments.
+[00:18:53] And so you're setting up these emails.
+[00:18:57] And they're going to be automatically sent out.
+[00:19:00] But you've already written them.
+[00:19:01] You've already you've already created them and so on, so it's automatically going out.
+[00:19:06] And I would say, to be honest, replace your visitor's book with a drip campaign just like this.
+[00:19:14] Like, if I could do 1 thing to improve automation at all churches, I would do that.
+[00:19:19] You imagine after you've been to church, or they visit and say, hey, how was your first time at the church?
+[00:19:24] It was really good to have you.
+[00:19:25] I really wanna know what your experience was like.
+[00:19:28] And then a couple of days later, you get an automated email from pastor.
+[00:19:31] Hey, I'm sorry I couldn't speak to you personally, you know, after preaching and so on with the members, but it was really good to have you.
+[00:19:38] I really want to understand how your experience was at the church.
+[00:19:41] Then they get an email on Friday saying, hey, just to remind you, we've reserved you a seat for Saturday.
+[00:19:46] We can't wait to see you there.
+[00:19:47] We're really excited to have you there on Sabbath.
+[00:19:49] You know, you can create all this stuff and it's automatically set up and so on.
+[00:19:53] So there are loads of different things that you can automate from the basic to the advanced.
+[00:20:00] And I would encourage you to try it, play, see what happens.
+[00:20:05] If you create something, get in contact with me, drop me an email, say, Lyndon, I've created this automation, I think it's absolutely awesome, I want you to check it out, let us know.
+[00:20:12] But whatever you can do to be able to minimize how much input you have to put in the better?
+[00:20:20] I think that really that you mentioned some great examples, man.
+[00:20:23] It's really both for just a church setting and also a business setting.
+[00:20:27] I think that's really clear.
+[00:20:28] And I mean, we can go on and on and talk about how it would be like, especially maybe for a restaurant owner, right?
+[00:20:34] Once someone comes into your restaurant, they drop the email and then they get an email the other day asking, hey, we really enjoyed you having us here, why don't you come tomorrow?
+[00:20:44] We have a special lunch offer, whatever.
+[00:20:46] I think there are a lot of possibilities, a lot of situations and opportunities where we can really use that.
+[00:20:53] And really at this point, I wanted to ask you, Why should mission entrepreneurs automate stuff?
+[00:21:03] Why would we do that?
+[00:21:07] When it comes to automation, it usually helps in 3 different ways.
+[00:21:12] Saves you time, saves you money, and improves the experience for the individual that's impacting it.
+[00:21:19] You imagine as a mission entrepreneur, even as a missionary, whatever you do, you have so many different hats that you're having to manage and so many different things that you're having to do.
+[00:21:30] But the reason why you became a mission entrepreneur is because you have that 1 burning desire that God has put in you that you need to do this, you need to share this and this is massively important.
+[00:21:40] And so all you want to do is focus on that 1 thing.
+[00:21:44] But when you have so many of the different things around you that you're having to do and having to focus on it detracts from that mission that you were brought here to do.
+[00:21:54] So when you set up automation it saves you the time because you don't have to do those tasks anymore But it also means you don't have to bring on somebody else or pay someone else to do so and you can continue to use that financial blessing within the mission itself.
+[00:22:12] Which means it allows you to keep on doing that important thing that matters to you, that important mission work that needs to be done.
+[00:22:19] And so automation is massively important to be able to help you get to that stage and focus on that desire that God gave you in the first place.
+[00:22:31] How can you make sure that automation doesn't come across fake or like I don't care like you know like are you just another customer you're another ID you're another number in my system but you're not really you're not really a person that I'm really interested in.
+[00:22:48] That's a danger that automation might bring with it, right?
+[00:22:51] How do you make sure that that doesn't happen?
+[00:22:54] 2 different ways.
+[00:22:56] Be really, really rich, or ask questions.
+[00:23:01] The reason I say being really, really rich is when you have a lot of finance behind you, you're able to track the individuals that are interacting with whatever you're doing.
+[00:23:11] And big businesses build personas around the people that are visiting their content.
+[00:23:16] So they will create, you know, this individual that's sometimes even given names and they know the likelihood is, if someone does this on this part of the website or does this with this part of whatever, the likelihood is they're gonna be this type of person.
+[00:23:29] Creating something like that costs a whole lot of money.
+[00:23:32] So the first option is to be rich, but the second option is to ask questions.
+[00:23:38] The more you understand about someone, the more you're able to interact with them on a personal level.
+[00:23:46] I'll give you an example.
+[00:23:47] If you've never met someone in your life, the only way you greet them is saying, hello, how are you?
+[00:23:54] But that person's German.
+[00:23:57] So, but you didn't know that.
+[00:23:58] So now if you know that person's German, it can be like, hello, you know, Habensee-Fragen.
+[00:24:03] You know, you can say something and interact with them in a way that is personal to them.
+[00:24:11] And then it goes on further, you know someone a bit better, so you know they're into football.
+[00:24:15] So it was like, I don't know much German when it comes to football, but you can talk to them, say, hey, how's it going?
+[00:24:23] Did you see the match last night?
+[00:24:26] And so it becomes less generic and more specific to that individual.
+[00:24:30] The more information you can be able to gain from that customer, the more personalized the approach will become.
+[00:24:38] So I gave the example before about a CRM email, but let's say with a visitor's book.
+[00:24:45] So that person filled out their email, they came to church on that particular Sabbath and asked them where you're based and it's based in, you know, there's an area in Leicester called Newparks, they're based in Newparks.
+[00:24:56] So when you send up that follow-up email, you can say, you know, Hey, London, it was great to have you when he visited on last Sabbath, you know, not dates and times but personalized last Sabbath, you know The pastor often visits around new parks and it'd be great for him to visit you, too It sounds more specific it sounds more genuine There are other smaller things you can do, as I mentioned earlier, never send emails out beginning with a time that is 0.
+[00:25:26] You can also remove all designs, everything, just black and white text, you know, things like that is a great method you do.
+[00:25:36] So you have to legally include the unsubscribe information, but even so it's less likely to be picked up if it's just a really black and white blank message.
+[00:25:47] But the key thing is personalize it.
+[00:25:50] The more you understand about the individual and the more that personalized information you include in that email and with all the other steps whether it be signing on for a product or onboarding, using their first name, whatever the step is, the more personalized, the better the reaction and impact it's going to have for the individual.
+[00:26:10] That's powerful.
+[00:26:11] Thank you for sharing that.
+[00:26:12] And I look forward to having you back on the show and you're teaching us some German next time, man.
+[00:26:17] It's been a privilege.
+[00:26:19] Oh, vielen Dank.
+[00:26:20] Vielen Dank.
+[00:26:34] Missional entrepreneurship is life-changing and it's worth sharing.
+[00:26:39] That's why we want to hear your story.
+[00:26:41] Tell us how God has worked in your life, how you've reached customers and shared the gospel with them.
+[00:26:47] Send us your story and get featured here on the podcast.
+[00:26:51] Just email us at hello at hiveinternational.org.

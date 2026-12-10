@@ -1,0 +1,343 @@
+[00:00:01] Thank you for the introduction.
+[00:00:02] I am very grateful to be here, and I remember like it was yesterday, my first Amen Conference, and it's hard to imagine what God has done in my life up until this point.
+[00:00:13] But let's pray to get started.
+[00:00:15] To get started.
+[00:00:17] Our Father in heaven, we thank you so much for bringing us here to this AMEN conference.
+[00:00:22] We thank you for giving us a little bit more daylight that we can continue to minister for you in the different settings that you've placed us.
+[00:00:33] I pray that as we discuss today how to take care of patients with dental infections, that we would not only be able to understand the technical aspects, Lord, but more importantly, that we would have your heart towards the patients that you committed to our care.
+[00:00:51] And we thank you for hearing this prayer in Jesus' name.
+[00:00:53] Amen.
+[00:00:56] So I just wanted to start off a little bit because sometimes I don't feel like a dentist or like a medical student.
+[00:01:06] But oral and maxillofacial surgery is a journey.
+[00:01:09] It's a very long journey.
+[00:01:11] So I don't need to tell you about the length of that journey but These are some of the beautiful people that God has placed in my life along that way.
+[00:01:19] 1 of them being Carlos, the other being Janessa, my fiancee, who incidentally, it was on a mission trip to Bangladesh with Gerardo and Carlos where we started talking.
+[00:01:32] So go to Bangladesh.
+[00:01:34] There are many good reasons to go to Bangladesh.
+[00:01:38] So, I was thinking, when I was thinking about what to talk about and what to share, primarily because right now I'm in the middle of medical school in my OMFS training, I don't feel like I have a lot of patient contact in a dental sense on a day-to-day basis, and most of you in this room have more experience than me when it comes to taking care of dental problems.
+[00:02:01] But the 1 thing, or 1 of a couple of things, that as an OMFS resident that you get fairly comfortable with is taking care of patients with infections.
+[00:02:11] Oftentimes very large dental infections.
+[00:02:15] And so I thought that that would be something that I could talk a little bit about and discuss a little bit about what are the indications for how we treat and then also how can we involve spiritual care in the treatment of these types of patients.
+[00:02:30] So the objectives, I won't read through them 1 by 1, but essentially we wanted to look at what are the signs and symptoms of a dental infection, and then just review the diagnostic criteria, describe a little bit of the treatment modalities that are available for a general dentist or an oral and maxillofacial surgeon for treating a dental infection, and then look at the signs and symptoms of a patient that's in emotional distress, and look at how Jesus treated patients like that, and also review evidence-based guidelines for antibiotic therapy.
+[00:03:07] So to start off with, if you have, well, we can just look at the verse on the screen, but Matthew 4, verse 23 is a very instructive verse, I believe, in the Bible that talks about how Jesus made his ministry, how he patterned his ministry, and it gives us sort of a blueprint as to how we should pattern our ministries as well.
+[00:03:34] And so Matthew 4.23 says, "'Jesus went about in all Galilee, "'teaching in their synagogues, "'preaching the good news of the kingdom, "'and healing every disease "'and every sickness among the people.'" And I think sometimes we get into the day in, day out aspect of healing the sickness among the people, but as we've been challenged already by Dr.
+[00:03:56] Kim and Gerardo and everybody so far at this conference, it's not just the healing the sickness and the disease, it's also the preaching the good news of the kingdom and the teaching.
+[00:04:08] And so that's what our our goal is, is to integrate all of those things in our care for patients.
+[00:04:17] So as we talk about dental infections, I'll be referencing a guideline by the ADA that uses this term a lot.
+[00:04:26] So these are a couple of the different ways you can go when you're treating a patient with dental infections, as we all know.
+[00:04:32] But this definitive conservative tooth preserving dental treatment is something that you'll see referenced a lot as we go through the presentation.
+[00:04:41] And that is pulpotomy, pulpectomy, non-surgical root canal treatment, or incision and drainage.
+[00:04:47] And then the guideline that we'll be looking at doesn't really talk about extractions because it's out of the scope of what they were talking about, but that's another way that dental infections can be treated too.
+[00:04:58] So we'll start off with the first case, And these are all fictitious cases, but hopefully they'll illustrate the points.
+[00:05:04] So let's say that it's the beginning of Monday, Monday morning, 8 o'clock, and you have an add-on, and it's a new patient that's in pain, John Doe.
+[00:05:15] So John is a 23 year old male.
+[00:05:19] He comes in with a chief complaint.
+[00:05:21] He says, my face is killing me.
+[00:05:23] I'm leaving on a week long trip this morning and it's 08:00 right now.
+[00:05:28] I'm leaving at 9.
+[00:05:29] I just need some medicine to get me through this.
+[00:05:31] So you review his history.
+[00:05:33] He has a history of type 1 diabetes, no allergies, and he's been having pain, dental pain, for a week.
+[00:05:40] His vital signs, he has a blood pressure of 115 over 72, heart rate of 65, respirations of 13, and a temperature of 98.6.
+[00:05:49] You do a thorough extra-oral exam, you don't see any swelling anywhere.
+[00:05:53] An intra-oral exam and you see that tooth number 19 has gross recurrent decay around a PFM crown, lingering pain to cold, and then 10 out of 10 pain on biting with no swelling.
+[00:06:07] So you look at you get a PA and you see that there's obvious carries, there's an obvious periapical lesion.
+[00:06:16] What are you thinking you need to do?
+[00:06:17] He has to leave in an hour, and he's not willing to have any treatment done right then.
+[00:06:22] He just wants a prescription.
+[00:06:24] So what antibiotic would you prescribe?
+[00:06:27] So trick question, no antibiotics actually.
+[00:06:30] And this was a bit surprising to me as well.
+[00:06:33] Going through the ADA clinical practice guideline, there are many conditions in which they actually do not recommend giving antibiotics.
+[00:06:42] And so in this case, he has symptomatic irreversible pulpitis and symptomatic apical periodontitis, but they do not recommend giving antibiotics for this type of a patient.
+[00:06:56] There's no swelling, there's no systemic involvement.
+[00:06:58] And the downsides of giving antibiotics with increased antibiotic resistance and so forth outweigh the benefits.
+[00:07:06] And so just to review a little bit of the the diagnostic criteria for these different conditions, we have symptomatic irreversible pulpitis, which is spontaneous pain that may linger with thermal changes owing to vital inflamed pulp that is incapable of healing.
+[00:07:24] Symptomatic apical periodontitis, pain with mastication, percussion or palpation, with or without radiographic signs.
+[00:07:32] Pulp necrosis and symptomatic apical periodontitis when you have a non-vital pulp, with pain with mastication, percussion, or palpation, and again, with or without evidence of radiographic periapical pathosis and without swelling.
+[00:07:47] And then the same just with localized apical, acute apical abscess is when you see signs of pure material or localized swelling.
+[00:07:56] And then acute apical abscess with systemic involvement.
+[00:07:59] So when you see systemic symptoms such as fever, malaise, lymph node involvement, or greater swelling.
+[00:08:07] So in a case like this, and I know I've done it before, you prescribe an antibiotic and it's really not indicated.
+[00:08:15] Now let's look at a second case.
+[00:08:18] So this case we'll call her Jillian Doe and she's also coming in with pain.
+[00:08:26] So Jillian is a 45 year old female and she says I'm having swelling of my upper lip.
+[00:08:35] So that's her chief complaint.
+[00:08:37] You review her past medical history, none, no allergies.
+[00:08:41] She's had swelling for 2 days.
+[00:08:45] Her vital signs, you have a blood pressure of 119 over 77, a heart rate of 85, respirations of 12 per minute, and temperature of 98.8.
+[00:08:57] When you examine her extra-orally, you find that there is mild swelling of the left upper lip.
+[00:09:03] An interoral exam, there's gross lingual decay on tooth number 10, fluctuant swelling in the maxillary vestibule, and then no response to cold when you test tooth number 10, and 10 out of 10 pain on biting.
+[00:09:20] You take some radiographs, and there is a periapical lesion on tooth number 10.
+[00:09:27] And Jillian says that she does not want to save the tooth, and she's not interested in an implant in the future.
+[00:09:34] So how do you proceed?
+[00:09:39] You can take responses from the audience.
+[00:09:43] How would you proceed?
+[00:09:43] What would you do next?
+[00:09:47] Okay that sounds good.
+[00:09:49] If you can get her numb, take it out.
+[00:09:52] And so, yes, so treatment for this, she has an abscess, so can perform an incision and drainage which I was not taught how to do that in dental school.
+[00:10:02] I'm just curious, how many people in this room would do an IND?
+[00:10:05] Awesome, okay, cool.
+[00:10:07] So, 1 person.
+[00:10:11] So, it's not that complex, actually.
+[00:10:14] So, this series of pictures shows the procedure.
+[00:10:19] You get it numb.
+[00:10:20] Now, she has an infection, and oftentimes, it is harder to get someone numb when there's an abscess, but it can still be done.
+[00:10:26] You can still do a block.
+[00:10:27] You can still infiltrate.
+[00:10:29] And then, essentially, take a scalpel and open it up and use some hemostats, get out the pus, put in a little drain and suture it up.
+[00:10:39] And then take out the tooth.
+[00:10:40] Now, we'll talk about this in a second, would you give antibiotics?
+[00:10:45] How many people would give antibiotics?
+[00:10:48] How many people wouldn't give antibiotics?
+[00:10:51] Okay.
+[00:10:53] All right, so again, actually no, no antibiotics.
+[00:10:56] And again, this was surprising to me when I was going through this, because A lot of times I think we over rely on antibiotics for a lot of things that it's not actually indicated.
+[00:11:06] So this is a case where she has pulp necrosis, symptomatic apical periodontitis, and a localized acute apical abscess, but there's no signs of systemic involvement.
+[00:11:16] So in this case, it's not recommended to prescribe antibiotics.
+[00:11:22] You give definitive treatment and that's it.
+[00:11:26] Now, can you extract an infected tooth?
+[00:11:30] Now sometimes, I know in dental school, again, sometimes they'll tell you, you can't take out a tooth if there's an infection.
+[00:11:36] But the myin antibiotics, wait a few days until it calms down and then take out the tooth.
+[00:11:44] What does the literature show?
+[00:11:45] So just a couple of studies here that I looked up.
+[00:11:52] This 1 from 2018 was a study of 82 patients where they wanted to see if you should or should not extract an acutely infected tooth.
+[00:12:05] So in this case, in these patients, they found that after extraction, they did not find any symptoms that could indicate a systemic response.
+[00:12:16] They didn't find any increased incidence of dry socket and found that infected teeth should be extracted as soon as possible and the procedure should not be postponed by giving antibiotics.
+[00:12:29] And Sometimes as an OMFS resident, you will see patients that get referred to us or end up in the emergency room with an abscess and the story they tell oftentimes is very familiar.
+[00:12:41] They say, oh, I went to see a dentist and they put me on some antibiotics.
+[00:12:48] They said, you're infected, come back in a few days and we'll take care of it.
+[00:12:52] And so they go home, they take the antibiotics and then they come back at the end of the week and by then their face is like out to here and then they get sent to the emergency room and then it's a lot worse of an outcome for the patient because it's a lot more pain, a lot more morbidity.
+[00:13:07] So you can actually take out an acutely infected tooth.
+[00:13:11] It may be harder to numb, it's true, but if you rely on nerve blocks and let the patient know that it may be a little harder to numb, it can be done.
+[00:13:21] Another study here, this was more of a historical review going over the original literature that kind of suggested that there was an increased risk of seeding infection to deeper fascial spaces.
+[00:13:35] When you take out an acutely infected tooth, found that that's actually not the case.
+[00:13:40] So you can take out an acutely infected tooth.
+[00:13:45] So let's go to case number 3, Janet Doe.
+[00:13:50] So this patient is coming in also in pain and she's a 50 year old female.
+[00:13:59] Her chief complaint is I've had pain on my left lower molar for 2 months and now my face swelled up.
+[00:14:08] You review her past medical history.
+[00:14:11] She has, I'm sorry that's a typo there, she has type 2 diabetes, no allergies, and has had swelling for the last 4 days.
+[00:14:22] You check her vital signs and her blood pressure is 125 over 75 with a heart rate of 99, respiratory rate of 22, and a temperature of 101.3.
+[00:14:36] So then on examining her, you notice significant left facial swelling and are unable to feel the left inferior border of her mandible.
+[00:14:49] And when you look inside her mouth, you see recurrent decay on tooth number 19, fluctuant swelling in the left mandibular buccal vestibule, tooth number 19 has no response to cold when you test it, and there's 10 out of 10 pain on biting.
+[00:15:05] And when you see the patient, this is what she looks like with some significant swelling of the left side of her face.
+[00:15:13] And then you take a radiograph and you see a periapical lesion.
+[00:15:20] So for this 1, I'd like you to turn to the person next to you and discuss how you would proceed in this case.
+[00:15:26] So just take 30 seconds to discuss what would you do next?
+[00:15:34] All right, seems like we had some good collaboration.
+[00:15:36] So could we hear from a couple of groups?
+[00:15:38] What would you do next?
+[00:15:42] That's not a good answer.
+[00:15:45] Okay, so you'd refer the patient?
+[00:15:49] Okay, okay.
+[00:15:50] So referral and probably some antibiotics.
+[00:15:54] Anyone from this side of the room?
+[00:15:55] I would put him on an optional anti-plasma.
+[00:15:58] He'll get gram negative, and then over the anaerobic.
+[00:16:00] If it doesn't get better within a few days, he needs to go to the ER.
+[00:16:05] Okay, so antibiotics and then see if it gets better and then to the ER in the back.
+[00:16:12] Yeah, absolutely.
+[00:16:13] So you could do a root canal with some antibiotics.
+[00:16:17] Anyone else?
+[00:16:23] No 1 else.
+[00:16:23] Okay, so going back to the guideline and then I'll talk about what I would probably think would be a good way to go for this patient.
+[00:16:35] The recommendation would be that in this case with the patient with pulp necrosis and acute apical abscess with systemic involvement, there should be an urgent referral for definitive treatment.
+[00:16:50] So whether that be root canal or extraction of the tooth, and then if there's concern for deeper space infection or immediate threat to life, then refer for urgent evaluation in addition to giving antibiotics.
+[00:17:03] So in a patient like this, just going back a little bit to her clinical presentation, and this is the type of presentation that we see a lot of times in the emergency room too, with a patient where their swelling is significant to the point where it's into the neck, that's a that's kind of a scary sign.
+[00:17:24] And then with a with a fever as well and obvious source of infection, she definitely needs some definitive treatment.
+[00:17:35] So the recommendation, at least what I would think would be appropriate to do for this patient would be to send her to either an oral maxillofacial surgeon or to the emergency room for definitive treatment.
+[00:17:48] And I thought it would be nice to just go over a few of the things that we generally look for in oral maxillofacial surgery when we see a patient that has an acute infection such as this.
+[00:18:02] So some of the symptoms and signs that are concerning would be a patient, of course in this case she has dental pain, pain however that's not just on the tooth but extending to the face or the neck, that's a little bit more concerning.
+[00:18:18] If they're having difficulty swallowing, that could be, that's concerning as well.
+[00:18:23] And oftentimes, these patients, when they come, they'll tell you, oh, I can't swallow.
+[00:18:29] And then it's important to find out, well, is it truly they can't swallow or are they just having pain on swallowing.
+[00:18:33] So is it a dynophagia or is it dysphagia?
+[00:18:35] In either case though these are symptoms suggesting that this patient's infection is progressing.
+[00:18:43] Decreased oral intake, again something that we see frequently where they aren't able to eat as much because of the pain.
+[00:18:50] And then of course swelling.
+[00:18:52] And then specifically signs that are concerning are a patient with fever, in the case of an emergency room setting with an elevated white blood cell count.
+[00:19:05] Also, floor of the mouth elevation.
+[00:19:06] So in examining these patients, what we'll look for is to see, is the swelling in an area that could affect their airway?
+[00:19:14] So if below their tongue is starting to swell up, that's a concern.
+[00:19:19] If they're having swelling in the vestibule or the palate, that's concerning as well, though not immediately for the airway.
+[00:19:28] Sometimes if it's an upper tooth, there can be swelling that progresses to surrounding their eye causing periorbital edema or vision changes.
+[00:19:37] Sometimes patients will say they can't see.
+[00:19:40] Or if you cannot palpate the lower border of the mandible, and that's that's 1 thing that that we look for a lot to see if this is progressing towards something that's like into the submandibular space.
+[00:19:53] Or if the patient is unable to tolerate their secretion.
+[00:19:56] So if they're constantly spitting up or drooling, these are all concerning signs that they need some definitive treatment.
+[00:20:04] Now coming back to this this case however, let's say we decide okay we're gonna send her to the emergency room.
+[00:20:11] So we let her know you have a serious infection, we're gonna send you to the emergency room for some treatment.
+[00:20:17] But she starts to cry and she says, doctor I'm so scared, am I gonna be okay?
+[00:20:22] I'm starting to feel like it's hard to swallow.
+[00:20:25] So when a patient is acutely infected, as Dr.
+[00:20:30] Moreto was saying earlier, this can be a time where they're more open, yes, to spiritual care, because they're afraid.
+[00:20:41] And a lot of times I've seen these patients in the emergency room and they're afraid of the pain of the procedure, primarily, that's 1 of the biggest fears.
+[00:20:51] But sometimes patients can be afraid that they're not gonna do well, that they're gonna have a problem.
+[00:20:57] So what would you do for her, in this case, about her distress?
+[00:21:02] How would you address that with her?
+[00:21:05] Turn to the person next to you and discuss for a little bit what you would do next.
+[00:21:11] All right, thank you.
+[00:21:13] So could we hear again from A couple of different groups, what would you do next?
+[00:21:16] What would you, how would you address her distress?
+[00:21:19] Maybe we'll start with someone on the left side of the room.
+[00:21:25] Okay, so consoling and potentially offering to pray with her.
+[00:21:30] Anyone on the other side of the room, what would you do next?
+[00:21:37] Yeah, exactly.
+[00:21:48] That is a great point.
+[00:21:50] So that prayer not only helps calm the patient, but it also modifies our own behavior as the provider so that we can be more compassionate toward them.
+[00:21:58] Anyone else, any other thoughts?
+[00:22:04] Yeah, that's a great point as well.
+[00:22:06] Asking specifically what are they specifically afraid of and so that we can then address their specific fear.
+[00:22:14] So I just wanted to spend a little bit of time.
+[00:22:17] Oh, there's another hand.
+[00:22:24] Yeah, that is a wonderful point in not making them feel worse for what they're already feeling bad about, but giving them grace.
+[00:22:34] Yes.
+[00:22:37] Yeah, yeah, absolutely.
+[00:22:41] So, wanted to spend a little bit of time looking at how Jesus healed those who came to him in distress.
+[00:22:49] So let's just imagine for a moment that we are with Jesus in his clinic and his first patient of the day, no name, but they're coming in with leprosy.
+[00:23:00] And leprosy is incurable, by the way.
+[00:23:02] So let's turn, if you have your Bibles, I'd encourage you to turn, otherwise we can read on the screen, Luke 5, verses 12 to 13.
+[00:23:13] And look at this story of Jesus and how he healed this man who came to him with leprosy.
+[00:23:18] And it says, it happened while he was in 1 of the cities, behold, there was a man full of leprosy.
+[00:23:25] When he saw Jesus, he fell on his face and begged him, saying, Lord, If you want to, you can make me clean.
+[00:23:33] He stretched out his hand and touched him saying, I want to be made clean.
+[00:23:39] Immediately, the leprosy left him.
+[00:23:44] So If we were to take this encounter and break it down in a clinical way, we would say this is a patient presenting with an unknown name, unknown age, with a chief complaint of, if you want to, you can make me clean.
+[00:23:58] We know that he has leprosy, which is incurable, and his examination shows that he's full of leprosy, not just in 1 spot, but all over, so this is a very bad case.
+[00:24:10] And he's prostrate on the ground, he's literally bowing in front of Jesus saying, he needs and wants to be made clean.
+[00:24:19] So what did Jesus do for him?
+[00:24:22] And it's really simple.
+[00:24:25] Jesus touched him.
+[00:24:29] Jesus told him, I want to.
+[00:24:33] And Jesus healed him.
+[00:24:35] And I think these are very simple points, but also very, very important for how we treat our patients.
+[00:24:44] I know we all have biases, and oftentimes a patient coming in that's in extreme pain or maybe Has an obvious infection or something.
+[00:24:53] It's not the patient that you're the most excited to see Because you think this is going to be complicated.
+[00:24:59] It's you know, it's gonna be not the most pleasant experience But do we come near to them?
+[00:25:06] Do we touch them like Jesus did?
+[00:25:09] Or do we kind of just move through it faster because we just want to get done with it and over?
+[00:25:15] Do we express to them that we want to treat them, that we want to help them, that we want them to get better?
+[00:25:21] And then do we heal them by God's grace?
+[00:25:25] So just another discussion question, which I'd like you to again turn to the person next to you and say, How could we communicate in this hypothetical scenario to Janet that we want to help her?
+[00:25:35] What could we do or say that specifically communicates to her we want to help?
+[00:25:41] So just discuss that briefly.
+[00:25:47] All right.
+[00:25:50] What did you guys come up with?
+[00:25:51] How would you communicate to her your desire to help?
+[00:25:58] So giving our full attention to them and showing that empathy.
+[00:26:02] Yeah, thank you.
+[00:26:04] Anyone else?
+[00:26:06] Any other thoughts of how you'd communicate your desire to help her?
+[00:26:13] Exactly, Exactly.
+[00:26:16] And how often do we do that?
+[00:26:17] How often do we follow up with our patients?
+[00:26:19] And probably a lot of you do it a lot.
+[00:26:21] I don't do it very well.
+[00:26:22] But it's not that hard to just give them a call the next day.
+[00:26:26] You send them to the emergency room, you don't know what happened.
+[00:26:28] Find out how are they doing.
+[00:26:31] And express that you're committed to their well-being.
+[00:26:35] So oftentimes I think we, in taking care of patients, we see our responsibility, at least I'm speaking for myself and I don't know if it applies to anyone else, but as pertaining to that patient, our responsibility is that 15 minutes or 20 minutes or 30 minutes that they're in the chair, and then they leave and my responsibility is done until the next time they come in.
+[00:26:58] But not so really.
+[00:27:02] Why not give them a call?
+[00:27:03] Why not follow up with them and see how they're doing?
+[00:27:07] A quote from Ministry of Healing that I found helpful also, that is a practical way to express our desire to help 1 is sharing God's Word, sharing promises from God's Word with our patients.
+[00:27:24] This is from Ministry of Healing, page 121, paragraph 2.
+[00:27:28] It says, Let the physician or the dentist make his mind or her mind a storehouse of fresh thoughts.
+[00:27:35] Let him study the word of God diligently that he may be familiar with its promises.
+[00:27:40] Let him learn to repeat the comforting words that Christ spoke during his earthly ministry when giving his lessons in healing the sick.
+[00:27:48] He should talk of the works of healing wrought by Christ, of his tenderness and love.
+[00:27:54] Never should he neglect to direct the minds of his patients to Christ, the chief physician.
+[00:28:00] And so how often do we take that opportunity to say, the Bible has this promise, or this word of comfort for you right now, or Jesus healed people that were far sicker than you are, so I know he's gonna help you.
+[00:28:15] And just think how powerful that would be and how comforting that would be to our patients.
+[00:28:21] Let's look at another case, another 1 of Jesus' patients on his schedule.
+[00:28:26] This man, we do know his name.
+[00:28:28] His name was Bartimaeus.
+[00:28:29] And he's coming in for blindness.
+[00:28:32] Also incurable, by the way.
+[00:28:35] So Mark chapter 10, verses 46 to 52, chronicles this story.
+[00:28:41] And it says, they came to Jericho.
+[00:28:43] As he went out from Jericho with his disciples in a great multitude, the son of Timaeus, Bartimaeus, a blind beggar, was sitting by the road.
+[00:28:52] When he heard that it was Jesus the Nazarene, he began to cry out and say, "'Jesus, you son of David, have mercy on me.' Many rebuked him that he should be quiet, but he cried out much more, you son of David, have mercy on me.
+[00:29:06] Jesus stood still and said, call him.
+[00:29:10] They called the blind man saying to him, cheer up, get up, he is calling you.
+[00:29:15] He, casting away his cloak, sprang up and came to Jesus.
+[00:29:19] Jesus asked him, what do you want me to do for you?
+[00:29:23] The blind man said to him, Rabboni, that is a transliteration for great teacher, that I may see again.
+[00:29:32] Jesus said to him, go your way, your faith has made you well.
+[00:29:37] Immediately he received his sight and followed Jesus on the way.
+[00:29:42] So if we were to again break this down into a clinical encounter, we see that this is a man named Bartimaeus presenting with a chief complaint that he would like to see again.
+[00:29:54] He has a past medical history of blindness, which is incurable, and examining him we find that he has a complete cranial nerve 2 deficit.
+[00:30:03] How does Jesus treat him?
+[00:30:05] Jesus stood still.
+[00:30:09] Jesus didn't see him as an annoyance, but was willing to treat him, and Jesus healed him.
+[00:30:16] And again, many of the same principles, but Jesus was very busy and on his way somewhere, but he stopped, stood still, and called him.
+[00:30:28] How can we make it clear to our patients that we are willing to see them, patients like Janet, a patient with an emergency, in our offices?
+[00:30:42] How can we communicate not just verbally, but perhaps how we structure our schedule or how we think about the day going into work that we're willing to see patients that might come in unexpectedly.
+[00:30:56] So just talk for 20 seconds to the person next to you about that.
+[00:31:00] How can we show them practically that we're willing to see them?
+[00:31:06] All right.
+[00:31:08] Practical solutions for how we can show our patients that we're willing to see them.
+[00:31:14] Any thoughts?
+[00:31:18] Maybe in the front row here I saw a lot of discussion.
+[00:31:28] Yeah.
+[00:31:30] So, you build in slots into your schedule for the unexpected.
+[00:31:35] That's awesome.
+[00:31:35] That's awesome.
+[00:31:38] Any other ways in which you're already doing this perhaps in the way that you structure your schedule?
+[00:31:46] Dr.
+[00:31:47] Otis, you look like you want to say something.
+[00:31:50] Yeah, thank you all for sharing all of those things.
+[00:31:53] So I just put this slide here.
+[00:31:58] When you look at the picture on the left, What do you imagine that the patient's face looks like?
+[00:32:03] Probably not what you see on the right.
+[00:32:08] And sometimes I think, myself included, the ideal day looks like something, only planned procedures, or only things that are easily dealt with, but no matter what their problem is, it's our responsibility to help them, even if they're coming in with something as big and as scary as a big abscess.
+[00:32:28] So let's go back to the case of Janet.
+[00:32:30] We'll go to the emergency room and just go through briefly what her course might look like in the emergency room.
+[00:32:38] So usually when a patient gets sent to the emergency room with an abscess, they'll usually get a dose of IV antibiotics.
+[00:32:46] They'll usually get a CT scan, which will show whether there's an infection or not.
+[00:32:52] This is just an example of what a large abscess submandibular and looks a little bit like it's extending to the buccal space would look like.
+[00:33:01] And then the surgical procedure to drain their abscess.
+[00:33:05] So if graphic images bother you, don't look for the next slide.
+[00:33:10] But this is essentially what it would look like to treat a patient with this type of an abscess, which is is pretty uncomfortable, but it's what's necessary to get them taken care of, to get the infection drained, and oftentimes these patients will be in the hospital for a night, 2 nights, sometimes longer, sometimes it requires multiple washouts and multiple returns to the operating room as Dr.
+[00:33:36] Moretta can attest.
+[00:33:38] And so anything we can do to prevent this from getting this far is a huge service to our patients.
+[00:33:45] So early detection and early treatment is very important.
+[00:33:52] So I just put this timeline here just as a reminder, really all along the way, we have opportunities and touch points for spiritual care, but especially when a patient's initially being seen with an infection, and then when they're being treated for that infection, whether it's in the office, in the hospital, in the emergency room, these are opportunities where we can pray with them.
+[00:34:19] And just a couple other quotes from Ministry of Healing that really highlight the importance of praying with patients before larger procedures, for instance.
+[00:34:28] Page 118, paragraph 3, before performing a critical operation, let the physician ask for the aid of the great physician.
+[00:34:37] Let him assure the suffering 1 that God can bring him safely through the ordeal, that in all times of distress, he is a sure refuge for those who trust in him.
+[00:34:47] And I remember a particular instance, and I don't remember all the details of the case, but I remember taking care of a patient in the emergency room that had come in with a with an abscess.
+[00:34:59] It wasn't a 1 that required going to the operating room, something that could be taken care of in the emergency room, but they were quite afraid.
+[00:35:07] And oftentimes these patients are afraid mostly of the pain that the procedure's gonna cause.
+[00:35:14] Usually a patient that ends up with an abscess is someone that probably is not taking the best care of their teeth, not always, but oftentimes.
+[00:35:21] And oftentimes that's because they've had a bad experience with the dentist in the past, and they're afraid that it's gonna hurt.
+[00:35:27] And so in this case, this patient came in and I was going to do an extraction and drain the abscess.
+[00:35:34] And I just remember they were very nervous beforehand.
+[00:35:37] And this was like at 11 o'clock or 12 o'clock at night.
+[00:35:41] So, you know, I'm tired, they're tired, nobody really wants to be there, but they were afraid.
+[00:35:48] And before we did the procedure, I remember stopping and saying, would you like me to pray with you?
+[00:35:55] And they said, sure.
+[00:35:56] And so we prayed together, and then I went ahead and did the procedure, which draining an abscess is not a pleasant thing.
+[00:36:04] It hurts.
+[00:36:05] But I remember after finishing, it was as if they expressed to me that the prayer was so meaningful to them and it was as if they didn't feel pain throughout the procedure.
+[00:36:14] They were so grateful.
+[00:36:16] And I remember leaving the emergency room that night at like 1 or 2 in the morning and knowing, you know, I hadn't slept as much as I wanted to that night.
+[00:36:24] But it was just such an encouragement, not just to me to see what it did for them, but to me as well, to know that my being there for them at that time was able to give them a glimpse of God's love and and help them through a difficult time.
+[00:36:40] And so I think that as we've discussed already that prayer for these patients is not just helpful for them, but it's helpful for us too, because it ministers to our souls as well.
+[00:36:52] Ellen White goes on to say that when the crisis is safely passed and success is apparent, let a few moments be spent with the patient in prayer.
+[00:37:02] And just how beautiful that is that we're pointing the glory back to God.
+[00:37:07] That whatever we've done to help them is not because of us, but it's because of God and we can thank him together.
+[00:37:15] So in summary, we've talked about what are the signs and symptoms.
+[00:37:21] We've talked about the technical aspects of how to treat patients.
+[00:37:27] The ADA clinical guideline for antibiotic therapy is very highly helpful.
+[00:37:33] I recommend you check it out and that we follow that a little bit more.
+[00:37:38] But more importantly is that we take these opportunities when we see these patients to minister to them in their time of need, to specifically pause and stop and communicate to them that we love them and that God loves them and to pray with them and to share promises from God's Word.
+[00:38:02] So if there are any questions, I don't know if I'll have an answer, but go ahead, otherwise that's the end of the presentation.
+[00:38:09] I hope it was helpful.
+[00:38:11] And thank you to each 1 of you who contributed.
+[00:38:13] I learned a lot from each of you as well.
+[00:38:16] This media was brought to you by AudioVerse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:38:25] If you would like to know more about AudioVerse or if you would like to listen to more sermons, Please visit www.audioverse.org.

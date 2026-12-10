@@ -1,0 +1,458 @@
+[00:00:00] Our great Heavenly Father, I just want to thank you again that you love all the people on this earth, and you want us to love them too.
+[00:00:10] And 1 way we do that is to bring the gospel to them, And the way we're doing it at this moment is learning how to bring the Gospel to them.
+[00:00:20] So we're just part of a cog in the wheel to spread this Gospel.
+[00:00:26] So Lord be with us as we study.
+[00:00:28] Give us wisdom, give us enough confidence to get us going and keep us going, but not so much that it keeps us from continuing.
+[00:00:38] So dear Lord bless us in Jesus name, Amen.
+[00:00:41] So yesterday I left you in a state of despondency.
+[00:00:45] Well, hopefully it wasn't despondency, but it was like, this is a little more difficult than I thought it was going to be.
+[00:00:52] Literally, practice makes perfect and you will feel, hopefully by this afternoon, you'll be doing stuff and say, I can do this.
+[00:01:02] So that's what we're doing.
+[00:01:03] What we've done is we've opened up, we have a file, it was Laurie's Namens, 1 to 3, and it was, what we did is we grabbed 4 minutes and 25 seconds, we have about a minute segment, We've taken that minute segment, we've parenthesized it, put it in, then we copied it with control C, we opened up a brand new segment, a blank segment, and then we just pasted in there.
+[00:01:34] Now what they're going to do, what you're going to do is once you've got it up there and I'll be with you in a second you can start editing it.
+[00:01:42] Remember what Let me work, you got it?
+[00:01:46] You're good, good, good.
+[00:01:48] We're up.
+[00:01:48] Okay, did you get your 4.2 minutes?
+[00:01:52] 4.2 minutes.
+[00:01:53] Okay, let me just grab you real quick.
+[00:01:55] What you're going to do, you're basically taking that segment that we were talking about, we're going to copy it, we're just going to click up here, we're going to paste it, Control-V, and that's what we got.
+[00:02:07] I'm going to also trim it to take everything else out of there so you're right up with the rest of us now so what we're gonna do now let's 1 of the things do you remember what Elsina did the first thing what was the first thing that she did?
+[00:02:24] She increased the volume right?
+[00:02:26] And which 1 of those keys did she use?
+[00:02:30] She used this 1 with the with the speaker and the exclamation mark.
+[00:02:35] Now some of you might remember I don't use this method, but I think it's a great 1.
+[00:02:43] So I'm going to control V, I'm going to put mine up there.
+[00:02:47] It'd help if I select it.
+[00:02:49] Something I didn't do quite right.
+[00:02:51] Control C.
+[00:02:54] Up here.
+[00:02:54] Control V.
+[00:02:56] There we are.
+[00:02:57] I'm going to trim it.
+[00:03:03] Okay.
+[00:03:04] What she did is she went up and she took that, she uses this button right here to maximize the volume And what did she do to bring that up?
+[00:03:19] Did she go with percentage or what did she use?
+[00:03:22] She used her default.
+[00:03:24] Okay.
+[00:03:26] And I don't know if that gets trained by itself.
+[00:03:30] Yeah, it's what she trained it to be.
+[00:03:32] She trained it to be.
+[00:03:33] So what you could do is...
+[00:03:40] That actually brought mine down.
+[00:03:43] But...
+[00:03:45] Well, if you want it to be within plus or minus 25, then you want to look at the half dynamic range.
+[00:03:50] Let's try that.
+[00:03:51] That's what Kevin suggested is we go to the half dynamic range.
+[00:03:58] The 50% that you were talking about before.
+[00:04:02] Let's see.
+[00:04:03] What does it look like?
+[00:04:07] I think that's too much.
+[00:04:09] I think that's taking out too much.
+[00:04:11] I'm going to go control Z.
+[00:04:13] I'm going to forego that particular step because it looks like my dynamics have already been boosted as high as I need them.
+[00:04:21] So what I, next she goes is she goes over to the noise gate.
+[00:04:25] These are, this is supposed to be a gate.
+[00:04:31] That's just a reverse, the reverse of what I did.
+[00:04:35] Okay, gotcha.
+[00:04:35] You want to be up in here.
+[00:04:37] Looks like, are you up in here?
+[00:04:40] Yep.
+[00:04:40] Okay.
+[00:04:41] Go control all, get the, You want to select all.
+[00:04:48] I'll just go control A.
+[00:04:50] There you go.
+[00:04:51] Okay.
+[00:04:53] With you, what you might want to do is, let's try her method.
+[00:04:57] Just click on that.
+[00:04:59] Okay.
+[00:05:00] And let's bring it up.
+[00:05:03] Why don't you use the plus marker and bring it up 25%.
+[00:05:07] Just click it until it gets up to 25%.
+[00:05:10] Oh, you mean plus 25%?
+[00:05:11] Plus 20, until you get to 25%.
+[00:05:16] Okay, just hit okay and let's see what happens.
+[00:05:20] Okay, what we're going to do is you apply the noise gate next, so you go click on the noise gate.
+[00:05:30] Go to the noise gate.
+[00:05:35] And what did she go to?
+[00:05:37] Did she go with the default on the noise gate?
+[00:05:41] Okay, I'm going to do this.
+[00:05:46] Yep.
+[00:05:47] You see this?
+[00:05:47] Look at the screen on the left hand side.
+[00:05:50] I have some noise over there on the very end.
+[00:05:53] There's a couple of noise.
+[00:05:54] It'll actually take out the second noise out there when I go redo.
+[00:05:59] You notice how that comes and goes?
+[00:06:04] You can also zoom in and see it looks like it took out, do you know what a breath, the waveform of a breath looks like?
+[00:06:16] Usually, let me zoom out, usually a breath, I'm looking for a breath form, it usually hugs the line and it's fairly intense.
+[00:06:32] I'm going to, just for the sake of it, I'm going to go down here.
+[00:06:36] I'm going to find you some waveform.
+[00:06:40] Okay see that I'm going to zoom in on this area right here.
+[00:06:45] More than likely see this waveform right here This is more than likely a breath.
+[00:06:51] So let's see if that's what it is.
+[00:06:54] In order to find it, I had to go to another section.
+[00:06:58] It might be so quiet You can't hear it, but let me try it again.
+[00:07:03] Hear that?
+[00:07:05] What happens is this noise gate, when I go to this noise gate, I think if I push it, it will eliminate, it will disappear.
+[00:07:14] See?
+[00:07:15] Taking out those breaths, you take, people take a breath, I've never calculated, but it's about every 10 or 15 seconds and you have a 60 second thing, you've got at least 4 of those in the middle.
+[00:07:30] And let me, You can get rid of that breath.
+[00:07:33] I'm going to reverse it.
+[00:07:36] You see that breath again?
+[00:07:38] Let me see if I can go in further.
+[00:07:41] So we got that breath right there.
+[00:07:43] There's another way.
+[00:07:44] In the old days, what I used to do is, this is a volume change.
+[00:07:50] This is a volume change here, and you can do it manually.
+[00:07:54] So what some people do is they just take the cursor see it's at 76 percent over here 70 79 percent if you take this over and slide it was that number doing it's going down to 0 so if I apply that if I apply that that does the same thing as the noise gate did, but I had to do that manually.
+[00:08:21] What's that?
+[00:08:24] You have to find them all.
+[00:08:25] You have to find them all.
+[00:08:27] And so what happens is you want to find ways to do become more efficient.
+[00:08:32] Remember when I first told you that it to make a one-minute commercial it took me 2 hours to do?
+[00:08:40] It's because I use no animation.
+[00:08:43] Animation is your friend as long as you can control it.
+[00:08:46] There's times where you do certain suppressions and stuff.
+[00:08:51] It takes out the good stuff too, once in a while.
+[00:08:54] But anyway, so I'm using automation.
+[00:09:00] Looks like she might have cleaned this up already.
+[00:09:04] She might have already done the sound gate.
+[00:09:06] This thing, how long is the original file?
+[00:09:09] The original file is 1 hour and 12 minutes.
+[00:09:13] She might have gone across.
+[00:09:17] She might have done the sound gate to all of it and we have no more breasts in the whole thing.
+[00:09:22] It's possible.
+[00:09:22] Your question?
+[00:09:31] Yep.
+[00:09:32] What he said is he ran the noise gate and it took all the breaths out.
+[00:09:38] I did the same thing, 1 or 2 breaths and you can tell it cuts off just a little bit unnaturally.
+[00:09:44] So it's just like slams it rather than...
+[00:09:46] You might be able to release any particular attack.
+[00:09:51] And those are buttons that I have not fooled with.
+[00:09:55] And that's part of...
+[00:09:56] You're at 0%, right?
+[00:09:59] Yes, that's...
+[00:10:00] You know, some people say that you may not want to take it all the way to 0.
+[00:10:04] You may want to leave just a little bit because there is a certain ambience always in a recording to some degree.
+[00:10:11] But that's just a fine getting in deep.
+[00:10:13] Okay, we've reduced the sound, right?
+[00:10:17] We've reduced the sound.
+[00:10:19] I'm going back to my original recording.
+[00:10:27] Okay.
+[00:10:27] Select all.
+[00:10:29] Okay.
+[00:10:31] We've taken the, what we've done so far, What we've done so far is we've taken out the section that we want to edit.
+[00:10:40] We've boosted it if necessary.
+[00:10:42] She might have done, not only might she have already taken the breasts out with noise gate she might have also boosted the volume already at least on the copy that I had so now we're going to edit it this is going to be more like what we did the other day we're going to bring it down to the size now I we have we have PSA's that we have 15 second 30 second and 60 seconds look at your your piece, how many seconds do you have?
+[00:11:12] 56.
+[00:11:14] 56, that is good.
+[00:11:18] No, at the end.
+[00:11:19] A little bit at the end.
+[00:11:21] At the end he says, okay, I think it's a little too long, let's try it again.
+[00:11:23] Okay, that's the reason why we listen to these things.
+[00:11:26] Kevin brought this, is that there's a waveform in there at the end, but it's extra recording that we don't want so why don't you trim that out so let's I'm gonna check you can work independently or you can watch me I Kevin just told me something I didn't know so let me listen to it myself that's why you got to listen to these things so what I'm gonna do is I'm gonna what I mean what should I do with this?
+[00:11:56] With this extraneous information recording?
+[00:12:00] What's that?
+[00:12:01] Delete.
+[00:12:02] Delete.
+[00:12:03] Okay, I thought it said keep it.
+[00:12:04] I said, oh really?
+[00:12:06] I wasn't planning on doing this.
+[00:12:08] A feature that's another 1 of those fun features that gets you quickly is if you go between the brackets, go down, look at the bottom of the page here, I've got 51 seconds.
+[00:12:18] On my screen overall I have a minute, I have 1.0 seconds.
+[00:12:24] So what I have, see outside my black range here, just an extra tool, You don't need to learn it now, but we're there.
+[00:12:33] If I hit trim, that'll trim anything outside the blue brackets.
+[00:12:37] I click that.
+[00:12:39] Now I'm exactly to 51.
+[00:12:42] What's that?
+[00:12:44] You got it?
+[00:12:47] So what it is, is I go to the trim.
+[00:12:49] It's up here in the top row and I'm trimming it on the ends.
+[00:12:55] See I've got extra stuff see this extra stuff over here.
+[00:13:01] So I think I did that for you.
+[00:13:04] I did that for you.
+[00:13:05] So right there, there's my recording right there.
+[00:13:08] I do see a couple things.
+[00:13:10] I see some really really high spots right here.
+[00:13:13] See this right here?
+[00:13:14] I've got some that are peeking out here.
+[00:13:17] This is what I do personally.
+[00:13:19] I tend to do with this auto gain.
+[00:13:23] And I like to work with 75%.
+[00:13:26] So see that 97%?
+[00:13:28] If you click on that, it will drop down.
+[00:13:34] I think what happens, you got to have something selected.
+[00:13:36] You got to control all.
+[00:13:38] You need to be, well you need to be up here because you only got a portion.
+[00:13:41] There you go.
+[00:13:42] Now you can do your auto gain.
+[00:13:46] Click that.
+[00:13:48] Then here's your 97%.
+[00:13:49] Just click that.
+[00:13:52] Drop that down and go to 75%.
+[00:13:55] Click and go OK.
+[00:13:57] That will bring your waveform basically where you need it.
+[00:14:05] That doesn't hurt.
+[00:14:06] Notice how the waveform, look at how the waveform, there's no high peaks or whatever.
+[00:14:11] Let's listen to it right now.
+[00:14:15] Sounded good, isn't it?
+[00:14:18] Emotion, married love is to be a principle.
+[00:14:18] We promise to love our spouse no matter what mood or difficulty we're facing.
+[00:14:23] When we rely on our feelings, we are likely to have unstable relationships that go up and down the roller coaster.
+[00:14:28] Sounding good, isn't it?
+[00:14:30] I mean, for radio.
+[00:14:35] This holy love can only come from Jesus.
+[00:14:39] When we truly cherish the 1 we married, in spite of their mistakes or weaknesses, we will learn the power of sacrificial loving.
+[00:14:47] This helps us comprehend better our Heavenly Father's unconditional love for us.
+[00:14:50] Looks like there's something in there that needs a little fun.
+[00:14:54] About 33 seconds.
+[00:14:56] According to Romans 5.8.
+[00:14:58] Ask Jesus today to give you that amazing love for your spouse and your marriage.
+[00:15:02] He loves to answer our petitions.
+[00:15:05] Now we can tweak you this all day.
+[00:15:07] At about 33 seconds there's something going on here.
+[00:15:12] Now you guys, some of you are are beginners.
+[00:15:17] Don't sweat the details.
+[00:15:19] It's looking pretty good already.
+[00:15:21] We could do a little bit more.
+[00:15:22] Let's just take a look at this.
+[00:15:24] Let's just listen to it.
+[00:15:25] This helps us.
+[00:15:29] This helps us.
+[00:15:31] I'm going to widen that out because I've got to get my context to say because maybe it's okay that little click click.
+[00:15:40] Sacrificial loving.
+[00:15:42] This helps us comprehend better.
+[00:15:46] Just get that little space out.
+[00:15:48] If we're under 60 seconds it doesn't matter.
+[00:15:50] It doesn't matter but you also want to have some flow.
+[00:16:03] Somebody has said that you can have up to about a half a second of dead space, maybe a quarter second to a half second.
+[00:16:13] So you might want to look at those dead spaces, see how long they are and you can trim them up to a quarter of a second, 0.25 to 0.5 but also always listen to it because sometimes a pregnant pause is valuable.
+[00:16:30] Ok, that's close but listen to it and see how does it sound.
+[00:16:36] There's, ok, then I'd leave it alone.
+[00:16:38] There's another thing there.
+[00:16:40] Remember when I said I went in and did everything manually?
+[00:16:43] And I took 2 hours to do it?
+[00:16:46] I would go in, and I'm gonna do this.
+[00:16:50] You see in the middle of my highlighted parentheses it's peeking out.
+[00:16:55] See it right up there?
+[00:16:56] It's pinned to the top.
+[00:16:58] So I'm going to bring it down.
+[00:17:00] 1 of my favorite tools is the manual.
+[00:17:02] Notice I'm using a series of the speaker tools, the volume tools.
+[00:17:08] The 1 I like to use is, I bring this down again, I like to go to 75%.
+[00:17:15] You can go either 75 or 50 percent.
+[00:17:18] I could hit 50 percent.
+[00:17:21] It's awfully wide.
+[00:17:22] If you look at this right here, if I take it down to 50 percent, the peak is going to go 50 percent, but what else is going to go 50 percent?
+[00:17:31] You know, I'm going to take the other levels and I don't have any problem with those other 2.
+[00:17:35] I think I've done a poor selection.
+[00:17:37] I'm going to back up.
+[00:17:39] I might zoom in a little bit more and I'm going to tighten that up and I'm going to bring it right close.
+[00:17:46] This takes time but apparently my automation didn't do it and it didn't sound, I thought I heard that blip.
+[00:17:54] So let me try 50% on that localized area and see what we got.
+[00:18:00] I should probably play it.
+[00:18:04] See my form?
+[00:18:05] It's come back a bit.
+[00:18:07] I brought it down 50 percent.
+[00:18:09] I think I could bring it down another bit.
+[00:18:13] I'll do it 1 more time.
+[00:18:17] Just my technique.
+[00:18:18] I'll go to 75 percent.
+[00:18:20] Let's listen to it with the little arrow.
+[00:18:23] Not bad.
+[00:18:25] I think I can live with that.
+[00:18:27] Let's listen to it in context.
+[00:18:34] Okay.
+[00:18:34] What do you think about...
+[00:18:36] What do you think?
+[00:18:39] Sound-wise it's acceptable.
+[00:18:41] Your ear doesn't catch every nuance.
+[00:18:43] I see something else that I probably would do.
+[00:18:46] I'm not going to play with the volume anymore.
+[00:18:48] What else, what do you think I'm thinking about?
+[00:18:52] Read my mind.
+[00:18:55] I thought that this dead space was a little bit long.
+[00:18:58] I could accept, There's almost like a transition here.
+[00:19:01] It's the end of a sentence rather than the middle.
+[00:19:04] Right, but this transition, even though it is shorter, it just seems like she's pausing a little bit too long.
+[00:19:10] So I'm going to play it again.
+[00:19:13] It helps us comprehend.
+[00:19:15] So what I'm going to do, let's just take...
+[00:19:18] Yeah, you heard the words, that was the breath right there.
+[00:19:20] Yeah, so when you take out the breath it sounds like a...
+[00:19:24] So I'm gonna look at the timing.
+[00:19:26] Sometimes the timing in there, it shows me at .25 but it still didn't sound natural.
+[00:19:32] I'm going to cut that in about half, okay?
+[00:19:35] I'm going to delete that and then I'm just going to play over it.
+[00:19:40] Does it sound right?
+[00:19:41] It helps us comprehend better.
+[00:19:45] What do you think?
+[00:19:49] I could take a hair...
+[00:19:50] I agree with Kevin, that's why I looked at him because he's done probably more editing than I have.
+[00:19:54] I'm going to take out 1 more here.
+[00:19:57] Now let's listen to it.
+[00:20:03] It's pretty much there.
+[00:20:04] We could tweak it for a long time.
+[00:20:06] Remember people are not listening for every, this is not music, okay.
+[00:20:12] I'm going to zoom out.
+[00:20:14] Anything else that you guys feel we should concentrate on?
+[00:20:18] What'd I do?
+[00:20:20] I need to have a control all, that's what I need.
+[00:20:25] So you're looking at that, do you see anything else you wanna do?
+[00:20:31] Let's look at this section real quick to see if this transition is too long.
+[00:20:35] I'm almost ready to put music under it and then I'm gonna let you guys play.
+[00:20:41] Does this look like it's just a lot of the same, just little nuances?
+[00:20:51] So what do you think that section, do we leave it alone or do we trim it?
+[00:20:58] We If you turn anything up, it'll be a very small amount.
+[00:21:03] I guess for 2 reasons.
+[00:21:04] First of all, you're around, what, 51 seconds?
+[00:21:06] What's 60 seconds?
+[00:21:07] We don't need it for time.
+[00:21:09] You only need it to flow.
+[00:21:10] So I'm going to just take that much out.
+[00:21:12] I'm just experienced, okay?
+[00:21:15] Let's listen to it.
+[00:21:18] Christ loved us while we were yet sinners according to Romans 5.8.
+[00:21:22] Ask Jesus today to give you that.
+[00:21:24] Okay, Kevin gave us approval.
+[00:21:28] Okay, I'm going to go with this.
+[00:21:30] So what I will do is now I'll save it.
+[00:21:34] This is a voice so I'm going to save this as, apparently we have to put it in the music file.
+[00:21:45] It probably doesn't matter anyway.
+[00:21:47] This is lorry number 1.
+[00:21:51] Actually I'm going to give you some other information.
+[00:21:53] I should do it in correct information.
+[00:21:55] We put the length, which is 60 seconds, 60-STR.
+[00:22:00] That means it was produced by 1 of our people and this is relationships.
+[00:22:11] And I would probably give it a name.
+[00:22:14] Do you remember what the subject was?
+[00:22:18] Marriage, okay.
+[00:22:21] Then what I put is, this is just the way I do it, this is voice edited, it's VE, voice edited, and then I put a date, and I do year, this is 2019, month, and apparently it's the 21st.
+[00:22:37] That's the way I do it.
+[00:22:40] I've saved that.
+[00:22:41] Let's go get some music.
+[00:22:42] I'll put control all because later on I want the whole thing.
+[00:22:53] What we were saving is the PSA voice.
+[00:22:57] It's voice edited.
+[00:22:58] So that was the control A, file.
+[00:23:04] What I did is I, all I did is I went to, I go to file, then I go to save as, then you find the location that you want to save it at, and it'll let you put it in music, only under music.
+[00:23:21] And then you save it, put a name to it.
+[00:23:24] So now I'm gonna go open some music, same what we shared with you the other 2 days.
+[00:23:31] Gotta go to my file, gotta go to my music beds.
+[00:23:38] It would help see...
+[00:23:43] What happens is that She edits programs and I edit PSA's so I've got to go to this file, training, training audios, that's for me, I go to beds and I need what I need hot do I need a 30 second or 60 second do you want to do how great thou art I love to tell the story or lift up the trumpet or nothing but the blood nothing but the blood we're gonna go 60 seconds nothing but the blood it's an mp3 player just keeping track of that we're What we've just edited was in WAV.
+[00:24:28] So I'm going to minimize my other 1.
+[00:24:34] I'm going to do, this is the same process, I'm going to go touch the header, the banner of the voice.
+[00:24:44] I'm going to go control all, just to make sure I got it all, control C and then I'm going to click on the header of the music bed.
+[00:24:54] I'm going to go up to effect.
+[00:24:56] I'm going to go into music video.
+[00:24:59] I'm going to make my changes here.
+[00:25:01] We had 51 seconds, right?
+[00:25:04] On our voice bed is 51 seconds, so I have about 8 seconds to play with.
+[00:25:10] So I can divide that between the headboard and the footboard.
+[00:25:14] The headboard, I only need about 2.5 seconds to establish what the song is or get the music going.
+[00:25:23] So if I've got the time I like maximum 2 and a half unless I'm just trying to fill up time but usually 2 and a half is what I like.
+[00:25:32] On the footer, it could be 1 or 1 second, and then the rest will just be music.
+[00:25:39] It'll be at full volume music.
+[00:25:41] I'm gonna bring my volume down to 7.8.
+[00:25:45] I'm gonna increase my voice to 100%.
+[00:25:50] Not 112.
+[00:25:52] I'm going to play it to see how it sounds.
+[00:25:54] You're listening not only for the sound, but you're saying, did I edit right?
+[00:25:58] Married love is to be a principle.
+[00:26:00] We promise to love our spouse no matter what mood or difficulty we're facing.
+[00:26:05] When we rely on our feelings, we are likely to have unstable relationships that go up and down like a roller coaster.
+[00:26:13] Married love will solve all of our problems.
+[00:26:23] So you're listening for gaps, you're listening for poor edits.
+[00:26:30] As you come towards the end of the recording, I start watching the clock up at top.
+[00:26:37] I want to see what time the music starts going up.
+[00:26:40] The footer comes in.
+[00:26:46] Look at this time.
+[00:26:48] 53 seconds.
+[00:26:54] What do you think?
+[00:26:56] We did it.
+[00:26:58] Nothing but the blood.
+[00:27:01] There's another nuance, which sound music bed do you put under it?
+[00:27:07] If you have something that's a PSA that's talking about a picnic and whatever, you want a doop doop doop doop, you know, kind of a little upbeat, But if you're talking about grief recovery, what type of song do you want?
+[00:27:22] You want something that is more melancholy and reflective and so on and so forth.
+[00:27:27] That's the way we do it.
+[00:27:28] Do you see any similarities to what we did the 2 previous days?
+[00:27:34] Cut, paste, delete, edit, boost, save.
+[00:27:41] So how do you feel?
+[00:27:43] Can you do this?
+[00:27:45] I'm gonna go ahead and say okay.
+[00:27:48] I'm going to ask you to take that file.
+[00:27:50] Have you guys finished that 1?
+[00:27:53] Okay.
+[00:27:54] You have an hour's worth of PSAs you can work with.
+[00:28:00] So go ahead and go.
+[00:28:01] If some of you still need help...
+[00:28:05] What's that?
+[00:28:06] Where was the wave over at again?
+[00:28:11] Voice over?
+[00:28:13] Voice over is up here under effects.
+[00:28:19] So I'm going to let you run independently if some of you need to and I expect that that's it's it's okay I'm glad you to help you individually but just play and when you get stuck we'll raise hands and go from there.
+[00:28:35] I don't play with that 1.
+[00:28:37] That's, that's, 51, we have the voice is editing is around 51, 52 seconds and then our music, we're doing a 60 second so you subtract 51 from from 60 and you have about 8 seconds and then you divide it in 2 or some variation.
+[00:28:58] A maximum of about 2 and a half seconds.
+[00:29:01] If you happen to have, if you have 15 seconds, I might go 5 seconds on the front end and then let the 10 seconds go on the end.
+[00:29:10] The maximum you can have for ins and outs is 5 seconds.
+[00:29:14] That's the fade in is 5 seconds, the fade out is 5 seconds, and then the rest of it is just going to be a full volume on the tail end.
+[00:29:22] You can also do other nuances on that, and I've not done a lot of that.
+[00:29:28] You can, if you're in the middle of a recording, Wherever you have the blue, you have the parentheses blue, you can tweak that and do your volume ups and volume down.
+[00:29:41] You may have music before, you just take that fade out, which is that 5 seconds, do your fade out, do your music voiceover, and then you'll be back in 5 seconds.
+[00:29:54] That could be in the middle of a longer voice piece.
+[00:30:01] Oh that happens all the time.
+[00:30:03] That's what you're here for.
+[00:30:07] Yeah.
+[00:30:07] You delete it.
+[00:30:15] She may have re-recorded it.
+[00:30:17] That's where it gets, that's where the big bucks come in.
+[00:30:23] Yeah, there's sometimes a person skips a word or they use the wrong word as somebody said, I think said, they should have said Noah and they said Jonah or something like that, then you search the whole file.
+[00:30:37] That's what Daniel does 40 hours a week is fix.
+[00:30:43] What we want to do is you guys fix as much as you can and when we have the tough stuff.
+[00:30:49] Let's say for instance, I've had times, last year we recorded Doug Batchelor for a PSA for his Bible Answers Live and we didn't have the mic turned up.
+[00:31:04] It was catching it off of another mic so he had to boost the volume and then he had to suppress the noise.
+[00:31:11] We also started in the auditing room, the photo lab auditing room, and there was a noise, there was a fan noise, and so Daniel goes in and he seeks out that frequency and they have software that does this.
+[00:31:27] He selects that frequency and then he applies that to the whole thing and it suppresses that frequency.
+[00:31:33] You know, all we want you to do is give us a reasonably good, tell us when you can't fix it and then we'll hand it off to the expert.
+[00:31:41] Yeah, there's multiple phases.
+[00:31:42] I mean, after the recording you've got your raw editing, it sounds like you do all editing, but then you've still got mixing before you even get to mastering, before you get to your publishing.
+[00:31:53] So yeah, if someone can just help you guys out with editing, that'd be a huge help right there.
+[00:31:57] Exactly, and let me take that point if I didn't bring it up.
+[00:32:01] I taught a gentleman, I think we had 2 sessions.
+[00:32:05] I had a personal section, a one-on-one training, then he came to group training, and then I sent him to work.
+[00:32:13] He, it's John Ross, he went through with just the rudimentary things of getting the breasts out and In keeping it to a half second or quarter second He did all that and then I took 3 nights all the father's day spots were done in 12 hours he did all the the grunt work, and I did the applied the music and stuff like that.
+[00:32:38] So I told you that Kevin didn't I yesterday?
+[00:32:41] Well and it makes sense too because especially as volunteers if they're not doing it nearly as often it's easy for us to say okay we'll just do the time-consuming stuff And so if the same set of eaters, you or whoever, can do all the ins and outs, the last step of what we've done here, so they're all consistent, because I may put, you know, music here and voice here, someone else does it different.
+[00:33:00] If the same person's doing it like you or John or somebody, it might even sound better.
+[00:33:05] Exactly.
+[00:33:06] And you know, the other thing is, is when we did the Thanksgiving 1, we did, I think the October and the Reformation in November and December, we had Bill Salisbury.
+[00:33:18] We would ship it down to Bill Salisbury in Tennessee because he does 7 hours of programs.
+[00:33:24] He knows how to piece it all together.
+[00:33:26] We got the raw recordings, we got it edited, but we didn't know how to bring it down to the exact time to fit into a broadcast schedule.
+[00:33:34] And so we shipped it down here.
+[00:33:37] We get up to about March and now he was busy and we had to do it.
+[00:33:42] And so we have been learning.
+[00:33:45] We're just a couple steps down the trail than you are.
+[00:33:48] And Kevin, in some areas, Kevin is further than we are.
+[00:33:52] So we all work together, and what you do good, you say, hey, I can handle this, or, yeah, I'm having a little trouble with that.
+[00:33:58] I'll do, why don't you do this, and I'll pick up something else.
+[00:34:02] As long as we get something done.
+[00:34:05] So, I'm supposed to close with a word of prayer here.
+[00:34:09] So, then why don't I have a word of prayer.
+[00:34:12] I want to thank you all for coming.
+[00:34:14] How do you, Do some of you want to continue or work with us?
+[00:34:17] I know Kevin's already says he wants to work with us.
+[00:34:20] We have an FTP, get a hold of me at Strongtower Radio.
+[00:34:24] It's just tom at strongtowerradio.org.
+[00:34:29] And give me a call and we'll start working with you if you want further classes.
+[00:34:33] We have them from time to time so you can come on campus if you need some further instructions, but to whatever we can do to help bring you up to speed so you can be a part of this ministry.
+[00:34:45] So let me have a closing prayer.
+[00:34:47] Our Father in Heaven, we just want to thank you for being with us.
+[00:34:51] Thank you for what we've learned.
+[00:34:52] We're looking forward to learning more, but we want to be a part of your ministry, and thank you for helping us.
+[00:34:57] In Jesus' name, Amen.
+[00:34:59] This media was brought to you by Audioverse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:35:08] If you would like to know more about Audioverse, or if you would like to listen to more sermons, please visit www.audioverse.org.

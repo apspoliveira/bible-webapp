@@ -1,0 +1,558 @@
+[00:00:00] Hello everybody, it's been a long afternoon.
+[00:00:03] Thank you for coming here to talk about poop, right?
+[00:00:07] What can be more exciting than that?
+[00:00:11] So this is this is this is actually my mission field right here This is the University of Michigan.
+[00:00:19] It's where I am at.
+[00:00:23] And my 2 passions, I'm part of this part of the faculty.
+[00:00:28] There my 2 passions really are overseas missions and secular campus ministries.
+[00:00:33] And so whenever I see this picture, I think about this being my mission field.
+[00:00:38] And I hope that through this talk today, I can show you some of the benefits of a couple of the passions that I have.
+[00:00:47] Today, really the objective is we're gonna talk about the gut microbiome, which is the hottest topic in GI right now.
+[00:00:54] And like Eric said, you probably have had patients at some point, maybe talk to you about this, or maybe you've had some questions.
+[00:01:02] I'll be going over the current research in the microbiome, the latest in fecal transplantation, and then we'll be talking about campus ministries and the GI workup in the mission field if we can get to it.
+[00:01:14] So the gut microbiome itself, a little bit about the underpinnings of it, it's the diverse ecosystem of basically bacteria, fungi, viruses, protozoa, and their genomes that make up both the gut, the GI tract, as well as the rest of the human body.
+[00:01:33] The latest estimates in terms of the number of bacteria in your body is about 40 trillion cells at any 1 time and so it actually number outnumbers the number of actual cells you have.
+[00:01:47] OK, so the bacteria outnumber.
+[00:01:49] So in essence, we are walking bacteria, if you really think about it, right?
+[00:01:54] 500 to about 1, 000 species of bacteria are estimated, and 2 healthy people may have vastly different microbiomes.
+[00:02:03] And so research in this area is hot, but it has been difficult in some ways to do.
+[00:02:09] Now, we have seen that your microbiome can differ in your birth delivery method.
+[00:02:15] So if you have a natural birth versus C-section, you actually have different microbiome.
+[00:02:21] Your geography will determine this.
+[00:02:24] Your age can determine this.
+[00:02:25] And your gender, as well as other factors, which we'll talk about today.
+[00:02:29] And so this is a little kind of pie chart.
+[00:02:32] Not pie chart.
+[00:02:33] I mean, really looking at the different things that can impact your microbiome, including diet and things.
+[00:02:40] I'll be getting into those today.
+[00:02:42] So a little bit of history.
+[00:02:44] So this gentleman who looks like they had portraits back in the 1900s too, he is Eli Mechnikoff, and he discovered lactobacillus, basically.
+[00:02:58] And he was actually the first person that hypothesized that seeding the gut with healthy bacteria could actually be beneficial.
+[00:03:06] So he used basically fermented kind of milk and then hypothesized that if you're, you know, if you're feeling sick that you can take that and seed the gut with healthy bacteria as opposed to bad bacteria because if you remember, you know back then they would thought all bacteria is bad and Then he earned the Nobel Prize in 1908 for work in immunity And this is really the first time where we're really talking about healthy bacteria.
+[00:03:30] Okay so basically more recent history because in between then and now there wasn't a lot of work done but in 2007 the NIH launched the human microbiome project and European Commission in China kind of followed suit and basically they're trying to do everyone's heard of the human genome project spearheaded by Francis Crick and they're trying to do the same thing with the human microbiome let's sequence everything and see what's there right so today about 1, 300 reference strains have been isolated and sequenced out of 300 healthy adults.
+[00:04:09] So basically if you do a PubMed search on microbiome, I actually made this graph myself, I'm a little proud of that, I took the actual numbers too.
+[00:04:21] So anyways from 2003, there's nothing 1 It's like 1 study in 2003 And from in the last 13 years, you can see the exponential rise in publication on the microbiome, right, to the point where now you're you're churning out more than 1600 papers a year, right, a year.
+[00:04:44] And this, obviously, 2016 is not finished yet.
+[00:04:47] Right.
+[00:04:48] So the formation of the microbiome itself, you're in essence sterile at birth, although research is conflicting.
+[00:04:55] They have found bacteria in places where they didn't think they would find bacteria, like placenta and things, and also in your amniotic fluid that shouldn't be there really.
+[00:05:06] But anyways, we'll consider you sterile at birth, and then you're colonized by maternal bacteria during delivery.
+[00:05:15] And actually, they found that you get colonized by skin bacteria if you're delivered by C-section and vaginal bacteria obviously if you're delivered vaginally, right?
+[00:05:27] Diet and breast milk actually give you different microbiome, okay?
+[00:05:33] And I'll talk about that a little bit.
+[00:05:35] And by age 2 to 3 years, actually your microbiome looks like it would as an adult.
+[00:05:42] Okay, now absence of this progressive colonization, So it's actually a beneficial thing to get colonized because if you don't, it actually places preterm infants at risk for various GI infections.
+[00:05:56] The most devastating, of course, is necrotizing enterocolitis.
+[00:06:00] So it actually puts you at risk for certain things if you don't get a good colonization of bacteria in your gut now What's interesting here?
+[00:06:10] And I just want to highlight a couple studies as we go Is that this bifidobacteria you can see that it can actually be associated with health and in breastfed infants This has actually been shown to be a dominant sort of bacteria if you do breastfeeding and then there's there hasn't been any clear like let's say benefit of breastfeeding versus versus formula in terms of the gut microbiome, but obviously studies are ongoing.
+[00:06:37] As compared to term infants, this is interesting.
+[00:06:40] Preterm infants actually have a different microbiome.
+[00:06:43] Even though they're delivered, it's the same mom, obviously, and all those things, they actually have a different microbiome than those who actually are carried to term.
+[00:06:57] And so that is also undergoing research.
+[00:07:00] Preterm infants.
+[00:07:01] So there's some interesting research in preterm infants where they actually took subjects and supplemented their feeds with probiotics in the NICU.
+[00:07:13] And they actually saw that those preterm infants took less time to achieve full feeds and also reduced hospital length of stay, feeding intolerance, and duration of indirect hyperbilirubinemia.
+[00:07:29] Also increased weight gain and growth velocity.
+[00:07:32] This is a very interesting thing, right?
+[00:07:33] Preterm infant, you come out, obviously you've got a different microbiome, you supplement their feedings with probiotics and it looks like it improves some outcomes.
+[00:07:42] Also, in necrotizing enterocolitis, this is an intriguing area where they actually gave them probiotics as well and this actually decreased their mortality from neck and actually decreased their all-cause mortality as well.
+[00:07:58] So there may be some real benefit there.
+[00:08:02] Infantile colic actually, I was like this is very interesting.
+[00:08:05] I'm not a pediatrician by any means, okay?
+[00:08:08] But so with infantile colic, I mean, colicky babies, right?
+[00:08:12] I mean, you just gotta, you just gotta, I just, we just had a daughter, my wife and I, and we were like, please let her not be a colicky baby, right?
+[00:08:20] Because if she is, you just got to ride it out.
+[00:08:22] You just got to survive, right?
+[00:08:23] But actually, they did a systematic review, and they showed that the use of this probiotic, L-reuteri, actually decreased crying time by 56 minutes a day.
+[00:08:37] That's interesting, right?
+[00:08:38] I mean that's a big deal for parents, 56 minutes, I mean, you know, I know, right?
+[00:08:44] Another study showed that greater than 50% of infants showed a greater than 50% decrease in daily crying time.
+[00:08:52] So this is, I mean, these are some pretty substantial results.
+[00:08:56] And prebiotic formula actually promoted the growth of these And it kind of, it significantly lowered infantile colic.
+[00:09:04] So even prebiotic seemed to make a difference.
+[00:09:07] We'll talk about the microbiome now.
+[00:09:09] So basically it's an increasing bacteria number as you get lower into the GI tract.
+[00:09:15] Okay, stomach is least, colon is most, and the small intestines in the middle.
+[00:09:20] You don't have to worry about all the different strains because these will likely change as the microbiome project goes forward in terms of what is normal and what is not.
+[00:09:29] And there is wide diversity between populations.
+[00:09:33] This is just a slide obviously I'm not going to explain it.
+[00:09:35] I don't understand it myself, but I just wanted to illustrate that it is a very complex process, the gut, in terms of bacteria, in terms of, you know, in terms of the genome and all of those things.
+[00:09:47] Okay, so the gut microbiome, okay, so you may have There was in the 1980s, there was this craze about fungal overgrowth.
+[00:09:55] Okay, and that is now hitting I would say like like kind of What can I say?
+[00:10:04] Alternative medicine.
+[00:10:05] Okay, And so I have patients coming to me telling me that they were told by a naturopathic doctor that they have fungal overgrowth And they need to be treated.
+[00:10:16] And I asked them why they were sent to me and they said, well, they just told me I have Candida overgrowth and you need to go see a gastroenterologist.
+[00:10:24] Unfortunately, at this point, the testing for this is difficult, unless you can actually see it on the scope, you can probably culture it out of the stool.
+[00:10:35] But everyone has fungus in their body, okay?
+[00:10:38] That's the takeaway point.
+[00:10:40] Everyone's got fungus in your body.
+[00:10:42] It's kind of like the bacterial microbiome, except it only makes up 0.1% of the gut microbiome.
+[00:10:50] Okay, so generally the immunosuppressed patients are the ones that will get this significant cannabinoid overgrowth.
+[00:10:58] The rest of the people, the Research is still not there.
+[00:11:02] I would I would preach caution in terms of just treating people with Antifungals because like I said the numbers just don't bear it out 0.1 percent of the microbiome, right?
+[00:11:13] So much more likely that you have some sort of bacterial imbalance as opposed to a fungal issue.
+[00:11:19] But there's 267 distinct fungal taxa.
+[00:11:23] Candida is the dominant strain.
+[00:11:26] It's detectable in about 70% of adults, just fungi.
+[00:11:29] PCR now kind of revolutionized everything.
+[00:11:33] There are limited studies.
+[00:11:36] There's no core microbiome that's been identified and basically the only living fungus that's been studied in detail that may have some benefit and has had some clinical trials is Saccharomyces cerevisiae.
+[00:11:52] You don't need to remember that, but basically it's actually been shown to improve traveler's diarrhea, antibiotic-associated diarrhea, and IBS.
+[00:12:00] So there may be something in the fungal microbiome that can actually help but and this Saccharomyces Actually is in some probiotic formulations out there, but there might be some benefit here, but we don't know yet And basically There have been studies about how there's more fungal diversity in certain In certain diseases, like I said, maybe Crohn's GVHD have you know some candidate overgrowth And 1 study in particular that's interesting is that it showed a significant difference between vegetarians and a traditional Western diet This fungal balance and so I'll be talking more about diet and that that would be really my transition Okay, so prebiotics you've heard about them.
+[00:12:46] Basically, they are food for probiotics.
+[00:12:50] Food for good bacteria is what prebiotics is.
+[00:12:53] Usually, indigestible fiber compounds, they're resistant to digestion in the stomach.
+[00:12:58] They then make it into the small intestine, the colon.
+[00:13:01] The bacteria in the small intestine, the colon, eat the prebiotics and then they grow.
+[00:13:05] So you're trying to feed good bacteria is basically the bottom line.
+[00:13:10] That's what prebiotics are.
+[00:13:12] Now the prebiotic research is not there, But it does look like some prebiotics have been proposed to improve gut microbial health Okay, but really there's no benefit in something like IBS because these are kind of they contain these fermentable things That that can cause bloating and things like that.
+[00:13:32] Now probiotics, this is a busy slide, I'm sorry.
+[00:13:35] Basically, as you know, probiotics are live bacteria that are non-pathogenic and many of these microorganisms are part of the normal gut flora.
+[00:13:46] So the strongest evidence as of now for probiotic use is really the treatment of acute diarrhea and pouchitis.
+[00:13:54] That's where the best studies are.
+[00:13:56] Eczema and genitourinary infections are the only non-GI diseases that have been really shown to have benefit from probiotics.
+[00:14:09] According to Statista.com, but this is a huge market, right?
+[00:14:16] Because look at that.
+[00:14:17] In 2014, the sales exceeded 1.1 billion dollars for probiotics.
+[00:14:25] If you've gone to the you know pharmacy and looked at the aisle there's like 45 different brands.
+[00:14:30] I mean I even don't know you know I don't know how many you know what's what.
+[00:14:34] Probiotic sales worldwide it's a 25 billion dollar market but that But the research is showing only benefit in only a very select number of diseases, right?
+[00:14:46] And actually the latest, there's a latest study that I didn't put up there, but it appears that probiotics do not benefit healthy people.
+[00:14:55] If you have a healthy gut, you're having regular bowel movements, all those things, probiotics are not, are of no benefit to you.
+[00:15:01] It's a waste of money.
+[00:15:01] You're feeding the industry, right?
+[00:15:04] It's when you're sick that maybe it would be a benefit.
+[00:15:07] They're not regulated at all.
+[00:15:09] At all, okay?
+[00:15:11] Not regulated at all.
+[00:15:12] I can't stress this enough.
+[00:15:14] I don't know what goes in there, okay?
+[00:15:16] I don't know what goes in there.
+[00:15:17] Nobody knows what goes in there.
+[00:15:19] There's only a few that have really been studied.
+[00:15:22] Okay, the other thing is that probiotic effects are strain specific.
+[00:15:27] So a beneficial effect attributed to 1 strain of that particular, like there's a couple different strains of lactobacillus.
+[00:15:36] There's a beneficial effect with 1 strain, but with another strain, there's no beneficial effect.
+[00:15:42] Now, some members of the intestinal microbiota also influence the onset of carcinogenesis.
+[00:15:49] And then it's also known that some ingestion of probiotic strains have not been associated with long-term colonization survival.
+[00:15:56] So the benefit of probiotics is not long-term, it's only temporary.
+[00:16:01] And studies evaluating products on supermarket shelves found that contents do not always correspond with what the label claims, including number and viability of probiotic microorganisms.
+[00:16:12] So, use with caution.
+[00:16:13] The most commonly used are lactobacillus and bifidobacterium.
+[00:16:17] It's worth noting that not all species of probiotics are even part of the normal human gut flora.
+[00:16:25] So that's interesting as well.
+[00:16:26] So you could be buying a probiotic that has bacteria in it that actually shouldn't actually be in your gut, right?
+[00:16:33] So you need to choose wisely, okay?
+[00:16:36] Alright, now to the subject that everyone came for, right?
+[00:16:42] Fecal microbiota transplantation or stool transplant.
+[00:16:46] Now this is 1 of the hottest topics even though it's been around since the fourth century.
+[00:16:51] It is fascinating.
+[00:16:52] It's been fascinating.
+[00:16:54] The C.
+[00:16:54] Diff epinephrine clostridium difficile at its height had approximately 7, 000 infections and 300 deaths per day in the United States.
+[00:17:05] Really fecal microbiota transportation has really gained steam in the last 10 to 15 years I would say.
+[00:17:13] During fellowship I was part of a couple of them and we had really only started them my second year fellowship that is only about 4 or 5 years ago and presently only permitted for CDI or C diff infection refractory to standard therapy meaning vancomycin and flagellary You have to actually have failed a couple courses in order to get transplantation.
+[00:17:37] But the crazy part is this, right?
+[00:17:39] The cure rates are 90%.
+[00:17:42] 90% and that has been reproducible across all studies.
+[00:17:47] In fact, at my institution now, that is the number that we are hitting.
+[00:17:51] 90%.
+[00:17:53] 90% of all C.
+[00:17:54] Diff patients who have had recurrence and failure on medications, if they get a fecal transplant, they are cured.
+[00:18:02] It has also been used in critically ill patients and the cure rate is as high as 93% which is crazy right?
+[00:18:10] The way you do it which I didn't put up there for you know various reasons right?
+[00:18:15] Basically you take donor stool probably within 12 hours of defecation.
+[00:18:21] The donor should generally be somebody who's close to you, although I will talk about that later as well.
+[00:18:29] And basically What you do is you collect the stool, you mix it with some sort of dilutant, because you use a scope to get to the cecum and come out, and the scope is a very small channel.
+[00:18:42] So if you're trying to push stool out through the channel, it's going to get stuck.
+[00:18:45] It's not going to get out.
+[00:18:46] So basically you need to make the stool more liquid you mix it with milk or something like that in a blender yes don't use that 1 at home okay and and you blend it And then and then you you get to the secum and then you just push it out Push it out through the port on the way out and and that cures people It's unbelievable really right a recent study though It's rare if any side effects side effects or adverse events for now other than procedural complications But in IBD patients after stool transplantation there was a 25% disease flare rate, which we do not understand at this point, okay?
+[00:19:31] And a lower clearance rate in IBD patients.
+[00:19:35] Initially, patient-selected donors encouraged, but now patients' choice, and yes, frozen stool banks do exist.
+[00:19:43] You can be a donor too, Okay?
+[00:19:47] All right.
+[00:19:48] Open biome is 1 of them and they actually exist.
+[00:19:53] You can actually donate stool and then potentially actually save a life and really if you think about it, but who would ever thought right, but you have to be rigorously screened.
+[00:20:07] Body mass index, antibiotic history, you know all the things that you would normally consider in things.
+[00:20:15] We don't know.
+[00:20:16] We don't know if you having some kind of disease could actually transfer to somebody because in the further slides that I'll show you, it could be a very real sort of worry.
+[00:20:31] Delivery via colonoscopy appears to have increased rate of success.
+[00:20:35] Believe it or not, before they would use an upper endoscope and actually put it into your stomach.
+[00:20:41] Which, oh!
+[00:20:43] Or duodenum or jejunum, it looks like in the colon is the best.
+[00:20:47] If you do it both ways at the same time, 1 cohort actually achieved a hundred percent success rate and yes there's a future where it's a pill that you ingest and there are studies ongoing right now 2 studies with 2 rounds of treatment showed a 90% success rate, which gets rid of the procedural complications.
+[00:21:07] But really you have to, you know, the mind, you know, you know what I'm saying?
+[00:21:16] That's the difficult part.
+[00:21:20] But despite this, C.
+[00:21:22] Diff incidence and mortality continues to rise.
+[00:21:26] And so we really need to think about and I think it's really it's in prime time Now our institution there's large academic institutions doing this It's in prime time there's a lot of people smell the money right So the pharmaceutical companies are smelling the money and they are now trying to develop less invasive ways of really getting rid of C.
+[00:21:49] Diff, which actually would be a very good thing to do.
+[00:21:53] It's a pure safe and all these, but there is some interesting things about fecal transplantation not related to C.
+[00:22:00] Diff.
+[00:22:00] There may be some efficacy in IBD, but like I told you, there's most recent study, maybe not.
+[00:22:05] There's case reports of actually non-C.
+[00:22:07] Diff infections, including recurrent UTI from E.
+[00:22:11] Coli resolving after transplantation and recurrent Klebsiella pneumonia actually resolving.
+[00:22:21] It was recurrent Klebsiella pneumonia that was causing recurrent osteomyelitis actually resolving after stool transplantation, which is very interesting, right?
+[00:22:30] And it tells you that the gut, especially a diseased gut, with bacterial translocation across the intestinal barrier, can certainly act as a seeding mechanism for different diseases out there.
+[00:22:43] And so it kind of really is going to be a very interesting sort of research frontier as to what you could actually do with fecal transplantation.
+[00:22:54] So the gut microbiome itself has, it appears, big impact on diseases not related to the gut.
+[00:23:03] And I'm gonna go through a few of them pretty quickly today, but it's pretty crazy.
+[00:23:08] Carcinogenesis, so cancer obviously, obesity there might be a link, atherosclerosis there might be a link, non-alcoholic fatty liver, type 1 diabetes, rheumatoid arthritis.
+[00:23:20] I mean, these could all potentially be impacted.
+[00:23:23] And actually, most recently, stroke.
+[00:23:26] These could all be most, these could all be impacted by your gut microbiome.
+[00:23:32] So I was very happy to kind of, as I was preparing for this talk, really think about Adventism, right?
+[00:23:41] Health message, right?
+[00:23:43] And you're like, well, if the bacteria control everything, where does the health message come in here right you kind of think but we believe in the health message amen and so when I we looked at the the impact of diet on the microbiome has been looked at and extensively and actually a landmark study showed that the composition microbiota differed from children living in Africa versus in Europe based on the 2 different diets that they had.
+[00:24:09] Plant-based diet versus Western diet.
+[00:24:11] Higher amounts, you don't need higher amounts of Previtala, lower amounts of bacterioids in Burkina Faso and the opposite for the Western diet and a number of studies have showed that increased microbial richness with diets higher in fruits, vegetables, and fiber and the elderly actually showed less frailty.
+[00:24:32] So your diet you are actually what you eat even in terms of the gut microbiome that you actually have differences in your gut microbiome based on what you eat and the benefits of a diet high in fruits and vegetables, a plant-based fiber diet, cannot be understated.
+[00:24:53] In those same studies, increased bacterial diversity led to better health.
+[00:24:58] Oh by the way, I should add a disclaimer.
+[00:25:01] I have some references at the bottom of some of the slides, but some of the slides have so many references I have them in my notes.
+[00:25:07] I should know that so got references, but they're not actually on this slide, by the way Okay, so lower bacterial richness in your gut.
+[00:25:14] So a non plant-based diet, right?
+[00:25:18] Associated with obesity insulin resistance dyslipidemia and inflammatory disorders.
+[00:25:24] And actually at the genomic level, diet can alter functional metabolism.
+[00:25:29] So this is very interesting.
+[00:25:30] They did a study in Japan taking seaweed that was that was genes that were encoding enzymes that metabolize algae.
+[00:25:40] Okay, so you know Asians we like our seaweed right?
+[00:25:45] So they took these seaweed genes and then they actually tested for them after eating and the genes on the On the in the seaweed actually transferred into the genes in the gut microbiome Do you know what I'm saying?
+[00:26:00] So on the genomic level those genes actually got encoded into your actual microbiome genes based on what you eat, which is crazy right?
+[00:26:11] That's crazy if you think about it that your gut microbiota, your actual genetics of your gut microbiota were changed by what was eat.
+[00:26:22] And then many molecules in foods are substrates for intestinal microbiota.
+[00:26:28] So like I talked about with prebiotics and things, indigestible carbohydrates and diets.
+[00:26:35] They turn into short-chain fatty acids.
+[00:26:37] This can regulate a lot of different things.
+[00:26:40] And like I said before, what's interesting about this, and I'm glad that Nita, And I don't remember your first name.
+[00:26:48] They went before me with exercise enhanced gut microbiota diversity was seen right and And everyone understands right the more diverse your gut microbiome is the better it is because the more resistant it is to changes, which means that if something unhealthy comes along you're actually more resistant to change, right?
+[00:27:10] And exercise actually impacts your gut microbiome.
+[00:27:13] Increased diversity in the bacteria.
+[00:27:16] Positively correlated with increased exercise dietary protein, right, compared to non-athletic control groups.
+[00:27:24] Stress in the microbiome.
+[00:27:25] So see it's all coming together, right?
+[00:27:27] We're talking about diet, exercise, and now we're talking about stress.
+[00:27:32] In animal models, prenatal and postnatal stress actually alter the composition of your microbiota and in adult mice psychosocial stress reduced the proportion of bacteroides but increased the proportion of clostridia.
+[00:27:45] It's interesting, right?
+[00:27:47] They actually stressed mice and they changed their microbiota just based on the stress alone.
+[00:27:53] Also, preclinical studies in IBS showed reported reductions in a couple of bacteria, But studies need to further elucidate why this is the case.
+[00:28:03] But possibilities include stress-induced acceleration or other effects of stress on the intestinal microbiota.
+[00:28:12] And brings me to this quote from Child Guidance that says, the digestive organs, like a mill which is continually kept running become in the field enfeebled vital force is called from the brain to aid the stomach and its overwork and thus the mental powers are Weakened the unnatural stimulation and where the vital forces make them nervous, impatient, and restraint self-hold and irritable.
+[00:28:35] If you read this quote, you're like, wait a second, what I eat, could that actually impact my brain working harder to digest?
+[00:28:46] I mean, that kind of doesn't make a lot of sense, right?
+[00:28:49] But actually, it does, right?
+[00:28:53] Gut brain access.
+[00:28:54] So it turns out that the fecal microbiota, the gut microbiome, can actually alter your gut brain access on a nerve level, an autonomic nervous system level.
+[00:29:06] Multiple mechanisms are shown where you can impact the pituitary access in terms of the environment and the intestinal microbiota.
+[00:29:15] You can alter motility patterns, how leaky your gut is, secretion of your gut, and all of these things due to interluminal release of neurotransmitters for enter endocrine and other cells in the gut.
+[00:29:29] You can actually alter all of those things by altering the microbiota.
+[00:29:34] And the research has shown that all of these different metabolites can induce an immune response in the local cells within the gut.
+[00:29:43] These factors then can signal via the afferent vagal pathways and target to well beyond the GI tract.
+[00:29:52] So your altered gut microbiome can actually impact your nervous system and how you're feeling and how you're thinking.
+[00:30:01] And if you look at it, this is a very busy slide, I won't explain it in much detail, but suffice to say that all these are all the pathways basically your gut microbiome gets changed or whatever.
+[00:30:11] It gets taken up, it induces all of these nerves and things to fire, and this actually feeds back to the brain and can actually change what you are feeling and how you're feeling it and actually can change the pathways.
+[00:30:25] So 1 study showed that depletion of the gut microbiota during adulthood, this is a mouse study, actually results in deficits of spatial memory and it increases your sensitivity and a degraded display of depressive-like symptoms.
+[00:30:43] So actually they took the mice, they took their gut flora away, they altered it, and the mice showed behavioral changes.
+[00:30:51] Just crazy.
+[00:30:52] Increased depression and also deficits in spatial memory.
+[00:30:56] They also found that there was altered serotonin concentrations based on the gut microbiota alone and changes in brain-derived neurotrophic factor, a hallmark of altered gut-brain signaling.
+[00:31:11] In other studies, intraduonal Injection of bacteria increased gastric vagal nerve signaling, and sympathetic nerve activity, and long-term treatment with probiotics actually reduced anxiety and depression related behavior in mice.
+[00:31:31] Let me be very clear, In mice.
+[00:31:33] And in another mouse model, antibiotic-induced changes, this is interesting, in behavior were independent of vagotomy or sympathectomy.
+[00:31:43] It's interesting, right?
+[00:31:44] Everyone catch that?
+[00:31:45] They actually cut the vagal nerves and then mice, but the animal and then gave them antibiotics and they had behavioral changes independent of whether the vagus nerve was actually even working or not.
+[00:31:56] So there are pathways that we don't even know about that are actually impacting behavior from the gut microbiota.
+[00:32:05] Finally autism.
+[00:32:07] So they have mimicked autism in mice.
+[00:32:09] Okay, and they have altered the microbiota of these mice And they've seen that giving them probiotics actually reverses behavioral abnormalities of these autistic mice.
+[00:32:22] Okay, so very interesting stuff.
+[00:32:27] Now we talk about obesity.
+[00:32:29] We know this is an epidemic.
+[00:32:31] 1.9 billion people around the world.
+[00:32:34] What they've found is that there's a couple different things that they found, but some of the preservatives in food can actually alter your microbiota.
+[00:32:43] So again, what you're eating.
+[00:32:46] And the neurobehavioral changes attributed to obesity were actually transferred with gut microbiome transplantation such as depression and dementia in mice.
+[00:32:57] The other thing is germ-free mice have been shown to remain lean despite a high fat sugar rich diet.
+[00:33:05] So they actually depleted, they took mice, depleted their, they made them germ free, they gave them a like a high sugar, a high fat diet and they didn't gain weight.
+[00:33:16] So you can see the microbiota actually impacts your weight gain potentially.
+[00:33:21] And there was a landmark study that showed that there's a 60% increase in fat and insulin resistance in mice within 2 weeks of transplanting gut microbiota to germ-free mice despite reduced food intake.
+[00:33:35] So mice getting transplantation, they actually, it's an increase in fat and insulin resistance.
+[00:33:41] So there's, and then they did some twin studies and it looks like there might be some energy harvesting differences.
+[00:33:47] So if you have a different microbiota, you may be extracting more or less calories from your diet based on what bacteria you have in your gut, which there is implications in terms of obesity for that.
+[00:33:59] And also the famous, well, more famous study, they reported a case report of somebody who underwent a fecal transplantation for C.
+[00:34:08] Diff, and then, I don't know if it was for C.
+[00:34:11] Diff or something else, but it was a fecal transplantation and got a 41 pound unintentional weight gain from an obese donor.
+[00:34:21] Which is fascinating.
+[00:34:22] Which would stink.
+[00:34:24] Right?
+[00:34:24] I mean, you know what I'm saying?
+[00:34:27] Like, but, but see, so there are, There's stuff we don't understand right now.
+[00:34:31] That's basically the bottom line.
+[00:34:33] But that is fascinating stuff.
+[00:34:35] A randomized trial, they did basically supplementation with probiotics and they showed 9% greater weight loss in 1 group versus the other.
+[00:34:43] Okay, but we got to take this all with caution, right?
+[00:34:46] Because the latest study, they did a pooled analysis actually out of my institution recently, it was actually in August of 2016, there is no clear common characteristic of the micro populations or Microbiomes in the digestive systems of obese people and they make them different from the microbiomes of those with a healthy weight Okay, so right now even with these case report ish sort of things mouse models and things at this point We do not have any smoking gun silver bullet sort of thing where microbiomes are any different between any statistically significant difference between obese people and non obese people But obviously the research is ongoing and there are some compelling sort of things that we just talked about atherosclerosis, so so they actually elucidated this novel pathway that in that linked dietary lipid intake the intestinal microbiota and then leading to atherosclerosis and pathways have also been proposed for stroke.
+[00:35:52] So there is there could be some impact on atherosclerosis as well.
+[00:35:58] So basically the bottom line for the gut microbiota as I go forward in my presentation is that obviously the research is ongoing.
+[00:36:08] There has been an explosion in the literature and we'll summarize in a little bit but there's a lot of exciting things.
+[00:36:16] I've always truly believed in my heart of hearts that GI is the center of the universe and it's proven it right now, right?
+[00:36:24] Anyways, I'm just kidding, but but really I think there's a lot of impact here in terms of diet, in terms of how you process that diet, what a healthy gut actually means.
+[00:36:38] And I think the more and more research that comes out, the more and more our health message gets validated, even on a bacteria genome level, right?
+[00:36:49] That actually your diet and all these things can impact and positively impact or negatively impact even the gut microbiome and the bacteria that you have in the gut and that can directly lead to a whole lot of different alterations and pathology in different diseases in your entire body.
+[00:37:10] I want to talk a little bit about, you know, how this is kind of how my time in an academic medical center and things have really kind of transferred to 1 of my real passions which is the necessity of secular campus ministries.
+[00:37:29] As you know, 80 to 90 percent, or you may not know this, but probably about 80 to 90 percent of Adventist young people in high school end up going to a secular university for college.
+[00:37:44] That's a conservative estimate.
+[00:37:45] I would say 80 percent or more, which is a staggering number if you think about it.
+[00:37:51] And nobody's ministering to them.
+[00:37:53] We are putting a lot of our resources into Adventist education, which, you know, I was a product of until eighth grade, right?
+[00:38:00] I love my time.
+[00:38:01] I will try to send my children to Adventist education as well.
+[00:38:05] But there is 80%...
+[00:38:07] And we wonder why the young people are leaving.
+[00:38:10] Actually 80% of them are going to non-Adventist institutions.
+[00:38:15] And really a ministry needs to exist to reach these students and college is really when you make decisions about your beliefs for life And it's something that I've been involved in For since college going to secular University at Michigan and also medical school And it's something that I'm very passionate about.
+[00:38:35] I feel that there is a potential role of physicians and health care providers in campus ministries.
+[00:38:41] Just like you think about the microbiome, and just like you think about how the bacteria in your gut can actually lead to far-reaching consequences in the rest of your body, right?
+[00:38:51] I feel that that is the same way in terms of how college students in secular campuses can have the impact on the entire body of Christ.
+[00:39:01] And we don't really think about that often.
+[00:39:04] And just like with the microbiota, with greater diversity, you actually are healthier.
+[00:39:13] And just like if you have alterations and imbalances in that microbiota can actually lead to disease, right?
+[00:39:21] We have, we have alterate, we have, we have diversity, all of these things, and I don't think we are taking advantage of it.
+[00:39:28] And so for me as a physician, and having been a resident and all these things, I feel that we are Physicians and other health care providers were uniquely suited to mentor To serve as mentors due to interactions with a wide variety of secular individuals on a daily basis.
+[00:39:47] I think that you may have a better idea of balance, not balance, but a better idea of really how to interact with that than maybe somebody who's not in the same environment who's grown up in the bubble, so to speak.
+[00:40:02] And I think that physicians also have the educational background that are generally seen as legitimate I say generally right because you never know but generally seen as legitimate by students where they're trying to get ahead they're trying to you know graduate all these things and you can give them advice and physicians have the means to make a difference.
+[00:40:19] But really it takes sacrifice and I think you know you know we there's not enough of us I think in the in in academic medicine and I feel but but you don't need to be in academic medicine to actually impact a secular campus, because all of us actually live near secular campuses, I believe.
+[00:40:38] Okay, and so when I was a resident, actually, like, I went to Rochester, University of Rochester.
+[00:40:47] When I was a resident, we actually tried to start a campus ministry.
+[00:40:53] And all we did to start 1 was, all I did was I just cooked.
+[00:41:00] And cooked is a relative term.
+[00:41:06] I tried to make lunch for the college students every Sabbath at my apartment.
+[00:41:14] All throughout residency, actually.
+[00:41:16] That's a small sacrifice, though.
+[00:41:17] You think, oh man, how do you have the time?
+[00:41:19] But really, if you put the priority, you can do it, okay?
+[00:41:22] And we did that and a Sabbath afternoon Bible study.
+[00:41:25] That's what we did.
+[00:41:26] Eat at my place, Sabbath afternoon Bible study, right?
+[00:41:29] We started with less than 10, we topped out at 35, right?
+[00:41:33] Over the course of the 6 years I was there right it can be done it can be done and I was uniquely in that situation because as a resident compared to all the students I was at least making a salary right And I could at least sacrifice the little bit that I had to be able to just give people a meal and then have a simple Bible study afterwards, right?
+[00:41:55] And there we actually, there are, there's actually 1 of our baptisms who is non Adventist to start with is actually a medical school in New York right now, right?
+[00:42:07] And all of these, actually there was another student, a good friend of mine, who was thinking about leaving the church and he's graduating from seminary this year from Andrews, right?
+[00:42:17] And so these are the differences that you can make just based on where you are.
+[00:42:23] And on my first slide, I pointed at Michigan.
+[00:42:26] I said, that is my mission field.
+[00:42:28] And a lot of times, we don't think that way.
+[00:42:31] We've talked a lot about this weekend and it's great and going forward that, you know, we talked a lot about how to reach your patients and that's very important, right?
+[00:42:41] That's the first, how to reach your family, right?
+[00:42:44] But to me, It's how to be a mentor, the physician as a mentor, and that's my thing, in terms of college campus ministries.
+[00:42:52] Secular campus ministry, how to be that.
+[00:42:56] Because really, you know, you can provide Bible study guidance, you can provide a place to meet, and we have the opportunity to mentor those that are considering a career in health, and there's explosive potential of campus ministries, as in Acts 19 where Paul went into the synagogue and then in in verse 9 he actually departed from them and withdrew the disciples, reasoning daily in the school of Tyrannus, which is, for all we can tell, a non-Christian school.
+[00:43:23] And so Paul went to this public school and he reasoned with them for 2 years, and what happened?
+[00:43:28] So that all who dwelt in Asia heard the word of the Lord Jesus, both Jews and Greeks.
+[00:43:33] Did you get that?
+[00:43:34] Right?
+[00:43:34] You may have seen this verse before, but you think, oh, Paul just traveled around Asia and that's how he spread Christianity, right?
+[00:43:42] But actually it was his 2 years of time in the school of Tyrannus, and that's how all of Asia heard the word of Jesus.
+[00:43:51] How?
+[00:43:52] You impact college students, you teach them during the 2 years that Paul was there and they go to the world.
+[00:44:00] They go to the world.
+[00:44:01] And so you have College students that are trying to make a decision on what they're going to believe for the rest of their lives and 80 to 90 Percent of our young people are getting no guidance at all about what to believe in their lives Right because they're going to non Adventist institutions So we need to be able to reach those, because you can impact the world.
+[00:44:21] They go all over the place, all over the world.
+[00:44:25] The last thing I want to talk about is another, I think I've got 5 minutes, the last thing I want to talk about.
+[00:44:30] See, I drew you in with fecal transplantation and now I'm hitting you with ministry, right?
+[00:44:34] Okay So the last thing that I want to talk about is another thing near and dear to my heart and that is overseas missions.
+[00:44:41] Overseas medical missions, you've heard about them throughout, but I want to give you a quick GI primer on this so you know at least what to take with you.
+[00:44:50] Okay, the majority of your majority of your diagnoses overseas doing a quick GI overview is going to be infectious.
+[00:44:59] We know that.
+[00:45:00] Okay, because you're probably going to be in a developing country.
+[00:45:03] So it's probably going to be infectious.
+[00:45:05] Know the area and the common diseases, particularly infections that are endemic to that area, and have the necessary antimicrobials to deal with the specific disease.
+[00:45:16] A lot of times we just kind of try to get what we can get before we go on a mission trip, right?
+[00:45:21] You can look for donations or whatever.
+[00:45:23] Some people give Cipro, you know, whatever it is, right?
+[00:45:26] But it's actually better to really think about, like, broad spectrum things that can actually treat a variety of diseases and have a lot of those so you actually have something to be able to treat people with, right?
+[00:45:36] So this is a kind of a list.
+[00:45:39] If bacterial, ciprofloxacin gives, given prevalence of traveler's diarrhea, obviously if it's bacterial, you think is bacterial or something, then ciprofloxacin.
+[00:45:48] And actually it's beneficial for the people with you on the trip as well Right because somebody's gonna get diarrhea.
+[00:45:54] I Guarantee it you might get diarrhea.
+[00:45:57] Okay, and you're gonna need Cipro at that point The other thing I want to tell you about is GI-PCR now exists.
+[00:46:05] So this is interesting.
+[00:46:06] So for the longest time, for decades, we just did stool culture, which is the worst test ever.
+[00:46:11] Like I've had like 1 positive stool culture out of like the 500 that I'm literally it's those kind of numbers.
+[00:46:17] We now have a GI- PCR panel where you can actually send it off and they check this entire thing by PCR and it comes back within like 2 days or something way faster than a stool culture and There There are efforts underway to actually make this available for overseas countries, which will actually be very helpful It checks for like everything everything you can think of anything that can be PCR Even like acute bacterial diarrhea you can actually get a diagnosis, right?
+[00:46:46] So I've actually had a couple of these come back positive.
+[00:46:49] And so this may be a beneficial tool possibly down the road for mission trips.
+[00:46:55] Parasitic infections are very common.
+[00:46:58] Mibendazole or albendazole in sufficient quantities is something that I would recommend, having been on multiple mission trips as medical director.
+[00:47:10] Tinidazole for antiprotozoan, Praziquantel for tapeworm.
+[00:47:16] And then I would note that if somebody comes in and they've been having chronic diarrhea Post-infectious irritable bowel is always a possibility, right?
+[00:47:24] And so with that It would be bloating change in bowel habits abdominal pain lasting for about 0 to 6 months after a GI infection, which you presume that they would already have.
+[00:47:35] And for post-infectious IBS, your treatment would be a low FODMAP diet, which for those of you who don't know what that is, you can talk to me afterwards.
+[00:47:43] There's a specific diet that's been shown to improve IBS-type symptoms.
+[00:47:48] And the other thing would be possibly rifaximin for post-infectious irritable bowel syndrome.
+[00:47:55] And as a final thing for reflux heartburn, I would probably have some PPIs like Prilosec over the counter omeprazole on hand, knowing that you're only going to give short courses to these patients.
+[00:48:08] H2 blockers are actually also likely cheaper.
+[00:48:11] And in fact, we were in a pinch.
+[00:48:13] We had somebody who was having an allergic reaction on 1 of the mission trips and we actually use some famotidine because there's actually H1 receptor cross reactivity and so you can actually use it potentially in allergies as well or an allergic reaction.
+[00:48:28] It's not going to work as well as Benadryl obviously, but that's another benefit.
+[00:48:34] H2 blockers are likely cheaper so keep that in hand because you're actually going to get people that come in with heartburn in the developing world as well.
+[00:48:42] But obviously, lifestyle interventions are the best.
+[00:48:46] Lifestyle interventions are the best for heartburn and I'm actually happy about the studies that have come out about PPIs with chronic like potential kidney issues and things down the road I'm actually happy about that because it's gonna force the US and Americans to actually change their diet and do lifestyle modifications for reflux as opposed to just seek a pill.
+[00:49:06] Okay, so you can ask me about PPI stuff later if you want.
+[00:49:11] So, conclusions.
+[00:49:14] I'm on time.
+[00:49:16] The gut microbiome appears to have far-reaching impact in the body and I hope that I've shown you that today.
+[00:49:23] Diet appears to have a significant impact in determining the gut microbiome as well as exercise and stress.
+[00:49:31] More research is needed obviously, I mean despite the explosion in research, but exciting possibilities really lay ahead in terms of interventions that potentially could be taken to help people actually be resistant to disease.
+[00:49:48] I should add this 1 study that was done, I just heard about it, 1 of our labs at U of M, they actually have found, or they tested in a mouse model, they were like giving mice E.
+[00:50:03] Coli, and then they gave them like a specific probiotic, and the people that got a specific probiotic, the mice, actually didn't get E.
+[00:50:11] Coli.
+[00:50:12] So there's some like potential, you know, if you think about it as medical missionaries if you're gonna go overseas and you could take something that could prevent you from Getting e coli that's pretty awesome, right?
+[00:50:23] I mean that's you know, that could potentially really change a lot of things especially in developing countries fecal transplantation for C diff appears reliable safe and effective at this point and fecal transplantation for other things, including obesity, are ongoing.
+[00:50:42] I don't know if I mentioned, but there's a trial out of Harvard, at least in phase 2 right now, where they're giving pills that are, you know, I mean, from the stool bank and looking to see if you can actually make people less obese by giving them the pills over an extended period of time.
+[00:50:59] Because If you're logically following me today, you would think, oh, if there is some difference, although the latest study didn't show it, you could do a fecal transplant on somebody who's obese and potentially get them weight loss, and it'd be better than gastric bypass, right?
+[00:51:12] But that's probably, it ain't that simple, I'm sure, right?
+[00:51:16] Okay.
+[00:51:16] Campus Ministries provides a potential for the healthcare provider to impact the world.
+[00:51:21] It's really something that has really impacted my life.
+[00:51:24] I think there is potential for that.
+[00:51:25] If you want to discuss that further, I'm also available for questions.
+[00:51:30] And that is it.
+[00:51:33] I'm not going to talk about microbiota gut microbiome and GI diseases because I think Y'all be bored out of your minds, right?
+[00:51:41] Are there any questions?
+[00:51:43] Yes Oh inserting like prebiotics or actually inserting food into fiber foods into the gut.
+[00:52:04] Greens 1 would the there I don't think there have been any studies because you would presume that eating that would be enough to transplant it.
+[00:52:16] Oh okay I see what you're saying.
+[00:52:20] They can't ingest at all.
+[00:52:23] Right.
+[00:52:24] So like somebody like a TPN dependent patient or food.
+[00:52:27] So I don't think that they have done any studies on that.
+[00:52:30] What are my thoughts on that?
+[00:52:32] I mean, you know, there may be, you know, we saw there may be some benefit with prebiotics and maybe altering the gut flora through a prebiotic route only.
+[00:52:41] And so I do think that, you know, fiber kind of falls in the prebiotic thing.
+[00:52:44] So there potentially is something there, I think.
+[00:52:48] The other issue is that if you're going to be impacting actual absorption, right, the majority of the absorption actually takes place in the small intestine, right?
+[00:52:59] So C.
+[00:52:59] Diff is very receptive to a fecal transplantation because it's primarily involved in the colon, right?
+[00:53:06] So that's why it works, right?
+[00:53:07] You just do the colonoscopy and leave it in the colon and then you're done.
+[00:53:12] But I think that for something like absorption, things like that with the prebiotics and things, that remains to be seen, I think, as to whether you can, like, I would think that impacting small intestinal stuff might be more beneficial but that would be my thoughts on it any other questions yes yes sir what is there in terms of lactose intolerance and its increase?
+[00:53:37] Lactose intolerance and its increase in terms of Just like just overall in terms of prevalence So I would say Right particularly in children.
+[00:53:48] So yes, so I think that there's probably some Microbiome changes probably that are that may be impacting that There's probably I'll bet some food processing things that are impacting that as well and I think that that is an area that hasn't really been studied yet and so we'll see the other thing that I want to note in case you all didn't know and this research is probably about 10 years old maybe 10 years 5 10 years old but but at least 10 years ago out of the 22 million tons of antibiotics that were used in the United States, so 22 million tons per year of antibiotics used in the United States, you know how much was used in humans?
+[00:54:30] 2.
+[00:54:33] 2000000 tons.
+[00:54:35] You know what the other 20 million tons were?
+[00:54:38] Yeah.
+[00:54:39] I'm talking to Adventists, right?
+[00:54:41] So it's an obvious answer.
+[00:54:42] But so the crazy, so you think about like bacterial resistance, all these things, all these different things, altering the gut microbiome and things like that, it follows that there may be some potential there.
+[00:54:54] Yes?
+[00:55:01] Yes.
+[00:55:01] So that's an actually a great question.
+[00:55:03] I actually didn't put that in a slide, but they have done studies on gastric bypass and microbiome and it appears that there is a change in gastric bypass in the microbiome for the surgery and actually there is probably some weight loss potential in the microbiome that actually contributes to weight loss in gastric bypass.
+[00:55:21] So the answer would be yes.
+[00:55:23] There appears to be a difference in gastric bypass surgery in the microbiome.
+[00:55:28] Yes, yes sir.
+[00:55:39] Small amounts of I'm sorry Oh We killer oh I Do not believe I saw that but but so I should say this is like there's like 4, 000 studies out there And So I do apologize.
+[00:56:01] I have the time to go through all them, but there might be something there But I I did not come across it in my research.
+[00:56:07] Yes There was a gentleman.
+[00:56:10] You're good.
+[00:56:11] Yes, sir Yes Yes Do what what do I expect to see Yeah, you know, I'm not part of that So I don't know but I can presume that they're going to be looking at differences between meat eaters verse not I was excited when I was starting to look at this because I was like, you know, I thought in my head, oh, this would be a great study for the Adventist health study.
+[00:56:40] But like you said, the research already is there.
+[00:56:43] I mean, it's plant-based.
+[00:56:44] Plant-based is better.
+[00:56:47] Go ahead.
+[00:56:47] Yes, sir.
+[00:56:48] Yes, ma'am.
+[00:56:49] Sorry.
+[00:56:49] I'm trying to understand your position.
+[00:56:50] I heard you say that you don't believe taking probiotics is helpful.
+[00:56:55] But at the end, you're talking about mission trips, that maybe it is helpful, or did I misunderstand?
+[00:57:00] Oh, yeah.
+[00:57:02] So what I was saying that at this time the the scientific research that the literature doesn't support I don't think taking probiotics in a healthy individual, right?
+[00:57:12] So so I'm saying that probiotic supplementation itself while there probably isn't harm I'm not saying it's harmful, but it's not showing an actual benefit in health.
+[00:57:24] Do you get what I'm saying?
+[00:57:25] So certainly not harmful.
+[00:57:26] So I would say that it actually, in order to get a healthy microbiome, the best way to do it is diet, right?
+[00:57:33] But if you want a supplement with a probiotic, just choose the right 1.
+[00:57:38] The thing that I was talking about in like overseas and things is that there is potential at this point, and there's been a few studies on this, but potentially if you're going into somewhere and you're going to get acute diarrhea, probiotics may actually help you help to stave it off, but that's tenuous at this point.
+[00:57:58] Yes.
+[00:58:05] It's a good question as well.
+[00:58:07] I should I should have.
+[00:58:08] Yeah.
+[00:58:12] Right.
+[00:58:13] So, so, so really the 2, 2 studied probiotics at this point is VSL number 3, which has lactobacillus strains, that's number 1.
+[00:58:23] Number 2 is Align.
+[00:58:24] Now more probiotic brands are going to be studied as time goes on, but Those are the ones that I tell patients that have actually been studied.
+[00:58:34] In antibiotic-induced diarrhea, I should have said this as well, it does appear that taking probiotics may be beneficial, but probably lactobacillus-type probiotics.
+[00:58:45] So I'd probably say that you should probably try to get 1 that has lactobacillus in it And that may potentially help you in terms of antibiotic But like I said, the research also is evolving in that area as well So I wouldn't take it as gospel per se but that would be my recommendation.
+[00:59:01] Yeah, Anita.
+[00:59:38] I'm just wondering if, you know, in the comments, when I saw that, I thought they came and went and then it disappeared.
+[00:59:43] I'm just wondering if this idea of treatment is being especially with so many people going to trainers, being mobile systems, do they know anything about it or have they researched it?
+[00:59:54] Yeah, I have not heard of any follow-up studies to that.
+[00:59:58] And I've not heard of any microbiome studies related to either frequency of eating or Frequency of you know when you're eating I would say that that's an intriguing concept and certainly I think somebody is going to study it at some point because of the literature in endocrine Endocrinology and and obviously where where it does seem to make a difference as to you know You know how much you eat when you eat all those things, but no I have not seen a follow-up study Yes, sir All right, so that's a good question So gluten gluten sensitivity is a whole nother topic and actually each slide that I showed today for microbiomes is a lecture in and of itself correlating microbiome and gluten sensitivity?
+[01:00:45] The latest study in gastroenterology, which was a month ago, on celiac disease.
+[01:00:49] So I'll say I'm going to take celiac disease and not gluten sensitivity.
+[01:00:53] Gluten sensitivity is a topsy-turvy, not well-defined concept at this point.
+[01:00:58] I will take celiac disease, the latest study a month ago in gastroenterology showed that with celiac disease they tested the microbiome and actually they actually had alterations between non celiac disease patients and celiac disease patients.
+[01:01:11] Celiac disease patients had increased pseudomonas and the increased Pseudomonas actually led to increased sensitivity of gluten passing the intestinal barrier, which is very interesting.
+[01:01:22] Whereas the non-celiac disease patients did not have as high levels of that.
+[01:01:27] And so they were more resistant to gluten being taken across the intestinal barrier.
+[01:01:31] So it looks like there may be some microbiome changes that actually attenuate and potentiate celiac disease in terms of sensitivity.
+[01:01:41] Small bowel, correct.
+[01:01:42] So small bowel, pseudomonas, they took and cultured, and they looked, and there may be something there in terms of actual intestinal barrier and intestinal sensitivity to gluten based on your microbiome.
+[01:01:55] Yes?
+[01:02:00] Yay.
+[01:02:01] When you have, you know, there's something like an institution where students are coming in and out, and they have no Christian background whatsoever, what do you study on that, on that, that, that, especially with people coming in and out and not coming in necessarily as a functional?
+[01:02:16] Yeah, so I think, I think, I think 1 of the important things is we're not students, right?
+[01:02:23] So in order to have a campus ministry, you do need some dedicated students.
+[01:02:26] You need a core.
+[01:02:28] And trying to find that core can be challenging in some cities, but being able to find that core is probably the most important step.
+[01:02:35] Because I really feel like our role, you know, if you're motivated enough, yes you can go and start a campus ministry somewhere, but really I feel that our role is really support, right?
+[01:02:48] And being able to provide the backing that students lack.
+[01:02:52] Like, students might not have the money to be able to provide meals for other students.
+[01:02:57] That's just not part of, even if you're med school or whatever.
+[01:03:00] So then you can provide that.
+[01:03:01] They might not have a stable place to meet because they're all living in the dorms.
+[01:03:05] You can provide that, like a home away from home, right?
+[01:03:08] So in terms of the Bible study aspect, I feel that you need a core of people, a core of students that can really kind of buy in to like evangelizing their campus.
+[01:03:19] And then from there, for me, I actually spent my time building up the core.
+[01:03:25] That's what I did.
+[01:03:26] The Sabbath Afternoon Bible Studies initially were designed just to get people excited about studying the Bible, our Adventist students already.
+[01:03:34] And then once you get the Adventist students and your core and you build them up they will find the ways to reach other students.
+[01:03:46] Just different topics actually.
+[01:03:48] I did not do Daniel and Revelation almost at all.
+[01:03:52] That might be heresy.
+[01:03:54] I'm just kidding.
+[01:03:56] But really, we eventually got to Daniel and Revelation after 2 years.
+[01:04:02] But initially, in terms of building up your core, I tried to focus on those topics, this sounds weird, but just that people will be excited about studying, you know, and finding in the Bible.
+[01:04:15] So like I didn't focus really let's say on you know like like let's say whatever you shouldn't kill or you know some sort of commandment but really really it was like okay like taking a story or taking a passage and then really breaking it down and being able to like show that there's so much more to Bible study than just, you know, so taking like a common story for example, I took, you know, maybe like Aitken or something like that, right, and you take your leaders and you talk about Aiken and show that, you know, you know, different things from there.
+[01:04:51] And so really the things that excite you in Bible study.
+[01:04:55] I kind of took that, I'm like, oh yeah, this is exciting for me, maybe I can give that passion to the students as well.
+[01:05:03] And really the core, I believe, of secular campus ministry is really Bible study, right?
+[01:05:08] It's not inviting the secular, or it's not inviting the people to church, right?
+[01:05:13] That's like, we believe that's evangelism, but that's, that is evangelism, but that's not really the evangelism.
+[01:05:18] You need to change the way they think.
+[01:05:20] You need to change, or God needs to change the way they think.
+[01:05:24] God needs to change their hearts.
+[01:05:26] And so the way to do that is study of the Word, not some sort of, you know, you know, because they could come to church and not like it and that's it.
+[01:05:35] They'll never come again.
+[01:05:36] But if they're convicted of the message through Bible study, they'll come to church on their own.
+[01:05:40] Right.
+[01:05:40] They'll just show up on Sabbath and we, that's the way that we did it.
+[01:05:44] Any other questions?
+[01:05:46] Oh, yes, 1 more.
+[01:05:46] Oh, yes, 1 more.
+[01:05:48] The other virus, 36, I think was spoken related to childhood obesity, viral infection via chickens, and a vector.
+[01:05:59] Can you say more on that?
+[01:06:01] So, today, in looking at this, I actually chose to focus more on bacteria, so I don't have an educated answer for you on the viral aspect.
+[01:06:12] But I think that certainly more research has been dedicated to bacteria than virus, but there is probably some stuff there in terms of how the viruses that are living in our body actually live and balance with each other.
+[01:06:26] So unfortunately I can't give you an educated answer on that.
+[01:06:35] Yeah, if you can email me, I think I can do that.
+[01:06:39] It'll be albie024 at yahoo.com.
+[01:06:47] Albie024 at yahoo.com.
+[01:06:54] This media was brought to you by Audioverse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[01:07:03] If you would like to know more about Audioverse or if you would like to listen to more sermons, please visit www.audioverse.org.

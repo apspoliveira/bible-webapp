@@ -1,0 +1,504 @@
+[00:00:00] The presentation today is on the gut microbiome.
+[00:00:07] And as a little bit of background, I am, yes, I have a doctorate in public health from Loma Linda and a master's in health science in epidemiology from Johns Hopkins.
+[00:00:19] I'm also a registered dietician.
+[00:00:22] And I spend a considerable amount of my time in research.
+[00:00:29] So research is really where I get a little bit excited.
+[00:00:33] And also nutrition.
+[00:00:36] So what we're going to talk about today is the microbiome.
+[00:00:39] I'm actually not going to go into the nutritional part of it very much.
+[00:00:45] This is sort of a primer.
+[00:00:47] Kind of the feedback I got was, you know, kind of let us know what this is.
+[00:00:53] There's so much information out there, so this is sort of a starting point about what the microbiome is, what it entails, and how it can help us in our healing practices.
+[00:01:09] So, Hippocrates said this, death sits in the bowels.
+[00:01:19] Is that true?
+[00:01:21] He also said bad digestion is the root of all evil.
+[00:01:27] Now, very interesting, what is he implying here?
+[00:01:31] That it has an effect on your health and perhaps your mortality.
+[00:01:36] And it has an effect on your emotional and mental state and perhaps even your spiritual state.
+[00:01:46] Huh, interesting.
+[00:01:49] So of course there's been a growing interest in the microbiome and this is just a quick look at publications from 1990 to 2009 which went from a hundred plus publications to over 500 publications every year.
+[00:02:08] So, when I did a search on PubMed on human gut microbiome, I think there were over 26, 000 articles.
+[00:02:19] So I didn't go through all of them.
+[00:02:24] But we are going to share at least some of the information.
+[00:02:28] But we're going to start with the pop quiz.
+[00:02:30] Kind of get a feel of where everybody is in their knowledge of the microbiome.
+[00:02:37] How many microbes are in the GI tract?
+[00:02:41] Is it 200 or sorry, 20 billion?
+[00:02:45] Anybody?
+[00:02:46] 500 billion?
+[00:02:49] Okay, a few.
+[00:02:51] 1000000000000?
+[00:02:53] Okay, or 100 trillion?
+[00:02:55] Okay, a lot of you are correct.
+[00:03:00] 100 trillion microbes in the gut, in the entire GI tract.
+[00:03:07] How many pounds of bacteria are in the human gut?
+[00:03:16] Half a pound?
+[00:03:18] 5 or 12?
+[00:03:20] Oh, okay, you all saw it, yes.
+[00:03:22] And, and, you know, there's a range, 2 to, 2 to 6 pounds of, of microbiome, of gut, of bacteria in the gut.
+[00:03:33] Now, please tell your patients this is not a quick way to lose weight.
+[00:03:39] Okay, you know, trying to just get rid of all your microbiomes is not the optimal weight loss program.
+[00:03:46] So true or false, there are 10, 000 times more microbes in 1 person's gut than all people on the earth.
+[00:03:56] True?
+[00:03:57] 10, 000 times.
+[00:04:00] False.
+[00:04:01] A hundred thousand times.
+[00:04:05] A hundred thousand times in 1 person's gut compared to all that are in the world.
+[00:04:11] Microbiome genes outnumber the host genes by 10.
+[00:04:15] True or false?
+[00:04:18] False, yeah, most of you are.
+[00:04:21] False, that's right.
+[00:04:22] So it's 100 to 200 times in terms of the genes in the microbiome versus in the host.
+[00:04:31] The microbiome is composed mostly of facultative anaerobes, strict anaerobes, or...
+[00:04:41] Aerobes.
+[00:04:44] ABC.
+[00:04:46] Strict, is that what I'm hearing?
+[00:04:50] A, facultative?
+[00:04:51] It is actually strict anaerobes.
+[00:04:55] More than the 2 combined, the other 2 combined, by up to 100 fold.
+[00:05:02] How many phyla have been found in the human gut?
+[00:05:06] 15, 35.
+[00:05:09] Phyla of bacteria, that should be.
+[00:05:12] 50, 97.
+[00:05:16] I heard somebody say D.
+[00:05:18] Yeah, a large number.
+[00:05:21] Well, you know, it honestly, we probably don't really know because there's a variety of what you find out there.
+[00:05:30] But what I saw is that it's around 50.
+[00:05:33] However, it's dominated by 2 phyla.
+[00:05:38] Okay, there are the 2 that are the predominant 1.
+[00:05:43] And there are 500 to 1, 000 species of microbiomes, of micro, micro of bacteria in the gut.
+[00:05:54] And when was the first stool transplant?
+[00:05:58] 17, 000 years ago in China, 1958 in post-op patients in Denver, or on Grey's Anatomy.
+[00:06:10] ABCBAB, okay, nobody's saying C, okay.
+[00:06:17] It was China, 1, 700 years ago in China.
+[00:06:24] Okay, here's some quick facts.
+[00:06:26] So with your GI tract, the number of bacteria that are in the tract per content of what's in there.
+[00:06:36] Okay, this is what this is identifying.
+[00:06:38] So in the stomach, we're starting at about 10 to maybe 100 bacteria per gram of content.
+[00:06:48] And as you go down, there's an exponential increase.
+[00:06:53] So in the colon, you're at 10 to the 12th power of microbiomes per gram of content.
+[00:07:02] So this is 1 of the features that you want to look for, is that this increasing number of bacteria.
+[00:07:14] Infants delivered through c-section show a reduced microbial numbers in the first month after birth.
+[00:07:23] Okay, c-section.
+[00:07:25] But those difference don't remain after about 6 months.
+[00:07:28] So something to keep in mind during those very early time of the child's life.
+[00:07:35] The infant's gut microbiota correlates with shifts in feeding.
+[00:07:41] So as you change the feeding process, the gut bacteria is also going to change.
+[00:07:48] That makes sense.
+[00:07:50] So factors in that change, there are both internal and external factors that affect that change.
+[00:07:58] External factors include the maternal microbiome, the feeding habits as we just saw, the type of food eaten, and now as a dietician, that's where I like to get excited, so the type of food eaten, the microbial load of the environment, that makes sense, and dietary and temperature-related stresses.
+[00:08:22] Okay.
+[00:08:23] So dietary stresses is certainly something that we can work on, that we can actually help by educating and providing the family with an important information of how to feed their children.
+[00:08:41] Now internal, and there's a longer list, But these are some of the things that affect the internal, or these are some of the internal factors that affect the microbiomes changing over time.
+[00:08:55] Intestinal pH, and we'll see later on that vaginal pH is really important.
+[00:09:02] Microbial interaction, so the communication between the different species that are in your gut.
+[00:09:12] The environmental temperature, physiological factors, the digestive process, host secretions, immune response, and of course we know about drug therapy, how that affects the microbiome.
+[00:09:27] So what is normal?
+[00:09:30] What should we expect to see?
+[00:09:33] Wow.
+[00:09:34] Do we know anyone who's normal?
+[00:09:38] So, this is sort of a summary here of the types of bacteria that are located in the different regions of the gut.
+[00:09:48] So when you're looking at different regions, you want to find the predominance of different microbial cells.
+[00:10:00] So we're gonna look at that a little bit more closely.
+[00:10:03] Here is another way to look at it, another graph, again showing the different parts of the body, including the skin, the mouth, ear canal, and what are the different relative amounts.
+[00:10:20] So here's a graph or a picture just to remind us that different parts of the skin are different, right?
+[00:10:32] It's almost like a different region or landscape of the earth.
+[00:10:37] So we want to keep that in mind as well as we're looking at our patients.
+[00:10:42] So here's a research study that was published just very recently and they looked at the the details of what kind of microbiomes are in the different regions of the gut, and of actually the body.
+[00:11:05] And so they had 129 males, 113 females in a very narrow age range, right, 20 to 40.
+[00:11:15] So these are the young adults, basically everybody in this room.
+[00:11:20] Wow, you're shocked, okay.
+[00:11:23] All right, so they took samples from 9 oral cavity and oropharynx regions, 4 skin samples, 1 nasal, 1 from the GI, a self-collected stool, 3 vaginal on the women, and they also did another measurement later on, on 130 of the individuals.
+[00:11:50] So they wanted to see how stable are their microbiome over time.
+[00:11:57] So this is their results on diversity.
+[00:12:01] So let's see if we can, I'm sure you can see this all the way in the back.
+[00:12:06] The first column here is that we're looking at the nasal and then we're looking at the skin And then this section is the oral cavity, stool right here, and then the vagina.
+[00:12:24] So, the number and abundance distribution of distinct types of organisms within a given body habitat.
+[00:12:35] So in those different regions, there are different abundance and diversity.
+[00:12:44] So If you look at here the vaginal ones right here, and let's just look at the top graph.
+[00:12:52] The vaginal ones, they were very simple in that not as much diversity.
+[00:13:00] Not as many different phenotypes and so forth, but in the oral and stool, this area, those were the most diverse.
+[00:13:12] So I suppose that should be expected, Right?
+[00:13:19] And then if you look at this is the diversity of samples from the same habitat across individuals.
+[00:13:30] Okay, if that makes sense.
+[00:13:31] Diversity between samples from the same habitat is small.
+[00:13:36] So, my oral cavity bacteria should be fairly similar to yours.
+[00:13:46] But, your oral bacteria should be very different from your colon bacteria.
+[00:13:55] Does that make sense?
+[00:13:56] Is that clear?
+[00:13:57] Okay.
+[00:13:59] Here's another graph.
+[00:14:00] The patterns of variation follow the habitat group.
+[00:14:04] Again, at the top, clusters.
+[00:14:07] So we could see very clear clusters of the types of bacteria in those different regions of the body.
+[00:14:15] And uniqueness of the individual's microbiota appears to be stable over time.
+[00:14:22] So they looked at the follow-up about 2 or 3 months later, and they saw that their bacteria was fairly consistent over time.
+[00:14:35] Host phenotype.
+[00:14:37] There were some interesting correlations that they found looking at characteristics of the host and how that affected the microbiota.
+[00:14:47] So, ethnicity and vaginal pH, they found were the strongest associations in this particular study.
+[00:14:56] So, other things such as body weight, body mass index, gender, temperature, Those were smaller correlations, not necessarily very significant.
+[00:15:09] And I like this.
+[00:15:10] They recommended, they didn't look at some other important factors that they said really should be done, including short and long-term diet, daily cycles, the mode of delivery, so were they vaginal or cesarean, and of course the host genetics.
+[00:15:30] So a lot more research really does need to be done.
+[00:15:34] A lot has been done, but there's still a lot that we don't know.
+[00:15:38] Now, so I wanted to know, okay, that study was done within a U.S.
+[00:15:44] Population.
+[00:15:46] What about other countries?
+[00:15:48] Is there variation across population groups?
+[00:15:51] I know many of you travel overseas and do work in other areas.
+[00:15:57] So let's see, this research study was also published.
+[00:16:02] This was in 2017.
+[00:16:05] Now this beautiful graph gives us a number of bits of information which you probably can't see.
+[00:16:13] The colors represent the level of urbanization.
+[00:16:19] Now, you know, some of these countries there's only been 1 research study that they looked at.
+[00:16:24] So this is basically a review.
+[00:16:27] In some of them, they've had several research studies to look at.
+[00:16:33] So green is less urbanization, and as you get to the yellows, oranges, and reds, it's a higher degree of urbanization.
+[00:16:45] And the colors of the boxes represent where the bacteria came from in that particular research study, but we're not necessarily going to look at that.
+[00:16:58] So, these are some of the things that they found regarding the subsistence pattern.
+[00:17:05] So are they agrarian or are they very westernized?
+[00:17:11] And they were able to identify 3 primary levels.
+[00:17:16] So a remote hunter-gatherer type of population, the traditional farming, fishing population, and also that western, or U.S., predominantly urban population.
+[00:17:30] And 1 of the major things that they found was that there was a decrease in microbial diversity as you became more urbanized.
+[00:17:40] So the diversity within the gut was less as you became more technologically advanced.
+[00:17:51] So they suggested that a lot of this is attributed to the diet.
+[00:17:55] So for example, the hunter-gatherer, the type of bacteria that were predominant, were the prevalent ones, were the ones that break down complex carbohydrates, fibers, so they needed to have more of those because much of their diet is more plant-based.
+[00:18:19] However, as you get more urbanized, your food becomes more and more urbanized as well, more refined, more sugars, simple sugars.
+[00:18:31] And so they found that the type of bacteria more prevalent in those areas were more related to processing those simple sugars.
+[00:18:45] And very interestingly, they also found that the mode of subsistence, so that farming, how they got their food, was more important than ethnicity.
+[00:19:00] So, there's a lot of diversity in the microbiome.
+[00:19:04] How then can we look at the disease states?
+[00:19:08] Now this is of course a very, still a very brand new area, and there's still a lot of information that we don't know, but we do have some really great research out there.
+[00:19:22] And let me give you an overview.
+[00:19:27] So here are some of the areas where they are finding that the microbiome does indeed affect disease state.
+[00:19:37] So starting at the top is gut-brain, okay, linking the gut and brain.
+[00:19:41] We're going to look at this a little bit more closely.
+[00:19:44] So There's quite a bit of research on autism and the microbiota there.
+[00:19:51] In mood disorders, depression and anxiety, there's quite a bit there as well.
+[00:19:57] Asthma and inflammatory diseases also.
+[00:20:03] There's hypertension and ischemic heart disease.
+[00:20:07] They're finding microbiota are involved in that as well.
+[00:20:11] Peripheral vascular disease.
+[00:20:14] And they're thinking that that's a result of the metabolic syndrome, which changes the lipid metabolism, and that is related to microbiome composition as well.
+[00:20:26] Colon cancer, colon cancer, Diets high in red meat and animal fat, we know is associated with colon cancer as well.
+[00:20:36] And so if we kind of correlate with the previous research of the agrarian studies, or populations that are more plant-based and have fewer incidents of colon cancer.
+[00:20:51] So there's a number of things here.
+[00:20:53] They also indicate low vitamin absorption in that population.
+[00:21:02] Biliary disease, altered xenobiotic and drug metabolism, and obesity and the metabolic syndrome.
+[00:21:13] So There's a lot that can be said about these, but we're only gonna hit a couple of them.
+[00:21:25] So this is just a quick fast fact about the human microbiome.
+[00:21:31] What does the microbiome have to do with health?
+[00:21:33] Well, it's essential for human development, for immunity, for nutrition.
+[00:21:39] There are a number of other things that you could add to that list.
+[00:21:42] The bacteria living in us and on us are not invaders, but beneficial colonizers.
+[00:21:48] Now there's a lot of evolutionary perspective in the research, of course.
+[00:21:54] I think we can expect that.
+[00:21:56] But the information that they're sharing about, that the research is showing about the relationship of the microbiome to the host is really, really very elegant and very interesting.
+[00:22:11] Now, what this group, this is from the University of Washington, what they are proposing is that disease-causing microbes accumulate over time, they change gene activity, they change metabolic processes, they result in an abnormal immune response and against the substances and tissues that are normally present in the body.
+[00:22:40] And also, interestingly, a lot of autoimmune diseases that are seeming to be linked as well.
+[00:22:47] These, they make the interesting statement, they appear to be passed in families not by DNA, but by inheriting the family's microbiome.
+[00:22:59] And we do know that a child's microbiome is very similar to the mother's microbiome.
+[00:23:06] The colonization begins at birth, in the birth canal.
+[00:23:13] Of course, it changes over time due to the very many factors that affect your microbiome.
+[00:23:20] But it's still, there's a lot of similarity among family.
+[00:23:24] Those who you live with, you're gonna have very similar microbiome composition.
+[00:23:30] But some people say that your microbiome is as individual as your fingerprint.
+[00:23:37] So you are also very unique, every single 1 of you.
+[00:23:43] And I have to wonder, Does God know every bacteria in your body?
+[00:23:48] If he counts the hairs on your head, does he know every microbial cell that's in you and on you?
+[00:23:58] So, we're just going to look at a couple of these conditions very briefly.
+[00:24:05] Obesity, very interestingly, let's go to the picture over here.
+[00:24:11] These are some of the effects that we see in obese people.
+[00:24:15] In the microbiota, the altered composition of the microbiome, leading to altered fermentation as well, and also increased energy harvest.
+[00:24:30] Oh, that's definitely a bad combination, right?
+[00:24:36] If you're trying to lose weight.
+[00:24:38] So what does it do to you?
+[00:24:40] In the brain, it decreases satiety when your microbiome is altered.
+[00:24:47] So for individuals who are struggling with their weight and who are hungry all the time, maybe we need to check and see what their microbiome looks like.
+[00:24:59] And Maybe we need to find a way to help them achieve that satiety.
+[00:25:05] And 1 of the best things to do that is fiber.
+[00:25:09] So with the liver, it increases short chain fatty acids.
+[00:25:14] It also increases inflammation.
+[00:25:16] So there's a correlation with the microbiome affecting that.
+[00:25:21] In the fat tissue, it increases triglyceride incorporation, so again more storage of the triglycerides, and also increases inflammation.
+[00:25:31] And in the muscle it decreases fatty acid oxidation, and in the epithelium increases permeability.
+[00:25:41] So all of these factors are really adding up to give that individual a very difficult time in getting to their ideal or even just a better body weight.
+[00:25:53] So, obesity has been shown to be associated with a poor combination of microbes in the gut.
+[00:26:00] So, what's outside of that normal spectrum?
+[00:26:04] By the way, that previous research study that looked at the quote-unquote normals, they did exclude people who had numerous conditions and health problems.
+[00:26:18] And they tested their microbiome, too, to make sure that it was sort of the normal flora.
+[00:26:27] Also, we find, very interestingly, that the gut microbiome is different between obese and lean twins.
+[00:26:34] So twins tend to have even a more common microbiome composition than a child and mother.
+[00:26:42] Twins are even more common, but When we're looking at difference between obese and lean twins, there is a difference in their composition.
+[00:26:53] And the obese twin, they have lower diversity of bacteria.
+[00:26:58] And that appears to be 1 of the primary factors in a lot of these diseases is just that lower diversity.
+[00:27:06] Again, reflecting back to that agricultural culture where there's a higher diversity.
+[00:27:13] And so maybe some things we can learn and apply here.
+[00:27:18] The obese twin also has a higher level of enzymes, and all of this combined leads to that they are more efficient in digesting food and gathering those calories.
+[00:27:32] So, of course, that is going to contribute to continued weight gain and certainly prevent weight loss.
+[00:27:41] Here's a publication looking at discordant twins.
+[00:27:50] So an obese and a lean twin.
+[00:27:54] Now with this research study, they only had 4 pairs.
+[00:27:58] So it's a small sample, but good information for us to get started.
+[00:28:04] And this was in Missouri, adolescent females.
+[00:28:09] So fecal samples from each twin was introduced into mice.
+[00:28:16] I believe it was introduced orally.
+[00:28:19] And these were germ-free mice.
+[00:28:21] The mice were fed a low-fat diet that was high in plant polysaccharides.
+[00:28:28] So considerably a healthy diet.
+[00:28:32] And what they found is that when the microbiome from the lean twin, when it was inserted in the mouse, the mouse lost weight.
+[00:28:45] Okay?
+[00:28:46] Now on that same diet, when the microbiome from the obese twin was inserted into the mouse, the mouse gained weight.
+[00:28:56] No changes in diet, no changes in physical activity, no changes in anything else, simply the microbiome.
+[00:29:04] Again a small study, again looking at animal models, but a very provocative finding.
+[00:29:15] And in fact, here's another case study, case report, of a 32-year-old woman who had fecal transplant, and she gained 40 pounds after the fecal transplant.
+[00:29:30] 40 pounds, Her BMI went from 26, so just slightly overweight, to 33.
+[00:29:39] And she was not able to lose the weight.
+[00:29:42] Well, it turns out that her donor was her daughter who was obese.
+[00:29:50] So their microbiota, again, to begin with, was probably fairly similar, except that 1 was lean and the other was obese.
+[00:30:02] And we found that mom took on the daughter's bacteria and then gained 40 pounds.
+[00:30:10] So what does that mean for us when we're trying to reach and minister to the obese population.
+[00:30:21] You know, I worked on Guam for a couple of years as a dietician at the Adventist Clinic.
+[00:30:29] Loved it, loved it.
+[00:30:30] The people there are just beautiful people.
+[00:30:33] But a really big issue with obesity.
+[00:30:37] And you know, we taught them the healthy lifestyle and they were happy to do it when they could and we had some wonderful success stories.
+[00:30:47] But there were a lot of people who were not able to lose the weight.
+[00:30:53] And I wonder if we have been missing something.
+[00:30:57] Have we been missing something that's very, very personal and integral to each 1 of us.
+[00:31:08] So the other condition I want to look at is the gut-brain axis.
+[00:31:15] So the vagus nerve, we know, provides the connection between the brain and the gut.
+[00:31:22] And in fact, the vagus nerve divides up into 3 branches that intersect at 3 different areas of the gut.
+[00:31:36] And the microbiome influences the central nervous system in response by modulating the hypothalamic pituitary adrenal axis.
+[00:31:52] It also modulates the immune system, neurotransmitter pathways, and growth factors.
+[00:31:59] So there's a lot of interaction.
+[00:32:01] You know, the gut is directly connected to the brain and the microbiome affects the quality of the gut.
+[00:32:09] So wouldn't it make sense that that would then have effects on the brain as well?
+[00:32:16] So we have found behavioral and cognitive alterations in individuals where they seem to be evidence that this is linked to some of the neuroepinephrine, brain derived neurotrophic factor, dopamine.
+[00:32:37] There's also indication of adequate or inadequate performance on learning and memory based on the composition of your microbiome.
+[00:32:50] And it also modulates the limbic system, including the amygdala and the hypothalamus.
+[00:32:56] So some direct correlations that we're finding.
+[00:33:00] And emotional stress impacts the gut microbiome composition as well.
+[00:33:07] So how do we help people with their stress management?
+[00:33:12] How do we help them in dealing with situations that seem almost impossible for them to get out of?
+[00:33:20] How do we help them with family stressors, with financial stressors?
+[00:33:26] Are we really looking at them from a truly holistic and wholesome perspective?
+[00:33:33] And looking at those other external factors that could be causing these downstream effects.
+[00:33:41] So what else does it do?
+[00:33:44] In some of the neuropsychiatric disorders, including depression, schizophrenia, anxiety, autism, there appear to be gut microbiome changes in individuals who have those conditions versus those who don't.
+[00:34:01] There's also, I found this interesting, an individual level social interaction that has been linked with microbiome composition.
+[00:34:12] So if you are in a good, healthy relationship with someone, there could be an effect on your microbiome.
+[00:34:22] Again, we are not...
+[00:34:24] No man is an island, right?
+[00:34:27] And it affects our innards.
+[00:34:29] Early life disruption of the microbial gut-brain axis is associated with later life neuropsychiatric disorders, including depression.
+[00:34:46] And appetite regulation is modulated by molecules that are produced by gut microorganisms, we saw that earlier.
+[00:34:53] And there's a link between the microbiome composition and neurodevelopment that has been proposed at least, including functional changes in actual brain regions related to that.
+[00:35:07] So these effects really are very far reaching and really seem to affect some very important and key areas of the brain.
+[00:35:17] So what about probiotics?
+[00:35:20] Is there any help with probiotics?
+[00:35:23] Or is it just another way for commerce?
+[00:35:31] So we have seen some associated neurophysiological changes with probiotics, and it seems to include the BDNF, the dopamine, norepinephrine, corticotrophin releasing factor.
+[00:35:45] Release factor.
+[00:35:47] So again, kind of seems to be reversing some of those disordered responses and molecule production.
+[00:36:02] They've also found that using B.
+[00:36:04] Infantis has been associated with an improved HPA axis in response to stress.
+[00:36:11] Now, that's an animal model.
+[00:36:14] And also In other animal models, lactobacillium for a month, administered for a month, is enough to modulate the neuronal gene expression, just after a month.
+[00:36:29] And that affects behavior as well in those animals.
+[00:36:32] So, there are many, many different factors that influence the gut microbiome.
+[00:36:39] Numerous factors.
+[00:36:40] Now, if you look at these, diet, the womb, mode of delivery, gestational age at birth, genetics, environment, and antibiotics.
+[00:36:51] How many of those are modifiable?
+[00:36:56] Not all.
+[00:36:58] You didn't choose how you were born, but you can modify your diet, your environment, and at least to some extent, and what about the types of food that we eat that may have an overabundance of antibiotics in them.
+[00:37:20] So and all of that, what it comes down to, the harmony or the disharmony of what is happening inside your gut can then contribute to either health or disease.
+[00:37:42] So You know, it is important to reflect, I believe, on how, what does this teach us about who God is and what God calls us to be?
+[00:38:02] There are spiritual lessons to be learned in nature, perhaps even our microbiome.
+[00:38:10] So I want to share a story to start with.
+[00:38:14] How many of you know how to ride a bike?
+[00:38:19] Okay, all right.
+[00:38:20] And you've known how to ride a bike since you were about 6 years old, 7 years old, yeah, a number of you, great.
+[00:38:28] And I'm not talking about that bike necessarily, you know, just the regular 1.
+[00:38:32] Yeah, just the pedal, right?
+[00:38:36] Yeah.
+[00:38:37] So, I am very unique in that I did not learn how to ride a bike when I was a child.
+[00:38:45] I was the 1 who fell off the first time and never got back on.
+[00:38:50] But you know, it's always been on my list to do, to ride a bike.
+[00:38:54] And when I was a student at Loma Linda, there were a couple times where friends and I went to the beach and we rode on the beach.
+[00:39:01] And the first time, my very good friend allowed me to ride tandem with her and the next time I was able to go on my own.
+[00:39:12] But then I tried again And it didn't work.
+[00:39:17] It didn't work.
+[00:39:18] I was by myself that time.
+[00:39:21] And I couldn't even get on.
+[00:39:25] So, just a few months ago, maybe a couple months ago, oh, it was the hottest, hottest day of the summer, I think, in Maryland.
+[00:39:37] And some friends and I had been talking about going for a bike ride.
+[00:39:45] Now, the organizer, who happens to be sitting right here, knew that I couldn't ride a bike.
+[00:39:52] And so the plan was to go to a very easy place.
+[00:39:57] Not, you know, just a straight road, no traffic around you, not too many people, very easy, gentle.
+[00:40:06] And so they were going to help me learn how to ride a bike.
+[00:40:11] So here we are at the start.
+[00:40:15] Here's our little group, 6 of us.
+[00:40:18] We, you know, had the right equipment, the helmet.
+[00:40:21] I thought I needed knee pads and elbow pads and, you know, like those spacesuits, but apparently not.
+[00:40:31] So we got onto our bikes, and again, so they were very patient and they let me ride around the parking lot a few times just to get the hang of it.
+[00:40:43] But then we had to get on the road and this was the road.
+[00:40:48] Just a little bike path.
+[00:40:50] And it was pretty much like this the entire way.
+[00:40:54] So very easy, very simple.
+[00:40:57] Something that a beginner could do.
+[00:41:01] And as we went along, the thought struck me.
+[00:41:07] Why was it that when I was alone, I couldn't ride that bike?
+[00:41:13] But why was it when I was here with these group of friends who were so embracing of my dysfunction, my inability to ride, and so encouraging, and that with their support, their guidance, and Even at times driving off in front of me and letting me struggle on my own But knowing that they were gonna circle back at some point and check on me That I was able to get and ride that bike.
+[00:41:48] And I accomplished 10 miles round trip.
+[00:41:52] So not too bad, right?
+[00:41:54] For your first solo ride?
+[00:41:59] Well, of course, Some of them did 20 miles, but you know.
+[00:42:03] But still, and it just couldn't escape me the fact that it was because I was with the right people.
+[00:42:14] I was in the right community.
+[00:42:17] And similarly, when our microbiome get mixed in in the wrong communities, it can lead to disease.
+[00:42:29] And When we get mixed in in the wrong communities, there's a lot of damage that happens to us too, isn't there?
+[00:42:39] It's so important.
+[00:42:41] Here we are at the end, still smiling and rejoicing.
+[00:42:46] It was a terribly hot day, but we made it, and we made it together.
+[00:42:54] It's really important, I think, that we understand the role of being together, the role of supporting 1 another, the role of being very unique, having our own fingerprints, and yet making the very conscious decision, we're gonna do this together.
+[00:43:24] Christ gave us this promise in Matthew 24 in the midst of him talking about all of the terrible things that are gonna happen to us before the end of the world.
+[00:43:35] He gives us this promise, and this gospel of the kingdom shall be preached in all the world for a witness unto all nations and then shall the end come.
+[00:43:48] You see, I was in a very small group there that day that I succeeded in the bike ride, but Christ was telling us that's wonderful when in your small community you are successful, but he's saying to us but there's a world out there.
+[00:44:05] There's a world out there.
+[00:44:08] There's a world to our microbiome.
+[00:44:11] It's incredibly unique and beautiful, and yet it ties us all together in certain ways.
+[00:44:19] There's a world out there.
+[00:44:22] There's a type of communication that they've recently discovered that bacteria have.
+[00:44:30] It's called quorum sensing.
+[00:44:33] This is the communication between bacteria and it's the process, it involves a process of biosynthesis that tell nearby bacteria to recognize each other and to actually clump together in a community.
+[00:44:51] It's like a call to unite, a call to come together.
+[00:44:58] And they're finding that bacteria and other single cell organisms have the ability to transmit signals to others in their community for the purpose of achieving their goals.
+[00:45:15] For the purpose of achieving their goals, the call to come together.
+[00:45:21] So communication.
+[00:45:24] How important is our communication within our community, within our church?
+[00:45:35] Are we communicating only to tell people what we want them to do?
+[00:45:40] Or are we communicating to learn how to understand each other?
+[00:45:48] It's by coming together that we can actually help facilitate change in people.
+[00:45:55] I would not have been able to ride that bike if I did not have a community coming to support me.
+[00:46:05] There's importance in the strength of the communication, but also important is what is the effect of that communication?
+[00:46:14] What are the words and the body language saying?
+[00:46:18] How, what is being transmitted to that, to the others?
+[00:46:23] Is it like the bacteria come together because we are going to overcome these antibiotics that are attacking us and we are going to damage whatever it is.
+[00:46:38] Is it harmful or is it hurtful?
+[00:46:41] What does our communication actually accomplish?
+[00:46:46] And I think that's equally as important as actually having a strong communication.
+[00:46:55] When I started my ministry in Loma Linda, when I was there as a student, as Norman mentioned, I was really, really struggling, honestly, with that call.
+[00:47:10] And as I was reading The Spirit of Prophecy, I came to a passage that just resonated so strongly with me, and it really became the theme and what I wanted to accomplish in my ministry, and I'm still trying to accomplish.
+[00:47:33] This is in Selected Messages, Volume 1.
+[00:47:36] And she says this.
+[00:47:38] I was in vision taken to heaven, and the angel said to me, look.
+[00:47:44] I looked to the world as it was in dense darkness.
+[00:47:48] The agony that came over me was indescribable as I saw this darkness.
+[00:47:54] Do we see darkness in this world?
+[00:47:57] Immense, immeasurable darkness in the world." She goes on, again the word came from the angel, look ye.
+[00:48:06] And again I looked intensely over the world, and as I began to see jets of light like stars dotted all through this darkness, And then I saw another and another added light.
+[00:48:19] And so all through this moral darkness, the star-like lights were increasing." The angel said, "'These are they that believe on the Lord Jesus Christ and are obeying the words of Christ.
+[00:48:37] These are the light of the world.
+[00:48:40] I saw then these little jets of light growing bigger, brighter, Shining forth from the east and the west, from the north, from the south, until it encompassed the entire world." Isn't that a beautiful picture of what quorum sensing could do in us?
+[00:49:05] But very importantly, she ends with this, I saw that the rays of light came directly from Jesus to form these precious jets of light in the world.
+[00:49:20] So as complex as our microbiome is, how much more complex are we?
+[00:49:29] How much more difficult to get our dysbiotic state into a state where we are aligned with the Lord Jesus Christ and where we can take his gospel to the entire world.
+[00:49:47] It says it's going to happen, and it needs to happen with each 1 of us.
+[00:49:55] So the message that I want to end with Press together.
+[00:50:05] Human microbiome, unite.
+[00:50:09] The world is filled with darkness, and the Lord is calling us to come together so we can bring light to the world.
+[00:50:20] Thank you.
+[00:50:30] Yes.
+[00:50:33] I noticed that the depression changes the microbiome.
+[00:50:37] Was the depression itself a medication or a combination?
+[00:50:42] That's a good question.
+[00:50:45] I think the question is lacking.
+[00:50:51] Okay, so the question was, with the depression affecting or being affected by the microbiome, was that related to the drugs that were being taken?
+[00:51:03] And actually, in that study, they didn't really specify there have been several different studies that have looked at at the microbiome and the and depression so I can't give you the direct answer for that.
+[00:51:22] Yes.
+[00:51:29] Okay, fecal transplant.
+[00:51:32] Yes.
+[00:51:34] Yeah, Right.
+[00:51:35] Yeah, so it is taking the fecal matter from 1 human being, purifying it, you know, breaking it down to a safe, I guess, you know, state, and actually implanting it in the person.
+[00:51:52] Putting it...
+[00:51:54] It's growing.
+[00:51:56] It is growing.
+[00:51:57] Yes, it's...
+[00:52:00] Yes.
+[00:52:00] Yes Right and so so the question is you know, what do you see?
+[00:52:23] When you change the diet for example that 1 research that looked at the geographic variation of how in an agrarian society which was mostly plant-based, that they had a higher microbial diversity and lower incidence of the chronic conditions that the urban populations tend to face.
+[00:52:46] So yes, there is a bit of chicken and egg, but I think the point is that we can modify the microbiome by changing the diet.
+[00:52:56] So for a patient who does have certain health conditions, then changing that diet again.
+[00:53:04] Yes.
+[00:53:06] I think, oh, go ahead.
+[00:53:09] No, go ahead.
+[00:53:10] I haven't heard research, but I believe it does to start eating more of the greens.
+[00:53:16] You know, they might be running into the birds and that, but they will develop the water around the impacts of it, Yeah, sure, increasing that diversity, increasing the microbial diversity by facilitating that diet change.
+[00:53:41] Yeah, certainly that's something I think is important to take away and to consider.
+[00:53:48] Yeah.
+[00:53:49] Yes, Melissa.
+[00:53:57] Yeah, I did not look at the autism research very closely, So she's asking are there certain strains that are better for autistic children.
+[00:54:08] And so I can't give you the answer.
+[00:54:13] Yeah.
+[00:54:16] Are the slides available?
+[00:54:20] Yes.
+[00:54:21] Yes.
+[00:54:21] If you give me your, yeah, you can send me an email right here, help at nadadventist.org, and I can send you the slides, Along with the actual reference list as well.
+[00:54:33] Yes.
+[00:54:34] In general, what is the best way to rebuild the microbiome without the force of antibiotics to kind of wipe it out?
+[00:54:41] What's the best way to rebuild?
+[00:54:43] Yeah.
+[00:54:46] The best way?
+[00:54:48] Wow.
+[00:54:50] I mean, it's, I'm not very familiar if there are any medicated ways, if you're looking at the fastest way, But we can look at probiotics, introducing that.
+[00:55:04] But let's not forget the importance of prebiotics, which are the digestible fibers, so the whole foods really that help to support the life of the probiotics as well.
+[00:55:20] So the good news is that the microbiome can change.
+[00:55:24] It would be interesting, and I haven't seen this, but it would be interesting to see how long does it take, especially after a course of antibiotics.
+[00:55:32] How long would it take?
+[00:55:34] You know.
+[00:55:38] Do you know how quickly bacteria multiply?
+[00:55:41] Go online and find it, it just multiplies.
+[00:55:42] Yeah, absolutely.
+[00:55:43] Yeah, bacteria have asexual reproduction.
+[00:55:47] So they multiply very, very quickly.
+[00:55:50] Yeah.
+[00:55:51] Okay.
+[00:55:52] Yes.
+[00:56:01] There hasn't been a recommendation coming out from any of the licensing boards or societies.
+[00:56:08] Yeah.
+[00:56:10] Yes.
+[00:56:11] Do we know if foods that we give, if there are fruits and insecticides on them?
+[00:56:17] That's a good question.
+[00:56:19] I'm sorry?
+[00:56:20] That's a good question.
+[00:56:22] The question was how do the sprays on plant foods, How does that affect the vegetarians microbiome?
+[00:56:33] And they're actually, I didn't find any research that looked at that.
+[00:56:36] This is still a very young field.
+[00:56:39] They're still trying to figure out what's normal, actually.
+[00:56:42] They're still trying to figure out what our microbiome really should be.
+[00:56:47] So there are so many questions that are left to be answered.
+[00:56:51] Yes, Melissa.
+[00:57:01] Wow, difference between cultured and fermented foods.
+[00:57:08] There are different bacteria that are used for the different processes that are used, so that's going to be my general answer.
+[00:57:21] So there, there, you can expect to probably have some differences in effect, probably, but There is, yeah, we need to do more research in that too.
+[00:57:37] There's a lot of, I don't want to say anecdotal evidence and use of the culture in fermented foods.
+[00:57:46] There's a fair amount of research as well, but we do know that depending on what species you use, that can affect the results.
+[00:57:58] And there could be some individual variation in that too because our own bacteria are variated.
+[00:58:04] Yeah.
+[00:58:06] Sir, yes.
+[00:58:07] So in the 1 research, you said that the mother had gotten the transplant and the daughter gained weight because of her online diet.
+[00:58:16] Have you noticed the opposite effect?
+[00:58:18] Someone who is overweight getting a transplant, people transmitting, and someone who's thin and thin who's weight?
+[00:58:27] Yeah.
+[00:58:28] Yeah, that's, That's, has anybody actually seen research on that?
+[00:58:34] Or seen case studies you have?
+[00:58:37] Yeah, where they've done that?
+[00:58:38] Of course, with animal models, yeah, we have seen that.
+[00:58:41] I haven't seen with human, but yeah.
+[00:58:48] Yeah, yeah, seems to work with animals.
+[00:58:50] I don't know if we're out of time at this point, but lots of questions.
+[00:58:56] Keep asking, keep thinking, and maybe someday we'll do a part 2, get more advanced.
+[00:59:02] But thank you for being with us and blessings on the rest of your day.
+[00:59:06] This media was brought to you by AudioVerse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:59:15] If you would like to know more about Audioverse, or if you

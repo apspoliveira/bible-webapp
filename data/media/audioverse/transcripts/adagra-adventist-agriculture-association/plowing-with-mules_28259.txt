@@ -1,0 +1,836 @@
+[00:00:00] My name is David Vixie.
+[00:00:03] I am happily married to my wife of what, 45 years, something like that.
+[00:00:13] I'm a school teacher.
+[00:00:15] I've been teaching for 45 years.
+[00:00:18] That's right.
+[00:00:19] Started in Oregon, and then moved to Hawaii, and then into California, which is hard for an Oregonian, you know.
+[00:00:29] And here in this audience are some people that I know and have just chatted with.
+[00:00:37] And this young woman right here, I want to honor her in front of all you guys.
+[00:00:41] She was in my class maybe 2 years ago, eighth grade.
+[00:00:47] She was in the class that started the first, that built the first covered wagon that we used, and some of the work that I do.
+[00:00:58] And it says no signal, I'm hoping that will change.
+[00:01:03] There's a lot of blinking going on here.
+[00:01:05] Here we go.
+[00:01:06] I hope that doesn't keep going.
+[00:01:10] I teach seventh and eighth grade.
+[00:01:11] I've been doing, I've taught grades for third grade up through college, but most of my life I've been doing seventh and eighth grade, junior high.
+[00:01:23] And yeah, I'm kind of surprised that my hair is not turned gray, but I think it's because I teach Okay.
+[00:01:35] There we go.
+[00:01:37] So this is...
+[00:01:43] This is everything in this book we can do about math and linguistics.
+[00:01:49] This is everything in this book about math and linguistics.
+[00:01:54] The book doesn't tell any story.
+[00:01:56] It's a list of facts to be found.
+[00:02:02] I wish you told me of their experience.
+[00:02:04] What do they feel?
+[00:02:05] What was it like?
+[00:02:26] That's the wagon Erica built.
+[00:02:30] That's the wagon Erica built.
+[00:02:35] Alright, well it is going to get harder if this stuff doesn't work.
+[00:02:40] What you're seeing here is the introduction to a video that's been produced by Little Light Studios of wagon train projects that I do.
+[00:02:51] This is at my school projects that I've been doing with the kids.
+[00:02:57] This video is actually available on the internet.
+[00:03:05] On where?
+[00:03:07] That's a town we built at my house.
+[00:03:11] Well, you know what, maybe I should just show you my...
+[00:03:17] If this thing isn't going to work, I don't want to keep showing you that over and over and over.
+[00:03:24] So maybe these will work.
+[00:03:27] All right, so are you having, Shall I speak up with a teacher type voice?
+[00:03:33] So the presentation that you're in here, I don't think you're going to go away.
+[00:03:36] I doubt you're going to go away from this presentation and say, I'm going to go buy some mules, or I'm going to go buy some draft horses.
+[00:03:43] And if you came in here and said, well, I see, I'm going to learn how to plant and how to do that.
+[00:03:48] Basically, you've come here to hear some stories about how I went to there and to some of these other things from really not doing much at all.
+[00:03:58] This is a picture of the school that I work at and have worked for now the last 35 years in Paradise, California.
+[00:04:06] There was an old church here and that was my classroom.
+[00:04:10] Was that your classroom?
+[00:04:11] No.
+[00:04:12] That was my classroom.
+[00:04:14] Yes, We burned it down because it was condemned, so we burned it down for practice.
+[00:04:20] But I had a stage, a huge stage, and I had a 90-foot sloping floor.
+[00:04:24] It was an old church, and that was my room.
+[00:04:26] And then all these trees, and that was on the side of a mountain.
+[00:04:31] And over time, we burned this church down and then started PG&E and PID and the local construction areas started bringing in dirt and loading it up.
+[00:04:44] What?
+[00:04:45] What's that?
+[00:04:46] Okay.
+[00:04:54] And eventually, that got flattened out to this.
+[00:04:57] That's that field.
+[00:04:59] And You can see it looks pretty nice there, but then stuff started to grow.
+[00:05:03] You can see plants starting to grow into that.
+[00:05:06] At that time period, the gardening that I did was gardening that I'd do at my home with my family.
+[00:05:12] I'd bring students out to my place and do some gardening.
+[00:05:15] I'd grown up farming and gardening.
+[00:05:20] And I would do projects at schools.
+[00:05:22] And 1 year, a student said to me, during that time period, we should plant a garden here at school.
+[00:05:32] When I said, oh, look who's here, that's Tommy's wife.
+[00:05:36] Oh, help me.
+[00:05:39] Felicia.
+[00:05:39] Of course, why wouldn't I remember a name like that, right?
+[00:05:42] So that's Tommy Meyer's wife, Felicia, the light studios who helped produce that whole thing.
+[00:05:48] It's amazing to see you here.
+[00:05:50] Oh, yes.
+[00:05:51] We will.
+[00:05:52] Ah!
+[00:05:54] This is why I teach from the 1800s.
+[00:05:58] 1800s works, and the 1800s I can fix.
+[00:06:01] This I can't.
+[00:06:02] Anyway, so this student said, Mr.
+[00:06:04] Vixie, we should plant a garden.
+[00:06:06] And I said, where?
+[00:06:07] And we didn't know.
+[00:06:08] And I said, what would we plant?
+[00:06:09] She said, let's plant some peas.
+[00:06:11] Well, we didn't.
+[00:06:12] But the idea was planted.
+[00:06:14] We had no garden, we had no peas.
+[00:06:17] But I call that idealism, the idea that you're thinking about what could be.
+[00:06:22] And idealism is a pretty useful thing.
+[00:06:25] This isn't seeming to be useful.
+[00:06:26] Am I doing something to make that happen?
+[00:06:31] Idealists strive to make things that are possible become things that are actually happening.
+[00:06:36] George Bernard Shaw, I dream things that never were and I say, well, why not?
+[00:06:40] When I was in 7th grade, I decided to be a teacher and I had a lot of ideas of what I would want to do different than my teacher was.
+[00:06:46] So as a teacher, I pay attention to the ideas of my seventh and eighth graders, because they have ideas.
+[00:06:50] And I went, if my teacher would have listened to me, I would have enjoyed that.
+[00:06:59] So we didn't.
+[00:07:00] We didn't plant anything.
+[00:07:03] Well, the next year, all of these trees that were growing up, I took my students out and I said, let's clean this up.
+[00:07:09] And they said, why?
+[00:07:10] And I said, community service.
+[00:07:11] And they said, well, we don't care if it looks like that.
+[00:07:14] Because I'm right, It's just nature.
+[00:07:16] And I said, no, let's clean it up.
+[00:07:17] So we did.
+[00:07:17] We pulled out all these weeds and all that broom corn that was in there.
+[00:07:25] And somebody said, what should we plant?
+[00:07:26] And I said, well, why don't we plant some wheat?
+[00:07:29] Or maybe 1 of them said, let's plant some wheat.
+[00:07:35] And when they said that, there was a student there that said, why would I do this?
+[00:07:40] There's Wal-Mart, there's Safeway, there's Tractor Supply, I can get anything I want.
+[00:07:44] Why would I need to learn how to farm?
+[00:07:46] I said well I don't know.
+[00:07:49] Maybe you could think, maybe if you're farming you it I said let me tell you a story what if you're a doctor you want to be a doctor okay And you're gonna go up and be a surgeon and what you're gonna do is you're going to take out appendix and you're gonna get really good at that because they taught you how to do it and you're gonna do it the same every time and it's gonna work.
+[00:08:11] And then 1 day you get a diagnosis and they got appendicitis and you go to take out the appendix and it's not there.
+[00:08:17] What are you going to do?
+[00:08:21] And the student said, call my lawyer.
+[00:08:25] And I said, you're ready to be a doctor.
+[00:08:28] And I said, but no, think about it, really.
+[00:08:30] I mean, you're looking for the appendix that's not there.
+[00:08:35] And I said, what we need is people who can take out the appendix.
+[00:08:39] But what we also need are people who can think differently when things aren't quite going the way it is.
+[00:08:43] Or this.
+[00:08:44] Maybe someday somebody should go, there's a better way to do this.
+[00:08:48] Let's take out our appendix.
+[00:08:49] There's a better way to do that.
+[00:08:51] And so we need inventors.
+[00:08:53] We need innovators as well as people who can do it the way it's supposed to be do.
+[00:08:56] Because I don't really want somebody experimenting on my appendix, but I want somebody to do it better so the time that mine comes out, they say, oh, we got the best way possible.
+[00:09:05] I said, maybe you'll just learn how to work.
+[00:09:08] And they said, yeah.
+[00:09:10] And so they did.
+[00:09:11] I said, this is voluntary.
+[00:09:14] It's your choice, but your choice will affect others, and you will work.
+[00:09:17] It's going to affect your life and your clothes and all that stuff.
+[00:09:19] They said, what do we do if we don't do it?
+[00:09:20] And I said, well, you do regular school, which means you'll have regular PE.
+[00:09:23] Because we'd go out there and kids would say, we get PE, how can you have PE?
+[00:09:27] I said, yeah, this is PE.
+[00:09:28] Look, we're lifting and running and scraping and pulling.
+[00:09:31] They said, no, no, PE's with a ball.
+[00:09:36] Is this bothering anybody?
+[00:09:40] What's that?
+[00:09:43] So this is year 2 now.
+[00:09:46] I took that group of students out there who said that they wanted to grow the wheat, and we grew wheat that year, which is another story which I don't think I'll have in 45 minutes here, but we were coming out here to grow the wheat, and I said, hey, somebody last year said we should grow a garden, where should we put it?
+[00:10:00] And they said, let's put it right there in this little spot.
+[00:10:02] I said, that's a good idea.
+[00:10:03] And then we didn't.
+[00:10:04] We didn't do anything.
+[00:10:05] But we had picked a spot.
+[00:10:07] But I didn't plan any peas either.
+[00:10:09] What we did was we farmed wheat.
+[00:10:12] This is year 3.
+[00:10:15] Now, this soil is amazingly hard.
+[00:10:17] And Tommy and Felicia and their children, they were here working at the time of this.
+[00:10:22] And this soil is like rock hard.
+[00:10:23] It's been underground since God created it, right?
+[00:10:26] And then it got dumped in here.
+[00:10:27] So this is soil that's from deep into the earth.
+[00:10:29] And it's really heavy clay.
+[00:10:31] I called up, actually Tommy knew Lynn Hoag, and he came over and he consulted with us.
+[00:10:36] We did some soil testing.
+[00:10:38] We tried to dig with shovels, couldn't break the soil.
+[00:10:40] I took a backhoe, couldn't scrape with a backhoe.
+[00:10:43] We soaked it several days until we could draw.
+[00:10:45] We did 2 10-foot trenches.
+[00:10:48] We planted 2 tomatoes, a few radishes, and then the kid says, we don't have time for this, we're so busy doing everything else, we have such a busy life at home, as well as all the stuff we're doing in school, we don't have time to garden.
+[00:11:00] I said, all right, we won't.
+[00:11:02] We had 2 tomatoes, no peas.
+[00:11:06] So I thought that was a pretty cool life skill, actually.
+[00:11:09] For these kids at 13 and 14 to say, we don't have time for this.
+[00:11:13] We can't do everything.
+[00:11:15] In fact, this year, I was a speaker for a national convention for the Oregon-California Trails Association.
+[00:11:23] So I asked 1 of the girls that was in that group, I said, would you do, she's at medical school now, I said, would you make a short video that I could present about the wagon trip and how your life is since then?
+[00:11:37] She's 1 of the students that was in this Leaving Independence movie.
+[00:11:40] She said, I'll try and do that.
+[00:11:41] She's in medical school.
+[00:11:43] She texted me back.
+[00:11:44] She said, Mr.
+[00:11:44] Vixie, I don't have time for this.
+[00:11:46] And I texted back, I said, you learned that in 8th grade.
+[00:11:48] I said, bravo for you that you didn't say, I need to do this for Mr.
+[00:11:51] Vixie, even though I don't have time.
+[00:11:53] I said, that's a life skill.
+[00:11:55] So I didn't plant any tomatoes, but we had a life skill that could save her life, right?
+[00:12:00] And yours, right?
+[00:12:01] You can't do everything, even if it's good.
+[00:12:06] So we went out there.
+[00:12:07] This is year 4 now.
+[00:12:08] We went out there.
+[00:12:10] These students inherited 2 tomato plants, had a few tomatoes still on them.
+[00:12:14] And we went out, we made 5 100-foot rows.
+[00:12:15] 5 100-foot rows that were, well, we just scratched the soil with that.
+[00:12:28] And in those 500-foot rows, We planted a few plants.
+[00:12:31] They didn't have any tools.
+[00:12:32] I asked them to bring tools from home.
+[00:12:33] They said, we don't even own shovels at our house.
+[00:12:35] We live in the town.
+[00:12:36] We don't have shovels.
+[00:12:38] And so I had a bunch of shovels that I had inherited from my grandfathers.
+[00:12:43] So I brought those.
+[00:12:45] And we had to water by hand.
+[00:12:52] Maybe I'll show you that.
+[00:12:56] Can you see this at all?
+[00:12:59] Okay.
+[00:13:00] So we had to water by hand.
+[00:13:02] Well, that was really hard in the summertime, because in the summertime, that means nobody's there to water except for the teacher, right?
+[00:13:08] Me.
+[00:13:09] So we didn't have very many plants that survived that year.
+[00:13:15] I don't know what to do, but keep trying to plug it in or just ignore it, right?
+[00:13:22] How about I just ignore it?
+[00:13:25] I'll give it 1 more shot.
+[00:13:30] So that's a picture you see of this student.
+[00:13:34] She's watering by hand.
+[00:13:38] A few things grew up there.
+[00:13:40] We planted some potatoes, some pumpkins, some broom corn.
+[00:13:42] No peas.
+[00:13:45] And here's a picture.
+[00:13:48] A long time you've planted peas.
+[00:13:51] I know.
+[00:13:52] Why didn't we plant any peas?
+[00:13:54] I don't know.
+[00:13:56] That's what we got for a crop.
+[00:14:00] Not too much.
+[00:14:01] But it was something.
+[00:14:02] It was more than 2 plants.
+[00:14:05] Now this isn't even working.
+[00:14:21] I could abandon this whole thing and, no, it doesn't want to work.
+[00:14:33] So how's that?
+[00:14:36] I should be able to figure out a way to make this a full screen with no thing here.
+[00:14:40] Does somebody here know that?
+[00:14:42] That's how I do it at school, Ian.
+[00:14:46] How do I make this so it doesn't have this part, so they can see this full screen?
+[00:14:52] 1800s, I understand.
+[00:14:54] Ian's in my eighth grade currently.
+[00:14:58] All right, slideshow.
+[00:15:01] Okay, on this slide here, so that's the crop they got the next year.
+[00:15:08] This is their crop.
+[00:15:09] This is the first actual crop we harvested.
+[00:15:12] 5 years of this garden.
+[00:15:16] They were pretty good.
+[00:15:17] You see we had some broom corn here.
+[00:15:19] And what we did with that was save the seeds.
+[00:15:23] And we had, I mean, we went out there and we found 1 pumpkin plant.
+[00:15:28] So we studied it.
+[00:15:30] And we looked at it, we dissected it, and we did all kinds of things with that little pumpkin planted out there.
+[00:15:35] A couple of potatoes that came out, and the kids were so excited.
+[00:15:38] We got a potato, look, this is how potatoes grow.
+[00:15:41] And you can see them all standing out here just trying to find anything that grew in that little garden.
+[00:15:45] We started doing little investigations with it and things of that nature.
+[00:15:50] There we go.
+[00:15:51] Year 5.
+[00:15:52] I wrote a $1, 500 grant so that I could afford to...we reshaped the garden, dug a trench with this old tractor that we had, and then used all these picks and shovels that belonged to our grandparents, and we got that already.
+[00:16:11] Because we wanted to put in drip line and stuff.
+[00:16:13] Got all these different rocks, I mean the thing was just filled with rocks, because it's been rocks and concrete and asphalt.
+[00:16:22] And they were so big we couldn't get them out.
+[00:16:25] And 1 of the kids, remember the story of the old farmer?
+[00:16:28] Maybe it was an old farmer, maybe it was an old mule, or maybe they were both old.
+[00:16:32] And the mule fell in a well.
+[00:16:35] Remember that story?
+[00:16:37] And this girl, we were doing a simulation in the classroom, and this girl was the pastor in the classroom simulation, so she told this story.
+[00:16:44] And the farmer said, I don't know what to do with this old mule.
+[00:16:47] I can't get him out of the well.
+[00:16:48] And so somebody said, well, just kill him.
+[00:16:51] Just shoot him down there.
+[00:16:52] He's old anyway.
+[00:16:53] And the farmer said, well, I don't have the heart to shoot him.
+[00:16:56] I'll just bury him alive.
+[00:16:59] Terrible story.
+[00:17:00] And So he started filling in the well, and eventually, but the mule of course just kept stepping on the dirt.
+[00:17:08] And they told that story, well when we went out to the garden, we were trying to get these out, the kids remembered that story and they said, hey, would that work with this rock?
+[00:17:16] And so they started wiggling the rock and filling it in.
+[00:17:18] They said, well, actually, I think I was the 1 that sort of got it.
+[00:17:23] They said, we can't get this rock out.
+[00:17:24] And I said, well, bury it.
+[00:17:26] They said, well, that's ridiculous.
+[00:17:27] I said, no, don't you remember the story that she told this morning?
+[00:17:29] Bury the rock.
+[00:17:30] That's how you'll get it out.
+[00:17:31] She says, no, that's how it'll be there again.
+[00:17:33] No, no, no, pay attention to the story.
+[00:17:35] They said, well, the rock can't step.
+[00:17:37] I said, no, wiggle the rock.
+[00:17:38] And so they did, they kept filling it in and wiggling the rock and pretty soon the rock was up on top.
+[00:17:43] Isn't that amazing?
+[00:17:45] From a worship story.
+[00:17:46] Oh man, we had so many rocks, so much study with the leverage.
+[00:17:52] And you can see I'm trying to pull that rock out of there.
+[00:17:57] So that year we made 7 100-foot rows and 34 experimental plots.
+[00:18:01] We buried leaves and manure and hay and grass and commercial mulch and pine needles and all that kind of stuff in all these different things.
+[00:18:06] We made all these different kinds of test plots.
+[00:18:09] Plus we used different kinds of fertilizers in there.
+[00:18:11] What year was this?
+[00:18:16] This is year 5.
+[00:18:17] Yeah, this is year 5, yeah.
+[00:18:22] Okay.
+[00:18:25] Added all these drip lines and Brought in some fencing, and that's our garden, year 5.
+[00:18:38] They were the first ones to actually do the planting, the tending, and the...
+[00:18:47] And then they planted forward.
+[00:18:49] But we didn't plant any peas.
+[00:18:53] You know, I guess I'd forgot about it, but nobody thought about it.
+[00:19:00] Alright, move.
+[00:19:03] Yeah, the deer would come and eat our stuff.
+[00:19:05] That's why you had to put that fence in, a 7-foot fence.
+[00:19:09] I'm trying to push the button to make that go, and it's saying no.
+[00:19:18] I'll just do it that way maybe, huh?
+[00:19:21] Alright, so now we're on year, now we're on year what?
+[00:19:36] Yeah, okay.
+[00:19:38] So there's our garden spot and our wheat field.
+[00:19:42] So year 7, we harvested, we actually sold some pumpkins.
+[00:19:45] Plus we used some pumpkins to give away to students of special needs and threw a party for them.
+[00:19:50] That was the first year we made any money with anything with our garden.
+[00:19:54] And we teamed up with the high school seniors and created and did a formal lab report.
+[00:20:02] We, the seventh and eighth graders, were the, you know, the undergraduates, and the seniors were putting that up.
+[00:20:09] And so we did all this documentation for the, for that, you know, looking at the plants and how they looked, as well as doing BRICS tests, and getting all kinds of testing on their quality.
+[00:20:21] And that's the crop then they're raising.
+[00:20:23] Plus we added some Mexican red beans which is a drought tolerant bean.
+[00:20:28] And this was cool.
+[00:20:29] We had planted all kinds of different varieties of solanaceae.
+[00:20:34] So peppers and potatoes and tomatoes and eggplant.
+[00:20:39] Just all those kinds of that.
+[00:20:42] And we got...that's a potato seed.
+[00:20:47] We actually got some of our potatoes to put on seeds, so they could actually see how come potato is in the tomato family, or is it the tomato in the potato family?
+[00:20:57] That was such a cool thing to see.
+[00:21:00] And so there's their harvest, their pumpkin sale.
+[00:21:06] Then we began to plot the growths of the plants and chart the growths and take all kinds of data and make these linear equations that represented the actual growth of the different plants.
+[00:21:18] You can see the note data that they're taking here.
+[00:21:22] No, you can't.
+[00:21:28] Come on.
+[00:21:31] This is a heritage blue corn.
+[00:21:32] We're raising also heritage wheat.
+[00:21:34] And so they're doing all kinds of measuring and things there.
+[00:21:37] And they became bean counters.
+[00:21:39] I told them that there's real occupations for that.
+[00:21:43] You know, there's being accountants.
+[00:21:45] It's real occupations.
+[00:21:46] And we began to use our crops now for other things in the classroom.
+[00:21:49] Here they're grinding, looks like some of the blue corn, for our wagon trip.
+[00:21:54] And they're also grinding some of the wheat.
+[00:21:56] And that's being used on the wagon trip.
+[00:21:58] See that?
+[00:22:00] To feed themselves.
+[00:22:03] And we went down the kitchen and began to do our cooking from our own plants from our gardens and threw ourselves a big Christmas party.
+[00:22:12] Yeah.
+[00:22:13] And Look, we planted peas.
+[00:22:20] We planted 2 kinds of peas.
+[00:22:21] Here's an Alaska smooth pea, and here's a sweet pea, and started doing some Mendelian genetics.
+[00:22:33] It's thinking.
+[00:22:37] And so, of course, then they're doing all these wonderings and predictings and observing and record taking on this Mendelian project.
+[00:22:44] So that was year 7.
+[00:22:46] From year, everything before that took 7 years until we actually came up with the first idea which was let's plant some peas.
+[00:22:54] So it's year 8, I wrote another grant.
+[00:22:55] Oh by the way, I didn't tell you this, I wrote a $1500 grant and spent all that money.
+[00:23:00] I didn't get the grant.
+[00:23:03] I did get the bills.
+[00:23:04] I wrote another grant for $500 and this time we succeeded.
+[00:23:09] We were able to get that $500 grant.
+[00:23:11] We started collecting chips and there's more dirt coming in.
+[00:23:14] We used the rocks in it to build a rock wall.
+[00:23:16] We built a concrete gate.
+[00:23:17] So the kids did all the math for that.
+[00:23:19] 1 of the girls' fathers owned the rock yard.
+[00:23:21] So we went to the rock yard to get the concrete.
+[00:23:24] She walked into his office and she says, why are you here?
+[00:23:26] He says, why are you here?
+[00:23:27] Are you in trouble?
+[00:23:29] He said, we've never had a school ever come here for a field trip.
+[00:23:31] I said, we're not here for a field trip.
+[00:23:32] We're here to buy concrete.
+[00:23:35] He was amazed that his daughter knew how to do all that.
+[00:23:38] And now we had a new perimeter for a fence.
+[00:23:40] We decided that the old perimeter was too small.
+[00:23:43] We needed a new perimeter.
+[00:23:45] So the kids were doing trigonometry now to do the fence.
+[00:23:50] Looks like it's 11 o'clock, doesn't it?
+[00:23:53] Is that right?
+[00:23:54] And this is over at what?
+[00:23:56] 11.30, okay.
+[00:24:00] So here's the old fence line here.
+[00:24:06] And here's what we were planning for the new fence line.
+[00:24:09] So there's the old fence.
+[00:24:13] That's the perimeter there.
+[00:24:15] The old fence line followed through here.
+[00:24:17] So I told the kids, we're going to put in a new fence.
+[00:24:21] And I said, we have 2 rolls of fence.
+[00:24:23] And here's all I know.
+[00:24:24] It says 330 feet on the roll.
+[00:24:26] We have 2 of them.
+[00:24:26] So we have 660 feet.
+[00:24:28] I said, I don't care if you make it 650 feet.
+[00:24:30] But you can't make it 662 feet.
+[00:24:34] Because this fence needs to be closed.
+[00:24:36] And they said, well, how are we going to know how that does?
+[00:24:38] Because it's just random work out there.
+[00:24:40] And I said, well, go out there and measure it.
+[00:24:42] So the first thing they did is they walked this line, because that's got curving.
+[00:24:45] And they got to here with a little roller thing and they were watching the clicker go by.
+[00:24:50] Because they knew they had to stop at 660.
+[00:24:52] Well, they were getting close so they just started doing this until they got there.
+[00:24:55] They said, all right, there's 660 feet.
+[00:24:57] There's our fence.
+[00:24:59] I said, no, we can't have a fence like that.
+[00:25:02] So they did the trigonometry.
+[00:25:03] They put little, I mean, no big.
+[00:25:07] We had compasses and all kinds of stuff.
+[00:25:09] And calculating it in the classroom, they figured where every post should go.
+[00:25:15] Then they went out and they started setting the posts in there.
+[00:25:20] I don't know if this is going to work.
+[00:25:23] What if it doesn't?
+[00:25:26] There we go.
+[00:25:26] Try that.
+[00:25:35] Oh.
+[00:25:37] Wait, that's not what I want to show you.
+[00:25:39] It's 1023.
+[00:25:42] That's what I want to show you.
+[00:25:45] 10...
+[00:25:48] Okay, this is going to show you some of our wheat project as well as some of our gardening project There you see we're farming with the mules We're going to be have a demonstration at 04:00 with that.
+[00:26:02] Demonstration you might actually get to do it too.
+[00:26:11] Give it another shot and then we'll quit.
+[00:26:16] Some of the seed the birds picked up.
+[00:26:20] Oh, those were replaced by huge birds, Canadian geese.
+[00:26:25] You want me to abandon this and just keep going?
+[00:26:28] Would you like to try and see it?
+[00:26:34] Let's see.
+[00:26:35] Yeah, maybe it's the video I don't, right?
+[00:26:40] And then maybe later on at the end I can, if you want to see some of that video, we'll just do it off of here.
+[00:26:48] But I want to tell you just a brief story about that, about putting in that fence.
+[00:26:58] We're driving the fences in, and they get the last post, and I said, all right, let's wrap the fencing around.
+[00:27:06] So they started wrapping the fencing around like this.
+[00:27:13] And when they got to the very end, Right here.
+[00:27:18] So they were starting here to here, they put a gate here and they came here to here.
+[00:27:22] And when they got to there, the fence overlapped 1 foot.
+[00:27:27] And it was all done with trigonometry.
+[00:27:30] It was very amazing.
+[00:27:32] But while they're putting in the posts, sometimes as they're driving those posts, the posts would be crooked.
+[00:27:37] I went to a group of kids and I said, that post is crooked, and it's like that.
+[00:27:41] They said, it's fine.
+[00:27:42] I said, it's not fine.
+[00:27:42] Someday you're going to come back and you're going to say to your grandkids or your own kids, you're going to say, see that post?
+[00:27:46] I put that in.
+[00:27:49] And he said, what?
+[00:27:50] That's a terrible job.
+[00:27:52] And so I said, is that what you want for the future?
+[00:27:54] Well, no, but that's what I want right now.
+[00:27:58] I said, take it out.
+[00:28:00] All right, so he did.
+[00:28:01] I said, so put it back in because we need it straight.
+[00:28:04] So he put it back in and boom, it was crooked.
+[00:28:07] I said, same grandkids, same kids, same you coming back.
+[00:28:12] I put that fence post in, take it out.
+[00:28:15] So he took it out and they kept trying to put it in but it kept going in crooked I said, why does it keep going in cooking?
+[00:28:19] They said well look it's There's already a hole there.
+[00:28:23] So just no matter what we do we stick it in it falls into that hole and it goes crooked I Said yeah, isn't that amazing?
+[00:28:31] That's sort of like real life, isn't it?
+[00:28:32] I mean, you start a pattern on doing something, and then you say, well, I'm gonna do that different, but already it's easier to get back in that.
+[00:28:37] And the more you do it, the harder it is gonna be to change.
+[00:28:40] How are you gonna change?
+[00:28:42] You have to go somewhere else, maybe a new environment, you know, new friends, new places, a new school.
+[00:28:46] Somewhere you gotta change something, and you gotta start over in a new way.
+[00:28:50] And so they did.
+[00:28:51] They said, well, it won't be 10 feet apart from the other ones.
+[00:28:53] I said, that's better than having it like this.
+[00:28:55] And so they moved it, and they got it in there straight.
+[00:29:00] Then they put it around.
+[00:29:01] Now, I want to jump to the end of the story, because I talked to them about that.
+[00:29:04] And some other things, whenever things would come up, I'd talk to them about that.
+[00:29:07] A week ago, 2 weeks ago, no, it was around Christmas time, Thanksgiving.
+[00:29:11] It was at Thanksgiving time.
+[00:29:13] I was in the church.
+[00:29:15] And So these kids that I was talking to, they're seniors in high school now.
+[00:29:21] And 1 of the boys, he was in 8th grade, well he left.
+[00:29:24] He left our schools, went to the public school.
+[00:29:25] He fell into a whole group of bad kids and stuff like that.
+[00:29:28] And he started just doing things that weren't very good.
+[00:29:30] 1, about 3 years later, I got a text and said, hey, do you remember me?
+[00:29:34] I'm Drew.
+[00:29:34] I said, yeah.
+[00:29:35] Drew the farmer?
+[00:29:36] Yeah, that's me.
+[00:29:37] Drew the fence post guy?
+[00:29:38] Yeah, that's me.
+[00:29:39] He says, I've just been thinking about my life and might want to do some changes.
+[00:29:43] So it's Thanksgiving time now, so that's what, 5, 6 years ago.
+[00:29:47] I'm in church, and 1 of my students is up front doing a children's story.
+[00:29:53] Somebody taps on my shoulder and says, somebody's here and wants to see you.
+[00:29:55] His name is Drew.
+[00:29:56] I said, Drew?
+[00:29:57] I said, oh, man.
+[00:29:58] Drew, current student.
+[00:30:00] Drew, current student.
+[00:30:01] What do I do?
+[00:30:02] So I stayed, listened to the story, jumped up and went back there.
+[00:30:05] Drew, what you doing here?
+[00:30:06] He says, well, I was just thinking about things.
+[00:30:09] I was driving through town, I saw the school here and I thought, I'm gonna go and see how it is.
+[00:30:13] I said, what'd you do?
+[00:30:14] He said, I went out and looked at my fence post.
+[00:30:17] That's 5 years ago.
+[00:30:20] I said, really?
+[00:30:21] He said, what were you thinking about?
+[00:30:22] He said, I was thinking about my life.
+[00:30:25] Because I left here, and I went to the public school, and I started falling into a group of kids, and it just wasn't going well.
+[00:30:32] So I've had a hard life.
+[00:30:34] I finally pulled away from there.
+[00:30:35] I went someplace else.
+[00:30:36] I'm doing a little bit better now.
+[00:30:38] And I was thinking about it.
+[00:30:39] And I came up here and I was thinking I wanted to see you.
+[00:30:42] And then I thought, oh man, it's Saturday.
+[00:30:44] He won't be here.
+[00:30:45] And then I saw all these cars here.
+[00:30:48] And I wondered, why are these cars here?
+[00:30:50] Oh yeah, they're having church here because their church all burned down.
+[00:30:53] Mr.
+[00:30:53] Vixie will be here.
+[00:30:56] And so he came to see me.
+[00:30:58] As he's in there talking with me, He said, I was at the high school, went to the, you know, just this last Friday, I was at the game, the high school game, seeing my old friends and none of them, they just all brushed me off, it was like, ah, who cares.
+[00:31:09] He said, I finally left because nobody remembered me or even cared about me.
+[00:31:14] He said, so we're sitting here talking and as we're doing, 1 of his classmates, that's still going to our academy there, senior, came walking out into the hallway to go to the bathroom and he saw me and he says, Drew, Drew, what are you doing here?
+[00:31:29] Oh man, it's so good to see you.
+[00:31:30] And it was just all that kind of stuff and he went to that.
+[00:31:32] Oh, man How you doing said and then somebody else came out say hey Sam wants to see you.
+[00:31:37] He's up front He wants to see you you will you stay for church?
+[00:31:39] He says yeah, I'll stay for church.
+[00:31:41] Look at how I'm dressed I said, well, look how I'm dressed.
+[00:31:43] He said, all right, I'll stay Do you see what what brought him in and Several things right?
+[00:31:51] He's been thinking about his life and then when he came, his classmates, which weren't his buddies, they did such the opposite of what he'd done before.
+[00:31:59] They said, you're an important person.
+[00:32:02] Come back And he's been coming back.
+[00:32:06] He thought about his life because he put a fence post in, he said.
+[00:32:09] And he said, I have to make some changes.
+[00:32:11] It's got to be different.
+[00:32:14] He said, I'll keep coming.
+[00:32:15] He says, I'm going to figure out how to make my life better.
+[00:32:23] So year 9.
+[00:32:30] There's year 9.
+[00:32:37] This was the day before the fire.
+[00:32:40] That's sunset.
+[00:32:42] We just finished planting the field.
+[00:32:44] No, this is it.
+[00:32:45] This is the day before the fire, sunset.
+[00:32:47] That's the next morning, sunrise.
+[00:32:49] But that isn't sunrise.
+[00:32:51] That's fire.
+[00:32:56] There's some of the wagons.
+[00:32:58] Chips this way.
+[00:32:59] We were collecting chips.
+[00:33:03] That's our house from space, our school from space.
+[00:33:08] Which meant no more garden, right?
+[00:33:15] So I struggled to find a place where we could have a garden.
+[00:33:17] I found a place where I was staying.
+[00:33:19] I asked the guy, I said, I'm on a ranch now.
+[00:33:22] There's 20 acres.
+[00:33:23] I said, can we put a garden here?
+[00:33:24] He says, nothing grows here.
+[00:33:27] I said, well, I'd like to try.
+[00:33:32] We planted peas at his garden.
+[00:33:38] Then COVID came.
+[00:33:40] I said, okay, can't do anything now.
+[00:33:43] I said, here's some seeds.
+[00:33:44] I went and bought a whole bunch of seeds and potatoes and stuff and I went and drove around all the kids houses and I dropped them off and I said put a garden at your house.
+[00:33:51] Ian's in my current eighth grade class but Ian you were telling me yesterday something that you said about it being the best thing.
+[00:33:59] Would you tell them What you said?
+[00:34:03] Yeah, well you said, you know, that was the, well I think the way your dad said it was, is the best thing that's ever happened to our family.
+[00:34:11] Because we put that garden in, and now you were telling me, here's year 11, we returned to paradise, We had to do a whole bunch of soil testing to check for volatiles so that I knew.
+[00:34:20] Maranatha came and parked in our fields, so no gardens, no peas, no wheat, no in-person school because of COVID.
+[00:34:30] So I said, come down to where you planted your garden down at our farm.
+[00:34:34] Because the county doesn't say we can't be home.
+[00:34:37] It just can't be a school.
+[00:34:39] So we started learning.
+[00:34:40] The kids came every day to where we planted our garden down there.
+[00:34:47] So this is where I live now, renting from these people.
+[00:34:50] That was our garden in Butte Valley.
+[00:34:53] Plus the neighbors said, hey, why don't you come and pick our walnuts and our pecans and our persimmons?
+[00:34:58] And so we did all that kind of stuff and, you know, planned a bunch of that stuff.
+[00:35:03] Isn't that a beautiful garden?
+[00:35:04] And the farmer said I had no idea anything would even grow here.
+[00:35:08] I'm gonna start gardening here.
+[00:35:09] Well he doesn't have to because I garden for him every year.
+[00:35:13] That year I wrote a competitive grant, a Carl Moyer grant, try to get enough money for a tractor, I received the grant.
+[00:35:22] $25, 000.
+[00:35:24] We bought a new tractor because the other 1 got destroyed in the fire.
+[00:35:28] Got a new tractor.
+[00:35:30] Still didn't have the garden things, but we started to grow.
+[00:35:34] We built grow boxes.
+[00:35:36] Seventh and eighth graders built grow boxes for the fifth and sixth graders then.
+[00:35:39] Of course, there's a lot of math to do with that, right?
+[00:35:42] Pile of dirt gets here and says, oh, that looks like a cone, doesn't it?
+[00:35:45] Tell me how much dirt was delivered.
+[00:35:46] I know how much I ordered.
+[00:35:47] I want to make sure I didn't get cheated.
+[00:35:49] So now we're doing the math on the volume of cone.
+[00:35:52] Ian's working on that 1 right now.
+[00:35:54] And we started to collect the chips.
+[00:36:01] And I'm going to show you another video maybe.
+[00:36:16] Well, let me tell you what it says.
+[00:36:21] This is me, not real Abe.
+[00:36:27] The best possible thing in the future will be for a person to be able to make a living off of a small pot of land.
+[00:36:36] Abraham Lincoln.
+[00:36:43] Do you suppose this might work?
+[00:36:48] And what number do I want?
+[00:36:49] 3052.
+[00:36:52] There's my classroom before it gets stuff in it.
+[00:37:00] I'm afraid to try and make it full screen, you know that, don't you?
+[00:37:06] Here we're pulling it with a tractor, in case you don't have mules.
+[00:37:11] You can still do a hand on the plow.
+[00:37:15] Just use a tractor.
+[00:37:16] It's a little more predictable, by the way.
+[00:37:19] Easier to control.
+[00:37:28] Alright, so I'm going to just try to make that.
+[00:37:35] This boy's in.
+[00:37:41] That's not our school uniform by the way.
+[00:37:44] We just dress up to get the feel of it.
+[00:38:01] So I ask the kids, what does it look like to work?
+[00:38:05] What does it look like not to work?
+[00:38:06] And then I'd take pictures of them and I'd say, who was working, who wasn't?
+[00:38:10] Who was working, who wasn't?
+[00:38:12] Pretty soon the ones that weren't working tried to look like they were working.
+[00:38:15] They were talking but looking like this.
+[00:38:30] Standing with a rock in your hand talking to friends, but will you look like you're working?
+[00:38:54] What does that say Yeah!
+[00:38:54] Keep going.
+[00:38:54] No!
+[00:38:54] Ah!
+[00:38:54] It's going downhill now.
+[00:38:54] Ha ha.
+[00:38:54] What does that say?
+[00:38:56] Counting how many seeds will go on a square foot.
+[00:38:58] They were guessing, predicting how many seeds need to go in this field.
+[00:39:03] That might be a truckload, right?
+[00:39:05] This is how many seeds per square foot to predict that.
+[00:39:10] And then when we calculated that, we realized in order to do this little small plot, you might need a whole 10 yards of seeds.
+[00:39:19] But the seed rate is only 2 bushels an acre.
+[00:39:22] Miss Rixie, what is a bushel?
+[00:39:28] So 1 of the girls does that.
+[00:39:30] She's dressed like this and she goes, this is beautiful and like ballerina they're starting to throw their seeds out.
+[00:39:42] So 1 of the kids said, 1 of the kids said, I wish there was a machine to do this.
+[00:39:52] He was throwing it out by hand like that.
+[00:39:53] He said, I wish there was a machine to do this.
+[00:39:56] And so I went to the truck and I got that machine that you saw.
+[00:40:05] He said, what's this?
+[00:40:06] I said, this is your wish.
+[00:40:09] Oh, he said, I wish I had wished for a million dollars instead.
+[00:40:18] So that machine, that's 1800s, that works.
+[00:40:22] This doesn't.
+[00:40:28] That's a more modern version of it, plastic, that breaks.
+[00:40:31] Plastic, that breaks.
+[00:40:40] Let me get slides.
+[00:40:46] Now all of our work pays off.
+[00:40:51] This is a student-made video.
+[00:41:07] ♪ Remember, this started out with me doing nothing except for experiments in the classroom, gardening at home.
+[00:41:20] They did it by hand first and then and we calculated their rate of seed of cutting.
+[00:41:37] They started picking them out by hand.
+[00:41:39] They said, we'll starve.
+[00:41:41] There's got to be a better way.
+[00:41:42] I said, let's go get some sticks.
+[00:41:44] Do it like they did it in the Bible.
+[00:42:08] There's Walmart, there's Safeway, there's Tractor Supply.
+[00:42:11] Why do I need to learn to do this?
+[00:42:16] I cleared a place in the field.
+[00:42:19] They mixed it up and made some bread.
+[00:42:21] We baked it in the field and they ate the bread in the field.
+[00:42:26] I asked them, how long did this take?
+[00:42:29] He said, about 2 hours.
+[00:42:34] They said about 2 hours and I said think about it.
+[00:42:39] No, I didn't say think about it.
+[00:42:40] The kid who said, the kid who said, There we go.
+[00:42:47] The kid who said, I have tractors supplying Safeway.
+[00:42:53] Who needs this?
+[00:42:55] She said, think about it.
+[00:42:57] It took 9 months to make this loaf of bread.
+[00:43:00] I will never look at a loaf of bread the same again, ever.
+[00:43:06] So maybe you can hear this 1.
+[00:43:10] We still haven't planted anything up in paradise, but he's been plowing.
+[00:43:14] His classmates have been plowing.
+[00:43:16] We're going to put in a crop this year.
+[00:43:17] Should we plant peas?
+[00:43:19] We should plant some peas.
+[00:43:22] Anyway, thank you.
+[00:43:23] What I was basically, the encouragement that I would give you from this is this.
+[00:43:30] You can see it got to be pretty dramatic.
+[00:43:33] I mean, if I looked at that, I'd say, I could never do all that.
+[00:43:36] But you know what you could do?
+[00:43:38] What I did the first time.
+[00:43:39] Put in 2 tomato plants.
+[00:43:42] And then watch not only the plants grow, but watch your ability and the ideas grow.
+[00:43:48] And that was what I was really, I'm not teaching you how to grow plants, how to grow an idea.
+[00:43:55] Do you have any questions?
+[00:43:58] If you want to see 1 of those videos that didn't work, it'll be up here.
+[00:44:02] Yeah?
+[00:44:02] I wanted to know, what is easier to use, a tractor or a wheel?
+[00:44:09] For what?
+[00:44:11] You know, you have to use what you're good at.
+[00:44:14] I use both, I use tractors and wheels.
+[00:44:18] If you had to choose 1, which 1 would be better?
+[00:44:21] Well, if...
+[00:44:21] A tractor.
+[00:44:22] You have to feed the animal, right?
+[00:44:24] A tractor.
+[00:44:25] Yeah.
+[00:44:25] I mean, the tractor is so much more efficient.
+[00:44:27] You take the key out and you're done.
+[00:44:29] You stop.
+[00:44:30] This 1, you take it, you stop.
+[00:44:32] You got another half hour to taking off harness and putting your stuff away.
+[00:44:35] And then you got to brush.
+[00:44:36] And then you got to feed.
+[00:44:37] Tractor, you just walk away and go watch TV.
+[00:44:39] No, not TV.
+[00:44:40] Yeah.
+[00:44:44] For teaching, Mules.
+[00:44:47] Teenagers are like mules.
+[00:44:49] Think about it.
+[00:44:50] There's not much you can't.
+[00:44:52] What have you heard about mules?
+[00:44:54] They're very, very intelligent.
+[00:44:55] Very, very intelligent.
+[00:44:56] But they also have potential of attitude, don't they?
+[00:45:02] And you say stubborn as a mule.
+[00:45:04] But what really that is, is smart is a mule.
+[00:45:07] And what do teenagers think about a lot?
+[00:45:09] Well, they think about, how do I get out of this work?
+[00:45:12] Standing, sitting, playing, not doing very much.
+[00:45:15] That's a mule's life.
+[00:45:16] You watch a mule and he's going like, what?
+[00:45:18] Leave me alone.
+[00:45:19] It's just going to be me.
+[00:45:20] You can't blame a mule for being a mule.
+[00:45:22] You can't blame a teenager for being a teenager.
+[00:45:24] I can't speak their language, right?
+[00:45:30] So for teaching, I'd use a mule because teenagers can relate to mule.
+[00:45:34] They go, you and I, we're alike.
+[00:45:36] Mr.
+[00:45:36] Vixie doesn't understand either of us.
+[00:45:39] And if I can't teach a kid a lesson, I'll hand them a mule, and they'll start to notice the mule.
+[00:45:44] Have you ever heard the Bible's reference to stiff-necked people?
+[00:45:49] That isn't much different than teenager.
+[00:45:51] Stiff-necked person, no, I'm going to do it this way.
+[00:45:54] It's a bad idea.
+[00:45:55] No, it's a good idea.
+[00:45:57] Okay, the end of it will be a bad idea.
+[00:45:59] It will be a bad result.
+[00:46:00] It's a good idea, it's a bad result.
+[00:46:02] Maybe it's a good idea for you to try that.
+[00:46:05] What's a stiff neck person?
+[00:46:06] If you try and run 1 of these mules, if the mule's going this way, he stiffens his neck.
+[00:46:10] And you can't stop him, you can't pull him.
+[00:46:12] You have to run ahead of him and lead him out of where he's going.
+[00:46:15] He stiffens his neck.
+[00:46:16] He's a stiff-necked mule.
+[00:46:18] Not just teenagers, but people are like that.
+[00:46:21] So for that, and for understanding, how many years?
+[00:46:24] 5000, okay, let's just say, I don't know, 6000 years of humanity?
+[00:46:32] I don't know the number.
+[00:46:33] Let's say 6, 500.
+[00:46:34] No, let's say 6, 000.
+[00:46:35] I can do the math.
+[00:46:37] 6, 000 years of humanity.
+[00:46:38] Subtract 100.
+[00:46:39] The rest of it's farming like that, isn't it?
+[00:46:43] So you read the Bible?
+[00:46:45] I don't understand this.
+[00:46:46] No, because those people, they read the New Testament.
+[00:46:49] Old Testament, these were agriculture people.
+[00:46:52] Those are agriculture stories.
+[00:46:54] You're not an agriculture person.
+[00:46:57] They seeded wheat.
+[00:46:58] They came up.
+[00:46:59] I said, what does the crop look like?
+[00:47:01] They said, crop failure.
+[00:47:02] I said, what do you mean, crop failure?
+[00:47:05] Look, we planted wheat, right?
+[00:47:06] All we got was grass.
+[00:47:10] I said, what?
+[00:47:11] Look, it's grass.
+[00:47:13] I said, what do you mean, it's grass?
+[00:47:14] Mr.
+[00:47:14] Vixie, Everybody knows that wheat is brown, is tall, it's got those pretty things on it, you put it on your Thanksgiving table.
+[00:47:20] I had no idea what they didn't know, and fortunately I didn't tell them what I knew to get in the way of their learning.
+[00:47:26] I said, how do you know this isn't what you planted?
+[00:47:29] How could you figure that out?
+[00:47:30] And immediately they said this.
+[00:47:32] As soon as I said, how can you tell that this isn't what you planted?
+[00:47:36] Immediately they said no how could you tell if this is what you planted, if this is sweet and they said immediately said look it up in a book, look it up on the internet, ask somebody who knows.
+[00:47:46] And then somebody said don't ask Miss Vickie, he won't tell you.
+[00:47:50] And I was ready to judge these kids and go, like, what?
+[00:47:54] Look at kids these days.
+[00:47:56] Internet, you know.
+[00:47:58] And then I realized, wait, wait, wait.
+[00:48:01] We, teachers, we, we're the ones who taught you that, aren't we?
+[00:48:05] What's school about?
+[00:48:06] Right and wrong answers.
+[00:48:08] No, right answers, right?
+[00:48:11] We reward you for right answers.
+[00:48:14] We hurt you for wrong answers.
+[00:48:15] You know, bad grade, you're grounded, you can't do this, you take away your stuff.
+[00:48:20] Yeah, and so the way we as teachers and the way of school that I went to school is learn or I'll hurt you, rather than what it should be.
+[00:48:34] Learn or you'll hurt yourself.
+[00:48:39] So I realized And the internet, you know, where does it where when the teacher says, you know, the school's about learning Where are the answers in the back of the book?
+[00:48:48] If you can't find it there, I'll tell you.
+[00:48:50] And then eventually, Google it.
+[00:48:52] We're the ones that taught that.
+[00:48:54] So I can't blame these kids.
+[00:48:56] I said, you're standing in the field where you planted the wheat.
+[00:48:58] And 1 of the kids says, You'd let us dig this up?
+[00:49:03] Yeah?
+[00:49:03] And 1 of the kids said, how about this?
+[00:49:05] I'll go and see what it looks like where we didn't plant.
+[00:49:08] And see if that's what this looks like.
+[00:49:11] But that does look like that, doesn't it?
+[00:49:13] Because it looks like grass.
+[00:49:15] Somebody else says, I'm going to plant some wheat in a box, and I'm going to plant some other seeds in a box, and then I'm going to compare them.
+[00:49:20] And then somebody else said, can we dig it up?
+[00:49:23] And by the way, those other kids did those other things.
+[00:49:25] And they dug into the ground until they found the seed that the thing was coming on.
+[00:49:30] They said, this is what we planted.
+[00:49:32] Wheat's grass.
+[00:49:35] And I hadn't gotten in the way of that by saying, OK, guys, let me tell you everything that's going to happen and how long it's going to be and just everything.
+[00:49:41] Because we get taught that at school, right?
+[00:49:43] Here's what I'm going to teach you And here's what you're going to learn.
+[00:49:46] 1 of the kids said that to me.
+[00:49:47] He said, what am I going to learn?
+[00:49:47] I said, I don't know what you're going to learn.
+[00:49:50] Maybe you'll learn how big an acre is.
+[00:49:51] I live on 5 acres.
+[00:49:52] I know what an acre is.
+[00:49:53] Although he had predicted a 50 acre spot out there.
+[00:49:57] Maybe you'll learn how to grow plants.
+[00:49:58] Maybe you'll learn about plants.
+[00:49:59] I grew a tomato once.
+[00:50:00] I know about, I know how to grow plants.
+[00:50:02] I said, I don't know what you're gonna learn.
+[00:50:03] Maybe you'll learn to work.
+[00:50:06] I tell you what, you tell me what you learned.
+[00:50:10] So, mules for that.
+[00:50:14] To get the work done, get a tractor.
+[00:50:30] Sermon audio, and much more.
+[00:50:32] If you would like to know more about AudioVerse, or if you

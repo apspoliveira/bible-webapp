@@ -1,0 +1,533 @@
+[00:00:00] Father in heaven, thank you for your many blessings for this beautiful place where we're able to meet.
+[00:00:05] We ask that you be with us today as we study how to make our message known to the rest of the world.
+[00:00:12] You know there's been some challenges with the presentation this morning, and I ask that you guide and direct and give me the right words to say.
+[00:00:19] I pray in your name, amen.
+[00:00:22] All right.
+[00:00:24] Most of you were here yesterday, so I can just skim through the first part real fast.
+[00:00:36] Those of you that weren't here yesterday, if you will put your name and email address on that sheet of paper, I will be happy to email notes and PowerPoint slides to you.
+[00:00:50] I didn't have them ready in time to have them printed and handed out, which is not a bad thing because things changed drastically this morning, which you'll hear about in a minute.
+[00:01:02] All right.
+[00:01:04] Of course, the first question, those of you that don't know me, you're asking who is this guy and why is he standing up here?
+[00:01:10] So let me run through really quick, I won't take as much time as I did yesterday.
+[00:01:14] So those of you that were in yesterday's class, you don't have to have to worry about it taking too long.
+[00:01:20] I've been in marketing since the early 1990s.
+[00:01:23] I've switched over to primarily online marketing in 1995, about the time Netscape launched their IPO and became 1 of the most dominant browsers at that time period, for a brief period.
+[00:01:39] I've worked as a copywriter in website development, spent a lot of time in email marketing, and I've owned and operated several businesses, including manufacturing and online marketing services, as well as information publishing.
+[00:01:54] Currently, I'm a licensed business consultant.
+[00:01:57] I am a certified search engine optimization copywriter, which means that I work, at least this certification, is at the intersection of search engine optimization and copywriting so that I have learned a lot about keyword research and how to write so that the search engines like what you see as well as the person actually reading it.
+[00:02:20] I'm the technical director for the Center for Online Evangelism.
+[00:02:23] We help churches, schools, and ministries with their online presence.
+[00:02:29] We provide some technical services as well as online marketing services.
+[00:02:33] And it's my job to keep the staff busy, keep them organized, and keep them current with best practices, make sure that we're doing things that are actually helping and not damaging our clients.
+[00:02:50] So, who are you?
+[00:02:54] I know the ones that were here yesterday, those of you that are here this morning, what type of agriculture operation or interests are we, do we have represented in the room?
+[00:03:05] I know you weren't here yesterday, so.
+[00:03:08] Well, what we're going to talk about will fit right in there.
+[00:03:11] And you, you said you were launching a website yesterday.
+[00:03:16] Okay, okay.
+[00:03:18] And I don't believe I saw you in the class yesterday, so.
+[00:03:21] Now, is this a repeat?
+[00:03:22] No, this one's not a repeat.
+[00:03:24] This is going to kind of build on what we talked about yesterday, but it's, even If you don't have yesterday's information, it's still going to make sense.
+[00:03:33] I'm going to try to make it make sense.
+[00:03:36] Okay, good.
+[00:03:38] Make sure that you pick up...
+[00:03:39] Audioverse is going to have the recordings of all the sessions available.
+[00:03:44] So you'll want to pick up the 1 that we did yesterday because we spent 7 hours talking about the basic elements of setting up a website and making it, getting it visible and getting traffic to it and so on.
+[00:03:59] So you'll want to...
+[00:04:00] I'm stuck on setting it up.
+[00:04:03] We went into some detail on that, so you might want to listen to that.
+[00:04:08] Thanks.
+[00:04:09] Dave, do you want to?
+[00:04:10] We're already bringing the information to the board so you can do it.
+[00:04:13] Don't need to.
+[00:04:13] I'm going to send it all out to everybody.
+[00:04:16] I'm excited about what you're doing about the day.
+[00:04:18] No.
+[00:04:20] I should, but I'm not that organized.
+[00:04:25] So anybody else need to get their name on there?
+[00:04:28] All right.
+[00:04:30] So it sounds like of the ones that were not here yesterday, some of you have websites, some of you don't.
+[00:04:40] And the question I always like to ask is, are you getting the results that you want from your website?
+[00:04:47] Well, you haven't had yours up long enough to know yet, so.
+[00:04:50] I have another 1 for evangelism that's up.
+[00:04:53] Mm-hmm.
+[00:04:53] I need information for that 1.
+[00:04:55] Okay.
+[00:04:56] All right.
+[00:04:57] Well, as you might tell from the name of the organization I work for, Evangelism, is 1 of the online evangelism is what our real focus is.
+[00:05:08] So hopefully we've got some things to offer that we can help you out with.
+[00:05:15] And we already know how many of you were in the all day session yesterday.
+[00:05:21] Okay, classroom etiquette.
+[00:05:23] You know, teachers have rules.
+[00:05:25] My rule is that if you don't understand something, please interrupt me.
+[00:05:31] This happened yesterday.
+[00:05:32] There were several times where I was using terms that I thought everybody knew because they're very basic to me.
+[00:05:41] Interrupt me.
+[00:05:42] Ask me.
+[00:05:43] Because I do not want you to be confused.
+[00:05:46] And there will probably be a time or 2 where I'll say, you know, here's the basic definition, we're going to cover it in more detail a little bit later on in the presentation, but please stop me if I use words that are not understood.
+[00:06:01] Okay, so here's an overview of what we're going to talk about.
+[00:06:06] We're going to talk about how to get more visitors by combining social media, content marketing, and search marketing.
+[00:06:13] We're going to talk about how to build an audience that can't wait for your next product.
+[00:06:18] However, I have to give you an advance notice that this 1 kind of got pulled apart and mushed into several other elements.
+[00:06:27] So you're not going to see another slide that says this is how you do it.
+[00:06:31] If at any point it's not clear and this is a burning question you have, ask me when we get to the question time and I'll be glad to elaborate a little bit more.
+[00:06:43] How to make more money from your site, how to make any money from your website.
+[00:06:47] We're going to be covering that.
+[00:06:49] And how to use your site for an outreach evangelism tool without alienating your customers because those of you that want to use the online world to augment your income or even to be your primary source of income.
+[00:07:07] You do not want to alienate your visitors.
+[00:07:11] It's very easy to chase them off.
+[00:07:12] We've all seen the, or heard the stories, or seen the results when somebody goes through town and leaves books and papers about the National Sunday Law on everybody's windshield.
+[00:07:24] And all of a sudden Adventists are no longer thought up very well in the town.
+[00:07:30] You don't want to do that to your website.
+[00:07:31] You do this to your website, you will lose your visitors, you will lose your clients.
+[00:07:35] There are ways to do it.
+[00:07:38] What's the saying?
+[00:07:39] Wise as serpents, harmless as doves.
+[00:07:41] And so we're going to be covering some of that.
+[00:07:45] Those of you that were here yesterday, you remember I said that I spend every morning, about an hour, going through industry publications, newsletters, trade journals, and so on, trying to stay current with what's going on.
+[00:08:02] This morning, I ran across 2 articles that kind of trashed about half of what I was planning on talking about this morning.
+[00:08:11] So the presentation will not be quite as smooth as I had hoped, but we'll get through it.
+[00:08:20] It turns out that there's a little trend that's happening called content crush.
+[00:08:29] And it means that there is so much content out there that people are not able to consume it all.
+[00:08:37] We all have a finite amount of time.
+[00:08:40] There's only so much time that we can spend reading or consuming content.
+[00:08:45] There are millions and millions of people out there that are creating content.
+[00:08:51] They're creating it faster than we can consume it.
+[00:08:53] So in the last week, several major marketers, online marketers have released their statistics for this year and they're finding that at least half of the content that they've created this year got less than 8 shares.
+[00:09:13] We're talking about large marketers that have large staffs, have large budgets, they know what they're doing, they test everything and they're getting, they're finding that half of their content got less than 8 shares, 8, less than 8 people shared it and 75% of content gets absolutely no shares.
+[00:09:33] So I was planning on spending a little more time because in the last 2 years, content has been the thing.
+[00:09:40] It's, you know, you want to get traffic to your website, you want to get visitors, you create content, you share it on social media.
+[00:09:49] I'm still choosing to look at this as a glass half full type of thing, because 50% did get shares, did get engagement, did get people sharing the content on social media.
+[00:10:04] It changes a little bit though how we're going to use that strategy, how I'm going to recommend that you use that strategy because I want you to be successful with what you're doing.
+[00:10:16] I don't want you to just spend time and effort creating content to share on social media, spending time on social media, and then nothing happens, and you say, well, Dave really didn't know what he was talking about.
+[00:10:30] So we're going to make some adjustments.
+[00:10:33] The first section, we're going to go back and discuss a little bit more about email marketing.
+[00:10:40] We covered it some yesterday, but it was toward the end of the day and it was moving fast.
+[00:10:45] And we need to spend a little bit more time on this, because this is given the decreasing impact of creating content for social media, you need to make the most of what impact you are going to be able to create.
+[00:11:02] And then we're going to talk about social, media, search, traffic, and the content marketing.
+[00:11:11] And then a little, after we're done with that, we're also going to talk about video marketing and go into a little bit of detail there.
+[00:11:20] So why do we want to bother with email marketing?
+[00:11:24] Isn't email dead?
+[00:11:26] Email's been around for a long time and it's not the newest thing.
+[00:11:30] There's not really any innovations happening in the market.
+[00:11:33] Not like there is a social media.
+[00:11:36] New social media platforms popping up almost every day, it seems like.
+[00:11:41] Do you know there's more than 3 times as many email accounts in the world as there are Facebook, Twitter, and LinkedIn combined.
+[00:11:50] Now granted, a good portion of those are, I've got 6 of them at least of my own.
+[00:11:57] And you have a large corporation, and they may have hundreds of them.
+[00:12:02] But it still is a fact that there are more email accounts than there are social media accounts.
+[00:12:10] It's 14 times more likely that your email message is going to be seen than a social media message.
+[00:12:18] How many of you have ever used Twitter?
+[00:12:21] Anybody use Twitter at all?
+[00:12:25] Does everybody know what Twitter is?
+[00:12:28] All right.
+[00:12:29] A couple that don't know.
+[00:12:31] Twitter is a social media platform.
+[00:12:33] You post to your account, you're limited to 140 characters.
+[00:12:43] And it's got Some uses for business and some for social, but it's becoming a little bit less of a safe place in the last year or so.
+[00:12:52] It's turned into a place where there's lots of fights that go on.
+[00:12:57] But it still has some business purposes.
+[00:13:00] But if you ever have a Twitter account and you look at it and you're following a number of people, you will see messages scroll by so fast that you almost can't read them because they're going through so quickly.
+[00:13:14] My email box looks like that sometimes.
+[00:13:17] But it's still much more likely that an email message is going to be seen than a social media message.
+[00:13:26] And when an email subscriber buys, their email subscribers are about 4 and 1 1 times more likely to buy than somebody that's following you on a social media account.
+[00:13:38] So if you are selling a product or there's an action that you really, really want these people to take, you need to get them on your email list because once they're on your email list, they're more likely to take that action that you want.
+[00:13:53] So 1 of the email marketers that I follow says that email subscribers are 63 times more valuable than social media followers.
+[00:14:02] So he's gonna make 63 times more money off of his email subscribers.
+[00:14:14] So Email marketing is not just sending out emails to people.
+[00:14:19] It's not just collecting emails and sending them out.
+[00:14:22] There's a number of principles involved.
+[00:14:27] A funnel is an example that I like to use.
+[00:14:31] So first you want to attract somebody, and this is where the social media type of activity comes in.
+[00:14:36] You can get people attracted to your message.
+[00:14:42] You attract them to the website, You capture their name, their email address at the website.
+[00:14:48] You engage with them by sending them relevant content.
+[00:14:52] Over a period of time, you build trust.
+[00:14:54] And then you move them to action.
+[00:14:56] And that action can be anything.
+[00:14:58] That action can be requesting Bible studies.
+[00:15:00] That action can be buying a crate of mandarin oranges, mandarins, it can be attending a gardening class.
+[00:15:09] Whatever action you want, once you've got them on the email list, if it's relevant to what they want, you know, You can't sign up somebody thinking they're getting a gardening email list and now you're talking about antique cars.
+[00:15:25] You can't do that.
+[00:15:26] It's got to be relevant to the market.
+[00:15:31] So the simplified process, create content, share it on social media, give visitors to your site, capture their email, build a relationship with them and sell them stuff or get them to take action.
+[00:15:45] So obviously it's a little harder than that or we would all be rich.
+[00:15:51] So let's take a look at the foundation that you're going to need in order to make this happen.
+[00:15:58] You're going to need a strong website and we covered that yesterday.
+[00:16:02] Remember we talked about fresh, unique, and relevant content.
+[00:16:08] If you are going to be online, this is important.
+[00:16:12] I said it a number of times yesterday, and I'm going to say it again today.
+[00:16:16] Content has to be fresh, unique, and relevant.
+[00:16:21] It doesn't do any good to mix and match your messages.
+[00:16:26] You shouldn't have a website that talks about gardening and antique cars unless you're using the antique cars as flower beds, then you might find somebody that's interested in reading it.
+[00:16:38] But your website should be very focused.
+[00:16:42] And any subcategories that you have on your website should make sense.
+[00:16:47] So if you, for example, if you were doing gardening, it might be alright to have several different types of gardening, but don't jump across complete market boundaries.
+[00:16:58] So with the email marketing infrastructure that you're going to need in place.
+[00:17:01] You're going to need email management software.
+[00:17:05] We talked about that and we'll go a little bit more detail.
+[00:17:08] You're going to need landing pages.
+[00:17:10] And you're going to need to have a plan, an editorial calendar, a schedule, so that you don't have to sit down every week and say, man, what am I going to do this week?
+[00:17:20] Man, I have to create some content again.
+[00:17:23] If you create a schedule, an editorial calendar, you will find that it works so much easier.
+[00:17:31] Of course, this goes back to what we were talking about yesterday with all the planning that you do before you ever touch the computer to start building your website.
+[00:17:44] So let's take a look at that marketing, email marketing infrastructure a little bit more, you're going to need an email marketing or an email management solution of some kind.
+[00:17:56] And I'm going to put these 3 up here again just because These are the 3 companies that I have had any contact with, any experience with, or friends that have used them.
+[00:18:08] What these companies do is they manage the email list for you.
+[00:18:15] Although it's all automated, so there's not any personal activity that's happening there.
+[00:18:20] But when you have somebody subscribe to your email list, this solution will take care of the subscription.
+[00:18:31] It will automatically send an email asking them to verify that they wanted to subscribe in the first place.
+[00:18:40] And you can schedule when subsequent emails are sent out.
+[00:18:45] You can send out 1 email that goes to everybody, or you can set up a series of emails, and I'll talk about those in just a moment.
+[00:18:54] So why do you need it?
+[00:18:57] Can spam is a law that was passed, I don't know how many years ago, it's been long enough now that it's, it seems like everybody knows about it, but it's a series of things that you must do when you are emailing people in any kind of bulk, with any kind of regularity, except outside of personal relationships.
+[00:19:22] There are things like at the bottom of each email, you must have a valid address, mailing address.
+[00:19:32] And as I recall, it's got to be a physical address now, instead of a post office box.
+[00:19:38] There has to be a place where they can unsubscribe by hitting 1 link, clicking on 1 link, and they can be automatically unsubscribed.
+[00:19:48] And a couple of other things.
+[00:19:49] Yes.
+[00:19:51] I've never understood why I have to unsubscribe to something that I've never subscribed to.
+[00:19:57] Well, if you didn't subscribe to it, then you shouldn't have to.
+[00:20:03] And just like any law, just because this is a law doesn't mean that everybody complies with it.
+[00:20:09] However, it does mean that there are some pretty stiff penalties for those who get caught and successfully prosecuted.
+[00:20:16] Unfortunately, like telemarketing, it's 1 of those things that if you really don't care about following the law, you can get away with it as long as you're willing to move your base of operations around a little bit.
+[00:20:28] But It's true, you shouldn't have to.
+[00:20:31] And that was 1 of the reasons why this law was created, so that you could not be just automatically subscribed to a list.
+[00:20:40] So, unfortunately, like I said, the law was created in an attempt to solve a problem because there were so many people who didn't really care about best practices or anything like that.
+[00:20:54] And the worst offenders just changed their operations a little bit and continued sending us things that we didn't ask for.
+[00:21:03] However, those of us who try to comply with the laws often seem to be at the most risk of getting in trouble from them because we're trying, I mean, we may not get it completely right and, you know, it can cause problems.
+[00:21:17] If you have 1 of these email management accounts, the compliance is much simplified because that unsubscribed link is automatically put in.
+[00:21:31] It forces you to put in the address into your account so that it automatically puts it in the footer of every email.
+[00:21:41] So all of this compliance stuff, there are some things that you can change inside your account and not be in compliance, but you have to work at it.
+[00:21:52] So this is a big thing for those of us that have business operations that live online, that compliance, you don't have to worry too much.
+[00:22:04] Do you have everything covered?
+[00:22:05] Because when you set up your account, they insist on you filling out all the fields that put you in compliance.
+[00:22:15] Deliverability, we talked a little bit about this yesterday.
+[00:22:19] All of these email management providers work very hard to make sure that nobody is sending out spam.
+[00:22:27] And if you're not familiar with the term, spam is unsolicited email, email that you didn't ask to get, email that's trying to sell you something you have no interest in.
+[00:22:37] And when there are complaints sent in to internet service providers, email providers, Because of this CAN spam law, they can shut down the account.
+[00:22:50] You can shut down your account or the email account that's sending it.
+[00:22:55] And so this is a reason why you might want to use 1 of these services.
+[00:23:01] They work very hard.
+[00:23:02] They provide tools so that you can check your emails for words that trigger spam filters.
+[00:23:08] And so you can reduce the number of complaints that you're going to get.
+[00:23:12] They work very hard to maintain open relationships with the service providers so that email gets delivered.
+[00:23:20] And it's nice to have that, you know, without having to figure it out all for yourself.
+[00:23:27] And it's a lot more convenient.
+[00:23:29] You go to a, go to the website, open up your account, and you can type in your email.
+[00:23:34] You can click and have it sent to 10, 000 people on your email list if your list is that big.
+[00:23:40] Or you can set up a sequence.
+[00:23:42] And this is 1 of the things that really makes email marketing effective.
+[00:23:49] An auto responder is an email that's sent automatically when something happens.
+[00:23:56] So let's say somebody comes to your website, and we'll talk about the mechanics of landing pages and so on in a minute.
+[00:24:03] But somebody comes to your landing page on your website.
+[00:24:06] And they enter in their email address, and they want to get a free ebook that you're offering.
+[00:24:14] Once they do that, they'll get an email back asking, are you sure we can't send you any information until you tell us for sure that you really want this.
+[00:24:23] When they click on that link, they get, automatically they get another email that says, okay Dave, here's the link to download that book that you wanted so badly.
+[00:24:33] Then, they can set up the sequence so that now I get an email maybe every day for the next 7 days.
+[00:24:46] You can set it up so that there's an email course.
+[00:24:49] It's a very common strategy to set up a seven-part email course.
+[00:24:53] So you sign up for it and every day the person gets an email, the next lesson in the course.
+[00:25:00] And so what's nice about that, I can sign up today and I get day 1.
+[00:25:06] Today, you can sign up tomorrow and when you sign up, you're going to get day 1.
+[00:25:10] So this, and you can sign up on Sunday and you get day 1.
+[00:25:16] We all are getting the emails that's appropriate for us, and when we signed in, not just a broadcast.
+[00:25:22] Now, trying to do that as an individual, you know, just from your email account, you'd go crazy.
+[00:25:27] Let's see, what day was it you signed up?
+[00:25:29] What day are you on?
+[00:25:30] You know, You'd have to have a spreadsheet there that you would be making mistakes constantly.
+[00:25:35] So this is automated.
+[00:25:37] And the automation is pretty necessary if you're going to have successful email marketing campaign.
+[00:25:45] Any questions about that so far?
+[00:25:48] I'm going to say yes, but I don't know.
+[00:25:53] I've never set 1 up like that, where it depends upon a response.
+[00:25:58] It could be done, I'm sure, because I know that there are other people that have a model where they're looking for a response.
+[00:26:08] So yes, it could be done, but I couldn't tell you which of these companies would do it the best or anything like that.
+[00:26:15] A lot of people like MailChimp.
+[00:26:17] A lot of people have used it and a lot of people like it.
+[00:26:20] I have not used it.
+[00:26:24] And it may just be based on old information.
+[00:26:28] There was a time where they charged you for the number of emails that you sent out.
+[00:26:34] And there were a couple of other things that weren't appropriate for what I was wanting to do.
+[00:26:42] So like I said, it's old information, and I don't know currently what the situation is.
+[00:26:47] Every 1 of these will charge you according to how many email addresses you have.
+[00:26:52] So the more, you know, if you have 10, 000 email addresses, you're going to pay more than if you have 1, 000 emails.
+[00:26:58] So You have to keep that in mind.
+[00:27:01] But there are a lot of people use it, and I get a lot of emails from the MailChimp system.
+[00:27:08] 1 thing that you want to do, if you're going to get into this and you want to do some emails, 1 of the things that I would suggest strongly is Do not get 1 that sends out an ad at the bottom of the email.
+[00:27:22] There are a number of them that are free, but when you send out the email, they attach their little ad down in the footer.
+[00:27:30] You don't ever want to do that because you're dividing the attention of your audience.
+[00:27:36] You're just sending them your competitor's ad.
+[00:27:41] It's worth forking out a few dollars a month for 1 of these accounts where nothing goes except what you have asked them to, what you've sent out.
+[00:27:52] I use AWeber and it's just because they were 1 of the first ones out and I've had an account with them for so long and I've been happy with them.
+[00:28:00] It's $19 a month And I believe that that's pretty much a standard.
+[00:28:06] What varies is how many email addresses that'll manage for you.
+[00:28:10] So in my case, I think I have, I get 1, 000 email addresses without it going up any higher.
+[00:28:19] And even when it goes up, it's not all that expensive.
+[00:28:24] But it will save you hours to be able to use 1 of these.
+[00:28:35] Okay, landing pages.
+[00:28:39] When you are doing it, when you are trying to build an email list, please do not send people to your home page of your website.
+[00:28:49] We'll talk in a minute about how you get people to come to your site to sign up for your email list.
+[00:28:57] But they should not come to just any page, it should be a very specific page and they're called landing pages.
+[00:29:05] Landing pages have all of the other navigational elements stripped out so that there's no menu up here on the top, there's no menu of links on the side, there's just a landing page.
+[00:29:17] And as a matter of fact, let me show you, show you a landing page so that you can see the difference.
+[00:29:26] Assuming the internet picks up.
+[00:29:28] Okay, this is our website, Center for Online Evangelism.
+[00:29:33] And next year, we're going to have a live online event.
+[00:29:37] So this page, you can see there's all kinds of information on it.
+[00:29:41] And it could be distracting.
+[00:29:44] I don't even have a link here for somebody to sign up to our email list.
+[00:29:49] But to promote our event, and this 1, I didn't take the time to strip out this navigation code.
+[00:29:56] So I'm not following my own suggestions.
+[00:29:59] Fortunately, this site is going to be undergoing a major overhaul this next month, so that's 1 of the things we'll take care of.
+[00:30:07] But you see this is our landing page.
+[00:30:11] It's a little bit too large.
+[00:30:14] You want this ideally to all fit on 1 screen.
+[00:30:19] Right now that one's too large and I think it's because we didn't strip out the the navigation bar at the top.
+[00:30:26] You can see we've got a headline and Over here we talk a little bit, this is the features, some of the topics we're going to discuss and then here's name, address, email address and click learn more.
+[00:30:42] When you click learn more, you're signed up to the email list.
+[00:30:45] You'll get that confirmation email.
+[00:30:48] This is a landing page.
+[00:30:52] There are many, many different designs for a landing page, but this gives you the basic idea of what you're looking at for a landing page.
+[00:31:02] Headline, a little bit of persuasive text of some kind, and the information you want to capture, and a submit button.
+[00:31:11] It's a combination.
+[00:31:12] It's the format, but The primary purpose of a landing page is to capture the name and email address.
+[00:31:24] And nowadays the trend is to just ask for the email address and not the name.
+[00:31:28] That depends a lot on what you're doing.
+[00:31:31] There are some businesses where you really want that name, at least the first name, because when you send out the emails you can personalize it automatically.
+[00:31:40] This is another advantage of using 1 of these services.
+[00:31:42] You can put in a little token at the beginning of your email and it will pull out the name of that person from your database and it will say, hi Dave, Dave here, heard that you were interested in attending Mission Con and just wanted to let you know that things are progressing, and so on.
+[00:32:02] And you can put those tokens elsewhere in the email so that you can bring up the person's name and personalize the email.
+[00:32:10] It takes a lot of work to do that correctly.
+[00:32:15] So The trend is right now not to do it unless you have a product or service that you're promoting that's very high touch type of thing where you really need that personalization in order to be persuasive.
+[00:32:30] So the purpose of the landing page is to capture the email and put them on the list.
+[00:32:37] The format varies a little bit, but this is very common what you're going to see.
+[00:32:46] They're also known as squeeze pages in the internet marketing world because it squeezes the visitor.
+[00:32:52] They have 2 choices, sign up or leave.
+[00:32:57] And that's what the marketer's interested in often.
+[00:33:01] Yes?
+[00:33:05] The learn more does what?
+[00:33:06] In often.
+[00:33:07] Yes?
+[00:33:07] When you click on that, there's a piece of code in this form that sends it to AWeber, to my account at AWeber.
+[00:33:19] So somebody would put their name and their email address in here.
+[00:33:23] When they click Learn More, it goes to AWeber.
+[00:33:26] It's added to my account, to my email list.
+[00:33:29] It sends the first email that says, please confirm.
+[00:33:33] When they click on that link, then it sends another email that says, welcome, here's what you can expect.
+[00:33:41] And it's the first welcome email.
+[00:33:45] And all that's automated because it's set up and all those emails get sent and I don't have to touch them.
+[00:33:51] I should go back and update them, but I haven't at the moment.
+[00:33:56] But, okay.
+[00:33:57] If I click learn more, it won't go there unless they put the email.
+[00:34:01] Right.
+[00:34:08] See, yeah, see I clicked on it and it didn't go anywhere.
+[00:34:11] So I'd have to put in a name.
+[00:34:16] And It just goes to a thank you page from here once they've put in the proper information.
+[00:34:26] Landing pages are a whole science to themselves, Like many of the things we've been talking about the last day or so.
+[00:34:37] I can cover the basics and then give you resources to go to.
+[00:34:43] I would recommend that you go look at leadpages.net.
+[00:34:47] They are a service.
+[00:34:49] They sell a service.
+[00:34:51] You do not have to buy it, but they have good educational materials on landing pages and email marketing.
+[00:34:58] So I would recommend that you go and take advantage of those.
+[00:35:04] Sign up for their email list.
+[00:35:05] You can always unsubscribe it when you get tired of it.
+[00:35:09] But good information, and they are industry leaders in landing pages.
+[00:35:15] They provide a service where they have templates and you can create the landing page and it's hosted on their server and everything.
+[00:35:22] It streamlines this process dramatically.
+[00:35:26] They also charge you dramatically.
+[00:35:28] But The results and the additional services that they offer behind the scenes are often worth it if you've got a good product that's going to generate sales.
+[00:35:40] Copyblogger.com, I recommend that anybody who's involved in online marketing should go to CopyBlogger and sign up.
+[00:35:48] They have a 20-part internet marketing course.
+[00:35:51] They have 16 e-books that each 1 of those e-books probably has a value of $25 each.
+[00:36:01] I've paid more for less information than I got from copy bloggers.
+[00:36:05] So they are an industry leader.
+[00:36:09] Whenever they say something it's good to pay attention to them.
+[00:36:13] And it was actually, They're 1 of the organizations that was reporting this week about the decline in sharing the shares in content, content engagement.
+[00:36:26] So it's their fault that we're getting a revised presentation this morning.
+[00:36:36] All right, and again, back to the plan, have a consistent schedule.
+[00:36:42] You should be sending out at least 1 email every week.
+[00:36:48] That's for the average basic business operation or whether it's a ministry or whatever.
+[00:36:57] It needs to be at least once a week because any longer and they're gonna forget you exist.
+[00:37:05] There is, and the consensus is it depends.
+[00:37:15] And the only statistics that I have in my head right now aren't really any business that would be applicable to anybody here in the room.
+[00:37:27] You have to test.
+[00:37:30] And that's everybody that is being successful with this.
+[00:37:35] They're testing, and they're looking at statistics, and then testing and seeing what happens in their own case.
+[00:37:41] So I say a minimum of 1 email per week.
+[00:37:47] And every email should have some kind of a call to action, whether you want them to call or email or buy something.
+[00:37:55] Well, for 1 thing, these companies that I've listed, they're not sending out mass emails.
+[00:38:02] They're sending out, you are sending the email to people who have subscribed to your list.
+[00:38:09] There are people who have set up so that everything goes to the trash, but you are in the minority.
+[00:38:16] So, if I were to send you email and you wanted to get it, you would probably have to add me to your contacts to make sure that it's called white listing, so that it actually showed up in your inbox, not your trash box.
+[00:38:31] But you are very definitely in the minority because most people don't have the time or the interest to set up how to create those filters so that everything is diverted.
+[00:38:43] But you're unusual Because, and even, you know, I'm talking about how great email marketing is.
+[00:38:51] You have to think in terms of the old mail order and direct response.
+[00:38:57] You're going to get about 30%.
+[00:39:00] If you get 30% of the emails that you send out, let's say I send out an email today and it's to 1, 000 people.
+[00:39:05] If 30%-- what's that, 300 people?
+[00:39:09] If 300 people open the email, I'm going to be very happy.
+[00:39:13] And this is just a reality of marketing.
+[00:39:16] In the days when mail order, direct mail was at its peak, if a mail, if the marketer could get a 2% response, he mails out selling widgets and he, and 2% of the people that he mailed out actually buy a widget, he'd be ecstatic.
+[00:39:40] So 98% of the people said no, 2% bought and the mail order guy got rich.
+[00:39:47] Email marketing is very similar except our numbers are a lot lower.
+[00:39:51] If you can get 30% to open your email, you're doing good.
+[00:39:57] The thing that keeps it viable is that this week 30% will open it, next week some of the people who didn't open it this week will open it next week and so on.
+[00:40:08] Everybody's circumstances are constantly shifting.
+[00:40:11] It also has to do with your ability to write headlines, Whether your content tends to be engaging as a general rule or whether it's boring, whether it meets their needs.
+[00:40:24] There are some people that I open every single email I get, but there's only about 3 or 4 of them other than personal contacts.
+[00:40:32] Otherwise, I pick and choose.
+[00:40:33] I might open 1 every 2 or 3 days.
+[00:40:37] So it just depends on who you are, who your audience is, and how they behave, and what they're looking for.
+[00:40:46] At least once a week so that at least they see your email come through.
+[00:40:51] However, there are some markets and some situations where you can mail 3 times a day and they don't care.
+[00:41:00] Nobody's, you know, You're going to have a few people unsubscribed, but the rest are taking action and buying and so on.
+[00:41:07] I would not recommend that you try that because I don't think anybody in here has that type of business.
+[00:41:14] But This is just to give you some idea of that phrase.
+[00:41:18] It depends.
+[00:41:19] It depends on your business.
+[00:41:20] It depends on your market.
+[00:41:21] It depends on who the people are on the receiving end.
+[00:41:27] The length of your email is going to vary, again, depending on your market.
+[00:41:33] It might be 50 words.
+[00:41:35] It might be 400 words.
+[00:41:38] You have to kind of get a sense of what your market's looking for and what works best for them.
+[00:41:45] I assume that you're only sending it anyways for those who click on the learn more link gateways?
+[00:41:51] Yes.
+[00:41:51] Not like you're soliciting to begin with, as long as those who have heard of it.
+[00:41:53] Only those who, we call it opting in.
+[00:41:56] So they subscribe to my list, they opted into the list.
+[00:42:00] Right.
+[00:42:02] If you send something that is unsolicited, you've broken the CAN-SPAM laws.
+[00:42:09] And if they want to be real pains about it, they can complain to the appropriate authority.
+[00:42:15] If there's enough complaints coming through, then there's legal action that happens.
+[00:42:20] So, yeah, never send anything that somebody hasn't asked you to send.
+[00:42:26] Which is why I, by the way, when you wrote down your name on here, you gave me permission to send you an email.
+[00:42:32] So, you know, there's various ways to get that permission.
+[00:42:38] Length, don't write, don't send, you know, whole books and chapters and so on.
+[00:42:44] I would, I don't think that I would see a case where 400 words, more than 400 words in an email would be appropriate.
+[00:42:56] Keep it short, chatty.
+[00:42:59] With e-commerce, if you'll notice, next time you order something online, look somewhere in the order process.
+[00:43:09] Usually it's right near where you enter in your email address.
+[00:43:12] There is almost, it's best practices.
+[00:43:16] It's not always there, but it's best practices to have a little box there that says, please send me information, more information, offers, discounts, coupons, whatever you happen to be offering there.
+[00:43:30] Sometimes you can usually set that little line up so that the box is checked by default and they have to actually uncheck it if they don't want to get your email.
+[00:43:42] Sometimes it's the other way around.
+[00:43:44] You will actually get more people signed onto your list though if you have it checked by default.
+[00:43:50] And people who are familiar with this, they look for that.
+[00:43:53] They'll, you know, I look for it all the time.
+[00:43:55] If I want to order something I know I'm only ordering it 1 time because my wife did all the shopping and decided this is what she wanted and we've never bought from that company and we probably never will again, I click that box.
+[00:44:08] I don't want to get flooded with offers and stuff.
+[00:44:12] So that's the best practice.
+[00:44:15] No, you can set it up.
+[00:44:17] For e-commerce, It would be just another little step in setting up the shopping cart so that it says, send this e-mail to AWeber or Constant Contact.
+[00:44:29] Because that e-mail address is actually going to have to go in a couple of different places, it's going to need to go to your fulfillment department so that if there's a problem, they can email.
+[00:44:40] But it also goes off to your email list management.
+[00:44:45] Your emails should have a consistent voice.
+[00:44:49] And that just means that it should sound like the same person is writing them every time.
+[00:44:57] It may take a little bit of time for you to settle on the voice of your emails, and that's OK.
+[00:45:03] But once you have a particular style of writing and communicating with people, try to keep it consistent.
+[00:45:12] And again, that editorial calendar, if you'll plan out at least a month ahead.
+[00:45:19] That's only 4 emails going by a 1 per week schedule.
+[00:45:23] Plan out what those emails are going to be.
+[00:45:27] I prefer at least 6 months.
+[00:45:30] So if you plan out, here's what we're going to do each week.
+[00:45:34] Now it's the first Sunday of the month, and you know you need to sit down and write 4 emails.
+[00:45:42] All you have to do is look at your editorial calendar and say, OK, I need to write about this, and then I'm going to write about that, and then I'm going to write about that.
+[00:45:49] And it makes the actual creation session, the writing session, go really fast.
+[00:45:56] And it helps you be consistent.
+[00:45:58] So you can always mail out on Monday, or always mail out on Wednesday, or whichever day you've decided is the most effective.
+[00:46:06] Now here's another neat thing about these, a company like A.
+[00:46:10] Weber, you get those emails written and you can load them in and say send on this date and then you can go on vacation and the email is going to get sent anyway.
+[00:46:22] And we'll talk about what to write about a little bit later.
+[00:46:27] Okay, any questions so far?
+[00:46:30] You guys have been really good about interrupting.
+[00:46:32] So, all right.
+[00:46:34] We get subscribers.
+[00:46:36] How do people find out about your email list, your newsletter, or any of that other stuff?
+[00:46:48] Social media posts that point back to a landing page.
+[00:46:55] Guest blogging, we talked a little bit about this yesterday.
+[00:46:58] If you can find somebody that has a blog that has something that's relevant to your market, they have people reading their blog that you would like to have on your list, then find out if you can write a guest article for their blog.
+[00:47:15] It's got to be good.
+[00:47:17] It can't be promotional, but you can typically at the very bottom of your article put a little biographical 150 words or so.
+[00:47:27] Depends on the, on whose blog it is and what their policy is, but you can put a little thing in there and say Dave Sharp is an online marketer, you can find out more about him at davidlsharp.com and please visit to whatever I write.
+[00:47:43] What I would do personally if I were going to be working on this strategy, I would use what we were talking about yesterday, about the opt-in bait.
+[00:47:53] You guys remember we talked about that?
+[00:47:56] Those of you that weren't there, People aren't going to just sign up on your email list just because you're a nice guy.
+[00:48:04] You need to give them something in return.
+[00:48:06] It doesn't need to be anything fancy or expensive.
+[00:48:09] Typically, 1 of the most common things is a file, an e-book, maybe 5 to 10 pages.
+[00:48:18] It can be tips, a checklist, something quick and easy.
+[00:48:23] Doesn't take a lot of time to put together, but people say, you know what, that information's worth me turning over my email address to.
+[00:48:31] And I can always unsubscribe if I want to.
+[00:48:34] So this little opt-in bait thing is what I would put in in the footer of a guest blog.
+[00:48:45] Dave's a blogger at xyz.com and if you're interested in learning more about this particular topic, you can pick up his free book on 7 tricks that you ought to know to keep your family safe.
+[00:49:01] And often, people will create a report or this opt-in bait specifically for the audience of that blog that they are guest posting for.
+[00:49:16] It's a little unusual.
+[00:49:18] It would be a challenge to generate any income from it.
+[00:49:22] But if that's not your goal, then that's not a big deal.
+[00:49:28] Okay.
+[00:49:30] But all you'd have to do is set up Google Analytics in there to track the traffic.
+[00:49:37] And that'll tell you who you're, or at least where your visitors are coming from and how many you have.
+[00:49:44] But if you're not trying to monetize the site, There's a lot of websites out there like that.
+[00:49:50] You just don't know unless you're looking in the right places.
+[00:49:53] Most hosting companies, and these are the companies where your website lives, they have the computers where your website lives, often have a free tracking package called AWStats.
+[00:50:09] And if you take some time to learn how to read it, it's not easy to read because it's 1 of those free things, you know, but you can get some useful information out of it.
+[00:50:21] The best thing to do is actually to set up Google Analytics on your website and there's a process.
+[00:50:27] Just go to Google and look at their tutorial on how to do it.
+[00:50:30] You set up the analytics and then you can check into that account any time and see who's come into your website and what country they've come from, what time of the day, and a few other little pieces of information.
+[00:50:42] So you can find out when the hackers from Russia have been hammering your website trying to hack in there.
+[00:50:50] Or you can find out that they were from Russia.
+[00:50:53] You should probably have somebody look at your computer now, because there's a good chance that they installed a virus on there while they had control of it.
+[00:51:00] What about some Macs?
+[00:51:03] Macs are still vulnerable.
+[00:51:06] They're not as invulnerable as they used to be.
+[00:51:09] So, yeah, if anybody ever calls you and wants to take control of your computer, hang up on them.
+[00:51:16] All right, subscribers, solo ads.
+[00:51:20] And we're talking about building an email list.
+[00:51:23] So 1 of the ways that you can build your email list the fastest is to find other people who have an email list with subscribers like you want.
+[00:51:37] And many, many, many of these list owners will sell an ad space to you.
+[00:51:44] And they will basically email your ad to their list.
+[00:51:49] And so you can build a list very quickly using solo ads, and it can, it varies.
+[00:51:57] You can pay as little as $20 for a spot, you know, to get a solo ad.
+[00:52:06] You can pay $200, you can pay more.
+[00:52:09] It just depends on the size of the list, how much demand it is, how often the list has been mailed to a variety of factors.
+[00:52:17] But this is similar to, we talked about yesterday, you know, how AdWords is a good way to get traffic to your website.
+[00:52:25] If you have something to sell, you know, you need to have some money, some way of making a sale because AdWords costs you money to do.
+[00:52:34] Building an email list using solo ads is similar case.
+[00:52:39] You're not going to make your money back immediately, but you can, It's a very economical way to do it very quickly rather than waiting for a year to build up to a sizable list.
+[00:52:53] And if you're interested in doing this, just Google solo ads, email solo ads.
+[00:53:01] You can also find people that have, that obviously have lists that are similar to what you're wanting to do and you just email them and ask them if they ever do solo ads and they'll email you back and let you know yes or no.
+[00:53:16] Joint ventures is a similar situation but a little bit different in that you and I have similar people on our email list and I say I'll email an ad to my list for you if you'll email 1 for me.
+[00:53:33] And so it's kind of a cross venture type of thing where we're helping each other out.
+[00:53:41] And that happens more than you would think where people are willing to, if the lists are of equal size and of same type of market and so on.
+[00:53:53] And it never hurts to ask.
+[00:53:56] Search traffic, we talked a lot about this yesterday.
+[00:54:02] Traffic coming to your website, when you, If you are going to be working on building an email list, every page should have a way to get the email.
+[00:54:14] Now, this is different from the landing page that I was telling you about.
+[00:54:18] But every page on your website, there should be a way for somebody to sign up for your email list.
+[00:54:24] There are many ways to do that, but this is how you capture that search traffic.
+[00:54:30] Somebody has come and they've landed on your page that talks about how to raise rabbits.
+[00:54:35] And they are reading the page and then they notice over here you've got a box to sign up for your email newsletter and they'll go over there and sign up.
+[00:54:46] Some will.
+[00:54:48] So every person that you can get on your email list has some kind of value to you.
+[00:54:57] If you are selling products, You can use a rule of thumb that I've talked about yesterday.
+[00:55:04] You can use the rule of thumb that every name on your email list can be worth $1 to $2 per month.
+[00:55:10] So if you've got a 5, 000 name list, You know, you can do the math.
+[00:55:17] This works really well for those that are selling information products.
+[00:55:22] All right, recommended resources.
+[00:55:24] If you're interested in getting into email marketing, I would recommend that you pick up this book, Ask, by Ryan Levesque.
+[00:55:31] It's a relatively new book, and I just finished going through a course with Ryan where he went into really deep detail on this process that he's developed.
+[00:55:42] He has a process for email marketing that starts by finding out precisely what his list wants and then providing it for them.
+[00:55:54] So anybody who's interested in making email marketing successful, He doesn't talk about autoresponders or that other type of stuff, you know, how to set them up.
+[00:56:07] This is strategy for email marketing and it's very powerful.
+[00:56:13] Copyblogger, of course.
+[00:56:16] Boostblogtraffic.com.
+[00:56:18] I recommend that site.
+[00:56:20] John Morrow is very good with headlines and writing, and this is stuff that you would find useful.
+[00:56:28] Okay, we're going to talk about social media here in a moment, so why doesn't everybody stand up and stretch and turn around and stomp your feet, whatever you need to do.
+[00:56:37] This media was brought to you by Audioverse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:56:46] If you

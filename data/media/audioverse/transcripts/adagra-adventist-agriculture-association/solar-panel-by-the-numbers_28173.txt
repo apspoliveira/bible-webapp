@@ -1,0 +1,939 @@
+[00:00:00] Okay, if you're here for a solar power this is the right class.
+[00:00:04] This is a repeat from yesterday.
+[00:00:06] And if you're here for pruning that's across the lake over there.
+[00:00:09] It was here this morning but it's over there now.
+[00:00:13] So, okay and you're all going to want to sit probably like right here because this is the biggest screen we got.
+[00:00:31] I'm out.
+[00:00:33] Normally I'd have handouts, but we ran out of them yesterday, so It's all the numbers are up here as well.
+[00:00:39] We'll go with that Okay to get started, let's see my name is Ryan Booth I'm a general contractor in California as well as having some licenses in heating air conditioning and electrical.
+[00:00:51] I'm also a real estate agent in California.
+[00:00:53] I'm a real estate agent in California.
+[00:00:55] Let's go ahead and start with a quick word of prayer.
+[00:00:58] Father in heaven, thank you for opportunity to come together and learn and experience what you'd have for us in the world for knowledge and help us to have the wisdom to apply that in our lives in Jesus name, amen.
+[00:01:13] Okay, welcome to solar power by the numbers.
+[00:01:16] This class is all about the dollars and numbers involved with solar systems, whether grid tie or off-grid, and what makes sense from an economic standpoint.
+[00:01:25] Let's get started.
+[00:01:29] 2 rules.
+[00:01:31] Rule number 1, do your own research.
+[00:01:35] Rule number 2, what is your time worth?
+[00:01:38] If your time worth is probably worth more than $150 an hour, then head out the door, go hire a contractor, do whatever you want.
+[00:01:45] Because you're probably going to lose money trying to do your own project.
+[00:01:48] That being said, if you enjoy doing work, do your own thing, stick around, let's run through the parts cost, and I encourage people to tackle their own projects if possible.
+[00:01:57] Oh, by the way, I'm probably wrong.
+[00:01:58] Why am I wrong?
+[00:02:00] Local rules.
+[00:02:01] 50 states, 3, 143 counties, 19, 000 incorporated cities, 29, 000 fire departments, 200 major utilities.
+[00:02:13] Every 1 of these has rules that affect solar, whether it's regulatory, fee, or other factors, all of these can affect everything going on with installing a system, code-wise, etc.
+[00:02:25] Particularly utilities for net metering.
+[00:02:30] 1 note on local rules, about 90% of them across the board are the same across the country.
+[00:02:36] However, there's a lot of variance so you have to find that last 10% how is it different, how is it going to affect your system.
+[00:02:43] Power 101.
+[00:02:46] Watts.
+[00:02:47] Amps times volts equals watts.
+[00:02:49] Watts divided by volts equals amps, etc.
+[00:02:51] It's a circle.
+[00:02:53] We're going to talk mostly, almost always about watts.
+[00:02:56] Look at that.
+[00:02:57] The laser doesn't show up on the screen.
+[00:02:59] So We're going to talk almost always about watts.
+[00:03:02] And the reason we do that is because it's universal, whether it's volts, amps, or any of those things.
+[00:03:06] It translates across all that.
+[00:03:08] It's a unit of measure for power.
+[00:03:12] Amps, you have a battery bank of measure of volts and amps.
+[00:03:15] And at the bottom right here, you can see 30 amps times 50 volts is 1, 500 watts, 1.5 kilowatts.
+[00:03:20] And then 220 volts times 6.25 amps is 1.5 kilowatts.
+[00:03:26] So the wattage translates depending if your voltage or amperage is different.
+[00:03:29] So if you're working with batteries, and then the end use of higher voltage, you turn everything into watts.
+[00:03:35] That way you don't get confused crossing over.
+[00:03:38] Thousand watts equals 1 kilowatt.
+[00:03:39] Kilowatt hours.
+[00:03:40] We're going to do a lot of talking about kilowatt hours.
+[00:03:42] That's a main unit measure we'll be talking about today.
+[00:03:44] That's amount of power used in a given time period.
+[00:03:46] It's a measure of volume of power.
+[00:03:49] It's just something to give us a reference point when we're talking about how much power is used on a daily or minute basis, et cetera.
+[00:03:56] Solar systems, wrong 1.
+[00:04:00] What is a grid-tied solar system?
+[00:04:03] It's basically solar panels that take energy from the Sun, they go through an inverter, and it dumps back into the power used by the house and the grid simultaneously.
+[00:04:10] That's a grid-tied solar system.
+[00:04:13] Its main purpose is to offset the power you use in your house or other applications down to 0 so you're not actually paying for power from the grid, if possible.
+[00:04:23] It requires to do a success requires a net metering agreement with an electrical company because net metering requires that during the daylight you produce more power than you use and at nighttime you're buying power back from the grid, and then it zeroes out at the end of the month, year, et cetera, when they true everything up at the end of the billing cycle.
+[00:04:38] However, if you do not have a net median agreement, then guess what?
+[00:04:42] Nighttime you're still buying power and they don't care about how much extra power you made during the day.
+[00:04:46] So again, to be successful economic and grid-tied system comes down to your local utility and what agreement you can make with them.
+[00:04:53] I'll take quick questions during the presentation, but if you have more keep a track of them and we'll do a Q&A to end.
+[00:04:59] Quick question.
+[00:05:02] No, you don't have to be tied in a grid.
+[00:05:03] We'll get to economics at a minute with the off-grid system.
+[00:05:07] Off-grid solar.
+[00:05:08] Off-grid is the same thing as a grid.
+[00:05:09] In a sense, you have solar panels that go through, in this case, charge controllers to a battery bank, back out through an inverter, and you feed the house.
+[00:05:15] You also have a generator coming in for when you don't have enough sunlight.
+[00:05:19] It's important.
+[00:05:21] So the difference here is you're not tied to the grid.
+[00:05:24] The other difference here is you're very limited by the capacity of batteries and other factors of the system of how much power you can use on a daily basis or even at 1 time.
+[00:05:35] Grid you have unlimited resources if you want to pay for it.
+[00:05:38] We'll get into economics of this in a minute and calculations.
+[00:05:41] Hybrid system is the combination of the 2.
+[00:05:43] You have off-grid system basically also with grid tied in.
+[00:05:47] This makes sense if you had a location that has a lot of down power grid time.
+[00:05:52] Maybe if you're in Northern California, turn off the power for 3 or 4 days in the summertime, have high winds a couple times.
+[00:05:57] Those kind of applications where you have a lot of down grid time, this starts to make sense.
+[00:06:02] Generally, for general backup, it does it because of the economics involved.
+[00:06:06] Grid type parts cost, let's get into the dollars and cents here.
+[00:06:09] This is broken down by per watt, you know, 65 cents to $1 per watt.
+[00:06:13] Why is this?
+[00:06:14] This is so that you can easily scale.
+[00:06:16] You can scale the cost depending on the size of system you need.
+[00:06:19] That's why I broke it down per watt here.
+[00:06:21] Is this absolutely accurate?
+[00:06:22] Not quite.
+[00:06:23] For instance, inverters, I put 20 cents per watt.
+[00:06:25] This is assuming you're putting in maybe a 6 or 8000 watt solar array.
+[00:06:29] The inverter is more of a fixed price.
+[00:06:31] And you may move from $1, 800 to $2, 800 for your inverters in the size of your array, but that's a fixed unit.
+[00:06:37] So if you have a really small system, it's still gonna cost the same.
+[00:06:40] So it's not quite accurate per watt, but this is a pretty good average of what it's gonna cost you for the parts.
+[00:06:45] All these prices we have today are for the parts cost.
+[00:06:48] They don't include labor.
+[00:06:49] It's not a contract price.
+[00:06:50] I have some of those referenced later.
+[00:06:51] But this is what the parts would be if you bought them and put them together yourself.
+[00:06:57] So here's your grid tie cost parts.
+[00:06:59] As you can see at the end of the day, we're at 130 to 215 per watt is what your cost for the parts to install a grid tie system would be.
+[00:07:06] And you're going to have to have a set of plans if you're hooking to the grid, because the utility company is going to want plans and permits to make that happen.
+[00:07:12] Several grid tie system.
+[00:07:14] This one's in San Diego.
+[00:07:15] 8, 000 watt array, total array.
+[00:07:17] Total cost, $9, 600.
+[00:07:19] That's the panels, optimizers, et cetera.
+[00:07:21] You're gonna have to have optimizers for any kind of roof mount system because it's required for rapid shutdown for fire code.
+[00:07:26] Nationwide, it's National Electric Code now.
+[00:07:28] So, an optimizer turns off the power, the little box behind the panel turns off the power when the inverter shuts down.
+[00:07:34] If somebody shuts the power off to the house or throws the disconnect switch and shuts down within 30 seconds, that's it, every panel has 1.
+[00:07:41] That way the whole system on the roof is down to 30 volts and not more than that.
+[00:07:45] Otherwise you'll have strings of power at 150, 60 volts DC that you can't turn off because the panels can't be shut off.
+[00:07:52] They're in the sun.
+[00:07:52] They make power.
+[00:07:53] And somebody cuts into 1 of those wires, now you have a problem.
+[00:07:57] Inverter and wiring, you've got an inverter dumping into the meter here.
+[00:08:00] Plans, permits, and fees, 1, 100, 1, 236.
+[00:08:03] What's that going to make you money on a grid-tied system?
+[00:08:05] The whole point of a grid-tied system is to offset your bill using net metering or a similar technique.
+[00:08:11] What's this going to make?
+[00:08:16] PVWatts.nrel.gov.
+[00:08:19] That's PV as in P-V-W-A-T-T-S dot N-R-E-L dot gov for the people on the recording.
+[00:08:27] That is run, this is run by the US Department of Energy.
+[00:08:31] It's a free solar calculator.
+[00:08:32] It's an industry standard.
+[00:08:33] Everybody uses it.
+[00:08:34] You go there, you put in the size of your system.
+[00:08:37] You select a few other options.
+[00:08:39] It already has a loss calculator built in, because you do lose power from the panels and through the inverter.
+[00:08:43] And you can play with your tilt and how far southwest versus your azimuth is for the angle of the panels.
+[00:08:51] So play with these numbers in different locations.
+[00:08:53] You'll see the difference between summer and winter output.
+[00:08:55] Right down here is the cost per kilowatt hour.
+[00:08:58] If you're hooking to a grid type system, you put your average cost for your local, and it'll tell you how much money you're going to offset during the year during production.
+[00:09:05] Here's the results, San Diego area, you're making 13, 400 kilowatt hours per year.
+[00:09:11] Tells you, you can see January you're making about 870, June you're making 1, 300.
+[00:09:16] So you can see the winter summer difference there.
+[00:09:18] And at about 30 cents a kilowatt, you're going to offset about $5, 300 a year in power that you didn't have to buy.
+[00:09:25] Do you actually offset that?
+[00:09:27] Not quite, because utilities put in rules, minimum connection fees, other factors that eat into some of that savings.
+[00:09:33] However, really quick numbers off the top of your head, you can already see that your $12, 000 system is going to get paid back in like 2 and 1 1 half years.
+[00:09:41] You're going to.
+[00:09:42] $0.30 a kilowatt hour?
+[00:09:44] $0.30 a kilowatt hour is actually, San Diego air is now up to about 40, 40 plus cents per kilowatt hour on average.
+[00:09:50] Yep, most of California is running over 40 cents a kilowatt hour on average.
+[00:09:56] It's expensive.
+[00:09:57] Okay, net metering.
+[00:10:02] Guess what?
+[00:10:03] Utilities don't make any money on solar systems if you own a solar system.
+[00:10:06] They're losing money.
+[00:10:08] So if you're in a regulated environment, such as California, with high electric rates, they do everything they can to make solar systems uneconomical for the end user.
+[00:10:17] I shouldn't say it's intentional, but it's the end result.
+[00:10:21] I'm going to ignore the politics of the situation.
+[00:10:23] So this is what your time of day metering looks like when you go on a solar system in 1 of the California utilities.
+[00:10:29] You have a different fee rate for different blocks of time throughout the day.
+[00:10:33] Starting at midnight to 6 a.m.
+[00:10:34] You're 1 thing, 6 to 10 you're another price.
+[00:10:37] This is March and April, you have super off peak between 10 a.m.
+[00:10:39] And 2 p.m.
+[00:10:40] For 2 months of the year.
+[00:10:42] And then from 4 to 9 p.m.
+[00:10:43] You get this really high price here and then you're back to off peak here.
+[00:10:47] What does this mean?
+[00:10:48] It means that if you're generating power throughout the day of solar systems, you are credited back for the power generated during any particular time point during the day.
+[00:10:58] So if you're generating 80% of your power between 6 a.m.
+[00:11:02] And 4 p.m., you're going to get credit at this rate.
+[00:11:05] But guess what?
+[00:11:06] At 8 p.m.
+[00:11:07] When you're at home, you're buying it at this rate.
+[00:11:10] So it makes it less economical.
+[00:11:12] You have to put more solar panels on to compensate for the extra cost for that power you're buying later in the day when you can't offset the production of it.
+[00:11:21] And then you have a different rate for weekends and holidays.
+[00:11:24] So now all this power generated, it's a super off-peak rate.
+[00:11:27] So these are different prices per kilowatt.
+[00:11:29] This might be 25 cents a kilowatt.
+[00:11:31] This might be 35.
+[00:11:32] This is probably 65 cents a kilowatt.
+[00:11:34] So they tier it all throughout the day, so you have to oversize your system to compensate for the structure of the time of day metering.
+[00:11:42] And by the way, in California, if you go on a solar, you're going to be forced on the time of day metering.
+[00:11:47] If you don't have solar, you can still do a standard tiered system where it's just so much per month and then you move on to the next level.
+[00:11:56] What is your power cost?
+[00:11:58] There's a breakdown.
+[00:11:59] You can see average about $0.40 a kilowatt, peaking out at $0.65, bottoming out at about $0.30.
+[00:12:05] And there's summer and there's winter, off peak, on time, all these kind of things.
+[00:12:09] You can break it down and kind of get an average.
+[00:12:11] It's not easy to figure out necessarily.
+[00:12:15] By the way, that's not everywhere in California.
+[00:12:18] This is Surprise Valley Electric, co-op in Monarch County, northeast California, they average across the state cents a kilowatt.
+[00:12:24] Anza co-op in Riverside County is 15 cents a kilowatt average price.
+[00:12:29] If you're next door on Southern California Edison, you're back about the $0.40 rate.
+[00:12:33] So local utilities make a difference on economics installing solar grid tie systems specifically.
+[00:12:40] In addition to that, the local co-ops, though, may not be friendly to solar either, because it's a net 0 game.
+[00:12:48] So if a co-op is for the benefit of the users, if somebody's on solar, all the other users have to compensate for the cost.
+[00:12:55] And if a co-op, for instance, is not economical for solar, the way they have a high minimum connection fee if you put solar into the point, then it doesn't make sense for the average house to be on solar.
+[00:13:05] Okay, system cost.
+[00:13:08] 12-7.
+[00:13:08] It's a contract price.
+[00:13:09] I'd be charging about $22, 000 to install that system.
+[00:13:14] You get a 26% federal tax credit off that system price and that can be carried forward multiple years until you use it up if you're not paying enough income tax in the first year to do it.
+[00:13:25] And also counts for the contract price as well.
+[00:13:28] It's not tied to your parts or anything like that.
+[00:13:29] It's whatever it costs to put the solar on.
+[00:13:32] You're going to be offsetting this.
+[00:13:33] You're going to be saving about $4, 500 a year.
+[00:13:36] Payback time is about 2 years after you have your tax credit.
+[00:13:39] Makes a lot of economic sense to put a solar system in on a grid tied in a high price area.
+[00:13:45] You go up to Monac County, you're looking about a 10-year payback, maybe more, maybe 12 or 13.
+[00:13:50] Does it make sense?
+[00:13:51] Not so much.
+[00:13:54] Local utility rules and rates dictate whether grid tie is economical or not.
+[00:13:58] That's the bottom line.
+[00:14:02] How much power do you use per month?
+[00:14:04] How much does it cost per kilowatt?
+[00:14:05] Where are you located?
+[00:14:07] And does your utility have net meter or feed-in tariff?
+[00:14:10] Some utilities don't.
+[00:14:12] They don't care if you dump solar back in, but they're not going to give you anything for it.
+[00:14:15] You will reduce your bill during daytime hours because you're generating power.
+[00:14:18] But they're not going to care about the excess power you make.
+[00:14:20] Sorry, we're not going to give you any credit for that.
+[00:14:23] Other places have a feed-in tariff, which means you buy power of 1 meter, you sell it back of another meter.
+[00:14:28] And there's a split between that.
+[00:14:29] And sometimes you can win huge, and other times, depending what the rates are, you're wasting your time.
+[00:14:34] So that's another fee structure to create for net, instead of net metering, to do a feed-in tariff.
+[00:14:40] So these are other techniques to work, the utilities provide for solar on a, for customer owned solar.
+[00:14:47] And some utilities, like in Hawaii, say, guess what?
+[00:14:50] We're not gonna give you anything.
+[00:14:51] We don't even want your system hooked up to the grid anymore because they're having instability issues because if 50% of the customers have solar and you get a cloud that goes over an island, all of a sudden your electric spike just spiked by 300% in 5 minutes.
+[00:15:05] It's really hard to run a grid of the stability when you have those kind of things going on.
+[00:15:10] Off-grid solar systems.
+[00:15:12] That's pretty much for grid tie.
+[00:15:13] I'll take any quick questions on grid tie.
+[00:15:15] Any Really quick questions?
+[00:15:17] Do you know if some states require grid tie?
+[00:15:21] California, California, no, all states, there's no state that I know that requires you to have grid tie power if you don't want it.
+[00:15:31] Now economically, I don't know specifically, but as far as I know you can go off-grid anytime you want.
+[00:15:38] That being said economically it's almost always cheaper to be connected to the grid and we'll get to that in a moment.
+[00:15:45] Okay off-grid systems.
+[00:15:47] By the way California does require a solar system on any new constructed house.
+[00:15:50] So any new house going to California will require to have a solar system on it.
+[00:15:54] It's not, you don't have to put a solar system for the full capacity of the house.
+[00:15:57] You can put it kind of a minimal system.
+[00:15:58] And there's some exemptions for shading and some other odds and ends.
+[00:16:05] Yes, welcome to California.
+[00:16:08] Okay, off-grid solar systems.
+[00:16:11] The big difference here is you're not hooked to the grid.
+[00:16:13] You don't have a limited supply of power while hooked to the grid.
+[00:16:18] Basic components of off-grid system are solar panels, power in, solar panels as a source.
+[00:16:23] You can also use hydro, you can use wind as other sources of power.
+[00:16:26] Generally, hydro is an excellent source of power, it's 1 of the best, but it's very, very few properties have the 3 elements you require.
+[00:16:34] You have to have a constant high enough volume of water flow to be worth it.
+[00:16:38] You have to have elevation drop to create pressure, and you have to have the legal ability to manipulate that water.
+[00:16:44] Most properties have a stream running through them, you can't dam that stream.
+[00:16:47] You can't affect that wetland area so you can't manipulate that water legally even though it's running across your property.
+[00:16:53] So that's a challenge of hydro.
+[00:16:55] It's very few properties that have the ability to economically do hydro.
+[00:16:59] Wind, again it's location specific.
+[00:17:02] You actually have to have sustained winds of 10 to 15 miles an hour to start creating appreciable energy production.
+[00:17:07] Can you make power at 5 mile an hour wind?
+[00:17:09] Yes, it'll spin the generator, but you're getting such small volume for the cost of the unit to install, it's not really worth it.
+[00:17:15] So you need those higher sustained winds.
+[00:17:19] And everybody's like, yeah, it was super windy here.
+[00:17:19] Yeah, we get gusts like 50 miles an hour.
+[00:17:21] Yeah, occasionally in the afternoon, 5 days a year.
+[00:17:23] It's not enough to make investing in the wind worth it on a daily basis.
+[00:17:29] In fact, most of the people, if you're going to live in a location that does have enough wind on a daily basis, most people don't want to live there anyway because it's windy all day long every day.
+[00:17:38] So economics of wind, the only place that starts really making sense are western Washington, northern Montana, places with a lot of cloud cover and a decent amount of wind, particularly in the wintertime, to start compensating for the lack of sun if you're doing an off-grid system.
+[00:17:50] It starts becoming economically practical.
+[00:17:54] Okay, solar panels power in, charge controller has to manipulate the power coming to panels, change the voltages, match the batteries, charge the batteries carefully.
+[00:18:02] Inverter takes the power back out of the batteries, feeds the house, feeds all your other power needs.
+[00:18:07] You need a generator.
+[00:18:08] Why do you need a generator?
+[00:18:09] Because the sun doesn't shine 24 hours a day, every day.
+[00:18:12] A lot of places, even sunny places like Arizona, You'll get 3 or 4 days of cloud in a row, and now you need a generator to kick on and charge your batteries back up again because the sun's not there.
+[00:18:24] Daily energy use.
+[00:18:26] If you're going to talk off grid, the first thing you need to do, the number 1 thing, is determine how much power you need on a daily basis.
+[00:18:33] You can't even start assessing price and usage until you know this number, or at least an approximate number.
+[00:18:39] This is a typical house, 1, 500, 1, 700 square feet.
+[00:18:43] Everything in this house is gas.
+[00:18:44] Gas cooking, gas water heater, gas clothes dryer, all those power usages are gas because they use a lot of power.
+[00:18:52] Power is expensive when you're off grid, particularly capacity.
+[00:18:56] So this is a typical house, gas components, And this is what it would use in a day.
+[00:19:02] You've got 2 kilowatt hours per day for a refrigerator, small apartments, toasters, microwaves, that kind of thing, hair dryers.
+[00:19:10] They're like 2 kilowatts.
+[00:19:12] Lights, we'll throw a kilowatt on our tech.
+[00:19:13] Couple computers, maybe a cell phone, Wi-Fi router, 2 kilowatts a day.
+[00:19:18] Washer and dryer is about a kilowatt per load.
+[00:19:21] Gas furnace, particularly in wintertime, you're gonna run about 3 kilowatts per kilowatt hours.
+[00:19:25] I'm slipping into kilowatts, it's kilowatt hours because it's a unit measure, not a single moment of power.
+[00:19:30] So kilowatt hours in wintertime.
+[00:19:32] Freezer, This is country living.
+[00:19:34] People are going to have a freezer for food.
+[00:19:36] So there's another 2 kilowatt hours a day.
+[00:19:38] And then you've got 2 for other stuff.
+[00:19:40] Plus you have about another 3 kilowatt hours a day for water pumping.
+[00:19:44] This is a huge variable.
+[00:19:45] If you're on a well, how deep is the well?
+[00:19:47] How high are you lifting that water?
+[00:19:49] What are you pressurizing it to?
+[00:19:52] Etc.
+[00:19:52] In a lot of cases you'll be taking that water pumping into a storage tank and repressurizing it with a booster pump.
+[00:19:58] People are like, well that's double handling.
+[00:19:59] Not really, because if you take the well pumping to pressurize into a storage tank, a pressure tank, you still have to boost up the extra 50 PSI for the house to use.
+[00:20:09] Well, you're doing the same thing by dumping it into a tank and then taking a booster pump and repressurizing at 50 PSI.
+[00:20:15] Do you have some efficiency losses?
+[00:20:16] Yes, it's not drastic.
+[00:20:19] Our total per day is about 18 kilowatt hours per day, or about 560 kilowatt hours per month.
+[00:20:25] Reason we do month is because on the calculation sheets next page we'll see Monthly totals, that's important.
+[00:20:31] Unusual items, air conditioning.
+[00:20:32] If you're in Arizona, you can probably run the AC in the afternoon because you'll be generating extra power in the summertime with your system.
+[00:20:39] Electric hot water heater, 15 kilowatt hours a day.
+[00:20:43] Do you really want to double your house usage just to have electric hot water?
+[00:20:46] That's why you have a gas hot water heater in locations if you're off-grid.
+[00:20:50] Cold room, they're about this that's 14 14 by 14 cold room on our place it uses about 12 kilowatt hours a day.
+[00:20:57] If you're an ag you may be putting a cold room in.
+[00:20:59] You may be spending hundreds of kilowatt hours a day on water pumping if you're running large ag.
+[00:21:04] That's a separate discussion, different calculations, but keep that in mind if you're planning to do that.
+[00:21:09] This is your total usage.
+[00:21:10] We're going to work over 18 kilowatt hours per day or about 560 per month.
+[00:21:15] Sandpoint, Idaho.
+[00:21:18] 12 kilowatt, 12 kW solar array, that's 12, 000 watt of rated panel capacity installed.
+[00:21:25] Guess what?
+[00:21:26] We need 560 per month.
+[00:21:28] Well, we got 490 in December, 530 in January.
+[00:21:32] We're not really hitting our numbers, are we?
+[00:21:36] That's a 12 kW system.
+[00:21:37] Oh, by the way, in June, July, 1, 800 kilowatt hours a month.
+[00:21:42] We're 3 times our capacity.
+[00:21:44] It's Sandpoint, Idaho.
+[00:21:45] You've got a huge split summer to winter, 3 to 1 almost.
+[00:21:50] So guess what?
+[00:21:51] 12 kW array is not going to make it in the wintertime.
+[00:21:54] You can drop to 8 kW array.
+[00:21:55] It's even worse, but you're making it from, oh, probably March through October.
+[00:22:01] You're hitting your numbers.
+[00:22:02] And then the rest of the month, you either have to modify your lifestyle to use less power.
+[00:22:06] It is Sandpoint, so you probably throw the freezer out in the back porch and leave it alone.
+[00:22:11] Or you have to start running a generator more.
+[00:22:13] Generator power is about $0.50 per kilowatt hour for fuel cost if you're generating power via a diesel or electric generator, diesel's a little bit less than that or a gas generator.
+[00:22:23] Okay, same system, Wilcox, Arizona.
+[00:22:26] We're half the size of the solar array.
+[00:22:28] We're 12 kW instead of, or we're 6 kW instead of 12 kW.
+[00:22:32] Guess what?
+[00:22:32] We're covering our numbers.
+[00:22:34] January is 760.
+[00:22:35] Summer is 1, 000.
+[00:22:37] You can see our winter-summer splits very marginally here.
+[00:22:40] It's Wilcox, Arizona.
+[00:22:41] It's sunny.
+[00:22:41] It's much further south.
+[00:22:43] This is why location is so dependent on your solar array size for economics.
+[00:22:47] It's half the array and it meets all of our needs for the typical house.
+[00:22:50] The 1 in Sandpoint, one's even quite doing it with twice the size in the wintertime.
+[00:22:54] By the way, this tracker from the US Department of Energy for Calc for Solar, it does take in all the historical weather patterns for our location, cloud cover, all those factors are already built into this ready to go.
+[00:23:05] Tulsa, Oklahoma, a 6kW array still meets our numbers barely in the wintertime and you can see our numbers are lower in the summertime.
+[00:23:11] Why?
+[00:23:12] Tulsa, Oklahoma, you got a lot more cloud cover in the summertime, more humidity, less power compared to Wilcox.
+[00:23:19] Batteries.
+[00:23:22] Batteries are the Achilles heel of off-grid systems.
+[00:23:25] You can make power and you can take that power and quickly turn it back into high voltage power as much as you want through inverters.
+[00:23:32] Economically, storage is the issue.
+[00:23:36] You've got to store the power somewhere in the meantime.
+[00:23:38] You're not using it continuously.
+[00:23:41] So the challenge of batteries is 2 things.
+[00:23:44] 1 is They're a high capital expense up front, and they wear out.
+[00:23:47] You have a limited lifespan.
+[00:23:50] Traditionally, the industries used lead acid batteries.
+[00:23:54] That was the industry standard.
+[00:23:56] They're still the cheapest option to some degree.
+[00:23:59] They do require maintenance.
+[00:24:01] Flooded lead acid batteries require monthly maintenance.
+[00:24:03] They require quarterly maintenance.
+[00:24:05] You've got to check the water levels on it.
+[00:24:06] You've got to maintain them or you will ruin your batteries by not maintaining them.
+[00:24:10] They also have a limited lifespan.
+[00:24:12] The main important issue of batteries is capacity, life cycles, and depth of discharge.
+[00:24:19] Number 1 factor of capacity is amp hours.
+[00:24:21] It's usually how they're rated.
+[00:24:22] You can convert that into kilowatts very quickly if you're quick a little bit of math.
+[00:24:25] And you want to see what your total capacity is.
+[00:24:28] Then you're going to look at the life cycles of that battery.
+[00:24:31] Typical flood lead acids usually run about 1, 200 cycles at 80% depth of discharge.
+[00:24:38] That's an important number.
+[00:24:40] Can you say it again?
+[00:24:41] About 1, 200 cycles at 80% depth of discharge.
+[00:24:45] You need to look at depth of discharge because that tells you how much power you can pull out of that battery before it's going to start tanking in life cycles.
+[00:24:52] Most floodlight assets are rated at 80% depth of discharge.
+[00:24:55] A lot of your AGM batteries are rated at 50% depth of discharge because they don't like being pulled down to 80 as much.
+[00:25:01] Your lithiums are usually rated at 80% depth of discharge.
+[00:25:04] A lot of them will say 100, go read the fine print.
+[00:25:06] They actually, their life cycles tank after 80%.
+[00:25:09] That's usually what happens.
+[00:25:11] So you generally would calc everything for 80% depth of discharge for battery banks.
+[00:25:15] That's where we're at.
+[00:25:16] Okay, old rule of thumb, battery banks twice the size of your daily usage.
+[00:25:20] That's rough.
+[00:25:21] It depends where you are and what you're doing.
+[00:25:23] That's a really quick rule of thumb.
+[00:25:24] So for our 18 kilowatt hour per day usage, we're going to put a 36 kilowatt hour per battery bank on our sample system.
+[00:25:30] Why?
+[00:25:31] Because you probably want to run it 1 night, 1 day, 1 more night before turning the generator on.
+[00:25:35] You don't want to be starting to generate every single morning because you didn't quite hit your capacity overnight or during the day before.
+[00:25:42] So start moving on with batteries.
+[00:25:47] Lifecycle cost.
+[00:25:49] By the way, the names for brands and components in here aren't endorsements or a combination of any brand or component.
+[00:25:55] I'm just using them as industry examples for what's out there at a price point for using an example.
+[00:26:01] Capacity, 400 amp hours at 6 volts, it's 2.4 kilowatt hours.
+[00:26:05] This is a quick calculation to play to reduce this down to a single number to compare batteries against each other.
+[00:26:13] We're taking the capacity of the battery, we're reducing it by 80 percent, and this is what your usable kilowatt hours will be in that battery on a given basis.
+[00:26:21] Then we're timing that by the life cycles.
+[00:26:25] So this battery will through its entire lifetime, by the time it wears out, will run 2, 300 kilowatt hours through it.
+[00:26:31] This is a Trojan L16, basically, 6-volt lead-acid battery.
+[00:26:38] And price of batteries, 375.
+[00:26:39] So guess what?
+[00:26:40] Your cost per kilowatt hour for the wear out of that battery is about $0.16 per kilowatt.
+[00:26:47] People are like, oh, that's no cheaper than hooking to the grid.
+[00:26:49] It's not.
+[00:26:50] The power you're using through a battery system does cost money in the wear out cost of the battery.
+[00:26:56] Now, guess what?
+[00:26:57] You're not running every single kilowatt hour you use through that battery.
+[00:27:00] On a typical system, say, Wilcox, Arizona, by 11 AM, that battery system is topped off.
+[00:27:05] You've charged it back up from the night before, it's 100%, it's ready to go.
+[00:27:09] Guess what?
+[00:27:10] All the rest of power you're using, generating during the day, is generally, the term I use is going across the top of the batteries.
+[00:27:16] The charge controller dumps in the system, and the inverter takes it back out again.
+[00:27:20] You're not taking the battery down and then charging it back up for that usage.
+[00:27:24] So probably about 50% to 60%, depending on your location, will be across the top of the batteries.
+[00:27:29] You're not paying $0.16 a kilowatt for that kilowatt hour you ran through the battery system.
+[00:27:34] So it's probably more like $0.08 to $0.10 a kilowatt hour.
+[00:27:36] What did we just see a lot of co-ops in cheaper locations are?
+[00:27:39] $0.08 a kilowatt.
+[00:27:40] If you're in Washington, you're paying $0.04 or $0.05 a kilowatt hour for power.
+[00:27:44] This is your ongoing wear out cost.
+[00:27:46] It's cheaper to be hooked to the utility grid than it does to put an off-grid system in.
+[00:27:51] That's the economics of it.
+[00:27:54] And then our cost for a battery bank, $6, 000 for this lead asset thing.
+[00:27:57] Here's a curve right here.
+[00:27:58] You can see number of life cycles.
+[00:28:01] If you're only taking 20% out, you're clear up about 4, 000.
+[00:28:04] If you're taking 80% out, you're down here about 1, 200.
+[00:28:07] So a typical bank, you're going to be running between probably 30 and 50% any given night, so you're in the 2 to 2, 500 life cycle range.
+[00:28:16] Your lead acid battery is probably going to last you 5 to 7 years for a battery bank.
+[00:28:19] Then you have to buy another 1 to replace it.
+[00:28:23] That's the economics of it.
+[00:28:25] And you'll check these graphs carefully when you're comparing different batteries and check the rated capacities.
+[00:28:30] There's quite a bit of variance depending on what they are.
+[00:28:33] Lithium ion batteries.
+[00:28:34] Lithium ion batteries have the advantage that they don't need any maintenance.
+[00:28:37] They're maintenance free.
+[00:28:39] They're also more efficient.
+[00:28:40] The round trip efficiency in a lithium ion battery is around 95%.
+[00:28:44] Put a kilowatt hour intake, it back out again.
+[00:28:46] Now lead acid, you're down between 80% and 85%.
+[00:28:48] There's a lot of loss in that process.
+[00:28:50] Do we care about it?
+[00:28:51] Not really, because most systems, you're going to be charged up by noon the next day, maybe 2 PM.
+[00:28:56] All afternoon, you're throwing power away because you have nowhere to put it.
+[00:28:59] So you're not usually concerned about round trip efficiency in a battery bank, because you're oversizing your solar system to the point that it's not particularly of major concern.
+[00:29:08] Guess what?
+[00:29:08] Do a little quick calculation here.
+[00:29:10] They're cheaper per kilowatt hour.
+[00:29:12] Lithium ion has now hit the price point.
+[00:29:14] It's only in the last year or 2 it has hit this point, where it's cheaper per kilowatt hour than lead asset for the lifetime wear out.
+[00:29:20] This little graph here is right off the Fortuitous Manufacturers warranty page.
+[00:29:24] Total lifetime throughput right here, 87 megawatt hours or 88, 000 kilowatt hours, whichever way you want to look at it.
+[00:29:32] By the way, you pull that to 90% depth of discharge, you just cut your battery life clear down by more than a third.
+[00:29:37] You pull it all the way down, you're down to 1 third the lifetime power you can run through that battery.
+[00:29:42] That's why you don't pull it down to 90% and 100% depth of discharge on a regular basis.
+[00:29:47] Can you do it occasionally?
+[00:29:48] Sure, once or twice, or infrequently.
+[00:29:51] That's why you keep it above 80%.
+[00:29:53] It lengthens the lifespan of your battery.
+[00:29:57] But here's the catch with lithium.
+[00:29:59] Battery bank, $26, 000 rather than $6, 000.
+[00:30:02] So you either pay it up front, or you pay it out over the lifespan for more lead acids.
+[00:30:06] And at the end of the day, after 16, 18 years, you're at the same price point.
+[00:30:10] But do you have the extra 20 grand day 1 to buy the lithium battery?
+[00:30:14] That's the question.
+[00:30:16] And that's the real problem with lithium, is it's pay now or pay later.
+[00:30:20] You can see, here's another calculation.
+[00:30:24] Price per kilowatt hour.
+[00:30:26] Lead acid's about $150.
+[00:30:28] Lithium's about $700 to buy it up front.
+[00:30:31] That's the cost per kilowatt capacity, kilowatt hour you're buying.
+[00:30:34] Stretch out to max lifespan, because lithiums have a much higher life cycle, 6, 000 cycles.
+[00:30:39] Ends up being about the same price.
+[00:30:41] Sample system, cabin in Michigan.
+[00:30:43] This is your cheap system.
+[00:30:44] This is your tiny home.
+[00:30:45] This is your little cabin.
+[00:30:47] This is the cheapest little system you can get that will run reliably a few things on a daily basis.
+[00:30:51] Daily power use, refrigerator, 1 and a half kilowatt hours tech, 0.5, cell phone and laptop.
+[00:30:57] Lights, a few overhead lights, not much.
+[00:30:59] Water pump, we're assuming just the household use and maybe a little bit of a garden.
+[00:31:03] And another kilowatt hour for toaster and whatever.
+[00:31:06] 4.2 kilowatt hours a day is what we're looking for.
+[00:31:10] If we put this system in upper peninsula Michigan, you're gonna be barely making that in January and December.
+[00:31:16] You can't really see the numbers on the screen, but you're just getting that.
+[00:31:19] In the summer months, it's not a problem.
+[00:31:21] That's a 2 kilowatt hour solar array.
+[00:31:23] You could probably cut that in half if you live in Wilcox, Arizona, still meet the same daily use.
+[00:31:28] What's the total?
+[00:31:29] Got a solar array.
+[00:31:30] We've got some lead acid batteries here, small battery bank.
+[00:31:33] Got a little high frequency midnight solar inverter.
+[00:31:36] Additional charge controller because 2KW is too big for that little combo to handle on its own.
+[00:31:41] E-panel wiring, do spend the money for the e-paneling wiring it saves you a lot of headache.
+[00:31:45] And a little 2200 watt Honda generator because you will need that in Michigan in the wintertime to keep your system topped up.
+[00:31:52] Total is $6500.
+[00:31:54] That's your baseline system.
+[00:31:55] That'll run a little tiny refrigerator and some other appliances and you can live in this with a reasonable degree of comfort.
+[00:32:02] That's your cheap system, $6, 500.
+[00:32:05] Instead of going to the high frequency small inverter, you want to step up to a larger, low frequency inverter, more traditional technology that weighs 60 pounds instead of 20 pounds.
+[00:32:15] Then you're stepping up here, you're spending about another $1, 500 total by the time you buy the more price inverter, different charge controller, and different e-panel.
+[00:32:21] So it's additional $1, 500, so you're about $8, 000 for the whole system.
+[00:32:25] It's a little different technology.
+[00:32:26] Is it recommended?
+[00:32:27] I'd probably, if I was gonna live there for 20 years, I'd go with the low frequency inverter.
+[00:32:30] I'd probably run 20 years fine.
+[00:32:32] The high frequency, they're supposed to, the jury's still out, they haven't been around that long.
+[00:32:35] We'll find out.
+[00:32:38] Typical house, back to our 18 kW an hour in Prescott, Arizona.
+[00:32:42] What's our total price?
+[00:32:44] 8k solar array, 9600, inverter, this is a solar arc particularly just thrown on here because it worked fine for this application, about $7, 000.
+[00:32:51] Lithium ion batteries, 26, 000.
+[00:32:53] Wiring, generator, et cetera.
+[00:32:55] What's our total?
+[00:32:56] Well, by the time you pay shipping tax and plans on that, you're up to about $50, 000.
+[00:33:03] By the way, you get the same 26% tax credit on off-grid systems just the same as grid tie.
+[00:33:08] So that's something to keep in mind.
+[00:33:11] $50, 000 for your typical array.
+[00:33:14] This is why it's almost always cheaper to hook to the grid than go off an off-grid system.
+[00:33:18] If you're going off an off-grid system, you got $50, 000 in capital expense.
+[00:33:23] If you live in Washington, you're going to spend $1, 002 to bring the power grid on your property and paying $0.04 a kilowatt.
+[00:33:29] It makes no sense to put an off-grid system in, other than the sake of having an off-grid system.
+[00:33:33] We'll get to that in a minute in backup power.
+[00:33:36] Okay, after tax credit, you're at 37.
+[00:33:38] If I was going to install this project in Prescott, Arizona, I'd probably charge about 85, 000 contract price.
+[00:33:43] You know, you already know we got 50 grand in parts, and you had to cover some labor, some overhead, getting it delivered on site, everything else associated, and actually make a profit at the end of the day.
+[00:33:52] So that's about your contact price for that system.
+[00:33:56] If you want to save 20 grand, you go off the battery bank, just like that.
+[00:34:02] That's the problem with lithium.
+[00:34:03] It's a great system, lasts a long time, no maintenance.
+[00:34:07] Costs another 20, 000 up front.
+[00:34:10] Okay, Sandpoint Idaho, this is your large house.
+[00:34:13] This is the guy that wants to go off grid for the sake of going off grid, and he wants everything along with it.
+[00:34:18] 60 kilowatt hours a day, daily use.
+[00:34:20] That's easier to do than you think.
+[00:34:22] Throw in a decent sized house, throw on some air conditioning, some electric heat, or anything like that, other items, some extra refrigerators, welders, et cetera.
+[00:34:32] You're hitting 60 kilowatt hours a day pretty easily.
+[00:34:36] You've got to put in a big system, 40 kilowatt solar rate system, 48, 000, inverter, big battery bank, 78, 000 for the battery bank.
+[00:34:44] Wiring, et cetera, generator, you're going to put a diesel 1 in, so $7, 000 to $10, 000.
+[00:34:48] And here we are at the bottom.
+[00:34:50] You're $150, 000 for that system and parts.
+[00:34:53] That's what it costs for a large system, for a large house in high use.
+[00:34:57] Contract price, probably about $210, 000.
+[00:34:59] You want to save $60, 000, go to lead acid batteries over to lithium.
+[00:35:03] Even though ultimately over 15 or 20 years it's the same price, it's upfront cost is the hit.
+[00:35:08] Pay now or pay later.
+[00:35:11] Hybrid system.
+[00:35:12] This is 1 we get questions about all the time.
+[00:35:14] Oh, I want to do a grid-tie system to save money Because we all just saw that grid-type systems are a great money saver.
+[00:35:19] Well, why can't I just throw a few batteries on that have power when the grid goes down?
+[00:35:22] Because guess what?
+[00:35:22] The grid-type system you put on there, as soon as the grid goes down, that shuts down, you have no power.
+[00:35:28] It doesn't generate anything on typical application.
+[00:35:31] So let's do a hybrid system.
+[00:35:32] Let's throw some batteries on there.
+[00:35:33] Let's throw some extra capability and so when the power goes down, you can have some power for the house.
+[00:35:38] Wouldn't that be great?
+[00:35:39] You got the panels on the roof anyway.
+[00:35:40] Well, the bottom line is basically more than twice the price for the system.
+[00:35:47] By the time you put in a battery bank, you put in different inverters, you put in the charge controller, you put all the components together, your system that did cost you 12, 000, 13, 000 in parts, because that was just not without the lithium battery bank.
+[00:36:05] But you were $12, 000 for the original grid tie system, $38, 000 in parts for the hybrid system.
+[00:36:12] Yes, you can save probably $7, 000, $8, 000 off with lead assets rather than lithium.
+[00:36:18] If you're doing a hybrid system, it's tempting to put the lead assets because you're not cycling.
+[00:36:24] Those batteries are just sitting there.
+[00:36:25] They're not being used.
+[00:36:26] They're just in case.
+[00:36:28] So you're not wearing them out with daily life cycle.
+[00:36:30] Then again, it's really annoying to have to maintain batteries over a long period of time that you're not using either.
+[00:36:34] So that's why you end up usually spending the money on the lithiums.
+[00:36:37] Can you cheat and put a lot smaller battery pack in?
+[00:36:39] Yes, you can.
+[00:36:40] You can put a lot smaller battery pack in a hybrid system, because you're not running on that on a daily basis in normal operation.
+[00:36:46] Running your whole house on it every day, you want it to be reliable during that time period.
+[00:36:50] This could be just a couple days a year when the power goes out, maybe a few weeks here and there, that kind of application.
+[00:36:57] So what happens when power goes out, you modify your lifestyle.
+[00:37:00] You don't use electric cooking.
+[00:37:01] You don't run the air conditioner.
+[00:37:03] You don't do those kind of things that use that extra power.
+[00:37:05] So you can get by with a smaller battery bank.
+[00:37:07] So yes, this can be reduced to some degree, but not a lot.
+[00:37:11] This is the problem of a hybrid system.
+[00:37:13] It's a lot of cost that you're not actually using.
+[00:37:16] Can you do power shaving?
+[00:37:18] That's a term is a high power rate.
+[00:37:20] And you saw the graph when we did the time of day use where you're buying it at this power, and at this time of day you're using it, it's a lot more expensive.
+[00:37:27] We can use a battery system where you put power in during the day, and then you bleed a little bit out during the night to cover your electric use so you don't pay that high rate.
+[00:37:35] Can you do it?
+[00:37:36] Yes you can.
+[00:37:37] Does it actually make economic sense?
+[00:37:38] Not really because again, you're spending 20 to $30, 000 more and imagine you're saving a small percentage of bill every night.
+[00:37:45] That takes years to recoup that investment cost.
+[00:37:48] It's like a 20-year payback.
+[00:37:49] It's usually not worth it.
+[00:37:54] Want alternative power backup?
+[00:37:56] Spend $1, 200 on a generator, some wiring, and 20 gallons of fuel.
+[00:38:01] And you can run your house when the power goes out for 2 or 3 days, no problem.
+[00:38:05] So you can spend $1, 200 and stick that in the garage, and it'll work for the next 10 years.
+[00:38:10] Or you can spend $20, 000, or you can spend $20, 000 to $30, 000 more, and have a system sitting in the garage that gets used a few days a year.
+[00:38:16] So you just paid a couple thousand dollars a day for your off-grid backup power, rather than $1, 200 one-time fee and you're done.
+[00:38:23] That's the economics of hybrid power systems.
+[00:38:26] If you want to do them, absolutely.
+[00:38:27] You want to install 1, give me a call.
+[00:38:29] I'll be happy to install it for you.
+[00:38:30] Does it make economic sense?
+[00:38:31] Probably not.
+[00:38:33] Does it convenient?
+[00:38:34] If you're in a location where the power's off for 234 days at a time, it starts making sense because you don't want to listen to this running the whole time.
+[00:38:41] That's kind of the basics of the off-grid system for hybrid economics.
+[00:38:46] If you're completely off-grid, the reason you do off-grid usually is because grid-type power is not economical to bring in.
+[00:38:51] You're 2 miles down the road.
+[00:38:52] It's going to cost you $200, 000 to bring the power to the property.
+[00:38:56] You can put an off-grid system in.
+[00:38:57] It's the economics of it.
+[00:38:58] Do you off-grid because you want to?
+[00:39:00] If you have the money, go for it, absolutely.
+[00:39:01] But from a purely economic standpoint, the reason you're going off-grid is because grid-type power is not economically available to bring in, or it's regulatory impossible.
+[00:39:10] We're doing an off-grid system in San Diego right now, of all places, because it's a property behind another property.
+[00:39:15] They put the easement in.
+[00:39:16] Whenever they put the easement in 30 years ago, they didn't write in their utilities.
+[00:39:21] Guess what?
+[00:39:21] The neighbor doesn't like the person building the house behind them.
+[00:39:24] They wanted the utility power back there.
+[00:39:26] Local utilities said, we can't put a line back there.
+[00:39:28] The easement's saying utilities can go there.
+[00:39:30] The neighbor said, I'm not giving you permission for that.
+[00:39:32] They got to go off grid.
+[00:39:33] Power's right down the road.
+[00:39:35] Now they got to spend a fortune off grid because the neighbor won't let them run utilities through the easement.
+[00:39:38] And somebody didn't write in the paperwork 30 years ago when the easement was created.
+[00:39:42] That's reason, they're regulatory reasons why you end up doing off grid sometimes.
+[00:39:48] Resources, PV Watts, US Department of Energy.
+[00:39:53] SolarDasElectric.com is Northern Arizona when it's sun.
+[00:39:56] They're an online retailer.
+[00:39:58] They have excellent knowledge base there.
+[00:40:00] You can learn a lot from.
+[00:40:02] They've been around for years.
+[00:40:03] They're excellent knowledge resource as well as a place to look at pricing for different components.
+[00:40:08] Again, these are neither endorsement or it's just information available if you want it.
+[00:40:12] So if you do go to the pvwatts.nrel.gov and spend all your time looking at different systems, what the numbers work in different places around the country.
+[00:40:23] Okay, questions?
+[00:40:26] So if it's not economically worth it, why do people do it?
+[00:40:30] Why do people do off-grid systems or why do they do the hybrid systems?
+[00:40:33] Well, they do off-grid systems because it's not economically practical to bring the grid power in.
+[00:40:38] So, in other words, if you live 5 miles from the power grid, you're not going to pay to bring the power line in.
+[00:40:43] You're not going to pay the $300, 000 to bring the power line in.
+[00:40:45] You're gonna put an off-grid system in, it's way more economical.
+[00:40:48] But it doesn't make sense in almost all locations to try, if you already have grid power at the property or already installed, there's no sense to cut the line.
+[00:40:57] That's the economics of the off-grid.
+[00:41:00] So the reason you do off-grid in tons of locations because it's not economical to bring the grid power to that property.
+[00:41:05] It's not already there.
+[00:41:07] That's usually why you're doing off-grid system.
+[00:41:11] Are there any good reasons to do off-grid otherwise?
+[00:41:14] Good reasons to off-grid otherwise?
+[00:41:16] You like the idea of having your own backup power stores.
+[00:41:19] I love that idea.
+[00:41:20] It's expensive, but I really like it.
+[00:41:22] Would I do it if I had extra cash?
+[00:41:23] Probably yes.
+[00:41:25] But from a purely economics standpoint, not really.
+[00:41:28] Do you do it because you want to?
+[00:41:29] You do it because you like the independence?
+[00:41:30] You do it because you think it's cool.
+[00:41:31] Absolutely, go for it.
+[00:41:34] But you can't justify it from a dollar's perspective usually.
+[00:41:40] So that's the reason you do hybrid systems or off-grid if you do have grid power available.
+[00:41:47] Any additional questions?
+[00:41:48] Question is, I have to repeat it for the recording.
+[00:41:51] The question is, can you be off grid in Maryland if grid power is available?
+[00:41:55] I don't know the answer to that.
+[00:41:59] Look at the rules, State law, local utilities, it's probably fairly easy to find out.
+[00:42:03] Call up a local utility and say, hey, I want to turn my power off.
+[00:42:05] I'm going to go off grid.
+[00:42:05] They'll say, well, you can't do that.
+[00:42:09] It's a transfer switch.
+[00:42:11] You can physically disconnect, but that's not getting ready to let utility bill, that's just disconnecting the power.
+[00:42:15] You can put transfer switches in perfectly legally because power goes out.
+[00:42:18] If you want a generator, you have to put a transfer switch in.
+[00:42:21] So if you're going to do backup power, you have to have a transfer switch because you can't back feed the grid if your generator power overloads instantly because all your neighbors are trying to turn on off of your power.
+[00:42:31] So could you have that switch off all the time?
+[00:42:33] I mean, they can't charge you for power you don't use.
+[00:42:37] So there's locations, even California, where you can't run a generator to replace grid power because it's an environmental thing.
+[00:42:46] But solar could.
+[00:42:47] Solar, that concern goes away.
+[00:42:50] So now you, I don't know of a legal reason that you can't cut the line to the utility grid, so to speak.
+[00:42:56] But I'm not familiar with Maryland law, I'm sorry.
+[00:42:58] I can't definitively give you an answer.
+[00:43:00] It seems unlikely, but I can't actually answer that.
+[00:43:05] It's a transfer switch.
+[00:43:06] Basically it's a two-position switch so you can either be hooked to the utility or to the generator.
+[00:43:13] You can't be both at the same time.
+[00:43:15] It's a safety measure.
+[00:43:16] Can you do the same thing by putting power on your main panel and turning off the main breaker and turning on that generator?
+[00:43:21] You can absolutely do that.
+[00:43:22] If you get the sequence wrong, you back feed the grid.
+[00:43:25] What's gonna happen?
+[00:43:25] The generator's gonna overload.
+[00:43:26] By the way though, if somebody's down the line working on it, then they'll get zapped.
+[00:43:30] That's the reason for a transfer switch, so you can't accidentally hook your generator to the grid.
+[00:43:34] It's an either or selection.
+[00:43:36] OK.
+[00:43:36] But they don't consider that cutting you off.
+[00:43:40] No, that's transfer switches for backup power.
+[00:43:42] We put them in all the time for generator backup power.
+[00:43:44] All I know is they're not cheap.
+[00:43:46] That thing costs a lot.
+[00:43:47] No, a transfer switch install and associate wire and you're 2 or 3000 dollars very quickly.
+[00:43:51] Yes.
+[00:43:55] Any other questions?
+[00:43:57] Economics, grid power, solar?
+[00:44:10] There is the cost for you can can do ground mount for solar.
+[00:44:15] So if you lay back here to start for the grid tie, ground mounts, just more money.
+[00:44:19] You're about 20 cents per watt for the racking and standoffs for roof mount system.
+[00:44:23] You're about 60 cents per watt for ground mount system.
+[00:44:26] You gotta put in the concrete pillars, you have to put in additional framing.
+[00:44:30] It's more money, but it's not impossible at all.
+[00:44:35] It's just a marginally more cost to do a ground mount system.
+[00:44:37] So we do ground mount systems all the time for both grid tie and off grid, because they don't have room on the roof, or the roof runs north-south, and now you don't have any angle that makes sense to get a southern exposure.
+[00:44:47] So yes, ground mounts are a very practical option.
+[00:44:51] Are there better solar panels than others?
+[00:44:54] Are there better solar panels than others?
+[00:44:56] That's a really good question.
+[00:44:58] Not really.
+[00:44:59] Yes and no.
+[00:45:00] There are different technologies of solar panels.
+[00:45:03] There's thin film.
+[00:45:03] There's mono.
+[00:45:05] There's mono.
+[00:45:05] There's poly.
+[00:45:06] At the end of the day, they're not necessarily better or worse.
+[00:45:10] Most of your commercial panels are going to be either mono or polycrystalline panels.
+[00:45:14] It's basically the technology they use when they manufacture the silicon wafers and put them on the panel.
+[00:45:19] Is 1 better than the other?
+[00:45:20] Not really.
+[00:45:22] Is there better brands than others?
+[00:45:23] Yes, there are.
+[00:45:24] There's A-grade panels.
+[00:45:25] Most of them come from Taiwan, Vietnam, China, Korea, you name it.
+[00:45:31] There's panels from all those locations, Japan, Germany, even the US, Canada make panels.
+[00:45:36] So you can source from different brands from all those locations.
+[00:45:38] Are ones better than others?
+[00:45:40] Generally not on the higher end, the proper A grade panels.
+[00:45:44] You run into lower B grade panels, yes, you can get subpar panels.
+[00:45:49] Most panels sold in the US to reputed dealers are A-grade panels.
+[00:45:56] And they're going to be certified through a laboratory of the production capability.
+[00:46:00] And they're also usually frequently certified for a third party insurer that they will produce 80% of the rated capacity after 25 years.
+[00:46:09] That's usually what they're rated at.
+[00:46:11] You do lose capacity over the lifespan of the panel, but usually they're rated to maintain at least 80% after 25 years.
+[00:46:18] Why do we price panels per watt?
+[00:46:20] Because we don't care if the panel's a 250-watt panel or a 480-watt panel.
+[00:46:24] We don't care if it's what brand it is, in a sense.
+[00:46:29] We care what it costs per watt to buy that panel.
+[00:46:32] That's the rated watt.
+[00:46:34] So a 300 watt panel, if that's its rated capacity, what does that panel cost?
+[00:46:38] $180, $210.
+[00:46:40] We break it down per watt price, because that's how we price them in the industry.
+[00:46:43] That way you get an even pricing across all the different kinds of panels and brands, et cetera.
+[00:46:49] Go ahead.
+[00:46:50] Do you think it makes sense to assemble your own solar panels?
+[00:46:55] Do I think it makes sense to assemble your own solar panels?
+[00:46:59] Rule number 2, what's your time worth?
+[00:47:01] You can buy individual silicon components.
+[00:47:03] You can put them together.
+[00:47:05] Your quality is going to be questionable.
+[00:47:07] And no, you're not going to save any money.
+[00:47:08] You can probably barely price the components for the same price you can buy to fully functional panel.
+[00:47:13] They're made in huge robotic facilities.
+[00:47:15] Everything's automated.
+[00:47:16] Everything's done at a huge industrial level.
+[00:47:18] You know, thousands of panels a day production.
+[00:47:20] I don't think you could appreciably save money doing your own panels.
+[00:47:25] And in addition to that, the panels are only 20% of cost to your system anyway.
+[00:47:30] So why spend a whole lot of time trying to reduce that by another 15%?
+[00:47:34] It's peanuts on your time for trying to do it.
+[00:47:38] Yes?
+[00:47:38] Are there any panels that, I mean, I've heard that if any shade hits some panels, it takes down the entire.
+[00:47:46] Shading, OK, questions about shading solar arrays.
+[00:47:48] Yes.
+[00:47:49] So solar arrays are directly affected by shade and it depends on the options.
+[00:47:54] As we talked about, if you're a roof mount system, you're required to have optimizers on it anyway because of fire, natural electric code fire rules.
+[00:48:01] If it's ground mount, you don't have to.
+[00:48:03] The optimizers, if you have a solar edge system for a grid tie, it's a buck and boost optimizer.
+[00:48:08] It'll take that panel and it'll drop it up and down.
+[00:48:10] It's basically 0 effect to shading other than you do lose the individual panels that are shaded.
+[00:48:14] Those don't have any power, of course.
+[00:48:16] However, if you're using the Tygos, you have a little better advantage.
+[00:48:21] Again, the shading doesn't affect it as much.
+[00:48:23] If you're using an older string tile system, which you do a lot of times off-grid, particularly ground mount, the string set, you'll lose the majority of an individual string when part of that panel, part of those panels get shaded.
+[00:48:34] So you can lose a fair amount of capacity on any given solar array if you get shading on part of it.
+[00:48:40] Yes.
+[00:48:41] You know what?
+[00:48:42] You know this is my nap.
+[00:48:44] You can talk faster than I can write.
+[00:48:48] I'm sorry.
+[00:48:50] I'll slow down.
+[00:48:52] Because I came to.
+[00:48:52] You ask the question, and then you video him, so you can get double answers.
+[00:48:55] Yeah, but that won't mean anything.
+[00:48:58] Sorry, I was speaking a little too fast.
+[00:48:59] Maybe I have too common, my common knowledge.
+[00:49:02] So bottom line is, if you shade 20% of an array, you're gonna lose most of the capacity of that array.
+[00:49:11] Assuming you don't have it split into multiple different mini arrays within that segment, so to speak.
+[00:49:16] So a lot of times you'll have multiple charge controllers, so you have 1 big block of panels, but you'll have a third of it feeding 1 charge controller, another third of it feeding another charge controller, and another third of it feeding another charge controller.
+[00:49:27] So you can shade 30% of it here, and you'll lose that entire mini part of it, but these other 2 blocks are just fine.
+[00:49:34] They're not pulling those down at all.
+[00:49:36] And you call that sub-blocking?
+[00:49:38] It's not a technical term.
+[00:49:40] Bottom line is just because all the panels are on 1 physical big square area doesn't mean they're actually the same electrical wiring connection.
+[00:49:51] Because you could be feeding additional charge controllers etc down the line.
+[00:49:56] So it can be broken down into sections.
+[00:49:58] Yeah.
+[00:50:00] In Maryland, the best way, I mean, how would we start doing a 3?
+[00:50:06] Is it best to contract somebody or is it the best, is there a kit that tells you how to do it and tells you the whole system?
+[00:50:14] Rule Number 1, do your own research.
+[00:50:16] You can install your own system.
+[00:50:18] It takes a lot of research, and you want to do your research on that.
+[00:50:22] My recommendation is if you're going to move off grid, not like existing grid tie, but if you're going to move off grid to somewhere that you don't have grid power at all, my recommendation is that you do install your own system, or at least be heavily involved in the process, because you are your own maintenance person from there on out.
+[00:50:38] If it breaks down, that's it.
+[00:50:39] If it breaks down, you have to troubleshoot it.
+[00:50:41] You have to swap out a component.
+[00:50:42] Can you get somebody else to do it?
+[00:50:43] Absolutely.
+[00:50:44] You can get a guy to drive 8 hours out to swap out a $200 component, yeah, you just spent $1, 000 for that tech to drive all the way out to swap a component and go home again.
+[00:50:53] There's a $200 part.
+[00:50:54] If you knew the system, you could do it yourself.
+[00:50:55] So if you're going to go out quite a ways out and do a off-grid system, I would recommend that you either install it yourself or at least be heavily involved in the installation process so you understand how it works and how to troubleshoot it.
+[00:51:08] Because components do fail.
+[00:51:10] Charge controllers fails, inverters fails, things happen.
+[00:51:13] So that you need to be able to troubleshoot it.
+[00:51:15] If you're in Maryland, you already have grid power, you want to do a hybrid system, then you don't have to have that kind of knowledge as much.
+[00:51:21] Because 1, techs are probably closer, cheaper to find.
+[00:51:24] And 2, you're not relying 100% on the off-grid system unless you actually cut the grid.
+[00:51:31] And that way, it's not as important to have it up continuously 100% of the time.
+[00:51:36] So that would be my recommendation.
+[00:51:38] If you're in Maryland and you have a grid power already and you want to do a hybrid system or possibly cut the cable and you're not already technically savvy in developing it and putting this together, probably get a contractor.
+[00:51:51] Is there a kit that, I mean, that sells the whole system?
+[00:51:56] The question is, can you buy pre-made kits?
+[00:51:57] Yes.
+[00:51:58] There are companies that will sell you all the components already designed in a kit that will work together and will function together just fine.
+[00:52:06] Usually you have good installation instructions.
+[00:52:08] And you can go ahead and buy that whole kit.
+[00:52:11] You still have to assemble it, which you have to do all this work to put it together.
+[00:52:14] What did they do?
+[00:52:15] They did the engineering, the back end engineering.
+[00:52:16] They made sure that you had the right charge controller, size for the battery bank, size for the inverter.
+[00:52:21] And they can tell you what your solar ray will output, and they'll tell you what your house will use, and everything will be balanced, and it'll work together.
+[00:52:28] They did the engineering.
+[00:52:29] You just have to assemble it.
+[00:52:31] It's going to still take you 2 weeks to put it together.
+[00:52:33] Yeah.
+[00:52:34] But that cost is not really, I mean, buying parts individually and doing the engineering yourself, you're not going to save.
+[00:52:45] You're not going to save a lot of money over a pre-made kit.
+[00:52:48] No, you're not.
+[00:52:49] In Maryland though, you are probably going to be in a regular environment.
+[00:52:51] You are going to have to get permits.
+[00:52:53] You're going to have to do those kind of issues.
+[00:52:56] So you may end up having to hire an electrician to hook it up anyway because you may not be legally allowed to do it yourself.
+[00:53:00] I don't know on Maryland law.
+[00:53:01] So you may just better off going to contract.
+[00:53:03] Is there a pre-made kit you recommend?
+[00:53:06] I don't have pre-made kit recommendations.
+[00:53:08] There are manufacturers, actually even Arizona when the sun I showed you on the last 1 does sell pre-made packages ready to go.
+[00:53:19] So there are pre-made packages.
+[00:53:24] I don't have a recommendation on any 1 of them particularly.
+[00:53:28] Because when we do solar systems we design from scratch, engineer ourselves and install it for the customers needs.
+[00:53:33] Yes?
+[00:53:34] So, you probably went through this, but if it snows on top of them?
+[00:53:39] If it snows on top of your panels, you have no electricity.
+[00:53:43] So you either have to knock it off, You can do things, if you're in northern climates, Idaho, Montana, you can set the panels at a very steep point because you're not really losing, you're losing a little bit of summer production but you're gaining in the winter.
+[00:53:54] So you can set them at a very steep pitch which will help with the snow sliding off of them.
+[00:53:59] But bottom line is If the panels get snow on top of them, they don't make any power.
+[00:54:04] So, am I understanding correctly that there are some states that will not allow you to install your own solar?
+[00:54:12] There are some states that won't let you do the electrical work yourself by state law.
+[00:54:18] They have to require a certified electrician to do that.
+[00:54:22] Most states, that's not the case.
+[00:54:23] If you're the homeowner, you're doing it yourself, you can do it.
+[00:54:26] But some states, even then, will not allow it.
+[00:54:28] I can't tell you which states those are.
+[00:54:30] I don't have a list, I'm sorry.
+[00:54:33] Yes.
+[00:54:33] I saw this guy on YouTube where he ordered a kit.
+[00:54:37] They sent him the blueprints.
+[00:54:38] He put it in.
+[00:54:40] Well, he first got the permits for it.
+[00:54:41] He sent him the blueprints for it.
+[00:54:43] And they said that he could do it.
+[00:54:46] Then he did it all himself and then hired an electrician to come out and inspect it.
+[00:54:54] And I guess he signed it off.
+[00:54:55] Yeah.
+[00:54:56] There are a lot of states where electricians are required to sign work off that you can contact an electrician ahead of time and ask them to work with you with that, in which case they become kind of like an inspector.
+[00:55:05] You do all the work, they come out, they look over and say, yeah, this is all good, I'll go in and sign this off, and then the county will accept that as an appropriate sign off.
+[00:55:12] But you need to clear that ahead of time, find an electrician that will work with you and do that for you.
+[00:55:17] So that is a viable option to stay to those regulations.
+[00:55:20] Yes.
+[00:55:23] Any additional questions?
+[00:55:24] Or are we ready to wrap it up?
+[00:55:25] Someone just told me that they had bi-side solar panels that work on both sides, that you just hang vertically and it allows snow not to build up off of it?
+[00:55:38] I haven't looked into that.
+[00:55:40] The question is vertically hanging solar panels.
+[00:55:42] I haven't looked into that specifically.
+[00:55:43] There are solar panels I've seen that have a prism coating on them, that it will take light from most angles and they'll maintain near rated capacity.
+[00:55:52] If you lived in Alaska, I would totally consider vertical hanging panels because in the wintertime, your sun's so far south anyway, you're basically gonna be picking it up as it is.
+[00:56:01] And if a ground mount system, you could engineer it so that you could change the degree of racking winter, summer, et cetera.
+[00:56:07] Most locations, it doesn't make sense.
+[00:56:09] You just add a few more panels, and it eats up any difference between summer and winter.
+[00:56:14] And by the way, It doesn't make sense economically to do, they used to do solar tracking systems where they'd have power systems that would start in the morning and track the sun throughout the day.
+[00:56:23] That's when panels were very expensive.
+[00:56:25] The economics aren't there anymore.
+[00:56:27] You might as well just add more panels to make up the different capacity you need.
+[00:56:31] Just have a set angle.
+[00:56:32] A set angle most of the time.
+[00:56:34] Again, if I lived in northern climates like Idaho, Montana, or maybe Alaska, I would consider doing a tiltable array somewhere in winter difference, something you go out and spend a couple hours changing the pitch on.
+[00:56:45] You do it maybe twice a year, not something on a daily basis that would make sense in those very northern climates.
+[00:56:50] Would you say 1 more time that you said the solar panels had a covering that allowed the sun?
+[00:56:57] There are, I haven't seen them commercially available.
+[00:56:59] I read an article on them where they're, it's basically a coating that goes over the top that has a lot of little glass prisms in it that allow the sun to come in from multiple angles.
+[00:57:08] I don't think they're commercially viable at this point, so I wouldn't count on being able to find them on the market.
+[00:57:13] Sorry.
+[00:57:13] Well, it does go on a wrap up at this point.
+[00:57:15] I am available the rest of conference.
+[00:57:17] If you have any questions, come and find me, etc.
+[00:57:19] Thank you for your time.
+[00:57:22] This media was brought to you by Audioverse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:57:31] If you would like to know more about Audioverse or if you

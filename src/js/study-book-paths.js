@@ -31,6 +31,11 @@
       var channel = item && item.channel ? slugify(item.channel) : '';
       return 'youtube/' + (channel || 'outros');
     }
+    if (/^media-/.test(id)) {
+      // transcripts from other platforms: media/<platform>/<organisation>
+      var platform = (item && item.platform ? slugify(item.platform) : '') || id.split('-')[1];
+      return 'media/' + platform + '/' + ((item && item.source ? slugify(item.source) : '') || 'outros');
+    }
     return 'livros';
   }
 

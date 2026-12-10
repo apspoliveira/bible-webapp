@@ -2,6 +2,13 @@
 """Add the transcripts already downloaded to data/youtube/transcripts/ to the
 study library (study-library.html?collection=youtube), without contacting YouTube.
 
+It also imports the transcripts of the other platforms saved by
+download_media_transcripts.py (data/media/<platform>/catalog.json and its
+transcripts/ folder: AudioVerse, Internet Archive…). They go into the same
+catalogue with `platform`, `url` (the page on that platform) and `media` (the
+playable file), with ids media-<platform>-…, and their channel reads
+"<Platform> · <organisation>" so the origin is clear in the interface.
+
 download_youtube_transcripts.py saves each video as
 data/youtube/transcripts/<channel>/<title>_<videoId>.txt with "[mm:ss] text"
 lines. This script turns each one into a library item exactly as
@@ -32,6 +39,8 @@ from study_book_paths import book_path  # noqa: E402
 TRANSCRIPTS_DIR = yt.CACHE_DIR / "transcripts"
 LISTINGS_DIR = yt.CACHE_DIR / "listings"
 CHANNELS_FILE = yt.CACHE_DIR / "channels.txt"
+MEDIA_DIR = yt.ROOT / "data" / "media"
+PLATFORM_NAMES = {"audioverse": "AudioVerse", "internet-archive": "Internet Archive", "podcasts": "Podcasts"}
 CUE = re.compile(r"^\[(?:(\d+):)?(\d+):(\d+)\]\s*(.*)$")
 FILE_NAME = re.compile(r"^(?P<slug>.*)_(?P<video>[A-Za-z0-9_-]{11})$")
 
@@ -95,6 +104,87 @@ def listing_index():
     return index
 
 
+def build_book(node, item_id, title, source, output_path):
+    with tempfile.TemporaryDirectory(prefix="transcript-") as temporary_dir:
+        source_path = Path(temporary_dir) / "transcript.json"
+        source_path.write_text(json.dumps(source, ensure_ascii=False), encoding="utf-8")
+        subprocess.run([node, str(yt.HERE / "build_study_book.js"), "--transcript", item_id, str(source_path),
+                        title, str(output_path)], cwd=yt.HERE, check=True, stdout=subprocess.DEVNULL)
+
+
+def media_item_id(platform, source, media_id, taken):
+    base = f"media-{platform}-{yt.slugify(source)[:40].strip('-') or 'outros'}-{yt.slugify(str(media_id))[:60] or 'item'}"
+    item_id, number = base, 2
+    while item_id in taken:
+        item_id, number = f"{base}-{number}", number + 1
+    return item_id
+
+
+def import_media(node, catalog, taken, dry_run):
+    """data/media/<platform>/catalog.json -> library items; returns (added, skipped)."""
+    imported = {(video.get("platform"), str(video.get("mediaId"))) for video in catalog if video.get("platform")}
+    added = skipped = 0
+    try:
+        added, skipped = _import_media(node, catalog, taken, dry_run, imported)
+    finally:  # the catalogue is written in batches: keep what was built even if stopped
+        if not dry_run:
+            yt.write_json(yt.CATALOG_PATH, {"version": 1, "videos": catalog})
+    return added, skipped
+
+
+def _import_media(node, catalog, taken, dry_run, imported):
+    added = skipped = 0
+    for catalog_path in sorted(MEDIA_DIR.glob("*/catalog.json")):
+        platform = catalog_path.parent.name
+        try:
+            platform_catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as error:
+            print(f"ignorado ({error}): {catalog_path}")
+            continue
+        platform_name = platform_catalog.get("name") or PLATFORM_NAMES.get(platform, platform)
+        for media_id, meta in sorted((platform_catalog.get("items") or {}).items()):
+            if (platform, str(media_id)) in imported or not isinstance(meta, dict):
+                continue
+            path = catalog_path.parent / str(meta.get("transcript") or "")
+            paragraphs = read_cues(path) if path.is_file() else []
+            if not paragraphs:
+                print(f"ignorado (transcrição vazia ou em falta): {platform}/{media_id}")
+                skipped += 1
+                continue
+            source_name = meta.get("source") or platform_name
+            channel = f"{platform_name} · {source_name}"
+            title = meta.get("title") or str(media_id)
+            language = (meta.get("language") if meta.get("language") in ("eng", "por", "spa")
+                        else guess_language(" ".join(p["text"] for p in paragraphs[:60])))
+            item_id = media_item_id(platform, source_name, media_id, taken)
+            entry = {
+                "id": item_id, "title": title, "channel": channel, "language": language,
+                "platform": platform, "platformName": platform_name, "source": source_name, "mediaId": str(media_id),
+                "speakers": meta.get("speakers") or [], "date": meta.get("date") or "",
+                "duration": meta.get("duration") or paragraphs[-1]["start"], "url": meta.get("url") or "",
+                "media": meta.get("media") or "", "mediaType": meta.get("mediaType") or "audio",
+                "license": meta.get("license") or "", "transcript": "transcrição " + platform_name,
+            }
+            output_path = book_path(item_id, entry, base=yt.OUTPUT_DIR)
+            print(f"{'[simulação] ' if dry_run else ''}{channel} · {language} · {title}")
+            if dry_run:
+                continue
+            # a file left by an interrupted run (built, not yet in the catalogue) is rebuilt
+            output_path.parent.mkdir(parents=True, exist_ok=True)
+            build_book(node, item_id, title, {
+                "language": language, "paragraphs": paragraphs, "sectionSeconds": yt.SECTION_SECONDS,
+                "media": {"platform": platform, "url": entry["url"], "media": entry["media"]},
+            }, output_path)
+            catalog.append(entry)
+            taken.add(item_id)
+            imported.add((platform, str(media_id)))
+            added += 1
+            if added % 200 == 0:
+                yt.write_json(yt.CATALOG_PATH, {"version": 1, "videos": catalog})
+                print(f"… {added} transcrições importadas", flush=True)
+    return added, skipped
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--dry-run", action="store_true", help="só mostrar o que seria importado")
@@ -102,12 +192,12 @@ def main():
     node = shutil.which("node")
     if not node:
         raise SystemExit("Node.js não está disponível no PATH.")
-    if not TRANSCRIPTS_DIR.is_dir():
-        raise SystemExit(f"Não há transcrições em {TRANSCRIPTS_DIR}.")
+    if not TRANSCRIPTS_DIR.is_dir() and not MEDIA_DIR.is_dir():
+        raise SystemExit(f"Não há transcrições em {TRANSCRIPTS_DIR} nem em {MEDIA_DIR}.")
 
     lock = yt.single_instance()  # noqa: F841  (one catalogue writer at a time)
     catalog = yt.read_catalog()
-    imported_videos = {video["videoId"] for video in catalog}
+    imported_videos = {video["videoId"] for video in catalog if video.get("videoId")}
     taken = {video["id"] for video in catalog}
     listings = listing_index()
     # a video missing from the listings takes the channel name of the other
@@ -147,11 +237,7 @@ def main():
         output_path.parent.mkdir(parents=True, exist_ok=True)
         source = {"language": language, "videoId": video_id, "paragraphs": paragraphs,
                   "sectionSeconds": yt.SECTION_SECONDS}
-        with tempfile.TemporaryDirectory(prefix="youtube-") as temporary_dir:
-            source_path = Path(temporary_dir) / "transcript.json"
-            source_path.write_text(json.dumps(source, ensure_ascii=False), encoding="utf-8")
-            subprocess.run([node, str(yt.HERE / "build_study_book.js"), "--transcript", item_id, str(source_path),
-                            title, str(output_path)], cwd=yt.HERE, check=True, stdout=subprocess.DEVNULL)
+        build_book(node, item_id, title, source, output_path)
         catalog.append({
             "id": item_id, "title": title, "channel": channel, "language": language, "videoId": video_id,
             "date": "", "duration": meta.get("duration") or paragraphs[-1]["start"],
@@ -161,7 +247,9 @@ def main():
         imported_videos.add(video_id)
         yt.write_json(yt.CATALOG_PATH, {"version": 1, "videos": catalog})
         added += 1
-    print(f"{added} vídeos acrescentados à biblioteca, {skipped} ignorados, {len(catalog)} no catálogo.")
+    media_added, media_skipped = import_media(node, catalog, taken, args.dry_run)
+    print(f"{added} vídeos do YouTube e {media_added} transcrições de outras plataformas acrescentados à biblioteca, "
+          f"{skipped + media_skipped} ignorados, {len(catalog)} no catálogo.")
 
 
 if __name__ == "__main__":

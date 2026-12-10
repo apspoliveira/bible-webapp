@@ -1,0 +1,362 @@
+[00:00:00] All right, so I walked you guys through this, walked you guys through the process of trying to figure these numbers out and figuring out what these numbers mean.
+[00:00:09] So we did all this math here and essentially, it's given us a recommendation of the nutrients we need.
+[00:00:17] And then for this particular sample, you go back and you find that their values, well, I did some rounding that changed it a little bit, but essentially they're recommending, or the deficit that they put in here is pretty close to what it is here in this example, except I believe they average out the use.
+[00:00:41] I think they use a slightly lower percentage, but it's relatively relevant.
+[00:00:45] So they claim my deficit's 857 pounds of calcium.
+[00:00:49] I came up with 754 pounds.
+[00:00:52] So they were actually running 68%, and I suggested 65.
+[00:00:56] So I did the math on 65.
+[00:00:59] So on the magnesium, it was their claim the deficit is 55 pounds, but they were looking for 12% base saturation.
+[00:01:09] I did 15, and that extra 3% actually makes quite a difference.
+[00:01:13] Again, with potassium, I believe they were looking for 4.
+[00:01:16] I got 140 here, I got 140 here.
+[00:01:18] So they shot for 4%, I shot for 4%.
+[00:01:22] That's how they got to 140 pound deficit.
+[00:01:25] They didn't make a recommendation for sodium.
+[00:01:28] I decided I wanted sodium to be 2% of my base saturation, so I came up with 53 pound deficit.
+[00:01:33] They did not claim a deficit in sodium.
+[00:01:37] So this is how these laboratories tend to come up with recommendations.
+[00:01:42] They're very general.
+[00:01:45] They're not, I guess if you will say a 1 size fits all, but this part of the country, there's so many folks that are out in the deserts and they have issues with water quality and they have issues with carbonates in their soils and carbonates in their water and calcium in their water that it gets sometimes very difficult to balance that nutrition.
+[00:02:06] You can't just take, for this example, a soil in New England where you have a lot of industry.
+[00:02:12] Traditionally, you had a lot of acid rain.
+[00:02:14] Acid rain, or rain in general, is acidic, but acid rain is even more so acidic.
+[00:02:19] So every time it rains, you're washing away your cations.
+[00:02:22] This is also in a sandy soil where water moves through it rather quickly, real close to the river.
+[00:02:28] Those nutrients go down to the river And they're gone.
+[00:02:31] So in this particular example, you see that really what we had with such high or low acidity, high hydrogen concentration or base saturation of hydrogen, really what we had is a soil that has been stripped clean.
+[00:02:46] This is also referred to as weathering and this is something you tend to see in the tropics a lot where your soils are very acidic, all your nutrition is in some sort of organic form and the trees and vegetation that is growing there.
+[00:03:00] So this is what really troubles people about the way that they're deforesting the Amazon.
+[00:03:04] It is tropical region.
+[00:03:05] You go through, you cut all this timber down and you haul it out of there.
+[00:03:08] There's really nothing there to build another big tree because it's gone.
+[00:03:14] So those are the challenges in those type of systems.
+[00:03:18] I know in some places in Honduras and in I think it's Guatemala that have similar issues, but here we're talking about a sandy soil in New England that's been farmed for about almost 400 years.
+[00:03:32] They've been farming the Connecticut River Valley for a long time and they haven't always done so in a very intelligent manner and you end up with soils that are very deficient like the 1 that we tested here as well as this 1 way at the end here that also is 39% and very deficient in calcium as well as potassium.
+[00:03:53] And this field is the 1 that was growing alfalfa.
+[00:03:57] Alfalfa tends to really like potassium.
+[00:03:59] So you see it pulled an awful lot of potassium out of that soil.
+[00:04:04] But every crop is different.
+[00:04:06] So what you can expect to be removed when you're growing something varies from crop to crop.
+[00:04:11] OK, I wanted to go back and, oh, yes.
+[00:04:17] OK.
+[00:04:18] So I spoke mostly about balancing, so I'm gonna talk a little bit now.
+[00:04:27] This may be, does this seem complicated to anybody?
+[00:04:30] Yeah, it does take a little getting used to.
+[00:04:33] If you're gonna do it yourself, it takes a little getting used to.
+[00:04:36] If you want to pay an agronomist or somebody to recommend it for you, it's nice.
+[00:04:43] You can just give it to them.
+[00:04:44] They'll deal with it.
+[00:04:45] They'll come back and tell you what to do.
+[00:04:47] We'll just call you.
+[00:04:48] Call you, just call me.
+[00:04:53] But I didn't really want to make all the spreadsheets because, or the slides for 2 reasons.
+[00:04:58] 1, I was running out of time.
+[00:05:00] You can see I got to the last hour and I've got to pretty much my second to the last slide But I was I didn't want to talk about it so I want you guys to understand that it's really important when especially with base with this particular approach of base saturation balancing that calcium and magnesium together are 80%.
+[00:05:19] In some situations you can push calcium up higher, but you should always have about 68% calcium to 12% magnesium.
+[00:05:27] If you're in a sandy soil, you can push your magnesium up higher to about 18 percent.
+[00:05:33] And crops tend to remove quite a bit of magnesium as well.
+[00:05:37] You know, they take all these nutrients up, every single 1 of them.
+[00:05:41] But calcium and magnesium are taken up in relatively high numbers.
+[00:05:46] So I tend to run a little bit higher magnesium because it tends to be taken from the soil in higher quantities than, I shouldn't say higher quantities how should I say this, I guess it's the base saturation of magnesium can go down quicker or faster would be a better word in 1 crop year than say for example calcium so I'll repeat this in an example so that you guys possibly understand what I'm trying to say So in 1 growing season, you maybe you'll remove I I don't know 200 pounds of calcium per the acre Whatever it might be.
+[00:06:27] You may lower your base saturation down to 60 while a magnesium if you lower it 5% You know that that's a third But in calcium If you lower it 5%, you know, that's a third.
+[00:06:34] But in calcium, if you lower it 5%, you know, it's a real small percentage of the overall amount of calcium you really want in that soil.
+[00:06:42] So it's safer to run that magnesium a little bit higher.
+[00:06:47] In places where you know that acid rain is an issue, you can really push the calcium up higher and rob that percent base saturation, try to push your pH up a little bit higher, because it's going to end up dropping off after a year or so.
+[00:07:05] So you can play around with that, but for the most part, the general rule of thumb is these 2, calcium and magnesium, should be 80%.
+[00:07:13] Potassium, usually we'll want to keep it at 4%.
+[00:07:16] If you have grapes or strawberries or other fruiting crops, then you may want to push this as high as 6%.
+[00:07:24] In some instances, even as high as 8%.
+[00:07:26] But you don't want to get too high because if you start getting past, you know, after 8%, really after 6%, you can tend to block the calcium.
+[00:07:34] It just...
+[00:07:37] It really depends on the crop you're growing and the genetics and how susceptible they are.
+[00:07:41] I mean, I have certain tomatoes, like your corded bluffs, that are very notorious for blossom end rot.
+[00:07:46] So, pretty much as soon as you go above 6%, it's over.
+[00:07:49] It's hard to control it on that 1.
+[00:07:51] You've got to get it back down.
+[00:07:54] Others are more resistant to it.
+[00:07:55] So genetics sometimes plays a role.
+[00:07:59] Sodium, of course, should always be half of potassium or less in some instances.
+[00:08:04] I would not push sodium that high if I were to push potassium that high, but in some scenarios, people have very high sodium levels And it's difficult to grow in those soils.
+[00:08:21] I would like to push potassium a little bit higher because, and I also tend to, but again, my instinct is to want to raise these 3.
+[00:08:31] That's really what we tend to want to do, is to raise calcium, magnesium, and potassium in a soil that has a lot of sodium.
+[00:08:38] But the problem is that most soils that have too much sodium are usually really dry soils and arid environments where you don't have the luxury of being able to wash those nutrients away.
+[00:08:48] So it's a challenge growing in those sodic soils.
+[00:08:52] Or saline, yes, sorry, sodic soils.
+[00:08:56] Another thing I wanted to talk about, I didn't really get a chance to make all the PowerPoints, but in this particular book that a lot of you have come up and taken a look at, he makes recommendations for different nutrient balancing.
+[00:09:09] But everything kind of works off of itself.
+[00:09:11] Because if you start to look at, I'm going to escape and get out of the PowerPoint here.
+[00:09:17] We're going to take a look at something that I do.
+[00:09:19] So I like to, it's a lot of math, right?
+[00:09:25] Today we've got things like Excel.
+[00:09:27] So you make a spreadsheet and you throw it on there.
+[00:09:31] I just made a spreadsheet.
+[00:09:32] This is what I tend to do.
+[00:09:33] I just put all my inputs on the side here and it does everything else for me.
+[00:09:38] But essentially what I wanted to say, so on a spreadsheet like this I'll have all the nutrients on the left column here and you know I did the math here so I'll see if I can remember some of this stuff off the top of my head.
+[00:09:52] So, of course, here's my base saturation.
+[00:09:53] It should always equal 100, right?
+[00:09:55] Whatever I got in there needs to equal 100.
+[00:09:57] Pounds per the acre, which comes down here.
+[00:10:00] CEC, desired CEC.
+[00:10:03] Magnesium that I found.
+[00:10:05] CEC that we found, the desired levels here, potassium that I found, CEC that I found, desired levels here.
+[00:10:10] So when somebody asks me for any advice on consulting, et cetera, I tend to just take their soil sample, plug it all in here, and I might make some minor changes inside the column here depending on what they have.
+[00:10:22] And anyway, it bumps out everything you need on the right.
+[00:10:25] But essentially, the spreadsheet's pretty simple where once we've got calcium, magnesium, potassium, and sodium under control, Now we start to look at phosphorus.
+[00:10:34] What's our phosphorus and phosphate in this particular lab?
+[00:10:36] They give it to you as phosphate.
+[00:10:38] You've got to divide that by 0.44.
+[00:10:41] So that'll tell you how much you actually have in elemental phosphorus.
+[00:10:46] So you multiply that by 0.44.
+[00:10:48] You get elemental phosphorus.
+[00:10:50] So it's confusing sometimes because some labs might tell you phosphate, some labs might tell you elemental phosphorus.
+[00:10:55] So you got to make sure you know which 1 you're dealing with here because it's the elemental phosphorus that should be about 1.1% of whatever your potassium is.
+[00:11:03] And then, once you know what that is, your sulfur should be half of that.
+[00:11:07] So you see how your sulfur relates to your phosphorus, which relates to your potassium.
+[00:11:12] They're all connected.
+[00:11:14] Now we go to, let's see, zinc down here at the bottom.
+[00:11:20] And zinc is, if I remember correctly, zinc is supposed to be 10% of your phosphorus.
+[00:11:28] And then your copper is supposed to be half of your zinc.
+[00:11:33] These numbers that I'm talking about are general recommendations of where these nutrient levels should be based largely off of Albrecht, but then people who have taken his work and then continue to expound on it.
+[00:11:47] And this gentleman is just 1 of them.
+[00:11:49] So these numbers come from this book, The Ideal Soil Handbook.
+[00:11:54] Let's see, I think I covered it.
+[00:11:55] Boron should be, OK, so if you have 10, 000 parts per million of, that's too high, we'll say 4, 000 parts per million, which is still relatively high.
+[00:12:08] I'm sorry, 4, 000 pounds to the acre of boron, then you should have 4 part, I'm sorry, 4, 000 pounds to the acre of calcium, then you should have 4 parts per million of boron.
+[00:12:17] You see how that works?
+[00:12:22] All these numbers, I don't expect you to remember them.
+[00:12:25] But if you buy this book, you'll read them.
+[00:12:28] And then you might be like, Wow, how in the world do I figure, I don't have all day to figure this out.
+[00:12:33] So then you just start putting it on Excel spreadsheets.
+[00:12:35] Most people can build something this simple.
+[00:12:37] It's not that complicated.
+[00:12:38] Molybdenum I usually put in very small quantities of just 1 to 2 parts per million per acre.
+[00:12:45] 1 to 2 parts per million, that's like half a pound to 2 pounds.
+[00:12:50] Very, very little.
+[00:12:52] Very, very little.
+[00:12:53] So these nutrients like molybdenum, cobalt, again, is usually just a part per million or half a part per million.
+[00:13:00] Boron, zinc, manganese.
+[00:13:03] I'm sorry, I didn't talk about iron and manganese.
+[00:13:05] So manganese should be, or iron should be half of manganese or manganese is twice of iron, however you want to look at that.
+[00:13:13] So iron should be, the number of iron, how much iron you have, should also be based off of phosphorus, and it should be about half of phosphorus.
+[00:13:22] Unless you're growing blueberries or other acid-loving crops that tend to want more iron and manganese, then you sometimes would double or triple that, and you'll actually have the iron in the soil about equal to phosphorus.
+[00:13:37] So most of it's coming from that.
+[00:13:40] So I just use this as an example.
+[00:13:45] You can do that.
+[00:13:47] I have a lot of things in here.
+[00:13:48] I don't like to share this, not because I don't want you guys to have it, but because I have so many things in here that I think would confuse people, and then they would be making mistakes.
+[00:13:57] I'd hate to make people make mistakes.
+[00:13:59] I'd rather just tell you the information.
+[00:14:02] I mean, probably I would share the first quadrant.
+[00:14:04] But everything else is really a mess.
+[00:14:06] I wouldn't want to give it to you and then have you make decisions.
+[00:14:09] And then you say, oh, this didn't work, you know, or I made a mess.
+[00:14:11] And so I don't typically share this.
+[00:14:13] I hardly ever even show it.
+[00:14:14] But I just put it up here because I didn't have the powerpoints to discuss what I was trying to discuss.
+[00:14:21] Oh yeah, so other graphs.
+[00:14:23] So this is calcium as it comes out, as it leaches out of the soil.
+[00:14:29] You know, I have, this is actually where I grow and I just wanted to share this I said Because I keep bringing it up.
+[00:14:37] But anyway, so this is week 31 of the year when I planted You know when I was way up here at the beginning I had about 80% base saturation in the media of calcium by the time you See as I start to take you know as the season progresses and I'm taking samples you see a drop and then I begin to apply gypsum and lime, and calcium comes up, and then I start harvesting, and it just, boom, tanks.
+[00:15:04] What were you growing in tanks for?
+[00:15:06] Oh, actually, this is just an outlier.
+[00:15:09] That's not right.
+[00:15:10] I'm sorry.
+[00:15:12] That's an outlier there.
+[00:15:13] The magnesium stayed consistent, relatively consistent.
+[00:15:20] But again, I was adding a lot of magnesium.
+[00:15:23] Magnesium is easy to add.
+[00:15:24] Sodium, it doesn't go anywhere.
+[00:15:26] That also was 0, the multiplier was 0, so it dumped everything down, but reality is, everything was there.
+[00:15:32] I never really added any sodium.
+[00:15:34] Sodium doesn't really go much of anywhere.
+[00:15:36] That's why it's so hard to work with sodic soils.
+[00:15:41] They don't need a lot of sodium.
+[00:15:42] So when you got a lot of sodium in your soil, it can get really tough to work with, especially if you can't leach it out.
+[00:15:51] Let's see here.
+[00:15:54] It was C90, yeah, sodium chloride.
+[00:15:57] So now we look at nutrient averages.
+[00:16:01] The red line is the actual yield.
+[00:16:03] So from, you know, every week you're harvesting and we started at 0.
+[00:16:08] Our peak was probably about 13, 000 then we dropped.
+[00:16:11] But then this gap right here was really corresponding with mysterious drops in calcium.
+[00:16:18] As you start to take the data and you just watch it and you look at these trends, it's really amazing to see what happens as you swing from base saturations of calcium of 85% all the way down to 35%.
+[00:16:30] And then you go back and you reflect on what you did during the growing season.
+[00:16:33] And these are just things that, you know, I'm saying I have learned about the week.
+[00:16:36] So, you know, you start to make corrections and then boom, you bump back up to about 7, 8000 pounds a week.
+[00:16:42] This is just greenhouse production and just looking at nutrition.
+[00:16:46] So you take things like this and you think about your garden.
+[00:16:48] What are you doing in your garden?
+[00:16:50] Oh, so I grew so many pounds, or people come and talk to me.
+[00:16:53] I started growing, everything was great, and then after a couple of years, everything just got terrible.
+[00:16:59] And they don't realize how much nutrition you're mining out of your gardens and your farms, you're pulling that out of there.
+[00:17:06] It's incredible how much you pull out of the ground.
+[00:17:11] It's just examples, I'm just showing some of my experience, some of the things I've been seeing with this, of course, this is in greenhouse growing.
+[00:17:20] These are, those are ratios and these are the actual leachate levels.
+[00:17:24] If you look at your actual leachate levels, nitrogen, I mean, it's just flatline.
+[00:17:28] You start high at first, The crop sucks it all up.
+[00:17:31] By the time you build all that factory, you get it loaded down with fruit, you really don't need nitrogen.
+[00:17:36] I mean, I hardly run any nitrogen.
+[00:17:39] And the SAP analysis never comes back and tells me that I'm deficient.
+[00:17:42] You know, you just don't need that much nitrogen.
+[00:17:45] Nitrogen is oftentimes used way too much.
+[00:17:47] It's overrated.
+[00:17:48] But you look at other nutrients, and you see these drops like that.
+[00:17:51] I mean, you just see these trend lines, and it just follows the science.
+[00:17:55] It really follows the science over and over and over again.
+[00:17:59] So Anyhow, I just wanted to share that with you guys because I keep bringing it up and talking about it Anyhow, the rest is a lot of data So no 2 composts are created equal.
+[00:18:09] So, you know, there's a company out of Vermont has Vermont compost It's a really good compost sure, but it's $200 a yard Yeah, no, thanks.
+[00:18:18] I mean, it's great if you're just gonna use it.
+[00:18:20] I mean if you're just a gardener at home, maybe that's not too bad.
+[00:18:24] You know, a yard is a lot of compost.
+[00:18:26] That's 27 cubic feet.
+[00:18:27] I mean, that's probably about 15 bags or whatever, 14 bags, sorry, 14 bags of compost.
+[00:18:33] That's a lot of compost.
+[00:18:36] You're selling seedlings or whatever.
+[00:18:37] Yeah, I mean, yeah, for starting seedlings, et cetera, because it's already comes pre-inoculated.
+[00:18:43] So you got the mycorrhizae in there.
+[00:18:45] You've got a lot of the, like, root shield and pterogro, et cetera.
+[00:18:50] All these expensive inoculums Are already in there.
+[00:18:53] You have a mixture of peat moss, You have a mixture of compost, You have perlite.
+[00:18:56] I mean, anyway, when you grow Something in this compost, it's Pre-inoculated, which is great.
+[00:19:01] But, I mean, you're paying a lot of money for it.
+[00:19:04] When you get compost that you can go, I mean, compost comes in so many different ways, forms, and here in Oregon, there was a guy that went out and bought a bunch of compost from, I think it was the city of Portland or the city of Salem, I don't remember, I think it was Portland, municipal waste, vegetable waste, and then he tried to grow basil in them.
+[00:19:25] So he put a whole bunch of compost, it was like a 50-50 mixture of compost and something else.
+[00:19:30] So he started, planted all this basil, thought he was gonna sell all this basil.
+[00:19:32] It was super chlorotic.
+[00:19:34] He couldn't figure out what was going on.
+[00:19:35] So he dumps a bunch of nitrogen in it, gets his nitrogen real high.
+[00:19:39] Didn't fix the problem, crop's still chlorotic.
+[00:19:42] So he called a soil science, another friend of mine that's also a soil scientist, and he asked me, hey, what's going on with my crop?
+[00:19:48] You know, I mean, I called the extension agent, they keep telling me to dump nitrogen down.
+[00:19:51] I keep putting the nitrogen down, the crop is chlorotic.
+[00:19:54] What is going on?
+[00:19:55] I don't know, get it tested.
+[00:19:57] Take a sample, sends it off to a lab, comes back, you had something like 30% base saturation of sodium.
+[00:20:05] Why was it so high?
+[00:20:08] It was food waste, restaurant waste.
+[00:20:11] Restaurant waste, composted restaurant waste.
+[00:20:16] They salt the food.
+[00:20:18] So you go and you get this.
+[00:20:20] That's what I mean.
+[00:20:22] Compost varies so much that you can't just assume that because it's got the name compost that it means it's going to be good stuff.
+[00:20:29] You have to understand what the raw ingredients were.
+[00:20:32] So in some cases, raw vegetable waste is an excellent compost for some people under some conditions, assuming you know what those raw materials were.
+[00:20:42] If it's strictly restaurant waste, Chances are it's probably high on sodium, you know So I maybe I wouldn't recommend it so much but even some of the better compost that I have seen are still really high in potassium And and if you have a lot high phosphorus levels and you keep putting this compost down, you tend to elevate your phosphorus as well.
+[00:21:05] I can try to have some.
+[00:21:07] Okay, so how do you amend and improve your soil with what you have?
+[00:21:11] And my answer is for you that oftentimes you cannot.
+[00:21:14] You have to haul something in.
+[00:21:16] If in most cases you have to haul something in, fix your problem and then you can begin to start some sort of cycle of, you know, growing something and then producing your own compost and then bringing it back in, you know, and growing again, continuously growing, so that you can maintain that we're occasionally add a little bit of this or a little bit Of that but for the most part that's not sustainable if you're looking to actually take an Albrecht approach I mean, it's not realistic if you're looking to take an Albrecht approach because you're so out of whack You got to bring something in So that's my argument is you got to get it ready.
+[00:21:50] You know, now is the time to start doing something.
+[00:21:53] Yeah, you got to do something.
+[00:21:54] In other words, you got to be prepared.
+[00:21:56] You got to be prepared.
+[00:21:57] Once you get the thing right, you know, There's a lot of farms that start off and it's why it's so hard to start a farm.
+[00:22:04] It's not just that you're trying to start a farm and all the complexities of trying to start a farm, but usually when you try to start a farm, the soil is way out of whack and you got to get that right.
+[00:22:15] So if you want to quit your day job and start farming, if that's what you feel your calling is I would encourage you to find a piece of property get it tested get the nutrition, right and Then maybe quit your job and start farming while you still have your day job.
+[00:22:29] Yeah Yeah, so then and then you know when you can fix some of these things or maybe have 1 spouse working and another 1 working on the farm or something like that so somebody a lot of people do that 1 spouse is off the farm and another spouse is on the farm you know in order to get the farm going and then once the farm gets going the other spouse quits and then the 2 of them keep farming.
+[00:22:49] You know so the thing we got to understand folks is that God created this earth and everything was good.
+[00:22:54] He called it good.
+[00:22:55] Because of sin he brought the flood and he destroyed this earth and since then the lifespan of man went from a thousand years down to about a hundred and some change if you're lucky.
+[00:23:04] So something drastically, drastic changed after the flood and there's a lot of theories about what that happened, about what that was.
+[00:23:12] But there's no doubt about it that it had a lot to do with flooding.
+[00:23:17] That flooding changed the structures of our soils and now our soils are totally out of balance.
+[00:23:22] Because, I mean, the great fountains of the deep bursted open, tectonic plates started moving, mountains came up, ash went in the, I mean, so many things happened and changed the surface of this earth that whatever that balance, that perfect nutrition was that God had in Garden of Eden and the antediluvians and got to enjoy is gone.
+[00:23:41] It's not there anymore.
+[00:23:42] So no matter where you go, you're going to be dealing with some sort of imbalance.
+[00:23:46] Just like us, we all have imbalances in character.
+[00:23:49] Everybody has something that's wrong with them.
+[00:23:53] These 2 guys are both sinners, but this guy has a different problem than this guy.
+[00:23:57] I have a different problem than they have.
+[00:23:59] We're all sinners and we all fall short of the glory of God, but we all have different things that cause us to sin.
+[00:24:03] And it's the same with soils.
+[00:24:05] They all have different, you know, shortcomings and different excessives or nutrients that are excess.
+[00:24:11] So it's just out of balance.
+[00:24:15] We have to work with that, like we have to work with our characters.
+[00:24:17] There's no easy way out.
+[00:24:18] There's no way that we can get to heaven without Christ.
+[00:24:23] You gotta get it from someplace else, because it isn't there right now, unless somebody's been working really hard to get it there and keep it there.
+[00:24:32] So there's just no easy way out.
+[00:24:35] There's no easy way out with a lot of this.
+[00:24:39] There simply isn't.
+[00:24:40] You've got to figure it out.
+[00:24:41] Some people get lucky, and they get soils that are in pretty decent shape.
+[00:24:45] I mean, yeah, they're out of balance maybe, but they're pretty decent shape.
+[00:24:48] But most people don't.
+[00:24:49] They inherit messes like the PowerPoint or the samples I showed you where things are just way out of whack.
+[00:24:56] Anyhow, here's a test of some compost I had tested.
+[00:24:58] I normally, I'll get compost, I'll put it in a bag and I'll tell them, test it as soil.
+[00:25:03] And they did it as 8 inches, though I wanted 6.
+[00:25:06] But anyway, see the exchange capacity is 10.66.
+[00:25:10] Pretty common for compost.
+[00:25:12] The pH was 7.2.
+[00:25:14] That's not necessarily all that common.
+[00:25:18] But your phosphorus, 1, 083, that's over 1, 000 pounds equivalent.
+[00:25:25] So you have to actually take these numbers we figured out and go backwards and work to figure out what a pound of that compost actually is.
+[00:25:33] But I think that comes down to when I did a test is something like for every yard of compost you put down?
+[00:25:41] No.
+[00:25:42] For every 10 yards of compost that you apply for the acre it's about the equivalent to 10 pounds of potassium if I remember right.
+[00:25:51] And a similar number for phosphorus.
+[00:25:54] And you see here you have 766 pounds equivalent to the acre, you know, it's wanting 443.
+[00:26:04] So if I were to try to grow something in this compost by itself, you know, I would have what an excess of potassium.
+[00:26:13] My magnesium would be about right, calcium would be about right, sodium would be a little on the deficient side, phosphorus would be a little high and that's just sulfur would be deficient and then of course we've got to look at the rest of the bottom of this.
+[00:26:25] We look at our base saturations you can see this is a calcium is actually a bit high but this is these are hardwoods that were wood chipped and decomposed So you don't tend to see that in this part of the country.
+[00:26:38] This is actually a compost we bought in New England.
+[00:26:41] Potassium is almost 7%, sodium is 0.84, other bases are 4.2, boron is a little low, Iron is about half of what it should be.
+[00:26:52] Manganese is a little deficient.
+[00:26:55] Copper is about what it should be, a little low, but almost what it should be.
+[00:26:58] Zinc is a little high.
+[00:27:00] And aluminum is a little high as well, which is rather strange when I saw 701 parts per million in that compost there.
+[00:27:12] Stuff would grow again.
+[00:27:13] Yeah, it's actually not that bad, no.
+[00:27:15] I'm surprised.
+[00:27:16] No, but you could get some pretty decent production out of that, right?
+[00:27:19] But the thing is, that's just this compost.
+[00:27:21] I could show you other ones and they're way different.
+[00:27:23] They have almost no calcium and they have huge numbers of potassium.
+[00:27:27] And you know, the simpler The raw ingredients, the higher the potassium.
+[00:27:33] So this compost was made out of strictly wood chips.
+[00:27:38] Actually, it was made out of decomposed tree stumps.
+[00:27:40] So the guys go around and they grind all these tree stumps out, wherever they pull trees out.
+[00:27:44] They take all that stuff, they take it off to a yard somewhere and they compost it.
+[00:27:48] And then after a while, they sell you the compost.
+[00:27:52] You go and you buy compost that's decomposed food waste or vegetables and plant matter, it's going to be way higher in potassium, way higher in phosphorus.
+[00:28:01] Why?
+[00:28:02] Because those are actual plants versus just wood.
+[00:28:04] There's a tremendous amount of lignin in this and cellulose that needs to be broken down.
+[00:28:09] Still, yet.
+[00:28:10] I mean, it hasn't been completely broken down.
+[00:28:12] So it's just, it's just not all 2 composts are created the same.
+[00:28:16] And then of course they would have a much higher sodium level as well.
+[00:28:20] Even if it wasn't excessive, it would definitely not be deficient like you see here of a 0.84 which what we would think is a deficient but I wouldn't really call it deficient for compost.
+[00:28:31] And then you also got to imagine, say I take this because some organic farms, it's common practice to be applying something like 40 yards to the acre, 40 yards, a lot of compost to go and spread 40 yards of compost per the acre.
+[00:28:45] I mean, it's something there's something more there than just nitrogen and nitrogen is not a good excuse to be using compost You know if you're trying to get your nitrogen levels up compost is not a good excuse You have to realize that you're getting all this phosphorus and potassium too So if you applying compost to manage your nitrogen, you're gonna overdo your phosphorus and potassium.
+[00:29:07] Okay, I don't know, all right, he's asking about silica in some publications, I'm not familiar with the publications you're speaking of, I'm also not familiar with the research that was done out at Rutgers University in New Jersey, but I do know the effects that I've seen from using silica and they it is a necessary nutrient.
+[00:29:25] Most soils are deficient in silica, especially soils that have been farmed because people don't ever think to actually fertilize with silica.
+[00:29:32] But I started using silica in the form of azomite, and azomite is 64%, I believe, silica.
+[00:29:40] It's amorphous, which means it breaks apart very easy, and then I think it's like something, if I remember right, 2 to 5% or something like that, immediately available silica.
+[00:29:51] So when you use that azomite, it will raise your silica, but you also get, I don't, practically every other mineral in the periodic table of elements because it's actually volcanic rock.
+[00:30:05] But this happens to be very high in silica.
+[00:30:07] So again, silica and calcium are the 2 main nutrients that bond cells together.
+[00:30:13] So when you get that silica in there, along with the right levels of calcium, you see unbelievable resistance to fungal pathogens.
+[00:30:21] It's rather impressive.
+[00:30:23] Once I started using that, I almost have no powdery mildew or any downy mildew or any of that stuff.
+[00:30:29] It just real...
+[00:30:31] And my leaves are huge, I mean, almost as long as my arm on tomato vines.
+[00:30:37] I still don't understand why I have such big leaves.
+[00:30:40] Every time I look at my leaves, they're massive.
+[00:30:43] I try to cut them back a lot, but, you know.
+[00:30:48] But definitely calcium and silica and phosphorus are the ones that build the skeleton of the plant.
+[00:30:52] I didn't talk about biochar.
+[00:30:54] I know that there's actually quite a bit of research going on in OSU about biochar.
+[00:30:58] And they're using biochar for a couple different things.
+[00:31:00] 1 is soil remediation, trying to trap heavy metals, but another 1 that you're really looking at what you're doing is essentially those images I showed of these weird complex carbon structures.
+[00:31:13] That's kind of all biochar is.
+[00:31:15] It's just, and it can increase your soil's cation exchange capacity, but the other thing that biochar does is it tends to drastically raise your pH and it's hard to bring it back down, very hard.
+[00:31:26] Also biochar, if it comes from the right type of wood, can be preloaded with a lot of calcium.
+[00:31:34] Again, that would have to be usually a hardwood.
+[00:31:38] So if you're making biochar out here, it's probably not going to have levels as high as you would see on the East Coast.
+[00:31:45] This media was brought to you by Audioverse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:31:54] If you would like to know more about Audioverse, or if you would like to listen to more sermons, please visit www.audioverse.org.

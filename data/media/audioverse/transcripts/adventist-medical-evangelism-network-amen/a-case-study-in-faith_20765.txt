@@ -1,0 +1,793 @@
+[00:00:00] Heavenly Father, we just thank you so much at the beginning of your Sabbath hours that we can gather together like this, a group of physicians, dentists, healthcare providers, where we commit our lives and our careers to you.
+[00:00:18] And Lord, as I recount this story, I pray that you will please anoint my lips.
+[00:00:24] May this be a testimony of your faithfulness, and I pray that your message will shine forth clearly tonight.
+[00:00:30] All these things I pray in Jesus' name.
+[00:00:33] Amen.
+[00:00:40] So, early April, sorry, early 2017, July, August 2017, This is just when I was starting my hematology-oncology fellowship at Mayo.
+[00:00:51] And I was rotating, as luck would have it, through the leukemia service.
+[00:00:55] Now, the leukemia service tends to strike fear in the hearts of new fellows especially, because you're kind of on edge at any time of day or night.
+[00:01:03] You can notice that you're getting an admission for an acute leukemia patient coming in.
+[00:01:09] And this was made doubly stressful for me at that time because of my relative lack of experience.
+[00:01:15] So when an acute leukemic arrives on the floor, what am I going to do?
+[00:01:18] They're coming to see me.
+[00:01:19] Oh boy.
+[00:01:21] Well, this was such a day.
+[00:01:22] August 2, 2017, we got this admit, and I'll call her Mrs.
+[00:01:26] Z.
+[00:01:27] She was a 59-year-old woman who first presented to her outside hospital because of a persistent cough.
+[00:01:36] They took a chest X-ray, which showed a left lower lobe infiltrate, and thinking that this was pneumonia, they got some basic labs.
+[00:01:42] And to their surprise, the labs showed cancer of penia.
+[00:01:46] So they went ahead and did a bone marrow biopsy, and that showed acute myeloid leukemia.
+[00:01:52] And at that point, she was transferred to Mayo for a higher level of care, and when she arrived, the first thing we did was another chest x-ray, and that confirmed indeed she had this left lower lobe infiltrate.
+[00:02:05] Well we got labs on her as well and our initial labs, you might not be able to see it too well from where you are, confirms her pancytopenia, her hemoglobin was 6.7, platelet count of 74, white count 1.8, and a peripheral blood smear, which is the most important thing to a hematologist, confirmed her outside diagnosis of acute myeloid leukemia with circulating blasts.
+[00:02:29] And then we got her report from her outside bone marrow, and it showed there was at least 60% marrow involvement by blast cells.
+[00:02:38] And to get a diagnosis of acute myeloid leukemia, you need only 20%.
+[00:02:42] So she definitely had AML.
+[00:02:46] So we were going to confirm everything with her own testing, with her own bone marrow, but in the meantime, we said, this is the real deal.
+[00:02:52] She needs treatment right now, because AML, acute myeloid leukemia, left untreated, is uniformly fatal, usually within days, if not within hours.
+[00:03:03] But we were in a treatment dilemma because she had 2 things going on, right?
+[00:03:07] She had the lung infection and she had the AML.
+[00:03:11] And if you give chemotherapy while someone has an acute infection going on, It could be fatal and it could make the infection much worse.
+[00:03:19] So we were deciding which 1 is the more urgent 1 to treat and we said well let's go ahead and give her really strong IV antibiotics at least for the first 24-48 hours to try and get on top of her infection and then let's give her the chemo.
+[00:03:32] So we decided on that, and we talked to her, we talked to her family, and she was very nervous, but I got the sense that she was a woman of faith, simply because of some of the phrases she used.
+[00:03:45] And she had a large family, She had 6 children, 4 of whom were at her bedside the moment she landed in our hospital, and her husband was there too.
+[00:03:53] And throughout her entire hospital stay, I don't think I've seen fewer than 5 people in a room at any given time.
+[00:04:00] So a woman who's very loved, a family that just surrounded her with warmth and care, and we said this is the plan.
+[00:04:07] We'll start with antibiotics first, we'll watch you very closely, and once we deem that it's safe, we're going to charge forward with the chemotherapy for your AML.
+[00:04:17] Well over the next 48 hours, unfortunately, she did not improve with the antibiotics.
+[00:04:23] In fact, her respiratory function was even worse, and she grew increasingly short of breath.
+[00:04:29] She was having fevers, And on Friday, August 4th, they did a bronchoscopy with BAL, and that showed an extremely thick, viscous, mucus plug in her left lower lobe, and to the point where the pulmonologist tried to grab at it with the forceps and was unable to remove it, it was so tenacious.
+[00:04:50] And he finally said, you know what, I'm going to leave it alone because I don't want to cause a hemorrhage, I don't want to damage anything, so they had to leave it in there.
+[00:04:59] Well, That night, after the bronchoscopy, or maybe even because of the bronchoscopy, she developed worsening shortness of breath, increasing oxygen requirement, persistent fever, and she had a rapid response call and she had to go to the ICU.
+[00:05:13] And there they did a chest X-ray and that showed that things were actually looking worse.
+[00:05:17] In addition to the left lower lobe infiltrate looking like it's progressing, she had opacities now appearing on the right lobe, and so this is not looking good.
+[00:05:28] So hospital day 4, Saturday, we noted that, okay, she is not turning the corner on antibiotics.
+[00:05:37] The bronchioalveolar lavage samples came back and they looked pretty bland.
+[00:05:41] There was nothing to suggest infection.
+[00:05:44] All of her blood cultures and everything were coming back negative.
+[00:05:46] So infectious disease didn't feel like this was a primary infectious process that was driving this.
+[00:05:52] So the consensus between the ICU team, our team, the infectious disease team, was that she was developing ARDS, acute respiratory distress syndrome, but the etiology was unclear.
+[00:06:03] And because they were thinking it's less likely to be infectious, we felt, well, maybe this is the leukemia that's just taking off so much that it's actually infiltrating her lung parenchyma.
+[00:06:15] And if that's the real cause, then we need to treat her right now.
+[00:06:20] But if we're wrong, and there's any component of this that's infectious driving it, then starting chemo could kill her.
+[00:06:27] So we had a really long, hard talk with her and her family, and they understood the risks.
+[00:06:31] But in the end, we decided on a compromise because the way you treat AML is you do a regimen called 7 plus 3.
+[00:06:39] It's 2 types of chemotherapies.
+[00:06:41] They've been around for 4 decades and it's the same way we treat AML still today, where for 7 days, you give a relatively low dose of 1 chemotherapy called Cytarabine, but for the first 3 days of that 7, you give a very potent chemotherapy, it's an anthracycline, and this is kind of the workhorse chemotherapy.
+[00:07:01] So we decided let's go ahead and start the Cytere beam and towards the end of that week if she's looking like she's improving then maybe we'll add the anthracycline on the back end so it'll be it'll be 7 plus 3 in a in a reverse way.
+[00:07:17] So the family felt that, okay, that's a good compromise between treating and not treating, and the whole team felt good about that, so we said, all right, let's go ahead and start chemotherapy today.
+[00:07:28] But that happened to be a Saturday, And on Saturdays, the fellows get to leave after rounds, so it was a half day for me.
+[00:07:36] So I gather up all my things, and I go to the elevator, press the down button, and I'm anxious to leave because if I hurry, I can make it to church and catch some of the service with my family.
+[00:07:46] They're still there.
+[00:07:47] And so I'm eagerly waiting for the elevator door to open when the strangest thought crosses my mind.
+[00:07:54] And the thought is, why don't you go back to Mrs.
+[00:07:57] Z's room and offer to pray with her?
+[00:08:02] I said, okay, well, that sounds reasonable.
+[00:08:04] Tomorrow, when I come in tomorrow, I'll pray with her.
+[00:08:07] First thing tomorrow morning, no problem.
+[00:08:11] But the thought, the thought just does not leave me.
+[00:08:14] Why don't you go right now to her room and pray with her.
+[00:08:19] And that's when you, have you ever felt that the Holy Spirit was moving on your heart, but you felt that what the Holy Spirit was prompting you to do was so ridiculous that you start arguing with yourself and saying, well, that makes no sense.
+[00:08:33] I mean, I can come and pray with her tomorrow.
+[00:08:36] I'll incorporate it into my morning rounds.
+[00:08:38] It'll be natural.
+[00:08:39] Why go now?
+[00:08:40] And in fact, what would you think if you were the patient, doctor decides we're gonna start chemotherapy, You're eagerly awaiting or nervously awaiting chemotherapy to start, and then the doctor kind of comes back for no reason at all and says, Hey, can I pray with you?
+[00:08:57] What would you think as the patient?
+[00:09:00] Right?
+[00:09:01] I didn't want to freak her out.
+[00:09:03] And so I'm saying, I'm saying, well Lord, I'll definitely pray with her, but I think the more appropriate time and context will be tomorrow, middle of rounds.
+[00:09:11] I don't want to scare her.
+[00:09:11] You know, she's scared enough as it is.
+[00:09:14] But The thought would not leave me.
+[00:09:17] John, go back to her room right now and pray with her.
+[00:09:22] Elevator door opens.
+[00:09:24] I have a decision to make.
+[00:09:25] I'm packed up, I'm ready to go to church.
+[00:09:28] I say, Lord, Okay, I will go back right now and I'll pray with her.
+[00:09:34] But you are responsible for whatever happens next.
+[00:09:39] If she freaks out, then I'll tell her that you made me do it.
+[00:09:47] So I go back to her room, and her family is all back at the hotel, and just 1 daughter is at her side.
+[00:09:54] And they look at me, and obviously they're surprised, and they say, Oh, Dr.
+[00:09:57] Shin, was there something else?
+[00:09:59] And I just kind of mumble, and say, oh, I just came back to check on you, how are you doing?
+[00:10:03] I look at her IV bags and act like I'm inspecting things.
+[00:10:09] And I don't know how I'm gonna bring this up.
+[00:10:12] Do you ever get the sense that You know that God wants you to pray with someone, you just don't know how to bring it up.
+[00:10:20] And you wish there was like an obvious segue that you can take and say, yes, I'll segue right into prayer.
+[00:10:26] But there's no other alternative but awkward at that moment.
+[00:10:30] And that's where I was.
+[00:10:32] And I was totally at a loss of what I was gonna do next.
+[00:10:35] I said, Lord, how am I gonna bring up, am I just gonna be like, hey, so would you like some prayer?
+[00:10:40] You can't exactly segue like that.
+[00:10:43] And then I looked and I saw, She's wearing a necklace and it's got a little cross on it.
+[00:10:49] I said, there you go, that's it.
+[00:10:52] And I look at her and I said, Mrs.
+[00:10:53] Z, I take it, I like that necklace of yours, I take it that you're a woman of faith.
+[00:10:59] And her face brightens up, she's like, oh, Dr.
+[00:11:02] Shen, if it wasn't for my faith, I wouldn't be where I am today.
+[00:11:06] And she and her daughter just open up about how God has been so faithful to her all her life, blessed her with a beautiful family.
+[00:11:14] It turned out that they were devout Catholics and their faith meant everything to them.
+[00:11:20] And as I listened to her story, it became the most natural thing at the end of it to say, you know what, I am so glad to hear you say that because As a fellow believer, I believe that despite anything that we doctors do, any healing comes from Him.
+[00:11:39] It comes from above, and He is the true physician up there.
+[00:11:43] And Mrs.
+[00:11:43] Z, I want to let you know that He is the 1 who is the overall overseer of your care.
+[00:11:51] The Lord is in charge of your care and he's the master physician.
+[00:11:54] So before we start chemotherapy, would you find it helpful if I said a word of prayer for you to bless the therapy?
+[00:12:02] And I can see her eyes welling up with tears, and she was saying, oh, Dr.
+[00:12:06] Shin, would you?
+[00:12:07] That would mean so much to me.
+[00:12:09] So I take her hands in mine, and her daughter comes around, and I pray for her, and I pray that the Lord will bless the therapy.
+[00:12:15] But more importantly, I pray that he'll be with her during this hospital stay.
+[00:12:19] To be with her when she's alone and her thoughts wander to dark places.
+[00:12:24] To remind her to turn to him for help and strength and not to look within.
+[00:12:29] And after I finish my prayer, she has tears, we all have tears.
+[00:12:33] I hug her, I hug the daughter.
+[00:12:35] I say, God bless you guys.
+[00:12:36] I'll be in tomorrow to check on you.
+[00:12:38] But let's leave everything in His hands.
+[00:12:40] And boy, you can feel the moment change when It was tense, nervous, when's the chemo gonna start, what's it gonna be like, to now everything is in God's hands.
+[00:12:52] And so I walk out of there and I say, Lord, thank you for giving me my Sabbath blessing.
+[00:12:57] Boy, I can't believe it took me this long to finally say, okay, I'll do that.
+[00:13:03] But I thanked him and I said, Lord, I don't know why it was so important that I prayed right now, but I'm sure glad I did, because I feel like that was exactly what they needed.
+[00:13:11] And I didn't know then, but the daughter was actually keeping a blog on CaringBridge.
+[00:13:16] Now, CaringBridge is a blog site that many patients and their families use to give updates on their loved one's health progress.
+[00:13:24] And in the process of preparing this talk, I happened to find it.
+[00:13:28] So all of this, I'm looking at it retrospectively, but this is the post that her daughter wrote after that event.
+[00:13:36] She wrote, I saw God at work today.
+[00:13:38] Dr.
+[00:13:39] John Shin, who is 1 of mom's hematologists and her favorite doctor, came to mom prior to chemo and told us that he likes to pray with his patients before they start their first dose of chemo.
+[00:13:53] He prayed for mom's healing, for the doctors and nurses to give the proper treatment needed, and said, I'm a doctor and I try to heal, but the true healer is above.
+[00:14:02] During his prayer, I happened to open my eyes and glance at him and I know I saw God.
+[00:14:09] His words of prayer were just what we all needed to hear at that very moment.
+[00:14:13] Mom remains in great spirits and continues to amaze us with her resilience.
+[00:14:17] I read mom all the supportive messages you all have left on this site and we are so very grateful for the prayers and positive thoughts being sent our way.
+[00:14:24] Thank you.
+[00:14:25] We know that God has mom in the palm of his hand and will carry her through this.
+[00:14:31] Yeah.
+[00:14:32] You know when God sends you to do something, you leave the results in his hands.
+[00:14:36] And he always has a grand design in mind.
+[00:14:38] And even though you can't see what fruit your work may bear, he is sowing seeds through you.
+[00:14:44] And the most important question is, are you being willing to be used by him in that moment, and do you leave the harvest and the results to God?
+[00:14:50] And that's what he teaches me every single day.
+[00:14:53] So I went to church, wonderful service, came back the next day, Sunday, And I checked on her chart.
+[00:15:02] And to my horror, I find that throughout the course of the night, she developed worsening respiratory distress and had to be intubated.
+[00:15:10] And this morning's chest x-ray looked absolutely terrible.
+[00:15:15] I mean, whatever this was, it was progressing, and the disturbing thought hit me.
+[00:15:21] What if I had refused to go back and pray with her?
+[00:15:26] What if that prayer I had with her yesterday was the last conscious prayer that she prayed before she died.
+[00:15:33] And what if I was not willing to pray?
+[00:15:35] And what if I said, Lord, I'll pray with her tomorrow.
+[00:15:38] I would not have had that chance had I waited just 1 more day.
+[00:15:42] It reminds me of this quote from Patriarchs and Prophets, page 423, paragraph 1.
+[00:15:47] It is important to believe God's word and act upon it promptly while his angels are waiting to work for us.
+[00:15:54] Evil angels are ready to contest every step of advance.
+[00:15:57] When God's providence bids his children go forward, when he is ready to do great things for them, Satan tempts them to displease the Lord by hesitation and delay.
+[00:16:07] He seeks to kindle a spirit of strife or to arouse murmuring or unbelief and thus deprive them of the blessings that God desired to bestow.
+[00:16:16] God's servants should be minute men, ever ready to move as fast as his providence opens the way, and delay on their part gives time for Satan to work to defeat them.
+[00:16:28] See, Satan does not need to make us say, Lord, I'm not going to obey.
+[00:16:33] All he needs to make us say is, Lord, I will obey later.
+[00:16:39] I will obey tomorrow.
+[00:16:41] He simply needs to make us delay obedience, and then he's won.
+[00:16:46] And it sent a shiver through my spine as I was chart rounding on her that morning, thinking, what if I had waited to pray?
+[00:16:53] Lord, thank you.
+[00:16:55] You see, although in this specific instance, I obeyed that still small voice, It brought to memory countless other occasions where I actually did not and it made me wonder What kind of service did I rob God of that I would never know about now because of my hesitation to obey Matthew 25 41 through 44 says then he will also say to those on his left hand, depart from me, you cursed, into the everlasting fire, prepared for the devil and his angels.
+[00:17:25] For I was hungry and you gave me no food.
+[00:17:28] I was thirsty and you gave me no drink.
+[00:17:30] I was a stranger and you did not take me in naked and you did not clothe me sick and in prison and you did not Visit me then they will also answer They also will answer him saying Lord When did we see you hungry or thirsty or a stranger or naked or sick or in prison and did not minister to you?
+[00:17:47] Then he will answer them saying assuredly I say to you in as much as you did not do it to 1 of the least of these, you did not do it to me.
+[00:17:58] In our Christian walk, we tend to be preoccupied with things that we should not do.
+[00:18:02] But this passage tells us that in the final day of judgment, we'll be judged by the things that we neglected to do, and not so much the things that we did do wrong.
+[00:18:12] And it makes me wonder, what opportunities to serve God are we missing out on on a day-by-day basis simply because we're not listening or we're refusing to obey when we hear him.
+[00:18:23] It was a lot of food for thought for me.
+[00:18:27] So as the day went by, she was developing refractory hypoxemia despite being on 100% FiO2.
+[00:18:35] They repeated a bronchoscopy, and this time, they showed a large amount of this dark blood-tinged secretion, very consistent with diffuse alveolar hemorrhage.
+[00:18:44] So this was DEH.
+[00:18:46] And we started her immediately on high-dose steroids, and that Cytarabine chemotherapy, the low-dose chemotherapy that we were starting, we stopped it after just 16 hours of infusion.
+[00:18:56] And we were wondering what is going to happen to her, but she can't tolerate treatment.
+[00:19:02] Hospital day 6, Monday, no change in her respiratory status despite starting high dose steroids.
+[00:19:07] She started needing presser support, her blood pressures were getting soft.
+[00:19:11] And she was having persistent fevers even though her infectious workup was completely negative.
+[00:19:16] And it was clear that she was dying.
+[00:19:19] And since nothing else was working, no tests were coming back positive for a clear etiology, we decided, well, just in case this is leukemia that's doing this to her lungs, which would be highly atypical, but maybe it's really bad.
+[00:19:33] There's nothing else that we can point to in her body that's an active process.
+[00:19:37] Let's go for broke.
+[00:19:39] Let's try to resume the chemotherapy, because it's clear that if we do nothing she's gonna die anyway.
+[00:19:43] So let's die trying to treat her.
+[00:19:45] And that was the consensus of her family as well.
+[00:19:47] And they said, you know, she's deteriorating fast.
+[00:19:50] Please do something.
+[00:19:51] So we resumed the Cytarabine.
+[00:19:56] Hospital day 7, Tuesday, little bit of improvement in her FIO2 came down to 60%.
+[00:20:03] She was weaned off pressor support, and we were thinking she was turning a corner.
+[00:20:09] And then on hospital day 9, August 10, we note that she developed severe thrombocytopenia.
+[00:20:16] So she had low platelets to begin with coming in, and we knew that giving her some chemotherapy might further lower her counts, but we weren't expecting to this degree with the small amount of chemo that she received and so quickly.
+[00:20:29] So naturally we tried to give her platelet transfusions to bring this up.
+[00:20:32] But the moment we give her platelet transfusions and we check her platelets again, they have not budged.
+[00:20:37] They refuse to budge an inch.
+[00:20:39] In fact, they would frequently go down more.
+[00:20:42] And in the world of transfusion medicine, when you give a transfusion of platelets and you check a CBC within an hour and the number hasn't changed, this is highly suspicious for allo-immunization, which means the patient has developed an antibody to an antigen that occurs on most platelets.
+[00:20:59] And so now, and this is out of nowhere, You usually see this condition in patients who've been heavily treated in the past, they've needed multiple transfusions, they've had time to develop antibodies against other people's blood.
+[00:21:10] As far as I know, she's never had transfusions in her life.
+[00:21:13] She just happened to have an aloe antibody against platelets in this time when she needed it the most.
+[00:21:20] So the transfusion medicine team scoured their databases at Mayo to look for any match donors and they found that in a 300 mile radius there were 2 people who could give her compatible platelets and they put out an SOS call for them, and God bless these 2 people, I don't know who they are, but they agreed to come in and alternate every other day coming in to donate platelets for as long as it took, and they were just on standby.
+[00:21:43] But what that meant is that her platelets were such a precious resource.
+[00:21:46] We had 1 unit maybe every other day going in.
+[00:21:50] And if it didn't, whatever good it did, if they were consumed or she lost platelets, we'd have to wait until the next donor could come in and donate more platelets.
+[00:21:59] And remember, she's bleeding into her lungs, diffuse alveolar hemorrhage.
+[00:22:03] With her platelets dropping, she was in a very tenuous situation here.
+[00:22:08] On top of that, as if this wasn't bad enough, around the same time, she started developing renal failure.
+[00:22:13] And as she became more uremic, well, that's not going to help her platelet function either.
+[00:22:17] So we see she's really going down the tubes really fast here.
+[00:22:24] So as if that wasn't bad enough news, around this time, her bone marrow results that we did came back.
+[00:22:31] And in order to diagnose AML, AML is not the same.
+[00:22:35] Acute myeloid leukemia is categorized into favorable, intermediate, and poor risk based on the presence of certain genetic mutations.
+[00:22:44] And when we saw her bone marrow report, we saw that she had the poorest risk imaginable.
+[00:22:51] She had a P53 deletion, complex cytogenetics, which means multiple, multiple chromosomal abnormalities.
+[00:22:57] This is the type of AML that is highly likely to be refractory to therapy, and even if it responds to therapy, is at a high risk for early relapse.
+[00:23:09] So, we kind of took a step back as a team, and we surveyed the landscape.
+[00:23:14] Here's a lady with an extremely poor prognosis.
+[00:23:17] She's got this respiratory failure with acute respiratory distress syndrome of unknown etiology with diffuse alveolar hemorrhage.
+[00:23:25] And on top of that, she's pancytopenic and now, worsely, thrombocytopenic, alloimmunized against platelet transfusions, in renal failure, and now just diagnosed with the worst risk category, AML, that we know of.
+[00:23:37] Not tolerating even single monotherapy with Cytarabine, which is the lightest dose of chemo we can give for AML.
+[00:23:45] Not even tolerating that.
+[00:23:46] And even if she could tolerate the whole thing, highly unlikely that her leukemia would respond because it's such terrible risk.
+[00:23:55] So a very, very poor prognosis indeed.
+[00:24:00] So on Saturday, August 12th, we completed only 6 out of the 7 days of Cytarabine because her platelets became so low that we became afraid that at any moment she was going to hemorrhage diffusely into her lungs and just die.
+[00:24:16] So we said we have to stop, because the Cytarabine is not gonna help her platelets.
+[00:24:20] We just cannot continue.
+[00:24:23] And so we held a family conference the next day, and the ICU team was there.
+[00:24:29] We were there as a hematology team, and we were very honest with them.
+[00:24:32] We said, look, cure is off the table.
+[00:24:34] Okay, let's get that straight.
+[00:24:36] And your mother's only hope for a meaningful remission is to get her to the point where we can do an allogeneic bone marrow transplant.
+[00:24:45] But a bone marrow transplant is not even a pie in the sky kind of a dream for her.
+[00:24:49] It is absolutely impossible.
+[00:24:52] She's not even able to tolerate cytarabine monotherapy.
+[00:24:55] There is no way she's gonna tolerate high dose chemo that will condition her bone marrow to get transplanted.
+[00:25:00] It's going to kill her, without a doubt.
+[00:25:02] So let's just take that off the table there.
+[00:25:04] So without being able to do a bone marrow transplant, and not being able to tolerate even the weakest chemo we have, and having the worst type of AML she has, it's a pretty hopeless situation.
+[00:25:16] Plus, her multi-organ failure made it unlikely that she could ever leave the hospital.
+[00:25:21] And as we were spelling this out, trying to do it as gently and as sensitively as we could, the family members nodded that they understood.
+[00:25:29] They were tracking along.
+[00:25:31] But at the end of it, they said, but you know what?
+[00:25:34] We believe that God can still work a miracle.
+[00:25:38] Have you been in a situation like this, where you have to tell the patient extremely bad news, and as a physician, you know where this is headed.
+[00:25:47] And then the family, with all their sincerity, says, but we believe God can work a miracle.
+[00:25:53] What do you say in a situation like that?
+[00:25:58] You want to preserve that space where God can intervene, but you also want to help them prepare for what very well may come next.
+[00:26:07] And so when the family said that, all the physicians at the table kind of looked at each other sideways and they said, yes, he could work a miracle, But what's far more likely to happen is that your mother will probably pass away here in the hospital and we wanted to know if you knew what her wishes might be in this situation.
+[00:26:27] But the family did not want to hear it.
+[00:26:28] They said, nope, we have to give God time to work.
+[00:26:32] Because you see, they were claiming Bible promises, such as this 1, Mark 11 24, therefore I say to you, whatever things you ask when you pray, believe that you receive them and you will have them.
+[00:26:44] James 1, 6 through 8, but let him ask in faith with no doubting, for he who doubts is like a wave of the sea driven and tossed by the wind.
+[00:26:52] For let not that man suppose that he will receive anything from the Lord.
+[00:26:56] He is a double-minded man, unstable in all his ways." Or maybe even Hebrews 11, 6, but without faith, it is impossible to please Him, for he who comes to God must believe that He is, and that He is a rewarder of those who diligently seek Him." So they were quoting these texts and saying, we are going to hang on to the belief that God will heal our mother.
+[00:27:19] We said, that's fine, and we sure hope he does.
+[00:27:23] But for now, I guess we just have to revisit the question later.
+[00:27:28] So they refused to change her code status, or they said they just weren't there and we completely respected that but as we walked out of that room there was a heaviness in our hearts because we knew well I don't think they're seeing reality but you see as Christian physicians we often struggle to strike this balance, right?
+[00:27:47] This balance between informing our patients of what's most likely to happen without eradicating hope.
+[00:27:54] How do you do that?
+[00:27:55] And we always want to give God room to intervene, right?
+[00:27:58] But we also don't want to give our patients false hope.
+[00:28:01] So how do you navigate that fine line where you have to bring them down to earth and be realistic and at the same time say, but don't give up hope?
+[00:28:09] And this is something that I struggle with on almost a daily basis as I work with cancer patients, with people who are Christian especially.
+[00:28:19] So after that day, the family knew that I prayed with Mrs.
+[00:28:24] Z at the beginning, and so they would not let me leave the room without praying with them, and I'd love to pray with them, But I struggled to find the right words.
+[00:28:32] Words that would not take away hope, but yet would acknowledge that everything is in God's hands and that our eyes are on him.
+[00:28:42] Hospital day 17.
+[00:28:45] So after 12 days at this point of being intubated, the ICU team was saying, look, there's no respiratory, there's no improvement in her respiratory status.
+[00:28:53] This ARDS is likely to have set into permanent fibrosis, so whatever pulmonary deficiencies we're seeing now, likely to be permanent.
+[00:29:01] It's not going to turn around.
+[00:29:03] She's still having refractory thrombocytopenia.
+[00:29:06] And so the ICU team said, we need to have another care conference.
+[00:29:09] We have to talk more about goals of care.
+[00:29:12] So we did.
+[00:29:14] The next day, Saturday, we had a, later that day on Friday, we had a care conference.
+[00:29:18] And again, ICU team, hematology team, we sat down with the whole family.
+[00:29:24] And we explained, look, the ICU staff is very concerned about the prolonged intubation.
+[00:29:30] Typically at this point, they would transition to a tracheostomy, but because her platelet count was so low, no 1 was willing to do that and touch her.
+[00:29:37] So they couldn't transition her to a trach, which means that now there's a high, high risk of vocal cord damage, the prolonged sedation, there were word about cognitive deficits, neurologic deficits.
+[00:29:48] And then on the heme side, we again told her about the Grimm prognosis to say, look, therapy is off the table.
+[00:29:55] She could not tolerate even the lightest chemo, and even if we could give her the best chemo we had, it's not going to touch her leukemia, it's of such high risk.
+[00:30:03] And with her platelets being what they are, no one's gonna do anything for her.
+[00:30:07] So there's unfortunately 3 options for your mother, none of which are good.
+[00:30:11] The first 1 is just observe, don't do anything.
+[00:30:14] And that's likely to end in eventual death as 1 organ system fails after another, like it's doing now.
+[00:30:22] The second option would be compassion extubation.
+[00:30:24] But with her pulmonary function being what it is, we all know that's going to end in quick death.
+[00:30:29] And The third option is going to be, let's go for broke and let's just treat her.
+[00:30:34] But given where her platelets are and the hemorrhage in her lungs, we knew this was likely going to prove fatal too.
+[00:30:39] So 3 options, all of which end in death.
+[00:30:44] And we were basically telling the patient's family, so which 1 do you want?
+[00:30:49] Which 1 do you want?
+[00:30:51] And you can see tears in their faces.
+[00:30:55] They were tracking along.
+[00:30:56] This was not an unreasonable family.
+[00:30:58] You know, you meet some families, medical literacy is very low, and it's frustrating to try to help them to understand what's going on.
+[00:31:04] This was not that family.
+[00:31:06] Educated, tracking along, they knew exactly what was going on.
+[00:31:10] But the daughter said, you know, God can still work a miracle.
+[00:31:15] And she said it softer this time, but there was still conviction in her voice.
+[00:31:19] God can still work a miracle.
+[00:31:21] And at this point, it was obvious to me that the ICU attending and the hematology attending had pretty much run out of patients.
+[00:31:27] They looked at each other again and they said, Look, You guys, we know how this is going to end.
+[00:31:34] But we respect that it's a difficult decision for you.
+[00:31:38] Take as much time as you need.
+[00:31:40] And they said, yeah, we're not ready to give you an answer now.
+[00:31:43] We want to leave her full code as it is.
+[00:31:45] So please, let us talk amongst ourselves.
+[00:31:47] We totally understand what you're saying.
+[00:31:49] We know this is a serious situation, but we need more time." And so all the doctors said, that's totally fair.
+[00:31:55] Take as much time as you need.
+[00:31:57] And so we all filed out of the room.
+[00:32:00] As we walked out, I saw the ICU attending and our hematology attending kind of looking at each other, shaking their heads, saying, this is not going to end well.
+[00:32:07] And they were pretty much exasperated, and they're like, well, I hope they make a decision soon because the disease is going to make a decision for them very, very soon.
+[00:32:17] And as I was walking away, I felt that still small voice again.
+[00:32:24] And this time the voice told me, John, go back into that room and talk to them.
+[00:32:33] And I stopped dead in my tracks.
+[00:32:36] I said, that is the last thing I wanna be doing.
+[00:32:39] Why would I leave this emotionally charged meeting where they need space to talk amongst themselves and what am I going to do by myself and walk back in there and say, hey guys, are you kidding me?
+[00:32:50] No, that was not you.
+[00:32:52] And I keep walking.
+[00:32:55] And I'm getting to the elevator and I hear, and I just can't shake the impression, John, Go back there and talk with them by yourself.
+[00:33:04] And I'm saying, no, no, no, this is not happening.
+[00:33:08] I am not going back in that room.
+[00:33:10] There is absolutely no way.
+[00:33:12] And really, if you saw me at that moment, you would think that I'm hearing voices or I'm schizophrenic as I argue with myself, like, what am I even going to say if I go in there?
+[00:33:20] Am I going to knock knock?
+[00:33:21] Hey guys, just wanted to know if you needed some more company.
+[00:33:25] Like, what am I going to say?
+[00:33:29] And the thought hit me.
+[00:33:31] John, tell them the story of your father.
+[00:33:36] Because you see, my father was diagnosed with brain cancer in 2008, and I was in a similar situation to them, where he was intubated and sedated, and the doctors were giving us no hope.
+[00:33:49] And they sat around in a conference similar to this 1 where they told us, you need to decide on his code status.
+[00:33:56] And my mother and I, we were not willing to change his code status because he was still responding to us.
+[00:34:01] When they lowered his sedation, I would ask him questions.
+[00:34:04] I would ask him to squeeze my hand.
+[00:34:06] He'd squeeze it.
+[00:34:07] When I asked a yes-or-no question, he would nod his head or shake his head.
+[00:34:10] He was still there.
+[00:34:12] How could I pull the plug on my father?
+[00:34:15] And so we left him full code and we couldn't decide and the hospital staff was not Subtle about showing us their displeasure and they basically told us to our faces You know what?
+[00:34:26] We hope that our family would never love us as much as you love your dad, because that's selfish love.
+[00:34:33] And you're actually hurting him.
+[00:34:37] So, that's probably not the best way to have a Goals of Care conference.
+[00:34:45] And so, we didn't come on that strong, but I knew that's where our hearts were as practitioners.
+[00:34:52] We were frustrated with this family.
+[00:34:53] Guys, this is what's happening.
+[00:34:55] You have to come to grips with reality and move on.
+[00:34:59] But I remembered my story, and I remembered how after talking to the doctors and feeling their exasperation, I ran into a bathroom in the hospital, locked myself in there and cried my heart out to God and I said, God, if you're gonna heal my dad, if you're gonna work a miracle, now is the time.
+[00:35:18] Now is the time.
+[00:35:19] But if you're not going to heal him, then what are you waiting for?
+[00:35:24] Put him to rest.
+[00:35:25] Let this end, but please don't put me in the position where I have to pull the plug on my father." And with tears in my eyes, pounding the bathroom floor, I cried my heart out to God.
+[00:35:40] I remember in the days following, we had been 6 months by his side, eating, drinking, living in the hospital, And I decided that my mother and I were burnt out.
+[00:35:51] So my mother and I, and my father's mother, my grandmother were there.
+[00:35:54] And I decided 1 Sabbath morning, Mom, we have to go to church.
+[00:35:58] You and I, we are so burnt out.
+[00:36:00] Our cup is so empty.
+[00:36:02] We need to go to church.
+[00:36:03] My mother did not want to leave his side.
+[00:36:05] You know, what if something happened while she was gone?
+[00:36:07] She would never forgive herself.
+[00:36:09] I said, Mom, he's gonna be fine.
+[00:36:10] We're going to church and we'll come back.
+[00:36:12] And as we're trying to go, my grandmother looks at my mom and says, oh, you're leaving his side, huh?
+[00:36:18] What if something happens?
+[00:36:19] I'm like, quiet, grandmother.
+[00:36:22] We are going to church.
+[00:36:24] So I dragged her to church for the first time in 6 months.
+[00:36:27] And the message we heard that day was a message about the nearness of Jesus' return, about His soon coming.
+[00:36:34] And I felt like it was the message that we needed to hear.
+[00:36:37] And driving back from church to the hospital, my mother and I talked about how we've really been asleep.
+[00:36:43] We've been Christians all our lives, in the Adventist church all our lives, but we were asleep and we needed to wake up and we needed to stop being so preoccupied with the things of this world and get ready for the next.
+[00:36:56] And it really felt like this was an awakening moment that God wanted us to have.
+[00:37:01] And so we sealed the decision in prayer, and we really felt like God gave us what we needed that day.
+[00:37:07] Went back to the hospital, my father's still there, he's fine.
+[00:37:11] My grandmother's glowering, judgmental eyes at my mother saying, how was church?
+[00:37:17] And I take grandma and I say, whoa grandma, we're going home, okay?
+[00:37:21] So my mom can relieve you.
+[00:37:23] And as we're stepping out the door, my mother says, hey, can you just help me turn him 1 more time before you leave?
+[00:37:28] So I say, sure.
+[00:37:29] So I walk by, we turn him, and my mother comments, boy, he just looks a lot more calm and peaceful, doesn't he?
+[00:37:37] I'm like, you're right, Mom, he does.
+[00:37:39] And then my mom says, he's also looking a little more pale.
+[00:37:43] And then a nurse pokes her head in, looks at the monitor, looks at my father, runs out, and the next thing I know, there's 30 people in the room, and they've just called the code on my father.
+[00:37:54] And someone jumps onto the bed and starts doing chest compressions.
+[00:37:58] And what I realized then was that the reason why he looked so calm was because he had stopped breathing right after we turned him.
+[00:38:05] And they start shocking him, trying to get his pulse back.
+[00:38:08] It comes back for a few seconds and it starts petering off again.
+[00:38:11] And as they're pounding away on his chest, I see my mother and my grandmother out in the hallway, holding each other, crying.
+[00:38:18] And then I look at my father, and now I see blood coming up his tracheostomy tube, as these people are pounding away at his frail body.
+[00:38:26] And then I think, this is not the way it should end.
+[00:38:29] This is not right.
+[00:38:31] So I grab the ICU attendings arm, and I say, please, at this point, just make him comfortable.
+[00:38:37] And he looks at me and he nods his head and he orders everyone out of the room.
+[00:38:42] I take 1 of my dad's hands and mine, my mother goes to the other, and we stand there and we watch his pulse fade away into nothing.
+[00:38:51] And you know, that was 1 of the saddest moments of my life.
+[00:38:55] But it was also 1 of the most sacred, because the timing of his death, to me, was not coincidence.
+[00:39:02] There was no way that was coincidence.
+[00:39:05] If he passed away by the simple act of us turning him, that means he was hanging on by a thread, and he very well could have passed while we were at church for the first time in 6 months.
+[00:39:15] Can you imagine the kind of guilt my mother would have lived with?
+[00:39:20] She walked away from her post for 1 day in 6 months, and that's the day my father passed away.
+[00:39:25] Can you imagine her living with that?
+[00:39:28] But God kept him there.
+[00:39:30] He gave us a message we needed to hear and when we came back it was as if God was saying, now it's time to close this chapter of your life.
+[00:39:39] And he put my father to rest and he answered my prayer in the bathroom.
+[00:39:45] And so all I could do in the midst of my sadness was to bend my knee and say, Lord, You're in control.
+[00:39:53] Take my heart, let it be consecrated, Lord, for Thee.
+[00:39:59] So I shared the story with Mrs.
+[00:40:01] Z's family.
+[00:40:03] And at the end of it, I told them, don't let anyone push you into making a decision that you're not ready for.
+[00:40:14] I said, I know you have faith, but I also know where you are right now, and you're wondering what God is doing.
+[00:40:20] And I don't know what He's going to do either, but I do know that your mother's life is in His hands, and that if you leave it up to his timing, he will work it out in his providence to show you what the right decision is.
+[00:40:35] So until you receive clarity from him, don't do anything.
+[00:40:40] And at the end of it, I had a word of prayer with them.
+[00:40:44] And after the prayer, the mood was completely different.
+[00:40:48] And there were tears all around.
+[00:40:50] They thanked me profusely for coming back and sharing the story.
+[00:40:54] And when I left that conference room the second time, it was much different because I felt that I left them in the presence of the Holy Spirit.
+[00:41:02] And it was only after the fact, but I saw that the daughter wrote this blog post after I left, and she said, I want to share with you all that last Friday we had a meeting with the ICU team and the hematology team, and as a family we were crushed to hear their poor prognosis and their words, quality over quantity.
+[00:41:19] They had informed us that there is a high risk of infection or another organ system failure, and if that arises, then as a family, we may have to make some very tough decisions.
+[00:41:27] As you can imagine, we were tearful, but as a family, We told them that we were not going to give up on mom and that we know miracles happen and that it's God's final decision Not ours They told us they would continue to do everything in their power to bring mom back to health After hearing all of this the team left us in the meeting room and told us to take as long as we needed to process and talk about things.
+[00:41:48] A few minutes passed, and Dr.
+[00:41:50] John Shin, the hematology doctor that prayed with us, returned to the room and said, I felt the need to come back and tell you a story.
+[00:41:57] 10 years ago, I was in your exact position.
+[00:42:00] My father had a brain tumor and was unconscious and on life support, with no real hope for recovery.
+[00:42:05] My heart goes out to your family, because I know exactly what you're going through." Dr.
+[00:42:09] Shin went on to explain that he battled with the decision of what was best for his father.
+[00:42:13] He states that he prayed to God that if his father was supposed to pass, then God needed to take him when the time was right.
+[00:42:19] He prayed to please not make him and his mother be put in a position to make that extremely difficult decision.
+[00:42:26] His father did pass away several days later, and he said that He knows God was the 1 to make the final decision, so he didn't have to.
+[00:42:34] He told us not to let the doctors push us into a decision, not to ever give up hope and lose faith.
+[00:42:40] He then prayed with us.
+[00:42:41] It was at that moment that I felt God's comfort and presence more than ever.
+[00:42:50] See, I believe that the Holy Spirit prompted me to go back into that room and the surest sign to me that God orchestrated this was that the end result of my obedience was that they were left in the presence of God.
+[00:43:05] And I believe that the surest way that we can know that Christ is working in us is that others see Christ in us and not you.
+[00:43:13] When people look at you and what they remember is Christ and God's presence, you can be sure that God was working through you that day.
+[00:43:22] And I realize that the key to allowing your patients to see Christ in you is to listen and obey when Christ calls you to act on his behalf.
+[00:43:31] It's not about technique or eloquence.
+[00:43:34] It's not about education or personality.
+[00:43:36] It's about being open to the promptings of the Holy Spirit in the moment, no matter how illogical or how inconvenient it seems.
+[00:43:46] To me, it's summed up in Proverbs 3, 5 through 6, which we all know, right?
+[00:43:50] Trust in the Lord with all your heart.
+[00:43:53] And what?
+[00:43:53] Lean not onto what?
+[00:43:55] Your own understanding.
+[00:43:58] In all your ways, acknowledge him, and he shall direct your paths.
+[00:44:02] See, friends, I believe that the greatest barrier to allowing God to use us is that we tend to lean on our own understanding.
+[00:44:11] The only reason why we would ever rob God of our service is because we decided to lean on our own understanding.
+[00:44:20] The moment he prompts your heart and you say that's a crazy idea, you're leaning on your own understanding.
+[00:44:27] Learn to recognize the voice of your shepherd, that still small voice, and when he calls, learn to listen and to obey.
+[00:44:35] And that to me is the heart of what it means to allow Christ to work in you.
+[00:44:40] That's it, you bring your meager loaves and fishes to him and he will take them and multiply them to bring out a work that you could have never done by yourself.
+[00:44:52] So the next day, Saturday, the day after this conference happened, I come into work and I notice that Mrs.
+[00:45:00] Z's O2 requirements had actually come down a bit overnight.
+[00:45:03] She was at 80%, now she's at 65.
+[00:45:06] And here's an excerpt from the ICU attendings notes, and he says, Hey, overall it appears that her hypoxemia is slightly improved, and her respiratory status is slightly more stable.
+[00:45:17] However, on the heels of the emotionally charged meeting that happened the day before, what do you think the family did with this information?
+[00:45:25] Can you guess?
+[00:45:27] They took this and they said, Dr.
+[00:45:29] Shin, this is it.
+[00:45:32] God is healing our mother.
+[00:45:36] Oh, no.
+[00:45:38] It's like we took 2 steps forward and 10 steps backwards in our goals of care discussions.
+[00:45:44] You know, they're saying, whoa, now there is no way we're gonna God is gonna do this thing He's gonna knock this out of the park We can see it and I trend her o2 requirements for the last week or so And I see that this is within the realm of variation for her.
+[00:46:00] And so I say, you know, yeah.
+[00:46:02] I try to celebrate the small victory with them and say, yes, it is definitely lower, but she's been there about a week ago too, and then she goes higher and then lower, and so this might just be noise.
+[00:46:13] And I think overall, you shouldn't read too much into it.
+[00:46:16] So again, the tension between how to leave room for God while still being realistic with your patience.
+[00:46:22] And they're all looking at each other excitedly saying, no, no, no, remember we prayed last night and we all laid hands on mom and we asked God to give us a sign.
+[00:46:29] If he's gonna heal her, he's gonna give us a sign.
+[00:46:31] And look, her oxygen is down this morning.
+[00:46:33] This is the sign And I walk out it like oh no, I Didn't tell my team but I Figured that they would just dismiss her from their service I just didn't want to even tell them what they told me.
+[00:46:48] I said, oh, this is not going to end well.
+[00:46:53] So that's Saturday.
+[00:46:54] Sunday, I come in.
+[00:46:57] And of course, I check in her chart, and I'm like, oh, what's it gonna be today?
+[00:47:03] And her oxygen came down to 45%.
+[00:47:07] So this time it really caught my attention because I trended her O2 requirements and this is the lowest O2 requirement that she's been on since she entered the ICU.
+[00:47:17] So this is new territory for her.
+[00:47:19] I said, well, if this is within the realm of variation, now she's making new ground.
+[00:47:24] So that's kind of strange.
+[00:47:26] And then I hear from the ICU team that they tried to withdraw the sedation a bit to check on her neurologic status, and they found that she's still there, obeying all commands, and she's neurologically very intact.
+[00:47:37] So later that afternoon, I received word that they lowered her sedation enough that she was able to actually sit up in bed and dangle her feet at the side of her bed.
+[00:47:50] And I was like, are you kidding me?
+[00:47:52] And the nurse with a big grin on her face, she's like, for 10 minutes.
+[00:47:56] And as she told me that, all the family are in the background just nodding their heads saying like, you see what I told you, you see what I told you?
+[00:48:03] This is it.
+[00:48:04] God's giving us that sign.
+[00:48:06] We ask for a sign.
+[00:48:07] This is the sign, Dr.
+[00:48:08] Shen, he's healing her.
+[00:48:10] I was like, yes, something is definitely happening.
+[00:48:16] But let's curb the enthusiasm because there's still tomorrow and your mother is still very sick on the vent." It's to the point that it caught my hematologist, hematology attending's attention and he wrote in his notes that they, she appears to have made some improvements in her pulmonary function.
+[00:48:33] But you have to understand, this man, he is absolutely devoid of emotion.
+[00:48:40] His mother was probably a librarian, his father was, I'm sure, a robot.
+[00:48:45] That's 0 personality.
+[00:48:48] He's all brain, with 4 limbs attached to a huge brain.
+[00:48:53] And he just wanders through the hallways and makes medical plans on people.
+[00:48:57] He had 0 emotion.
+[00:48:58] He just says, it seems like she made some improvement, move on.
+[00:49:02] That's a lot more than I got out of him last week.
+[00:49:06] But you can imagine the family reaction, the family reaction at this point.
+[00:49:09] There was no dissuading them that this was anything other than an answer to their prayer.
+[00:49:13] This is a bona fide miracle as far as they were concerned.
+[00:49:16] And the blog post was this, since that Friday afternoon at the end of the day, before the others take off for the night, we lay our hands on mom and pray for God's will to be done.
+[00:49:25] And mom has made steady improvements since.
+[00:49:28] Over the weekend, her sedation was lowered and she was able to interact more with us, PT and OT started working with her, and sitting her at the side of the bed doing light exercises.
+[00:49:36] She's even been able to FaceTime with her grandson several times and also her niece in Texas.
+[00:49:41] I know this is not some kind of irony.
+[00:49:43] I think she meant to say coincidence.
+[00:49:45] Mom has surprised us all, including the doctors, and I'm absolutely 100% positive, without a doubt, sure that God is in control and his healing hands are at work.
+[00:49:54] So this is what we were dealing with.
+[00:49:57] But I couldn't say anything in the light of the remarkable progress that she was making here.
+[00:50:03] But the next day, Monday, what do you think happened?
+[00:50:11] Her oxygen came down to 30%.
+[00:50:13] 00000!
+[00:50:17] And the problem was that it keeps coming down and the ICU team is now running out of reasons to give them of why this might be just normal variation.
+[00:50:26] And at this point, they just frankly told them, we don't know what's happening.
+[00:50:30] But we're happy that it's getting lowered.
+[00:50:33] And they're kind of having a little bit of uncomfortable egg on their face saying, well, yeah, she's improving, this is fantastic.
+[00:50:39] And the family's saying, the Lord is healing my mother.
+[00:50:42] And they're saying, well, something's happening.
+[00:50:43] I'm not sure it's the Lord, but something's happening.
+[00:50:46] But let's not celebrate too quick yet, okay?
+[00:50:49] So all the hospital staff are just kind of like, you know, the sticks in the mud saying, well, you know, calm down.
+[00:50:55] Yeah, no, this is remarkable.
+[00:50:56] Let's take it 1 day at a time.
+[00:50:58] And the family were just like on Facebook, on social media saying, God is healing my mother.
+[00:51:04] And while all this is going on, we realize that, well, she's making progress from a respiratory standpoint, but the issue is that she's been intubated for greater than 2 weeks and she needs a tracheostomy.
+[00:51:20] However, she would need a tracheostomy, she could only get a tracheostomy if she had adequate platelets and her platelets were not coming up.
+[00:51:29] And So they decided to consult ENT to see if they'd be willing to do this, even with a low platelet count, in light of her improvements.
+[00:51:38] So the next day, Tuesday, hospital A21, her oxygen requirement stayed stable, but her PEEP came down, her end-expiratory pressure to 12, which was a new low for her.
+[00:51:50] And the ICU team continued to document respiratory improvement, and I have to admit that during this time, every time I came in to round on her, every time I opened her chart, I held my breath.
+[00:52:00] It's today the day that the other shoe is going to drop?
+[00:52:03] And is today the day that their hopes are going to get crushed?
+[00:52:06] And I have to tell them, you see?
+[00:52:08] It was all noise.
+[00:52:11] And that's a lot of tension.
+[00:52:15] So hospital day 23, Thursday.
+[00:52:18] That Thursday was no different.
+[00:52:19] I come in the morning, I open up the chart, and I brace myself for the inevitable bad news that I knew was going to come.
+[00:52:28] And instead what I find out is that she had made so much remarkable progress that they were actually going to consider going straight to extubation and skipping with the tracheostomy.
+[00:52:42] And That was hugely unexpected on our end.
+[00:52:50] The fact that she can go from being on death's door to now the ICU team is considering, let's extubate her, we had no words to describe what was going on.
+[00:53:02] Now Friday, August 25, in the midst of her continued respiratory improvements, all was not well because despite her breathing improvements, we see that there were circulating blasts in her differential, her CBC, which means that even though her lungs were getting better, she had the underlying leukemia that wasn't going anywhere.
+[00:53:25] And we knew that that was still uniformly fatal.
+[00:53:28] So even though the ICU team were happy about her progress, We as hematologists, we were still the Eeyores in the room saying, yes, we're so happy that her breathing is improving, but guess what's waiting for her?
+[00:53:38] The leukemia that brought her here to begin with.
+[00:53:41] But still, I celebrated the victories that we could see.
+[00:53:45] Another inexplicable development was that all of a sudden her thrombocytopenia, her low platelets, started to resolve on its own and every single day the numbers were rising and rising and it was to the point where we were saying, well now you could even do a tracheostomy, even if you wanted to.
+[00:54:03] You could do any procedure you want, it's so robust.
+[00:54:06] And we didn't do a single thing to intervene, and the platelets started to rise.
+[00:54:10] Now you could say, well, you know, you stopped the chemo, and her bone marrow's maybe recovering.
+[00:54:14] None of her other counts were going up, but her platelets were inexplicably going up by themselves.
+[00:54:19] So I celebrated that victory.
+[00:54:23] Now hospital day 26.
+[00:54:27] Her PEEP came down to 7 that morning, And so the ICU team's goal for the day was they were going to try to extubate her and Later that morning sure enough.
+[00:54:38] We received word that she had been successfully extubated the family was overjoyed and all the doctors called it a miracle.
+[00:54:50] And remember, we had not done any new intervention in her and somehow, inexplicably, ever since that Friday night when we had that care conference and we prayed, and the family gathered around and lay hands on their mother and asked for God's will to be done.
+[00:55:07] From that moment, she had marched along and made steady progress, and all the doctors took note, and they started calling it a miracle.
+[00:55:15] And I know these doctors did not have a religious background.
+[00:55:21] Monday, August 28, Hospital Day 27.
+[00:55:25] So following her exhibition, the ICU physician noted that she was doing remarkably well.
+[00:55:30] Her voice was a bit hoarse, which is to be expected, but no evidence of permanent vocal cord damage.
+[00:55:34] She was mobilizing better.
+[00:55:36] Overall, she was improved to the point where they were considering transferring her to the floor.
+[00:55:41] So the ICU attending told me later on that morning, he said in his entire career, he has never seen a patient so sick, intubated for so long, be successfully extubated without any vocal cord damage or cognitive deficits.
+[00:55:55] He said, this is new territory for me.
+[00:55:57] And he said, John, I don't know what this is, but if this is not a miracle, I don't know what is.
+[00:56:01] And he walked away.
+[00:56:03] I said, praise God, praise God.
+[00:56:08] So, Tuesday, August 29, here's my hematology attending, you know, the man with no emotion.
+[00:56:16] He was absolutely amazed at the day-to-day improvements.
+[00:56:21] And normally a very reserved man, even in his note writing, he uses words like, she has done exceedingly well in terms of recovery from her severe ARDS, and she has full hematopoietic recovery of her white count and her platelets.
+[00:56:35] And he notes, well, she does still have 4% circulating blast, which may indicate recovering bone marrow or underlying residual leukemia, which is more likely.
+[00:56:44] So the plan from our hematology standpoint was when she's ready, we have to do another bone marrow and see what's going on.
+[00:56:51] So I led this discussion with the family and with the patient, and I told Mrs.
+[00:56:55] Z, look, we're so happy for you.
+[00:56:57] This is incredible.
+[00:56:58] All glory goes to God.
+[00:57:00] But all is not well.
+[00:57:01] Remember, you have the leukemia.
+[00:57:03] So when you get strong enough, we're gonna repeat a bone marrow.
+[00:57:07] Just warning you, but it's likely gonna show leukemia, okay?
+[00:57:10] And so, but we'll talk about, we'll cross that bridge when we get to it.
+[00:57:12] I don't think they even heard me.
+[00:57:13] They're just grinning ear to ear saying, all right, doctor, all right, yeah, sure.
+[00:57:18] You wanna come take a picture with us?
+[00:57:22] Doesn't she look so great, doctor?
+[00:57:24] Look at her, she's just sitting up in bed smiling.
+[00:57:26] Isn't this amazing?
+[00:57:27] I'm like, I don't think you just heard what I said.
+[00:57:29] That's fine, We can talk about this later.
+[00:57:31] The leukemia can wait.
+[00:57:32] Let's celebrate.
+[00:57:35] So the ICU team felt that she was doing remarkably well.
+[00:57:38] She passed her swallow eval, which is another milestone, and then she was downgraded from her high flow optiflow to just low flow nasal cannula, which is a tremendous accomplishment in and of itself.
+[00:57:49] So then, September 1, hospital day 31, exactly 2 weeks after our care conference, Mrs.
+[00:57:58] Z was transferred out of the ICU despite absolutely no new intervention being given in the ICU setting.
+[00:58:04] This was truly a bona fide miracle.
+[00:58:09] And everyone up and down the food chain was now freely using the miracle word and we all nicknamed her the miracle lady.
+[00:58:15] How is the miracle lady doing this morning?
+[00:58:17] How is the miracle lady?
+[00:58:19] No 1 was playing Eeyore anymore.
+[00:58:20] She's out of the ICU on the floor, extubated on just low flow nasal cannula.
+[00:58:26] This was a bona fide miracle.
+[00:58:30] September 2, Saturday.
+[00:58:32] Now that she's out of the ICU, on the hematology floor, we had to focus on her leukemia.
+[00:58:36] She's now back to us, and we had to take care of what was originally what brought her into the hospital.
+[00:58:41] So this was now 29 days after getting her abbreviated chemo.
+[00:58:45] So she's made a full recovery in terms of her counts, so now she's ready to tolerate some more chemo.
+[00:58:50] But she still had these intermittent circulating blasts which were very, very concerning to us.
+[00:58:56] And so, given that she had this suboptimal induction therapy, of course, this is likely to be still leukemia, and it's going to be life-limiting.
+[00:59:04] But after witnessing the miracle of the last 2 weeks, nothing we could say would take away their perfect peace.
+[00:59:10] Mrs.
+[00:59:10] Z, she had this smile on her face.
+[00:59:13] Every day she says, Dr.
+[00:59:14] Shin, how are you doing?
+[00:59:15] Like, no, how are you doing?
+[00:59:18] I'm doing well, I'm blessed, how's your family?
+[00:59:21] I'm like no no no no this is about you, how are you doing, how are you feeling?
+[00:59:25] And then every time I kind of sheepishly try to bring up hey just let me know we're gonna do a bone marrow soon and it's probably not gonna be the best of news but at least you're still feeling good today." She's like, that's fine Dr.
+[00:59:37] Shin.
+[00:59:38] I'm living on borrowed time as it is and so anything extra from here is just gravy and that's what she would say.
+[00:59:46] And so 1 of the 2 of us was in perfect peace during this time, and it was not me.
+[00:59:54] But it reminded me of the story of Lazarus, you know.
+[00:59:58] After Jesus raised him from the dead, Ellen White says that, well we know the Bible says that the Pharisees conspired to kill Lazarus as well, because so many people believed in Jesus as a result of that.
+[01:00:11] And when the Pharisees were conspiring to kill Lazarus, how do you think Lazarus felt?
+[01:00:15] Do you think he was concerned that they were gonna try and what kill him?
+[01:00:19] Right?
+[01:00:20] I'm sure he was in perfect peace.
+[01:00:22] He came back from the grave.
+[01:00:24] What does he need to fear?
+[01:00:26] Bring it on.
+[01:00:28] And that's exactly how Mrs.
+[01:00:30] Z was like.
+[01:00:31] She says, God brought me back from the grave.
+[01:00:33] What need I have to fear for anything that lies ahead for me?
+[01:00:37] I said, well, that's very true, Mrs.
+[01:00:38] Z.
+[01:00:38] I can't argue with that.
+[01:00:41] Sunday, day 33.
+[01:00:43] She continued to improve clinically on the floor, okay?
+[01:00:46] Sitting up, doing well.
+[01:00:47] She's even walking around the nursing pod, and her breathing is doing better.
+[01:00:52] And I tell you, it threw me for a loop when I saw her just walking around the nursing pod, and I'm thinking, 2 weeks ago, you were prone in the ICU, and we're talking about compassionate extubation.
+[01:01:02] Like, this is incredible.
+[01:01:06] September 4th.
+[01:01:08] So, our hematology attending continued to be amazed at her recovery.
+[01:01:12] He kept calling it a miracle.
+[01:01:13] You know, saying, quite remarkable considering her unconventional induction regimen, that's his language.
+[01:01:19] But however, as she got stronger and stronger, we focused more on her leukemia, and we said, okay, it's getting imminent.
+[01:01:25] I think we can plan for a repeat bone marrow biopsy and talk about more chemo after that.
+[01:01:30] So day 35, continues to get stronger physically, making remarkable progress, and we decide, okay, the next day we're gonna do it.
+[01:01:38] We're improving so much, we're going to actually plan for a bone marrow biopsy.
+[01:01:43] So Wednesday, September 6th, we repeated a bone marrow.
+[01:01:48] And when the results came back, what do you think it showed?
+[01:01:57] With the circulating blasts in her CBC, It was a foregone conclusion, right?
+[01:02:04] But there was no evidence of leukemia in her bone marrow.
+[01:02:09] Morphological complete remission, and when the genetic testing came back, no evidence of the genetic malformations that was initially detected on her bone marrow completely clean.
+[01:02:20] And this gave me the shivers.
+[01:02:23] And when I presented the bone marrow results to my attending, I wish I had a camera.
+[01:02:29] If Ever in my life I wish I had a camera.
+[01:02:31] It was at that moment, because his face looked something like this.
+[01:02:34] Okay.
+[01:02:38] And he was at a loss for words, and he started mumbling something about, this is a miracle, this miracle.
+[01:02:45] I can't believe this, this doesn't happen.
+[01:02:48] This does not happen.
+[01:02:50] Because with her high-risk cytogenetics, we would expect her AML to be refractory even to standard induction chemotherapy with full-dose chemo.
+[01:02:57] But with this weenie cytarabine monotherapy and an abbreviated course at that, just 6 out of the 7 days with interruptions in between, she went into morphologic complete remission.
+[01:03:08] And he said, this is like a case write-up, like we have never seen this happen in this kind of scenario.
+[01:03:15] Nothing short of a miracle.
+[01:03:16] So now he was sold.
+[01:03:18] Before she was the ICU's miracle, and now she was hematology's miracle.
+[01:03:22] And he would walk up and down the hematology department in the myeloid group and knock on doors and say, hey, hey, hey, you need to see this bone marrow.
+[01:03:30] Remember that lady I was telling you about?
+[01:03:31] Look at her bone marrow.
+[01:03:32] They're like, is this the same patient?
+[01:03:33] Like, yes.
+[01:03:34] And they would compare before and after bone marrows and say, can you believe that this happened?
+[01:03:38] Absolutely floored.
+[01:03:39] So the entire myeloid group at Mayo were talking about her.
+[01:03:44] So Thursday, September 7, hospital day 37.
+[01:03:49] So my attending documented that she was in morphologic complete remission after just using Cytarabine alone, despite her having a very high risk karyotype at diagnosis.
+[01:04:00] And what was incredible was that given her physical recovery and this newfound remission, he slipped it into his note that day.
+[01:04:07] He didn't tell me, but he said, you know, we could consider going with a allogeneic bone marrow transplant in the future.
+[01:04:17] And I was floored, I was like, this is that option, that only, that 1 single option that could provide her with deep remission that she could never be a candidate for, and now he's actually putting it into his notes saying, we could consider that at some point, it wouldn't be unreasonable.
+[01:04:32] And I was like, what is going on here?
+[01:04:36] So then Saturday, September 9, hospital day 39, after 43 days in the hospital, counting 4 days at the outside hospital, Mrs.
+[01:04:45] Z was discharged home.
+[01:04:48] Discharged home, she walked out of her own 2 feet.
+[01:04:54] And so the plan was to get several more consolidative cycles of chemo in order to maintain her remission, and afterwards, assuming she continued to do well, the plan was to head her for transplant.
+[01:05:05] So, I followed her as an outpatient.
+[01:05:08] Now, September 25, we repeated the induction with the full 7 plus 3 regimen, and you might wonder why, because even though you have morphologic remission, we want to induce the deepest remission possible, molecular remission, with no residual disease that we can detect.
+[01:05:27] So we went ahead and gave her the full dose of chemo, and she tolerated it very well this time.
+[01:05:33] Then on October 19, I saw her labs, and I see circulating blasts in her CBC.
+[01:05:38] Now this is causing concern for recurrent leukemia.
+[01:05:41] So I pick up the phone and I say, Mrs.
+[01:05:43] Z, I saw your labs from today, and you tolerated chemo very well, but you have circulating blasts on your CBC and this might be indicative of underlying leukemia.
+[01:05:55] Okay, Dr.
+[01:05:55] Shin, thank you for letting me know.
+[01:05:57] How are you doing?
+[01:06:01] I'm doing great, Mrs.
+[01:06:02] Yi, but I hope you understand that we have to schedule an emergent bone marrow biopsy and just brace yourself, you know, this might not come out very good.
+[01:06:10] I understand.
+[01:06:12] Praise God either ways, I'm doing very well, enjoying time with my family.
+[01:06:17] Give your wife a hug for me.
+[01:06:20] Don't know if you're hearing me, Mrs.
+[01:06:21] E, but I'll talk to you after the bone marrow.
+[01:06:24] Okay, Dr.
+[01:06:25] Shin, thank you for calling.
+[01:06:27] Hang up the phone.
+[01:06:28] Again, 1 of the 2 of us is in perfect peace.
+[01:06:31] It's not me.
+[01:06:32] So on October 24 we repeat the bone marrow biopsy.
+[01:06:36] I hold my breath and when it comes back, it continues to be negative.
+[01:06:41] No evidence of leukemia.
+[01:06:42] So I pick up the phone and I call her and I say, Mrs.
+[01:06:44] E, Your bone marrow is completely clean.
+[01:06:47] There's no evidence of leukemia.
+[01:06:49] Oh, that's wonderful news.
+[01:06:50] Thank you for calling.
+[01:06:51] Dr.
+[01:06:51] Shin.
+[01:06:52] How are you doing?
+[01:06:57] And so We continue on in this fashion See, this is the last day of her chemo.
+[01:07:03] She came in.
+[01:07:04] I really like this shirt and the message on the shirt.
+[01:07:08] And this day, her daughter writes on her blog.
+[01:07:11] She says, you know, mom met with Dr.
+[01:07:13] Shin prior to getting admitted.
+[01:07:14] And as always, he gave mom a sense of comfort with his words.
+[01:07:17] And today he told mom that he spoke of her and her miracle this past Sunday at their church.
+[01:07:21] They thought I went to a Sunday church.
+[01:07:23] He also told mom that him and his wife pray daily for her and that they've officially adopted her as 1 of their own.
+[01:07:29] And So this was a very touching moment for me.
+[01:07:33] Now, how did this story end?
+[01:07:35] November 6th through December 12th, she receives 2 more cycles of high-dose cytarabine consolidation.
+[01:07:41] January 19, 2018, she undergoes her bone marrow transplant and tolerates it very well, and to the present day remains leukemia-free, is what I would have said when I was writing up this story earlier this year, but as of July 2019, a repeat bone marrow show that she had relapsed AML.
+[01:08:12] She went through more chemo, but this time it was completely different.
+[01:08:16] It quickly became evident that this AML was different, more aggressive than the first, completely refractory to treatment.
+[01:08:21] We were quickly running out of options.
+[01:08:24] She was hospitalized with many of the same symptoms, respiratory distress, in the hospital And nothing seemed to even slow down her disease.
+[01:08:33] So we had to have the hospice talk with her very quickly.
+[01:08:36] Now, let me ask you, are you disappointed by this outcome?
+[01:08:42] Well, I know I was.
+[01:08:44] But Does this negate the miraculous events that took place earlier?
+[01:08:48] Could it be that all of this was just a product of random chance and that we were just reading patterns in the sand because we really wanted to believe that God was working?
+[01:08:56] Could that be?
+[01:08:57] I would say no.
+[01:08:58] And here's why.
+[01:09:00] This is the last picture I took with Mrs.
+[01:09:02] Z when I visited her in the hospital before she went to hospice.
+[01:09:05] What was most remarkable to me throughout this whole process was that even though I felt terrible for her in her situation, she was still in perfect peace.
+[01:09:15] In fact, it was she who ended up encouraging me and comforting me and not the other way around.
+[01:09:20] And she told me that she was so thankful for God for the extra 2 years of life she was able to enjoy that she had no fear of dying.
+[01:09:27] She said she was ready and reminded me of the lyrics from that great hymn, when peace like a river attendeth my way, when sorrows like sea billows roll, whatever my lot, thou hast taught me to say, it is well, it is well with my soul.
+[01:09:43] See, she exemplified these lyrics to me.
+[01:09:46] She viewed the trials of life as a blessing because they enabled her to draw near to Christ and her example preached a powerful sermon to my heart.
+[01:09:55] Because I think whether we're aware of it or not, we as physicians, we tend to focus on the wrong outcomes.
+[01:10:02] We tend to look at the physical outcome to determine whether or not God has been faithful.
+[01:10:07] But if we allow Christ to open our eyes and we can see a spiritual dimension of healing, that's far more important than the physical, and we see this inexplicable peace, then we can be convinced that although, in her case, the disease was back and her body was dying, that she was victorious in Christ.
+[01:10:26] So Mrs.
+[01:10:27] Z ended up passing away on September 15, last month.
+[01:10:31] But you know, she developed the faith, the kind of faith that Job described, where he said, though he slay me, yet will I trust in him.
+[01:10:39] So as we go forth to minister to our patients, I pray that God will make instilling this kind of faith our ultimate goal.
+[01:10:47] Sometimes God is willing to sacrifice the body to save the soul, and we leave the outcome to Him.
+[01:10:53] Whether He heals our patients in this lifetime or on resurrection morning, let's leave that to Him.
+[01:10:59] But may we be, first and foremost, healers of the soul.
+[01:11:02] Let's always point their eyes heavenward to Christ so that they may experience this perfect peace.
+[01:11:09] And in so doing we can know that Christ truly has been working in us.
+[01:11:15] Amen?
+[01:11:16] Let us pray.
+[01:11:17] Heavenly Father, I thank you so much for giving us these wonderful moments of experience with our patients who teach us so much about your love, about what faith really means.
+[01:11:27] And now Lord, help us to have this kind of faith that gives us a perfect peace in you.
+[01:11:32] May we leave all outcomes to you and may we be the thread in your hands that you weave together for the outworking of your great design.
+[01:11:40] All these things we thank you and we pray in Jesus name, Amen.
+[01:11:44] This media was brought to you by AudioVerse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[01:11:45] If you would like to know more about AudioVerse or if you would like to listen to more sermons, of God.
+[01:12:00] Www.audioverse.org

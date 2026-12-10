@@ -565,9 +565,9 @@
     var videos = el('section', 'ss-day-videos mt-4');
     var vh = el('h3', 'h6');
     vh.appendChild(icon('bi-youtube text-danger'));
-    vh.appendChild(document.createTextNode(' Vídeos que citam versículos deste dia'));
+    vh.appendChild(document.createTextNode(' Vídeos e áudios que citam versículos deste dia'));
     videos.appendChild(vh);
-    videos.appendChild(el('p', 'small text-secondary mb-2', 'Transcrições do YouTube importadas que citam os textos deste dia (verde), os textos encontrados para os seus parágrafos (amarelo) ou as suas referências TSK (azul). ▶ abre o vídeo nesse momento.'));
+    videos.appendChild(el('p', 'small text-secondary mb-2', 'Transcrições importadas (YouTube, AudioVerse, podcasts, Internet Archive) que citam os textos deste dia (verde), os textos encontrados para os seus parágrafos (amarelo) ou as suas referências TSK (azul). ▶ abre o vídeo ou o áudio nesse momento.'));
     body.appendChild(videos);
     window.SabbathStudy.dayVideos(videos, { root: root, passages: cited, label: shortDay(meta.date) }, { limit: 5, moments: 5 });
 

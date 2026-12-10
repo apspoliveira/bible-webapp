@@ -117,7 +117,12 @@ SINGLE_CHAPTER_STARTS = {
 
 YOUTUBE_INDEX_LOCK = threading.Lock()
 YOUTUBE_INDEX = {"stamp": None, "videos": [], "refs": {}}
+# references of each imported transcript, by id and file time (see
+# youtube_index); kept on disk next to the catalogue so a restart does not read
+# every transcript again
+YOUTUBE_REFERENCE_CACHE = {"file": None, "items": {}}
 YOUTUBE_REF = re.compile(r"\d{1,2}\.\d{1,3}\.\d{1,3}")
+MAX_NEAR_WINDOW = 6 * 3600  # /youtube-verses?window=: "the whole video"
 TRANSLATION_LOCK = threading.Lock()
 TRANSLATION_CONDITION = threading.Condition(TRANSLATION_LOCK)
 EXCERPT_WAITERS = 0
@@ -157,6 +162,29 @@ def _split_translation_chunks(text, max_chars=1500):
     return chunks
 
 
+PUBLIC_MEDIA_KEYS = ("id", "title", "channel", "language", "videoId", "date", "duration",
+                     "platform", "platformName", "source", "speakers", "url", "media", "mediaType", "license")
+
+
+def valid_media_entry(item):
+    """A catalogue entry: a YouTube video (youtube-…, 11-character videoId) or a
+    transcript from another platform (media-…, with its platform and page URL)."""
+    if not isinstance(item, dict) or not isinstance(item.get("id"), str):
+        return False
+    if not isinstance(item.get("title"), str) or not isinstance(item.get("channel"), str):
+        return False
+    if re.fullmatch(r"youtube-[a-z0-9]+(?:-[a-z0-9]+)*", item["id"]):
+        return bool(re.fullmatch(r"[A-Za-z0-9_-]{11}", str(item.get("videoId"))))
+    return bool(re.fullmatch(r"media-[a-z0-9]+(?:-[a-z0-9]+)*", item["id"]) and
+                isinstance(item.get("platform"), str) and isinstance(item.get("url"), str))
+
+
+def media_starts(data):
+    """Second each transcript line starts at (YouTube or another platform)."""
+    block = data.get("youtube") if isinstance(data.get("youtube"), dict) else data.get("media")
+    return (block or {}).get("starts") or []
+
+
 def youtube_catalog_videos():
     """Valid entries of data/study-books/youtube.json (empty when it is missing)."""
     if not YOUTUBE_CATALOG.is_file():
@@ -165,11 +193,7 @@ def youtube_catalog_videos():
         catalog = json.load(source)
     if not isinstance(catalog, dict) or not isinstance(catalog.get("videos"), list):
         return []
-    return [item for item in catalog["videos"]
-            if isinstance(item, dict) and isinstance(item.get("id"), str) and
-            re.fullmatch(r"youtube-[a-z0-9]+(?:-[a-z0-9]+)*", item["id"]) and
-            isinstance(item.get("title"), str) and isinstance(item.get("channel"), str) and
-            re.fullmatch(r"[A-Za-z0-9_-]{11}", str(item.get("videoId")))]
+    return [item for item in catalog["videos"] if valid_media_entry(item)]
 
 
 def read_youtube_item(item):
@@ -177,7 +201,8 @@ def read_youtube_item(item):
     with path.open(encoding="utf-8") as source:
         data = json.load(source)
     if (not isinstance(data, dict) or not isinstance(data.get("lines"), list) or
-            not isinstance(data.get("references"), dict) or not isinstance(data.get("youtube"), dict)):
+            not isinstance(data.get("references"), dict) or
+            not isinstance(data.get("youtube") or data.get("media"), dict)):
         raise ValueError("Invalid transcript " + item["id"])
     return data
 
@@ -193,23 +218,55 @@ def youtube_index():
     with YOUTUBE_INDEX_LOCK:
         if YOUTUBE_INDEX["stamp"] == stamp and (stamp is not None or not YOUTUBE_INDEX["videos"]):
             return YOUTUBE_INDEX
-        videos, refs = [], {}
+        # keep each transcript's references by id and file time, so a catalogue
+        # that grew only reads the new items (and a restart, through the file
+        # cache, none of them)
+        cache_file = YOUTUBE_CATALOG.with_name("youtube-references.cache.json")
+        if YOUTUBE_REFERENCE_CACHE["file"] != cache_file:
+            stored = {}
+            try:
+                with cache_file.open(encoding="utf-8") as source:
+                    stored = json.load(source)
+            except (OSError, json.JSONDecodeError):
+                pass
+            YOUTUBE_REFERENCE_CACHE.update(file=cache_file, items={
+                key: value for key, value in (stored.items() if isinstance(stored, dict) else [])
+                if isinstance(value, dict) and isinstance(value.get("references"), dict)})
+        cache = YOUTUBE_REFERENCE_CACHE["items"]
+        videos, refs, new = [], {}, 0
         for item in youtube_catalog_videos():
             try:
-                data = read_youtube_item(item)
-            except (OSError, json.JSONDecodeError, ValueError):
+                mtime = book_path(item["id"], item, STUDY_BOOK_DIR).stat().st_mtime_ns
+            except OSError:
                 continue
+            cached = cache.get(item["id"])
+            if cached and cached.get("mtime") == mtime:
+                references = cached["references"]
+            else:
+                try:
+                    references = read_youtube_item(item)["references"]
+                except (OSError, json.JSONDecodeError, ValueError):
+                    continue
+                cache[item["id"]] = {"mtime": mtime, "references": references}
+                new += 1
             index = len(videos)
             videos.append(item)
-            for ref, lines in data["references"].items():
+            for ref, lines in references.items():
                 if YOUTUBE_REF.fullmatch(ref) and isinstance(lines, list):
                     refs.setdefault(ref, []).extend((index, line) for line in lines if isinstance(line, int))
+        if new:
+            try:
+                temporary = cache_file.with_suffix(".tmp")
+                temporary.write_text(json.dumps(cache, separators=(",", ":")), encoding="utf-8")
+                temporary.replace(cache_file)
+            except OSError:
+                pass
         YOUTUBE_INDEX.update(stamp=stamp, videos=videos, refs=refs)
         return YOUTUBE_INDEX
 
 
 def youtube_public(item):
-    return {key: item.get(key) for key in ("id", "title", "channel", "language", "videoId", "date", "duration")}
+    return {key: item.get(key) for key in PUBLIC_MEDIA_KEYS if item.get(key) not in (None, "", [])}
 
 
 def translate_local(text):
@@ -605,16 +662,11 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                     raise ValueError("Invalid YouTube catalog")
                 seen = set()
                 for item in catalog["videos"]:
-                    if (not isinstance(item, dict) or not isinstance(item.get("id"), str) or
-                            not re.fullmatch(r"youtube-[a-z0-9]+(?:-[a-z0-9]+)*", item["id"]) or
-                            item["id"] in seen or not isinstance(item.get("title"), str) or
-                            not isinstance(item.get("channel"), str) or
-                            not re.fullmatch(r"[A-Za-z0-9_-]{11}", str(item.get("videoId"))) or
+                    if (not valid_media_entry(item) or item["id"] in seen or
                             item.get("language") not in ("eng", "por", "spa")):
                         raise ValueError("Invalid YouTube catalog entry")
                     seen.add(item["id"])
-                    videos.append({key: item.get(key) for key in
-                                   ("id", "title", "channel", "language", "videoId", "date", "duration")})
+                    videos.append(youtube_public(item))
             except (OSError, json.JSONDecodeError, ValueError) as error:
                 self.log_error("Could not read YouTube catalog: %s", error)
                 self.send_error(500, "Could not read YouTube catalog")
@@ -638,15 +690,16 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                  for term in parse_qs(request.query).get("contains", [])][:20]
         terms = [term for term in terms if len(term) >= 3]
         videos = []
-        imported = {item["videoId"]: item for item in youtube_index()["videos"]} if terms else {}
-        if terms:
-            for item in imported.values():
-                title = unicodedata.normalize("NFKD", item["title"]).encode("ascii", "ignore").decode().lower()
-                if any(term in title for term in terms):
-                    videos.append({"channel": item["channel"], "videoId": item["videoId"], "title": item["title"],
-                                   "duration": item.get("duration") if isinstance(item.get("duration"), (int, float)) else None,
-                                   "transcript": item["id"]})
-        seen_ids = {video["videoId"] for video in videos}
+        imported = youtube_index()["videos"] if terms else []
+        for item in imported:
+            title = unicodedata.normalize("NFKD", item["title"]).encode("ascii", "ignore").decode().lower()
+            if any(term in title for term in terms):
+                entry = youtube_public(item)
+                entry.pop("id", None)
+                entry.update(duration=item.get("duration") if isinstance(item.get("duration"), (int, float)) else None,
+                             transcript=item["id"])
+                videos.append(entry)
+        seen_ids = {video["videoId"] for video in videos if video.get("videoId")}
         if terms and YOUTUBE_LISTINGS_DIR.is_dir():
             for path in sorted(YOUTUBE_LISTINGS_DIR.glob("*.json")):
                 try:
@@ -690,14 +743,21 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def serve_youtube_verses(self, request):
         """Imported transcripts that cite any of the verses in `refs`
         ("b.c.v,b.c.v", book index from 0), best first: the videos citing most
-        of the verses, each with the moments (line, second, text) they are cited."""
+        of the verses, each with the moments (line, second, text) they are cited.
+
+        With `window` (seconds; MAX_NEAR_WINDOW = the whole video) each moment also brings what is said
+        just before and after it and `near`: the other moments within that many
+        seconds that cite Bible verses (the verses discussed together with the
+        requested ones). Videos are then ranked by how many such verses they
+        cite near the requested ones."""
         query = parse_qs(request.query)
         wanted = [ref for ref in ",".join(query.get("refs", [])).split(",") if YOUTUBE_REF.fullmatch(ref)][:3000]
         try:
             limit = max(1, min(100, int(query.get("limit", ["30"])[0])))
             per_video = max(1, min(50, int(query.get("hits", ["12"])[0])))
+            window = max(0, min(MAX_NEAR_WINDOW, int(query.get("window", ["0"])[0])))
         except ValueError:
-            limit, per_video = 30, 12
+            limit, per_video, window = 30, 12, 0
         index = youtube_index()
         found = {}
         for ref in dict.fromkeys(wanted):
@@ -708,23 +768,60 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 entry["lines"].setdefault(line, []).append(ref)
         ranked = sorted(found.items(), key=lambda kv: (-len(kv[1]["refs"]), -len(kv[1]["lines"]),
                                                       index["videos"][kv[0]]["title"]))
+
+        def clip(text, size=700):
+            text = str(text)
+            return text if len(text) <= size else text[:size - 3] + "…"
+
+        wanted_set = set(wanted)
         videos = []
-        for video, entry in ranked[:limit]:
+        # with a window, read more candidates and rank them by the verses cited near
+        for video, entry in ranked[:max(limit, 300) if window else limit]:
             item = index["videos"][video]
             try:
                 data = read_youtube_item(item)
             except (OSError, json.JSONDecodeError, ValueError):
                 continue
-            starts = data["youtube"].get("starts") or []
-            hits = []
-            for line in sorted(entry["lines"])[:per_video]:
-                if not 0 <= line < len(data["lines"]):
-                    continue
-                text = str(data["lines"][line])
-                hits.append({"line": line, "refs": entry["lines"][line],
-                             "start": starts[line] if line < len(starts) and isinstance(starts[line], int) else None,
-                             "text": text if len(text) <= 700 else text[:697] + "…"})
-            videos.append(dict(youtube_public(item), refs=entry["refs"], lineCount=len(entry["lines"]), hits=hits))
+            starts = media_starts(data)
+            lines = data["lines"]
+
+            def start_of(number):
+                return starts[number] if number < len(starts) and isinstance(starts[number], int) else None
+            # every verse cited at each moment, not only the requested ones
+            line_refs = {}
+            for ref, numbers in data["references"].items():
+                if YOUTUBE_REF.fullmatch(ref) and isinstance(numbers, list):
+                    for number in numbers:
+                        if isinstance(number, int):
+                            line_refs.setdefault(number, []).append(ref)
+            hit_lines = sorted(number for number in entry["lines"] if 0 <= number < len(lines))[:per_video]
+            hits, near_refs = [], set()
+            for line in hit_lines:
+                hit = {"line": line, "refs": entry["lines"][line], "allRefs": line_refs.get(line, [])[:40],
+                       "start": start_of(line), "text": clip(lines[line])}
+                near_refs.update(ref for ref in hit["allRefs"] if ref not in wanted_set)
+                if window:
+                    hit["before"] = clip(lines[line - 1], 500) if line > 0 else ""
+                    hit["after"] = clip(lines[line + 1], 500) if line + 1 < len(lines) else ""
+                    here = hit["start"] or 0
+                    near = []
+                    for number in sorted(line_refs, key=lambda n: abs(n - line)):
+                        when = start_of(number)
+                        if number != line and number not in entry["lines"] and \
+                                when is not None and abs(when - here) <= window and 0 <= number < len(lines):
+                            refs = [ref for ref in line_refs[number] if ref not in wanted_set][:60]
+                            if refs:
+                                near.append({"line": number, "start": when, "refs": refs, "text": clip(lines[number])})
+                                near_refs.update(refs)
+                        if len(near) >= 400:
+                            break
+                    hit["near"] = sorted(near, key=lambda n: n["line"])
+                hits.append(hit)
+            videos.append(dict(youtube_public(item), refs=entry["refs"], lineCount=len(entry["lines"]), hits=hits,
+                               nearCount=len(near_refs)))
+        if window:
+            videos.sort(key=lambda v: (-v["nearCount"], -v["lineCount"], v["title"]))
+            videos = videos[:limit]
         self.json_response({"videos": videos, "total": len(found), "imported": len(index["videos"])})
 
     def serve_youtube_item(self, request):
@@ -742,7 +839,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             self.log_error("Could not read transcript %s: %s", item["id"], error)
             self.json_response({"error": "Não foi possível ler a transcrição."}, 500)
             return
-        self.json_response(dict(youtube_public(item), lines=data["lines"], starts=data["youtube"].get("starts") or [],
+        self.json_response(dict(youtube_public(item), lines=data["lines"], starts=media_starts(data),
                                 sections=data.get("sections") or [], references=data["references"]))
 
     def serve_poetry(self):

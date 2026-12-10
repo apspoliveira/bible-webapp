@@ -1,0 +1,484 @@
+[00:00:00] So my name is John Dysinger and as you can see this is called Deep Dive into Cover Crops.
+[00:00:09] Developing a system that works for you.
+[00:00:11] So it's a two-hour class.
+[00:00:15] The idea is that in the first hour, first I want to kind of get a feel for who we've got here.
+[00:00:21] We're gonna, you know, kind of go over the basics of cover cropping, and we can do that faster or slower depending on our audience here.
+[00:00:34] I mean I know some of you probably know more about cover crops than I do.
+[00:00:38] I claim no expertise in anything.
+[00:00:41] So you know they asked me to teach classes and if I don't know about it I say yeah because I'll learn.
+[00:00:48] That was what happened with the weather class.
+[00:00:50] I'm no weather expert.
+[00:00:53] But I learned a tremendous amount preparing for the class.
+[00:00:58] I don't claim any expertise in cover crops.
+[00:01:01] We've used them for many years but I learned a lot in preparing for this class and there's still a lot I don't know.
+[00:01:10] So hopefully in the second hour there'll be time for some of you who've had experience to share some of your systems that you've come up with and what's worked well for you.
+[00:01:23] So let's start by seeing how many people have used cover crops.
+[00:01:32] Okay, well that's pretty much everybody, so that's good.
+[00:01:38] How many are, this was labeled as advanced or what is it?
+[00:01:45] Intermediate and advanced, yeah.
+[00:01:47] So how many of you are market gardeners, gardening on scale, let's say?
+[00:01:56] Okay.
+[00:01:59] And the rest are home gardeners or wannabe gardeners.
+[00:02:05] Okay.
+[00:02:08] Well, so we'll go through this and and if if it's information you already know I guess repetition is a good teacher, right?
+[00:02:19] So, and then we'll try to get to some stuff.
+[00:02:24] We've been doing a lot of experimenting the last few years with no-till cover cropping, So that's kind of where my passion is right now.
+[00:02:33] And I can share some of our experience and then hopefully I can learn from some of you.
+[00:02:40] So that'll be the second hour.
+[00:02:42] But let's start officially with a word of prayer.
+[00:02:48] Dear Heavenly Father, we thank you for the privilege to be here with like-minded people and the privilege to learn and grow together, growing better together.
+[00:03:04] And I just pray for your spirit to be here with us in the next couple hours that it will be time well spent that we can learn and grow, that we can learn from each other and that we can apply better the methods that you have given us in your natural world to improve the soil and grow higher quality crops.
+[00:03:32] So just bless in our time together we pray in Jesus name, amen.
+[00:03:41] So my other classes I started off with the scripture and I realized I didn't do this with this 1 but certainly there's plenty of scripture about sowing crops, right?
+[00:03:54] I mean the parable of the sower would be the classic 1.
+[00:03:58] We're all familiar with the idea of sowing crops.
+[00:04:03] But cover crops are a little different.
+[00:04:07] So let's start out with some definitions and let's make sure we're all on the same page with this.
+[00:04:16] So a cover crop is a crop grown for the protection and the enrichment of the soil.
+[00:04:23] So it's not a crop you're growing to sell.
+[00:04:27] In fact, you know, many times I hear people saying, Well, you know, I'm growing cow peas as a cover crop So why not just harvest the cow peas and then turn in the rest?
+[00:04:41] Yes, please Check it.
+[00:04:44] It sounds like you got it, right?
+[00:04:46] Yeah, oh I did it, right Thank you.
+[00:04:56] Yes but my understanding is if you harvest off the cowpeas you are basically neutralizing the positive effect of the cover crop.
+[00:05:11] Would you agree with that, Whitmar?
+[00:05:15] I mean, basically the nitrogen you're getting from the beans and taking off the field is the nitrogen that should have been going into the soil to improve it.
+[00:05:27] So it really needs to be 1 or the other.
+[00:05:30] You know, either you take your cash crop and, and, you know, sell that or you grow a crop specifically for soil improvement.
+[00:05:42] Now there's another term that is often used interchangeably.
+[00:05:46] It's a term Elliot Coleman uses a lot.
+[00:05:49] Have you heard the term green manure?
+[00:05:52] What's the difference between a green manure and a cover crop?
+[00:05:57] I think you cut the grass or the foliage and leave it around on the top legs?
+[00:06:03] OK, yeah, I don't know that there's any.
+[00:06:06] I mean, I think people use the terms interchangeably.
+[00:06:11] So this is what I found.
+[00:06:12] And I think this is a good definition.
+[00:06:15] A fertilizer consisting of growing plants that are plowed back into the soil.
+[00:06:21] So specifically it's a plant in the more vegetative, nitrogenous stage, you know, higher nitrogen that's being worked into the soil, plowed or tilled, and it then breaks down in the soil and feeds the soil.
+[00:06:43] But I think The cover crop is a broader definition.
+[00:06:47] I think you could say green manures are a subset of cover crops.
+[00:06:54] And then there's another term you may have heard, smother crop, which is referring to a highly dense and rapidly growing plant species.
+[00:07:03] I should move shouldn't I?
+[00:07:04] I'm kind of in the way.
+[00:07:08] Yeah I feel more comfortable to the left Or the right or what I don't anyway, I guess it depends on your perspective It's a plant species that's intentionally grown to effectively suppress weed growth by out competing So there are certain cover crops So again some other crops would be a subset of cover crops.
+[00:07:39] But some cover crops grow so vigorously and so quickly.
+[00:07:45] And to me, a classic example in the summer would be cow peas, at least in our part of the country.
+[00:07:51] They quickly take over and smother out any weeds.
+[00:07:56] So it's a good way to actually start breaking down your weed seed bank because they'll germinate but when this is out competing them they don't get enough light and they can't really thrive and produce seed.
+[00:08:12] So those are just a few definitions and benefits of cover cropping.
+[00:08:23] I assume that most of these are probably familiar to you since you're here.
+[00:08:30] But I'll go over them quickly.
+[00:08:33] Some of them you may not be familiar with.
+[00:08:36] Obviously, as that picture shows, you know, this is kind of every farmer's nightmare to see their topsoil washing away.
+[00:08:48] So cover crops reduces that by keeping the ground covered.
+[00:08:54] You don't leave your soil bare.
+[00:08:57] I mean ideally it's never bare but at least bare as little as possible and that can definitely help with soil erosion.
+[00:09:08] Improved infiltration of rainwater and reduction of runoff and flooding.
+[00:09:13] So again, just that having that, those roots in the ground and that organic matter there allows a lot more water infiltration, whereas in contrast to like crusting and compaction where the water is just running off.
+[00:09:33] Improved water quality, that's kind of a side benefit of that.
+[00:09:39] Of course, that could also include things like, there's parts of the country where there's serious issues with phosphorus and nitrogen in the groundwater from leaching of fertilizers and cover crops catch that and hold it.
+[00:10:02] So it's there for the next crop.
+[00:10:05] Reduced evaporation, this is an interesting 1.
+[00:10:09] When cover crop residues are left on the surface, so we're kind of talking no-till here, 1 study found 3 inches less evaporation over the season.
+[00:10:21] You save 3 inches of water by just having something covering the soil.
+[00:10:28] You know some parts of the country that's like I don't need that 3 inches but other parts 3 inches is a big deal, huge.
+[00:10:40] Improved soil trafficability, if that's a word, through increased weight bearing ability of the soil.
+[00:10:47] So having something growing there, and of course I don't think we're in a group here that's probably using huge tractors and stuff, but if, you know, I think you understand if you have this huge equipment, it's a lot of weight on the soil and it causes a lot of compaction.
+[00:11:06] So just having the roots in the ground and the cover crop growing can allow stuff in the field with less compaction.
+[00:11:17] Increase soil organic matter.
+[00:11:20] Now that's something that should perk up everybody's ears right?
+[00:11:24] That's what we want.
+[00:11:25] And I don't know who measured this but I read it in a number of places.
+[00:11:30] They say 0.1 to 0.2 percent per year.
+[00:11:36] Now you may be thinking, wow, that's not much, but especially if you're in the southeast here, any improvement is huge.
+[00:11:47] You know, if you live up north because of the shorter summers and the cooler temperatures, it's a little easier to build organic matter.
+[00:11:56] But in the southeast, you have to really work to build organic matter.
+[00:12:03] So anything that can start building up those levels is huge.
+[00:12:09] Okay, let's continue.
+[00:12:10] Increased microbial activity.
+[00:12:13] I think We understand that there's a lot of interaction between the roots in the soil and the microbes in the soil.
+[00:12:23] So just having roots in the soil, we'll talk more about that, increases microbial activity, improves soil aggregation and aeration and reduce soil compaction.
+[00:12:36] I think we all know, in fact I have a picture later on of really beautiful soil.
+[00:12:42] We know soil is not supposed to be fine and dusty, right?
+[00:12:46] We know it should look like that rich, dark, crumbly material and cover crops do that.
+[00:12:57] More favorable soil temperature.
+[00:12:59] This was a, I mean, I knew this but I didn't know how much of a difference it could make.
+[00:13:05] Cooler in summer, warmer in winter.
+[00:13:07] They say it can be, if you have bare soil cooking in the heat of the summer, it can be like 160 degrees.
+[00:13:19] What's gonna thrive and survive at 160?
+[00:13:24] Were you gonna say something Whitmore?
+[00:13:25] I was just gonna point out they did research at the ARS Research Station in West Texas on this.
+[00:13:32] On a 105 degree day, bare soil was 150 degrees.
+[00:13:36] And the soil under a cover crop was 74.
+[00:13:39] Wow.
+[00:13:40] Yeah.
+[00:13:41] Huge, I mean that's huge.
+[00:13:44] Don't underestimate that.
+[00:13:46] Yeah, so that's more than 60 degrees.
+[00:13:51] That's like 75 degrees, right?
+[00:13:54] What you were talking about?
+[00:13:55] The air temperature was 105, and so it maintained 70 degrees around the cover crop.
+[00:14:01] Yeah, but the- About 30 degrees.
+[00:14:02] But the difference between the bare soil and the- Yeah, the diff- Yeah.
+[00:14:07] 70 some.
+[00:14:09] Yeah.
+[00:14:12] How much warmer soil is baked in the winter?
+[00:14:14] Yeah, but the Yeah, the diff 70 some Yeah Yeah, that's a good question which there's so many variables, you know, it would be hard to quantify that but Yeah It does everybody know what this picture is?
+[00:14:30] Nitrogen nodules on a legume and It kind of almost looks like something's wrong with the plant, but actually that's a very good thing because that's storing nitrogen in the soil.
+[00:14:56] So nitrogen fixation is big and I think you're familiar with that.
+[00:15:01] Improved availability of nutrients.
+[00:15:05] Again, I talked about how cover crops can hold nutrients rather than allowing them to leach out.
+[00:15:13] Disease suppression through increased microbial populations.
+[00:15:17] You know, it's a case of the good guys versus the bad guys.
+[00:15:22] And if you can increase the population of the good guys in the soil, then they can often outcompete the bad guys.
+[00:15:34] Nematode suppression, weed suppression.
+[00:15:40] Oh, sorry.
+[00:15:49] These hopefully will be on AudioVerse.
+[00:15:55] That's the idea to go along with.
+[00:15:58] So I'm happy to share them.
+[00:16:01] Wildlife benefits.
+[00:16:02] All of nature loves a healthy ecosystem.
+[00:16:05] So you know you look at a bare field in the winter, a fallow field, there's just nothing to encourage life there, right?
+[00:16:17] Whereas if you have a lush cover crop growing there it's just it just speaks life.
+[00:16:26] Attracts beneficial insects including pollinators and obviously we want to attract those.
+[00:16:34] This is an interesting 1, climate modification.
+[00:16:37] Now this is speaking of you know doing it on a large area but replacing bare tilled soil with growing plants over a large area has been shown in recent scientific research to not only increase rainfall but also to reduce summer temperatures.
+[00:16:57] Does that sound good?
+[00:17:00] So plant cover crops over a large area.
+[00:17:03] Talk to all your neighbors and see if you can plant cover crops in their land too.
+[00:17:10] It just makes farming more fun.
+[00:17:13] Seeing soil plant and wildlife flourishing gives the satisfaction that comes through good stewardship.
+[00:17:20] You know, if you just leave your soil bare, and especially if you see it eroding and stuff, how can you feel good about that?
+[00:17:28] But when you see life flourishing, you know, above ground, and you know by faith that it's flourishing below ground, you can't help but feel good about that.
+[00:17:44] So those are a few of the benefits.
+[00:17:46] Are we convinced?
+[00:17:49] The other 1 I was thinking about that I didn't put on here is just, I think cover cropping is the cheapest way to improve soil health.
+[00:18:01] Cheapest and easiest maybe, depending on if you have the right equipment to terminate it.
+[00:18:08] That's the biggest challenge.
+[00:18:10] But you know, you pay a few dollars for seed And you can produce thousands of pounds of organic matter for your fields.
+[00:18:22] That's that's a pretty good deal.
+[00:18:24] You're not hauling anything.
+[00:18:26] You're just, you know, cranking stuff out there.
+[00:18:30] So it's I mean, what's not to like about it?
+[00:18:37] Okay, so Categories of cover crops basically again, it's hard to know who to speak to here, but you have 2 large categories, both in the vegetable kingdom but also in the cover crop kingdom.
+[00:18:57] You've got cool weather crops and warm weather crops.
+[00:19:00] So we're going to just go through cool weather and warm weather cover crops.
+[00:19:05] And this is quite a list and I'll point you to some references later where you can learn more about these things.
+[00:19:13] Cereal rye.
+[00:19:15] Now you need to understand there's a difference between cereal rye and rye grass.
+[00:19:22] And if you just go to the co-op and ask for rye, they may give you the wrong thing.
+[00:19:27] So cereal rye is a grain and it's the hardiest.
+[00:19:33] I've planted cereal rye in December and it's germinated and come up and made a good stand in the spring.
+[00:19:42] Wheat, barley, There's spring and winter and notice the asterisks.
+[00:19:49] You're going to see here that that's anything with an asterisk will winter kill like around 20 degrees, any extended temperature around 20 degrees.
+[00:20:02] So we'll talk about winter killing your cover crop later on.
+[00:20:05] It's actually a great easy strategy to terminate it because you don't have to do anything.
+[00:20:13] Nature's doing it for you.
+[00:20:15] Triticale, oats, spring oats and winter oats.
+[00:20:19] I learned this 1 the hard way.
+[00:20:21] You know I was wanting a cover crop to kill, winter kill, but I got, I didn't know there was spring and winter oats So I got winter oats and the 20 degrees came and went and it was loving it.
+[00:20:38] And I was like, oops.
+[00:20:42] So annual ryegrass can be a good cover crop.
+[00:20:45] It has very fibrous root system, a lot of organic matter in the roots.
+[00:20:54] Okay, so those are some cool season grasses.
+[00:20:58] Let me just get a drink here.
+[00:21:00] I've got a bit of a scratchy throat.
+[00:21:08] Cool Season Legumes.
+[00:21:09] What's that?
+[00:21:12] What kind of clover?
+[00:21:14] Crimson clover.
+[00:21:16] I love crimson clover Vetch and there's there's multiple kinds of vetch.
+[00:21:23] I just say vetch can be a real Problem to get rid of if you're not careful, so you got to be careful with vetch but I've seen more dramatic nitrogen fixation with vetch than any other cover crop I've grown and maybe that was just the circumstances but I grew it once and That summer The weeds were much more lush and and Much more healthy where the vetch had grown than everything around it It was I mean it was like you could see the line.
+[00:22:05] It was that dramatic.
+[00:22:09] Peas, both spring and winter and again, there's, there's, on many of these, there's multiple varieties.
+[00:22:17] So that's why I don't normally, I don't name varieties here.
+[00:22:22] But again, it's, it's 1 that if you want it to winter kill you get spring peas and it can winter kill lentils I've never grown lentils but somebody has thankfully you have how did they do okay well it's certainly the spring lentils, we're going to winter kill chickpeas, fava beans, and then of course many kinds of clover.
+[00:23:01] And there's 2 that I got a lot of this information from the Green Cover Soil Health Resource Guide which I'll talk about later.
+[00:23:11] But they named these 2, Baladee Bursine Clover and Hubam or Hubam, I don't know how you say that, but those are both fairly, they will winter kill quite easily.
+[00:23:30] Okay, then, so those are the 2 main categories, your grasses and your legumes.
+[00:23:35] But then there's a lot of others.
+[00:23:37] And in recent years, there's been a lot of emphasis on brassica cover crops.
+[00:23:45] That's kind of small.
+[00:23:46] Can you read that from the back?
+[00:23:49] What does it say?
+[00:23:50] Collards.
+[00:23:51] Yeah, different kinds of collards, turnips, radish.
+[00:23:57] And talking about radish, you see this picture.
+[00:24:00] What is that?
+[00:24:03] That's a kind of daikon or the yeah tillage radish is what they call them because they can get I mean they can get huge and they just open up compacted soils and then they'll eventually winter kill.
+[00:24:21] Yeah, I don't have an asterisk on that, but from my experience, they almost always winter kill.
+[00:24:27] And so through the rest of the winter, they're just kind of decomposing.
+[00:24:31] They can stink.
+[00:24:34] Brassicas, when they decompose, can be smelly.
+[00:24:37] But it really opens up the soil.
+[00:24:41] Amazing.
+[00:24:43] Rape seed or canola.
+[00:24:47] Camelina, that's 1 I'm not familiar with, kale, African cabbage, and the mustards tend to be a little more frost intolerant, and flax, and sugar beets and phacelia and chicory and plantain and small burnette.
+[00:25:19] So a lot of other things that don't fit into those first 2 categories that can give diversity to your cover crop mix.
+[00:25:33] So that's just the cool season cover crops.
+[00:25:37] Now we go to the warm season grasses.
+[00:25:39] Sorghum sedan is king.
+[00:25:42] You know, you can see in this picture That's a lot of biomass.
+[00:25:50] In fact, you know, it's easy to grow something like that and then it's like, now what do I do?
+[00:25:57] I'm supposed to have a garden here.
+[00:26:00] How do I go from this to a garden?
+[00:26:04] That's the hard part.
+[00:26:09] And another thing you can do is mow this a few times and that actually stimulates the plant to put out more roots and so you're increasing your organic matter under the soil.
+[00:26:27] I think you all know all this.
+[00:26:28] I'm not sure what we're learning here.
+[00:26:31] It feels like you all know this stuff.
+[00:26:34] So there's sorghum sedan but then there's also sedan grass and just plain sorghum.
+[00:26:40] Sorghum sedan is a hybrid.
+[00:26:46] And millet, many varieties of millet That grow very easily and well and grazing corn and teff grass anybody from Ethiopia here teff is 1 of the main grains over there and I've never grown it.
+[00:27:06] Well, I may have grown it because now I'm just buying mixes and I don't always know what's in the mix.
+[00:27:13] So that's the grasses.
+[00:27:17] I can try.
+[00:27:17] I can try.
+[00:27:24] Can you get all of these at the co-op?
+[00:27:28] No, you cannot.
+[00:27:31] Okay, I'm allowing a few questions here I don't want to get sidetracked But yeah You can't get all these at the co-op and the other thing I just say because I don't have it anywhere else with the co-op You you have to make sure it's not treated seed.
+[00:27:47] At least I would encourage you to not use treated seed.
+[00:27:51] And many times what you get at the co-op is treated.
+[00:27:54] Not always.
+[00:27:55] I mean, I still get a lot of cover crop from the co-op, but you got to, you know, most of the, or I think all the sorghum sedan grass I've ever seen at the co-op was treated I don't know why but so you have to go somewhere where you can get untreated seed but No, that's a little different.
+[00:28:22] That's an inoculant.
+[00:28:24] Yeah.
+[00:28:25] OK.
+[00:28:27] Warm season legumes, cow peas for us has been the king of the summer legumes.
+[00:28:34] Mung beans, I haven't grown those.
+[00:28:37] Soybeans, you know with soybeans you have to look hard to find non-GMO soybeans.
+[00:28:45] Black beans, sun hemp black beans, sun hemp is is 1 that can grow huge, sesbania or sesbania oops I guess that's it sorry I'm not very good at navigation here.
+[00:29:04] Okay, you got that?
+[00:29:07] And then there's some miscellaneous ones.
+[00:29:10] What's that?
+[00:29:12] Buckwheat.
+[00:29:13] Buckwheat goes very fast, you know, 30 days.
+[00:29:19] But I've heard farmers argue whether it's worth growing buckwheat because when it's all said and done there's not a whole lot left, you know, it's very, Yeah, there's not a lot of biomass, it's a lot of water.
+[00:29:37] But doesn't it make phosphorus available for the next plant?
+[00:29:41] Okay, yeah, I have certainly read that, and I'm sure there's truth to that.
+[00:29:47] So yeah, it's not just about Organic matter, but if you're trying to build organic matter, I guess that's what I would say.
+[00:29:55] I wouldn't probably focus on buckwheat And yeah, oh my it that if you want pollinators buckwheat will bring them But I will say this Just because I don't think I have it anywhere else in here You know, I'm gonna be encouraging you to really buy mixed cover crops, but it starts becoming a bit of a challenge because that mix may have very differing maturity dates.
+[00:30:27] And because buckwheat matures very fast, you're either going to get buckwheat seed in your field, which may or may not be a problem or else you're going to have to be terminating the cover crop earlier than you might like to.
+[00:30:44] So that's the downside to having a lot of species in the same cover crop mix.
+[00:30:54] Okay so we got buckwheat, black oil, sunflower, baldy safflower, okra.
+[00:31:02] I think that's it okra.
+[00:31:03] I think that's it actually.
+[00:31:08] I don't want to tap it before you get your pictures.
+[00:31:12] There might be.
+[00:31:13] Yes.
+[00:31:22] Yeah, yeah.
+[00:31:24] So yeah, this is by no means an exhaustive list.
+[00:31:28] This is basically, I took this off of the green cover seeds.
+[00:31:32] This is all stuff that they sell.
+[00:31:34] But that doesn't mean there isn't other stuff.
+[00:31:37] You know, the more diverse it is, the better, most research is showing.
+[00:31:45] Okay, so cover crop seeding methods.
+[00:31:49] I'm just trying to think about my time here.
+[00:31:52] This 1 ends at 345, right?
+[00:31:58] Oh man, we're good, okay.
+[00:32:01] So, the first way to seed, I mean, there's really 2 main ways to seed a cover crop.
+[00:32:11] First 1 is to broadcast it.
+[00:32:13] If it's on a small scale, you can play like the sower in the parable.
+[00:32:20] Just have a bucket or bag and just literally, it's kind of fun actually to do it that way.
+[00:32:27] But if you're doing any kind of scale at all, and of course we're not doing large scale you know we're we're farming 2 acres but I highly recommend this specific seeder not that it's perfect it has some weaknesses but it's better than anything else on the market that I've found.
+[00:32:52] It'll hold 40 pounds of seed.
+[00:32:54] It's also how I put on all my minerals.
+[00:32:58] Just broadcast it with this.
+[00:33:02] It's, you know, I'm on my second 1 in 26 years, so that's pretty good.
+[00:33:11] So yeah, I don't have the exact model number, but if you see what it looks like, It's got the solid hopper.
+[00:33:18] Most broadcast spreaders, at least the garden style, just has a little canvas bag or something.
+[00:33:26] And that doesn't hold enough.
+[00:33:29] This 1 definitely, it's got a stand.
+[00:33:31] You put it on the ground, pour your seed in and it'll strengthen your back if you put 40 pounds of seed in there.
+[00:33:43] So with broadcasting, Obviously that's the simplest way to do it but because the seed is just laying on the surface you've got to really stay on top of your irrigation otherwise it's not going to make it.
+[00:34:00] And basically the bigger the seed the more careful you have to be.
+[00:34:06] You get big pea and bean seeds just laying on the surface, and it's easy for them to get germinated, But if you let it dry out too quickly, it's not going to peg its roots and you're going to lose a lot of it.
+[00:34:24] So, well, yeah, and that's not even talking about the birds, you know.
+[00:34:30] Yeah, you need something to keep the birds off, otherwise you're going to be reliving the parable of the sower.
+[00:34:46] And then the other thing to think about, most charts, cover crop seeding charts will have 2 rates, 1 for drilling the seed and 1 for broadcasting.
+[00:34:58] And often the broadcasting rate is up to twice as much as the drilling.
+[00:35:06] So because you're not going to get as high a germination rate it's just the nature of the game.
+[00:35:13] Now on a little home scale You know you can you can toss it out and then use the back of a rake or something to try to get good seed to Soil contact or some kind of roller you know anything to kind of get that seed pressed in a little bit But because we're blessed with good irrigation, I just put it out there and then I'll water for sometimes hours every day just to keep it good and moist until I see that everything's germinated and then we're good to go.
+[00:35:50] So that's the easiest way for somebody without a lot of equipment and everything.
+[00:35:57] Of course, you can get broadcast spreaders for the back of the tractor and stuff if you're getting bigger scale.
+[00:36:04] But then drilling is the best way to get a good stand.
+[00:36:10] And if you don't know the term a seed drill, basically it's a way to open a furrow and drop the seed in the soil and cover it.
+[00:36:24] So it's buried, it's going to have better moisture and seed to soil contact.
+[00:36:31] And if you drill a crop, you're almost guaranteed that it's going to come up unless you were in the midst of a serious drought But you know most of I we don't have a seed drill, you know most of us don't have that luxury.
+[00:36:48] Well, I should say we don't have a tractor seed drill.
+[00:36:53] So there are other options.
+[00:36:55] Anybody into market gardening knows the Jang Seeder or the Earthway is the cheapest.
+[00:37:05] And the Earthway seeder, same company that does the broadcast spreader but the Earthway seeder, do you know what I'm talking about?
+[00:37:16] Most of you know it's $120 or something.
+[00:37:20] It uses these plastic plates.
+[00:37:23] It's, it has shortcomings.
+[00:37:26] And, and my big complaint with Earthway Company is they're not addressing them.
+[00:37:32] I mean, it's the same as it's been for, as far as I know, since they started making, I mean, I've been doing, you know, my Earthway Cedar is probably close to 30 years old and I could go to the store and buy another 1 and interchange parts perfectly.
+[00:37:52] To me that's the sign of a company that's not, they're, yeah, they're content with mediocrity.
+[00:38:04] But anyway, I'm not here to bash Earthway.
+[00:38:06] I'm just saying that it has its weaknesses, but for something like cover crops, I would not hesitate at all to encourage you to use the Earthway to seed your cover crops.
+[00:38:21] You know it's good exercise.
+[00:38:25] If you have any kind of area it's a lot of walks back and forth down the field so that's part of it right?
+[00:38:35] We're doing this for our health.
+[00:38:40] Any other, well, let me just mention this other, this is really not a separate method, but under-sowing or inter-seeding or over-seeding.
+[00:38:53] This is a great way to have your cake and eat it too.
+[00:38:57] So you can sow your cover crop under or between your cash crop and I should have I wished I'd put some pictures in there this is done a lot in in conventional farming well I maybe I shouldn't say that in It's done a lot in large-scale organic farming, where they'll roll a cover crop.
+[00:39:27] And in fact, I have a picture of that on a large scale, and seed right into the rolled cover crop.
+[00:39:33] Well, no, that's I'm sorry.
+[00:39:35] I'm getting confused.
+[00:39:36] That's not what I'm talking about here.
+[00:39:39] This is where they do this also on a large scale.
+[00:39:44] They actually will apply the seed aerially through drones or, you know, what do they call them, crop duster kind of planes.
+[00:39:58] They'll just come down and sow into a standing field of corn.
+[00:40:06] And the seed trickles down in there and germinates in the shade and cool of the corn.
+[00:40:12] And so when they harvest their corn, Rather than just having a bare empty field.
+[00:40:18] They've got a cover crop growing there So this is this is a cool thing and and I would in maybe Well, we can talk about it right now because we're we're not in a rush here Well, I'll give you the 2 examples we've had good success with in this.
+[00:40:40] 1 is with our fall brassicas.
+[00:40:43] So we plant Brussels sprouts, cabbage, all of that.
+[00:40:49] Usually we plant it in the field the beginning of August.
+[00:40:53] So we'll give it 3 or 4 weeks to get established and we'll clean, cultivate under it to make sure the weeds aren't getting away from us and then we'll come in and I'll just seed crimson clover, broadcast crimson clover on it and you know Water make sure it gets watered in but that crimson clover again if I was better at picture-taking I could show you We've got some great stands right now pretty much all of our well I mean after this week all of our Field brassicas are toast but But we've got a thriving Crimson clover cover crop there and sometimes I mix some weed in with it or something But that's worked very well for us in the fall The other 1 that we do pretty regularly is with corn.
+[00:41:52] You know, Elliot Coleman, if you're not familiar with him, you should get familiar with him.
+[00:41:57] He's kind of a pioneer in all of this.
+[00:42:00] But he says when when the corn gets a foot tall then you seed either cowpeas or soybeans in the corn and then you're not you're not having to cultivate anymore and it's just growing under there.
+[00:42:21] But there's a trick because if you wait too long, it won't germinate and grow well because there's too much competition from the corn.
+[00:42:33] But if you don't wait long enough, then it starts competing directly with the corn and it might stunt your corn.
+[00:42:43] Because, Yeah, well, there's a lot we could say, but contrary to popular opinion, if you grow cow peas in your corn, those cow peas are not feeding that corn.
+[00:43:02] Right?
+[00:43:03] If somebody knows more than me in some of these things, don't hesitate to speak up and say you're wrong on that.
+[00:43:11] But that's my experience and understanding is yeah, that's going to be available for the next crop but that's not directly feeding the current crop.
+[00:43:24] Okay so those are the 2 we've done has anybody else had experience with under sowing or overseeding or interseeding any of that?
+[00:43:40] Yeah let's let's wait on questions but any experience?
+[00:43:47] Yeah?
+[00:43:48] Yeah, it is definitely becoming more popular even in big conventional commodity crop growing.
+[00:43:59] Whitmar.
+[00:44:01] Yeah.
+[00:44:02] So I guess I need to repeat these things and try to summarize.
+[00:44:06] So he's just saying in short season areas, it gives you a jump on, I mean it's basically extending your season because you're growing, you're overlapping your crops.
+[00:44:19] Is that kind of what you were saying?
+[00:44:22] Yeah.
+[00:44:24] Okay, so those are those are the ways to get it seeded.
+[00:44:28] Now a little bit about when to plant.
+[00:44:31] For fall or your winter cover crops, September seems to be the magic month.
+[00:44:40] Everywhere in the country, that seems to be when you seed winter cover crops.
+[00:44:45] And this was a little perplexing to me until I really started thinking it through, you know, but you think about up north in the summer they have longer days, right?
+[00:44:57] So it's that whole thing, you know, they're getting more growth, early growth on those cover crops than we are down here because they've got more Sunshine and longer days, but then at some point well actually September 21 to be exact The day length equalizes and then we start getting longer days than they do up there.
+[00:45:23] We and they, that's kind of funny isn't it?
+[00:45:25] I don't know who's we and who's they here but anyway I'm speaking for myself.
+[00:45:34] So anyway September seems to be the month if you can get your cover crop in in September, you're gonna have a great, you get more fall growth, which is always nice, cause that's just better cover for the soil and more roots in the soil and everything.
+[00:45:52] But as I said I've done it later you know the challenge is to have your soil freed up in September and so that's where you know the under sowing can be a good thing if you can work that out.
+[00:46:07] Because most of us, you know, our gardens are still pumping out in September.
+[00:46:14] So you do it whenever, but just know that the later you go you need to focus on ones that you know are more cold hardy and you're not going to get as much fall growth.
+[00:46:28] So warm weather covers can be planted any time after the weather moderates in the spring.
+[00:46:35] That's the beauty of warm weather crops.
+[00:46:37] It's, you know, the timeline isn't as exact.
+[00:46:42] You want to give them time to size up before first frost.
+[00:46:48] And of course, depending on where you live and what you're growing it's very possible to get multiple cover crops.
+[00:46:57] You know if your goal is to just build soil, build organic matter you can get 2 possibly even 3 cover crops over the course of the summer.
+[00:47:08] Let the last 1 winter kill in the fall.
+[00:47:15] Okay, so let's come to the hardest part of cover cropping and that is what do you do with it when you're finished.
+[00:47:27] And this is the picture I was telling you about.
+[00:47:30] This is pretty nifty if you've got a couple hundred thousand dollars to spare.
+[00:47:38] You just have a roller crimper on the front knocking your cover crop down and a no-till drill on the back seeding your soybeans or whatever and 1 pass through the field you've terminated your cover crop and seeded your next crop.
+[00:47:58] So that's pretty nice but again we don't do it that way.
+[00:48:05] So the most common way to terminate a cover crop is with herbicide.
+[00:48:13] I don't recommend that way.
+[00:48:16] And I certainly, I mean, I don't do it and I don't recommend it to you but you know no-till is big in conventional agriculture.
+[00:48:27] In fact almost all of conventional agriculture has gone to no-till but they're either terminating cover crops with herbicides or they're just letting, I mean in our area it seems like most farmers just let whatever grow in the winter, you know, whatever grows naturally and then comes spring, all of a sudden you see the fields full of buttercups turned dead and lifeless through herbicide sprays.
+[00:49:02] So then the next thing is a plow or till that's rather traditional way to turn in a cover crop.
+[00:49:13] I am feeling more and more strongly that that's not a good way to deal with it and I know that there may be people who disagree with me here in this room and that's fine.
+[00:49:28] But I just and this is just from my own experience.
+[00:49:31] Now we spent a lot of money on a reciprocating spader.
+[00:49:35] If any of you know anything about organic agriculture, that's kind of the Cadillac way to deal with cover crops and stuff in the organic system, it has this kind of motion, and it just kind of pushes the cover crop in and flips it up and breaks it up.
+[00:49:58] I mean, it does a very good job, But even though that is considered to be the best way to To mechanically till the soil from an organic standpoint our soil quality was going downhill quick.
+[00:50:20] You know, we have parts of our field that are very high clay, and I mean, yeah, it was not fun.
+[00:50:32] So, we are moving.
+[00:50:35] As a result of using it?
+[00:50:38] As a result of tillage or...
+[00:50:41] The thing is if you have high clay, if you plow too early and there's too much moisture in the soil you're gonna turn it into rock and you're gonna deal with that all summer.
+[00:50:54] I mean that's my experience somebody else may disagree with me.
+[00:50:59] The only way you get rid of it is the next winter.
+[00:51:02] The freezing and thawing will give you a new start.
+[00:51:05] It'll mellow your soil out and you can try again next spring.
+[00:51:09] But you work clay soil when there's too much moisture and you you've just made work for yourself all summer long.
+[00:51:21] So I just I just yeah I really don't like I mean we have a plow I haven't used it in probably 20 plus years.
+[00:51:33] Our spader, I think we haven't gotten rid of it just for emergencies.
+[00:51:41] If 1 of your experiments gets out of hand, it's nice to know you have it to use, but I'm trying to not use it at all.
+[00:51:51] So then there's mowing.
+[00:51:55] You know, I heard somebody talking about a flail mower.
+[00:51:58] Flail mowers are great.
+[00:52:00] You know, rotary mowers like a bush hog or just a regular mower cuts this way and it throws it to the side so you tend to get wind rows of crop, whereas a flail mower turns this way and it chops it fine and leaves it right in place.
+[00:52:18] So that's the ideal for mowing.
+[00:52:21] And of course on a small scale you could use something like a weed eater.
+[00:52:28] So that can get rid of the cover crop to a degree but you got to be careful because if you do it at the wrong stage it'll just regrow and you got to deal with it again.
+[00:52:42] So that's not the ideal.
+[00:52:46] Crimping like you see here with a roller crimper is a great way to kill it.
+[00:52:54] But, you know, like I said, if you don't have 200, 000, well, of course, a crimper, a roller crimper wouldn't cost that much.
+[00:53:02] I don't think, I don't know if they even, I'm sure somebody sells them commercially, but you can go online and get free plans for making 1 if you know how to weld or know somebody who knows how to weld.
+[00:53:21] So crimping can work and there is an easy way to do that on a small scale.
+[00:53:27] Imagine with me a T-post.
+[00:53:29] Everybody knows what a T-post is with the T part down.
+[00:53:35] So you have 2 people standing at either end of the T-post and you use wire or something to wrap around the T-post and then around your foot, your inside foot.
+[00:53:49] So then you work together, okay, 1, 2, you go like this together and you're knocking it and crimping it as you go down your garden.
+[00:54:01] So you stand 1 on either side of the pathway.
+[00:54:05] So that works on a small scale and it doesn't cost you a lot of money.
+[00:54:12] John.
+[00:54:13] Yes.
+[00:54:14] Earth Tools up in Kentucky makes a roller printer for the trail track.
+[00:54:18] For the BCS.
+[00:54:19] Yes, Earth Tools in Kentucky is a big BCS dealer.
+[00:54:23] They do make 1.
+[00:54:25] Do you have 1?
+[00:54:28] I've heard Some people say that it's not heavy enough.
+[00:54:33] You know, a roller crimper really needs to be very heavy.
+[00:54:38] They usually fill them with water to get enough weight.
+[00:54:42] So, I mean, it's basically these metal pieces on a barrel that are, as it turns, it's crimping the cover crop so it doesn't regrow.
+[00:54:54] But yeah, that is an option.
+[00:54:57] There is a 1 for the BCS.
+[00:55:03] This is where we are.
+[00:55:06] Silage tarps.
+[00:55:07] Does everybody know silage tarps?
+[00:55:10] Okay, you should if you're in this class.
+[00:55:15] So what we're doing, and we'll talk about this more in a little bit, I guess we're about to end this first hour.
+[00:55:25] We're just using our flail mower, and it could be anything else, but our flail mower has a little metal roller on the back of it.
+[00:55:34] So we just lower it down.
+[00:55:36] We're not flailing.
+[00:55:38] We're not turning the PTO on and we're just running over the cover crop and knocking it down.
+[00:55:47] Now what we learned quickly is you got to work pretty fast because it'll stand back up within a day or 2.
+[00:55:55] It doesn't like to be knocked down.
+[00:55:58] So we'll knock it down, water it good because you want that soil good and moist.
+[00:56:05] I guess you could water it before you knocked it down and then putting a silage tarp over it and it's it works amazing.
+[00:56:17] Okay so we'll come back to that but those are the ways to oh and then of course the last 1 is winter kill.
+[00:56:27] So this can work with both summer crops or those ones that I listed with the asterisk.
+[00:56:35] I mean, of course, if you live in Florida, it's not gonna winter kill probably, but anywhere, I guess I'm talking about Tennessee, we always get enough below 20 degree weather that it will eventually winter kill.
+[00:56:52] And then the beauty is, you know, it's no work.
+[00:56:56] You know, oats and winter peas have worked very well for us.
+[00:57:02] They're tender enough that they'll winter kill.
+[00:57:05] By spring, there's hardly anything left, but except this beautiful mellow soil.
+[00:57:13] It's amazing.
+[00:57:15] You can, but you don't need to.
+[00:57:18] I mean, now I probably would cover it, but I haven't always covered it.
+[00:57:24] And then of course, any of your summer covers that are frost sensitive, you know, if they're growing, you just let the frost kill them.
+[00:57:35] I mean it's not the ideal because it's not living roots in the soil but it's a lot better than bare soil and over the course of the winter it's gonna slowly break down and by spring you're good to go.
+[00:57:51] So that's really a neat way to do it.
+[00:57:57] Okay, and I think this is the last slide that we'll cover now.
+[00:58:02] So when to terminate?
+[00:58:06] We talked about this a little bit earlier on.
+[00:58:08] The earlier the cover crop is terminated the more nitrogenous it will be.
+[00:58:12] You know, just think green nitrogen, brown carbon.
+[00:58:18] If incorporating you need to wait at least 2 weeks before planting.
+[00:58:23] I've learned this from experience and this of course would be a reason not to incorporate it.
+[00:58:29] But you get a lot of green nitrogenous cover crop and work it into your soil and plant too soon and your plants will die.
+[00:58:42] I mean, probably not all plants will die, but I know I'm specifically thinking of a watermelon crop I did this too and you could actually smell I mean the soil stink because that stuff is just Rotting under there So you got to give it time to do that.
+[00:59:05] And of course, I'm moving away from that but The later you wait to terminate the more carbonaceous the cover crop will be so as it matures It's becoming brown and in high carbon versus in the early growth, it's vegetative growth, it's high nitrogen.
+[00:59:31] And there's a lot of talk about carbon, right?
+[00:59:34] We want to be putting carbon into the soil.
+[00:59:40] But the flip side to that is waiting too long risks viable seeds in the cover crop like we're talking about with the buckwheat.
+[00:59:50] So, you know, that may or may not be an issue if you're going to sow another cover crop there then hey, it's you're saving money on seeds, right?
+[01:00:00] But if you're going to be trying to grow crops, you don't want to make your weed pressure worse so my rule would be wait as long as possible and terminate just before seed viability Does that make sense?
+[01:00:17] But Again with a mix cover crop that gets a little more complicated.
+[01:00:25] Okay, let's take a break.
+[01:00:30] I think we have a 15 minute break.
+[01:00:32] We'll meet back at 4 and keep going.
+[01:00:45] Much more.
+[01:00:46] If you would like to know more about Audioverse, or if you

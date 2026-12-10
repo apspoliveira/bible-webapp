@@ -1,0 +1,564 @@
+[00:00:00] All right, so the last, we ended on a kind of a scary note as we were talking about security.
+[00:00:10] Were there any other issues about the security?
+[00:00:13] 1 thing, somebody asked, And if you will remind me, I'm going to show you behind the scenes of a website here in a little bit.
+[00:00:21] So if you'll remind me about the plugins to show you the security plugins.
+[00:00:27] I'll be happy to do that.
+[00:00:30] Okay, so we've got our domain name chosen.
+[00:00:35] We've registered it.
+[00:00:37] We have a hosting account.
+[00:00:40] It's set up, WordPress is set up, security is taken care of.
+[00:00:45] We talked about a theme, right?
+[00:00:46] The need for a theme as being something separate from WordPress, the software.
+[00:00:52] All right, going to talk about design considerations.
+[00:00:56] And these are a number of things that you need to have in mind as you start building the site itself.
+[00:01:06] Now, when I'm talking about building the site, now I'm talking about the content that you add, the things that you're going to change on the theme.
+[00:01:16] Hopefully the theme that you've chosen has some customizing options.
+[00:01:21] And so these are things that you're going to need to think about.
+[00:01:24] Number 1, try to be current.
+[00:01:28] This is current best practices are something that change very regularly.
+[00:01:33] What worked, what looked really, really good in 2000 on a website looks like the year 2000 now.
+[00:01:43] And just in case you forgot to Check your calendar this morning, we're in 2015.
+[00:01:49] So websites designed in 2015 should not look like they were designed in the year 2000 because users' expectations have changed dramatically.
+[00:02:02] And 1 of the things that you're going to see as you look at sites, 1 of the things you can do is look at websites that are designed by companies that are in the information technology, internet technology sectors.
+[00:02:17] You will see some of the things that people are starting to expect.
+[00:02:20] I was mentioning the website that Wrike has.
+[00:02:24] The company is W-R-I-K-E.
+[00:02:27] It's wrike.com.
+[00:02:28] And you can look at their website.
+[00:02:30] It's mostly grays, black, white, and gray, which is kind of an unusual, you know, we used to think you want all kinds of color and everything.
+[00:02:38] The more subdued colors are just fine.
+[00:02:41] And we're now seeing wide pages, you know, where the images and the text and so on go from margin to margin and are in smaller chunks.
+[00:02:55] It's common now to see a very long first page.
+[00:02:59] The front main page may be what we used to maybe split between 6 or 7 pages.
+[00:03:10] The design best practices are changing.
+[00:03:13] If you are stuck in 2015 or even worse, 1995, your users are going to judge you and your business based on that.
+[00:03:26] Like I said earlier, it's not fair, but Unfortunately, given the way we're bombarded with so much information, your visitors have to have some kind of filter to tell whether your site is worth their attention.
+[00:03:46] 1 of the things they're going to do is is they're going to Mentally be comparing it to other websites that that they're familiar with if yours does not match up favorably They're going to go away Yes, but I'm gonna qualify that There are design factors, and I wish I had a site to show you as a bad example, but I didn't have time to find 1.
+[00:04:13] But we've all seen them where the page is split, where there's a, it's 3 columns, the old 3 column format.
+[00:04:21] It's very, very, very popular.
+[00:04:24] I don't know, in the late 90s, early 2000, you had the narrow left hand column, a wider block of text, and then another column over here on the side.
+[00:04:34] You still will see those, but it's kind of an old style.
+[00:04:39] It also tends to clutter the page.
+[00:04:42] Let me show you, let's just go take a look at Reich's page so that you can have a sense of what I'm talking about.
+[00:04:53] All right.
+[00:04:56] You can see there's an image here that takes up the whole screen.
+[00:05:00] This is called a hero image.
+[00:05:02] So if you ever run across the term hero image, now you know what it is.
+[00:05:09] We've retained some language from the old print days.
+[00:05:13] This line right here we still call the fold.
+[00:05:17] Everything above it is above the fold.
+[00:05:21] Things that are below this first screen, we call below the fold.
+[00:05:28] And you'll notice that There's an image there with a little bit of text.
+[00:05:37] And I see that this is not actually gray, there's some blues and browns in there, but it's very subdued compared to some of the stuff you see.
+[00:05:46] So they have a page here with, you know, it's work management, project management, and you can enter in your email address and get started with a free account.
+[00:05:58] If you scroll down, let's try this, You get what's known as a slider or carousel where you can click here and see different factors, elements about the software.
+[00:06:21] By the way, I would avoid, there's a common design thing right now is to put the sliders up here and above the fold.
+[00:06:31] And you'll see that there's kind of an auto play so that when you land on this page, it might look like this, and then these scroll, often about that fast.
+[00:06:45] And pretty soon you're wanting to scream because you don't, there was 1 of those that you wanted to read a little bit more.
+[00:06:51] So even though designers love these carousels or sliders, You should not use it above the fold.
+[00:07:03] It's just considered not best practices anymore.
+[00:07:06] Other than there's no reason for rankings or anything just for user satisfaction for the user experience.
+[00:07:14] Are you saying fold?
+[00:07:17] F-O-L-D like a folded newspaper.
+[00:07:19] Mm-hmm.
+[00:07:20] It's kind of weird, but Right Right here at the bottom of that first screen.
+[00:07:28] Now you can see the fold has moved up and now I'm below the fold.
+[00:07:33] And we don't do any distinguishing beyond that typically.
+[00:07:37] It's just above the fold and below the fold.
+[00:07:43] And then this 3 column thing with an icon and a little bit of information, very common you'll see now in contemporary websites.
+[00:07:53] There's a video there that you could watch.
+[00:07:58] Some features.
+[00:08:00] There's a call to action right there where you can get the app for your phone, an offer for a free book.
+[00:08:08] This is also a slider.
+[00:08:10] If you see down here, every 1 of those dots indicates there's another slide.
+[00:08:15] So you can just Look at all those free ebooks.
+[00:08:18] They're offering and when you click on that it'll take you to a page where it's going to ask you for your email address and it will Automatically track which book you were asking for and send you a link for it.
+[00:08:33] It's a call to action.
+[00:08:37] And you want to make sure that you've got calls to action on your website.
+[00:08:43] And it can be very simple, is get the app, download the free ebook.
+[00:08:47] These are the things that are your most desired actions.
+[00:08:51] Remember we talked very early on about what are your most desired actions for the website.
+[00:08:56] For me, 1 of the biggest things that I want from a website, I want it to inform my visitor, and I want to capture their name.
+[00:09:08] Because once I have their name on my list, that's money in the bank.
+[00:09:14] And it is for you as well, regardless of whether you're selling mandarins or whether you are selling a homeschool course or anything else.
+[00:09:25] You want to build your list and we'll go into more detail in that in a minute.
+[00:09:31] And then down here, this is the footer area.
+[00:09:34] And there's a lot of information in here now that used to be, you used to find that over here in the right hand sidebar in those old 3 column things.
+[00:09:44] So This is just kind of a quick view of what contemporary web design is looking like.
+[00:09:54] Now, back to your question, there is no reason why you can't do this type of design with pictures of old barns and barn wood and that type of thing.
+[00:10:04] Your images are going to be what you use to give it that old feel.
+[00:10:10] Not design considerations, because if you noticed as I scrolled through there, the text was chunked.
+[00:10:16] It's very easy to scan through that.
+[00:10:18] You have large headlines, large sub headlines, you can get through it quickly.
+[00:10:25] You don't need to, when somebody sees a block of dense text, paragraphs, 4 or 5 lines, they don't want to read that on the screen.
+[00:10:37] And it's getting worse.
+[00:10:41] As we spend so much time online, we're finding that studies are showing that brains are changing and we do not sit and read on the screen.
+[00:10:55] We do not sit and read like we used to.
+[00:11:01] I'm finding too that I have a little hard time with reading print now.
+[00:11:06] And it's kind of a, because I've spent so much time, and for me that's kind of a big deal because I've got something like 5, 000 books in my house and I've always been a bookworm.
+[00:11:17] But it's changed.
+[00:11:18] I spend so much time on the internet.
+[00:11:20] It's changed the way I read a bit.
+[00:11:24] Those who are growing up as digital natives, those who are growing up with these devices and so much exposure to the internet and so on, they're also finding that the brains are wired differently now than they were years ago.
+[00:11:40] So rather than sitting there and thinking it's not the way it ought to be, of course it's not the way it ought to be, but it's the way it is, and we have to work with what our visitors are experiencing and make it work for them.
+[00:11:57] All right.
+[00:11:59] So we've seen that website.
+[00:12:02] Okay.
+[00:12:04] Mobile friendly.
+[00:12:06] When I talk about mobile friendly, I'm talking about these little devices.
+[00:12:12] Mobile-friendly is a term that you need to get familiar with.
+[00:12:16] It means a certain specific set of things that Google says it means and it's not an option.
+[00:12:25] 50% or more of all search activity done online is done through a smartphone, not an iPad, not a laptop, not a desktop, but 1 of these.
+[00:12:41] And how many of you have ever looked at a website on a smartphone?
+[00:12:46] Most of you seen them?
+[00:12:49] This year, earlier this year, we had an event that everybody dubbed Mobile Gettin, where Google said, any site that is not mobile friendly according to our rules will not get, it's going to suffer in the search rankings, search positioning.
+[00:13:08] And they have a very specific set of things that they are looking for.
+[00:13:16] And 1 of the main things is a mobile responsive theme.
+[00:13:21] And so when you are looking at themes for your WordPress site, make sure that it's mobile responsive.
+[00:13:30] Now what I mean by that is that when somebody looks at it on a smartphone, they don't have to go scroll sideways to try to see the whole width of the page.
+[00:13:45] The whole page is resized and reformatted to fit in that little tiny piece of real estate.
+[00:13:52] It's not shrunk down.
+[00:13:55] It's actually reformatted so that this phone sees, you know, As you're looking through there, you see type that you can actually read.
+[00:14:04] Not have to have a little microscope to see these little tiny specks of dust on the screen.
+[00:14:12] Then you need to test it.
+[00:14:14] Not all themes that claim to be mobile responsive actually are, so you want to check it out.
+[00:14:21] And Google has a tool, a little place, all you have to do is Google test mobile friendly, something of that nature, and it'll pop up.
+[00:14:34] There's a link that you can enter in your website and it will tell you how you score on the mobile friendly thing.
+[00:14:41] This is where page load speed is really important.
+[00:14:45] You want to make sure that the images that you put in are optimized for the web.
+[00:14:56] I'm going to say the easiest way to figure that out is go to Google and type in, how do I optimize photos for my website or something of that nature because there are many different tools and many different ways to go about doing it.
+[00:15:10] But your images, when you shoot a picture and take it from your camera and load it right to the website, chances are that your photo is about 4 times too big.
+[00:15:23] And yet, the website tries to send the entire file.
+[00:15:28] So you may be loading a picture that's 4 times too big.
+[00:15:32] It takes 4 times as long to load, and mobile users particularly don't have a whole lot of patience for that.
+[00:15:40] They are out of there very, very quickly.
+[00:15:43] So Google has a tool to test your page load speed.
+[00:15:47] And you want to make sure that you're getting your images, particularly, reformatted so that they don't slow it down.
+[00:15:55] There's also some other things that you can run into, but they don't typically cause a problem, except when you have a developer that's working on a website for you and has a lot of JavaScript, other little things that bells and whistles that they've put in those can often slow down the site.
+[00:16:13] If you're using just a basic WordPress you're probably okay but it is something that you want to watch for because it's a critical component of being mobile friendly.
+[00:16:29] This is not required, but I would suggest strongly that you find a theme that allows you to put a click-to-call button in there because many smartphone users when they are searching they're ready to take some kind of action.
+[00:16:42] They either want to go to a place, it's very common, you know, family nutrition center.
+[00:16:49] I want to know where it is.
+[00:16:51] We were doing a search yesterday.
+[00:16:53] Where is it?
+[00:16:54] What are their hours?
+[00:16:55] How do we get there?
+[00:16:56] We were ready to take action.
+[00:17:00] So if you have that click to call button on there, the smartphone user, when they load the website, all they have to do is click the button, the phone starts ringing, and hopefully it's your phone.
+[00:17:12] There are some things, oh, this 1, automated mobile pages projects, AMP, yes.
+[00:17:21] 2 different things.
+[00:17:22] Are you guys familiar with what he's talking about?
+[00:17:25] You've searched for a local business.
+[00:17:28] Up here in the right-hand corner, you'll see a map.
+[00:17:32] Sometimes there's a picture of the business.
+[00:17:35] Sometimes there's usually there's some other kind of information in there.
+[00:17:39] Very common with local searches.
+[00:17:42] This is starting to get into a little advanced search engine optimization, but since you asked we'll...
+[00:17:48] You're going to cover it later in the webinar.
+[00:17:49] No, I didn't have it in there.
+[00:17:54] Google pulls that information out of information it knows about your business.
+[00:18:02] 1 of the best things that you can do is claim your Google places listing and make sure it's optimized.
+[00:18:08] There are very specific things that you need to do to it.
+[00:18:12] If you've claimed your Google, every business gets this Google Places listing.
+[00:18:18] It's just like Google has a place where I can go leave reviews about your business, whether you know it's there or not.
+[00:18:27] Then other people are going to see it when they search, whether you know it's there or not.
+[00:18:32] If you claim that listing, you go in and say, yes, this is my, Hillside Farms is my business, and this is my listing, and they have a little way of verifying it, and you can make sure that your name, address, and phone number and all of that is precisely correct and precisely the same as it is on everywhere else that you have control over.
+[00:18:54] And then that shows up and you can optimize it like I said just to some of the information that's in there.
+[00:18:58] It's going to show it most likely whether you've done this or not, but unless you've claimed it, number 1, you can't respond to reviews if you haven't claimed it.
+[00:19:09] So I can go on there and say all kinds of bad things about you and you can't do anything about it.
+[00:19:15] If you've claimed it, then you can respond to the reviews.
+[00:19:19] Also, you can do the optimization to make sure that the information that I see is what you had in mind.
+[00:19:27] The other 1, did you catch what he was asking about the other 1.
+[00:19:31] You'll see a listing sometimes and then underneath it you'll see 4 to 6 subheadings that will be either departments within the business or some kind of subcategory in the business.
+[00:19:45] This one's a little trickier.
+[00:19:48] You can do things to make it more likely that those are going to show up.
+[00:19:54] They're called rich snippets.
+[00:19:58] You can set up your site so that it's more likely, but you can't actually force Google to show those.
+[00:20:07] The last I checked, now Google may have changed something this morning that I haven't had a chance to catch up on because they do this.
+[00:20:14] I spend...
+[00:20:16] Oh!
+[00:20:17] Yeah, and that's what I was saying earlier, you can't just create a page and then walk away from it.
+[00:20:21] Where do you find their changes?
+[00:20:24] Well, I subscribe to 14 newsletters.
+[00:20:27] And I spend about an hour every day.
+[00:20:29] So where are these newsletters coming from?
+[00:20:32] Their email newsletter, well, 1 of them is from Google, and others are from industry, people that follow it very closely and have close connections with people within Google.
+[00:20:46] And there are people that run a number of websites and they watch the analytics and track things very closely.
+[00:20:57] It makes a huge difference.
+[00:20:59] And So you're going to see, we're going to cover basic stuff.
+[00:21:03] There are basic things you can do, but Google can change things overnight.
+[00:21:07] Usually we have a little bit of warning.
+[00:21:09] Once in a while we don't.
+[00:21:10] But the things that you can do for the rich snippets in the search results.
+[00:21:20] You use a markup language called schema.
+[00:21:24] So if you're interested in learning about those you can go to schema.org, s-c-h-e-m-a dot o-r-g, And you can learn about how to set up those snippets within your site.
+[00:21:43] And it increases the chance that Google is going to actually display them.
+[00:21:48] But it's a kind of an advanced, I mean it's advanced not because it's hard to do, but because there's so many other things that you could do that would make a huge difference.
+[00:21:59] This is a nice thing.
+[00:22:00] It helps with click-through rates.
+[00:22:02] People see it and they'll click through and more often they'll go with when you have those types of snippets showing in the search listing, people will actually end up where they want to go rather than landing on your home page and then trying to hunt and peck and find where they're supposed to be.
+[00:22:20] So.
+[00:22:21] Does Amy understand this stuff yet?
+[00:22:22] Pardon?
+[00:22:23] Does Amy?
+[00:22:24] Yes.
+[00:22:25] She doesn't know?
+[00:22:26] No.
+[00:22:26] Well, Amy's working on it.
+[00:22:31] Amy's my content team leader.
+[00:22:35] She's a writer and she's working on the same certification that I've got, the SEO copywriter certification.
+[00:22:42] And this is all part of that training.
+[00:22:45] And we're actually working on blending our SEO and content departments a little bit more, because as you'll see here in a few minutes, content and SEO have a very, very close relationship.
+[00:22:59] And it's become more and more important that they work together.
+[00:23:03] So she knows about it, but some of the technical applications, not yet.
+[00:23:08] AMP.
+[00:23:10] This is gonna be a game changer if it actually rolls out to the rest of the world.
+[00:23:16] Right now, as far as we know, it's only on some news sites.
+[00:23:26] But how to say this without getting too technical, It's going to change the way mobile devices see how Google sends information to mobile devices.
+[00:23:41] What's going to happen is Google is going to send a completely different page to a smartphone than what it sends to a desktop or a laptop.
+[00:23:52] The only thing is, is that Google's not going to create the page.
+[00:23:56] You have to create the page.
+[00:23:58] It uses a completely different language called AMP HTML, which probably is more information than you want to know, but your website is going to have to have this capacity if they roll this out, because here's what's going to happen.
+[00:24:16] They roll this out to the entire web and I'm searching on my iPhone for Hillside Farms and if you aren't AMP compliant, guess what?
+[00:24:29] You're not even going to show up in my mobile search results.
+[00:24:32] You could be number 1, page 1 for desktop searches and not get anything for mobile.
+[00:24:39] As far as we understand it, now I'm gonna have to qualify that because this is being recorded and by next week who knows what's actually going to be.
+[00:24:48] But it looks like, based on what we know right now, this is what's going to happen.
+[00:24:54] If you are not AMP compliant, your site will not show up in mobile search results.
+[00:25:01] And remember, what did I say?
+[00:25:04] 50% of all searches are done on smartphones now.
+[00:25:10] That's a significant amount of traffic.
+[00:25:13] Now, that's scary But on the other hand, it's good news because I can tell you that at least 50% of the people with websites out there Don't even know that well, it's probably more like 80% of the people with websites don't even know this exists yet You know it so now you can beat your competitors by 1 very simple little fix You have a WordPress site remember This is 1 of the reasons I told you, you need to just forget about most everything else and stick with WordPress.
+[00:25:42] There's a plugin.
+[00:25:44] Remember I told you what the plugins were, the little chunks of software that can plug into the WordPress engine and extend its capabilities.
+[00:25:54] There's a plug-in that's AMP compliant, makes your site compliant and it serves out, sends out those pages in that format.
+[00:26:05] And 1 of the things that it's going to be really great for mobile users as far as I understand it because the whole format is going to be different and the page is going to load like lightning.
+[00:26:18] And the information is streamlined, very much streamlined.
+[00:26:23] A lot of the extraneous stuff is stripped out of it.
+[00:26:26] So instead of sitting there waiting, da, da, da, da, da, waiting for the page to load, it's gonna be right there.
+[00:26:32] And so you have people that like to scream at the microwave to hurry up.
+[00:26:37] They're going to love this, because it's going to load really fast.
+[00:26:41] Automated mobile pages.
+[00:26:43] So this is all specific for mobile phones?
+[00:26:46] This is very, yes.
+[00:26:47] Yes.
+[00:26:49] And this is what's going to, like I said, if it's not compliant, it won't show up in any search that's done on a mobile phone.
+[00:26:56] So significant.
+[00:27:00] Yes, I haven't actually had a chance to plug it in yet and play with it, but my understanding is that once it's plugged in, there may be a few settings that you have to tinker with.
+[00:27:09] Often with plugins, there is something you have to tinker with just a little bit.
+[00:27:14] But Once the settings are set, it will automatically create the page in the appropriate format.
+[00:27:21] Automated mobile pages.
+[00:27:24] All right, so this one's an easy 1, but it's something that you're definitely going to have to do.
+[00:27:30] How does a plugin work?
+[00:27:35] I'll show you in a minute what they look like, but it's just something that extends the capabilities of the original WordPress engine.
+[00:27:45] And it's like adding a feature.
+[00:27:46] Somebody says, huh, WordPress doesn't do what I want it to do, so they write this little plug-in set of scripts and load it in there, tell it to play nice with WordPress, And then now WordPress has that new feature.
+[00:28:03] So it's a way of expanding, but at the same time, you don't have to, you know, like a lot of Microsoft products where you have to take what they give you and it becomes very bloated and resource hogs.
+[00:28:19] You can pick and choose which of those features you want on your WordPress site.
+[00:28:24] So it's kind of nice.
+[00:28:26] Okay, some things to avoid real quick and most of these I shouldn't have to tell you but I'm going to do it anyway.
+[00:28:34] You guys remember when you'd click on a web page and there's this little flash movie that wants to play or some little animation that wants to play and you can't find the place to click to get away from it just to go find the address of the place you wanted to go find.
+[00:28:48] Don't do that, please.
+[00:28:50] There are people still creating those types of pages, even though the rest of the world hates them for it.
+[00:28:57] Don't do it.
+[00:29:02] In fact, don't do any media that plays automatically of any kind.
+[00:29:08] If you have a welcome video on your website, please do not make it auto-play.
+[00:29:17] That's 1 of the most irritating things.
+[00:29:19] Actually, the most irritating thing is when you log on to, when you go to somebody's website and there's music that starts playing.
+[00:29:28] That's got to be the most annoying thing and it's a carryover from the 1990s when we discovered that this capability existed and all of a sudden everybody's website, you'd load it up and you'd hear the Jeopardy theme or something else playing and you know, you just, that's why I don't have any hair.
+[00:29:51] Cluttered pages.
+[00:29:52] Did you notice that the Wrike website that I showed you didn't have a lot of clutter?
+[00:29:58] Not a lot of dense text.
+[00:30:01] You could tell where your eyes were supposed to look.
+[00:30:05] You want that same kind of clean, uncluttered, easy to scan feeling on your website.
+[00:30:12] Just as a little aside, whether you're interested, there have been a lot of eye tracking studies done.
+[00:30:22] If you're interested, you can get software, you can have people do this kind of test on your website.
+[00:30:29] They show that When somebody hits a website, the eye is immediately drawn to this area right here.
+[00:30:36] And it varies depending on the site, but maybe about a third of the page, that quadrant there, that's where the eye immediately goes to.
+[00:30:45] Then it goes over into this area somewhat, and not too much down here.
+[00:30:51] Your best design is some kind of an L shape often, but remember the eye goes here and then here.
+[00:31:04] So work with that.
+[00:31:07] Try not to, in other words, don't have a big blank space right here and all of your text over here.
+[00:31:15] All right, any questions about building the site?
+[00:31:20] The hosting, the domain name, WordPress, any of that?
+[00:31:27] Because we're ready to move to the next.
+[00:31:30] To check the domain name, I use Namecheap, N-A-M-E-C-H-E-A-P dot com.
+[00:31:37] They're the registrar.
+[00:31:39] Any website, or any site that has a Whois lookup will do that.
+[00:31:46] And that's just, you guys don't really need to know that, I guess, unless you want to find out who owns a domain.
+[00:31:52] You can go to any, you can Google WHOIS lookup.
+[00:31:57] And WHOIS is 1 word, W-H-O-I-S.
+[00:32:02] And then enter the domain name, and it'll tell you where it's registered and some other information about it.
+[00:32:10] So I've got something in my notes that obviously didn't make it to the slide.
+[00:32:16] Can you see the importance of planning your site before you actually start building pages?
+[00:32:24] Okay.
+[00:32:26] It's before you start anything, even if you have a website already, before you start changing things, have it sketched out.
+[00:32:33] Plan it out.
+[00:32:35] Make yourself a little map of what you want it to look like.
+[00:32:41] Because once you start getting into here, it's easy to get distracted and forget what it was you had planned.
+[00:32:48] And you can lose continuity.
+[00:32:50] So plan it out ahead of time as much as you can.
+[00:32:54] We're into the systematic part of this.
+[00:32:57] Now we're starting to get into the area that is going to be kind of a systematic loop.
+[00:33:03] We're going to take action, observe the results, analyze it, get the feedback, and change behavior accordingly.
+[00:33:11] So, the first thing that we wanna cover is content.
+[00:33:16] And content is anything that you put on your website.
+[00:33:21] It can be a video, it can be text, it can be audio.
+[00:33:27] See what else could it be?
+[00:33:30] Images, photographs, artwork, you know, any content that you are putting on there for the benefit of your visitors.
+[00:33:42] Content is king.
+[00:33:44] This is what makes or breaks your website in the long run.
+[00:33:50] You will hear people saying things like search engine optimization is dead.
+[00:33:55] It's not.
+[00:33:57] It has just shifted to where Content is the primary thing.
+[00:34:03] If you ignore all of the technical things that I'm going to be telling you a little bit later and you focus on providing content that meets the needs of your visitors, you will be far ahead of the game.
+[00:34:18] So if there's only 1 thing that you can do, your content is where you need to pay attention and put most of your resources.
+[00:34:28] The rest of it is stacking the deck in your favor.
+[00:34:32] But this is the 1 thing you have to do because if you don't, you just aren't going to get the results that you want.
+[00:34:42] So there's some requirements that you need to keep in mind.
+[00:34:48] Your content needs to be fresh.
+[00:34:50] Now it is not true, as somebody assured me yesterday.
+[00:34:54] Somebody assured me yesterday that the reason you wanted to always have fresh content was because Google always showed the most recent content at the top of its search results.
+[00:35:05] It's not true.
+[00:35:07] But Google likes to see that you have fresh content and that it's showing up regularly.
+[00:35:15] Now, if you haven't been putting anything on your site and all of a sudden you put 20 pages on there tomorrow, you don't really want to do that.
+[00:35:25] You want to do it a little more gradually, a little more consistently than that.
+[00:35:33] And there really isn't a set timeframe that I can give you.
+[00:35:37] I can't say you need to put up a new page every day or every 2 days.
+[00:35:42] But you need to have continual content being added to the site.
+[00:35:52] While there may be occasionally reasons to remove a page, most of the time if you have been planning your site properly, you won't need to remove a page.
+[00:36:02] But content doesn't just have to be a page.
+[00:36:06] I keep saying pages and I need to qualify that.
+[00:36:09] It doesn't have to be a page.
+[00:36:10] It could be a blog post.
+[00:36:12] It could be adding a photo.
+[00:36:17] I tend to talk in terms of pages because the commercial clients that I work with are using content marketing strategies where they're going, remember we talked about the long tail keywords?
+[00:36:29] They're identifying, their search marketing team is identifying those long tail keywords.
+[00:36:36] And then they say, Dave, we need you to write an article, a page based on this phrase that answers this question.
+[00:36:44] And so I write it based on that.
+[00:36:48] And then it gets posted, and now that's fresh new content.
+[00:36:52] And the next time Google crawls through the website, they see it.
+[00:36:56] By the way, I've alluded to this a couple of times, but I should probably tell you specifically, Google has a piece of software, we call it a spider or a robot, and it crawls through your website and looks at the technical things, particularly that we'll be talking about a little bit later.
+[00:37:21] And determine, this is how your site kind of gets scored, determines where that's going to be placed in response to certain searches.
+[00:37:30] So this is how Google knows.
+[00:37:32] They've got software that's out there, little spiders, think of it like a nest of spiders.
+[00:37:36] They're continually crawling through the web looking for information.
+[00:37:40] So changes, I mean, how would you change that?
+[00:37:45] Their front page does not change much.
+[00:37:47] Right, like a lot of pages.
+[00:37:50] Inside, what I think of is inside the site, they have a blog, and so they have regular content that they're posting to the blog.
+[00:37:57] That's fresh content.
+[00:37:59] So the whole site doesn't need to change, but something on the site should be getting improved or added to or...
+[00:38:06] And then adding like the stuff in, when you click on those?
+[00:38:09] In those navigational links across the top of the page, yes.
+[00:38:15] And when I talk about changes and fresh content, it doesn't mean that the entire website has to be remodeled every week.
+[00:38:23] It can be as simple as having a blog that where you're posting, remember I talked about the curated content earlier, sharing links from other places you found.
+[00:38:36] What you're adding to your website does not have to be sales material.
+[00:38:40] It can be information.
+[00:38:42] In fact, it should be informative.
+[00:38:43] Think in terms of your site visitor when they pick up their device or sit down at their computer and they open up Google, they have a burning question.
+[00:38:54] And depending on how badly it hurts, it's more urgent, some are more urgent than others.
+[00:39:02] When they are searching for something that you can provide, you want them to find you.
+[00:39:06] And when they find you, you want what they land on to be the exact answer to what they were looking for.
+[00:39:14] And It may be a very short blog post.
+[00:39:16] It may be an entire webpage.
+[00:39:19] It may be a 2, 000 word article.
+[00:39:23] You have to kind of get inside your visitor's head and have a clue of what are they looking for, what's going to meet their need, what's gonna answer their burning question.
+[00:39:35] When they do that, when they find it and they like it and they share it or they respond to it, Google sees all these things happening and says, aha, your web page is relevant and makes a difference.
+[00:39:48] That's the next thing after talking about unique.
+[00:39:54] I said use curated content, but your entire website should not be curated content because Google looks for duplicate content out there.
+[00:40:08] You're okay if it's not all of your website and if you are linking back to the original source, you're all right.
+[00:40:21] But Google needs to look at your website and see unique content, that it's not gonna find anywhere else.
+[00:40:28] And I don't mean that you show 3 ways to peel a pomegranate and nobody else is showing it how.
+[00:40:36] That's not what I'm meaning by unique.
+[00:40:39] I'm meaning that if you want to put up a post in your blog or a video on how to peel a pomegranate, it should be your words.
+[00:40:50] It should be your process.
+[00:40:52] It doesn't matter so much if it's the same process, but Google needs to look at it and not say, aha, that's word for word what's over here.
+[00:41:00] So my best knowledge on this is that Google looks at things in shingles, it calls them shingles for whatever reason, of about 6 words.
+[00:41:14] So if you have a page that has a lot of segments of 6 words that have been lifted from somewhere else, Google's going to say, ah, duplicate content, this page isn't very unique and therefore it doesn't deserve a very high score.
+[00:41:32] There's not a negative penalty at this time for duplicate content.
+[00:41:36] There are some things that you can get a, you can get shoved down.
+[00:41:40] You know, Google will actually step on your site and push it, push it down in the ratings if you do some certain things and we'll talk about those.
+[00:41:49] But duplicate content is not 1 of those.
+[00:41:52] It just will look at the page and say, yeah, it's not unique so they don't need to see it.
+[00:41:57] Have you ever noticed when you are searching At the bottom of a page, Google will say, in order to show you completely unique results, we have not included some listings.
+[00:42:09] It's kind of in medium-sized text at the bottom of the page.
+[00:42:13] If you click on there, you get more pages.
+[00:42:16] Those are all duplicate content.
+[00:42:19] If you don't want your page to end up in that little graveyard there in the bottom, try to keep from having too much duplicate content.
+[00:42:30] Relevant, this is probably, I don't know, they're all important, but this one's critical.
+[00:42:38] Relevance, did it answer what they were searching for?
+[00:42:42] Now we talked earlier, we were talking about the keyword analysis, looking at the keyword planning tool.
+[00:42:47] What was the term, organic fruits and vegetables that had so many searches.
+[00:42:54] If I type in organic fruits and vegetables, for 1 thing, it's my fault for being too vague in what I'm asking.
+[00:43:01] But Google doesn't know for sure what to give it, so it's going to give a diversity.
+[00:43:05] There's a query like that, they have this concept called query deserves diversity or requires diversity, because they don't know.
+[00:43:15] So they're going to give you a mix of organic fruits and vegetables techniques Farming techniques, they're going to add in something about why you should eat organic fruits and vegetables They're going to give you a result about why organic fruits and vegetables are not worth their cost It's going to give you a mix because it doesn't know for sure what you're asking for.
+[00:43:36] But if I wanted to know about how to grow organic fruits and vegetables and I can't find it in there or I see your page and I click on it and it turns out that it's talking about why I shouldn't buy them.
+[00:43:55] Well, that's not relevant to what I had in mind and so I leave real quickly.
+[00:44:00] Google sees all that and says, huh, that page is not so relevant anymore for this type of query.
+[00:44:08] It has to answer the burning question that the person had in mind when they opened up Google in the first place.
+[00:44:13] So you have to become a mind reader and also have a little bit of a clue of how Google tries to determine what results to give that person who's searching.
+[00:44:25] It's another reason to avoid those broad match keywords where it's impossible to tell what the intent is behind the search.
+[00:44:36] If Google looks at your page and how people interact with the page and says, huh, it's not relevant, then it's not going to get a good position in search results.
+[00:44:52] Any questions about these 3 elements?
+[00:44:57] Unfortunately, it's a little bit vague on how you actually make fresh, unique, and relevant content because the answer to how you do it is it depends.
+[00:45:08] It all depends on your market, who you're targeting, and how well you understand the market that you're targeting.
+[00:45:18] Just to take a little side trip on that, if, here's how search behavior typically works.
+[00:45:24] You start out with that broad match and you see some variety in there and you say, aha, this 1 way down here, that's what I was after.
+[00:45:34] And so you click on that and as you're looking at that maybe you see, oh that's the word that that means.
+[00:45:40] So now you go back to the search box and you add in that word and now Google says, aha, Now I have a clue, a little bit better idea of what she's after.
+[00:45:48] And so you get a completely different set.
+[00:45:51] And you may also, I was talking about how previous searches will influence the results that you get on your next search.
+[00:46:00] And so you start refining it as you go along.
+[00:46:03] So this is why you don't really want to get, try to compete for those keywords that get thousands and thousands of searches.
+[00:46:12] They're too broad.
+[00:46:14] Yeah, Pretty soon you've ordered 10 books instead of the 1 you started out just to see what the reviews were like.
+[00:46:22] I'm not going to bother with cookies too much because they aren't really relevant for what we're talking about.
+[00:46:31] They're more involved with e-commerce where you are making direct sales off of your site and it's a fairly advanced thing as well.
+[00:46:42] No they don't use, it's not cookie driven, it's based on their observation and their tracking of you and your search behavior.
+[00:46:54] Because of that.
+[00:46:56] Now there's only 1 way that I know of, and I was gonna get the link at lunchtime and I forgot to do it.
+[00:47:03] So you'll just have to find it.
+[00:47:06] When you get your AdWords account, inside there, there is a place, and I'll include it when I email out the resources and notes.
+[00:47:21] There's a place where you can go, click on that link and it will show you as close as possible not personalized results.
+[00:47:32] It's not, it strips out all the personalized results, but it doesn't account for the fact that the results he gets are going to be different from the results she gets and from what he gets.
+[00:47:44] It's going to be unbiased, unfiltered results.
+[00:47:50] It's about the best you can do.
+[00:47:53] So I'll include a link to where to find that within your AdWords account.
+[00:48:01] But that's the best you can do to figure out how everybody else is going to see it.
+[00:48:07] Because even when you, even the ways that you can strip the personalized results, Google still returns the results based on location.
+[00:48:20] It means that you're 1 of that percentage that Google gets every day that's absolutely unique and they have no clue what to do with you.
+[00:48:29] Once in a while, there's still stuff out there that hasn't been indexed, at least, at least Google hasn't found it.
+[00:48:37] Most often I think it's a fact that they don't understand what you're asking for.
+[00:48:43] And.
+[00:48:46] Either you're too vague or you're too specific.
+[00:48:50] For me, it seems, when I run into it, it seems that I'm too specific.
+[00:48:56] And maybe my understanding of this specific term is not quite right.
+[00:49:03] You see the title of this book?
+[00:49:05] The Art of SEO.
+[00:49:07] It's not the science, search engine optimization, it's Google.
+[00:49:12] It's not a science.
+[00:49:15] So Google is a collection of algorithms, software that is analyzing.
+[00:49:22] It's the machine language learning, it's learning as it moves through.
+[00:49:28] It's people who are reviewing sites.
+[00:49:30] As the spider is crawling through, it will often flag sites for manual review and so Google has people that go and look at it.
+[00:49:40] It means software going and through going through and looking at your...
+[00:49:48] And in a minute we'll look at what what the spider is looking for.
+[00:49:54] It's just software that's looking for certain things on the site so that it can make a judgment about your site.
+[00:50:03] And even at that, nobody knows for sure what Google is, because I'm not sure that Google even knows sometimes.
+[00:50:10] But they're so fast in the information that they're collecting.
+[00:50:18] It's mind boggling.
+[00:50:24] It did make it in there.
+[00:50:25] Plan the structure of your content before you start creating it.
+[00:50:30] And part of that is knowing what do you want to have happen when somebody actually looks at your content.
+[00:50:37] Every piece of content should have a purpose, even if it's only to make you feel good that it's up there.
+[00:50:43] At least be honest with yourself that that's the reason you're putting it there.
+[00:50:48] Plan your content structure before creating it.
+[00:50:52] And that's, you know, plan out.
+[00:50:56] What's the purpose of the page?
+[00:50:57] What's the purpose of the blog post?
+[00:50:59] What do I want to have happen when somebody reads this?
+[00:51:02] And then it'll help you once you start actually creating the content.
+[00:51:08] Okay, types of content.
+[00:51:12] Web pages, you've all seen the web pages.
+[00:51:15] It's just a file that shows up there on the screen with information.
+[00:51:22] It should, a web page should be very specific.
+[00:51:27] It should, other than the main page, Any page beyond that should answer a specific question.
+[00:51:36] Don't try to cover soil pests, diseases, and natural hazards all in 1 page of your garden and how to be a gardener website.
+[00:51:51] Split these out.
+[00:51:52] In fact, if you're going to talk about how to handle pests, split out that stuff so that you have a page for cutworms and you have a page for aphids and you have a page, in fact you might have 2 pages for aphids.
+[00:52:11] But you should have very specific information on that page because remember we talked about the long tail keywords thing.
+[00:52:20] In a minute we're going to talk about optimization and you'll see a little bit more about why that's important.
+[00:52:32] That 1 page, 1 concept is we call it a, we're siloing.
+[00:52:37] You're putting the content in a silo, you know, like a green silo.
+[00:52:42] It's got walls around it, 1 thing.
+[00:52:47] Blog posts.
+[00:52:48] Blog posts are usually something that is information, news, an event, an opinion, something that doesn't necessarily fit real well in a page, standalone page.
+[00:53:03] It's a nice format for talking about the harvest was really good this year or we're expecting to not have any, very many mandarins this year because we've had a freeze in January just as they were getting ready to start ripening.
+[00:53:20] It may be a place to share recipes.
+[00:53:22] Maybe every week you share a recipe about something, another way to fix your produce, something that you're growing preferably.
+[00:53:33] So it's a little less formal typically and a blog is a good place to put that curated content that I was telling you about, sharing, oh I just read this really good book or here's another site that has good information about how to control pests in your orchard?
+[00:53:51] No, that's the comment section.
+[00:53:53] That's just comments.
+[00:53:55] Back years ago, and it was at least 12 to 15 years ago, somebody came up with this really neat piece of software that let you put your journal, a diary, online, daily entries, without having to create a new web page.
+[00:54:16] And they called the concept web blogging.
+[00:54:21] So what you had was a web log and it just became blog, web blog.
+[00:54:30] And it was designed, like I said, for a daily journal.
+[00:54:34] And people started discovering that they could build a website and use this blog format and comment on current events.
+[00:54:45] And so it was very well, it handled that kind of thing really well.
+[00:54:50] Something happened today, now I can quick create a post about that and boom, there it is.
+[00:54:56] I don't have to do any design work, everything's already formatted.
+[00:55:00] It's very easy to type in and post it.
+[00:55:02] You can go back and make corrections easily.
+[00:55:06] And it really revolutionized the online world.
+[00:55:11] So a blog nowadays, it can be everything from current events to opinions.
+[00:55:18] There's people that have blogs about fashion.
+[00:55:22] They just start talking about fashion, talking about entertainment, movie reviews.
+[00:55:28] Blog is is kind of a general term now for, it tends to be a very dynamic thing where it's a little less planned usually, as in, you know, if you're gonna have a webpage, If you want your website to be about how to be a gardener, you might have a whole structured section of pages.
+[00:55:53] You know, first you do this, and next you do that, and next you do this.
+[00:55:57] But you might also have a blog, like we were talking about with Milton here.
+[00:56:01] He's got a homesteading project that he's doing.
+[00:56:04] If he documents that in a blog format, today this is what we did, next week we've got to start getting firewood in.
+[00:56:16] It's just kind of a running commentary of what's going on.
+[00:56:21] That's going to be fresh, new, unique, because it's his experience.
+[00:56:26] And if he structures his posts properly, it's going to be relevant to this search queries, this things that people are searching for.
+[00:56:36] And since we're talking about blogs, I may as well just say it now, there is a resource that you should look at if you're interested at all in having an effective blog.
+[00:56:48] And the site is BoostBlogTraffic.com.
+[00:56:57] BoostBlogTraffic.com.
+[00:57:01] It's run by a gentleman by the name of John Morrow.
+[00:57:06] John is a, I think he's a quadriplegic.
+[00:57:12] He's restricted to his wheelchair.
+[00:57:14] I think about all he can do is move his head.
+[00:57:18] He's richer than all of us in the room put together because of his blogging.
+[00:57:24] He has to dictate his blog posts using Dragon Dictate voice recognition software.
+[00:57:33] He's got courses and information on that site and anything that John Morrow says about blogging you should pay attention because he is considered 1 of the foremost authorities on blogging.
+[00:57:51] And much of the information on his site is free.
+[00:57:54] His blog posts, he's constantly sending out emails notifying us about his new blog post and it's it's the 10 stupid mistakes that you're probably making with your website kinds of stuff but it's really really good information a whole education just on the free information that he's got on his site so you should that's 1 of those sites that I'll have in the resources, but I figured I may as well tell you about it now.
+[00:58:24] You need to look at what John's talking about and pay attention to it.
+[00:58:30] Because this type of interaction, this is what creates engagement with your visitors.
+[00:58:37] And Google looks at how engaged are people, how much are they sharing your content?
+[00:58:43] Blog posts, If they're well written and well designed, they tend to get shared on social media.
+[00:58:50] Google likes that.
+[00:58:52] So it's a very viable form of marketing that you should look at.
+[00:58:58] Video marketing is 1 of the, in fact, it is the most effective form of marketing out there.
+[00:59:06] It doesn't matter if you're like me and can't stand to wait through a video.
+[00:59:12] We're in the minority.
+[00:59:16] Marketers, professional marketers are saying overwhelmingly that video is the 1 place that they get the best results.
+[00:59:27] So think about what you can do with video.
+[00:59:32] You do not have to have a big fancy camera like the guys from Little Light Studios that are here this week.
+[00:59:39] Something like this works just fine.
+[00:59:44] And We'll be talking in the advanced session, we'll be talking more about video marketing.
+[00:59:54] But it's easy, your videos shouldn't be more than 3 to 5 minutes long.
+[00:59:58] They should be very to the point, you should script them out so that you know what you're going to say before you turn the camera on, and it should be something that informs the visitor, your site visitor, about just like a web page.
+[01:00:11] You're answering a burning question.
+[01:00:13] Do that and include a call to action and you should see a lot of activity on your site.
+[01:00:21] Content upgrades and opt-in bribes, these are 2 forms of content that I will go in more depth when we are talking about email.
+[01:00:28] So for the moment, all you need to know is that they are involved with the email marketing.
+[01:00:34] Here's a resource that you should write down.
+[01:00:39] Again, I'll include this in the resources.
+[01:00:43] Better Life TV, Better Life Broadcasting.
+[01:00:45] Are you guys familiar with Better Life?
+[01:00:50] Our executive director, his parents are the ones that started that.
+[01:00:54] And so we've got some nice connections with them and they have a resource now, Better Health TV.
+[01:01:05] It's live streaming health channel.
+[01:01:10] And this is something that you should consider embedding on your website because people will look at it.
+[01:01:17] They'll see you as having something to add for lifestyle issues.
+[01:01:25] It can be, if you integrate this into your website properly, it can be an additional tool for outreach.
+[01:01:34] Your website does not have to just be a business tool.
+[01:01:38] It can also be an outreach tool.
+[01:01:41] We consider the internet to be the largest mission field in the world right now.
+[01:01:46] Have you got any favorite videos?
+[01:01:47] No.
+[01:01:52] Is it Pat and Guthrie's?
+[01:01:53] I haven't had a chance to watch it.
+[01:01:54] I haven't had a chance to watch it.
+[01:01:55] I haven't had a chance to watch it but I people tell me that it's excellent material and Ed Wagner is his parents are the ones that started this, so he stays in close contact with them.
+[01:02:06] And we've been asking them for resources for, because we deal so much with churches and schools, and they're looking for information.
+[01:02:14] But Have a page, a lifestyle page on your website.
+[01:02:20] Give the lifestyle resources for people.
+[01:02:27] If you have them sold on the lifestyle issues, they're going to come to you for the produce.
+[01:02:32] They're going to have a hard time finding it in other places.
+[01:02:37] Maybe I should ask them to pay me to say that.
+[01:02:42] This media was brought to you by AudioVerse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[01:02:52] If you would like to know more about AudioVerse or if you would like to listen to more sermons, please visit www.audioverse.org.

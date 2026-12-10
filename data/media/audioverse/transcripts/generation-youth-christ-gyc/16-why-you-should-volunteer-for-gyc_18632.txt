@@ -1,0 +1,148 @@
+[00:00:01] Every movement is made up of people and GYC is no different.
+[00:00:06] Year after year, thousands of young people come together to attend the GYC conference, but it's behind the scenes where the action really takes place.
+[00:00:14] The backbone of organizations like GYC is made up of volunteers.
+[00:00:18] Without the quiet unseen work of these volunteers throughout the year, the yearly conference would never happen.
+[00:00:24] Hi, this is Esther Lo.
+[00:00:26] In this episode of the GYC Beyond podcast, I have a discussion with Carl Bruegger, a long-term GYC volunteer with a passion for using his talents to serve Jesus.
+[00:00:38] Hi Carl, welcome to the GYC Beyond podcast.
+[00:00:41] We're just really grateful to have you here.
+[00:00:43] For those who don't know who you are, You are actually someone who is integral to GYC and you make everything that happens online, whether it's being able to put the podcast online or register for the GYC convention, you make all of that happen.
+[00:00:57] So we wanted to talk to you today a little bit about what you do for GYC, what life looks like as a volunteer, and also about your own experience with serving God through programming and software engineering.
+[00:01:13] So to start off with, Can you share a little bit about your testimony and how you came to know Jesus?
+[00:01:20] Yes.
+[00:01:21] I was raised in Adventist family.
+[00:01:23] My parents did a great job bringing my sister and myself up, learning the Bible and the doctrines of our church.
+[00:01:34] It wasn't until I was about 16 years old or so that I started to learn, to gain the personal relationship with God.
+[00:01:46] Up until that point, I had a good understanding of the doctrines and a good knowledge of the church but I was lacking in the personal relationship.
+[00:01:58] So in your teen years as you're just coming into making adult choices, you make 1 of the best choices you could have made really, and that is to have a personal experience with Jesus.
+[00:02:08] Now at that point, was this about the same time that you were getting interested in computer programming?
+[00:02:12] How did that interest take off in your life?
+[00:02:15] No, it wasn't actually.
+[00:02:17] So at that time I had attended a family camp and I had listened to some messages that had prompted the thought process about the benefits of having a personal relationship.
+[00:02:31] But I didn't really have an interest in programming or until I got into college actually.
+[00:02:38] I've always had a technologically tracked mind.
+[00:02:42] I'm a very mechanical minded type of person.
+[00:02:46] I remember that from a very young age my father was overseas in the army and my mother would take VHS tapes of us kids and send them to my dad and she at times would have difficulty getting the system set up and running but it was something that even at an age of about 3 I was able to set it up and do the recordings and yes so I've always I've always had a knack for those sorts of things.
+[00:03:18] And when I started college, I wanted to do something engineering related.
+[00:03:23] And I started pursuing mechanical engineering and looking into the draft team.
+[00:03:28] But those degrees weren't offered at Indiana University.
+[00:03:32] And it was kind of a family tradition for us to for my family to attend Indiana University.
+[00:03:37] We were third generation graduates from the school and so while I was at Indiana University I entered into the computer science program and I took a few classes and I really enjoyed what I was doing.
+[00:03:49] So I continued with that with that tract and started working for the school newspaper and met a friend there who spent a lot of time helping me gain my skills in web development and in just web development in general.
+[00:04:07] That's where a lot of my interest came from for web development.
+[00:04:10] That's really cool.
+[00:04:12] So, you know, a lot of people I know who do web development and computer programming, it was like a passion since they were like 11 or 12.
+[00:04:19] But for you, it was a later choice that came into your life right at that key moment and became what you shaped your life around.
+[00:04:27] You've got this relationship with Jesus and you're studying computer programming.
+[00:04:33] How did you start volunteering for GYC?
+[00:04:36] When I lived in Colorado, I had a good friend, Brandon Schrader.
+[00:04:40] At that time in my life, he was the VP of communications for GYC.
+[00:04:45] And he knew that I was studying web development and asked me if I could take on some small projects for him.
+[00:04:51] I don't remember exactly what they were.
+[00:04:53] I think it had to do with some cutting PDF files up and making them into HTML pages.
+[00:05:02] So I did some of those and at that time I hadn't attended a GYC.
+[00:05:05] I didn't attend my first GYC to attend GYC 2009 in Louisville.
+[00:05:13] Did you attend because you were volunteering?
+[00:05:16] No I didn't.
+[00:05:18] I had desired to attend GYC.
+[00:05:21] I for the last 3 years the 3 years prior to that I had listened to all the GYC meetings that were broadcasted online.
+[00:05:30] That were broadcasted online.
+[00:05:32] And that created a burning desire for me to go to GYC.
+[00:05:38] I firmly believed in the GYC mission and message and I wanted to experience it myself in person.
+[00:05:47] So you've already kind of started doing little things and then you go to GYC.
+[00:05:53] What was your impression of GYC when you came?
+[00:05:56] It was amazing.
+[00:05:58] That was the, probably the first and last year that I actually attended all the meetings, but I was thoroughly blessed by them.
+[00:06:08] All right, so you mentioned that was the last year that you attended all the meetings.
+[00:06:14] What happened from there?
+[00:06:16] Yeah, from there.
+[00:06:17] So at that point, Brandon asked me to do some more web work for him.
+[00:06:24] And I got a lot more involved in the communications department in the website capacity.
+[00:06:29] The following year I started volunteering with the registration team as a registration assistant.
+[00:06:35] You know, the guys that you, the first people you see when you walk into the convention center.
+[00:06:40] And I got a taste for the registration system and the registration process and really enjoyed that.
+[00:06:47] And that was also the same year that GYC was building a new website.
+[00:06:53] And so GYC 2010, I was backstage of the meeting hall, transferring all the audio files.
+[00:07:02] I can't remember how many of them there were.
+[00:07:05] Myself and Aiko were transferring the audio files to the new website.
+[00:07:11] So there's a lot of hours spent backstage listening to snippets of the message while we're busy working because we wanted to launch this at the end of GYC.
+[00:07:21] Oh wow.
+[00:07:22] I mean why does GYC have volunteers?
+[00:07:24] Doesn't an organization like that have enough people that can get things going?
+[00:07:29] I mean we see the VPs on stage every single year and they obviously doing a great job.
+[00:07:35] Why did you need to volunteer for GYC?
+[00:07:39] You wouldn't believe the amount of work it takes to put on a convention of that size.
+[00:07:45] There are probably hundreds of volunteers who put in thousands of hours of time preparing for the convention to actually take place.
+[00:07:56] Take the time that's spent before the conference, preparing the schedule and the programming and putting together contracts for the logistical aspects of it and even down to the registration part of it.
+[00:08:08] Preparing for the preparing to build the system that's going to to allow you to register for the event and then answering all of your phone calls and emails and everything that comes in in the meantime as you're trying to go through that process.
+[00:08:24] So it takes a lot of work to put on a conference like this.
+[00:08:28] I remember my first time at GYC, to me it just looked like everything was just going smoothly.
+[00:08:33] It wasn't a problem in the world.
+[00:08:35] But you're talking about a lot of little details here.
+[00:08:39] Like sometimes you're just writing up PDF documents.
+[00:08:42] Other times you're working on registration system or answering phone calls.
+[00:08:46] Did anything ever go wrong?
+[00:08:48] Oh goodness, yes, many times.
+[00:08:51] We have a lot of stories of the hiccups that have happened backstage and off-site and stuff that We do our best to smooth it over and make things continue as they should, but we've had some interesting stories.
+[00:09:07] I remember 1 year in Houston, a few years ago, we had an issue with the registration system where it was not allowing us to print the name badges that you pick up when you come to the desk.
+[00:09:24] And it was a bit of a stressful time for the registration volunteers, trying to get, waiting for the IT guys to get it all set up and working.
+[00:09:34] And then also hoping that the people who are, the attendees that are going to come in, that they aren't going to be too stressed out about it.
+[00:09:41] And it was probably about a 2 to 3 hour wait before we were able to open registration.
+[00:09:47] But as the people, as you guys were lining up outside the registration booth, they were singing hymns.
+[00:09:58] And that just, that it was an inspiring moment for me to see the difference of a secular environment to a Christian Adventist environment because a lot of people when they're waiting for something to happen, something they've paid for, they aren't going to be very happy about it.
+[00:10:21] But seeing that you could go through a hardship, and it's not a big hardship, but it's a hardship like that, and still have a smile on your face and a song in your heart Was was encouraging.
+[00:10:38] Mm-hmm.
+[00:10:38] Why do you do this?
+[00:10:40] You've been here now.
+[00:10:41] He said since 2009 Volunteering for GYC.
+[00:10:44] I mean this is coming up to like 8 9 years that you've been volunteering Why do you keep doing it?
+[00:10:51] I do it because of those first few years that I listened to GYC online and that first year I got to attend the meetings in person.
+[00:10:58] I remember the blessing that it was to me and the way that it encouraged me and challenged me to become an involved member of my church and in my community And how it inspired me to have a personal relationship with God and to work on building that relationship continually.
+[00:11:25] And so I do it because I remember what it did for me And I want to provide an opportunity for other people to experience that as well.
+[00:11:36] Giving back.
+[00:11:37] Right.
+[00:11:37] That's a beautiful idea.
+[00:11:39] I think that's what pretty much everyone who volunteers with GYC is doing.
+[00:11:44] We've talked about the reason why GYC needs volunteers is because this is so much going on at a conference and so much planning that goes behind the scenes.
+[00:11:54] It's not natural sometimes to want to do something that doesn't get recognized.
+[00:12:01] How has volunteering for GYC ultimately enriched your spiritual life?
+[00:12:07] And what advice would you give to somebody who's thinking about getting involved in a ministry near them to give back?
+[00:12:13] GYC definitely has enriched my spiritual life by volunteering.
+[00:12:17] And I think a lot of that is happened because of the experience of giving to something sacrificially in the sense that I haven't been able to listen to and attend the conference as a traditional attendee.
+[00:12:31] Being able to sacrificially give of my time and talents in those areas has, I think that that type of experience just draws you closer to God.
+[00:12:41] Because God, Jesus, when he was on this earth, that's what he did.
+[00:12:45] He gave of his time and of his divine healing powers and all to bless the people that were around him.
+[00:12:54] Ultimately I hear you saying you're blessed by following Christ's footsteps of service and doing those small things that need to be done to make an internal impact in someone's life.
+[00:13:07] That's really powerful.
+[00:13:08] And just to wrap up, this is just a short interview to find out, you know, what does it look like to be a GYC volunteer?
+[00:13:15] And for you, you're a programmer.
+[00:13:18] I am.
+[00:13:19] And so you are using your talents and what God's given you to do that.
+[00:13:23] And everyone has their own unique gifts.
+[00:13:28] What do you ultimately think someone should do who's sitting where you were maybe back in 2009 what steps should they take if they want to get more involved in either GYC or some other ministry where they can utilize their talents for God?
+[00:13:43] Be willing like I said it takes a lot of people to put together a conference like this.
+[00:13:48] And a lot of the people who volunteer, myself included, started volunteering by volunteering to volunteer.
+[00:13:55] Taking initiative?
+[00:13:56] By taking initiative, yes.
+[00:13:59] And like I said, Brandon knew me, but I went out on my own and volunteered to be part of the registration team.
+[00:14:07] Connect with the volunteer team at GYC.
+[00:14:11] Talk to, we have a, usually we have a booth that says volunteer on it, go up there and put your name on the list, your name, your contact information.
+[00:14:20] Tell us a little bit about yourself.
+[00:14:22] What your passions are, what talents you have.
+[00:14:25] We do have needs in web development and programming and in many other areas.
+[00:14:31] And you may think that you don't have anything in particular that is of use, but there's a lot of just brute force or blunt hard work that just needs to be done.
+[00:14:42] And it doesn't take a skilled person necessarily to sit at a desk and greet people with a smile and check them in and print off a badge and give it to them.
+[00:14:53] So there's a lot of ways to serve, but yeah, to do it, just get out there and volunteer.
+[00:14:59] If you can't find the booth that says volunteers or maybe you want to prepare ahead of time, how can someone sign up to volunteer during the GYC conference?
+[00:15:09] When you register for GYC, after you've completed your payment, you get to your profile page, there is a button on there to apply as a volunteer.
+[00:15:17] There'll be a form that shows you all the different opportunities that you can volunteer for, whether you want to be a greeter or on the registration team, and just fill out what you're interested in.
+[00:15:27] And if it's not on that list, still contact us because there are other opportunities that we could...
+[00:15:31] How can they contact us?
+[00:15:32] Yes, you can contact us at volunteers at GYCweb.org.
+[00:15:38] Perfect.
+[00:15:39] Thank you so much for sharing with us about all the things that you've done over the years behind the scenes that often goes unnoticed.
+[00:15:47] I just hope that this inspires other people like yourself, like myself, who want to give back to just go out there and take initiative.
+[00:15:57] Thank you for taking part in this interview.
+[00:15:59] Thank you, Esther.
+[00:16:00] A special word of thanks to Karl Bruegger and to all the GYC volunteers who give their time for a cause close to their hearts.
+[00:16:07] May you

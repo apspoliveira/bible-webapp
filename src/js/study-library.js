@@ -166,7 +166,7 @@
       prophecy: { title: 'Espírito de Profecia', all: 'Todos os livros do Espírito de Profecia' },
       magazine: { title: 'Revistas', all: 'Todos os números das revistas' },
       dissertation: { title: 'Dissertações', all: 'Todas as dissertações' },
-      youtube: { title: 'YouTube', all: 'Todos os vídeos deste canal' },
+      youtube: { title: 'Vídeos e áudios', all: 'Todos os itens desta origem' },
       poetry: { title: 'Poesia', all: 'Todos os livros de poesia' },
       music: { title: 'Letras de músicas', all: 'Todos os hinários' }
     }[collection];
@@ -183,11 +183,11 @@
       document.getElementById('magazineCollection').href = 'study-library.html?collection=prophecy';
     } else if (youtube) {
       document.getElementById('studyPageIntro').textContent =
-        'Leia as transcrições dos vídeos dos canais importados, encontre os que citam uma passagem bíblica e abra o vídeo no momento exato.';
+        'Leia as transcrições dos vídeos e pregações importados (YouTube, AudioVerse, podcasts, Internet Archive), encontre os que citam uma passagem bíblica e abra o vídeo ou o áudio no momento exato.';
       document.getElementById('youtubeCollection').textContent = 'Espírito de Profecia';
       document.getElementById('youtubeCollection').href = 'study-library.html?collection=prophecy';
       document.getElementById('youtubeChannelField').classList.remove('d-none');
-      document.getElementById('studyBookLabel').textContent = 'Vídeo';
+      document.getElementById('studyBookLabel').textContent = 'Vídeo ou pregação';
       document.getElementById('readerMode').textContent = 'Ler a transcrição';
     } else if (poetry) {
       document.getElementById('studyPageIntro').textContent =
@@ -354,14 +354,19 @@
         : source.language === 'spa'
           ? window.BibleRefs.linkifySpanish(source.lines[line])
           : window.BibleRefs.linkify(source.lines[line]);
-      if (source.youtube && Number.isInteger(source.youtube.starts[line])) {
-        var seconds = source.youtube.starts[line];
+      // YouTube videos open at the moment on YouTube; other platforms
+      // (AudioVerse, Internet Archive) open the audio or video file at it
+      var timed = source.youtube || source.media;
+      if (timed && Array.isArray(timed.starts) && Number.isInteger(timed.starts[line])) {
+        var seconds = timed.starts[line];
         var stamp = document.createElement('a');
         stamp.className = 'video-timestamp';
-        stamp.href = 'https://www.youtube.com/watch?v=' + encodeURIComponent(source.youtube.videoId) + '&t=' + seconds + 's';
+        stamp.href = source.youtube
+          ? 'https://www.youtube.com/watch?v=' + encodeURIComponent(source.youtube.videoId) + '&t=' + seconds + 's'
+          : timed.media ? timed.media + '#t=' + seconds : timed.url;
         stamp.target = '_blank';
         stamp.rel = 'noopener';
-        stamp.title = 'Abrir o vídeo neste momento';
+        stamp.title = source.youtube ? 'Abrir o vídeo neste momento' : 'Ouvir a partir deste momento';
         stamp.textContent = '▶ ' + formatClock(seconds);
         p.insertBefore(document.createTextNode(' '), p.firstChild);
         p.insertBefore(stamp, p.firstChild);
@@ -1194,7 +1199,30 @@
       });
   }
 
+  // Under the video/sermon select: where it comes from (platform, organisation,
+  // speakers, date, licence) with a link to it on that platform.
+  function showMediaOrigin() {
+    var box = document.getElementById('mediaOrigin');
+    var item = youtube && youtubeVideos.find(function (video) { return video.id === book.value; });
+    box.replaceChildren();
+    box.classList.toggle('d-none', !item);
+    if (!item) return;
+    var platform = item.platformName || 'YouTube';
+    var parts = [platform, item.videoId ? item.channel : item.source || item.channel];
+    if (item.speakers && item.speakers.length) parts.push(item.speakers.join(', '));
+    if (item.date) parts.push(item.date);
+    if (item.license) parts.push('licença ' + item.license);
+    box.appendChild(document.createTextNode('Origem: ' + parts.join(' · ') + ' · '));
+    var link = document.createElement('a');
+    link.href = item.videoId ? 'https://www.youtube.com/watch?v=' + encodeURIComponent(item.videoId) : item.url || item.media;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.textContent = item.platform === 'podcasts' ? 'Página do episódio' : 'Ver no ' + platform;
+    box.appendChild(link);
+  }
+
   function loadBook() {
+    showMediaOrigin();
     var current = ++requestNumber;
     bookTranslationGeneration++;
     if (bookTranslationController) bookTranslationController.abort();
@@ -1500,7 +1528,7 @@
       return localBooks.concat(musicCatalog.books);
     });
   }).then(function (localBooks) {
-    var idPattern = youtube ? /^youtube-[a-z0-9]+(?:-[a-z0-9]+)*$/ : (poetry || music) ? /^(?:poetry|music)-[a-z0-9]+(?:-[a-z0-9]+)*$/ : magazine ? /^magazine-[a-z0-9]+(?:-[a-z0-9]+)*$/ :
+    var idPattern = youtube ? /^(?:youtube|media)-[a-z0-9]+(?:-[a-z0-9]+)*$/ : (poetry || music) ? /^(?:poetry|music)-[a-z0-9]+(?:-[a-z0-9]+)*$/ : magazine ? /^magazine-[a-z0-9]+(?:-[a-z0-9]+)*$/ :
       dissertation ? /^dissertation-[a-z0-9]+(?:-[a-z0-9]+)*$/ : /^resource-book-202[1-7]$/;
     localBooks.forEach(function (item) {
       if (!item || !idPattern.test(item.id) ||
@@ -1536,7 +1564,22 @@
       var counts = Object.create(null);
       youtubeVideos.forEach(function (item) { counts[item.channel] = (counts[item.channel] || 0) + 1; });
       var channels = Object.keys(counts).sort(function (a, b) { return a.localeCompare(b, 'pt'); });
-      channels.forEach(function (name) { option(youtubeChannel, name, name + ' (' + counts[name] + ' vídeos)'); });
+      // one group per platform; other platforms' channels read "<Platform> · <organisation>"
+      var platformOf = Object.create(null);
+      youtubeVideos.forEach(function (item) { platformOf[item.channel] = item.platformName || 'YouTube'; });
+      var platforms = channels.map(function (name) { return platformOf[name]; })
+        .filter(function (name, i, all) { return all.indexOf(name) === i; })
+        .sort(function (a, b) { return (a === 'YouTube' ? 0 : 1) - (b === 'YouTube' ? 0 : 1) || a.localeCompare(b, 'pt'); });
+      platforms.forEach(function (platform) {
+        var group = document.createElement('optgroup');
+        var names = channels.filter(function (name) { return platformOf[name] === platform; });
+        group.label = platform + ' (' + names.length + (names.length === 1 ? ' origem)' : ' origens)');
+        names.forEach(function (name) {
+          var label = platform !== 'YouTube' && name.indexOf(platform + ' · ') === 0 ? name.slice(platform.length + 3) : name;
+          option(group, name, label + ' (' + counts[name] + (platform === 'YouTube' ? ' vídeos)' : ' transcrições)'));
+        });
+        youtubeChannel.appendChild(group);
+      });
       var wanted = youtubeVideos.find(function (item) { return item.id === params.get('studyBook'); });
       youtubeChannel.value = wanted ? wanted.channel : (params.get('channel') && counts[params.get('channel')] ? params.get('channel') : channels[0]);
       catalogue = youtubeVideos.filter(function (item) { return item.channel === youtubeChannel.value; });

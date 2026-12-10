@@ -1,0 +1,528 @@
+[00:00:00] I got a number of different soil samples that were shown to me, but I didn't actually see any that said anything about buffering capacity.
+[00:00:05] Of course, I didn't look over them thoroughly.
+[00:00:08] But the old school of thought was you take your soil sample in, you get it tested, they'll tell you what the buffering capacity is.
+[00:00:16] So I wanted to kind of describe what the buffering capacity is.
+[00:00:19] And to me, it's kind of worthless.
+[00:00:21] But sometimes they give it to you.
+[00:00:24] But the term buffering capacity is usually associated with the soil's ability to resist changes in pH.
+[00:00:35] So remember we talked earlier about percent base saturation of hydrogen and how that relates to the pH in the soil as well as the percent base saturation being related to the total cation exchange capacity of the soil.
+[00:00:53] So if you know the total cation exchange capacity of the soil, we'll say it's a really high number, we'll just exaggerate, we'll say 100.
+[00:01:00] So that means that if you have a pH of 6.5, then that 10% is the equivalent of a CEC of 10 being saturated with nothing but hydrogen.
+[00:01:11] So if you want to change that pH, you've got to put a tremendous amount of line down, right?
+[00:01:19] So you see, when you're using soil mineral balancing, when you use Albrecht's system of soil mineral balancing to work with your soils, buffering capacity becomes really essentially meaningless.
+[00:01:32] So these old school of thoughts that really go way back, I mean, literally I think it's about a hundred years ago or so that when they started using buffering capacity and they just didn't want to let it go, but that's where that comes from.
+[00:01:49] So however, let's see.
+[00:01:58] Now the other issue is aluminum.
+[00:02:01] Now if you have a soil that you can, maybe it's contaminated with aluminum or it just naturally has high levels of aluminum.
+[00:02:11] What that aluminum does is that it restricts your, I talked earlier how it pulls those hydrogen ions off of the water.
+[00:02:19] I'm sorry, the hydroxide ions off of the water, putting hydrogen ions into the soil solution and then increasing the pH.
+[00:02:27] So another issue in buffering capacity is how much calcium do you need to put in the soil to remove aluminum?
+[00:02:35] Does that make sense?
+[00:02:36] So there's not just the hydrogen that's associated with your pH and your base saturation, but also the aluminum that's in your soil.
+[00:02:42] So these are the 2 things that you really need to look at.
+[00:02:47] It's referred to as desorb from the soil exchange sites, et cetera, et cetera.
+[00:02:52] So buffering capacity for more and more.
+[00:02:56] So let's see.
+[00:02:57] We look at the actual pH aluminum concentration in parts per million in the soil.
+[00:03:01] You see as your aluminum increases in parts per million, which is the equivalent of, you know, you multiply that by 2 and you'll get pounds to the acre or kilograms to the hectare.
+[00:03:10] So if we started at about 0, you usually, it has no real serious effect.
+[00:03:16] As you start to increase that all the way up to as high as 40 pounds to the acre, you can see that you end up with about pH dropping down to about 3.7 or so, which is a very exaggerated scenario of aluminum toxicity.
+[00:03:36] Let's see here.
+[00:03:37] Aluminum also, when you put the lime down, again, look at the root system of these seedlings compared to these seedlings in a soil with high levels of aluminum, it's very obvious what's going on with your root system here.
+[00:03:53] This is where I talked about having healthy roots, having the right calcium level.
+[00:03:56] It's not necessarily all about aluminum, But because the aluminum drives that acidity, when that calcium comes in, you remove that aluminum, now you have that ability for those bonds to form in the middle lamella of the root cells to make those roots strong.
+[00:04:13] Because remember, your roots have no epidermal, I'm sorry, they have no cuticles.
+[00:04:18] They have no waxy cuticles to protect the exterior.
+[00:04:21] You don't want a waxy cuticle, you need ion exchanges, right?
+[00:04:24] If you have a waxy cuticle, you're not gonna be able to do that.
+[00:04:27] So because you don't have that, the only real defense we have is proper mineralogy in our soil solution to give us healthy roots in our crops.
+[00:04:38] Now okay so the take home on, I didn't really want to talk a whole lot on buffering capacity because I don't feel like there's all that much to say, But let's see here.
+[00:04:48] The real take home here is that soil with a CEC and low pH will have a higher buffering capacity.
+[00:04:54] I'm sorry.
+[00:04:55] What am I saying here?
+[00:04:55] Soils with a high CEC and a low pH will have a higher buffering capacity.
+[00:05:01] So that means it takes a lot more of lime or whatever nutrient you need to use to change that pH, whether it be dolomitic or calcitic limestone.
+[00:05:10] So soils with a low CEC and a low pH will have a lower buffering capacity, which means it takes less lime to change that pH.
+[00:05:20] It's very simple.
+[00:05:23] Okay, so here's an example of where I don't really give pH a tremendous amount of respect.
+[00:05:31] I am looking here at a greenhouse soil.
+[00:05:34] What is the pH?
+[00:05:35] 8.8.
+[00:05:38] You see that?
+[00:05:39] Now if I told you I had a pH of 8.8 and I told you that I was gonna lime, most of you would think I'm crazy, right?
+[00:05:48] That's a school of thought.
+[00:05:50] But in this particular scenario, I looked at it and I said, no way, I need a lime like crazy.
+[00:05:56] Because when I got down here, the soil nutrient balancing is always more important than pH because when we look at this, 36% calcium, 38% potassium.
+[00:06:05] What is going on here?
+[00:06:08] This is what happens when you use excessive amounts of compost.
+[00:06:11] You get your potassium so high, but it doesn't necessarily change your pH, and you end up with a serious imbalance.
+[00:06:21] So what do you, what can I do besides lime?
+[00:06:26] And another thing I'll tell you folks that lime, calcium carbonate, cannot raise your pH any higher than 8.
+[00:06:34] So if you're already at an 8 and up, adding lime is not going to increase your pH.
+[00:06:41] Scientifically, cannot.
+[00:06:43] It's impossible.
+[00:06:44] So if you have a pH of 8 and anything higher than that, add all the lime you wish, you're not going to increase your pH.
+[00:06:51] There's no hydroxide in that lime to increase that pH to some exaggerated level.
+[00:06:55] It can only go up to 8, it shows over.
+[00:06:59] That doesn't mean you won't release that calcium and lock up some other nutrient.
+[00:07:04] In this case, we're really interested in locking up potassium and making it unavailable and getting that calcium in there.
+[00:07:11] But when we look at our potassium, what's our recommended value?
+[00:07:14] 964 pounds to the acre.
+[00:07:17] What do I have?
+[00:07:18] 9, 180 pounds to the acre.
+[00:07:20] I've got 10 times more potassium than I really need in this soil.
+[00:07:24] That's a serious imbalance.
+[00:07:27] This is what we mean when we say over and over again, your soil's not balanced.
+[00:07:32] Imbalances in your soil is what's causing all these diseases and other pathogens.
+[00:07:38] In this particular scenario, this greenhouse, what was it getting hit hard with?
+[00:07:42] Disease.
+[00:07:43] How many of you were in my class yesterday?
+[00:07:46] Quite a bit of you.
+[00:07:48] Remember 1 of the diseases I said would thrive in a nice healthy composted soil with a nice healthy looking and smelling soil with lots and lots of compost?
+[00:08:01] Fusarium wilt will come right in and hit those roots and tear them all up.
+[00:08:06] And away goes your crop.
+[00:08:08] So I changed that 1.
+[00:08:11] Now let's look at another 1.
+[00:08:11] Basic soil relationship, supply of nutrients from organic matter.
+[00:08:15] Now I'm going to shift gears a little bit.
+[00:08:18] I'll start talking about the soil food web.
+[00:08:20] How many of you guys have heard of the soil food web?
+[00:08:24] Got 1 guy.
+[00:08:25] Awesome.
+[00:08:26] 2 guys.
+[00:08:27] That's it?
+[00:08:28] You've heard it?
+[00:08:29] 3?
+[00:08:29] 4?
+[00:08:30] You're all hearing about it now, huh?
+[00:08:32] All right.
+[00:08:32] Okay, so remember I talked about organic matter and everything that was ever alive that has died and all its excrement it ever put in the ground while it was alive, etc., etc.?
+[00:08:42] Anyway, all these organisms in your soil are breaking things down, and it's essentially like a food chain, right?
+[00:08:51] In the soil way on the top of the food chain, you have arthropods, actually you have worms, which are not in this picture.
+[00:08:57] You'd put earthworms probably all the way at the very top.
+[00:09:01] The birds, of course, come in and they eat the earthworms and the little arthropods and little mites and things that are growing in there, springtails, etc.
+[00:09:08] Most of those mites and springtails and worms and things will feed on nematodes and some nematodes will feed on these arthropods, but then fungus will feed on some of those guys.
+[00:09:16] Some of those guys will feed on the fungus.
+[00:09:18] The protozoa, et cetera, all the way down to the bacteria.
+[00:09:20] And then most of these guys down here, all through here, are feeding either on each other or on the organic matter.
+[00:09:26] But it's a whole, I mean, it's a party of people just, It really, it's like the Sahara.
+[00:09:31] The best way that I could describe it, it's like going on 1 of these African Sahara expeditions where you drive through and you've got lions and cheetahs and elephants and safaris.
+[00:09:43] I'm sorry, I said Sahara.
+[00:09:44] Forgive me, I'm sorry.
+[00:09:46] My brain's getting tired, thank you.
+[00:09:49] Safari, It's like going on an African safari, right?
+[00:09:51] And you've got cheetahs and lions, and you've got zebras, and you've got all these other animals.
+[00:09:56] And you have all this activity running around, and creatures feeding on other creatures, and other creatures feeding on the ground.
+[00:10:02] Essentially, that's what's going on in the soil, except it's all microscopic.
+[00:10:06] And you just don't see that.
+[00:10:08] And all of this, you have different levels of trophic.
+[00:10:11] You even have big animals like this.
+[00:10:13] These guys move through the soil, and they're breaking the soil up, digging holes, and opening it up, and doing all these other things.
+[00:10:19] And anyhow, that's it.
+[00:10:23] When we look at a square meter of soil you have in 1 square meter on average anyhow Not every square meter has a bird on it.
+[00:10:30] But yes on average you have 1 bird per every square meter.
+[00:10:34] You have about 100 snails and slugs per every square meter, about 3, 000 potworms and earthworms, etc.
+[00:10:42] And as you see, it just gets bigger and bigger.
+[00:10:44] This is a huge pyramid that by the time you get down to mites, you have about 100, 000 mites, and then you get down to nematodes, you got about 5000000 nematodes per every square meter of soil, and by the time you get all the way down to the bottom, you have bacteria and actinomycetes.
+[00:11:00] I don't even know what that number is.
+[00:11:01] 10 trillion or something, or 10, 000 trillion?
+[00:11:04] I don't know.
+[00:11:04] It's a big number.
+[00:11:06] It's a tremendous amount of organisms in 1 square meter of soil that you should have there.
+[00:11:11] Not every soil has it, because some soils are really beat up, And most of this is missing.
+[00:11:17] So this is what's called living soil.
+[00:11:21] Why?
+[00:11:22] Because all these organisms are living in it.
+[00:11:26] Alright, so As these organisms live in the soil, they're breaking things down and they're doing all these other things that oftentimes most folks don't understand.
+[00:11:40] So the terms that's been coined is the nitrogen cycle, the phosphorus cycle, and the sulfur cycle, and you even got potassium cycles and calcium cycles, any major nutrient, actually any nutrient period goes through these cycles of where for a period of time, it's associated with a living organism, and then it's not.
+[00:11:59] And then it's locked up in some sort of method where it's not available to the plants, and then it's released to the plants, and then it becomes a plant again.
+[00:12:06] It's a living organism.
+[00:12:07] It's consumed by another organism, and then it dies, and it just goes through these cycles of life and death over and over again.
+[00:12:13] These are referred to as cycles.
+[00:12:15] So this 1 here is the nitrogen cycle.
+[00:12:18] Looks extremely complicated, right?
+[00:12:21] It's really not.
+[00:12:23] It is, but it's not.
+[00:12:25] In the middle you have organic matter, right here.
+[00:12:31] The organic matter, like I said, is anything that was ever living.
+[00:12:34] Now, or even, you could even say, no, anything that has ever lived and is in the soil.
+[00:12:39] Now, we can start this cycle anywhere, but we'll start on the top where you have the most nitrogen.
+[00:12:46] Now, nitrogen in the atmosphere, I believe, is 78%, if I remember.
+[00:12:52] 78% of the atmosphere is nitrogen.
+[00:12:55] How do we get that nitrogen out of the atmosphere and into the roots?
+[00:12:59] Well, For 5, 000, 930 years or so, it was all done by living organisms which the Lord had created.
+[00:13:15] Until the Second World War broke out in Europe, and I believe it was the United States and the UK put a blockade in Chile, and we could no longer access Chilean nitrate.
+[00:13:29] Well, The Nazis had no access to Chilean nitrate.
+[00:13:32] They needed it in order to make munitions.
+[00:13:35] So they really pushed their scientists to figure things out, and the Haber-Bosch process was born.
+[00:13:41] Now we take the atmospheric air, We compress it to really high pressures.
+[00:13:48] I think it's something like 3, 000 or 30, 000 pounds per square inch.
+[00:13:51] And then we pull the nitrogen out of that.
+[00:13:55] It requires an insane amount of energy to get the nitrogen out of the air.
+[00:14:00] But it's calculated that today we have, what, over 7 billion people on this planet.
+[00:14:06] And that half of the nitrogen that it takes to form your body, all the proteins that are in your body, came from the Haber-Bosch process.
+[00:14:14] In other words, it didn't come from natural processes.
+[00:14:17] That's the estimate as of today.
+[00:14:20] That's pretty impressive when you think that half of your body came from a mechanical process that was necessary in order to grow the food that made you.
+[00:14:30] That's pretty impressive.
+[00:14:33] So that's the mechanical method.
+[00:14:35] Now if we look at the natural method, so again, the Haber-Bosch process is actually part of what has really allowed the population to boom on this planet.
+[00:14:42] That's what I was going to say.
+[00:14:44] If we didn't have that, we wouldn't have the population we have right now.
+[00:14:46] No, between that and chemical agriculture, yes.
+[00:14:49] But I mean, that's just the nitrogen portion.
+[00:14:52] I'll talk about phosphorus.
+[00:14:55] All of our protein, yes.
+[00:15:00] So This is energy intensive.
+[00:15:03] As the price of energy goes up, the price of fertilizer goes up.
+[00:15:07] The price of fertilizer goes up, the price of food.
+[00:15:09] The price of food goes up, the amount of people that are hungry go up.
+[00:15:13] So it's just, it's a domino effect.
+[00:15:15] There's no way to get away with it.
+[00:15:17] But there are ways to grow on your own without being dependent on nitrogen fertilizers.
+[00:15:22] So what did the world do?
+[00:15:24] How did God design this initially?
+[00:15:26] Well, this is very complex it seems, but anyhow, we'll start off with well, we had the atmospheric nitrogen.
+[00:15:35] You have very little nitrogen is fixed through lightning.
+[00:15:38] Fertilizer additions into the field.
+[00:15:41] Industrial fixation is, of course, is that fertilizers.
+[00:15:44] But then you have nitrogen fixation from rhizobium, alfalfa, soybeans.
+[00:15:50] I think mesquite does it as well.
+[00:15:52] And you also have non-symbiotic nitrogen fixation from blue-green algae, azotobacter, and colostrum.
+[00:15:57] These are the organisms that actually fix the nitrogen.
+[00:16:00] They will fix it for the plant.
+[00:16:02] So these are usually in the soil.
+[00:16:04] They have, if it's symbiotic, it's got some sort of relationship with the roots.
+[00:16:08] But anyway, the nitrogen comes from there.
+[00:16:10] Eventually it's broken down through ammonium volatilization.
+[00:16:14] It can go, nitrous ammonius will do that.
+[00:16:16] And the nitrobacter making nitrate, which will actually be taken up by the plants.
+[00:16:22] And then of course if it goes through denitrification, it'll go back into the atmosphere.
+[00:16:26] And then you also have ammonification, so the ammonium can also be taken up by the plants.
+[00:16:31] But anyhow, that's it right there.
+[00:16:33] And the biggest issue we fight with is leaching and denitrification.
+[00:16:39] So when you're turning to synthetic nitrogen sources and you're dumping all these fertilizers into the ground, as we've been doing on this for quite some time now, we end up with an awful lot of leaching because it's estimated that for every 100 pounds of nitrogen that's put on the ground, only about 25 pounds are actually used to make the crop.
+[00:17:03] So the rest of it is going somewhere else.
+[00:17:05] A lot of loss in these systems.
+[00:17:09] Where is it going?
+[00:17:09] Largely to leaching and to denitrification, which goes right back into the atmosphere.
+[00:17:15] So it's just being lost.
+[00:17:17] The other thing that happens is you end up with way too much nitrogen in the crop.
+[00:17:21] And we have so many diseases in our crop simply because we have way too much nitrogen in the ground.
+[00:17:27] More intelligent applications of nitrogen are really needed and in a better understanding of how nitrogen should be managed according to the way God intended it to be managed.
+[00:17:37] Not just by the dumping of synthetic chemicals.
+[00:17:39] And I'm not opposed to using these chemicals, folks.
+[00:17:41] I mean, the plants can only take up nitrate.
+[00:17:45] And they can only take up ammonium.
+[00:17:46] Those are the only 2 type of nitrogens they can take up.
+[00:17:49] Where that nitrate or where that ammonium came from varies.
+[00:17:52] Did it come from a bag that you went and bought?
+[00:17:55] Or did it come from the compost you put in the ground?
+[00:17:58] Or the cover crop that you tilled into the ground?
+[00:18:00] Or the manure that perhaps you amended with?
+[00:18:03] All of those eventually break down and form nitrate or ammonium.
+[00:18:07] There's no difference in the molecule.
+[00:18:08] It's identical.
+[00:18:10] It's just that it's where it came from and how it got there that's different.
+[00:18:17] This is a phosphorus cycle.
+[00:18:19] It's very similar to the nitrogen cycle, except that big difference with phosphorus is that we don't walk and breathe and have all this phosphorus around us.
+[00:18:29] With phosphorus, we have to go look for phosphorus ore bodies, then we have to mine that phosphorus out of the ground, then we got to take it somewhere where it can be hit with acids and turn into these synthetic forms of phosphorus.
+[00:18:41] We need these strong acids to do it in order to actually break those bonds that are usually very tight bonds that plants cannot do by themselves.
+[00:18:49] It takes microorganisms or something else to break that down, but we use strong acids and we form things like monounmonium phosphate or super triple phosphate, et cetera, and then we amend our soils with this.
+[00:19:02] Of course, when you use excessive amounts of phosphorus, which is 2 things that cause eutrophication, one's excessive nitrogen, the other one's excessive phosphorus.
+[00:19:09] Nitrogen is contaminating our waters, drinking water.
+[00:19:13] Phosphorus is contaminating our Rivers and streams and oceans.
+[00:19:18] We have seen a tremendous amount of massive fish die offs in the Mississippi river and the gulf of Mexico and lakes and streams throughout all of the corn belt of the United States due to excessive phosphorus fertilizers.
+[00:19:31] Like somebody mentioned earlier, they said, is my phosphorus gonna leach?
+[00:19:35] Only when it's, you've applied so much that it's leaching.
+[00:19:41] I mean, if you're leaching, you've got way too much.
+[00:19:44] Because phosphorus really shouldn't even be moving in the soil.
+[00:19:46] It's very immobile.
+[00:19:47] It doesn't want to move.
+[00:19:50] Then there's the sulfur cycle.
+[00:19:51] Again, sulfur is typically a gas.
+[00:19:54] It can come in largely through manures and animal products.
+[00:19:57] But again, arid regions tend to be very deficient in this.
+[00:20:01] And it, too, goes through multiple different cycles.
+[00:20:03] And it involves a lot of different bacterial organisms that can fix the sulfur out of the ground out of the air and put it into plant tissues and do other things with it and it is likely complicated is also complicated much like the phosphorus and nitrogen cycle.
+[00:20:17] However, it's not as big of a deal.
+[00:20:21] In other words, you don't really hear about sulfur being contaminating soils or anything else.
+[00:20:26] But likewise, you have these cycles.
+[00:20:28] But the key thing to take out of these cycles is that, I'm sorry, is that a lot of them are associated with the plant uptake and the breaking down of plant tissues.
+[00:20:40] So the way that God had designed these nutrients to be managed is through actual growing of something, having it decay, break down, and then make those nutrients available to the next generation.
+[00:20:52] And it's the same with sulfur, with nitrogen, and with phosphorus, and many other nutrients, but mostly these anions that you can't hold in the soil that are so important to your crop and to the success of your crop that you need to manage through cover cropping and through proper putting those tissues back into the ground.
+[00:21:10] If you're just in a production system where you're constantly bringing in truckloads of fertilizer, you're always going to have this expense.
+[00:21:18] It's an expense that's not really necessary.
+[00:21:20] And if we get to a point in life where we can't just go down to the fertilizer store and buy fertilizers, well then how do you grow a crop?
+[00:21:27] You see, if you're dependent on the fertilizer man for fertilizer, what are you going to do in a time of no buy no sell?
+[00:21:36] So I don't normally bring that up unless I'm around Adventist, but yes, no buy no sell means no buy no sell of fertilizers too.
+[00:21:44] So we got to understand how to manage these nutrients without being dependent on the fertilizer man.
+[00:21:50] So excessive use of synthetic fertilizers the 2 nutrients of most concern of course I mentioned are nitrate and actually just nitrate not so much ammonia though well nitrate fertilizers and ammonium fertilizers because that ammonium can all ultimately turn into nitrate and leach into the water tables, and then of course phosphorus.
+[00:22:08] So here's something that's really, really interesting.
+[00:22:12] In case you haven't heard this before, The world is running out of phosphorus.
+[00:22:17] 70% of the phosphorus reserves in this planet are in Morocco, the Western Sahara.
+[00:22:22] It's believed that in the future, there's going to be wars over phosphorus.
+[00:22:28] In other words, Our current production system, global food production system, is very fertilizer dependent.
+[00:22:37] The Haber-Bosch process, you can do it anywhere.
+[00:22:39] You just need machines and you need energy.
+[00:22:41] You know what, you can put up a bunch of solar panels to spin the compressors and everything.
+[00:22:46] You don't have to be dependent on fossil fuels for nitrate.
+[00:22:48] But for phosphorus, you have to mine it.
+[00:22:51] And the thing is, like crude oil, phosphorus, you know, remember, oil for the first part of the, most of the 20, first, what I think all the way up to the early 70s, it was easily accessible.
+[00:23:06] In other words, oil was cheap.
+[00:23:08] By the 70s, we had used up all the oil that was easily extractable, and now we had to spend more energy and more time to mine and to go and get new sources of oil.
+[00:23:19] So we had to drill deeper, we had to start frocking, we had to go out to the middle of the oceans, and we had to go over to other countries and find these complicated places and these other places to get oil, to extract oil out of the ground that was very expensive to extract it.
+[00:23:32] Essentially, that's where we're going.
+[00:23:34] We're getting to the point where we are going to be totally out of phosphorus, easily extractable phosphorus by the year 2033.
+[00:23:42] That's not too far from now.
+[00:23:44] That doesn't mean we'll be totally out of phosphorus.
+[00:23:46] That means that all the easy to get to phosphorus is going to be gone by 2033.
+[00:23:52] Does that make sense?
+[00:23:54] So that means around that time, we're going to expect to see increased prices in phosphorus because Now you can't just go to an ore body somewhere, extract that ore, and take it to a factory somewhere where it'll be treated with acids and turned into a fertilizer.
+[00:24:07] So what's going to happen is that it's going to be more and more expensive because now you got to fill a truck that maybe is only 10% phosphorus instead of 30% phosphorus.
+[00:24:19] So you're getting a third of the efficiency.
+[00:24:23] No phosphorus, no food.
+[00:24:27] It's that simple.
+[00:24:29] You gotta figure out how to manage these nutrients without being dependent on the fertilizer, man.
+[00:24:37] A good way to scare yourself is by googling phosphorus shortage.
+[00:24:41] Nobody ever talks about it.
+[00:24:43] It's not a big deal.
+[00:24:45] It's not a big deal until there's nothing to eat at Walmart and all them places.
+[00:24:50] But anyway, today's agriculture, the way they practice it, requires a lot of fertilizers, whether it's nitrogen, it's phosphorus, whatever it is.
+[00:25:00] They turn to fertilizers and they tell you dump it, dump it, and dump it, and dump it.
+[00:25:07] I talked with somebody earlier about 1 of the fields I have in Massachusetts was growing potatoes on it for a number of years now.
+[00:25:14] The literature tells you, hey, you need a lot of phosphorus to grow big potatoes.
+[00:25:18] So what do the farmers do?
+[00:25:19] They just keep dumping it on there.
+[00:25:20] They don't even know whether they need it or not or how much is there.
+[00:25:23] They don't even bother to check.
+[00:25:24] They just know that the bulletin, extension bulletin, they read it.
+[00:25:27] You need 200 pounds or whatever a year of phosphorus.
+[00:25:31] So go put 200 pounds of phosphorus per acre onto the field.
+[00:25:34] Do you need 200 pounds of phosphorus to the acre of field?
+[00:25:36] I have no idea, but they do it.
+[00:25:38] So then I go and I test their soils, they got 6 times more phosphorus than they need.
+[00:25:42] They needed to stop putting phosphorus a long time ago.
+[00:25:45] It's amazing.
+[00:25:46] But that's the way the industry operates.
+[00:25:53] The Lord says, again and again, the Lord has instructed that our people are to take their families out of the cities into the country where they can raise their own provisions, for in the future the problem of buying and selling is a serious 1.
+[00:26:07] Let me ask you something.
+[00:26:08] Somebody told you you can't buy an iPhone, are you gonna be upset?
+[00:26:13] Maybe, maybe not.
+[00:26:15] Some of you might be, some of you might not be.
+[00:26:16] What if they told you, you know, like Venezuela right now, you get 1 bar of soap for your whole family every month.
+[00:26:24] Is that a big deal?
+[00:26:29] That's all you get in Venezuela, that's your soap ration.
+[00:26:32] Your food ration, you're gonna get nothing.
+[00:26:36] When economies collapse, you're dependent on your ration.
+[00:26:40] Just like it was in Europe, it is in Venezuela today.
+[00:26:43] So, when She said the issue of buying and selling is a serious 1.
+[00:26:48] We oftentimes think that we're talking about Sunday laws, or we're talking about persecution, et cetera, et cetera.
+[00:26:53] There's a lot of trouble coming to this world that has really nothing to do with that.
+[00:26:56] But even at that point, the issue with buying and selling, it's like if you can't buy food you're in trouble you know what if you don't have soap it's like you know what who cares if I don't have soap if I have food that's a problem big problem anyhow that's coming down the road you can see it you know there's a lot of other calamities in the world, you know, economics, oil, war, politics, blah, blah, blah, blah, blah.
+[00:27:27] All these things seem to be colliding.
+[00:27:30] To add another 1 to your list is the shortage of fertilizers because of the way that we grow.
+[00:27:39] And that's not that far down the road.
+[00:27:42] Excessive phosphorus, they put it in the ground in excessive amounts because they think they need it.
+[00:27:46] It goes into the rivers.
+[00:27:48] It kills the fish in the rivers.
+[00:27:50] It kills the fish in the oceans.
+[00:27:52] It kills the ecosystem in there.
+[00:27:53] It causes algae blooms.
+[00:27:55] And you know, well, you can't eat fish either now.
+[00:27:59] It's gone too.
+[00:28:01] This is an example of eutrophication in this river here.
+[00:28:04] I think this is in India, if I remember, or somewhere in Thailand, or 1 of those countries, I forget, in Southeast Asia.
+[00:28:10] Anyhow, this is what it does to the water, and this is what you're starting to see a lot in the upper Mississippi River and in the Gulf of Mexico.
+[00:28:17] Louisiana deals with this a lot.
+[00:28:20] Really bad shape.
+[00:28:24] So like I mentioned earlier, I mentioned earlier, corporations, a lot of this is really dealt with these big corporate agricultural businesses that, you know, they just, this is what's going on in the world.
+[00:28:40] Everybody's rushing to the cities.
+[00:28:42] This whole, right now I think last year, 2018 was a pinnacle because for the first time in the world's history, 50% of the world's population lived in cities.
+[00:28:54] The problem with cities is food doesn't grow in cities.
+[00:28:57] So that means 50% of the world's population is dependent upon somebody farming to feed them.
+[00:29:04] And as we're told, properties will be offered for us, offered for sale in the rural districts at a price below the real cost because the owners desire city advantages.
+[00:29:13] This is exactly what is going on today.
+[00:29:16] The kids don't want to farm the way daddy and grandpa farmed.
+[00:29:20] Off to the cities.
+[00:29:22] They sell the properties at low of these prices.
+[00:29:24] Off to the highest bidder.
+[00:29:26] The farm's gone and another generation of farmers can't come in.
+[00:29:31] It was God's plan that the land should be returned to the children after, you know, every Jubilee, every 50 years.
+[00:29:40] If you sold a piece of property, your land, you're supposed to give it back after 50 years so that no matter what, it'll go back.
+[00:29:48] If you get a stubborn generation that doesn't want to farm, fine, go.
+[00:29:53] It goes to the next generation.
+[00:29:55] That was God's plan.
+[00:29:56] That was the that's what God instituted in the Bible that Every single family should have a piece of land big enough to grow their own provisions.
+[00:30:04] That's what he intended for Israel.
+[00:30:07] And because the world has decided not to do things the biblical way, everybody's rushing into the cities, getting out of the rural areas, there's less and less people farming globally, more and more issues are going to come up with food because we're depending upon farmers to grow more and more and more and increase their yields and increase their yields to feed an ever increasing population in the city.
+[00:30:30] And that is what is leading to these shortages, to these, essentially just the destruction of the planet.
+[00:30:37] Another quote, ignorance is doing its baleful work.
+[00:30:41] We don't know how to farm intelligently.
+[00:30:45] So what do we do?
+[00:30:46] We make decisions with misinformation, poor information, or no information.
+[00:30:50] And as the statement clearly says, ignorance is doing its baleful work.
+[00:30:56] Because we do not understand what we're doing, we are not successful in agriculture, we call it quits, and we move to the city.
+[00:31:06] And we live in these conditions, like what's going on in India and China.
+[00:31:09] They can't stop building these things.
+[00:31:11] Look at that cliff.
+[00:31:12] This is what's going on in the world.
+[00:31:14] People are rushing into the cities because the farms don't produce anymore.
+[00:31:18] I look at these, tell me, I mean, study the bubonic plague in Europe.
+[00:31:22] What happened in Europe?
+[00:31:24] That's what's coming.
+[00:31:26] How can you possibly have health in these living conditions?
+[00:31:28] Look at this.
+[00:31:30] There's no hope for that.
+[00:31:33] As the population in urban areas increases, so will the pressure on the world's agro-ecosystems.
+[00:31:38] We're constantly pushing these systems to produce more and more and more.
+[00:31:42] We're picking our genetics and our varieties and our plants to produce calories, to just grow as much food as we possibly can, consumption but little nutrition.
+[00:31:51] The world is getting sicker and sicker and sicker.
+[00:31:54] It's just a mess.
+[00:31:57] Serious global mass consolidation of agricultural production.
+[00:32:01] Everybody's buying everybody out right now.
+[00:32:04] Every time, you know, these markets crash or whatever, they go and they buy out another big greenhouse operation.
+[00:32:09] They go and they buy out another company, you know.
+[00:32:12] Monsanto bought out the Reuters and then Bayer buys out Monsanto, etc.
+[00:32:16] So now you're consolidating and consolidating and consolidating over and over and over again and this is not God's design.
+[00:32:23] Not to be living in these cities.
+[00:32:25] The Bible refers to cities as what?
+[00:32:28] An abomination.
+[00:32:30] As a scar on the earth.
+[00:32:32] A scar on the earth.
+[00:32:35] That's what this city is, Portland, a scar on the earth.
+[00:32:39] As beautiful as you may think it is.
+[00:32:42] There's another issue beyond that.
+[00:32:44] God does not design that men shall appropriate all that the earth produces for their own selfish purpose.
+[00:32:50] He calls upon them to bring their tithes and offerings into the storehouse that there may be meat in his house.
+[00:32:55] In India, China, Russia, and the cities of America, thousands of men and women are dying of starvation.
+[00:33:01] Why?
+[00:33:02] Because the moneyed men, because they have the power, control the market.
+[00:33:07] This is very, very true in agricultural production.
+[00:33:12] You don't set your price.
+[00:33:16] You know, Apple, they make an iPhone.
+[00:33:19] I want $1, 000 for it.
+[00:33:20] You're gonna pay me $1, 000 you don't get my phone.
+[00:33:23] I grow an apple, $2 a pound, dollar a pound, 50 cents a pound.
+[00:33:28] Whatever they tell me I'm gonna get, that's what I'm gonna get.
+[00:33:30] I can't dictate my price.
+[00:33:33] Or they just go and buy it from China and bring it into the United States.
+[00:33:37] You know, that's what is destroying agriculture as a business, as a viable business, is economics.
+[00:33:44] Because moneyed men control the markets.
+[00:33:46] They go wherever they can find cheap produce and then they bring and they sell it here.
+[00:33:50] What does she say?
+[00:33:51] This means starvation to the poorer classes and will result in civil war.
+[00:33:57] That's where we're headed.
+[00:33:58] It's happening today.
+[00:34:02] Armed conflicts all over the world.
+[00:34:06] What were the countries that she mentioned?
+[00:34:09] Russia, it's been at war with Ukraine for 5 years now.
+[00:34:15] China is falling apart, people are leaving their cities.
+[00:34:18] That's crashing their economy, which ultimately they claim is going to crash our economy.
+[00:34:23] India is out of control, a lot of conflict.
+[00:34:26] The United States, more and more conflict in our cities.
+[00:34:29] It's funny because in the United States, she says the cities of America.
+[00:34:32] She doesn't say the nation of the United States.
+[00:34:35] Out of the cities is the cry.
+[00:34:39] What is needed?
+[00:34:40] In the cultivation of the soil, the thoughtful worker will find that treasure little dreamed of are opening up before him.
+[00:34:45] No 1 can succeed in agricultural lines without, or gardening without attention to the laws involved.
+[00:34:52] We need to understand what we're doing.
+[00:34:54] If you are serious about gardening or farming, you've got to get serious about understanding the soil.
+[00:34:59] The science of the soil and what you're doing, or you're not gonna figure it out.
+[00:35:03] Any questions?
+[00:35:05] Okay, so questions about the soil food web and how do you develop a healthy soil food web.
+[00:35:09] First things first, get a healthy soil chemistry.
+[00:35:12] The moment you get a healthy soil chemistry, you'll begin to push biological organisms into the right balance, because you will create an environment for them.
+[00:35:19] You build the house, they will come.
+[00:35:21] His question is, okay, let's say, put ourselves in a period of no buy, no sell.
+[00:35:26] Let's pretend that just happened yesterday.
+[00:35:28] Ah, we're all scared or whatever.
+[00:35:30] How do we test our soils in a time of no buy, no sell?
+[00:35:34] My answer to you is, here's what you'll learn if you start growing.
+[00:35:39] First off, if you get your soil in the right direction, it's not going to happen overnight.
+[00:35:44] It's going to take years.
+[00:35:46] So the thing is, if you think 1 day they're going to pass a Sunday law, you're going to run off into the woods, you're going to start growing things, it's not going to happen because there's so much you need to learn and this, you know, the earth is waxing old like a garment.
+[00:35:59] It's going to take time for you to fix that soil.
+[00:36:01] It might take 345 years for you to fix it.
+[00:36:03] But, like it took 345 years for you to fix it, if you're gonna mess it up, it's gonna take 345 years for you to mess it up.
+[00:36:11] In other words, if you're doing things right and you're doing things right and suddenly it's over, no buy, no sell, you got at least 3 to 5 years before you really need to worry about it.
+[00:36:22] And from my understanding of the prophecies, all we need is 3 and a half.
+[00:36:26] Other things is how can we, I guess, identify issues under those same circumstances of time of no buy no sell.
+[00:36:34] There's a book written by Charles Walters titled Weeds, Control Without Poisons.
+[00:36:42] That's an excellent book.
+[00:36:45] It's just got a whole bunch of pictures of weeds.
+[00:36:47] And he tells you, if you got this weed, this is probably what's going on.
+[00:36:50] If you got that weed, this is probably what's going on, et cetera, et cetera.
+[00:36:54] Just correcting the imbalances in your soil will oftentimes get rid of all.
+[00:37:00] I won't say it'll get rid of your weeds, but what it will do is that it's going to change your weed pressure.
+[00:37:04] In other words, it's going to change the type of weeds that are growing.
+[00:37:07] And all a weed is is a plant out of place.
+[00:37:10] So you fix that, maybe you're not going to have Canadian thistle or Johnson grass or what have you, but you'll have a weed growing that is far more desirable and easier to deal with than some of these real serious rhizomes or other weeds that are very invasive and are difficult to overcome.
+[00:37:29] The thing is, first off with phosphorus, I guess the issue is concern is well, if they were to start wars over phosphorus, well, I don't know that they'll really start wars over phosphorus, but it's maybe not wars of bullets and guns and bombs, maybe trade wars, which is really interesting.
+[00:37:48] But I don't know what other type of war they'll invent next.
+[00:37:51] But yeah, there'll definitely be struggles over natural resources.
+[00:37:55] Phosphorus is 1 of those natural resources that I definitely can see debating.
+[00:38:01] The United States, I didn't put a thing up there, but the United States was ranked third as having the highest phosphorus reserves.
+[00:38:07] So Morocco is obviously the highest, and then I forget who, I think it was Mexico, and then the United States.
+[00:38:13] I don't remember exactly.
+[00:38:15] But anyhow, there's quite a bit of phosphorus in the United States for now, but when will that be used up?
+[00:38:22] I don't know.
+[00:38:23] But for us, phosphorus in our systems as well, if you have the right phosphorus levels in your soils, it takes a long time to really remove it and to get to a point where you're deficient.
+[00:38:34] Oftentimes it takes people an extremely long time to get to a point where they actually get it right.
+[00:38:38] Okay, you're saying that the only thing that you consume is being removed or maybe it could be leached.
+[00:38:42] Well, first off, phosphorus, if you have the right levels, shouldn't leach.
+[00:38:46] It won't leach.
+[00:38:47] The only thing you're going to remove, the only thing is going to be missing is whatever the crop took up So a lot of that factory to build the fruit if you will is gonna should go back into the ground Yeah, that's a question folks ask a lot if I'm gonna affect my how does tilling affect my biology will tilling tillage First off if you're gonna grow vegetables, it's next to impossible to grow vegetables without tillage, some type of tillage.
+[00:39:13] I mean, if you grow potatoes, how do you get the potatoes out of the ground?
+[00:39:16] You're going to have to break that ground somehow.
+[00:39:18] If you grow carrots or any other root crop, it's the same way.
+[00:39:21] So there's no way to avoid that.
+[00:39:24] With other crops, you're looking at the possibility of destroying the fungal biologies or fungal communities in that soil, but you're not gonna destroy the bacterial communities right away.
+[00:39:40] You might affect them by destroying the soil in a different way by not having the right chemistry in the soil or poor organic, percent organic matter in the soil, which you're, you can affect with excessive tillage because every time you till you get more oxygen into the ground which can burn up some of that organic Matter and then of course lower the percent organic matter, but that usually happens in systems where we're never Returning back to the ground in other words whatever you harvest you take it all Like in some of here in the willamette valley they grow a lot of grass seed Well, they go through with the combine and they collect all the grass seed, right?
+[00:40:18] Well, then they come in with the balers and the rakes and they rake up every part of the the grass so that There essentially almost no organic matter goes back into the in the ground that gets bailed up It gets put on a ship container ship and sent to Japan It never comes back to the United States.
+[00:40:33] They sell 100% of what they grow.
+[00:40:36] So in that kind of a system, you can see the organic matter just dropping.
+[00:40:40] So this is 1 of those things where if you're removing the entire portion of the plant, everything but the root, you're likely that, and then you're tilling every year, or multiple times a year sometimes with vegetable production, there's a lot of tillage involved with vegetable production, or as we would call it, cultivating, to reduce the weeds and to come in and, hilling potatoes is technically cultivation, or hilling your leeks is cultivation.
+[00:41:05] So, that's also tillage.
+[00:41:08] So that type of stuff, it's very difficult to argue against doing those things.
+[00:41:13] But what will they really destroy?
+[00:41:17] That's a highly debated topic.
+[00:41:20] But bacteria is a difficult thing to destroy.
+[00:41:22] Usually it's typically fungus.
+[00:41:25] You may get rid of moles and mice and stuff like that, which is kind of part of the food web.
+[00:41:30] So technically that's the biology as well.
+[00:41:32] But that's a question that is very open-ended and requires a lot of discussion.
+[00:41:36] But in most of your vegetable production systems, I don't know how you could produce it without tillage of some sort.
+[00:41:43] Yeah, he's saying he has a BCS tiller.
+[00:41:45] Is it possible to till some of the weeds after they get to a certain height?
+[00:41:48] I have found, and many others have found, that when the weeds get that big, tillage is no longer effective at controlling them.
+[00:41:57] So what happens is you really need to be going in there when they're at a seedling stage because then those root systems get so big that when you come in and you try to cut the top you're not going to destroy those crowns so it's kind of like you're mowing with a tiller which is very difficult thing to do.
+[00:42:12] If you ever go down these rows of these tillers and establish weeds it can be a headache, a serious headache to do this.
+[00:42:19] And then of course, whatever you manage to knock down, just comes right back up next week.
+[00:42:23] You're back to grass again.
+[00:42:24] So the best way to control it, or at least what is practiced in particular in organic agriculture is to get in there at the seedling stage, only scrape the top 2 inches.
+[00:42:33] You just wanna come in and destroy those seedlings because all the seeds that are gonna germinate are always gonna be in the top 2 inches of the soil.
+[00:42:40] So you just wanna disturb only those top 2 inches of the soil.
+[00:42:43] So you don't really need to till it?
+[00:42:45] You don't wanna go deep, no.
+[00:42:47] You just wanna go through the surface.
+[00:42:48] This is why hula hoes and hoes are used for weeding.
+[00:42:51] Yeah.
+[00:42:53] I've never tried the silage tarp to try to kill seeds, but I know that in some instances it has actually been pretty effective because what they do I've seen them use the silage tarp I've also seen them use like clear greenhouse plastic and then you know it'll get real hot in there and it'll kill off some of the seed as well as kill off some of the pathogens which is nice and then when they remove it you know they can come in and do other things, but grow whatever they're going to grow with less weed pressure and disease pressure, but I have never tried it myself.
+[00:43:26] Flame weeders.
+[00:43:28] I've never used 1.
+[00:43:29] I've been wanting 1.
+[00:43:31] We've been looking at trying to get 1 for carrots.
+[00:43:33] However, yeah, it works off the same principle.
+[00:43:35] It destroys all the seeds, but again, it's usually just the surface of the soil.
+[00:43:39] It doesn't even go but fractions of an inch deep, so the top 2 inches are usually gonna germinate on you.
+[00:43:46] So it requires multiple passes.
+[00:43:48] Yeah, and if you have young plants there, drunk transplants or anything coming up, it can destroy them.
+[00:43:55] Yeah, that's another thing.
+[00:43:56] The propane, yeah, I didn't even go there.
+[00:43:59] The propane alone on these flame weeders sometimes can just eat up any of your profits.
+[00:44:03] I mean you have with the flame weeders you have almost all the same expense at least in a big production system.
+[00:44:09] If it's just a small garden then it's a different story but I mean if we're talking about acres of vegetable production You still have the expense of getting a guy on a tractor, having him drive down the tractor, drive down a few rows, and flame weed something.
+[00:44:21] So you have all your fuel, and labor, and maintenance expenses with the machine that you would have if you just put a basket weeder on there, or finger weeders, or something, and you did the same thing.
+[00:44:45] Or if you

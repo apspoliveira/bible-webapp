@@ -1,0 +1,509 @@
+[00:00:00] Welcome to the second I Lecture.
+[00:00:06] I need God to help me, so let's pray before we start.
+[00:00:12] Heavenly Father, thank you for this opportunity to share about your wonderful creation, the eye, and some of the diseases that people can get and how we can treat it.
+[00:00:26] And I pray that you'll give me wisdom to say the right things and help it to be understandable and meaningful to our audience.
+[00:00:36] Thank you, Lord.
+[00:00:36] In Jesus' name we pray.
+[00:00:38] Amen.
+[00:00:41] All right.
+[00:00:44] Well, I think probably less than half the audience here are actual eye care providers, but maybe some of the rest of you might be interested in ophthalmology or just want to learn more about the eye.
+[00:01:01] Okay, so I was going to talk about MIGS, minimally invasive glaucoma surgery.
+[00:01:11] But probably I need to explain what's glaucoma.
+[00:01:16] Glaucoma is an eye disease where you slowly go blind.
+[00:01:21] It takes years.
+[00:01:23] But basically you start losing your peripheral vision and then towards the end you get tunnel vision and then you can lose that completely.
+[00:01:32] It's usually caused by elevated eye pressures, but there are some people who just have weak optic nerves and even though their eye pressures are normal, they still develop glaucoma.
+[00:01:45] Their optic nerves get damaged and they can still go blind.
+[00:01:50] In 2010, there were 2.7 million people with glaucoma.
+[00:01:56] Those are diagnosed glaucoma patients.
+[00:01:59] There's probably an equal number of undiagnosed glaucoma patients, because the early stages of glaucoma, patients can't tell that they have it.
+[00:02:12] So that's why it's important that you get eye exams, especially as you get older, Because they can check to see if you have glaucoma or not and treat it so you don't go blind.
+[00:02:25] It's estimated that I have a pointer.
+[00:02:31] By 2050 there may be 7.3 million patients with glaucoma.
+[00:02:38] Men and women, they're about the same.
+[00:02:44] All right, so you know in 40 years there may be 270% increase in the incidence of glaucoma.
+[00:02:52] So how do we treat glaucoma?
+[00:02:55] You know when patients come to the eye doctor and they just most of the time they They're there because they need glasses and they want to see better.
+[00:03:04] And then you tell them, sorry, you have glaucoma and that's why you can't see.
+[00:03:10] That's why you have these black spots in your vision, and there's nothing we can do to reverse that.
+[00:03:18] Yeah, I think whenever you give a bad diagnosis to a patient, you have to give them hope.
+[00:03:26] This is the hope.
+[00:03:28] We can treat glaucoma so you don't lose more vision.
+[00:03:32] The goal is to keep you seeing as long as you're living.
+[00:03:36] So if a 30 year old came in with an elevated eye pressure of 30 or 40, normal eye pressure is between 10 and 21 millimeters of mercury.
+[00:03:48] So if a 30 year old came in with elevated pressure, we're going to be a lot more aggressive in treating them because they've got many more years to live.
+[00:03:57] But if an 80 year old came in and they've got some early glaucoma, we tell them, well, we look at them and try to figure out how many more years are they gonna live.
+[00:04:09] And then we tell them, yeah, you have glaucoma, but it's okay.
+[00:04:15] Maybe we'll put you on 1 eye drop, but you're not going to go blind anytime in the next 2 to 3 years.
+[00:04:24] If you have an idea how much longer you're going to live, let me know and then we'll be more aggressive in treating.
+[00:04:31] But usually we start with topical eye drops and then there's laser trabeculoplasty, which can be performed to lower the pressure.
+[00:04:40] And then there's these minimally invasive glaucoma devices.
+[00:04:45] If patients have mild to moderate glaucoma, we can use any combination of these 3.
+[00:04:51] For more advanced glaucoma, sometimes we'll go into more aggressive treatment.
+[00:05:00] This is what happens when you have glaucoma.
+[00:05:03] This is your visual function.
+[00:05:06] 100% when it gets to this line that means you're blind.
+[00:05:11] Let's say this is birth and this is your death.
+[00:05:16] A lot of people, even if they don't have glaucoma, their visual function does go down a little bit with age, but never to the point where they're affected by it.
+[00:05:27] With glaucoma, you basically have to lose more than 90% of your vision to really be affected.
+[00:05:34] Because you know even though we look straight ahead and we can see over here, we can see over here, even if it came out to about half that, you're still seeing well enough.
+[00:05:46] If 1 eye sees this much and the other eye sees that much, they overlap.
+[00:05:50] So you still have a wide field of view.
+[00:05:54] So if you have glaucoma, you can start losing vision faster.
+[00:06:00] And so if you intervene early, then you can slow down that rate so it's not a steep drop.
+[00:06:07] But some patients, it's amazing how I have patients that have never covered 1 eye and realized they couldn't see out of the other eye.
+[00:06:19] You see the optometrist there nodding their head.
+[00:06:26] Some people are just not aware of their health conditions.
+[00:06:29] But We have patients that come in at this point, and then if you can intervene, then maybe we can keep them seeing longer.
+[00:06:37] But if you don't intervene, their last few years of their life, they're blind.
+[00:06:46] I remember it was in the 80s when I visited Korea.
+[00:06:52] I think this was in the middle of my medical school years.
+[00:06:56] There was an American missionary who had actually been born in Korea.
+[00:07:05] Then he came back to America, but he often went to Korea.
+[00:07:08] That year he was doing some work there.
+[00:07:13] I was a medical student.
+[00:07:15] I didn't know anything about ophthalmology.
+[00:07:18] But we did a bunch of things together and I've maintained a relationship with him.
+[00:07:25] Well, you know, 10 years later when I'm a glaucoma specialist he comes in as a patient of mine.
+[00:07:32] And I said, I didn't know you had glaucoma.
+[00:07:36] And he said, yeah, even in the 80s when I had glaucoma I was supposed to be taking eye drops, but got busy and ignored it.
+[00:07:47] And unfortunately by the time I was treating him, he barely had vision.
+[00:07:54] So he was almost down to here.
+[00:07:57] And then we did do some treatment.
+[00:08:00] But I think the last 5 years of his life, he couldn't see anything out of his eyes.
+[00:08:09] But he did live to be like 102.
+[00:08:13] So I told him, well, you just live too long.
+[00:08:17] Or if you had treated the glaucoma earlier, then you would still have your vision.
+[00:08:23] So it's really important to treat early.
+[00:08:29] So some of the challenges of treating glaucoma is that because it's asymptomatic, patients don't even think they have a problem.
+[00:08:42] But then they're constantly told they have to use these eye drops.
+[00:08:46] So there's very poor compliance.
+[00:08:48] Sometimes medications are very expensive.
+[00:08:52] Some of the branded medications, I mean patients tell me they spent 2 or 300 dollars for a little 2.5 milliliter bottle that's supposed to last them a month.
+[00:09:07] So then I checked their pressure and take them off the medicine and see what the pressure goes up to and then put them back on and see what it comes down to.
+[00:09:18] That only drops your pressure by 2 or 3 millimeters.
+[00:09:21] I don't think it's worth it.
+[00:09:24] Just surgery or something.
+[00:09:26] So that's why...
+[00:09:28] And the eye drops sometimes cause irritation, red eyes.
+[00:09:35] And so then sometimes we end up doing surgery, then they don't have to use the drops as much.
+[00:09:41] But surgery has its own problems with complications.
+[00:09:46] Trabeculectomy has been the most common glaucoma procedure done for the past 20 or 30 years, but it has a lot of its own problems.
+[00:10:00] So, that's why surgeries that have less risk, even if they're not as effective, have become more popular.
+[00:10:10] That's why we're talking about minimally invasive glaucoma procedures.
+[00:10:18] We're going to quickly go over these things because talking about non-compliance.
+[00:10:26] Yeah, non-compliance is the number 1 reason people go blind from glaucoma.
+[00:10:30] When I see patients that are worried about going blind, I tell them, look, the only people that go blind from glaucoma are those that either don't follow the treatment plan, like they don't use their eye drops, or they don't follow up with the doctor.
+[00:10:49] Because as long as they're following up, we can see how they're progressing.
+[00:10:53] We can explain to them, show the visual fields and say, okay, this is how much vision you had last year, this is how much you have now.
+[00:11:01] And then we can institute the treatment that's necessary so that we can sort of flatten the curve rather than having them continue losing vision.
+[00:11:12] So the advantages of minimally invasive glaucoma surgeries is sometimes we can get them off of some medication, so that saves them money.
+[00:11:23] Also, with glaucoma, the eye pressure can go up and down throughout the day.
+[00:11:29] And by allowing the fluid to get out easier from the eye, you can flatten the peaks.
+[00:11:37] And it's fairly high success rate, very low complication rate, and you don't have to worry about noncompliance.
+[00:11:49] So, whenever I see a glaucoma patient, the main question is, is your pressure low enough?
+[00:11:57] When a person comes in without being on treatment and we diagnose glaucoma, we get a baseline pressure and then decide, okay, I think based on my experience and patients like you, I think we need to drop the pressure by 20 to 30 percent.
+[00:12:16] And based on studies that have looked at this.
+[00:12:20] But then you drop it 20 or 30 percent with medications or laser and then you follow them over time if they're still losing vision then you say okay we should have dropped it more.
+[00:12:33] But every time you try to lower the pressure more, there's more risk, more complication involved.
+[00:12:39] So that's why they say hindsight is 20-20, but going forward you wonder, you know, what should the pressure be?
+[00:12:49] So, MIGS will control the pressure all the time.
+[00:12:55] So this is the Diurnal fluctuation of eye pressures.
+[00:12:59] This was measured with a contact lens that somehow measures the pressure in the eye.
+[00:13:07] And if you see hydrous is 1 of the mixed devices.
+[00:13:11] You can see how the red line doesn't peak as much.
+[00:13:16] The black line is when you treat with medications.
+[00:13:20] Because you're putting a drop in once a day or twice or 3 times a day, during the troughs, right before the next dose, the pressure could be higher and then it comes down.
+[00:13:33] Okay, so surgical options for glaucoma.
+[00:13:37] I know you don't have to raise your hand, but I wonder if maybe there's some people here that wanted to hear this lecture because they have glaucoma.
+[00:13:45] You know, 2% of the population over the age of 60 will have glaucoma.
+[00:13:50] So that's...
+[00:13:51] I'm sure there's some people at this conference that have glaucoma.
+[00:13:57] And there may be a few people that have it, but they don't realize it.
+[00:14:02] Okay, so this is a tube shunt.
+[00:14:05] You can stick into the eye to drain the fluid out.
+[00:14:09] Trabeculectomy is where you make a little flap on the wall of the eye, get the fluid to run out.
+[00:14:15] Laser trabeculoplasty is where you laser the drain of the eye inside the eye to get the drain to work better.
+[00:14:22] Endoscopic psychophotocoagulation is where you go in with an endoscope and visualize the ciliary process and basically destroy some of it by burning it.
+[00:14:35] Expression, trabectum, canaloplasty, these are all different procedures that came in different years.
+[00:14:44] And MIGS is the main topic of our talk today, which came around 2012.
+[00:14:51] So minimally invasive glaucoma surgery is defined as an ab-internal approach, meaning you do the surgery from inside the eye so that the superior conjunctiva is not disturbed.
+[00:15:08] That allows other more invasive glaucoma surgeries to be done on the top white part of the eye.
+[00:15:16] It's minimally traumatic.
+[00:15:19] It's minimally efficacious.
+[00:15:23] So some people say MIGS might stand for minimally effective glaucoma surgery.
+[00:15:31] In fact, you know, I was supposed to only give 1 hour lecture, and then Jeff Ying was supposed to give the second hour lecture, but unfortunately he had a mission trip in Palau a few weeks before coming here.
+[00:15:50] But he and a couple of other people tested positive for COVID once they got there.
+[00:15:56] Before they went, they were all negative.
+[00:15:58] So somewhere in their travels, When they got there, they tested positive, so then they had to quarantine.
+[00:16:08] They were immediately treated with monoclonal antibodies, and I think they all recovered.
+[00:16:13] But because of that, he couldn't do the cataract surgeries they were planning to do.
+[00:16:20] So then he called Dr.
+[00:16:22] MD and asked, Well, I'm thinking of extending my mission trip for another week, so I won't be able to make it to the AMEN conference.
+[00:16:34] So Jeff actually called me to explain what's going on.
+[00:16:36] So I told him, okay, well, I can give a second lecture.
+[00:16:41] And then when he asked me what topic I was going to speak on, and I said, oh, I'm going to talk about isentz and hydris, the mixed devices.
+[00:16:53] And he goes, oh, yeah, you mean the minimally effective glaucoma surgeries?
+[00:16:58] Because he's a cornea specialist.
+[00:17:00] And I asked him if he was doing it and he said he wasn't doing it.
+[00:17:06] But yeah, for some patients it does help.
+[00:17:11] Okay, so where does MIGS fit in?
+[00:17:14] So there's mild, moderate, and severe glaucoma And MIGS is more for the mild to moderate glaucoma.
+[00:17:21] The severe glaucoma is they need lower pressures.
+[00:17:25] And the MIGS devices won't bring the pressures that low.
+[00:17:30] So the pre-op considerations, you have to get a visual field test to determine the severity of the glaucoma, take a good look at the optic nerve, and there's lots of digital imaging that can help to analyze the nerve and the nerve fiber layer.
+[00:17:51] Pachymetry is very important.
+[00:17:53] That's checking the thickness of the cornea because people with thinner corneas can have normal eye pressures even though their true eye pressure is higher because the way we measure eye pressure is by putting a small device on the cornea and pushing, making it flat to a certain size and figuring out how much pressure is required to flatten it out a certain amount.
+[00:18:23] And if you happen to have thin corneas, it's just more pliable, so you get falsely low readings.
+[00:18:30] And I have had patients who have seen an eye doctor for 20 years and had eye pressure checks, but very rarely had a dilated exam.
+[00:18:44] So the doctor never looked at the optic nerve.
+[00:18:47] And then he started developing cataracts.
+[00:18:50] So he got sent to our office for cataract surgery, but then we dilate them and do a full eye exam.
+[00:18:57] And we had to tell him, sorry, you know, most of the vision loss you have is from glaucoma and He said I've been going to my eye doctor for 20 years.
+[00:19:11] How come he didn't pick it up?
+[00:19:13] Well Yeah, He might have never looked at the optic nerve and that's the important thing in diagnosing glaucoma.
+[00:19:23] So the pressures are important, but that's not the main factor because a third of glaucoma patients can have normal pressure and still have glaucoma.
+[00:19:36] But the majority of patients, they have elevated eye pressure.
+[00:19:42] Unfortunately, the only thing we know how to treat is to lower the pressure.
+[00:19:49] And fortunately, even if you have what's called normal tension glaucoma, studies have shown that if you lower the pressure another 30% or more, you can slow the progression of glaucoma.
+[00:20:02] Gonioscopy is where you put a special lens on the eye to look at the drain of the eye so that we can see if the drain is open or not.
+[00:20:12] And dilated fundus exam just to make sure they don't have any other ocular pathology before you do surgery.
+[00:20:20] So if you refer a patient, so this is for the non, well, for eye doctors who might be referring to a glaucoma specialist.
+[00:20:32] So if you refer a patient to a surgery center or a glaucoma specialist for possible surgery, you wanna tell them what medications they have, have they been progressing, are they compliant with treatment, And if you can send the most recent couple of visual fields that would be helpful.
+[00:20:53] So this is the definition of mild or early stage glaucoma.
+[00:20:58] So this is a visual field test of the left eye.
+[00:21:02] We have the patient look straight ahead at the center dot.
+[00:21:07] You're sitting in a machine with this round dome and lights will flash on the side And every time you see a light flash, you press the button and the machine maps out where you could see and where you couldn't see.
+[00:21:23] So about 15 degrees temporal is everyone's blind spot.
+[00:21:27] So that's how we can tell this is the left eye because it's on the left side.
+[00:21:32] The machine even puts some spots on the blind spot.
+[00:21:37] And if you see it, then they know you moved your eye.
+[00:21:41] So when we get the printout, we can tell how reliable it is or not.
+[00:21:47] But basically, mild glaucoma is where you pretty much have no defect, maybe a little bit in the periphery, but no visual field defects.
+[00:21:58] But there are some what's called frequency doubling or short wavelength automated perimetry, which can pick up glaucoma visual field loss even earlier than the regular perimetry.
+[00:22:12] So you can see some abnormality in that, and we still call that mild.
+[00:22:18] So moderate glaucoma is where you have some defect within 1 hemifield, either the bottom or the top, and it's not within the central 5 degrees of fixation.
+[00:22:33] I actually think that maybe we should extend that a little further.
+[00:22:40] But this is what's called severe stage, where almost half your visual field is dense, or you have it on top and bottom.
+[00:22:51] Oh, did I explain that the dark areas where you don't see well and the light areas are where you see well.
+[00:22:58] And then if you happen to have it closer to the center then it's going to affect your central vision earlier.
+[00:23:05] So we call that severe as well.
+[00:23:09] Okay, so now you get to learn some eye anatomy.
+[00:23:17] So aqueous humor is produced by the cellular process here.
+[00:23:22] It travels...
+[00:23:23] Oh, too fast.
+[00:23:26] Okay, so it goes in front of the lens, through the pupil, and out here.
+[00:23:31] But with glaucoma...
+[00:23:37] Here.
+[00:23:40] Okay, I'm going to stop here.
+[00:23:42] So the trabecular mesh work is where we call conventional outflow, and uveal scleral is non-conventional outflow.
+[00:23:51] But basically, there's 2 ways for fluid to get out.
+[00:23:55] Now this this aqueous humor is very important to the health of the eye because the lens has no blood supply.
+[00:24:05] The cornea has no blood supply.
+[00:24:08] So it's the nutrients within the aqueous humor that supplies these structures with nutrients for it to stay clear and healthy.
+[00:24:20] But if you hold on to too much of it, because it's not getting out, then pressure builds up in the eye.
+[00:24:31] The softest part of the eye happens to be the optic nerve, which is down in the back of the eye.
+[00:24:38] It causes the optic nerve to get stretched back and it damages the nerve.
+[00:24:47] When you don't have a good connection from the eyeball to the brain, then you don't see well.
+[00:25:00] I feel like maybe I shouldn't go through so much detail of this.
+[00:25:05] What do you think?
+[00:25:08] All right, so the This trabeckial meshwork pathway this as the eye pressure goes up, this is the area where the fluid gets out of the eye.
+[00:25:26] As the eye pressure goes up, the Schlemm's Canal can collapse and fluid can't get out as well.
+[00:25:38] So there's 3 areas of resistance.
+[00:25:41] The trabecular meshwork imparts a passive resistance to permeability.
+[00:25:49] Sometimes Slim's canal itself can close and that can provide resistance and even downstream.
+[00:25:58] So this aqueous humor goes out through Schlem's canal, through the collector channels, through aqueous veins, and then the episcleral veins, and then into your venous system, eventually goes back to your heart.
+[00:26:11] That's why the question earlier, I was asking, well, what if our diet changed so that we don't have these growth factors in our food, would that help with the health of the eye?
+[00:26:26] And what Dr.
+[00:26:26] Blackburn was saying was that, yeah, at least the aqueous in the eye is produced by the tissue there.
+[00:26:38] It's not from a blood vessel and fluid coming in.
+[00:26:44] It's the opposite way, going into the bloodstream.
+[00:26:50] So what are mixed devices?
+[00:26:54] The SidePass was a really good idea, and I put in a bunch of those, but then a year later they pulled it out of the market, because they learned that this tip of it was rubbing against the cornea and causing corneal decompensation, which can lead to the need for a corneal transplant later on.
+[00:27:19] So we don't do that anymore.
+[00:27:20] The iStent was the first mixed device that became available around, I think it's around 2012.
+[00:27:28] And then this was the first generation, and then they came out with the iStent Inject where there's 2 devices.
+[00:27:37] So this stent you have to actually hook it in there.
+[00:27:41] But the iStent Inject you just push it in.
+[00:27:45] So the idea was it would be a little simpler, but then we found out it was harder.
+[00:27:51] I'll tell you more later.
+[00:27:53] The hydrous stent is a longer device that goes in the drain.
+[00:27:59] So All of these devices are right near the drain where the fluid is supposed to get out.
+[00:28:07] The Zen gel stent is a device where you're creating an alternate pathway to go outside the eye into the subconjunctival space.
+[00:28:21] Then there's other mixed devices, the trabectome, the Kahuk dual blade, where you're scraping or removing the trabecular meshwork to get rid of that first resistance for aqueous outflow.
+[00:28:39] And then let's see, TRAP360 and GATT, where you just put in a suture there and then you tear open the drain.
+[00:28:53] So, you know, when a new procedure comes you have to decide, am I going to do that?
+[00:29:00] Does it seem like it's going to work?
+[00:29:03] You spend a lot of time and money.
+[00:29:05] Some of these, like the trabectome, you have to purchase the equipment, which I think can be 20 or 30000.
+[00:29:13] Then how many procedures do you have to do to break even.
+[00:29:18] So sometimes you don't do it because you wonder if there's another procedure that will do just as well and not as expensive.
+[00:29:30] So that's why we say no surgeon is trained in all mixed devices, but the best mixed device for your patient is the 1 with which your surgeon feels confident.
+[00:29:44] And there's definitely a learning curve When you do your first 5 or 10 cases, you have a lot more problems.
+[00:29:52] So if you hear that a surgeon is starting a new procedure, give him some time until he gets better.
+[00:29:59] And then when he tells you that, oh, yeah, we're getting good results, then you can send your patient to him.
+[00:30:06] The good news about glaucoma is that most of the time it's not that urgent.
+[00:30:12] I mean, you can have surgery a few months later, unless if your pressure is really high, then you have to have it quickly.
+[00:30:25] Okay, so where do we put these devices?
+[00:30:27] The Isent and the Hydrus.
+[00:30:31] This is the trabecular mesh where you're basically putting it into Schlem's canal to bypass this first area of resistance and the primary Resistance area is the juxtacandle juxtacandle liquid mesh work Fluid seems to be able to get through the uveous chloromeshwork and the corneous chloromeshwork.
+[00:31:00] But then this is where the fluid has to sort of permeate through to get into Schlem's canal to get out of the eye.
+[00:31:10] We're bypassing that with a couple of these stents.
+[00:31:16] So what are the advantages of stenting Schlem's canal?
+[00:31:20] You're using the patient's natural physiologic flow.
+[00:31:24] There's rarely any risk of hypotony where the pressure goes down too low.
+[00:31:32] Because usually the episcleral venous pressure is anywhere from 8 to 11 millimeters of mercury.
+[00:31:39] And there's no bleb, which is something that the trabeculectomy created on the top part of the eye that can get infected later.
+[00:31:50] And there's minimal disruption to the angle anatomy.
+[00:31:54] Okay, so what are the indications for eye stent or hydrous?
+[00:31:59] Basically, you have to have mild to moderate open angle glaucoma and a visually significant cataract.
+[00:32:05] And the reason for that is because when these companies applied to get FDA approval, they did their studies in conjunction with cataract surgery because once you remove the cataract, the angle opens up more and it's easier to put the stent in.
+[00:32:24] And so their studies showed that if you put a stent in, you get lower pressure than if you do cataract surgery alone.
+[00:32:32] So they got an FDA approval for that.
+[00:32:35] So then you think, okay, well, then what about someone who already had cataract surgery?
+[00:32:42] Couldn't you put the stent in because the angle is wide open.
+[00:32:45] It's just as easy to put it in.
+[00:32:48] Well, they didn't apply for that, for FDA approval.
+[00:32:52] So technically it's not FDA approved.
+[00:32:55] And so when it's not FDA approved, the insurance companies don't pay for it.
+[00:33:00] So we're sort of stuck.
+[00:33:03] Personally, I think the companies did it that way because then they knew they would put in more stents, or they would sell more stents, because you only have this 1 chance, so we better do it while we can, because we can't do it later, and it might help.
+[00:33:22] Studies have shown that it does reduce medication burden.
+[00:33:27] It helps to stabilize the pressure more and you're not burning any bridges because you're working in the angle and other glaucoma procedures are usually done on the top part of the eye and you're not disturbing that area anymore.
+[00:33:47] Okay, so what are the contraindications for ice dent or hydrous?
+[00:33:51] If the angle is closed or you have neovascularization or angle recession where the drain, even though it looks open, it's probably not working downstream past Slem's canal.
+[00:34:02] So it's not worth putting in the stent.
+[00:34:06] Uvea glaucoma, they have lots of inflammation and the iris can stick to the drain, so it's not a good condition to put this in.
+[00:34:19] OK.
+[00:34:22] So here's angle recession, where it looks like the iris is coming down to here.
+[00:34:28] This is ciliary body.
+[00:34:32] And here's scleral spur.
+[00:34:35] And trabecular meshwork is probably right here and all this that seems like a really wide band and Here there's when it looks red like this that means there's blood in there, which is not normal.
+[00:34:50] So there are probably new blood vessels there.
+[00:34:53] Like Dr.
+[00:34:54] Blackburn said, new blood vessels growing in the eye, they're not of any use.
+[00:35:00] So the iris sticks and so you can't put it in there and then if you have peripheral anterosinekia, then you can't get to the drain.
+[00:35:11] Okay, so these are the eye stents.
+[00:35:14] The first generation heparin-coated titanium stent and then they came out with the 2.
+[00:35:21] And this has some promise.
+[00:35:24] At least the glucose rep told me that they're hoping for FDA approval by January.
+[00:35:33] But technically, you can't say that.
+[00:35:36] But I'm telling you the secret.
+[00:35:38] So it's a good thing you came to this meeting.
+[00:35:44] So this could be, they're hoping to get FDA approval as a stand-alone procedure.
+[00:35:51] If we put in 3 stents, that seems to lower the pressure more.
+[00:35:58] So how big is the stent?
+[00:36:00] This is 1 millimeter.
+[00:36:00] So you can see that the length of the stent is less than 1 millimeter or maybe about the same.
+[00:36:05] And then this is about a quarter millimeter.
+[00:36:08] And then the eye stent inject is like a quarter millimeter wide and maybe half a millimeter deep.
+[00:36:18] Okay.
+[00:36:19] So how effective is this?
+[00:36:22] So 1 of the good things about this study is that well other studies showed it too, but this shows that even if you just have cataract surgery, half the time your pressure will come down.
+[00:36:37] So they had 2 groups, cataract extraction with eye stent versus cataract extraction alone.
+[00:36:46] And after 2 years, this was 50% of patients with cataract surgery had a pressure of less than 21.
+[00:37:00] And then if you had an eye stent, 61%.
+[00:37:02] So the difference is only 11% more patients had lower pressure Well, what about looking at 20% pressure reduction from before surgery and after?
+[00:37:17] 48% of cataract surgery alone and 66%.
+[00:37:25] I think this number is not correct.
+[00:37:27] So it should be 18%.
+[00:37:32] Isn't that 48 to 66?
+[00:37:35] The difference is 18, right?
+[00:37:38] I used to be pretty good in math, but now as I get older I'm having to use a calculator more.
+[00:37:44] So more people that had the eye stent did have a greater than 20% pressure reduction.
+[00:37:52] Then medication reduction.
+[00:37:56] If you had cataract surgery alone, after 2 years they reduced the number of glaucoma meds by about 1, a little more than 1.
+[00:38:10] The I-Stent group was 1.4.
+[00:38:13] Now you might be...
+[00:38:15] This is just averages.
+[00:38:16] That's why it comes out to point something because you know patient will be on 3 medicines and maybe they'll go to 2 medicine, but then you have a whole group of people and that's how you get averages like that.
+[00:38:30] Okay, so and then when they, Glowcos came out with the iStin and JAK, they did a similar study and this time cataract surgery alone came out to 62% instead of 48%.
+[00:38:48] So you know, when you do studies, sometimes it comes as predicted, sometimes it's a little different.
+[00:38:56] But the main point was comparing cataract surgery alone versus Eistin Inject, there was a greater chance of achieving lower pressures with the iStenInject.
+[00:39:09] So that's how they got FDA approval.
+[00:39:13] And so now basically any patient with mild to moderate glaucoma that need cataract surgery, we would offer this to them and many of them do choose to have it done.
+[00:39:28] The post-op management is pretty much just like cataract surgery alone.
+[00:39:33] We'll see them at 1 day, 1 week and 1 month.
+[00:39:37] Same post-op medicines, usually a steroid and antibiotic combination.
+[00:39:44] We don't stop any glaucoma meds, unless if they're on 3 meds, some people will stop 1 of them and then see how the pressure does Some patients may stop all their meds thinking this is going to fix their problem but then they're more likely to have a pressure spike.
+[00:40:03] If you have glaucoma, you're more likely to have a pressure spike right after cataract surgery than if you don't have glaucoma.
+[00:40:13] That's why even just to reduce the risk of post-op pressure spike.
+[00:40:20] Sometimes these stents help.
+[00:40:26] When you gonioscope them with a special mirrored lens, You can see where the stent is and it's supposed to be in the trabecular meshwork.
+[00:40:37] I had a patient who, these are eye stent injects, but I had a patient that moved from Texas to Washington State where I practiced and he had cataract surgery and eye stents in both eyes.
+[00:40:52] And when I gonioed him, I was surprised.
+[00:40:56] Both eyes, both eye stents were just floating in the angle.
+[00:41:01] It wasn't injected, it wasn't inserted.
+[00:41:04] And I asked him if he got much pressure effect after his surgery.
+[00:41:10] And he said, yeah a little bit.
+[00:41:12] You know, so just having cataract surgery probably lowered the pressure.
+[00:41:17] But you know, even if it's not in the right place, if it's not causing any problems, we just leave it.
+[00:41:27] There's no CPT code to go in and reinsert an eye stent, So we don't know how to bill it.
+[00:41:36] Okay.
+[00:41:38] Alright, so sometimes you can have hypemas.
+[00:41:42] Sometimes it could be more than just a micro-hypema.
+[00:41:45] You can have lots of blood.
+[00:41:50] So yeah, the 1 of our surgeons, when he was just learning to do Einstein injects, after he put in the Einstein inject, he kept the pressure a little normal or maybe a little high and the next day the pressure is really high.
+[00:42:10] So then when he did the next 1 he decided he's not going to leave the pressure high.
+[00:42:17] He left it a little on the low side.
+[00:42:20] The next day the patient had a big hyphema, blood in the anterior chamber.
+[00:42:26] He talked to me about it because I had been doing it for a few years.
+[00:42:30] I told him, oh yeah, you're supposed to elevate the pressure to about 25 when you're done, so that you won't get the hyphema.
+[00:42:38] But of course, you don't want to make it too high.
+[00:42:44] Anyways, So that's what comes with experience, even though the rep is there to teach you how to do it.
+[00:42:51] But it takes time to learn all these little nuances of how to do it.
+[00:43:00] Okay, so sometimes the pressure may not drop, and sometimes you can see a little film growing over the stent, and it's probably not working anymore.
+[00:43:12] But it's a procedure that's pretty minimally invasive.
+[00:43:17] You do it and if it helps, great.
+[00:43:19] If it doesn't, then you move on to something else.
+[00:43:25] Okay.
+[00:43:27] So when to discontinue the medications?
+[00:43:30] Usually not until after they're off their steroid drops because sometimes glaucoma patients can develop steroid induced glaucoma in the post-op period and it would help to keep the glaucoma medicines on.
+[00:43:45] On.
+[00:43:50] Now the Hydrus Micro Stent.
+[00:43:56] This is a larger device.
+[00:43:58] It's 8 millimeters long.
+[00:44:01] So the iStent was made of titanium and this is made of nitinol, which is titanium and nickel alloy, and it's a little flexible.
+[00:44:10] It's not stiff like the ice tents and it will cover 3 clock hours of Slim's canal and the tip of it extends into the anterior chamber to allow fluid to get in this way and also this stretches Slim's canal to allow fluid to get out that way.
+[00:44:33] So this is the study that looked at hydrous with cataract surgery versus cataract surgery alone.
+[00:44:41] And this was their results.
+[00:44:43] So cataract surgery alone, 55% of patients got 20% reduction.
+[00:44:51] And with the hydrous patients, 79%.
+[00:44:54] So it's a slightly higher number, 24% more patients got a drop in pressure.
+[00:45:03] And this is quite significant.
+[00:45:06] 40% more were able to get off all their glaucoma medicines.
+[00:45:11] And most of these patients are only on 1 or 2 glaucoma meds, if they have mild to moderate glaucoma.
+[00:45:19] So some people ask, well, which is better?
+[00:45:22] The iStent or the Hydris?
+[00:45:25] And there's 1 study that did a head-to-head trial Hydris versus 2 iStents.
+[00:45:32] So this is not the iStent inject.
+[00:45:34] It's the original iStent, but they decided to do 2 of them because we knew 2 would lower the pressure more than 1 and this is the results.
+[00:45:46] The hydrous had a 20% greater reduction in pressure than...
+[00:45:54] Oh wait, looking at patients that had...
+[00:45:58] Wait, this is not 20%.
+[00:46:02] I would say that's 26%, right?
+[00:46:06] Yeah, I don't know who did these numbers.
+[00:46:13] All right, so and as far as reduction of medications, the hydrous group were able to reduce their medications more than the iStent.
+[00:46:26] 23% more patients were medication-free if they got the hydrus compared to the iStent.
+[00:46:33] When we started doing this in 2012-2013, we were only doing iStents because that's all that was available.
+[00:46:44] When hydrous became available, our iStent rep became the hydrous rep.
+[00:46:51] He jumped ship.
+[00:46:53] And since we already had a relationship with him, he said, hey, try HYDRAS because I think it's more effective.
+[00:47:00] And sure enough, I did see a better pressure drop and so there was a time when we were doing like 50-50 and now I think within PCLI probably doing like 90% hydrous and about 10% ice stents.
+[00:47:22] But that could change because next year reimbursements for these procedures are going down significantly And it's unfortunate that we're affected by that so much.
+[00:47:38] There's some insurances that don't even cover the cost of the stent.
+[00:47:42] And that's all the Medicaid insurances.
+[00:47:45] So we just sort of say, okay, we'll do 2 or 3 a month of Medicaid patients and the Medicare patients will cover their costs.
+[00:47:56] All right.
+[00:47:57] So hydrous can have some complications.
+[00:47:59] It is a longer device, and if it's not inserted properly, it can sometimes cause problems.
+[00:48:08] Sometimes the iris in the periphery, the PAS, can cause obstruction.
+[00:48:14] Sometimes their pressure can go up, and sometimes they can have hyphema.
+[00:48:20] You wonder if this is really working or not.
+[00:48:23] Well, there was a patient that had a hydrous who called on the weekend and said, my vision is really blurry.
+[00:48:35] So they came in and he had a hyphema.
+[00:48:39] And we were wondering how did he get the hyphema?
+[00:48:41] And then we realized it was because his eye pressure was really low.
+[00:48:45] He rubbed it or something and pressure went down.
+[00:48:49] So basically you get reflux of blood into the anterior chamber through that stent.
+[00:48:54] And then you just wait, tell them not to rub their eyes, and then it cleared up.
+[00:49:00] But it was sort of good to know that it's still open.
+[00:49:04] It didn't close off.
+[00:49:08] All right.
+[00:49:09] Pretty much same thing with hydrus.
+[00:49:11] I'm more likely to just let them stop 1 medicine, because especially on the first day, usually their pressure is much lower, like sometimes even single digits, 8 or 9.
+[00:49:25] But most of them, we don't try to get them off medicines until they're fully healed.
+[00:49:36] Okay So we have about 7 minutes left, and I'll try to go over this quickly.
+[00:49:45] This is the aqueous veins in the...
+[00:49:50] I think it's actually the collector channels.
+[00:49:53] Okay, so this is right eye and left eye.
+[00:49:55] The nose is here.
+[00:49:57] So if you look at the eye, there are more collector channels in the infranasal area.
+[00:50:07] Much less superiorly.
+[00:50:09] So we try to put the stents in this area to allow the fluid to get out easier.
+[00:50:33] It's actually a surgery video.
+[00:50:37] Oh, there.
+[00:50:41] So a dye was put into the eye.
+[00:50:45] This is before an eye stent was placed and there were 2 eye stents placed here and you can see how the dye gets out of the eye much easier after the stents were replaced.
+[00:50:57] So that's how you can figure out how fluid exits the eye.
+[00:51:02] This is before a glaucoma patient where they have very little fluid going out and you can see a lot more fluid going out.
+[00:51:12] Okay, so here is Oops Okay Oops.
+[00:51:18] Okay.
+[00:51:27] So after there's an ice stand inject placed around here and here, I'm injecting fluid, balance all solution, and then you can see this vein sort of blanch out and now as the pressure comes down the blood's coming back.
+[00:51:44] And now I'm injecting more fluid and watch how this area, the blood vessels disappear.
+[00:51:52] See how it blanches?
+[00:51:53] There's 1 over here too, but it's not as noticeable.
+[00:52:00] So now the blood vessels refill when the pressure comes down.
+[00:52:08] So this is the actual surgery.
+[00:52:16] Placing the eye stent.
+[00:52:17] There's a protective shield that covers the tip and then you retract it back.
+[00:52:24] Then there's a trocar in the middle.
+[00:52:27] The stents are inside here and you place it on the trabecular mesh where you press the clicker and then it shoots it.
+[00:52:36] You put a little bit of pressure on it while you shoot it.
+[00:52:40] Then there's the stent.
+[00:52:42] Then you have to be very careful that you pull straight back because if you tilt it a little you knock it off.
+[00:52:49] So here's the second 1 going in.
+[00:52:55] So you immediately see blood coming out.
+[00:52:58] If you don't see blood coming out, then you may not be in the right place.
+[00:53:03] Because if you're in canal and when the eye pressure goes down, you're going to get blood refluxing back.
+[00:53:11] So that's how you know you're in the right place.
+[00:53:16] So here's 2 stents.
+[00:53:18] They're a little close.
+[00:53:21] You want to place it around 2 or 3 clock hours apart to try to access more collector channels if possible.
+[00:53:28] Alright, so here's surgery of a hydra stent being placed.
+[00:53:38] I'm sitting on the left side of the eye and I go in at around 01:00 and you place it 04:00 hours away.
+[00:53:49] The nice thing about the hydrous is that the tip of the inserter, you can actually use that to feel for where the canal is.
+[00:54:00] The stent's coming out.
+[00:54:01] It didn't catch.
+[00:54:02] So now I'm repositioning, pushing a little further into the canal.
+[00:54:06] And now you can see it go into that tissue.
+[00:54:14] So This part is sticking out too much, so I have this hydrous pusher device that our company owner Bob Ford invented.
+[00:54:28] It fits right there and just slides it so that's how the stent looks.
+[00:54:42] Here's a patient with osteogenesis imperfecta where the sclera is a little thin and this is the only patient where I could actually see the hydrostent through the sclera because it was so thin.
+[00:54:56] So the opening is over here.
+[00:55:03] Okay now it's 4.09.
+[00:55:09] We're supposed to finish in a minute.
+[00:55:10] So we're gonna end this section and then I think you get a 10 minute break and we'll start with the Zen gel stent.
+[00:55:18] But for those that may not come to the second session because the first session was so boring, I do want to tell you something about this.
+[00:55:30] Did you guys get the medical evangelist?
+[00:55:34] So if you turn to page 30, there's an article called, Ministry Expands with God as Partner.
+[00:55:44] And it talks about PCLI.
+[00:55:48] That's where I work, Pacific Cataract and Laser Institute.
+[00:55:50] And Bob Ford, who is the owner, and the article talks about how we pray with our patients.
+[00:55:58] And, You know, I'm in a practice situation where we're a referral center mainly for cataract and LASIK surgery and we take care of glaucoma if they need to be taken care of but we're perfectly happy if they go somewhere else for their glaucoma care, But our optometrists do all the pre- and post-op care.
+[00:56:23] So they schedule the surgeries.
+[00:56:25] So the surgeons will meet them for 10 or 15 seconds in the pre-op area, ask if they have any questions.
+[00:56:34] And then we do their surgery for 5 or 10 minutes, then we never see them again.
+[00:56:39] So then you wonder, well, how can we be effective as medical evangelists in that situation?
+[00:56:47] Well, we do try to pray with all our patients.
+[00:56:52] And we've gone through so many different ways of asking if they want prayer.
+[00:56:57] There was 1 surgeon who liked to ask himself, but he doesn't really have time to ask them until the patient's already draped, lying there, waiting for the surgery, and then he walks in and sits down and says, could I pray with you?
+[00:57:13] And they're going, why, do you need it?
+[00:57:19] So there was a patient that actually wrote a complaint letter to the medical board and to the Academy of Ophthalmology.
+[00:57:31] And then fortunately, eventually, it got thrown out.
+[00:57:35] I mean, he wanted to have that doctor's license taken away, but it all worked out.
+[00:57:44] But because of that, we decided, okay, we need to have someone else ask so the patient doesn't feel pressured.
+[00:57:53] This article talks a little bit about that.
+[00:57:57] But basically depending on how you ask sometimes you're more likely to get a yes or a no.
+[00:58:07] I like them to ask, the surgeon would like to pray with you before surgery, is that okay with you?
+[00:58:15] And we even wrote it down.
+[00:58:17] But some staff, they don't do that.
+[00:58:21] And I've heard them asking, do you want the doctor to pray with you before surgery?
+[00:58:30] And then I think it also depends on their spiritual state.
+[00:58:34] Because if they want more prayer, then they'll ask a certain way.
+[00:58:41] 1 of our surgeons said, oh yeah, whenever I go to that site, it's like 100% of the patients want prayer.
+[00:58:48] Because when we come into the OR, there's a monitor that tells us whether the patient wants prayer or not.
+[00:58:54] So then when we sit down, we'll pray with them before surgery.
+[00:58:58] And so He started listening, asking, or trying to figure out how they asking.
+[00:59:06] And he found out that there's this Catholic nurse who was in that site.
+[00:59:12] And she would basically tell them, Now the surgeon's going to pray with you.
+[00:59:16] Do you want to listen?
+[00:59:22] So, anyways, the other thing we do is we give them Doug Batchelor's book, The Richest Caveman.
+[00:59:30] How many of you read that book?
+[00:59:32] Yeah, it's amazing, his life story.
+[00:59:35] So each patient gets a little gift bag with that in there, and in the last 15 years since we started doing that, we've given away 270, 000 copies of that book.
+[00:59:52] And there's a mail-in offer inside that says, if you want a copy of The Great Controversy, which is mentioned in 1 of the pages, then mail in this letter.
+[01:00:04] And so far we've given away over 11, 000 great controversies at patient's request.
+[01:00:12] So we feel like Even though we only spend a few minutes with them, hopefully we're planting seeds and having some impact.
+[01:00:23] This media was brought to you by AudioVerse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[01:00:32] If you would like to know more about AudioVerse, or if you

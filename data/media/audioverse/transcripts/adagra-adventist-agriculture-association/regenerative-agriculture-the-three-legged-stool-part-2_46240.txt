@@ -1,0 +1,767 @@
+[00:00:01] Okay, so now we want to dive into a little bit more specific into the regenerative thing and try to give you guys a little bit of a background and understanding kind of where it came from.
+[00:00:14] It's kind of been pretty prominent only for maybe 5 or 10 years now, become fairly prominent.
+[00:00:22] And we'll look a little bit wide, but I wanna look at a little bit of the beginnings of it.
+[00:00:26] And I'm gonna tell you a couple of stories.
+[00:00:28] 1st of all, the term itself was coined by Robert Rodale at the Rodale Institute back in the 50s.
+[00:00:35] And the whole concept is really not new.
+[00:00:40] It was coined by him.
+[00:00:41] But I want to tell you an interesting story relative to that.
+[00:00:46] I use what's called the Albrecht model.
+[00:00:49] It starts with chemistry and it builds physics and then it enhances biology.
+[00:00:54] The regenerative program starts with the biology and tries to reverse engineer all that.
+[00:00:59] It works to a certain extent, but it doesn't work the same way.
+[00:01:02] It doesn't work as well.
+[00:01:04] And we'll talk about that a little bit more.
+[00:01:07] But back in the 40s and the 50s, a group was started called the Friends of the land.
+[00:01:16] It was started by Lewis Braunfeld, who was a war correspondent who had come back home to Ohio to his family farm, which was called Pleasant Valley.
+[00:01:26] And what he came back to was a disaster.
+[00:01:31] Stuff wasn't producing very well.
+[00:01:32] He had all kinds of erosion, water erosion and everything, because he just didn't have very good structure, good aggregation of the soil and everything.
+[00:01:43] But he happened to meet up with Dr.
+[00:01:48] Albrecht, who was the person who developed the model that I use.
+[00:01:51] He started on this back in 1919.
+[00:01:57] 1919, that's more than 100 years ago.
+[00:02:01] He was hired by the University of Missouri as a soil microbiologist.
+[00:02:05] Everybody thinks he was a chemist because he actually discovered that the chemistry was the 1st priority.
+[00:02:11] Even though he was a microbiologist, he got hired by the university to figure out why – now, if any of you have done it, not everybody's done it, but has anybody inoculated their green beans?
+[00:02:22] I don't know if there's anybody in here that grows soybeans, but when you inoculate your legumes so that they can fix nitrogen, so they can produce the crop.
+[00:02:33] If you've ever had a poor green bean crop or pea crop, something like that, it's probably because the...
+[00:02:40] And you can pull the roots up on a legume and you'll see these little nodules on the roots.
+[00:02:46] And then you can cut them open, and if they're pink, they're actually producing nitrogen.
+[00:02:50] They're fixing nitrogen.
+[00:02:51] If they're gray, they're dead.
+[00:02:53] They're not doing anything.
+[00:02:55] But it takes 5 pounds, 5 pounds of nitrogen to produce 1 bushel of beans.
+[00:03:02] 5 pounds of nitrogen.
+[00:03:04] Now on soybeans, I can tell you on soybeans, most people don't grow 60 bushels of green beans, unless you're a vegetable grower, where you're growing green beans.
+[00:03:13] But if you, A bushel of beans, if you grew 60 bushels, I'll just use the old illustrations, but it would be the same for green beans or peas, you know, within the same category.
+[00:03:24] To grow a 60 bushel soybean crop, 1 bushel of soybeans takes 5 pounds.
+[00:03:33] So if you grew 60 bushels, you'd need 300 pounds of nitrogen.
+[00:03:38] Now that's a lot of nitrogen.
+[00:03:41] They inoculate them with the rhizobium bacteria because then those nodules form and it's a symbiotic relationship.
+[00:03:47] The plant gives energy to the rhizobium bacteria in the nodules and then the rhizobium bacteria fixes the nitrogen and gives it to the plant.
+[00:03:57] But university studies have shown that typically, at best, they're only 70% efficient at providing that nitrogen.
+[00:04:09] In most cases, it's only about 50% that nitrogen is actually going to come from the rhizobium bacteria.
+[00:04:17] In some cases, if you've got very poor conditions, it might only be 25% it's actually coming from that.
+[00:04:22] And so the record producing soybean growers actually provide nitrogen, even though they inoculate for the rhizobium bacteria.
+[00:04:30] Now, the interesting thing is the healthier your soil is, the more efficient those rhizobium bacteria are at fixing the nitrogen.
+[00:04:39] And they'll actually produce more on it.
+[00:04:46] But I can't remember why I wandered on to that.
+[00:04:48] It's old age.
+[00:04:54] Okay, yeah, right.
+[00:04:56] Sorry I wandered over onto that.
+[00:04:58] He was hired because they were using these inoculants And it was working really well in some fields, and it wasn't working at all in other fields.
+[00:05:08] And so they hired him to figure out, why was it working here and it wasn't working there?
+[00:05:14] Well, what he discovered was, it was a soil fertility problem.
+[00:05:19] It was a chemistry problem.
+[00:05:21] Soils were either too tight or too loose.
+[00:05:24] The air-water dynamics weren't right, and the fertility wasn't right.
+[00:05:28] So where it was the best, it worked the best.
+[00:05:31] And where it wasn't very good, it just didn't work.
+[00:05:34] And you can see this across the board in a lot of things.
+[00:05:37] But the bottom line is, as I just point out, he was not a chemist, he was a microbiologist.
+[00:05:42] And remember that term that I had on there, soil-plants-microbes?
+[00:05:49] That came from him.
+[00:05:51] He talks about the soil, plant, microbe relationship, and he was talking about it back in the 30s and the 40s and the 50s.
+[00:06:00] And his goal, he understood that biology was the high priority, but you had to get so that the biology could actually function.
+[00:06:12] If you had limited food source and you lived in a house in a cold climate that had the windows were all broken and the door didn't close and you had no heat, how willing would you, you're 0.5 malnourished and you have terrible shelter, how willing and how capable would you be of doing a lot of good work?
+[00:06:38] Probably wouldn't.
+[00:06:39] Probably wouldn't be very motivated to do it.
+[00:06:42] Well, you're talking about the same thing in the soil.
+[00:06:45] Providing the resources, providing the shelter, and then letting the biology thrive.
+[00:06:51] That's the goal.
+[00:06:52] It was always the goal.
+[00:06:54] And so I want to get back to the story now.
+[00:06:59] Lewis Braunfeld brought together Robert Rodale, Dr.
+[00:07:05] Albrecht, and a few other people, and a dairy farmer by the name of E.R.
+[00:07:11] Cook.
+[00:07:13] He ran Brookside Dairy Farms, And he had plastered his barn with lime plaster.
+[00:07:19] They used to do that, just the lime plaster and everything.
+[00:07:22] And his cows started eating it off the walls.
+[00:07:26] And he was having all kinds of health problems with the animals.
+[00:07:29] But as soon as he put that plaster on the walls, they just started eating it off.
+[00:07:33] And he was saying, there's something in the plaster, well it was made of calcium and magnesium, and there was something in the plaster that they desperately needed.
+[00:07:41] Has anybody ever seen a cow stick their head through a fence to eat?
+[00:07:45] They've got plenty of grass in the field where they are, but they're sticking their head through a horse, sticking their head through a fence to get it there.
+[00:07:53] Remember I said that animals are a lot more, their sensitivity to their environment is a lot more keen than ours is.
+[00:08:03] In fact, human sensitivity is pretty dull, actually, compared to animal sense.
+[00:08:08] When I go out and I walk my daughter's dogs and everything like that, it's incredible, this stuff.
+[00:08:12] They got their snout up in the air.
+[00:08:13] You can't smell a thing.
+[00:08:14] But they're smelling something next to them.
+[00:08:16] They're taking off this way or that way or whatever, but we need keener senses.
+[00:08:21] We need keener observation skills.
+[00:08:23] We need to be aware of what's happening around us.
+[00:08:26] I do soil testing because it's the best way, the most efficient way I know to find out what the conditions are.
+[00:08:33] But people ask me all the time, do I have to do a soil test?
+[00:08:37] And my answer is no, you don't have to do 1.
+[00:08:40] You can, there are plenty of messengers telling you what the conditions are.
+[00:08:45] Now they're not as precise, but what kind of weeds are growing on your soil?
+[00:08:51] Does it get waterlogged?
+[00:08:53] Does it dry out too fast?
+[00:08:56] What kind of bugs are attacking my plants?
+[00:08:59] What kind of diseases are attacking my plants?
+[00:09:01] I don't have it in here.
+[00:09:02] I might put it in for this afternoon, but John Kempf did a plant health pyramid, and he takes you up the plant health pyramid and he shows you how to eliminate all those problems.
+[00:09:12] Do you believe that you can eliminate disease and pest problems?
+[00:09:18] I don't see too much enthusiasm out there.
+[00:09:22] It's wishful thinking you see.
+[00:09:24] I'm telling you that you can.
+[00:09:27] I know that you can.
+[00:09:30] And it's not magic.
+[00:09:33] Now again, you got back to the context here where, you know, am I in an environment?
+[00:09:38] Do I have extreme conditions in my soil?
+[00:09:40] Do I have terrible water?
+[00:09:42] You know, you may have challenges to get there.
+[00:09:46] But there's fundamental science involved with it.
+[00:09:48] There's fundamental principles involved with it.
+[00:09:50] Remember I told you about the aphid?
+[00:09:52] There's a reason the aphid is there.
+[00:09:54] You take the reason away and the aphid goes away.
+[00:09:58] If the energy levels are too low and you have fungal diseases attacking the plant and you increase the energy level in the plant, they're going to go away.
+[00:10:07] If you have chewing insects chewing on your plants, there's different levels of functionality that the plant can achieve where it can prevent those things from happening.
+[00:10:19] And it's simply because they're no longer interested.
+[00:10:22] This is not a food source for me anymore.
+[00:10:25] And remember I said that, well, I didn't say this.
+[00:10:28] God provided a food source for every organism that he created.
+[00:10:32] And when you take that food source away, organisms result to alternative food sources.
+[00:10:39] Okay, and that's usually when we run into problems.
+[00:10:42] But it's usually because the plant is not, and Nature will always try to maintain the highest functional level it can with stability.
+[00:10:52] So I'm going to tell you right now, this is where the level of functionality is right now and it's going down.
+[00:11:00] It needs to be up here.
+[00:11:01] I'm going to give you an illustration.
+[00:11:02] I think I have it in here for this morning of what that looks like.
+[00:11:09] But there are problems with the system.
+[00:11:11] You fix the problems.
+[00:11:12] You correct the problems.
+[00:11:13] You address them.
+[00:11:15] And you can eliminate a lot of these things.
+[00:11:17] Now, you can have a functional system that's working within your context and that context changes where there's an exceeding of the functional level and all of a sudden all kinds of problems break out.
+[00:11:31] We're going to see that when I show you the stuff from the Imperial Valley.
+[00:11:37] That'll be this afternoon.
+[00:11:39] So it's directly, there's a cause and effect relationship with all of this.
+[00:11:45] It's not, it's not, you're not, that's a word I'm trying to think of.
+[00:11:55] You don't have to have bugs and diseases.
+[00:11:59] And even weed pressure, Weed pressure is a function of dysfunction too.
+[00:12:05] Weeds are telling you that conditions are out of whack.
+[00:12:09] Something is not right.
+[00:12:11] I like using a particular weed that everybody's familiar with.
+[00:12:15] Everybody is familiar with dandelion, right?
+[00:12:18] Dandelion usually shows up when there's inadequate calcium in the system.
+[00:12:24] Now, there's a couple of other things, but by and large, dandelion shows up when there's inadequate calcium.
+[00:12:31] Dandelion has a tap root.
+[00:12:32] Has anybody ever tried getting rid of dandelion with that tap root?
+[00:12:37] But it has a tap root.
+[00:12:38] It can go down deep into the soil after calcium has moved deeper into the soil, and it can put out organic acids that can extract that calcium from deep in the soil and it'll bring it back up.
+[00:12:50] Does anybody know why dandelion is a good salad ingredient?
+[00:12:55] Because it's got good calcium levels in it.
+[00:12:59] That's why people, They actually cultivate dandelion in Europe as a salad ingredient.
+[00:13:06] So that's just 1.
+[00:13:07] I can list off different plants.
+[00:13:09] There's books written about this.
+[00:13:11] This knowledge has been around.
+[00:13:12] It's like 1 of the things I admire about John Kempf is he's brought together information that was already there that nobody was aware of.
+[00:13:20] Now there's some new research coming out now, but He's brought together information that was already there that nobody was aware of.
+[00:13:23] Now there's some new research coming out now, but he's brought together information that was already there.
+[00:13:27] Just nobody had access to it, or nobody put it together in a way, a coherent way, to be communicated to people to be able to benefit from it.
+[00:13:38] So, I have growers that are from garden scale all the way up to 10, 000 acres with no disease and pest pressure and minimal weed pressure.
+[00:13:50] And we could go into the, actually when your soil gets healthy, weeds are weaker than the healthy crops that we produce.
+[00:14:00] They're actually weaker.
+[00:14:02] They function in lower energy systems.
+[00:14:06] Their seed can germinate in anoxic or in soils where oxygen levels are limited because of compaction or tightness of the soil.
+[00:14:15] They can handle those conditions and they're more adapted to it than the domesticated plants or the plants that we typically grow to consume.
+[00:14:23] And so they can out-compete those plants all day long.
+[00:14:26] And if any of you are gardening and you had to deal with weeds, they seem to have the upper hand, don't they?
+[00:14:32] Most of the time, they have the upper, because the conditions are favorable to them, not to the plants that you're growing.
+[00:14:38] If you change those conditions, then it loses that advantage.
+[00:14:42] And in fact, it can actually, Well, 1 of the guys from Australia who was at the meetings I was at over in the Imperial Valley, California, a couple of weeks, well, last week, he's from Australia.
+[00:14:57] He farms 10, 000 acres and he raises 15, 000 head of sheep.
+[00:15:04] And He said that he had to supplement magnesium to those sheep and they would eat the magnesium until the magnesium level in the soil got right.
+[00:15:14] As soon as the magnesium level in the soil got to the right level, they stopped eating the supplement in magnesium.
+[00:15:20] The same thing is true about other minerals that they put in as a supplement.
+[00:15:23] They'll just simply stop eating it because they don't need it anymore.
+[00:15:26] They're getting adequate in the food.
+[00:15:28] Do you ever hear anybody talk about magnesium, people being deficient in magnesium.
+[00:15:33] Do you know, well, there's soils that are deficient in magnesium, but probably more than that, there's soils that are excessive in magnesium.
+[00:15:41] So you think, well, surely people are getting plenty of magnesium if most of the soils are excessive, right?
+[00:15:46] Well, magnesium has a unique characteristic.
+[00:15:48] If it's out of a very narrow range, the further out it goes, either in deficiency or excess, the plant gets less and less and less.
+[00:15:56] So you can have way too much magnesium and the plant's not getting enough.
+[00:16:00] And this is why people are not getting enough magnesium.
+[00:16:03] It's either not enough or there's too much.
+[00:16:06] There's very little soil that's just right.
+[00:16:08] And it's a narrow range.
+[00:16:09] Now, in the program that I use, it's between 10 and 12% saturation.
+[00:16:14] You move out of that, and if anybody grows blueberries, James, if you grow blueberries, oh yeah, Daniel's got blueberries too.
+[00:16:25] Blueberries are extremely sensitive to magnesium levels.
+[00:16:29] And if you're outside of that 10 to 12% range, they're not happy.
+[00:16:34] And if you foliar supplement the magnesium to them, they'll do a lot better.
+[00:16:42] But again, just an illustration of, and we're going to talk about more of these this afternoon, with the chemistry part.
+[00:16:48] I'm not gonna go through chemistry as far as all the parameters and everything like this.
+[00:16:53] I'm gonna give you illustrations of what happens when you have too much or too little of several different things, what the adverse results are as a result of those conditions and why ballast mineralization that I put up on there is so important.
+[00:17:08] Okay, back to the story.
+[00:17:10] Sorry.
+[00:17:11] So there were several people, some of you may have heard of Furman Bear as well.
+[00:17:16] There was a research report he did about the difference in mineral levels in more mineralized soils than others.
+[00:17:23] But anyway, there were several people.
+[00:17:25] And I started with E.R.
+[00:17:27] Cook, who had this dairy and had that experience with the cattle eating the plaster off of his walls.
+[00:17:34] Well, he connected with these people, and he actually established a research lab so that he could start sorting out what's going on, what are the problems, and how do we fix those problems?
+[00:17:48] And 1 of the things Dr.
+[00:17:49] Albrecht always said was, study nature, not books.
+[00:17:54] Now, he wasn't adverse to reading books.
+[00:17:57] He probably read more books than most of us and everything, and he studied and everything like that, but what he was saying was, if nature tells you something different than the book says, believe what nature's telling you, not what the book says.
+[00:18:10] And so they were very much into going to the earth and letting it teach them to understand what is Atowac here.
+[00:18:18] So not just what's Atowac, but what should it be so that things would grow well and everything.
+[00:18:25] And over a period of about 30 years, they fleshed it all out.
+[00:18:30] And I don't have time to tell all of that story, but he got to the point where he could alter soil fertility and he could take sick animals and make them well, and he could take well, healthy animals and he could make them sick.
+[00:18:45] And the more fascinating ones are with rabbits, because rabbits reproduce so quickly.
+[00:18:51] And you can take these big, beautiful rabbits and turn them into sickly, scrawny rabbits just in a couple generations.
+[00:18:57] And then you can take those sick rabbits and you can turn them back into the big, healthy rabbits again within a couple of generations, all by just changing the silt fertility.
+[00:19:06] That's how precise they got at being able to identify what was supposed to be what in the silt.
+[00:19:12] So anyway, these guys all worked together with Louis Bromfeld, and they were trying to sort all this out, which they did after Kuk opened the research lab there, which is where it all got established.
+[00:19:27] There were other people that came in with expertise on different things.
+[00:19:31] But remember I said Robert Rodale was part of that group, and had already started the Rodale Institute and everything, and he's the 1 that came up with the regenerative agriculture terminology.
+[00:19:45] Well, in 1 discourse where they were interacting with each other and everything, Dr.
+[00:19:51] Albrecht said that there are conditions that nature by itself cannot fix and that applications of minerals is necessary.
+[00:20:07] Now, if you look at, I've seen thousands of soils all over the place and everything, and it depends on the parent soil, depends on the weather that is impacting it year after year after year is what the conditions are in that soil.
+[00:20:21] In Australia and New Zealand, remember I mentioned cobalt?
+[00:20:25] In Australia and New Zealand, they are totally devoid of cobalt.
+[00:20:29] They have no cobalt naturally.
+[00:20:31] I've got growers, and I'll use the illustration, I've got growers with soils that are excessive in certain things.
+[00:20:36] I've got growers that are excessive in other things.
+[00:20:38] I've got growers that are deficient in things.
+[00:20:41] And it all depends on the parent material you're starting with.
+[00:20:45] And that's the way it is because of what's been done to it or what the results of the flood, consequences of the flood are.
+[00:20:51] It's that simple.
+[00:20:53] The earth is groaning under a curse.
+[00:20:55] It's not advancing.
+[00:20:58] It's groaning under the curse and it's waxing old like a garment.
+[00:21:02] And so if we don't impart a different condition to it, it will continue to deteriorate and fail.
+[00:21:12] And so, And by the way, even if you start to do that, I don't have time to do it, but I tell a story of the parable of the sower in the soil.
+[00:21:24] You will never stop having to impart the right condition.
+[00:21:28] Just like you and I, we would, you know, do we do a certain amount of praying, do we do a certain amount of Bible study, and they say, okay, we're good now, and we don't have to bother anymore?
+[00:21:41] That's foolish.
+[00:21:41] I mean, it sounds foolish.
+[00:21:43] We recognize that we have to have that Spirit of Christ imparted and the righteousness of Christ imparted to us because of the transforming power of that prayer and Bible study and relational interaction with God and everything.
+[00:21:59] Well, the soil is telling us the same thing.
+[00:22:01] It's broken just like we're broken.
+[00:22:05] That's why God has to give us a new body and create a new earth.
+[00:22:08] They're all broken.
+[00:22:09] They don't inherently reflect the character of God anymore.
+[00:22:14] But you can see the glimpses of it all over the place.
+[00:22:18] But we can impart a different condition to the soil.
+[00:22:23] But if we ever stop imparting it, it migrates back to what it was.
+[00:22:30] It doesn't stay the way we made it.
+[00:22:34] Anyway, back to the story.
+[00:22:35] I might get this story done.
+[00:22:38] So Dr.
+[00:22:39] Albrecht said there are times when mineral applications are necessary.
+[00:22:43] Well, Rodale was a purist, and so that was unacceptable to him.
+[00:22:50] And so he parted ways with that group and went his own way.
+[00:22:54] Now Dr.
+[00:22:55] Albrecht found himself between a rock and a hard place because the organic movement abandoned proper mineralization.
+[00:23:07] And the conventional side rejected complete and balanced mineralization.
+[00:23:14] And so he found himself, you know, isolated because the stuff based on organics went this way, left him behind.
+[00:23:27] He was at odds with conventional agriculture the whole time, And he got isolated and blackballed.
+[00:23:33] Some of the stuff he said then is happening now.
+[00:23:35] He said, if we keep going in the direction we're going, we will cause this, this, this, and this.
+[00:23:41] And you know somebody's right when their predictions come true.
+[00:23:45] There's a book called In the Beginning, Compelling Evidence for Creation in the Flood by Dr.
+[00:23:49] Walter Brown.
+[00:23:50] It's a fascinating book.
+[00:23:52] It's out of print, but you can go on the website creationofscience.com and read it for free.
+[00:24:00] In the beginning by Dr.
+[00:24:01] Walter Brown.
+[00:24:05] He made dozens and dozens of predictions of what would be found when we looked.
+[00:24:13] He was never wrong.
+[00:24:16] Because he followed, now this may sound, that sounds silly, because he followed solid science.
+[00:24:24] He followed the laws of physics that we understood.
+[00:24:27] He said, well doesn't everybody?
+[00:24:29] No.
+[00:24:32] We're told all kinds of stuff that's absolute nonsense, scientifically speaking.
+[00:24:36] And I wouldn't have been told to believe it.
+[00:24:38] But anyway.
+[00:24:41] And so, that's been the story of what I do ever since then.
+[00:24:47] It's been oppressed, suppressed.
+[00:24:50] ER Cook and him put an article out explaining all of this within the agricultural community, and they got thousands of letters from farmers asking for help.
+[00:25:04] They also got multiple letters from academia and the university saying a couple things.
+[00:25:11] 1, that doesn't work.
+[00:25:12] And 2, you have no authority to claim anything because you're not us.
+[00:25:21] And I'm just asking you, when has there ever been more than a remnant who have followed the truth?
+[00:25:27] When has the majority ever been right?
+[00:25:29] Never.
+[00:25:30] Never.
+[00:25:30] Never Been right.
+[00:25:34] So anyway, the regenerative agriculture, the seeds were sown with the Rodale Institute and working with biology and farm-generated fertility and everything.
+[00:25:47] And it's kind of the same place.
+[00:25:50] It's a little bit different, but that's kind of the same place that the modern regenerative ag is now, is using the plant and the soil biology to generate the fertility.
+[00:26:02] And we'll see as we go on here, that is definitely something that it can do, but it can't create the 1st mineral that's not there.
+[00:26:15] If it's there, it can make it more available.
+[00:26:17] If it's not there, it can't create it.
+[00:26:21] It can't add it to it.
+[00:26:22] And this is a problem that we'll talk about later relative to this whole situation.
+[00:26:30] It actually goes back a little further.
+[00:26:32] Of course, indigenous peoples, and I mentioned farmers of 40 centuries and everything, there were a lot of these practices were practiced in the past.
+[00:26:38] The 3 sisters of Native Americans where they were, you know, diverse plantings together.
+[00:26:43] And there's a whole bunch of different things that are kind of fit in with this approach and everything.
+[00:26:52] But 1 of the interesting ones that is worth looking at, if you have the time to investigate it, it's George Washington Carver at the Tuskegee Institute.
+[00:27:03] Some of the work that he did was pretty fascinating.
+[00:27:05] It was relative actually to this approach, using cover cropping and rotations and a variety of things.
+[00:27:14] So It's not anything new.
+[00:27:18] It's something that got left behind because of the promise of the Green Revolution, and we don't have time to go into all that, but of soluble nutrition.
+[00:27:28] Putting on soluble nutrition and being able to grow bigger yields and better crops and everything.
+[00:27:34] Well, we produce bigger yields, but we haven't produced better crops yet.
+[00:27:41] But that's where we are.
+[00:27:43] So it's nothing new under the sun, as I started out with that question.
+[00:27:48] It's simply the bringing back together of some principles that were long ago understood, but ignored.
+[00:27:58] And so the consequences of ignoring them are now manifesting themselves.
+[00:28:07] So that's why I wanted to click on this.
+[00:28:09] Why has it become so popular?
+[00:28:12] Why has regenerative ag become so popular?
+[00:28:16] Well, a bunch of cheapskates and we don't want to spend where we need to invest.
+[00:28:20] Okay, so We're all a bunch of cheapskates and we don't want to spend where we need to invest.
+[00:28:21] Okay, so we're all a bunch of cheapskates and we don't want to spend where we need to invest.
+[00:28:24] Sometimes it comes down to just that.
+[00:28:27] Well, Does anybody have any economic pressure on them as far as being able to do what you need to do to grow what you need to grow?
+[00:28:36] I mean, you're not making ridiculous amounts of money.
+[00:28:39] There are markets that people are doing pretty good, but by and large, and this goes back to it because it didn't start in vegetable production.
+[00:28:46] It didn't start in small-scale market growing.
+[00:28:49] It started in commodity production, in large-scale agriculture.
+[00:28:53] And the bottom line is, as the organic matter was being burned out of the soil, they were spending the bank account, spending the savings account in the soil and getting yields and yields and yields, but that bank account was getting severely drawn down.
+[00:29:09] And more and more problems were happening and then the revenue you could generate relative to the cost to produce the crop, you know, it's just in a squeeze.
+[00:29:19] And so by and large, I was listening to a podcast with agricultural bankers, and their opinion is is that as many as 50% of the farmers this year might not plant.
+[00:29:32] I don't think it's gonna be that many, but could you imagine if 50% of the farmers did not plant a crop because they simply could not afford to?
+[00:29:42] So it's an economic, the biggest thing is it's an economic issue.
+[00:29:45] But it's also an issue where the soil is deteriorating to a point where more and more chemistry is having to be used and the cost of inputs is just going up.
+[00:29:56] Farmers, you know, the commodity crops have lost money the last 3 years in a row.
+[00:30:02] And It's anticipated they're going to lose money this year.
+[00:30:05] That's why they're saying a lot of them are up in the air about whether they're even going to plant or not.
+[00:30:10] What happens to the food supply if 50% of the farmers don't plant?
+[00:30:14] Now, a lot of that's commodity crop and it was being exported and everything.
+[00:30:18] That market's gone.
+[00:30:19] It's not coming back.
+[00:30:20] And so they recognize that.
+[00:30:21] That market is gone because there's other competitors in the world now that can produce at a lower cost.
+[00:30:28] And I think it was Gabe Brown just recently was saying that you better decommoditize, you better get into another crop that's not a commodity, and produce a crop.
+[00:30:40] And this is what I always tell growers when I'm talking to them.
+[00:30:44] If you go into the marketplace and you do things just like everybody else, you're going to get what everybody else gets.
+[00:30:51] And on top of that, for me, what I do is a ministry.
+[00:30:55] I'm trying to give people something better because I'm trying to influence them toward back to a relationship with their creator.
+[00:31:05] And it doesn't matter which way you enter into a person's life.
+[00:31:09] You can nourish a person physically and you will change their lives.
+[00:31:14] And I'm not just talking about physically, I'm talking about mentally and emotionally and everything.
+[00:31:22] And I've got evidence for that.
+[00:31:24] And so, you know, I've said to multiple people, agriculture is a wide open door for ministry because food has no stigma with it.
+[00:31:32] Everybody eats.
+[00:31:35] And communities were built around food, historically, and everything.
+[00:31:40] But anyway, if you go into the marketplace and you're doing it with the same thing everybody else is doing, your voice is no louder than anybody else's either.
+[00:31:48] But if you go into the marketplace and you bring something superior, something better, something superior to those people, they will recognize it.
+[00:31:59] They will feel it.
+[00:32:00] They will experience it and they will know it And you'll have people come back.
+[00:32:05] I'll just share 1.
+[00:32:07] People come back and say, what are you guys doing different than everybody else is?
+[00:32:13] I had 1 guy, he was buying 20 pounds of tomatoes a week.
+[00:32:17] And He was at the market 1 time and he said, I can't really afford 20 pounds of tomatoes a week, but I can't do without them.
+[00:32:29] I know people like tomatoes, but if we had to, we could do without them.
+[00:32:35] But I just said to him, this is not Marketing 101.
+[00:32:39] You could hear multiple stories from me about it's not Marketing 101, but it's about soul winning 101.
+[00:32:46] I just said to him, I said, well, look, man, if you're buying 20 pounds of tomatoes a week, we can give you a much better price.
+[00:32:53] And I gave him a better price every week.
+[00:32:59] So, But my point here is that we have the opportunity to minister to people, we have the opportunity to witness to people, and they will transfer it over to other things.
+[00:33:13] What you wind up doing is You break down the walls of opposition.
+[00:33:18] You break down the walls.
+[00:33:19] People feel vulnerable.
+[00:33:21] They feel, you know, they don't know what the person's going to do or say to them or anything.
+[00:33:25] But when you demonstrate to them that you have their welfare, their well-being in mind, at heart, then they open up and you would be surprised what comes out.
+[00:33:38] Be surprised what comes out.
+[00:33:41] And I'm not saying to stop doing anything else for soul winning.
+[00:33:44] I'm just saying that we have way more options here to actually reach people.
+[00:33:49] We can reach people socially.
+[00:33:52] Maybe some of you have heard this, but I had some friends that were in Hawaii.
+[00:33:56] They're back in Colorado now.
+[00:33:59] But they had a thing for sale on Facebook Marketplace, and somebody called them to ask about coming over to see it.
+[00:34:10] They said, yeah, sure.
+[00:34:11] Now, they're vegan in Hawaii.
+[00:34:16] If you know anything about Hawaii, there aren't very many vegans.
+[00:34:21] But they were fantastic cooks.
+[00:34:24] And when the guy called, he just asked, you know, hey, we're just going to have lunch.
+[00:34:30] You're welcome to have lunch with us, too.
+[00:34:32] Now, you have no idea who these people are, and they're inviting you to lunch.
+[00:34:37] Now, they didn't say they were vegan, but the guy said, oh, you know, I only have a few minutes.
+[00:34:44] If it's OK, I'll just run by and check it out and everything.
+[00:34:47] Anyway, the guy came, they said, sure, come on over.
+[00:34:49] Guy came by and looked at it.
+[00:34:53] Once again, they said, these are very social people.
+[00:34:57] So, once again, said, hey, we just, we haven't even started lunch yet.
+[00:35:01] You're welcome to sit down and have lunch.
+[00:35:04] But the end of that story is the guy stayed for 2 hours, hanging out with him and fellowshipping with him, because people are starving in every way you can imagine.
+[00:35:15] They need nourishment.
+[00:35:17] And that's what we need to give to them.
+[00:35:18] Anyway, I better keep going here.
+[00:35:26] So it's become popular because it's been promised as a solution to this problem.
+[00:35:35] We have to restore the degraded soil.
+[00:35:37] We have to restore organic matter.
+[00:35:38] We've been extracting it and pulling it out.
+[00:35:42] We need to restore biological activity in the soil.
+[00:35:45] We've killed off so much of that with the soluble nutrition and organic chemistry.
+[00:35:49] And when I say organic chemistry, I'm meaning organic chemistry, not certified organic chemistry.
+[00:35:55] You know, pesticides and fungicides and all those kind of things where we've just killed off a lot of the biological population.
+[00:36:04] We've created conditions so poor that the biology can't function.
+[00:36:08] It's just like that house I was talking about, which has broken windows and doors and no heat and no cooling or anything and no limited food supply.
+[00:36:21] That's the condition.
+[00:36:22] And so regenerative agriculture is trying to solve that problem.
+[00:36:27] And to some extent, it can solve that problem.
+[00:36:31] That's the direction we need to turn back to.
+[00:36:34] But maybe I mentioned earlier that it's been kind of flipped around, so you're starting from the end and trying to get back to the beginning, instead of starting from the beginning problem and working your way back up to the end.
+[00:36:49] And so, well, let's go on to this 1 here.
+[00:36:54] So what is the promise of regenerative agriculture?
+[00:36:57] It's promising to restore soil health, But it's limited in the extent that it can do that.
+[00:37:04] Now, I know that there are people, remember I told you about that chart with the arrows going west to east and south to north about how effectively you could build organic matter and everything?
+[00:37:17] I know people have been using regenerative agricultural practices and they have helped them dramatically.
+[00:37:26] And I understand why.
+[00:37:28] Because they had conditions where it was going to work way better for them than it might for somebody else.
+[00:37:33] I also know just as many people who have employed regenerative agricultural practices and it hasn't helped them at all because they don't have the conditions for it to work very well for them.
+[00:37:44] So, it's just in some cases you've gotten...
+[00:37:47] So in saying this, I'm not saying to throw the baby out with the bath water.
+[00:37:52] The problem here is that these practices, the soil-plant-microbe relationship cannot create minerals.
+[00:38:03] And if a soil is imbalanced or is deficient and excesses, they can buffer that a little bit.
+[00:38:10] We'll look at that a little bit this afternoon.
+[00:38:13] The plant and the microbes in the soil can buffer a little bit and they can help overcome some, those imbalances and the problems that are created by them or those deficiencies.
+[00:38:23] But it takes energy.
+[00:38:26] It takes a lot of energy.
+[00:38:28] And we're going to look at that here in just a 2nd.
+[00:38:34] All that energy that's taken to deal with the level of dysfunction, what's it taken away from?
+[00:38:41] It's taken away from growth and productivity.
+[00:38:46] I may have mentioned it.
+[00:38:47] I don't know if I did or not.
+[00:38:49] I lose track of who I talk to in between and whether I said something or not.
+[00:38:53] It's the difference between an environment of abundance and an environment of scarcity.
+[00:38:58] What do people do in a scarce environment?
+[00:39:01] When you have scarcity?
+[00:39:04] You hold on to things.
+[00:39:08] You don't do some of the things you might have done otherwise because you don't have the means to do it, and you're worried about, well, I have enough for tomorrow.
+[00:39:16] What do you do in an environment of abundance?
+[00:39:19] Give.
+[00:39:20] Generosity.
+[00:39:21] Give.
+[00:39:22] Yeah.
+[00:39:23] Right.
+[00:39:25] And this is what I've observed over the 35 years of working with this, is that the more abundant you create the environment, the more giving it becomes.
+[00:39:36] Now, from an evolutionary standpoint, they look at it as a competitive environment.
+[00:39:41] Am I correct about that?
+[00:39:43] It's a competitive environment, and we need to make sure that we can compete effectively in that environment.
+[00:39:50] My observation is it's a hostile environment because of scarcity.
+[00:39:57] But if you create abundance, that hostility disappears.
+[00:40:02] And all of a sudden, these things that were considered pathogens or enemies are now no longer enemies and are no longer pathogens.
+[00:40:12] Even root diseases, for example, like fusarium, When the plant is generating enough energy, and Merler said energy is an important component of this, most plants are not producing enough energy.
+[00:40:25] Nowhere close.
+[00:40:28] When they're not producing enough energy, they're not giving it away.
+[00:40:31] Plants can give away up to 75% of all the photosynthate they produce.
+[00:40:35] Why are they doing that?
+[00:40:37] They're establishing a relationship.
+[00:40:38] They're building a bank account for the future.
+[00:40:41] They're going to explore the bacterial population in that soil.
+[00:40:44] And then they'll pull it back and that bacterial population will die down and then they can tap into this organic resource, become energy efficient from it, and grow much better, have a much higher energy efficiency.
+[00:41:03] But when you're in a scarce environment, you have nothing to give away.
+[00:41:07] And so the fusarium, when it's given the food source from the plant, actually helps the plant.
+[00:41:16] When it's denied that food source, it attacks the plant to get food.
+[00:41:23] It's going after an alternative food source.
+[00:41:25] I could tell you some pretty gross alternative food sources that creatures go after, but that's the bottom line.
+[00:41:35] Coming from a position of abundance rather than scarcity.
+[00:41:38] And we'll look a little bit more at that.
+[00:41:40] But the promise is that we can make the soil system healthier, we can make it more functional and everything, and to an extent, it can.
+[00:41:50] And there's nothing about the principles of regenerative agriculture that I would reject except the notion that you can restore balanced mineralization, You cannot do it.
+[00:42:04] You cannot do it because nothing about that system can create those minerals.
+[00:42:08] You can buffer it some, but you cannot restore balance.
+[00:42:12] You cannot provide deficiencies.
+[00:42:15] You cannot remove excesses, which proper chemistry practices can address all that.
+[00:42:21] So that's the weak link.
+[00:42:23] And this is, well, that was the next 1.
+[00:42:28] What are the liabilities?
+[00:42:29] The liabilities are simply you're not going to fix imbalanced mineralization.
+[00:42:35] So you're never going to get the optimum structuring.
+[00:42:39] You're never going to get the optimum energy production and efficiency out of the system.
+[00:42:44] Now, how are they pulling off what they are pulling off through biological stimulants and biological inoculants.
+[00:42:51] You know, there are all of these organisms.
+[00:42:55] Well, 1st of all, let me say this.
+[00:42:57] We've only identified about 2% of all the organisms in the soil.
+[00:43:05] And of the ones we've identified, and there's billions of them, I used to get humus from Alaska when I was farming in Colorado because it was natural, it didn't have any contaminants in it.
+[00:43:17] They were digging it out by the mountains to build houses up there and everything.
+[00:43:22] And so you could get it as a backhaul.
+[00:43:24] You used to be able to get it as a backhaul really cheap.
+[00:43:26] You could get the stuff free and you just paid a minimum for the shipping and everything like that.
+[00:43:31] So I was bringing truckloads of this stuff down.
+[00:43:34] But the reason I brought it up is because there are literally millions of species in there that have not been identified.
+[00:43:42] They don't even know what they're doing.
+[00:43:44] They don't even know what they are.
+[00:43:47] So we've only identified 2%.
+[00:43:50] And of the 2% we've identified, only 1% of those can be cultured in the lab.
+[00:43:56] The others have to be grown in the soil.
+[00:43:58] So they can't be cultured in the lab.
+[00:44:01] But there are some keystone species that can be produced in the lab, like glomus fungi, mycorrhizal fungi, which produces the glomulin, the glue that everybody talks about that helps aggregate soil and everything.
+[00:44:14] But There are thousands of mycorrhizal fungi species.
+[00:44:19] I've got a picture, I don't think I have it in here, of the spores, all kinds of different sizes, colors.
+[00:44:24] It's fascinating.
+[00:44:26] But the same thing is true with bacteria and all of those things.
+[00:44:30] But we've been able to culture in the lab some of these heavy-hitting microbes and inoculate them into the soil and give them some food sources and give them some stimulants.
+[00:44:42] And then they're doing this work for us.
+[00:44:44] But my question is always this.
+[00:44:46] How long are you going to have to keep adding them?
+[00:44:51] When are they going to become endemic?
+[00:44:55] Did you know that almost all of them are still there anyway?
+[00:44:58] They're just dormant.
+[00:45:00] Conditions are terrible, so they go dormant.
+[00:45:04] And they just, they're not functional.
+[00:45:06] But even if you want to inoculate, surely these should become endemic and you're not having to inoculate anymore.
+[00:45:14] But that's not what's happening.
+[00:45:15] In the vast majority of cases, you have to add it year after year after year.
+[00:45:19] Why?
+[00:45:20] Because the conditions that they can't survive in the natural conditions in the soil.
+[00:45:25] They live off of the food sources and stimulants that were added in with them to do the job that's helping to break down your residues and things like that and give you more fertility or helping with phosphor-solubilization or nitrogen fixing or those types of things or immunity protections, antibiotics and things like that.
+[00:45:46] But there was a college in Texas who couldn't grow good carrots.
+[00:45:53] Just these little scraggly carrots they could grow.
+[00:45:55] Well, 1 of the researchers there discovered a bacteria that if they cultured it and increased it, they thought it was gonna help them grow better carrots.
+[00:46:06] And I can't remember all the details about it and everything, but the following year, they inoculated, they cultured them, they inoculated with this bacteria, and they grew carrots the size of your forearm.
+[00:46:19] The next year, they inoculated again, and guess what they grew?
+[00:46:24] Little scraggly carrots.
+[00:46:27] Why?
+[00:46:27] Because they had exhausted the fertility that that bacteria that they inoculated with just came in and cleaned up all the fertility that was there that allowed them to do that.
+[00:46:38] And now it's empty.
+[00:46:40] And this is my concern with regenerative agriculture.
+[00:46:45] Let me see if it's in this slider.
+[00:46:50] In 2015, I think it was a June or July issue of Scientific American, the cover headline was, Mycorrhizae, the largest mining operation in the world.
+[00:47:06] And that says it all.
+[00:47:08] This is what their job is.
+[00:47:10] The microbes in the soil are there to provide resources to the plant.
+[00:47:16] And they're going to mine it.
+[00:47:18] And if you're already depleted and you put this system into place, you're just continuing to actually cause it to go downhill, while you feel like you're actually doing something good.
+[00:47:30] Now again, I'm not being negative towards a lot of the principles and the practices involved with this, because you for sure want biology thriving in your cell.
+[00:47:40] You want as diverse a biology as you can get in the cell.
+[00:47:42] Why?
+[00:47:43] Because they can do things way better than you and I can.
+[00:47:47] And as far as I'm concerned, I know how busy it is to grow stuff and everything.
+[00:47:52] I would rather have them do it.
+[00:47:53] I'll give them the resources to do it and let them do it.
+[00:47:56] They know how to do it.
+[00:47:57] They know how to do things we don't even know how to do.
+[00:48:00] And so the goal here is to actually get the biological populations, the communities in your soil, so that they're thriving and you're just broadening and everything.
+[00:48:11] So there's nothing wrong with that.
+[00:48:13] And we'll see here in a minute with another slide, if I don't run out of time.
+[00:48:17] It's 1150.
+[00:48:19] What time is it?
+[00:48:20] 1150.
+[00:48:21] Okay, I think that yeah, we'll have to save that 1.
+[00:48:27] What about sawdust or leaves?
+[00:48:30] Because, you know, the argument is made that trees run so deep into the soil, they bring up minerals that you wouldn't have otherwise.
+[00:48:36] So if you use those sawdust with chips and leaves, and you know, a bit of Mitleider back in the day would work, but you put sand and sawdust in there, right?
+[00:48:43] Sawdust in there, right.
+[00:48:44] You can get minerals and grow stuff.
+[00:48:46] What's your view on that?
+[00:48:47] I'll say, so the question was, what about sawdust or wood chips?
+[00:48:52] And Jacob Mitleider utilized those in grow beds.
+[00:48:57] And what do I think of that?
+[00:48:59] Well, he used soluble nutrients.
+[00:49:00] He used the sawdust and the chips and actually sometimes he used sand.
+[00:49:06] There were a few things that he used to bypass the soil.
+[00:49:10] Basically I'm not fixing the soil, I'm going to bypass it.
+[00:49:13] And he used primarily soluble nutrients.
+[00:49:16] It was not a sustainable system.
+[00:49:18] It worked really well.
+[00:49:19] He was really good at what he did.
+[00:49:22] But it was not a sustainable system.
+[00:49:24] If you ever stop, what I want to do, I mentioned it, the parable of the 10 virgins, I want oil in the lamp.
+[00:49:34] I want extra oil in the lamp.
+[00:49:37] And we'll talk about it this afternoon.
+[00:49:38] I'll just mention it really quickly.
+[00:49:41] Actual long-term humus in the soil is made, it's 40% oil.
+[00:49:48] And it's actually fungi that produce the long-lasting humus in the soil.
+[00:49:53] It's not produced from carbohydrates.
+[00:49:54] It's produced from fats.
+[00:49:56] And you have to have a high-energy system in order to generate that.
+[00:50:01] And most systems are not producing that kind of energy.
+[00:50:05] But so, you know, I learned actually some stuff from him though about trace minerals.
+[00:50:10] So I'm not being negative.
+[00:50:11] I'm just saying that that was his approach.
+[00:50:14] But It's not a sustainable system.
+[00:50:17] It has to have constant management.
+[00:50:21] And it's using soluble nutrition.
+[00:50:23] I want to get so that it may not go forever, but it can tarry, where if I can't.
+[00:50:29] And that day's coming.
+[00:50:30] I don't have time.
+[00:50:31] I won't share it now.
+[00:50:32] But that day's coming where you're not going to have access to the things you have access to now.
+[00:50:39] So you better do it now or you won't have the opportunity to do it.
+[00:50:43] And so it's not just you, It's not just you and I, but we're going to be targeted even more using the same excuses.
+[00:50:50] But they're about to limit nitrogen use.
+[00:50:53] And so don't you want to be in a position where when they come and say, you can't do this, you can't do that, you can already say, well, I'm not doing that.
+[00:51:04] This is what I'm doing.
+[00:51:05] I'm generating all my nitrogen from cover crops and green manure and nitrogen fixing bacteria, those type of things.
+[00:51:15] Well, you can't use foster somewhere.
+[00:51:17] I don't need to.
+[00:51:20] I can get all they need out of the soil.
+[00:51:24] Now, I better not go there because we're out of time.
+[00:51:28] What time is it?
+[00:51:31] That's 54.
+[00:51:32] Okay, this was supposed to be the end of the 1st hour.
+[00:51:37] We'll get there, I'll speed it up on some of this other stuff.
+[00:51:41] I think I've already shared some of the conclusions.
+[00:51:45] Don't abandon it, but just understand what it is.
+[00:51:49] It's that principle thing again.
+[00:51:50] Understand what is required, what am I gaining, what benefit am I gaining from this, what are the risks, what are the liabilities of using this?
+[00:51:58] And the bottom line is, you're mining your soil, You may be getting some improvements with it, but they're going to be short-lived.
+[00:52:07] Let's say, at this museum we went to, they were showing what the difference of, if you had a parts per million, they were trying to illustrate it.
+[00:52:16] And they had a bin with, it was like 1000000 beads in it.
+[00:52:22] And they had like 10 different colored beads in there.
+[00:52:25] Can you see 10 parts per million in this thing?
+[00:52:28] Well, it depended on how it got stirred or whatever, like that is whether you could even see it or not.
+[00:52:35] But, you know, 1st of all, all soils don't have everything they need.
+[00:52:42] And all soils need something.
+[00:52:46] And so how much energy does it take if I've got, if you've got to scavenge the soil and I only have a little bit of something and the plant needs a bunch of it, how much energy do you have to put into that soil to get enough of a population, microbial population, to find that limited resource?
+[00:53:07] It's this abundance and scarcity thing again.
+[00:53:09] Whereas if you provide it at an abundant level, knowing where that optimum level is, which we do, much less energy to access the same resource.
+[00:53:23] And that energy all goes to growth and production rather than to trying to deal with the scarcity and the limited things.
+[00:53:30] OK, I better stop there.
+[00:53:31] Does anybody have any questions?
+[00:53:32] We have a couple minutes left.
+[00:53:34] I just wanted to go back to 1 of the very 1st things that you said about the Albrecht method and how it compares to the regenerative method.
+[00:53:43] You said that it starts with chemistry.
+[00:53:46] It starts with chemistry.
+[00:53:48] It starts with chemistry to achieve physics.
+[00:53:51] And when I showed that pie chart, that soil structure, when I say physics, it's the structure.
+[00:53:56] You're building a house for the microbes.
+[00:53:59] So You're getting that air and water dynamic in the soil.
+[00:54:02] So the chemistry establishes the physics.
+[00:54:04] Now, biology can establish some of that physics, too.
+[00:54:07] But it's a lot more fragile than the chemistry side of it is.
+[00:54:10] You want both of them.
+[00:54:12] You don't have to choose between 1 or the other.
+[00:54:15] You need both of them.
+[00:54:17] So you provide the resources, you build the house, and then you let the biology loose, and they thrive.
+[00:54:25] So it's the opposite way around of putting the biology on and trying to get the biology to fix all that stuff when it can't honestly fix it all.
+[00:54:34] But you can benefit from it.
+[00:54:35] I know growers that have gotten fantastic results from it.
+[00:54:39] And I know there's a reason why, because they would do a mineralization too.
+[00:54:45] How about that?
+[00:54:46] Yeah.
+[00:54:47] I just wanted to ask you, we've been growing rye and cover crops in our field, harvesting rye, grain, and straw, but we got these thistles in the year, and we've taken over, and I just wonder if you have any solution.
+[00:55:01] So they're growing rye and you're harvesting the grain and you've got thistles moving in.
+[00:55:07] You have your calcium levels are too low and your potassium and or magnesium are too high.
+[00:55:15] And the solution there is that you need calcium.
+[00:55:18] So would you put lime on?
+[00:55:20] Well, yeah, you would put, well, there's 3 different things that you could put on.
+[00:55:23] 2 different types of lime, high calcium lime and dolomite lime, which is calcium and magnesium.
+[00:55:28] You want to make sure which 1 you need.
+[00:55:31] Because if you're high in magnesium already, you'd want high calcium lime.
+[00:55:36] Probably.
+[00:55:36] Now there are some times where you may need some dolomite lime too.
+[00:55:42] But as you balance that out, as you bring the calcium up, it has a one-to-one relationship with magnesium, or it can actually push out magnesium and potassium and sodium.
+[00:55:53] And so, this is typically 1 of those things that grows in a low calcium, high magnesium, potassium soil.
+[00:56:02] Is it all in my calcium?
+[00:56:04] No.
+[00:56:05] Well, I honestly can't tell you.
+[00:56:06] You might need some of both, but if I had to guess, I would say high calcium line.
+[00:56:11] But it depends on, you know, the size of the bucket and how much of those things are there and as to what you wind up doing.
+[00:56:19] It's there's a there's science to it it's just it's just plain arithmetic but if you measure these things you see what's in the bucket what needs to be in the bucket and then how do I fill the bucket and I'm talking about exchange capacity or the capacity of the soil to hold fertility.
+[00:56:33] You know, you figure out what's in the bucket, what you need that's not in the bucket, because you know how much you need.
+[00:56:40] And then you find the resource that's going to fit that need the best.
+[00:56:45] So, but it's a low calcium problem.
+[00:56:49] That pie chart was percent by volume or percent by weight?
+[00:56:53] By volume.
+[00:56:55] Yeah.
+[00:56:59] What are your thoughts on raised bed guarding and kind of almost doing a soil replacement like what Midlifer is doing, because if your soil is really bad, like in North Arkansas where it is pretty bad, is it worth the energy to try to almost create your own soil on a raised bed to get better production.
+[00:57:21] Okay, so the question was, what about doing raised beds if you have really poor soil, and would it be better to just create your own soil?
+[00:57:32] I was asked 2 questions.
+[00:57:34] Well, the 1st question I ask is, why are you putting the raised beds in?
+[00:57:37] Because typically people put raised beds in, well, there's 0.333 reason, but for 2 reasons.
+[00:57:41] 1, they've got poor drainage, and so they're raising it up some to get better drainage, or they've got poor fertility and they're trying to concentrate the fertility.
+[00:57:49] There's 1 other reason is, you know, if a person doesn't like bending over, so they put those really high, these really high beds in.
+[00:57:56] And gophers and rabbits.
+[00:57:57] Well, yeah, and gophers and rabbits.
+[00:57:59] Yeah, there's a few.
+[00:58:00] What about if it's all rock?
+[00:58:02] Well, yeah, okay, if you're all rock, you don't really have soil, you have rock.
+[00:58:05] And so my experience has been that you just bring in a different set of problems.
+[00:58:13] Now, that set of problems might be easier to deal with than the percent of problems you have.
+[00:58:19] So it's a matter of looking at what the conditions are.
+[00:58:22] You can fix any soil.
+[00:58:26] It's just a matter of what needs to be done to fix it.
+[00:58:28] And some are pretty far out.
+[00:58:30] Out.
+[00:58:30] If it's soil, not rocks.
+[00:58:35] If you've got rocks, that's not soil.
+[00:58:45] Okay, so the question is, what do I think about the JADAM or the Korean natural farming?
+[00:58:51] They use a lot of ferments and inoculants and things like that, and they work well.
+[00:58:58] They're not going to solve the problem.
+[00:59:00] You always hear the wins.
+[00:59:02] You hear the stories where people did really well.
+[00:59:05] You don't very much hear the stories where a ditch didn't work very well.
+[00:59:09] And again, it comes back to the same thing.
+[00:59:12] If you've got mineral imbalances and you've got significant excesses or deficiencies and things like that, that can only go so far, you're using biology again and you're using ferments and stuff to really extract, you know, fertility from the soil.
+[00:59:27] But in the long haul, it's not gonna fix the problem.
+[00:59:31] So there's lots of schools of thoughts out there.
+[00:59:35] These are the methods I'm talking about.
+[00:59:37] There's all kinds of methods out there.
+[00:59:40] And some of these things can certainly enhance or help in your situation.
+[00:59:45] But I always try to look at what are the underlying, what are the principles involved and what are the underlying problems and what is the best way to solve those problems and address them that way.
+[00:59:55] So I don't have anything negative to say about it.
+[00:59:58] I've seen people do really well with it.
+[01:00:00] I think there's a big mission farm over in Africa that uses jidam.
+[01:00:04] They seem to be doing well with it.
+[01:00:06] I haven't seen any of their soil, so I don't know what the overall situation is.
+[01:00:13] Can you recommend other authors that would be good reading?
+[01:00:18] You've mentioned several already, but.
+[01:00:21] Well, if you wanted to understand what I do, Hands On Agronomy by Neal Kinsey would be the best book for that.
+[01:00:30] If you want a good picture of regenerative agriculture, I think Matt Power's book, Regenerative Soil is a good reading, not what they're doing.
+[01:00:41] What is the truth?
+[01:00:42] Well, it's kind of an Isaiah 28 thing.
+[01:00:45] It's here, little, there, little, line upon line, precept upon precept.
+[01:00:49] You usually have to wade through a lot of stuff to find the pearls.
+[01:00:54] What about Albrecht's books?
+[01:00:56] You should write some books.
+[01:00:59] I've been trying to, man.
+[01:01:00] I'm not a writer and it's just something that constantly pulls me away from it.
+[01:01:06] Yes, there's the Albrecht papers which are compilations.
+[01:01:09] There's 8 volumes of it, compilations of different papers and presentations.
+[01:01:14] He traveled all over the world.
+[01:01:17] I think we're done, so if anybody needs to leave for lunch, that's fine.
+[01:01:23] Just a side note, because we're past here, just a side note for you.
+[01:01:29] Does anybody know why they started putting fluoride in the water and in toothpaste?
+[01:01:40] Well, the people in Hereford, Texas had no cavities.
+[01:01:45] None.
+[01:01:46] Nobody in that part of the panhandle of Texas had any dental problems at all.
+[01:01:54] So they went in there to try to figure out why.
+[01:01:57] They checked the well water, and the well water had fluorine in it.
+[01:02:03] Now, it had something.
+[01:02:05] It actually had fluorophosphate in it.
+[01:02:10] So, actually, Dr.
+[01:02:14] Olbeck, in his early 50s, Him and another researcher put a full page ads out in all these major newspapers throughout the country challenging the people putting fluoride into the toothpaste to show them the evidence of its value.
+[01:02:29] Why did they do that?
+[01:02:30] Because when you read on your toothpaste tube, what does it say is in it?
+[01:02:34] Fluoride.
+[01:02:34] What kind of fluoride?
+[01:02:38] Sodium.
+[01:02:38] I heard it.
+[01:02:39] Sodium fluoride.
+[01:02:40] It wasn't sodium fluoride that was preventing cavities.
+[01:02:44] It was fluorophosphate.
+[01:02:47] And so there were 2 companies producing toothpaste back then, and 1 of them promised no cavities and the other wouldn't say anything at all.
+[01:02:57] Which 1 do you think had the fluorophosphate in it?
+[01:03:01] The 1 that said the prevented cavities had the fluorophosphate in it.
+[01:03:07] The ones that had the sodium fluoride in it didn't say anything at all about preventing cavities because it didn't prevent cavities at all.
+[01:03:14] Sodium fluoride is a waste product of industry.
+[01:03:18] And that's why it's cheap and it's why it's utilized there.
+[01:03:22] But anyway, just something that they did back in the 50s challenging this.
+[01:03:26] Also, if you're curious about it, maybe I should save it till everybody's here.
+[01:03:31] In 1959, when John Dewey ran against Harry Truman for president, remember Lewis Braunfeld I talked about in that group of people at Pleasant Valley there?
+[01:03:44] Dewey was going to make Lewis Braunfeld the USDA secretary, the Ag Secretary, if he won the election.
+[01:03:50] And Bromfeld intended to mainline the Olbrecht method into US agriculture, the whole of US agriculture, what I do now.
+[01:04:02] Dewey lost.
+[01:04:04] Bromfeld didn't become Ag Secretary, and this program never got, and it actually from there on got buried by the Green Revolution and everything.
+[01:04:16] But it just shows you the prominence that it had back at that point in time.
+[01:04:20] But it was up against tremendous opposition from the military industrial complex, believe it or not.
+[01:04:30] Because they needed somewhere to sell their nitrogen because they weren't making bombs anymore.
+[01:04:35] Or not enough bombs.
+[01:04:36] Okay, enjoy your lunch.
+[01:04:45] AudioVerse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[01:04:51] If you would like to know more about AudioVerse or if you would like to listen to more sermons, please visit www.audioverse.org

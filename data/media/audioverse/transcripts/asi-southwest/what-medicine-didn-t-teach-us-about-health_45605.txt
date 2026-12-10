@@ -1,0 +1,617 @@
+[00:00:00] Yeah, so I wanted to share a little bit about my story to start off with.
+[00:00:05] And so like everybody else, it all starts with a dream.
+[00:00:08] And growing up, seeing all my whole families in the healthcare industry and seeing the stories that they told about healthcare, it really struck this dream inside of me that, you know, I wanted to be able to go out there and help people to regain their health, to be able to live a full life, and so that's how it all started.
+[00:00:30] And then came the reality of training.
+[00:00:33] So once, you know, I got into medical school and residency, the first year of medical school, of course, is all your normal anatomy, your normal physiology.
+[00:00:42] You learn everything about how God created us, you know, and an amazing, amazing thing, how you, you know, study all the cells and everything how it functions and operates in such a wonderful way.
+[00:00:53] And then after the first year, you learn all the disease.
+[00:00:56] So you start learning all the abnormals.
+[00:00:58] So you start learning about the pathophysiology, the abnormal, you know, cells, abnormal disease and everything that's going on in the body, in the disease state.
+[00:01:11] And so as I went through the training, of course, it's, and I'm sure you've seen some of the memes or the little pictures that they show about medical school and they say This is medical school and there's shows like drinking water out of a fire hydrant There's there's all this water coming at you all this information coming at you so rapidly and it's hard to really take it all in.
+[00:01:32] So that was kind of how the reality of the training was going.
+[00:01:36] And what I started learning is that through this whole process, it was basically trying to figure out what the disease is, you know, the diagnosis, like we learned earlier on what diagnosis means.
+[00:01:49] So we're trying to diagnose what the disease is and then figure out what medication to give.
+[00:01:53] So there's about 15, 000 different diseases out there, or even more, you know, at least 15, 000.
+[00:02:02] And of course the main thing is you're trying to figure out, okay, what does this person have?
+[00:02:05] What are some of these symptoms?
+[00:02:07] And if you put all these symptoms together and you put all these labs together, then you get this diagnosis.
+[00:02:12] And then after you get this diagnosis, okay, the next step is what medication can I give this person to help them out?
+[00:02:19] And what you rapidly start noticing as soon as you start seeing this process and seeing it over and over and over again is that it really seems kind of like a patchwork model.
+[00:02:30] Because the patient comes in and you take their blood pressure, it's high, you tell them okay, come back next week and we'll check it again.
+[00:02:38] And they come back next week and the blood pressure is still high.
+[00:02:41] And so now you're saying, well, you need to start on a medication.
+[00:02:45] So we're going to start you on a blood pressure medication.
+[00:02:47] And so you start on a blood pressure medication and you might be on that for a while.
+[00:02:52] And then a few months later or 2, you know, it might be a year later, blood pressure is a little bit higher now.
+[00:02:58] So now what do you do?
+[00:02:59] You have to increase the blood pressure medication or start another blood pressure medication, right?
+[00:03:04] And so, and I see, you see the cycle going on and on.
+[00:03:08] And it became something very common through the training and through the whole residency, started noticing that what we were doing was kind of, it seemed a little bit like a patchwork model.
+[00:03:18] It happened with blood pressure.
+[00:03:20] It happened with diabetes, right?
+[00:03:21] So your blood sugar is high.
+[00:03:24] You start a medication, start another medication.
+[00:03:26] And then, of course, we talked about lipids and all these different things and everything was, it seemed like it was kind of a same model going over and over, and it's a patchwork model.
+[00:03:37] Overweight, there's several things that we do for overweight, and part of it is people have gotten accustomed to this model, And so now they want something that will fix their weight.
+[00:03:48] So they either, you know, have surgery.
+[00:03:51] So a lot of times, and there is a place for all of this.
+[00:03:54] So I'm not saying that, you know, I'm not saying that this is something that we completely is wrong.
+[00:03:59] But there is a place for this.
+[00:04:01] And we see it so often.
+[00:04:02] And so Someone's overweight and they get you know bariatric surgery.
+[00:04:06] So they get gastric sleeve or gastric bypass and You hope that okay, they're gonna lose some weight through that through that process and then Now, of course you have all the GLP-1 medications and you start seeing like people want to be on these medications because they'll lose weight.
+[00:04:25] You know, I've tried everything else.
+[00:04:26] I've tried all the diets.
+[00:04:31] I've tried all the different things to do.
+[00:04:33] And it's still not working.
+[00:04:35] So can I just have a medication?
+[00:04:37] And so this is what I started noticing.
+[00:04:39] And so I want to spend some time on this slide.
+[00:04:42] And this one's really important here.
+[00:04:45] So the health costs we're seeing, and let's see if we can just break this down for you a little bit here.
+[00:04:51] So, so the bottom is, of course, is the health expenditure per capita, per individual, basically, how much it's costing the U.S.
+[00:05:00] Or any of these developed countries to give health care.
+[00:05:04] And so if you see, and then the other side is of course the life expectancy.
+[00:05:09] So this is the graph of life expectancy versus cost.
+[00:05:14] Life expectancy, You see so many other countries, right?
+[00:05:18] 1 that sticks out for sure is Japan.
+[00:05:20] So their life expectancy is 84 or above.
+[00:05:25] And their health cost is a lot less than the U.S., right?
+[00:05:30] And we all kind of started around the same amount of cost, same amount of life expectancy.
+[00:05:35] And then you can just see as the years go by that that's all changed.
+[00:05:41] And this is an old graph, actually.
+[00:05:44] This is not the newest thing.
+[00:05:45] So I put some of the newest data here from Medicare and Medicaid, and spending is growing 7.2 percent, 2024, reaching $5.3 trillion, or $15, 000 per person, to do what?
+[00:06:00] What are we doing?
+[00:06:01] Are we increasing life expectancy?
+[00:06:03] From this graph, what do you guys see?
+[00:06:05] We're not really increasing life expectancy.
+[00:06:09] And so that, for me, started, like, really started to open up things and trying to figure out what is going on.
+[00:06:15] Why are we spending so much, yet not getting the results that we're expecting?
+[00:06:20] And so I started looking at Japan, which is Japan is 1 of the ones that we see as the healthiest or at least the longest living people.
+[00:06:29] And what are they doing?
+[00:06:30] Is it because we don't have enough primary care?
+[00:06:32] Because 1 of the things I was thinking is maybe that country or countries over there have better primary care and so they're able to like see patients more often, they're able to follow up with patients more often, because as we know primary care here in the United States, an individual averages about 4 visits a year with a primary care doctor.
+[00:06:51] That's the average.
+[00:06:52] And so of course it's hard to really follow up with a patient if you're only seeing them 4 times a year.
+[00:06:57] But what I learned is, and there is a shortage.
+[00:07:00] In the United States, the specialists, if you look at all of the physicians, the specialists make up most of the physicians, right?
+[00:07:10] So, 70% more than 70% are specialists.
+[00:07:12] And primary care is only 25, About 25% of American physicians are primary care.
+[00:07:19] So it is a small number and there's a huge demand for primary care, there's a huge need for it.
+[00:07:24] So I thought maybe that was it.
+[00:07:26] But then I looked at Japan and something interesting about this is Japan actually, if you look at it, trained primary care doctors, it's only less than .5% are primary care physicians, as trained primary care physicians.
+[00:07:40] So everybody is a specialist in Japan, but then they also provide of course primary care to their patients.
+[00:07:46] So there isn't really such a thing as a trained primary care physician.
+[00:07:50] So then I said what else is different?
+[00:07:52] What is different from Japan and us?
+[00:07:56] And so the next thing that came up was let me look at some of their diets.
+[00:08:01] Let me look at their exercise.
+[00:08:04] And what I saw there was, I thought it was going to be something that would blow my mind.
+[00:08:10] It was just a small difference.
+[00:08:13] So they did have the difference that over there they spend usually about 2, 000 more steps, they put in 2, 000 more steps on average than here.
+[00:08:22] And so that's about a mile.
+[00:08:24] So I was like, okay, they walk about a mile more on average per day.
+[00:08:27] And their diet, what does their diet consist of?
+[00:08:30] Their calories.
+[00:08:31] So they actually consume about 200 to 300 less calories than here in America.
+[00:08:36] So that, I mean, that makes a difference, and we're gonna talk about that.
+[00:08:39] Even if it's a small difference, it does add up.
+[00:08:43] And so I look more into it, and also what do they consume?
+[00:08:47] So over here we consume about 60% of our diet consists of ultra processed food.
+[00:08:54] While over there in Japan it's about 20 to 30 percent.
+[00:08:59] And what really started to blow my mind was when I started looking at obesity rates.
+[00:09:03] So when I started searching and digging deep and looking at obesity rates, does anybody have a guess?
+[00:09:08] Let's just start with America.
+[00:09:09] Obesity rates in America, what do you guys think?
+[00:09:13] Is it more than 20% obesity in America?
+[00:09:17] Yes.
+[00:09:18] More than 30 percent?
+[00:09:20] Yes.
+[00:09:21] It's about, so obesity is about 40 percent is the obesity rate in America.
+[00:09:26] So almost half of Americans are obese, and that's a BMI of 30 or above.
+[00:09:31] And compared to Japan, the obesity rate in Japan is 4%.
+[00:09:35] So we see a huge difference in obesity rates.
+[00:09:39] And so it's so stunning that I even looked at it and they have a different BMI scale.
+[00:09:45] If you guys want to look at this later, so in America, we start overweight is 25, BMI of 25 to 29.9, 30 to 34.9 is class 1 obesity, you know, 35, non-class 2 obesity, 40, class 3 obesity.
+[00:10:01] So I looked at Japan, Well, their obesity is so much lower that they actually have a different scale.
+[00:10:07] So their obesity starts at BMI of 25.
+[00:10:10] So if we were to look at Americans and say how many Americans are obese if we look at a BMI of 25, what do you guys think that would be?
+[00:10:19] Yeah, close.
+[00:10:20] So 70%, 72% of Americans, adults, 20 and above, would be considered obese in the calculation of Japan for their BMI.
+[00:10:34] So this is something that really struck a chord in me.
+[00:10:37] And so going back with this model, coming out of residency, you know, and I'm gonna share a little bit of my story, I wasn't the healthiest person.
+[00:10:47] So if we were to use the calculations of Japan, I was definitely in that 70% of Americans that was not, you know, in the weight limit that should be.
+[00:10:59] And so I came out of residency, ready to start, and I don't know if any of you have had an old Honda that you, you know, like that has a fuel gauge, and sometimes you see it go to empty, and you might go on it for a day or 2 and still empty, and then you go on it for a few days and it's still empty.
+[00:11:18] Well, that was my life.
+[00:11:20] So I felt like when I finished residency, I just saw the gauge, it was just empty all the time.
+[00:11:25] There was nothing in that tank.
+[00:11:27] And so I figured something has to change.
+[00:11:30] By the time I finished residency, I was on 3 medications, starting my fourth medication.
+[00:11:35] Just because of all the chronic stress and the late nights and all the work that I was putting in, I was taking steroids just to keep all the inflammation down, basically from all from, you know, the medical school residency That was more than basically 9 years that had been put in this high-stress environment.
+[00:11:54] And so something interesting that I did was I did a DEXA scan on myself.
+[00:12:00] And DEXA scan we usually do for bone density, right?
+[00:12:03] So I did a DEXA scan because I was interested in looking to see what percentage of fat I had or what percentage of muscle, just to get a starting point.
+[00:12:11] And when I did the DEXA scan, what shocked me and left me like, I was in my 30s at that time, was that the DEXA scan that I was borderline osteopenic.
+[00:12:23] So my bone density was already like an elderly woman, basically, And I was in my 30s.
+[00:12:31] And anybody that's in the medical field knows that we build bone and then we plateau and then we start to decline our bone building process.
+[00:12:41] So I said something has to change.
+[00:12:43] I'm chronically inflamed.
+[00:12:45] I'm chronically having, of course, my bone density is low.
+[00:12:49] I'm overweight, almost obese.
+[00:12:51] Something has to change.
+[00:12:52] And we talked about it with my wife.
+[00:12:55] And so we decided we're going to do something different.
+[00:12:58] And so we started doing, Little by little, we started working on our health.
+[00:13:03] And it wasn't easy, because of course, everybody has a busy schedule.
+[00:13:07] And I think I can relate with most of you when you say that in the day, you don't feel like you have enough time to do everything that you need to do.
+[00:13:16] So we had our first daughter at that time, or Elena, our daughter, and we decided we're going to go to the gym.
+[00:13:22] When are we going to go to the gym?
+[00:13:23] Well, we'll go in the gym at 5 a.m.
+[00:13:25] And said, well, Elena's sleeping.
+[00:13:27] Well, we'll just put her in the car seat and we'll go to the gym and we'll just, I'll go, you know, Shan will go in the gym and then we'll switch out and I'll go in the gym and she just stays with us in the car.
+[00:13:35] And we did that.
+[00:13:35] We only had 1 car at that time.
+[00:13:37] And so we did that for a while, and we started to see the effects of working on our diet, of working on our health, of going to exercise, how we started having more energy, how now that fuel tank that was empty and like it seemed like it was just starting back over, the fuel tank, it actually started to come back up.
+[00:13:56] Like we started to get energy back.
+[00:13:58] We could think.
+[00:13:59] The brain fog that comes out of residency, your brain just, I just couldn't think anymore.
+[00:14:04] And little by little you felt like energy was coming back to you.
+[00:14:08] And so that's why I'm passionate about this topic because I think God created all of us to live healthy.
+[00:14:15] He didn't create us to be living a life that's lacking energy, lacking efficiency, lacking everything that we need.
+[00:14:24] He created us to be, and we'll talk about that more.
+[00:14:27] So I shared a little bit about my reality.
+[00:14:30] And then the question always was, what will my future look like if nothing changes?
+[00:14:35] So if I kept on going the way it was you know What would that look like 10 years from now?
+[00:14:42] You know 15 years from now and so I knew that like I said before something had to change A big part of that was having children.
+[00:14:51] I think you always think, you know, when you have children, you think, I want to make sure that when they grow up, you know, that everything that I've spoken, you know, basically that you've, the talk, you walk the walk and talk the talk, basically.
+[00:15:08] So everything that you tell people, that you're actually living that.
+[00:15:12] That your kids aren't just seeing something, seeing someone say something, and then not do it.
+[00:15:17] And so that was a big thing for me.
+[00:15:19] And just seeing that, I said, we need to do something.
+[00:15:22] And if you would see my wife, she was pregnant with our second child, she had the other kid in the stroller and she was running races.
+[00:15:31] So if she was doing it, I had to do it.
+[00:15:33] There was no way around it.
+[00:15:35] So what actually creates health?
+[00:15:37] So all that is basically just the introduction just to get you guys interested in health.
+[00:15:42] And there's no 1 better, for me this story is 1 of the best ones, is Sir Dave Brailsford.
+[00:15:50] Have you guys heard of this guy, Sir Dave Brailsford?
+[00:15:54] No?
+[00:15:54] Oh good.
+[00:15:55] So this is gonna be new to you and I enjoy talking about the story because It's such an amazing story.
+[00:16:02] So this gentleman, he basically was the cycling coach that transformed an entire team, the British team.
+[00:16:11] So what was the British team before him?
+[00:16:15] So let's go over that a little bit here.
+[00:16:18] Since 1908, British riders had won just a single gold medal at the Olympic Games.
+[00:16:23] Since 1908.
+[00:16:26] In 110 years, no British cyclist had ever won the Tour de France.
+[00:16:30] And I want to explain a little bit about the Tour de France because I think when it comes to health, nothing is bigger or as far as an athlete than the Tour de France, the endurance, everything that goes into it.
+[00:16:43] They're almost superhuman.
+[00:16:45] So they go through 21 days of going through stages.
+[00:16:48] Basically, you're maxing out your output in these 21 days.
+[00:16:53] And so, they race for 20, basically, they're there for 23 days.
+[00:16:57] 21 of those 23 days, they're maxing out.
+[00:17:00] They're giving everything they have.
+[00:17:02] And they're running the race on, of course, there's through the Alps, there's different parts of the races, so some are mountain climbs, some are time trials, and they have to be not only good, because in cycling you have athletes that are built more for endurance, for long rides.
+[00:17:20] You have cyclists that are built more for sprints, so like those time trials.
+[00:17:24] You have different types of athletes.
+[00:17:26] But for the Tour de France, you have to be good at everything, basically.
+[00:17:30] Because what happens is every event, you get a time.
+[00:17:33] And it gets compared to the top person in that event.
+[00:17:37] So the top person in the event, let's say did 4 hours for the whole stage and you did 4 hours and 10 minutes, 10 minutes gets added to your total amount of time.
+[00:17:48] And through 21 days, basically, your total amount keeps on getting added or subtracted if you're the winner of that race.
+[00:17:55] So to win a Tour de France is a feat that is like no other.
+[00:17:59] They say It's 1 of the biggest tests of endurance of athletes.
+[00:18:06] And so no British cyclist in 110 years had ever won it.
+[00:18:10] It was so bad that the top bike manufacturer in Europe at that time refused to sell bicycles to the British cycling team because or put them on this Cycles because they they thought this would be terrible marketing if they were on their their their bicycles They their sales were just tank because nobody Nobody even gave any credit or credibility to the British cycling team.
+[00:18:33] That's how bad they were.
+[00:18:35] And so this is where it enters the 1% principle.
+[00:18:37] And I want you guys to remember this because this is crucial.
+[00:18:42] So the 1% principle, and Brailsford was the 1 that really introduced this or really made this big was that if you can take each component of this of the race or the components that go into Cycling and prove it by 1% if you can take let's say your diet and prove it by 1%, if you can take your sleep and prove it by 1%, if you can take the gears that go on the bicycle and prove that by 1%, if you can take all these things and you add all these different components together, it's going to make a drastic difference in the end.
+[00:19:20] And so his theory was the 1% principle, okay, so the marginal, the marginal difference.
+[00:19:26] So if you can just do a small things, and what do you do?
+[00:19:29] So he started doing that.
+[00:19:30] So he started noticing in this Tour de France, the riders are in hotel rooms and they're not getting the best sleep possible.
+[00:19:39] So if I can take the mattress that they use at home, their best mattress, the best pillows, to these hotel rooms, put them in their own bed, in their own pillows, so they sleep the best possible, then we might have 1%.
+[00:19:50] Is that gonna win the race?
+[00:19:52] No, but it's gonna give you 1% better chance of improving that component of sleep.
+[00:19:58] Then he saw, yeah.
+[00:19:58] If I can chip in.
+[00:19:59] Yeah.
+[00:20:00] So I was thinking about the pillows that they were testing and they found through a series of tests which 1 made them sleep longer and if you sleep an average of 7 hours a night let's say maybe they probably sleep less but let's you know 7 hours is a healthy amount you know times 60 that's 420 minutes So the 1% is just 4.2 minutes better or more in the quality.
+[00:20:25] So we're the mark, the aggregate of the 1%, we're talking hairs, but he looked at everything, like you said, pillows, even the cream that they would put on their hands and in their body, as you probably know they sit down a long time, what creams were better.
+[00:20:43] So every single piece of cycling was thought into this aggregate 1%.
+[00:20:49] So absolutely, yeah, yeah, it's insane.
+[00:20:52] And then he looked into the, for example, the vehicles that used to take the bicycles, he decided let's paint the vehicles white.
+[00:21:00] And so they painted the whole inside of the component where they store the bicycles white.
+[00:21:04] So they could see even the dust particles.
+[00:21:07] Because he knew that even if dust particles started forming around the gears and around the seats and everything, that would make a difference.
+[00:21:13] And that's 1%.
+[00:21:15] And so I think the biggest thing for him was that he realized that if we can, like our minds, we can wrap around 1%.
+[00:21:23] We can improve 1%.
+[00:21:25] And the thing is, we have these little wins in our life.
+[00:21:29] So If we can improve our sleep by 1% and we do that, then we can feel good about ourselves.
+[00:21:35] We had a win.
+[00:21:36] Whereas sometimes we set goals that are so high, we decide, well, I want to lose, you know, X amount of pounds.
+[00:21:43] Let's say 80 pounds.
+[00:21:45] Well, that's not, you know, that's not realistic.
+[00:21:47] And we set ourselves up for some goal that we're not going to obtain right away.
+[00:21:52] We might obtain in the long run.
+[00:21:53] But then we become discouraged.
+[00:21:55] And what happens is we end up going back to what we were before or even worse, right.
+[00:22:01] And so this is the main story.
+[00:22:04] So what happened?
+[00:22:05] Are you guys ready to find out what happened?
+[00:22:08] So Sir David Brailsford took the cycling team and, you guys Ready?
+[00:22:18] In 2008, in the Olympic Games in Beijing, he won 60% of the gold medals with the cycling team.
+[00:22:27] This is known as 1 of the biggest cycling, in history of cycling, this whole era, was 1 of the biggest ones, and it's a big 1 in all the books now of cycling.
+[00:22:38] And not only that, so what happened?
+[00:22:41] The next Olympic in 2012 in London, he won 9 Olympic records, 7 world records for this team.
+[00:22:50] In 2012, Bradley Wiggins became the first British cyclist to win the Tour de France.
+[00:22:58] In 2013, teammate Chris Fromme wins Tour de France.
+[00:23:03] Is that it or is there more?
+[00:23:06] Chris Fromm went out to win in 2015, 2016, and 2017, giving the British team 5 Tour de France victories in 6 years.
+[00:23:16] So this was an incredible, and it doesn't end there.
+[00:23:21] From 2007 to 2017, British cyclists won 178 world championships, 66 Olympic or Paralympic gold medals, and captured 5 Tour de France victories and was widely regarded as the most successful run in cycling history.
+[00:23:40] So here you can see how small choices can make a huge difference.
+[00:23:47] And that's the 1 thing I want to drive to you guys is that sometimes we really need to focus on just making those small changes in our lives.
+[00:23:56] And I know my brother's gonna talk more about that, but If we can just focus on the little things and continue, the consistency is huge.
+[00:24:07] And just making those, so, and that happened in our lives when we did exercise.
+[00:24:11] So to finish our story, during the time I started, you know, exercising, doing nutrition with my wife, I ended up losing 50 pounds.
+[00:24:19] I lost 50 pounds.
+[00:24:20] My resting heart rate used to be, when I started and I did running, I've been, now I'm doing several things, but my resting heart, I used to wake up and my heart rate was in the 90s.
+[00:24:30] That's not a great resting heart rate.
+[00:24:32] So that's you know, just to just to put it to you guys So normal heart rates is usually and during the day is like 60 to 100 is what we call, you know Your normal heart rate so waking up in your heart rates 90 is not great So now I would wake up and my heart rate was in the 40s, 50s, which is extremely well.
+[00:24:50] For me, that was a huge change.
+[00:24:52] Losing 50 pounds was an extreme opportunity.
+[00:24:55] Of course, that only goes to say the way you feel is like no other.
+[00:25:01] The energy that I got back, everything that I got back, and of course, the main thing is being a good role model to your kids, or of course, for my kids, I felt like if I can regain some of my energy and not be a dad that just gets home and is sitting on the couch and I have no energy for them, nothing to give, that was huge for me.
+[00:25:20] And so, for I will restore health unto thee and I will heal thee of thy wounds, saith the Lord.
+[00:25:28] And I want to just spend just a second here saying again that God really created us to live our best health.
+[00:25:36] We all have in our DNA, we have the best version of you.
+[00:25:40] We have the best version of you.
+[00:25:41] We have the best version of each and every 1 of us.
+[00:25:44] So if we can really dig in, get to the best version of us.
+[00:25:48] He wants us to be healthy.
+[00:25:49] He wants us to be at our best.
+[00:25:51] I didn't, we didn't talk too much about it, but of the whole health care cost that we're doing, talking about, 90% of that is just chronic diseases.
+[00:26:00] So 90% of what we're dealing with health in the United States is stuff that could be changed with lifestyle.
+[00:26:06] So that would, in a short glimpse, that's the message that I want to give out.
+[00:26:12] And of course, I'll turn it over to my brother, but I encourage you to really think about that.
+[00:26:16] And he's gonna talk more about some of the steps that we can take.
+[00:26:23] Thank you, Daniel.
+[00:26:24] That's really inspiring with your story and also with the Olympic story, right?
+[00:26:32] It shows us that it's not about trying to climb Mount Everest tomorrow, but taking that little step.
+[00:26:38] And more importantly, it's knowing that Jesus Christ is our coach, that he's there beside you, and he's trying to help us achieve that optimal health.
+[00:26:49] But there's something called excuses and we have to be realistic.
+[00:26:54] We make them, maybe a lot of them.
+[00:26:58] On 1 side we have the actual excuses that are legitimate.
+[00:27:05] Perhaps you're in that boat right now where you're working 2 jobs, you have 4 kids, and you're alone, and there's just no time.
+[00:27:15] So you're thinking, it's not now.
+[00:27:18] But it could be tomorrow.
+[00:27:21] It could be later.
+[00:27:22] But most of our excuses are egocentric.
+[00:27:26] We're just trying to look better.
+[00:27:29] We're trying to make sure that the excuse we give is so that I don't have to do what I know I need to do.
+[00:27:36] And I think that's probably where we tend to find ourselves most often.
+[00:27:41] Now, you know, there's the world's way or excuses and God's way.
+[00:27:48] And these are not parallels to health, per se, but I put them up there just to show us how God tends to work with us.
+[00:27:54] So you know Abraham and Sarah were too old to have kids, and yet they had kids.
+[00:28:00] So don't ever say you're too old.
+[00:28:01] I'm not talking about having kids, but let's apply these to health.
+[00:28:05] Perhaps you would say, I'm too poor.
+[00:28:06] I can't afford a gym membership.
+[00:28:08] I can't buy the expensive equipment that helps me exercise more.
+[00:28:13] Well, you remember the poor widow who only had meal for 1 day.
+[00:28:18] God said, give that.
+[00:28:21] And he provided, and he provided, and he provided.
+[00:28:25] Maybe it's not enough time, but we can do a lot with little time.
+[00:28:30] Jesus changed the world in just 3 and a half years.
+[00:28:33] We learned about the 1%, and I'm gonna show you that even with little amounts of time, there can be big impacts.
+[00:28:41] And perhaps you're saying, well, not good enough.
+[00:28:45] And this is dangerous thinking.
+[00:28:47] This is negative thinking.
+[00:28:48] This is the devil putting thoughts in your head that shouldn't belong there.
+[00:28:52] You are infinitely valuable.
+[00:28:56] Jesus Christ died for you.
+[00:28:58] He wants you to be happy and when I talk about health I'm not just talking about shedding the weight which comes with it and it's related to so many different things, but it's having purpose, it's having a clear mind, it's having a spirit-filled heart with Jesus there to help you serve.
+[00:29:15] So, excuses happen, but today you're going to stop making excuses and you're going to say never, it's not too late.
+[00:29:23] Today you start, if you haven't been already on that journey.
+[00:29:26] I'm going to tag with your story, Daniel, here, because it was my brother who helped me get on the bandwagon he was on.
+[00:29:34] You see there's my BMI, yes I am disclosing my BMI, don't take pictures please.
+[00:29:41] You can see there in around 2020 things started dropping, I was exercising, I was running, I always liked to do some exercise, especially when I was doing the doctoral work in Loma Linda and when I came back to the States, I continued doing some.
+[00:29:57] We have had had 2 kids by then, And then our third kid came around 2020, and you can see how BMI just shot up.
+[00:30:06] There was no time anymore, because with 3 kids, life gets just that much more busier.
+[00:30:12] And actually, I was doing no exercise.
+[00:30:15] Diet was so-so, sleep was so-so, and of course it's all-encompassing.
+[00:30:19] When something's so-so, then you just make everything so-so.
+[00:30:22] But my brother, around that same time, had started bugging me.
+[00:30:25] Hey, Claudio, why don't you come to the gym?
+[00:30:29] When do you go?
+[00:30:30] Well, we go at 5 or 6 in the morning.
+[00:30:32] Oh, no, no, thank you.
+[00:30:33] That's too, I'm good.
+[00:30:37] He kept going, Claudio, hey, I'm feeling so much better.
+[00:30:40] You need to come and check this out.
+[00:30:42] When do you go again?
+[00:30:44] Early morning.
+[00:30:46] Finally, I made it.
+[00:30:48] And it might have been a little rough those first couple mornings but once I started seeing the effects, once I started having the clear mind like you said and feeling good about doing something, doing that 1%, taking that first step, then it just caught on And I know down usually means bad, but in this case, BMI started coming way down.
+[00:31:08] I started feeling better.
+[00:31:09] My mind was clear.
+[00:31:11] I started changing my diet, because when you change 1 thing, then another thing wants to change.
+[00:31:15] And that's how God wants us to make that small step to follow him.
+[00:31:19] He's not waiting you to be perfect.
+[00:31:21] He just says, follow me.
+[00:31:23] Follow my counsels.
+[00:31:24] I've given you plenty of counsels.
+[00:31:26] Pick 1.
+[00:31:26] Start there.
+[00:31:28] Because when you start with the 1%, with the 1 choice, with the 1 little thing that you can change, that you have power over, then you're like, well I can do this, let's do the next thing, let's try the next thing.
+[00:31:40] On that same note about never too late, let me tell you a story about Grandma Gatewood.
+[00:31:45] How many of you have heard about Grandma Gatewood?
+[00:31:48] Good, I'll tell you about her.
+[00:31:50] Her name being Emma.
+[00:31:52] So sometimes, and I share this story because we can at times give ourselves excuses and think I just have it rough.
+[00:32:01] But sometimes God gives us stories that make us realize, I'm okay.
+[00:32:07] And this is 1 of them.
+[00:32:08] Grandma, before she became grandma, it was just Emma, she was 1 of 15 siblings.
+[00:32:15] So I'm sure nobody here has 15.
+[00:32:16] If not, please raise your hand.
+[00:32:17] I would love to talk to you and see what it was like.
+[00:32:19] But imagine having 15 siblings.
+[00:32:21] When you have that many siblings in your house, you have to sleep several to a bed.
+[00:32:24] She had 4 kids to a bed to sleep every night.
+[00:32:28] Her father had been in the Civil War.
+[00:32:31] He didn't have legs.
+[00:32:31] He was very abusive.
+[00:32:32] He was hard on the family.
+[00:32:34] Everybody had to work.
+[00:32:35] She had very little education.
+[00:32:38] But she found a way to read and she would find different books to read and educate herself.
+[00:32:45] She later on at age 19 got married, but things didn't change drastically.
+[00:32:48] She became the mother of 11 children herself.
+[00:32:52] And sometimes the cycle repeats itself.
+[00:32:54] And in this case, even though her husband was an educated man, he was very abusive.
+[00:33:00] To the point where she was walking through downtown 1 day in her little town, the mayor sees her with a black eye and missing teeth and says, what's wrong, Emma?
+[00:33:08] She tells him, and she says, you're not going back.
+[00:33:12] Stay with me.
+[00:33:13] I need to protect you.
+[00:33:15] She went through a divorce when times were hard to have a divorce, and she found jobs where she could stay and feed her 11 kids.
+[00:33:23] Sometimes several jobs.
+[00:33:26] A rough life.
+[00:33:29] It wasn't until all her kids were out of the house and much later in her life at age 66 when she picked up an old National Geographic that was being thrown away and she read about the Appalachian Trail.
+[00:33:42] Goes from Maine all the way to around Georgia, correct me if I'm wrong, but it's over 2, 000 miles, 2, 200 miles.
+[00:33:50] The article talked about how lovely this trail was and how you could stop at different towns and see different things along the way, and so she went all the way to Maine and started thinking, I'm gonna go south.
+[00:34:02] On day 3, her glasses had fallen and broken, she was out of food and she was lost.
+[00:34:08] The park ranger finds her and says, Miss Emma, just quit.
+[00:34:13] This is not for you.
+[00:34:15] It's a long trail.
+[00:34:17] But being a determined woman, the next year, at age 67, she's told her kids, I'm going for a walk.
+[00:34:26] Not telling her what kind of walk.
+[00:34:29] A long walk.
+[00:34:30] This time she decides to start in Georgia and move north.
+[00:34:33] She walks.
+[00:34:35] And she walks.
+[00:34:36] But not just as we tend to see hikers today with the backpack and the nice boots and all the equipment.
+[00:34:43] She just bought a pair of canvas Converse tennis shoes, put a burlap sack with some few items of food in there as you see in the picture, and an umbrella, not even a tent.
+[00:34:56] On rainy days she would find leaves to cover herself, on cold days she would heat up rocks to stay warm.
+[00:35:02] But she kept walking.
+[00:35:04] Now knowing her previous life, maybe she was looking for healing.
+[00:35:10] And there's a strong correlation with exercise, walking, fresh air, sunlight, you know these, with healing.
+[00:35:17] Mental healing, spiritual healing.
+[00:35:21] Well she hadn't finished the Appalachian Trail when somebody caught her story and started writing about it, published it to the US, and she became an instant celebrity before she got and finished it to Maine.
+[00:35:32] But the story doesn't end there.
+[00:35:35] The next year she did it again.
+[00:35:39] 2, 200 plus miles.
+[00:35:41] Again, during what seemed impossible.
+[00:35:46] 2 years later at age 71 she did the Oregon Trail which is another very, very long several thousand mile trail.
+[00:35:52] She hiked that.
+[00:35:54] At age 76, she did the Appalachian Trail for the third time, becoming the first person ever to do the Appalachian Trail 3 times.
+[00:36:06] She kept going.
+[00:36:07] Age 79, she did a yearly hike of 6 miles where people would join her, and she kept doing it till her last day at age 85.
+[00:36:18] Brothers and sisters, no excuses.
+[00:36:21] We just got to get out there and do the 1%, do the little step.
+[00:36:25] God has given us plenty of counsel.
+[00:36:27] Read it.
+[00:36:28] Pick 1.
+[00:36:30] Say, Lord, help me.
+[00:36:31] In fact, ask the Lord, which 1 do you want me to start on?
+[00:36:34] Because God knows what you need to change personally.
+[00:36:37] He is the master coach.
+[00:36:39] He is the master medical doctor.
+[00:36:41] And as the title said, doctors have their place, healthcare has its place, but when we're talking about mental, spiritual, and body health, Jesus Christ is our doctor.
+[00:36:52] He has given us a counsel and he has given us what to do.
+[00:36:56] So just go.
+[00:36:57] And that reminds me of Matthew 10 5 10 when he told the disciples, go.
+[00:37:02] What did he tell them to prepare and take with them?
+[00:37:05] A big suitcase and a lot of stuff?
+[00:37:08] No, go, just do it.
+[00:37:11] Take what you have here and speak it.
+[00:37:15] Take what you have here and do it.
+[00:37:17] You don't have to be a master at it, just try, just go.
+[00:37:20] So he sends the disciples out and they just went.
+[00:37:25] And when they came back, he asked them, how did it go?
+[00:37:29] Did they say it was a failure?
+[00:37:31] No, There was success because when you step out in faith and you do the 1%, you do the step and you follow Jesus Christ and everything that he's told us that we should be doing, there is success.
+[00:37:43] Now this is kind of a medical or background, you know, here are some studies.
+[00:37:48] We could have done this all just medical studies or research, but I think stories are more interesting and you tend to remember the stories more than the research.
+[00:37:55] But there is plenty of research out there.
+[00:37:57] This 1 was done on cardio health on older people, so those 65 to 85 years old.
+[00:38:04] 120 of them.
+[00:38:05] And after the 12 months of exercise training, there was definitely improvement in their cardiopulmonary reserve.
+[00:38:13] Now, This not only shows us that it's never too late to start exercising whether you're 5, 10, 15, or 85, but it tells us here at the end something very interesting.
+[00:38:26] Just with 500 steps a day, there was a 14% lower cardiovascular risk.
+[00:38:31] Now what is 500 steps a day?
+[00:38:33] This is a quarter mile, folks.
+[00:38:37] This is only about 4 or 5 minutes.
+[00:38:40] This is a little walk.
+[00:38:41] How many of you can do a little walk?
+[00:38:44] We can all do a little walk.
+[00:38:46] If nothing else today, in your break, go to the road and come back and do that a couple of times.
+[00:38:51] I'm sure you'll get your your quarter mile real quick.
+[00:38:53] But don't stop there.
+[00:38:54] Obviously that's just the beginning.
+[00:38:57] Another research study working on the cognition, our minds, how they work and again done with an older population.
+[00:39:05] After they did this randomized study, they found that exercise is scalable, safe, and clinically effective in preserving our late-life cognition.
+[00:39:16] So it's never too late to improve our minds, okay, to have a better, clearer mind.
+[00:39:22] So that's not an excuse to say, oh, I'm too old or I don't have time.
+[00:39:27] Just do something.
+[00:39:28] And of course the best combo is the aerobic, the strength, and the balance.
+[00:39:32] Can I add to that?
+[00:39:32] Absolutely.
+[00:39:33] So yeah, so this is something that fascinates me because I've done a little bit of research on this too, and something that's crazy about our brains is that when we start exercising, we secrete a hormone that's called brain-derived neurotrophic factors, 1 of my favorite hormones.
+[00:39:50] And so this hormone, what it does, it basically bays the body and stimulates the body to create new neurons and new connections.
+[00:39:58] And so when we're exercising, even small amounts of exercise, we see that hormone being secreted in the brain.
+[00:40:04] And not only brain-derived neurotrophic factor or BDNF is what we call it, but you also get VEGF, so vascular endothelial growth factor.
+[00:40:14] So That's another 1 that stimulates the brain to produce new blood vessels.
+[00:40:18] So you're getting more blood flow to the brain.
+[00:40:21] And along with what you're saying, there's most of the dementias that we have nowadays, so you think of Alzheimer's dementia, you think of vascular dementia, you think of Lewy body dementia, Most of these are avoidable.
+[00:40:38] So you can avoid getting these dementias by lifestyle changes.
+[00:40:43] You can't reverse them.
+[00:40:44] So once you have Alzheimer's dementia or you have Lewy body dementia, you can't usually reverse that.
+[00:40:52] But you can prevent it.
+[00:40:53] And so I always encourage people when we talk about brain health and exercise is if we're putting in some time now, we can potentially avoid something that later on we can't reverse, we can't get rid of.
+[00:41:06] And so for me, it's something that it hits really close to me because every time I work in the hospital and I see people with dementia, and I just wish I could have gone to them a little bit earlier.
+[00:41:16] Wish I could have reached out to them a little bit earlier and helped them to get their lifestyle together so they could hopefully avoid some of these dementias.
+[00:41:23] So yeah, going along with what you're saying, it's huge for our cognitive health exercise.
+[00:41:29] Thank you.
+[00:41:30] That's a good plug in there.
+[00:41:35] Another interesting story, this one's Fawjah Singh, the world's oldest marathon runner.
+[00:41:42] Again, we might say he had a similar background where he didn't walk until he was 5 years old because of weak legs.
+[00:41:49] A big family, similar to Emma's story.
+[00:41:53] But it wasn't till the death of his son and another family member much later in life that he decided to run.
+[00:42:00] Not as a professional, just he got out there, started walking, started running.
+[00:42:06] It wasn't until somebody saw that he was doing okay for his age that he got some coaching and at 89 years old, anybody here 89?
+[00:42:16] Okay, at 89 years old he started running seriously.
+[00:42:22] What did that accomplish?
+[00:42:24] Well, at 93, after a few years of training, he completed his full, his first full marathon.
+[00:42:31] Isn't that incredible?
+[00:42:33] Unbelievable.
+[00:42:36] And at age 100, he finished the Toronto Waterfront Marathon.
+[00:42:39] This was back in 2011.
+[00:42:42] Amazing, amazing story of how even at much later in life we can accomplish something.
+[00:42:49] He unfortunately died last year at the age of 114 and it wasn't because he was sick, it was a hit-and-run where somebody hit him and he passed away just last year, but I think he would have still been out and moving even at 114 years of age.
+[00:43:06] The other interesting side of the story about Fuajia Xing is that he wasn't very big, but some of his health habits were incredible, and you might notice some similarities here.
+[00:43:19] He abstained from smoking and alcohol.
+[00:43:21] He didn't touch rice, white rice or fried foods.
+[00:43:24] He drank a lot of water and tea with ginger.
+[00:43:27] He went to bed early and he sought peaceful mind, especially before going to sleep.
+[00:43:33] And while he was Hindu, I said, what a testimony.
+[00:43:37] What if people could say about us as Adventists, oh, they follow peaceful mindset before going to sleep.
+[00:43:45] And I think we should practice that when we do our prayers at night.
+[00:43:49] Lord, here are my problems.
+[00:43:51] Can you hold them while I sleep?
+[00:43:54] Can you fix them and work on them while I sleep?
+[00:43:58] You know, I'm going to go on a little tangent here, but when God created the world, and we know this very well, it's from sunset to sunrise, right?
+[00:44:06] So the day begins at sunset, right?
+[00:44:11] And we know this very good, we do this very well for Friday, but we don't do it very well for the rest of the days.
+[00:44:15] But we know every day starts with sunset.
+[00:44:18] So when I go to sleep on Sunday night and Monday starts, how does your day start?
+[00:44:24] It starts with sleeping.
+[00:44:26] God intended your day to start with sleeping.
+[00:44:30] It doesn't finish with sleeping, it starts with sleeping.
+[00:44:33] And I think there's a powerful lesson here that teaches us to start our day by sleeping in peace, by giving God our to-dos for the daytime of that day.
+[00:44:45] But the nighttime of the beginning of the day, which is at sunset, we should give him, hey Lord, this is my plan for tomorrow, you take it, help me sleep in peace, have a good rest.
+[00:44:54] And I know I'll have to wake up and live those things, but you work while I sleep, because God never sleeps, right?
+[00:45:00] So just a different way to see the days of the week.
+[00:45:04] Again, we do it very well for Friday night.
+[00:45:05] We know Sabbath starts there, but what about when you start the day, not at midnight, but the biblical way at sunset?
+[00:45:12] Sorry, I digress.
+[00:45:18] In Councils of Health, she states the following and says, when we have this great inducement before us, cannot we run with patience the race that is set before us, looking unto Jesus, the author and finisher of our faith, he has pointed out the way for us and marked it all along his own footsteps.
+[00:45:38] It is the path that he traveled, and we may, with him, experience the self-denial and the suffering and walk in this pathway imprinted by his own blood.
+[00:45:50] This is so packed in here, but the words of running the race, of walking in his pathway, just resonate with the stories that I've shared with Emma about Emma and Mr.
+[00:46:01] Singh.
+[00:46:02] How they would walk and take that next step to finish that race.
+[00:46:07] You just have to take the next step.
+[00:46:09] And as we walk our Christian life, our Adventist principles, they're biblical principles that Christ has set before us.
+[00:46:17] And we have a very good ability of putting head knowledge, I believe.
+[00:46:21] You know, we know a lot.
+[00:46:24] But is it heart knowledge?
+[00:46:26] You know, we know it, but can it burn in your heart to say, Lord, what do I need to change next?
+[00:46:33] What has to happen in my life?
+[00:46:36] Because we love to give health talks, and I love to give health talks.
+[00:46:38] We all do great health talks, and nothing wrong about them.
+[00:46:41] We need to do more of them, actually.
+[00:46:43] But imagine if Every single member that sat in our pews at our churches every day not only knew the health message but lived it and were transformed from day to day.
+[00:46:54] So that when people saw them, it wasn't just a health talk at a church, but they became living health talks, right?
+[00:47:01] I think that's the calling that we need to have in our minds.
+[00:47:08] You know, we're never alone.
+[00:47:09] So a lot of times it can be like, doctor gives you the prescription, all right?
+[00:47:13] You're out of the office, go get your medicine, go do the things I've told you.
+[00:47:18] But with Jesus Christ as our medical doctor, and this is the difference between regular health care and biblical health care, is that Jesus the doctor walks with us.
+[00:47:28] So when you go shopping, He helps you with the shopping.
+[00:47:31] When you're hungry and you're on the road and you don't know where to stop and where to find the healthier food, and you're like, Lord, there's no healthy food.
+[00:47:38] How can I buy a healthier option?
+[00:47:41] When you're saying, I have so much to do and I'm stressed, Lord, how can I decrease the stress?
+[00:47:47] The Lord is with you always.
+[00:47:49] Give it to him.
+[00:47:50] Give it to him.
+[00:47:57] You're kind of, and as we start to wrap up, God has given us a health message that is for freedom, not dependence.
+[00:48:05] And as Dr.
+[00:48:07] Daniel Hoppus, my brother, was saying at the beginning, the training, and there's nothing wrong with what doctors do, again, he said that at the beginning, and we want to put that disclaimer.
+[00:48:16] If I'm in an accident, you know, we go to the ER, I'm so glad for all the modern medicine, or if I have, you know, I have titanium in my wrist and I'm happy they fixed it, you know, when I had that fracture.
+[00:48:26] We're not saying that, but we're saying that there's so much more to health care than just a prescription.
+[00:48:33] The prescription holds you in bondage, holds you in bondage of that medication, holds you in bondage of how expensive it is.
+[00:48:40] You know, nowadays you have health insurance but you have a $16, 000 deductible, so it's like not having it, right?
+[00:48:47] You still have to pay, there's all this money involved, so you feel bondage, but in Christ, the natural remedies are easily accessible, right?
+[00:48:57] And we are, whether it's new starch or whatever acronym, we know the natural remedies are good for us, let's do them.
+[00:49:06] And then the 1% that we talked about, they make a difference, the aggregate makes a difference.
+[00:49:12] So find the 1%, find it and keep it, add another 1% and keep it, and these will add up, they'll add up, and they give transformative results.
+[00:49:26] On that note, here's a quote from Education, page 105 and 106.
+[00:49:31] It says, there can be no life without growth.
+[00:49:34] The plant must either grow or die.
+[00:49:37] As its growth is silent and imperceptible, but continuous, so is the growth of character.
+[00:49:44] At every state of development, our life may be perfect.
+[00:49:47] Yet, if God's purpose for us is fulfilled, there will be constant advancement." Again, you could almost unpack this for a whole talk, but a couple things that just stood out for me is a plant either grows or dies.
+[00:50:05] We either grow or die.
+[00:50:07] Everything God created was meant to advance, to become better.
+[00:50:13] Heaven will be eternal growth, eternal mental growth, eternal spiritual growth, and eternal all kinds of good growth.
+[00:50:22] That is life.
+[00:50:23] And I think we start practicing that now.
+[00:50:29] And 1 of my observations, or has become a pet peeve at sometimes is that when we have kids, you know, we have little kids and we see them grow and we're like, yeah, you know, you're walking now and then the elementary school, you graduated, high school, you graduated, college, you graduate, and it seems like we get at some point in our life where when then everything's like, okay, we can just stay here.
+[00:50:47] No, brothers and sisters, let us keep growing.
+[00:50:50] Keep increasing that knowledge.
+[00:50:53] And same with exercise and health.
+[00:50:55] You know, we get to our comfort zones.
+[00:50:57] So we might start walking.
+[00:50:58] Hey, I can do those 500 steps.
+[00:51:01] Easy, easy peasy.
+[00:51:03] Don't stay there, you know, keep growing, keep growing, keep growing.
+[00:51:07] We either grow or we die.
+[00:51:10] And perfection, we tend to make it a checklist, so like, Okay, you got the 10 points, you're perfect.
+[00:51:17] In God's eyes and in biblical perspective, perfection is always growing, as we saw in this statement here.
+[00:51:23] At every state of development, our life may be perfect.
+[00:51:27] So if you're here, you're perfect for that stage, but don't digress.
+[00:51:30] That's our message, don't digress.
+[00:51:32] Keep growing, Keep progressing in God.
+[00:51:38] All right, the other summary points that we wanted to do here, of course, it's never too late, as we saw in the story of Emma and in the story of Fawadzah Singh.
+[00:51:49] Find support, you know.
+[00:51:52] Health.
+[00:51:53] We were never meant to do things by ourselves.
+[00:51:56] From the beginning, God created a companion for Adam.
+[00:52:00] When he told him to build the ark, he didn't say you build it alone.
+[00:52:02] He had his 3 sons, his wife, and a community, and so forth.
+[00:52:06] We see God likes to work in community.
+[00:52:08] That's why we have ASI, right?
+[00:52:10] A community of different networks, of different functions, of businesses, so that we work together, and we help and uplift each other.
+[00:52:19] Of course, God is our support.
+[00:52:20] He helps us so that we can build that community in him.
+[00:52:25] And I leave you with this last verse here from Matthew 4, 23 and 24, and it says, and he went throughout all Galilee teaching, this is Jesus, teaching in their synagogues and proclaiming the gospel of the kingdom and healing every disease and every affliction among the people.
+[00:52:41] Those affected with various diseases and pains, those oppressed by demons, epileptics and paralytics, and he healed them.
+[00:52:51] The same Jesus that healed then has the same power and desire to heal today.
+[00:53:02] He hasn't stopped.
+[00:53:04] The same Jesus that healed spiritually the demons, epileptive, the mind, and the paralytics, the physical, wants to heal you and me, mind, body, and spirit.
+[00:53:18] And he will do it if you ask him.
+[00:53:21] Let's conclude with prayer and ask him to help us do that 1% as we move forward.
+[00:53:27] Let's bow our heads.
+[00:53:29] Loving Father, thank you so much for being a God who encourages us, who compels us to something better, who gives us wisdom, who shows us that we can do just the 1 step, to step out in faith and to do the 1%, to know that we can have victory after victory and not digress if we look into the eyes of Jesus and say, Lord Jesus, I cannot do it by myself.
+[00:53:56] I need you.
+[00:53:58] I hear what you told me to do.
+[00:54:00] Help me to do it.
+[00:54:01] Whether we're here wanting healing in our minds, our bodies, or our spirit, Father, may we truly surrender to you and to know that you are the master healer, the 1 who will heal when we ask.
+[00:54:15] Whether it's today, tomorrow, or at your soon coming, we can have the guarantee that you will heal, for that is your nature.
+[00:54:22] Thank you so much for this opportunity to be here together at ASI.
+[00:54:26] May you continue to live in us and to compel us to do what You want us to do.
+[00:54:30] In Jesus' name I pray, amen.
+[00:54:45] AudioVerse, or if you

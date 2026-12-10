@@ -1,0 +1,621 @@
+[00:00:00] And 1 of the things that we do and that we're focused on in doing in our research institute there at the hospital is to be able to provide resources, both conceptually, intellectually, as well as we hope practically and there's a couple of things that we're working on in relation to particularly what we call a wellness profile for being able to give to GPs to be able to use a lot more efficiently.
+[00:00:22] But essentially that concept of where lifestyle and everything fits in.
+[00:00:26] Now I know in a clinical practice you're getting along and using a lot of techniques which you've been taught, et cetera, But 1 of the things that I like to remind even my clinical colleagues at Sydney Hospital, Sydney Adventist Hospital, is that nothing happens clinically without there first being a shift biochemically.
+[00:00:43] And we really need to know what's happening behind the scenes in order to be most efficient about how we apply.
+[00:00:49] So in other words, taking a medical science approach.
+[00:00:52] Now what I'm hoping to do this morning is give you a little bit of an insight into potentially 1 of What is, I think, 1 of the most ineffective, or the areas where we are actually in terms of current medicine, where we have probably the least effective impact, and that's clinically.
+[00:01:13] And so if we can understand that a little bit behind, and that's dementia, Still 1 of the top 3 causes of death in Australia.
+[00:01:18] So if we can understand a little bit how it is produced and then see whether or not lifestyle, which of course we're privileged to have that perspective from over 150 years ago, so we are looking in the right direction, but let's look and see whether or not lifestyle might even have an impact in 1 of these huge areas where there's literally hundreds of millions of dollars, in fact there are billions of dollars if you include all of the drug trials, etc, that are going in trying to work out how can we stop dementia.
+[00:01:44] And in fact the answer may be a lot closer than we think.
+[00:01:48] So it is going to be a bit technical.
+[00:01:50] It's 9.30 Sunday morning.
+[00:01:51] You're all bright.
+[00:01:52] You've had a great Sabbath, rested.
+[00:01:55] I'm hoping you're going to be with me.
+[00:01:57] You'll get feedback forms.
+[00:01:59] You can just say, no, sorry.
+[00:02:00] We didn't really like that at all.
+[00:02:02] And that way I can improve on it by possibly not doing it again.
+[00:02:07] But let's have a look.
+[00:02:08] So treating, now this concept of oxidative stress, I know some of you have heard it before.
+[00:02:12] I'll give a little bit more detail about that as we go through, because we think that that's actually that, if you like, there's lots of things that can contribute to it, but this is probably that point, that final coalescing point in the biochemistry that we think that ultimately you end up with the changes to the body.
+[00:02:30] So let's have a look.
+[00:02:30] Definition, this is easy.
+[00:02:32] We'll go through it pretty quickly.
+[00:02:33] We're getting a progressive and irreversible loss of neurons.
+[00:02:37] That's not going to be a surprise to most of you.
+[00:02:39] From specific regions of the brain affecting cognition.
+[00:02:42] So basically, you're losing neurons.
+[00:02:43] And at least in the neurodegenerative dementias, There are types of dementias where you're just getting them not functioning so well.
+[00:02:49] But we're actually talking about loss of neurons themselves.
+[00:02:52] And while I'm not going to show it here for time, you'll actually see parts of the brain that are literally becoming smaller because of the fact that you get lots of neuronal loss.
+[00:03:02] So that's what we're looking at.
+[00:03:04] So there's lots of different types, vascular dementia, infectious diseases, AIDS-related dementia complex.
+[00:03:09] In fact, I did a lot of work around that in my PhD.
+[00:03:11] But then Alzheimer's, Parkinson's, frontotemporal dementia, Crooksworth-Yakob, Huntington's, mitochondrial encephalopathies, et cetera.
+[00:03:18] Lots of things actually result in this type of thing.
+[00:03:20] There's no exam on this, so you can just relax and enjoy it.
+[00:03:25] But really, the dementias from a variety of those things, and I've put them essentially in order, although AIDS dementia complex is not there, but certainly stroke links through into Alzheimer's, et cetera.
+[00:03:39] Big burden in society.
+[00:03:41] Over 300, 000 Australians currently affected, predicted to be 900, 000 by 2050.
+[00:03:47] Each week there's more than 1, 700 new cases of dementia, about 1 person every 6 minutes.
+[00:03:52] That's not bad, even in a country like Australia which is not very big.
+[00:03:56] Annual cost, 1 per cent of GDP.
+[00:03:59] Now I've seen figures, it just depends on who actually puts these figures out.
+[00:04:03] Up to $6.5 billion in associated costs.
+[00:04:06] Others have talked about around $4 billion.
+[00:04:08] But either way, it's a huge amount.
+[00:04:10] We're spending a lot on it.
+[00:04:11] And the expectation is that that's going to go up in a huge amount by not too far away, a couple of decades.
+[00:04:18] If you have a look at what's causing the main cause of this, it's the Alzheimer's type dementia, but then frontotemporal dementia.
+[00:04:24] There's a lot of similarities between these, but I'll focus mostly on Alzheimer's disease.
+[00:04:31] So basically the main point of all of that little bit is that dementia is a big problem, correct?
+[00:04:36] And certainly for those of you in general practice, I mean it's 1 of the things that your patients, particularly the older ones, are very concerned about.
+[00:04:42] So they're worried about getting dementia, Alzheimer's or as they say, Alzheimer's disease.
+[00:04:48] So up to 75% of Alzheimer's.
+[00:04:51] And we know the clinical presentation, it's classic, it's 1 that most people know.
+[00:04:55] Gradual loss of short-term memory, problems finding or speaking the right word.
+[00:04:58] I mean, so far as we go down this list, it seems like most of us have got this.
+[00:05:03] Inability to recognize subjects, forgetting how to use simple, ordinary things such as a pencil, forgetting to turn off the stove, close windows or lock doors, and mood and personality disorders depending on, ultimately, the global dementia that occurs.
+[00:05:16] And look, there's great stories, but 1 of the best I can remember is a particular gentleman who'd been given a car by his daughter.
+[00:05:25] And he took this new car, a little Ford Focus, And he drove it out somewhere, forgot where he was going, forgot how to get home, so he parked it with the key still in the ignition into somebody's driveway and then went wandering off, not sure exactly where he was intending to wander to, But he went wandering off.
+[00:05:46] Eventually the police found him and took him home, but nobody knew where his car was.
+[00:05:51] And so the daughter's going, Dad, you had a car.
+[00:05:53] Where is the car?
+[00:05:54] Well, he didn't know where the car was.
+[00:05:56] Nobody could find the car, except 2 weeks later the police actually found the car where the owner, well, the person who had owned the house that he'd driven into must have thought that they got a Christmas present and was actually driving the car around.
+[00:06:09] Now I do wonder about possibly some of the morals of the person who did it, but in any case This is obviously where somebody has significant cognitive impairment of the Alzheimer's type.
+[00:06:21] Now we're not going to go into this in too much, but I want to talk about the fact just briefly that they're what we call cholinergic neurons.
+[00:06:26] Some of you will know what I mean by that.
+[00:06:28] But essentially you've got these neurons and they use different, you know, when 1 neuron connects with the next 1, it actually releases a little chemical that goes across this synaptic cleft and it then excites the next 1 and away you go.
+[00:06:41] And these happen in fractions of a second.
+[00:06:43] Now, there's many different types.
+[00:06:45] You would know that in depression the parts of the area associated with that, then there's the serotonin bit, right?
+[00:06:49] And if you're going to the feel-goods, it's sort of like dopamine is 1 of the main ones.
+[00:06:54] It's also those reward pathways for people who get hooked on things.
+[00:06:58] Whereas this type 1, it actually uses acetylcholine.
+[00:07:02] Now you might know that 1, acetylcholine is also used in what we call the neuromuscular junction, so actually to activate muscles.
+[00:07:08] But it's the cholinergic neurons that start to die off first.
+[00:07:12] Now the reason why I'm telling you that is that when we come to the treatments, so the current therapies.
+[00:07:18] So we're losing the cholinergics.
+[00:07:21] Now, does anybody know, there will be plenty of people who knows about dopamine.
+[00:07:24] Which one's dying off in Parkinson's disease?
+[00:07:27] It's the dopaminergic neurons.
+[00:07:29] Yes.
+[00:07:30] So of course, you've got the dopaminergic neurons.
+[00:07:31] They're dying in particular tracts.
+[00:07:33] And what is the treatment for Parkinson's currently?
+[00:07:37] Essentially trying to increase dopamine within that part of the brain.
+[00:07:40] Is it actually stopping the neurons from dying?
+[00:07:43] No it's not.
+[00:07:44] It's just increasing the amount of dopamine so that the neurons that are left have to work harder.
+[00:07:49] It's a little bit like the Amen team.
+[00:07:51] If there's not enough people actually to help them out, the people that are left work a lot harder.
+[00:07:55] Most churches function that way too.
+[00:07:57] So that's exactly the treatment therapy.
+[00:07:59] But is that treatment actually stopping the Parkinson's disease?
+[00:08:04] It Stops the symptoms, sometimes quite effectively and for a few years, but actually doesn't stop the death of the neurons.
+[00:08:11] So actually you're not preventing the Parkinsonians.
+[00:08:14] Well, It's exactly the same with Alzheimer's.
+[00:08:18] So these cholinesterase inhibitors, things like tacrin, et cetera, these are cholinesterase inhibitors.
+[00:08:22] What they do is actually inhibit the enzymes that break down acetylcholine so that there's more acetylcholine available for the neurons that are left.
+[00:08:32] They make those work harder.
+[00:08:35] Now the trouble is that in Alzheimer's, it doesn't work anywhere near as well as what happens in Parkinson's.
+[00:08:41] But that's the treatment at the moment.
+[00:08:43] That was the thinking.
+[00:08:45] Very limited benefit that come out of it.
+[00:08:47] And there's other things that can be given because of the fact that these people will often get depressed for good reason, as well as later on as associated with some death of neurons.
+[00:08:56] But then the antidepressants.
+[00:08:58] Notice that these, again, are symptomatic treatments.
+[00:09:01] Now, somebody said, you know, in fact, it was 1 of my students who said, oh so these really do affect your memory do they?
+[00:09:08] Possibly thinking that she was going to go away and find some so that then she could improve her memory.
+[00:09:12] Well not quite in that way and certainly wouldn't benefit her but in any case they are symptomatic treatments.
+[00:09:19] There's a reason why I'm telling you that.
+[00:09:20] Many of you will know it.
+[00:09:22] But it's because it's symptomatic.
+[00:09:24] It's not preventing the course of the disease.
+[00:09:25] And in fact, these are quite ineffective, relatively speaking.
+[00:09:30] There is 1 other what we call a disease modifying treatment, which is these NMDA receptor antagonists, memantine.
+[00:09:38] Everybody got very excited about them.
+[00:09:39] I won't go into the mechanism, but unfortunately The evidence is lacking for a benefit of memantine in mild Alzheimer's, and there's meager evidence for its efficacy in moderate Alzheimer's.
+[00:09:51] And we know it doesn't work in advanced Alzheimer's.
+[00:09:54] This is archived in Urology in 2011.
+[00:09:56] Basically, very, very limited data to suggest that these things actually work.
+[00:10:01] In fact, what's interesting is that memantine is targeting, and I don't want to go too technical here, but it's actually targeting a process which actually produces free radical damage within the neuron.
+[00:10:14] So when I talk about oxidative stress, this is trying to target that by this particular receptor system.
+[00:10:20] This is what's called a glutamate subtype of receptor.
+[00:10:24] But in any case, it's actually trying to prevent that within the neuron.
+[00:10:28] Bottom line to all of this is that while the incidence of the many neurodegeneratives is increasing, basically there's no effective disease modifying treatment and there are no cures.
+[00:10:41] So at this point, certainly as an audience which is intimately involved in treating the community, you would have to think that this is a bit of a tragedy, particularly as this is increasing.
+[00:10:53] And as we already know, it's actually 1 of the top 3 causes of death in Australia.
+[00:10:58] And yet we've got no effective treatment, really not even a symptomatic treatment, and we've got no cure at all.
+[00:11:08] So this was a conference, just the outcome of a conference.
+[00:11:13] The effort to develop disease-modifying therapies for Alzheimer's has reached a crisis.
+[00:11:18] There's been a shift in thinking about the treatment of AD, away from the possibility that a single drug could ameliorate the disease.
+[00:11:25] And we've thought that for years, certainly from a research point of view.
+[00:11:28] But the drug companies are very keen to find 1 drug that can solve the problem, because then, of course, you're going to prescribe it to your patients, and they will make billions of dollars.
+[00:11:36] Incidentally, why are they so interested in making money out of it?
+[00:11:39] Do you know how much it costs to get 1 drug to market?
+[00:11:42] Anybody have a guess?
+[00:11:44] Yeah, that's exactly right.
+[00:11:46] It's about a billion dollars.
+[00:11:49] Absolutely phenomenal amount of money.
+[00:11:51] So they're quite keen.
+[00:11:52] So today there is increasing recognition that the complexity of the disease, the likelihood that multiple treatments will be needed at different phases of the disease, and that treatment will require more than drugs.
+[00:12:03] Fantastic admission, 2012.
+[00:12:05] Soon as I read that paper, it goes straight up into my lectures.
+[00:12:09] Because it's really important that students don't go away with the thinking that we're going to solve the world's problems by giving drugs.
+[00:12:15] Drugs are an important element to certain acute phases of the disease, but lifestyle, particularly in 1 of these, is going to be 1 of the classics, I think, that demonstrates that this is really the best way in which we can solve this problem.
+[00:12:30] So understanding Alzheimer's, let's have a look at some of the environmental risk factors.
+[00:12:33] So if we think that lifestyle might do it, what are some of the risk factors associated with developing Alzheimer's?
+[00:12:39] Just before, ladies, you should be a little bit more concerned than the men, because after the age of 65, you're more at risk of actually developing Alzheimer's than men.
+[00:12:49] There's reasons for that but we won't go into it.
+[00:12:52] So we're looking at around about close to 2% of 65 year olds and depending on who you talk to up to a third of 80 year olds and significantly more by the time you get to past 80.
+[00:13:04] Looking at the genetic factors, and just to throw this in there, again, nobody has to remember all of this, but there are a number of genes that have been linked to it.
+[00:13:12] Most of you would know about things like ApoE, and particularly the ApoE4, But then there are things like presenilins and the amyloid precursor protein, and now a newer 1 called TREM2.
+[00:13:23] These all have certain links, and we don't need to go into the biochemistry there.
+[00:13:28] But look how much.
+[00:13:31] 3% to 5% of the cases are actually linked significantly to developing the Alzheimer's disease.
+[00:13:37] Which means if 3 to 5%, in other words less than 5% is genetic, what's the other 95%?
+[00:13:45] It's environmental.
+[00:13:46] It's actually your choices.
+[00:13:48] Or, well, yours as well as others.
+[00:13:50] So less than 10% of AD is actually genetic, which means that greater than 90% is environmental.
+[00:13:56] And I've just been a little bit kind there.
+[00:14:00] So I want to step from there.
+[00:14:01] So we're looking at the problem, which is mostly not genetic.
+[00:14:04] The vast majority is actually coming from environment.
+[00:14:06] So we're interested in lifestyle medicine.
+[00:14:08] Lifestyle is all about making sure that you make the right choices in relation to your health.
+[00:14:14] So we're stepping back and saying, now, what are those environmental causes?
+[00:14:18] Before I go into that, I want to show you a little bit about the histopathology.
+[00:14:21] So in other words, when you take a brain of somebody who's Alzheimer's, what are the key things that you see?
+[00:14:26] And 1 of these, well, the diagnostic marker is actually the deposition of these things called beta amyloid plaques.
+[00:14:32] There's also another 1 called neurofibrillary tangles, but we won't worry about that.
+[00:14:36] But you actually see these deposition of these.
+[00:14:38] And beta amyloid plaques are made up of beta amyloid plus bits of microglia.
+[00:14:43] So they're some of the white cells.
+[00:14:45] They've got things like copper and iron sitting in the middle, and they actually generate lots of free radical damage, oxidative stress as well.
+[00:14:54] Okay, but importantly, what else have we got?
+[00:14:58] There's the hippocampus.
+[00:15:00] Hippocampus just sits in the middle of the brain and it's really important for actually coordinating memories.
+[00:15:05] I like to describe it as the kind of the librarian of the brain.
+[00:15:09] So you go into a library, at least in the old days, we don't go to libraries much anymore, we just call it all online, But essentially you go to the library and you say, can you get this book for me?
+[00:15:18] And so the librarian goes off and gets the book and comes back.
+[00:15:21] Well, that's kind of what your hippocampus does.
+[00:15:24] And the trouble is, if the librarian gets tired and old, then of course you'll go, can I have this book?
+[00:15:29] And they go, oh, I don't know.
+[00:15:31] I've forgotten.
+[00:15:32] Where is it?
+[00:15:33] And that's a little bit like what happens in Alzheimer's, because their hippocampus is 1 of the earliest parts of the brain to actually lose its function.
+[00:15:42] Now there's the hippocampus, and it's got lots of brown bits in it.
+[00:15:45] That's an Alzheimer's patient.
+[00:15:47] There's a control.
+[00:15:49] So this is the hippocampus of somebody who doesn't have Alzheimer's.
+[00:15:52] Notice lots of brown bits, doesn't really matter what they are except that they correspond to this thing called F2 isoprostanes which is actually free radical damage.
+[00:16:02] So you hear about free radicals.
+[00:16:05] Free radicals good.
+[00:16:07] Free radicals are bad, as long as you get that.
+[00:16:11] And this is actually because free radicals generate what we call oxidative stress.
+[00:16:17] And where do those free radicals come from?
+[00:16:19] I'm going to show you shortly.
+[00:16:21] This is the types of them.
+[00:16:23] Told you it was a little bit technical.
+[00:16:25] Gets better from here, don't worry.
+[00:16:27] I think, anyway.
+[00:16:29] Superoxide, 1 of the biggest ones.
+[00:16:31] But then you've got peroxynitrite, hydroperoxide, a whole bunch of other stuff.
+[00:16:36] You get them mostly from generating, here's the mitochondrion, this is what generates the energy for every cell in the body.
+[00:16:44] And How do you generate, how does the mitochondrion get energy?
+[00:16:48] Remember back to biochemistry, please somebody.
+[00:16:51] ATP, so they're making ATP and you make ATP by breaking down what?
+[00:16:57] Sugars and fats mostly.
+[00:16:59] So if you've got lots of sugars and fats, you'll get more ATP, right?
+[00:17:05] Okay, that's a good idea.
+[00:17:06] The trouble is that you will also generate more of particularly this 1, superoxide.
+[00:17:12] Now when you're young, you get about maybe a 2% leakage of superoxide because you don't quite get all the transfer of electrons.
+[00:17:20] As you get older, you can have that leaking out as much as 10%.
+[00:17:25] Now epidemiologically, so we know that people who have lots of simple sugars and simple fats in their diets, they're more at risk of disease, right?
+[00:17:34] And we'll see they're more at risk, in fact, of Alzheimer's.
+[00:17:37] 1 of the reasons we think that's because they certainly generate more free radicals, because they're putting in high calories.
+[00:17:46] Yes, they're getting some ATP, but there's plenty of ATP there.
+[00:17:49] They're actually generating lots more superoxide.
+[00:17:52] So they're actually getting lots more of this leaking out.
+[00:17:54] Now there's other reasons as well, particularly we think NADPH oxidase, but I won't go into some of the other areas.
+[00:18:00] But they're generating lots more of this.
+[00:18:01] So high sugars, high fats will generate more free radicals.
+[00:18:06] Then we've got these other sources for the skin, yes, on ultraviolet light.
+[00:18:10] But mostly that's not a problem for most people.
+[00:18:12] And then we have our antioxidants.
+[00:18:15] So we want to keep them in balance.
+[00:18:18] The antioxidants will protect us and there's things that you will have probably not heard of, glutathione peroxidase, there's lots of them.
+[00:18:31] But there's the non enzymatic bits and look at this 1 on the bottom.
+[00:18:34] These phytochemicals, 1 of them is called carotenoids.
+[00:18:38] Does anybody know where carotenoids come from?
+[00:18:42] Yes, and that's a good part because that's actually where essentially they derive their name from.
+[00:18:47] But all the red, green, orange, purple, in fact you can go purple, my wife thinks I'm prejudiced now because I don't go for anything that's white.
+[00:18:54] White cauliflower, like what's the point?
+[00:19:00] She tells me it's cruciferous, There are some sort of sulfated molecules in there that are good for you But we'll tell you later on something about carotenoids But just remember that that's 1 of our arsenal this big package of things that help to protect us against the body producing free radicals It does just by the fact that it's functioning.
+[00:19:20] But we've got to be careful that we don't get these out of balance.
+[00:19:24] If we do, we end up with lots of free radicals and there's all sorts of reasons why this actually ends up with decreasing your capacity to dilate the blood vessel and therefore blood pressure, but we can't go into that today.
+[00:19:38] So anyway, random cellular things, you end up with increased ageing, disease and death, and that will happen no matter what the cell type, and it certainly will happen in the brain.
+[00:19:46] So here we're talking about the brain, so that's where we'll focus.
+[00:19:49] So why is the brain sensitive to it?
+[00:19:52] Yes, it's got these things called microglia, they're just white cells in the brain that actually can produce, when you switch on the immune system, you actually switch on lots of free radicals.
+[00:19:59] Did You know that?
+[00:20:00] So when you switch the immune system on, you're actually making it produce lots of part of the immune system will produce lots of free radicals.
+[00:20:07] We also have lots of oxygen in the brain.
+[00:20:09] And why do we call it oxidative stress?
+[00:20:12] Because oxygen tends to be 1 of the primary contributors to this oxidative stress.
+[00:20:20] Iron, the reason for that is in the hippocampus.
+[00:20:22] Remember I mentioned that was the little librarian?
+[00:20:24] The iron is actually very high in there.
+[00:20:26] Now you need the iron to do all sorts of cool stuff with electrons and things like that.
+[00:20:30] But when you've got lots of it and you've got free radicals around and you've got oxygen around, you produce lots of free radicals.
+[00:20:37] Yeah, well you rust the brain.
+[00:20:39] Rusting is oxidising.
+[00:20:41] Yeah, I've also got these neurotransmitters, so I mentioned acetylcholine but also dopamine and serotonin and These are all, when they're broken down, they all generate free radicals.
+[00:20:54] You've got lots of fatty acids in the brain.
+[00:20:56] Who's heard of omega-3?
+[00:20:58] OK, good.
+[00:21:00] Did you know that the brain, 1 of the omega-3s called DHA, it's actually the longest 1, you go ALA, which is what you get from vegetable sources, then you break it down a few things, EPA and DHA, which produce the anti-inflammatory bits, but the DHA is the highest concentration of any of the polyunsaturated fatty acids.
+[00:21:17] And it's actually 1 of the highest, well, it is the highest fatty acid concentration within the membrane of neurons.
+[00:21:24] So you really need it for the brain.
+[00:21:26] But also, if you've got free radical activity going on, you can easily oxidize that and make it worse.
+[00:21:34] Low catalase, 1 of the antioxidants, and then glutamate excitotoxicity, which was related to that NMDA thing.
+[00:21:40] So these are the possible mechanisms.
+[00:21:43] Now the good thing is I'm not going to go through it in detail.
+[00:21:46] But I just wanted to point out again, 10% genetic, 90% environmental.
+[00:21:54] Now there's lots of links in here, but remember this 1, systemic oxidative stress.
+[00:21:58] What does that mean?
+[00:21:59] Systemic, It's just basically the oxidative stress from the body, and it's going to have an impact on the brain.
+[00:22:05] A lot of work has been done on the body because it's hard to do stuff on the brain, particularly when people are alive.
+[00:22:13] And in fact, look, the really, the difficult thing in working in this area is that if people do, unfortunately, just come to whatever it is, even an accident, something like that, the fact that oxidative damage happens immediately once the person starts to die and they start to, well, once they're dead, It's very hard to do this type of work on anybody who's not alive because you would need to preserve them.
+[00:22:36] That's why the vast majority of the work has actually been done in animals.
+[00:22:39] We've done 1 of the first studies of its kind in humans.
+[00:22:44] So oxidative stress in the periphery and inflammation, really important.
+[00:22:49] Blood brain barrier, very quickly.
+[00:22:53] Neurons never touch or blood vessels never touch the neurons.
+[00:22:57] You've always got these little glial cells, what we call metabolic support cells, that actually grab onto the blood vessel as it's going past and up to the neuron and they interface between the 2.
+[00:23:09] And those, they make a really tight, what we call, junctions around there.
+[00:23:13] It's actually called the blood-brain barrier.
+[00:23:15] So nothing in the blood gets into the brain except it has to go through there and gets filtered.
+[00:23:21] That's why the brain is very protected and it might explain a little bit later on.
+[00:23:25] Anyway, if this is disrupted, and there's lots of ways you can disrupt it, You'll get inflammation in the brain, free radical activity.
+[00:23:32] Then you get this beta amyloid plaque aggregation.
+[00:23:35] You do get mitochondrial dysfunction.
+[00:23:38] And again, this is not a lecture on this, so at least I won't go into it in detail.
+[00:23:42] I've got to be careful.
+[00:23:43] There's reasons why lipid homeostasis, so you taking the wrong lipids, saturated fats, trans fats, will have a significant effect on inflammation.
+[00:23:51] We've shown that ourselves systemically.
+[00:23:53] They can impact even in the central nervous system.
+[00:23:56] We have an early paper from late last year.
+[00:24:02] Yeah, I'll leave out a few things here.
+[00:24:05] But you end up with basically, once you've got more of this happening, you develop the senile plaques.
+[00:24:11] Ultimately, the neurodegeneration happens as a result of the development of that death of neurons.
+[00:24:16] So this is not here to confuse anybody.
+[00:24:20] It's just to show there's a bunch of stuff happening.
+[00:24:22] And a bunch of people are looking at all sorts of things.
+[00:24:24] They're looking at mitochondrial dysfunction.
+[00:24:26] People are looking at blood brain barrier disruption.
+[00:24:28] They're looking at metal dishomestasis in the brain.
+[00:24:31] There's a whole lot of reasons why all of those connect.
+[00:24:34] And they connect in ways which we can influence at an environmental level.
+[00:24:39] We can influence by making the right choices, behaviour.
+[00:24:43] So the details, and I look at this sometimes and I watch my colleagues who are brilliant people doing all kinds of brilliant stuff and I think, you know, it's like we're looking at a car crash.
+[00:24:53] And you've had the car crash and the person slumped over the wheel and then everybody's coming in to try and work out why did the car crash.
+[00:25:02] And you've got these really brilliant guys getting down there and looking at the pedal and working out how much pressure it took for that pedal to twist just like that.
+[00:25:10] It's not going to solve what actually produced it.
+[00:25:12] It'll be able to tell you what did that and how much force was needed to dent the windscreen and all that kind of stuff when really if we step back we could go, ah, the driver was tired, it was wet, the brakes weren't so good, the tires weren't so good, basically a lot of the environmental stuff And that's what we probably need to target.
+[00:25:32] We need to be aware of this sort of stuff, and certainly we need to be aware to put it into context.
+[00:25:36] And there are ways in which we can do this.
+[00:25:39] So even in the car crash analogy, if we understand how all of those things work, particularly damage to the driver, it's why you can see the steering wheel has gone through and broken the sternum, so which is why you can do stuff to have the, what do they call them?
+[00:25:53] The airbags going off and that sort of thing.
+[00:25:55] Well, we need to understand this in order to be able to treat these people right.
+[00:26:00] And it won't be just simply going out and going to a lifestyle program for a lot of people.
+[00:26:04] Some of it will be that easy in the early stages, but later on we'll need to be a little bit more targeted.
+[00:26:10] But we shouldn't get ourselves caught up by focusing only on some of these details.
+[00:26:16] Okay, so environmental factors.
+[00:26:19] We know that age is the number 1 factor.
+[00:26:21] And as I mentioned, it goes up after 65.
+[00:26:25] Little bit of stuff we published back in 2010, just looking at an increase in oxidative stress.
+[00:26:29] We can see it significantly increase about after age 60.
+[00:26:32] We did it in animals to begin with, and then we did it in humans.
+[00:26:36] And interestingly enough, that acceleration after about the age of 60 seems to sit about right.
+[00:26:42] So we're getting so much damage, and the periphery can kind of pick it up, or at least can absorb a lot of it.
+[00:26:47] But by the time you get up to a certain level, now you're actually starting to damage parts of the body, like the blood-brain barrier, as I mentioned, which now is getting a bit leaky and letting stuff go into the central nervous system.
+[00:27:01] Now the central nervous system doesn't have the same capacity to be able to deal with it as what the rest of the body does.
+[00:27:06] So maybe it's more vulnerable.
+[00:27:08] So it may be no coincidence that the risk of developing a neurodegenerative disease begins to rise around the same time that oxidative stress appears to markedly increase in the rest of the body.
+[00:27:18] It's just a hypothesis but potentially.
+[00:27:21] So what we need to try and do, we think, if this is true, that people after the age of probably 60, maybe mid-50s for some people, We need to be more careful about what we do and their lifestyle choices, simply because they're more at risk of damage.
+[00:27:40] They can damage themselves faster as you get older, because they don't have the same resilience.
+[00:27:45] So what are the lifestyle factors for Alzheimer's disease?
+[00:27:48] Okay, low baseline folate, high saturated fat intake, diabetes, obesity.
+[00:27:56] I almost take out obesity because Obesity is more of an indicator at a metabolic level.
+[00:28:03] It's more an indicator of what people are eating.
+[00:28:06] There are healthy obese people.
+[00:28:09] Certainly they're healthy overweight.
+[00:28:11] Sure, it's a small percentage.
+[00:28:12] But I think we probably don't want to just focus on weight control.
+[00:28:16] Otherwise, we'll be going back to things like the Paleolithic diet and making confused statements to the community which is already happening.
+[00:28:23] Smoking of course we'd expect high midlife cholesterol, low physical activity, Increase in these advanced glycation end products.
+[00:28:33] Some of you have heard a talk that I've given previously, but the advanced glycation end products, you can get more of those from what type of foods?
+[00:28:41] Fried foods.
+[00:28:43] Yep, burned food.
+[00:28:44] Tasty food.
+[00:28:45] No, not really.
+[00:28:47] But certainly the fried foods.
+[00:28:48] The more fried foods you have, the more advanced glycation end products.
+[00:28:51] And they do lots of stuff.
+[00:28:52] If you want wrinkly skin, spend time in the sun and eat chips.
+[00:28:58] It's a great way of getting it, so if you're interested in ageing.
+[00:29:03] So the things that will reduce Alzheimer's, high vitamin B3, fruit and veggies in the diet, particularly people talk about the Mediterranean diet, high physical activity, higher cognitive engagement.
+[00:29:17] And the high omega-3s in the cross-sectional studies are still equivocal.
+[00:29:22] Some say yes, some say not much change.
+[00:29:25] Now if you have a look at these same things in relation to their, what has been known about increasing oxidative stress, And I'm just trying to put these 2 together now.
+[00:29:33] What we find is, in fact, the things that cause oxidative stress are the same lifestyle factors that actually cause Alzheimer's disease.
+[00:29:42] So the reason why I'm putting that up there is to support the hypothesis that, and remember I said that nothing happens clinically without their first being a shift biochemically.
+[00:29:52] So essentially we've got to see what is that, what's that nexus, what's that focal point for our lifestyle and we still might be being too simplistic but at least it's a place to start so that we can try and make sure.
+[00:30:04] So when I give you a lifestyle change and you go off and do something, if I'm only just looking at this, plenty of people with Alzheimer's disease that have normal blood sugar control, even normal cholesterol.
+[00:30:16] So if I'm just looking at cholesterol and glucose, I'm not going to pick up that trajectory.
+[00:30:22] But maybe if I can pick up some of those damage markers, because oxidative stress produces the damage, and if you're under damage, and that's often driven by the inflammatory response, so I pick up some of the inflammatory markers, then if I can stop that and make sure that that's stopped by your lifestyle change, then I'll know that your lifestyle change has been effective.
+[00:30:40] Does that make sense?
+[00:30:43] Okay, so lifestyle factors increase the risk of Alzheimer's by driving peripheral oxidative stress.
+[00:30:47] That's the hypothesis.
+[00:30:49] So anyway, very quickly, we did a little study, limited research done in humans.
+[00:30:53] We wanted to look at it.
+[00:30:55] This is 1 of my PhD students with the University of New South Wales, though full time in our research institute.
+[00:31:02] We looked at people across the age from 25 to 90 years of age.
+[00:31:06] We took some sample for some of their sample, the cerebrospinal fluid that surrounds the brain and spinal cord.
+[00:31:14] And we looked at some of the things.
+[00:31:15] We measured their oxidative inflammatory activity.
+[00:31:17] We looked at across the lifespan and then we look to see are there any things associated with lifestyle that might be connected to that being either increased or decreased.
+[00:31:26] And we certainly found that oxidative stress increased.
+[00:31:29] In this case It was significantly increased over the age of 45.
+[00:31:33] Inflammation increased with age.
+[00:31:35] So we got oxidative stress going up.
+[00:31:36] And as we would have expected, inflammation going up again over the age of 45.
+[00:31:43] So what were the things that were connected to it?
+[00:31:45] This is just a real summary of 2 papers that we published in this area.
+[00:31:48] You're not going to see any of that.
+[00:31:50] But essentially, that's just showing an increase in CSF.
+[00:31:56] This is the ages, or the advanced glycation end products, that's carboxymethyllysine.
+[00:32:00] So basically, if you want more ages, that's the type of thing that you would eat.
+[00:32:06] This 1 is an increase in some of the damage markers.
+[00:32:08] And you can see that this here is arachidonic acid.
+[00:32:13] And arachidonic acid is 1 of the breakdown products of the omega-6s.
+[00:32:18] You might have heard people talk about omega-3 and omega-6 ratio.
+[00:32:21] You also get lots of arachidonic acid.
+[00:32:23] It's a pro-inflammatory signaling molecule.
+[00:32:25] So you get lots of inflammation when you've got omega-6.
+[00:32:29] Best way to get arachidonic acid is through dairy and meat.
+[00:32:35] This 1 here is just showing that inflammation goes up.
+[00:32:39] And 1 of the things we did observe, which we didn't expect to see, even 1 alcoholic drink a day was enough to put up the inflammatory markers.
+[00:32:49] 1 alcoholic drink a day.
+[00:32:50] It's published.
+[00:32:51] There you go.
+[00:32:53] You can quote it.
+[00:32:54] But we didn't expect to see it.
+[00:32:56] 1 alcoholic drink a day.
+[00:32:57] It would be great to maybe do another 1 just around the whole sort of alcohol hypothesis that 1 alcoholic drink a day is good for your vasculature, 1 alcoholic drink a day is good for the brain.
+[00:33:06] You've heard of resveratrol.
+[00:33:08] It's not something we can do today, but that would be a great 1 myth to bust.
+[00:33:13] And there's good reasons why we think that they do get apparent positives, but for the reasons why.
+[00:33:20] Now, the things that we found were good, and you can see that this is an oxidative damage product.
+[00:33:24] This is DHA, so 1 of the omega-3s, the main 1 that's in the brain.
+[00:33:28] And you can see that significantly decreases.
+[00:33:32] The higher you've got of DHA, the lower you've got of free radical damage.
+[00:33:36] So I know I've put fish oil up there, but of course if you've got a low omega-6 background, then you will get nice DHA from ALA, the vegetable sources.
+[00:33:46] We've seen it in people.
+[00:33:47] Though if you've got a high omega-6 background, you can't convert your ALA very efficiently through to your EPA and DHA.
+[00:33:56] And you've got to be really careful for that.
+[00:33:58] If anybody wants to get tested, We've now set up this method.
+[00:34:02] We wanted very few labs in Australia to do it.
+[00:34:04] In fact, I think 1 of only, we might be the only, no, we're the second 1.
+[00:34:09] I think there's 1 in Queensland that does it as well.
+[00:34:12] But we've been doing it for our research and we think this is so important that we actually have now offered it to our clinicians to actually, because it's 1 thing that you can do to at least get your patients back to at least correcting their inflammatory markers associated with inflammatory signaling from omega-3.
+[00:34:28] So at least you can get those right.
+[00:34:30] Now, there will be other things that are likely to play a role, but for some people that might be all it takes.
+[00:34:36] So very important.
+[00:34:38] And then this is the carotenoid 1.
+[00:34:40] So again, we could reduce inflammation by increasing carotenoids.
+[00:34:43] So the more carotenoids we had, And as we said, that's all the nice reds and oranges and greens and purples, fruit and veggies.
+[00:34:53] And particularly, there was a couple in there, the alpha carotenes and beta carotene and lycopene.
+[00:34:59] So lycopene you're getting from things like watermelon and tomatoes and things like that.
+[00:35:05] So, if you want to damage the brain, we can show you directly that this will do it, even in a normal brain.
+[00:35:12] If you want to protect it, this comes out, And of course, you know, my PhD students, not an Adventist or anything like that.
+[00:35:21] This is just how the numbers worked out.
+[00:35:23] It shouldn't surprise us because prophetically we've got a great foundation.
+[00:35:27] Now while the prophetically it gives us the direction to look at, we've still got to work out the detail.
+[00:35:32] And that's what we're doing.
+[00:35:35] So main points there, some foods are good for the brain, some foods are apparently not good for the brain.
+[00:35:40] Your choice.
+[00:35:43] So what are the interactions?
+[00:35:44] Well, Here we've got lifestyle.
+[00:35:46] Now there's a number of things here.
+[00:35:48] I've just mentioned nutrition.
+[00:35:50] Microbial burden, certainly with our dentists and having a talk with David and others.
+[00:35:55] 1 of the ways you can actually improve the potential for microbial burden in the body is to make sure that you have good oral hygiene because we know that it is some of the inflammatory activity going on and things like strep mutans and these kind of bugs that are growing around the teeth can end up systemically creating an inflammatory activity which actually produces some vascular damage.
+[00:36:18] And that can be heart disease, but it can also contribute, we think, significantly to that continual degradation and damage occurring within the brain.
+[00:36:28] Exercise we know about, alcohol, Now we're not suggesting you increase alcohol there, that is, these are the bad things.
+[00:36:36] Not enough rest, high saturated fat, low nutrient foods.
+[00:36:40] I'll just mention rest, just 1 quick thing here.
+[00:36:43] You're all aware that those in the healthcare professions are actually the highest, you have a higher risk of lifestyle associated disease than the rest of the population.
+[00:36:51] And 1 of the tragedies is that it's the rest component, you know, you really get kicked out in terms of the biorhythms and you don't give the body enough time to rest and repair.
+[00:37:02] And the biochemistry in the morning, what's actually switched on to do stuff in the morning, is different to what happens after about 03:00 in the afternoon.
+[00:37:09] The body starts switching off different things and sets this factory up for going, we need to rest and we need to get some maintenance.
+[00:37:15] But you're going, no, give me some caffeine, I'm staying up for another few hours.
+[00:37:21] Tragic.
+[00:37:22] Anybody who runs a factory like that are going to get more output for probably about a couple of weeks, and then of course the factory is going to die on them, isn't it?
+[00:37:30] And they're going to be down for weeks in order to get expensive repairs done.
+[00:37:34] Hormone imbalances, vitamin D, psychosocial stress, sleep apnea.
+[00:37:38] So there are a few things that will contribute some of the major things.
+[00:37:42] Well, we certainly know that they will increase free radical activity in the body, largely driven by that inflammatory process.
+[00:37:49] It can also happen in the brain, but the important thing is that there is a significant link between what's happening in the rest of the body and ultimately the contribution it's making to the brain.
+[00:37:59] More of that happening within the brain, neuronal dysfunction.
+[00:38:04] And you certainly can develop neuronal dysfunction before you end up with neuronal death.
+[00:38:10] That's important because we want to be able to bring it back.
+[00:38:13] Now, once the neurons have died, they're not coming back.
+[00:38:17] But if we can get it early, you can then preserve that neuronal function.
+[00:38:22] And we all know that neurons generally aren't going to regenerate.
+[00:38:26] So neurodegeneration, which is cell death, and of course, you can neuronal dysfunction contributing through to that dementia as well.
+[00:38:33] So that is the background.
+[00:38:36] If lifestyle shifts the biochemistry towards disease, and would you agree that that's possible?
+[00:38:42] Lifestyle's concerned, certainly with an audience like this, Lifestyle can shift you towards disease.
+[00:38:47] And we all know that you don't develop Alzheimer's overnight.
+[00:38:49] Same as you don't develop any of the cardiovascular diseases overnight or stroke.
+[00:38:55] So ultimately, this is a trajectory that this person, this patient, potentially yourselves, have been on for some time.
+[00:39:01] At some point, you've diverged from health.
+[00:39:03] You can either go this way and maintain yourself up until probably 110 years of age, or you can go this way and die of some kind of lifestyle associated disease a lot earlier.
+[00:39:14] And we know that 85 to 90 percent of the population will die of a lifestyle associated disease in this country.
+[00:39:20] I just thought I'd show you this 1.
+[00:39:21] This was published in September of this year.
+[00:39:24] Reversal of Cognitive Decline, a novel therapeutic program.
+[00:39:28] He took 9 Alzheimer's, or 10 Alzheimer's disease patients, 9 of them, he got some great results.
+[00:39:34] Using a multimodal intervention displayed a significant improvement in cognition after 3 to 6 hours.
+[00:39:39] Now, wasn't reversing them back to their 30s, but got significant improvement.
+[00:39:44] What did he do?
+[00:39:45] And the results were maintained after 2.5 years.
+[00:39:49] So the key elements, okay forget about all of that, basically made them fast, making sure that they had a 12 hour fast overnight and that they ate 3 hours before going to bed.
+[00:40:01] So in other words it means that they finish their dinner by 6, they are in bed by 9, they got up and had breakfast at 6.
+[00:40:10] Easy to do.
+[00:40:12] Sounds like Adoife.
+[00:40:14] Perfect.
+[00:40:17] Yeah I wish we could do it here.
+[00:40:19] I wish we could do it here.
+[00:40:20] I wish we could do it here.
+[00:40:21] So that was the first thing.
+[00:40:24] They optimized the diet.
+[00:40:25] And the key thing that they did there was reduce their simple sugars.
+[00:40:29] So basically, they took them right out and said, if you want to get better, no simple sugars for you.
+[00:40:36] So no desserts, no, well, they can have desserts, but no refined sugars associated with that.
+[00:40:42] And we know that that significantly impacts oxidative stress and inflammation, particularly with older people.
+[00:40:47] Reduce their personalized stress.
+[00:40:49] So in other words, they were able to, that should be a down arrow, it actually reduced their hypothalamic pituitary adrenal axis, that stress response, which we know drives up certain hormones which have impacts on things like cortisol and a whole host of other things, which actually drive a lot of oxidative inflammatory activities.
+[00:41:03] Well, oxidative activity, it suppresses some of the immune system, but they optimised their sleep so that they got at least 8 hours per night.
+[00:41:13] They gave them melatonin.
+[00:41:15] Now, I don't want to go into all of this.
+[00:41:16] You can buy melatonin over the counter in the US, which I think is a great thing.
+[00:41:20] In Australia, you need to get it on prescription.
+[00:41:22] But you guys can all prescribe it.
+[00:41:25] Not to yourself, of course.
+[00:41:27] But 0.5 milligrams.
+[00:41:28] Now, that's quite a lot.
+[00:41:30] And for an old person, that's probably OK.
+[00:41:33] For a younger person, you would want to have significantly less.
+[00:41:36] A younger person is probably going to produce bound about 0.1.
+[00:41:40] If you get to bed by 9 o'clock, you will get your melatonin peak.
+[00:41:45] The longer you stay awake, the lower your melatonin peak.
+[00:41:50] So anyway, they supplemented there.
+[00:41:54] They gave them tryptophan.
+[00:41:55] There's reason for that.
+[00:41:56] Tryptophan actually produces both serotonin.
+[00:41:58] It also produces a significant molecule called NAD, which we know is associated with driving what's called the longevity enzymes.
+[00:42:06] Complicated business, but tryptophan is 1 of the least abundant amino acids in the body, and they made sure that they had enough of it.
+[00:42:13] They made sure they could exclude sleep apnea, so any problems with their breathing, they made sure that they could get rid of it simply because you have these intermittent anoxic events.
+[00:42:21] So, I don't even know what time I'm supposed to finish now probably.
+[00:42:26] I won't tell you that story.
+[00:42:28] But, you know, you really need to make sure that sleep apnea is not an issue.
+[00:42:32] They exercised them 30 to 60 minutes per day, 4 days a week.
+[00:42:36] That's pretty straightforward.
+[00:42:38] Gave them little exercises to do for their brain.
+[00:42:41] Made sure they had plenty of vitamin D3.
+[00:42:43] And why K2?
+[00:42:44] Does anybody know why K2?
+[00:42:47] Vitamin K2.
+[00:42:50] It keeps the calcium and I'm glad there's at least 1 person who knew because this is 1 of the critical things.
+[00:42:55] You often see patients going on calcium supplements and then wondering why.
+[00:42:59] And There's a paper that was actually just published just this last week showing that those on calcium supplements had greater risk of developing vascular-associated dementia.
+[00:43:10] The reason for that was that they found that the calcium deposits in the small blood vessels in the brain associated with some of those.
+[00:43:18] So they're actually getting a little bit of vascular infarcts in the brain and therefore getting some leakage.
+[00:43:23] Because they probably had lower K2, and yet they're on calcium supplements.
+[00:43:27] So they're actually ending up with, and with an oxidative stress background, you actually end up with calcium deposition.
+[00:43:33] I mean, you actually turn your little endothelial cells into bone.
+[00:43:39] Not great.
+[00:43:41] So citicholine, that's just for acetylcholine.
+[00:43:45] And then you've got DHA and EPA for omega-3.
+[00:43:50] They gave them resveratrol.
+[00:43:51] We think there's better ways of doing it.
+[00:43:53] But in any case, they got great results.
+[00:43:56] 9 out of 10 increased.
+[00:43:57] In fact, 3 of the patients who had left work, which were fairly young Alzheimer's, 3 of them were able to go back to work and were able to function normally at work.
+[00:44:07] We actually have a grant very similar to this that we've just developed to put in.
+[00:44:14] We're going to do it slightly differently to this, but there are some key elements that are similar to them both and very excited about it.
+[00:44:23] And what's really fascinating, this is the first study of its kind, ours would be the second 1, And what is fascinating is that from that perspective, the reason why we even came up with it is because, of course, we were looking in the right direction.
+[00:44:38] It's not that we're geniuses sitting there.
+[00:44:40] It's just that on the basis of what we've been given as a platform for health, It made sense to look in this direction and all the biochemistry seems to fit in with that.
+[00:44:49] When we presented that to some of our colleagues at 1 of the other big brain research institutes in Sydney, they jumped all over it.
+[00:45:00] They said, we'd love to be involved with that.
+[00:45:01] This is what we should be doing.
+[00:45:02] This just looks great.
+[00:45:03] This is how we can do your imaging.
+[00:45:05] And this is fantastic.
+[00:45:08] And that is because we were looking, I think, by God's grace in the right direction.
+[00:45:16] But poor lifestyle choices don't just affect the brain.
+[00:45:19] Of course, this is just to cap it off.
+[00:45:21] We know the top 3.
+[00:45:22] Heart disease, we've got 20, 000 deaths, 14% of all deaths.
+[00:45:26] Strokes, and look, they're not unrelated, around nearly 11, 000.
+[00:45:32] And then dementia, under it at 10, 000.
+[00:45:35] And what is fascinating, and a discussion for another time maybe around a lot more sort of technical elements, but this is just showing the blood vessels within the body.
+[00:45:45] A lot of what you do, particularly, and we published this little paper.
+[00:45:48] I don't think it's a particularly brilliant paper for some reasons, but it was the right kind of direction where we actually did the ice cream study.
+[00:45:55] Some of you have heard me talk about it.
+[00:45:56] And we actually showed that you got an increase in oxidative damage within the blood vessels, so within the blood, within 2 to 4 hours after having a meal which was high in fat and high in sugar.
+[00:46:06] Now notice where the blood vessels, what they service, massive amount up in the brain but of course the kidneys and the lungs of course and then everywhere else in the body.
+[00:46:17] And if you don't look after that bit, then a lot of the other bits aren't going to be serviced well.
+[00:46:24] What was your cancer deaths and that?
+[00:46:26] Yeah, cancers actually come in Number 4, I think, now.
+[00:46:32] It just depends.
+[00:46:33] And mostly the lung types.
+[00:46:37] It just depends on how you add the numbers up.
+[00:46:40] But your top 5 are all going to be the same.
+[00:46:43] Chronic stroke, pulmonary disease, cancers of various types, and then Parkinson's, or at least Alzheimer's, stroke, and heart disease.
+[00:46:50] So the link there, lifestyle-driven oxidative damage to blood vessels, may underpin the connection to multiple diseases, which I think there's a growing consensus, certainly in the research community, on that.
+[00:47:01] So where is the final, and this is the second last slide.
+[00:47:07] Essentially, you're physically well when you're young, for the majority of the population.
+[00:47:12] Depending on how you treat yourself, the high kilojoule diets, nutrient poor, low physical activity, poor sleep, etc.
+[00:47:18] There'll be this subclinical oxidative inflammatory activity going on.
+[00:47:21] The body's trying desperately to look after you but it's having to work real hard.
+[00:47:26] So things start getting damaged.
+[00:47:28] Chronic tissue insult over years, blood vessels, multiple organ systems.
+[00:47:33] Maybe the first thing you have is, it's probably diabetes or something early on, cardiovascular disease coming in, et cetera.
+[00:47:45] Accelerated damage then occurring within the brain.
+[00:47:47] This is all occurring sort of around middle age.
+[00:47:49] Then we get reduced tissue oxygenation resilience.
+[00:47:54] Accelerated tissue damage now occurring in the brain.
+[00:47:57] Degeneration of multiple organ systems we know.
+[00:48:00] Significant problems with kidneys and liver, et cetera, neurodegeneration and dementia occurring in the older age group.
+[00:48:07] Key thing is to assess and treat largely around lifestyle when you're young.
+[00:48:13] And if you can get That culturally, then you're really on a winner.
+[00:48:18] And look, if this were the health department for New South Wales or better still, the federal government, I would give almost exactly the same talk.
+[00:48:27] Because basically that's what you want to change and you want to get that affected here unless you want to spend billions on your health budget unnecessarily.
+[00:48:36] And then assess and treat lifestyle medicine.
+[00:48:38] Here is probably the last chance.
+[00:48:40] It's not the best.
+[00:48:41] If you look after yourself here, then you're going to be looked after way up here.
+[00:48:45] But at least this is probably your last good go.
+[00:48:48] Leave it a little bit too much longer and there's going to be, unfortunately, not enough healthy tissue around to be able to work with.
+[00:48:57] So if lifestyle shifts the biochemistry towards disease, then changing lifestyle should be remedial.
+[00:49:01] That makes sense.
+[00:49:02] And the question is, is lifestyle medicine an important part of not only a clinical practice?
+[00:49:06] And I would give this same talk regardless whether I was talking to a community GP network.
+[00:49:13] I've given some similar things, not exactly this.
+[00:49:16] I probably would leave this 1 out.
+[00:49:18] Sorry it's an important part of your own life I would leave that 1 in.
+[00:49:22] But I would probably leave this 1 out.
+[00:49:23] This is E.G.
+[00:49:24] White's Spiritual Gifts.
+[00:49:25] Those who bring disease upon themselves by self-gratification have not healthy bodies and minds.
+[00:49:30] They cannot weigh the evidence of truth and comprehend the requirements of God.
+[00:49:34] This applies to us as much as it applies to anybody that we're serving.
+[00:49:40] Our Savior will not reach his arm low enough to raise such from their degraded state whilst they're persisting or whilst they persist in pursuing a course to sink themselves still lower.
+[00:49:49] All they're required to do, so all are required to do what they can to preserve healthy bodies and soul and minds, and sound minds.
+[00:49:58] And I think if I can leave it there, because if every 1 of you, in your clinical practice and clinical specialty, if you adopt great lifestyle practices which is going to help yourself, then you'll be much more credible and also much more knowledgeable to be able to give that to your patients.
+[00:50:19] I still think as a group we probably need to get the facilities right so that we can network well, so that we actually genuinely have some, you know, centres we can refer to, centres of excellence for lifestyle medicine and that type of thing.
+[00:50:35] But very happy to be open for discussion around there.
+[00:50:40] This media was brought to you by Audioverse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:50:49] If you would like to know more about AudioVerse or if you would like to listen to more sermons, please visit www.audioverse.org.
+[00:51:00] Www.cdc.gov.
+[00:51:01] © The CDC, 2016.

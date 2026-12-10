@@ -1,0 +1,771 @@
+[00:00:01] Let's pray together.
+[00:00:03] Our Father in heaven, I pray that you will bless our hearing this afternoon, bless our speaker that he will speak well, that we'll be able to hear what you are saying, particularly how it applies to our individual ministries.
+[00:00:15] Give us wisdom to hear what you're saying to us.
+[00:00:18] Thank you for this opportunity to learn and grow in your grace.
+[00:00:21] In Jesus' precious name, amen.
+[00:00:24] Amen.
+[00:00:25] Amen.
+[00:00:26] Thank you very much.
+[00:00:28] Well good afternoon.
+[00:00:29] Welcome everyone.
+[00:00:31] Thanks for coming.
+[00:00:33] My name is Mike Hamblin.
+[00:00:34] I'm an attorney.
+[00:00:35] I practice law in Michigan, and I have a general business practice that includes helping nonprofits with various legal issues.
+[00:00:45] Today's topic is going to be 10 ways to lose your tax exempt status.
+[00:00:52] And this is a very important topic if you're working with non-profits or have a non-profit.
+[00:01:00] There are a number of different ways that you can sort of get tripped up when you're doing your administration work and wind up being in a position where you can lose your non-profit exemption, your federal tax exemption.
+[00:01:13] And a lot of these ways are much easier than you might think.
+[00:01:17] Some of them are inadvertent maybe.
+[00:01:20] Some of them can just kind of arise from maybe being careless or not being totally informed about what the requirements are.
+[00:01:26] But once it happens, it puts you in a very difficult position.
+[00:01:31] And so that's why we're going to go over this and hopefully give you some good information.
+[00:01:36] The 1 thing that I want you to remember as we go through this, the point and my hope for this presentation is not that you're going to walk out of here and have, you know, the knowledge of tax law, which a lot of this is, to run your own non-profit from a tax standpoint, I'm going to just try to give you some basic issues to think about, some things to think about, so that when you go back to your place of work, you'll have some elementary knowledge that you can use to sort of confront these issues.
+[00:02:11] If you recognize any of these issues right now where you're sitting here and say, hey, that looks like something we're dealing with.
+[00:02:17] The last thing I would want you to do or ever advise is to try to handle it yourself.
+[00:02:23] If you recognize this either today or when you go back home, you say, oh, this reminds me of something we talked about in that seminar, The most important thing you can do is go get professional help.
+[00:02:34] These are not things that you want to try to handle on your own.
+[00:02:37] You want to find a tax professional, either a CPA or a tax attorney in your local jurisdiction.
+[00:02:43] And I'll explain what I mean by that.
+[00:02:45] If you're in California and you're having a non-profit issue, you need to hire somebody who is either a licensed CPA or a licensed attorney in California because a lot of these issues, as we'll see, have federal tax aspects to them, but they also have state law aspects to them, some of them, many of them do.
+[00:03:06] And so if you hire somebody that isn't licensed in your state where you live or do business, you could run the risk that you're not going to get the best advice, maybe they just don't know what your local requirements are, and then you're going to have even more problems.
+[00:03:21] So what I'd like to do is I'm hoping that you'll get enough information that you can take this, sort of spot issues, and then if you think that you have an issue, that you can go and hopefully use this to have an intelligent conversation with whoever is advising you to resolve what's going on.
+[00:03:37] And then the only other thing I'll say before I get into the presentation itself is we had a little bit of a snafu.
+[00:03:43] I had some outlines so that you could actually follow along with my PowerPoint presentation for whatever reason they haven't come through.
+[00:03:52] But if you would like to have a copy of my outline, I'll be happy to get it to you either by email or mail or whatever is most convenient for you.
+[00:04:00] So you can just let me know after the presentation.
+[00:04:03] I'll take down your contact info and send you an outline if you would like.
+[00:04:07] So let's go ahead and get right into it.
+[00:04:09] We've got a lot of ground to cover.
+[00:04:11] So what I think I would prefer to do is if you have a question, Maybe you could just note it, and then I'll try to leave some time at the end of the presentation to go over questions.
+[00:04:21] If we don't have enough time or there are too many questions, I'll commit to staying later and just, you know, having a word with you if that would work out.
+[00:04:28] But I think for the flow of the presentation, it's probably best if we just wait till the end and then have all the questions at that point.
+[00:04:35] So let's get into it.
+[00:04:38] Here we have...
+[00:04:39] Often what I'm asked when I talk about this is, why is this important?
+[00:04:43] I have a little non-profit, the IRS doesn't care about me, why am I worried about this?
+[00:04:49] And the answer is the IRS does care about you.
+[00:04:52] There's no non-profit that's too small to escape the scrutiny of the IRS.
+[00:04:57] And they're the main organization that oversees the compliance of non-profits with the tax law and the tax code.
+[00:05:05] And so in the United States, there are approximately 2 million exempt organizations.
+[00:05:10] And it seems like a lot.
+[00:05:12] And it is.
+[00:05:13] And every year, 100 organizations, and I'm going to call them 501c3 organizations, because that's the most common nonprofit organization that you see registered under the tax code.
+[00:05:25] Approximately 100 of those organizations lose their tax exempt status every year.
+[00:05:30] And it's kind of like a lightning strike or a shark attack.
+[00:05:34] You think, well, 100 out of 2 million, that's never going to happen to me.
+[00:05:37] But if it happens to you, then it becomes important.
+[00:05:40] And it can happen, depending on how you administer your nonprofit.
+[00:05:45] And the reason why it becomes so important is your loss of exemption can be deadly for your nonprofit.
+[00:05:53] If you lose your exemption, you're going to have to file some tax forms, but that's the least of your worries.
+[00:06:00] The tax forms that you may have to file are regular corporate tax forms because the IRS is going to treat you as not being a for-profit entity.
+[00:06:08] They're going to consider you to be a for- or a non-profit entity.
+[00:06:11] They're going to consider you to be a for-profit entity.
+[00:06:14] So you may have to file a corporate income tax return.
+[00:06:17] Or if you're a trust, you may have to file a different form for trust.
+[00:06:23] But the worst part of it is you may have to pay penalties, excise taxes, income tax.
+[00:06:31] It can add up very quickly.
+[00:06:33] And even worse than that is if you lose your exemption, you're going to create problems for your donors.
+[00:06:39] Because number 1, it doesn't make for very good PR and your donor base if all of a sudden you've had your non-profit status revoked by the IRS.
+[00:06:48] It's very bad PR.
+[00:06:50] And it can also cause some practical problems for your donors that can create ill will, because if your donor...
+[00:06:58] Well, I'm getting ahead of myself here.
+[00:07:01] If you lose your tax-deductible status, obviously you can't receive tax-deductible donations.
+[00:07:05] So that can make a hard road for you.
+[00:07:09] If you can't solicit tax-deductible donations, maybe your donor base isn't going to be as willing to donate.
+[00:07:17] You're not going to be able to be identified in the IRS master file extract as able to receive tax-deductible contributions.
+[00:07:25] So you're going to be publicly identified as not being able to receive these sort of deductions or deductible contributions.
+[00:07:33] And then you're not going to be able to be included in Publication 78, which is basically a list of all nonprofits that are able to receive tax deductible donations.
+[00:07:44] You can Then try to get your tax exempt status back, but that can be very difficult because you have to refile your original tax exempt application, which is called a Form 1023.
+[00:07:56] I don't know if anybody here has ever filled out 1 of those forms.
+[00:08:00] I'm seeing somebody nod.
+[00:08:01] If you've ever had to work on 1 of those forms, they're not easy.
+[00:08:05] They're very time consuming.
+[00:08:06] It can be somewhat expensive to have a professional help you.
+[00:08:10] It's kind of a pain in the neck.
+[00:08:12] It's something you really only want to do once if you have to.
+[00:08:16] You're going to have to refile that form and go through that process all over again.
+[00:08:21] You can ask for retroactive reinstatement when you file your new application, but you're still going to have to deal with the IRS, and maybe you get it, maybe you don't.
+[00:08:33] What I was alluding to earlier is, with problems with your donor base, sometimes you may have a timing issue where somebody writes a check and sends it in, thinking that they're going to get a tax deductible contribution.
+[00:08:45] And maybe you haven't been able to advise everybody that you're no longer able to accept them.
+[00:08:49] So you might have hard feelings if somebody sends in a check and thinks that they're getting a tax deduction and then later they're told they're not.
+[00:08:56] It's just kind of bad PR.
+[00:08:59] And it doesn't matter.
+[00:09:00] If they're unaware, if your donor's unaware that you've had your exempt status revoked, they can claim a deduction only until the IRS publishes an announcement and it's auto revocation list.
+[00:09:11] So if they get it in before then they can still claim a deduction, but if they get it in after it's been published, they're not going to be able to claim a deduction.
+[00:09:20] So again, why is this important?
+[00:09:25] Basically, charities and nonprofit organizations are coming under increased scrutiny by the IRS.
+[00:09:32] And so from 2009, or in the year 2009, they had a 30% increase in audits of charities and non-profits.
+[00:09:42] 2010, they had an additional 12% increase.
+[00:09:46] So it wasn't as big as 2009, but it's still a double-digit increase.
+[00:09:51] And since 2008, the IRS has hired an additional 100 employees to handle these increases and audits.
+[00:09:58] And I don't know if you've seen in the news lately about the scandal with the IRS targeting certain organizations.
+[00:10:07] You know, this administration, it targeted certain organizations.
+[00:10:11] If you have a different administration and a different political party, different organizations get targeted.
+[00:10:16] It's happened throughout the years.
+[00:10:17] But the fact is, you always have to be vigilant about getting caught up in some of this stuff because they've increased staffing to monitor charitable organizations, and that can spill over in a number of different areas.
+[00:10:31] The bottom line is that the IRS has increased scrutiny of nonprofits.
+[00:10:35] There's a lot of fraud out there.
+[00:10:37] People set up nonprofits and then try to abuse it.
+[00:10:41] And that's really what the IRS is trying to tackle.
+[00:10:45] And so the increase in scrutiny is basically to try to prevent that sort of thing from happening.
+[00:10:51] So there are certain areas that are being scrutinized more than others.
+[00:10:56] And 1 of the areas that the IRS looks very closely at is your executive compensation and loans that are made to officers.
+[00:11:04] So how much you pay your officers that are running the nonprofits comes under a lot of scrutiny by the IRS.
+[00:11:11] They want to make sure that you're not enriching your officers or workers in a way that a for-profit corporation would do.
+[00:11:18] They also want to make sure that you're paying sufficient employment taxes.
+[00:11:22] Something that I don't think really would be too much of a concern for us is consumer credit counseling agencies.
+[00:11:28] You may have seen those on TV.
+[00:11:30] They're proliferating as the economy continues to struggle.
+[00:11:33] IRS is looking at those very closely.
+[00:11:36] Organizations that may be relevant to the ASI group would be supporting organizations.
+[00:11:40] And those are charities that typically collect and channel money to a specific nonprofit.
+[00:11:45] And so maybe there are ministries in the ASI family that are supporting organizations.
+[00:11:50] The IRS looks very closely at those kinds of organizations.
+[00:11:53] And educational organizations also are scrutinized very closely.
+[00:11:58] We have, in the US, we have a lot of for-profit education enterprises.
+[00:12:04] And so the IRS wants to make sure that you aren't disguising a for-profit education enterprise in a nonprofit.
+[00:12:13] So that's kind of the overview of why this is important and what the level of attention that the IRS is paying to nonprofits.
+[00:12:24] And again, the biggest mistake is to think, well, I'm a little nonprofit.
+[00:12:27] No one's going to notice me out here.
+[00:12:30] It's just not true.
+[00:12:31] Some of the biggest legal fights that you read about in the legal journals start in very small organizations and very small issues.
+[00:12:39] And often they can snowball into something that everybody's going to be reading about eventually.
+[00:12:45] So the first thing, I've got 10 things to go over, really the most common ways that people lose their exempt status.
+[00:12:53] So the first way is probably the simplest 1, but it's the most common 1.
+[00:12:57] And it never ceases to amaze me.
+[00:13:00] The first 1 is your failure to file IRS Form 990.
+[00:13:03] That's your annual tax return.
+[00:13:05] So you would be surprised how many organizations either forget or just don't plan on filing their annual tax return.
+[00:13:14] So Individuals, we have our 1040.
+[00:13:17] Nonprofits have their 990.
+[00:13:19] That's what you have to file.
+[00:13:21] Even though you're not earning a profit, you still need to account for your income and expenses and other activities to the IRS on your Form 990.
+[00:13:29] And so again, you'd be surprised.
+[00:13:32] We're going to look at some numbers here of how many organizations recently have not filed their 990.
+[00:13:39] And it's a special circumstance of what I'm going to show you, but it's still kind of amazing that so many people got into that jam.
+[00:13:45] So Form 990 is due on the 15th day of the fifth month after your taxable year ends.
+[00:13:52] And here's the kicker.
+[00:13:54] Failure to file your tax return 3 years in a row earns you an automatic exemption revocation.
+[00:14:01] That's it.
+[00:14:02] No questions asked.
+[00:14:02] You don't file it for 3 years in a row, you're done.
+[00:14:05] You're going to have to go back and start over.
+[00:14:07] Now, here's the interesting number.
+[00:14:09] In 2011, approximately 275, 000 organizations in the US had their tax exempt status revoked for failing to file Form 990 for 3 consecutive years.
+[00:14:23] That's a large number.
+[00:14:24] That's a crazy number that's not going to happen again probably.
+[00:14:28] But here's what happened.
+[00:14:30] Prior to 2007, if you had, I think it was less than $50, 000 in income through your tax-exempt organization, you didn't have to file a Form 990.
+[00:14:43] And then they changed the law, and now pretty much every nonprofit has to file this form.
+[00:14:48] But a lot of smaller nonprofits apparently didn't get the word, didn't check in with their accountant.
+[00:14:54] And so from 2008 through 2011, those 3 years, they didn't file their tax returns because they thought they didn't have to, as in olden days.
+[00:15:02] Well, around rules 2011, and almost 300, 000 organizations in the US hadn't complied with the law for the last 3 years, and the IRS yanked their tax-exempt status.
+[00:15:15] And there wasn't any prior warning.
+[00:15:19] It just is gone.
+[00:15:20] You get that letter, and that's it.
+[00:15:23] You're done.
+[00:15:23] So you want to be very careful.
+[00:15:27] Again, like I said, prior to 2007 or 2008, if you had a very small non-profit, you probably didn't have to file your return.
+[00:15:35] But now, it's now flipped.
+[00:15:37] Pretty much everybody has to file a return.
+[00:15:40] And if you have a tax-exempt organization, you just need to plan on filing your return.
+[00:15:45] The only ones that don't really have to file returns are churches and state institutions.
+[00:15:52] Private foundations have to, regardless of how much money they bring in.
+[00:15:59] I'll elaborate on some of the organizations that don't, but that don't have to file.
+[00:16:04] So if you have not received a tax-exempt letter from the IRS, in other words, if you're not an official, federally exempt organization, then you don't have to file a 990, but then you have other problems because you're supposed to be filing for-profit tax forms.
+[00:16:20] Faith-based organizations, you may see or talk to people that say, well, faith-based organizations don't have to file tax returns.
+[00:16:26] But that, again, that's more of a church.
+[00:16:28] So that's pretty important to a group like ours because probably a lot of the non-profits that are ASI members are somewhat faith-based in some aspect, but you don't want to think that you don't have to file your return because you're faith-based.
+[00:16:46] That exception really is for churches.
+[00:16:48] So if you think you're getting close to a true religious or almost church-type nonprofit, and you don't want to file a tax return, you've gotta consult with your tax professional, again, in your local jurisdiction, to make sure that you're in the correct category for not having to file it.
+[00:17:05] State institutions don't have to.
+[00:17:07] This is 1 that also might apply to ASI members.
+[00:17:12] Subsidiary organizations that are covered under a group return filed by the parent organization.
+[00:17:17] So if you're some sort of supporting entity to a larger nonprofit, you may not have to file that return, but you again want to check before you make the decision not to.
+[00:17:28] And so in...
+[00:17:30] And I thought I was going to have handouts, so I apologize.
+[00:17:32] This is a kind of a long web address that has more information.
+[00:17:38] The IRS has actually a very helpful website for a lot of these issues, and that was an address that I was gonna have in your handouts.
+[00:17:45] Again, I can get that to you if you'd like to see that.
+[00:17:47] It's too long there to repeat and kind of complicated and weird looking.
+[00:17:52] But the IRS has a website, and they have a section for charitable organizations and tax exempt organizations.
+[00:17:59] It has a lot of good information.
+[00:18:01] And so if you follow that link, you can get to a page that gives you more information on this.
+[00:18:05] So I don't want to belabor this, but there are different kinds of tax forms that you fill out, different kinds of 990s.
+[00:18:12] So for example, a 990 PF would be for a private foundation.
+[00:18:17] A 990N is for really small nonprofits.
+[00:18:20] And it's not even really considered a tax return by the IRS.
+[00:18:24] It's something that you do online.
+[00:18:25] It's called an e-postcard.
+[00:18:27] And if you have income of less than $50, 000, then you can file this.
+[00:18:33] And it's real simple.
+[00:18:34] I don't know.
+[00:18:35] It might take 10, 15, 20 minutes to do it.
+[00:18:37] It's not that complicated.
+[00:18:40] So that group of nonprofits used to not have to file their return.
+[00:18:44] But now you have to do the postcard.
+[00:18:46] And then you have your 990 EASY if you fall within a certain range of income and assets, as you can see.
+[00:18:52] And then you have your regular 990 if your income is equal or greater to $200, 000 in each year and your assets are equal or greater to $500, 000.
+[00:19:05] Now, the other thing to remember is your 990, 1 reason why you want to be very careful when you're filling out this form is your 990 is a public document.
+[00:19:12] So you have to provide this to any member of the public that requests it.
+[00:19:17] And I don't know if anybody here has heard of the organization called GuideStar.
+[00:19:21] GuideStar maintains a database of 990s that are filed with the IRS.
+[00:19:27] And so somebody can go to GuideStar as well and get your 990.
+[00:19:30] So there's kind of an art to filling this out, and that's 1 reason why you also want to have some help with your 990, because sometimes watchdog groups will pull a 990, and they'll take certain stuff out of context and, you know, create trouble, and articles in newspapers get written.
+[00:19:48] So you just want to be very aware of what you're putting in your 990 so that you make it a positive portrayal, as positive as possible of your organization and the work that you're doing.
+[00:19:59] And there can be a real art to making that story come through on your 990.
+[00:20:03] So that's the first 1 and the most common 1.
+[00:20:06] The second thing we're going to talk about is engaging in what's called private enrollment and private benefit.
+[00:20:14] So Private enrollment is a tax term, and it basically means enrichment, private enrichment of somebody who is connected to the tax-exempt organization And having benefits that should be going for public use, because that's what public charities are for, to benefit the public, having those benefits instead being diverted to an insider of the organization.
+[00:20:45] That's really what private annulment is.
+[00:20:46] So when an insider, someone who has significant influence over the organization, enters into an arrangement with a non-profit and receives benefits that are greater than he or she provides in return.
+[00:20:59] This is a great way to lose your exemption.
+[00:21:01] Because again, the IRS is on the hunt for organizations that have been set up to disguise private enrichment so that they don't have to pay taxes and they can sort of abuse the system.
+[00:21:14] They're very much on the lookout for this.
+[00:21:16] So if you have an insider who gets a benefit greater than what they're giving to the exempt organization, you may have what's called a private inurement problem.
+[00:21:27] The thing to remember is private inurement is prohibited in all nonprofits, regardless of the kind of nonprofit that they are, and it's also an absolute term.
+[00:21:37] There's no what they call de minimis exception.
+[00:21:40] Any little amount of private inurement that flows to an insider is going to be grounds to have your exemption revoked.
+[00:21:48] And it also applies to disqualified people who may not be currently involved in a nonprofit.
+[00:21:57] But a disqualified person is any person who in the 5 years prior to the transaction was in a position to exercise substantial influence over the organization's affairs.
+[00:22:08] So a disqualified person can be high level managers, board members, founders, major donors, highest paid employees, family members of any of these people, and businesses where the listed persons own more than 35% of an interest.
+[00:22:23] And so you have to look back 5 years and you have to examine whether you're giving somebody a private benefit through the nonprofit.
+[00:22:30] And I'm talking about a benefit that's other than what your exempt purpose is.
+[00:22:33] So if you have an exempt purpose of providing scholarships, let's say, providing the scholarship isn't going to be private and normant.
+[00:22:40] That's what you're set up to do.
+[00:22:42] But if an insider, like a manager or a board member, is receiving financial benefit through the organization, that's going to be termed private inurement.
+[00:22:53] And that's what I've just been talking about.
+[00:22:55] Private inurement is an absolute term.
+[00:22:57] There's no de minimis exception.
+[00:23:01] And the authority for it is actually in the IRS code where you have the authorization for charitable organizations in the first place.
+[00:23:10] And it says no part of the net earnings of the exempt organization inures or flows to the benefit of any private shareholder or individual.
+[00:23:19] And so that's the whole basis of setting up a non-profit entity.
+[00:23:25] And if you don't follow that, the IRS is going to say that you're engaging in private annuitant.
+[00:23:30] Now, the other part of this is private benefit, and there's a difference between the 2 of these.
+[00:23:37] So private enrollment focuses on the insiders, but private benefit can be conferred on people outside of your organization.
+[00:23:46] So if you're providing a benefits of some kind of a financial type to somebody outside of your organization, a disinterested third party, then that may trigger this whole problem with the IRS.
+[00:24:00] Now the difference between the private benefit and private enormon is that the private benefit does have what they call a de minimis exception.
+[00:24:07] So you can give a minor private benefit to the outsider and not trigger IRS action And unfortunately, and this drives people crazy, there's no bright line.
+[00:24:20] So you kind of have to just sort of be in tune with the idea that if you're giving an outsider a private benefit that's sort of separate from your exempt purpose, that you could be straying into dangerous territory, and that's when you want to get a professional involved to make sure that you're not doing something improper.
+[00:24:40] The third way that you can lose your tax-exempt status is improper lobbying.
+[00:24:45] A lot of folks are kind of surprised to find out that nonprofit organizations can lobby.
+[00:24:50] And I'm talking about political lobbying here.
+[00:24:53] But the truth is, they can subject to certain restrictions.
+[00:24:56] So the federal law allows public charities to lobby so long as they don't devote what's called a substantial part of their activities to attempting to influence legislation.
+[00:25:09] And I'm going to come back to this slide.
+[00:25:11] It will make more sense after we talk about the definition of lobbying.
+[00:25:15] We'll come back to that grid.
+[00:25:17] So to understand what lobbying is, you just look at this definition, and it's kind of broad, but it's the attempt to influence the passage, defeat, introduction, or amendment of legislation, including bills introduced by a state, federal, or local legislative body, your town council, your city hall, state legislature, bond issues, referenda, constitutional amendments, and Senate confirmation votes on executive branch nominees.
+[00:25:45] It's pretty much any attempt to influence the political process in terms of legislation.
+[00:25:55] Now, we have to further divide this between direct lobbying and grassroots lobbying, because it makes a difference for how much you can spend on your lobbying activities.
+[00:26:05] So direct lobbying is any attempt to influence any legislation through communication with the legislator, an employee of a legislative body, or other government officials.
+[00:26:15] So we're talking about your state legislator or Congress.
+[00:26:19] And that communication refers to specific legislation and reflects a view on that legislation.
+[00:26:25] That's direct lobbying.
+[00:26:27] Grassroots lobbying is a little bit more complicated.
+[00:26:30] It's basically any attempt to affect public opinion in general, but the definition is more complicated.
+[00:26:38] So any attempt to influence legislation through an attempt to affect the opinions of the general public, The communication that constitutes grassroots lobbying refers to specific legislation.
+[00:26:51] It reflects a view on that legislation and it encourages the person who's hearing that communication to take action in 1 of 4 ways.
+[00:27:00] By directly urging them to contact legislators or other government officials in order to influence legislation, by including the contact information of a legislator or government official, providing a petition or postcard or other prepared message to send to a government official or legislator that's designed to influence the legislation, or by identifying 1 or more legislators who will vote on the legislation as opposing your view, being undecided, being the person who hears the message, their representative in the legislature, or being a member of the committee that will consider the legislation.
+[00:27:39] And just a disclaimer, encouraging someone to take action doesn't include naming the main sponsors of legislation.
+[00:27:45] So that's grassroots lobbying.
+[00:27:48] And the reason why the difference is important, and I'm going to go back to that previous slide here, is that how much you can spend on your lobbying activities, and therefore whether you're in line with the law on your lobbying activities, depends on whether you're doing grassroots lobbying or direct lobbying.
+[00:28:08] So this is what's called the 501H Expenditures Test.
+[00:28:15] There is also another test called the substantial part test, basically.
+[00:28:19] And that says if your lobbying activities don't constitute a substantial part of your overall activities, that'll be fine.
+[00:28:27] You can do that.
+[00:28:27] It's a little bit vague, And it causes all sorts of problems.
+[00:28:32] Almost no organization tries to follow that test anymore.
+[00:28:35] And Congress, after years of problems with it, said, you know, we're gonna give you a specific grid that you can follow.
+[00:28:42] So they enacted what's called the Expenditures Test.
+[00:28:46] And now everybody, almost everybody follows that just because it's so easy.
+[00:28:50] And the information you have to include on your tax return is a lot simpler if you follow this.
+[00:28:54] So, for example, if you have annual expenditures and furtherance of your exempt purposes of $500, 000 or less, then 20% of that can be spent on lobbying.
+[00:29:06] And that's a hard and fast rule.
+[00:29:08] And so you can see as you go down this grid, the different numbers of expenditures and then how, what the percentage of that that can be spent on lobbying is.
+[00:29:19] And I won't belabor that.
+[00:29:21] The point to remember is that at the bottom, the cap is a million dollars.
+[00:29:25] So you're not supposed to spend more than a million dollars on lobbying activities in total every year.
+[00:29:31] And then grassroots lobbying expenditures can never be more than 25% of an organization's total allowable lobbying ceiling.
+[00:29:42] So you can spend more on direct lobbying than you can on grassroots lobbying, But if you go outside of those guidelines on either 1 of those, then you're going to be in territory again that you're going to run the risk of having your exempt status revoked for improper lobbying.
+[00:30:01] Now, the other thing to remember is if your organization is going to try to influence the political process through lobbying, there are all sorts of lobbying registration and requirements.
+[00:30:13] And again, this is why you want to have a professional that's licensed in your jurisdiction if you're going to be doing that, because there are federal requirements and there are state requirements, depending on where you're going to be lobbying.
+[00:30:24] If you're going to be lobbying, for example, the federal government, you have to register.
+[00:30:30] If you're going to be lobbying a member of Congress, you have to register with the clerk of the House of Representatives.
+[00:30:35] Then you have to register with the Secretary of the Senate.
+[00:30:38] In Michigan, where I practice, If you're going to be lobbying a member of Congress, you have to register with the clerk of the House of Representatives.
+[00:30:39] Then you have to register with the Secretary of the Senate.
+[00:30:39] In Michigan, where I practice, if you're going to be lobbying the state legislature, you have to register with the Michigan Department of State and comply with the Election Bureau law.
+[00:30:47] So there are all sorts of things.
+[00:30:49] And then they have all kinds of requirements that you have to do, reporting requirements.
+[00:30:53] So it's a big deal if you're going to try to get into that, and you would definitely want professional help.
+[00:30:59] 1 thing to say about private foundations, I don't know how many folks from private foundations are here, but the private foundations are essentially prohibited from lobbying.
+[00:31:08] There's the tax burden on them, the excise taxes that the IRS puts on private foundations for lobbying.
+[00:31:13] It's just so great that it basically amounts to a prohibition against it.
+[00:31:18] But your 501c3 charitable organizations, public charities, can do it within those parameters that we've just discussed.
+[00:31:25] So a close cousin of lotting is political campaign activity.
+[00:31:30] And this is a completely different matter.
+[00:31:34] 501C3 organizations are expressly prohibited from intervening in political campaigns for any candidate for public office or from engaging in any partisan activity.
+[00:31:46] That's an absolute prohibition and it's pretty strongly enforced.
+[00:31:54] However, you may have noticed during various political campaign seasons, and I always notice this, there are churches or religious organizations that seem to get very involved in the campaign process.
+[00:32:08] And this is especially true, and I'm not throwing stones at anybody, but this is especially true in the evangelical church world.
+[00:32:14] A lot of involvement, trying to rally support for certain candidates and issues.
+[00:32:20] And people, you hear this in every campaign season, if you turn on CNN or wherever, why are these folks allowed to enter the political process?
+[00:32:29] They're a nonprofit organization.
+[00:32:31] And there's kind of an exception that they work under, which is voter education.
+[00:32:38] So if you are doing voter education, you're allowed to engage in the political process in that way.
+[00:32:46] You can also educate the government officials, but it's a fine line.
+[00:32:52] And every year there's a big squawk among people who object to another organization's activities during the political season.
+[00:33:00] Complaints get filed, you know, People try to get organizations disqualified.
+[00:33:05] And so again, it's just another case where there's supposed to be a bright line, but then it turns gray in the administration of things.
+[00:33:15] So technically, if you're going to engage in voter education, then that may be a way that you can get involved in the political campaign area.
+[00:33:21] But you have to be very careful.
+[00:33:23] You wouldn't want to try to do that without expert help.
+[00:33:27] Because if you cross that line, you're going to get hammered pretty bad.
+[00:33:33] 1 thing I hear often is, well, Mike, you know, we have the First Amendment, how can the government keep me from, keep my organization from expressing its opinion on political topics that's un-American?
+[00:33:45] Well, the courts don't agree.
+[00:33:46] The courts have said that tax exempt status is a privilege, not a right, and that it is not unconstitutional to impose conditions on exempt organizations to achieve their status.
+[00:33:58] And 1 of those is political campaign prohibition.
+[00:34:03] And so that's just an example of a case of a branch ministries who sued to be able to engage in political campaign activity and still keep their non-profit status.
+[00:34:14] And the court in Washington, DC, not the Supreme Court, but a circuit court, a court of appeal said that, no, this is permissible, and you're gonna have to work around it.
+[00:34:25] Now the fifth thing that we're going to talk about is what's called accumulating excess business, or excess unrelated business income.
+[00:34:37] So a lot of folks, understandably, are under the impression that non-profits can't make a profit.
+[00:34:45] And that's not technically true, because all a profit is, is retaining net earnings after you have paid all of your expenses.
+[00:34:53] Whatever is left over is technically a profit.
+[00:34:57] And there are a lot of non-profits that are actually very profitable.
+[00:35:02] And if you have that problem, it's a good problem to have, but you are actually earning a profit.
+[00:35:08] And now you're straying into an area that can cause you to lose your exemption if you're not careful and it's not handled correctly, Accumulating excess unrelated business income.
+[00:35:20] So let's give an example of what I'm talking about.
+[00:35:24] And I can't claim that this example originated for me.
+[00:35:26] I took it off the internet, but I thought it was a good example.
+[00:35:30] Let's say you have the Friends of the Public Library.
+[00:35:33] And it's a 501c3 organization.
+[00:35:35] It's set up to encourage education, love of literature, and support for the local library.
+[00:35:41] And let's say that they have a lecture series and they have a volunteer book drive where their members come and donate books and then they sell the books and the money from the lecture series and that book sale, the volunteer book sale goes to support the Friends of the Public Library.
+[00:35:57] That's all directly related to their exempt purpose.
+[00:36:00] It's furthering their exempt purpose.
+[00:36:02] They can earn all the money they want from that, and it's not going to get taxed.
+[00:36:06] That's related business income.
+[00:36:10] And have at it, and hopefully you can get as much as you can from that sort of activity and further your exempt purpose.
+[00:36:17] What you can't do with that money, if you have money left over, is you can't distribute it to your board of directors or your executives or your workers, like bonuses, stuff like that.
+[00:36:29] That would be private inurement that we talked about, or a private benefit if you give it to somebody outside of the organization.
+[00:36:35] But as long as you're using that net income to further your exempt purpose in a legitimate way, the IRS doesn't care, and it's not going to tax you on that.
+[00:36:46] What would be unrelated business income in our example is, if after the book sale is over, you have a bunch of books that are left over, and you say, okay, let's try to get rid of these books.
+[00:36:57] Maybe you put an ad on Craigslist, and you get a tremendous response.
+[00:37:01] Maybe you have some rare books, and pretty soon you've got people coming to you to buy and sell rare books, and you're making a tremendous amount of money, that's unrelated business income.
+[00:37:12] Because that's not really related to your promotion of literature.
+[00:37:17] I mean, directly related.
+[00:37:20] It's not related to your promotion of the library or love of the library.
+[00:37:23] And the IRS is going to consider that as unrelated business income.
+[00:37:27] It's not illegal to do that.
+[00:37:29] A lot of charities support their activities through unrelated business activities, industries, things like that.
+[00:37:36] But if you have that situation, you have to be aware that if you have excess unrelated business income, you're going to get into the target sites of the IRS for accumulating too much of it.
+[00:37:50] So income, what I'm talking about then is income from a regular trade or business that is not substantially related to the charitable, educational, or other purpose that is the basis for your tax exemption.
+[00:38:01] So you have to be, again, it's not illegal to have that income, but you have to be careful how much you accumulate.
+[00:38:09] And it's not a bright line, so there's some gray areas here, but essentially what happens is You want to be careful about when you get into the territory of your unrelated business income matching or exceeding your income that you get from your regular non-profit activities, that's when you're starting to get into danger of accumulating excess income.
+[00:38:36] So if you, for example, in our example, if they have this book sale that starts to go big and they have to hire extra staff, they start taking a lot of time away from the normal charitable activities that they were set up to do to run this book business.
+[00:38:51] The book business starts bringing in more money than the regular charity itself does.
+[00:38:55] They're starting to get into the territory of accumulating excess unrelated business income.
+[00:39:01] And they need to be very careful about how they proceed from there on out.
+[00:39:04] And that would be an area that you definitely want to get a local accountant who specializes in this area to help you with because the consequences can be devastating if you cross the line on that.
+[00:39:16] So then the next thing again is kind of a close cousin to the accumulating excess business income, and that is going to be not paying taxes on your unrelated business income.
+[00:39:28] So again, you've got 2 things to worry about.
+[00:39:31] If you get too much of that income, you're going to possibly get into trouble.
+[00:39:35] But even if you don't have too much of that income, you still have to pay taxes on it because it's not charitable income.
+[00:39:41] So there's a whole process that you have to go through just like a regular business would have to go through to pay taxes on that.
+[00:39:49] And to comply with that, you have to determine.
+[00:39:52] There are a few steps.
+[00:39:53] You have to determine if you have unrelated trade or business.
+[00:39:56] You have to kind of decide if what activity you're engaging in really relates to your charitable purpose.
+[00:40:04] If you think it does not relate, then you have to calculate the income and deductions from that unrelated trade or business, just like you would if you were running a regular business.
+[00:40:15] And then you have to prepare and file your tax return for unrelated business income.
+[00:40:20] And it's called a Form 990-T.
+[00:40:23] And it's separate and in addition to the 990 form that we talked about in the beginning.
+[00:40:28] This is a different form that has to be filed.
+[00:40:31] And then the kicker is you have to pay your estimated taxes just like a regular business would.
+[00:40:37] And you have to pay those on a quarterly basis.
+[00:40:40] And I think if you have more than $1, 000 of unrelated business income, The first $1, 000 is free.
+[00:40:49] And then if you go above that, you have to start the process that we just talked about.
+[00:40:54] Now, this is a really good IRS publication if you think you're in this area.
+[00:41:00] Publication 598.
+[00:41:02] And you can Google it.
+[00:41:04] And I've actually done this.
+[00:41:05] You just type in Google, IRS publication 598, and it's a PDF document, and it has lots of good information on how to pay your taxes for unrelated business income if you're having that situation.
+[00:41:18] The other way that you can get more information on this is by contacting the IRS Exempt Organizations Division directly.
+[00:41:27] And there's the web address, IRS.gov slash EO for exempt organizations.
+[00:41:33] And then there's an 800 number.
+[00:41:35] And again, I can get that to you afterwards if you want.
+[00:41:37] And believe it or not, the IRS, in addition to its enforcement ramp up, is also trying to be more customer friendly.
+[00:41:45] And I've actually called these numbers, or I've called this number and another number for a different matter.
+[00:41:50] And they're very helpful, they're very friendly, and your call is recorded for customer service purposes.
+[00:41:58] And so they can be very helpful.
+[00:42:01] So if you have questions, don't hesitate to get in touch with the folks at these contact points because they can be very helpful in resolving or giving you more information, pointing you in the right direction.
+[00:42:16] So, again, you've got to file your Form 990-T, which is separate than your regular form.
+[00:42:20] You can get an extension, and here's the $1, 000 that I talked about.
+[00:42:25] If you have more than $1, 000 of gross income from unrelated business, you have to file that form.
+[00:42:32] There it is.
+[00:42:32] You have to file it in addition to filing your regular 1.
+[00:42:38] I'm going to see the extension bullet point in a second.
+[00:42:40] But just a bit of trivia, it's filed with a certain service center in Utah.
+[00:42:45] And it's got to be filed after the fifth month, after the end of your organization's taxable year.
+[00:42:51] There's a particular place they want you to file it.
+[00:42:54] And if your due date falls on a non-business day, it's due on the next business day.
+[00:43:02] Here's where I was trying to get to.
+[00:43:03] You can request an automatic six-month extension just like you can in other tax scenarios, like your personal taxes or your corporate tax.
+[00:43:11] You can get a six-month extension by filing a certain form, Form 8868.
+[00:43:17] So that's the last thing to remember.
+[00:43:20] That's the most important thing to remember, is pay your estimated taxes.
+[00:43:23] That's a great way to get into trouble if you have unrelated business income and you're not paying your quarterly estimated taxes.
+[00:43:31] If you have income that exceeds $500, if that's what you expect, more than $500, then you have to go ahead and pay your quarterly estimated taxes.
+[00:43:41] In addition to your federal obligations, you need to find out if you have any state law obligations for your taxes if you have unrelated business income.
+[00:43:52] And I just use this as an example.
+[00:43:54] I'm from Michigan, so in Michigan we had the Michigan business tax went into effect a few years ago, and it has a filing threshold that's different from the federal threshold.
+[00:44:03] So you just want to make sure that you're covering both of those bases.
+[00:44:06] And that's why, again, I say it's important to get a local professional involved who will be able to advise you about your state requirements.
+[00:44:14] So number 7, faulty corporate financial recordkeeping can be a killer.
+[00:44:21] And if you have bad record keeping, ultimately it can lead to having your tax exempt status revoked.
+[00:44:30] So this is kind of state law, but it's probably similar throughout pretty much every state in America.
+[00:44:37] I took this from Michigan law, but again, I think it's going to be, as a general rule, going to be true wherever you are.
+[00:44:45] Corporations, and most nonprofit 501c3 organizations are corporations.
+[00:44:50] So corporations are required to maintain 3 types of books and records.
+[00:44:54] Books of account, shareholder records, or membership records, and minutes of shareholder or director proceedings, board of director proceedings.
+[00:45:03] Those are the 3 major categories of information that a corporation needs to maintain.
+[00:45:10] Now, there are different requirements about how long different sorts of documents have to be maintained.
+[00:45:17] And some records only have to be maintained a certain period of time.
+[00:45:23] Other records have to be maintained longer.
+[00:45:25] But in the context of a non-profit, there are certain records that should be maintained indefinitely.
+[00:45:32] So these would be your articles of incorporation, your determination letter from the IRS, which is what tells you that you are a tax-exempt organization.
+[00:45:43] Insurance policy should be maintained indefinitely.
+[00:45:46] Minutes of your meetings, like your board of directors meetings or committee meetings should be maintained indefinitely.
+[00:45:53] Corporate resolutions should be maintained indefinitely.
+[00:45:57] In Michigan, again I'm going to use Michigan as an example, It might be the same in your state, it might be different.
+[00:46:03] Michigan requires non-profit records to be maintained, like articles of incorporation, minutes, consents of incorporators when you're talking about initial business connected with incorporating the business, like selecting your board, adopting bylaws.
+[00:46:18] Your bylaws have to be maintained and board of directors' actions have to be reflected in minutes or consents.
+[00:46:28] Information regarding your nonprofit corporation's registered agent, which is just your representative before the state.
+[00:46:34] It doesn't have to be like a legal professional, but anybody who is on record as getting notices from the state.
+[00:46:41] Appropriate documents reflecting the kind of nonprofit that you are, like whether you're a membership organization, whether you're a board of directors organization.
+[00:46:51] Documents regarding organization meetings, again, minutes, consents, notices, all of those good things have to be maintained.
+[00:46:59] And in Michigan, you're required to maintain certain financial records.
+[00:47:03] Like in Michigan, if a member of a nonprofit requests a balance sheet, it has to be mailed to them when they request it.
+[00:47:11] And then, of course, business records like contracts, loans, guarantees, sales of your assets.
+[00:47:17] Michigan requires you to maintain those kinds of records as well.
+[00:47:20] Again, it might be different in your jurisdiction or it might be the same.
+[00:47:23] You'd be surprised at how similar some of these requirements are across different state lines.
+[00:47:29] Tax records have to be maintained.
+[00:47:31] As I said before, Form 990 is a public document, so there are all kinds of requirements associated with how you have to produce it depending on how the request is made.
+[00:47:41] We won't get into that today.
+[00:47:44] That could be a seminar in and of itself, but you just need to know that you've got to maintain your Form 990s because you have to turn them over to a member of the public if they're requested.
+[00:47:55] 1 thing that I'll say is, I don't know how many of you have heard of the Sarbanes-Oxley Act.
+[00:48:02] It's kind of a common act.
+[00:48:04] It was passed in response to the corporate scandals of the late 1990s and early 2000s, Enron, WorldCom, those types of companies.
+[00:48:14] So The Sarbanes-Oxley Act is designed to combat corporate fraud.
+[00:48:19] Most of its provisions apply to publicly held companies.
+[00:48:24] But some of the provisions apply to any kind of corporate entity, a private entity, a public entity, a non-profit entity.
+[00:48:33] 1 of the things that applies to even non-profits, the smallest non-profit, this big federal law, is that you cannot destroy a document that is the subject of a proceeding or investigation.
+[00:48:46] That's what happened in Enron.
+[00:48:47] They were shredding just massive amounts of documents when they heard there was an investigation into their company trying to destroy all the evidence.
+[00:48:54] So now they've created, the federal government created a law that said you can't do that.
+[00:48:58] Well, you often don't know if your organization is the subject of an investigation, because the government doesn't always tell you.
+[00:49:06] It doesn't always seem fair that you might have to keep track of a document that you don't even know you're being investigated about.
+[00:49:13] But that essentially is what happens.
+[00:49:15] So how you can combat this is by having a document retention policy.
+[00:49:22] And there are sample policies, in fact I brought 1.
+[00:49:25] This is what did, I had 2 things, my outline and my sample document retention policy.
+[00:49:29] The document retention policy made it, so I'll be happy to give you a copy of that if you'd like it.
+[00:49:35] It's from the American, it's like an American Institute of Accountants or something, we'll see it on the screen.
+[00:49:40] But it's very important that even the smallest non-profit have some sort of document retention policy and that it's implemented, that everybody's educated about it, and that it's followed.
+[00:49:51] Because if you are investigated and it comes out that you destroyed a document, even if you didn't know you were being investigated but the timing of it looks suspicious to a third person in the government or a third party, a claim could be made that you did know and that you destroyed it to avoid the investigation or liability.
+[00:50:10] So if you have a document retention policy and you can say, no, we were just following our normal policy, here it is in writing, here's how we do it, you have a much better chance of escaping that sort of allegation.
+[00:50:23] So developing a document retention policy involves a couple of steps, or a few steps, actually.
+[00:50:28] So you want to identify what kind of paperwork that your nonprofit generates.
+[00:50:32] Every nonprofit generates a different level of paperwork, different kind of paperwork.
+[00:50:37] So you want to figure out and get a handle on what kind of paperwork you are generating.
+[00:50:42] And then you want to determine the appropriate and legal length of time that you have to retain those papers.
+[00:50:48] Again, you have federal rules, you have state rules, and you're going to have to go through for each kind of paperwork that you're generating, figure out what those are.
+[00:50:57] That's where a local professional can help you.
+[00:51:00] And then you want to record those retention times on a calendar.
+[00:51:04] And you want to have that calendar ironclad and followed so that you've written a schedule or a calendar.
+[00:51:12] And that's how you, In general terms, that's how you record or retain documents and develop a policy that will help you avoid the allegation that you have faulty record keeping, or worse, that you're trying to destroy something that you shouldn't have.
+[00:51:30] So up here, I have a handout.
+[00:51:32] It's the sample document retention policy that was created by the American Institute of Certified Public Accountants.
+[00:51:38] And I can pass that out afterward.
+[00:51:39] But the thing to remember about this, or any other sample document that you get, is that you shouldn't just adopt it wholeheartedly without making any changes and say, well, here's my policy.
+[00:51:50] I got a sample.
+[00:51:51] It was prepared by an accountant.
+[00:51:53] It needs to be customized to your organization and what you're doing.
+[00:51:57] I know that in my own practice, In my old office, we had a client who came in, was having all sorts of problems, and we said, where is your document retention policy?
+[00:52:10] And the guy said, oh yeah, I know, we have 1 of those.
+[00:52:12] Yeah, it's up here on the shelf here somewhere.
+[00:52:13] It's back in 1 of these binders.
+[00:52:15] We had it prepared.
+[00:52:16] I'll find it here somewhere.
+[00:52:17] And we all just, the lawyers just kind of looked at each other and, you know, that's not a policy that's going to work.
+[00:52:24] If you have a policy that you then just put into a binder and put it up on a shelf, you don't have a policy.
+[00:52:29] It's the same as not having a policy because you're not using it.
+[00:52:32] So you want to have a policy that's crafted specifically for you, and then you want to use it, not just put it up on the shelf and forget about it.
+[00:52:42] So we've already talked about the laws and rules that govern document retention policies, generally speaking.
+[00:52:48] It's an important area.
+[00:52:51] It just takes 1 disgruntled employee or volunteer to make an allegation.
+[00:52:57] And then you can trip on a banana peel by destroying a document that you shouldn't have.
+[00:53:02] Even if it's innocent, it can look bad, and then you're in the soup, as they say.
+[00:53:07] The next 1 that we're going to talk about, and we're getting to the end soon, mismanaging funds.
+[00:53:15] That seems very basic, and it is basic.
+[00:53:17] It's kind of as basic as filing your tax return, but you again would be surprised at how many people get tripped up on this.
+[00:53:24] And I'm going to give you an example of how this can happen even when you're trying to do the right thing.
+[00:53:31] So my example is a soup kitchen.
+[00:53:33] And again, I didn't originate this.
+[00:53:35] I got this from some website.
+[00:53:36] I thought it was a good example.
+[00:53:38] But let's say you have a soup kitchen.
+[00:53:41] And the soup kitchen has a building fund.
+[00:53:44] And they're a couple years away from actually breaking ground.
+[00:53:47] But they're getting donations and contributions in for their building.
+[00:53:53] And let's say it's approaching the holiday season.
+[00:53:56] Let's say they have an annual Christmas dinner for the homeless.
+[00:53:59] They've got a lot of money in their building fund, they've got no money in their annual dinner for the homeless fund.
+[00:54:06] So the director says, look, we've got a lot of money in our building fund, let's just shift some of that over so we can cover our annual dinner for the homeless and we'll be good to go.
+[00:54:15] And that's what they do.
+[00:54:16] And so the question is, did they mismanage their funds?
+[00:54:20] Did they possibly commit a crime?
+[00:54:22] And the answer is maybe.
+[00:54:23] They may not have, but they may have.
+[00:54:25] And this is why I'm bringing this up, because it's an example of somebody who's not trying to be shady or devious, but just may have violated a technical rule.
+[00:54:35] So I put up here solicited designations and unsolicited designations.
+[00:54:40] If you have a campaign like a building fund and you send out letters and say, please donate to our building fund, and somebody sends in a check, a donation for that.
+[00:54:50] You have to use that contribution for the thing that you solicited it for.
+[00:54:54] So you can't just switch out funds from your building fund if you made specific appeals for that building fund.
+[00:55:02] People are relying on that when they're contributing their funds.
+[00:55:06] You have a legal obligation to use that money for the building fund.
+[00:55:10] That's a solicited designation.
+[00:55:12] Now this is kind of surprising.
+[00:55:14] A lot of people are surprised about them.
+[00:55:15] An unsolicited designation is where somebody sends in a contribution and writes a note and says I'd like this money used for the building fund.
+[00:55:25] And the question is do you have to use that for the building fund?
+[00:55:28] And surprisingly technically you don't because it is an unsolicited designation.
+[00:55:34] You didn't ask them to contribute to the building fund.
+[00:55:36] They just wrote it in unsolicited and designated those funds for the building fund.
+[00:55:41] Technically, you're allowed to use those funds for your annual dinner for the homeless.
+[00:55:48] Now, you've complied with the legal requirements, but you could have a PR problem at that point.
+[00:55:54] Because if your donors hear that you're using the funds that they send in for the building fund for your annual dinner for the homeless, you could have a little bit of an issue.
+[00:56:04] You could have people upset at you.
+[00:56:06] So while you're legally entitled to do that, you may not want to do that without going.
+[00:56:12] If you're in a jam, you might want to go to the person and, you know, ask them, is it okay if I use your contribution?
+[00:56:18] We're running short on the homeless dinner fund this year.
+[00:56:22] That's 1 way you can handle it.
+[00:56:24] But this is an example of how somebody with a good intent wanting to do a program that's perfectly laudable but switches money around in a way that's not allowed.
+[00:56:39] If that's brought to the IRS's attention, you could be in a situation where they believe you're mismanaging your funds, not behaving appropriately in the administration of your tax-exempt organization, and you could have a problem with your tax-exempt status.
+[00:56:54] So that's something to be very careful about.
+[00:56:56] Sure, you can.
+[00:56:57] As long as the person gives you permission, that's what you're looking for.
+[00:57:01] But if you have a solicited fund and you go to that person and you say, can we switch over your designation?
+[00:57:10] And they say no, you've got to abide by it.
+[00:57:14] That's the thing to remember on that.
+[00:57:17] Okay, so the ninth reason, Let's see, how are we doing in terms of time?
+[00:57:22] Oh, we're doing pretty good.
+[00:57:23] OK, the ninth reason is providing support to bad people or organizations.
+[00:57:29] And again, Whenever I bring this up, people often say to me, duh.
+[00:57:33] You know, what are we talking about?
+[00:57:35] Well, I'm talking about terrorism, to be very blunt.
+[00:57:37] People say, Mike, I would never support terrorism.
+[00:57:40] That's crazy, especially in an Adventist setting.
+[00:57:43] It's easier than you might think to kind of get across the line here.
+[00:57:48] I'm going to explain how that is.
+[00:57:50] So you have 2 kinds of terrorism, domestic terrorism and foreign terrorism.
+[00:57:56] So I put up a little definition of domestic terrorism, which is the unlawful use of force or violence committed by a group or groups of 2 or more individuals against persons or property to intimidate or coerce a government, the civilian population, or any segment thereof in furtherance of a political...
+[00:58:15] Of political or social objectives.
+[00:58:17] That's kind of the overall definition of domestic terrorism that I found.
+[00:58:24] We've all heard of the Patriot Act.
+[00:58:27] We all know that we've heard of the NSA surveillance program.
+[00:58:32] You know, There's a real renewed emphasis on surveillance and combating terrorism as a result of the stage of history that we're in.
+[00:58:41] So the US A Patriot Act has a definition of domestic terrorism as well, which is basically kind of what I put in my definition that I had in the previous slide.
+[00:58:54] It involves acts dangerous to human life that are a violation of criminal laws of the United States or any state, And that they appear to be intended to intimidate, torce, etc.
+[00:59:05] Influence policy, intimidation, affect the conduct of a government by mass destruction, assassination, kidnapping, that occur within the territorial jurisdiction of the United States.
+[00:59:20] Federal agencies maintain terrorism watch lists.
+[00:59:23] So, for example, the FBI has a domestic terrorist watch list.
+[00:59:28] And I'm going to sort of tie this together here in a moment about how you can stumble into this.
+[00:59:33] The FBI has a terrorist watch list.
+[00:59:35] It's a secret list.
+[00:59:37] As far as folks estimate, there are about a half a million entries on the list.
+[00:59:41] No one's really entirely sure who all is on the list, but Approximately half a million people.
+[00:59:47] Some examples of designated terrorist groups.
+[00:59:52] The authorities do designate terrorist groups.
+[00:59:54] So Earth Liberation Front.
+[00:59:56] It's an eco-terrorist group.
+[00:59:59] Animal Liberation Front.
+[01:00:00] This is going to be part of my example in a second, so I'll bring these folks back into it.
+[01:00:04] But Animal Liberation Front, which is an animal rights group.
+[01:00:08] The Jewish Defense League is a terrorist group.
+[01:00:11] Ku Klux Klan, Aryan Nations, Black Liberation Army.
+[01:00:15] This is the kind of examples that we have of domestic terrorist groups that have been designated by the federal government as domestic terrorists.
+[01:00:25] So in addition to that, of course, we have the US Department of State that lists foreign terrorist organizations.
+[01:00:31] So I picked out a few that might sound familiar.
+[01:00:33] Hamas, Al Qaeda, we've all heard of that.
+[01:00:36] ETA, which is a Basque separatist group in Spain.
+[01:00:41] Shining Path, I don't even know if Shining Path exists anymore.
+[01:00:44] I think I read in the paper that they're pretty much kaput down in Peru or Bolivia, but maybe, who knows, I don't know.
+[01:00:50] Maybe they're still active.
+[01:00:51] But that's 1 that you may remember from news stories a long time ago, Shining Path.
+[01:00:59] And here's why it matters with terrorist groups.
+[01:01:01] And I'm going to give you a case from 2002, PETA.
+[01:01:05] Have we all heard of PETA, the animal rights group?
+[01:01:09] In 2002, PETA gave a $1, 500.
+[01:01:13] And I'm not here to defend PETA or knock them.
+[01:01:17] This is just a good example of what can happen.
+[01:01:20] PETA, because I know it's a controversial group, to say the least, PETA gave a $1, 500 contribution to the, let me back up here, it was the, can't remember if it was the Animal, I think it was the Animal Liberation Front.
+[01:01:35] It's either the Earth Liberation Front or the Animal Liberation Front.
+[01:01:37] I think it was the Animal Liberation Front.
+[01:01:37] It's either the Earth Liberation Front or the Animal Liberation Front.
+[01:01:38] I think it was the Animal Liberation Front.
+[01:01:39] They gave a $1, 500 contribution.
+[01:01:42] And in their report to the IRS, they said the contribution was for program activities.
+[01:01:48] And that's what they listed all of their contributions as being for, program activities, not terribly helpful.
+[01:01:55] So somebody pulled the 990, watch dog groups that don't like PETA, pulled the 990, and saw that they made a donation of $1, 500 to the Animal Liberation Front.
+[01:02:06] Well, the Animal Liberation Front is a designated terrorist organization, blowing things up, eco-terrorism, that sort of thing.
+[01:02:15] And so somebody filed a complaint with the federal government saying PETA donated $1, 500 to the Animal Liberation Front.
+[01:02:23] It should have its tax-exempt status revoked.
+[01:02:26] So there were hearings, there was a lot of press on it, a lot of bad press.
+[01:02:31] Because PETA did something kind of dumb.
+[01:02:33] They gave inconsistent reasons for why they gave this donation.
+[01:02:37] I think the first reason was, I don't even remember the first reason.
+[01:02:42] But they had like 4 opportunities to explain this.
+[01:02:45] So their spokesman gave reason X.
+[01:02:47] The next day, somebody appeared on CNN and gave a different reason.
+[01:02:51] 2 weeks later, the president of the organization said it was for something else.
+[01:02:55] And so it just kind of piqued everybody's interest.
+[01:02:57] What was this $1, 500 for?
+[01:03:00] And the drumbeat started getting louder.
+[01:03:02] We want PETA's tax exempt status revoked.
+[01:03:05] And it was headed by business groups that opposed their agenda.
+[01:03:10] And some other groups like Chamber of Commerce, I think, was in on it.
+[01:03:14] And so eventually, the explanation they settled on was that they gave the $1, 500 to pay legal fees for a member of the Animal Liberation Front that had been charged with a crime in connection with the terrorist activity that they had been accused of.
+[01:03:31] So that's kind of how PETA got out of the soup, is because they said, well, we weren't contributing to the terrorist organization.
+[01:03:40] We were contributing to paying somebody's legal fees.
+[01:03:43] And what's more American than that, paying somebody's legal fees when they're accused of a crime.
+[01:03:47] And so it kind of died down and it kind of went away, but it was kind of a good example of what can happen if you're not careful about who you're giving your money to or who you're associating with.
+[01:03:59] And as an example, I mean, in the ASI family, you have organizations that have an international component.
+[01:04:04] A lot of our brothers and sisters here work on international projects, humanitarian projects.
+[01:04:11] You have to be very careful about who you're financially linked with, because I know, for example, in the Middle East, there are designated terrorist groups, at least that are designated by the U.S.
+[01:04:23] Government, who also provide clinics, who build schools, who do health care, who do all sorts of charitable activities.
+[01:04:31] And if you get mixed up financially with some of these organizations, I think Hamas is an organization that conducts those sorts of activities, you can then have an issue of whether you have contributed funds or financial resources to a terrorist group.
+[01:04:47] And so it can be very easy, if you don't check out who you're dealing with, to make a contribution, even a small 1 like $1, 500.
+[01:04:57] Have somebody pull your 990 if they're hostile to what you're trying to accomplish, and boom, you've got an accusation that you have funded terrorism.
+[01:05:08] And in this environment that we're in, it's not something that you want to have to face.
+[01:05:13] And people have real hair triggers, no pun intended.
+[01:05:16] People are very concerned about terrorism.
+[01:05:18] They don't want people funding terrorism.
+[01:05:20] And so it's very easy, especially in an organization like ASI, the members here, where there's the international component.
+[01:05:28] And you may not know, necessarily, all the background of the people that you're dealing with, you want to be very careful and check people out because it doesn't take much to be accused in today's day and age of supporting terrorism.
+[01:05:43] And that's why I included that on the list.
+[01:05:45] And that's a really great way in today's environment for a fast track revocation of your tax-exempt status.
+[01:05:52] So the final reason that I'm going to give you, and this is kind of a boring reason but we'll finish up with it, it's kind of humdrum.
+[01:06:00] It's not dissolving or closing out your nonprofit organization correctly.
+[01:06:05] And you might think that when you're done with your nonprofit organization, you don't have anything to do, you just shut your doors and you're done, you don't have to worry about anything else.
+[01:06:14] But it's not true, because if you don't shut it down correctly, the IRS could assess penalties, excise taxes, income taxes.
+[01:06:21] So you want to make sure that when you're done, that you're really done and you shut it down correctly.
+[01:06:26] So you make your decision to dissolve.
+[01:06:30] You have to comply with IRS oversight.
+[01:06:32] Typically what you do, I'm just going to give you a general overview of this.
+[01:06:35] You have to fill out your final Form 990.
+[01:06:38] You have to check certain information.
+[01:06:42] You have to provide supporting documents with that final tax return that the IRS requires.
+[01:06:49] And you have to make sure that it's done correctly, otherwise you could trigger action by the IRS that costs you money.
+[01:06:57] And the IRS has published a fact sheet.
+[01:07:00] It's publication 4779.
+[01:07:02] And again, if you just Google IRS publication 4779, it's a, I think it's 4 or 5 pages, PDF document online that gives you the requirements that you have to go through to wind up your IRS tax-exempt organization in an appropriate way.
+[01:07:23] Now, I'm going to give an example from Michigan, and it may be different in different states, but you're not done when you're done with the IRS.
+[01:07:31] You have to get your state approval to wind down your tax-exempt organization, your non-profit.
+[01:07:36] So in Michigan, you have to apply to the Michigan Attorney General for a permission.
+[01:07:41] Get approval to wind down your organization.
+[01:07:44] They almost never deny it, but you still have to get it.
+[01:07:48] And you have to submit a disillusion questionnaire with required attachments.
+[01:07:53] And you can find that, at least for the Michigan Attorney General, on its website.
+[01:07:58] And again, in Michigan, You have to file a corporate disillusion certificate.
+[01:08:04] And you then have to file that document with your Michigan attorney general's approval letter, with the Michigan Department of Licensing, the Corporation Division.
+[01:08:15] You also have to get a tax clearance from the Michigan Department of Treasury.
+[01:08:19] And so you can see that there are a number of steps on the state level.
+[01:08:23] It's actually can be a little more complicated on the state level to do this than it is on the federal level, at least in Michigan.
+[01:08:29] It may be different in your state.
+[01:08:30] And that's when you, if you go to shut down your nonprofit, you want to have an accountant help you with that or a tax attorney that's licensed in your state because you don't want to mess this up because it's not as serious as some of the other things that we've talked about, but it's going to cost you money if you don't do it correctly.
+[01:08:47] And who wants to pay money when you're done with your exempt organization?
+[01:08:52] And that's the end.
+[01:08:53] I think we're pretty close to being done on time here.
+[01:08:56] So if you have any questions, I'd be happy to, we're pretty much, I think it's quarter till, so I'm happy to answer questions if you need to go.
+[01:09:04] No offense taken.
+[01:09:08] About private inurement?
+[01:09:11] Yes.
+[01:09:13] How do you determine What is reasonable compensation to avoid that?
+[01:09:17] Great.
+[01:09:18] So the question was, for private annulment, how do you determine what is reasonable compensation?
+[01:09:23] If I had the answer to that, there's no bright line.
+[01:09:31] It's basically what they call a fact and circumstances test.
+[01:09:36] And that's why you've got to work with a professional on that because the IRS knows it when it sees it.
+[01:09:41] I mean, there are certain obvious cases.
+[01:09:43] If you run like a little animal shelter and you're paying yourself a million dollars a year, pretty good chance that you're going to be deemed to have unreasonable compensation.
+[01:09:53] So it can be difficult.
+[01:09:55] That's why you want to...
+[01:09:57] What about officer loans?
+[01:09:59] What are the restrictions on that?
+[01:10:01] Well, again, there are not necessarily bright line restrictions necessarily.
+[01:10:09] There are just broad guidelines that are way beyond the scope of this seminar here.
+[01:10:15] But the takeaway is you can do them, but you just have to be very careful in terms of like, the repayment terms, the interest rate.
+[01:10:25] I'll give you an example.
+[01:10:27] I'm sorry, the question was about loans to executives.
+[01:10:33] So what are the guidelines for making loans to officers of your organization?
+[01:10:38] So like for example, if you were to give an interest-free loan, that may be a problem.
+[01:10:43] It might not be, but you're starting, you know, the more of a sweetheart deal you give, the more you're getting into the territory where it may be inappropriate.
+[01:10:51] And it does depend on your particular facts and circumstances.
+[01:10:55] So I can't tell you, well, always do this and you'll be OK.
+[01:10:58] It just depends.
+[01:11:00] And that's why you want to work with somebody who's licensed in your jurisdiction, because there's some state law aspects to this as well as federal law aspects to it.
+[01:11:08] So you want to have somebody who's licensed where you live and work who can educate you on that.
+[01:11:13] Thank you.
+[01:11:15] Going back to communities.
+[01:11:17] Yeah.
+[01:11:19] What we decide to use a concert, for example, to raise funds, how is that still considered?
+[01:11:28] Well, OK, That's a good question.
+[01:11:31] So your primary business is?
+[01:11:34] Taking teams of doctors, nurses, dentists to underprivileged countries, for example.
+[01:11:41] OK.
+[01:11:43] And is your concert run by volunteers?
+[01:11:47] OK.
+[01:11:48] So you might be able to, and again, this is again a facts and circumstances type thing, but depending on how it's administered, you might be able to say that your concert is part of your exempt activity to raise funds.
+[01:12:01] But any time you have an activity like that where it's not really right in line necessarily with your exempt purpose, that's where you've got to be careful about accumulating income from that activity.
+[01:12:16] And that's the kind of thing where you've spotted an issue, and you would want to take all the facts to an advisor in your local jurisdiction to make sure that you're in compliance.
+[01:12:28] Because all of the funds actually get used in the mission.
+[01:12:34] Well, yeah.
+[01:12:34] But it also depends on whether it is an activity that they're generated.
+[01:12:39] It's not just how they're used, it's how they're generated.
+[01:12:42] So if they're generated by an activity that is not in furtherance of your primary mission.
+[01:12:49] Even if the funds are used to further your primary, it's the way it's generated.
+[01:12:53] So you could still get into trouble.
+[01:12:57] I don't know if there's a specific threshold like that.
+[01:12:59] It's just It's more, again, as you trend upwards and you get to the point where your unrelated business activity is starting to generate money that is equal to, as you start approaching amounts that are equal to your primary purpose, activities that generate funds.
+[01:13:19] And even then if you're approaching it, it's not necessarily a problem.
+[01:13:23] You just want to be aware that as you trend upwards, you're getting into the territory where it could be scrutinized and determined to be unrelated, you know, excess.
+[01:13:35] And again, it's even the, even, and I didn't mean to give the impression that there's a hard and fast rule of 50% or 100%.
+[01:13:45] You take all the circumstances and you look at everything in totality and then you kind of make the judgment call of whether this is going to be determined to be excess business or unrelated business income.
+[01:13:57] But the general rule is the more that is in proportion to your regular activities income, the better chance you have of being deemed to have gone kind of off the reservation.
+[01:14:09] So you want to, if you generate, the general rule is, If you're devoting staff to that unrelated business activity, if it's generating a significant amount in comparison to what your normal activity does, you need to look at that and make sure that you're not out of whack in terms of proportion.
+[01:14:30] And again, that's where an accountant who does nonprofit work would be really helpful to guide you.
+[01:14:35] Because that's a dynamic thing.
+[01:14:38] What the IRS does today may be a little bit different from what it does tomorrow.
+[01:14:42] So, you know, you want to get with somebody who has the current knowledge about what the agents are looking for in that area.
+[01:14:50] Yeah.
+[01:14:50] Oh, 1.
+[01:14:52] What's the difference between a foundation and a trust?
+[01:14:57] Okay, so the question is what is the difference between a foundation and a trust?
+[01:15:02] So a foundation could actually be a trust.
+[01:15:08] And so this is a real complicated area that probably is a little bit outside of what we were talking about today.
+[01:15:13] But you have a number of different options when you set up a nonprofit organization.
+[01:15:18] You can make it, you can be like a corporation, you can be a trust.
+[01:15:24] A foundation could probably be a corporation or a trust.
+[01:15:27] I mean, just a lot of it is like categorization for tax purposes.
+[01:15:32] And so, that's, I tell you what, there are books that are thick that are written on just that subject, on which 1 to choose and what the characteristics are.
+[01:15:42] So it's not something I can just answer real briefly.
+[01:15:49] Okay.
+[01:15:51] Well, thank you very much.
+[01:15:52] I hope it was helpful.
+[01:15:59] This media was produced by Audioverse for ASI, Adventist Laymen's Services and Industries.
+[01:16:06] If you would like to learn more about ASI, please visit www.asiministries.org.
+[01:16:15] Or if you would like to listen to more free online sermons, please visit www.audioverse.org.

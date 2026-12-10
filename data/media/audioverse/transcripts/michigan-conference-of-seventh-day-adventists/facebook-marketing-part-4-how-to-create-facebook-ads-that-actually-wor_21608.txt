@@ -1,0 +1,505 @@
+[00:00:01] Dear Heavenly Father, Lord, thank You for Your love, Your kindness, and Your mercy in our lives.
+[00:00:07] Thank You for the fellowship that we've been having at camp meeting, for the wonderful messages that have been delivered every night.
+[00:00:16] We just praise you and thank you for giving us an opportunity in this time to win souls with technology.
+[00:00:23] And we pray that you would continue to put this matter on our hearts, Lord.
+[00:00:28] Help us to serve you with all of our might in every way and every day.
+[00:00:33] We thank you, Lord.
+[00:00:34] We love you.
+[00:00:35] In Jesus' name we pray, amen.
+[00:00:38] I'll briefly touch on the audiences segment that we were talking about yesterday, just so you guys remember how to do that.
+[00:00:48] So when you log into your Business Manager, it's gonna look something like this.
+[00:00:52] From there, you go to the menu, and then Audiences.
+[00:00:57] And under Audiences, Good Morning, You'll have a couple of different options that show up after you click this button right here, create audience.
+[00:01:08] And these are the 3 different options.
+[00:01:11] Custom audience look like audience and saved audience.
+[00:01:14] So we touched on this 1 quite a bit.
+[00:01:16] We briefly touched on this 1 and then we briefly touched on this 1 as well.
+[00:01:21] So typically my process for creating an advertising campaign goes something like I'll take out either a spreadsheet or you know a piece of paper whatever works best for you And I'll just start mapping everything out.
+[00:01:34] You know, I'll start writing down the different campaign objectives I'm gonna test, the different audiences I'm gonna test.
+[00:01:42] And then I'll also start working on the graphics and videos and everything like that.
+[00:01:48] That way, when I log in here and I start building it out, I already have all of that done.
+[00:01:54] I don't have to keep thinking back on all these different things.
+[00:01:59] It's already there, all I have to do is kind of plug and play.
+[00:02:04] And for you guys this may not be as big of a deal.
+[00:02:08] For me it is because when we were creating campaigns we were usually creating like 50 campaigns for 1 account and then hundreds of ads in each 1 of those accounts so it gets really complicated after a while so having it kind of written out before is a little bit more helpful than just winging it.
+[00:02:26] So after you get your audiences set up We'll move on to the Ads Manager, which is over here.
+[00:02:38] And yesterday I kind of touched on these little things, campaigns, ad sets, and ads, where campaign is kind of like the house, right?
+[00:02:50] And the ad sets are like rooms in the house and then the ads are like pieces of furniture in those rooms.
+[00:02:57] So the campaign is the thing that houses all of the rest of the components here.
+[00:03:02] So at the top level, you remember, you're basically, you know, from the campaign level, you're telling the software what you want it to do.
+[00:03:12] You know, are you trying to get more engagement?
+[00:03:16] Are you trying to increase traffic, video views, and I recommend if you're doing videos use video views.
+[00:03:23] For the other things that I was talking about try to stick to either engagement, reach, or brand awareness.
+[00:03:28] If you have questions about the specifics of each 1 of those.
+[00:03:31] Again, you can log in here, hover over that.
+[00:03:34] It's gonna tell you a little bit more about it.
+[00:03:37] I don't necessarily recommend using traffic for what you guys are doing or these ones over here because when you're sending people outside of Facebook, it typically costs more money.
+[00:03:51] Now, this is just in the context of church marketing.
+[00:03:54] If you're doing something else, traffic could be a good idea.
+[00:03:58] Basically, it's optimizing for clicks.
+[00:04:00] It's getting people to go to your website.
+[00:04:04] Now this 1 right here, this lead generation objective, allows you to build that form that I was talking about where you click on the ad and the form drops down and it's pre-filled with your information.
+[00:04:15] So all you have to do is press submit.
+[00:04:17] So we're going to touch on that 1 a little bit today.
+[00:04:22] And we'll get into Canva as well.
+[00:04:27] So lead generation, make sure you select the right page.
+[00:04:31] It'll have you view the terms and stuff like that.
+[00:04:37] I might have already done it.
+[00:04:38] We'll see.
+[00:04:39] Looks like I'm probably good.
+[00:04:42] So from there, you just pull in your audiences that you've already created.
+[00:04:47] So if you've created a custom audience, just click there and it'll pull all of them up, right?
+[00:04:53] Or if you've saved your audiences under saved audiences in the audiences section, you can just pull those up here.
+[00:05:00] So that's another little tidbit you know where it comes in handy to have all this stuff done ahead of time.
+[00:05:08] If you just want to do it on the fly again you can and you can just put all that information in here.
+[00:05:14] So let's just say because I'm giving you the example as a lead generation ad, what we're going to be doing at that stage in our church marketing is we're going to be retargeting people who've engaged with our previous posts and we're going to be retargeting people who've engaged with our videos.
+[00:05:33] Let's say we have our post engagers audience here, these are people who've engaged with our posts or ad over the last 90 days, and then these are people who've watched 25% of the videos in the last 90 days.
+[00:05:45] So those are the audiences that we're working with.
+[00:05:47] And then, you know, again, set this to your local area, your target area geographically.
+[00:05:55] You can adjust this if you'd like to.
+[00:05:59] Again, when you shrink your audience, sometimes it gets more expensive, but just play around with that.
+[00:06:05] There's definitely a sweet spot where it's too broad and then it's too narrow.
+[00:06:09] So that's something you want to test a little bit and we won't be layering any interests on there.
+[00:06:16] So we're not going to be giving the software at this point any instructions for, okay they have to have watched not only the videos and engage with the posts, but they also have had to be interested in X, Y, and Z.
+[00:06:29] So We won't be doing that at this level because again that's just going to shrink the audience size down significantly.
+[00:06:35] So from there we have this option for placements.
+[00:06:41] Now the question came up yesterday about the difference between boosted posts and Facebook ads.
+[00:06:48] Now I know that you guys can probably see some of the major differences so far, but here is another major difference and it has to do with where you want your ad to show up within the Facebook platform.
+[00:07:00] So if you click this edit placements, it'll show you the different places that your ad can show up and you can either you know select them or deselect them and Here's some of the options so obviously we have the feed option which is the most commonly used.
+[00:07:19] So Facebook News Feed, then you have Instagram News Feed.
+[00:07:23] Because Facebook owns Instagram, they just make the ad product all, you know, 1.
+[00:07:29] There's not a separate ad product for Instagram, it's all grouped here in Facebook Ads Manager.
+[00:07:34] You can get your ad to show up in Facebook Marketplace.
+[00:07:40] It's not going to let us do these ones because of our campaign objective.
+[00:07:45] For different campaign objectives, it will take away certain placements or different options here, so just be aware of that.
+[00:07:55] Now this feature for stories, These are some more competitive media buying options, meaning that there's a little bit more availability there because not as many people use them and their ads are not formatted for those.
+[00:08:12] So if you simply look up Facebook advertising specs, They'll give you a breakdown of the different specs for each 1 of these placements.
+[00:08:25] For example, the stories, it has to be a vertical, either video or graphic.
+[00:08:31] It can't be a horizontal 1.
+[00:08:37] If your graphic or video is not vertical, this placement is not going to work for you.
+[00:08:42] Also with the in-stream videos, it has to be 15 seconds or less, the video does.
+[00:08:48] And an in-stream video is similar to those mid-roll ads that you see in YouTube where you're watching the video and then an ad shows up.
+[00:08:56] So the cool thing about these in-stream videos is that they're non-skippable on Facebook.
+[00:09:03] So you have to watch the entire thing.
+[00:09:06] So there's that 1 and then Messenger.
+[00:09:09] So I hope we have time tomorrow for this because I really want to show you guys how to do this and it'll be a really amazing tool for you guys.
+[00:09:19] It's a messenger ad so what I'm giving you guys with my resource links is an opt-in to our messenger bot so you see how it interacts with you it says hey Suzy and then it pulls up your name or your email address and then it'll start shooting your resources and things like that you can actually put that into an ad where once someone clicks on the learn more button or something like that it'll pull up the resources and things like that that you have for them.
+[00:09:50] So you can be giving out you know Bible studies or you know cooking recipes or health guides or things like that to your community and they can simply click that button and it'll shoot them a PDF to the messenger, but they'll actually be subscribed to your messenger list now.
+[00:10:06] So once they're subscribed, you know, you can send out reminders every time you have a church event to your messenger list.
+[00:10:13] It's just a good way to stay in contact with people.
+[00:10:16] There's traffic that you own and then there's traffic that you don't own.
+[00:10:20] Traffic that you don't own unnecessarily are people who are just interacting with your ads.
+[00:10:25] You can retarget those people, but you don't own it.
+[00:10:27] You have to pay for it over and over again.
+[00:10:30] Whereas a Messenger and email list, once they're subscribed, you own that traffic.
+[00:10:35] You know, you can put out a broadcast to them whenever you'd like to, to give them an update.
+[00:10:41] So I'll show you a little bit more of that tomorrow.
+[00:10:45] These I'm actually not familiar with these, and I think, oh, contextual spaces.
+[00:10:49] So these are the instant articles.
+[00:10:51] So like, Facebook has different blog partners and things with their audience network, similar to Google AdSense, where if you have a website and you want to put a piece of code on there, Google will allow their advertising partners to place ads on your website.
+[00:11:13] It's very similar to this on Facebook where Facebook will give you this code you can put it on your blog your website and they'll allow you to their advertising partners to put ads there and what that does is it gives you a way to make money from your blog or website every time an ad comes and is delivered and someone interviews it, you get a small fraction of a cent and those little cents add up and you make money.
+[00:11:38] So that's kind of what that is.
+[00:11:41] Yes?
+[00:11:41] Are they choosing the ad?
+[00:11:43] They are choosing based on how relevant the audience to that blog or website is to the ad that's being placed.
+[00:11:56] So their software is really smart and they know what's relevant and what's not.
+[00:12:04] And then obviously you can use more of that with their audience network here on specific places with videos and in-stream videos and things like that.
+[00:12:15] So you can see here that you have a little bit more control on where your ads are actually being placed.
+[00:12:22] A lot of people are probably familiar with this 1 and you can only view it on desktop.
+[00:12:26] You know, right column, Facebook ad, you don't really see that on a mobile.
+[00:12:31] It's going to show up over here on desktop.
+[00:12:34] So that's with those.
+[00:12:36] Now I don't think I touched on this part of it.
+[00:12:39] You can actually get it to select either on mobile or desktop or both.
+[00:12:44] And then You can also come down here and do Android devices or iOS devices only for mobile and then you can have it so that your ads only show up on the device if they're connected to Wi-Fi.
+[00:12:59] Now this is a good option but again it lowers it yeah limits the amount of placements available it's a good option because if they're sitting down and connected to Wi-Fi they're probably not sitting in the grocery store or just hanging out in the restaurant or something like that, they're probably at home paying attention.
+[00:13:21] And I also want you guys to know, like for example, with the events, you already published that on your Facebook page and then it's pulling it into the Ads Manager and you're running an ad for that.
+[00:13:34] Now if you just create like a video ad in here and you publish it, that ad is not going to show up that it was published from your actual Facebook page.
+[00:13:45] Now it'll show up in people's newsfeed that way.
+[00:13:48] It'll say sponsored and then it'll have your Facebook page there.
+[00:13:51] But when you go and view your page the ad's not going to actually be there in your newsfeed where you published it.
+[00:13:59] The reason that that is because this product when it first came out it was called a Facebook dark post.
+[00:14:04] Now, the reason that they do that is because if you're running like a split test where you're using the same ad over and over again to different audiences, it would look really weird to your audience who's following your page if they saw the same video over and over and over again published from your page.
+[00:14:23] It'd look a little bit spammy.
+[00:14:24] So what they did is they made it so that the post that you publish from Ads Manager won't show up there.
+[00:14:31] Now what I'll show you guys is how you can actually publish your posts first on Facebook, your Facebook page, and then pull that same post into Facebook and run an ad there and then you can run split tests off it.
+[00:14:44] You can run all the split tests and only show it published from your page 1 time.
+[00:14:48] So yeah I'll show you that in just a minute here.
+[00:14:53] So once we're good with this you know we're pretty much good to go.
+[00:14:59] You can create a schedule here and I think that I selected for this 1, it's at campaign budget optimization, which will be the default feature come August.
+[00:15:12] So just know that whatever you set at the campaign level, if you set like lifetime and you know campaign budget optimization, all the different ad sets which is where we're at now for that specific campaign will all fall under whatever you set the ad scheduling and budget at the campaign level.
+[00:15:35] And what it will do is the software will see all of the different ad sets and ads within the campaign and it will reallocate ad spend or your budget to the best performing campaigns within that campaign.
+[00:15:51] So there's that.
+[00:15:55] Now this, you know, it's just going to kind of give me these default features and not let me select these, but I would say it's like standard.
+[00:16:02] If you want to accelerate it, this is just telling Facebook, spend my money as fast as you can and they will do it.
+[00:16:10] So...
+[00:16:16] Excuse me, what did you say?
+[00:16:17] So like let's say you're trying to do something that's only a week from now.
+[00:16:21] Right, right.
+[00:16:21] Yeah, I mean you could just set your lifetime budget or your schedule for that period of time and use a standard feature and it'll work just fine.
+[00:16:32] They'll still spend your money.
+[00:16:35] So accelerated means like spend it really quick and take the you know outbid everybody else.
+[00:16:41] You know just get my ad out there.
+[00:16:43] So At this level now we're at the ad level and what I'm going to do is I'm going to actually jump over to Canva really quick and just kind of show you that tool.
+[00:16:55] So how many of you guys here have used Canva before or heard of it?
+[00:16:59] Okay so here is this 1 it's called canva.com.
+[00:17:07] C-A-N-V-A dot com and the resource link to go along with today's presentation will actually have a link in it.
+[00:17:15] So, C-A-N-V-A dot com.
+[00:17:21] So it's a free graphic design tool and all you have to do is create an account and you're good to go.
+[00:17:27] So what you'll do is you go over here once you're logged in you'll just click create a design and then what I recommend is using this 1 right here which is a perfect square so 1 by 1, 1080 by 1080 and also just calls it Instagram post.
+[00:17:50] So the reason why I use that 1 is because when you do the horizontal 1 it takes up less space in the newsfeed.
+[00:18:01] When you do a square it takes up a little bit more space so it tends to get a little bit more engagement and then it's also if you want to publish the content on other platforms organically you don't have to create the same graphic and all these different sizes and formats because 1 by 1 pretty much works for any social media platform out there.
+[00:18:24] So this is why I default to this 1.
+[00:18:27] Now I didn't get a chance to touch on these in our second presentation, but here's a general rule and you want to follow this and this is probably something Facebook, if you've ever boosted a post, Facebook probably said, oh there's too much text in your your graphic and this is why No more than 20% of the text can be overlaid on the graphic.
+[00:18:58] So If you want to check that all you have to do is Google Facebook.com text overlay tool and they'll give you this tool.
+[00:19:12] Let's see if we can go to it.
+[00:19:15] Right here.
+[00:19:18] All you have to do is upload the graphic you just created and it'll give you a rating.
+[00:19:23] It'll say, oh this can this ad will run normally or hey there's way too much text your ads probably not gonna run.
+[00:19:30] So that's a nice little tool always check your ads beforehand.
+[00:19:34] So going back over here, let's just say we're gonna pull in a...
+[00:19:45] Give me a topic.
+[00:19:46] Let's say we're gonna do something on health or do something maybe related to healthy eating, maybe a recipe idea.
+[00:19:54] So we're gonna create a quick graphic together.
+[00:19:58] Now I'm gonna give you some stock photo websites.
+[00:20:00] These are free.
+[00:20:01] They're high quality stock photos.
+[00:20:03] You don't have to worry about the copyright issues and all that.
+[00:20:07] So 1 of them is called Unsplash, Unsplash, And then the other 1 is Pexels.
+[00:20:18] All right, so when I type in worship over here, you know you see what we get, right?
+[00:20:23] So they do have some that are good.
+[00:20:25] They have some that are kind of strange, but you can see the quality of photos are Pretty good.
+[00:20:31] And then another 1 that I'll give you guys for videos, and this is actually 1 of my clients, so they're an Adventist-owned organization, and they've just launched this product about a year ago, I think.
+[00:20:49] So this is a stock video website, and if you want biblical stock video, this is a good 1, and it's pretty reasonably priced.
+[00:20:57] Don't get scared by this.
+[00:20:58] This is for the entire thing.
+[00:21:01] This is $5, 000.
+[00:21:02] If you wanted 1 specific clip, how much is it?
+[00:21:09] It's like 36 bucks, you know, unless you wanted the broadcast license.
+[00:21:15] So you can go there get some pretty cool stock video.
+[00:21:21] They're really high quality.
+[00:21:23] A lot of them are 4K.
+[00:21:26] And then you can see here, different categories and stuff like that.
+[00:21:32] So we're gonna go with the health 1.
+[00:21:36] So let's say we're just gonna have a picture of fruit.
+[00:21:42] Yeah we're gonna create a graphic together.
+[00:21:47] This 1?
+[00:21:51] Download it.
+[00:21:54] Boom.
+[00:21:56] It's there.
+[00:21:57] Now we go over to Canva.
+[00:22:00] You go over to the left-hand side where it says Uploads, and then you can just take this 1, drop it in there, pull it over here.
+[00:22:14] Sure, Yeah, you can use whatever photos you'd like.
+[00:22:16] I would recommend using something that is visually appealing, higher quality, nothing super blurry.
+[00:22:26] And just know like when you're selecting the stock photo, You do have to keep in mind that it's going on a square, right?
+[00:22:33] So there's that and then I'm going to give you guys another website here.
+[00:22:38] This one's a bonus 1 just because I'm thinking about it right now.
+[00:22:41] This is for icons.
+[00:22:42] So like this little thing right here, this is an icon, you know, and they're pretty popular, you know, you can have these little like icons like this 1, family, you know, these types of things.
+[00:22:55] So this is a free icon tool, it's called flaticon.com.
+[00:23:03] So flaticon.com and we're going to say no to the ad and you can just type in different things here and it'll pull in these icons like for example let's just say we're going to use, type in help.
+[00:23:23] Sometimes it'll do this, it'll try to get you to buy something from Shutterstock, but we say no.
+[00:23:28] So come over here, Let's just say we wanted to use this 1.
+[00:23:35] You go to that button that says Edit.
+[00:23:37] And then now you can make this the color that you want.
+[00:23:45] What I recommend when it comes to branding for your local church is keep it consistent and follow these rules right here from the General Conference.
+[00:23:54] They have an entire identity guideline system that they put out with the logos.
+[00:23:59] They give you options to download, So you can download the logos, the exact typeface, all of that stuff.
+[00:24:07] So this color right here is probably the most widely used color for Adventus.
+[00:24:14] They do have some other color options but I would say go with this 1.
+[00:24:19] Now a lot of times when we're creating graphics and we're like man I just don't know how to get the exact color.
+[00:24:25] So I use Google Chrome because it gives you Chrome extensions which is what all of these little guys up here are for and they become really helpful tools for me.
+[00:24:35] So here's 1 that I haven't you know there's a lot of free Chrome tools so all of these ones are free.
+[00:24:42] Now this 1 right here is a simple eyedropper so I just click on it, pick color from webpage, it's gonna maybe not let me do that for some reason because they might have some weird security thing on this website.
+[00:24:56] Oh there it's over in the bottom.
+[00:24:58] You probably can't see very well but you see how I'm scrolling around it's changing colors?
+[00:25:04] Alright there we go.
+[00:25:06] So I want that exact blue.
+[00:25:07] I'm gonna click on it.
+[00:25:09] Now it's up here and it's gonna give me the color code for it.
+[00:25:14] Copy that.
+[00:25:16] And then I'm gonna go over here and we're gonna put just a little border around it to make it fancy.
+[00:25:22] Obviously you guys can spend a lot of time on here developing these.
+[00:25:28] We're just doing it kind of quick because We're short on time, but there's a lot of ways you can make these look pretty and fancy and all that stuff.
+[00:25:37] All right.
+[00:25:38] So, over here, this is selected because that's the layer that I'm on.
+[00:25:45] So I just go to this color option over here, click the plus sign, and then I just paste the exact color in there, right?
+[00:25:59] So We've got that going.
+[00:26:01] Now I come in here and put a little background.
+[00:26:04] I would recommend putting some type of box here if you're going to overlay some text just so that the text stands out a little bit.
+[00:26:14] Now you see how.
+[00:26:16] Excuse me.
+[00:26:17] You see how this this border is, it kind of looks weird right, because this one's on top of it and all that stuff.
+[00:26:25] So I need to do is push this 1 to the back of that.
+[00:26:28] So I have this 1 selected, I go over to position, and I just go to backward.
+[00:26:34] Now it's behind it.
+[00:26:36] Right?
+[00:26:36] So you move it around like that.
+[00:26:38] I need to bring it back forward so I can change the color of it.
+[00:26:44] So we're gonna change the color.
+[00:26:47] We're just gonna change it to white.
+[00:26:51] Go backward.
+[00:26:52] You know this may even be a little bit nicer looking because cutting off the grape there, I don't really like that.
+[00:27:00] So what we're going to do is we're going to change this.
+[00:27:07] We'll put it like over here.
+[00:27:10] So it looks a little bit better.
+[00:27:11] This isn't perfectly centered either.
+[00:27:14] I wonder if somebody needs to look for recommendations as far as how to do best graphics?
+[00:27:21] I mean, there's a third rule and there's some other things like that I know on some stuff, but is there a place to look for those types of guidelines?
+[00:27:28] For Facebook best practices, you can look on Facebook for examples.
+[00:27:34] They have a bunch of ad examples there, but just in general if you want to learn graphic design, you know, you can Google different graphic design courses.
+[00:27:47] There's like Udemy.
+[00:27:50] You can buy like a graphic design course for probably $10.
+[00:27:58] But again, I'm not a graphic designer myself.
+[00:28:02] I focus on the distribution of content.
+[00:28:06] So it's like the paid advertisement and stuff like that.
+[00:28:09] So we've got that.
+[00:28:11] Come over here.
+[00:28:13] Now the exact typeface that the Seventh-day Adventist Church uses is...
+[00:28:20] Where is it?
+[00:28:29] I think it's Advent Sayings or something like that.
+[00:28:33] Yeah.
+[00:28:35] Advent Sayings.
+[00:28:36] Now Canva doesn't have that exact 1 in it, but you can notice here that, so I've gone to text, let's just, okay, we've already put that there, delete that.
+[00:28:46] So it's selected on this 1.
+[00:28:49] You can change the font.
+[00:28:50] Now you see where it says upload a font.
+[00:28:52] So you can upload, you know, Advent signs.
+[00:28:54] I just haven't done it.
+[00:28:55] So you can get that 1 or just select something that's kind of similar in the Advent family.
+[00:29:00] So let's do like Advent Pro.
+[00:29:03] Okay, that 1 looks off.
+[00:29:07] For the sake of time we're just gonna choose 1 and now you can put something in here.
+[00:29:16] Maybe a little bit more challenging because we have it on the left-hand side here.
+[00:29:21] So we've just got words.
+[00:29:25] And then you can also upload the logo in here, which you can just get from the General Conference website.
+[00:29:39] Boom.
+[00:29:40] So you can put something in here.
+[00:29:42] We're not going to get all creative and try to come up with some words, but it's in there.
+[00:29:47] So once we've done this, now it gets pretty easy from there because all I have to do is copy the page, replace the background image, and then maybe move this square around, adjust this size, throw a different headline in, right?
+[00:30:06] So you can start planning all your graphics within the first, let's say like Sunday of every month, you just sit down and you plan out all of your graphics for the month and you're good to go.
+[00:30:17] It's been a few hours.
+[00:30:19] So you just do that, write the copy.
+[00:30:20] So I'm going to show you some different examples of copy that you can use and I'm going to pull back 1 of these guys.
+[00:30:28] So like here's the examples of ones that I did for the Pittsburgh church and it timed out here so stuff's not loading.
+[00:30:36] So for this you can see like ideas for family time, you know, date night ideas, eliminate stress, improve your marriage, life lessons for children.
+[00:30:50] You know, there's lots of little things you can do, right?
+[00:30:54] And again, all these are just stock photos that I pulled in from those websites I showed you.
+[00:30:59] And here's some graphic, I mean, copy ideas, just to give you an idea of the style and the format that you should be looking for.
+[00:31:08] So for headline you either want to speak to self-interest or curiosity And most of the time you'll be speaking to curiosity.
+[00:31:20] So again, we talked about our target audience being younger moms, like millennial moms, 35, in that area, maybe later 30s.
+[00:31:33] So this would really resonate with them.
+[00:31:36] So do this before it's too late.
+[00:31:39] They grow up so fast and the sad reality is that as they get older, they won't want to spend as much time with you.
+[00:31:45] The best way to maintain a strong connection with your children is to spend meaningful time with them.
+[00:31:50] So we put together 7 of our favorite family time ideas.
+[00:31:53] Now I just bullet pointed them and just list them out here, but you can actually get descriptive and break down each 1 of these things like camp in the backyard.
+[00:32:05] Now here's exactly how you would do this thing right or plant a garden.
+[00:32:09] Here's some examples of what you would do to plant a garden.
+[00:32:13] So at this phase again we're creating we're creating content that builds a relationship with our audience.
+[00:32:24] So we're just trying to provide them value.
+[00:32:26] Just trying to get them to think something differently about the Adventist church.
+[00:32:30] Like, wow, these guys care about their local community's family and they care about marriages and all of this stuff, right?
+[00:32:38] So you'll notice a way that I did this where I double space and I make this the sentences very short and snappy.
+[00:32:48] The reason why is because when someone's scrolling on social media and they see this huge block of text they don't even read it right it's like wow that seems like a lot of work but if you break it up this way and double space it, it's skimmable, right?
+[00:33:03] So you get more eyeballs.
+[00:33:06] And then you'll see I add emojis because it just adds like emotion and kind of drives the point home.
+[00:33:12] It's fun, it's playful, and it's nuanced to social media.
+[00:33:17] That's what social media is about, you know, It's connecting with people and being social.
+[00:33:20] So you can do that.
+[00:33:23] You can see here, I didn't double space this 1, but we can.
+[00:33:30] So you can see this, as someone is reading this, it's like, are you still in love?
+[00:33:35] In the beginning it was really easy, it's really easy to love them, but as time goes on the warm fuzzy feeling fades.
+[00:33:42] The hard truth is that it takes effort to keep your relationship alive.
+[00:33:45] The first step to reviving your marriage is being intentional about spending time with your spouse.
+[00:33:50] Here's 5 date night ideas to help you maintain a loving marriage.
+[00:33:54] So you can do things like that.
+[00:33:58] Here's 1 of them that we came up with at the last camp meeting that I was at.
+[00:34:04] So that was the idea, but.
+[00:34:09] Stop before your hair falls out.
+[00:34:11] How many times does it happen in a day?
+[00:34:13] Just when you think you're finished, There's just 1 more thing.
+[00:34:16] No matter how hard you try, you just can't get ahead.
+[00:34:19] If only we could add more hours to our day.
+[00:34:21] It's no secret that 70% of Americans are battling stress on a daily basis.
+[00:34:26] We want you to keep your hair.
+[00:34:27] So we made a list of 5 simple stress relievers.
+[00:34:31] And then, PS, here's 1 of our favorite Bible verses to help relieve stress.
+[00:34:37] So, again, you're just, like, imagine seeing this in your newsfeed, and you didn't know the Adventist Church, or you had this weird idea of it.
+[00:34:45] What's being communicated here, right?
+[00:34:50] Normal in a good way though.
+[00:34:51] I don't like to think of normal as like in a worldly sense, but yes, we're not this weird cult thing that you think we are, right?
+[00:34:58] We care about our families and you know again, you can, with those bullet points, you can actually break these down, you know, even more specifically and give recommendations and all of that stuff so here's with that and I'll send you guys in the resource link today I'll send you these examples too so you guys can reference them if you'd like.
+[00:35:19] So going back to Facebook Ads Manager, let's now say we have our graphics, we've got our content all created out.
+[00:35:26] So what we're going to do is we're going to start creating our lead ad.
+[00:35:34] So what you'll do at the ad level is, I'm going to show you 2 things really quick because I promised you I'd show you how to pull in a post that already exists on your page.
+[00:35:45] So I'll show you that in a minute, but starting off with the lead ad, you wanna make sure that it's on your right Facebook page, all that stuff, and then you can pull in the image here.
+[00:35:56] So click on it, pull in whatever image or graphic you've just created, and it'll show up there.
+[00:36:04] And then from that, you have different elements here where, oh, that's not a spell, there we go.
+[00:36:14] So that text is going to show up above, right?
+[00:36:20] And let me just add a quick image just for the sake of it.
+[00:36:25] Maybe this will pull in, we'll see.
+[00:36:31] Just so you can see.
+[00:36:32] So here's the image, right?
+[00:36:35] There's the text above.
+[00:36:37] And then your headline is going to show up right there.
+[00:36:46] And then your link description is just another place to put copy.
+[00:36:57] Shows up right below that 1 and then you can change the different buttons for call to action, for apply or learn more, sign up, subscribe, 1 of those things.
+[00:37:09] So once you have that ad created, now here's what a lead ad kind of looks like.
+[00:37:15] It's going to give you an example here.
+[00:37:18] So they clicked on it.
+[00:37:19] It's already filled in with their information they're giving right here.
+[00:37:24] It's just giving them some options to select.
+[00:37:29] Next.
+[00:37:30] Submit.
+[00:37:31] Boom.
+[00:37:32] It's done.
+[00:37:33] So you can create 1 of those right here.
+[00:37:37] It's already going to have these for you and it'll pull those in.
+[00:37:40] You can create, you can upload an image that will show inside of the lead form and get really specific with it as well.
+[00:37:51] So that's kind of how you create a Facebook lead ad.
+[00:37:55] And now pulling in a ad that already exists on your page at this level what you want to do and you won't be able to necessarily create a lead ad from that post because that post already has been published and then 1 disclaimer is that you cannot edit that post once you put money behind it.
+[00:38:17] Once you put money behind a post, Facebook no longer allows you to edit it, so make sure there's no typos and everything is good to go with it.
+[00:38:27] And the reason for that is because back in the few years ago when it was more like the wild, wild west on Facebook ads, we were doing some pretty interesting things.
+[00:38:40] What we would do is we'd take a graphic or a video that would be really, really funny, open it up to worldwide placements so we're getting really cheap traffic, get a ton of engagement so it looks like there's thousands and thousands of people who like the comment and shared.
+[00:38:54] Go back in, edit the whole thing, change the ad so it looks very different, delete the comments that are irrelevant, and then target a completely different audience with it.
+[00:39:05] So people, when they saw it, they were like, oh wow, this has a bunch of engagement.
+[00:39:08] Let me look at it, right?
+[00:39:09] So we kind of trick people.
+[00:39:12] But Facebook doesn't like that anymore, so they don't allow you to do it.
+[00:39:15] So because I have the objective set at lead generation, I have to change it in order to show you what I want to show you at pulling up the existing post.
+[00:39:28] So, Back down here.
+[00:39:33] Now you see this 1, it says, Use existing posts.
+[00:39:37] Click on it.
+[00:39:39] And then it'll give you these different options right here.
+[00:39:43] You can either Enter the post ID, which can be a little bit harder to find, but for the most part, you can just click that button that says Select Post, and you can just pull it in.
+[00:39:58] You're pulling whatever post you're looking for, and let's just say this 1.
+[00:40:05] So this is 1 that's already been published on our page now we're just pulling it in here and we're maybe selecting different placements or a different audience to target with it or a different budget.
+[00:40:15] So what you can actually do is run a split test off of a post that's been published on your Facebook page.
+[00:40:22] So you can publish it on your page, boost it to 1 audience, because once you've created your audiences in the audiences tab in Facebook Ads Manager, it will now show up when you're boosting a post.
+[00:40:32] So boost those to 1 audience, come in here and then divide that let's say $100 up 10 ways.
+[00:40:40] Where you're putting $10 behind 10 different audiences but with the same ad.
+[00:40:46] So that's how you're going to do that and we have about 10 minutes left so I want to take this time to open it up for questions.
+[00:40:55] So does anybody have any questions based on what we've gone over today or anything that maybe we've gone over in the past few segments.
+[00:41:06] Yes.
+[00:41:07] What if I want to do a pull in of a lead ad?
+[00:41:12] Yeah, so we won't be able to do that.
+[00:41:15] So when we're doing this use existing post option, it's only gonna allow us to pull in things that we've published on our page.
+[00:41:24] And you cannot publish necessarily a lead ad on your page organically.
+[00:41:29] So It's not going to allow you to pull that in because it just simply doesn't exist, right?
+[00:41:37] Good question good question.
+[00:41:39] So okay.
+[00:41:40] Well There's no questions.
+[00:41:42] I'm going to show you another cool thing that's possible with this So yesterday I talked about creating an audience based on website traffic.
+[00:41:49] Now how do you get that that website traffic and how does Facebook know that?
+[00:41:53] What you're going to do is you're going to go up to this upper left-hand corner, select these 3 little dashes, go over here to pixels, and then once that loads you're going to click this 1 that says add a new data source Facebook pixel and just say I don't want my guy to get confused, so I'm going to say that so it doesn't get confused.
+[00:42:31] All right.
+[00:42:34] It's going to give me this because I already have a pixel for that site, so it's not going to let me do it.
+[00:42:40] But just know that when you press this Create button after you've typed in your URL, it's going to pull up another screen that gives you 2 different options, install manually or send instructions to your web developer.
+[00:42:58] So if you have a web developer and you press the send instructions to them, they'll already know how to do this because it's very simple.
+[00:43:06] They're just simply copying the code that's populated and pasting it into the header of the website.
+[00:43:13] So if you're doing it manually, you'll simply do the same thing.
+[00:43:16] So on WordPress, which a lot of people use WordPress, you'll just copy the code from Facebook.
+[00:43:23] It'll be already populated there for you.
+[00:43:25] So you just simply hover over it.
+[00:43:27] It'll turn green.
+[00:43:29] Click on it.
+[00:43:29] It'll copy to your clipboard.
+[00:43:31] Go into WordPress.
+[00:43:32] Paste it in the head of your website, and then it'll do something kind of like this.
+[00:43:43] And you'll need this Chrome extension to test it.
+[00:43:45] So this Chrome extension right here is Facebook Pixel Helper.
+[00:43:52] So you'll see, you know, here's my website and it's highlighting, you know, green because there's pixels firing.
+[00:44:03] And I've got a couple of different pixels installed.
+[00:44:07] So it'll show you these different pixel IDs so you can troubleshoot if you're having issues with them.
+[00:44:16] So that's kind of what goes on there.
+[00:44:20] And yeah.
+[00:44:23] Okay.
+[00:44:28] So what will happen is how will it connect again?
+[00:44:31] I mean, is it that it's sending the data that you have in the thing over to Facebook?
+[00:44:37] So Facebook, basically if they've opened up Facebook browser, I don't remember the exact amount of days, but let's just say it's 7.
+[00:44:48] 7 days, and then they visit Facebook within that same time, I mean, so open up Facebook within 7 days, and then they visit your website and it has a pixel, Facebook's gonna know that because there's cookies, right, that are tracking them.
+[00:45:04] So, they'll just match their profile with them.
+[00:45:08] Because every single 1 of us that has a Facebook account has a specific user ID that follows us around everywhere.
+[00:45:16] So Facebook knows, you know, which user ID is associated with you and now you're visiting this website and this website has a Facebook pixel installed on it and it's like okay this is so-and-so right?
+[00:45:31] Exactly, exactly.
+[00:45:34] So there's that and we don't really have time to get too much into ManyChat, but we're just going to do it anyways.
+[00:45:46] So here's 1 of the tools that I wanted to show you guys that I was talking about a little bit earlier which is ManyChat.
+[00:45:53] So you go to manychat.com and this is where you create your cool little ManyChat ads or your bot or you can do so much with this.
+[00:46:07] So the account is free.
+[00:46:11] You can do a lot with a free account.
+[00:46:13] If you want a pro version, it's like $10 a month.
+[00:46:16] So super cheap.
+[00:46:19] What'd you say?
+[00:46:22] ManyChat is a third-party tool that integrates with Facebook Messenger.
+[00:46:28] And what it does is it allows you to basically interact with people on Messenger.
+[00:46:36] You can create little ads that show up in people's news feed.
+[00:46:42] They click on it, it'll open up a messaging conversation with them.
+[00:46:45] They'll now be subscribed to your messenger list.
+[00:46:47] If you've gone to any of the resource links that I provided you over the past few days, that is something that we've been building out within ManyChat.
+[00:46:54] So for example, you can see the links right here, you know, resource 1, resource 2, when this was online, these different things, right?
+[00:47:00] So there's that.
+[00:47:03] Now I'll show you an example of a lead ad that I created here.
+[00:47:11] So just to give you an idea of how powerful this is, I started this campaign for these guys back in, I think it was the 22nd, we're just gonna open it up there so you guys can see.
+[00:47:26] So there was 0 subscribers starting May 20th.
+[00:47:31] All right.
+[00:47:33] A month later, we have 1, 731 subscribers here.
+[00:47:38] All of these people, we can reach over and over and over again, this is now traffic that we own.
+[00:47:44] I can send out a broadcast and I'll reach them.
+[00:47:47] So the growth tools can be found over here.
+[00:47:55] You go to new growth tool and then there's all of these different options.
+[00:48:02] So on my website you guys probably saw this thing, customer chat, right?
+[00:48:08] Right here, pulls it up.
+[00:48:09] Hi Chris, you know, how can we help you?
+[00:48:12] Click on it, you can start having a conversation.
+[00:48:15] They're automatically subscribed to our messenger list.
+[00:48:18] If we want to send out a broadcast, they'll get it.
+[00:48:21] And that's another way of kind of capturing leads.
+[00:48:25] You can also, like I was talking about, put this into a Facebook ad, right?
+[00:48:30] So here, for example, if we want to create these little sequences, here's an ad that I created that's getting all these subscribers.
+[00:48:42] So you know, thanks for connecting with us.
+[00:48:44] They click on it, it's a picture of like a Bible or something and they click on it and it says thanks for connecting with us are you excited to celebrate creation Sabbath this year click let's celebrate to get your free creation Bible this is a PDF that was compiled by the Faith and Science Council So they click that button and then it says is this your best email if not please enter the best 1 below and you guys have already seen that if you've interacted with my resource links over the past few days.
+[00:49:12] So automatically pull in their email from Facebook they click on it and then they get the sermon prep materials.
+[00:49:18] Now I have an integration set up where it's sending all of these emails into a Google Sheets, so they're logged, so I can upload those into a CRM.
+[00:49:27] And then for some of my other projects, I have them actually being sent straight into the CRM.
+[00:49:32] So that way CRM basically, think MailChimp, an Adventist 1 is Disciples, right?
+[00:49:45] Which they're working on getting that integrated.
+[00:49:47] Thomas Bales, the gentleman who created that, he's working on getting it integrated with this.
+[00:49:51] So yeah, Active Campaign, MailChimp, those are CRMs.
+[00:49:57] It's a place to house your emails, interact with your customers, stay in touch with them, things like that.
+[00:50:02] So you can see here, you can set up different delays, right?
+[00:50:07] Like it's gonna send them this, and then 3 seconds later, it's gonna send them this message.
+[00:50:11] How else can we help you celebrate Creation Sabbath?
+[00:50:16] You can put videos in there, you can put audio files, PDF downloads, all of these different things.
+[00:50:24] I mean, imagine running an ad with a free version of Steps to Christ or a free version of The Great Controversy.
+[00:50:31] And you can, it's too big of a file to have all in 1 PDF.
+[00:50:35] Split it up into like 3 or 4, and boom.
+[00:50:38] If people opt in and get their free version of this book, you know that they were interested in that, and you can follow up with them later because now you've generated a lead for yourself.
+[00:50:46] It's only gonna cost you maybe like you know 25 cents per lead I mean that's what we're getting in for right now so you guys can do this it's pretty easy this this platform is so simple and easy to use you just click here you know hi first name, it's gonna pull it in, so now it's gonna say like, hi Susie, and then smiley face, start typing in your message, Boom, add in a delay, click on it.
+[00:51:21] 18 seconds later, they're gonna get something else.
+[00:51:24] You can't end with a delay, so that's why it's showing you that.
+[00:51:29] Yeah, you guys can do this for a lot of different things.
+[00:51:32] You can generate Bible study interest with this.
+[00:51:36] Again, you want to own the traffic at the end of the day so you don't have to keep paying for it.
+[00:51:41] So getting these people to subscribe is gonna allow you to own that traffic.
+[00:51:45] Now, when you put this into an ad, all you have to do, so new growth tool, make sure that when you're building it out you have this 1 selected and it only allow you to do it if you have a pro account.
+[00:52:01] So Here's 1 that we already did so After you've already built it out By going to edit and then doing all this stuff I just showed you go in here to setup It's going to spit this weird looking code thing out to you.
+[00:52:18] Copy that to clipboard, go over here to Facebook, Ads Manager.
+[00:52:28] From there, I'm just going to say create.
+[00:52:31] At the campaign level, you're doing messages.
+[00:52:36] All right, continue.
+[00:52:38] And it's gonna take a minute, so we're just gonna skip that.
+[00:52:42] So over here, Facebook is starting to build this out internally, but they don't have as many features and things like that unless you really know how to code.
+[00:52:50] So that's why we use these third-party tools like MiniChat because they do it for you.
+[00:52:54] So down here you just use custom and then create message, JSON, replace the 1 that you want with that.
+[00:53:08] Now it's all in there.
+[00:53:10] So again we're just scratching the surface with what's possible.
+[00:53:13] We've just hit our time for the day.
+[00:53:17] Let's close with prayer.
+[00:53:19] Dear Lord, thank you for all these tools, all this wisdom, the insight, the knowledge, Lord.
+[00:53:25] We know that at the end of the day, we can devise all of these amazing plans, create some really great graphics and videos and use messenger ads and all these other things, but if you're not the 1 convicting the heart, we're not going to see true conversion and people coming into our churches.
+[00:53:45] So we pray for your Holy Spirit while we plan, while we devise to win souls, and we pray that you continue to work in our own life and give us wisdom every day and a desire to reach people for your kingdom.
+[00:54:00] We thank you and we love you.
+[00:54:02] Amen.
+[00:54:03] This media was brought to you by Audioverse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:54:12] If you would like to know more about Audioverse or if you

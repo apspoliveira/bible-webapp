@@ -1,0 +1,530 @@
+[00:00:00] As you can see from the screen, this is the online marketing class.
+[00:00:04] I have to tell you that the structure is going to be a little bit different from what you saw on the door as you walked in.
+[00:00:14] We're dealing with folks from a wide variety of experience levels, I'm sure.
+[00:00:20] So I'm going to try to adapt to what you guys feel like you need to know.
+[00:00:29] So to start with, who are you guys?
+[00:00:36] What kind of agriculture operations do we have represented here?
+[00:00:41] How many market gardens?
+[00:00:43] Wholesale?
+[00:00:45] Where you're selling to restaurants or stores?
+[00:00:49] Orchards Okay, what am I missing people that are just curious?
+[00:01:00] Okay, okay, so retail retail business Okay Okay All right Good enough.
+[00:01:21] Okay, I saw somebody else's hand.
+[00:01:23] Was it you?
+[00:01:24] Yeah.
+[00:01:26] I have 4 acres where I raise dairy milk every night and I have a little food bank and help other people, but I'm a writer and I do online writing and math.
+[00:01:34] Okay.
+[00:01:35] All right, so we've got some agriculture, some retail business, and a writer.
+[00:01:42] What do you write?
+[00:01:45] I'm here this week for evidence today looking for future stories from me.
+[00:01:50] But I also write books and stories and articles.
+[00:01:53] Okay.
+[00:01:54] You will fit right in this because things have changed in the last year and content is now 1 of the most important things that can happen on a website, so we'll be talking a lot about that today.
+[00:02:08] How many of you have websites already?
+[00:02:11] 123, sort of?
+[00:02:15] Are you getting results that you like?
+[00:02:17] No?
+[00:02:19] Okay.
+[00:02:21] Who's planning on starting a website in the near future?
+[00:02:26] Okay, cool.
+[00:02:30] Does anybody have a website that they would be interested in volunteering for an audit later this afternoon?
+[00:02:36] You don't have to answer right now, but think about it.
+[00:02:39] If we have time, I want to pull up the website live here and go through it from not just a technical perspective, but from the marketing perspective, and it'll be kind of like the audit that I do for prospective clients all the time.
+[00:02:58] So, we know who you guys are, And maybe my clicker will work here.
+[00:03:07] Maybe it won't.
+[00:03:09] Ah, Classroom Etiquette.
+[00:03:13] This is a little bit like, I would say, more like a freewheeling sabbath school lesson than a lecture.
+[00:03:21] I could stand up here and lecture, but you would be experiencing death by PowerPoint very quickly because this is not something that's easy to make lively and exciting.
+[00:03:32] I mean I could spend 40 hours going through and picking out slides that would have all bright colors and flashy lights and everything, but you're going to learn more by asking questions.
+[00:03:45] If I am talking, if I'm using vocabulary that you don't know what I'm saying, raise your hand, interrupt.
+[00:03:52] If I ignore your hand, yell at me.
+[00:03:55] Okay?
+[00:03:56] I'm pretty informal.
+[00:03:58] The most important thing is I want you guys to understand, have a good clear overview of the entire online marketing process and hopefully we can dive into some of the areas that you're most specifically interested in.
+[00:04:13] So, Don't sit there and go to sleep.
+[00:04:16] Wave your hand, holler, yell, bathe.
+[00:04:19] Just don't throw chairs.
+[00:04:21] All right.
+[00:04:22] Okay, so who am I?
+[00:04:25] I've been in marketing since the early 1990s, 1 form or another.
+[00:04:30] I've been in online marketing since 1995.
+[00:04:33] I quit my job and started a web hosting, web design business and promptly went broke.
+[00:04:40] Because in 1995, about 2 people out of every hundred knew what a website was.
+[00:04:47] And those 2 could care less.
+[00:04:49] They didn't know how it applied to having a business or why their business.
+[00:04:53] I had more people tell me, I don't need that website thing.
+[00:04:56] It's not ever going to, you know, that's just a thing.
+[00:04:58] You know, everybody always said that the fax machine was going to be the big thing and nothing happened and this web thing is going to be just like it.
+[00:05:07] Well, that's changed.
+[00:05:08] I just happen to be 25 years or so ahead of the curve.
+[00:05:15] Most of my formal training is as a copywriter, and I have done a lot of work in direct response copywriting.
+[00:05:24] As I kind of got jaded on the persuasion and some of the hype that goes along with the direct mail, I wrote the stuff that you guys get in the mail and you just toss in the trash can.
+[00:05:37] Except that the clients that I worked for were actually a little better targeted than that.
+[00:05:42] They sent you something that you actually wanted, but I wrote sales letters and that type of thing.
+[00:05:50] I've been involved in most forms of website development except the most absolutely technical coding stuff that goes on underneath the hood.
+[00:06:00] I do a little bit of that, but I try to stay as far away from that as possible and most people are quite happy that I stay away because that's, if I have a weak spot, it's that under the hood tinkering.
+[00:06:12] Email marketing, Again, that's some things that I've been involved with.
+[00:06:18] I've owned and operated a number of businesses from manufacturing, information publishing, and online marketing services.
+[00:06:29] So, as we talk about woodworking businesses or writing business, these other things.
+[00:06:34] I have some background that I can speak to in those areas.
+[00:06:38] Currently I'm the technical director for the Center for Online Evangelism, and although I'm not representing them here today, I figured maybe you'd like to know that I'm not just here making this stuff up.
+[00:06:50] This is something that I have to do all the time.
+[00:06:52] Yes, ma'am.
+[00:06:52] So I do have a question.
+[00:06:54] Do we have Wi-Fi here?
+[00:06:55] It's a great password.
+[00:06:57] They're not giving it away.
+[00:07:01] I have a team of 7 people that are full-time with us that I lead.
+[00:07:08] They're a virtual team.
+[00:07:09] We're scattered all over the country.
+[00:07:13] In fact, I've got a guy in the Philippines that contracts.
+[00:07:16] He's not 1 of my full-timers, but we do a virtual team, so we're spread out all over the country and around the world, and what we do is the stuff that we're going to talk about today.
+[00:07:31] My specialty now is in strategic planning and content marketing, which we'll get into in much greater detail later.
+[00:07:40] Gardening, of course this is an agriculture conference, so you might want to know just a little bit about my gardening background.
+[00:07:47] I grew up on a 5 acre micro farm.
+[00:07:49] We had 40 fruit trees, about an acre in garden, 9 rows of raspberries and each row was 110 feet long and I knew every inch of them and hated them.
+[00:08:03] I can't stand raspberries to this day.
+[00:08:06] Plus another 110-foot row of blackberries.
+[00:08:09] And so this was what put me through boarding academy, working on this little micro farm, selling our produce.
+[00:08:19] I have been a master gardener in Washington State and worked in the county extension office.
+[00:08:24] I was the coordinator for their master gardener program and master composting programs.
+[00:08:29] I have permaculture training.
+[00:08:31] I've been involved in several school gardens, either continuing or setting up greenhouse operations.
+[00:08:37] And of course, you might guess from that that I have an interest in school gardening.
+[00:08:42] I also enjoy Experimental gardening, looking for different techniques for intensive gardening and high yield and so on.
+[00:08:53] And forest gardening, because I live in a little hollow in Tennessee with woods around us.
+[00:09:00] I've developed an interest in the forest gardening, forest farming, some people call it woodlands homesteading.
+[00:09:09] So it's dealing with native plants, native trees, tree crops, mushrooms, and so on.
+[00:09:18] My wife is a former elementary school teacher, taught for 17 years and now we're homeschooling our son on 13 acres in rural Tennessee.
+[00:09:30] So, that's my bio and enough about that.
+[00:09:35] Let's talk about websites.
+[00:09:37] Why bother?
+[00:09:38] This was the question I got when I started back in 1995.
+[00:09:43] Why bother with a website?
+[00:09:48] Studies are showing now that more than 90% of people will look you up online.
+[00:09:56] What did you just do?
+[00:09:58] You looked me up.
+[00:10:00] Yeah, you want to know what Center for Online Evangelism is, so you look me up, Google.
+[00:10:04] You know, that's the first thing.
+[00:10:06] It doesn't matter if you're selling woodworking or whether you're writing, whether you're selling honey or produce, maybe you have a CSA.
+[00:10:16] The first thing that people do is they look you up online.
+[00:10:20] So whether you like it or not, the website is your front door.
+[00:10:24] I'm guessing that most of you that would have people coming to your farm for whatever reason, you're not going to have it, you're going to do your best to not let it look trashy, right?
+[00:10:37] You want it to look neat, you want it to look inviting, you want it to be a witness, and that's part of the, this Adventist agriculture thing is we want our, We want our agricultural lifestyle to be a witness to others.
+[00:10:49] So you you make it neat you make it clean you make it appealing but yet I See this all the time.
+[00:10:57] We work with churches and schools academies and so on with their web presence and It's not unusual at all to see a church that has a website that is Announcing the fall festival for October 2014 You know it's is that inviting is is that your you know, you're gonna leave Do you still have pumpkins sitting around your church front door?
+[00:11:27] So for your farm, for your business, it's your front door.
+[00:11:32] And I'm sorry if you don't like it, but this is the reality, and if people can't find you online, unfortunately, a lot of them say, well, they must not be serious.
+[00:11:45] It's like years ago, if you were going to be serious about business, you had to have a business name, you had to have business cards and a letterhead.
+[00:11:56] And if you were really serious, you had a dedicated phone line that people could call and you could say, hi, Dave Sharp, business here.
+[00:12:04] But now it's the website.
+[00:12:07] If you don't have a website, people will often think that you're not serious.
+[00:12:13] So before we get into the overview of this whole online marketing thing.
+[00:12:18] I want to go over a couple of misconceptions because there's a lot of misconceptions.
+[00:12:25] We're not going to cover everyone.
+[00:12:26] We'll get some of them.
+[00:12:27] 1 is that online marketing is computer science.
+[00:12:31] Charles is good with the computer, so let's give this online, let's give this website thing to him.
+[00:12:38] It doesn't work that way.
+[00:12:40] It's not computer science, it's marketing.
+[00:12:43] Another 1 is that you can just build a website, set it, and forget it, and walk away.
+[00:12:49] In some cases you can sort of, but you have to know your market and you have to know what you're doing in order to get away with that.
+[00:13:00] People are looking for relevant information and if you just set your website and you forget it or you just build it and you walk away from it, you're going to have a hard time staying on, much less getting on the first page of Google search results, but staying there is going to be really difficult because 1 of the things that Google looks at when they position your website in those search rankings is when was the website last edited?
+[00:13:30] When was something last added to it?
+[00:13:32] When was something last changed?
+[00:13:34] And it makes a difference.
+[00:13:37] It's a ranking factor.
+[00:13:41] Another misconception is something we used to call China math.
+[00:13:48] And I worked in a, started my marketing career in a mail order house.
+[00:13:55] And we wholesaled security products.
+[00:14:00] And people would call us and they have this great idea.
+[00:14:04] They want to order some security products.
+[00:14:09] And their thinking went along the lines of, I'm gonna run an ad in this paper I found in China.
+[00:14:16] And there's what, 900 million people in China and if I get, normal mail order direct response rate is about 2%.
+[00:14:26] Well I'm not greedy so I'm not going to try to get 2%.
+[00:14:30] I think I could deal with half of a percent.
+[00:14:33] But if half a percent of those 900 million people buy my product, I'm gonna be rich.
+[00:14:39] It's not quite that bad with websites, but it still is a little bit that way.
+[00:14:47] You are not going to build a website and put woodworking products on it, or your CSA on it, or your writing, your books.
+[00:14:54] You're not going to do that, and all of a sudden have more work and more sales than you can handle.
+[00:15:01] This is a bit more complicated than that, as you'll see.
+[00:15:06] Another misconception is, I can build a website and I'm going to get quick results.
+[00:15:12] Next week I'm going to be so busy that I can't keep up with the orders because I put up a website and launched it this week.
+[00:15:21] It doesn't work that way.
+[00:15:23] Online marketing is a long-term process and in fact some of the things like if you're really, if 1 of your main focus points, focal points is that you want to have your website show up on page 1 of Google search results for a specific search.
+[00:15:41] Plan on 2 years of good, solid, consistent work.
+[00:15:48] And then the next 1 is I don't need the fancy stuff, just give me the basic website and be done with it.
+[00:15:57] No, you don't need all the fancy bells and whistles, but there are some things that you do need and you do need to consider.
+[00:16:06] We won't spend a lot of time on video today, but video is 1 of the things that people are starting to expect when they see on a website.
+[00:16:15] So, you know, it used to be video would choke the internet and we couldn't do anything.
+[00:16:20] Then it started showing up, we could do a little bit of streaming and it was real jerky and everybody hated it.
+[00:16:27] It clogged down the load time on the website.
+[00:16:31] Nowadays, if you don't have a video, in some markets you may as well forget online marketing.
+[00:16:39] Some markets, not all.
+[00:16:42] So after hearing all that doom and gloom, the point I'm trying to make is that online marketing takes commitment.
+[00:16:52] This is not a thing that you just do just because everybody else is doing it or just because you want to try it, it takes commitment just like any marketing effort for any business and that means time, it means money, it means somebody's got to put the effort in.
+[00:17:16] So hopefully by the time we're done here you'll have a picture of what it takes and even if you can't do all the work yourself or you don't have somebody to delegate it to, you will be able to have enough knowledge to tell whether somebody else knows what they're talking about or not.
+[00:17:40] So, an overview of the process.
+[00:17:44] Up to a point.
+[00:17:47] Before you start building your website, there's a number of things that you really need to do.
+[00:17:51] If you've already built your website and you didn't do any of this stuff, then don't give up.
+[00:17:58] Just go back and do this stuff.
+[00:18:01] Because it's pretty important for any marketing effort, especially a website, because there's competition for everything out there.
+[00:18:12] I don't care what you're doing, you'll find somebody that's already got a website built about it, which is not a bad thing.
+[00:18:22] Okay, so first you need to research your market and in some cases that's going to be a local market.
+[00:18:28] If you're a writer, you're going to be researching your readers.
+[00:18:31] If you're doing woodworking, it depends on where you wanna sell.
+[00:18:35] If you're looking to do an e-commerce site, you need to look at people out there on the internet that are buying woodworking products.
+[00:18:44] If it's a CSA, you're researching your local market.
+[00:18:49] And we'll go into more detail on how that works.
+[00:18:53] There's decisions you've got to make, there's planning that you have to do and there's a lot of writing that you have to do before you build the website.
+[00:19:05] So we try to create a system where you add the content, then you optimize the content, you drive and attract traffic to the website.
+[00:19:16] So, you've got to have that website platform and then you optimize it so that Google sees it and says, yeah, this is relevant content, we're gonna push it up higher in the rankings in the search engine results.
+[00:19:32] And then you've got, you can't just leave it at that, you've gotta find ways to drive or attract traffic.
+[00:19:38] Now, driving traffic is a little more like old school marketing, where you push people to a business.
+[00:19:49] What works better now on online is where you're attracting them, you're pulling them in.
+[00:19:53] So it means you give stuff away a little bit more and it takes a little bit more work, but in the long run it tends to pay off.
+[00:20:01] Once you get the visitors to the website, you've got to engage them.
+[00:20:04] You can't just leave them there wandering in the wastelands of the website.
+[00:20:08] You've got to engage them, give them something to do, something to interact with.
+[00:20:13] This is 1 of the areas right here where I see more websites falling down on the job than anywhere else.
+[00:20:24] Oh bless you.
+[00:20:26] Thank you.
+[00:20:29] A Failure to capture names.
+[00:20:33] This is 1 of the primary functions of a website.
+[00:20:37] Unless you are selling widgets for 47 cents, order here, pay right now.
+[00:20:47] 1 of the primary functions of the website is to capture a name so that you can now continually market, provide relevant information, engage that person.
+[00:20:59] We used to call it drip marketing, now we call it nurturing.
+[00:21:03] And again, we'll go into more detail on that.
+[00:21:05] Yes sir.
+[00:21:05] I have a question that's more about when you're saying why others than websites.
+[00:21:10] I have a friend who says, well if you have good products, all your advertising is word of mouth, because it's really good.
+[00:21:16] Will websites still increase on that?
+[00:21:19] Websites will still increase word of mouth, although I've known many, many people who had excellent products who starved to death because they relied on word of mouth.
+[00:21:30] Word of mouth nowadays is called social media.
+[00:21:35] And so we will talk about social media a little bit later, but that's the word of mouth part.
+[00:21:42] And you still have to actually work at it.
+[00:21:47] But once you work at it, and just the short version of that is how you do that is you give your audience something to share on social media.
+[00:21:58] So that may be putting out a tweet, It may be putting a post on Facebook.
+[00:22:02] It may be writing an article and then other people share it.
+[00:22:05] There's your word of mouth in the digital age.
+[00:22:09] Okay, we already talked about nurturing.
+[00:22:11] And here's the other part where a lot of marketers or would-be marketers fall down, is they fail to track what's going on.
+[00:22:20] I can do 47 things with my website to try to attract traffic and if 1 of them is working and the others are not, I'm wasting my effort.
+[00:22:31] Do I know which one's working?
+[00:22:33] Sure, I know which one's working because I'm tracking it.
+[00:22:36] I'm looking at my results.
+[00:22:39] And as we go on today, I'll tell you some stories about how I learned some of these lessons the hard way.
+[00:22:47] I don't always follow my own rules and when I don't I usually get bit.
+[00:22:53] This is 1 of them that I haven't always done is tracking and analyzing results.
+[00:23:00] So don't skip these steps.
+[00:23:05] In content marketing and copywriting, we have a concept that we call a key marketing message platform.
+[00:23:13] And this is something that you should do with your farm, your woodworking business, your books, anything that you're doing.
+[00:23:22] This becomes a document that you can refer to over and over and over again.
+[00:23:27] And by the way, I will, If you guys want, I am happy to email my slides to you so that you don't have to scribble word for word what I'm saying.
+[00:23:41] They got some adapting done at the very last minute so that's why they're not on the website, on the Ag Association's website, but they will be posted with the audio on AudioVerse, but I'll be happy to email it to you separately if you wish, because I've got a long list of questions here that you need to be thinking about.
+[00:24:02] And even if you already know them, write them down.
+[00:24:06] Because you do your woodworking business, say you get really busy making boxes.
+[00:24:15] And now you're so busy making boxes, you don't have time to work on your website.
+[00:24:20] So you get Joe Smith next door who doesn't know beans about, you wouldn't dare let him near a saw because he'd cut his fingers off, but He's a pretty good writer.
+[00:24:32] If you have this thing written down, you can say, here Joe, here's our key marketing message platform, go to it.
+[00:24:37] And Joe will know what to write.
+[00:24:39] He will know what your target, we'll see here what he knows.
+[00:24:45] This becomes a branding document.
+[00:24:47] Businesses have branding documents where they talk about the colors that they use, the logo, whether the logo is a horizontal logo or a vertical 1, you know, where it's stacked and when it's used where, and so on.
+[00:25:03] You may be just a small farm or a garden, but this is invaluable when you start growing and you're no longer able to do the work yourself.
+[00:25:12] So describe your specific target markets.
+[00:25:15] I used to say target market singular because in business typically you want to be targeting 1 area.
+[00:25:25] Your product is not for everybody.
+[00:25:27] If you're trying to sell something to everybody, nobody ends up buying it usually.
+[00:25:32] You need to very specifically target.
+[00:25:35] However, with agriculture I'm finding that you may have 3 or 4 target markets.
+[00:25:41] You may have a CSA, you may have a couple of restaurants that are buying your microgreens.
+[00:25:47] You might have the local Winn-Dixie may have a whole section of your produce sitting there.
+[00:25:56] So you have separate target markets in the ag industry and so your website will need to take account of that.
+[00:26:07] The description of the voice that you'll be using now you know what I'm talking about with voice does everybody else, Does anybody else know what I mean, the voice that you'll be using?
+[00:26:20] You know, because you're a writer.
+[00:26:22] That's not gonna be first person, right?
+[00:26:24] No.
+[00:26:25] Well, is it gonna be like really, you're gonna sit down and then they're gonna talk to you or is it gonna be very informal?
+[00:26:31] Yes.
+[00:26:31] And it depends on the product.
+[00:26:34] If you're a woodworker who wants to sell to people who wanna buy furniture, you'll talk differently than if you're a woodworker who wants to talk to other woodworkers.
+[00:26:41] Right.
+[00:26:41] If I wanna talk to writers, I'll use terms like voice and point of view.
+[00:26:45] I don't know what I mean.
+[00:26:46] If I wanna talk to somebody who might buy, and if I want to talk to somebody who's reading my Christian, specifically, emotional type books, I'll speak differently than to those who maybe want to buy my novels, although, they don't even know me.
+[00:27:01] But don't tell them that.
+[00:27:03] Yes, exactly.
+[00:27:05] I write, 1 of the clients that I write for is a very, very dry part of the construction industry.
+[00:27:18] So I'm writing to architects and engineers and inspectors.
+[00:27:24] And so it's a data-driven piece that I write.
+[00:27:28] It's all details and this is what to do now and this is what to do next, and this is what this data means, and so on.
+[00:27:35] When I write for online marketing, for example, for churches and schools, I'm a lot chattier and informal, and there's a reason that I do it.
+[00:27:47] You'll find a lot of digital marketers don't.
+[00:27:51] They are kind of up there on their ivory tower and we have specialized knowledge.
+[00:27:56] I try to be much more informal because I'm trying to make this knowledge accessible.
+[00:28:00] I can't do all the work.
+[00:28:02] I can't do all the work that's represented here in this room.
+[00:28:05] So why should I try to hoard it all to myself?
+[00:28:07] I want it to be friendly.
+[00:28:08] I want it to be accessible.
+[00:28:10] This stuff is intimidating enough as it is.
+[00:28:13] So The tone that I use and the voice that I use for an event like this is different than if I were standing up front preaching a sermon.
+[00:28:23] You need to have an idea, a clear idea of what voice you're using on your website so that your message is consistent, so that it's consistent across your website.
+[00:28:34] You need to explain and you need to be clear in your mind the value that your product provides.
+[00:28:43] Why should I eat your bell peppers?
+[00:28:49] Is it because they're prettier green than what I see in Walmart?
+[00:28:53] Or is it a variety that actually has better nutrients?
+[00:28:59] Is it because if I don't eat your bell peppers, you're gonna starve this winter?
+[00:29:04] I don't know, give me a reason why I should want your product rather than something that's been imported from China or Mexico or Chile.
+[00:29:18] In your marketing platform document, create some sample headlines.
+[00:29:26] And again, this is for when you're passing, when you're going to be passing this off to somebody else, is when this is going to be more important.
+[00:29:34] Any headline that you use should always be benefit oriented.
+[00:29:40] You've seen this out there, lose 10 pounds in 21 days.
+[00:29:48] Benefit oriented headline.
+[00:29:50] It's a little over the top.
+[00:29:53] FTC would probably come and fuss because it's a little too specific for a health oriented type of thing but it's a sample of a benefit oriented headline.
+[00:30:07] And then a description of how your process works, whether it's what happens when I order a wooden box, what happens when I buy 1 of your books, what happens when I subscribe to your CSA?
+[00:30:21] A description of all that information.
+[00:30:27] Again, the USP, the unique selling proposition, why should I go to you?
+[00:30:35] There's another CSA down the road.
+[00:30:38] Why should I buy your wood products?
+[00:30:42] Because I can go to Amazon and find just about anything I want or I can go to Etsy and find it.
+[00:30:48] Why yours?
+[00:30:49] I have a really good example of that actually.
+[00:30:51] Okay.
+[00:30:51] Before my investment passed away, he was a trooper and he made wooden buckets.
+[00:30:56] In a sense, the way that he made, he actually installed that he was a trooper.
+[00:31:01] I don't know how he was a trooper.
+[00:31:03] He actually would have me come to his booth at the craft fair and say, why should I spend $80 to $100 on 1 of your buckets?
+[00:31:10] I can get 1 for $4 at Walmart.
+[00:31:12] My husband eventually started saying, go to Walmart.
+[00:31:14] You don't have to do that.
+[00:31:16] But he explained, when I have all my supplies here, it takes me a full day of work to create something that you take care of it the way that I tell you to, and you'll last your lifetime.
+[00:31:24] You can pass it down to kids, and it's the same 1 that has been used for centuries and millennia.
+[00:31:36] And then they go to Walmart.
+[00:31:39] Exactly.
+[00:31:40] Exactly.
+[00:31:41] Unique selling proposition.
+[00:31:43] It's really important.
+[00:31:45] Now, tying along, I'm going to borrow your example of the buckets.
+[00:31:50] Emotional selling proposition statement.
+[00:31:52] Sometimes you'll hear people talking about this, but not a lot.
+[00:31:56] It's not used a lot.
+[00:31:57] An example of an emotional selling proposition for her illustration of handmade buckets.
+[00:32:04] Because I like history.
+[00:32:08] I like old ways.
+[00:32:11] I like supporting people who are keeping some of those old skills alive.
+[00:32:18] That's my emotional hook.
+[00:32:19] If you want to sell me a wooden bucket that costs $80, sell me on the emotional impact of knowing that I am supporting an artisan who has spent his life mastering these skills.
+[00:32:35] It's very similar to the USP, but it's a little bit different.
+[00:32:39] What's the emotional hook for me?
+[00:32:41] And as you talk to your customers and your clients, you will find these little hooks and you need to make notes of them.
+[00:32:53] Unique.
+[00:32:55] Yes.
+[00:32:56] Yes.
+[00:32:57] Yes.
+[00:32:59] Yes.
+[00:33:00] Yes.
+[00:33:00] Yes.
+[00:33:00] Yes.
+[00:33:01] Yes.
+[00:33:02] Yes.
+[00:33:03] Yes.
+[00:33:03] Yes.
+[00:33:04] Yes.
+[00:33:04] Yes.
+[00:33:06] Yes.
+[00:33:07] Yes.
+[00:33:09] Yes.
+[00:33:10] Yes.
+[00:33:10] Yes.
+[00:33:11] Yes.
+[00:33:11] Yes.
+[00:33:11] Yes.
+[00:33:13] Yes.
+[00:33:14] Yes.
+[00:33:26] I'm going to say it depends.
+[00:33:30] There are people who build very thriving businesses on Etsy and Amazon, especially craft oriented.
+[00:33:39] Without a website.
+[00:33:41] However, I think that people who do build that website, if they do it right, if they're doing it to tell a story.
+[00:33:52] Now there's a story behind this because, and I don't know what the story is, but I'm suspicious that there's a story behind your woodworking business.
+[00:34:00] Because I don't ever see kids this age, I know you guys aren't kids, but to me, I'm an old man.
+[00:34:10] I don't ever see kids out selling woodworking products.
+[00:34:13] So there's a story behind that.
+[00:34:15] You're not going to tell it as well on Etsy or Amazon as you are going to tell on your website.
+[00:34:21] And not only that, but if you are doing it right on your website, let's say I come to your website and I subscribe to your email, I give you my email address, and now you can send me something every week or every month.
+[00:34:37] Maybe I'll end up buying 4 or 5 times as much from you over the next 2 years because you had a website and you built that relationship with me.
+[00:34:46] Does the story get people more emotionally interested in paying higher prices because of that film?
+[00:34:55] Absolutely.
+[00:34:57] If I can speak publicly to an audience either about writing or about anything that's over published, I can sell 10 to 25 percent of that because they think they know me now.
+[00:35:09] And I usually will end up telling some person's story, sometimes not in a plan, or you hear it in a plan and I start crying and crying, I hate that.
+[00:35:16] And then everybody comes home and I'm like, oh, because the first time that ever happened, I was astonished because they said, oh now we know you're a homeless person just like us.
+[00:35:24] And I was like, what?
+[00:35:25] And I remembered, oh that's how I used to think about speakers.
+[00:35:28] We would have big mics and people could do this stuff and have it together.
+[00:35:33] And of course I knew that wasn't really true, but sure enough, you tell, I didn't, that's.
+[00:35:38] We're doing that on my website.
+[00:35:39] This is a huge thing.
+[00:35:40] I was saying that a website could be more about telling the story of your, whatever your business is, more than selling.
+[00:35:48] Is that right?
+[00:35:50] It should be that instead of selling.
+[00:35:54] Don't sell, tell your story.
+[00:35:56] People hate to be sold.
+[00:35:58] People love stories.
+[00:36:00] There's a lot of ministry inside the business.
+[00:36:03] Right, and you're not gonna have the ministry on Etsy.
+[00:36:08] That's another point.
+[00:36:09] But let me pull in from the center where I work is a non-profit organization and 90% of the people that we work with are other non-profits.
+[00:36:24] Non-profit, what happens when you get a solicitation, a direct mail solicitation in the mail to support, I don't know, the orphans in Africa.
+[00:36:35] Alright?
+[00:36:36] You know, they spent a ton of money on sending that.
+[00:36:40] They didn't just send it to you just because they are blanket mailing.
+[00:36:43] That piece cost them probably $2 for that whole thing that you're holding there in your hands.
+[00:36:50] They're going to lose money on that on that direct mail effort but still they do it because they're going to get long-term benefits.
+[00:36:58] You're going to donate $25 now, next month you're going to donate 25 again, and it may have cost them $30 to get you to make that first donation.
+[00:37:10] How did they do it?
+[00:37:14] Hi, this is Jackson.
+[00:37:16] Jackson was in a refugee camp in Rwanda and he had to walk down to the bottom of the hill every day to the only source of water in the refugee camp and he had to share it with 20, 000 other people.
+[00:37:31] Can you imagine sitting in line with 20, 000 people all getting their water from the same spigot every day?
+[00:37:40] And Jackson got a chance to get out of the refugee camp and got sent to an Adventist boarding academy.
+[00:37:48] And Jackson now has a chance to make a change in his life.
+[00:37:52] And Jackson's taking advantage of it.
+[00:37:53] Do you know that last school term, he got 100% in all of his grades, and he's the top of every class that he's in.
+[00:38:02] Jackson has a chance now to go on to the University of Central Africa and when he gets a good job, he's going to be able to get the rest of his family out of the camp.
+[00:38:11] Now, how many of you are reaching for your wallet saying, how can I help Jackson?
+[00:38:16] Okay, I could have told you, there's an organization that's helping refugees get out of their camps and sending them to boarding academies in Africa and they really could use your help.
+[00:38:31] Not anywhere near the same impact, is there?
+[00:38:35] By the way, it's a true story about Jackson.
+[00:38:40] So storytelling is huge.
+[00:38:45] The thing that you have to do with the storytelling is you've got to have a call to action at the end of it.
+[00:38:51] If you don't, then you've lost, you've wasted the emotional impact.
+[00:38:54] But that's how you end up selling more by telling stories.
+[00:39:00] And commercial businesses now are finally catching on to this.
+[00:39:04] In the last year I've seen a lot more interest and a lot more discussion out there in the commercial world about selling your brand through stories.
+[00:39:14] And It's great for those of us that like to tell stories.
+[00:39:19] Yeah, yeah, and you know those soap operas have run for how many years?
+[00:39:25] Since they first started selling soap operas.
+[00:39:27] Yes.
+[00:39:29] My family and I, we run a farmer's market and I just think it's so true about telling stories, because while you're out there, We're not really selling our produce so much.
+[00:39:38] We're actually getting out in front of the tables and telling our story of what we're doing, and our family, growing the vegetables.
+[00:39:47] And people just, from now on, when they arrive every week at the farmer's market, they have to wait all the other farmers, and they go right to your thing, buy the produce, and leave.
+[00:40:03] Yes, and that's critical.
+[00:40:05] In the area that I'm at, I'm not market gardening.
+[00:40:09] I'm doing good right now to have a hole in the ground.
+[00:40:12] But if I were, I would have to come up with that really, really good story.
+[00:40:18] You know why?
+[00:40:19] Because the nearest farmer's market is dominated by a Mennonite community.
+[00:40:25] And you can imagine how their vegetables look compared to what mine would look like.
+[00:40:30] There's no way I'll ever compete with them on quality of produce.
+[00:40:34] I'd have to find a story that competes with their story, and they've already got a good story.
+[00:40:39] So I may have to go find a different farmer's market.
+[00:40:43] But you're so right, And this is something that I'll bring into on a website we're going to look at in a few minutes.
+[00:40:50] Even if you're going to a farmer's market, if you tell your story, people will buy your produce, they'll buy your value-added products, and like you say, they walk right past everybody else.
+[00:41:01] You're going to have a chance to experience some of this power of story.
+[00:41:07] Tomorrow and Friday we have, I think, 6 different families that we're interviewing to tell their experience, what they're doing.
+[00:41:16] You mentioned, you know, how speakers sometimes look like they're up there.
+[00:41:22] Yeah.
+[00:41:23] We're going to interview 6 families that either have made the transition or are making the transition.
+[00:41:29] You're going to be able to hear stories.
+[00:41:31] The idea behind this is we've got a lot of people here, well over 600.
+[00:41:38] Only a small fraction of them are actually making a living with agriculture right now.
+[00:41:44] A great portion are people who are interested.
+[00:41:47] They want to know how do I get from this city life to the country living thing that I'm supposed to be doing.
+[00:41:54] They're going to be sitting and listening to these families talk about their struggles and the challenges and how they've gotten to where they've gotten.
+[00:42:00] And I expect those to be very powerful sessions, telling stories.
+[00:42:06] All right, I've got to quit telling stories and get on here.
+[00:42:08] We're not ever going to be...
+[00:42:09] Can you say more about product positioning?
+[00:42:12] No, I think I skipped it.
+[00:42:16] Product positioning, how are you going to position your products, let's say sweet potatoes, are you going to position them as a commodity?
+[00:42:30] Here you can buy sweet potatoes a dozen for a dollar.
+[00:42:34] Or are you going to position these as the best sweet potatoes grown in this county?
+[00:42:41] They are specially chosen for their nutritional value.
+[00:42:45] We don't grow the stuff that you can find in Walmart.
+[00:42:48] We've got stuff that our sweet potatoes are much higher nutrition.
+[00:42:53] Our sweet potatoes will last longer because they haven't been shipped from Africa or wherever it was that Walmart gets theirs from.
+[00:43:02] Ours are non-GMO.
+[00:43:06] Nobody's been tinkering with their genetics.
+[00:43:09] These are prime and as a matter of fact we believe in our sweet potatoes so much that We sit there and we scrub each 1 with a brush before we put it out for you to buy.
+[00:43:20] We don't want to, you know, we want you to be able to just bite into the thing and eat it without having to wash it even.
+[00:43:28] Okay, positioning the commodity that's just there in the big bin in the middle of Walmart's produce department or a high-end very special product Premium if you can position it as a premium item you can get more money for it, which is what we all want, right?
+[00:43:55] Tagline.
+[00:44:00] If, just in case you're not familiar with the tagline, the easiest thing is just to tell you a tagline that we've used at my job in the past.
+[00:44:09] Center for Online Evangelism.
+[00:44:11] Transforming websites, transforming lives.
+[00:44:15] Okay, So that transforming websites, transforming lives is a tagline.
+[00:44:19] It's a little thing that says a little bit more about what we do.
+[00:44:23] Usually it's a little bit fluffy and not real super specific, but it just adds a little bit more to your name or your logo and so on.
+[00:44:34] So in this document, make sure you're making a note of what logo you're using, the colors, any other elements like, on our website, we use Helvetica font.
+[00:44:46] On our website, we use earth tones based in brown and green.
+[00:44:54] Things that a designer would know, but if you pass those along, if you have these in the document in a central location, then if you hand me this document and say, Dave, we need some content for our website, I can flip through that and I know exactly what to do.
+[00:45:12] Otherwise, it's gonna take me about 3 hours of asking you questions, and you're gonna be saying, you know, we haven't really thought about that.
+[00:45:18] I don't know what to do.
+[00:45:20] So the tagline kind of sets the pattern on the rest of the website.
+[00:45:27] Yeah, yeah, because when we were using that tagline, our whole focus was then, let's take your website and we'll make it better.
+[00:45:35] We'll optimize it, we'll make it useful so that it actually can attract people and it can be used as an outreach platform, not just an information, you know, like a billboard.
+[00:45:46] So yes, it's kind of a transition between here's the name of my business, here's my tagline, and now here's what we do and how it benefits you and so on.
+[00:45:59] Alright, questions that you need?
+[00:46:01] See, we haven't even gotten into building a website yet, look at this, still got more questions to ask.
+[00:46:07] I'm going to breeze through these fairly quick, if you have a specific question don't hesitate to jump up and stop me in the middle of it.
+[00:46:15] Who's your market, Is it the guy down the street?
+[00:46:17] Is it the next county over?
+[00:46:19] Is it high-end, educated people with 2 incomes and no kids?
+[00:46:28] Is it the average person down the street that lives in a double wide and has 14 dogs and 2 kids.
+[00:46:37] What are your goals for the site?
+[00:46:39] Do you want to sell?
+[00:46:40] Do you want to witness?
+[00:46:41] Do you want to build a relationship?
+[00:46:44] Know what your goals are.
+[00:46:47] What's the most desired action?
+[00:46:48] If I come to your website, what do you want me to do?
+[00:46:53] There's different things.
+[00:46:54] Do you want me to sign up for your email list?
+[00:46:56] Do you want me to buy your wooden boxes?
+[00:46:58] Do you want me to sign up for your CSA?
+[00:47:03] If you don't know, I can guarantee you that I won't know when I go to your website.
+[00:47:09] You need to know what the most desired action is when somebody hits your website.
+[00:47:15] Again, what makes you different, that goes back to the unique selling proposition and the emotional selling proposition.
+[00:47:24] Why should someone come to you rather than a competitor and how are you going to position yourself?
+[00:47:28] Are you the low end of the market or are you a premium product or service?
+[00:47:36] That's your positioning.
+[00:47:38] Where does your target market hang out?
+[00:47:40] Online.
+[00:47:41] Are they all on Facebook?
+[00:47:42] Are they all on Twitter?
+[00:47:44] Are they all using email?
+[00:47:47] Are they all on Instagram?
+[00:47:49] Are they using Snapchat?
+[00:47:51] Where are they hanging out online?
+[00:47:54] How do they look for information?
+[00:47:55] Now you know everybody uses Google, it's become a verb, you Google something.
+[00:48:02] So that's a starting place but there are people that that when they want to know something they go to YouTube.
+[00:48:08] YouTube's the second largest search engine in the world right now.
+[00:48:11] So they go to YouTube because they are video oriented, They're visual, they want to see a video, they don't want to read a description, they want to watch the video.
+[00:48:21] So where do they look for information, the kind of information that you have?
+[00:48:25] How are they going to find you?
+[00:48:27] Are they searching?
+[00:48:28] Are they actually going to Google and searching for CSA farms in my local area?
+[00:48:36] How do they find you?
+[00:48:38] How do they find what you want?
+[00:48:41] And we used to say you need to do a lot of keyword research, and so that's why I had to cue the ominous music here because keyword research can take hours and hours and hours.
+[00:48:53] And fortunately, things have changed in the last year, year and a half, and it is not nearly as important now.
+[00:49:02] It's much more important that you develop a website around your topic.
+[00:49:08] Google has figured out how to understand the intent behind a search.
+[00:49:14] So you search for something, starting back 2 years, anyway, some time ago with the Hummingbird update, Google started figuring out, if somebody uses these words, They may be looking for information on this thing over here that has nothing to do with these words, but the context and the fact that they pay attention to searches that you've done already in the past.
+[00:49:40] So they have your personal search history.
+[00:49:43] They know what you've clicked on out of Google pages in the past, Google searches, and so they kind of guess, Dave is typing in Grant's Past Church.
+[00:49:54] He probably, we noticed that he's done a lot of looking at Adventist stuff lately, so probably it's Grant Past Adventist Church that Dave is looking for.
+[00:50:03] So that's what they'll give me the first, that plus the fact that we've done an awful lot of work on that website to make it rank well.
+[00:50:13] But the fact that they've changed and gotten so good at determining the intent now means that you don't have to spend as much effort on keyword research and finding the very specific keywords.
+[00:50:27] Now we used to say that long tail keywords was the way you build the traffic and that's, you know, the broad keywords are things like pickup truck, very broad.
+[00:50:40] What kind of pickup truck?
+[00:50:41] I don't know, any kind of pickup truck.
+[00:50:45] The long tail keyword is something like left hand window crank for 57 Chevy pickup.
+[00:50:56] Very, very tight specific, this is what I'm looking for exactly and I even know what color I want.
+[00:51:03] And it used to be that this was, if you wanted to get good traffic to your website, this is the kind of thing you needed to do.
+[00:51:11] You needed to figure out that everybody's looking for left, that your market's looking for left-hand window cranks for 57 Chevy pickups and it takes a lot of effort to do that.
+[00:51:24] So you are not going to have to worry too much about that but you are going to have to establish yourself as an expert and an authority in your area.
+[00:51:45] If you would like to know more about Audioverse, or if you

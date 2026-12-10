@@ -1,0 +1,847 @@
+[00:00:02] This message was presented at the GYC conference by many or by few in Louisville, Kentucky.
+[00:00:08] For other resources like this, visit us online at GYCweb.org.
+[00:00:15] All right, good morning everyone.
+[00:00:18] It's a pleasure to see you.
+[00:00:21] I was not expecting as many people based upon the introduction of our seminar, but I'm happy to see your faces.
+[00:00:30] My co-presenter will be joining me shortly, but allow me to introduce myself for those of you who do not know me.
+[00:00:37] My name is Sebastian Braxton.
+[00:00:40] I am a former volunteer for GYC.
+[00:00:45] I used to collect meal tickets about 16 years ago.
+[00:00:50] And then I became the first speaker liaison for GYC.
+[00:00:54] So we created a position to take care of the speakers.
+[00:00:58] And then I became the general vice president.
+[00:01:01] And I'm also a preacher.
+[00:01:05] But most importantly, as relevant to this seminar, is I am an entrepreneur.
+[00:01:10] I'm a business owner.
+[00:01:13] And I've helped raise over $4 million.
+[00:01:18] Jesse, stop being shy, man.
+[00:01:20] So I've raised over about $4 million for different businesses.
+[00:01:26] There's no mute on that, just so you know.
+[00:01:28] All right.
+[00:01:31] And I've worked in film animation.
+[00:01:34] I've worked in app development, UI, UX, I've worked in consulting, business consulting, financial consulting, and also I'm trying to think of all the other different things.
+[00:01:47] FinTech, financial technology, credit industry, and now I'm focused on corporate wellness and mentorship.
+[00:01:57] Right now, I just recently launched, about 4 months ago, an online spiritual mentorship program designed for people who are trying to reach certain professional goals or start a business, but they want to be mentored by someone that agrees with their personal values.
+[00:02:13] It's very, very important.
+[00:02:14] I realize, as you'll go through this seminar, you'll realize how I came to that realization in starting that business and how quickly it's already grown to about 3, 000 to 4, 000 in revenue every month.
+[00:02:27] And I just signed a contract for 15, 000 2 weeks ago.
+[00:02:31] And so in those things, it grows really quickly.
+[00:02:34] And it's not about the money, because obviously I'm not in it for the money and that will become clear as well.
+[00:02:39] But in that sense I will be hoping to transition this for Jesse and I, our long-term vision and our passion is to really revive a mindset of independent thinking among God's people.
+[00:02:52] This idea that we are constantly fighting, as we should, for religious liberty, constantly fighting for people to get Sabbaths off, constantly fighting for people to work in a place where they feel like their boss agrees with their personal values and you don't have to argue for time with your family.
+[00:03:11] In all these different circumstances, it is because we are working in areas and for organizations that do not espouse our values.
+[00:03:19] We are becoming Daniels in Babylon, Josephs in Egypt, Esthers in Persia, trying to figure out how to navigate that and those are some great success stories we don't hear about all the ones that were not so successful.
+[00:03:33] So that's kind of my background, and I'll tell you more about that mentorship program later, but I want to give Jesse an opportunity to kind of introduce himself, talk to us about Hive Camp and all those other awesome things that you do.
+[00:03:46] Okay, good morning everyone.
+[00:03:49] I'm excited to be here together with Sebastian.
+[00:03:52] I'm very excited about the things that we're going to be hearing that he's going to be sharing and I'll be sharing a little bit.
+[00:03:59] Just very quickly, a little bit my background.
+[00:04:04] I was born and raised in Switzerland, so this is why I have a little bit of an accent.
+[00:04:11] And when I was 18, I actually, both my parents are teachers, So I had no entrepreneurial background whatsoever.
+[00:04:20] Very ideological, you know.
+[00:04:23] But at 18, I got thrown out into the Philippines to do an evangelistic campaign.
+[00:04:30] I was actually a drummer back then.
+[00:04:32] Yes.
+[00:04:33] And I got thrown as a drummer into the Philippines to do this campaign.
+[00:04:38] And I started preaching and I started getting so excited about it that I wanted to get baptized with them because I wasn't baptized yet during this time.
+[00:04:51] And then all I wanted to do was give up my other stuff that I was trying to get into, which was drumming, for mission work.
+[00:05:01] So I went to Honduras to work as a missionary to start a project there and while starting a project in the jungle, I realized that everything that I was doing was essentially entrepreneurship.
+[00:05:18] And the more entrepreneurially I thought, the more missionary success I had.
+[00:05:25] And so I realized, oh man, entrepreneurship and mission work are actually 1 and the same thing.
+[00:05:30] Amen.
+[00:05:31] And so that was for me the basis to then go out and start.
+[00:05:36] I had the privilege of starting a number of non-profits and also some for-profits, a translation company and then a technology company.
+[00:05:47] And so now and I started studying all of this stuff online mostly, reading books, tons and tons of, I don't read, actually.
+[00:05:58] I only listen to books.
+[00:06:01] But anyway, so got into that and now I'm working part-time for the GC in this technology project to crowd translate Ellen White's writings into 55 different languages.
+[00:06:19] And amongst the 1 of the big things is we started Hive Camp based on this experience.
+[00:06:27] Hive Camp is basically a startup community helping missional entrepreneurs to get started.
+[00:06:34] So we help people to incubate their projects, to make an impact, a social but also a spiritual impact while being profitable, amen?
+[00:06:45] Amen.
+[00:06:46] So that's a little bit about our background.
+[00:06:48] So, I'm going to ask you to just jump into it.
+[00:06:51] Sounds good.
+[00:06:53] I want to start with a quote from the World Economic Forum.
+[00:06:59] What we don't realize is that where our church began, the world is just now catching up to.
+[00:07:06] And unfortunately, we've gotten away from those roots.
+[00:07:09] And so this is what the World Economic Forum says, it says, societal change agent, talking about entrepreneurship, essential for developing the human capital necessary for building the societies of the future.
+[00:07:23] They continue by saying, it is not enough to add entrepreneurship on the perimeter.
+[00:07:29] It needs to be at the core of the way education operates.
+[00:07:34] My second favorite book by Ellen White is the book Education.
+[00:07:38] I think I've read it maybe 10 times, maybe more, but I love the book.
+[00:07:44] And it wasn't until I got into entrepreneurship training and consulting and working with business owners and people trying to start a business that I realized these ideas I was telling people I'm quoting things from the book education that success depends less upon genius and more upon the op the right use of the opportunities given.
+[00:08:04] That's the red quote from education.
+[00:08:06] That if we are truly experiencing true education, we will become masters and not slaves to what?
+[00:08:14] Circumstances, which is fundamental to an entrepreneurial mindset.
+[00:08:19] So a lot of people who have a ministry idea, a business idea, may not realize that success is often grounded in your and my experience in true education, which the World Economic Forum is saying this needs to be at the heart of education in order to really get society to where we want.
+[00:08:39] So they say entrepreneurship and education increases societal resilience, Individual growth, increased academic engagement, and improved equality throughout the world.
+[00:08:52] Why is that the case?
+[00:08:53] Because entrepreneurship is not the story of Mark Zuckerberg.
+[00:08:56] It is not the story of somebody with a rich uncle, Or somebody had a trust fund that they inherited.
+[00:09:03] Like Donald Trump comes and says, oh, I had a million dollars when I started.
+[00:09:06] Yeah, give me a million dollars.
+[00:09:09] You can give a fool a million dollars and he'll waste it all.
+[00:09:13] I raised a million dollars for a startup, haven't seen 1 ounce of profit.
+[00:09:18] I had enough money to change your life.
+[00:09:21] Gone.
+[00:09:22] Because I didn't understand the things that I'm gonna talk about, and Jesse and I are gonna cover in this seminar.
+[00:09:27] So I'm telling you the same thing that you know, 1 poet said.
+[00:09:33] People say, oh you know, you are so wise.
+[00:09:36] And he says, well, unfortunately, good judgment comes from bad judgment.
+[00:09:43] I made a lot of bad decisions to learn the things that I'm telling you.
+[00:09:46] And I have horror stories for every single principal.
+[00:09:49] When you think about schools right now, Adventist schools, non-Adventist schools, the problem is equally the same.
+[00:09:55] Notice this graph here from Gallup in 2016.
+[00:09:59] From fifth grade all the way to 12th grade, notice the student engagement decrease.
+[00:10:05] So I want you to think about this.
+[00:10:07] The closer you get to finishing school, the less engaged you are.
+[00:10:13] From fifth grade, they're very engaged in school and in learning.
+[00:10:17] And the only reason it goes up in 12th grade is because a lot of people drop out, so the percentage goes up.
+[00:10:25] So don't be fooled that, oh, it's just senioritis, you know, I just gotta finish.
+[00:10:29] That's not why it's higher.
+[00:10:30] It's because people drop out.
+[00:10:32] This is 1 of the hiring managers at Google.
+[00:10:35] He says, grade point averages and test scores are worthless.
+[00:10:41] Do you see that word highlighted there?
+[00:10:43] Worthless as a criteria for hiring at Google.
+[00:10:48] This is the guy who's the senior VP.
+[00:10:51] He's saying, listen, when people come to interview with Google and Facebook, they don't care if you went to Stanford or you have a 4.0 GPA.
+[00:10:58] That doesn't mean you're going to be successful, Because they want to maintain an entrepreneurial mindset in the business to keep pushing exactly what they're trying to do.
+[00:11:08] The same problem exists even in the workforce.
+[00:11:11] 53% of people who actually go to a nine-to-five job are not engaged.
+[00:11:16] 13% are actively disengaged.
+[00:11:19] That means they're actively working against the goals of the company.
+[00:11:24] Think about that.
+[00:11:26] Actively disengaged.
+[00:11:27] They're the ones that come to work last, the smoke break.
+[00:11:30] You know, they're outside.
+[00:11:31] Oh, yeah.
+[00:11:32] I don't have the clock in.
+[00:11:33] It's like 7.59.
+[00:11:34] They're waiting till 8 o'clock to hit the clock.
+[00:11:38] Those are the kind of people you want working for you.
+[00:11:41] I'm an entrepreneur, I would never hire you.
+[00:11:43] If I ever catch you waiting at the time clock, you'll be done that day.
+[00:11:48] That's not the people you want.
+[00:11:50] Especially when I know what it took to build that business, no way.
+[00:11:55] 34% are actively engaged and you notice that number is the same as the amount of students by the end of high school.
+[00:12:01] 34% are actively engaged in their work.
+[00:12:05] So you imagine to yourself, they're psychologically committed to their jobs, and they're likely to be making positive contributions to the organization.
+[00:12:16] Our ability to embrace an entrepreneurial mindset is limited by the ways in which we define it.
+[00:12:22] We think this is an entrepreneur.
+[00:12:25] Become Mark Zuckerberg, right, be worth like 40 billion, then come out on TV and say you're gonna give 99% of your wealth away, that's what it means to be an entrepreneur, right?
+[00:12:35] You know, just take visits down in Monaco and that's what you do, you're an entrepreneur.
+[00:12:42] But that's exactly the wrong concept.
+[00:12:45] These actually are most of the people who got these little old signs that they picked up at some sort of consignment shop to say we're open sign.
+[00:12:54] Hey, Auntie Ruth, are you still using that sign when you and Papa had whatever back in the day?
+[00:12:59] Yeah, yeah, let me use that sign.
+[00:13:01] Those are the real entrepreneurs.
+[00:13:03] Those are the people that actually drive change in society.
+[00:13:06] So we have to, as a critical concept, redefine entrepreneurship.
+[00:13:12] This idea from Amar B.
+[00:13:14] Dey, he has this concept that he calls humble improvised origins.
+[00:13:19] There's no breakthrough technology.
+[00:13:21] So he's talking about people who start businesses.
+[00:13:24] No breakthrough technology.
+[00:13:26] They have little or no formal planning.
+[00:13:29] How many people here have a business idea?
+[00:13:31] Let me see your hand.
+[00:13:32] You have a business or a ministry idea.
+[00:13:34] How many of you who have a business or a ministry idea you told someone?
+[00:13:39] How many of those people told you to create a business plan?
+[00:13:43] First, I want you to notice that Airbnb, no business plan.
+[00:13:49] They borrowed their uncle's condo in Italy.
+[00:13:53] Hey, can we just use your condo for like 2 weeks?
+[00:13:55] We're gonna rent it out to complete strangers just to test the business concept.
+[00:13:59] No business model.
+[00:14:01] They're like, we'll put up a website, we'll charge people, and we'll see if we get traction.
+[00:14:06] You know what happened?
+[00:14:08] The uncle got upset because it was booked up and he couldn't go visit his own vacation destination in Italy.
+[00:14:15] Not realizing they had just stumbled upon an organization that was gonna change the entire hospitality industry.
+[00:14:23] With no business plan.
+[00:14:27] Humble, improvised origin.
+[00:14:29] And you know how much money they used to start Airbnb?
+[00:14:32] 0.
+[00:14:34] They cleaned his place for them.
+[00:14:36] They're the ones that put up the ad.
+[00:14:39] His friend was a web developer.
+[00:14:40] Hey, just put up this basic one-page website.
+[00:14:43] Hey, rent a place in Monaco, da-da, try it out.
+[00:14:47] They got people.
+[00:14:50] Ad hoc market research.
+[00:14:53] People will tell you who's your target market.
+[00:14:55] You got to do all this market research.
+[00:14:57] Go to the library, right?
+[00:14:58] Go to the local chamber of commerce and you know in America at least and Less than 10000 dollars and little or no experience.
+[00:15:08] You know when I started my corporate wellness business The crazy thing is I went down to a business meeting networking and someone said to me so Sebastian we really want to promote what you're doing.
+[00:15:20] And we just want to know what are your qualifications?
+[00:15:23] Are you a medical doctor?
+[00:15:25] No.
+[00:15:26] Are you a personal trainer?
+[00:15:27] No.
+[00:15:29] Are you a nurse?
+[00:15:30] No.
+[00:15:30] Are you a physician assistant?
+[00:15:31] No.
+[00:15:34] So what qualifies you to do corporate wellness?
+[00:15:41] And the answer is, I'm passionate about the problem.
+[00:15:46] I'm not in this because I have the qualifications.
+[00:15:49] I'm in this because I'm passionate about the fact that most people are not healthy because they're at work and their job is overworking them.
+[00:15:56] And then you're going to tell them, hey, go and get a champion juicer.
+[00:16:00] Make sure you eat this tofu that tastes disgusting, no matter how you cook it.
+[00:16:04] And make sure you do this and this and this.
+[00:16:05] And then eventually you might lose weight after 4 years.
+[00:16:10] People are like, no.
+[00:16:12] But if I tell you I can actually help you lose weight And I can help your business save money, and you don't have to add 1 hour to your day And you can lose weight at the same time Oftentimes I tell entrepreneurs you sell your product before you even build it That's exactly what I did the lady was like sure I'm sold Where do I sign up?
+[00:16:33] I didn't even have the website up yet.
+[00:16:36] I didn't even have a way to collect payment.
+[00:16:38] I said, give me a week.
+[00:16:39] We just got to do the onboarding.
+[00:16:43] And before you know it, Client acquired.
+[00:16:47] Now I'm getting some traction.
+[00:16:50] Now this is an idea adapted from a man named George Land called transformation theory.
+[00:16:56] Now this is very interesting because he's talking about growth and complexity as that increases and over time.
+[00:17:04] So he goes through 3 phases that he calls discovery, growth, and what he calls obsolescence or reinvention.
+[00:17:10] We'll come back to that.
+[00:17:11] So he says when you are first dropped into an environment, your goal is to learn how to survive.
+[00:17:17] That's your first goal.
+[00:17:19] So when a baby comes into the world, it's just to learn how to survive.
+[00:17:23] Whatever I got to do to survive.
+[00:17:24] Then after you survive, then you grow.
+[00:17:28] And then you either become Obsolete or you reinvent yourself at the same time Now, how do we transfer this into real life?
+[00:17:36] So let's take a baby bear.
+[00:17:38] So here comes a bear That's born into the wild.
+[00:17:41] So when that bear comes on, what is the bear doing in the wild?
+[00:17:48] What is he doing He's learning about his environment, right?
+[00:17:52] Don't eat that food.
+[00:17:53] I know you like honey, but there's a lot of bees over there.
+[00:17:56] So the mama bear is teaching this baby bear, this is how the world works.
+[00:18:01] So during this stage, he's going through what we call exploration, observation, experimentation, and adaptation.
+[00:18:08] This is what he's doing.
+[00:18:09] He's experimenting, he's exploring, he's observing.
+[00:18:11] Wow, what's that?
+[00:18:12] You ever notice that everything is amazing to kids?
+[00:18:15] Have you ever noticed that?
+[00:18:17] Everything is interesting.
+[00:18:18] Everything, wow, how does this work?
+[00:18:21] Like I show it with my kids at GYC, and my kids are like, oh yeah, Papa, so this is where you're doing your seminar?
+[00:18:26] Yeah, wow, okay, this is a nice room.
+[00:18:28] These are nice tablecloths.
+[00:18:30] And you're just like, I don't even notice the tablecloths.
+[00:18:34] I'm worried about, do I have an adapter for the projectors?
+[00:18:39] And In their minds everything.
+[00:18:40] Oh look at the lights and look you can do different light settings right click click click click Just hitting the buttons.
+[00:18:45] You're like stop don't hit the button and this is what we're doing We start killing this sort of curiosity, this exploration, but that's how you learn.
+[00:18:53] That's how kids figure things out.
+[00:18:56] I was really shocked.
+[00:18:57] You know, I showed up with these vegan cinnamon buns.
+[00:19:01] I packed them, you know, before I hit the trip, and I put them in my room and I have a little bin on top and I put them in my room, not where my children are sleeping, and my two-year-old daughter finds a way to get to those cinnamon buns.
+[00:19:13] Now I'm thinking she would have had to go through 3 doors, locks, people watching and observing.
+[00:19:19] And yet, as she learns her environment in the hotel room, she realized, OK, yeah, this is the time to go eat those cinnamon buns.
+[00:19:27] Then I came back last night, cinnamon buns damaged.
+[00:19:32] She's like, he's out at work, he's on stage with Jesse, he's not here so he can't watch and it's crazy how quickly you can do that.
+[00:19:42] Now, the second phase, the bear as it learns it starts exploiting its advantages.
+[00:19:47] It understands, I'm stronger than certain animals.
+[00:19:50] I can run faster, right?
+[00:19:52] It starts replicating, it becomes efficient, and everything's about improving the processes that it knows that it already has.
+[00:20:00] But eventually, it reaches a level where it has to adapt, right?
+[00:20:04] This is an interesting quote.
+[00:20:06] It is not the strongest that survive, nor the most intelligent, but the ones most responsive to change.
+[00:20:15] Is that not why youth are leaving the church?
+[00:20:20] Because we're not responsive to change.
+[00:20:24] We want to do church the same way.
+[00:20:27] So then young people come to church, and they're like, okay, yeah, the only thing you get to do is scripture reading, right?
+[00:20:34] Maybe they'll ask you to do the children's story.
+[00:20:38] And yet, you go to MIT.
+[00:20:40] And when I was in Boston, you had a young lady who was 18 years old who was a new freshman.
+[00:20:44] Actually, she was 17, a freshman at MIT.
+[00:20:48] And MIT said, we'd like you to teach the intro to calculus classes this summer before you even start school.
+[00:20:54] Can you imagine?
+[00:20:55] You haven't even attended 1 class at MIT.
+[00:20:58] And MIT already says, because you're a freshman, and we know that you're obviously very brilliant in math, we wanted to know if you're interested in teaching our Intro to Cal course at 17.
+[00:21:13] Really, so where do you think she's going to be by the time she's 21.
+[00:21:19] But that same girl came to our church.
+[00:21:21] She was never on the rostrum 1 time, the 4 years I was there.
+[00:21:25] Never 1 time.
+[00:21:27] Not song service, not scripture reading, not this.
+[00:21:30] And the church asked me, you know, is it a board meeting?
+[00:21:32] They said, why do you think young people are not engaged?
+[00:21:34] I said, because we don't challenge them.
+[00:21:36] We don't believe in them.
+[00:21:40] But MIT says, you're 17, develop a curriculum to teach integrals.
+[00:21:46] At 17.
+[00:21:48] We believe in you.
+[00:21:49] Have at it.
+[00:21:50] Good luck.
+[00:21:53] All of a sudden, internal motivation takes over.
+[00:21:57] Her creativity takes over.
+[00:21:59] Now She's in stage 1.
+[00:22:01] She's trying to figure out how to navigate this new environment at 17.
+[00:22:08] You went from being a student for 17 years.
+[00:22:10] Now you're the teacher.
+[00:22:12] And you're not just teaching anybody.
+[00:22:13] You're teaching some of the brightest minds in the country at MIT.
+[00:22:18] Teach them intro to calculus.
+[00:22:22] Adam Smith said, every man lives by exchanging.
+[00:22:26] Adam Smith, father of economics, right?
+[00:22:29] This is a true statement.
+[00:22:31] What are these points of transition?
+[00:22:34] You have your interests, you have the needs of others, and you have your abilities.
+[00:22:40] They all converge as this point, right?
+[00:22:44] As you're going in this new environment.
+[00:22:46] So as you're exploring, this yellow line is the fact that you realize that there's a lot of ambiguity and there's very low resources that go into this.
+[00:22:57] Very low resources.
+[00:22:59] Then your Usefulness begins to decline at the end of this stage of growth right you're kind of you're improving your processes are getting better You're very managerial.
+[00:23:08] You're just replicating everything that you already know that you're doing But you reach a point where all of a sudden Your usefulness to the world the usefulness to your customers begins to decrease.
+[00:23:19] Now you get to retirement, right?
+[00:23:21] You do recreation, you get engaged in leisure, and then a shift happens.
+[00:23:28] That connection is lost.
+[00:23:29] You become complacent.
+[00:23:31] Did you know that Kodak pictures?
+[00:23:34] Is anybody old enough to know what Kodak is?
+[00:23:37] Yes?
+[00:23:38] That's the saddest thing to say.
+[00:23:40] Did you know that when I was studying branding in my master's degree, Kodak was the fourth wealthiest brand in the world after Disney, McDonald's.
+[00:23:54] Think about this, the fourth wealthiest brand in the world.
+[00:23:57] Do you know what the fourth wealthiest brand in the world is today?
+[00:24:01] You're talking about like Apple, Google, McDonald's, right?
+[00:24:05] Kodak was right there.
+[00:24:08] They're completely out of business.
+[00:24:12] Because they reached this point when they said, oh, digital cameras came out.
+[00:24:16] But we're Kodak, right?
+[00:24:18] We print film.
+[00:24:19] You're like, wait a minute.
+[00:24:21] All of a sudden the company becomes complacent or instead of becoming obsolete, you could have just reinvented yourself.
+[00:24:30] Because they didn't understand this is how you transform a company that's traditionally producing print film.
+[00:24:37] But who cares if it's print or it's digital?
+[00:24:40] We're Kodak.
+[00:24:42] Does anybody know what a Kodak moment is?
+[00:24:45] Yes.
+[00:24:46] Think about the fact that your company owned a moment That's powerful Whenever you saw something you wanted to remember you called it Kodak moment That's a Kodak moment and they owned that completely owned the space and lost it because they failed to reinvent themselves.
+[00:25:08] Either we grow or we die.
+[00:25:11] Did you know this was a biblical principle?
+[00:25:14] Yes?
+[00:25:15] It's true for churches, true for businesses as well.
+[00:25:21] Now, let's apply this to an entrepreneur.
+[00:25:24] When you're starting off in your business idea, you're in what phase?
+[00:25:30] Discovery.
+[00:25:31] You don't have any idea if your business idea is going to work.
+[00:25:35] You don't know if your ministry is going to take off.
+[00:25:37] So in this particular stage, this is about exploring.
+[00:25:42] This is about observing.
+[00:25:44] This is about adapting.
+[00:25:46] Peer networks, connecting with people, informal learning.
+[00:25:50] Listen, before I got into corporate wellness, I couldn't tell you what a tibia tuberosity is or any of those things.
+[00:25:57] Now I'm telling people, yeah, this is exactly why you're having pain in your hips, because you realize your knees and your back are bad neighbors.
+[00:26:04] And I'm breaking down to people that listen, you may have pain in your knee, but it's a result of your hip.
+[00:26:12] And this lady could not take stairs.
+[00:26:15] I did 1 session with her.
+[00:26:17] She's taking the steps.
+[00:26:18] 2 sessions later, she's on a treadmill at Planet Fitness for an hour.
+[00:26:23] Guess how many clients I got after that?
+[00:26:26] And everyone's thinking, oh, this guy's a trainer.
+[00:26:28] I'm not a trainer.
+[00:26:30] But I was so passionate about learning, how do I impact this particular area, I read books.
+[00:26:36] I mean, I was picking up books that looked like textbooks.
+[00:26:40] Page number 1, you know, with the little margin illustrations and stuff, you can tell it's written by a professor.
+[00:26:46] And I'm reading this stuff and thinking, you know, in school, I would have been bored out of my mind if you told me, Sebastian, you're going to take a lifestyle medicine class.
+[00:26:54] So like, okay, guys, lecture number 1, okay, now notice here, the slides will be available on the website, and you're just like, oh, man, when is this class over?
+[00:27:04] And then you got homework, but here I am, an entrepreneur reading the same textbook you throw in the trash, and you're upset cost $180 and I was over here trying to find the money to buy the book And I bought the book and started reading and consuming this book.
+[00:27:21] And now I'm presenting studies on emotional intelligence.
+[00:27:25] And people are saying, wait a minute, how did this guy notice?
+[00:27:28] Are you a doctor?
+[00:27:29] I'm not a doctor.
+[00:27:29] I just read the books.
+[00:27:33] So during this entrepreneurial discovery process, there's discovery begins, there's a lot of ambiguity, but your resources are low.
+[00:27:43] So everything is about empathy.
+[00:27:45] It's about curiosity, observation, inquiry, asking questions.
+[00:27:51] This is what you're doing in that entrepreneurial phase.
+[00:27:54] Unfortunately for many of us, with our business idea and concept, we lose this mindset.
+[00:28:03] Or some of us, we never even had it.
+[00:28:07] Now the second stage, now that you've found a way to actually create value, your whole focus is now efficiency.
+[00:28:16] How do I get better at this thing?
+[00:28:17] Now that the bear knows how to get the honey without being stung by the bees, it figures out how to become efficient.
+[00:28:24] That's exactly what a business does.
+[00:28:27] The complacency eventually sets in, you're very profitable, You become arrogant, you go through denial, back to basics.
+[00:28:34] This is what happens to a lot of businesses that become irrelevant.
+[00:28:41] And unfortunately, they lost their exploration, they lost their discovery.
+[00:28:45] You know, McDonald's tried to jump on the Twitter bandwagon when Twitter was trending.
+[00:28:50] And they came out with a hashtag that they bought.
+[00:28:54] I didn't even know you could buy hashtags.
+[00:28:56] So they bought a hashtag.
+[00:28:58] And the hashtag was hashtag McStories.
+[00:29:03] And so they said, oh, share your favorite experiences at a McDonald's, right?
+[00:29:07] Hashtag McStories.
+[00:29:09] Oh, it was their worst nightmare.
+[00:29:11] People are like, oh, yeah.
+[00:29:13] I remember going to McDonald's and talking to my brother-in-law, who was 16, who worked there and told me people were urinating in the mustard, hashtag McStories.
+[00:29:25] Whoa.
+[00:29:27] All of a sudden, Twitter took over.
+[00:29:31] And what they thought was gonna be a positive McDonald's experience ended up being their worst.
+[00:29:36] They had to pay Twitter to take it down.
+[00:29:39] Please cut it off.
+[00:29:40] And then they had the nerve to post a tweet and say, guys, this is not what we expected with these hashtags.
+[00:29:46] You should be ashamed of yourselves.
+[00:29:49] We wanted to share positive moments.
+[00:29:52] And everybody's thinking, who in the world, when they think of a positive moment, said, oh, I remember that 1 time we were at McDonald's.
+[00:30:01] Complete disconnection.
+[00:30:03] That's not what makes McDonald's McDonald's.
+[00:30:07] You're trying to sell something you never had, but everybody's had a conversation at a Starbucks.
+[00:30:12] That's a different organization.
+[00:30:17] Everyone's had to go to Panera to get free Wi-Fi.
+[00:30:21] All entrepreneurs do it.
+[00:30:23] Where can I get free Wi-Fi?
+[00:30:25] Okay.
+[00:30:28] This is exactly what happens to many.
+[00:30:30] The reason is nothing fails like success.
+[00:30:34] We love to pat ourselves on the shoulder.
+[00:30:36] And let me just tell you, I love my church.
+[00:30:39] I'm not trying to hate on the church.
+[00:30:41] But sometimes you have to call a spade a spade.
+[00:30:44] We pat ourselves on the back and we say, we're baptizing 3, 000 people every day throughout the world church.
+[00:30:50] I'm trying to figure out most of those are not in North America.
+[00:30:56] But you see, when we feel like we're having success, nothing fails like success.
+[00:31:01] Oh, look, we did so good.
+[00:31:03] You did?
+[00:31:05] Was that the goal?
+[00:31:06] Because according to Ellen White, success in any line demands what?
+[00:31:10] A definite aim.
+[00:31:11] So your goal was to baptize 3, 000 every day?
+[00:31:13] Was that your goal?
+[00:31:15] Or was your goal to take the gospel to the whole world and to finish this work?
+[00:31:19] What was your goal?
+[00:31:24] Now, let me just jump through this.
+[00:31:25] I'm going to skip over a lot of this and just jump right into the meat and potatoes, Because we're halfway through.
+[00:31:32] Entrepreneurship is the pursuit of opportunities to create value for who?
+[00:31:40] Others.
+[00:31:42] Ted Levitt from Harvard Business School, He uses the concept of what we call the creation of shared value.
+[00:31:50] He says until businesses start connecting the success of their business with social change, you will not see the growth that you want to see in your business.
+[00:31:59] Here's the issue.
+[00:32:00] And what are we what are we really saying with this definition?
+[00:32:04] A lot of times, our reason for starting a business is solving our own problems.
+[00:32:11] Man, you know, I'm tired of working for this company.
+[00:32:13] Man, you know, I just want to have more time to do mission work.
+[00:32:17] You know the number 1 predictor that you're going to fail in business is if you're in it for money.
+[00:32:24] That's Harvard Business Research.
+[00:32:26] Investors, venture capitalists, they got all the data because they're the ones that have blown all the millions of dollars.
+[00:32:32] So they make sure they keep track of the data.
+[00:32:35] How do we identify who's going to succeed?
+[00:32:37] Submitted to Harvard Business School, and the Harvard Business School says, what's your motivation for being in business?
+[00:32:42] If it's money, you're going to fail.
+[00:32:44] Because guess what?
+[00:32:45] You're going to come to a point where there's some things you're just not willing to do for money.
+[00:32:51] Especially when the amount of money is minuscule.
+[00:32:56] There's days I worked 14 hours, only made 8 bucks.
+[00:33:02] Now if you went to your job and they said, we need you to be on shift for 14 hours, we're only going to pay you $8.
+[00:33:08] How many of you would stay at that job?
+[00:33:12] You'd be like, ain't no way.
+[00:33:13] But this is what entrepreneurs do.
+[00:33:18] Because if I was in it for the money, I'm out.
+[00:33:21] I'm like, this ain't worth it.
+[00:33:22] I could get a job over here paying $40, $50 an hour.
+[00:33:27] Why am I working for $8 for 14 hours?
+[00:33:30] Unless I'm passionate about a problem.
+[00:33:35] So here becomes the mindset defined.
+[00:33:41] What each of you do not realize in this room, and even people who are not in this room, We all are entrepreneurial material.
+[00:33:52] We all engage in entrepreneurship.
+[00:33:55] Because we all face problems and we all figure out ways to solve them creatively.
+[00:34:00] 1 of the most interesting things I love, and I get the privilege by God to travel the world, sit on planes with people and talk to them about the problems that they, creatively, that they solve.
+[00:34:11] I say, what's something you think is very weird about you that you do?
+[00:34:16] And people tell you crazy stuff.
+[00:34:18] Like this lady told me, like, oh yeah, you know, people used to think that I put hairspray But actually I just take this stuff that I bought from my dog and I realized that it works and it's like half the price You're like oh And you're and you're shocked but there she was and I'm looking at the lady and she says what do you do and I said well, I work for the state of North Carolina.
+[00:34:41] I do consulting for small businesses, economic development.
+[00:34:44] I run a corporate wellness company.
+[00:34:46] And I run an online mentorship program.
+[00:34:48] She said, oh yeah, I can never be a business person.
+[00:34:50] I said, but you don't realize what you just explained to me was entrepreneurship.
+[00:34:57] You identified a problem and you used what you had.
+[00:35:00] You didn't go out and say, oh, I need to get $10, 000 and test a solution.
+[00:35:06] You started with what you had.
+[00:35:09] So this mindset is actually there.
+[00:35:12] This is a particular person, Edgar Schein, this is his concept or definition of culture.
+[00:35:18] He says, culture is a pattern of shared basic assumptions learned by a group as it solved problems of external adaptation, that means how to adapt to the environment, and internal integration that has worked well enough to be considered valid and therefore be taught to new members as the correct way to perceive, think, and feel in relation to those problems.
+[00:35:43] This is what happened when I got converted.
+[00:35:46] I came into the church from the streets, hip hop, all these different things, and all of a sudden, you know, coming to church with some baggy jeans and a hoodie and some Tims, right, that's just not, people teach me in the culture, Sebastian, that's not how you dress, you know, when you come to God's house.
+[00:36:03] So you're like, OK.
+[00:36:05] And then I remember talking to an elder 1 time in my church.
+[00:36:08] And I was like, why do we close our eyes when we pray?
+[00:36:11] Where in the Bible does it say that?
+[00:36:15] And people are like scratching their heads and pages are flipping furiously.
+[00:36:21] I'm pretty sure it's in here.
+[00:36:27] But in actuality, it was cultural.
+[00:36:33] Because the same people will tell you you need to pray without ceasing.
+[00:36:37] So you're going to close your eyes for 24 hours a day?
+[00:36:41] Here's me as a new convert.
+[00:36:43] Because guess what phase I'm in?
+[00:36:45] Discovery.
+[00:36:47] Exploration.
+[00:36:48] Observation.
+[00:36:48] I'm trying to figure out how does this thing work?
+[00:36:52] But people who've been in it, they're in complacency.
+[00:36:55] They've mastered the efficiency.
+[00:36:57] They know all the songs, they know all the harmonies, everything.
+[00:37:01] Then I remember going out, and when I became a deacon, I said, why do we have an opening and closing song?
+[00:37:07] Like, what's the purpose of that?
+[00:37:10] So there I was sitting in my room buying books from Andrews University bookstore to learn about liturgy.
+[00:37:17] But I was a business major.
+[00:37:20] But I was just curious.
+[00:37:22] Like, why are we doing this?
+[00:37:25] Now it makes perfect sense to me.
+[00:37:26] I understand it.
+[00:37:28] But you see, when you're passionate about a certain problem, an issue, it drives you.
+[00:37:35] So a mindset, if we could define it this way, and this is a real mouthful, so I'm just gonna skip over it and jump to a basic definition.
+[00:37:47] A mindset is the underlying beliefs, are the underlying beliefs and the tacit assumptions that drive our behavior.
+[00:37:57] Most of us do not consider ourselves entrepreneurial material because of our underlying beliefs and our assumptions about ourselves and about how the world works.
+[00:38:08] If you want to start a business you need to have money.
+[00:38:11] Have you ever heard people tell you that in order to make money you need money?
+[00:38:15] You heard that before?
+[00:38:16] Not true.
+[00:38:18] My mentorship business started with no money.
+[00:38:23] Airbnb started with no money.
+[00:38:26] You realize you paid Delta Airlines before you flew here the money before you even used the ticket.
+[00:38:33] So Delta had your money 2, 3 months in advance before they even need to actually fund the plane or the pilot or the stewardesses to fly you here.
+[00:38:42] That's called a customer-funded business model.
+[00:38:46] It's like, oh, wow, that's a great idea.
+[00:38:47] So if you can get people to pay you in advance, like Amazon, you order it, but it's not at your house, right?
+[00:38:53] But Amazon has your money.
+[00:38:56] You already paid.
+[00:38:58] So it's crazy that you can convince people to give you their money 48 hours before you even get your product.
+[00:39:03] And you want to pay to get it faster?
+[00:39:04] Oh, that's going to cost you extra.
+[00:39:09] This is what we do.
+[00:39:11] A mindset is unconsciously inquired.
+[00:39:14] It's typically social.
+[00:39:16] It operates effortlessly without awareness.
+[00:39:19] It seeks to automate to reduce your cognitive load.
+[00:39:21] That's a technical word to say.
+[00:39:25] So that you don't have to consciously concentrate and focus on what to do.
+[00:39:30] That's what a mindset does.
+[00:39:33] Here's a visual of what that looks like.
+[00:39:35] The visible artifacts your observable behavior, underneath that is the explicit knowledge and your espoused values, right?
+[00:39:42] Oh, we believe Jesus is coming soon.
+[00:39:45] That's where this level is.
+[00:39:48] You came to GYC because you believe young people want the Word of God they want to be inspired They want to finish the work.
+[00:39:53] That's your behavior your explicit knowledge and espoused values are this work is going to be finished by young people We believe that amen So if you believe that that's that's your espoused values, but your implicit knowledge, your deeply held values, taken for granted beliefs and assumptions is your mindset.
+[00:40:15] And we wonder why this work isn't done because we haven't tapped into the mindset of people an Entrepreneurship in order for it to work in order for it to operate you have to have the entrepreneurial mindset Now self-supporting now walking away from GYC and saying, I'm inspired, there's a problem that has moved my heart.
+[00:40:40] And I'm going to go out and try to pursue that opportunity for others.
+[00:40:45] You're not going to find young people going back to the local church inspired when the problem is theirs But when they go back to their church, and they say I know a whole bunch of my young people need this I Remember a gentleman from Latvia came back in 2010 to GYC.
+[00:41:05] At the time I was the general vice president and we organized a meeting of European leaders, youth leaders, and he got the DVD copies of the sermons from 2009 Louisville.
+[00:41:17] He went back to Latvia and he said, well I can't bring them to GYC because they ain't got the money.
+[00:41:23] And I can't bring GYC to Latvia because we ain't got the money.
+[00:41:26] But there's this entrepreneurial mindset.
+[00:41:28] He took the DVDs, got them all in a room like this and just showed the DVDs.
+[00:41:33] People were responding to the appeals on the DVD.
+[00:41:38] The next year, he said, Sebastian, we want to invite you to come.
+[00:41:41] We're going to do the first youth conference in Latvia.
+[00:41:45] 95% of the youth in the whole country were there.
+[00:41:49] Then we sat down, we did a five-year plan.
+[00:41:51] Within 2 years, he was the youth director of the union.
+[00:41:56] Younger than me.
+[00:41:58] A lot younger than me.
+[00:42:00] And you say, how did that happen?
+[00:42:03] Entrepreneurial mindset.
+[00:42:05] He wanted to solve a problem for other people his goal was not to become the youth director His goal was not to become a pastor his goal was not to get fame or glamour He just wanted to see the young people in this country revived and on fire for God.
+[00:42:20] And he didn't even know he had an entrepreneurial mindset when he was doing it.
+[00:42:26] I want to introduce you to Uncle Cleve Mormon.
+[00:42:31] Uncle Cleve Mormon.
+[00:42:33] There's a book written on his life by the man who actually created the business, the Stairmaster.
+[00:42:38] Ever heard of the Stairmaster?
+[00:42:40] You can go to any gym.
+[00:42:42] They got a stair climber.
+[00:42:44] He's the 1 that invented that.
+[00:42:47] He was working for this man in 1958 in Glen Allen, Mississippi, in the Mississippi Delta where segregation was rife.
+[00:42:57] Most of the jobs held by African Americans were actually in cotton fields.
+[00:43:04] Now, schools were not yet integrated yet.
+[00:43:08] And so Cleave was an individual who was showing us that the concept of an entrepreneur existed long before the word was popular.
+[00:43:18] Because in that moment, Cleave said to himself, I'm not going to work in cotton fields.
+[00:43:24] He didn't have a lot of education.
+[00:43:26] He didn't have a rich uncle.
+[00:43:27] He didn't have a lot of money.
+[00:43:30] That's not where he came from.
+[00:43:33] But all of a sudden, he started thinking differently.
+[00:43:35] And I want to use his life to illustrate what this entrepreneurial mindset is.
+[00:43:42] So this is actually required reading by a lot of organizations.
+[00:43:47] And the book on his life is called Who Owns the Ice House?
+[00:43:50] I have the book right over there, I can show it to you and go from there.
+[00:43:53] These are the 8 lessons that they call that come from Uncle Cleve's life that summarize what we call an entrepreneurial mindset.
+[00:44:01] The first 1 is the power to choose The second 1 is recognizing opportunities Turning your ideas into action the pursuit of knowledge Creating now These ideas are constantly cycling back and forth until you get an appropriate business concept.
+[00:44:21] Then from there you begin creating wealth, you build your brand, you create community, and the power of persistence.
+[00:44:30] The owner of Twitter, when he was interviewed, tech stars, they said, how does it feel to be an overnight success?
+[00:44:40] And he said, well, if you work at it for 10 years, you'll be an overnight success.
+[00:44:46] Because they've been working on Twitter for over 10 years.
+[00:44:49] But in the minds of everyone else, Twitter came out of nowhere.
+[00:44:53] They're like, bro, we were up here eating pizza with no money trying to figure it out, long before people were talking about Twitter.
+[00:45:02] Now Twitter can get you fired.
+[00:45:04] Twitter can get you traded from your basketball team in a professional sport.
+[00:45:09] Twitter can get you banned from a television network.
+[00:45:14] Twitter can start a movement in order to expose a whole bunch of serial abusers.
+[00:45:21] But do you think that's what they had in mind when they built it?
+[00:45:24] No, they just wanted to solve a problem.
+[00:45:27] And now here we are.
+[00:45:30] So when you look at this, right, I also summarize this differently for students when I do this for high school students or middle school and teach them about an entrepreneurial mindset.
+[00:45:39] We call it choice, opportunity, action, knowledge.
+[00:45:42] Instead of wealth, we call it resourcefulness.
+[00:45:45] Instead of brand, we call it reliability.
+[00:45:48] Instead of, and then we go to community and then persistence So these are the concepts of an entrepreneurial mindset, and we've seen this impact not only entrepreneurs, but actual schools fifth graders all the way up to college community colleges and now the city of Albuquerque is using it to train all their city workers.
+[00:46:08] And within 3 months of using it and teaching them an entrepreneurial mindset, they've had workers already save them over a quarter million dollars.
+[00:46:17] Because they were thinking entrepreneurially and not like an employee.
+[00:46:20] They were empowering them to solve problems.
+[00:46:23] Now I'm not gonna get into this canvas right now, but I just wanna kinda go through these, have Jesse chime in, he's being really shy right now.
+[00:46:30] But I know he's not shy.
+[00:46:33] But he's kind of soaking it in.
+[00:46:36] When you take the power to choose, I want you to think about the fact that Uncle Cleve was living in the Mississippi Delta in the times of segregation where you couldn't even have a bank account.
+[00:46:53] And this man figured out how to own an ice house.
+[00:46:59] Now, all of a sudden, he recognized in this moment that his life and his experience was not determined by his circumstances.
+[00:47:09] He realized that 1 of the greatest gifts to us as a human being is our power to think and to do.
+[00:47:17] It's true education.
+[00:47:19] That's what true education is supposed to develop.
+[00:47:22] To make you not a victim of circumstances, but a master of them.
+[00:47:27] Cleaves saw the situation, said, I'm not gonna be picking cotton until I'm 75.
+[00:47:32] So he decided I can choose to do something else.
+[00:47:36] And he realized that while the slaves are working out in the fields and the masters and all the people guarding, he said the 1 thing they always need was ice.
+[00:47:45] Everybody wanted a cold drink.
+[00:47:46] Everybody had the ice with the fan blowing in order to cool them down sitting on the porch.
+[00:47:51] So they always needed ice.
+[00:47:53] And he realized he saw an opportunity.
+[00:47:57] But you see, he had a compelling goal.
+[00:47:59] And His compelling goal was, I don't want to leave this world picking cotton.
+[00:48:07] That was his motivation.
+[00:48:09] That's all he wanted to do.
+[00:48:11] Now, can you think about the fact, how different is that from Mark Zuckerberg?
+[00:48:19] But this man figured out how to own his own business in 1950s.
+[00:48:23] Black customers and white customers.
+[00:48:25] The plantation owners were coming to him for ice.
+[00:48:30] And the guy who wrote the book who was his first employee was his nephew Clifton at 13 and The first day he got in he said everybody respected uncle Cleve because they man we saw him Going to the ice house and every day he's working like man He doesn't have to get picked up by the trucks that are taking us to the cotton fields He gets to go work for himself And everybody just looked at him with respect, but they never questioned those underlying assumptions and beliefs that they had the power to choose as well.
+[00:49:07] You have to have a compelling goal as an entrepreneur.
+[00:49:11] Here's the number 1 issue that happens to most people who start a business or a ministry.
+[00:49:17] We fall in love with the product instead of the problem.
+[00:49:22] Oh, I'm trying to build this app.
+[00:49:25] And whenever I meet with customers when they tell me these kind of things, Sebastian, I'm going to build an app.
+[00:49:30] I want to start a social work online counseling that has biblical whatever.
+[00:49:35] They got their whole vision.
+[00:49:36] And I say so that the customer can be what?
+[00:49:41] So that what?
+[00:49:43] I want to build this ministry where people can go be missionaries in Southeast Asia and have this so that So that they can feel well supported and they don't have to leave the mission field prematurely so that So that they're there They're able to serve longer and to win more souls.
+[00:50:03] So that, and I go 5 times.
+[00:50:10] Because when you don't understand your compelling goal, we're so busy talking about the product, We're so busy talking about the ministry.
+[00:50:17] We need to be talking about the problem.
+[00:50:19] You got something Go ahead.
+[00:50:22] Well, I was gonna intersect here.
+[00:50:23] Yeah, but I was I was enjoying the presentation.
+[00:50:27] So I Want to say something, you know Sebastian here has been trying to convince all of us that the entrepreneurial mindset is for everyone, amen?
+[00:50:39] Why is it for everyone?
+[00:50:41] Because essentially it's the biblical mindset, right?
+[00:50:45] Now, we see it's true education, right?
+[00:50:48] So everybody's supposed to have these elements, this discovery element and so forth in the way we think.
+[00:50:56] Now, I'm gonna just bring it down to the basics, okay?
+[00:51:02] The truth is that that doesn't mean that everybody can start a business.
+[00:51:07] That's right.
+[00:51:08] Okay, so part of it is understanding the reality that even though we're all supposed to have an entrepreneurial mindset, whether you're starting a business or whether you're working in a business, you still should have that entrepreneurial mindset.
+[00:51:24] Okay?
+[00:51:25] So this is why it's not really a negotiable whether we should or shouldn't have this.
+[00:51:30] So this is what this is what he's been trying to trying to tell us now 1 of the things is this in a business there's 3 personalities in general 3 personalities what are they 3 first 1 is technician is the technician okay you've got the technician what does he do he just does the work he does the work right He's the 1 that's on the computer or he's with the customer, he's the technician, he's doing the technical work.
+[00:52:00] Then you have the second personality.
+[00:52:02] What's the second personality?
+[00:52:04] The manager.
+[00:52:05] The manager.
+[00:52:06] You've got a manager.
+[00:52:07] What does he do?
+[00:52:09] He just oversees.
+[00:52:11] He oversees the technicians.
+[00:52:13] Exactly.
+[00:52:14] So these are specific personalities, right?
+[00:52:17] And you can identify who you are, or who the majority of you, your personality is, right?
+[00:52:27] In those elements.
+[00:52:28] Now the third 1, who's that?
+[00:52:30] Entrepreneur.
+[00:52:31] That's the entrepreneur, okay?
+[00:52:33] So the entrepreneur is the 1 that is does this whole discovery thing ideation he likes ideas he likes innovation he likes to you know figure out things and so forth he loves risk right so the entrepreneur has that personality.
+[00:52:49] The manager hates the entrepreneur.
+[00:52:54] Yup, because we disrupt your structure.
+[00:52:56] Exactly.
+[00:52:57] So every time, you know, the manager loves detail, he loves perfection, he loves processes, he loves that everything runs smoothly.
+[00:53:04] This is what a good manager does.
+[00:53:06] My wife, she's a manager, okay?
+[00:53:10] So is my wife.
+[00:53:12] Really, you know?
+[00:53:12] So every time I have this, I have a stronger, you know, a big percentage of my personality is very entrepreneurial.
+[00:53:20] So I come every evening, I come to my wife and I tell her, hey, I got this idea.
+[00:53:25] You know, this is, you know, this can really change the world, you know, and this is what I'm always thinking about, right?
+[00:53:31] So, so, so, and guess what she says?
+[00:53:35] She's the manager.
+[00:53:36] Nope.
+[00:53:37] It's like, Jesse, how are you gonna do that?
+[00:53:39] Don't disrupt our plans for 2020.
+[00:53:43] Does that make sense?
+[00:53:45] No, no, no, We got everything planned out.
+[00:53:47] This is how, you know.
+[00:53:48] Now she's learned to deal with me and she's like, so I've, you know, I've, I've helped her to know that, you know, when I come with an idea, you know, first you got to be positive and then you got to ask the questions.
+[00:53:57] Okay.
+[00:53:58] So, so then it works.
+[00:53:59] Okay.
+[00:54:00] That's right.
+[00:54:00] But, But the point is the entrepreneur and the managers usually they don't really get along well.
+[00:54:08] Now praise the Lord my wife, we get along excellently, thank God.
+[00:54:14] Because of the flexibility, you know if you understand who what your role is or what who their role is you know then it then it works better and In a business, it's exactly the same thing most technicians Don't like neither the managers nor the entrepreneurs.
+[00:54:33] Why?
+[00:54:35] It's very simple.
+[00:54:36] Changing my job.
+[00:54:38] Yeah, yeah.
+[00:54:39] The entrepreneur has an idea, the guy has to, the manager has to implement it and now I have to change everything that I'm doing and actually you have no idea what you're doing because you're not doing the work.
+[00:54:50] That's right.
+[00:54:50] I'm doing the work, right?
+[00:54:52] Actually what a technician usually thinks in their inside of them is I should actually run the business because I actually know what it takes to do this, right?
+[00:55:03] I'm doing the work.
+[00:55:05] So there's this constant fighting within, within the, in any business actually, there's these dynamics.
+[00:55:13] So if you understand the dynamics, it helps running a business, but inside of each 1 of us, and this is what I'm trying to get at, and then I'm gonna get back to you, okay?
+[00:55:23] Is inside of us, we all have these 3 personalities, essentially, inside of our personality.
+[00:55:31] The question is, how much of each of those 3 personalities do you have because if you don't have a good percentage or some I shouldn't say strong majority but if you have if you don't have some percentage of entrepreneurial thinking then you shouldn't run a business you shouldn't start a business okay so now the thing is you can learn to develop that that part of your personality but it's not easy because it's based on it's actually based on our childhood is based on our parents it's based on genes is based on many things you know how risk-averse are you you know I have a very very high tolerance of risk I don't mind risk you know if it fails it fails I don't care my wife Failure is not an option.
+[00:56:28] Failure is not an option.
+[00:56:30] She will study, she will read the entire instruction of any little product, you know.
+[00:56:35] It's like, let's buy a toothbrush, you know.
+[00:56:37] It's like, she'll read what's on the back of the toothbrush to understand, to make sure that she's doing it in the most efficient way, you know, she's gonna use that too.
+[00:56:48] Do you know what I mean?
+[00:56:49] Yes.
+[00:56:50] So, this is actually part of why I married her, you know.
+[00:56:54] So, she really brings these talents to the table.
+[00:57:00] But this is really important that you really need to have, if you don't have tolerance for risk, then the probability that you're going to be happy, happy in entrepreneurship is very, very low.
+[00:57:18] So if you have high risk, then you can, high risk tolerance, you will be, you won't die in the process of starting a business.
+[00:57:30] If you have very, very risk averse, then you will get depressed, you know, in the process of trying to start something.
+[00:57:39] Okay?
+[00:57:40] So anyway, so think about those things.
+[00:57:42] If you're high technician material, then you better learn the other parts very fast and very well before you start something otherwise you'll be stuck doing something that is gonna, actually you're gonna feel like you're gonna be completely a slave for the next 10 years because entrepreneurship is not start an idea for 1 year and then and then launch and then start the next 1 right it's a it's a long haul so this is part of I I'm just bringing the you know summarizing so just to review that and that comes from the E-Myth by Michael Gerber, which is a critical book you should pick up.
+[00:58:24] Whenever people tell me that they want to be an entrepreneur, I tell them to read E-Myth, and I tell them to read the 1 thing.
+[00:58:32] The 1 thing.
+[00:58:33] Those 2 books you need to read.
+[00:58:36] The e-myth is just like e-myth.
+[00:58:41] The entrepreneur.
+[00:58:42] Revisited.
+[00:58:44] Revisited.
+[00:58:45] That's right because it's got an updated version.
+[00:58:47] So I want you to think about this question for those of you that have a business or a ministry idea.
+[00:58:53] What is your compelling goal?
+[00:58:57] In the Japanese, it would say, what is your ikigai?
+[00:59:00] What's the thing that's going to motivate you?
+[00:59:02] People are shocked that even on my days off, this is why my wife is like, you don't rest.
+[00:59:08] I say I'm taking vacation, but I'm getting up at 5 AM.
+[00:59:11] She's like, your idea of vacation is, OK, no kids, No distractions, right?
+[00:59:16] Up at 5 AM, in the room, on the whiteboard, have a whiteboard in my office.
+[00:59:22] Oh man, this could totally work.
+[00:59:23] And I'm like texting and emailing people.
+[00:59:26] And she's like, how was this vacation, right?
+[00:59:29] And then it's like, Even when I'm playing with my kids, I turn it into an entrepreneurial venture.
+[00:59:33] I'm like, man, how can I?
+[00:59:35] Oh, yeah, this would be innovative.
+[00:59:36] Let's do this, right?
+[00:59:37] So I took my kids.
+[00:59:38] We're having family worship.
+[00:59:40] And my daughter's like, Papa, you know, worship is boring.
+[00:59:45] And I'm like, oh, snap.
+[00:59:47] I'm like, international preacher?
+[00:59:50] She said, worship is boring.
+[00:59:53] So I was like, man, I got a problem to solve, right?
+[00:59:56] So my wife would be devastated.
+[00:59:57] She'd be tearing up.
+[00:59:58] She'd probably text me at work.
+[01:00:00] Babe, the kids don't like worship.
+[01:00:03] What should we do?
+[01:00:03] We need to get on the phone and pray, right?
+[01:00:06] Do our children know the Lord?
+[01:00:08] It's like my mindset is okay, I have a problem.
+[01:00:11] I'm like how can I solve this problem?
+[01:00:13] So then I said okay, I got something for you guys tonight.
+[01:00:17] So I got excited, right?
+[01:00:18] My kids are like, what?
+[01:00:19] OK, it's probably going to be the same thing.
+[01:00:21] So what I did was I'm like, I'm going to teach them the parable of this hidden treasure where Jesus, you know, he goes in.
+[01:00:29] And he's talking about this man who found treasure in a field and he sold all that he had, right?
+[01:00:33] So my kids come to worship and I pulled out their little Monopoly money and I was like, here, this is like $10, 000, right?
+[01:00:41] And this is $5, 000.
+[01:00:43] And this is whatever thousand dollars, had their money.
+[01:00:47] And then as I started telling the story in worship, I said, now here's the thing, guys.
+[01:00:52] I have hidden some things in the house.
+[01:00:53] I even had printed out clues and stuff, right, at their reading level.
+[01:00:57] So they're trying to figure out the poem, and so they figure out the, They're like, oh, it's in the prayer room, right?
+[01:01:02] So they run all to the prayer room, right?
+[01:01:04] They're like falling all over each other.
+[01:01:06] Then they come back and they find it.
+[01:01:07] And they're like, oh, wow, you know, and it has like a little prize.
+[01:01:10] Like, oh, yeah, you get to go with Papa on a trip to the hotel or whatever.
+[01:01:14] So they're like, oh, yeah, this is mine.
+[01:01:15] This is mine, right?
+[01:01:16] So then they come back and they're like, Papa, I found it, I found it.
+[01:01:18] I said, but here's the thing, guys.
+[01:01:20] You have to give me all your money if you want it.
+[01:01:25] That's the only way you can keep it.
+[01:01:28] And the crazy thing is, my youngest was like, here, take the money.
+[01:01:32] She's like, take it.
+[01:01:33] It's like, I want my ice cream.
+[01:01:36] It's like, take the money.
+[01:01:38] But you could see the struggle in my older 2 kids' minds.
+[01:01:42] It's like, man, she's like, give me this money.
+[01:01:45] And I said, now you understand when Jesus had to buy this world on the cross, there was a struggle.
+[01:01:54] He wasn't dealing with monopoly money.
+[01:01:59] So then Immediately, right, finished worship.
+[01:02:02] My wife comes home.
+[01:02:04] Kids are running to the, mama, worship was awesome.
+[01:02:08] It's like, Papa did this.
+[01:02:09] We had this.
+[01:02:09] We're all over the house.
+[01:02:10] We have Monopoly money right there, like all talking at the same time.
+[01:02:14] And you realize it's like, yes, it's not about the money, right?
+[01:02:18] I'm not pursuing that because my kids can pay me a $100, 000 a year salary.
+[01:02:23] That's what drives an entrepreneur.
+[01:02:25] They have a compelling goal, something they're trying to figure out how to crack this thing, and that drives them.
+[01:02:32] So as you and I think about it, I want you to ask yourself that fundamental question.
+[01:02:39] What is your compelling goal that's driving you to start your business or your ministry?
+[01:02:45] What's going to make you wake up?
+[01:02:46] What's going to make you stay up late?
+[01:02:48] What's going to make you excited when you have free time?
+[01:02:51] Now, I know we got like basically 1 minute left.
+[01:02:56] So I just want to kind of jump quickly down to some things I had to hold.
+[01:03:02] I'm gonna end here.
+[01:03:04] You guys know what businesses is?
+[01:03:07] Anybody have an idea what business that is?
+[01:03:14] Huh?
+[01:03:16] Samsung, that's exactly right.
+[01:03:18] They were selling bicycle parts and it's interesting how a business can learn how to change and adapt, right?
+[01:03:26] This is what they used to look like and they're still surviving because they had an entrepreneurial mindset.
+[01:03:37] That's Samsung.
+[01:03:39] Long time ago.
+[01:03:41] 1950 or whatever it was.
+[01:03:44] This was Samsung.
+[01:03:46] You and I, if we have an entrepreneurial mindset and we come to these values, and I just kind of want to go back to this canvas again, these core concepts.
+[01:04:00] These are the elements of entrepreneurial thinking.
+[01:04:05] And it's going to be fundamental to your success in building your business or building your ministry.
+[01:04:11] Driven not by money, but by a compelling goal.
+[01:04:16] The fact that you and I decide as entrepreneurs that the future does not have to be experienced, but that it can be created.
+[01:04:27] You can create the future.
+[01:04:29] When I was first baptized in Adventism, there was no GYC.
+[01:04:35] These conferences didn't happen.
+[01:04:37] Now they're all over the world.
+[01:04:39] 1 is starting up in Brazil next week.
+[01:04:43] All because of entrepreneurial thinking.
+[01:04:49] So because of that, I want to challenge you, Jesse and I want to challenge you.
+[01:04:54] Everyone's not designed to start a business, that's for sure.
+[01:04:58] You're not designed to run a business.
+[01:05:00] But you can find someone who does have that entrepreneurial personality to partner with.
+[01:05:06] But I want you to walk away and recognize all of us are entrepreneurial material in that we can develop the mindset of what allows them to succeed just like Uncle Cleve in the Mississippi Delta during segregation where the only options were selling cotton and picking cotton.
+[01:05:25] Thank you.
+[01:05:26] Let's close with a word of prayer.
+[01:05:30] Yep.
+[01:05:30] And I wanna invite you guys to the next session that we're going to talk about.
+[01:05:37] We'll be sharing how to test your idea, your business idea, or your ministry idea for feasibility.
+[01:05:45] Is it going to work or is it not going to work?
+[01:05:48] Very low money, low risk, and get that feedback that you need.
+[01:05:52] Okay, let's pray.
+[01:05:55] Dear Father in heaven, Lord, thank you so much that you have all called us to have this mind of God and have this entrepreneur part in it that we can really help the world to solve these biggest problems that people face today.
+[01:06:24] And Lord, we need a new generation of young people and of Adventists that are thinking like entrepreneurs, that are thinking to seek to solve people's problems.
+[01:06:37] And by doing that, actually creating value for them and showing them that God really cares about their problems.
+[01:06:45] Amen.
+[01:06:46] And Lord, that that might be a channel through which people, many, many people can come to understand that you are really such a loving God.
+[01:07:00] And so we're grateful for this calling.
+[01:07:02] Lord, help us to implement these things in Jesus' name.
+[01:07:06] Amen.
+[01:07:09] This message was recorded at the GYC conference by many or by few in Louisville, Kentucky.
+[01:07:16] GYC, a supporting ministry of the Seventh-day Adventist Church, seeks to challenge and inspire young people to take a sacrificial initiative for Christ.
+[01:07:24] To download other resources like this, visit us online at gycweb.org.

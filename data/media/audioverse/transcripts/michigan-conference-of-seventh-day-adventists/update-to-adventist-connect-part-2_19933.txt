@@ -1,0 +1,819 @@
+[00:00:00] Jesus, thank you for being with us in this second segment.
+[00:00:04] We ask your presence with us in Jesus' name.
+[00:00:07] Amen.
+[00:00:09] So we're continuing on with the hands-on demonstration of the Adventist Church Connect 3.0 system.
+[00:00:18] Our audience has stayed the same.
+[00:00:20] I don't know why you guys hung with me.
+[00:00:22] No, it's good that you hung with me.
+[00:00:24] We'll just continue on with your questions and showing you how to do things you're interested in doing.
+[00:00:30] The first thing I'd like to do, and I should have asked everyone's names, of course I know you Andrea, but what's your name sir?
+[00:00:39] Ron.
+[00:00:40] Ron would like to be able to know how to put on the PDF of the church bulletin and have that updated every week.
+[00:00:47] That's 1 of the things in the first session we talked about, it'd be really good if every week you put your church bulletin online.
+[00:00:55] And I'm gonna show you how to do that.
+[00:00:56] And this applies for anything you wanna upload.
+[00:01:00] Could be a PDF, it could be lots of things.
+[00:01:04] Any file that you want to upload.
+[00:01:06] We actually archive them because we have people come to us saying, when does Pastor Sandoval preach that so we keep it dated and back?
+[00:01:15] We don't put it back that far.
+[00:01:17] This is what my church does.
+[00:01:22] And they just, it looks like they don't keep them forever, but just put the newest 1 at the top.
+[00:01:28] The whole year.
+[00:01:29] Mm-hmm.
+[00:01:31] Tomorrow they save that 1.
+[00:01:34] Well, we're gonna do it right now and show you.
+[00:01:36] So I pulled off 1 of my church's PDFs, and we're going to make it like it's your churches this week, and you just keep doing it.
+[00:01:45] Okay.
+[00:01:46] So here we are on the page called Camp Meeting because that's the page we created in this demo site for this training.
+[00:01:54] And you can type whatever you'd like to type.
+[00:01:57] You can easily add a weekly bulletin to any page and let's say, 2018, 6, was 16 the Sabbath, I think?
+[00:02:09] I think Sabbath was 16.
+[00:02:11] Anyway, you get the idea.
+[00:02:13] However you would want to note the link text, Type the link text in.
+[00:02:20] You could do it this way.
+[00:02:22] You could be more English by saying June 16, 2018.
+[00:02:28] However you, it doesn't matter how you want to link it.
+[00:02:32] Type that in and highlight it.
+[00:02:36] Okay, so this is how you make a link across the 3.0 system.
+[00:02:44] You highlight the text and you can do these things with the text.
+[00:02:48] You can make it a bullet list, a numbered list, you can bold it, italicize it, and this little symbol is a link.
+[00:02:56] So I'm gonna click that, I'm gonna click that link, you can say, well, I wanna put up a file for that.
+[00:03:03] I don't want to link to CNN or some other place, but notice this little cloud upload icon.
+[00:03:13] You see that at the very beginning?
+[00:03:15] So I'm going to click that, and it's going to say, where do you want to pull the link from.
+[00:03:21] I can pull from my device, from Facebook, from Flickr, Google Photos, Instagram, iCloud Drive, Box, Dropbox, Gmail, or Google Drive.
+[00:03:33] Wherever you have that image or that file, you can link to it from all of those places.
+[00:03:41] Most of you are gonna just pull it off of your computer, which is the top default, okay?
+[00:03:46] So I can select files by clicking the plus or I could drag and drop.
+[00:03:52] Everything you can do is drag and drop almost.
+[00:03:55] Can't think of a place where it's not drag and drop.
+[00:03:59] So I could take my bulletin file and just drag it onto this window, or I can click the plus and find that here's the bulletin that I pulled down from my church.
+[00:04:11] This is the PDF file that the bulletin secretary creates and then she or someone else uploads that to the website.
+[00:04:20] I don't know who does it, but this is how you do it.
+[00:04:25] I'm gonna go through the steps from the start.
+[00:04:28] You type the text you want.
+[00:04:31] You highlight that text.
+[00:04:34] You get it highlighted here.
+[00:04:37] Click the link.
+[00:04:40] Go to the icon to the far left.
+[00:04:48] Either drag or drop or click to upload, select the file, and click choose.
+[00:04:56] So here is the file, and you could have selected more than 1, but it's easier to understand if you just select 1.
+[00:05:04] So here's the file and I'm going to click upload.
+[00:05:08] And now in that time it's uploaded and this is the address for that file.
+[00:05:14] And I have to push the checkbox to say yes, that's what I want.
+[00:05:17] I want to make that a link.
+[00:05:19] This checkbox is kind of like the confirm.
+[00:05:24] If you do all of the steps and you don't confirm it, you won't have a link at the end of the day.
+[00:05:31] So you've got to click the checkbox to say, yep, that's what I want.
+[00:05:35] So now it's already linked.
+[00:05:36] See the underline there?
+[00:05:40] If I publish the page, here is that page and the top 1 is what I linked and there's the link.
+[00:05:50] So if I click it, it goes straight into the PDF.
+[00:06:00] Now...
+[00:06:02] Oh, I'd hate to say only way.
+[00:06:04] It's a best way.
+[00:06:05] It's a good way.
+[00:06:15] I guess you might say.
+[00:06:17] See, I use my computer and I use a church computer.
+[00:06:21] Now, if I were to have my computer, I wouldn't be able to put that PDF in without having the 1 that's actually got the words in it.
+[00:06:31] Right?
+[00:06:32] There's no other way of putting a PDF file in without making it.
+[00:06:43] Yeah.
+[00:06:45] She could email it to you and that would get it on your computer.
+[00:06:53] She could save it to any 1 of those other services like Dropbox or Google Drive or Facebook or you know, those services on the side, you could pull it from those.
+[00:07:05] But I think, now there is another place, but you're still gonna have to have the file.
+[00:07:11] No matter how you do it, you're gonna have to have the file to start the process somehow.
+[00:07:18] The other place is media.
+[00:07:20] And I think that's your, or no, somebody's question was media.
+[00:07:26] And you could, for some churches, and I'm thinking PMC right now, maybe bigger church, where they'll have, for Pastor Dwight, they'll have a high quality stream, a low quality stream, an audio file, a PDF of the questionnaire that related to that sermon, and maybe a PDF of the bulletin that relates to that week.
+[00:07:52] So it's kind of a complex media milieu.
+[00:07:58] And all of those things can be put in as 1 Sabbath media element, with each item being a different asset.
+[00:08:06] It kind of goes over your head, but that's another place where you could do it.
+[00:08:09] You asked, is that the only way?
+[00:08:11] There's more ways.
+[00:08:13] It kind of depends on what you want.
+[00:08:15] This is the way that is really straightforward, kind of the way my mind works to say, bulletin page and you list them and go to the 1 you want.
+[00:08:25] But there's more than 1 way to get to Rome.
+[00:08:28] So, kind of depends what you want to do.
+[00:08:32] If I didn't totally confuse you, you're lucky.
+[00:08:40] You may say, well, how do I get rid of that file?
+[00:08:44] You know how you get rid of that file?
+[00:08:45] Is get rid of the link.
+[00:08:48] Get rid of the link, the file's gone.
+[00:08:52] Pretty simple, huh?
+[00:08:54] This is the new way to do file management.
+[00:08:56] Instead of, oh, I've gotta delete the link and I've gotta go to File Manager and find the right 1.
+[00:09:02] Well, what if I deleted the wrong 1?
+[00:09:04] Now, you just delete the link, and the file's deleted.
+[00:09:08] It's really pretty simple.
+[00:09:09] Now, before you deleted it, if you deleted it off your computer, it's still on here.
+[00:09:15] That's right.
+[00:09:16] Until you delete it.
+[00:09:18] Yep.
+[00:09:19] Delete and publish.
+[00:09:23] And there's also auto-saved, so you can go back and bring something back from auto-save.
+[00:09:31] I guess you already, obviously, you already ripped it on your machine, but could you, well, I mean, because even to re-link it on another page, you're still uploading the file again.
+[00:09:57] That's right.
+[00:10:00] Okay.
+[00:10:00] So, by that method, then the backend sees it as a different file, so I finally did the original link, I re-linked it first with the other.
+[00:10:06] What we did, because I can tell you're very technical, we followed Squarespace's lead, and if you've ever played with Squarespace, it's this exact way.
+[00:10:13] Every page has an instance.
+[00:10:15] You upload the file in 2 different pages, it exists in 2 different places, and it's uploaded 2 different times.
+[00:10:21] And it kind of gets, I know it's hard to get rid of File Manager, but in the website context, it just makes it simple.
+[00:10:30] It just eliminates lots of questions.
+[00:10:32] Either you link to it or you don't, and it's there or it's not.
+[00:10:36] And it's pretty simple.
+[00:10:39] And if you put it multiple places, it's just linked 4 times, and that's fine, but.
+[00:10:45] But each link is individual, so I can delete 1 of 3, or 1 of 4, instead of 3.
+[00:10:49] That's right.
+[00:10:51] The church has a Facebook page, so I've brought up the bulletin and copied the URL and put it on the page.
+[00:11:02] And lately it hasn't been working probably.
+[00:11:06] I wonder, I would be glad, I wanna answer a few more easy questions, but then if everybody's patient and interested, we could actually try to do that with your example.
+[00:11:19] Because I may run out of things to say.
+[00:11:22] We'll see.
+[00:11:23] But that may be a one-on-one thing where you and I work on it afterward and not everybody is as interested.
+[00:11:28] We'll see what the feeling is on that.
+[00:11:31] I want to make sure I go through media and show you that.
+[00:11:36] Because that's going to apply to a lot of you.
+[00:11:40] It should work on Facebook.
+[00:11:42] I know.
+[00:11:43] It used to work for a couple of weeks or so ago, and then Facebook evidently changed something.
+[00:11:51] Yeah, or we broke something.
+[00:11:54] So I'll look at that with you.
+[00:11:58] Okay, let's talk about media.
+[00:12:03] And are you ready to go there?
+[00:12:05] Any other question before media?
+[00:12:07] For churches, I think media is a really cool thing.
+[00:12:10] I want to see churches using media and putting media online.
+[00:12:14] I think that would be really, really good.
+[00:12:17] We've made it free, and there's lots of other free services out there like YouTube and live streaming through YouTube.
+[00:12:24] I'm very impressed with that system.
+[00:12:26] The camp meeting is doing live streaming through Facebook.
+[00:12:31] There's some negatives with what everybody, you know, anyway, the social media negatives, but getting it out there is better than not getting it out there.
+[00:12:39] So I'm not going to focus on any negatives.
+[00:12:42] Do whatever works for you.
+[00:12:44] Put it on the website, put it on these other social media, but you still want it linked on your website.
+[00:12:49] You don't want to have, well, all the media is on Facebook, but you go to the church website, you never know where it is.
+[00:12:55] You know what I mean?
+[00:12:56] You want it connected.
+[00:13:01] So, My boys had a lot of fun.
+[00:13:04] You may have heard of this, you may not, if I'm not pushing light unshackled, but they had a lot of fun.
+[00:13:09] They went with Pastor Phil Mills and recorded things about the Reformation and they put it online.
+[00:13:16] I only am using this as an example because I know I'm not going to bring up something that's risque or questionable.
+[00:13:23] So I'm going to copy the URL from YouTube.
+[00:13:29] I'm just at the place where you could watch this episode.
+[00:13:33] And I, do you see up in the URL line, I highlighted that, I'm gonna click Control C.
+[00:13:40] And I sure hope this works, because it should.
+[00:13:42] And I'm gonna come into my edit window, and I'm gonna control V for paste and it doesn't work.
+[00:13:55] A team of highly trained monkeys has been dispatched to deal with this situation.
+[00:13:59] So this error is a, is a, not a simple updates error.
+[00:14:04] This error is a YouTube error.
+[00:14:11] That's really unfortunate that it didn't work.
+[00:14:17] Because it should.
+[00:14:18] Let me go to Vimeo.
+[00:14:48] I know what this is.
+[00:14:49] This is an ASAP video, so I think that's safe.
+[00:14:53] So I'm going to copy this URL, the same thing I tried to do with YouTube, and I'm going to come to our page and click paste.
+[00:15:04] And that time it actually worked, and it just brought that same video right into the site.
+[00:15:11] Now you say well let's not have it be that large then I can you know make it video.
+[00:15:20] That's right.
+[00:15:26] We haven't actually uploaded it to the site.
+[00:15:29] We simply have pasted the reference.
+[00:15:33] So if I delete the site from Vimeo, that link will disappear on your website, or at least be broken.
+[00:15:44] So here it is.
+[00:15:45] And I can click Publish.
+[00:15:48] And I'm very curious what happened with YouTube because it's made to work on Vimeo, YouTube, lots of other services.
+[00:15:55] But then you can play this, you know, right from your church website.
+[00:16:02] So if you're already uploading to these other services, all you need to do is copy the URL and paste it into the page.
+[00:16:12] And like I said, I'm a little perturbed about YouTube, but it worked yesterday, so I'm sure it'll work again soon.
+[00:16:20] And you can put that right into your page, and it's called oEmbed, for those of you who are kind of techie and understand that.
+[00:16:40] Try it.
+[00:16:42] They have to be oEmbed aware.
+[00:16:44] Any site that's created with Adventist Church Connect is OEM embedded aware and would work.
+[00:16:51] But not.
+[00:16:52] At 2.0 we were able to link amazing fans to 3.0 and decided 3.0 was the same thing.
+[00:17:00] 3.0 you can link to them for sure.
+[00:17:02] I don't know if it'll be this kind of drag and populates the video window.
+[00:17:07] You have to try it and see.
+[00:17:11] OK, now that's if you have the video somewhere else, and you're going to simply link to it by pasting in the URL.
+[00:17:19] I'd like to show you about the media collection for just a minute.
+[00:17:23] I sent you a video.
+[00:17:25] Okay.
+[00:17:31] That is a fun video.
+[00:17:37] They're all on a simple upload page.
+[00:17:42] It didn't take a little while.
+[00:17:43] Yeah, I'll check it again in a minute.
+[00:17:45] I don't see it yet.
+[00:17:47] Okay, so in the media collection, you can have an overview page, and it will describe how many media items you have uploaded, how many page views for media in the past 30 days, and how many live stream viewers there are right now.
+[00:18:11] This live stream works if, like Charlotte, you guys have a live stream.
+[00:18:17] You can see the number of live stream viewers during the service by bringing this page up.
+[00:18:24] So now it was always kind of a black box, like how many are watching, I don't know.
+[00:18:29] This will show you the number.
+[00:18:31] And if it always reads 0, send me an email and I'll make sure it's connected to your streaming account.
+[00:18:39] But that'll show you how many viewers are watching online.
+[00:18:42] You can bring up a viewer and it should go up 1, you can turn 1 off and it should go to down 1, stuff like that.
+[00:18:54] This would go through Wowza media streaming engine, 1 of the instances at Simple Updates.
+[00:19:05] And so that yellow box kind of does a ping to a specific media stream and says, how many people are watching Charlotte right now?
+[00:19:17] And then you'll get your stream.
+[00:19:19] Yeah.
+[00:19:20] OK.
+[00:19:21] Yeah.
+[00:19:21] I'm talking about sources.
+[00:19:24] Yeah, it'd be interesting, yeah.
+[00:19:28] Okay, so most popular and recent uploads are listed here as well.
+[00:19:33] So if we go to items, so these are the actual items that are in this media collection, and at the top right, like all of the pages, whether you're adding a page, adding a form, adding a media item, it's the top right.
+[00:19:52] And we'll click Add Media.
+[00:19:59] And so we can say, you know, June 16th sermon.
+[00:20:05] Here we can add an asset, and you may only have 1.
+[00:20:09] You may only have 1 video file.
+[00:20:12] But after you've added an asset, you have the ability to add another asset.
+[00:20:18] And the example I gave earlier was if you do a video file and an audio file, under 1 media entry, you can have multiple assets, 1 being the video and 1 being the audio.
+[00:20:34] You can drag and drop to upload the file or you can click this and it'll give you the same window that we saw before about pulling that file from Facebook, Flickr, Google Photos, or simply uploading the file directly.
+[00:20:52] So if we are, like, are you currently streaming to Facebook and have a video stored there so we can link that stored video right back to our website?
+[00:21:00] I think so.
+[00:21:01] I think so.
+[00:21:07] To be honest, I haven't done that.
+[00:21:08] But I'd love for you to try it and see how.
+[00:21:11] And I'll make a little tutorial to make sure that easy if it's possible.
+[00:21:16] I think it should be because I think Facebook considers videos to be files that are accessible to your account.
+[00:21:27] I think.
+[00:21:28] So you can give the asset a name.
+[00:21:31] If there's only 1 file you're putting in, then you don't have to put a name.
+[00:21:35] But if there are multiple assets, you may want to say high quality video, low quality audio or whatever, so that people know what they're clicking on and that they get something that makes sense for the different assets.
+[00:21:50] You can put in a description, a cover image, you can select a presenter if you want to, as well as choose a sermon series.
+[00:22:01] Say if 1 of your pastors loves to do sermon series, you can have them kind of collected a group of 5 sermons into a series and group them by a series as well.
+[00:22:18] I don't have a media item to show you, but does this make sense?
+[00:22:22] This would be the way that these entries were made.
+[00:22:27] So these are like weekly sermons.
+[00:22:32] Is that okay?
+[00:22:33] You probably just need to try this and you'll like it.
+[00:22:38] I love it.
+[00:22:41] Putting the media in the media collection or putting a form or a gallery into the collection doesn't automatically mean it's going to be displayed on the public end of the website.
+[00:22:56] So I wanna show you that, and then I'll go back to questions.
+[00:23:01] So I'm gonna go to the public side of the website, and here you see online media.
+[00:23:07] Online media, this is a dynamically built page that is pulling from the media collection.
+[00:23:16] So you can sort by name or date.
+[00:23:20] You can choose the different kind of presenters.
+[00:23:22] And if you have multiple presenters, you could filter by the different presenters.
+[00:23:27] Or if you had sermon series, you could filter by the sermon series.
+[00:23:32] And here you see the 2 Josephs are listed instead of the other items from other series.
+[00:23:41] And you can change the way that the page view comes across, And it remembers that from session to session.
+[00:23:50] So this is how the media items could be displayed on your site.
+[00:23:57] You can also add a media asset.
+[00:24:02] And this may go back to the question, say if I add media, and I can give it the title, I can add an asset.
+[00:24:16] I could also put in a file upload or external URL.
+[00:24:22] The external URL would be, I've put it on YouTube, or I've put it on Vimeo, and here's the URL.
+[00:24:29] Instead of having to upload it twice, just link to it.
+[00:24:33] And it'll be linked and sorted and all of the advantages of the media collection without having to copy the file all over the place and upload it multiple times.
+[00:24:45] And I know this will work to the video if you just take the URL for the video and put it in here.
+[00:24:53] Be interesting to know if that other way would work too for copying the asset.
+[00:25:04] Okay, was that clear as mud for media?
+[00:25:12] Try it.
+[00:25:13] If you have any questions, let me know.
+[00:25:18] I love talking.
+[00:25:20] You do video and I do YouTube.
+[00:25:25] Depending on which 1 of us is putting up and then we're linking, it would be nice to have it be always on.
+[00:25:34] And I think we're gonna try that.
+[00:25:38] So you'd want the, instead of uploading it here, you'd want a link to the URL for YouTube and Vimeo.
+[00:25:43] That's what we're doing, but I think we want to actually embed it and put it on the site.
+[00:25:48] Yeah.
+[00:25:49] Through that.
+[00:25:49] Because that way we know we're not getting advertisements.
+[00:25:52] Yeah.
+[00:25:54] Yeah.
+[00:25:55] OK.
+[00:25:56] So what's another question that you might have?
+[00:26:04] I have a layout question.
+[00:26:06] OK.
+[00:26:06] And Themes.
+[00:26:08] I didn't really show you themes at all.
+[00:26:10] So let me talk a little bit and then let's go to your question.
+[00:26:18] So right now we're using this demo site is using a theme called Alps, Adventist Living Pattern System.
+[00:26:29] You can also choose any of these other designs to be for your website.
+[00:26:38] And choosing a design doesn't mean it's going to look like this.
+[00:26:42] It can look completely your own.
+[00:26:45] It's just this is kind of the shape or the structure of the site and all of the images can easily change I'm going to choose We could do any of these let's choose obsidian just for fun and I'm going to set as live theme.
+[00:27:07] 1 of you mentioned at the break that you kind of got mixed up between editing your site in theme preview and not.
+[00:27:22] I've actually gotten twisted up in this myself a time or 2.
+[00:27:26] If I preview the site, watch what happens.
+[00:27:31] I can take and have my site be previewed inside the editor, but no 1 can see the site hasn't changed.
+[00:27:45] This is like just a preview for you.
+[00:27:48] But in the preview, you can click around inside the, say, you're kind of like trying the garment on and saying, do I like how that feels?
+[00:27:58] And you're kind of looking at your site in this other look, but it hasn't been made public yet.
+[00:28:06] The challenge can come is if you click around and you visit different parts of your site, in some rare instances, you can actually start forgetting that you're in the preview and start trying to edit your site, and that kind of mixes things up a little bit.
+[00:28:26] You'll say, well, why don't I see my edit up here, And why isn't there a create?
+[00:28:31] And I can go to different parts of the site.
+[00:28:37] So I just caution you, when you're in preview, look around and then close the window down.
+[00:28:42] And don't try to edit your site in a preview mode, because that's kind of confusing.
+[00:28:49] I'm going to set this as the live theme, which is the second button there.
+[00:28:53] And that is now the live theme.
+[00:28:56] I can preview and customize this theme called Obsidian.
+[00:29:07] Go to Themes, Preview and Customize.
+[00:29:11] And I think what's happening is there's a sidebar that isn't fitting in this projector's window.
+[00:29:21] So let me do it another way.
+[00:29:23] So see here, you see that the theme is Obsidian, and I can go to the homepage, and it has changed, the look of this site has changed for everyone.
+[00:29:37] I'm going to click Edit.
+[00:29:40] And notice when I mouse over this slideshow or this carousel, there's a little edit pencil.
+[00:29:49] I can click that pencil and actually edit the slides of the carousel right on the page that they came from.
+[00:29:57] So instead of saying slide 1, I can say, Happy Sabbath!
+[00:30:28] Well, we know that This is going to be coming up this weekend.
+[00:30:33] We're going to have a special High Sabbath.
+[00:30:35] I believe Doug Batchelor is going to be giving the presentation.
+[00:30:39] We can have this activate on a specific date, this part of the carousel.
+[00:30:46] It might be a little strange on Monday to say Happy Sabbath, but you might want to advertise the fact that Doug Batchelor is coming.
+[00:30:55] Anyway, you get the idea.
+[00:30:56] You can set the date to start this part of the carousel, and you can set the date to stop this carousel.
+[00:31:05] So some churches, our church has done it for a couples weekend around Valentine's where they actually had an RSVP and they wanted to advertise this event.
+[00:31:18] They started the carousel and then at the day of the event or the next day after the event, they had it turn off.
+[00:31:26] Because there's no use advertising the event that has just passed.
+[00:31:30] And this could do it automatically without you having to remember to do it at the day.
+[00:31:36] Just put in the dates ahead of time, and when the date comes, it just disappears on its own, and you don't have to be like, oh, it's been 2 weeks and that's been on there, advertising, and the event was 3, you know, 2 weeks ago or whatever.
+[00:31:52] Yes.
+[00:31:55] This is 1 of the things that you wanted to walk me through because here you don't get the option of selecting from a drop-down.
+[00:32:02] You have to actually type address down.
+[00:32:05] Would you like it to be the select?
+[00:32:09] And then the other thing that happens there is I found out when you're naming pages, you've got to make sure you don't leave blanks or spaces.
+[00:32:16] He said because I was typing what I thought was the address, but when he got a hold of me it was because I had named the page 2 separate words.
+[00:32:24] He said you've got to put some character in there or it can't read it.
+[00:32:30] We did it this way and I wonder if we could do it both ways.
+[00:32:34] That's an excellent question.
+[00:32:35] I'll bring that your point back up to the team.
+[00:32:38] We did it this way because you could link off-site and you're not bound to the page list.
+[00:32:47] If you wanted to link inside the site, then what I would encourage you to do is, I'm going to close some of these windows, Go to the actual page, like say we want to link to ministries or maybe children's ministries.
+[00:33:08] Go to that page and then pick off that link by copying the whole thing.
+[00:33:13] That way you don't have to try to remember the path, because it kind of gets complex to remember.
+[00:33:20] See there's ministries slash children's dash ministries.
+[00:33:27] What I would do is just take that whole thing and copy it and then put that in for the link.
+[00:33:33] Just paste it in.
+[00:33:38] And I'll ask the team, because I like feedback about whether we could do both, an outside URL or a page list, like you're used to in other places.
+[00:33:49] And here you can link, open link in new window or not.
+[00:33:54] So you kind of have that choice as well.
+[00:33:56] So if I click Save, and then I click close, notice that it's automatically changed to what we just typed in.
+[00:34:10] How about this section?
+[00:34:11] How about these little cute buttons in here?
+[00:34:13] Well, if I click edit, It also has that little pencil.
+[00:34:19] So I click that, and here are the elements of those buttons.
+[00:34:23] So it's just as simple as what I just showed you.
+[00:34:26] You could go and edit or delete any 1 of these, or add another 1 if you wanted.
+[00:34:34] I have a question on that page too if I can.
+[00:34:37] Yes, that's excellent.
+[00:34:39] If you've got this page created and now I'm making a new page, and I pick that same theme for my new page, those buttons are the same as they were on this page.
+[00:34:50] Yes.
+[00:34:51] And you can't change those for each page, can you, once they've been set?
+[00:34:56] You can't at this point.
+[00:34:59] The idea was that you'd only have the homepage template used once.
+[00:35:05] And so they're kind of hard-coded.
+[00:35:07] But you could make another page and use an article, or open, or some right sidebar, left sidebar layout.
+[00:35:20] Right now, that's the way it is.
+[00:35:26] This little circle is kind of interesting.
+[00:35:30] And I'll just describe it a little bit here.
+[00:35:33] Some pages will allow you, if the person visiting the site has a small phone versus a tablet versus a PC, the picture may be a different aspect ratio.
+[00:35:51] And sometimes the most important part of the picture is outside of the aspect ratio.
+[00:35:56] If you drag and drop this little circle onto the part that you always want displayed, it will choose an aspect ratio around the circle.
+[00:36:08] So that if you have a person, let's say this is just a nature scene, but let's say that there's the church and the pastor's over here at the side.
+[00:36:19] And you don't want the pastor in a different aspect ratio, like cut in half.
+[00:36:25] You could put the circle onto the pastor's face, and no matter what, he will be whole in the picture.
+[00:36:32] And if something has to be cut off, it'll be the edge of the church, not the edge of the pastor.
+[00:36:38] You understand that concept?
+[00:36:40] So that's what that circle is.
+[00:36:43] And almost all of the places where there's a picture, you can go into edit mode, you can drag that focal point around.
+[00:36:51] And it's helpful for mobile devices that may change the aspect ratio.
+[00:36:59] OK, so Notice that the same content in our site has been wrapped with a different theme.
+[00:37:10] This black kind of obsidian theme.
+[00:37:13] You can change themes and the content of your website still stays the same no matter what look you have.
+[00:37:20] Now that was all an introduction to themes and I think that there were some other questions perhaps related to themes.
+[00:37:30] So I'm going to choose organic as the live theme, and then we'll go to the homepage.
+[00:37:41] So this is the theme, the theme buttons, and then the same content that we had before, now listed in the organic theme.
+[00:37:57] Was there a question earlier about themes or did we answer it?
+[00:38:01] Or did I make you forget it?
+[00:38:02] Somebody had a question on themes and I jumped there.
+[00:38:08] Okay.
+[00:38:11] Okay.
+[00:38:15] Okay.
+[00:38:17] Yes.
+[00:38:17] What would you?
+[00:38:23] Yes.
+[00:38:30] Yes.
+[00:38:35] What would you?
+[00:38:38] Yes.
+[00:38:38] So, we would go to settings and name and contact info.
+[00:38:51] There it comes.
+[00:38:52] Contact info.
+[00:38:52] There it comes.
+[00:38:57] And so for yours, I don't know exactly how you'd want to brand yourself, but let's say it's that.
+[00:39:03] And we'll click Save here.
+[00:39:06] And then we'll go back to the home page.
+[00:39:11] And so it'll put your info in there.
+[00:39:18] If it's a really long name, I don't know what we do.
+[00:39:20] I think we truncate some, I don't know.
+[00:39:24] It works for yours because you're not the first Berean Fellowship of Everlasting Hope Seventh-day Adventist Church.
+[00:39:31] You know, there's some names that are just huge, and they won't maybe fit real well in this little box.
+[00:39:37] If you wanted to, could you put it off?
+[00:39:39] And just have the SBA logo?
+[00:39:42] If it's something long like that, you could put the name somewhere else, and it would show up.
+[00:39:45] Possibly.
+[00:39:46] And for sure, another theme would maybe even be better, because some themes the title can wrap all across the top.
+[00:39:56] This 1, we didn't design this, it's from the Adventist church and that's the way they made it to the name and the logo stick together in that box.
+[00:40:06] But yeah, other themes do different ways, so you could run it all the way across the top.
+[00:40:14] Good questions.
+[00:40:15] Did that answer all of your theme question?
+[00:40:19] Here I want to test formatting question.
+[00:40:24] Let's do it right now.
+[00:40:26] Okay, we've got a page, doesn't matter which 1.
+[00:40:32] I'm looking for what?
+[00:40:45] Is that possible?
+[00:40:47] In other words, a small black box where we would have Jim Mitchett president, and then I would put his picture above that.
+[00:41:03] Because right now I'm doing it all with Photoshop, each 1 individually.
+[00:41:08] It would be a lot nicer if I could do that where the background is black and the foreground text is white.
+[00:41:19] I'm Trying to think how I would do that.
+[00:41:23] So I've made a 1 column.
+[00:41:31] See, but what I'm not getting here is I'm not getting the black.
+[00:41:43] There.
+[00:41:51] It's a little strange because it looks like a button.
+[00:41:54] Let me show you guys what that looks like.
+[00:41:56] So I can highlight this.
+[00:41:59] I can go to the styles and I can choose button.
+[00:42:15] So I could save that.
+[00:42:18] The problem is it looks like a button to me.
+[00:42:20] I don't know, what do you guys think?
+[00:42:23] If I go to, I'm gonna disconnect from the screen for a second.
+[00:42:28] If I go to themes and preview and customize, You see on the screen here, there's that orange, the secondary color.
+[00:42:37] I could set that secondary color to be some other color, say purple, and publish it.
+[00:42:51] And then if I come back to that page, Let me see what happens.
+[00:42:56] Camp meeting.
+[00:43:01] Still yellow.
+[00:43:15] Different colors of text, that we have the color of black.
+[00:43:21] The color of black?
+[00:43:22] Black is the color of all text.
+[00:43:29] Because I think her comments were that some of our websites were going to real extreme on those and they looked like a kaleidoscope or something.
+[00:43:42] And so maybe the same state of just black.
+[00:43:45] I've seen the kaleidoscope effect.
+[00:43:47] I don't know that what you're suggesting is that bad.
+[00:43:57] I wish I'd screen captured some different things.
+[00:43:59] I don't think it was from the Michigan conference, but some things were.
+[00:44:01] Have you ever seen, like, I hope no 1 would do it now, but like every sentence was highlighted in a different color, and that just doesn't look good.
+[00:44:14] I don't know, Mickey, I'm not really liking the contrast on this, and the buttons are a standard color, and I thought I changed the standard colors.
+[00:44:25] Let me talk about that.
+[00:44:26] I don't know how many people want that, but obviously you do, and maybe others do too.
+[00:44:36] I'll have to see if there's an easy way.
+[00:44:38] The thought that comes to mind is we could create a custom style and then it would show up in that window, that style window, that would be like the button text but it would be the colors you'd want to be standard.
+[00:44:54] And maybe I should show you guys a little bit about, This is at the risk of scaring somebody, but if you know CSS, which is Cascading Style Sheets, you can click this little custom CSS link, and it will give you a box in which you can say, make the background of this class, this style, dark and the font face to be cream or whatever you wanted those 2 colors to be.
+[00:45:28] And then all you'd have to do is select that, like the button style, it would be this kind of style, whatever you created in this window, would apply to that style if you selected it.
+[00:45:43] I probably lost you, Mickey, but.
+[00:45:45] Yeah, I basically got the idea.
+[00:45:48] You can do something custom here Once you did it once you'd have that buttons is kind of like a button style and you could use it more than once.
+[00:46:04] Okay.
+[00:46:05] If you wanted 40 different colors, then you'd have to do it 40 different times.
+[00:46:10] Yeah.
+[00:46:13] If you go to Mista.org and look up the president, you'll see what I've done.
+[00:46:18] And what I've done, and this is what the committee wanted for me to do, but I have, just go to any 1 of them.
+[00:46:32] Yeah, it's not supposed to be that low.
+[00:46:35] Alright.
+[00:46:36] Anyway, you can see...
+[00:46:38] Oh, is this the front of it?
+[00:46:40] No.
+[00:46:43] Yeah, edit that page and show them how to make those pictures the same.
+[00:46:47] That's kind of interesting.
+[00:46:48] But anyway, that black box is what I would like to have, where I could edit it on the page and then just replace the picture when there's movement.
+[00:47:00] Now for this, it looks like what you want to do is, I don't know why, see this is an example someone asked earlier about how to make this picture smaller.
+[00:47:11] So you did it here.
+[00:47:13] Yeah.
+[00:47:15] And hers is supposed to be the same size.
+[00:47:17] And probably.
+[00:47:18] And probably, I just set it to be small.
+[00:47:31] Safari.
+[00:47:35] I don't know why hers is different than his.
+[00:47:39] What browser are you using there?
+[00:47:41] Safari.
+[00:47:42] Okay, I haven't checked it on Safari.
+[00:47:44] What I just did is I set it to small and she became more like his size.
+[00:48:06] And I think the other part is Elder Mitchiff has some text and she didn't, which made it look a little different too.
+[00:48:14] Right, because Secretaries generally do not have a bio link.
+[00:48:18] Did you save that change?
+[00:48:20] Do you mind if I save it, Mickey?
+[00:48:22] Oh, please.
+[00:48:22] The reason I ask is I just wanted it slightly bigger, not as pronounced as it was in Chrome.
+[00:48:29] That looks more even to me.
+[00:48:31] Refresh yours in Chrome and see if it looks the same or better.
+[00:48:34] Yeah, now they're the same.
+[00:48:36] So what I did is I small, small.
+[00:48:39] Yeah, I'm going to check that.
+[00:48:43] If you see the black box at the bottom, If I could make that permanent and then all I have to do is swap the picture, it would make it a whole lot easier.
+[00:48:53] I have to go into my template and move a picture around and there are always changes in secretaries and whatnot and whoever follows me is going to have real fun trying to do that.
+[00:49:05] I wonder, Mickey, if we should explore the image caption field.
+[00:49:13] Do all of you mind me just playing for a minute here?
+[00:49:15] I'll take you along with me.
+[00:49:17] But let's go to camp meeting because this is our scratch space.
+[00:49:22] I'm going to edit this page.
+[00:49:25] I've showed you about the video so I'm going to delete that and let's put in a picture.
+[00:49:31] Let's put in a picture.
+[00:49:45] Okay, let's do it with this group.
+[00:49:47] This will be like a committee.
+[00:49:49] This was the North American Division we met together last month.
+[00:49:55] So I'm gonna click, it's still uploading.
+[00:50:00] It's kind of a big picture.
+[00:50:02] When it turns normal color, then you can go into the properties of the picture.
+[00:50:27] Now I wish I'd chosen a smaller picture.
+[00:50:30] Download.
+[00:50:35] There it goes.
+[00:50:36] Okay, so I'm going to click Edit.
+[00:50:40] And what I'm interested, what I'm thinking about right now is the caption field, Mickey.
+[00:50:46] And I'm going to turn the caption field on and see.
+[00:50:49] We could style the caption field maybe to be black caption and white text and have it be something that's more in text instead of baked in the image the way you've done it now.
+[00:51:02] Really make my life easier and whoever follows me easier.
+[00:51:06] It'll take a long time to make it right.
+[00:51:10] I won't teach picture, but it will still make it more what's going on in here.
+[00:51:17] So I've set this as the caption alt text, and I'm going to show the caption and submit.
+[00:51:28] I'm going to publish.
+[00:51:34] So you see this thing here?
+[00:51:39] So we could put in CSS with that little box I showed you earlier to have that caption be black and the caption text be white, and it would be connected to the picture in text.
+[00:51:54] Yeah.
+[00:51:55] And probably in CSS, we could center it, because I think yours was centered as well.
+[00:52:01] Now this is an extreme example because it's a huge picture, but you get the idea where the caption could kind of flow with the picture and stick with it.
+[00:52:15] Yeah, CSS is real flexible.
+[00:52:18] So I'd be glad to check with that.
+[00:52:20] And if I don't remember, because sometimes I get all excited teaching and I.
+[00:52:27] But touch base with Crystal and ask that question.
+[00:52:31] Could we do it with the image, caption, text, to have the background be black?
+[00:52:36] It would always be the same size of the picture.
+[00:52:42] That'd be worth trying.
+[00:52:44] And better than baking it in as an image.
+[00:52:48] Yeah.
+[00:52:52] Everybody in the office took new pictures for the constituency coming up.
+[00:52:57] And they all have to be done.
+[00:52:58] And I'm thinking of how much work I had to do.
+[00:53:01] It would certainly be easier if I could...
+[00:53:05] Yeah, but this is the thought that I have that would help that.
+[00:53:10] Okay, I'll keep Chris on the call.
+[00:53:15] Okay, that's a great question.
+[00:53:19] Anything else you can think of?
+[00:53:22] I'd like to spend a few minutes talking about the transfer process.
+[00:53:27] And, ooh, we better quit.
+[00:53:30] Time flies.
+[00:53:34] So, we were thinking 4.30.
+[00:53:35] Time flies.
+[00:53:35] Is it 4.40?
+[00:53:35] We were thinking 4.30.
+[00:53:36] I thought it was 4.30, but it's 4.45.
+[00:53:39] Okay.
+[00:53:40] I was nervous.
+[00:53:44] I was coming to blow through my next time period.
+[00:53:48] No, it's 4.5.
+[00:53:50] Good.
+[00:53:50] OK.
+[00:53:51] So let's say that you have site A in the 2.0 system.
+[00:53:58] You've gotten rid of 2.0, so you're away from that having to worry.
+[00:54:02] How about you?
+[00:54:04] You're through?
+[00:54:10] Okay.
+[00:54:13] So hopefully you'll be 3.0 fresh.
+[00:54:19] You still have both, okay.
+[00:54:21] So this will apply to you and maybe you'd have to run this question by.
+[00:54:25] Just now I applied for June.
+[00:54:27] OK, good.
+[00:54:28] Yeah, we're still doing it.
+[00:54:29] Good.
+[00:54:30] So what I want to caution you about is when you will be given 2 sites, there'll be separate logins, there'll be separate everything.
+[00:54:40] But your domain name from the site A will automatically transfer to the site B when you click the button inside Site B, and I don't have an example of this, but it's on the dashboard, I think it's on the dashboard.
+[00:54:55] Oh, here it is, finish upgrade, see that?
+[00:54:59] If you click that, you're going to come to a confirmation screen.
+[00:55:04] Are you sure?
+[00:55:07] I think there's a confirmation screen.
+[00:55:09] I think so, unfortunately.
+[00:55:12] I'm scared to do it myself.
+[00:55:15] But you will come to a confirmation, the problem is we don't read these things that come to us, and we just click the button, at least I do.
+[00:55:24] But that confirmation screen will say, if when you click the next button, the old site will be deleted, and your domain name will transfer to the new site and it's like that's, you're done with the process.
+[00:55:38] So don't do that until you're really done because it will do all those things it says it will do.
+[00:55:43] It will delete your old site, it will delete your old files, it will, and move the domain name, and you're like humming on the new system.
+[00:55:51] So, careful about that with your experience as an example.
+[00:55:57] You also have some data too that you could put on different things, like if your site's under construction, they have a little moving icon, but the new site does not have that.
+[00:56:09] That's true.
+[00:56:11] And I...
+[00:56:13] You could find 1 of those animated GIFs and just drag and drop it?
+[00:56:19] It doesn't matter.
+[00:56:21] Should.
+[00:56:26] Yeah, I don't know.
+[00:56:27] I'll look at that with you.
+[00:56:33] But The best practice, I know those are kind of cute, but the best practice these days is to not use a lot of those little animated things.
+[00:56:53] So that's the process.
+[00:56:54] You have until August to start the process.
+[00:57:00] As long as you've started the process, like brother, you just clicked that, set me up the second site, then you've started the process.
+[00:57:07] If you go past August and you haven't started the second site, then you're in kind of gray land, you're in danger land, where they may turn your site, your 2.0 site off without warning.
+[00:57:24] I hope that they give you the chance to turn it back on once you realize what, you know, you've missed the deadline and all that.
+[00:57:31] I'm sure they will.
+[00:57:32] But start the process now, even if you can't complete it by August.
+[00:57:40] And then they will give you another couple months of grace, before which they're gonna tell you, you really need to finish this transfer and get it done.
+[00:57:53] Yes, you check the finish yourself.
+[00:57:55] And you check the finish yourself, then you've saved them the problem because the 2.0 site goes away and you're live on the new system.
+[00:58:06] So fortunately for many churches, they could just do that and start over because they don't have any site to start.
+[00:58:14] Yeah.
+[00:58:18] And it's just a fact.
+[00:58:20] And some of those sites may be better served by not having a dynamic site and having the 1.0 non-dynamic site.
+[00:58:31] Do you, and even interested in seeing that, You all are gonna be 3.0 webmasters, so it doesn't apply to you.
+[00:58:37] But somebody from the office may be interested in this.
+[00:58:42] If you go, If a site does not have their own website and does not have, if a church does not have their own custom website with some other provider and does not have a 3.0 website, once the 2.0 go away, the North American division will give them a very simple church website.
+[00:59:09] And this is an example, the New Beginning Company.
+[00:59:15] It's a 1 page website for every church across North America.
+[00:59:30] It's North American Division, of course.
+[00:59:31] Yeah.
+[00:59:34] I've seen the one-page thing.
+[00:59:36] You spread it out.
+[00:59:38] What's such and such a city or a town and such and such a state or province?
+[00:59:45] And it's filled with the same.
+[00:59:47] Yes.
+[00:59:48] Now, is there a place to, there's not even a place to log in on this?
+[00:59:51] I don't think so, no.
+[00:59:55] There's a free website upgrade.
+[00:59:57] Yeah, OK.
+[00:59:58] But that's the extent of it.
+[01:00:00] But that would take you now to 3.0.
+[01:00:02] That's right.
+[01:00:04] So if the site, if those of you in the office, if you have a site that really just they've lost their webmaster, their young people have gone to college, they can't keep it up, this may be better than something that's outdated.
+[01:00:22] And so if they pass the August date, this would be something that they would come to if they don't work on an upgrade.
+[01:00:31] I just heard that the Manitoba Scheduling Conference in Central Canada, they lost their IT person.
+[01:00:37] Oh.
+[01:00:38] So they're not even, can't even update some of the things on their website for this year's campaign.
+[01:00:44] Interesting.
+[01:00:45] So, let's see what kind of solution, I don't know what they're running on at this point.
+[01:00:51] Yeah.
+[01:00:52] I'm going out there to get the new system and I might find out some solution.
+[01:00:56] Yeah, tell them they can have the free system and then, Not that you need 2 jobs, but if they give you a login, you could help them from anywhere.
+[01:01:08] I was just curious if something was incorrect on that, how would they go about doing it?
+[01:01:12] They wanted to keep that static site.
+[01:01:14] Yes, That's a good point because there is some information here.
+[01:01:18] There's the service times, there's the location, and sometimes little churches will move, and there's a contact address.
+[01:01:30] And those are pulled from the eAdventist data.
+[01:01:38] Every night we sync with eAdventist and update all of it.
+[01:01:41] So the time is for it to get into eAdventist, and then every night we sync this fresh.
+[01:01:51] That's an excellent question.
+[01:01:53] And sometimes the map isn't right.
+[01:01:55] Have you ever noticed that?
+[01:01:58] And that's.
+[01:02:05] Never get there.
+[01:02:07] Yeah.
+[01:02:08] So that's another thing.
+[01:02:10] If it's updated in eAdventist, then it comes updated here too.
+[01:02:16] And I'm not pushing the 1.0, but I just want you to understand where that data comes from.
+[01:02:20] I'm not sure that's available.
+[01:02:23] And some sites, if they're not going to update it, this may be better than something that's 10 years old.
+[01:02:30] Okay, if they get kicked out, how do we apply for the 1.0?
+[01:02:36] It'll happen automatically.
+[01:02:38] Oh, okay.
+[01:02:42] What happens is, it's kind of a fallback.
+[01:02:47] So, don't be confused by this, but every church has a 1.0 site.
+[01:02:54] It's just that you never see it if there's another site registered.
+[01:03:00] When we remove 2.0, this comes up.
+[01:03:04] But it will probably come up with, if they've gotten a special domain name, it's going to be administrative.
+[01:03:12] Yes.
+[01:03:16] Charlotte 22 at, it will be the domain name that's assigned by the AD.
+[01:03:21] Yes, now we can, it'll take, once they get downgraded, that name kind of just is gonna be floating and disconnected, But it won't happen for Charlotte, but let's say it was.
+[01:03:36] You didn't have you guys helping Charlotte.
+[01:03:40] Administrature Connect can take the domain name and attach it to a 1.0 site.
+[01:03:47] That's the only customization it can have.
+[01:03:51] Otherwise, you need a 3.0 site and really work with it.
+[01:03:54] But that is allowed.
+[01:03:57] The domain name can connect.
+[01:03:59] If it goes to the downgrade, if they go absent without leave and they don't notice all these warnings and they get deleted, the 1.0 will show up, but the name won't be connected.
+[01:04:13] But you from the conference could connect those to the 1.0.
+[01:04:19] And you had a thought or question?
+[01:04:21] Yeah, it might be what is off topic a bit, but July from 68, it has that SSL inspection issue, And so any site that doesn't have that issue to get approved, and you get that insecurity there, you might go, whoa, not going there.
+[01:04:43] Or just take the sites down, because they don't know how to get past that error, do the new sites have a certificate that will...
+[01:04:50] Excellent question.
+[01:04:51] Every site has a certificate.
+[01:04:54] The 1.0, it's kind of hard to see, but there's a lock.
+[01:04:58] The lock will go away.
+[01:05:05] The way the internet has been in the past is if it was secure, it showed the lock.
+[01:05:09] The new way is everything is assumed to be secure.
+[01:05:13] They take the lock away in July.
+[01:05:16] They take the lock away and they put up this big, ugly banner if it's not secure.
+[01:05:22] So the assumption is kind of flipping from oh, this is a special site, it's secure, to oh, this site isn't secure, and it should be.
+[01:05:33] So the lock will go away, but everything has to be secure.
+[01:05:37] So right now the 1.0 are secure, the 3.0 and the 2.0 actually are all secure.
+[01:05:46] So I just look, like my true state is 3.0, does not work.
+[01:05:52] I shouldn't say that.
+[01:05:53] It does, but I get a SSL warning that it's not.
+[01:06:02] Wonder why.
+[01:06:04] Well, go to 3.0.
+[01:06:06] I guess that's kind of a lame suggestion.
+[01:06:09] Well, no, I mean, we're going to have to anyway.
+[01:06:11] Yeah.
+[01:06:12] But if you park your domain name on the site, it should have worked for the 2.0.
+[01:06:20] Do you know if it's a domain forward?
+[01:06:26] I could work with you 1 on 1.
+[01:06:28] But If the domain is actually parked in the site so the site knows about the domain, then we will apply for an SSL search for that domain automatically.
+[01:06:42] Yeah.
+[01:06:43] So forwarding would be probably something that will have to go away and just park it right on the site?
+[01:06:51] Excellent question.
+[01:06:52] Yes, this is a big, the world is changing for security, and I think it's a good thing.
+[01:07:00] There'll be more and more services that are being required to be encrypted.
+[01:07:09] Not that church services and church websites need to be encrypted, but why it's important, I mean, just because we're not offering state secrets or something like that.
+[01:07:21] But the public internet, like the Google search engine, is saying, if your site is not secure, we will derank your listing in the search engines.
+[01:07:34] Meaning that it will be more difficult to find your church by typing in your Charlotte Adventist church.
+[01:07:43] You may not even show up in the listings after July if your church is not SSL.
+[01:07:50] So they're really putting some muscle into this SSL.
+[01:07:55] Question?
+[01:07:58] 1 other thing I just thought of, There's a way you can get your site on faster by putting different words in your site for Google search.
+[01:08:11] How do you do that?
+[01:08:15] I believe what you're referring to is meta tags.
+[01:08:20] And the meta tags are controlled by your site name, your slogan, and the content that you put directly into the site.
+[01:08:32] Say someone's looking for VBS, and you've got a VBS page on your thing, dates for VBS, how can they find your church for the VBS to go right to your church or that?
+[01:08:49] There's, in the old 2.0 system, there was actually a box where you could type things in.
+[01:08:56] In the new system, it's just the content that's on the page.
+[01:09:01] So it's still search engine friendly, but you don't have to do a separate box.
+[01:09:08] What the search, this is maybe a little bit off topic, but it'll be interesting for those of you who are techie.
+[01:09:13] What the search engines started doing is saying, people are trying to sell mousetraps and they're putting in their little search meta tags, all kinds of hits that don't relate to mousetraps to draw traffic to the site.
+[01:09:34] So they actually stopped using the meta tags that way.
+[01:09:38] They would just want you to talk about the product and that's what they're indexing.
+[01:09:44] That make sense?
+[01:09:46] So by giving the page title VBS, that increases it in the search engines.
+[01:09:53] The term VBS, if you put VBS in the page title, and then talk about VBS in the page.
+[01:09:59] Like For this year, our VBS will be about the creation theme.
+[01:10:03] Well, that word VBS in the content then registers with the search engine.
+[01:10:09] Or if you want Vacation Bible School, you show up too, you put both.
+[01:10:13] That's right.
+[01:10:15] Put 1 in the subject and another write it out.
+[01:10:19] Or even be intentional and say VBS parenthesis Vacation Bible School, and then it'll pick them both up.
+[01:10:26] And your Vacation Bible School at Charlotte.
+[01:10:32] Then if anybody is near Charlotte, doesn't Google try to area connect?
+[01:10:38] Yeah, it does.
+[01:10:39] But won't they call out the Charlotte though, and so it'll show any Charlotte thing?
+[01:10:45] That relates to VBS.
+[01:10:47] But it would be VBS.
+[01:10:48] So it'll connect all the terms.
+[01:11:05] And the person searching may not remember to put the Michigan.
+[01:11:08] And then they may get things from Charlotte just because it's a bigger town.
+[01:11:13] The other 1.
+[01:11:14] Good.
+[01:11:14] And they won't pronounce it Charlotte on their map.
+[01:11:16] Yeah.
+[01:11:17] However, also, if they are allowing location awareness, then you will do that too.
+[01:11:23] It's not always the same.
+[01:11:25] It's getting better.
+[01:11:27] It's getting better.
+[01:11:29] It's once to 11.
+[01:11:31] This has been a really fun class.
+[01:11:33] I hope I haven't scrambled your minds.
+[01:11:37] I'm not the best presenter, but it's been fun for me.
+[01:11:40] I've really enjoyed our time together.
+[01:11:42] And I hope what I've given you, what My goal is that you can see that you're not going to break it, and generally it's pretty easy.
+[01:11:50] You just type and you drag and drop.
+[01:11:53] Okay, 1 more thing that they probably need to learn that I didn't learn.
+[01:11:57] I called Crystal almost in tears because somebody had inadvertently done something on the conference website, Julie, and we lost a bunch of stuff.
+[01:12:10] And she said, Nikki, left-hand corner, click on that.
+[01:12:14] How long ago was it?
+[01:12:16] I said, 9 minutes ago.
+[01:12:17] She said, whatever.
+[01:12:17] Can you show that?
+[01:12:18] Yes.
+[01:12:21] Because I think I just, oh, what a relief because we can go backward if you delete the wrong thing.
+[01:12:30] So, So see I deleted that form about the lawn mowing and I've got I put in this picture and we did the caption we've done several things and I've intentionally Deleted things and saved them along the way Well look up here.
+[01:12:45] We've got Editing camp meeting and we're looking at the published version.
+[01:12:52] But there was a version 21 minutes ago, 30 minutes ago, and an hour ago.
+[01:12:58] So let's just play with each of these.
+[01:13:00] I'm going to click the 21 minutes ago.
+[01:13:04] OK, so that is similar to the 1 that's published now.
+[01:13:08] Let's go to 30 minutes ago.
+[01:13:12] And here, remember, we looked at that video and the video insert.
+[01:13:17] So now I'm gonna go back an hour ago, and that was video insert, and about an hour ago, here we did the demonstration with the bulletin link, and the 1 before that.
+[01:13:37] This was my gibberish, the map and the form.
+[01:13:44] So, The public won't see all of this, but you can have the comfort of mind to know that there is an unlimited archive that you could go back to if you ever needed to.
+[01:13:53] So you don't break it.
+[01:13:55] That was the key.
+[01:13:57] Even when you log out, it stays.
+[01:13:58] Yeah.
+[01:13:59] And we went back.
+[01:14:00] Julie was happy.
+[01:14:01] I was happy.
+[01:14:04] That's an excellent thing to show.
+[01:14:06] And there's things that I have not shown.
+[01:14:08] I've glossed over the idea that you can protect a page.
+[01:14:13] Let's say you put a church directory online.
+[01:14:18] You can protect that church directory with a login or a password, and so that the public can't get to that page, but your members can.
+[01:14:28] And since I mentioned it, I'll just briefly show you how to do it.
+[01:14:32] I'm going to click Show Settings.
+[01:14:35] I'm going to click Advanced.
+[01:14:38] And then Access, I'm going to click Unclick Inherit Permissions.
+[01:14:44] And I can type in a password to protect this page, or I can require a certain user level.
+[01:14:52] And you can assign these user levels to individuals if you make them a login.
+[01:14:57] So you could make all of your board members a certain user level and assign a board meeting page to that user level.
+[01:15:07] And then they'd have to log in to see that page if you wanted to do that.
+[01:15:11] I'm not saying you do, but there's more things that I've just kind of glossed over because not everyone needs it and I don't want you to walk out like swimming that this is complex.
+[01:15:26] Thank you so much.
+[01:15:27] And we use this for employee information on our website.
+[01:15:33] For our pastors, we have forms that they have to fill out that the general public has no need to see.
+[01:15:40] In a page scale, for example, they don't need to see.
+[01:15:44] They have us log in for them.
+[01:15:48] All employees of Michigan Conference have a login, their username and a password.
+[01:15:55] So, it's very helpful.
+[01:15:58] Well, you guys have been a great class.
+[01:16:00] You've stayed awake, I don't know how you did it, especially right after lunch.
+[01:16:04] That was hard.
+[01:16:05] Can we close with a word of prayer?
+[01:16:07] And then if anyone has any individual question, I'm glad to go through that with you too.
+[01:16:12] Well, let's pray.
+[01:16:13] Jesus, we thank you for this chance to be together.
+[01:16:16] I pray for each of the churches represented here that you will help their church website, that you will give them energy and the ability to make this transfer and that they will be able to keep their website updated through this hopefully easier interface through the coming year.
+[01:16:36] Guide us we pray in Jesus name.
+[01:16:38] Amen.
+[01:16:45] Through free sermon audio and much more.
+[01:16:48] If you would like to know more about Audioverse, or if you would like to listen to more sermons, please visit www.audioverse.org.

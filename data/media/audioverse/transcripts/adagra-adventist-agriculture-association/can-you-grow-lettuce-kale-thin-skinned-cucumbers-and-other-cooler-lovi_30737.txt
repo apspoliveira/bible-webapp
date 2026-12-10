@@ -1,0 +1,601 @@
+[00:00:00] Okay, so we just want to kind of put some parameters on what we're actually talking about today.
+[00:00:06] These are the crops that we're going to be actually focusing on here.
+[00:00:10] Those other crops don't really apply to what we're trying to cover.
+[00:00:13] They grow, it almost feels like the hotter the better for them and So these are the ones that we're going to be focusing on and that we feel like are Are the ones that we've had challenges with in the past and That we're going to actually be focusing on to say okay.
+[00:00:32] How can we actually grow these things to the sun, okay?
+[00:00:37] So I have a slide that I'm going to put up here and So here's the question so we have some lettuce here growing on this side And we have some of these thin skin seedless cucumbers that are really cool loving Is a type of cool loving cucumber crop and so the question is we're going to just ask yes What was the outside temperature the day this photo was taken?
+[00:01:03] So just to say this this is the date that the this is the day that this temperature is dated.
+[00:01:20] So this now This is what our cucumbers Pretty consistently look like this year now.
+[00:01:29] Just this is a squiggly line slide the next 1 as far as this is what they usually look like so Yeah from that so Now this was our total sales in this particular type of cucumber last year.
+[00:01:53] $2, 700.
+[00:01:55] This year, with the methods that we're going to be talking about today, this is what our total sales is on the same square footage.
+[00:02:04] So There is a particular thing that we're going to be talking about today, and you're going to hear a lot about it But it's this thing here LVPD which stands for leak vapor pressure deficit and The definition of this is it measures the amount of drawing power the air has upon the plant basically It's how much moisture is being sucked out of the plant by the atmosphere.
+[00:02:32] Okay?
+[00:02:33] So obviously as things get hotter, as things get drier, the more that plant has to bring up into its leaves because the atmosphere is just sucking it out.
+[00:02:42] Okay?
+[00:02:42] So like a hot, dry August day with the wind blowing, very, very High VPD or LVPD going on right especially for those plants that are more cool I mean and warm loving plants you know we as we've noticed on the other slide.
+[00:03:00] We showed there.
+[00:03:00] I mean okra Okra does fine Healthy it's healthy Situation is Different than somebody's cool and more So how is this calculated?
+[00:03:14] What what What are we actually saying like what's actually going on here, so?
+[00:03:19] LVPD is calculated using air temperature relative humidity and leaf temperature slash stress So this this is obviously your heat your your ambient temperature your relative humidity That's going on and then this 1 is is is the aspect of?
+[00:03:37] How much so let me give you just to give you an example think of a thermostat in a room, okay?
+[00:03:43] And you set that thermostat at, let's say, 70 degrees.
+[00:03:47] And your outside temperature is 70 degrees.
+[00:03:50] What's the stress load on your air condition?
+[00:03:54] None.
+[00:03:54] Now what about 90 degrees?
+[00:03:57] More.
+[00:03:58] 100 degrees?
+[00:03:59] More.
+[00:04:00] But it's still being able to keep it at 70 degrees, but it's working.
+[00:04:04] Now you get to 130 or 140 degrees, you're getting into that point where your air condition system is beyond the capacity of what it was designed to buffer for.
+[00:04:12] And this is what happens in the leaf, is that As the temperature goes up and the humidity level goes down, the stress on that unit gets more and more intense.
+[00:04:20] It might maintain a static lead temperature for a time, but just like an air conditioning unit, if it gets too high, then the pressure gets more until basically it can't keep up and then the leaf temperature starts to rise.
+[00:04:32] So that's what we're talking about here.
+[00:04:34] So this is a stress, this is a stress, but the leaf temperature or the stress level on the leaf is part of the calculus here too.
+[00:04:44] So, yeah.
+[00:04:46] You know, they say even the smartest person, I'm not saying I'm the smartest person by any means by this statement But they said even if you're the smartest person if you don't know You don't know so I mean so it's it's a it is what it is So so what are we actually trying to accomplish here?
+[00:05:03] What what are we trying to do?
+[00:05:04] So basically when temperatures exceed 75 to 85 degrees depending on the crop Leaf temperature needs to be reduced is basically what we need to happen and basically what's happening here is on the higher end temperatures, is that as that humidity goes, as temperatures go up, correspondingly the air has more capacity to hold the moisture that's in it.
+[00:05:26] So unless you add more humidity into the air, the relative humidity drops because there's more space.
+[00:05:32] It's kind of like saying, I take up so much space in this room, but if the room was to double in size, the proportion of space that I take up reduces correspondingly because now the room's bigger.
+[00:05:43] Same thing that happens with the water, let's say I'm the water, as the air expands and gets bigger, its ability to hold water relative to the amount of water that's in the air is more.
+[00:05:53] So the humidity or the drying or the sucking factor of that air goes up and the water level, or that's why it's called Relative humidity because it's relative to the moisture holding capacity of the air So and that puts stress on the plant which means as this temperature exceeds these temperatures It's like that air conditioning kicks on and it starts working starts working And what you're trying to do as a grower is you're trying to keep that stress level on that leaf down so that it can keep working.
+[00:06:23] Because what will happen is that as that leaf temperature increases and goes beyond what it's able to compensate for, the underside of the leaves, there's these little holes called stomata, and they close up.
+[00:06:34] Once they close up, photosynthesis stops.
+[00:06:38] So basically now the plant goes into starvation mode.
+[00:06:42] So as a grower, if you can reduce these temperatures, you can keep that engine running because I don't know if anyone's noticed grown tomatoes.
+[00:06:49] They look good, temperatures go up, and then they start dying on the bottom and it starts working up the plant.
+[00:06:55] And then you get leaf roll.
+[00:06:57] Basically what the plant is doing, it's called physiological leaf roll.
+[00:07:00] It's trying to reduce its surface area so that the sun isn't hitting on that leak so that it doesn't lose excess water.
+[00:07:07] It's a coping mechanism for the plant to survive.
+[00:07:10] But as a grower, if the plant is going into a coping mechanism, you're losing production because it's not able to run its Krebs cycle, its photosynthesis and all that.
+[00:07:19] Basically stops producing sugars and then disease sets in because the plant is basically can't stress.
+[00:07:27] Okay?
+[00:07:28] So, if you're trying to reduce that stress, probably not.
+[00:07:30] And then as temperature goes up, humidity needs to go up to maintain ideal LVPD levels So basically if this sucking power stress level on the plant is going up You need to add humidity in there to reduce the ability of that air to suck the moisture out of the plant, thereby reducing the stress load.
+[00:07:51] So here are our successions of cucumber plants this year, taken at roughly monthly intervals during the hottest time of the year.
+[00:08:00] Well, the last 3, I guess.
+[00:08:01] The first 1 is in June 3.
+[00:08:04] It's 77 degrees and 70% humidity.
+[00:08:07] This is almost ideal for these cucumber crops, and they look good.
+[00:08:11] And as you can see, as the season goes on, 104, 35%, 102, 30%, and then this last 1, 97, 27%.
+[00:08:19] These are really getting out of whack.
+[00:08:21] But let's look at these cucumbers here.
+[00:08:26] This is the first season, okay?
+[00:08:29] That's the first succession.
+[00:08:30] And then this is the temperature at relative humidity.
+[00:08:33] This is virtually perfect, okay?
+[00:08:37] June 3 and then this is the same not the same cucumber crop a different succession taken on July 15 when it was 104 outside at 35% humidity.
+[00:08:50] As you can see, you can't really see much difference in the productivity of the plants.
+[00:08:55] Okay?
+[00:08:55] Those cucumbers last year, the year before that, so it looked like that other picture.
+[00:08:59] But, at that time, that's what we.
+[00:09:02] Okay, then this is another crop in August of 2020 It's a little younger crop it hasn't quite gone over the rails, but as you can see the plants are still productive and There's some cucumbers there And it was a hundred and 2 at 30 degrees at 30% humidity And then this is our last crop of the year and humidity and that was a latter end of September Okay So I want you to take a look at this slide.
+[00:09:36] Oh, okay.
+[00:09:38] So I did a screenshot on my phone.
+[00:09:41] This is actually July 8, 2022.
+[00:09:45] July 8, 2022.
+[00:09:46] So where we live in Davis, it was 102 degrees.
+[00:09:50] And I went ahead and took a screenshot of where Elliot Coleman, kind of near where Elliot Coleman grows on July 8, 2022.
+[00:09:59] This is what he was dealing with.
+[00:10:02] That's what we were doing.
+[00:10:04] So when we read books, we always, like I remember when I was at Richard Early, the whole green assault thing, you've got to, when somebody's talking about how they grow cucumbers in June or July or August, and they live in Maine, and you live in Texas, you realize it's not going to be the same game.
+[00:10:23] The games change.
+[00:10:25] It's a different game.
+[00:10:26] So you can't go by what they say.
+[00:10:29] If you live in Maine and they have a similar climate to where they're at?
+[00:10:32] I love how it says heat advisory.
+[00:10:34] Yeah, on our city advisory.
+[00:10:37] They have heat advisory.
+[00:10:39] So just keep in mind, you got to think, whatever you read, the Black and Decker book, right?
+[00:10:47] Or E.
+[00:10:47] Belly Coleman's book, or whatever book it is, just keep in mind where are they growing, what's their atmosphere that they're dealing with at that time, and is it similar to what you are dealing with?
+[00:11:01] Very important question to ask, because we may try all the things you're talking about and it doesn't work, and it doesn't work, and it doesn't work, and you feel like I'm doing something wrong, which you probably are, but it may not be what you're thinking, Like what we were thinking, right?
+[00:11:16] We were just like, oh, we're trying to.
+[00:11:18] We got the soil right, we got the irrigation going the right direction, all this kind of stuff.
+[00:11:22] But we weren't thinking, didn't think.
+[00:11:25] We weren't even thinking.
+[00:11:27] We just weren't, I mean, we would Lift the sides of those greenhouses up as high as we could get try to get some air moving in there The winds blowing you know 15 miles an hour.
+[00:11:37] It's 105 degrees outside Those cucumber plants are just flapping around.
+[00:11:42] They're just like That's not anyone relate And so you just gone like well, this is something's something's just not well well hard to tell Okay, so what we decided to do Is this last year we invested in a little thing called a portable weather station?
+[00:12:04] I think maybe was a maybe 80 bucks Ambient weather and this is a little device that we actually just tuck inside of our growing unit And you'll see from here on we saw all those cucumbers to say about those cucumbers and some lettuce we'll see here in a little bit, that they're all in high tunnels.
+[00:12:25] They're like in greenhouse structures.
+[00:12:27] They're not heated.
+[00:12:28] They're not cooled.
+[00:12:30] We'll go into that.
+[00:12:32] The thought is that you can't do what we're trying to show you here outside without any protection.
+[00:12:40] You're going to have to have a greenhouse of some kind.
+[00:12:44] It won't go on.
+[00:12:45] You have to be able to influence the atmosphere Fair enough, so just keep keep that in mind You're hoping like well, I can just maybe add a little more water to the plant, and it's all outside We didn't try that but I definitely I mean you can add water to the plant, but if those temperatures are exceeding and that stomata under the leaf is closed, that water is not moving anywhere into the plant.
+[00:13:08] I don't know if anyone here has dealt with blossom in rot on their tomatoes.
+[00:13:13] Usually it happens in the heat or the later part of the season, it's not because there isn't calcium in the soil, it's because nothing's moving up into the plant because the plant has its stomatic flow on the underside.
+[00:13:24] So you run into heat-induced calcium deficiency, your soil could be perfect, It's just not moving up into the plant.
+[00:13:32] So there's a little device.
+[00:13:34] This is actually, I should have taken a picture.
+[00:13:36] It's called ambient weather.
+[00:13:37] If you just want to Google that, I'm sure you can find it.
+[00:13:39] That's the little monitor.
+[00:13:41] And it has- It comes with that outdoor- And this is a little monitor panel that just sits inside of our house and it has other it has other readings on it but this is the 1 we're specifically looking at in today's class.
+[00:13:56] So if you look here you can see that this was the actual temperature outside it was 100 degrees had a relative humidity of 27% okay but in the house where the cucumbers were, same day, same time, it was 84.9 degrees and it was 78% humidity.
+[00:14:16] Wow.
+[00:14:18] You see the difference in the environment this is what the real environment is outside That was the environment that we helped create inside Okay, so we're like talk a little bit about how we And I mean the really cool thing is here's I You were saying you're like or I can't remember it was 1 on that road They were saying something to the effect of you know in Texas.
+[00:14:41] We have 2 seasons We can do the spring and then we can do the fall Basically if you can do this you get a whole another year of production in the same year.
+[00:14:50] See what I'm saying?
+[00:14:51] So you're doubling your season, basically, by doing this.
+[00:14:54] A lot of people, we've talked a lot in the past at these conferences about extending your winter production.
+[00:15:00] This is the technique to extend your summer production in the pot.
+[00:15:03] So it's the same thing except in the reverse is what we're talking about here.
+[00:15:07] Okay.
+[00:15:09] So, okay.
+[00:15:10] So here is a Salanova lettuce mix, July 25, 2020 this year, 104 degrees, 28 percent humidity.
+[00:15:19] Growing beautifully inside the house.
+[00:15:22] You know, 1 thing to keep in mind, if I could, I just have to look at that.
+[00:15:28] Okay, here is Cherokee head lettuce.
+[00:15:31] We actually grew, we tried to grow some cooler type lettuce.
+[00:15:35] It didn't work so well because they actually grew too long, but we actually were using like more heat tolerant lettuce.
+[00:15:41] So just, yeah, just keep in mind this, this was, these are, these are varieties that we did at Johnny Seeds.
+[00:15:48] Yeah.
+[00:15:48] We get most of our stuff from Johnny Seeds.
+[00:15:50] So this is a good variety.
+[00:15:51] Right, so Cherokee head lettuce is 1 you might want to consider if you're wanting to do this.
+[00:15:56] This technique that we're going to be showing you here.
+[00:15:58] The next 1 would be magenta head lettuce.
+[00:16:01] So these all were in the same house.
+[00:16:04] We did find a different sections on, on, on different roads.
+[00:16:07] This is a trial.
+[00:16:08] This is a trial of what we're doing.
+[00:16:11] This is actually near, this is September 6th, 2022.
+[00:16:15] These are all September 6th pictures.
+[00:16:19] This 1 got a little lady on it.
+[00:16:21] It felt like it didn't head up.
+[00:16:22] Very nice it got more lady.
+[00:16:25] Because this is a challenge you're gonna have.
+[00:16:28] We'll show you when we get there how we do this.
+[00:16:30] How you can create it.
+[00:16:31] You got to be on top of your game here a little bit.
+[00:16:36] Then this is a variety called Monte Carlo Romaine type lettuce.
+[00:16:40] Overall, we were just for this time of year, we could have never done this.
+[00:16:45] We could have never done this if we wouldn't have tried to do what we were hoping to do.
+[00:16:51] But those seem to all work actually quite well.
+[00:16:54] The better head levels we did with the better head injury on a better head, we didn't like the results there.
+[00:16:58] It didn't work well.
+[00:17:01] The salad always seemed to do well, and I think we can improve that.
+[00:17:05] There's a few tweaks that we're going to make.
+[00:17:07] What's the name of the variety that you're going to be using?
+[00:17:08] The Lange Parle?
+[00:17:09] No, it's the 1 we grow right at the head of the mountain.
+[00:17:12] It's called Coastal Star.
+[00:17:14] Coastal Star.
+[00:17:15] Yeah, the Coastal Star didn't seem to...
+[00:17:18] These might fit a little bit more deep, because it's not like we're growing in 79 degree temperature We're trying to keep it around 85 so and they just seem to perform better those 4 varieties So we have a two-step process here planned for trying to implement and get these LVPD levels back into a manageable range.
+[00:17:38] 1 is we reduce sleep temperature with a movable light reflective cover when temperature exceeds 85 degrees.
+[00:17:45] These are actual temperatures taken off of a tomato production down in Mexico, which kind of demonstrates this principle.
+[00:17:59] So yeah, it's a video on YouTube done by Craveau greenhouse company CRAVO They have a lot of different things actually some of the some of the aspects of what we're talking about we kind of We got from them to try to implement what we were doing.
+[00:18:18] But this is the aspect of the difference between radiant and ambient temperature.
+[00:18:22] So if you put this cloud or artificial cloud like we're talking about over the leaf, it could be 98 degrees outside, but because you're not stressing, allowing that direct energy to hit the leak, basically making that air condition system work harder, you can actually keep it down closer to an ideal range for photosynthesis.
+[00:18:46] If you allow that direct heat during the middle of the day There's there's a much smaller degree difference and basically this plants under stress under this situation So during these hot times of the day during the summer we use a white button and we're going to show pictures But just to show you kind of what happens here.
+[00:19:02] Here's it varies by plant variety, but overall this is this is a decent principle Cooler loving pops is that the well even well?
+[00:19:13] I think this even applies across just because of well anyways but Basically what what this is saying here is that photosynthesis stops?
+[00:19:23] Because the actually the degradation of the core fill molecule starts twisting itself out of line and so it can't produce Anymore So basically you lose photosynthetic completely out of 105.
+[00:19:36] And you start losing it dramatically as you get to these higher temperatures.
+[00:19:40] And so really you want to keep that leaf temperature with minimum stress within this range to maximize your photosynthetic potential.
+[00:19:49] Because if you don't, the plant goes into starvation mode, and then everything just starts going haywire on you.
+[00:19:55] You could have perfect fertility in the soil, but your system won't work because you're too far out of line of the photosynthetic ideal of most crops, okay?
+[00:20:05] And that's why controlling this leaf temperature where yeast covers is so important.
+[00:20:11] Okay, this is, we use, it's, well, they sell it in 12, and I believe 15 foot.
+[00:20:19] 12, well, You can get different sizes.
+[00:20:21] We actually put 2 pieces together up on top of the house.
+[00:20:25] You'll see why.
+[00:20:26] This is a closer.
+[00:20:27] They actually sell it white.
+[00:20:28] Most of you might be familiar with the black, but this is the white.
+[00:20:31] They just don't add the carbon black into the into the plastic mix and This is what it looks like on top of the house And we're going to do a little demonstration Exactly so our it goes on top of the plastic.
+[00:20:51] It's an addition.
+[00:20:52] And light still gets through?
+[00:20:54] Oh, 0, you're right.
+[00:20:55] Can you keep the plastic on all summer?
+[00:20:57] So, we're going to answer all those questions.
+[00:20:58] What are you talking about?
+[00:20:58] I don't think so.
+[00:20:59] Why would you just pop plastic in there?
+[00:21:00] I don't know.
+[00:21:00] I don't know.
+[00:21:01] I don't know.
+[00:21:01] I don't know.
+[00:21:01] I don't know.
+[00:21:03] I don't know.
+[00:21:04] I don't know.
+[00:21:04] I don't know.
+[00:21:06] I don't know.
+[00:21:07] I don't know.
+[00:21:08] I don't know.
+[00:21:10] I don't know.
+[00:21:11] I don't know.
+[00:21:12] I don't know.
+[00:21:12] I don't know.
+[00:21:15] I don't think so.
+[00:21:18] We're trying to have you be able to listen to a couple of videos.
+[00:21:23] Okay.
+[00:21:31] So, the thing is that we put this, we put these covers on, we put this cover on top, but the thing is that you want to maximize the ideal sunlight of the day So we have this open until about 1030 in the morning then we should close it down and then in the evening about after 5 we open the entire house up again so basically you're allowing the plant to receive that direct sunlight when the BPD level in the environment is within the ideal ranges and once it gets too far outside of that, then you bring the covers down.
+[00:22:03] Does that make sense?
+[00:22:05] Because you want...
+[00:22:05] Okay, so this is how we do it.
+[00:22:10] On this composite where we put this white cover on, we put a string going over to the other side and ties in.
+[00:22:19] And then to put another string coming over to this side that ties in.
+[00:22:23] So there's 2 crossing over the top.
+[00:22:26] And then we put the white cover on in the middle.
+[00:22:30] I mean over the strings that we just put down.
+[00:22:34] And then on the ends of the strings that's not tied in.
+[00:22:38] So let's say the string is tied in there on the other side.
+[00:22:41] It comes over here.
+[00:22:43] Then I tie in another piece of string.
+[00:22:46] And then I throw that string over the top so that it makes this loop.
+[00:22:51] You see?
+[00:22:52] And so that string, this string on the underside, goes all the way under the white carpet tying it on the other side.
+[00:22:59] Then this 1 is tied into that and I throw it over the top.
+[00:23:03] That way, when I pull this, you see, the other side, it comes up.
+[00:23:09] And then it's repeated on the other side.
+[00:23:12] So that I can pull this string here and it pulls the other side up.
+[00:23:17] You see?
+[00:23:19] Okay.
+[00:23:21] Okay.
+[00:23:21] You're going to show how it goes.
+[00:23:24] We got another video.
+[00:23:26] I think we have a few here.
+[00:23:28] So when it gets to about 10 o'clock in the morning on a sunny hot Sunday we come here, the misters start going off inside.
+[00:23:36] We'll talk about that later probably.
+[00:23:39] And then we talk.
+[00:23:41] And we pull the house down.
+[00:23:48] It's a poor man's way of doing it, Alan.
+[00:23:52] Give the old greats the principle.
+[00:23:56] Yeah, and we said it's a poor man's way to do it.
+[00:23:59] You can tell, you've got to be there to do this.
+[00:24:02] You're not going to be at work during the middle of the day and do this.
+[00:24:06] Just like you would with row cover in some ways in the winter time.
+[00:24:09] You have to cover your crops at night and then uncover them in the morning.
+[00:24:12] This is the opposite.
+[00:24:13] Right, and the Craveau system that Al was talking about, which is probably single- I think it costs $100, 000 to cover an acre.
+[00:24:19] I mean, it's all automated.
+[00:24:21] You see what I'm saying?
+[00:24:22] It's all automated.
+[00:24:22] We don't have that kind of night, so we're just trying to remember this is our journey So we're trying to verify does this work does this make a difference Does this impact the quality of the plant?
+[00:24:33] So you got to be thinking, okay, who's going to be there to pull these sites up and pull them down?
+[00:24:38] We do this full time.
+[00:24:41] So if you don't have that ability, that's going to be a restricting factor.
+[00:24:45] Okay?
+[00:24:45] It might not work.
+[00:24:47] Probably it won't work.
+[00:24:48] Because you can't just leave that part on all the time because then your plans won't be enough light And they'll all go like we don't plan to like them in a bit of a life They all kind of looking for life and all that messes So there's that balance between Getting the early morning light and getting the evening light there so the plant can get enough light.
+[00:25:05] But once it gets way too hot, you've got to be able to alter that environment.
+[00:25:10] So we'll show you a little more.
+[00:25:12] People are like, putting all this, it's causing shade.
+[00:25:14] Well, the Thing is that if the environment is too far outside of that LVPD range you're not getting any benefit from that sunlight Anyways, and so better get 50% effectiveness than no effectiveness at all and kill your crop So it is it is a trade-off.
+[00:25:29] Yeah, so you keep in mind.
+[00:25:30] We were doing this with crops that are very high value crops.
+[00:25:33] We're not doing this for some corn.
+[00:25:35] Yeah, yeah.
+[00:25:36] I mean this is something where these are high value crops that if we can grow well through the summer, they will be stable set.
+[00:25:45] So we're not like wasting this time on just whatever.
+[00:25:49] These are high value costs.
+[00:25:52] Okay, so this illustrates the pull-up phase.
+[00:25:57] Sorry.
+[00:25:58] I hope you can.
+[00:26:00] I'm going to start pulling this string up.
+[00:26:01] Hang on, hang on.
+[00:26:05] Pulling very energetic.
+[00:26:06] Okay.
+[00:26:16] Good.
+[00:26:17] You want to go to the next 1?
+[00:26:31] Okay, so you see how it opens you back up.
+[00:26:33] Now this is the most elementary way to do it.
+[00:26:38] We're gonna show you in a second here a different house that we have that it will go I can see I can do that.
+[00:26:45] But in this way, This is just where we're just like we're just learn right trying to apply the Tech you know minimum viable Okay So this is our second version of trying to put shade reflective covers on top of houses.
+[00:27:07] As you can see this 1 is on top of this big house here.
+[00:27:12] I just want you to notice that if you plan on doing this yourself, You really need to make sure that you put some sort of rubber on the end of the house for the pipe roll because it will cut the plastic and then your plastic will rip off on the end of your house.
+[00:27:26] That sounds like a personal experience.
+[00:27:28] Yeah, of course.
+[00:27:33] We have this red lay flat hose that we cut in 2 and then we just tap screwed it into the top of the wiggle wire with a channel lock area.
+[00:27:47] That way it doesn't score the plastic and make it break.
+[00:27:52] And we have these crank arms here that we made.
+[00:28:04] That wasn't the way they were supposed to be.
+[00:28:06] Those usually hang free from each other.
+[00:28:08] They kind of got intertwined.
+[00:28:14] Just do it all the way to the top here.
+[00:28:17] We're going.
+[00:28:21] That's not wind, is it?
+[00:28:24] Well, a little bit.
+[00:28:25] That way you're not getting to your hand.
+[00:28:32] Wow.
+[00:28:33] Yeah.
+[00:28:33] Yeah.
+[00:28:44] Now, That's what you want to do right there.
+[00:28:49] You can even put a timer on it, connect it to a motor, connect it to a temperature sensor, or some sort of light sensor if you wanted to automate it.
+[00:28:59] But you can see how this can easily be automated.
+[00:29:03] Relatively speaking.
+[00:29:06] I mean, it's a lot.
+[00:29:08] With the smaller houses, you know, that are pulling up and pulling down by hand, like I said, it's a lot of work.
+[00:29:13] It's a lot of work.
+[00:29:14] We're not doing this in every house that we do it, you know, 3 or 4 different houses that we're trying to do it.
+[00:29:21] But our goal is to move more to this type of house structure and be able to automate the process and dial it in so that it should not, you know, When the temperature hits this or the humidity hits this, that will just roll itself in.
+[00:29:34] And then it'll, at certain times it'll roll back up, back up.
+[00:29:38] I mean, it's a formative way of doing it, but just kind of see, does this work?
+[00:29:43] Does it make that big a difference?
+[00:29:45] Because if it doesn't make any difference, then you're like, well, forget this.
+[00:29:49] If it makes this big a, you saw the picture.
+[00:29:52] I mean, that's a huge, it's like a total difference.
+[00:29:55] It makes sense.
+[00:29:56] Yeah, it makes sense to do it that way otherwise you're seeding stuff your plant You know you're taking it through your seating it all this work energy into all the up front you're putting it there Yeah, Right so like about usually about 10 1030 is when we'll pull that down You know all the pins right so if we have a we got system move through.
+[00:30:24] It's cloudy all day Right so it all depends on We're just we're just kind of I mean if you are a market gardener you do this full-time you know how much you watch the weather.
+[00:30:40] You watch the weather.
+[00:30:42] I watch the weather every night before I go to bed.
+[00:30:45] You know, they predict what the weather's gonna be.
+[00:30:48] They're not always right, right?
+[00:30:49] But that gives you, you know what the weather's doing.
+[00:30:53] So you just watch it.
+[00:30:54] And you just know.
+[00:30:55] And you just want to be able to.
+[00:30:57] The idea is we're trying to just tip the balance of nature in favor of the plant.
+[00:31:03] We're trying to tip the balance of the atmosphere of the conditions to help the plant thrive.
+[00:31:09] You know what it feels like to be out in 105 degrees?
+[00:31:12] Maybe you don't.
+[00:31:16] We go inside for 3 or 4 hours during that time.
+[00:31:20] We don't have to if we're going out to work in 1 of these houses.
+[00:31:24] We're going out to sucker cucumber plants or whatever, all of a sudden it's 85 degrees out there.
+[00:31:31] Can you imagine working?
+[00:31:32] It's 105 degrees or 110 degrees outside, and you're in a house, you're working.
+[00:31:37] You really not even know how to sweat.
+[00:31:39] Well, I mean really.
+[00:31:40] Still sweat.
+[00:31:41] Not much.
+[00:31:41] Yeah, it's a big deal.
+[00:31:45] Because exactly what's happening, the plant is happening to you.
+[00:31:48] Right.
+[00:31:48] Right.
+[00:31:49] I mean, you know how you feel tired in the summertime You're sweating so much think about the poor little plant that can't go and get in the air condition I mean, so I mean especially those cool Hot You know we have okra just that way of this house, right?
+[00:32:06] And it's just going like randomly.
+[00:32:10] And it gets a little cold and it's like, whoop!
+[00:32:13] So anyways, okay.
+[00:32:16] So ideal BPD levels for cool and warm crops.
+[00:32:20] This is what we're looking at.
+[00:32:21] This is what we're talking about.
+[00:32:22] This is a significant, I mean, most people might not think it, but it's like you start getting up into these temperatures and you need to get into these higher humidity levels.
+[00:32:34] And the thing is that as you add the humidity to the environment, it automatically creates a buffer for it being able to peak out at higher temperatures.
+[00:32:43] I don't think you really would ever see a 100 degree day when it's 70% humidity or 80% humidity because that it creates a buffer usually for it to not peak out at height Because at least in our areas we really don't get high high temperatures unless the humidity is low.
+[00:33:03] Yeah, I won't go over 100.
+[00:33:05] I don't know, do most of you get over 100 and you have 80% humidity?
+[00:33:09] Yeah.
+[00:33:09] Yeah, really.
+[00:33:10] Where are you from?
+[00:33:11] I'm in southern New York, Tennessee.
+[00:33:13] Yeah.
+[00:33:14] And it's 95, it could be 90% humidity.
+[00:33:18] Right, right.
+[00:33:19] 95, but it feels like 110.
+[00:33:21] How closely do you track it?
+[00:33:24] How closely do I track it?
+[00:33:25] Yeah.
+[00:33:26] Not yet, but we'll do that.
+[00:33:29] We can come back and circle back to this at last conference.
+[00:33:31] I thought people were like, oh, here it's so hot, it's a hot humid environment, even up here, we'll have rain and it'll get.
+[00:33:38] But I was shocked that when temperatures get up to this, humidity correspondingly is much lower than people think.
+[00:33:45] I ask people, I say, so what do you think the humidity is today?
+[00:33:48] They're like, oh, it must be at least 60, 70% humidity.
+[00:33:51] I'm like, it's actually 35.
+[00:33:53] But because you're not tracking it, and you're not thinking of the connection between that, what happens, though, is as the temperature drops during the evening, the humidity can go up to 97%.
+[00:34:04] Because as that air cools and condenses, you have that humidity relative to the air volume.
+[00:34:10] So I hear what you're saying.
+[00:34:11] I'm just like, that's why I ask, how closely are you tracking it?
+[00:34:14] Because for me, I would have said, oh, the humidity's so much higher, but when we actually started tracking it from day to day, the trend just repeated itself consistently.
+[00:34:22] But I'm open to being corrected.
+[00:34:24] So you come back next year.
+[00:34:25] I'm going to track it.
+[00:34:27] OK.
+[00:34:27] Because it's a wonderful option to get.
+[00:34:28] We have what's called heat index.
+[00:34:30] Because it'll be 90 degrees, but it feels like 105 because the humidity is high corresponding to the temperature.
+[00:34:40] But I will track it.
+[00:34:43] I'm all for the scientific method.
+[00:34:44] So You come back next year and you show me your data and I will happily re-correct.
+[00:34:49] Okay.
+[00:34:49] Okay.
+[00:34:52] Okay.
+[00:34:52] Okay, our two-step LPD plan, we reduced leak temperature, we already went over that.
+[00:34:57] The second 1 is we grew inside hoop houses with sides down, okay, to reduce drawing wind on the crop and used foggers and timers to pulsate humidity into the house during the hottest parts of the day.
+[00:35:11] So, now this was very counterintuitive.
+[00:35:15] I'm thinking like you need to cool it off.
+[00:35:18] You raise the sides Right because it gets so hot.
+[00:35:21] I mean it would but when you put that white Reflective you have a bit of power on it.
+[00:35:28] It could be a hundred and 10 degrees And you have the hoop house down for the most part right I mean they crack You may have a crack up on the side a little bit But we used to crack it up like over our head right push this thing all the way up roll that thing in try to get The air in let's get this thing cool up Well, what what what it was just adding a lot of dry wind to dry out like a hair bar I just it just made it worse on the work number.
+[00:35:53] This is our journey remember great song great song What's the question I don't know, we need, what?
+[00:36:01] Just to make sure I understand, so these plants that you're talking about, food combination, so many plants, they don't necessarily need 10 hours of photosynthesis to be okay with 5, 6 hours, or a high-distance extension?
+[00:36:14] Let's come back to that at the end, and we will, but keep that in mind.
+[00:36:18] Well, I'm not having it if we don't hurry.
+[00:36:21] This is basically what our houses look like.
+[00:36:23] As you can see, it's on the end there, up a little bit, right?
+[00:36:27] Just a little.
+[00:36:29] But mostly down.
+[00:36:30] This would almost be suicide if you were trying to do this without a white or black cover.
+[00:36:35] It would be.
+[00:36:35] It would be suicide.
+[00:36:37] But then we have these foggers, okay, inside the houses.
+[00:36:42] We mentioned these yesterday.
+[00:36:44] That's the CoolNet Pro fogger.
+[00:36:46] This is what we do to introduce humidity into the air.
+[00:36:49] But we have a space, I don't know what the spacing is, but do you remember what the spacing is?
+[00:36:53] I think it's every 6 feet.
+[00:36:56] Yeah, it's every other 6 feet.
+[00:36:59] So it's humidity and they're all too cool in it.
+[00:37:02] Exactly, because as you introduce humidity into the air, evaporation takes up energy.
+[00:37:09] This is why I mentioned that it's very hard to hit those high temperatures when you have humidity, because it takes energy out of the air when you get up to these levels.
+[00:37:20] This is what it looks like.
+[00:37:21] You can see the humidity coming down on that crop inside there.
+[00:37:24] It's a very fine mist.
+[00:37:26] It's a very fine mist.
+[00:37:27] You want at least 30 psi in your system to run these misters.
+[00:37:32] Higher would be preferable, maybe somewhere around 40, 50, but we have 30.
+[00:37:37] You can see here, We have the plastic side pulled up here you see it That's the plastic that this white Part is much lower, and it doesn't go all the way to the ground It's about whatever couple feet off the ground and the nice thing too is that you can actually transplant crops out at 105 degree What day in the middle of the day if you want to if you have this to go along with it?
+[00:38:00] So you get it even opens up your availability to plant at any time of the day, not just the early morning or in the late evenings.
+[00:38:06] You can plant whenever you want to.
+[00:38:07] So some areas go in early right at the bottom?
+[00:38:10] Yeah, so there is a little air exchange at the bottom, but things that you don't want to open it up all the way because If the air exchanges too rapidly, all the humidity that you just added to just gets pushed right out of the house.
+[00:38:20] So you want to hold it down.
+[00:38:21] That's why you have to do this inside a structure.
+[00:38:25] Okay.
+[00:38:26] And then we use this.
+[00:38:27] It's a DIG timer, but it's called a propagation timer.
+[00:38:32] And basically what this gives you the ability to do is to set a start time.
+[00:38:35] So maybe for us it would be 1030 in the morning until 5 o'clock in the evening, run a 30 minute cycle, a 30 second cycle or 2 minute cycle every 20 minutes for the entire day.
+[00:38:46] So it's pulsating, actively pulsating into that house at 20 minute intervals during the hottest part of the day and then keep the humidity up.
+[00:38:53] Well it would be nice from an automated standpoint, right?
+[00:38:56] Is that on our germinator, you don't see our germination chamber here, but on our germination chamber, we have these little controllers that when the humidity goes below a certain percentage It automatically pops on.
+[00:39:07] We don't have that here.
+[00:39:08] We just kind of swagged it.
+[00:39:10] We were just kind of guessing the idea of Well, let's try this But wouldn't it be neat to dial this in and say once that humidity goes below this number, boom, these things kick on, take it back, boom, kicks it off.
+[00:39:23] They have controllers out there that'll do all the work.
+[00:39:25] And trust me, it didn't take us long.
+[00:39:28] It probably took a couple, within a week, we had this time reward because we were running out there every 20 minutes, 30 minutes, turning off for 2 minutes, turning off for a half second.
+[00:39:39] Now listen, listen, listen.
+[00:39:41] We can't do this.
+[00:39:42] I mean, you know.
+[00:39:43] This made our lives a lot easier.
+[00:39:45] Just, and this is a low budget.
+[00:39:47] We did this very well Obviously we have the structures and stuff like that.
+[00:39:51] But I mean we tried to do it on the cheap to just See if what this would do would make the difference.
+[00:39:59] I mean these Cravo systems I mean they're tens and tens of thousands of dollars and it's all automated.
+[00:40:10] And I mean wouldn't it be neat if you could somehow tap into that little bit where you can automate some of this so it just makes your life a lot more it's a lot of work it's a lot of work it was for us this last year it was a lot of work but little simple things like this just all of a sudden you got the nice little upside you got the little time it all becomes you're there I mean we're farmers We're not we're not going working somewhere for 8 hours a day and coming back.
+[00:40:36] We're there So we're saying like hey if this could work It's gonna make a difference So just this was a quote from that quote we got at the beginning but the idea that agriculture should be advanced by scientific knowledge and We're not saying This is total scientific knowledge.
+[00:41:02] We're not researchers.
+[00:41:03] We're just showing you what we did this past year and kind of the difference it made for us in South Central Oklahoma.
+[00:41:12] So, but if you start measuring some of these things, you might kind of, you might find some things.
+[00:41:19] There's other things we're talking about how we might want to improve upon this.
+[00:41:23] Right?
+[00:41:25] Tomatoes it's going to need to be a little different.
+[00:41:27] Swamp cooler and some different things that maybe Just kind of add a little more humidity to it on a more consistent basis and maybe get a little more wind circulation going on We're looking at we're looking at trying to improve the farm.
+[00:41:40] This was our journey this last year So that's what we can share.
+[00:41:44] We'd be happy to take any questions if you will.
+[00:41:46] Yes On the big time Did you say in a previous lecture, did you say there was someone here that's selling them?
+[00:41:53] That would be...
+[00:41:55] Was it the Friendly Farmer or was it...
+[00:41:56] Farmer's Friend?
+[00:41:56] I don't think you sell the propagation timers there do you?
+[00:41:57] Well, they should.
+[00:42:02] Well, they know more than I do about working with Gala and what the automation there is working with.
+[00:42:14] Yeah, That could work, but I don't know if that's being marketed yet.
+[00:42:18] So I don't think so currently, but Jonathan, you all welcome Jonathan, say Jonathan, we need you to carry this timer.
+[00:42:26] You know, we might have lied, you know.
+[00:42:28] But you can look it up online.
+[00:42:30] But remember, it's a propagation timer.
+[00:42:32] It's not a regular irrigation timer.
+[00:42:34] It gives you the ability to run cycles.
+[00:42:37] Yes?
+[00:42:39] What's the difference between this and shade cloth?
+[00:42:42] So the difference between this and shade cloth is that for most shade cloths, they're black or a darker color.
+[00:42:50] And it's like wearing a black shirt, in my opinion.
+[00:42:52] This is my opinion.
+[00:42:53] It's like wearing a black shirt on a sunny day.
+[00:42:56] It'll prevent you from getting sunburned, but it's not going to make much of a temperature difference.
+[00:43:00] With the white reflective covers, you're actually radiating it back instead of absorbing it.
+[00:43:05] So that's the biggest difference.
+[00:43:06] Secondly, to cover a 110 foot house that's 17 feet wide like those 2 houses we had, costs about 300 bucks to do it with the white cover.
+[00:43:15] If you were to do that with regular shape cloth, it probably cost you a couple thousand maybe to do it.
+[00:43:20] Unless you're getting it through, well, I don't know what farm strength is the cost of it.
+[00:43:23] I mean, it's more expensive.
+[00:43:25] And the thing about the white cover, it wasn't like we came up with this idea.
+[00:43:28] We were looking at the Craylo system, and we were trying to copy kind of like, well, I mean, we can't afford that, but what could we do maybe similar to that?
+[00:43:38] So, now I'm talking, well, what about white ground cover?
+[00:43:42] Let's try white ground because it still likes more light in a dark shade cloth and it helps reflect that heat back right which is a big issue And it helps impact the temperature So we felt As well you probably could I don't know how durable a tie-back would be because you're moving this thing up and down all the time, so you have to think about durability.
+[00:44:15] But in principle, I think it could okay Uncle John, and then I want to come back and get this guy's question here, but so with the roll down 1 How do you keep the wind?
+[00:44:32] So you couldn't quite see it, but it has ties over it to prevent it from buffering.
+[00:44:37] But it's mule strap that we run it every...
+[00:44:40] You can buy it online.
+[00:44:41] They have a 25 pound...
+[00:44:43] Yeah.
+[00:44:45] So it's like every 20 feet and we tie it in and we get some pretty significant winds We do and usually those comes with storms so our usually the cover is rolled up during a storm So it provides a very low profile because it's cloudy when a storm's moving in And so we haven't had any issues with it bumping or being thrown off the house.
+[00:45:04] That's our experience.
+[00:45:05] And then at nighttime if the storm moves in, it's up anyways because you opened it for the evening.
+[00:45:09] So, yeah.
+[00:45:12] Let me, the question was, is...
+[00:45:12] All synthesis?
+[00:45:14] Right.
+[00:45:14] And how many hours in particular is there after these packs and wipes?
+[00:45:21] I think the minimum, brother, That's a good question.
+[00:45:24] I don't have the exact number on it The white cover Yeah, it does actually less The UV is usually taken out pretty much by the greenhouse bill So it's not getting in there just because of that after that wouldn't be the white the white obviously would reduce it as well So as far as we actually have a light sensor meter on our little weather station, and it does like volts per meter squared, it's a measurement.
+[00:45:53] And I put it outside on a cloudy day, and I put it outside under the cover on a sunny day, and I found that during the middle of the day, the volts per meter squared was about, I think it ran about roughly twice, it left in about twice the amount of light, if I remember it correctly, as a cloudy day would let in.
+[00:46:15] So it's actually letting more light than a cloudy day would into the house.
+[00:46:19] But the thing is that during the middle part of the day, if you're outside of that VPD range, you can have all the sun you want, but you're not utilizing it at all.
+[00:46:28] So basically, some people are like, well, that's a compromise.
+[00:46:31] Well, it's not really.
+[00:46:32] You're getting more benefit to the plant by using it.
+[00:46:35] But you need to roll it up during the morning and evening to maximize that.
+[00:46:39] That's it.
+[00:46:39] Hang on, I'm sorry.
+[00:46:40] You just, right, so.
+[00:46:42] So the question is that, what do you do when you have varied crops, like cucumbers and peppers?
+[00:46:46] And row cover.
+[00:46:47] We were talking about like 1 and a half pounds row cover.
+[00:46:49] So row, yeah, 1.5 pounds row cover versus this material.
+[00:46:53] I would be really concerned about the durability.
+[00:46:54] I mean, row cover is periodically sensitive as it stands.
+[00:46:57] As far as that pair of white, how do you know?
+[00:47:00] Yeah, I mean, I imagine it would be fairly comparable.
+[00:47:02] DeWitt designs this particular cover as a row cover.
+[00:47:07] That's what it's made for.
+[00:47:08] It's a frost blanket just with their DeWitt thing.
+[00:47:11] That's how they market it.
+[00:47:14] For me, it's a durability factor.
+[00:47:17] You understand the principles, however you want to implement them, and whatever you feel like is durable enough.
+[00:47:22] As far as the second question, this is where I think even in the south, or even in humid environments, this is where swamp coolers can really play a role, as far as humidifying air, but not, because 1 of the problems is that cucumbers, like the thin, skinty cucumbers or lettuce, it can take a lot more water on the leaf without having disease issues.
+[00:47:42] But tomatoes would be more sensitive, but they still need to have roughly the same BPD.
+[00:47:46] When you're actually having the water hit the leaf, it's actually more than what the humidity in the air is reading, because it's actually wetting the leaf.
+[00:47:54] So it's more like 100% what the leaf might experience.
+[00:47:57] So if you could do...
+[00:47:58] But a lot of people don't like using swamp coolers in the south because they say, well, the humidity is too high, it's not very effective, let's say, which is true, but in combination with the white cover where you're reducing that radiation into the house, I think the swamp cooler then actually starts making sense, Even in the south where you have higher, I mean in the desert you're looking at like maybe 12% humidity during the summertime.
+[00:48:24] We're looking at like 35 during the middle of the days.
+[00:48:28] So just changes so radically fast as that temperature ramps up, the humidity just really falls out.
+[00:48:35] Right.
+[00:48:36] So, and this is children.
+[00:48:39] I do not know what the percentage is they probably have a spec so Does the percentage of transmission between through the the way of coverage?
+[00:48:47] Yeah, I don't know which 1 we actually got but you're right there are there are actually I think we had both and I can Tell the difference But Here's the thing if what we can do is just to stimulate Go back and try some of this you may find a better approach that works more effectively people read This is just our this is our first this is our journey, right?
+[00:49:14] So We want to what do we need to have other somebody else come back next you say hey I took that idea this is what I did with it, and now this is what I have worked for me right and so this is Like don't don't take don't go on you You don't have to go home and do exactly what we do, but you kind of get the idea.
+[00:49:34] And then look up LVPD online.
+[00:49:36] Go to the Craigo site and look at their videos.
+[00:49:39] You'll see that there's some pretty amazing stuff going on out there.
+[00:49:42] People are drawing stuff and temperature can find the stuff you think is actually happening.
+[00:49:47] And it's not all that complicated.
+[00:49:49] So this go in and then you're probably.
+[00:49:52] If you know nobody's gonna be around to manually draw or put up the reflective material, Is it better to leave it up or down for the day?
+[00:50:03] Down.
+[00:50:04] Just go ahead and leave it down for the day.
+[00:50:06] I wouldn't do that too many days in a row.
+[00:50:08] I'm talking about like the second.
+[00:50:09] If you didn't want to go out there and mess with it on staff, leave it down for the day.
+[00:50:13] Down.
+[00:50:14] Absolutely.
+[00:50:15] It's worth it.
+[00:50:16] And maybe I'll be glad.
+[00:50:18] Yeah, go ahead.
+[00:50:18] I'll have to leave it.
+[00:50:20] Then you know what's happening tomorrow.
+[00:50:22] Because you did so.
+[00:50:23] Yes, ma'am.
+[00:50:24] The way a whole house of tomatoes, okay, Yeah So what I use a swamp cooler or the fog remisters if I was just doing a hoop house full of tomatoes with the reflective cover?
+[00:50:44] What we're going to try to try this year is we're going to put a swamp cooler in the end of 1 of these smaller houses and test it.
+[00:50:49] I think that is that's the way forward with those types of crops.
+[00:50:54] So but you know it's really what your budget is right?
+[00:50:58] So you know That's going to be in as far as question actually if you want to keep answering questions.
+[00:51:03] Well, let's let's close out We can ask more questions.
+[00:51:05] I need to set up for the next class here because I'm the next 1 there Let's just close with more prayer and that dad can answer more questions.
+[00:51:11] Why set up?
+[00:51:12] Dear father in heaven.
+[00:51:14] Thank you for your wonderful creation and how there's laws in nature that if you understand them, then you can start working with them instead of against them.
+[00:51:23] And, Lord, it's just like our bodies are our health.
+[00:51:26] There's beautiful laws that you've given or the laws of flight.
+[00:51:31] We do best when we obey the laws closely and we learn and it's something steady that we can create our foundation off of.
+[00:51:40] We thank you for that.
+[00:51:42] And I pray that everyone here will be able to apply this in a way that will benefit them, and that we might have more wonderful testimonies next year or exhortations or refutes on what we got wrong here.
+[00:51:54] However it needs to happen, we're open.
+[00:51:57] Amen, we ask.
+[00:52:01] This media was brought to you by Audioverse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:52:10] If you would like to know more about Audioverse, or if you would like to listen to more sermons please visit www.audioverse.org

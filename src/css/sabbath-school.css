@@ -513,6 +513,8 @@ a.ss-chip.ref {
 .ss-yt-time { font-size: .8rem; font-weight: 600; text-decoration: none; margin-right: .2rem; white-space: nowrap; }
 .ss-yt-text { font-size: .9rem; margin-top: .15rem; }
 .ss-chip-lesson { background: var(--bs-success-bg-subtle) !important; border-color: var(--bs-success-border-subtle) !important; }
+/* verses cited near a clicked text in its videos tab */
+.ss-chip-near { background: var(--bs-secondary-bg-subtle) !important; border-color: var(--bs-secondary-border-subtle) !important; }
 .ss-yt-transcript summary, .ss-yt-full summary { cursor: pointer; }
 
 .ss-yt-verse { font-size: .9rem; margin: .15rem 0 0 .2rem; }

@@ -1,0 +1,758 @@
+[00:00:00] So we talked about your research.
+[00:00:01] So I'm going to talk a little bit about some tools that you can use with the research that you've done, the things you've learned, the data you've collected, as you've learned more about the people that you are serving.
+[00:00:12] So 1 of the most important assets you can build in your business is an email list.
+[00:00:19] How many of you know influencers on social media and they have 100, 000 followers?
+[00:00:24] No, I'm asking if you know those people.
+[00:00:27] Okay, what's really interesting to me is that I've reached out to a number of those people because I host summits.
+[00:00:32] That's 1 of the things I do for the health area and so I will host summits and get experts to come and talk on their area of expertise on my summit.
+[00:00:42] And some of those people have hundred thousand people on their social media following list, and they have no email list, so they don't come on my summit, because I only do it for presenters that have email lists.
+[00:00:54] But your most valuable asset, if you ever want to sell your business, maybe you decide you want to move into something else and somebody else can do what you're doing, your email list is going to be a big part of the value of your business.
+[00:01:08] So whatever you're doing, always be looking to get those contacts on an email list that you can track, that you can communicate with, that you can share your value with in a way that is going to be useful to them.
+[00:01:25] So using a list server is really the only way to do it effectively.
+[00:01:29] I know some people that do Google distribution list in Gmail.
+[00:01:34] But those are not very effective because spam filters kick a lot of those out if you have multiple addresses on an email.
+[00:01:41] A lot of people are not even seeing your emails if you do that.
+[00:01:45] And most of us don't have the time or the resources to do 1 by 1 emails.
+[00:01:50] So I just don't recommend that.
+[00:01:51] MailChimp is a good starter 1 if you haven't used 1 before.
+[00:01:55] Active Campaign or Go High Level.
+[00:01:59] Go High level is a fairly new product, but it's building a very good reputation.
+[00:02:04] And they have an extraordinary number of features, which you probably won't need if you're starting, but it's great for growing into.
+[00:02:13] And they have a CRM, customer response management program, built into it so that it's easy to track your communications with your people.
+[00:02:24] So like it's 1 thing to get everybody's name on an email list, but it's another to be able to say, oh, Who hasn't responded to anything I sent out for 6 weeks?
+[00:02:34] Or who's been opening every single email I sent out?
+[00:02:38] And to be able to respond and then send them a text or send them an email back or give them a phone call.
+[00:02:45] Because maybe they're knowing and liking you enough that they're ready to buy from you.
+[00:02:51] So that's what a CRM is.
+[00:02:54] I think it's customer relations management.
+[00:02:57] That's what it stands for.
+[00:03:00] Customer relations management.
+[00:03:01] You want some kind of a system as you're growing that you can do this.
+[00:03:06] You can start by just having an email list that allows you to segment.
+[00:03:09] I mean, you can start with that.
+[00:03:11] That's MailChimp.
+[00:03:12] MailChimp or ActiveCampaign.
+[00:03:15] Go high level has more features for the price right now.
+[00:03:19] Because they're new in the market, they're trying to undercut.
+[00:03:22] So you can get in on them at a much lower price than some other software that does a lot of the same things.
+[00:03:30] So depending on how fast you want to grow and how many resources you want to put into your marketing, Go High Level might be a good fit.
+[00:03:37] I have a lot of my colleagues that are entrepreneurs that are using Go High Level.
+[00:03:41] I have some of my mentors that are moving to Go High Level from what they were using before.
+[00:03:46] So it's getting traction and it seems to have really good customer service.
+[00:03:51] And those are things that can be really important.
+[00:03:53] Now, segmenting your list using tags.
+[00:03:56] Anybody here not sure what I mean when I say that?
+[00:04:00] OK.
+[00:04:01] So when you have a server like MailChimp, oh, that little thing came up again.
+[00:04:06] Okay, alright.
+[00:04:08] So, segmenting your list is super useful for your communication.
+[00:04:14] You know how we talked about how important communication is?
+[00:04:17] So, segmenting is how you communicate more effectively.
+[00:04:20] It means that if you know somebody is only interested in your skin products, but they're not interested in your tonic, you're not going to be sending them emails about how good your tonic is, Because they really want your skin product.
+[00:04:33] So maybe they like your baked goods, but they're not really interested in your produce, or vice versa.
+[00:04:40] So knowing what your customers really like about what you're offering is helpful, because then you can tell them when you have a sale on their favorite products, or group of products, or category of products, versus things they're not interested in.
+[00:04:54] So when you collect people's emails, you have the option with MailChimp or ActiveCampaign or GoHigh Level to put a tag on their name that gives you information about where they came from.
+[00:05:10] OK?
+[00:05:11] So you can have opt-in forms.
+[00:05:15] You know the opt-in form.
+[00:05:16] Everybody knows.
+[00:05:17] You just put your name, your email, and your phone number, and you get something.
+[00:05:21] It's like it's all over the place.
+[00:05:22] How many of you have ever used 1 of those?
+[00:05:24] OK, when you do that, the back end is hooked up so whoever is collecting your information knows what the advertisement was around it, what it was that you were signing up for.
+[00:05:36] So for me, people can sign up that they're interested in nutrition.
+[00:05:39] Or they can sign up that they want to reverse diabetes.
+[00:05:42] I don't necessarily send the same stuff to both people.
+[00:05:45] I have some people on my list that are people that came to my public school adult education diabetes reversal class and none of them are Adventists.
+[00:05:57] So I have them tagged so I know who they are.
+[00:06:00] So I'm not necessarily sending them some of my other content.
+[00:06:03] It depends on who they are and where they are in their customer journey, which we're gonna talk about in a minute.
+[00:06:09] Also, as you do your research, you might find that you wanna create product variations based on what you learn.
+[00:06:15] So like I learned when I was talking to the organic food store about selling my microgreens, I learned that they liked 2 specific sizes.
+[00:06:28] So like how to package it.
+[00:06:29] They wanted a small package and they wanted a larger package.
+[00:06:32] So I had 2 different kinds of clam shells because it was 2 different price points.
+[00:06:37] So I sold wholesale to them, which meant they bought more volume and so I had a lower margin, but they bought more volume.
+[00:06:47] And so they got a good price so they could still market up and still be in the market.
+[00:06:53] Or you might be wanting to sell retail.
+[00:06:56] Retail is like when I sold to chefs.
+[00:06:58] They paid top dollar For the same microgreens.
+[00:07:02] Okay, so don't get stuck thinking that because you think your product is worth this much, that's the only price you can sell it at.
+[00:07:09] The price you sell it at is what its value is for the customer.
+[00:07:14] Okay, And a lot of that can be around service, around quality, around excellence.
+[00:07:20] Like my microgreens, they could put in the fridge and they looked good 2 weeks later.
+[00:07:24] That's a huge, huge selling point for stores and chefs.
+[00:07:30] Hydroponic microgreens do not hold up that way.
+[00:07:33] It's just a fact.
+[00:07:35] So sorry if some of you are doing hydroponics.
+[00:07:38] But there's just a difference in the way that the plants grow.
+[00:07:42] You might find that you want to do custom packages.
+[00:07:45] Sometimes that's where the money is, where you take custom orders and you bundle stuff in specific ways for people that they like special.
+[00:07:54] Or you might have delivery options.
+[00:07:56] You drop off, they pick up.
+[00:07:59] You know, you have different things and those can be valuable to people.
+[00:08:02] Some people don't have a lot of time.
+[00:08:03] So if you make it easy for them to pick up what you've got or to get what you have, that's really nice.
+[00:08:10] Delivery options would include things like an automatic download when somebody signs up.
+[00:08:15] That's a delivery option.
+[00:08:16] They don't have to wait.
+[00:08:18] They can get what they're looking for right now.
+[00:08:21] There's a lot of value in that.
+[00:08:23] Like if I'm in the middle of doing a project and I see an ad come across that has something that I need for my project, if it's something where I have to enter all my information and pay and they're going to ship it to me, forget it.
+[00:08:35] If I can get a free download or a low cost download, I can get it right now and I can open it up and I can read it and I can put it into the course I'm building, that's worth a lot to me.
+[00:08:44] So think about your delivery options.
+[00:08:46] And that's where information products can be really, really nice, because you can get more margin on information products than almost anything else.
+[00:08:54] Because once you've created it, it doesn't cost you anything to sell 1, 000 of them or a million of them.
+[00:08:59] It's all the same effort that went into it.
+[00:09:02] And it can automate all that.
+[00:09:04] So thinking about how you can do that with what you're doing, like if you're mentoring, maybe there are people that want specific mentoring for physical education businesses, like gyms.
+[00:09:19] Or maybe you want to work with people that are opening brick and mortar stores.
+[00:09:24] Or maybe, I mean like there's a lot of areas in business you can mentor, right?
+[00:09:29] So you need to figure out what's the match that you can develop with your avatar.
+[00:09:36] Okay, some other tips around your marketing.
+[00:09:42] Check your messaging.
+[00:09:43] Okay, when we talked about getting information, you'll see this 1 about joining Facebook groups?
+[00:09:50] That can be really helpful market research.
+[00:09:54] Become a member of groups that have, groups of people that are interested in whatever it is you do.
+[00:10:00] And then start reading the post.
+[00:10:03] Look and like make, copy down, what are the questions people are asking?
+[00:10:07] Are there questions you can answer?
+[00:10:10] If you can, answer them in the group.
+[00:10:12] If you consistently start interacting in the group and you show up as an expert, people will start clicking on your name and checking out your profile.
+[00:10:22] So make sure your profile is worth looking at.
+[00:10:27] Don't make it as some hidden profile with a gray picture and a header that has some large slogan and half the slogan's running off each end so you can't even read it.
+[00:10:39] Or, you know what I'm saying?
+[00:10:41] Have any of you seen those Facebook pages?
+[00:10:43] Hopefully none of you have those.
+[00:10:45] But you really wanna think about that because it's part of, you know how we talked about your character and the values that you are showing people?
+[00:10:53] You want your personal profile to reflect that.
+[00:10:57] Facebook doesn't like you to advertise and do business on your personal profile.
+[00:11:01] But you can put things there that let people know what kind of a person you are.
+[00:11:08] Like, I will sometimes put my business logo on that page, but in the context of something else.
+[00:11:16] You have an opportunity to put a little phrase down there about what you do?
+[00:11:19] Think about what you put in that little spot.
+[00:11:23] Because that's what people will see when they just click over and look at your profile.
+[00:11:27] And it can make a difference.
+[00:11:28] Like I'll look at some people's profiles and I'm like, no, not messaging them.
+[00:11:33] They're not my people, okay.
+[00:11:35] But there's others that I'm like, ooh, this is definitely somebody I want to talk to.
+[00:11:41] So you think about what what people are needing, how you serve them, and make that a reflection so that you're serving them with every contact they have with you.
+[00:11:53] Okay, so another thing that's really important is you want to know the vocabulary that your avatar is using.
+[00:12:06] Like what do they say?
+[00:12:07] Like I'm a nurse, so I'll say things like, we're talking about diabetes, there's people that have high glucose and their A1Cs are out sky high, but what most people are saying is my blood sugar is out of whack.
+[00:12:20] So when I write messages, I use the language that my avatars use, not necessarily what I use or what I think sounds professional or anything.
+[00:12:32] And this messaging is verbal.
+[00:12:36] It can be auditory, it can be written.
+[00:12:40] Like you can send an email out that has nothing but a link to you talking.
+[00:12:44] So they can hear your voice, get to know you.
+[00:12:46] It's like, don't get stuck with email, it just has to be a big long message.
+[00:12:51] It's not necessarily a blog post.
+[00:12:52] You can send videos and emails.
+[00:12:54] You can send audio messages and emails.
+[00:12:56] I have a mentor that does what she calls Monday morning coaching calls.
+[00:13:03] And she just records like a 6 to 8 minute audio to encourage, to motivate, to share an insight, whatever it is, and then she'll send it out in an email.
+[00:13:16] And there's a lot of value to that, if your content is worth something, right?
+[00:13:21] So just be thinking about how you can serve people.
+[00:13:24] And then in all of your messaging, you wanna make sure it's consistent, like across your emails, your social media, Signage for your business, your logos, your branding.
+[00:13:33] Try to make everything match.
+[00:13:38] And then test different ways of messaging.
+[00:13:39] Like find out if your people prefer to watch you on video, or do they prefer to listen to you, or do they prefer to read what you write?
+[00:13:47] And then do what they like.
+[00:13:50] So depending on your demographic, if you have a really young demographic, you want to be on Instagram.
+[00:13:56] That's a very young demographic.
+[00:13:58] TikTok's even younger.
+[00:14:00] So depending on who you're trying to reach.
+[00:14:03] Facebook is more middle-aged these days.
+[00:14:05] It's like 35 and up.
+[00:14:08] Not saying that there aren't groups for young people, but that's more of a platform for older people.
+[00:14:15] Also be thinking about how long your messaging is available.
+[00:14:19] You go to all the work of doing a video or doing an audio or whatever, it's like you want it to get as much mileage as it can.
+[00:14:29] So platforms that give you more mileage are Pinterest and YouTube, because your stuff is evergreen and it's searchable.
+[00:14:37] That is not true for Facebook and Instagram.
+[00:14:40] It falls off people's feeds so fast these days that they say, assume, on either Facebook or Instagram, assume nobody's ever seen anything you posted, period.
+[00:14:56] Because most of the people you're trying to reach probably haven't seen you, even if you're posting every day.
+[00:15:02] So, it's so, like, some places have longer lives than others.
+[00:15:07] YouTube is amazing.
+[00:15:08] I mean how many of you have watched things that were recorded on YouTube 10 years ago?
+[00:15:11] Because it came up in a search you looked for, right?
+[00:15:14] It's just there and once you put it up there it just keeps going.
+[00:15:19] You know they say that people need about 17 hours of contact with you to truly know, like, and trust you.
+[00:15:28] If you were to do that one-on-one with people it's gonna take you a long time.
+[00:15:33] You can go on YouTube.
+[00:15:36] You have 30 minute something, which is kind of long.
+[00:15:40] But if you do something that's for 30 minutes, you have 100 people watch it, that's 50 hours of contact.
+[00:15:48] And it maybe only took you 30 or 45 minutes to do it.
+[00:15:52] So it really maximizes your time investment when you optimize platforms that allow your content to live evergreen.
+[00:16:03] If you're more visual, use Pinterest, because it's the same way, and you can have links, and you can have all sorts of ways to get people to connect back to you with both of those.
+[00:16:14] OK.
+[00:16:17] That was our original Q&A.
+[00:16:19] We're gonna save that.
+[00:16:22] But, okay, while you're all here, how many of you think that you would like to be able to connect with other Adventist entrepreneurs for encouragement, to share what you're learning, to ask questions, find out what other Adventists are doing that might serve you if you're trying to build a team.
+[00:16:41] How many of you think that would be interesting?
+[00:16:44] How many of you think you'd like to be part of that.
+[00:16:46] If you want to be part of that, scan this.
+[00:16:50] If your phone doesn't have connection, you can't scan it, then take a picture.
+[00:16:54] Because you can type in the URL, and it'll allow you to sign up.
+[00:17:00] Because I'm doing what I'm telling you to do.
+[00:17:04] Okay?
+[00:17:05] It's like if you are like me and you like to share with other avenues entrepreneurs what's going on and what you're learning.
+[00:17:12] I mean like maybe you're sitting over here taking a course on something that I haven't done a course on.
+[00:17:16] And maybe you over there, you got some coaching going with somebody else in the area of some area of business.
+[00:17:22] Maybe how to deal with your finances, profit first, I don't know, something.
+[00:17:26] And then if we can get together and share what we're learning, Do you see how helpful that could be?
+[00:17:32] Yes.
+[00:17:34] Is it valuable to you to be here in the room today?
+[00:17:37] Yes.
+[00:17:38] If this is valuable for you, then this is valuable for you.
+[00:17:42] Because this is an opportunity for us to reconnect after at Agra.
+[00:17:48] And I don't know about you, but for me connection is super important.
+[00:17:54] Because I believe we should be collaborating and not competing.
+[00:17:58] Alright?
+[00:17:59] This is what this is about.
+[00:18:01] So this is a way that we can collaborate.
+[00:18:06] So if we don't have a phone or anything like that, just take that and...
+[00:18:09] Write down this.
+[00:18:10] It's not that hard.
+[00:18:11] You know, HTTPS, 2 dots, 2 slashes, TheHarvestCook.activehosted.com F41.
+[00:18:23] Who's the Harvest Cook?
+[00:18:24] I'm the Harvest Cook.
+[00:18:25] Are you?
+[00:18:26] Yeah.
+[00:18:26] It's the same 1 as earlier, correct?
+[00:18:28] It is.
+[00:18:28] It is.
+[00:18:29] If you did it this morning, You don't need to do it again.
+[00:18:32] But if you do it this afternoon, I probably should have actually, if I was really going to do this right, I would have changed it so that I knew who signed up for my marketing class and who signed up this morning.
+[00:18:44] And I know some of you already asked for my PowerPoint.
+[00:18:46] So what I'll probably do is, when you sign up here, you will instantly get my PowerPoint from this morning.
+[00:18:53] But what I will do is I will resend to all of you this PowerPoint as well, if you want.
+[00:19:01] So if we go to the HarvestPost.com, will that actually take us to the same site as well?
+[00:19:06] Nope.
+[00:19:07] So you're saying you're going to send to this list, this PowerPoint, these 2 PowerPoints?
+[00:19:12] I will.
+[00:19:13] Yeah.
+[00:19:14] Thank you.
+[00:19:15] Are you okay with that?
+[00:19:16] That works.
+[00:19:16] Alright.
+[00:19:17] See, that's a pain point, right?
+[00:19:19] I had people ask me for my PowerPoint, so what do I do?
+[00:19:22] I make it available.
+[00:19:24] Like, I hadn't thought about doing that before I came here.
+[00:19:26] I wasn't necessarily going to.
+[00:19:28] But if you all see value in that and you want to be able to go back and look at what I have on the PowerPoint, why not?
+[00:19:34] You're going to find you can do the same thing with whatever it is you're doing.
+[00:19:38] Yes.
+[00:19:38] Oh, I wait for questions until the end.
+[00:19:40] Right, because Audioverse wants us to do questions all together.
+[00:19:46] Okay.
+[00:19:49] Go ahead and copy it down.
+[00:19:58] So while she's doing that, What do you all want out of this?
+[00:20:01] If you join this community, you're part of my community, what do you really want?
+[00:20:04] What would be good for you?
+[00:20:05] Somebody to do marketing for me.
+[00:20:07] Somebody to do marketing, so you want to connect with some other people.
+[00:20:10] I've talked to some people here already that want to start marketing businesses.
+[00:20:13] And they're having this.
+[00:20:15] So you might want to connect with them.
+[00:20:17] And I can give you a name already.
+[00:20:20] OK, right?
+[00:20:20] And so there's people in here that do different pieces of your business.
+[00:20:26] And like I was talking about this morning, unless you want to really get burned out or you don't want to grow, you need to build team.
+[00:20:34] These are the only options you've got.
+[00:20:37] So team means that you get to focus on using the gifts God gave you and let other people do the rest of the stuff that other people can do.
+[00:20:47] Because I'm just telling you you're not indispensable and pretty much everything you can do can be replaced except for your brain.
+[00:20:53] And it's like your creativity, your take on things.
+[00:20:56] Nobody else can do that.
+[00:20:59] But They can do your marketing, they can do your social media, they can do your deliveries, they can do your watering, they can do your weeding.
+[00:21:07] I'm serious, build a team around your farm.
+[00:21:11] Do you agree, Pam?
+[00:21:14] Yeah, She knows about building teams.
+[00:21:16] She brings in interns to help.
+[00:21:17] I mean, they have in the past.
+[00:21:19] I don't know if you're doing it right now, but that's a way of building teams.
+[00:21:23] When you bring in interns.
+[00:21:24] When you.
+[00:21:25] That's more about mentoring.
+[00:21:26] That is true.
+[00:21:28] It is, it is, I agree.
+[00:21:30] Because it's actually you putting a lot out for that.
+[00:21:32] You probably don't get back everything.
+[00:21:34] But you're investing in people, and that's a value of yours, right?
+[00:21:39] And I think all of us have values where we're willing to invest, even if we don't get a monetary return for it.
+[00:21:45] Because life is not just about your monetary return.
+[00:21:49] She's open, let her know.
+[00:21:50] All right, everybody know.
+[00:21:51] They could use, they could use more resources to have more interns to spread the impact of what they're doing.
+[00:21:56] I mean what they have learned in their experience of farming, I don't know how many of you know Pam.
+[00:22:01] Raise your hand in case you don't know Pam.
+[00:22:03] There might be a few newbies here.
+[00:22:05] But Pam and her family had a lot of experience in starting a farm from scratch without being farmers.
+[00:22:14] Right?
+[00:22:14] Because That wasn't like you didn't go to school to be farmers.
+[00:22:17] Frankly, your brand has reputation for mentoring.
+[00:22:20] Yeah, yeah, that's right, absolutely.
+[00:22:24] And so they have a lot to offer on the basis of their experience.
+[00:22:27] But every 1 of you here has life experience behind you.
+[00:22:31] And I don't care what you've been through in life, that life experience is something that can serve someone else if you choose to let God use you that way.
+[00:22:39] And it could be a good thing, it could be a bad thing that's happened to you.
+[00:22:42] It doesn't matter.
+[00:22:43] It doesn't matter.
+[00:22:46] I don't want anybody walking out of here thinking, well, that's for somebody else.
+[00:22:49] Somebody else can do this, but there's nothing I can do.
+[00:22:51] Because it's not true.
+[00:22:54] God gives everyone gifts.
+[00:22:57] And he's given all of you life to this point.
+[00:22:59] You have learned things in your life that nobody else has learned in the way you've learned.
+[00:23:06] So think about that.
+[00:23:07] How can you put that to work?
+[00:23:10] Okay, so part 2.
+[00:23:13] We're gonna talk mostly here about influence and customer journey and wrap it up.
+[00:23:18] So some applications of some of the things we've been talking about.
+[00:23:22] Influence and persuasion.
+[00:23:23] We've talked about the need for having impact, right?
+[00:23:26] Impact only happens when you have influence.
+[00:23:29] So there's some principles around influence that you should be aware of, and then I'm also gonna give you a resource so that you can dig deeper, because I think it's really valuable.
+[00:23:39] And when you're looking at this area, there's just principles based on how human beings work.
+[00:23:47] Okay, And 1 of those is reciprocity.
+[00:23:50] So people feel obliged to give back to others who have given to them.
+[00:23:56] So that back and forth is a really important thing to remember as you make connections with people.
+[00:24:04] And you can leverage this principle by offering something of value to potential customers.
+[00:24:10] Helpful information, free samples, small gifts, recipes with your eggplant and your okra.
+[00:24:16] You know, whatever it is, those are ways of giving.
+[00:24:21] You're not asking for any money in return or anything.
+[00:24:24] There's no investment on their part.
+[00:24:26] It's risk-free.
+[00:24:27] But you're giving value, and you're doing it from a place of generosity, because you want to serve.
+[00:24:34] And when you do that, people are more likely, this is like research-based, they're more likely to engage in your business, make a purchase, or recommend your products to others if it's not a good fit for them.
+[00:24:45] So those are things to remember around reciprocity.
+[00:24:49] Another 1 is social proof.
+[00:24:51] People often look to others to determine what is correct or desirable.
+[00:24:55] How many of you came to Ad Agra Conference for the first time, whenever that was, because somebody told you about Ad Agra.
+[00:25:03] Okay, that's word of mouth, that's social proof.
+[00:25:07] Your friend said that they had a wonderful time at Ad Agra.
+[00:25:12] So you thought, well maybe I'll go try it out.
+[00:25:14] That's social proof.
+[00:25:16] Now you can document social proof around your business with videos, written testimonials, reviews on Google, reviews on Yelp, reviews on whatever platform, okay?
+[00:25:27] Those are ways that you can create social proof around whatever you're doing.
+[00:25:33] So, if you do anything virtually, how many do any of you do anything virtually like coaching or a couple people?
+[00:25:43] Okay, wait, if you do that it's really helpful to routinely record your Zooms.
+[00:25:51] And while you're in a presentation, when you wrap up a presentation, ask questions like, what did you get out of this presentation?
+[00:25:57] How did this help you?
+[00:25:58] What are you going to do differently going forward?
+[00:26:03] And you can, if you're there on Zoom, just ask permission.
+[00:26:06] Is it okay if I share this with other people that might be interested to know how this would serve them?
+[00:26:09] And get permission in your Zoom to use their, whatever they said.
+[00:26:14] And you can transcribe that and use it written, You can use it as a video.
+[00:26:17] You can do a lot of things with that.
+[00:26:20] Just a technical point that I learned is that if you do that on a public platform, like Facebook, like say you're on Facebook and you do a live.
+[00:26:30] You're doing this video and you're asking people, you can even be like Zoom that's live streamed onto a platform, okay?
+[00:26:39] So that you can have an interaction, you can ask the questions, they're answering you back.
+[00:26:49] Thank you.
+[00:26:53] That if you do that on a public platform, you don't even have to technically, legally ask permission.
+[00:26:58] If it's public, it's public.
+[00:26:59] And Everybody knows it's a public platform, so if they say something, they've basically given their permission for you to use it.
+[00:27:05] And so if you just routinely ask questions from people about the value they received in whatever you're doing, you can collect testimonials every day that you work.
+[00:27:17] And just save them and repurpose them.
+[00:27:25] Short videos are probably some of the most powerful, like a minute or less.
+[00:27:32] All right, authority.
+[00:27:33] Another area that I think is applicable to everybody here.
+[00:27:37] And that is that people tend to follow the lead of credible, knowledgeable experts.
+[00:27:42] So if you share your expertise, like you make this really great, high-rising, gluten-free bread that doesn't taste or look gluten-free, that's expertise and people want that.
+[00:27:58] Maybe you know how to do something else really really well.
+[00:28:01] Maybe you're amazing at reconditioning bicycles and taking bicycles that people have junked and making them rideable.
+[00:28:08] I know people that have done that and provided projects, a whole cities of free bicycles for people to borrow and get around cities.
+[00:28:16] I mean, there's all kinds of things that can be done.
+[00:28:19] Another way you can build your authority in an area is to join associations or collaborate with influencers for more credibility, somebody else that already has a reputation built.
+[00:28:32] So, you know, these are all ways in which you can increase your influence but there's there's a lot to it and this is probably a classic in the area.
+[00:28:44] I really recommend it to anybody in business just as a understanding the basics of the psychology behind marketing.
+[00:28:51] Because it's just about understanding human nature.
+[00:28:56] Because we are all the same in more ways than we're different.
+[00:29:01] And this is research-based, it's just looking at the research.
+[00:29:04] And it's so interesting to learn more about how our brains work.
+[00:29:11] And I've also, I've found as I've like looked into this and learned more about it, that it actually like overlaps into every area of life.
+[00:29:21] Do you need influence as a parent?
+[00:29:25] You think you need influence with your kids?
+[00:29:27] Do you need influence on the church board you sit on?
+[00:29:30] Okay, it's like you're more effective as a worker for God if you know how to use the power of influence.
+[00:29:38] It's something God has given every single person, but we choose how we use it.
+[00:29:45] And so I just want to really encourage you to be looking for ways to use what God has given you to serve others.
+[00:29:55] So what's our time?
+[00:29:58] My phone is charging.
+[00:30:01] 436, okay.
+[00:30:04] So another important piece as you're marketing, are you pretty clear about understanding your avatar, your messaging for your avatar?
+[00:30:12] So then your potential customer, You need to be their guide.
+[00:30:17] So you're taking them on a journey.
+[00:30:19] And the journey is to the results they're looking for.
+[00:30:21] It's not to buying your product.
+[00:30:24] All right?
+[00:30:25] So what are the results that they're looking for?
+[00:30:28] In my case, people want to get off medications.
+[00:30:30] They want to drop their A1c.
+[00:30:32] They want to lower their blood sugar numbers.
+[00:30:34] They want to get rid of their neuropathy.
+[00:30:36] Those are results.
+[00:30:38] So everybody wants results if you're offering a solution to their problem.
+[00:30:44] So The solution to their problem is the results they're gonna get.
+[00:30:48] So you wanna design a customer journey that takes them step by step.
+[00:30:52] Because we are starting out with what we call a funnel.
+[00:30:58] Okay?
+[00:31:01] A funnel is basically how you work with people to guide them in the steps they need to take to get the results they want.
+[00:31:12] All right, so there's basically 4 areas that you've gotta get nailed down if you want a sustainable business.
+[00:31:21] The first 1 is lead generation.
+[00:31:24] A lead is somebody who's a potential customer.
+[00:31:27] How do you generate leads?
+[00:31:29] You get contact information for people that are interested in the sorts of things you're doing.
+[00:31:34] Many, many ways to do that.
+[00:31:36] But lead generation, your efforts at lead generation are what get people into your funnel.
+[00:31:43] So there are a lot of things that can get people into a funnel.
+[00:31:46] For example, good customer service will bring them back to your business.
+[00:31:50] Marketing, all your marketing efforts, a lot of them will be bringing people into your funnel.
+[00:31:56] Word of mouth, employee education, social networking, your website, the quality of your products, all of those are things that can bring people into your sphere of influence.
+[00:32:06] You might call the top of the funnel your sphere of influence.
+[00:32:09] Those are people you've touched, okay, in 1 way or another.
+[00:32:13] They've come in contact with some piece of copy that you've written, some video you put up, some product you sold, something that had your label on it at the supermarket.
+[00:32:24] Okay, all of those are ways that they come into the funnel.
+[00:32:28] Now you notice how the funnel is wide at the top, but it's narrow at the bottom, right?
+[00:32:34] The bottom is the result, result for your customer, which will also be results for you.
+[00:32:41] But you have to throw a wide net, And then as your funnel gets narrower, there'll be some people that continue down the funnel.
+[00:32:51] Not everybody that comes in is going to stay in or continue on the journey.
+[00:32:56] But what you're looking for is who's ready to take the next step in the funnel.
+[00:33:02] And the more steps they take, the more likely they are to get their result.
+[00:33:07] And so if you really care about them, you want them to get their result.
+[00:33:13] So you're gonna pay attention when they fall out of the funnel, they don't progress.
+[00:33:17] You're just like, what's not working, okay?
+[00:33:20] And that's where you start testing, and you start trying different things.
+[00:33:24] Like okay, so this person isn't progressing down my funnel past this step, why?
+[00:33:31] So maybe you reach out and you call them and you ask them, okay, you have a step that's next.
+[00:33:35] How come they don't want to take that?
+[00:33:37] Find out what it is that's in the way.
+[00:33:39] Don't be guessing.
+[00:33:41] Like, actually find out.
+[00:33:42] Surveys can help you.
+[00:33:43] Like, you can do little Google form surveys to your email list.
+[00:33:46] 3 questions.
+[00:33:48] What's your biggest obstacle keeping you from moving forward in blank blank, whatever it is you do?
+[00:33:53] Let them tell you.
+[00:33:54] And then you figure out how do I solve that problem?
+[00:33:56] They've got an obstacle, that's a problem.
+[00:33:58] You solve that problem, they're gonna move.
+[00:34:01] So you be thinking that way.
+[00:34:04] So then when they become a customer, that's what we call lead conversion.
+[00:34:09] Okay, in the church, that's what we call it too, isn't it?
+[00:34:12] Like they get baptized, okay, we have conversion, okay?
+[00:34:15] It's the same process, it doesn't matter what you're enrolling somebody into.
+[00:34:19] Whether it's the church, whether it's a school program, whether it's your business.
+[00:34:26] Okay, be quiet.
+[00:34:27] Is there an alarm?
+[00:34:28] What is it?
+[00:34:31] I don't know.
+[00:34:37] Yeah, okay.
+[00:34:39] So you have lead generation, then you have lead conversion.
+[00:34:43] Conversion is when they buy anything from you, and it can be 99 cents.
+[00:34:47] But when somebody spends money with you, they pull out their credit card or they hand you cash, they are now at a different level.
+[00:34:54] They are now a customer.
+[00:34:58] And customers, you want to take really good care of.
+[00:35:03] Because that's how you can have them continue down your journey to whatever the result is that they need.
+[00:35:12] People, you know, maybe they need, like In my case, a lot of people need 6 to 12 months of coaching to really reverse their diabetes.
+[00:35:20] Because they need time to build new habits.
+[00:35:23] They need time to work on their mind, to how do they deal with the depression, with the anxiety, with the trauma, whatever it is that's been pushing their food addiction that pushed them into diabetes.
+[00:35:33] Whatever it is, it can take a while for them to get results.
+[00:35:38] So I mean, they can get results in a week at 1 point.
+[00:35:41] But to really reverse diabetes can take longer.
+[00:35:45] So a lead generator is however you get people to raise their hand and say I'm interested.
+[00:35:54] Okay, that's lead generating.
+[00:35:55] So I have all kinds of lead generators.
+[00:35:57] For example, if people want to take a quiz to see whether they have risk factors for diabetes.
+[00:36:11] I have a lead magnet where they click, they give me their name and their email, and then they go to the next page and it has a question.
+[00:36:18] It's like, do you have these things?
+[00:36:21] You're like, you're not diagnosed with diabetes, but you have any of these risk factors, or you've been diagnosed with diabetes.
+[00:36:26] So everybody falls into usually 1 of those 2 categories, because risk factors are things like you're over 45.
+[00:36:31] All right, So there's a lot of people with those risk factors.
+[00:36:34] And we already know that so many people are already pre-diabetic or diabetic.
+[00:36:38] So then the next page, after they answer that question, depending on how they answer the question, it takes them to an assessment tool.
+[00:36:46] It's all free.
+[00:36:48] The assessment tool has 16 objective measurements, body measurements.
+[00:36:53] So it has your weight, your height, your BMI, your fasting glucose, your cholesterol level, your vitamin D level.
+[00:37:03] It's like 16 things.
+[00:37:04] So part of its lab work, part of its body measurements.
+[00:37:08] And I tell them in the assessment, they can get all that lab work done themselves.
+[00:37:12] They can go online and order it, pay for it, and go to the lab.
+[00:37:14] They don't have to see a doctor.
+[00:37:15] They don't have to wait for an appointment.
+[00:37:17] So they can do that right off the bat.
+[00:37:20] And then when they put their results in the tool, it tells them where they're farthest out of whack so they know what their priority area is.
+[00:37:28] Is their weight the thing that's farthest out of whack?
+[00:37:30] Or is it their cholesterol?
+[00:37:32] Or is it their A1C?
+[00:37:35] What is most out of whack?
+[00:37:36] And then it's like, you have to have priority.
+[00:37:38] You need to know what you need to work on first.
+[00:37:39] So this helps them know what they need next.
+[00:37:42] And it gives them really solid information.
+[00:37:46] Most people don't know these numbers, and every person needs to know those numbers.
+[00:37:50] I don't care how healthy you are, you need to know those numbers, what they are now.
+[00:37:53] And you should be checking them every 6 months to a year because things change.
+[00:37:59] Things change in your life.
+[00:38:03] Like Pam and I used to run CHIP programs in Northern California.
+[00:38:08] And I remember the first CHIP program that we did, we'd do before and after blood work.
+[00:38:14] And I did before blood works.
+[00:38:15] I'd never done a CHIP program before.
+[00:38:17] And I was already plant-based at home, but I ate whatever was at Church Potluck, which sometimes was a little bit of cheese or a little bit of meat, milk, not meat, not meat.
+[00:38:27] And so I was like, I eat healthy, right?
+[00:38:29] So I had my cholesterol checked and it was like 180.
+[00:38:32] So I'm like, oh, cholesterol, by the way, is supposed to be 100 plus your age.
+[00:38:37] I was not 100 years old.
+[00:38:39] So I was like, I don't like this.
+[00:38:41] So in that four-week program, I strictly ate plant-based.
+[00:38:47] I made sure I had no dairy, because that was the only other non-plant-based stuff I was eating was dairy.
+[00:38:52] Made sure I had no dairy, and I made sure I walked at least 20 minutes a day.
+[00:38:56] Now, does that sound like a lot of lifestyle change?
+[00:38:59] No.
+[00:38:59] No.
+[00:39:00] Do you know what my cholesterol was at the end of 4 weeks?
+[00:39:03] It was 122.
+[00:39:06] So I learned that little things make a difference for me.
+[00:39:10] Not everybody's cholesterol is going to drop 60 points doing what I did.
+[00:39:15] But for me, that was really important information.
+[00:39:19] So helping people see where they are and where they need to go is your first step in enrolling them into whatever you know they need.
+[00:39:29] But you know how we talk about Christ's method, right?
+[00:39:33] He met people and looked at what was their felt need.
+[00:39:37] A lot of times people feel a need that is not really their basic need.
+[00:39:42] Like we were talking a little earlier, they think they need money?
+[00:39:45] No, they need leadership.
+[00:39:51] But we get to help people where their felt need is, that's their pain point, so that we can share truth that will help them with what they really need.
+[00:40:03] Right?
+[00:40:06] That's the amazing position you're in as an entrepreneur.
+[00:40:09] You get to create those spaces for people.
+[00:40:14] Nobody's telling you how to do it.
+[00:40:16] You get to do it.
+[00:40:17] You get to use your mind.
+[00:40:18] You get to use your connections.
+[00:40:20] And so once they're converted into a customer, then a continuity plan is, well, how can they keep working with you?
+[00:40:25] How can they keep growing, keep learning, keep getting better at whatever it is they're doing?
+[00:40:30] That's a continuity plan.
+[00:40:32] And then repeat business.
+[00:40:34] They come back.
+[00:40:34] They maybe have a different course they're going to go through or something else that they can do to go to the next step.
+[00:40:41] So you need all 4 of these operating in your business.
+[00:40:46] But start at the top.
+[00:40:47] Because if you don't have lead generation, you don't have anybody to do the rest of the steps with.
+[00:40:53] And lead generation is based on traffic, so that's like how many touch points, where people can connect with you.
+[00:41:00] Can I say something?
+[00:41:01] Yes, please.
+[00:41:03] All of that can also happen outside of technology.
+[00:41:06] Yeah, totally.
+[00:41:09] It's all through connections.
+[00:41:10] Yeah, but you have to be communicating at every step.
+[00:41:14] And it doesn't matter how you do that communication.
+[00:41:18] So traffic is all the ways you get leads.
+[00:41:21] So it can be email marketing.
+[00:41:23] It could be your blog.
+[00:41:24] It can be online directories.
+[00:41:26] TV, radio.
+[00:41:27] Anybody here have a radio program?
+[00:41:29] That's something a lot of avid entrepreneurs actually do.
+[00:41:32] You can have your own radio program.
+[00:41:34] Now you can have your own TV program.
+[00:41:36] Scott Ritzman's got his own TV program.
+[00:41:38] So it's amazing the doors that have opened for ministry and service through technology.
+[00:41:46] I know some people are just really, really afraid of it and don't want anything to do with it.
+[00:41:51] And it's like, that's fine, you don't have to.
+[00:41:53] But I'm just telling you there are a lot of opportunities there to serve.
+[00:41:59] So the first way, getting leads is by what we call lead magnets.
+[00:42:05] Something a potential customer gets in exchange for email or contact info.
+[00:42:09] It can be physical, it can be digital.
+[00:42:11] But you want it to be free or very low cost.
+[00:42:13] If your product is a high end product, like it's for the affluent, then you probably don't want your lead magnet to be free.
+[00:42:22] But you might want it to be low-cost.
+[00:42:24] And it's got to really have high perceived value.
+[00:42:30] But till someone actually pays you something, they're not serious about being in a relationship with you, and they're probably not a potential customer until they do that.
+[00:42:39] But there's a lot of different traffic sources.
+[00:42:41] So traffic sources can be phone calls.
+[00:42:45] You're just phoning people.
+[00:42:47] Or you hire people to help phone people for you, or whatever.
+[00:42:49] It can be you go to Farmer's Market and you meet 75 people or more on a market day.
+[00:42:58] You set up a little booth of whatever it is you're selling, or advertising your services, or what have you.
+[00:43:05] But everything at the top should bring people into your sales funnel.
+[00:43:11] So once they have engaged with you, you need to have follow up.
+[00:43:16] So don't let people give you their email address and they don't hear from you for 6 months.
+[00:43:22] Okay, your list will go cold.
+[00:43:25] People need a connection.
+[00:43:26] It's like if you're gonna be friends with somebody, what is it, hi, I really like you, Weston.
+[00:43:30] Let's be friends.
+[00:43:32] See you in a year.
+[00:43:33] How does that work?
+[00:43:36] Not well, right?
+[00:43:37] So it's like they gave you their email number.
+[00:43:39] That's trust right there.
+[00:43:41] Because you don't give your email address to everybody these days.
+[00:43:44] You've got to want something.
+[00:43:47] So when they do that, then thank them for connecting with you, have something to follow up with.
+[00:43:54] Have a nurture sequence.
+[00:43:57] A nurture sequence often looks like, It doesn't have to look like this, but there's 1 way it can look.
+[00:44:03] It can be like 3 emails that just provide value.
+[00:44:07] So like you're teaching them about something in your area.
+[00:44:11] Sometimes people, like if you have a product that gives people a result, but they don't understand your product, you have to educate about the product and how it works before they're willing to invest in it to actually get their results.
+[00:44:21] So you might have an educational piece that you're doing.
+[00:44:23] Those are value emails where you're just talking about how this works and how you can take advantage of this and what the benefit would be for you.
+[00:44:31] Don't get caught in the weeds with, I have a course that has 16 modules and each module's 10 minutes long and it's really easy to follow through.
+[00:44:38] No, they do not care about your course, they don't care about your modules.
+[00:44:43] What they care about are the results.
+[00:44:46] So everything needs to be talked about how you get the result.
+[00:44:50] So here's your next step to that result.
+[00:44:53] Maybe your next step is you set up a phone call with me so we can talk.
+[00:44:56] Maybe your next step is you get this book I wrote because it has a lot of the meat in it.
+[00:45:01] So you have a book.
+[00:45:02] Books can be lead magnets.
+[00:45:05] Anybody here written a book?
+[00:45:08] There are a few books.
+[00:45:09] All right.
+[00:45:12] So books can be lead magnets.
+[00:45:15] And usually the way they work best as lead magnates is what they call a self-liquidating offer, which is you charge, you tell them the book is free, but they pay for shipping and handling.
+[00:45:24] The shipping and handling is priced so it covers the cost, your cost to produce it, like a hard copy book, all right?
+[00:45:32] And that's called a self-liquidating offer, So when they buy it, they're paying you enough to cover the cost of delivering it to them.
+[00:45:39] But the book itself is really free.
+[00:45:41] So when you do that, then they have something in their hand.
+[00:45:45] It's in their bookcase.
+[00:45:46] They sit and they're looking at it.
+[00:45:47] If it's something that's interesting, if it has good value in it, then that's a really great connection point and they paid you something so they're now a customer.
+[00:45:56] And so then you can follow up, how's the book?
+[00:46:01] You know, you have them tagged, they bought your book, So how did you like the book?
+[00:46:05] Do you have any questions?
+[00:46:07] Here's my next book.
+[00:46:08] Yeah, there's another book.
+[00:46:09] Or here's a course that helps you implement what's in the book.
+[00:46:11] It's like something that builds on what they had.
+[00:46:15] So what's the next step?
+[00:46:16] You can work with me, and I'll mentor you to take the next steps, as described in the book.
+[00:46:21] There's a lot of ways you can do that.
+[00:46:23] It's like I have a cookbook.
+[00:46:24] So I've used it in the past for bringing people into a cooking school, like an online cooking school, where they could learn how to cook plant-based, diabetes-friendly recipes.
+[00:46:35] So there's a lot of ways you can do this.
+[00:46:38] So be using your creative juices.
+[00:46:41] All righty.
+[00:46:42] Questions?
+[00:46:44] Let me see.
+[00:46:45] We've got, I should have been watching a little bit closer, but, 453.
+[00:46:50] Okay, we got 10 minutes, and I can stay a few minutes extra if needed.
+[00:46:56] So questions.
+[00:47:01] Does it give you an idea of what your next steps are.
+[00:47:04] Anybody here know what you need to do next?
+[00:47:08] That's good.
+[00:47:09] I like that.
+[00:47:10] Question, yes.
+[00:47:13] You do both.
+[00:47:14] You do both.
+[00:47:16] So what do they need?
+[00:47:18] What are you trying to sell?
+[00:47:19] Just tell me.
+[00:47:21] Okay, what makes it nutrient dense?
+[00:47:24] Okay, so your produce costs more?
+[00:47:30] Well, if it doesn't, you don't have a selling point.
+[00:47:34] If it costs more, then what you get to do is educate them on the value.
+[00:47:40] Now, they might not understand that nutrient-dense food is what they need.
+[00:47:45] But they might know that they want more energy, that they want to be less sick, that they want to be less toxic.
+[00:47:54] And so maybe that's where you start.
+[00:47:56] It's like this is food that will give your body what it needs to heal.
+[00:48:02] A lot of people want healing these days.
+[00:48:04] Everybody's sick.
+[00:48:06] Everybody's sick.
+[00:48:07] So these foods, we grow them in ways that give your body what it needs, and you can't get from ordinary supermarket produce.
+[00:48:16] So what they're buying is not your produce.
+[00:48:19] They're buying health, they're buying energy, they're buying relief from illness.
+[00:48:24] That's what they're buying.
+[00:48:26] So always remember what people are actually buying, which is not usually your product.
+[00:48:32] It's the result, yes.
+[00:48:34] There you go, that's how you, yeah, yeah.
+[00:48:38] So, yeah, think about ways that you can add value to the product.
+[00:48:43] And adding value might be processing it in a way that makes it last longer or allows you to ship it.
+[00:48:49] Or yeah, yeah a whole new customer base.
+[00:49:00] There we go, let's get networking.
+[00:49:02] I love it, I love it.
+[00:49:03] Yes, Andrew.
+[00:49:04] Yeah.
+[00:49:05] Yeah.
+[00:49:06] Yes, yes, like pick 1 thing you heard me talk about today and go try it.
+[00:49:11] You got notes, you got all kinds of ideas, I hope.
+[00:49:16] So go just do 1 thing.
+[00:49:18] How many of you know 1 thing you can do in the next week?
+[00:49:22] Thank you.
+[00:49:23] Who else knows?
+[00:49:24] Anybody else that hasn't raised their hand?
+[00:49:25] I want to see the hands.
+[00:49:27] Everybody knows you can do something next week.
+[00:49:29] Okay.
+[00:49:30] Adam, can you do anything next week?
+[00:49:32] Oh, awesome, okay.
+[00:49:34] Yeah, like you count, alright?
+[00:49:36] Raise your hand.
+[00:49:37] It is.
+[00:49:37] For running your next class.
+[00:49:40] What I'm gonna use it for is I want you to look around the room.
+[00:49:43] Everybody get their hand up, please.
+[00:49:46] Like you guys have energy, right?
+[00:49:47] You're organic farmers, what have you.
+[00:49:49] Okay, see all those hands?
+[00:49:51] Okay, all those hands, keep them up.
+[00:49:54] You're committing to each other that you're gonna do something next week.
+[00:49:57] That's what that hand's for, right?
+[00:50:00] Write down what it is you're doing, because you're gonna forget it by the time you go to the next class.
+[00:50:04] Write down in your book, what are you doing next week that's a takeaway from what you've learned here today.
+[00:50:10] Okay?
+[00:50:12] All right, question.
+[00:50:13] So is there anything out here?
+[00:50:16] There are some networking groups by interest.
+[00:50:19] And so you might see if any of those match, because I think that would be 1 place.
+[00:50:23] But other than that, I'm not aware of that.
+[00:50:25] Put it on your evaluation sheet.
+[00:50:28] Maybe next year.
+[00:50:29] Yeah, I think that would be great.
+[00:50:31] Like, everybody that's got a product.
+[00:50:33] Let's get to know each other.
+[00:50:36] But yeah, we can do this on Zoom before next year.
+[00:50:40] You like that?
+[00:50:43] I know, I like in person too.
+[00:50:45] But I have learned that you can connect with people on Zoom.
+[00:50:48] And you can't be everywhere all at once.
+[00:50:50] You can't.
+[00:50:53] Because we all have responsibilities in different places, but we can't, it doesn't mean we can't connect and help each other.
+[00:51:00] But I agree, I mean find people around you that you can meet with.
+[00:51:04] Exactly.
+[00:51:05] We've got until Sunday.
+[00:51:06] In person.
+[00:51:08] Take advantage of it.
+[00:51:10] Right?
+[00:51:11] Like, network.
+[00:51:12] Start talking to people.
+[00:51:13] Find out what people do.
+[00:51:17] That should be our introduction.
+[00:51:18] Hi, I'm Vicky.
+[00:51:19] What do you do?
+[00:51:20] Yeah.
+[00:51:21] What's your name?
+[00:51:21] No, no, no.
+[00:51:22] I'm Vicky and I do your elevator speech.
+[00:51:24] Now, what do you do?
+[00:51:26] Yeah, that's my first thing.
+[00:51:27] Your one-two-sentence speech?
+[00:51:29] Yeah.
+[00:51:29] Yeah.
+[00:51:30] Start practicing it.
+[00:51:32] This is a great place to practice it, by the way.
+[00:51:34] Because it takes practice to get good at it.
+[00:51:37] And to get it in your head took me a while.
+[00:51:40] And it's in safely.
+[00:51:41] That's right.
+[00:51:42] And don't worry if it sounds awkward or funny or doesn't sound like me when you first start, because it's new.
+[00:51:48] But it'll become a way you can communicate what you do.
+[00:51:53] OK, you live in a city, so who do you think your target people are?
+[00:52:01] OK, so yeah.
+[00:52:03] OK, I'm going to let anybody go that needs to go.
+[00:52:05] It's 05:00.
+[00:52:06] And if you have exhibits, like your exhibits start at 5, like so does mine.
+[00:52:10] Yeah, but I'll answer a couple more questions.
+[00:52:13] I'm here and you guys have my contact information.
+[00:52:15] If you signed up, you're getting an email from me.
+[00:52:18] This media was brought to you by Audioverse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:52:27] If you would like to know more about Audioverse Or if you

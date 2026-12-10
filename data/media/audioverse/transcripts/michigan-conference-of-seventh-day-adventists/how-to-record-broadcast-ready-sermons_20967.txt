@@ -1,0 +1,607 @@
+[00:00:00] Heavenly Father, we thank you for your many blessings, the opportunity to meet with fellow believers this week.
+[00:00:07] And this is the first of the seminars that I have and that are going on this week.
+[00:00:13] And I appreciate the chance to share what I know and hopefully learn from these people as well.
+[00:00:19] Bless us, Lord.
+[00:00:21] Help us to always remember that we are Your witnesses in everything we do and say.
+[00:00:25] I pray these things in Jesus' name.
+[00:00:27] Amen.
+[00:00:30] I am John Duman.
+[00:00:32] I work at Strong Tower Radio 3 days a week.
+[00:00:37] The rest of the time I'm still moving because I recently bought a place just north of the radio station, so it wasn't an hour drive each way.
+[00:00:45] So, yeah, it's been fun.
+[00:00:48] So, yeah, it's been fun.
+[00:00:49] What we're going to do today, hopefully, is give you ideas and get you thinking about ways to create audio files Because I don't know how every church is set up for audio, I can't tell you specifically how to make things work, but I can make suggestions that may help work better.
+[00:01:16] I have several audio files to give you ideas of things to look out for in your recordings.
+[00:01:23] And I don't know how many people here actually do the audio for your church.
+[00:01:28] So we've got a few.
+[00:01:28] Good.
+[00:01:29] A couple of kids in the crowd.
+[00:01:31] How long have you been at it?
+[00:01:33] Like all your life?
+[00:01:35] 10 minutes?
+[00:01:38] I've been at it for 12 years.
+[00:01:39] So you've been at it a while.
+[00:01:41] How do you do yours?
+[00:01:42] Is it straight to CD or something else?
+[00:01:45] Well, currently we actually don't record audio.
+[00:01:52] OK.
+[00:01:53] We record video and stream, and we do broadcast over our low power station here.
+[00:02:00] OK.
+[00:02:00] All right.
+[00:02:00] We have DVDs.
+[00:02:03] Yeah, that's what I think.
+[00:02:04] We just clip the tape to the DVDs and give to the people.
+[00:02:10] We can do a thumb drive or we do a wire cast, which we record video in.
+[00:02:16] I can edit the audio off of it.
+[00:02:18] Okay.
+[00:02:23] So is it primarily a push button system, or do you have to do any manipulation while it's running, usually?
+[00:02:29] We use CD, and you just have to push a couple of buttons, and it should play.
+[00:02:33] OK.
+[00:02:34] OK.
+[00:02:35] It's not a combination.
+[00:02:36] My current church does that.
+[00:02:38] They do direct-to-CD.
+[00:02:40] When I was in Massachusetts for 7 years, I recorded directly into my laptop, into a program called Pro Tools.
+[00:02:46] Take a home, mix it down to take out the long, dead spots, whatever.
+[00:02:50] Yeah, Pro Tools is the tool.
+[00:02:53] Yeah.
+[00:02:55] I'm going to make some suggestions.
+[00:02:56] And part of that is using some type of audio editing software as a recorder.
+[00:03:04] And then you've got a little bit of control of what comes across.
+[00:03:07] Part of the audio files, hopefully, that work that I want to play for you is from 1 of our local churches that when you're listening to the sermon in the sanctuary, it's perfectly fine.
+[00:03:21] What comes across on the recording is something a little bit different, and I don't know how long it's been going on, and I'm not sure that they know about it even though we've tried to warn them that this is going on.
+[00:03:33] So these are some of the things I'm going to try and give you some ideas.
+[00:03:37] And if you've been at this for a while, you've probably seen and heard some of these things already.
+[00:03:42] But I'm just trying to give you as much information as you can, because we've currently got 1 guy that does most of our audio editing.
+[00:03:51] I don't know if you've met Dan Bailey or not, but this guy listens to sermons all day long and he is really amazing at what he does.
+[00:04:05] The problem that we run into sometimes is like the recordings from this 1 church.
+[00:04:11] He gets into it, and he's working away at it 2, 3 hours into it, and then he runs into dropouts.
+[00:04:19] And he's meticulous enough that he will search through the recording to find the word that dropped out, cut it, and splice it back in.
+[00:04:26] But we're talking a bunch of time added to make that work.
+[00:04:32] And recently he had a sermon that he did that throughout the whole thing, and he got towards the end and it really went nuts.
+[00:04:39] It just, half, the last 5 minutes were pretty much wasted.
+[00:04:44] And, You know, we all like sermons to end early, but not because you can't understand.
+[00:04:51] So from a broadcast point of view, it just won't work for us.
+[00:04:55] So that's really what I'm here to do is try and give you ideas, listening, and things like that.
+[00:05:01] So how many of you here are sharing your sermons with us?
+[00:05:07] Well, I'm from Virginia, so we're nowhere near you.
+[00:05:11] I don't care.
+[00:05:14] If we can send it, I'm sure the guys will do it.
+[00:05:16] I don't do it.
+[00:05:16] I got the young guys that are doing it.
+[00:05:18] They've done it all digital now, so it kind of lost me a lot of the stuff.
+[00:05:21] So it was all manual board before.
+[00:05:23] I did everything with the VHS and everything.
+[00:05:26] That all went.
+[00:05:28] Yeah, we have an FTP site, and if you don't already know about it, it's a pretty easy drop and go type situation for you.
+[00:05:41] We take video but we want the audio so that we can do our thing.
+[00:05:45] We can rip the audio from video, but that adds another layer of fun for us.
+[00:05:53] So yeah, we're just looking for more material.
+[00:06:00] I went to 1 of the district meetings with the pastors and I told them, I'm here to beg.
+[00:06:04] Send me your sermons.
+[00:06:05] What can I do to make it easy for you?
+[00:06:08] It didn't make any difference.
+[00:06:11] So I've got to figure out a new way to get their attention, evidently.
+[00:06:15] It was funny, 1 of the pastors in the group, he says, you know, somebody came up to me and said, I heard your sermon on Strong Tower Radio.
+[00:06:22] They made it better.
+[00:06:24] I'm going, we're not trying to change your sermons.
+[00:06:33] So I thought that was pretty good.
+[00:06:37] I'm not sure the pastor did, but.
+[00:06:40] Just out of curiosity, with the students, do you have any length requirements?
+[00:06:44] Or is it, I mean, do they need to fit into a certain hour, half hour window?
+[00:06:48] Or is it you take what you can get and go with it?
+[00:06:50] It's primarily a take what we can get.
+[00:06:53] We have 20 minute spots.
+[00:06:55] We have 30 minute spots, 40, 45, and up to 57 is about the max.
+[00:07:02] And we'll make it work as much as possible.
+[00:07:06] We do have themes that we try to go by and then of course the seasonals and that kind of thing.
+[00:07:13] We will put them away if we don't necessarily get them on the air so that we can use them at the specified time.
+[00:07:18] So we'll take anything we can get our hands on.
+[00:07:22] Speaking of editing recording software, we use Gold Wave currently at the radio station.
+[00:07:30] It's a $50 piece of software that works pretty well.
+[00:07:33] But the reality is Audacity is free.
+[00:07:36] It does pretty much the same thing.
+[00:07:40] So you don't have to spend money to use this kind of a thing.
+[00:07:44] If you get it to us and it's clipped of all extraneous noise and that kind of thing.
+[00:07:50] And all we really have to do then is just fit it to a time slot.
+[00:07:53] That's all we're looking for.
+[00:07:55] Yeah.
+[00:08:00] There's really not a lot you can do.
+[00:08:03] We can play with it a little bit.
+[00:08:05] We're just looking for a good solid level of recording.
+[00:08:11] All right, let's see.
+[00:08:15] Wouldn't it be great if he could see every 1 of our high school students who are graduating, see where they were.
+[00:08:21] Suggest that to him, I think he's going to decline my offer.
+[00:08:23] You hearing it?
+[00:08:24] That would be a significant job.
+[00:08:26] But it's very interesting that the king himself tested these students that had been trained for 3 and a half years, and he personally found that they were how many times smarter?
+[00:08:39] 10 times smarter than all the others in the realm.
+[00:08:47] Ethnic education, this is our standard.
+[00:08:51] And this is the recording we got.
+[00:08:53] It's pretty clean, but it's like they cleaned it up so much that they cleaned up part of the message.
+[00:09:01] Had been taught that God would hold them accountable for their capability that they must never work and feeble their powers.
+[00:09:09] So here's Daniel and his 3 friends with all the temptations around them and they remained faithful Though all around them there was unfaithfulness.
+[00:09:21] No power, this is the second part of that paragraph, no influence could sway them from the principles they had learned in early life by a study of the Word and works of God.
+[00:09:39] Now you may say to yourself, why, how is it possible that they ended up 10 times smarter?
+[00:09:46] And a study of Scripture and a study of the spirit of prophecy revealed that it was a blessing poured out by God, because in Samuel 2.30, God delivered on His promise that for those who honor Me will honor Him.
+[00:10:02] So I call our students...
+[00:10:04] See the problem, right?
+[00:10:06] If you honor God, He will honor you.
+[00:10:11] I put together a couple of clips and I just can't tell where they are in here.
+[00:10:15] If Daniel would have lacked quality at any level of his professional life, he would not have an opportunity to witness for God.
+[00:10:24] If we lack professional quality at any level in our schools, we run the risk of handicapping our ability to witness for God.
+[00:10:34] Okay, so you can see from an editor's point of view, you're not going to realize that's coming until it's too late.
+[00:10:41] And some of this, I'm not sure that you could save.
+[00:10:45] How much are you going to pre-record and listen to before you air it?
+[00:10:48] That's why my next seminar is in...
+[00:10:52] We're trying to find people to listen to the sermons ahead of time to let us know what we're going to run into.
+[00:10:58] But yeah, that's 1 of the problems.
+[00:11:02] So, I'm not sure what the problem is here.
+[00:11:05] It could be any number of things, because like I said, when you're sitting in the sanctuary, you don't hear that.
+[00:11:11] There's a straight to CD recording.
+[00:11:14] So, What are some of the things it could be?
+[00:11:17] It could be the CD.
+[00:11:20] It could be in the wiring.
+[00:11:21] It could be the recorder.
+[00:11:24] You know, there's any number of things.
+[00:11:26] So when I tell them that they've got this problem, I can't even tell them what it's doing, or why it's doing it, because I really don't know.
+[00:11:34] And that's, from my point of view, that's my problem.
+[00:11:36] I don't know, like I said, how every church is set up, how you're doing your recordings, what you're capable of doing, and that makes my job hard as far as how to do this.
+[00:11:46] So if we were in this situation and you were the AV person at this church, I would suggest personally, get a laptop, get a recording software.
+[00:11:58] Pro Tools is great, but That's really big money usually.
+[00:12:02] And it's a college for you to learn how to use it.
+[00:12:07] Audacity and Gold Wave aren't nearly as difficult.
+[00:12:09] And really, the recording piece is pretty simple.
+[00:12:11] You set your levels, hit Go.
+[00:12:13] It's pretty straightforward.
+[00:12:15] And then the editing follows.
+[00:12:16] But if you set your highs and your lows, and it won't go beyond those points.
+[00:12:20] Yeah, you can set that.
+[00:12:21] Yep, absolutely.
+[00:12:22] So you can speak around the microphone.
+[00:12:24] Yep.
+[00:12:25] The other problems that we're going to run into are physical, like I've been at churches where the pastor's using 1 of those over-the-ear mics, and every time he turns it swings away.
+[00:12:36] So he's either constantly playing with his ear or the voice drops out.
+[00:12:42] And again, most everybody in the audience isn't going to hear it, but the recording is definitely going to come across that way.
+[00:12:48] And really, with that situation, there isn't anything we can do with that.
+[00:12:55] Lapel mics.
+[00:12:57] If you've used them, you know the problem with them.
+[00:13:00] Yeah.
+[00:13:01] Or it's the jacket that rubs over it.
+[00:13:07] So all you hear is, you know.
+[00:13:09] Yeah, let's move my lapel on.
+[00:13:13] You can just like mid range, low muffled.
+[00:13:16] No, I'm probably the worst 1 to talk about mics because I can't stand speaking into a mic.
+[00:13:22] But if they're hand holding a mic, it's just as bad.
+[00:13:31] Well, there's 2 pastors that have done a lot for the radio station, and we were doing a program recently, and I said, please speak into the microphones, I really need that.
+[00:13:41] No problem.
+[00:13:44] And the 1 pastor held it down here and talked the whole night.
+[00:13:50] So we had to gain his way up and back the other 1 down.
+[00:13:53] And then we picked up all sorts of room noise.
+[00:13:56] So you got that problem, too.
+[00:13:59] I don't have an answer for you.
+[00:14:01] But these are the things that we really need to pay attention to.
+[00:14:07] Let's see if I can give you another clip.
+[00:14:11] This 1 is shorter and you may recognize the voice.
+[00:14:17] He declares He's the image of the invisible God.
+[00:14:22] Verse 17, and He is before all things and in who are all things consist.
+[00:14:28] Verse 18, He's the head of the body.
+[00:14:31] Same church by the way.
+[00:14:32] He's the beginning, the firstborn, the dead, and all things that have to be done for us outside of us.
+[00:14:40] And I praise God because he didn't do what he did for us outside of us.
+[00:14:45] The rest of what he wants to do.
+[00:14:46] And you guys, gentlemen, and you open up a restaurant.
+[00:14:49] We're not buying it.
+[00:14:52] Okay, I'm going to play this 1 again for you.
+[00:14:56] Because...
+[00:15:01] Okay, There's something kind of subtle.
+[00:15:08] There you go.
+[00:15:16] Can you hear the plosives?
+[00:15:20] You know who it is, it's speaking.
+[00:15:32] Okay, so you can tell it's the same church, and it's a worse problem.
+[00:15:37] And at the time of this recording, he was still the president.
+[00:15:43] So that's kind of scary, right?
+[00:15:46] Yeah, Pastor Galliman is here, and he spoke, and we can't use the recording at all.
+[00:15:52] I've had them send me CDs and I can't hardly hear the voices at all.
+[00:15:56] Yeah?
+[00:15:56] I mean you barely, you got your system way up and you barely can hear it.
+[00:16:00] Well I got 1 of last year's camp meeting CDs and I have my truck set up to play CDs and I popped it in there, boom, just about blew my eardrums.
+[00:16:13] What?
+[00:16:15] They had the levels so high I could not believe it and I'm going I hope not everybody got the same recording, because man.
+[00:16:22] And that's just from a recording point of view.
+[00:16:25] You did it digitally.
+[00:16:26] Yeah.
+[00:16:30] Yeah, I'm not going to hold my breath that we can get out to get to those, but let's see if we can.
+[00:16:37] The audio files that I'm going to send you, they're primarily problems you can run into.
+[00:16:44] The fade ins, the fade outs.
+[00:16:47] It sounds like the guy is standing underwater and he's trying to talk to you and things like that.
+[00:16:53] And from an audio program point of view, these are the things we need to know.
+[00:16:58] If you're in a church where it's a load the CD, push record type situation, you will probably never know this stuff's going on.
+[00:17:07] And obviously, the church that I played for you has no idea.
+[00:17:13] And it's amazing to me, if they're making CDs, that no one's complaining about it.
+[00:17:21] At least from my point of view.
+[00:17:23] I'm sorry, I probably should move over so you can see me.
+[00:17:28] I'd stand when my leg hurts, I'm sorry.
+[00:17:34] So, what do you guys see from your positions?
+[00:17:43] How do you get around them?
+[00:17:45] First thing I do in my previous church is I actually taught several clinics just for the local church by now I was not busy in past but just how to use a microphone Where to hold it how far back that dynamics which is condenser pull up my first foot You know how to do it to help me out doing recording When I do the recording I do a pre-fader splits I'm not using I'm not going through the mixer to get it, I'm not getting the channels EQ, because like you mentioned before, that's EQ for the house.
+[00:18:10] I want something different going into Pro Tools, I want a flat recording, I want a level, things like that.
+[00:18:17] Does everybody understand what he's saying?
+[00:18:19] No.
+[00:18:20] OK.
+[00:18:20] It's OK.
+[00:18:21] OK.
+[00:18:22] Basically, I want the recording to come in not at the maximum allowance volume.
+[00:18:28] If you look at the volume fader, there'll be a U line for unity, it goes down to like minus 60, I go maybe halfway up, minus 10 at the most.
+[00:18:38] Basically, the color spectrum turns from like a green to about a yellow, is about what I actually record at, in case I go down and up.
+[00:18:46] But basically, I want them to, when they're holding a microphone, those little handheld ones, so when the air comes out it doesn't go into the, that close you can talk, that burst you get, bass burst sometimes they call it, put it a little below, 3 to 6 inches, but slightly below.
+[00:19:02] Dynamics, the typical pop-up mic, they're powered, they got a 48-volt phantom behind them.
+[00:19:09] They can pick up from distance, but that doesn't mean they're gonna pick it up without echo, so if you're listening, what does it actually sound like?
+[00:19:15] If it sounds bad, okay, I need it to be closer, I need it to be here, just because your voice.
+[00:19:19] I have some people that, I'm a drill instructor.
+[00:19:22] I can stand 4 foot back and the microphone is going to pick me up just fine because I'm going to really enunciate.
+[00:19:27] I get the little third grader up there and he tries to do the same, not happening.
+[00:19:32] So it's a combination of the technique of the person speaking into the microphone, of how I'm doing the recording, what level I'm recording at, so I know what I can edit and edit out later on.
+[00:19:43] Training's great.
+[00:19:45] You notice the master is usually starting off often, getting louder as he's working.
+[00:19:51] Yep.
+[00:19:53] I sometimes wonder if it's the hunger detail that's kicking in.
+[00:19:57] No, I'm sorry.
+[00:20:00] I just didn't agree with you.
+[00:20:01] How do you deal with people that are trying to use the microphone but because they're paying attention too much to what they're saying, they don't know that they're not speaking in their microphone?
+[00:20:13] It's a tough program.
+[00:20:14] And like he said, really the easiest thing to do is to training.
+[00:20:17] And then there's no guarantees that they'll follow you anyway.
+[00:20:22] You've had the most luck out of the pedal mics, believe it or not.
+[00:20:25] I tend to not be afraid to stop the program or walk up there when they're talking.
+[00:20:32] Hold it closer to your mouth.
+[00:20:35] Because I'm not the only 1 that's missing it, right?
+[00:20:38] Somebody out there is.
+[00:20:41] I can't believe that there's a whole congregation that's just that just that asleep.
+[00:20:48] Yeah.
+[00:20:51] What's that?
+[00:20:54] No, not that I know of.
+[00:21:00] Our church we have a few people that when I'm doing sound they'll be up at the microphone and they're standing a long way from it and they're at the pulpit and they're just talking away but you can't hear them because they won't move the microphone down or they won't, you know, they won't do anything.
+[00:21:16] And I try to signal them in the back, pull the mic from down.
+[00:21:19] Now you got to walk up there.
+[00:21:21] You really do.
+[00:21:22] Yeah.
+[00:21:22] 1 thing I noticed, especially if you're in a smaller church where your sound system is less necessary, especially if the pastor speaks loudly, what's going to come into the recording can be completely different because the sound is really lightly reinforced in the voice so they don't need it as much.
+[00:21:38] So rather than proper technique, it doesn't matter as much in your recordings what the first thing is gonna suffer.
+[00:21:43] Quite often on the smaller churches, I can tell them the microphone's really for the recording.
+[00:21:49] You're nice and loud, we don't really need, I did 1 from James Black 1 time.
+[00:21:54] The microphone cut out halfway through, you couldn't even tell.
+[00:21:57] Because I was just using a house mic the whole time.
+[00:21:59] Yeah.
+[00:21:59] But...
+[00:22:02] At the same time, the problem with the smaller churches is a lot of times you get handed this position, I'm going, I don't even know what this thing is.
+[00:22:12] There's tape here, you never move this, you don't move this, you Push this button, that's it.
+[00:22:16] Don't do anything else.
+[00:22:18] Yeah, people will knock down and just push 1 button.
+[00:22:20] Now, it's all digitized.
+[00:22:21] And it goes to the pulpit, or it goes to the sound service, or whatever.
+[00:22:25] It's great if they understand what to push or what not to push.
+[00:22:30] But from a person who's never done it, it's exasperating to get that kind of instruction.
+[00:22:37] At the same time, how do you teach somebody how a digital board works if they've never used it?
+[00:22:43] It's a tough situation to be in.
+[00:22:49] So plosives are bad.
+[00:22:51] How do you beat those?
+[00:22:53] Hold the mic down.
+[00:22:54] Hold the mic to the side so you're not breathing into it.
+[00:23:00] Explains a plosive.
+[00:23:03] What's the word?
+[00:23:04] Plosives.
+[00:23:06] It's like explosive without the x.
+[00:23:09] It's any.
+[00:23:10] I hear it, but I never hear what it's called.
+[00:23:12] Yeah.
+[00:23:12] See what I'm saying?
+[00:23:13] Yeah.
+[00:23:13] I know what that means.
+[00:23:14] Any letter that expels air.
+[00:23:17] D's, T's, S's, P's.
+[00:23:21] First thing you learn not to do when you're in choir practice, don't use the S, don't use the certain vowel.
+[00:23:26] It's very similar, yes.
+[00:23:27] You have to vowel the microphone.
+[00:23:29] Unfortunately, Speakers don't get that.
+[00:23:33] Yeah, sometimes you have to pick coaches on the editing side.
+[00:23:37] Yeah, you can.
+[00:23:37] You can't do it in the raw, you've gotta...
+[00:23:39] Yep.
+[00:23:39] ...Do it in the linear.
+[00:23:41] Let's see some of the other things I've seen with speakers.
+[00:23:44] 01I was gonna say, I've had it come to me, and maybe you've seen it in the engineering side as well, is you give a recording or someone else accidentally bumps it, so your level goes from here, they turn it up to 11 accidentally.
+[00:23:59] So I got 30, 45, 1 time I got a great sermon and it's like a 2 minute chunk in the middle.
+[00:24:05] It's completely overdriven.
+[00:24:06] Just imagine taking your mic and just turn everything to the max and then some.
+[00:24:10] So the vocal is just so distorted.
+[00:24:13] And then, oh, I caught it 2 minutes later, it comes back down to normal.
+[00:24:16] Yeah, I haven't had that yet.
+[00:24:28] I don't know.
+[00:24:29] Ask the people.
+[00:24:30] They're using it.
+[00:24:31] That's the reason for the class.
+[00:24:33] And really the purpose of low cut is do you want to go in the subwoofer or not?
+[00:24:37] That's really the purpose.
+[00:24:44] On a digital board though it's not just a button it's adjustable so we adjust it depending on the mic we're using and maybe the speaker.
+[00:24:53] Yeah sometimes that makes a difference too.
+[00:25:00] And then occasionally pop shields are great They work.
+[00:25:07] I'm not sure that you'll get too many pastors that want to speak behind 1.
+[00:25:15] Windsocks might be a better idea kind of a thing, but it's really what you can get away with.
+[00:25:37] There you go.
+[00:25:38] It's a great idea.
+[00:25:39] Boom.
+[00:25:40] Back them up.
+[00:25:41] Force them back up a little bit.
+[00:25:42] Yep.
+[00:25:43] Yep.
+[00:25:44] Now I don't generally run into pastures that are willing to eat the mic, so I've never had that problem.
+[00:25:50] Most of the time it's they're walking away.
+[00:25:52] I had 1 that could legitly lean down for effect.
+[00:25:55] Dr.
+[00:25:55] Balfour loves to lean down, literally an inch away from a pulpit and into a microphone.
+[00:26:01] With his nice, low voice.
+[00:26:03] Yeah.
+[00:26:05] It's to wake up the saints, I'm afraid.
+[00:26:10] And then you have the traveling speakers.
+[00:26:12] They won't stay in 1 place, which is OK if they're hooked up for it.
+[00:26:18] There's the ear attached mic or the head mic that has been used so much it drops out.
+[00:26:27] That's initially what we thought that church's problem was, But it's pretty obvious that that's not it.
+[00:26:32] But.
+[00:26:33] You're not losing, well you're actually losing the time too.
+[00:26:37] It's not a blank spot.
+[00:26:39] It's gone.
+[00:26:41] Yeah.
+[00:26:42] Digital importance.
+[00:26:44] Frequency too.
+[00:26:45] I mean frequency problems we had every once in a while.
+[00:26:50] I've been behind the board in that church once, so I don't know how difficult it would be to chase down what that problem is.
+[00:27:00] I really don't.
+[00:27:06] Let's see.
+[00:27:07] So if we want to send his sermons, what are the options of it?
+[00:27:11] So we can just send you our whole recording, I assume, that has extra in all the preliminaries and all that stuff.
+[00:27:19] Absolutely.
+[00:27:21] Or you'd prefer maybe if it was cut at the beginning and end of the speaking part?
+[00:27:27] It would give us a quicker jump to get it on broadcast.
+[00:27:32] But we're at the point where we'll take anything at this point.
+[00:27:36] And obviously we do take everything.
+[00:27:41] Like I said, we've got an FTP server.
+[00:27:43] Honestly, since we put it together, I'm really surprised that more people aren't using it.
+[00:27:49] I've got maybe 15 churches that are sending me stuff regularly.
+[00:27:58] As long as I know you're gonna do it, I will set up an account for your church and send you the instructions on how to set up.
+[00:28:05] I'm using FileZilla for the software.
+[00:28:08] It's pretty straightforward.
+[00:28:09] And then all you do is get on the internet, click connect, and you can drag and drop, right click, and it's on its way.
+[00:28:17] It's that simple.
+[00:28:18] So you set it up by church?
+[00:28:20] I know my church has 1, because my pastor, Pastor Bentley, does a program on there.
+[00:28:23] Would I use his or would I have a different 1?
+[00:28:28] With someone like Pastor Bentley, he's got his own account so that he can drop stuff up, so we would probably set up 1 for your church if there's not 1 there already.
+[00:28:37] Otherwise we will chase down Facebook pages and grab files that way.
+[00:28:43] We've got them off of YouTube.
+[00:28:45] Of course all of that takes time, especially if Daniel's doing all of our he's doing the running around chasing him down, too So anything I can do to make his job easier Is primarily what I'm here for So anything I can help you with It's a great question.
+[00:29:09] I don't know.
+[00:29:12] What do you mean?
+[00:29:12] They'd be jumping up and down.
+[00:29:15] Some of them.
+[00:29:16] Some.
+[00:29:18] I think the reality is those pastors that don't want their voice on the radio, just make sure that we don't ever get their files.
+[00:29:26] So I don't know actually.
+[00:29:28] We're a small church, so we get some guest speakers sometimes.
+[00:29:30] Sure.
+[00:29:31] I haven't necessarily asked each 1 of them.
+[00:29:33] Is it okay if I share?
+[00:29:35] How broadly can I share?
+[00:29:36] Yeah.
+[00:29:38] I don't have an answer for you.
+[00:29:39] I really don't.
+[00:29:39] I've wondered that myself, but I haven't asked the question because I figure, hey, this is God's work.
+[00:29:45] God's got to have something to do with it, and maybe that's all there is to it.
+[00:29:48] You know, that's the release.
+[00:29:50] I don't know.
+[00:29:52] I don't know either, but we live stream on YouTube and Facebook, and we don't really ask our speakers.
+[00:29:57] Now, maybe in the last 5 years, we ran into 1 that said, that came and told us, no this cannot be, cannot go out of this room.
+[00:30:06] Was it content based that he was saying that?
+[00:30:11] I can understand that, I really can't.
+[00:30:13] I don't really know.
+[00:30:15] Okay.
+[00:30:17] We had a church that almost, not the church, but the person.
+[00:30:21] The person got in a fight with the person they worked for, and they wanted their status off.
+[00:30:27] So they wanted to find out if that person was in the church, somebody's status, because they wanted to prove why she was asking to have Sabbaths off.
+[00:30:35] And I guess illegally they just wouldn't ask for it and they got pictures you know of her being and that was the lawyer guys word of that.
+[00:30:43] They had a failed deal with that because of the pan of the- we have to be careful now what we project sure a lot of even here near they first hit that crowd well there's reason why some people cannot have their pictures on TV maybe a few of them especially you know people that I know that's maybe seals and stuff.
+[00:31:05] Sure.
+[00:31:06] Things that you can't do.
+[00:31:07] But this 1 was actually was the post office.
+[00:31:10] Yep.
+[00:31:11] And that was the reason.
+[00:31:12] Sure.
+[00:31:13] They have authority to go in and ask you.
+[00:31:15] Once they know you have files, they have the full authority to take all that file and all your program or whatever to find out when, who she was with, what days, what times.
+[00:31:26] There's no reason.
+[00:31:26] You've got to give it to them.
+[00:31:28] So there is good things and bad things.
+[00:31:30] I just want to bring that up.
+[00:31:31] No, it's a great point.
+[00:31:33] I don't have an answer for you.
+[00:31:34] It does seem to me that in some cases you might want to look into it, but we at this point, to my knowledge, have not had to deal with it.
+[00:31:44] I can understand, at least from a broadcast point of view, why we wouldn't want to broadcast some sermons, especially if, for instance, they're talking about the division we've got currently going on in the church or whether women should be ordained or not.
+[00:32:01] You know, that's not something that we want to be broadcasting out there because it's, you know, kind of our dirty laundry kind of a thing.
+[00:32:08] So I can understand that content wise, but yeah, what, you know, unless you just don't like hearing your voice over radio, I'm not sure about the rest.
+[00:32:19] I know some stations, or not your station, but other channels, let's just say it that way, I like over the internet and all, they go out of their way to send in their upsetness and stuff.
+[00:32:31] They literally go out of their way to make them show that program.
+[00:32:36] And they have to do the programming.
+[00:32:38] They literally can't say no to the people.
+[00:32:42] I think that works bad, but I guess it works both directions.
+[00:32:46] Yeah?
+[00:32:46] Yeah.
+[00:32:47] My son's a lawyer for Showtime.
+[00:32:51] So a few years back I got him to write up a release form for me.
+[00:33:01] It's a good thought.
+[00:33:04] Yeah, Like I said, I don't have an answer for you, but it's something that I believe we probably should look into.
+[00:33:10] Something else, our pastor ran into, they streamed the service at the other church he's at, and they stream it over YouTube.
+[00:33:22] YouTube got mad at some of the songs or something they were playing because they were using YouTube background music for them.
+[00:33:35] Got them off, yeah.
+[00:33:37] If you could ask Dr.
+[00:33:38] Dweck a question, you've got to be careful.
+[00:33:40] Sure.
+[00:33:41] You know, it's like streaming.
+[00:33:45] I know how important it is.
+[00:33:48] We are not there yet as far as the radio station goes, primarily because we can't track the music that's being played on some of the programs.
+[00:33:58] Some of the music that's being played is so old it doesn't sit on a database so the automated programs can't identify it and for that reason we can't pay our cent and a half or whatever it is.
+[00:34:11] And all of that stuff is important mind you.
+[00:34:13] I don't sound like I'm making a deal of that but it's for that reason that we're not doing streaming right now.
+[00:34:21] When we figure out how to identify that stuff better, then we probably will.
+[00:34:27] And then we're going to run into all sorts of other different things.
+[00:34:44] Honestly, I'll take it any way you can send it to me, but if you can clean it up, even better.
+[00:34:50] It just saves Daniel a whole bunch of time.
+[00:34:54] And if I can get in my next seminar starting tomorrow, people interested in pre-screening sermons, that will help us a great deal as well.
+[00:35:02] We'll know, you know, what kind of a category that we're talking about sermon-wise.
+[00:35:06] We'll know if there's any problems that they can hear and that'll give us a better idea how to attack it.
+[00:35:14] But, thank you.
+[00:35:26] It's kind of a running joke at the station, but if there's a station for sale in your area, let us know.
+[00:35:32] We would love to be up.
+[00:35:41] It's not a cheap undertaking.
+[00:35:52] On another note, we are looking at a radio station in the Detroit area, if you haven't heard.
+[00:35:59] Fantastic.
+[00:36:01] We are really excited.
+[00:36:02] And we are hitting the Lord up hard for it.
+[00:36:10] What's that?
+[00:36:10] What's $5 million?
+[00:36:12] Well, actually, it's only $1.6 million.
+[00:36:15] That's a good price.
+[00:36:16] It is.
+[00:36:17] That's if they decide to sell it to us for that.
+[00:36:21] The problem we've run into is that it's not officially on the market.
+[00:36:27] And if people were to find out, they may decide that they wouldn't sell it to us.
+[00:36:33] So we're keeping it as quiet as we can.
+[00:36:36] But it would give us the capability to broadcast to 6 million people.
+[00:36:42] Yeah.
+[00:36:42] Yeah, I don't know about the fundraiser.
+[00:36:43] I mentioned it a couple of weeks ago.
+[00:36:45] And yeah, they brought in a good amount for that and additional was already there, and I'm like, okay, but it takes more just to buy it, let alone keep it going.
+[00:36:54] It does.
+[00:36:54] Well, I can tell you that particular radio station has a series of towers that it's currently renting space on to the tune of $18, 000 a month.
+[00:37:07] So yeah, we're asking God for the funds to cover the first year.
+[00:37:13] So that's a high watt station, right?
+[00:37:16] Yeah.
+[00:37:16] That's the difference.
+[00:37:17] That's why.
+[00:37:18] But we're pretty excited about that and we're looking forward to the day we can fire that up because we really want to be on the east side of the state.
+[00:37:25] And then it's just a few more things and we've got the entire state covered.
+[00:37:29] I want you to be in the country.
+[00:37:30] Why?
+[00:37:30] What are you talking about?
+[00:37:31] Oh, we would love to.
+[00:37:32] I'm telling you.
+[00:37:32] All right.
+[00:37:33] That'd be a blessing.
+[00:37:35] Well, I'd love to travel a little bit I Mean I traveled down to Keith South and climbed his tower and hooked up so that we could get a station running down there We were down the street from the dragon.
+[00:37:48] Yeah?
+[00:37:50] Nice.
+[00:37:51] Big dragon.
+[00:37:52] He's on stations all over the world.
+[00:37:56] CBN.
+[00:37:58] Right down the street.
+[00:38:00] So we can vouch for it.
+[00:38:01] We would love to have you there.
+[00:38:05] So is there anything I can answer for you, anything I can help you with?
+[00:38:08] Like I said, because I don't know your situation, I can only throw ideas at you.
+[00:38:15] 1 thought, I don't know if you want to touch on the topic to help out with some of the getting better recordings, I don't know if you want to touch on the audio compressors to retain volume?
+[00:38:26] Well, that's presuming people know how to use the software and all of that, and they have either the firmware or the software to compress.
+[00:38:35] Yeah, you can get a harder 1 and just a couple of dials, but they can get an affordable 1 if necessary.
+[00:38:41] If you'd like to talk, that'd be fine.
+[00:38:43] You've got an audience here.
+[00:38:45] I don't know if anyone even knows, audio compressor essentially, everything below a certain threshold, you can pick the threshold where you want to start at, everything below that, it doesn't touch.
+[00:38:53] When you go above that, it essentially reduces the incoming volume.
+[00:38:58] So let's say you just pick, you know, this is a round number, 60 decibels.
+[00:39:04] And then for voice, spoken word put off, I use a 3 to 1 ratio.
+[00:39:08] So everything 0 to 60 doesn't touch.
+[00:39:11] Everything above 60, if it's a 3 to 1 ratio, for every 3 decibels above you go, it allows 1 through.
+[00:39:17] So if the raw is actually 63, it comes in at 61.
+[00:39:20] If it comes in at 90, it'll bring it down to 70.
+[00:39:22] So everything above that threshold, it brings it way down.
+[00:39:25] So you kind of set that threshold at your normal volume.
+[00:39:28] So when it really gets into it, really punctuates something, it doesn't spike way up.
+[00:39:32] It kind of tames that down.
+[00:39:34] It doesn't necessarily bring the floor up, but it can kind of bring the ceiling down.
+[00:39:38] And you can adjust those in numerous ways, but especially if you kind of got a fixed voice, but when they get excited and it gets really loud and you don't want to kind of chase that volume, that's 1 tool on an audio compressor.
+[00:39:52] You know, I just use a hardware 1, not a software, but an actual physical plug-in line, and it just really takes that problem.
+[00:40:04] It's 1 of the last things that we do when we edit.
+[00:40:08] We do all of our fixes and all of that and we use the compressor more as just a standard volume across the board so that it broadcasts well enough that you can hear everything and it's not too loud, it's not too soft and that kind of thing.
+[00:40:24] But a compressor, as he described it, works so much better in handling those highs and lows that you don't want hammering you.
+[00:40:40] Have you heard anything about an app coming out here soon?
+[00:40:44] You just take this and put it there in your pulpit and don't even have to have a microphone.
+[00:40:48] Have you heard anything about this?
+[00:40:50] Not anything recently, but there's...
+[00:40:52] I heard somebody was working on it.
+[00:40:53] I didn't know...
+[00:40:54] There's quite a few programs that will do very much the same thing.
+[00:40:57] You literally just sit there and that's it.
+[00:40:59] It picks up.
+[00:41:01] Great.
+[00:41:02] I just hear that stuff.
+[00:41:03] I've never...
+[00:41:05] I've seen a lot of stuff and it is pretty amazing.
+[00:41:08] I don't know if I'd go so far as to say it's broadcast capable, but it might be.
+[00:41:16] It'd just save a lot of people a lot of money.
+[00:41:18] Oh, it would.
+[00:41:19] Yeah, absolutely.
+[00:41:21] Considering what audio equipment costs for a church, it's just not a cheap endeavor.
+[00:41:32] So I guess I've considered, I've wanted to send it to you guys for a long time, but maintaining all of these 2 streams and keep those organized and The other stuff that just never went, you know, the extra, the extra effort.
+[00:41:50] Sure.
+[00:41:52] Do, if we want to say, do you guys, do we need to give you permission then to go on our YouTube and if you like it, you can extract that.
+[00:42:02] If you let us know where it is, we can do it.
+[00:42:04] Or you'll just do it.
+[00:42:05] Yeah, we can do it if we know where it's at.
+[00:42:08] I know Daniel chases some of them, but I don't know.
+[00:42:11] Well, I can tell you he doesn't have time to chase many.
+[00:42:15] So it may be just 1 of those things that he doesn't realize.
+[00:42:18] So that'd be great.
+[00:42:22] Like I say, anything we can do to help you guys out, because ultimately we're helping ourselves out.
+[00:42:29] I'll even come to your church if it'll help.
+[00:42:33] You're in ministry and you need the help.
+[00:42:36] So it's point blank we need to get stuff to you.
+[00:42:38] Or 1 way or the other, If I can make your job easier I will do what I can.
+[00:42:44] Yes.
+[00:42:53] I would love to come help set it up.
+[00:42:55] I don't know how much good I'd be here, but I'd love to help you out.
+[00:43:00] Good.
+[00:43:01] Where are you guys at?
+[00:43:02] Sherlock.
+[00:43:05] What if your...
+[00:43:06] Station in Basel.
+[00:43:09] Go ahead.
+[00:43:10] What if your church doesn't have the people that will have used the software and the time to edit out those problems?
+[00:43:30] I understand, you know, if you've got a small church or there's, you know, 1 of you in, and you're running around all over the place, obviously you can't do it.
+[00:43:38] I mean, I know how busy Daniel is 5 days a week, and all he's doing is just editing.
+[00:43:45] So do what you can.
+[00:43:46] Get the files to us and we'll take care of her from there.
+[00:43:49] Okay?
+[00:43:50] And let me get your information and I'll make sure that you have an account to the FTP service that you can get us.
+[00:43:56] Alright.
+[00:43:56] Alright?
+[00:43:58] Any other ways I can help you?
+[00:44:00] I don't know if anything has helped you.
+[00:44:02] That's the emails that we were putting down.
+[00:44:04] Well, that's 1 of them, but the emails was so that I could send you the audio files if you want to listen to the problems that you could run into and how to fix them.
+[00:44:12] I know our church, the Cadillac Church, has in the past sent sermons, but I don't think we've recently had sent any sermons because I think it's been a while.
+[00:44:24] I think it's been about a year since everybody's done it.
+[00:44:27] Hm.
+[00:44:29] Well, We'll figure it out.
+[00:44:35] I appreciate you stopping by.
+[00:44:36] What's up?
+[00:44:41] I don't know if we actually got cards.
+[00:44:42] We were talking about getting them printed.
+[00:44:44] If we did, I don't know.
+[00:44:46] So I didn't get any.
+[00:44:49] Yeah, there's 1 in the tent but I don't have any yeah they have them in the tent I don't have them here otherwise you'd have 1 sorry yeah I appreciate you stopping by I don't know if I give you any kind of information that you can use.
+[00:45:07] But I will do what I can to help you out if there's anything I can do.
+[00:45:11] And I appreciate what you do for us.
+[00:45:13] I really do.
+[00:45:14] You have no idea.
+[00:45:17] Yeah, I'm not a professional to begin with.
+[00:45:19] I'm learning this as I go, but I see enough different stuff.
+[00:45:23] Maybe a new pair of eyes or ears will help.
+[00:45:28] Anyway, Thank you very much.
+[00:45:45] If you would like to listen to more sermons, please visit www.audioverse.org.

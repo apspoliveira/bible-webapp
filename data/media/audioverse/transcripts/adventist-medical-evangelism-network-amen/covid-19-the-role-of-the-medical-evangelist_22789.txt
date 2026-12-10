@@ -1,0 +1,655 @@
+[00:00:00] Well, thank you so much, Norman.
+[00:00:02] I really appreciate that introduction.
+[00:00:04] As Norman said, I'm a pulmonary and critical care specialist that I practice in Southern California.
+[00:00:10] For the last 6 to 9 months, I've been taking care of COVID-19 patients.
+[00:00:16] Here's a typical scenario that you might see in a hospital like mine.
+[00:00:20] A patient comes in with COVID-19.
+[00:00:24] And as you dig down into the medical history, you find out that he was just there last week.
+[00:00:30] Except when he came in, he had a normal oxygen saturation and didn't really require to be hospitalized.
+[00:00:35] So he was sent home and now he's in a much worse situation and now he's being admitted to the intensive care unit.
+[00:00:40] He's being put on high flow oxygen.
+[00:00:43] He may even be placed on a ventilator in the next day or 2.
+[00:00:46] But that, it doesn't stop there because at home his wife is also having symptoms, although more mild, and she's worried not only about him but herself.
+[00:00:56] And it doesn't stop there too because maybe there's a daughter that's calling in from another part of the country and her parents are alone, her mom's alone, and what's gonna happen to her?
+[00:01:05] Is there some information we can give her mom or something that we could do to support them?
+[00:01:09] These are the questions that run through your mind as you're taking care of the situation in real time.
+[00:01:14] But Folks, by the end of today's lecture, I will have a call for you to make in terms of this.
+[00:01:20] This is a situation that is happening in terms of all over this country and all over the world.
+[00:01:27] We're seeing the same story repeat itself over and over again.
+[00:01:30] And so the question is, what do we do about this?
+[00:01:32] What is the call for the medical evangelist?
+[00:01:36] So we're gonna talk about the epidemiology and the pathophysiology of SARS-CoV-2.
+[00:01:40] We're gonna discuss the latest information about the tools for learning about COVID-19 and ongoing interventions that are being studied.
+[00:01:47] And then most importantly, we're gonna challenge you, the participant, to combine the tools learned with what we can do as part of the body of Christ.
+[00:01:56] So as we know, we are in full pandemic mode here with COVID-19, but we learned early on in a number of articles that came out, this 1 particularly in the Lancet that showed that when people come down with COVID-19, there's really 2 phases to this illness.
+[00:02:10] There is the, of course, the five-day period of incubation, And then about 7 days of symptoms occur, fever, cough, and then those that progress to a worsening course, after 7 days will then be admitted to the hospital and from there it goes downhill in a number of these cases.
+[00:02:28] So there is an early at home phase of this virus, if you will, and then there's a late hospital phase to this virus.
+[00:02:36] So once again, we have the population and we try to prevent infection, then there's this early phase, if you will, and for those of you who are symptomatic in this phase, about 20% of these people will go on to get progressive disease and actually be admitted to the hospital.
+[00:02:53] And that can cause hospitalization, high flow oxygen, ventilator, intensive care unit, and unfortunately death in a number of these situations.
+[00:03:01] But here's the key, 80% of these patients, early in the course, the immune system has success and these patients don't go on to need hospitalization, but in fact, will do just fine and get better.
+[00:03:15] Now there are those patients that have long-haul symptoms, but for the most part, 80% of these patients early on will do fine and will not need to go to the hospital.
+[00:03:24] And the reason for that is their immune system.
+[00:03:26] So let's learn a little bit about their immune system.
+[00:03:28] There's 2 parts to the immune system.
+[00:03:31] There is the innate immune system, and this innate immune system goes around and scavenges particles that are not part of the body, and it's very, very strong when you're born.
+[00:03:40] This is why babies have fevers more than adults do, because they have a very strong innate immune system.
+[00:03:47] And the cells of that immune system, the innate immune system, are predominantly, I wanna focus in on the monocyte and the natural killer cells.
+[00:03:53] We'll be talking more about that as we go on.
+[00:03:55] The adaptive immune system is the part of the immune system that learns as you get older.
+[00:04:00] They see antigens, you get vaccines and antibodies.
+[00:04:04] This is what learns what's self and what is non-self.
+[00:04:09] And this gets better and better with age, whereas the innate immune system gets lower and lower with age typically.
+[00:04:15] So that's an important understanding.
+[00:04:17] The other thing that's very important to understand about the innate immune system is that it secretes something called interferon.
+[00:04:22] It makes interferon.
+[00:04:23] Now that's a great name for a cytokine because it interferes with infections.
+[00:04:29] So High interferon levels early in the course of a viral infection is very, very good.
+[00:04:35] If you were a virus and you wanted to suppress an immune system response against you, your job would be to somehow suppress that immune response through interferon.
+[00:04:45] Interferon is the cytokine that tells the other cells in the body there's danger, get ready, there's an infection, put up your barriers.
+[00:04:53] So you want to have good interferon levels.
+[00:04:56] So we learned very early on because this virus is very similar to the first SARS virus in 2002 and MERS in 2012, we knew already about those viruses.
+[00:05:07] And there was some suppositions that were made very early on in the course, and I'll read to you from 1 published article.
+[00:05:13] It said, based on the accumulated data for previous coronavirus infection, Innate immune response plays a crucial role in the protective or destructive responses and may open a window for immune intervention.
+[00:05:25] Acute viral replication later results in a hyper production of type 1 interferon and an influx of neutrophils and macrophages, which are the major sources of pro-inflammatory cytokines.
+[00:05:36] With similar changes in total neutrophils and lymphocytes during COVID-19, SARS-CoV-2, that's the current virus, probably induces a delayed type 1 interferon and loss of viral control in the early phase of the infection.
+[00:05:50] Individuals susceptible to COVID-19 are those with causal diseases, including diabetes, hypertension, cardiovascular disease.
+[00:05:56] Listen to this.
+[00:05:57] In addition, no severe cases were reported in young children when innate immune response is highly effective.
+[00:06:04] These facts strongly indicate that innate immune response is a critical factor for disease outcome.
+[00:06:09] So we knew that, this was published back in March.
+[00:06:12] Here's another article that was published later in June.
+[00:06:15] Studies of SARS and MERS against the interferon response is delayed.
+[00:06:19] They go on to say that severe SARS or MERS had higher viral loads and delayed interferon responses.
+[00:06:24] Thus it could be that the patients most susceptible to severe disease are those that cannot mount an effective early immune response.
+[00:06:33] They studied about 50 patients and they found that those that had a huge interferon response had milder disease, and those that had a low interferon response had much more severe disease.
+[00:06:45] Okay, so this is something that is very important.
+[00:06:47] Here's a study that was just published just a few weeks ago.
+[00:06:50] Again, it shows that the blue, very mild, had a large interferon response.
+[00:06:55] Those that were severely critical had a lower immune response.
+[00:06:59] Here are 2 studies that were published recently that explained fully 14% of all of the severe COVID-19 cases.
+[00:07:07] In 1 situation, there was mutations in the interferon response.
+[00:07:11] Those patients had almost undetectable interferon secretion during the virus.
+[00:07:16] All of those were found in the severe cases, none of those were found in the mild cases.
+[00:07:20] And then as you get older, unfortunately some of these patients actually had antibodies that bound interferon.
+[00:07:28] And in those cases, again, almost undetectable, that would be the red on the slide here on the far right, those patients had very low interferon response and all of those were found in the severe cases.
+[00:07:39] Those patients that had good interferon responses did very well and did not progress to the severe case.
+[00:07:47] So the take home point here, SARS-CoV-2, we know, encodes many proteins.
+[00:07:52] Some of those proteins suppress the interferon response.
+[00:07:57] We know that because their cousins, 20 years ago, did the same thing.
+[00:08:01] Some of these proteins might block.
+[00:08:03] The early interferon response is critical in viral elimination.
+[00:08:07] If for any reason, if it's blocked, there seems to be an increase in the severity of disease.
+[00:08:12] And if the response is late, increased inflammation ensues.
+[00:08:15] So this is sort of a way to look at this, the early and the late.
+[00:08:19] The red box describes what the immune response should be.
+[00:08:23] And in a severe case, what we get is the black box.
+[00:08:27] Late in the disease, the red box describes what it should be.
+[00:08:31] It should be a low response.
+[00:08:33] And then, well, instead what we see in these severe cases is what we see with the black box.
+[00:08:37] So instead of having a ramp down immunity late in the course, we see it ramped up.
+[00:08:42] The patients develop cytokine storm, they go into pneumonia, they need to go to the hospital.
+[00:08:46] And so that's the problem.
+[00:08:47] We're seeing a maladaptive, malregulation of the immune system.
+[00:08:53] Okay?
+[00:08:54] And this is what we get.
+[00:08:55] We get pneumonia.
+[00:08:56] This is a typical case of what we would see in a patient with COVID-19.
+[00:08:59] This is ground glass multi-patchy opacification on a CT scan.
+[00:09:03] What you're looking at here is a cross-section of the thorax of a patient and the black things are the lungs, those white things inside the black things is the damage that's happening.
+[00:09:12] So once again let's look at our diagram here.
+[00:09:18] We see tens of millions of people in the early phase.
+[00:09:22] They're at home, they're waiting to get sick enough to be admitted to the hospital, nothing is being done for them.
+[00:09:27] Late in the phase are the patients that are getting admitted to the hospital.
+[00:09:31] This is where billions and billions of dollars in research are trying to find therapeutics to treat the patients in this late phase.
+[00:09:38] This is a phase that you already know where we have high inflammatory levels.
+[00:09:42] So you can already tell, is this going to be an area where antivirals are going to particularly be helpful?
+[00:09:48] Probably not.
+[00:09:48] This is where anti-immunity medications like steroids might be effective.
+[00:09:53] And we'll see.
+[00:09:54] The 3 things that are currently FDA approved, they have emergency use authorization for in the United States, are remdesivir, convalescent plasma, and dexamethasone.
+[00:10:03] So we'll talk about those.
+[00:10:05] Here are the 3 things that have been approved by, emergently, by the FDA.
+[00:10:09] So remdesivir was 1 of the first drugs that was approved, that came out of the ACT trial.
+[00:10:13] It was stopped early because it met 1 of the endpoints, and if you meet an endpoint, it's unethical to randomize people to a placebo.
+[00:10:21] And that endpoint was that the time to recovery was 11 days versus 15 days, and that was statistically significant.
+[00:10:28] Unfortunately, when they looked at the data, the mortality data was not statistically significant.
+[00:10:33] So we can't say that remdesivir saves lives, but even if it did, the number needed to treat, the number of people you would have to treat to save 1 life is about 28.
+[00:10:43] It's not overwhelming.
+[00:10:45] You've got to be careful.
+[00:10:46] It's given only intravenously at this point, so it has to be given to patients who are in the hospital.
+[00:10:51] You can't give it to people with renal problems, and as you know a lot of people who are being admitted to the hospital have renal problems because that's 1 of the predilections for this disease.
+[00:11:01] You also have to watch liver enzymes.
+[00:11:03] It seems to work in patients who have early disease.
+[00:11:07] Now, there's recently a study that was published just a week ago, this was the WHO study called Solidarity that looked at remdesivir in hospitalized patients.
+[00:11:16] Now, whereas the ACT trial found that there was an improvement in time to recovery, the Solidarity WHO trial found no difference at all in any endpoints.
+[00:11:25] So big question mark on remdesivir currently at this point.
+[00:11:29] Steroids.
+[00:11:30] That was the next drug that came out.
+[00:11:31] This came out of a recovery trial that was in the UK, and they gave a very long-acting dexamethasone, it lasted about 48 hours, 6 milligrams orally or intravenously for 10 days.
+[00:11:43] They found that the sicker these patients were, the better it worked.
+[00:11:47] So patients on the ventilator, the number needed to treat was 9.
+[00:11:50] Those on oxygen, the number needed to treat was 29.
+[00:11:53] If you weren't on oxygen, this really didn't make a difference.
+[00:11:57] And that kind of goes along with what we know about the disease.
+[00:11:59] There's an early phase and there's a late phase.
+[00:12:01] In the late phase you have too much inflammatory factors so it makes sense the dexamethasone would work in the hospital.
+[00:12:07] And this bore out with a JAMA article publication that showed in a meta analysis of many trials no question about it Steroids saves lives in late COVID-19.
+[00:12:19] What about convalescent plasma?
+[00:12:20] So very early on, you have to be part of a research trial to get into this.
+[00:12:23] It was given emergency use authorization.
+[00:12:26] This is where you take plasma from someone who's already been infected with COVID-19.
+[00:12:31] Presumably they have antibodies and you give it to somebody who's in the hospital.
+[00:12:35] Again, we've passed the point of viral replication.
+[00:12:39] We're now into a cytokine storm.
+[00:12:42] So what they showed here in the publication was on the Y-axis here we have mortality.
+[00:12:49] And we have 3 boxes.
+[00:12:50] We have the yellow box, the blue box, and the green box.
+[00:12:52] The yellow box are those patients that receive low doses of immunoglobulin.
+[00:12:56] They have the highest levels of mortality.
+[00:12:58] All the way to the green, which had the highest levels of immunoglobulin against COVID-19, they had the lowest mortality.
+[00:13:04] Now if you split it up and say, well, should we give it early or late?
+[00:13:07] The second box, the 1 in the middle, are those patients that got it in less than 3 days and the far right are those that got it in greater than 4 days.
+[00:13:15] You can see that the group that had the lowest mortality out of all of this was the patients that got the highest dose of plasma and got it the earliest and that's the type of patient that I would expect.
+[00:13:28] And based on this data the FDA gave early use authorization But I want you to notice something about this study.
+[00:13:34] There's no control group.
+[00:13:36] Up to this point, the FDA has been very strict that they are not going to give any kind of authorization unless there was a control group.
+[00:13:44] And even to this day, there are some that would want to pull the emergency use authorization for convalescent plasma.
+[00:13:52] Literally just a few days ago, there was a paper published out of India that showed that convalescent plasma in patients who are hospitalized in India, huge study, no benefit whatsoever.
+[00:14:04] And the question is why?
+[00:14:05] Could it be that they're getting antibodies but they're also getting coagulation factors in that plasma and as we know there's a problem with coagulation, too much coagulation in COVID-19.
+[00:14:17] So to date where we are is we have 3 medications which are emergency use authorized by the FDA in the United States, and really only just 1 of them shows to improve survival in COVID-19 in the late phase.
+[00:14:33] We have about 30 million people in the early phase.
+[00:14:37] We have nothing for them.
+[00:14:39] So we're right back to square 1 with our scenario at the very beginning of this talk, which was what do we do for the man's wife at home?
+[00:14:47] What do we do for her?
+[00:14:48] What do we do for the other ones that may be infected that don't have symptoms?
+[00:14:51] What do they do?
+[00:14:52] Because they're gonna ask you on the phone when you call them.
+[00:14:55] You've gotta give them an update about the guy in the hospital, but they wanna know about themselves as well.
+[00:15:00] What do we do?
+[00:15:02] We got early and we have late.
+[00:15:05] There are so many people in the early phase that if we were to come up with a drug for them, it would fly off the shelves.
+[00:15:14] Look what happened to toilet paper, right?
+[00:15:17] Look what happened to, if you remember, hydroxychloroquine when that looked promising.
+[00:15:21] You could, the people with lupus couldn't even get it from their own pharmacist.
+[00:15:25] So does it make sense?
+[00:15:26] Are we going to be able to come up with a medication that's gonna help people in the early phase?
+[00:15:31] Even if we did, it would not be useful because we wouldn't be able to get it to the millions and millions of people that need it.
+[00:15:38] And so we have, we have remdesivir, dexamethasone and plasma for the late phase.
+[00:15:45] We have to think of non-pharmacological solutions.
+[00:15:47] The situation demands.
+[00:15:50] There's no other solution.
+[00:15:51] We have to think of something that's gonna work for this group of people that we can get to that group of people.
+[00:15:57] And so an early phase intervention has to be safe with little risk.
+[00:16:01] It has to be effective.
+[00:16:02] It has to be able to be implemented without a test.
+[00:16:06] In some of these cases, we were waiting a week for the test to come back.
+[00:16:09] How long does this 7 day period last?
+[00:16:11] A week.
+[00:16:12] You're gonna lose precious time waiting for a result to come back.
+[00:16:16] It has to be readily available to everybody so that there's no rushing or hoarding of this, whatever this intervention is.
+[00:16:22] And it has to be able to integrate with the current medical situation.
+[00:16:26] It has to work with currently acceptable treatment options.
+[00:16:29] And it has to be easily teachable so that we can get this out.
+[00:16:33] Just as the virus can go viral, this type of information has to be able to go viral.
+[00:16:39] And so what are the things that are being looked at for early intervention?
+[00:16:42] I'm gonna talk to you about some of these options.
+[00:16:44] Vitamin D, Natural substances, I say EO there, that stands for essential oils.
+[00:16:49] I hear you say, are you crazy?
+[00:16:50] What are you talking about?
+[00:16:53] Well, just wait.
+[00:16:54] Sleep, can you hoard sleep?
+[00:16:57] If I sleep more, does that prevent you from sleeping?
+[00:17:00] Well, if you're married in the same bed, actually it might be beneficial for both of you.
+[00:17:04] Hydrothermal therapy, we'll talk about that, or just hydrotherapy.
+[00:17:07] This is for the early phase, because let's remember, 80% of patients in this phase get better on their own.
+[00:17:15] If we could just raise 80% to 85 or to 90% or even, pray, 95%, that would have a huge impact in terms of hospitalization.
+[00:17:28] So let's talk about vitamin D.
+[00:17:29] As you know, it comes from the sun.
+[00:17:31] It can change the molecules in your body using ultraviolet radiation into its vitamin form.
+[00:17:37] Vitamin D has to be metabolized in the liver and the kidney.
+[00:17:40] We have great, great retrospective data that higher vitamin D levels are inversely correlated to the SARS-CoV-2 rate.
+[00:17:48] The higher your vitamin D level, the less chance of you of getting a positive SARS-CoV-2.
+[00:17:53] And that cuts for geographical location, that cuts for age, that cuts for race, and that cuts for gender.
+[00:18:01] It doesn't matter.
+[00:18:02] It doesn't matter.
+[00:18:03] Everybody gets affected the same way.
+[00:18:05] This is retrospective data.
+[00:18:06] I know what you're saying, but Dr.
+[00:18:08] Seheult, association doesn't mean causation.
+[00:18:11] Yeah, we'll get there.
+[00:18:13] Okay, here's another data point.
+[00:18:15] If we look at the countries in Europe that have the highest mortality rate for SARS-CoV-2, they typically have the lowest vitamin D levels.
+[00:18:23] So way at the bottom, the best countries, Denmark, Finland, Norway, and at the top we've got Belgium and the UK.
+[00:18:30] Correlates perfectly, okay?
+[00:18:32] All right, what about prospectively?
+[00:18:34] Well, the Irish, and naturally so, I mean, in Ireland, do you see the sun much?
+[00:18:40] No, so they have a potential problem there with vitamin D.
+[00:18:43] Well, they started to supplement vitamin D prospectively, and in a study called the TILDA study, they found that when you supplemented patients with vitamin D, there was a 50, 5 0 percent reduction in acute chest infections.
+[00:18:57] I consider COVID-19 an acute chest infection.
+[00:19:01] But there was a study out of Spain that looked at this, and you think, well, people should get plenty of sunlight in Spain, but nevertheless, they did a pilot study, 76 patients, 50 of them randomized to calcifediol, which is a metabolite of vitamin D, 50 of those patients, only 2% went to the intensive care unit, nobody died.
+[00:19:18] And the 26 that didn't get it, that got placebo, 50% went to the intensive care unit, 7.7% died.
+[00:19:25] And they got some pretty mega doses there of vitamin D early on.
+[00:19:29] The form of vitamin D that they got was 25-hydroxy vitamin D.
+[00:19:32] It doesn't have to be metabolized in the liver because it's already metabolized and it can work very quickly.
+[00:19:39] All right, so what do we learn?
+[00:19:40] Vitamin D may be beneficial to mitigating cytokine storm.
+[00:19:43] Vitamin D has receptors in the immune cells and it can ramp down the immune response late, so it acts like a steroid.
+[00:19:50] Actually it is a steroid, it's a steroid hormone.
+[00:19:53] What about natural substances like essential oils?
+[00:19:56] So the stimulatory effects of eucalyptus, check this out.
+[00:20:00] So here on the far left column, we have normal cells, okay?
+[00:20:04] Immune cells.
+[00:20:05] At the very top, it's a very low magnification.
+[00:20:07] At the very bottom, it kind of looks like a fried egg, but it's nice and smooth.
+[00:20:11] That's a monocyte, a macrophage.
+[00:20:13] The second column is LPS.
+[00:20:15] So LPS is basically the byproducts of a gram-negative bacteria.
+[00:20:19] It's in the cell wall.
+[00:20:20] It stimulates the immune system.
+[00:20:22] And you probably can't see it too well, but now there's these little arms coming out at the bottom in the fried egg.
+[00:20:27] It's bumpy.
+[00:20:28] There's like podocytes coming out, ready to grab stuff.
+[00:20:31] It's ready, it's activated.
+[00:20:33] Well, if you do the same thing to them with eucalyptus oil, you get the very same effect.
+[00:20:38] The macrophage aspect of the innate immune system gets magnified.
+[00:20:41] You can see the same thing on the right side, those red dots are the cells, the yellow dots which you're probably not seeing so clearly there, is the yellow dots are out there, but they all get sucked inside the cell when you give them eucalyptus oil, because they grab and they eat.
+[00:20:54] They know that something is wrong, and they start to eat.
+[00:20:59] This is what the authors of the study said.
+[00:21:00] They said, overall, our data demonstrating that eucalyptus essential oil from eucalyptus globalis is able to implement the innate cell-mediated immune response.
+[00:21:13] Amazing stuff.
+[00:21:14] Why were they looking at this?
+[00:21:15] Not because of COVID-19.
+[00:21:16] They were looking to give it to their chemotherapeutic agents so that when they gave it to patients, they wouldn't get infections, and they found that this actually worked.
+[00:21:24] You gotta be careful with eucalyptus oil though, because in higher doses, it can actually be toxic.
+[00:21:29] This stuff is not to be fooled around with.
+[00:21:31] A drop is what we're talking about.
+[00:21:34] But these things don't have to be in liquids and ingested.
+[00:21:36] These things are giving off by the trees, in the air, in the fresh air that you breathe.
+[00:21:41] Here's a study from Japan.
+[00:21:42] And what they did was they took 12 healthy men and took them to the forest on day 1, measured some blood, they rested.
+[00:21:48] They took them to the forest in the morning, forest in the afternoon, and then they rested overnight, and then they went home after they took blood.
+[00:21:55] What did they find?
+[00:21:56] They found that on significant days, on the first day versus the second day versus the third day, Natural killer cell activity improved, natural killer cells numbers improved, and the natural killer cell concentration improved 1 day after the next going up and up.
+[00:22:10] And you know how long this lasted?
+[00:22:12] This effect, so here's a graph that looks at the enzymes inside of the cells, so granulisen, perforin, gran, these are all things that eat and grab and it's part of the innate immune system.
+[00:22:24] This effect lasted for 7 days.
+[00:22:27] So in other words, you could do this once a week, have A0I don't know, a Saturday afternoon walk, and this would last for the whole week increasing your immune response.
+[00:22:37] Isn't that amazing?
+[00:22:39] So fresh air, fresh air, okay?
+[00:22:42] So botanical extracts, fresh air, these sorts of things.
+[00:22:45] You can't be in the city when you do this because there's no trees in the city.
+[00:22:49] You've gotta be in an area where there's a lot of trees and growth, ornamental trees, okay?
+[00:22:54] We're starting to learn this now in the scientific literature.
+[00:22:58] What about sleep?
+[00:22:59] I also happen to be a sleep specialist.
+[00:23:00] This was an amazing study where they basically took patients, they sleep deprived half of them, gave plenty of sleep to the others, and then they gave them a vaccine and they found that those that were sleeping well had a better response to the vaccine, better antibodies.
+[00:23:14] They say that our findings support the concept that adequate amounts of sleep are needed to maintain resistance to infectious challenge.
+[00:23:22] Twice the level of antibodies.
+[00:23:24] Here's another study that was done.
+[00:23:26] This was out of Pittsburgh, okay.
+[00:23:28] What they did was they took patients and they actually dropped, they took subjects and they dropped rhinovirus in their nose.
+[00:23:36] Who would sign up for that?
+[00:23:37] These gotta be college students, right?
+[00:23:39] They need the money.
+[00:23:40] Okay, so they went in, they got this.
+[00:23:42] They looked back at their sleep habits.
+[00:23:44] Those that slept for less than 7 hours a night had 3 times the rate of infection.
+[00:23:50] If we had something that could reduce the coronavirus infection by 3 folds, that would be FDA approved at the drop of a hat.
+[00:23:58] Well, I've got something for you.
+[00:23:59] It's sleeping more than 7 hours of sleep a night.
+[00:24:02] What about the quality of sleep?
+[00:24:04] Those that slept less than 92% of the night and those that slept greater than 98%?
+[00:24:08] 5.5 times the amount of infections in those.
+[00:24:12] So here's the researchers came up with this conclusion out of the University of Pittsburgh.
+[00:24:16] Because of the prospective design and the controls from multiple confounding variable factors, these results strongly suggest the possibility of sleep playing a causal role in cold susceptibility.
+[00:24:28] Folks, COVID-19 is a cold virus.
+[00:24:31] It's the same mechanisms.
+[00:24:34] Here's the other aspect about sleep.
+[00:24:36] Not all sleep is the same.
+[00:24:38] Early on, you go into something called slow wave sleep.
+[00:24:42] Later on in the night, you get REM sleep.
+[00:24:44] We all know that REM sleep is where you dream.
+[00:24:45] You guys know this, right?
+[00:24:46] You dream and then you wake up.
+[00:24:48] You always seem to dream right before you wake up.
+[00:24:50] This is not the kind of sleep I'm talking about.
+[00:24:52] It's important as well, but delta wave sleep happens early in the night.
+[00:24:57] It happens very early in the night, slow wave sleep.
+[00:25:00] It's physically restorative.
+[00:25:02] Here's what some people say.
+[00:25:03] Here's a consultant sleep expert, Simon Kyle.
+[00:25:06] He says, it's actually during the first third of the night that we experience the deepest part of our sleep.
+[00:25:12] We move into deep sleep more rapidly, and it's the phase of sleep during which we're least likely to be disturbed and wake up.
+[00:25:19] This deep or slow wave sleep is the most restorative part of our sleep.
+[00:25:24] We experience low levels of stress hormone cortisol as well as reductions in sympathetic nervous system activity.
+[00:25:31] So you can see why it does us so much good.
+[00:25:34] Slow-wave sleep is associated with memory consolidation, our learning ability, and our overall alertness the next day.
+[00:25:40] The emerging picture from experimental research is that slow-wave sleep, this is the part of the sleep that you get when you first go to bed, is involved in critical aspects of cognition and daytime functioning and that it assists in keeping our brain and body in optimal health.
+[00:25:58] Slow-wave sleep early on.
+[00:26:01] All right, so we've learned that getting sleep early in the night is important.
+[00:26:05] We're looking at things that can help patients early in this phase of infection.
+[00:26:11] Let's talk about hydrothermal therapy.
+[00:26:13] We're gonna close a loop.
+[00:26:15] So when I talk about hydrothermal therapy, let me be clear, I'm talking about using moist heat applied to the body to increase either the core body temperature or the surface temperature, okay, followed by cold, cold friction rub, okay.
+[00:26:32] So let's look and see what some of the data shows on this.
+[00:26:35] This is from the science literature.
+[00:26:37] They took 12 healthy volunteers and they were immersed in a bath of 39.5 degrees.
+[00:26:42] That's about 102 degrees approximately.
+[00:26:45] What did they observe?
+[00:26:45] They observed that after 3 hours of this, what they call in vivo hypothermia, the response of the monocytes, that's the innate immune system, to endotoxin was enhanced in a LPS assay, that's that thing I was talking about, the gram negatives, as expressed by a greater tumor necrosis factor alpha release which was statistically significant and they concluded that the thermal effect of fever directly activates directly activates monocytes which increases their ability to respond to bacterial challenge.
+[00:27:17] Let me unpack that for you.
+[00:27:19] You may have a mutation that prevents you from having interferon response, like we showed here at the beginning.
+[00:27:25] Fever directly bypasses that, activating the innate immune response.
+[00:27:30] That's very important.
+[00:27:32] Here's a study that was done out of the University of Toronto.
+[00:27:34] It was actually sponsored by the US military and they wanted to see what healthy people the response would be if they responded to cold after being in a warm bath.
+[00:27:45] So those graphs that you see there at the side are increasing time periods with increasing baths and it shows that the natural killer cells go up and the lytic units go up in those cells and they concluded this.
+[00:27:55] They said this study suggests that despite popular beliefs that cold exposure is detrimental, that actually it's quite the opposite.
+[00:28:03] Indeed, the opposite seems to be the case.
+[00:28:06] The fall in core body temperature resulting from cold exposure led to a constant, a consistent and statistically significant mobilization of circulating cells, an increase in natural killer cell activity, and elevations in circulating IL-6 concentrations.
+[00:28:20] We don't mind increases in IL-6 here because this is early in the course.
+[00:28:25] This is where we want to have an increase in the immune response, not late.
+[00:28:30] So this timing issue is very, very important.
+[00:28:34] Here's another 1 that looked at hyperthermia in humans looking at, guess what?
+[00:28:39] Interferon, specifically gamma interferon.
+[00:28:42] And this is what they found.
+[00:28:43] When they took cells out of these patients at various temperatures and activated them.
+[00:28:48] They found that the ones that came out of the people that were at 39 degrees, that seemed to be the key, 39 degrees, 10 fold increase in interferon response.
+[00:29:00] So here is something that may be able to counteract what the SARS-CoV-2 virus is doing in these patients early on, which is suppressing interferon.
+[00:29:09] Hydrotherapy may actually be the key that fits into the keyhole that answers that specifically.
+[00:29:17] So what are the key points that we've learned in possible interventions?
+[00:29:20] That vitamin D and sunlight may impact our immunity to reduce morbidity from COVID-19, especially in cytokine storm.
+[00:29:26] That natural substances like essential oils may impact our immunity in positive ways, especially in areas that are depressed by COVID-19.
+[00:29:34] Number 3, that sleep and its consequences have a major impact on our immunity, especially when it comes to viral infections.
+[00:29:40] The most important part of sleep is at the beginning of the night, before midnight.
+[00:29:46] And that number 4, hydrotherapy, hot and cold therapy, also impacts our immunity, especially our innate immune system, which is crucial to fighting COVID-19.
+[00:29:55] So let's go back to the paradigm.
+[00:29:57] Early, late.
+[00:30:00] We've got great medications, not really, we've got some medications that may work late in the course.
+[00:30:07] It's not good enough.
+[00:30:08] We need something that's effective early on, that's widely available, and that can reduce this overwhelming surge to go to the hospital.
+[00:30:16] Not just because we need to save the hospital, folks.
+[00:30:18] Let me put another thought into your mind that we don't even want to think about.
+[00:30:21] What happens if we get to the point where a pandemic actually interferes with the supply chain and there is no hospitalizations?
+[00:30:28] They're not available.
+[00:30:30] That is something to think about.
+[00:30:32] But there's tens of millions of people in this group.
+[00:30:35] So let me suggest to you that sunlight, fresh air, rest, and hydrotherapy may be the answer in this early phase.
+[00:30:41] Is this revolutionary thinking?
+[00:30:43] Not even close.
+[00:30:45] This has been thought of before.
+[00:30:47] Let me introduce you to Dr.
+[00:30:48] Julius Wagner-Jurek.
+[00:30:50] Dr.
+[00:30:51] Julius Wagner-Jurek was an Austrian psychiatrist living in the last, 2 centuries ago.
+[00:30:57] He noticed that his patients with neurosyphilis got better when they had a fever for some particular reason.
+[00:31:04] So what he did was he took malaria, patients with malaria, which they did have the cure for, penicillin wasn't invented at this point, and he injected their blood into his patients.
+[00:31:14] Obviously, that caused the patients to have high fevers.
+[00:31:17] The high fevers cured the neurosyphilis, and then the patient was cured of the malaria with the drug for malaria, chloroquine as it turned out.
+[00:31:25] For this, this was not fringe.
+[00:31:28] He actually won the Nobel Prize in Medicine in 1927 for just this work.
+[00:31:34] And notice what it says here in this article that was published in 2013.
+[00:31:38] In the following years of his discovery, artificial fever was induced by any 1 of the following methods.
+[00:31:43] The introduction to the patient of a parasitic disease, and it goes on, it goes on, and then it mentions, simple immersion of the individual in a hot bath or placing him in a heat cabinet.
+[00:31:55] This was the pinnacle of medical service in the early 1900s.
+[00:32:04] This was not developed in a vacuum.
+[00:32:08] No, some of the most prestigious patients in the world would visit the world's largest sanitarium in Michigan, the Battle Creek Sanitarium that was run by John Harvey Kellogg, also an ardent student of this work.
+[00:32:24] Folks, in 1927, Mr.
+[00:32:27] Wagner-Jurek, Dr.
+[00:32:29] Wagner-Jurek won the Nobel Prize for medicine.
+[00:32:32] The very next year, 1928, you know what happened?
+[00:32:35] We discovered penicillin.
+[00:32:36] And that took us down a completely different road, a road of randomized controlled trials, of the FDA, of medications, of companies having the money to do the randomized controlled trials.
+[00:32:48] And we completely discarded in some way, in some fashion, a lot of what has gone before us.
+[00:32:53] But this is not new, what we're talking about.
+[00:32:56] Who's Ellen G.
+[00:32:57] White?
+[00:32:57] She funded the medical education of John Harvey Kellogg.
+[00:33:00] She was also interested in reform.
+[00:33:03] So why is that?
+[00:33:04] Because in 1863, 2 of her sons came down with diphtheria.
+[00:33:07] Well, as it happened, there was an article in the paper written by a Dr.
+[00:33:12] Jackson.
+[00:33:12] And Dr.
+[00:33:13] Jackson, as it says, pointed out the procedures that would bring relief and finally a cure for Ellen White's children.
+[00:33:19] She says these were attained by the simple means which we call today hydrotherapy.
+[00:33:25] Proper baths, packs, rest, fresh air, and above all, absence of anxiety.
+[00:33:33] So who is this guy James Jackson of Dansville?
+[00:33:35] 1811 to 1895, this is what he wrote.
+[00:33:39] He's talking about diptheria.
+[00:33:40] Whereas great numbers of persons 4 years ago died of the disease in this town.
+[00:33:45] Kind of sounds like COVID, doesn't it?
+[00:33:46] And whose deaths caused a real panic among the people.
+[00:33:49] The disease has become no more to be feared than any other morbid condition of the body common to our people.
+[00:33:55] This is what James C.
+[00:33:58] Jackson said.
+[00:34:01] So what has Ellen White read very vastly on these things?
+[00:34:05] What does she say about eucalyptus, which we've already shown to be impressive?
+[00:34:08] She says, I've already told you.
+[00:34:10] She wrote a letter to 1 of her friends.
+[00:34:11] She said, I already told you the remedy that I use when suffering from difficulties of my throat.
+[00:34:15] I take a glass of boiled honey and into this I put a few drops of eucalyptus oil, stirring it in well.
+[00:34:21] Notice she used a few drops.
+[00:34:24] When the cough comes on, I take a teaspoon of this mixture and relief comes almost immediately.
+[00:34:30] I have always used this with the best of results.
+[00:34:32] I ask you to use the same remedy when you are troubled with the cough.
+[00:34:36] This prescription may seem so simple that you feel no confidence in it at all, but I have tried it for a number of years and can highly recommend it.
+[00:34:45] Again, take warm foot baths into which have been put the leaves from the eucalyptus tree.
+[00:34:50] There is great virtue in these leaves, and if you will just try this, you will prove my words to be true.
+[00:34:55] The oil of the eucalyptus is especially beneficial in cases of cough and pains in the chest and lungs.
+[00:35:02] Well, that's good.
+[00:35:03] I want you to make a trial of this remedy, which is so simple and which costs you nothing.
+[00:35:09] This is in a letter in 1909.
+[00:35:12] She didn't have the benefit of that article that we just saw.
+[00:35:15] What about sleeping?
+[00:35:17] Ellen White's counsel to her secretaries, make it a habit not to sit up after 09:00.
+[00:35:22] Every light should be extinguished.
+[00:35:25] This turning night into day is a wretched, health-destroying habit.
+[00:35:30] And this reading much by brain workers up to the sleeping hours is very injurious to health.
+[00:35:35] Wake up in the mornings, set your hour to rise early and bring yourself to it, then retire at an early hour, and you will see that you will overcome many painful disorders which distress the mind and cause gloomy feelings and discouragement and unhappy friction and disqualify you from doing anything without great taxation.
+[00:35:55] But I love this 1 the best.
+[00:35:57] I know from the testimonies given me from time to time for brain workers, by the way that's all of us, that sleep, this is amazing, sleep is far more, worth far more before than after midnight.
+[00:36:13] 2 hours good sleep before 12 o'clock is worth more than 4 hours after 12 o'clock.
+[00:36:21] She knew it.
+[00:36:22] What about fresh air?
+[00:36:24] Remember what we just read about that Japanese study and eucalyptus?
+[00:36:27] Listen to what she says.
+[00:36:28] She says, trees with medicinal properties.
+[00:36:30] The Lord has been giving me light in regard to many things.
+[00:36:32] He has shown me that our sanitariums should be erected on as high an elevation as necessary to secure the best results, and that they are to be surrounded by extensive tracts of land, beautified by flowers and ornamental trees.
+[00:36:47] Why?
+[00:36:48] Just because it looks nice?
+[00:36:50] In a certain place, preparations were being made to clear the land for the erection of a sanitarium.
+[00:36:54] Light was given me that there is health in the fragrance of the pine, the cedar, and the fir.
+[00:37:01] This is amazing.
+[00:37:02] And there are several other kinds of trees that have medicinal properties and that are health promoting.
+[00:37:07] Let not such trees be ruthlessly cut down.
+[00:37:10] Let them live.
+[00:37:12] Amazing.
+[00:37:14] Okay, what about vitamin D?
+[00:37:15] It's just for bones, right?
+[00:37:17] It's just for bones.
+[00:37:18] No, no, no.
+[00:37:19] If all would appreciate the sunshine and expose every article of clothing to its drying purifying rays, mildew and mold would be prevented.
+[00:37:27] This is the only way rooms can be kept from impurities.
+[00:37:30] Every room in our dwellings should be daily thrown open to the healthful rays of the sun, and the purifying air should be invited in.
+[00:37:36] This will be a preventative of disease.
+[00:37:39] Exercise and free and abundant use of air and sunlight would give life and strength to the emaciated.
+[00:37:46] The feeble 1 should press out into the sunshine and earnestly and naturally, as do the shaded plants and vines, the pale and stickly grain blade that is struggled up out of the cold early spring, puts forth, puts out the natural and healthy deep green after enjoying for a few days the sun and the life-giving rays of the sun.
+[00:38:05] Go out into the light and warmth of the glorious sun, you pale and sickly ones, she says, and share with vegetation its life-giving, health-dealing power.
+[00:38:19] So here we put it together.
+[00:38:21] Let's put everything together.
+[00:38:23] Rest, peace, hydrotherapy, sunlight, sleep, all of these things into something we call sanitarium rational treatment.
+[00:38:33] And that's exactly what happened.
+[00:38:35] Here are pictures of sanitariums of the time.
+[00:38:37] Do you see tall skyscrapers?
+[00:38:40] No, you see lush green.
+[00:38:43] You see wide lawns.
+[00:38:44] You see sunlight.
+[00:38:46] Here is a picture of the Loma Linda Sanitarium.
+[00:38:49] You can't even see the Sanitarium.
+[00:38:51] There are so many trees.
+[00:38:52] It's covering it all up.
+[00:38:54] It's absolutely just beautiful.
+[00:38:58] So what does she have to say about these Sanitariums?
+[00:39:00] This is what Ellen White had to say, the Lord in his providence has opened the way for his workers to take an advanced step in New England.
+[00:39:06] Okay, let's talk about the sanitarium in New England, a field where much special work should be done.
+[00:39:12] The brethren here have been enabled to arrange to change the location of the sanitarium from South Lancaster to Melrose.
+[00:39:19] Listen to this, a place much nearer Boston and yet, and yet, far enough removed from the city so that the patients may have the most favorable conditions for the recovery of health.
+[00:39:33] Health was determined by factors that they foresaw and they knew where the sanitariums should have been.
+[00:39:41] By the way, Ellen G.
+[00:39:42] White is 1 of Smithsonian's 100 most significant Americans of all time.
+[00:39:49] So here we go.
+[00:39:51] Can we put rest, peace, hydrotherapy, and all of these things that we've talked about into sanitarium rational treatment?
+[00:39:58] The answer is yes, because In 1918, Dr.
+[00:40:01] Rubel, the president, actually the medical director of that very New England sanitarium said this in an article that was published in Life and Health, May 1st, 1919.
+[00:40:12] He said, the present epidemic of influenza has furnished excellent opportunity to test out the efficacy of rational treatment in dealing with respiratory disorders, especially in conditions accompanying and following attacks of influenza.
+[00:40:29] And so what Dr.
+[00:40:30] Rubel went out and set out to do was he canvassed the 10 to 15 different sanitariums in the northeast of the United States and he wrote down the statistics of what they were doing and how they were doing it and he looked at those that were being treated in the outpatient and those that were be treating in the inpatient.
+[00:40:46] Remember this is a time where they didn't have oxygen, they didn't have the type of medications that we have now.
+[00:40:52] Almost everything that they did in the sanitarium at that time can be done today in the home, in just about every single respect.
+[00:41:00] So let's compare, I'm pulling basically from his article, May 1st, 1919, called As We See It.
+[00:41:06] It's available on the internet.
+[00:41:07] You can actually pull up the article.
+[00:41:10] And we're gonna compare what happened in the army camps at the time and what happened in the sanitarium.
+[00:41:15] Notice that there were 2 phases.
+[00:41:17] And he does this very nicely.
+[00:41:18] He's able to show that what they did and what the numbers were before they got pneumonia and what the numbers were after they got pneumonia.
+[00:41:28] I would say that before they got pneumonia that would be like the early phase.
+[00:41:32] After they got pneumonia, that would be like our late phase.
+[00:41:35] That's why patients get admitted to the hospital, because they have pneumonia, they require oxygen.
+[00:41:40] So if you can see here, in the army camps, he got their published information, and he found that, first of all, 20% of the camp came down with influenza.
+[00:41:50] In those that came down with symptoms, 16% of those patients developed pneumonia in the army camps.
+[00:41:57] And of those patients who developed pneumonia, 40% of those patients died.
+[00:42:03] Getting pneumonia was a very severe complication.
+[00:42:07] It was feared.
+[00:42:08] If you got pneumonia, it was almost like a death sentence.
+[00:42:11] Okay, and so the overall infection fatality ratio was about 6.4% in the army hospitals.
+[00:42:19] In the sanitariums, as soon as they came down with symptoms, they implemented treatment immediately.
+[00:42:26] And what was the treatment that they implemented?
+[00:42:28] What we just talked about, rest, sunlight, fresh air, hydrotherapy, all of those things.
+[00:42:34] 2% came down with pneumonia.
+[00:42:37] Only 2% came down with pneumonia.
+[00:42:40] That was 1 eighth of the number of people in the army camps.
+[00:42:45] But the same number of people in terms of a ratio who got pneumonia also died, about 55%.
+[00:42:50] So I would say that you really couldn't tell a difference once they got pneumonia.
+[00:42:54] The key is preventing the pneumonia.
+[00:42:57] That's the take-home point of this slide, preventing the pneumonia.
+[00:43:04] To give you a further illustration I'm going to read to you an article that was published in the Union Reaper December 17 about exactly what they did in these type of epidemics.
+[00:43:15] On the authority of Dr.
+[00:43:16] Fred Shepard, health officer of Hutchinson Public Health, no public institution in the state of Minnesota has up to date made a record in handling influenza, the worldwide epidemic that has swept millions into their graves.
+[00:43:27] Like that, to the credit of the Hutchinson Seventh Day Adventist Seminary, the seminary with 120 of its 180 students and teachers housed under 1 roof, talk about a nightmare, was invaded by the malady 3 weeks ago.
+[00:43:42] Symptoms of the malady developed with some 90 of these, and under the direction of Dr.
+[00:43:47] H.E.
+[00:43:48] Larson, a graduate member of the seminary faculty, every person showing indication of sickness was at once put to bed with a trained nurse taking temperature and watching for symptoms of the epidemic.
+[00:44:02] Did they need a COVID-19 test?
+[00:44:04] Did they need an influenza test?
+[00:44:06] The answer is no, they did not need that.
+[00:44:08] Symptoms was enough.
+[00:44:10] If those symptoms developed, the patient was required to remain in bed.
+[00:44:13] There were no drugs to be given, but with complete rest and quiet went a carefully regulated diet and fomentations applied to the throat, chest and abdomen.
+[00:44:23] This treatment in almost every case reduced the temperature of the patients and in a day or so, they were apparently well, but that did not end the matter with them.
+[00:44:31] The next danger was that of relapse.
+[00:44:33] They're talking about pneumonia.
+[00:44:36] To guard against this, every patient was required to remain abed from 2 to 5 days after the apparent full recovery, according to the state of their flu affliction.
+[00:44:45] As a result of this system of handling a disease that is scoring thousands of victims every day, there has not been 1 case that could have been called serious or a single death in the seminary, although there were more than 90 persons affected.
+[00:45:01] The record is remarkable.
+[00:45:03] It makes the ordinary methods of dealing with the flu appear irrational.
+[00:45:10] Again, course of the disease, early, late.
+[00:45:14] We have concentrated billions of dollars and research into the late treatment.
+[00:45:19] And what we have today is a single drug that we know can reduce mortality, and it's a anti-inflammatory medication, dexamethasone.
+[00:45:27] What do we have for the early?
+[00:45:29] We have nothing for the early currently that is FDA approved.
+[00:45:35] So folks, what are we gonna do?
+[00:45:38] You know, Daniel and his 3 friends, Joseph in Pharaoh's court, the little servant girl in Naaman's home, All of these are examples of somebody who was God's servant who was afflicted and a prisoner against their will in someone else's home.
+[00:45:56] You know that Daniel and his 3 friends were prisoners in the Babylonian courts.
+[00:46:00] They could have said, phooey on you, but they didn't.
+[00:46:05] When there was a crisis, they intervened, and they spread their light to the corner of where they were.
+[00:46:13] You know, the Joseph and Pharaoh's court, he was falsely accused, he was thrown into prison, and yet, and he was even forgotten by the baker and the butler.
+[00:46:23] It was only until later on they remembered who he was.
+[00:46:26] He could have said, all of you guys deserve to, you know what you did to me?
+[00:46:31] No, he had special light that was given to him and he didn't keep it to himself.
+[00:46:37] He used it for the betterment of everyone around.
+[00:46:39] Remember, do you remember what his brothers said to him?
+[00:46:42] They said, are you going to kill us?
+[00:46:43] Are you gonna throw us in prison?
+[00:46:44] He said, No, it was for a divine purpose that you sold me into slavery.
+[00:46:49] It was for a divine purpose that I was imprisoned.
+[00:46:52] Think about the little girl, the little servant girl in Naaman's home.
+[00:46:56] She was taken from her parents.
+[00:46:58] She was taken from everything that she ever loved and she was forced to be the servant of the wife of the chief military officer of Syria.
+[00:47:08] And then he came down with leprosy.
+[00:47:10] She could have said, serves you right, it's because you took me and that's God's punishment on you.
+[00:47:16] But no, she said, I know, I know who can help.
+[00:47:18] There's somebody back where you took me from that can help.
+[00:47:22] And so what did she do?
+[00:47:24] She shone her light where she was able to.
+[00:47:26] Folks, Jesus is coming soon.
+[00:47:28] And we know that in the last days that we're gonna be persecuted.
+[00:47:33] Why?
+[00:47:33] Because Jesus was persecuted.
+[00:47:35] And should we expect anything different?
+[00:47:37] When we are persecuted, maybe we'll be in prison, maybe we'll be somewhere we don't wanna be, and we could hold it against them.
+[00:47:42] But the only way that we're gonna be able to show love to heal our enemies is if we're trained in the appropriate way.
+[00:47:50] And I can imagine at that time, we're not gonna have hospitals.
+[00:47:55] We'll be doctors.
+[00:47:56] I always used to joke with my wife, who's also a doctor, yeah, I'm a pulmonary critical care doctor, I'll be completely useless if there's no hospitals.
+[00:48:02] All of that training that I've had, if I can write the order, oh, change the ventilator to these settings, there's no ventilator.
+[00:48:10] I'll be completely useless.
+[00:48:12] Okay, all of my training will be useless unless I understand some of the basic things that God has given us, let us not throw it away.
+[00:48:23] Let us look back, we've forgotten it.
+[00:48:25] Let's look at it again, because we may be in a situation where we can love our enemies just like ourselves, or even love our family.
+[00:48:32] And so if we go back to our first initial situation that we talked about at the very beginning, where we have somebody in the hospital and a wife that's calling up and they don't know what to do, I think we know what to do.
+[00:48:44] I think we, obviously we need to do some, conduct well-designed, randomized, controlled trials.
+[00:48:50] But the purpose of this is to do it to convince people that this is what we need to do.
+[00:48:54] There are some people that need randomized controlled trials to understand that this is what, and I don't disparage that in any way.
+[00:49:00] I think that is something that we need to do.
+[00:49:02] It would be great to be able to do that.
+[00:49:04] But at the same time, people are dying in this pandemic.
+[00:49:07] And as we talk here today on October 30th, 2020, the numbers are going up.
+[00:49:11] The numbers are going up in North America.
+[00:49:13] The numbers are going up in Europe.
+[00:49:15] And I can't help but think that there are certain aspects of this virus that open to us interventions that we know as a Christian body.
+[00:49:26] Just as the woman reached out to touch the hem of Christ's body, we are the body of Christ.
+[00:49:34] And if people reach out to us, we ought to be able to do that.
+[00:49:37] You know, it says at the end that the last people, the remnant, will have Christ's character fully reproduced in them.
+[00:49:47] Do you know, Christ came, Christ was taken from his home in heaven as a prisoner of this earth and we killed him.
+[00:49:57] And yet, he did that to save us.
+[00:50:01] And so Christ's character is fully reproduced in Daniel and his 3 friends.
+[00:50:06] Christ's character is fully reproduced in Joseph in Pharaoh's court.
+[00:50:11] Christ's character is fully reproduced in that little servant girl in Naaman's home.
+[00:50:15] And Christ's character will be reproduced in us when we are in those situations.
+[00:50:20] So I call on you to learn home remedies.
+[00:50:24] Here's the call to order.
+[00:50:25] Here's the call to action.
+[00:50:27] The time has come.
+[00:50:28] You've always wanted to do it.
+[00:50:30] You always said it'd be nice to go and maybe take a few weeks off and learn some basic things.
+[00:50:35] Folks, it is yet daylight, the night is coming.
+[00:50:38] Learn when you have it.
+[00:50:40] A lot of the ways that we can teach this is through the internet.
+[00:50:43] By God's grace, the internet is still working, okay?
+[00:50:47] Use it, take this opportunity.
+[00:50:49] If you don't know where to go, if you don't have facilities where you are or you're local and you can't meet because of COVID-19, I've put up some very interesting references here.
+[00:51:00] Hydrotherapyathome.com is 1 reference.
+[00:51:03] Another 1 is hydroforcovid.com.
+[00:51:06] These are people that have studied hydrotherapy and have done this for many, many years and have made this resource available to you.
+[00:51:14] This is not just for healthcare providers.
+[00:51:17] This is not, this is specifically for everybody.
+[00:51:20] Everybody is going to be part of that right arm that I show up on the screen.
+[00:51:25] That's that right arm, as we talked about last night, that is going to propel the body of Christ into the future.
+[00:51:34] And as we prayerfully consider the pandemic that we have now.
+[00:51:39] Folks, we do not believe fables.
+[00:51:41] We have been raised for such a time as this.
+[00:51:45] For such a time as this.
+[00:51:48] Let us pray.
+[00:51:49] Dear Lord, thank you so much for giving us the science behind why we do the things that we do.
+[00:51:57] Help us to realize that the time is now to understand and to learn these things while it is still light because the night approaches.
+[00:52:08] Give us wisdom, give us strength, give us understanding.
+[00:52:11] And just as this virus has spread as a Virally, let this information go out.
+[00:52:18] Not only will we learn it for our own, but let us teach it to others.
+[00:52:22] Let us spread the word.
+[00:52:24] Let us make this well known in this country so that God knows and that the world knows that There is a prophet in Israel.
+[00:52:31] In Thy name, Amen.
+[00:52:45] To know more about Audioverse, or if you

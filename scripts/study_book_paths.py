@@ -38,6 +38,11 @@ def folder(book_id, item=None):
     if book_id.startswith("youtube-"):
         channel = slugify((item or {}).get("channel"))
         return "youtube/" + (channel or "outros")
+    if book_id.startswith("media-"):
+        # transcripts from other platforms: media/<platform>/<organisation>
+        item = item or {}
+        platform = slugify(item.get("platform")) or book_id.split("-")[1]
+        return f"media/{platform}/" + (slugify(item.get("source")) or "outros")
     return "livros"
 
 

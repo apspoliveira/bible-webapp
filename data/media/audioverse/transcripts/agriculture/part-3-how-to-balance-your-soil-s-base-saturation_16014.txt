@@ -1,0 +1,519 @@
+[00:00:00] All right, we'll pick up and continue where we left off.
+[00:00:03] And as I pointed out, Albrecht's contribution to soil science was far more extensive than this, but this is just an element of 1 of the contributions that he made.
+[00:00:16] But he helped us understand the importance of calcium in the base saturation.
+[00:00:21] Now, we also have calcium reported up here in parts per million.
+[00:00:25] We have magnesium here reported in parts per million.
+[00:00:28] And we have potassium here reported in parts per million.
+[00:00:32] So what is the difference between these numbers and these numbers?
+[00:00:38] And in order to kind of express that, I want to go back a slide or 2 here.
+[00:00:45] And when we're looking at the reported amount of calcium in the base saturation, what we're looking at is the amount of calcium that's actually attached to the mineral particle with that electrical bond, right?
+[00:01:02] But if we look also into the other constituents of the soil in the organic matter, in the micro colonies of bacteria, in the minerals that are dissolved in the water, because this water isn't just pure distilled H2O, it's got minerals dissolved in it, and in arthropods or tree roots or anything else that is not attached to that soil particle, we've got a larger amount of material that we're measuring then, because we're measuring not just what's attached to the soil particle, but also what's between the soil particles.
+[00:01:36] Do you follow me?
+[00:01:38] Okay.
+[00:01:39] So, and this is why we have both of these ways of expressing what's in the soil.
+[00:01:45] Here we have the potassium that is tied to the soil particle with that electrical bond in the base saturation.
+[00:01:54] Here we have potassium that might be parts of microbiology that was in the soil, potassium that was streaming through the soil, moving in the soil, and the soil solution and other dissolved minerals and so forth.
+[00:02:08] So here we have a representation of the total amount of potassium in that given amount of soil.
+[00:02:14] Here we're just looking at a specific aspect of the potassium that's in the soil.
+[00:02:20] And having that understanding, what I want to do first, and don't get hung up on the numbers here again because you can look at this and download it from our website.
+[00:02:33] I just want to explain the process to you and have you comprehend what you're doing.
+[00:02:38] Because as we go through each of these steps, I want you to understand what you're actually doing, what's actually happening in the soil.
+[00:02:48] And the first thing that I look at, as I said just before we broke, is I want to see where the pH is.
+[00:02:54] Obviously my pH is acidic.
+[00:02:57] That tells me that I have hydrogen.
+[00:03:00] Lots of hydrogen in that soil, doesn't it?
+[00:03:02] Because that measurement of pH is a measurement of the hydrogen ions in the soil.
+[00:03:08] So if there's lots of hydrogen ions, I'm gonna have an acid pH.
+[00:03:11] And that's what this is telling me here.
+[00:03:14] I also want to look at my CEC to determine, to some degree, how expensive is it going to be to work with this particular soil in terms of addressing the problems that it has.
+[00:03:28] And this, again, is a consideration for some of you that might be looking for properties.
+[00:03:32] If you have a soil that is very deficient in calcium, for example, and the CEC is very high, it's gonna require lots more inputs to make that soil productive than a soil that would be more like a silt loam in its character.
+[00:03:50] And you'll see how these numbers work out here based on this calculation.
+[00:03:55] All right?
+[00:03:56] Now, 1 of Albrecht's equations was this 1 here that's at the top of the slide.
+[00:04:07] And this tells us how many tons of limestone per acre to add to a given amount of soil eliminate hydrogen.
+[00:04:17] That's what this equation does.
+[00:04:19] This eliminates the hydrogen in the soil.
+[00:04:21] Now if I eliminate that hydrogen ion, what happens to my pH?
+[00:04:26] If there's no excess hydrogen ions, the pH is neutral, isn't it?
+[00:04:31] So this will take your pH to 7, or neutralize your pH.
+[00:04:36] And this equation is predicated on working with the top 6 2 3rds inches of soil.
+[00:04:43] That's traditionally what's considered a plow layer.
+[00:04:47] And I plow deeply, because we were counseled to plow deeply, so I work with the top foot of soil.
+[00:04:52] So I'm gonna use this equation first, and then I'm gonna apply another step because I'm gonna work with the whole top foot of soil.
+[00:05:01] Tons of limestone per acre times a factor, 0.5, times the CEC, this I get from my soil analysis, times the percentage of hydrogen that I have in my base saturation.
+[00:05:15] So what I'm doing is I'm taking this number times this number times this number to tell me how many tons of limestone to add per acre.
+[00:05:27] You see how that works?
+[00:05:29] And all I've done down here is I've plugged those numbers into this equation and .5 times 11.4 times .34, which is how we write 34% in decimal form, indicates I need 1.938 tons of limestone per acre.
+[00:05:49] That's a lot of stuff, isn't it?
+[00:05:53] It's a lot of stuff.
+[00:05:54] And it even gets more so if I'm really going to steward the soil well and modify the top 12 inches because I have to multiply that number times 1.8 in order to modify the top foot.
+[00:06:06] That's 3 and a half tons, folks.
+[00:06:09] 3 and a half tons of limestone per acre.
+[00:06:12] And what that does is it eliminates this hydrogen.
+[00:06:17] So my hydrogen is now 0.
+[00:06:20] My parking lot here that had a hundred cars in it, 34 of them just pulled out and left.
+[00:06:26] Okay?
+[00:06:27] And this works, by the way, because calcium is what's called a divalent cation.
+[00:06:33] It has a double positive charge.
+[00:06:35] Magnesium also has a double positive charge.
+[00:06:37] So when I put that calcium in the soil in the form of limestone, it has a stronger affinity for that negative soil charge than the hydrogen does.
+[00:06:48] So it will, what we call, displace, or push that hydrogen off the soil particle and attach itself in its place.
+[00:06:55] The hydrogen migrates off to the atmosphere.
+[00:06:58] Okay, it's a very light element in a gas.
+[00:07:02] Now, at this point, we need to understand that there are different types of limestone.
+[00:07:10] Not all limestone is the same stuff.
+[00:07:14] And please pay close attention to this because when you go to the farm supply, after you've done all your equations here, and you go down to the farm co-op and you say I need some limestone, I need 3 and a half tons per acre for my field, he's not going to know, in most cases, what type of limestone he's got.
+[00:07:33] So it's up to you to find out what he's selling to you.
+[00:07:37] And it's important to understand that limestone comes in 3 different flavors and variations of 3 different flavors if you will.
+[00:07:45] We have what's called calcitic limestone, which is calcium carbonate.
+[00:07:50] We have hydrated limestone, which is calcium hydroxide.
+[00:07:55] And we have dolomite limestone, which is calcium and magnesium carbonate.
+[00:08:03] And your choice of limestone here is critically important.
+[00:08:08] Your choice of limestone is critically important.
+[00:08:12] Because part of what we're attempting to do in balancing this base saturation is to achieve right levels or right relationship between the magnesium content and the calcium content.
+[00:08:25] If we choose the wrong form of limestone here, we can throw that balance so far off that we cannot achieve the desired results.
+[00:08:35] Okay?
+[00:08:36] And this is the most common problem that I have seen working with my friends and neighbors in West Virginia.
+[00:08:43] They all know, I mean it's common knowledge that you add limestone to an acid soil.
+[00:08:47] Everybody knows the soil is acid, so what does Grandpa do?
+[00:08:51] He goes out every year and he spreads a 50-pound bag of lime on his garden.
+[00:08:57] And after years of doing that, he's now got his calcium levels so high that there's no room for magnesium in his soil.
+[00:09:06] And his productivity starts to go down and down and down and down.
+[00:09:09] And every year I hear the same complaints.
+[00:09:11] Boy, that seed just isn't as good as it was a couple years ago.
+[00:09:15] And I don't know what happened.
+[00:09:16] Must have been the wet weather this year, but my tomatoes just didn't do well.
+[00:09:20] And the reason is, you're throwing your soil farther and farther out of balance.
+[00:09:25] So making the right choice of which form of limestone to use is really important.
+[00:09:30] And in my particular case here, what we want to look at is we know the calcium's low, and essentially what we've done is we've eliminated 34 cars of hydrogen, so I'm gonna move some cars of calcium and or magnesium in here depending on what this relationship is.
+[00:09:48] Do you follow me?
+[00:09:50] So if my magnesium's already at 17%, I'm just gonna pull calcium cars in there, right?
+[00:09:56] So I'm gonna use 1 of these forms of limestone, neither 1 of these, that only has calcium, and I'll raise my calcium.
+[00:10:04] My calcium will go up by this 34%.
+[00:10:08] Now, in my case, I'm still a little low on magnesium, right?
+[00:10:12] So, I'm going to look at using a dolomite lime, a calcium magnesium carbonate and raise both of these.
+[00:10:20] Do you follow me?
+[00:10:22] Okay.
+[00:10:23] Now, yes, Jim.
+[00:10:25] So you're saying that the ton of calcitic lime is the same as hydrated lime, even though the percentages of calcium are different?
+[00:10:31] The percentages are different, but essentially they're neutralizing capacity.
+[00:10:35] Their ability to displace the hydrogen is very similar.
+[00:10:38] If we wanted to really split hairs, we could look at this, but it's only the calcium portion of this compound that displaces the hydrogen.
+[00:10:47] And it's only the calcium portion of this compound that displaces the hydrogen.
+[00:10:49] And it's only the calcium portion of this compound that displaces the hydrogen.
+[00:10:53] So, it's, it's, it's, they, they work equally for, for this particular step, okay?
+[00:11:01] But if I'm using a form of dolomite that has magnesium in it too, then my magnesium level will also be raised.
+[00:11:09] And if my magnesium level is too high, I was just speaking with a gentleman, it sounds like he has some high magnesium issues, If he puts dolomite on that ground, he's gonna compound his problem.
+[00:11:19] Okay?
+[00:11:20] And the most common problems that we have in gardens that have been gardened over a period of time, especially here in the eastern U.S., where some of these gardens have been used for more than a century or 2, is that things will be out of balance because of what we have done, not what nature has done.
+[00:11:38] All right, now, dolomite too is an interesting critter because in the particular instance that we're gonna use as an example here, this particular dolomite was 21% calcium and 12% magnesium, but that doesn't always hold true because it depends on where the product was mined or whether it was a byproduct of sugar beet production or byproduct of some other manufacturer, this relationship between the percentage of calcium and magnesium changes a lot.
+[00:12:11] So that means, folks, we read the label, okay?
+[00:12:15] And this is where you have to assume the responsibility because if you walk into the farm supply store, I can guarantee you, you ask them for a bag of lime, they're going to hand you something white, they don't know what's in that bag.
+[00:12:27] You know, they probably never read the label because frankly, unless you're following Albrecht's you know, philosophies here, it doesn't really matter.
+[00:12:38] And it's not an issue with them because they're on that yield paradigm rather than on the nutrition paradigm in terms of how they're producing food.
+[00:12:47] Yeah, speak up loudly if you would.
+[00:12:49] So on the previous chart you were talking about the calculation for how much calcium is put in, but the percentage difference is the dolomite.
+[00:12:59] The dolomite is quite a bit lower percentage.
+[00:13:02] This is immaterial at this point.
+[00:13:05] Let me clarify something.
+[00:13:08] 1 of the assumptions that we're gonna make here is regardless of what material here, that number of 3 and a half tons, we'll use 3 and a half tons of any of these to accomplish that result, because what we're doing is we're pushing the hydrogen out.
+[00:13:23] The percentages here are not important at this point, okay?
+[00:13:28] They become more important later when we start looking at how much calcium is there for nutrition, but at this point, what we're assuming, and this is an assumption, because these do have slightly different neutralizing capacities, but it's so slight that it's not worth splitting hairs over.
+[00:13:47] We're working in a field, we're not working in a laboratory, and a margin of error of a percent or 2 is not really significant here.
+[00:13:56] But all of these will essentially accomplish this same role of pushing the hydrogen out.
+[00:14:03] Now, later that does get important and we're gonna cover that this afternoon.
+[00:14:10] Okay, so we made our selection here and because my magnesium is low, I am going to apply dolomite and see what happens.
+[00:14:18] I'm not going to apply it, I'm going to calculate for the application of dolomite to see what happens here.
+[00:14:24] Okay?
+[00:14:27] All right.
+[00:14:28] Now, if we take any of those 3 materials and apply it to this soil, we chose to use dolomite, this number is going to change to 0.
+[00:14:42] And again, we've got a parking lot with a hundred parking places in it, this number is now 0.
+[00:14:48] And we've added both calcium and magnesium here in the form of dolomite, so these numbers have increased.
+[00:14:56] Okay?
+[00:14:57] The hydrogen got pushed out, a calcium car pulled in, or a magnesium car pulled in.
+[00:15:02] Well, how do we figure out how much we've raised them?
+[00:15:05] How do we know whether we've gotten this 48 to 64 or 68 yet?
+[00:15:10] And the simplest way to do that, and this is coarse math, I'm not zeroing in real specifically here, again, principles.
+[00:15:18] If we take our 34% and we use dolomite, dolomite that we used had roughly a 2 to 1 ratio of calcium to magnesium.
+[00:15:30] That was roughly a 2 to 1 ratio.
+[00:15:32] So if we divide our hydrogen that we moved out, we take our 34 and we divide it by 3 to represent each of these parts, then 1 of those parts of 34 went to the magnesium column, 2 of the parts of the 34 went to the calcium column.
+[00:15:53] Okay?
+[00:15:54] You see how that works?
+[00:15:56] You follow that?
+[00:15:58] Alright.
+[00:15:59] So, because that particular dolomite was roughly a 2 to 1 ratio of 34, we can simply divide it by 3, 1 of those parts went to magnesium, 2 of those parts went to calcium.
+[00:16:12] And the result of that is we ended up changing, we've displaced the 34 percent, hydrogen is now 0, pH is neutral, and since we used dolomite with a 2 to 1 ratio of calcium to magnesium, we increased the calcium by 2 parts, we increased the magnesium by 1 part, so our calcium level has gone from 48% to 70.6%.
+[00:16:36] Is that good?
+[00:16:37] That's good, isn't it?
+[00:16:38] It's above 68.
+[00:16:40] Our magnesium level has moved from 14.5% to 26%.
+[00:16:45] Is that good?
+[00:16:46] Well, not really.
+[00:16:48] Not really.
+[00:16:49] What was our range for magnesium?
+[00:16:50] Anybody remember?
+[00:16:52] 17 to 20% is what we were looking for.
+[00:16:55] And 1 of the consequences of having magnesium too high is that the magnesium will tend to bind the soil.
+[00:17:07] It tends to make it very crusty and very hard when it's wet and very goopy and very, I'm sorry, very crusty and very hard when it's dry and very goopy and very soupy when it's wet.
+[00:17:18] It really causes grief in the garden.
+[00:17:22] And this is the kind of soil that, you know, you have a very narrow window of opportunity to work with it.
+[00:17:29] The moisture has to be just right or it's too hard.
+[00:17:34] And if it's too moist, then it gets too soft too quickly.
+[00:17:38] So in order to avoid that we want to keep our magnesium levels at 20% or below.
+[00:17:46] When we start getting above 20%, that's when we get into big problems with this.
+[00:17:51] So, by taking the step that we took, we caused another problem.
+[00:17:57] We got our calcium level up, but we've got too much magnesium.
+[00:18:00] Now, what I want to do next is to take a second step, and that is to solve for how much magnesium to use on a soil to bring my magnesium level to 20%.
+[00:18:14] Okay?
+[00:18:15] I'm going to take the numbers from our first set of calculations, I'm just going to set them aside now.
+[00:18:20] I'm still going to use those, I'm just going to set them aside for the moment.
+[00:18:23] And what I'm going to do is focus only on magnesium and how to adjust magnesium from 14.5% to 20%, okay?
+[00:18:34] And this is the equation for accomplishing that.
+[00:18:37] Again, I have a factor here of 240 times the CEC, which comes from my soil analysis.
+[00:18:45] My desired level of magnesium, this 20 represents the 20% that I want here, and I'm subtracting what I have, which is 14.5% here.
+[00:18:55] So if I carry this equation out to its conclusion, that tells me that I need 150.5 pounds of magnesium to raise this from 14 and a half percent to 20 percent.
+[00:19:11] All right?
+[00:19:12] That's magnesium.
+[00:19:13] This is not dolomite.
+[00:19:15] This is magnesium.
+[00:19:16] How much actual magnesium do I need?
+[00:19:20] The dolomite that I had contains 12% magnesium.
+[00:19:25] So I have to convert this number of 150 pounds of actual magnesium.
+[00:19:30] You're not going to buy pure magnesium, nor would you want to.
+[00:19:34] So we have to consider that the dolomite that I have contains 12% magnesium, so in order to understand how much dolomite I need, I simply take this number divided by this number to tell me how many pounds of dolomite and that's this equation down here.
+[00:19:52] 150.48 divided by .12 or 12% means that I'm going to add 1, 254 pounds of dolomite to bring my magnesium to 20%.
+[00:20:06] Okay?
+[00:20:07] All right, it's getting awfully quiet out there, but I don't think I'm losing, I think the numbers are probably getting complicated, but think the steps here, okay?
+[00:20:15] My first calculation was figure how much, how big a pile of limestone do I need to add to this field?
+[00:20:22] Okay?
+[00:20:25] And if I add that whole pile, there's too much magnesium.
+[00:20:28] So I'm not gonna add that whole pile.
+[00:20:30] I'm just gonna set it aside for a moment.
+[00:20:32] And now I'm calculating for how much magnesium I need to add into that soil, and I come up with a measurement of a smaller pile of dolomite.
+[00:20:41] Dolomite only to add to that field to meet the magnesium need.
+[00:20:47] But I still need the same volume as in that bigger pile.
+[00:20:50] So next I'm going to take this number and I'm going to subtract that smaller pile of dolomite I've added and add the rest in a calcitic form of limestone to meet the need.
+[00:21:01] You see?
+[00:21:02] Okay.
+[00:21:03] Now this is as hard as it gets.
+[00:21:05] The example that we're going through here is as hard as it gets.
+[00:21:09] In a lot of instances, you'll be able to use 1 form of limestone or the other without needing to take this secondary step.
+[00:21:15] This is a secondary step.
+[00:21:17] But I just wanted to point it out to you because you may encounter this.
+[00:21:21] And again, this presentation is on that presentation that's on our website.
+[00:21:27] So if you want to dig into this and really do it, you can go through it step by step.
+[00:21:35] Okay?
+[00:21:35] And, All right, so our first step, we determined we needed 3 and a half tons, and we're gonna convert that to pounds.
+[00:21:46] That's 6, 960 pounds of limestone we needed to add, okay?
+[00:21:53] And in our calculation to figure out how much of that should be dolomite, we came up with 2, 257 pounds.
+[00:22:00] So the balance of that will be just from a calcitic limestone source with no magnesium in it.
+[00:22:06] That way we use 2 different types of limestone to achieve the results that we want to get, okay?
+[00:22:12] And again, that's as complicated as it gets.
+[00:22:15] It really doesn't get any worse than that.
+[00:22:18] All right.
+[00:22:21] So, again, the idea here is to alter the base saturation.
+[00:22:29] When we come back this afternoon, we'll talk about the influence that this has on our plant nutrition also because it does we've added stuff here but at this point in time we're simply looking at getting this balanced to create the right structure for our soil environment.
+[00:22:48] Okay?
+[00:22:50] So by doing that, our calcium level is now 76%, our magnesium level is 20%.
+[00:22:56] If we add these 2 things together, we've only got 100 parking places, remember, So if we add these 2 things together, that leaves me room for a 4% level of potassium here, right?
+[00:23:09] Okay, so my range was from 3 to 5%.
+[00:23:13] I can't get 5% because I don't have room for it.
+[00:23:17] And this is the risk of using the wrong form of limestone also because if you, if you overuse either dolomite when you don't need it or use calcitic limestone when you need dolomite, you'll find that you get your calcium and magnesium numbers so far out of whack that you can't get them back in order.
+[00:23:40] Now, there's a way to do that, but it's about a 10 year process.
+[00:23:45] And the way to do it involves, if you've made that mistake on some of these garden soils that you may encounter where you'll find 90% calcium and 3 or 4 percent magnesium, and I've seen those, the only way to really overcome that and get your magnesium back in the right balance is to acidify the soil again, and that takes 3 to 5 years, and then bring it back according to these standards, which can take another 3 to 5 years, because actually when you're applying this kind of amount of material to the soil in the initial application here, these can be quite large.
+[00:24:27] Bear in mind now, these calcium particles are being attached to the minerals in the soil.
+[00:24:32] This is a one-time application.
+[00:24:34] It's not like you're gonna be doing this every year.
+[00:24:37] This is the first step, and it's a relatively permanent fix.
+[00:24:41] I won't say it's gonna stay permanent, but you're gonna get your pH up to 7.
+[00:24:44] It's gonna stay there for quite a while.
+[00:24:47] I'm talking many, many years.
+[00:24:51] It's not a very fluid situation because you're actually bonding these materials to the soil particles.
+[00:24:57] But when we want to change that, when we're driving the hydrogen out using limestone, it can take 3 to 5 years for that to happen, because this happens at the molecular level, right?
+[00:25:08] So we want to use a very pulverized, finely ground form of limestone to do this.
+[00:25:14] We want to incorporate it into the soil as best we can, and then we need to let it sit and simmer for a period of time for all those chemical reactions to take place.
+[00:25:24] And that can take up to 3 years.
+[00:25:27] And it can also take up to 3 to 5 years for sulfur to have an acidifying effect on the soil for the same reason.
+[00:25:35] So if you've got a really serious problem and you're banging the pH back and forth that way, it can take 10 years to get you through this loop.
+[00:25:42] And that's not something I would want to wish on anybody.
+[00:25:44] When You put those kinds of amendments on your soil, how long before you can plant?
+[00:25:49] Immediately, usually.
+[00:25:50] Oh, really?
+[00:25:51] Yeah.
+[00:25:52] Yeah, nothing I'm gonna suggest to you needs to be done vastly in advance.
+[00:25:57] You're not gonna gain, as I said, you're not gonna gain the full benefit of doing this for 3 years.
+[00:26:02] But if you're calculating it appropriately, nothing is going to go on to the point where it, you know, our whole objective here is to improve the soil environment, not harm the biology.
+[00:26:14] And if you do it appropriately, you mix it in properly, you're using the right rates and the right ratios, you're not going to have an environment there that's toxic.
+[00:26:23] And even in the case of using some synthetic fertilizers, you know, oftentimes on the fertilizer bag itself It'll tell you, you know, work this into the soil and wait a few days before you plant.
+[00:26:35] Well, that's because you're bombing the soil with excessive soluble salts, which are damaging to the root systems.
+[00:26:42] But if you put on the right amount and there's sufficient moisture in the soil, you'll actually increase microbiology rather than decrease it.
+[00:26:51] So it's all a matter, you know, the dose, the poison is in the dose, so to speak.
+[00:26:56] So if you're calculating for the correct doses, you're not gonna have waiting periods.
+[00:27:02] Okay.
+[00:27:05] Yes.
+[00:27:05] On the calculation of the 10 inch lead bead, were you recommending calculating for the 6 inches or the 12 inches?
+[00:27:12] Not going to have waiting periods.
+[00:27:14] I calculate for 12 inches.
+[00:27:16] The spirit of prophecy is interesting.
+[00:27:18] It tells us to plow deep, plows deeply.
+[00:27:20] We have the example of Ellen White's vision at Avondale where she saw the open furrow that was a quarter of a yard deep.
+[00:27:27] And that to me was an indication of what plowing deeply meant, 9 to 12 inches.
+[00:27:32] Because typically, the 6 and 2 thirds is what has been used simply because that's what most tillage equipment, you know, addressed.
+[00:27:44] And In our home gardens, having that extra capacity of a foot deep in our root zone, and a foot of very active microbiology, and a foot of well-nourished soil, gives us a good reservoir of nutrition there for the crops to use and a good reservoir of microbiology to overcome things like freezes when, you know, in the top 3 or 4 inches of our soil freezes in West Virginia, I've still got active biology below that.
+[00:28:14] As soon as it thaws out, it repopulates and, you know, it just stays healthier.
+[00:28:19] And I also garden very intensively.
+[00:28:22] We grow on some of our ground on a year-round basis.
+[00:28:25] We have as many as 5 crops per year on some of our plots, and 3 crops per year even on the outdoor beds in West Virginia.
+[00:28:33] So we're demanding a lot from the soil, so we want a bigger, we want a good bank account.
+[00:28:40] Okay.
+[00:28:41] Yes?
+[00:28:41] 1 other question.
+[00:28:42] I shouldn't tell it because you are disturbing the microorganisms.
+[00:28:48] Those people don't read the Bible.
+[00:28:51] The Bible says till.
+[00:28:53] And the disturbance of microorganisms, this is really, to me, this is absolutely goofy.
+[00:28:58] I mean, not just a little bit odd, but it's just absolutely goofy.
+[00:29:02] Because microorganisms in the right environment in the soil repopulate so quickly that within a period of 24 to 48 hours, you can repopulate a totally sterile segment of soil.
+[00:29:17] It happens that fast.
+[00:29:19] So, no, I strongly disagree with that.
+[00:29:22] You can over-till, and you can damage the structure of the soil, and you can damage some of the arthropods, the earthworm populations and things, by over-tilling.
+[00:29:32] But it's a negligible effect on the overall productivity of the soil.
+[00:29:39] But...
+[00:29:39] Broad fork is fine.
+[00:29:41] I mean, how you choose to do this is fine.
+[00:29:46] I'm lazy.
+[00:29:46] I want to do it the simplest, easiest way that will let me get things accomplished without violating principles that I understand.
+[00:29:55] And in my case, I disc and I till.
+[00:29:58] I don't do it excessively, but I have no aversion to using a disc or a rototiller in my garden.
+[00:30:05] And, you know, the...
+[00:30:09] There are many different methods.
+[00:30:10] Depends on your soil type and your soil density, how you want to address things, but the whole no-till permaculture thing is, to me, an aberration.
+[00:30:22] It doesn't make sense to me.
+[00:30:23] And the other thing that I'll say, too, is over an extended period of time, again, remember, when I said scientific principle means a four-year replication, 7 plots, 7 replications in each plot before you establish anything.
+[00:30:37] I've not seen many permaculture situations that have extended beyond the second or third growing season before they've absolutely collapsed.
+[00:30:45] So I've not seen good examples of that.
+[00:30:47] You'll find pictures of them in books, but I've not seen it personally.
+[00:30:52] It's a deterioration over time that is eventually gonna crash, because you're not following right principles.
+[00:31:00] You had a question back there, sir?
+[00:31:02] Speak up loudly, please.
+[00:31:04] What's the balance with no-till versus over-tilling?
+[00:31:09] Set the example.
+[00:31:10] That's a discussion for another day and another time.
+[00:31:13] I simply don't have time to address all of that.
+[00:31:16] But there are a lot of considerations to be made in that that we just don't have time to address today.
+[00:31:22] About double-digging, do you think it's necessary?
+[00:31:25] Not all the time.
+[00:31:26] Sometimes yes, sometimes no.
+[00:31:30] Again, we have to understand principles.
+[00:31:32] We all have such a strong desire just to follow the menu or the method.
+[00:31:36] Show me how to do it, Bob.
+[00:31:38] Tell me what to do.
+[00:31:39] What do I spray with?
+[00:31:40] What do I fertilize with?
+[00:31:41] I can't answer those questions for you until I have an array of information about the dynamic environment that you're in?
+[00:31:51] I can't answer your question without knowing what kind of soil we're talking about.
+[00:31:55] I can't, you know, it's simply wrong to think that we can apply things across the board and get the same result.
+[00:32:03] We're applying a very mechanistic concept to agriculture when we do that, and it's very, very flawed.
+[00:32:10] This is why we need the experimental knowledge of that daily experience in the garden.
+[00:32:16] You know, I teach in my class, most of us want to grow our own food.
+[00:32:19] How many of you want to grow your own food?
+[00:32:21] How many of you actually do?
+[00:32:23] Oh, that's awesome.
+[00:32:24] That's awesome.
+[00:32:25] Good group here.
+[00:32:28] The statement that I make in my class, and I'll stand behind this because I've seen examples of it, is that I'm not calling all of you that want to grow your own food to be full-time farmers.
+[00:32:38] How many of you that do grow your own food, is that your full-time vocation?
+[00:32:42] 1?
+[00:32:43] Okay.
+[00:32:45] It doesn't take a lot to do this, but it does take time.
+[00:32:50] And the statement that I make is for a family of 4, 1 person, whether it's the dad or the older son, 1 person working a half an hour a day diligently with right principles, with experimental knowledge and with the right strategies, can grow all the food you need for a family of 4.
+[00:33:08] And that can be done on 2 thirds of an acre.
+[00:33:11] And that includes your fruits, your grains, your staples, your vegetables, everything.
+[00:33:15] It can be done.
+[00:33:16] So I'm not calling everybody to be a full-time farmer, but by his grace, we all need that time in the garden because we all need the instructions so he can tell you whether you need to double dig or whether it's time to till or not.
+[00:33:30] And he will if we understand the principles.
+[00:33:34] So, you know, we become very reductionist in our thinking sometimes, and it doesn't apply.
+[00:33:43] It doesn't apply in our spiritual life, does it?
+[00:33:46] Why do we expect it to apply in our physical life as related to agriculture?
+[00:33:52] It's a spiritual endeavor out there.
+[00:33:55] We need to approach it reverently.
+[00:33:57] And just as Adam had the knowledge in his heart When he was in the Garden of Eden To dress and keep that garden.
+[00:34:04] He didn't turn around say well Lord, you know What method do I use here?
+[00:34:09] You know, how do I do I prune this do I twist that?
+[00:34:12] He the Lord wouldn't have asked him if he didn't impart that knowledge to him He knew what was what he needed to do.
+[00:34:18] He needed the direction to do it.
+[00:34:21] He gave us that too, folks.
+[00:34:23] We have everything we need in our hearts.
+[00:34:27] Our problem is that we've turned our back on it for so long that now we're totally disconnected from it.
+[00:34:36] So in order to be reconnected, we wanna find that quick, easy formula that'll get me back into a situation where I have confidence in knowing what I'm doing.
+[00:34:44] Ladies and gentlemen, I don't have confidence in what I'm doing.
+[00:34:46] I've been doing this for 50 years.
+[00:34:50] And I'm still learning every day.
+[00:34:52] Every day.
+[00:34:53] Every time I'm out in that garden, the Lord shows me something new, something different.
+[00:34:58] And that's the way it ought to be.
+[00:35:03] Now, because of my experience, and because of all the varieties and things that I've done and seen, I avoid a lot of mistakes, I do things very efficiently, but I certainly don't feel like I've arrived, especially when it comes to understanding the soil microbiology.
+[00:35:20] Frankly, we don't know much about that at all.
+[00:35:25] That's an area for lots of investigation and understanding.
+[00:35:28] What populations of bacteria are the most beneficial?
+[00:35:33] What kinds of organic amendments can we add to that soil to really encourage the types of microorganisms that are specific to the crops that I'm growing?
+[00:35:42] These are things that we just don't have much information about and don't know.
+[00:35:46] There's so much more that I don't know than that I know that I'm just astonished.
+[00:35:51] And I know that it's not simply following a formula that's going to get me to those answers, any more than it is for you.
+[00:35:59] So we think about principles, we understand the soil, its characteristics, We understand when it needs to be tilled and when it's time to leave it alone.
+[00:36:07] We recognize that there are certain laws, if you will, of chemistry that must be employed.
+[00:36:14] There are certain laws of irrigation and water and timing that must be employed.
+[00:36:19] And we try to work in harmony with those things in our situation.
+[00:36:24] Okay, yeah.
+[00:36:25] Once you've applied that, would you wait 3 years to retest or would you even retest?
+[00:36:30] Well, in my particular circumstance, yes, I would wait 3 years, because oftentimes a mistake people will make, especially if it's a large amount of amendment, this was 3 and a half tons per acre, not all of that is going to be tied up right away, And if I take another sample too soon, I'm gonna show lots of free calcium in the soil, and I'm gonna show probably a very high pH, an inordinately high pH, because that free limestone will show up in the sample.
+[00:37:03] So about 3 years is when I would take it.
+[00:37:05] And it should be about in that range.
+[00:37:06] I did test this after 3 years, and it was right on target.
+[00:37:11] It was right on target.
+[00:37:12] And the reality is, you know, You might test from time to time for other things for some of the plant nutrients, but once you do this, I mean, we can reason from cause to effect.
+[00:37:23] If I have 2 and I add 2 to it, what's my result gonna be?
+[00:37:30] It's gonna be 4.
+[00:37:31] Okay, how about if I do it another time?
+[00:37:33] I take 2 and I add 2 to it, what's the result gonna be?
+[00:37:36] It's gonna be 4.
+[00:37:38] Numerically it has to happen.
+[00:37:39] Mathematically it has to happen, right?
+[00:37:41] So if we approach our calculations for our soil chemistry properly and follow the right formulas, I know that in 3 years my pH is going to be 7.
+[00:37:54] So I don't really need to test it.
+[00:37:56] I tested mine to verify it.
+[00:37:58] But, you know, I didn't really need to test it to know that.
+[00:38:01] And the only reason I did test it was actually to look at some other things because my soil was very low in boron and it was very low in zinc and some other areas.
+[00:38:10] I was actually looking at those things to see if I'd gotten them properly corrected.
+[00:38:15] Yes.
+[00:38:16] If something was off in the base saturation, would you just go through this process again and then based on the...
+[00:38:23] Yes, I would.
+[00:38:24] Yes.
+[00:38:25] Yes, I would, especially in your case, because it was over 3 years ago.
+[00:38:30] Right?
+[00:38:30] If it was still within that three-year window, I'd have some question about some things, but yes.
+[00:38:35] And we'll have a discussion about your circumstance.
+[00:38:40] Okay.
+[00:38:40] So anyway, that addresses, so far, the magnesium and the calcium.
+[00:38:46] And again, I know we've gone through this much too quickly for you to absorb all of this, but the calculations, the equations and things are on the website, and please avail yourself to those.
+[00:38:58] Just don't plague me with phone calls on, you know, on April 2nd or 3rd when I'm out trying to get all of my work done out in the field.
+[00:39:07] I do respond to emails, usually over a period of time, and I'd be happy to try to assist where I can, but realize that I am a full-time farmer and I'm not readily available as a consultant.
+[00:39:20] Okay?
+[00:39:23] All right, the 1 thing that we haven't addressed is potassium and I want to take a minute here to talk about potassium because it's very important to plant physiology, it's very important in the soil, but potassium has a really complex chemistry in the soil.
+[00:39:42] Most soils have quite a bit of potassium in them, but depending on temperature and biological activity and moisture, your test results can fluctuate quite a bit.
+[00:39:52] There probably been more doctoral thesis done on the topic of potassium availability in soil in our land grant universities than on any other single topic.
+[00:40:04] And potassium's also expensive.
+[00:40:07] Now that China has entered the global market in terms of agriculture, the demand for a lot of the inputs for agriculture has increased their prices pretty tremendously, and potassium's 1 of the more costly things that we have to invest in when correcting our soil.
+[00:40:23] So we don't want to overdo it with potassium, but we certainly want to make sure that enough is there.
+[00:40:28] And in order to determine how much potassium I'm going to add to my soil, I'm going to use just basically a simple chart.
+[00:40:36] And this is a linear chart, meaning that if I take this number and divide it, or take this number and subtract it from this number, divide it by 5, that will give me all the points here between 5 and 10, 56789, 10.
+[00:40:52] It's a linear chart in both directions.
+[00:40:55] So you can break this down mathematically to exactly what your CEC is and exactly what your levels are to make it useful for you.
+[00:41:07] I'm not gonna go through all that right now.
+[00:41:10] But anyway, you can take this chart, and this is on the website too.
+[00:41:13] And in my case, I had 2.9% potassium, and I have room for 4%, so I'm gonna plug some numbers in here based on what my CEC is to tell me how much I need to add.
+[00:41:28] In my case, I needed to add about 118 pounds of potash to my soil.
+[00:41:35] And this leads me to another point of discussion that I want to make here before we wrap this up today.
+[00:41:43] I have a couple of sources I could use to meet that demand for potassium.
+[00:41:49] The organic source, and 1 that's widely used by organic growers, is called green sand.
+[00:41:56] Many of you have probably used this, you're familiar with it.
+[00:42:00] Green sand's about 3% potassium, or potash, actually.
+[00:42:05] It's even less potassium, but it's about 3% potash.
+[00:42:10] And if you're gonna apply 118 pounds of that per acre, that's 2 tons of green sand.
+[00:42:19] Now, where I live in rural West Virginia, if I wanted to procure this and transport it to my property and apply it, that would be a pretty substantial investment, pretty expensive.
+[00:42:34] And, you know, for those of us that have an environmental sensitivity, too, we think, well, the green stands natural product, it's just mine, and the potassium sulfate, that's a manufactured product.
+[00:42:48] They've used lots of resources, that can't be a green product.
+[00:42:52] Well, the reality is when you start transporting stuff like this halfway across the country, you're burning lots of diesel fuel, folks, and you're wearing out lots of hydrocarbon tires and, you know, there's a cost to using things in large amounts too.
+[00:43:08] And the other source of, and this also can be certified for organic use depending on the manufacturer, but potassium sulfate is basically potassium that's been mined and reacted with sulfuric acid.
+[00:43:21] And it has a much, much higher analysis, either 50 or 52% potassium.
+[00:43:26] And it's much more affordable.
+[00:43:28] And as you can see, the rates here are staggeringly different on a per acre basis.
+[00:43:32] I only need 236 pounds of this as opposed to 3, 933 pounds of the other.
+[00:43:40] So I think it's important for us to realize that sometimes we can get a little carried away in our desire to be green and organic, and ignore some materials that can be safe.
+[00:43:49] And that's 1 of the last presentation I'm gonna give this afternoon, is on which of these materials are safe.
+[00:43:56] And I'm not saying that they all are, believe me.
+[00:43:59] There's a lot of really hazardous stuff out there too.
+[00:44:02] Both for use in organic agriculture and for use from synthetic commercial fertilizers.
+[00:44:09] But we have to have some discernment and discretion here.
+[00:44:12] Yes ma'am.
+[00:44:13] Have you heard of Kymig?
+[00:44:16] Pardon me?
+[00:44:17] Kymig?
+[00:44:17] Yes.
+[00:44:18] Do you, what are your?
+[00:44:21] It's not on my safe list.
+[00:44:25] Yeah.
+[00:44:26] Well, we'll talk specifically about some of those products later today.
+[00:44:30] Do wood ashes seem like factor into this?
+[00:44:33] Wood ashes can be used in place of limestone at almost the same ratio.
+[00:44:40] You know, a pound of limestone and a pound of wood ashes, depending on what the species is, have about the same neutralizing capacity.
+[00:44:49] But the challenge with the wood ash is that you don't know how much potassium is there, you don't know exactly what the numbers are, and in zeroing in on trying to get this balance correctly done, I want to use something that's quantifiable.
+[00:45:07] We can't quantify all of the capacity of the wood ash unless we actually analyze it.
+[00:45:13] But yes, it is a product that could be used for a similar purpose.
+[00:45:17] But again, and the same thing's true in talking about manures or other things we're going to be adding to our gardens, unless we know what the actual analysis is, we're flying blind.
+[00:45:29] We really are flying blind.
+[00:45:31] So just because it's natural does not mean it's the right thing for your garden.
+[00:45:35] And to emphasize that, this quote came from J.I.
+[00:45:39] Rodale.
+[00:45:40] He was the founder of Organic Gardening magazine.
+[00:45:42] This was written back in the 1940s.
+[00:45:45] And he said, we organic gardeners have let our enthusiasm run away with us.
+[00:45:48] We've said that the nitrogen which is in organic matter is different and somehow better from nitrogen in a commercial fertilizer.
+[00:45:57] This is not so.
+[00:45:58] And it isn't.
+[00:46:00] It wasn't true then and it's not true now.
+[00:46:02] Actually there's no difference between the nitrogen in a chemical fertilizer and the nitrogen in a leaf.
+[00:46:08] And that's a true statement.
+[00:46:10] It's true then and it's true now.
+[00:46:13] There's some explanation that needs to go along with this, but the truth of this stands.
+[00:46:20] And in many instances today, especially among folks that are concerned about growing healthful food, we have a real fear of synthetic products.
+[00:46:31] And unfortunately, that's a misguided fear in a lot of circumstances.
+[00:46:37] There are many things that are made synthetically that I frankly feel are far more effective and safer than their natural alternatives.
+[00:46:47] This is 1 of the things that I have strong disagreement about the National Organic Program on, because I think the National Organic Program allows a lot of components in the production of our crops that are unsafe, including many of the methods that they use for fertilizing those crops.
+[00:47:08] And I think that in some instances, not all instances, in some instances, synthetic products are a safer, more economic, more environmentally friendly, and more effective material.
+[00:47:21] And I will go through that.
+[00:47:22] So if that makes me a heretic in your book, I'm a heretic.
+[00:47:26] But again, I'm applying science to what I do.
+[00:47:30] I'm not saying go out there and throw a sack of urea on your tomatoes to make them bright and shiny and green.
+[00:47:36] You don't use this stuff indiscriminately.
+[00:47:41] There's knowledge and understanding that needs to be had, but please be aware that there are distortions and deceptions on both sides of this conventional organic feud that is taking place.
+[00:47:56] And I'll call it a feud, because it's really, well it's actually all out warfare right now.
+[00:48:01] And there are things on both sides that are not in alignment with principles for health and safety and not in alignment with the desire to grow good quality healthful food.
+[00:48:17] Okay.
+[00:48:18] We've only got a couple minutes left, so I want to kind of go through this quickly.
+[00:48:22] If you have a calcareous soil, those principles of meeting the base saturation requirements, I'm going to go through this quick because we're almost out of time, but again, this information's on the website too.
+[00:48:35] 3 to 5% potassium, 17 to 20 magnesium, and greater than 68% calcium.
+[00:48:41] This holds true whether your soil is an acid soil, a calcareous soil, or a sodic soil.
+[00:48:46] It's true on all 3 types of soils.
+[00:48:48] Our method of getting there is slightly different, okay, because obviously if our soil is already neutral or above neutral, we don't want to add limestone to it, so we're going to use a different source to help raise the calcium level, and that source is usually gypsum, or calcium sulfate.
+[00:49:11] In the instances of dealing with calcareous soils, we're actually not gonna change the pH with any of these things.
+[00:49:18] The physical properties of the soil, if our magnesium levels are too high, will benefit by additional calcium.
+[00:49:26] I'm just trying to give you a quick overview here that there are answers to your questions, even though I may not get to the specific answer in a real specific way today.
+[00:49:35] I know this is kind of general.
+[00:49:38] Okay.
+[00:49:40] These materials are also safe if you're using gypsum.
+[00:49:43] That's 23% calcium, that's pure calcium sulfate.
+[00:49:47] Epsom salt, depending on whether or not it has water molecules attached to it, is either 9% or 20% magnesium.
+[00:49:55] And the potassium sulfate source, as I said, depending on the label and the manufacturer, some of these are certified for organic use too, so that's also a safe material.
+[00:50:07] Sulfur, if you're gonna adjust your pH, should be 99% sulfur, and sulfur is 1 of those compounds that we have to be a little bit careful about because a lot of the sulfur that's marketed for agricultural use is sulfur that is from spent industrial processes and can contain some heavy metals.
+[00:50:29] You won't find 100% sulfur because they're not willing to label it that.
+[00:50:33] In case a rat hair or something fell into the bag while it was being bagged, they can't claim 100%, but they should say 99%.
+[00:50:43] Also, this is a chart here that will help you determine rates of sulfur to add to your soil to bring down the pH if your pH is too high.
+[00:50:52] If your pH is above about 7.5, frankly, crops will grow, in my experience, really well even at relatively high pH, 7.7, 7.8, you start to get above that, then you start having a decline in yield.
+[00:51:10] But crops grown even at a high pH can have really nice quality, and are often very firm and very dense and have good shelf life too.
+[00:51:21] But this will just kind of give you a guideline to help you see quantities of things.
+[00:51:28] And again, what I want to emphasize here is the higher the CEC you have, the more amount of material you need to add to accomplish the same thing in your soil.
+[00:51:38] So a nice, you know, sandy loam soil, silt loam soil, clay loam soil even, is very nice to deal with.
+[00:51:47] If you've got a heavy clay soil to work with, you're buying yourself some more expense in getting that soil in the right chemical balance.
+[00:52:01] 1 of the challenges with calcareous soils is that they can be high in magnesium, which causes problems, and even though they are already high in calcium, sometimes they'll benefit by additional calcium to overcome that physical aspect of the soil.
+[00:52:17] Essentially, the extra calcium causes what's called flocculation or clumping of the soil particles, which reduces some of the problems with flocculation.
+[00:52:28] If your magnesium is low in a calcareous soil, you address that the same way we did in the acid soil with the same equation.
+[00:52:36] The difference is that we would use a different material for applying the magnesium and instead of using a dolomite lime, we would use something neutral like Epsom salt as the source for that.
+[00:52:53] Sodic soils, these get a little bit complex to deal with.
+[00:52:58] The primary problem with a sodic soil is high sodium levels.
+[00:53:03] When sodium levels are above 10% or so in the base saturation, it can really start to interfere with plant growth.
+[00:53:10] And 1 of the ways that we eliminate sodium from the soil is again to displace it with calcium, just like we did the hydrogen.
+[00:53:18] And there are calculations and methods for accomplishing that I don't have time to go into today.
+[00:53:25] But the important thing that I want you to understand if you're working with a sodic soil is, especially if your pH is 8 or above, make sure you're using the Olson analysis method on that soil, or the numbers that you get back are gonna be quite skewed, and will not give you a good picture of how to get that base saturation exactly dialed in on.
+[00:54:00] About AudioVerse, or if you

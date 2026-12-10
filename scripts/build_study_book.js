@@ -154,11 +154,34 @@ function buildPdfBook(id, title, source) {
   return { version: 1, id, title, language: source.language, pdf: { emptyPages }, lines, sections, references };
 }
 
+// Sermons read references aloud: "Proverbs 23, verse 7", "James chapter 1
+// verses 19 and 20", "Apocalipse capítulo 13, versículo 16", "Juan 3, versículo
+// 16". Rewrite them as "Proverbs 23:7", "James 1:19, 1:20"… so findReferences
+// sees them (only for detection: the transcript keeps what was said).
+const SPOKEN = {
+  eng: { chapter: 'chapter', verse: 'verses?', to: 'to|through|thru', and: 'and' },
+  por: { chapter: 'cap[ií]tulo', verse: 'vers[ií]culos?|verso', to: 'a|at[eé]', and: 'e' },
+  spa: { chapter: 'cap[ií]tulo', verse: 'vers[ií]culos?|verso', to: 'a|al|hasta', and: 'y' }
+};
+function spokenReferences(text, language) {
+  const words = SPOKEN[language];
+  if (!words) return text;
+  const book = '((?:[1-3]|I{1,3})?\\s*[A-ZÀ-Ý][a-zà-ÿ]{1,13})';
+  const pattern = new RegExp(book + '\\s*,?\\s+(?:(?:' + words.chapter + ')\\s+)?(\\d{1,3})\\s*[,.]?\\s+(?:' + words.verse +
+    ')\\s+(\\d{1,3})(?:\\s*(?:(-|–|' + words.to + ')|(,|' + words.and + '))\\s*(\\d{1,3}))?(?!\\s*:)', 'g');
+  return text.replace(pattern, function (all, name, chapter, verse, to, and, last) {
+    return name + ' ' + chapter + ':' + verse + (last ? (to ? '-' + last : ', ' + chapter + ':' + last) : '');
+  });
+}
+
 // A video transcript: one line per paragraph, each with the second it starts at,
 // so the reader can link the line back to that moment in the video.
 function buildTranscriptBook(id, title, source) {
-  if (!source || !LANGUAGES.includes(source.language) || typeof source.videoId !== 'string' ||
-      !/^[A-Za-z0-9_-]{11}$/.test(source.videoId) || !Array.isArray(source.paragraphs) ||
+  const media = source && source.media;
+  const youtube = source && typeof source.videoId === 'string' && /^[A-Za-z0-9_-]{11}$/.test(source.videoId);
+  const otherPlatform = media && typeof media === 'object' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(String(media.platform)) &&
+    media.platform !== 'youtube' && typeof media.url === 'string';
+  if (!source || !LANGUAGES.includes(source.language) || !(youtube || otherPlatform) || !Array.isArray(source.paragraphs) ||
       !source.paragraphs.length || !source.paragraphs.every(function (item) {
         return item && Number.isInteger(item.start) && item.start >= 0 &&
           typeof item.text === 'string' && item.text.trim();
@@ -180,12 +203,16 @@ function buildTranscriptBook(id, title, source) {
     const lineNumber = lines.length;
     lines.push(item.text.trim());
     starts.push(item.start);
-    findReferences(item.text, source.language).forEach(function (ref) {
+    findReferences(spokenReferences(item.text, source.language), source.language).forEach(function (ref) {
       if (!references[ref]) references[ref] = [];
       references[ref].push(lineNumber);
     });
   });
-  return { version: 1, id, title, language: source.language, youtube: { videoId: source.videoId, starts }, lines, sections, references };
+  // YouTube keeps its `youtube` block; other platforms (AudioVerse, Internet
+  // Archive…) get `media`: where the page and the playable file are.
+  const where = youtube ? { youtube: { videoId: source.videoId, starts } }
+    : { media: { platform: media.platform, url: media.url, media: typeof media.media === 'string' ? media.media : '', starts } };
+  return Object.assign({ version: 1, id, title, language: source.language }, where, { lines, sections, references });
 }
 
 function buildBook(id, title, source) {
@@ -278,4 +305,4 @@ if (require.main === module) {
     ' sections and ' + Object.keys(data.references).length + ' referenced verses.');
 }
 
-module.exports = { findReferences, buildBook, buildOcrBook, buildPdfBook, buildTranscriptBook };
+module.exports = { findReferences, spokenReferences, buildBook, buildOcrBook, buildPdfBook, buildTranscriptBook };

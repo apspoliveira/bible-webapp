@@ -52,6 +52,8 @@ OUTPUT_DIR = ROOT / "data" / "study-books"
 CATALOG_PATH = OUTPUT_DIR / "youtube.json"
 CACHE_DIR = ROOT / "data" / "youtube"
 ID_PATTERN = re.compile(r"youtube-[a-z0-9]+(?:-[a-z0-9]+)*")
+# transcripts from other platforms (import_youtube_transcripts.py, data/media/)
+MEDIA_ID_PATTERN = re.compile(r"media-[a-z0-9]+(?:-[a-z0-9]+)*")
 VIDEO_ID = re.compile(r"[A-Za-z0-9_-]{11}")
 SUBTITLE_LANGUAGES = {"eng": ["en", "en-orig", "en-US", "en-GB"], "por": ["pt", "pt-BR", "pt-PT", "pt-orig"],
                       "spa": ["es", "es-419", "es-ES", "es-orig"]}
@@ -95,10 +97,12 @@ def read_catalog():
         raise ValueError(f"Catálogo do YouTube inválido: {CATALOG_PATH}")
     seen = set()
     for video in catalog["videos"]:
-        if (not isinstance(video, dict) or not isinstance(video.get("id"), str) or
-                not ID_PATTERN.fullmatch(video["id"]) or video["id"] in seen or
+        youtube = (isinstance(video, dict) and isinstance(video.get("id"), str) and ID_PATTERN.fullmatch(video["id"]) and
+                   isinstance(video.get("videoId"), str) and VIDEO_ID.fullmatch(video["videoId"]))
+        other = (isinstance(video, dict) and isinstance(video.get("id"), str) and MEDIA_ID_PATTERN.fullmatch(video["id"]) and
+                 isinstance(video.get("platform"), str) and isinstance(video.get("url"), str))
+        if (not (youtube or other) or video["id"] in seen or
                 not isinstance(video.get("title"), str) or not isinstance(video.get("channel"), str) or
-                not isinstance(video.get("videoId"), str) or not VIDEO_ID.fullmatch(video["videoId"]) or
                 video.get("language") not in ("eng", "por", "spa")):
             raise ValueError(f"Catálogo do YouTube inválido: {CATALOG_PATH}")
         seen.add(video["id"])
@@ -306,7 +310,7 @@ def import_channel(channel_url, language, limit=None, retry_skipped=False):
     if WHISPER["mode"] != "nao":   # without captions is no longer a reason to skip: Whisper hears the audio
         skipped = {key: reason for key, reason in skipped.items() if reason != "sem legendas pt/en/es"}
     catalog = read_catalog()
-    imported_videos = {video["videoId"] for video in catalog}
+    imported_videos = {video["videoId"] for video in catalog if video.get("videoId")}
     taken = {video["id"] for video in catalog}
     pending = [video for video in videos if video["videoId"] not in imported_videos and video["videoId"] not in skipped]
     waiting = len(pending)

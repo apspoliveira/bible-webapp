@@ -1,0 +1,585 @@
+[00:00:00] Okay, let's go ahead and get started here on module number 2.
+[00:00:04] Module number 2 I've entitled, Demystifying the Budget.
+[00:00:09] This isn't the first time I've talked about budgeting.
+[00:00:13] And 1 of the things I've noticed over the years is that there's a certain reaction when I hear the word or when I say the word budgeting that kind of mimics the look on this tyke's face.
+[00:00:24] Any of you confess to having that reaction to the budget?
+[00:00:28] You don't have to confess, it's okay.
+[00:00:30] So this poor soul has just got, I can't tell if that's a his or a her, but anyways their first exposure to what looks like a lime in the hand there.
+[00:00:39] So, that's the reaction to the face.
+[00:00:43] I thought it was particularly colorful and thought it might be interesting to share at the beginning of this module.
+[00:00:49] So what I'd like to do is tell you a tale of 2 companies.
+[00:00:52] Both of these companies are companies at which I've worked, and they had very different approaches to budgeting.
+[00:00:57] So let me tell you the story first, and then I'll tell you the point of the story.
+[00:01:02] The first company is Simpson Timber Company.
+[00:01:05] Simpson is located in Shelton, Washington and it was in timberland.
+[00:01:11] It had several thousand acres of timber property that it owned.
+[00:01:14] It also had manufacturing plants related to forest and wood products.
+[00:01:20] 2, 000 employees, it was a fairly sizable company, had a 100-year history.
+[00:01:25] It was family-owned, but it actually started back in the late 1890s with the founder, Saul Simpson, acquiring Timberland property near the current headquarters of Shelton Washington.
+[00:01:37] And in Simpson Timber Company, what they did was they had an annual budget.
+[00:01:45] And in addition to the annual budget, they had rolling quarterly forecasts, which is just a fancy way of saying a quarterly budget.
+[00:01:53] And every month when the financial statements came out, all of the division controllers and whoever was responsible to help them with their jobs had to come up with reasons why the actual results varied from the quarterly budget and the annual budget, and they had to give updates.
+[00:02:07] And so at Simpson Timber Company, there was 1 person on the corporate staff, which was where I worked, was in the corporate staff, whose entire job was the budget, The budget and the rolling quarterly forecast.
+[00:02:19] That was a level of investment in budgeting that I have never seen anywhere else.
+[00:02:24] It was really intense, right?
+[00:02:25] There was a lot of commitment to making the budget right and communicating all the right numbers and words to explain the numbers and all of that.
+[00:02:34] And it took 1 person full-time plus, you know, the commitments of several of the operating staff in order to maintain that system.
+[00:02:44] Then there was Delson Lumber Company, which is where I worked immediately after I was done at Simpson.
+[00:02:48] Delson Lumber Company was also located in the Pacific Northwest, just down the road in Olympia.
+[00:02:53] It was a lumber producer, much smaller company, about 120 employees with a single production facility right in the area where they were.
+[00:03:03] It was also family owned.
+[00:03:04] It had been in business for I don't remember how long, at least 30 years, and I can't remember if it had a history beyond that.
+[00:03:10] And it was also family owned.
+[00:03:12] The family unit that owned and controlled it was much tighter than the Simpson family, because the Simpson had multiple generations, and you know how the family trees expand over generations so their group was actually much larger but still it was all family-owned.
+[00:03:25] At Delson Lumber Company we didn't have a budget.
+[00:03:28] The owner of the company knew his operation He was out in the mill every day and then in the office with us, you know, numbers types people in the afternoon every day and he didn't think he needed a budget.
+[00:03:38] So he just managed the operation by walking around the floor and seeing what was going on in the production facility and then coming back to the office and asking us questions about numbers and, you know, should I buy this piece of equipment or whatever.
+[00:03:50] And we never had a budget in the 4 years that I worked there.
+[00:03:53] So, Dells and Lumber Company was kind of on the opposite side of the spectrum.
+[00:03:58] So you have no budget and then you have what I call like the most complicated budget, nuanced, thorough budget I've ever seen in the world.
+[00:04:06] That's the tale of my 2 companies.
+[00:04:09] For most of us, most of the time, budgeting that's useful and helpful is going to be somewhere in between those extremes.
+[00:04:21] What I'd like to do now is just draw a point out of that, and this is the key point of this whole module.
+[00:04:27] Remember that budgeting is a process that produces a product.
+[00:04:31] So there's both a process that you go through and a product that comes out the other end.
+[00:04:34] Sometimes you learn more from the process than the actual product that comes out.
+[00:04:40] Sometimes both are very important.
+[00:04:43] But the budgeting process and product are tools whose proper use is determined by the present need of its users.
+[00:04:51] So the point of all this is that the question you should ask yourself about your budgeting practice is not, am I doing it right, but rather, Is it helping me to meet my goals?
+[00:05:02] There's not some monolithic standard or ideal budget that works across all people in all situations.
+[00:05:11] It's a very personal, customized tool.
+[00:05:16] The way to understand it and use it is to understand your business needs, your business objectives, and then say, how can I use a budgeting process, or how can I use the budget that results from a budgeting process to help me achieve my goals?
+[00:05:31] So in just a minute, I'm going to make sure you all had a chance to take shots of the slide.
+[00:05:35] It looks like everybody has now.
+[00:05:39] I'm going to go through a list of a few things that a budget could be used to do.
+[00:05:43] This is not a comprehensive list, it's just a few things.
+[00:05:46] Often a budget is used as a plan.
+[00:05:48] That's most of the time what it is.
+[00:05:50] It's a plan for the future.
+[00:05:52] And as part of that planning process in the budget, you will anticipate or provide the details to support decision making about limited resources.
+[00:06:02] So when you go through a budget, usually you have less money than what you want, right?
+[00:06:07] Every budget I've ever gone through, we wish we had more money to spend on certain things.
+[00:06:11] So you have to start thinking what's most important.
+[00:06:13] That's a capital allocation process where you decide what's most important, what's most likely to help you achieve your business objectives.
+[00:06:22] That's a use of a budget if it helps you think about that and get those priorities clear in your mind so that when those distractions come throughout the year you will remember why you chose what you did and then you'll have you know that direction and that focus.
+[00:06:36] Sometimes opportunities come up during the year that are actually more valuable than what you anticipated and you make a change but it's that process of deciding where can I spend my money in the way that it's going to best help me achieve my objections, my objectives?
+[00:06:53] Objections is something else.
+[00:06:54] My objectives, right?
+[00:06:56] So thinking about what's most likely to get me to the point that I'm headed towards.
+[00:07:02] This can also include non-financial stuff, right?
+[00:07:04] So we talk about budgeting often in the context of money.
+[00:07:07] I find, honestly, that budgeting works very well at potlucks.
+[00:07:12] So when I approach a potluck table, 1 of the first things I like to do is walk down the table from the beginning to the end and see what's there.
+[00:07:19] Otherwise what happens?
+[00:07:21] I put in my plate I said boy that salad looks great and I fill the whole plate with salad and then I get down to the lasagna and there's no room.
+[00:07:27] That's not good.
+[00:07:28] Okay well that was a little bit of fun but anyways it does work in non-financial settings too.
+[00:07:34] It can be helpful for communicating efficiently and that was 1 of the reasons Simpson had such an elaborate budget, right?
+[00:07:40] So the management was located up in Seattle, they had manufacturing places in Shelton, They had 1 in an outlying part on the Olympic Peninsula, and they had some in Northern California.
+[00:07:49] So communicating efficiently about the results of each of those places was an important piece of them being able to manage the company.
+[00:07:56] So it can actually help with communications in certain settings.
+[00:08:00] It can be useful for educating.
+[00:08:02] So sometimes it might be educating a family.
+[00:08:04] It might be educating a superior.
+[00:08:06] It might be educating a board.
+[00:08:07] In my last job, I would use the budgeting process regularly to educate our board about the particular financial dynamics that affected our company and what things they should be paying attention to, at least in my my vision.
+[00:08:20] So anyways that's another possibility.
+[00:08:23] It can also be used to answer a specific question.
+[00:08:25] So sometimes there will be a budget not about the whole company but a budget for a project.
+[00:08:31] Have you ever built a new home?
+[00:08:32] There's usually a budget, at least a contractor if they're a good 1 will have some sort of a budget to support that or any number of things.
+[00:08:39] So it can be you know narrower in scope and just answer a specific question.
+[00:08:44] So again we'll follow that same pattern.
+[00:08:47] I'm gonna give you a little bit of case history on Better Together Farms, just so you have something in real life that can guide your discussion about a question that I'll put up following that about knowing the score in your own situation.
+[00:09:01] So, as you remember from the last module, the record-keeping that the family had had been spotty and had mixed records.
+[00:09:12] It was similar in the farm until about 2018 when, as Vivian shared earlier, they made a commitment to more contemporaneously recording their transactions.
+[00:09:23] They adopted QuickBooks for farm operations in 2018 and 2019.
+[00:09:28] In 2019, they achieved break-even operations at about $40, 000 plus or minus a little bit in sales.
+[00:09:35] So that gives you a little bit of a sense for the scope of the operation.
+[00:09:41] There had been up to that point no written budget, no specific concrete financial plan for the farm.
+[00:09:47] Okay, so that's kind of the the case history that we had with them up to that point.
+[00:09:52] The first family budget was produced in April of 2020.
+[00:09:55] You heard about that just before the break from Vivian.
+[00:09:58] So here's the question that I want to pose for you to discuss in your groups and then we'll follow that with a little bit of large group discussion and then Aubrey is going to come up and tell us what actually happened in the case of Better Together Farm with respect to this whole conversation.
+[00:10:13] Here's the question, how well do you know the score for your farm's finances?
+[00:10:18] Okay, so if you are on a farm or if you're contemplating seriously considering being in a farm, what you should answer, what you should think about is, my farm financial records, my budget, whatever it is, is set up so that I know where I'm at.
+[00:10:31] I know where I need to be, and I have relatively quick information about whether or not I'm achieving those goals.
+[00:10:38] That's what I mean by the score, okay?
+[00:10:40] And so if you think about a contest of any sort, you know, a soccer game or a basketball game or whatever, If you know what the score is and you know how much time is left in the game, it changes your strategy, right?
+[00:10:53] If I'm behind by 3 goals and there's a minute left, I might take some more risks than if there's 30 minutes left, right?
+[00:10:59] That's the kind of thing I'm talking about.
+[00:11:00] Do you know enough so that it can guide your strategy, your decision-making?
+[00:11:04] That's the whole point of having these financial records and budget in place.
+[00:11:08] So how well do you know the score for your farm's finances?
+[00:11:11] Again, a scale of 1 to 10.
+[00:11:12] 1, I have no idea.
+[00:11:14] 10, it's very clear.
+[00:11:15] And then some of these follow-up questions, if it's on the lower end of the scale, what could you do to make it more clear?
+[00:11:21] What would be useful in your situation?
+[00:11:24] And if it's pretty high on the scale, 8, 9, or a 10, you know, what are some of the choices, the investments you made to get it to that point?
+[00:11:31] And as before, if you have a situation that it makes sense for you to answer this from your own lens, do that.
+[00:11:37] If not, put yourself in the shoes of Better Together Farm and where they're at and what you're learning about their system and think about how they would answer this.
+[00:11:46] So yourself, if you've got the, if it's a good fit, if not, answer in light of the case study will take about 5 minutes to share in your group.
+[00:11:53] So let's go ahead and break into your groups and do that now.
+[00:11:55] Okay folks let's go ahead and draw those conversations to a close and get ready to re-engage with the large group.
+[00:12:02] So we'll take just a little bit of time to have maybe 1 or 2 people share.
+[00:12:07] And then we need to press on.
+[00:12:08] Otherwise, we're going to get behind in our agenda.
+[00:12:11] So any volunteers or anybody that you want to volunteer?
+[00:12:15] And I actually recruited 1.
+[00:12:17] Go ahead, Rick, you've got somebody right there.
+[00:12:20] Excellent.
+[00:12:21] Thank you for sharing that.
+[00:12:22] And let me just underscore that point.
+[00:12:23] I've invited Robert right in front of you there, Rick, to share next.
+[00:12:26] So I'm just going to make a comment, and then we'll invite Robert to share.
+[00:12:29] Keeping the score isn't the same as winning the game, right?
+[00:12:33] If I know the score but I'm still losing, I still have to go play the game.
+[00:12:37] I think maybe that's a fair restatement of the point you were making.
+[00:12:40] Excellent point.
+[00:12:41] So budgeting is just 1 of the tools but it's not the answer to the big picture and I think it's a very appropriate to keep that in perspective.
+[00:12:47] Go ahead, Robert.
+[00:12:49] Thank you.
+[00:12:50] Excellent, Robert.
+[00:12:50] I appreciate that.
+[00:12:52] Okay.
+[00:12:52] I'm going to invite Aubrey to come up now and tell you a little bit about what actually happened on Better Together Farm with respect to this topic.
+[00:13:00] Farm budget.
+[00:13:01] So, like you've heard about a little over a year ago, I took over the farm finances.
+[00:13:08] Mom and I were doing it as a team project.
+[00:13:13] Then when she started taking over the family finances and getting that organized, I asked if I could just take over the farm finances entirely.
+[00:13:24] So that's how I got involved.
+[00:13:25] Just to give you a little background on myself personally, I was trained in video production and I probably by nature am much more of an English student than I am a math student.
+[00:13:39] So for those of you who might be in the listening and are concerned about, You know, I'm not really a math person.
+[00:13:47] I'm not really a numbers person.
+[00:13:49] I'm right.
+[00:13:50] I was right where you are and Through through my good very good friend who is an accountant and kind of launched mom and me in record-keeping and through Mr.
+[00:14:01] Keevan I have become much more of a numbers person and I've learned to get excited about digits instead of words and visuals.
+[00:14:10] So Mr.
+[00:14:10] Keevan celebrates that he has made a, transformed a more of a creative mind into more of a, well, not creative mind.
+[00:14:21] I don't know.
+[00:14:23] So that's just a little bit of my history.
+[00:14:25] So if you're there, there's hope for you.
+[00:14:27] This is totally doable, and it can actually be a whole lot of fun.
+[00:14:30] I've actually come to enjoy it a lot more.
+[00:14:32] I have a lot more good days than I do bad days when it comes to keeping track of the farm finances.
+[00:14:38] So what I have on the screen here is just a screenshot of part of our budget.
+[00:14:44] The question was that Mr.
+[00:14:48] Keevan posed to us at the beginning of last year was, how do you know if you have a shot at making this farm go?
+[00:14:55] So the first step to figuring that out was figuring out what did we need to live on, which my mom spearheaded with him and figured out what those family expenses, what we needed to live on.
+[00:15:07] Second thing that we need to figure out was, what are our farm expenses?
+[00:15:12] What are we going to be looking at forecasting as far as what we need for 2020 to make the farm go.
+[00:15:19] So fortunately, 2019, I had done the record keeping, and we had really great record of our expenses for 2019.
+[00:15:31] So what we did was simply take our expenses from 2019 and then we did this process in April so we already had several months worth of expenses that we could then use to forecast what our budget would be for 2020.
+[00:15:50] And we went through that for all what you're seeing up here are our consumables.
+[00:15:53] But there's several different sections of our farm expenses that we just went through.
+[00:15:58] And we just based off of last year and where we were thinking of going this year, we had 4 months into the year, where did we think we'd get?
+[00:16:06] That landed us with the number that you see here on the right.
+[00:16:11] So in 2019, our total farm expenses were $34, 044.50.
+[00:16:17] We forecasted for 2020 that we would spend $43, 855.
+[00:16:24] That's what we gave ourselves budget wise.
+[00:16:27] So in order to figure out what we needed to make on the farm, we took our total farm expenses, projected farm expenses, plus our family living expenses, and that gave us $68, 605 that we needed to make as a farm in order to be sustainable in 2020 so Total farm expenses plus total living expenses equals our total revenue goal to make sure that we're not ending up in in trouble at the end of 2020.
+[00:17:05] So we got that established.
+[00:17:07] We know how much we need in 2020.
+[00:17:10] Now the question is, how do we figure out if the farm has a shot at being able to cover those expenses.
+[00:17:17] How do you do that?
+[00:17:18] You know how much you need to make.
+[00:17:20] How do you know if what you're even going to grow gives you the potential of being able to make that kind of revenue?
+[00:17:30] And so I'm gonna show you how we got to that answer ourselves.
+[00:17:36] I simplified our spreadsheet that we used to give you an idea of how this works.
+[00:17:42] We did this for every single variety of vegetable or product that we were planning on growing.
+[00:17:50] I'm going to go over the top 1 first.
+[00:17:51] The bottom is the exact same just with a different crop.
+[00:17:56] So beets.
+[00:17:59] What we first need to figure out was how much 1 bed of beets would yield, approximately.
+[00:18:07] And you can get this information, this is based off of the US yield averages.
+[00:18:16] And we have that information, you can contact my brother afterwards if you want to know how to get you probably just Google it and find it.
+[00:18:25] So 4 beats, the yield average per bed and there's a little bit of math that you'll need to do.
+[00:18:31] We, our farm is very standardized.
+[00:18:34] We were very intentional as we started to get serious about this to make sure that everything we grew was standardized so it would be really easy to do math because and fortunately we have the luxury, It's basically a grid that we grow on.
+[00:18:47] Your situation might be a little bit different.
+[00:18:50] Your beds might be different lengths, different shapes, different sizes, something to take into consideration in figuring out what the yield average.
+[00:18:57] Our beds are 100 feet long.
+[00:19:00] And so we knew by a little bit of math that for a 100 foot bed, we would get 551 pounds of beets from a bed.
+[00:19:09] That is the yield average.
+[00:19:11] Now, if any of you have been in farming at any amount of time, you've probably experienced that when you plant a bed of something, you're not going to get 100% production out of that bed.
+[00:19:27] In other words, you're probably going to fail at that planting in some degree or another.
+[00:19:32] It's not going to be perfect.
+[00:19:33] That's our story for pretty much everything that we grow.
+[00:19:36] It's not perfect.
+[00:19:38] And you know that, okay, are you saying 551?
+[00:19:42] Well, let's take it at 65%.
+[00:19:45] So say we get 65% of that yield average.
+[00:19:48] What number does that put us at?
+[00:19:49] So 65% of 551 gives us 358.
+[00:19:54] So we say, OK, so if we get at least 65% production rate off of this yield average, we're going to expect to get around 358 pounds of beets out of our bed.
+[00:20:07] Is this making sense so far?
+[00:20:09] Okay, so then what do we sell our beets at per pound?
+[00:20:13] So assuming we sell our beets at $150, at $150 a pound, These are the best beets you'll ever eat in your life.
+[00:20:23] They actually gold-line.
+[00:20:24] No, $1.50 a pound.
+[00:20:27] So at $1.50 a pound for 358 pounds of beets, we're looking at a projected revenue of $537 for a bed, for that bed of beets, right?
+[00:20:38] And then the question is, well, how many beds of beets are you gonna be growing throughout the year?
+[00:20:42] So for us, we're gonna be growing 7 beds worth of beets throughout the year.
+[00:20:47] So then we take that $537, multiply it by 7 and that gives us our projected revenue of $3, 759 in beets for 2020.
+[00:21:02] And That's the exact same thing that we did with the sweet peppers.
+[00:21:06] The US yield average for our growing size is 1, 102 pounds of sweet peppers.
+[00:21:14] We're budgeting that we'll say we get 65 percent, 716 pounds multiply that by our price that we sell it per pound for $4.25, that's $3, 043 per bed.
+[00:21:28] How many beds are we growing this year?
+[00:21:29] 2.
+[00:21:30] Projected revenue, $6, 086 on sweet peppers for 2020.
+[00:21:36] And we had around 30-ish varieties of product that we were planning on growing this year.
+[00:21:41] We do this exercise for every single product.
+[00:21:44] And So at the end of the day, we had a total projected revenue, using that 65%, of $174, 915.
+[00:22:00] And our total revenue goal of $68, 605.
+[00:22:07] So you can see from our total projected revenue and our total revenue that we needed to have a shot at making the farm go and making our family survive, or having our family survive, we had pretty good margins.
+[00:22:21] That's a pretty significant difference.
+[00:22:26] So I guess that's the last slide I have.
+[00:22:28] Now, To be completely transparent, we just finished our books for the year.
+[00:22:38] We just finished all of our reporting and analytics and whatnot.
+[00:22:41] We estimated that we actually had around a little less than 30%.
+[00:22:49] So you see that 65% number?
+[00:22:52] That's what we were using the math.
+[00:22:55] We knew we likely would not get 65%, but that was the math that we used.
+[00:23:00] And so then actually going back and looking at the year, okay, what were we doing?
+[00:23:04] How close were we?
+[00:23:05] What is that looking like?
+[00:23:06] We came in at about 30% success rate.
+[00:23:09] So you take that yield average and it would actually have been closer to 30%.
+[00:23:13] So That just kind of gives you an idea of where we were, or where we are and where we finish 2020.
+[00:23:20] Of course, 1 of our main objectives, priorities for the farm, is to figure out how to bump that 30% up to 40% or 50% or 65%.
+[00:23:30] So that's a class for another day.
+[00:23:32] My brother is a soil science guru.
+[00:23:35] That's probably 1 of the ways, that's definitely 1 of the ways we're working on improving that number.
+[00:23:39] But just so you kind of understand the process that we went to to understand if we even had a shot at this.
+[00:23:44] So, Mr.
+[00:23:47] Kievenster.
+[00:23:50] Thank you, Aubrey.
+[00:23:51] And again, just to underscore the message that Aubrey gave and tie it back to some of the things I shared in the beginning, this was an example of a budget that we did in order to answer a specific question.
+[00:24:01] Did you pick up that connection as Aubrey went through her words?
+[00:24:04] Did you get the question we were trying to answer?
+[00:24:06] Is it even possible?
+[00:24:07] Does this farm have a shot?
+[00:24:09] Because if it doesn't, and the budgeting process demonstrated that there was, you know, virtually no chance for the crop plan they had to cover their expenses, then there's a chance for them to have that consideration of do we even stay in this business.
+[00:24:23] And if you can't stay in the business, it's a lot better to discover that early and make an alternate plan than to wait till you're in the hole.
+[00:24:30] That was a whole exercise.
+[00:24:31] Now there was good news for them and I'm very optimistic about their future but it doesn't always turn out that way.
+[00:24:36] That's what the budgeting process can unveil if you go through the exercise.
+[00:24:40] Okay so we've had allowed a little time for questions and answers.
+[00:24:45] We can take maybe 5 minutes or so.
+[00:24:47] This is open like anything in this module or the last module or any generalized questions.
+[00:24:51] Does anybody want to ask a question?
+[00:24:53] Go ahead, Tony.
+[00:24:54] If you'd talk into the mic, thanks.
+[00:24:56] I just wanted to ask, how do you deal with how much you're gonna charge for $4.25 to $1.25 for each piece of clothing.
+[00:25:06] Go ahead.
+[00:25:07] How did we figure out how much to charge our customers?
+[00:25:11] I'm actually gonna let my dad speak to that real quick since he's the, I'm like, dad, what's the price?
+[00:25:17] We just threw the number out.
+[00:25:20] No, I'm just kidding.
+[00:25:22] A lot depends on what we feel like the demand is, and a lot depends on, I do a variety of looking around and seeing what seems to be kind of going great.
+[00:25:33] But I will tell you, there are a number of veggies that we grow that I think are pretty competitive, even with organic prices at Walmart.
+[00:25:44] But There are some veggies that we grow that are much more expensive than the organic.
+[00:25:49] So I don't have a good typical rule of thumb.
+[00:25:53] There is a sense on the 1 thing that I'll bring, you know, if you're just looking at the numbers, there are the numbers, but keep in mind that the only way that revenue number gets to that point is that if you grew 65% and you sold 65%, that's the key.
+[00:26:13] It's about making sure you're selling the 65%.
+[00:26:17] So when we maybe sold 30%, that meant in some areas we had more produce than we had market for.
+[00:26:24] But there are other areas that we were well short.
+[00:26:27] We could have had much more produce in certain things.
+[00:26:29] We had much bigger market demand than we actually have produce.
+[00:26:33] And so what that shows us as we go through this, and we're not going to get into quite that much detail here, but just when Al and I are talking about what we're looking at to do for 2021, we're shifting things.
+[00:26:46] We're going to go more of this, less of this.
+[00:26:48] But if you don't track the numbers, you have no idea.
+[00:26:51] You have no idea.
+[00:26:53] So there's a lot of variables that provide a lot of help in helping you plan what you want to do for the next growing season.
+[00:27:03] But if you don't know, you don't know.
+[00:27:05] But I would just say, look around, look at the field for what the demand is.
+[00:27:10] If you have certain things that, there's certain things that feel like, wow, we charge a pretty healthy price for that.
+[00:27:19] That if we have short supply of it, it's gone like that.
+[00:27:24] It's awesome.
+[00:27:25] Because the key is that people provide fresh, beautiful.
+[00:27:32] We try to do things that are fresh and beautiful and that somebody can put in the refrigerator and it's going to be there 3 and a half weeks later.
+[00:27:39] And they're going to use it.
+[00:27:41] They don't get that kind of quality if they go to the store and buy something.
+[00:27:44] Generally.
+[00:27:45] You know, it depends on what you're growing.
+[00:27:46] But if you're growing like lettuce, lettuce mix, kale, some of these nice greens, shelf-like in a lot of stuff you buy off the shelf in a store is very short.
+[00:27:55] In fact, some people say, I open it up, and when I get home, the lettuce mix is already bad.
+[00:28:00] And then they go, oh, man, I've had your last week in our store for 3 weeks.
+[00:28:04] And it still looks like I just bought it.
+[00:28:06] So some of those things are, there's a lot of value that you can't compare anything like this to a store-bought.
+[00:28:15] Yeah, very good.
+[00:28:17] Thank you.
+[00:28:18] Other questions?
+[00:28:21] Christina, right?
+[00:28:23] So when you're doing your budget and you're projecting, like, OK, we think that we can make this much, and you're going through breaking down your beds and stuff, My question is, how do you project a realistic number of like how many beds you're preparing and that kind of stuff so that you don't overshoot yourself and be like, oh yeah, I can manage this and then you go and start the year, you're like, oh actually I can't manage that many beds.
+[00:28:47] You want to respond, Aubrey?
+[00:28:51] Well, the word potato comes to mind for our family this year.
+[00:28:56] No, it's a very real problem.
+[00:28:59] And really, Alan's the expert.
+[00:29:01] He's the 1 that lays out the, well, expert.
+[00:29:05] Yeah, I guess you're the expert.
+[00:29:07] He's the 1 that lays out the farm plan ahead of time.
+[00:29:13] It's a learning experience.
+[00:29:15] So you grow something 1 year, you grow a certain amount, you've got to be paying really close attention to what you're actually doing and then learn how to adjust.
+[00:29:25] And for us, because we have, we're succession style growing, it's not like we plant, for most things we don't just plant 1 thing and then that's it for the whole year.
+[00:29:31] It's like we plant 4 beds of lettuce, and then we plant 4 beds of lettuce, and then we plant, and we may plant lettuce multiple times during the year.
+[00:29:39] 16 times.
+[00:29:40] 16 times during the year, right?
+[00:29:43] And so if you're paying attention to what your numbers are looking at, not only in terms of productivity, but also in terms of demand, it's important to be able to pivot.
+[00:29:51] I know it's a little bit harder with flowers, and you do primarily flowers, because they're in the ground a whole lot longer than maybe some of these cut and done vegetable products.
+[00:30:01] But really paying attention to not only what you can manage but what your demand and productivity is and then pivot and keep track of those things.
+[00:30:09] Like we had conversations at the end of this year we're like okay we know we are not growing 16 bags of potatoes again like that is a lesson learned.
+[00:30:18] It was a pain in all kinds of places.
+[00:30:22] Not to mention the lack of revenue that we got from it.
+[00:30:27] And so, yeah, it's really kind of figuring it out and then analyzing it, watching it, changing it, keeping track of it.
+[00:30:36] And then also keeping track of not only just productivity, revenue, but time.
+[00:30:41] Like you said, because time is an incredibly valuable asset for a small market firm.
+[00:30:45] I would just follow Aubrey's comment from the perspective of 1 who's brand new in the business.
+[00:30:51] If you're thinking ahead about what you can get done, you probably won't be able to get as much done as quickly as you want.
+[00:30:56] It'll be more painful to get it done and it will yield less than what you think.
+[00:31:00] That's been my experience.
+[00:31:01] And for me, the word onions comes to mind.
+[00:31:03] But we all have our stories.
+[00:31:05] We do.
+[00:31:05] And they're all painful.
+[00:31:07] So anyways, good question.
+[00:31:09] Right here.
+[00:31:11] I will.
+[00:31:11] Go ahead, and if you take a next question.
+[00:31:15] I'm here for the question regarding what plants to plant.
+[00:31:21] Your extension office is very helpful.
+[00:31:26] We live in Virginia and they have a record of the Virginia Department of Agriculture and Super Services And they keep track of what the prices are for different vegetables and fruits in different counties in the state.
+[00:31:44] And so then you kind of have a projection of what you can start with as opposed to.
+[00:31:51] Yeah, excellent suggestion.
+[00:31:53] Your extension office could help provide you with pricing for your local area.
+[00:31:58] Last 1 here, go ahead.
+[00:32:00] Could you track labor items to labor and labor?
+[00:32:03] No.
+[00:32:05] Do you want to answer that?
+[00:32:07] I'll answer it, and you can follow up.
+[00:32:09] Yeah, there is no labor budget.
+[00:32:10] There's no employees.
+[00:32:11] So all the work is done by family members.
+[00:32:13] And so they just haven't budgeted labor.
+[00:32:16] Essentially, you can think of the family requirement that 2750 a month as your labor compensation.
+[00:32:21] That's the closest association we have but they don't have a labor pool.
+[00:32:25] Did you want to follow up with something?
+[00:32:30] Yeah I don't think we have numbers on that.
+[00:32:32] Do you guys have something you haven't told me about?
+[00:32:35] No.
+[00:32:35] We talked about how we would keep track of that.
+[00:32:38] Yeah, but we don't.
+[00:32:40] Yeah, it would be a good endeavor.
+[00:32:42] And if you find a quick and efficient way to do that that works in the context of a busy farm.
+[00:32:46] I promise you these guys will be interested.
+[00:32:48] I will too, actually.
+[00:32:50] So is it a short 1, Sean?
+[00:32:52] OK, go ahead.
+[00:32:56] You know, I really like all-in-one tools, things you can build yourself.
+[00:33:00] I like Excel a lot, but I hate Excel because it doesn't operate like a database.
+[00:33:04] So there's something out there now called Airtable.
+[00:33:06] If you want to track all sorts of things, then you can build it yourself.
+[00:33:10] It's called Airtable.
+[00:33:13] Yeah.
+[00:33:15] It's like $24 a month.
+[00:33:17] But for me, it's totally, totally, totally worth it.
+[00:33:19] Now I have it linking with my Shopify account before I launch a store.
+[00:33:23] And there's just a ton of ability for a small farm to use.
+[00:33:28] And is it?
+[00:33:29] It's intuitive to use.
+[00:33:30] Airtable, it's a software.
+[00:33:33] It's like a glorified Excel system.
+[00:33:36] So it's set up like a spreadsheet, but it sounds like it has some database properties.
+[00:33:41] Yeah.
+[00:33:41] Yeah, it's a database.
+[00:33:43] We personally have been using Google Sheets.
+[00:33:46] I converted Mr.
+[00:33:47] Keaven to Google Sheets, at least in some regard.
+[00:33:49] Yeah.
+[00:33:51] And that's really helpful because it's, I mean, kind of like Airtable, it's a shareable cloud-based system.
+[00:33:57] So you don't have your information just on 1 computer.
+[00:34:00] If that computer crashes or if somebody isn't there to access the computer.
+[00:34:04] Mr.
+[00:34:04] Keven can keep track of what's going on.
+[00:34:06] I can keep track of what's going on.
+[00:34:09] I can show it to my parents.
+[00:34:09] It's been really easy and it's free.
+[00:34:11] Not nearly as nice and snazzy as Airtable.
+[00:34:14] I use Airtable in another period of my life, But Google Sheets has worked really well for us.
+[00:34:19] We actually use it a lot more than just for finance tracking.
+[00:34:23] But that's a tool that we use along with QuickBooks.
+[00:34:27] Right.
+[00:34:28] OK, thank you.
+[00:34:29] We'll have 1 more Q&A session at the very end.
+[00:34:31] So if you didn't get 1, if you have a question you didn't get answered, hang on to it, we'll try again here in the next session.
+[00:34:39] So moving on to module 3, we're getting out of the directly financial and accounting pieces and we're going to talk about a module that I'm entitled getting paid but you'll recognize that very quickly as a module about sales and marketing.
+[00:34:53] Getting paid just makes me feel better about talking about it because sales is something that I would say it's not my favorite thing.
+[00:35:01] In fact, you may recognize this picture as related to the 1 we put up just at the beginning of the budget session.
+[00:35:07] This is the way I've felt about sales over the course of my life.
+[00:35:11] Some people don't like budgeting.
+[00:35:12] I don't particularly enjoy sales.
+[00:35:15] Now I will say that over the course of my career, especially in my last job where I shared an office with a marketing guy for several years, that I started to make peace with it a little bit.
+[00:35:26] I learned a little bit of the lingo.
+[00:35:28] 1 time I even actually called on a customer and had a successful sale.
+[00:35:31] And that actually, Ricky, that's not bad.
+[00:35:33] Yeah, I can see why people like you might actually enjoy that every once in a while.
+[00:35:37] But I never got converted.
+[00:35:38] I'm still a finance guy.
+[00:35:39] Anyways, just having a little bit of fun with that.
+[00:35:42] But 1 thing I will say in all seriousness is I learned a lot about not only how critical it is to the health of a business, but how much of an art form it is to do it well.
+[00:35:52] There's a big difference between doing it well and doing it only mediocre, and it makes a lot of difference to the value of your product and the success of your business.
+[00:35:59] So, it's worth spending a module on even if all you're going to get to hear from me is an accountant's perspective on sales, okay?
+[00:36:05] So I'm going to share that with you just to tell you a little bit about how I learned to think about sales and selling, and then we'll have a another discussion question period and you'll, before the module is over, probably after the break, you'll get to hear from Ricky and that's good news for you all because Ricky actually is a sales professional.
+[00:36:23] That's what he did before he went into full-time farming and so he'll have some good things to share about their experience on Better Together Farm with respect to sales.
+[00:36:31] Okay, so no surprise I would start out a conversation about sales by putting up the first 2 lines of an income statement.
+[00:36:40] That's what accountants live for is financial statements and this income statement first these first 2 lines from an income statement are what I'm starting with, but for me, they provide a very simple lens through which I've learned to look at sales and selling questions and ideas that for me is very helpful.
+[00:36:57] I just want to share it with you.
+[00:36:59] Hopefully it can maybe be useful to you in some context or in some way.
+[00:37:03] So these 2 lines, net sales less cost of sales, you'll recognize as the first 2 lines on almost any income statement you'll see for any organization.
+[00:37:16] I'm not going to use the cost of sales definition that you typically see in a financial statement, but it's close enough for what we're doing today.
+[00:37:25] Net sales is simply the amount of money you take in.
+[00:37:28] I'm using that line to think about the value that you can create.
+[00:37:32] We'll talk a little bit more about the value proposition, value creation in just a moment.
+[00:37:36] That's the value side of the equation.
+[00:37:38] Then the cost of sales, I'm thinking about just the direct cost of selling.
+[00:37:43] The work of promoting your product or the work of packaging and delivering your product or the work of taking orders or answering customer service questions.
+[00:37:51] There's a whole sales effort that goes around generation of sales for your product, whatever business you're in.
+[00:37:59] And there's costs associated with that activity.
+[00:38:02] That's kind of my second line, right?
+[00:38:04] So when there's a sales idea or a sales conversation going on, I'm asking myself questions in 1 of these 2 domains.
+[00:38:11] So I'll take just a couple of minutes and we'll dive into each of those a little bit more.
+[00:38:15] When I was sharing my office with Dan, the marketing guy for the last several years, I heard this question, what is your unique value proposition?
+[00:38:22] I think more than I heard any other question when he was talking with staff.
+[00:38:27] They were asking the question, why would somebody want to buy our product?
+[00:38:32] Their answer to this question forms this unique, you hope it's unique, value proposition, right?
+[00:38:38] You hope that you bring something to the table for your customers that they can't find anywhere else, or at least they don't find it easily.
+[00:38:45] That's your unique value proposition.
+[00:38:47] And Some of the things I've learned that can contribute to what that value is are things like, I'll put up a few of them on the slide.
+[00:38:55] It could be product or you have the best product.
+[00:38:58] Could be where it is you're more convenient for that person to get it or the price, you have the best price.
+[00:39:04] Those are kind of the standard marketing things.
+[00:39:06] I remember learning those in my marketing class back in college.
+[00:39:09] But some of the additional things that I learned through the process of this sharing the office and hearing all these sales conversations is that there are other things, like relationships.
+[00:39:19] Are you likable?
+[00:39:21] Sometimes people buy stuff because they like the person they buy it from.
+[00:39:25] They may not have the best product or the best place or any of those things, but they really like the person.
+[00:39:30] That's a way that you can create value for your product.
+[00:39:33] And it's 1 of the things that the Silers excel at.
+[00:39:36] They would never say that about themselves, but I will say it about them.
+[00:39:39] And they have some of their customers, I'm convinced, just buy from them because they like the Silers so much.
+[00:39:44] So they've used that to their advantage.
+[00:39:47] There's a connection to the customer's identity, right?
+[00:39:50] So I remember, I don't know, 3 or 4 weeks ago, the farm was having a little event at a business location in Ardmore, and I didn't hear this conversation, but I heard Aubrey report about it later.
+[00:40:01] Some guy came through and he was picking up his order of organic vegetables which his wife has ordered and he was looking at some product list that showed, I don't think it was for them, I think it was for a partner of the farm that showed a list of vegan options and a list of non-vegan options And so I think it was Aubrey asked him, here's a list of some other things that are available.
+[00:40:19] Are you interested in any of these?
+[00:40:21] Remember what he said?
+[00:40:22] He looked at that list and he said, I'm a cattle farmer.
+[00:40:26] What's this vegan stuff?
+[00:40:28] Right?
+[00:40:28] Wasn't that something like what he said?
+[00:40:30] People make buying decisions based on how well it fits with their concept of themselves.
+[00:40:38] Creating value can sometimes be as simple as understanding what that identity is and how to align your product in the customer's mind with that identity, right?
+[00:40:48] Now that can be a challenge in a place like Oklahoma where there's a big, you know, meat and potatoes culture, but even in our place, there's a lot of people that don't identify that way.
+[00:40:58] They identify with the kind of stuff that this farm produces.
+[00:41:00] So anyways, it's another way to create value.
+[00:41:03] You can provide outstanding service.
+[00:41:05] You've probably been on the receiving end of this and when somebody responds quickly to a question or a complaint that you have and takes care of your problem and makes you feel good for calling, it makes all the difference, right?
+[00:41:15] So I imagine you probably already understand what we mean by that.
+[00:41:19] Networking can make a big difference as well.
+[00:41:23] The farm, Better Together Farm, has just started to experiment with this in the last little bit.
+[00:41:26] There's another business in the same town where they're located.
+[00:41:29] They started to do some joint things together with, but there can be a network effect.
+[00:41:33] If you can bring to the table not only your product, but something else that the customer wants, it cements or strengthens their connection to you and your product, your business.
+[00:41:43] And there's lots of other things.
+[00:41:44] I put in parentheses, don't be afraid to ask.
+[00:41:47] What I mean is don't be afraid to ask your customers why they buy from you.
+[00:41:51] What is it that they really like?
+[00:41:53] And if you're really lucky or you're really persistent, the best thing to do is to find people that don't buy from you and ask them why they don't buy from you, or what they could do, or what you could do to make them interested in buying from you.
+[00:42:05] So those are all things that are tied to that first lens.
+[00:42:09] What's the value proposition that my product, my farm, can provide my customers?
+[00:42:15] Then what does it cost to deliver that value?
+[00:42:20] Again, we can think about this broadly.
+[00:42:22] I'm focusing in this particular conversation on the selling cost, but there's all of the product cost too.
+[00:42:27] So you have a whole operation to produce the product.
+[00:42:30] So we can think about that.
+[00:42:32] That's just beyond the scope of what we have time for this morning.
+[00:42:35] So here are some things I've thought about in terms of the cost structure.
+[00:42:39] It makes a difference whether the cost you're thinking about is variable or it's fixed.
+[00:42:44] So as an example of a fixed cost, we have ordering software.
+[00:42:47] And we pay a certain amount a month for that software regardless of whether we sell $100 or $1, 000 or $10, 000.
+[00:42:55] That's an example of a fixed cost, okay.
+[00:42:58] A variable cost is like the little bags you put the vegetables in when you're making an order.
+[00:43:02] We use, the amount of bags that we use is directly related to how much we sell.
+[00:43:07] Right, so that kind of makes sense.
+[00:43:09] So when you're thinking about cost, that's an important distinction to make to understand how the cost would behave with respect to changing sales levels.
+[00:43:17] Here's a couple of things, supplies, equipment and infrastructure, those are all things that have impact on your cost structure.
+[00:43:24] A couple of others I wanted to add that aren't quite so quantifiable but that are equally as important is time.
+[00:43:30] And several of you have asked about time, or at least a couple of you have asked about time.
+[00:43:34] In the situation like what the Silers have with their farm, I would say this is a critical resource.
+[00:43:39] And so be conscious of how much time it takes you to implement an idea.
+[00:43:43] And even if you can't put dollars to it, it makes all the difference in what you're able to do and how much you enjoy life, which is the next thing.
+[00:43:52] Think about the stress level.
+[00:43:53] Some activities just create more stress and you have a stress limit.
+[00:43:57] I call it a stress budget, my favorite word, right?
+[00:44:00] But if it takes some stress in order to get an idea in place, that's a cost.
+[00:44:04] Think about it that way.
+[00:44:05] It may be worth the cost, but it's not cost-free if it's increasing your stress.
+[00:44:11] The other thing I encourage particularly when you're doing budgeting, but even in conversations like this is that there's unknowns.
+[00:44:19] Every time you go into a situation, there's probably going to be something that you don't know about that you learn.
+[00:44:26] When you think about the possibility of making a change or making an investment, I just encourage you to be conservative, right?
+[00:44:32] Think this is, you know, I thought of all the things I can think of, here's what my analysis looks like, and then I probably ought to assume that something's going to go wrong, because usually it does, because we don't know everything.
+[00:44:42] That's how we figure this stuff out is by experience.
+[00:44:45] So, the questions to ask regarding sales ideas, this is just a summary of another way of saying the same thing I've already said.
+[00:44:54] If you're considering an upgrade to your sales process or plan, how does your upgrade add value?
+[00:45:01] You've got to be convinced that what you're doing is going to actually add value.
+[00:45:05] If you think it does, then quantify it as best you can.
+[00:45:09] How much value does it add?
+[00:45:12] Same thing on the cost side of the equation.
+[00:45:14] If you're considering an upgrade or doing something different in a way that will allow you to do the same level of sales but more efficiently, how does that work?
+[00:45:22] How does it reduce some costs that you have?
+[00:45:25] And if it does, how much cost or how much does it reduce cost?
+[00:45:28] So those are the questions I ask.
+[00:45:30] That's kind of the framework I use and that's what I would describe as a summary.
+[00:45:35] So I'll leave that slide up there for just a minute and I'm going to go ahead and move into the case study part.
+[00:45:43] What we'll do is I'm going to give you just a little bit of case history about how Better Together Farms has progressed over the years with respect to their selling effort.
+[00:45:51] Then we'll break into our groups and we'll have 1 more conversation with some questions and then following that we'll take the break.
+[00:45:57] And when we come back from the break, then you'll hear from Ricky and you can hear a little bit about what Better Together Farms has actually done in this arena in the last year.
+[00:46:06] Okay, so I'm going to press on if anybody needs me to go back to that slide I can come back to it during the break.
+[00:46:13] I'm going to just give the highlights of the sales progression.
+[00:46:16] There's nuances and little things that the sellers have tried along the way.
+[00:46:20] If you want a more comprehensive description, please talk to them because they're, you know, they're very willing to share these kind of things.
+[00:46:27] When they first started selling, The process they used was to have a piece of paper that had their products and their prices on it.
+[00:46:33] They'd hand those pieces of paper to customers or leave them at places for customers to pick up and then they would call the customers to get the orders.
+[00:46:41] So that was back a long time ago when they started.
+[00:46:43] That's how they got started.
+[00:46:45] And it was a low-tech, easy way to get started.
+[00:46:50] And they quickly learned that they wanted to do something more and there was efficiencies to gain.
+[00:46:54] But again, don't despise a day of small beginnings.
+[00:46:57] Every step is worth celebrating.
+[00:46:58] I don't know if I congratulated you on that step, Alan, back 10 years ago, but I should have.
+[00:47:02] Getting started was a good thing, right?
+[00:47:05] The next generation I call it that they had was when they got ordering software and they started accepting the orders online, okay?
+[00:47:13] And then once they had the orders in, they would, you know, assemble them and put them all together and package the orders.
+[00:47:19] And then they would take their orders to what they called a pop-up market.
+[00:47:22] Okay, so they had 2 locations, 1 in Murray County, 1 in Carter County.
+[00:47:26] The customers would know that the pop-up market would operate for a couple hours on such and such a day.
+[00:47:31] So they placed their orders a day or 2 beforehand, go to the pop-up market, and pick up their order and pay for it at that time.
+[00:47:38] And then at the same time, they would bring what they called extras.
+[00:47:43] So if they had production that didn't sell, They would set up a section of their pop-up market with extras and either walk-up customers or customers that had collected or had made orders could buy extras on top of what they'd already ordered.
+[00:47:54] They were guaranteed to get what they did order, but if they wanted extras, there were some available.
+[00:47:59] And that's the way they ran their market for, I don't know, 3 or 4 years, something like that, several years.
+[00:48:05] And that allowed them a level of growth and service and efficiency that was definitely an upgrade to that first generation.
+[00:48:13] And so that was the second step.
+[00:48:16] And so again, I've shared this before, this using this online ordering with pop-up markets that got them to about $40, 000 worth of sales in 2019.
+[00:48:26] So as you've heard already in Aubrey's presentation, the target that they have for this year was $68, 000.
+[00:48:32] So the question that I want to invite you to consider in your groups, whether it's this situation or if you have a comparable situation from your own, is what selling upgrade are you or could you consider for your situation, right?
+[00:48:45] If you don't have a situation, think about what you would advise Better Together Farm to do to get from that 40 to that 68.
+[00:48:51] What could they do that they haven't done so far?
+[00:48:53] If you have your own situation, answer it in context of that.
+[00:48:57] But go ahead and gather together in your groups and share for about 5 minutes, and then as soon as you're done with that, go ahead and go on break, and we'll reconvene here at about 1045, about 15 minutes from then.
+[00:49:07] Okay?
+[00:49:08] Thanks.
+[00:49:09] This media was brought to you by AudioVerse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:49:15] If you would like to know more about AudioVerse, or if you would like to listen to more sermons, please visit www.audioverse.org.
+[00:49:15] Word of God.

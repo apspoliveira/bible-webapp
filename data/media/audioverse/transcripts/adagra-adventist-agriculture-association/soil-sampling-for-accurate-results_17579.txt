@@ -1,0 +1,464 @@
+[00:00:00] The class that I've been asked to teach this morning is how to take a soil sample.
+[00:00:06] Obviously many of you are familiar with utilizing soil analysis for your benefit and I want to just maybe give you some pointers about how to get the best results from your soil sample because frankly the information that you get is only as good as the sample that you submit, right?
+[00:00:26] So what we want to discuss a little bit today is what kind of information is available through soil analysis, some of the methods that I use for taking soil samples, and how to get the most accurate results from your soil analysis.
+[00:00:43] Because oftentimes, especially if you're growing a lot of crop, there's a big investment that's tied to the information that you get from that soil analysis.
+[00:00:55] So that's what we're gonna discuss this morning.
+[00:00:58] I'm Bob Gregory.
+[00:00:59] Some of You may have heard a little bit about me last evening when I was introduced, but I've been working in agriculture for over 50 years and the majority of that time I served as a crop consultant out in the western States and in Latin America.
+[00:01:17] Over the course of time, I've probably taken thousands of soil samples.
+[00:01:24] The technique that we use and the methodology that we use is very important to getting good results.
+[00:01:32] I'm going to talk about a few other things in the course of the discussion this morning.
+[00:01:38] And for more information about anything that we do, or if you have interest in looking at some videos that go into a deeper discussion of some of the topics I'm going to touch on this morning.
+[00:01:49] Make a note of our web address here, if you would, bariagardens.org.
+[00:01:55] There are some video downloads, some PowerPoint presentations on there that can be very helpful discussing some of the aspects of what I'm going to talk about this morning that we're not going to have time to go into deeply.
+[00:02:11] Before we start this morning, let's have a word of prayer, shall we?
+[00:02:16] Father in heaven, we're grateful for the liberty to come together here and to discuss this topic of agriculture.
+[00:02:22] We're thankful for the commitment of all the people that have invested their labors in organizing this opportunity, and I pray that your Holy Spirit will be with us today and all that we say and do that you can lead us to the truths that will help us to understand how better to fulfill your desire that we work with the soil.
+[00:02:44] Abide with us now I ask in Jesus' name, amen.
+[00:02:47] We're exercising a little bit here to see if my clicker is going to reach where my computer is in the back of the room, and I haven't used it over a distance like this, so I may struggle a little bit with advancing slides for you, but this is a picture of our farm.
+[00:03:03] We have about 120 acres in West Virginia, where we purchased a farm, and after we bought the farm, the Lord provided us with an abandoned school building that was adjacent to our farm, and that is Berea Gardens, our training center and our market farm.
+[00:03:22] Of the 120 acres, I actually cultivate a little less than 3 of those acres for our market farming purposes.
+[00:03:30] We have fruit trees, we have small fruits, we have berries, blueberries, raspberries, blackberries.
+[00:03:36] And we grow the majority of our food on this site as well as supporting ourselves with market farming.
+[00:03:43] Up until just recently, My daughter was at home helping me with the farming.
+[00:03:48] For the last 2 years, I basically am doing it on my own.
+[00:03:53] And part of our reason for staying small like that is because we want to encourage those of you that have an interest in supporting yourselves in the country lifestyle through agriculture with a demonstration form that is actually family scale.
+[00:04:07] We don't have interns.
+[00:04:09] We don't have volunteers.
+[00:04:12] There are occasional times when there's a heavy workload where I will bring in a couple of the young people from our community to help me for a day or sometimes 2 days at a time with harvesting some things.
+[00:04:24] But the majority of the work is done by these 2 hands.
+[00:04:28] And we're able to support ourselves doing that.
+[00:04:30] And this is part of our objective, is to demonstrate that it is possible to earn a living from the land, even in these times.
+[00:04:43] I'm sorry, I've got a failure on my computer here.
+[00:04:49] There we go.
+[00:04:53] With my background in agriculture, I have gone from a very large scale to a very small scale, but I have found that the rewards at the smaller scale are far greater than the rewards that I had at the larger scale.
+[00:05:06] And it doesn't have to be big to be successful.
+[00:05:10] The reality today with economics being what they are, with the interest in the local food movement that is taking place around the country, it's conceivable to earn between $30, 000 and $50, 000 per acre of cultivated area.
+[00:05:26] That's a pretty substantial income compared to the costs of operating an operation that small.
+[00:05:35] There are great efficiencies that you have in small-scale agriculture that don't exist in larger-scale agriculture and because the cost of oil is so high and the cost of farm inputs for large-scale agriculture have become so high, we've reached a point where I can produce organic produce on a small scale and market it and still find a profit margin in doing that, even competing with the large multinational corporations.
+[00:06:05] 1 of the things that I want to mention this morning, it's a little bit off topic, but I'm, again, can we advance the slide please?
+[00:06:16] 1 of the things that I want to mention this morning also is that in agriculture today, as I said last night, there are a lot of winds of doctrine that are blowing about.
+[00:06:27] And my philosophy, after all of the complex situations that I've found myself in over 50 years is that simpler is indeed better.
+[00:06:37] I honestly believe that the simplest way that we can do things, the most efficient we can be, is by far the best that we can be.
+[00:06:46] And in that sense, there are many winds of doctrine blowing through agriculture today that I think deviate to some degree from what the Lord's intention for us was when he put us on the garden.
+[00:07:00] You know, in Genesis 3, 23, he tells Adam that he's banished from Eden and he's to go out and till the land from whence he came.
+[00:07:11] That word till is an important word, I believe.
+[00:07:15] And there are many methods and various different strategies for producing crops today that don't fit that criteria.
+[00:07:24] So I'm a traditionalist in that sense.
+[00:07:26] And I believe that it's important for us to work with the soil.
+[00:07:30] That it's important for us, and agronomically this is sound also, that if we do it properly and if we do it appropriately, that many of these other methods of agriculture that are being utilized today are really kind of outside of that biblical model.
+[00:07:46] Hydroponics, for example, is 1 very popular method for growing crops because you don't have to get dirty doing it and you rely very heavily on all kinds of mechanized systems and inputs.
+[00:07:59] The costs for establishing an operation hydroponically are very, very high and you're totally reliant on systems that are beyond your control.
+[00:08:08] I don't feel that that's the way the Lord would have us to garden.
+[00:08:12] I don't feel that that's the way the Lord would have us demonstrate to the world the blessings that can be found when we start cooperating with him in working in the soil.
+[00:08:22] Biodynamics is another kind of catchphrase that's out there right now about using all kinds of natural inputs into your garden.
+[00:08:30] I'm not opposed to natural inputs, but the biodynamics is really a methodology that can mean whatever you want it to mean.
+[00:08:39] The word biodynamic just means that life is active and It sells a lot of books.
+[00:08:46] If you want to make money in agriculture, by the way, the best thing to do is to not worry about growing crops.
+[00:08:51] Just come up with a methodology and write a book.
+[00:08:54] Because there are a lot of people that are interested in agriculture right now, and growing food, and doing something different from what we know the toxic common method for producing food is, and everybody is struggling and looking for a new idea.
+[00:09:09] They will follow 1 method for a period of time, and if that isn't successful, then they're looking for another method, and they're constantly looking for that missing piece of information that has, you know, has not allowed them to be as successful as they would like to be.
+[00:09:26] Aquaculture also is a bit of a problem these days.
+[00:09:29] Aquaculture is a method of utilizing fish production in combination with agriculture where you basically farm fish in waters that are then used to irrigate your crops.
+[00:09:43] There are a lot of problems with that from a phytosanitary perspective, especially if you're growing things that will be consumed raw.
+[00:09:51] There's a lot of biological waste product in that that can get you into trouble with the Food Safety Modernization Act, and It's just not a viable alternative to working and tilling the soil.
+[00:10:06] Permaculture is also a term that you're probably familiar with.
+[00:10:10] It's become very common today for gardeners to go to basically a no-till system in their gardens where they lay down various different layers of organic material and instead of tilling that organic material when 1 crop is completed it's simply replanted with another crop.
+[00:10:32] That's a recipe for disaster in the long run.
+[00:10:36] And realistically, it's not a practical way to achieve excellent production.
+[00:10:43] If you'd advance the slide, please.
+[00:10:52] What I have learned over time is that working with our soil is a process of building the soil really in 2 steps.
+[00:11:00] And the soil analysis is useful for both of these purposes, but 1 of the ways that I apply the information of a soil analysis is very, very different than what mainstream agriculture does.
+[00:11:15] Typically, when we take a soil analysis, we think what we're looking for are basically the nutrient elements in the soil, correct?
+[00:11:22] Isn't that what most of us are interested in?
+[00:11:24] How much nitrogen do I need?
+[00:11:26] How much phosphorus do I need?
+[00:11:27] How much zinc do I need to apply?
+[00:11:30] Well, I kind of take that whole paradigm and stand it on its head and use an aspect of the soil analysis very, very differently than most soil scientists do.
+[00:11:39] And I'm going to get into a little deeper explanation of that.
+[00:11:43] But before we analyze our soil, 1 of the things that's helpful, especially if you're working with a new soil, would you advance the slide please?
+[00:11:54] Is to know some of the characteristics of the depth of your soil profile.
+[00:12:00] And I presume that since you are gardeners, that you're aware that soils across the country vary tremendously, not only in their physical characteristics, but also in their depth.
+[00:12:14] This is a map of the major soil orders of the United States here on the slide, and each color represents a really entirely different order of soil, and within each of these orders, there are hundreds of different soil types.
+[00:12:29] So, what we can use as a tool, advance the slide please, What we can use as a tool, advance the slide please, what we can use as a tool to help us understand something about the soil order, separate and apart from the chemistry of the soil, is some information that's been gleaned over time since the Dust Bowl era, really, when the USDA undertook to do a soil map of the entire United States.
+[00:12:54] And there is information available to you online through this website, websoilsurvey.nrcs.usda.gov that can give you a representation of the soil map for your individual property.
+[00:13:10] And these soil maps are amazingly accurate to me.
+[00:13:15] They were initiated back in the late 1930s by men with soil probes and shovels and boots on the ground, and it was actually completed by the space shuttle using methods of radar and other techniques that they had, infrared scanning, that they were able to complete this soil map for the entire country.
+[00:13:39] And it gives us some of the physical characteristics of the soil.
+[00:13:42] It tells us how deep the soil is to a restrictive barrier, like a hard pan or a stone shelf, limestone, it tells us what the rate of water penetration is in each of these soils, and it can give you some potential comparisons between 1 soil type and another as far as productivity.
+[00:14:04] It's a really useful tool.
+[00:14:06] I've made use of this on our place, for example, to determine where to plant our fruit trees.
+[00:14:11] On the surface of the soil, the soil looks very much the same.
+[00:14:14] There's very little difference.
+[00:14:16] But because of the information I was able to glean from this, I came to understand what was taking place 6 feet down in the soil.
+[00:14:24] I don't have a backhoe, so I wasn't able to dig that deep, and I wasn't energetic enough to dig a hole that deep, but I was able to do some comparisons between the soil types on my property and find where the location was where I would have the best drainage for my orchard.
+[00:14:39] And these are ways that this information can be applied that's very, very useful.
+[00:14:45] Now, slide please.
+[00:14:53] Excuse me.
+[00:14:55] 1 of the first things I want to discuss with you this morning is what is soil?
+[00:14:59] What are we talking about when we take a soil sample.
+[00:15:02] And essentially soil is a ratio of minerals, air, water, and organic matter.
+[00:15:11] And when we take a soil sample, what we're actually analyzing is what the mineral content is in the soil.
+[00:15:17] Now, the mineral content only makes up about 50% of most soils.
+[00:15:24] Almost a quarter of what we're walking on when we're walking around out here is air, and another quarter of that is water.
+[00:15:31] So 50% of soils are air and water.
+[00:15:35] And this is a ratio when the soils are actually growing crops, actually producing something.
+[00:15:42] Obviously there are periods of time when it's more saturated than that and the air and water ratios move back and forth as soils dry and are wetted.
+[00:15:55] And the organic matter in most of the soils that we use for gardening is Roughly 3 to 5%.
+[00:16:01] I prefer to keep my soils up in the 4 to 5% range, but that's very adequate and very, very productive for most soils.
+[00:16:10] There are a few soil types where the organic matter can be much higher than that.
+[00:16:15] That's not necessarily an advantage if you don't have the right mineral content in the soil too.
+[00:16:21] Over time, that organic matter remineralizes and adds to the mineral content of the soil, but having a real coarse amount and large amount of organic matter in your soils is not really the best for plant roots.
+[00:16:35] You need a good balance of mineral content in there and this ratio is about ideal for growing most crops.
+[00:16:46] Slide please.
+[00:16:49] The things that we learn from a soil analysis are essentially these.
+[00:16:56] We can learn from the soil analysis what the percentage of organic matter is.
+[00:17:02] Essentially this is done by firing the soil sample and turning everything that's organic matter into carbon.
+[00:17:09] So, essentially, what you're measuring here when you're measuring organic matter is you're measuring how much carbon is in the soil.
+[00:17:16] That's on a good soil report.
+[00:17:18] It will tell us to some degree the texture of our soil, how much sand, how much silt, and how much clay is in the soil.
+[00:17:26] And this is actually reported in a way that is not spelled out for you very clearly.
+[00:17:32] It's reported in something called the CEC, which stands for cation exchange capacity.
+[00:17:39] And I'm going to get into a little deeper explanation of that here in a moment.
+[00:17:43] But that number that is given as a CEC gives you an indication of how coarse or how fine the soil is.
+[00:17:50] Many people tell me, for example, that they have a clay soil and I'll look at their soil analysis and I can look at that number for CEC and realize that they don't have much clay at all in that soil, even though they perceive it to be clay because of the way that the soil particles are formed.
+[00:18:08] It'll give us an indication of the pH of the soil, the acidity or the alkalinity of the soil, and this is an important thing to understand.
+[00:18:16] And it gives us a good soil analysis, gives us 2 methods of measuring some of the major plant nutrients.
+[00:18:24] 1 is called the base saturation, and those are elements that are actually kind of magnetically or electrically bonded to the mineral particles in the soil.
+[00:18:37] And then it gives us an overall picture of how much of that mineral is in the soil, and that's reported in parts per million, typically.
+[00:18:46] Some soil reports use pounds per acre.
+[00:18:49] I prefer to use a lab that reports in parts per million, because pounds per acre, that particular measurement is predicated on the fact that you're only sampling 6 inches deep.
+[00:19:02] And in my soil, I like to work my soils a foot deep.
+[00:19:05] Spirit of prophecy indicates that we should plow deeply.
+[00:19:08] That's 1 of Ellen White's statements to us.
+[00:19:11] And she gives us a little bit of a definition of what that plow deeply means in a description of a vision that she had at Avondale, where the Lord opened up a furrow of soil, and she described that furrow as being a quarter of a yard deep, which is 9 inches.
+[00:19:28] And by having a deeper analysis of your soil and working your soil more deeply, particularly the way that I farm, where I grow very intensively, it gives a much larger reservoir of nutrition, a much larger area that is available to the root systems of plants to produce and to produce abundantly.
+[00:19:52] The other advantage of a soil analysis, especially if we're following protocols to try to achieve a given result is we can determine from a soil analysis exact targets for the mineral applications that we want to make to that soil to bring it into balance.
+[00:20:10] Many people resist analyzing their soil, And I think most of that resistance is just based on the fact that most people don't know what to do with the soil analysis and you have to rely on someone else to interpret it for you.
+[00:20:25] And that can get a little bit complex because there are a number of different ways to analyze soil too, and I'll cover some of that this morning.
+[00:20:33] Next slide, please.
+[00:20:35] 1 of the things that's reported that's important to us is the pH of the soil.
+[00:20:40] Most of us have heard this.
+[00:20:41] Most of us understand that our crops for ideal growth, like a pH range between about 6.7 and neutral at 7.
+[00:20:51] That's excellent for most crops.
+[00:20:54] Part of the reason for that, next slide please, is that it has to do with nutrient availability.
+[00:21:02] And this slide here will give you an idea of what I'm talking about.
+[00:21:07] What's reported on this slide here is at a given amount of nutrient, each element here in a given quantity has a different availability based on the pH here.
+[00:21:22] So for example, if you have a given amount of iron in your soil, the more alkaline the soil becomes, the less is available.
+[00:21:31] Similarly, if you have boron in your soil, at a given amount, the pH impacts the availability of the boron.
+[00:21:39] And with things like phosphorus, which is a primary nutrient, this becomes pretty important because Phosphorus is very important for plant growth.
+[00:21:48] It's also expensive if you need to apply it.
+[00:21:51] And if you're applying phosphorus and your pH is down in the range of 5.5 or so, you're getting very, very little efficiency out of it.
+[00:21:58] So that's 1 of the reasons that we pay such close attention to the pH.
+[00:22:04] Next slide, please.
+[00:22:07] In agriculture, there are 3 primary soil chemical classes.
+[00:22:13] The dominant soil class that's used for agriculture around the world are considered acid soils.
+[00:22:19] These are soils that have a pH below 7.
+[00:22:23] They have free hydrogen in the base saturation, and I'll explain what the base saturation is here momentarily.
+[00:22:31] And the vast majority of soils in the world that are used for agriculture are acidic soils.
+[00:22:38] Even here in Texas, where you have light colored soils, often times with lots of calcium in them.
+[00:22:44] You can have free hydrogen in those calcitic soils and still have an acid condition.
+[00:22:51] Calcareous soils is the second classification.
+[00:22:54] These are the soils that are generally the most productive in the world.
+[00:22:58] The area that I came from, the northern Sacramento Valley and the central valleys of California, the Salinas Valley in California, famous for its agriculture.
+[00:23:10] These are examples of calcareous soils, as well as the Willamette Valley in Oregon.
+[00:23:17] Calcareous soils contain calcium and magnesium carbonates, and they often contain quite high levels of phosphates, and these are the most fertile soils in the world and used for agriculture.
+[00:23:31] The last classification here, the sodic soils, these are highly alkaline soils, usually with a pH above 8.
+[00:23:39] They have a lot of sodium in the base saturation rather than hydrogen.
+[00:23:44] They tend to be very poorly drained, even if they're very coarse soils, even if they're sandy soils and they are very high in pH.
+[00:23:53] Water does not penetrate very well.
+[00:23:55] That's why we see oftentimes, you know, such dramatic flooding after thunderstorms, even out in the desert states of New Mexico and Arizona.
+[00:24:05] That's because the water cannot get into the soil, and that's a chemical barrier in the soil rather than a physical barrier to the water penetration.
+[00:24:14] They tend to be very poorly drained also, and these are found mostly in arid and semi-arid regions.
+[00:24:21] Next slide please.
+[00:24:26] So my suggestion to gardeners, if you're serious about growing things at all, is first and foremost, your first step should be a soil analysis.
+[00:24:34] Let's see what we're working with.
+[00:24:37] If we're not gonna make the investment of a soil analysis, all of the other investments that we make in our gardening are potentially going to be inappropriate, And the reality is that a good quality soil analysis and the laboratory that I like to use is ANL Laboratories, their nationwide system of laboratories, is only $15 or less.
+[00:25:01] And for that $15, I get more information than even me as a skilled agronomist with 50 years of experience could get by observing the crops growing for a period of 3 or 4 years.
+[00:25:13] It would take me a long time to understand all of the chemical characteristics of that soil simply by growing crops and observing the crop response to the minerals that are present there.
+[00:25:25] So it's a very good investment.
+[00:25:28] And I suggest that you use a reputable, privately run soil laboratory.
+[00:25:33] Many of our state ag programs and extension services offer very inexpensive or even free soil analysis.
+[00:25:43] And I suggest that you don't rely entirely on that, simply because those are training programs for soil scientists.
+[00:25:52] Those are laboratories that are publicly funded that may not have the latest equipment.
+[00:25:59] And oftentimes, because of the difference in paradigm that I mentioned on how I use a soil analysis, you don't get complete information from a state lab.
+[00:26:09] There are a few exceptions to that.
+[00:26:11] University of North Carolina has an excellent soil laboratory.
+[00:26:15] And Cornell also has an excellent soil laboratory.
+[00:26:19] But for the most part, most of our states simply can't compete with the quality of the soil analysis that you'll get from a privately run laboratory.
+[00:26:28] And privately run laboratories also have a much higher incentive to provide you with accurate results.
+[00:26:36] If they are analyzing soil samples from a 5, 000 acre farm and that farmer is making his economic investments based on what that soil analysis tells him, if the lab is way off the mark, it's going to cost him a tremendous amount of money over time.
+[00:26:54] So their level of accountability is quite a bit higher if they want to stay in business.
+[00:27:01] Be certain, absolutely certain, that whatever laboratory you choose to use has a component in the soil analysis called base saturation.
+[00:27:11] That's actually the most important information that you'll get from a soil analysis.
+[00:27:16] And as I said, I'll give you an explanation of that here in a moment.
+[00:27:19] But if a lab is just reporting to you elements and parts per million, you're not getting all of the information that you need.
+[00:27:37] The other thing that's important to understand is that there are different ways that laboratories extract elements from your soil sample.
+[00:27:45] And this extraction method is really important for you to be aware of because the results of your soil analysis are going to be predicated on the extraction method that is used.
+[00:27:58] For example, Some of you have probably been in Whitmore's soil classes.
+[00:28:04] And Whitmore understands what he's teaching very, very well.
+[00:28:09] And he is looking at a soil analysis that is different than the model of soil analysis that I use.
+[00:28:18] Now, his perspective and my perspective are, we don't disagree with each other, we just have a different perspective in the use of that analysis.
+[00:28:27] And the analysis that Whitmore uses is an analysis that gives essentially a snapshot of what's in that soil and what's available to the plant at that moment.
+[00:28:40] And he uses, typically, an ammonium acetate or a Morgan extract.
+[00:28:45] And the analysis that I use is the Malak 3 extract, which is going to give me a broader picture, a deeper picture of not only what's available in the soil at that moment, but what potentially is available to be released in that soil from the mineral content.
+[00:29:04] And the different extraction methods are Bray, which is used primarily for calcareous soils with a pH of 7.3 or higher.
+[00:29:16] The ammonium acetate or the Morgan extraction, which is a very low acid extraction, that's used for container gardening.
+[00:29:23] Most nurseries use that form when they're, you know, adding nutrients to potted plants because they need to know what's there and available to the plant.
+[00:29:34] Those plants aren't going to be in those pots for a long period of time.
+[00:29:37] And these are more readily available water-soluble nutrients that you're looking at.
+[00:29:43] The Mellic 1 extract isn't really used very much anymore.
+[00:29:46] Most of it has gone to what's called the Mellic 3.
+[00:29:50] And the Mellic 3 is ideal, in my perspective, for acid soils and for soils with a pH below 7.3.
+[00:29:57] And the reason that I use this Mellic extract, or I use a laboratory that utilizes the malic extract, is because part of my paradigm for growing crops is that I want rich organic matter in the soil.
+[00:30:10] I want active organic matter.
+[00:30:12] I don't necessarily want more than 5% organic matter, but that organic matter, if it's living organic matter, can really enhance the capacity to solubilize nutrients that are tied up in those mineral soil particles that wouldn't show up in a Bray analysis, that wouldn't show up in a morgan extract.
+[00:30:32] Do you follow me?
+[00:30:33] Do you understand what I'm trying to convey here?
+[00:30:38] On a very, very high pH soil, if you're 8 or above, then I recommend using what's called an Olsen extract.
+[00:30:46] And that also gives you a better representation of what's available in that soil over a period of time if your soil pH is very high.
+[00:30:54] So understanding the extraction method is really important.
+[00:30:57] Someone was showing me a soil analysis at lunch yesterday and wanted to get my opinion on it, and I looked at it, and there was no indication on the analysis itself of what method of extraction they used.
+[00:31:12] So that was useless information to me, because – Female Speaker 1 How do you find out?
+[00:31:17] Male Speaker 1 How do you find out?
+[00:31:17] Male Speaker 1 How do you find out?
+[00:31:18] Male Speaker 1 You can call the laboratory.
+[00:31:20] In most instances, commercial laboratories will tell you, when you fill out your form to submit your sample, what analysis method they use.
+[00:31:29] This particular lab didn't do that, And because of that, those numbers were quite literally meaningless to me.
+[00:31:36] So the extraction method is important.
+[00:31:40] And my preference, particularly for acid soils or low pH soils, is for what's called the S3M package from A&L Laboratories.
+[00:31:52] This is a $15 sample.
+[00:31:54] I've used A&L Laboratories over the course of 30 years or so.
+[00:31:58] I've been very satisfied with the quality of their results.
+[00:32:02] Their laboratory protocols are very good, and they're also 1 of the least expensive labs, too.
+[00:32:07] It's probably 1 of the largest labs serving commercial agriculture in the country today.
+[00:32:15] Next slide, please.
+[00:32:22] Another component of the soil that's really pretty important along with understanding what the mineral analysis is in your soil is understanding what your soil texture is.
+[00:32:30] And I want to just give, go over this briefly, but soil texture is simply an explanation of the particle size of the minerals in your soil.
+[00:32:41] The particle size of the minerals in your soil is what we call soil texture.
+[00:32:47] And this falls into 3 categories.
+[00:32:50] In this graphic up here is actually a two-scale representation of these 3 particle sizes.
+[00:32:58] When you say you have a clay soil, it doesn't tell me anything about the chemistry.
+[00:33:02] All it tells me is something about the particle size.
+[00:33:06] And a particle of sand is obviously very large.
+[00:33:10] Most of us are familiar with that.
+[00:33:12] A silt particle is significantly smaller than a sand particle, and a clay particle is infinitely smaller than a sand particle.
+[00:33:21] So the particles in a given volume of soil can vary tremendously in their quantity, in the numbers of particles within that volume of soil.
+[00:33:33] And this has a very big impact on the potential for that soil to hold nutrients.
+[00:33:38] Clay soils are actually the best soils to farm, and when people complain about the clay in their soils, I just kind of shake my head, because there are ways to manage some of the strategic problems of dealing with that, because clay's heavy and it's tough to work with, but potentially, as far as holding nutrients, it's by far better than sand.
+[00:33:59] We look at a soil analysis and we can determine to some degree what our soil texture is from the cation exchange capacity.
+[00:34:08] And in the next slide, I'll explain that.
+[00:34:11] But most soils are not 100% sand, 100% silt, or 100% clay.
+[00:34:16] They're a combination of those 3 different particle sizes.
+[00:34:20] And this triangle here indicates the most productive soils to be in this part of the triangle.
+[00:34:26] This is 100% clay here, 100% sand, 100% silt.
+[00:34:30] Somewhere where we have a relative balance, a little bit leaning towards the silt, is where the most productive soils are.
+[00:34:39] Now, the soil particle size is important because these particles have an interesting property.
+[00:34:45] Next slide, please.
+[00:34:49] And that is that mineral particles in the soil have a slight negative electrical charge.
+[00:34:56] And this slight negative electrical charge determines what we call the CEC, or the cation exchange capacity, because positively charged ions can attach to those negative soil particles.
+[00:35:10] And the size of the soil particles determines, in a given volume of soil, how much electrical charge is there.
+[00:35:16] Do you follow me?
+[00:35:20] And that electrical charge is going to be important here in just a minute.
+[00:35:24] Next slide please.
+[00:35:26] Now 1 of the ways that you can kind of get an idea too of what the soil texture is, is by what we call a jar test.
+[00:35:34] Just take a pound of soil, put it in a quart jar, fill it up with water, shake it, and let it stand for about 24 hours.
+[00:35:42] And what will happen is it will segregate.
+[00:35:44] And In this particular example here, at the bottom of the tape is where the lines are of this segregation.
+[00:35:51] This is the sand down here, the larger particles settle out first.
+[00:35:55] This is the silt from here to here, and this is the clay that's in the top layer here.
+[00:36:01] Now if you let this stand long enough, this water will actually become clear up here.
+[00:36:05] This is, is, is, hasn't really stood long enough, but using that method you can kind of determine what your percentage of sand, silt, and clay is too, in a very coarse way.
+[00:36:18] Now much of what I do in analyzing a soil analysis has to do with some work that was done by this gentleman, and those of you that are experienced gardeners here probably heard of Dr.
+[00:36:31] William Albrecht.
+[00:36:33] He to me was far ahead of his time.
+[00:36:35] He had some prophetic insights into how to understand and comprehend the role of soil in not only plant nutrition but also animal and human nutrition.
+[00:36:47] And Dr.
+[00:36:48] Albrecht focused on an aspect of the soil called the base saturation and the cation exchange capacity that I make use of today.
+[00:36:57] And rather than looking simply at the mineral nutrients that your plants need, the fertilizers, he looked at the overall fundamental chemistry of the soil in terms of its ability to provide habitat for microorganisms and to facilitate chemical reactions because of the microbial activity in the soil that liberated nutrients and made those soils both productive and provided for greater health for both animals and human beings.
+[00:37:26] In the 1940s, he wrote this statement at the bottom of the slide, and unfortunately, mainstream agriculture still hasn't grasped this concept.
+[00:37:36] He's largely been marginalized in part because if we follow his method we're going to be making some investments in our soil that are by commercial standards quite costly.
+[00:37:48] And the rate of return is not always predicated on the input to the soil because farmers that are growing corn in Iowa get paid per ton of corn.
+[00:37:58] They don't get paid per ton of nutrition.
+[00:38:02] And Albrecht's concept pushed us in the direction of thinking about how nutritious that product is rather than just how much volume was there.
+[00:38:10] So his work has largely been marginalized.
+[00:38:12] Fortunately, it's been taken up in the last 10 years or so, and more people are paying attention, especially small-scale growers are paying attention to what we were able to learn from him.
+[00:38:24] And in the 1940s, he made this statement at the bottom of the page here, and I just want to read it to you because it's a pretty profound statement.
+[00:38:31] NPK formulas, that's nitrogen, phosphorus, and potassium, as legislated and enforced by state departments of agriculture and also mainstream agriculture, mean malnutrition, attack by insects, bacteria, and fungi, weed takeover, crop loss in dry weather, and general loss of mental acuity in the population, leading to degenerative metabolic disease and early death." Pretty strong statement, huh?
+[00:38:57] Now, this was written back in the 40s.
+[00:38:59] Have we seen any evidence of this in recent times?
+[00:39:02] Yeah.
+[00:39:03] So anyway, he's 1 of my personal heroes, and I not only say that because I value what he said, but I value what he did in that By following his methods, I've had excellent results across the board in all of the agricultural enterprises I've been involved in.
+[00:39:24] Next slide, please.
+[00:39:27] Now what Dr.
+[00:39:28] Albrecht's great contribution was, remember we talked about those little mineral particles of soil having a slight negative charge.
+[00:39:36] Well, there are positively charged ions in the soil that are plant nutrients and that are other constituents that are attached to those soil particles.
+[00:39:51] Calcium, magnesium, potassium, hydrogen in acid soils, sodium in alkaline soils are attached to those soil particles.
+[00:40:00] And Dr.
+[00:40:01] Albrecht's great contribution was determining how much of each of these should be attached to those soil particles.
+[00:40:09] And that's what's expressed in that term base saturation.
+[00:40:14] On the soil analysis, when we see that term base saturation, it's talking about these elements that are bonded to the soil particles.
+[00:40:23] And getting the right ratio of this in our soils is really what lights the fuse for all of the activity in the soil biologically, including plant roots and plant growth, but it is a critically important factor in converting the other nutrients that plants need into a form that's available to plants, too.
+[00:40:46] So it's the catalyst.
+[00:40:47] This is the most critical step is dealing with this base saturation.
+[00:40:51] Next slide please.
+[00:40:55] Now if you want some more resources about that that explain this, There's a free download on my website.
+[00:41:03] This is about an 80-minute PowerPoint presentation that I did for Country Living University that goes through step-by-step how to apply Albrecht's principles to your soil analysis.
+[00:41:17] And If you go to boreagardens.org, you can find this.
+[00:41:21] There's also another interesting video here called The Other Side of the Fence.
+[00:41:24] This was actually produced back in the 40s.
+[00:41:27] It's Dr.
+[00:41:28] Albrecht himself explaining and expressing some of the challenges that we have in agriculture because we're not nourishing the soils properly.
+[00:41:36] Next slide, please.
+[00:41:40] So on our soil analysis, what we should have are 2 representations, sometimes of the same chemical element.
+[00:41:48] And you probably noticed this if you've got a soil analysis from a lab that reports both of these things.
+[00:41:55] The base saturation is those calcium, magnesium, and potassium atoms that are actually, or elements that are actually attached to the mineral particles of the soil.
+[00:42:08] That's reported in a percentage.
+[00:42:10] For every hundred soil particles, if I have 68 calcium ions attached to them, then my base saturation would be 68.
+[00:42:19] Do you follow me?
+[00:42:21] The parts per million measurement of calcium includes all of the calcium that's in that total volume of soil, because there are minerals in that soil that are not attached to the soil particles in the way of the biological material that's in that soil, aspects of calcium that are in the soil solution and floating freely between the soil particles.
+[00:42:44] So That's the overall picture of the total amount of calcium that's in that soil, whereas the base saturation gives you an indication of how much is bonded to the mineral particles.
+[00:42:56] And it's very important to have a soil analysis that gives you both of those numbers.
+[00:43:04] Okay, next slide please.
+[00:43:08] This is an example, I know you can't read the numbers up here on the slide, but this is an example of a soil analysis that I use, and down here in this corner, you can make this out.
+[00:43:19] This says percent base saturation.
+[00:43:21] This tells me the percentage of calcium, magnesium, potassium, and hydrogen that's in that soil.
+[00:43:26] That's critically important to know in order to manage your soil properly.
+[00:43:31] Up here on the top line, we have potassium, magnesium, and calcium reported in parts per millions.
+[00:43:37] Those numbers report different things, and I just want to clarify that because you need to understand that in making use of your analysis.
+[00:43:45] You can't simply look at the numbers in parts per million up here and deduce what is down here.
+[00:43:52] So, those are the 2 elements of a soil analysis that are critically important.
+[00:43:59] Next slide, please.
+[00:44:02] Okay, this is just, go ahead to the next 1, too, please.
+[00:44:07] This is just to reiterate.
+[00:44:08] Okay, now most of us are aware that plants need 17 essential elements to survive and to thrive.
+[00:44:15] This is the basis for hydroponic agriculture.
+[00:44:18] By the way, those of you that are, I see some of you taking photographs, I just want to make you aware I haven't supplied them yet, but this actual PowerPoint will be available on the, on the Ad Agro website probably in the next day or 2.
+[00:44:34] So you'll have all of these at your availability.
+[00:44:39] There are 17 essential plant nutrients, and most of these are reported on most soil analysis, But a couple of them aren't, and I just want to mention that so that you don't think you're getting an incomplete analysis when you get it from a laboratory.
+[00:44:52] If you use the 1 that I suggested, the S3 analysis, for example, they're not going to report how much molybdenum is in the soil.
+[00:45:02] And 1 of the reasons for that is they haven't developed a really accurate test for molybdenum.
+[00:45:07] So it's generally not reported.
+[00:45:08] Molybdenum is usually, it's rarely deficient in most soils.
+[00:45:15] I'm not going to say it doesn't happen, it does at times, but it's easier to diagnose that from plant growth rather than it is to take a soil sample, form a libidin.
+[00:45:24] It's not a particularly accurate analysis.
+[00:45:27] The other 1 that won't show up on your soil analysis is nickel, and that's because nickel is used in such tiny, tiny amounts that there are no known instances on the planet of nickel deficiency.
+[00:45:39] It's just doesn't exist because it's so, you know, it's used in such tiny amounts.
+[00:45:47] Some labs will report cobalt as an essential nutrient.
+[00:45:52] Cobalt has not been established as an essential nutrient, but cobalt does have an influence on the availability of molybdenum in the soil.
+[00:46:02] So I put that on here just to clarify that, yes, cobalt does have an effect on plant growth, but it's not an essential nutrient.
+[00:46:13] Next slide, please.
+[00:46:17] Alright, now 1 of the things that I have come to understand, and you know, last night I mentioned that I'm often stunned by what we don't know about agriculture, is that We know virtually everything agronomically about those 17 essential elements and how critical they are to agriculture and how to apply just the right amounts at the right time and to get the right ratios.
+[00:46:43] But the problem is that human beings require at least 15 additional elements for health.
+[00:46:50] We need 15 more, and those are all the ones with the asterisk here.
+[00:46:54] And there's not a soil analysis on the planet that will give you a soil analysis indicating the quantities of those 15 elements.
+[00:47:03] And even if we had that information, we wouldn't know what to do with it.
+[00:47:07] Because the blind spot in agronomics today is that these are not even considered as important to agriculture.
+[00:47:15] Now, it becomes important to me when I realize that over time, next slide please, over time these plants that were growing mine these minerals out of the soil.
+[00:47:27] They're taking them up.
+[00:47:28] So, even if initially those other 15 elements were in the soil, unless we're replacing them, unless we're addressing the fact that we're removing them, we're not growing plants that can provide complete health.
+[00:47:43] Now, even though the plants don't use those 15 elements, they get piggybacked into the plant with other chemical compounds.
+[00:47:50] They take these elements out of the soil in the form of compounds and can become part of the plant tissue and feed you and I, or the animals that meat eaters might be eating.
+[00:48:01] But without addressing this, what that means is we are continually dropping in these elements in the soil.
+[00:48:09] And this is 1 of the reasons why food is so much less nutritious today.
+[00:48:15] Okay, would you skip the next slide please and go to the following slide?
+[00:48:21] All right, so how do we take a soil sample?
+[00:48:24] I see we're running out of time here, and that's what you came to hear.
+[00:48:28] How do I take a soil sample that's going to be valuable to me?
+[00:48:32] And the first step is to represent the root zone accurately.
+[00:48:36] And what I mean by that is if we're going to be farming a foot deep as I do, I want a sample that represents that whole foot.
+[00:48:42] I don't want to just scratch the surface and grab something off the surface.
+[00:48:46] So I dig a hole that's a foot deep.
+[00:48:48] That's my first step.
+[00:48:50] I scrape away, hold questions till the end if you will, and I will answer them, but it's better if we do it at the end.
+[00:49:00] I want to scrape away the top 2 inches, which is basically most of the organic matter, and get a representation of what that mineral content is in the soil.
+[00:49:09] So I use a clean shovel and I dig a hole a foot deep.
+[00:49:15] I also want to represent the area accurately.
+[00:49:17] So my first study is to look at the ground and to see if there are variations in the soil itself for whatever area I'm sampling, whether it's a 50 by 50 foot garden or a 5 acre field.
+[00:49:29] If There are obvious visible differences in the plant growth, in the texture of the soil, in the color of the soil.
+[00:49:36] I'm going to sample those areas differently and treat them differently.
+[00:49:40] The other thing is that we want to use clean instruments when we sample.
+[00:49:44] I use a clean shovel when I dig my hole a foot deep.
+[00:49:47] And basically that's what I do is just dig a hole a foot deep, a nice round hole.
+[00:49:52] And I want to sample the soil at a moderate temperature.
+[00:49:55] I don't want to do it when it's really hot and I don't want to do it obviously when it's frozen.
+[00:50:01] That gives us a better indication of what the actual mineral balance is in the soil, because biological activity has an influence on that, and that fluctuates when it's hot and when it's cold.
+[00:50:12] And I want to sample at moderate soil moisture.
+[00:50:15] It's best not to sample when it's really, really dry, and It's best not to sample when it's really, really dry, and it's best not to sample when it's saturated or really, really wet.
+[00:50:22] And you know, the criteria that I use is if I dig some soil and I squeeze it together, if there's free water coming out of the soil, it's too saturated.
+[00:50:32] If it sticks together in a clump, that's just fine.
+[00:50:35] And you can send wet soil to the laboratory.
+[00:50:37] Their first step is to actually put it in an oven and dry it out.
+[00:50:41] So it's okay to send wet soil to the laboratory.
+[00:50:46] And I use a composite sampling method, meaning that in those areas that I'm going to sample, I'll dig 2 or 3 or 4 holes and take a small amount of soil from each of those holes and combine them together.
+[00:51:00] This is a very important step.
+[00:51:02] You never want to just select 1 spot for your soil sample.
+[00:51:05] And why is that?
+[00:51:06] It's because there is tremendous variation in the soil, and if you happen to pick a spot that the birds flew over the night before and bombed, you're going to have the influence of that waste matter in your soil sample that isn't present in the rest of the field.
+[00:51:24] So it's really important to use a composite method for your sampling.
+[00:51:28] And essentially all I do is I take a shovel, I dig a hole a foot deep and about a foot in diameter, I take a clean stainless steel tablespoon and I start at the bottom of the hole and I scrape a little soil all the way to the top of the hole and get a tablespoon full of soil, and I put that, I just use a Ziploc freezer bag to put the sample in, and I'll do that in 3 or 4 places within each hole that I've done, and combine that together so that I have about a pound of soil, which is about as much as your fist, and that's what I send to the laboratory.
+[00:52:07] And that has provided me with results that are excellent.
+[00:52:11] Now there are other tools that are being sold today, soil probes where you can just poke down into the soil and pull it back out and have a nice little plug of soil.
+[00:52:20] I don't suggest using those on a small scale.
+[00:52:23] I did for many years when I was taking 50 or 60 soil samples a day, but the reality is that, You know, most of our soils that we're gardening with are not stone-free and they're not really friable soils and it's hard to get 1 of those a foot deep if you're going to be sampling deeply too.
+[00:52:41] So the key points I wanna make is try to Represent your soil as clearly as possible.
+[00:52:47] And that means depth and also area.
+[00:52:51] So if you do that, you'll get a sample sent to the lab that can be made very, very useful to you.
+[00:52:57] Understand the method of analysis that's being used.
+[00:53:01] And for those of you that want to learn and understand more about that, you can come see me back in the corner.
+[00:53:07] We've got a table in the back there and we do offer training programs on how to go through soil analysis and we have lots of information available about that.
+[00:53:17] So with that I'll conclude.
+[00:53:18] I think we're probably out of time.
+[00:53:21] And I want to say thank you very much and blessings to you all.
+[00:53:25] Are there any questions?
+[00:53:26] Yes.
+[00:53:27] Yes, sir.
+[00:53:28] How do you clean your tools so they won't have the residues?
+[00:53:30] How do I clean my tools so they don't have residues?
+[00:53:37] Some soaps might leave a residue, but the solution to that is just to rinse them very thoroughly.
+[00:53:44] In Most instances, you're not going to skew your results real significantly.
+[00:53:50] It doesn't have to be a sterile tool.
+[00:53:52] Just clean.
+[00:53:53] Can the plastic bag influence it any?
+[00:53:56] In some instances, yes.
+[00:53:57] I use food grade Ziploc bags for the samples that I submit.
+[00:54:02] Some laboratories will provide you with a waxed paper bag, or if your soil is dry enough, a paper bag is also suitable.
+[00:54:10] But something like a trash bag or something that's designed for some other product can leach some chlorides and other things into the sample.
+[00:54:22] The other thing that I should mention, too, is you want to get your sample samples to the laboratory quickly.
+[00:54:28] Don't, you know, leave, don't throw it in a plastic bag and leave it on the seat of your pickup truck for 2 weeks and then send it in.
+[00:54:34] So you want to do it promptly.
+[00:54:36] You said you scraped the side of the hole.
+[00:54:37] I scraped the side of the hole.
+[00:54:39] Yes.
+[00:54:40] Yes, sir.
+[00:54:41] What about the problem?
+[00:54:42] I do not, the question was, he heard that by tilling deeply you get anaerobic bacteria from deep in the soil profile and you exchange that with the aerobic bacteria on the surface when you flip the soil over.
+[00:54:55] The reality is that the environment in the soil at a foot deep is not a whole lot different than it is at the surface.
+[00:55:01] You still should have lots of air in that soil, and the bacterial populations are not going to be significantly different.
+[00:55:09] I would disagree with that statement.
+[00:55:12] Yes, ma'am?
+[00:55:15] If you don't plan to till your soil a foot deep, can you invigorate the soil deeper than the 6 inches that you're working?
+[00:55:25] Is that my understanding?
+[00:55:28] Okay, yes, there are ways to use chemistry to help accomplish that as well as crop cycles, but I think we're out of time, so if you'd like to talk about that a little more, I will.
+[00:55:39] Yes.
+[00:55:44] Well, Sample where the roots are, is what I will say.
+[00:55:47] If the roots aren't there, don't sample there.
+[00:55:49] Okay.
+[00:55:51] All right.
+[00:55:53] I'm sorry, sir?
+[00:55:55] The volume of the sample should, he asked what the volume of the sample should be.
+[00:56:00] Each sample should be about a pound of soil, and that's about the size of your fist.
+[00:56:06] 1 last question, and then we'll have to close.
+[00:56:07] Male Speaker 1 When is it appropriate to retest?
+[00:56:09] Dr.
+[00:56:09] Michael S.
+[00:56:09] Lauer When is it appropriate to retest?
+[00:56:11] That's an excellent question, and 1 that's beyond the scope of this class, because it really is based on what your results, what your initial results tell you and what courses of action you follow after that.
+[00:56:24] As a general rule of thumb, I sample about every 3 years, but there is reason for that and I can't say to you to sample every 3 years.
+[00:56:32] So it's all predicated on what the results of your sample are and what courses of action that you have taken.
+[00:56:39] So there's no pat answer to that question.
+[00:56:42] All right.
+[00:56:43] Well, I'd like to thank you all very much.
+[00:56:45] It's been a blessing to have you here and I pray you all have excellent success with your gardens this coming year.
+[00:56:52] This media was brought to you by AudioVerse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:57:01] If you

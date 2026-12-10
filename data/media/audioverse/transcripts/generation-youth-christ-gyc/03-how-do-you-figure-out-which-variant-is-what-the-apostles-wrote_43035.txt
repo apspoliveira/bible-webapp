@@ -1,0 +1,558 @@
+[00:00:00] Father in heaven, we thank you so much for your word.
+[00:00:02] We thank you for its power in our life, for the mercy that you've poured on our world, both by our Lord Jesus coming and by the scriptures that you have so graciously inspired and given to us that we can study and learn more about how to walk like Jesus.
+[00:00:18] We pray that you'll be with us this morning as we talk about the text of the New Testament in Jesus' name, amen.
+[00:00:25] All right, so which variant is the original?
+[00:00:31] Let's just review a little bit about what we've already already...
+[00:00:34] Oh I gotta share my screen.
+[00:00:37] That would help.
+[00:00:38] There we go.
+[00:00:40] All right.
+[00:00:41] Share the screen.
+[00:00:42] All right.
+[00:00:42] This is the third presentation by Tom Shepard and on the reliability of scripture.
+[00:00:48] This third 1 is called which variant is the original.
+[00:00:52] Okay, so what we have already established is that the autographs, that is the original documents written by the apostles, likely survived for several hundred years.
+[00:01:08] The reason that they survived so long is because of the quality of the paper that they were written on.
+[00:01:15] I showed some of that yesterday.
+[00:01:18] Like I said, if I had been there, I would have been handing it around.
+[00:01:22] This is papyrus.
+[00:01:24] It's not old papyrus, but it's modern stuff that's been made like the ancient papyrus.
+[00:01:30] That's a rather heavy kind of a paper.
+[00:01:33] If you felt this you would say, wow, that's really strong paper.
+[00:01:40] The other kind of paper that they used in the ancient world, in the Mediterranean world, was parchment.
+[00:01:48] This is parchment.
+[00:01:49] It looks kind of similar to the papyrus paper, but it's actually made from animal skins.
+[00:02:00] And as you can see, it's written on there, the letter to the church at Pergamon.
+[00:02:04] And they use these to write letters.
+[00:02:13] We said they didn't have any course phones or electricity or computers or any kind of mimeographic machine or anything.
+[00:02:21] So the only way they could do it was to write letters on either papyrus or on parchment.
+[00:02:27] And that took a lot of work to make those.
+[00:02:30] So it wasn't an inexpensive kind of a procedure or a simple job.
+[00:02:38] So because the paper was so high quality in that sense, the New Testament documents, let's see, yeah, the autographs likely survived for several hundred years.
+[00:02:52] Our earliest manuscripts that we have go back to the second century second third century some could actually have been copied from the autographs themselves as we said yesterday the author would often make 2 copies, 1 that he would send and 1 that he would keep for his records.
+[00:03:10] So we would have the autograph surviving for some time.
+[00:03:13] The New Testament is far and away the best attested document from the ancient world, with Greek documents, 5, 700 Greek documents.
+[00:03:23] No other work from the ancient world compares in attestation as much as the New Testament.
+[00:03:32] So we can know anything from the ancient world, it is the New Testament, which is very encouraging to us.
+[00:03:40] We have thousands of manuscripts, lectionaries, quotations in the Church Fathers, and a number of early versions.
+[00:03:48] It was translated into Armenian, it was translated into Slavic, it was translated into Ethiopic, Coptic, Latin.
+[00:04:00] We have like 5, 6 different languages that it was early on translated into these languages.
+[00:04:08] So we have those as well and numerous copies of those that we can also refer to as a test.
+[00:04:17] So we can be sure that the original text is preserved within the vast array of data that we have on the New Testament from the ancient world.
+[00:04:25] We just have to figure out how to find it.
+[00:04:29] This is the work of textual criticism, it's called.
+[00:04:34] Now, the word criticism doesn't mean that we're trying to be mean or critical or something.
+[00:04:40] It actually means being analytical and thoughtful and careful thinking.
+[00:04:47] So this kind of work by scholars has been going on for centuries.
+[00:04:51] And the, the, is actually in like in the last hundred years that things have become more, what should I say, expansive in the kind of work because people didn't realize that there were these huge number of documents that were still, you know, extant or still in existence that they could refer to.
+[00:05:19] So for instance, when the King James version was made, we'll be talking more about biblical versions this afternoon, they only had the basis for the King James Version was only a few Greek manuscripts, and it was based on the, it's called the Texas Receptus.
+[00:05:39] We'll talk a little bit more about that this afternoon.
+[00:05:43] But now we have a lot, a whole lot more manuscripts available to us and data that's very helpful.
+[00:05:50] So we have to figure out which part, which are the worst, because as we studied yesterday, there were many mistakes that were made in copying.
+[00:06:04] They would flip words around or they'd put in a synonym or they'd drop a word or they'd drop down a line.
+[00:06:10] There's a whole variety of what we call variants.
+[00:06:14] Thousands and thousands of them actually.
+[00:06:16] Most of them are inconsequential, but some are more more consequential that we have to really work at to figure out.
+[00:06:24] So this is the work of textual critics, is to give us...we want the original text.
+[00:06:29] We want to know what the apostles wrote, not what some scribe dropped out or what some scribe added in.
+[00:06:33] We want to know what the apostles wrote, not what some scribe dropped out or what some scribe added in.
+[00:06:35] We want to know what the apostles wrote.
+[00:06:37] This is the goal of textual critics.
+[00:06:39] Their goal is to recover the original text as written by the apostles.
+[00:06:42] To do this, they use a number of careful rules.
+[00:06:47] So now what we're going to do in this is I'm going to give you a very quick demonstration of textual criticism and how scholars work.
+[00:06:58] I teach a class on this at Andrew seminary, and it's actually 1 of the funnest classes that I've ever taught there.
+[00:07:06] And we have a great time in the class.
+[00:07:09] It is a technical field, so there'll be a bit of technical details here, But I'll take you through an example that hopefully will make it a little more real.
+[00:07:20] Okay, so textual scholars make their decisions about what they believe to be the original text based on 2 sets of data, what we call external evidence and internal evidence.
+[00:07:33] So they're making a decision on which variant to choose for a particular verse, particular phrase, and they base their decisions on external evidence and internal evidence.
+[00:07:46] External evidence is the details of manuscript evidence.
+[00:07:50] So, what that means is which manuscripts have which reading, which variation.
+[00:07:57] How many of the manuscripts have that reading?
+[00:08:01] What is the text type of the manuscripts and what are their dates?
+[00:08:06] Okay.
+[00:08:12] So I should say also included with the external evidence We include data from the church fathers and data from the virgins and the lecturians.
+[00:08:26] They're kind of cataloged together with all this data.
+[00:08:32] Internal evidence has to do with arguments related to what is in the text itself.
+[00:08:38] The writing style of the author, how the author builds the argument or story, and how scribes chose what to copy from their exemplar to a new copy.
+[00:08:48] So the exemplar is the is the text that the scribe is using to make the new copy.
+[00:08:54] Because remember in the ancient world all copies had to be made by hand and they had professional scribes who did this kind of thing.
+[00:09:02] So you had to know how to read, know how to write in order to do that kind of thing.
+[00:09:10] But we have thousands of New Testament manuscripts, but they are not all of the same quality.
+[00:09:17] So scholars weigh manuscripts rather than simply count them.
+[00:09:23] That is to say some manuscripts are considered more important for establishing the original text based on their age and their quality.
+[00:09:31] A good copy makes a good exemplar, makes a good copy if you have a good scribe.
+[00:09:38] But a poor exemplar, 1 that isn't as good, even with a good scribe, copying it carefully doesn't make a good copy.
+[00:09:48] It's just a repeat of the bad 1.
+[00:09:51] So you have some things like this.
+[00:09:55] The experts have established 5 categories of importance for establishing the original text as follows.
+[00:10:01] So they categorize the manuscripts into these different categories.
+[00:10:05] Okay, so this will be a little bit smaller.
+[00:10:07] Maybe you, hopefully you can see it.
+[00:10:09] There's categories 1234, and 5.
+[00:10:11] All right, so category 1 is taken as the most important, the best quality.
+[00:10:17] Manuscripts of a very special quality, always considered in establishing the original text.
+[00:10:23] The second category is manuscripts of the special...they have a whole variety of names.
+[00:10:27] I've listed some of the names up there.
+[00:10:30] Manuscripts of a special quality, but with some alien influences important for establishing the original text.
+[00:10:36] Then the third category is manuscripts of a distinctive quality, usually important for establishing the original text.
+[00:10:42] So the first 3 are the most important.
+[00:10:45] Manuscripts of the Western or D category are kind of unique, and they play a role.
+[00:10:53] But D is a certain manuscript.
+[00:10:56] It's a manuscript called Bizet, and it's a manuscript of the Gospels.
+[00:11:01] I think in the Gospels and Acts.
+[00:11:03] Oh, there's another 1 that's for Acts.
+[00:11:06] And this manuscript has variation, more variation, from some of the other earlier categories.
+[00:11:16] And for instance, in the Book of Acts, in Codex Pisae, the Book of Acts is like 7 to 10 percent longer.
+[00:11:26] There's more stuff added in for this text.
+[00:11:31] So that's a special kind of a unique category.
+[00:11:34] Then category 5 is later manuscripts, mainly Byzantine type, and taken by textual scholars as not so important for establishing the original text.
+[00:11:44] I will say that recently textual scholars have become more interested in the Byzantine text type, and taking it more seriously.
+[00:11:51] So a little earlier, last century, they didn't, but now there's people taking more interest in and weighing more, giving the Byzantine text type a bit more weight.
+[00:12:04] Far and away, the most manuscripts we have are of a Byzantine text type.
+[00:12:08] They come from a later time period.
+[00:12:10] And we could go on and on and on talking about these different kind of manuscripts.
+[00:12:17] Okay, so as you will see in our example, we will list the manuscripts as to their date and their category number, just from the category number I just listed, to get a visual feel for the strength or weakness of the external evidence for a reading.
+[00:12:34] When I teach this to students in class, I have a form, actually I'm gonna show you the form as our example that I use in class.
+[00:12:48] And it's kind of a visual form.
+[00:12:50] It's kind of like a spreadsheet a little bit.
+[00:12:51] It's a Word document, but it sort of acts like a spreadsheet.
+[00:12:56] And it just shows you the data, you know, visually.
+[00:12:59] And you can say, oh, I can see this 1 is better than that 1, you know, type of thing.
+[00:13:06] Okay, so also included with the external evidence, as I said, is what church fathers support a particular reading, what early versions also support a reading, and what lectionaries support a reading.
+[00:13:18] Okay, so why don't we list those at all?
+[00:13:22] Okay, These 3 categories, the fathers, the versions, and the lectionaries, are not taken as primary in external evidence, but they provide 2 important details for making a decision about a variant.
+[00:13:36] Okay, first they illustrate when a particular variant first showed up.
+[00:13:41] Since we can date the versions, the lectionary and the fathers, When was the version first created?
+[00:13:51] When was it first made?
+[00:13:53] We know the church fathers from their dates, and so their writings tell us a particular time period in church history, and if they're quoting a text, or they're quoting a particular form of the text with a particular variant, then we say, aha, that variant was around when that church father wrote about it.
+[00:14:11] Okay, so it can kind of, we can talk about when did this variant start?
+[00:14:16] Does it go back all the way to the autographs?
+[00:14:19] Or, you know, was it something that sort of appeared later on?
+[00:14:23] So the church father data, the version data, lectionaries make maybe not quite as much, but the version data, the father data, very important.
+[00:14:31] That's 1 of the things that they illustrate.
+[00:14:34] The second is the church father and version data help to show how widespread a variant is.
+[00:14:41] The particular wider location of a variant the more likely it is older, closer to the autograph.
+[00:14:48] The reason for this is that it would take time for a variant to spread across the empire.
+[00:14:54] Remember, this is not airplanes and super highways and things like that.
+[00:15:00] It took time to move around.
+[00:15:01] Of course, books could move around and so forth, but it would take a little longer.
+[00:15:06] So if you have a variant that only shows up and say the we categorize the fathers as either Western fathers or eastern fathers.
+[00:15:17] That's Greek fathers would be the eastern fathers and the Latin fathers would be the western fathers.
+[00:15:24] So if we have, say, a reading that only shows up in the Greek fathers, right, then we say, ah, this seems, this sounds more like it was just in that particular area.
+[00:15:34] Now, it doesn't mean it's not original, but if we saw it was both in Latin and in Greek fathers, we would say, oh, it's a widespread variant.
+[00:15:45] If we saw that it was a variant that was in the Armenian version, that would be up to northeast, and it was in Coptic down south in Egypt, and it was in the Vulgate over in the west, we would tend to say, ah, this is more widespread, right?
+[00:16:04] Which kind of points to an earlier time period because then we take time for a variant to spread.
+[00:16:10] This is sort of the interesting argument that takes in this scholarly name.
+[00:16:16] So now internal evidence is divided into 2 subsections, transcriptional probability and intrinsic probability.
+[00:16:25] You might be sitting there saying, Dr.
+[00:16:28] Shepard, this is getting too complicated.
+[00:16:32] Yes, it's a technical field and it is a little complicated.
+[00:16:36] So there's a lot of moving parts and you got to kind of weigh all these things together.
+[00:16:40] All right, so what do these 2 ideas mean?
+[00:16:44] Transcriptional probability and intrinsic probability.
+[00:16:49] So transcriptional probability.
+[00:16:51] Given the different readings for a message, what would a scribe likely do with a reading?
+[00:16:58] Rules are set up for determining the likely decisions scribes would make.
+[00:17:02] Actually, they have different things that they would typically do.
+[00:17:07] So, would a scribe be more likely?
+[00:17:09] So, let's look.
+[00:17:10] Some of these rules have been around for a long time.
+[00:17:13] Now, we'll come back to some of these rules and give you a few more rules.
+[00:17:17] The shorter reading is the more likely reading, and the more difficult reading is the more likely reading.
+[00:17:24] You say, why would that be true?
+[00:17:29] Well, we have this show up in some manuscripts where at the end of the book of Galatians, I think it is, let me see here, at the end of the book of Galatians, it's interesting what Paul says.
+[00:17:50] It's a very fascinating description.
+[00:17:54] You can say things like, set a reminder, play music.
+[00:17:58] Siri's trying to get in on the business.
+[00:18:02] My phone is trying to help us.
+[00:18:05] All right, Galatians, Ephesians.
+[00:18:06] Okay, so if you come to the end of Galatians, if you've got your Bible, you can open it there and you'll see it.
+[00:18:13] So in Galatians chapter 6, the Apostle Paul says, yeah, so verse 17, Galatians 6, It says, for the rest let no 1 trouble me, for I bear in my body the marks of the grace of our Lord Jesus Christ with all your spirit, brothers.
+[00:18:47] Amen.
+[00:18:47] Lord Jesus Christ with your spirit brothers.
+[00:18:48] Amen.
+[00:18:49] Okay, so I don't know what your Bible version says.
+[00:18:55] I was just translating from Greek there.
+[00:18:58] I'm giving a good shot at it anyways.
+[00:19:02] But the word Jesus, some versions have instead of Jesus, it's the marks of Christ.
+[00:19:12] And then others have the Lord Jesus, and others have our Lord Jesus Christ.
+[00:19:20] And you know, maybe somebody would add on, Amen.
+[00:19:25] So, these are like liturgical kind of statements.
+[00:19:30] When you say, I bear the marks of Jesus, somebody, a scribe might come along and say, of course that's the Lord Jesus, you know, and would add on, make it Lord Jesus.
+[00:19:43] And then somebody later would say, Well, that's our Lord Jesus Christ, you know, so I bear in my body the marks of our Lord Jesus Christ.
+[00:19:51] So it becomes like almost a confession of faith.
+[00:19:55] So would it be more likely, now if you took all those readings, all those different variants, see those are some of the different variants at the end of the collection.
+[00:20:04] If you had all those variants, which 1 would be more likely the original?
+[00:20:09] Well, you think this way, see, would a scribe, an Orthodox Christian scribe, because they're the guys that are copying the manuscripts, most of the manuscripts we have except things like Gospel of Thomas, Gospel of Judas, those are like Gnostic works that, you know, aren't Orthodox.
+[00:20:26] Would an Orthodox scribe see in a text, our Lord Jesus Christ, and say, oh no no no, that's too long, let's just shorten it down to Jesus.
+[00:20:37] Not too likely, not too likely.
+[00:20:39] More likely they would expand than to, you know, shorten it.
+[00:20:43] So the shorter reading is more likely reading, That's 1 of the rules.
+[00:20:46] The more difficult reading is the more likely reading.
+[00:20:49] What if, like in the book of Revelation, there's sometimes poor grammar in the original, you know.
+[00:20:56] Would a scribe be more likely to correct the grammar?
+[00:20:59] Or if he was reading it, it was perfect grammar, and he said, no, no, no, let's mess it up.
+[00:21:04] Let's make it bad grammar.
+[00:21:07] He's not gonna do that.
+[00:21:08] You're not gonna go that direction.
+[00:21:10] He's gonna make it the other kind of direction.
+[00:21:12] So the shorter reading is more likely reading, more difficult reading is the more likely reading.
+[00:21:17] That's a typical.
+[00:21:19] These are just possible.
+[00:21:20] These are just some of the rules.
+[00:21:22] You don't use these and say, always the shortest readings, always.
+[00:21:26] No, no, that's too wooden, that's too mechanical.
+[00:21:34] It has to be thought through all the different aspects.
+[00:21:39] So the reading that best explains the rise of the other readings is itself the more likely original reading.
+[00:21:44] This is a genealogical principle.
+[00:21:47] And so, because It all goes back to the autograph, and so it spreads out from there.
+[00:21:54] The 1 that best explains the rise of the others.
+[00:21:57] In our case, we were looking at the end of Galatians, the use of the word Jesus, the marks of Jesus, makes more sense as an original, best explains the rise of the Lord, shifting it to that phraseology, or our Lord Jesus Christ, or things along those lines.
+[00:22:15] So that points you back to it in the other direction.
+[00:22:20] So what an author would be likely to write.
+[00:22:23] Now we come to issues of transcriptional probability.
+[00:22:26] What would a scribe likely do?
+[00:22:28] How would they likely change the text if they were changing it?
+[00:22:31] Intrinsic probability has to do with what an author would be likely to write in a passage.
+[00:22:37] This criterion takes into account the vocabulary, the grammar, the themes, and the theology that the author usually displays.
+[00:22:45] If a reading has vocabulary, grammar, themes, theology that are typical of the author, then that's the more likely reading.
+[00:22:55] Now of course there's a certain subjectivity there trying to figure those things out.
+[00:23:00] So here's the rules we use.
+[00:23:02] It's like 12 rules here.
+[00:23:04] All right?
+[00:23:04] Only 1 reading can be original.
+[00:23:07] You think that that would be kind of...
+[00:23:11] Everybody would agree that's, you know, that it's kind of a common sense kind of deal, but some people are like, well, maybe it could be this, or maybe it could be that, you know, they don't want to make a decision.
+[00:23:25] Only 1 can be original.
+[00:23:28] Only the reading that best satisfies the external evidence and internal evidence can be written, right?
+[00:23:33] So, in terms of best satisfying.
+[00:23:35] Number 3, external evidence should be considered first before internal evidence because the external evidence is more objective in nature.
+[00:23:43] There's more subjectivity with the internal evidence, but the external evidence is what manuscript is this, what class is it, when was it written, and how many of the manuscripts, and what category are they, It's all kind of like numbers kind of stuff.
+[00:24:04] Internal evidence by itself should not be the basis of making the decision.
+[00:24:09] You'd be surprised how sometimes that seems to be the way they make the decision.
+[00:24:14] Greek manuscript evidence is more important than evidence from versions of church fathers, because those are kind of secondary.
+[00:24:20] The church fathers are quoting from the Bible, the other versions are a translation from the Greek into a different language, and of course anybody who, If you know more than 1 language, you know that it's challenging to take an idea from 1 language into another.
+[00:24:38] Manuscripts should be weighed, not counted.
+[00:24:44] And decisions should be made passage by passage.
+[00:24:48] The original reading will almost certainly appear in more than 1 manuscript.
+[00:24:53] Having just 1 manuscript that has the original is just a theoretical possibility.
+[00:25:00] Scholars don't usually take that seriously.
+[00:25:04] That would be more than 1, you know.
+[00:25:06] We've got lots of manuscripts, so it should be someplace more than just 1 manuscript.
+[00:25:12] The reading that can best explain the rise of the other readings is most likely the original.
+[00:25:16] We saw that already.
+[00:25:17] That's the genealogical principle.
+[00:25:19] Number 9, variants should be considered in context, not in isolation.
+[00:25:24] What the author would likely write is a test of the table reading.
+[00:25:29] Likely, not likely.
+[00:25:32] Number 10, the most difficult reading is more likely the original, the short reading is more likely the original.
+[00:25:39] And look at the text of the original manuscripts, the data and summaries does not show all that a manuscript has.
+[00:25:45] I'll tell you, it's fascinating to look at the original manuscripts and to see how they made their letters and any kind of variations they made.
+[00:25:55] It's just really fascinating.
+[00:25:57] Okay, so yesterday we noticed, We talked about 1 John 5, 7, and 8, which is a text many people love in the King James Version, supporting the Trinity.
+[00:26:09] And we noticed that in modern versions, it doesn't really talk about the Trinity.
+[00:26:16] And so that's a variant.
+[00:26:18] So we want to take a look at that.
+[00:26:19] So what we will we will use this here as an example to illustrate how textual scholars make decisions about what is original.
+[00:26:27] All right, so I'm going to stop sharing this document now.
+[00:26:32] I have to escape my PowerPoint.
+[00:26:37] You can go back now and share the screen again.
+[00:26:42] And this is where you have to be up closer to the front, because it's a little bit smaller, you know.
+[00:26:47] But I'm doing the page width here.
+[00:26:50] So, view, the view is page width.
+[00:26:54] Yep.
+[00:26:55] All right.
+[00:26:56] So, this is actually the worksheet that I use with my students.
+[00:26:59] And they have to struggle through this, you know, They do 2 variant reports during the semester.
+[00:27:07] The first 1 is the easy 1 with the softball, and then the second 1 is the harder 1.
+[00:27:12] All right, so here's 1 John 5, 7, and 8.
+[00:27:15] The problem is, did John include the Trinity in this passage or not?
+[00:27:20] So the UBS 5 is the United Bible Society's fifth edition of the Greek New Testament.
+[00:27:27] So there's the Greek text, for all those who can read it.
+[00:27:32] But if you can't, there's the English text below it, where there are 3 that testify, the spirit, the water, and the blood, and these 3 agree.
+[00:27:40] Actually the phrase is these 3 are 1.
+[00:27:45] Okay, Now the variant reading, there's the Greek of it.
+[00:27:50] I've underlined the, put in bold, the words that are not in the UBS reading, where there are 3 that testify in heaven, the Father, the Word, and the Holy Spirit, and these 3 are 1.
+[00:28:03] And there are 3 that testify on earth, the spirit, the water and the blood, and these 3 agree, or these 3 are 1, you could put it that way.
+[00:28:12] Okay, so we have these 2 different readings.
+[00:28:17] And the question is, there's actually a third 1 that's in Latin, we'll take a look at as well.
+[00:28:23] All right.
+[00:28:25] And we will go through the data.
+[00:28:27] All right.
+[00:28:28] So what we're going to talk about, what we'll present first is the manuscript data.
+[00:28:34] This is the external data.
+[00:28:36] We have them list the Greek text, the English text.
+[00:28:40] This is the 1 that's shorter, where there are 3 that testify the spirit, the water, and the blood.
+[00:28:47] And here is the table that shows you.
+[00:28:51] You'll notice you have category 1, category 2, category 3, category 4, and 5.
+[00:28:55] This is like the categories that I showed.
+[00:28:57] So if you remember, the category 1 is the most important ones.
+[00:29:04] Category 2, second most, category 3, third most, and so on.
+[00:29:07] Okay?
+[00:29:08] Now you'll notice that this reading that we have of the UBS text that shows up in most modern versions.
+[00:29:16] All right?
+[00:29:16] This is by the way, the ESV translation.
+[00:29:21] So you'll notice I've listed them also in order of their date.
+[00:29:28] So the earliest ones are put first, and then the later ones show up.
+[00:29:34] You'll notice that the earliest ones are Category 1, and some of them go even into the 11th century, Category 1.
+[00:29:43] Then we have lots of Category 1, 2, and 3 here.
+[00:29:48] Not much, no Category 4, just Category 5.
+[00:29:53] Well, we do have a lot of the Byzantine texts.
+[00:29:56] This is very interesting.
+[00:29:58] The Byzantine texts, when it says biz, It doesn't mean business.
+[00:30:02] It means the vast majority of the Byzantine texts.
+[00:30:07] So actually, almost all of our categories support this reading right here.
+[00:30:16] You say, wow.
+[00:30:18] Now here's our data from our Greek fathers, our Latin fathers, our versions, and our lectionaries.
+[00:30:23] You'll notice they go back very early.
+[00:30:27] Okay, these fathers now, when it says L-A-T up there means they've been translated into Latin, because these are Greek fathers over here, but it's translated into Latin.
+[00:30:38] So it's a little later date, but, you know, this is Clementine origin from a very early period.
+[00:30:43] Then you have both Eastern and Western, So that means that this reading, this variant, this take on the text was widespread.
+[00:30:55] And it was widespread early on, because this is like the third century that you have this.
+[00:31:02] And then here we see our versions, the Coptic, the Vulgate, Syriac, the Ethiopic, the Georgian, the Slavic, and the early Latin.
+[00:31:14] So widespread, Widespread with the fathers, widespread with the Virgin.
+[00:31:19] Okay, as well, because I think as you're down in Egypt, we'll get into the Northern Territory, Syriac is Northeast, and Ethiopic is down in Africa, Georgia is Northeast, Slavic also North, and so on, Northeast.
+[00:31:37] Okay, so that's pretty strong.
+[00:31:40] All right, that's external data.
+[00:31:42] Now we come to the variant where it has the Christian trinity.
+[00:31:49] Immediately we notice no category 1, no category 2, here's our category 3.
+[00:32:00] Now, the category 3, this 3, the VR means variant reading.
+[00:32:09] So it's like this document has this listed as a variant reading, maybe off to the side or something.
+[00:32:23] And so it's not a really strong support.
+[00:32:27] And you'll notice that the earliest is the 10th century.
+[00:32:31] You know, these are very, all very late, you know, 10th century, 14th, 15th century.
+[00:32:38] And they have variations.
+[00:32:39] They omit certain words sometimes, minor variations.
+[00:32:43] The only ones that have it exactly like this up here are these 2 documents down here, 1 from the 18th century.
+[00:32:52] 18th?
+[00:32:54] That's like super duper late, you know, and 2473, I didn't have a date for it, right?
+[00:33:02] But it's pretty weak.
+[00:33:07] There's some versions that have some kind of reference to this back in the fourth and fifth century, but there's just not much support for this at all.
+[00:33:19] So actually this is a very easy decision, all right?
+[00:33:24] So now we have 1 as well that is a variant reading and it's in Latin.
+[00:33:30] Interestingly enough, it flips verse 7 and 8.
+[00:33:36] So, they testify in earth, the spirit, the water and the blood, and these 3 are 1 in Christ Jesus, and there are 3 that testify in heaven, the Father, the Word, and the Holy Spirit.
+[00:33:48] So this Latin text, which of course there's no Greek text there, this Latin text which is only found in Latin fathers, and the parentheses means there's like variations.
+[00:34:01] Well, there's some pretty early on type of variations on this kind of thing, but it's only on the 1 side.
+[00:34:10] Okay, so this brings us down then to our analysis.
+[00:34:15] So, this is where you have to do the careful thinking.
+[00:34:20] All right, so the external evidence.
+[00:34:21] Okay, date and text time.
+[00:34:24] I tell the students, like, okay, you're just going to describe what you saw.
+[00:34:29] That's the first part.
+[00:34:30] You're just going to describe what you saw.
+[00:34:31] All right, So the UBS reading has strong external evidence in categories 1, 2, and 3, ranging from the 4th to the 15th centuries.
+[00:34:39] That's just a description of what's in that table.
+[00:34:42] In contrast, the variant reading has very weak external evidence, only appearing in 8 late minuscules.
+[00:34:51] A few Latin versions reverse words of verse 7 and 8, placing reference to the Trinity in verse 8, which is describing what we saw.
+[00:35:00] And they're very late, and none of them are in—I could have added more here— very weak external evidence, only in late minuscules and nothing in the first 3 categories, right?
+[00:35:16] Geological relationship, The UBS reading is much stronger than the variant reading here with evidence in categories 1, 2, and 3.
+[00:35:24] Geographic distribution.
+[00:35:26] There is support for the UBS reading in both Greek and Latin fathers from the 3rd to the 9th centuries.
+[00:35:32] In contrast, the variant reading in Greek has no church father support, and the Latin variant reading has only Latin support, though from an early period but with minor variations.
+[00:35:43] Okay, so again, we're kind of describing what we saw.
+[00:35:46] Transcriptional probability.
+[00:35:49] Clearly, a scribe would have no reason to exclude reference to the Trinity in the Orthodox manuscripts, but could be tempted to add it in.
+[00:36:00] Excluding the reference to the Trinity is the harder reading and the shorter reading.
+[00:36:05] Genealogically, the UBS reading best explains the rise of the variant reading, not vice versa.
+[00:36:12] When was the Church—so you've got to think about Church history, too—when was the church fighting over the issue of the Trinity?
+[00:36:20] When were the church councils going over this type of stuff?
+[00:36:24] If it had already been in the manuscripts of 1 John, they would have just taken that and flown it on the flagpole.
+[00:36:36] They would have just said, look, it's right there in 1 John, but we have none of that in the early church fathers.
+[00:36:44] It's just not real present there.
+[00:36:48] They would have made use of this, but our data points away from that.
+[00:36:55] So, intrinsic probability.
+[00:36:58] John does teach the Trinity, don't be worried.
+[00:37:01] John does teach the Trinity, but not in the way described in the variant reading, not that type of wording.
+[00:37:07] All right, genealogical relationship.
+[00:37:10] The UBS reading best explains the rise of the variant reading, that the Latin version reverses the reference to the Trinity from verse 7 to verse 8 illustrates the suspect nature of this variant.
+[00:37:23] All right, so to summarize, the UBS reading has far and away the strongest external evidence and best explains the rise of the variant reading.
+[00:37:31] Our conclusion is the UBS reading is the original reading of the text.
+[00:37:35] Okay, that's how textual scholars work.
+[00:37:39] You know, you might say, wow, that's complicated.
+[00:37:43] Yes, it is.
+[00:37:44] Yes, it is.
+[00:37:46] I want to tell you that doing this kind of work is no small task.
+[00:37:51] It takes time to do this.
+[00:37:53] We can be very thankful, very thankful that there are good scholars that are working hard on this type of stuff.
+[00:37:59] They've compiled great data, you know, that we can make use of.
+[00:38:04] And actually a lot of it is online now, where you can look and you can see for yourself.
+[00:38:08] Of course, you've got to kind of be able to read Greek, maybe some Latin, you know, it takes some education to be able to do that.
+[00:38:15] But it's fascinating work.
+[00:38:16] Okay, I'm going to stop sharing my screen.
+[00:38:20] That is the end of that part.
+[00:38:23] Oh, I should go back to my, to my, let's see, let me go back to this and share my screen again.
+[00:38:33] The wonders of technology.
+[00:38:35] All right, so we noticed that we, oh, share the screen, there you go, Tom.
+[00:38:40] All right, so we noticed we used 1 John 5, 7, and 8 as our example, okay?
+[00:38:48] And we said, the conclusion we make is that God has wonderfully preserved his word.
+[00:38:52] It might not be in the way that some people have imagined.
+[00:38:56] Some people think, you know, God didn't let any variants or mistakes get in there.
+[00:39:02] No, that's not how he preserved it.
+[00:39:07] How he preserved it was there were so many manuscripts and some of them so extremely old, Just amazing.
+[00:39:17] I mean, I don't know if the scholars even believed that these could have survived that long.
+[00:39:23] And they have.
+[00:39:25] It's very encouraging.
+[00:39:26] God did not stop variants from getting into the manuscripts.
+[00:39:30] Hello, we are people, and so were the scribes.
+[00:39:33] But 2 things help us weed through them to get to the original text.
+[00:39:37] Number 1, first is the vast number of manuscripts from the ancient world.
+[00:39:43] No other document from the ancient world is so well attested as the New Testament.
+[00:39:47] That's the first thing.
+[00:39:48] And second, the situation that helps us know we can find the original text is the principle of tenacity.
+[00:39:56] Once a reading got into the textual tradition, it stuck like glue.
+[00:40:02] Okay?
+[00:40:04] Thus, with so many manuscripts and the principle of tenacity combined with good principles of textual criticism, we can come to good assurance of finding the original text.
+[00:40:17] After this next, excuse me, our next session, we want to ask, how did books get into the Bible after all?
+[00:40:24] What got some in and others got left out?
+[00:40:28] Okay, the nice picture at the bottom.
+[00:40:30] All right, now I'll stop sharing my screen.
+[00:40:33] And we have time for questions, about 10 minutes for questions.
+[00:40:37] So Gwen can come and turn the thing around so I can see you.
+[00:40:43] And then you can come up to the front to ask your question.
+[00:40:46] I'm sorry you have to come to the front because you have to get close enough to the computer for me to be able to hear you.
+[00:40:54] When you come up you can ask your name and I'll tell you your name and say your question.
+[00:40:59] Hello.
+[00:41:00] You mean translation?
+[00:41:02] Sure.
+[00:41:03] Okay.
+[00:41:04] It's a great question.
+[00:41:06] It's such an important question.
+[00:41:07] I'll be like Sonny, I'll be like a good evangelist.
+[00:41:10] That's such an important question.
+[00:41:12] We have an entire presentation to talk about that question, and that'll be at 03:00 this afternoon.
+[00:41:18] So you'll want to come back, Sonny, to hear what we, instead of a short little answer.
+[00:41:23] Okay, that's a good question, though.
+[00:41:25] Very good question.
+[00:41:26] Okay, so the church fathers is a whole long line of church leaders from the early centuries to much later centuries.
+[00:41:38] Okay, now I would say the vast majority of these people were very devout individuals.
+[00:41:46] Now we wouldn't agree with everything they had to say, especially as they got later on, and you know, the early church, the Christian church, became eventually the early Catholic church.
+[00:41:58] Now the word Catholic simply means universal, all right, so It's not a bad word, universal.
+[00:42:06] The early Catholic church...so the early church became the early Catholic church, and then the early Catholic church divided about 80, 000 east and west.
+[00:42:21] And so the Western church became the Roman Catholic church and the Eastern church became the Eastern Orthodox church.
+[00:42:29] Okay, So those go way back.
+[00:42:32] Now, throughout this, you have different church leaders.
+[00:42:36] You have people like Augustine, some people pronounce his name Augustine.
+[00:42:42] You have Clement of Alexandria.
+[00:42:45] You saw some of the names that I had listed on this sheet.
+[00:42:49] We're not so much interested in their theology in this particular case.
+[00:42:55] We're interested in, did they quote the scripture?
+[00:43:02] And when they quoted it, what form of the text were they quoting?
+[00:43:10] And interestingly, you'll find sometimes church fathers...
+[00:43:12] Now, the church fathers we refer to in the search for the original text are usually early church fathers, only going up to about maybe 700 AD, 700, something like that, 500 AD, 500, 700, because the later church fathers are going to be quoting the early church fathers and they're not as important for us for establishing the early the original text.
+[00:43:38] So these church fathers were Christian leaders, were they Catholic?
+[00:43:45] Everybody was Catholic back then.
+[00:43:47] It was the early Catholic church, you know.
+[00:43:50] So they were Christian leaders and we're interested in not, you know, what was their theology?
+[00:43:57] Was it mixed up or not?
+[00:43:58] We want to say, all right, when they quote the Bible, and they do, there's thousands and thousands, maybe a million of these quotes from the church fathers, what did they say?
+[00:44:09] What was the text they were listing?
+[00:44:11] Sometimes they would talk about variants.
+[00:44:16] They would say, well, this 1 and this 1, and we don't have this 1, you know.
+[00:44:20] And so that's very interesting for textual scholars, not for doing a history of the church fathers so much, but for getting at the text.
+[00:44:28] So that's why we use the church fathers.
+[00:44:30] We're not using them as an authority in terms of, okay, so they said this this is the right 1.
+[00:44:37] Well, they might say that sometimes this is the right 1, but they're kind of like a historical marker for when a variant first showed up.
+[00:44:45] But we don't take what they have to say as the sole kind of decision-making thing.
+[00:44:50] They're just sort of a marker for time periods, that kind of thing.
+[00:44:55] All right, I hope that...
+[00:44:56] Yeah, go ahead, come on up, ask another question.
+[00:45:01] Yeah, are you studying theology or something?
+[00:45:06] What are you?
+[00:45:07] Oh, well, okay.
+[00:45:09] So I'm just thinking you ought to come to the seminary.
+[00:45:15] And you would enjoy church history.
+[00:45:18] Now you probably read some books in church history.
+[00:45:23] I'm not a church historian, but there's 1, I believe it or not, as a New Testament scholar, 1 time I had to teach church history, and, cause I was an undergraduate teacher, and then you teach everything.
+[00:45:33] And so I'm just thinking of this guy's book.
+[00:45:37] There's a book, good book.
+[00:45:38] Let me, let me see if I can locate it real quick in my library.
+[00:45:41] Okay, so this is the book.
+[00:45:45] You might like it.
+[00:45:47] Christian theology and introduction by Alistair McGrath.
+[00:45:49] Right, Christian Theology, an Introduction by Alistair McGrath.
+[00:45:52] All right, Christian Theology, an Introduction by Alistair McGrath.
+[00:45:58] Now this guy's a very clear writer.
+[00:46:02] The kind of person I think of now as a clear writer that we have in the Adventist church like this is John Peckham.
+[00:46:10] John Peckham taught at the seminary for a while now.
+[00:46:12] He's an associate editor of The View.
+[00:46:14] He's actually the author of our Sabbath school lesson in this new quarter.
+[00:46:18] And he's a very clear writer.
+[00:46:20] This guy McGrath, he had like a hundred pages at the beginning of his book on church history.
+[00:46:26] And I'm like, okay.
+[00:46:29] I had to teach 4 new classes in the first semester I was teaching at Union College.
+[00:46:35] And I was like, I was trying to stay ahead of the students, you know, and it was like a week or 2 ahead.
+[00:46:41] It was a race.
+[00:46:43] And as I studied church history and he had a nice summary, I said to myself, if Alistair McGrath said it was important, it must be important.
+[00:46:51] I'll teach it to my students.
+[00:46:54] And so you might enjoy that.
+[00:46:56] See, so your question about, now you see I've lost the rabbit a little bit.
+[00:47:03] Let me get your question was about the church.
+[00:47:06] Oh yeah, it just reminded me.
+[00:47:08] I'm sorry.
+[00:47:14] Oh yeah, yeah, yeah.
+[00:47:14] Okay, so it was the Jewish.
+[00:47:18] Yeah.
+[00:47:20] Okay, okay.
+[00:47:21] All right, all right, I got it, I got it.
+[00:47:23] Of course, the great tragedy, The great scandal for the early Christian church was that God's own people didn't accept the Messiah.
+[00:47:42] You know, the Gospel of John talks about this.
+[00:47:46] He came to his own people and his own people did not receive him.
+[00:47:51] This was also a scandal to the apostle Paul.
+[00:47:54] He wrote Romans 9, 10, and 11, dealing with the issue or the problem of Israel rejected the Messiah.
+[00:48:06] We don't worry about that as much today.
+[00:48:10] Isn't that interesting?
+[00:48:11] Very quickly, the church became Gentile.
+[00:48:15] It influenced the work of the apostle Paul, but the Gentiles hadn't come in to Judaism.
+[00:48:23] They were interested in Judaism, and there was a long line of Judaism and Christianity going together.
+[00:48:30] Actually, the Eastern Church is much more, has much more of a Jewish linkage than the Western Church.
+[00:48:38] And that's part of church history, where that comes from.
+[00:48:41] So it has to do with Jewish-Gentile relationships.
+[00:48:49] It's very complex and a sad story of how they didn't stay together.
+[00:48:56] All right, I'll take like 1 more question.
+[00:48:59] Sure, sure, Sure, sure.
+[00:49:00] Okay, well, I gave him a book.
+[00:49:03] I'll give you a book to read, if you like.
+[00:49:07] This book is titled, To Cast the First Stone.
+[00:49:12] Okay, it's a transmission of a gospel story by Jennifer Newton and Tommy Washerman.
+[00:49:17] Now, Tommy Washerman is 1 of the...
+[00:49:23] You want it again?
+[00:49:25] I want it again.
+[00:49:26] To cast the first stone.
+[00:49:29] All right, let's see.
+[00:49:34] Hold it, it's a little longer.
+[00:49:36] Jennifer Knust and Tommy Washerman.
+[00:49:39] Tommy Wasserman is 1 of the leading textual scholars today.
+[00:49:42] This is all about that passage.
+[00:49:46] So, what can I say about this passage?
+[00:49:50] All right, some might not, I mean, I feel good about this.
+[00:49:54] Just listen to what I'm gonna say.
+[00:49:55] Listen to the whole thing I'm gonna say, not just a little part of it.
+[00:49:59] This story was probably not originally part of the Gospel of John.
+[00:50:04] But this story is likely, and that's the conclusion of this book, this book, this story is what's called an agraphon.
+[00:50:15] A-G-R-A-P-H-O-N, agraphon.
+[00:50:18] Now what's an agraphon?
+[00:50:20] It's something that wasn't written down.
+[00:50:22] It has all of the marks of a true story that happened with Jesus.
+[00:50:29] The scribes, the Pharisees, Jesus, the way he responds to them, the whole thing about the law, this woman caught in adultery and so forth, and how they would try to catch him and put him in trouble with the Romans and all that stuff.
+[00:50:41] It has the ring of an authentic story of Jesus.
+[00:50:46] So this was probably an authentic story of Jesus and it wasn't written into any of the Gospels, but people are like, this is just too great of a story, we've just got to we got to write this down.
+[00:50:57] And then where are they going to put it?
+[00:50:59] They tack it in there in John, in some manuscripts it's in Luke, some manuscripts is at the end of John, so it shows up in various places, which is 1 of the illustrations that is probably not original to the gospel of John and his vocabulary as well.
+[00:51:18] Well, what was the second question?
+[00:51:22] From textual criticism, well, sort of peripherally, not not directly.
+[00:51:30] None of the Gospels tell us the Gospel, you know, who wrote it.
+[00:51:34] Hebrews doesn't list its author.
+[00:51:35] Paul's writings do, and we have some, you know, if his name is in the book, then it's an issue of textual criticism, textual study.
+[00:51:45] But it's, that's really more of a question of exegesis and of some other aspects.
+[00:51:50] Now my wife is calling me.
+[00:51:53] She's been calling me for a little while.
+[00:51:54] I'm going to have to take a little break now.
+[00:51:56] We've got about 5 minutes until our next session.
+[00:51:59] So, God bless.
+[00:52:02] This media was produced by Audioverse for GYC, Generation Youth Christ.
+[00:52:08] If you would like to learn more about GYC, please visit GYCweb.org.
+[00:52:12] God bless them.
+[00:52:15] Like to listen to more sermons, download the free Audioverse app or visit audioverse.org.
+[00:52:30] You

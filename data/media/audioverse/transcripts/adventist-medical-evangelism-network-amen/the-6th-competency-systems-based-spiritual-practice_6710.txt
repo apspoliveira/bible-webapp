@@ -1,0 +1,556 @@
+[00:00:00] Well, Rachel and I are very privileged to be sharing this time with you this morning.
+[00:00:05] As you can see from the screen, the title of our presentation is The Sixth Competency.
+[00:00:13] And most of you are, I'm sure, familiar with the ACGME and their 6 competencies, things such as professionalism, patient care, medical knowledge, and the sixth 1 is systems-based practice.
+[00:00:31] The Bible says in Luke 16 verse 8, the children of this world are in their generation wiser than the children of light.
+[00:00:45] And you remember that comes from the parable that Jesus told about the unjust steward.
+[00:00:51] And the point he was making is that worldly people spend more time, more energy, more thought on worldly matters, temporary things, than Christians do on eternal matters.
+[00:01:10] And it might be true that that's true even for medical missionary work.
+[00:01:15] And we don't want the ACGME to be smarter than we are about things that really matter.
+[00:01:21] And so what we're going to talk about today is systems-based spiritual practice and try to learn some lessons that hopefully will be helpful to each 1 of us in our individual lives and our individual practice situations in spiritual care.
+[00:01:38] Why don't we bow our heads for prayer once more before we begin?
+[00:01:41] Dear God, I ask that your Holy Spirit will be present here and that we will learn lessons, perhaps even lessons from the ACGME, about how we can more effectively win souls for you, be an influence for heaven in the lives of each 1 of our patients.
+[00:02:02] In Jesus' name, amen.
+[00:02:05] Anyone know what that picture is?
+[00:02:09] It's a painting.
+[00:02:12] There's gotta be someone here who knows the name of this painting.
+[00:02:18] Famous painting by Thomas Eakins in the 1875.
+[00:02:22] He painted this picture of a 70-year-old professor of surgery at Jefferson Medical College.
+[00:02:28] This painting is called the Gross Clinic.
+[00:02:31] Some of you, and Gross Clinic for more than 1 reason, that is Dr.
+[00:02:35] Samuel D.
+[00:02:36] Gross.
+[00:02:37] He was probably the most influential surgeon of his generation.
+[00:02:42] He was 20th president of the American Medical Association.
+[00:02:45] He was the father and 1 of the founders of the American Surgical Association.
+[00:02:50] And he had a problem.
+[00:02:51] In fact, he had a systems-based problem.
+[00:02:54] About 45% of the patients that he operated on died.
+[00:03:00] Now if 45% of the patients I operated on died, that'd be a pretty big problem.
+[00:03:04] I'd lose my license, you know?
+[00:03:06] Can anybody see a systems-based problem from the picture?
+[00:03:09] It's a little bit dark.
+[00:03:10] Can anybody see a problem there?
+[00:03:12] No gloves.
+[00:03:14] No gloves.
+[00:03:14] Anything else?
+[00:03:18] No mask.
+[00:03:18] OK.
+[00:03:18] Anything else?
+[00:03:18] No gown.
+[00:03:22] Well, in fact, he does have a coat on.
+[00:03:23] That's probably the same coat that he wore in Off the Street.
+[00:03:27] Okay.
+[00:03:27] Exactly.
+[00:03:30] Dr.
+[00:03:30] Gross had a systems problem.
+[00:03:31] He was well aware of the work of Joseph Lister, who had been preaching in Europe for over 20 years by the time this painting was commissioned, about Listerism, using carbolic acid to sterilize instruments, wash your hands, wash the area of the incision.
+[00:03:46] And he specifically rejected that.
+[00:03:48] In fact, he wrote in the Journal of the American Medical Association that no 1 on this side of the Atlantic takes listerism very seriously.
+[00:03:56] And lest you think that systems-based problems were limited to the 1870s, Rachel is going to give you 2 specific examples that she is familiar with that have happened very recently.
+[00:04:08] So a child presented to the Pediatric Emergency Department with, he was in shock.
+[00:04:15] He had a known adrenocorticotropic hormone deficiency.
+[00:04:19] The pediatric hospitalist was immediately contacted, admitted the child, and ordered stress dose solumedrol.
+[00:04:27] Multiple nurses involved in the care, multiple physicians, child was transported to the pediatric ward, continued to deteriorate, and eventually had to go to the pediatric ICU.
+[00:04:38] Now the child was admitted about 11 p.m.
+[00:04:42] At 6 a.m.
+[00:04:44] It was discovered that the stress dose of solumedrol had never been administered.
+[00:04:50] The stress dose of solumedrol was then subsequently given.
+[00:04:53] Child immediately improved and was actually able to be discharged that evening.
+[00:05:01] What was the system's issue?
+[00:05:04] Well, it turns out that it wasn't actually that there were multiple physicians, multiple nurses, although I'm sure that contributed to the problem.
+[00:05:11] Turns out that the computer that the physician used to order the medication automatically scheduled the stress dose of solumedrol to be given at 6 AM that morning as opposed to 11 PM when it was ordered.
+[00:05:25] So the system's issue was the computer automatically scheduling the medication for the wrong time.
+[00:05:33] Second example Nurse on a busy med-surg unit checks her MAR at about 12 p.m.
+[00:05:41] To verify medications ordered.
+[00:05:44] She notices that the physician has ordered hydralazine to be given for a systolic blood pressure greater than 150.
+[00:05:53] At 2 p.m., the physician comes by, cancels the order.
+[00:05:58] At 3 p.m., The nurse goes in to do routine vitals, discovers that the patient's systolic blood pressure is 180, goes to the Pyxis, obtains hydralazine from the Pyxis system, and then administers it to the patient.
+[00:06:12] It's not until she's charting the medication given that she discovers the order was canceled 1 hour prior.
+[00:06:21] What's the system error there?
+[00:06:23] Well, you could talk about communication and other things, but the bottom line, the Pyxis dispensed a medication that had been discontinued.
+[00:06:33] What were the outcomes?
+[00:06:36] In the first case, the hospital fixed the EMR system.
+[00:06:41] In the second case, the nurse was fired.
+[00:06:46] Will firing the nurse fix the issue?
+[00:06:50] No.
+[00:06:51] And those types of errors continued to occur.
+[00:06:55] So what is systems-based practice?
+[00:06:58] Well, this is straight from the ACGME.
+[00:07:00] It's the ability to use system resources to optimize medical care.
+[00:07:04] Use the system that you're within to improve care.
+[00:07:07] And those of you who work with EMR systems know how that can be used.
+[00:07:10] For instance, you can put together order sets to make sure you don't forget critical parts of post-operative orders.
+[00:07:16] You can put hard stops in the system so you can't order 2 medications that have severe drug-drug interactions.
+[00:07:22] There's clinical pathways you can put in place.
+[00:07:24] 1 particular example that I like as a surgeon, those of you who know surgeons know all of us think we can operate faster than we really can.
+[00:07:32] And so when you're scheduling a case sometimes that leads to friction.
+[00:07:36] In the Kaiser system out in California, in California where I worked as a resident, if I scheduled a laparoscopic cholecystectomy, The computer system would look at my last 10 cases, average the time, and well, that's how much time in the operating room I got.
+[00:07:54] All of those arguments were eliminated.
+[00:07:56] So those are just a few examples of systems.
+[00:07:58] What about spiritual practice, however?
+[00:08:02] What is systems-based practice when it comes to spiritual care for patients?
+[00:08:07] Well, I guess the ability to use system resources to optimize spiritual care, but here's the problem.
+[00:08:13] How do you know when you've optimized spiritual care?
+[00:08:18] We think, I think we need to take a 1 step back.
+[00:08:21] If you're a family practice doctor trying to evaluate your care for diabetes, maybe you'll look at hemoglobin A1c levels.
+[00:08:28] If you're a surgeon looking at your outcomes for surgery, maybe you'll look at, I don't know, surgical site infections.
+[00:08:34] If you're an oncologist, maybe you'll look at five-year disease-specific survival.
+[00:08:38] We're familiar with outcomes for medical care.
+[00:08:42] But what about spiritual care?
+[00:08:45] Rachel's actually going to take a microphone around, and I'd like to hear from at least 2 or 3, maybe 4 people from the audience, what are some goals that you have either thought about or maybe you have set for yourself for providing spiritual care, medical missionary work.
+[00:09:04] What are some goals that you have set for yourself in providing spiritual care for your patients?
+[00:09:11] Rachel has a microphone, please just raise your hand, don't be shy.
+[00:09:15] Right over here, Rachel right over here.
+[00:09:18] Raja.
+[00:09:25] When Christ is in the heart, you cannot contain it but share.
+[00:09:30] So actually, I'm in constant prayer all day that the Lord opens the, not just gives me divine appointments, but that he provides the right words, the right approach, the right patient.
+[00:09:42] And it's amazing what he's doing.
+[00:09:44] A patient like would come in totally irate that she has not seen me ever before.
+[00:09:51] She'd come totally crazy and demands that she only gets, that Medicare would pay the whole bill.
+[00:09:58] Then she asked my office manager, well, would you just bill for Medicare?
+[00:10:04] You would waive my pay.
+[00:10:05] And he said, well let me talk to Dr.
+[00:10:07] Tuma.
+[00:10:08] He comes to me, he says, Dr.
+[00:10:10] Tuma, she's crazy.
+[00:10:11] I haven't done anything to her.
+[00:10:12] She's just crazy.
+[00:10:13] I said, waive her 20%, bring her in.
+[00:10:16] She's hurting.
+[00:10:17] I have to meet her.
+[00:10:18] And after I met her, and she was again argumentative and just whoa whoa whoa and I kept my calm and I told her I can see that you're hurting she said yes a lot I said I'm so sorry I can tell you 1 thing I have 1 thing to tell you.
+[00:10:35] Jesus loves you.
+[00:10:36] And He's given so much for you.
+[00:10:39] And I told her my personal experience with the Lord just down in my life.
+[00:10:42] And so she softened tremendously.
+[00:10:45] And at the end of the visit she goes and was so sweet to the office manager.
+[00:10:49] He came and told me, what did you tell her?
+[00:10:50] She's so sweet to me.
+[00:10:52] Christ does it all.
+[00:10:53] That's great.
+[00:10:54] So that's a good example of how to calm down someone.
+[00:10:57] What are some other goals that you have set for yourself?
+[00:11:00] Rachel in the back there.
+[00:11:01] Some goals that you've set for yourself in medical missionary care.
+[00:11:06] Yeah, Aaron James.
+[00:11:07] I'm at Bluegrass Clinic in Stanford.
+[00:11:09] We're a primary care practice, family medicine, and basically 1 of the goals we set is that the patient will not really be able to experience optimal health without an introduction to the creator, the giver of life and health.
+[00:11:24] And so we're trying to integrate that deliberately into the entire spectrum of care, whether it be in the health education programs that we do, always speaking to the creationist view, and the fact that you have an obligation to the creator as the 1 who created you, and health is an act of stewardship.
+[00:11:42] And so essentially it kind of gets integrated into everything that we do, whether it be praying with a patient, which is obviously a part of it, but also just mention the creator and the fact that your creator is an integral part of it.
+[00:11:53] So it becomes a part of culture of the entire practice.
+[00:11:55] That's great.
+[00:11:56] OK, thank you.
+[00:11:56] That's great.
+[00:11:57] Some culture change.
+[00:11:58] 1 more.
+[00:11:59] There was 1 right here.
+[00:12:00] Oh, OK.
+[00:12:01] We'll make that 2 more.
+[00:12:02] Yes.
+[00:12:02] Try to be quick.
+[00:12:03] For my practice, it is about taking the focus away from the problems and the issues that the patients are having and having them look to the 1 who is able to solve all the issues so that at the end of the encounter when they leave and they can say, thank you God, that is my goal.
+[00:12:23] Okay.
+[00:12:23] So every single patient will recognize where it comes from.
+[00:12:25] 1 more real quick here, dear.
+[00:12:35] My name is Donna Cooper-Dockery from McAllen, Texas.
+[00:12:39] I'm an internist.
+[00:12:40] So my goal is to intentionally expose the patient to my belief, to Christ.
+[00:12:48] So what we're doing, we have a spiritual healing class at the office, both in Spanish and English.
+[00:12:54] We have 3 per week.
+[00:12:56] The patients are invited to join.
+[00:12:58] We have patients that have visited our church and are ready for baptism.
+[00:13:03] Wonderful.
+[00:13:06] Thank you for all of you who shared.
+[00:13:09] Those are some very good goals.
+[00:13:12] What I would like to share with you is again, straight from the idea of systems-based practice and quality improvement.
+[00:13:20] If you are thinking about a goal for medical practice that you're going to set for yourself in providing care for a patient, you need that goal to be smart.
+[00:13:31] And there are a lot of other acronyms you could come up with.
+[00:13:34] This is straight out of the quality improvement work that we do it at UTC, University of Tennessee at Chattanooga.
+[00:13:42] Needs to be specific.
+[00:13:45] Can't be pretty vague.
+[00:13:46] Needs to be very specific.
+[00:13:47] Needs to be measurable.
+[00:13:49] Attainable.
+[00:13:49] It's not attainable, you'll give up.
+[00:13:52] It needs to be relevant to what it is you're trying to do.
+[00:13:55] And finally, I believe very strongly, it needs to be time bound.
+[00:14:00] If you don't set a specific time that you're going to sit down and see if you met your goal, you'll never know if you met it.
+[00:14:06] You'll just keep going and going and maybe you'll never sit and think it.
+[00:14:09] Maybe what I'm doing isn't really working toward the goal that I'm trying to set.
+[00:14:15] So what Rachel and I are going to do for the rest of our time together, we're going to talk through 4 different practice settings.
+[00:14:20] Rachel is going to speak about her time as a hospitalist and her current job is working in urgent care.
+[00:14:26] I'm going to talk about my office side of my practice and then also surgery.
+[00:14:30] And we'll share a few examples of some goals we've set for ourselves.
+[00:14:33] We'll share successes, hopefully, and also share some failures.
+[00:14:38] And our hope is that each 1 of you, in many different practice settings, will be able to take something away that you can apply to your own practice setting.
+[00:14:49] Hospitalists face a very unique challenge for witnessing.
+[00:14:52] It's often shift work.
+[00:14:54] The shifts can vary from 4 hours to 7 day stretches depending on the institution.
+[00:14:59] Most of the time, your patients are with you from 1 to 7 days, and at least in pediatrics, most patients I never see again.
+[00:15:08] If you're at a teaching hospital, you may work with residents, which actually decreases even further your patient interaction.
+[00:15:16] There are some advantages with being a hospitalist, however.
+[00:15:19] As a hospitalist, you have a lot more contact with floor nurses.
+[00:15:23] You have face time with consultants from other specialties that you don't get in the outpatient world.
+[00:15:29] You also have an opportunity, whether it's positive or negative, of interacting more closely with hospital administration.
+[00:15:36] These people, I believe, are often neglected in our evangelism and sharing Christ, but they need Christ just as much as our patients.
+[00:15:46] 1 example of a smart goal for outreach to patients could be to provide a verbal and written invitation to a community health program that's sponsored by your local church to any patient with a lifestyle issue such as high blood pressure, obesity, high cholesterol.
+[00:16:03] Your specific goal could be to see at least 1 patient attend a function in a six-month period.
+[00:16:10] That's something you can then measure and see whether it's effective.
+[00:16:15] An example of a smart goal with fellow colleagues could be to invite at least 1 subspecialist over for dinner every 2 months with the goal of finding at least 1 person with a spiritual interest in a three-year period that you actually are able to start Bible studies with.
+[00:16:32] Now I've worked as a hospitalist for 5 years, whoops, sorry, and I freely admit I miserably failed in the goals I set, miserably.
+[00:16:44] And I re-evaluated my system and I realized it's because I was working very part-time.
+[00:16:49] I'd work a shift here and then a shift there and I just had no continuity so it was difficult to establish a relationship with anybody.
+[00:16:57] I have remedied that.
+[00:16:59] I now work in the urgent care setting But while I was working as a hospitalist, I still felt I needed to be involved in evangelism and health outreach.
+[00:17:07] So I chose to get involved with my community outside of the hospital.
+[00:17:12] And so I set those types of goals.
+[00:17:21] I think those of us who have an office and work in office-based practice, especially primary care physicians, have probably the greatest opportunities for medical missionary work.
+[00:17:31] There's at least 2 reasons for that.
+[00:17:33] 1 is longitudinal care.
+[00:17:35] I can't count the number of family practice doctors who I've talked with who have taken care of at least 4 generations in 1 family, 4 different generations of patients.
+[00:17:44] That's an incredible opportunity to build a lot of trust within a family group.
+[00:17:49] Also, if you happen to be in private practice or you're in a small group, you have near complete control over your systems of care that you set up.
+[00:18:00] And We'll talk about some of those.
+[00:18:02] So Rachel and I were at Loma Linda about 2 years ago and we shared some similar lectures to this and we talked about some goals that we were setting for ourselves.
+[00:18:11] I was just starting out in practice and these are some goals I set for myself.
+[00:18:14] Maybe they're very idealistic but anyway I hope they were smart goals in any case.
+[00:18:19] I wanted to have a devotional or a prayer before every single clinic with my staff.
+[00:18:25] I wanted to screen 100% of my patients for lifestyle and spiritual issues.
+[00:18:30] I wanted to invite every single patient who did have a lifestyle issue to dinner with the doctor.
+[00:18:34] You'll hear Rachel and I reference that a lot.
+[00:18:36] It's a monthly lifestyle program at our church.
+[00:18:39] And my goal was that 5% of those I invited would actually attend.
+[00:18:43] And finally, I wanted to start some sort of home Bible study and the goal was that 5% of those who came to the lifestyle program a couple times, you know, I'd form a relationship with them and then they would in turn come to some sort of home Bible study that Rachel and I would start.
+[00:18:58] So those were my goals and we'll see how that worked out for me.
+[00:19:02] Let's start with the office-based setting.
+[00:19:04] I know almost all of you do this already.
+[00:19:07] If you work in an office, I'm sure most of you in your waiting room have some magazines out there on spiritual matters, and some of you probably even have paintings up on the walls, maybe Nathan Green style paintings that combine spiritual themes with medical care and get patients thinking along those lines.
+[00:19:23] I know I set up a, some music for my dad's office many years ago in Greenville, Tennessee.
+[00:19:30] And how many of you have never heard of Life and Health Network?
+[00:19:33] Anybody never heard of it?
+[00:19:35] A couple people.
+[00:19:36] Okay.
+[00:19:36] Those of you, all of you who raised your hands, see Todd Guthrie right afterwards and get educated about Life and Health Network.
+[00:19:42] This is an excellent opportunity, if possible, to put on a television out in your waiting area and get patients thinking about spiritual themes.
+[00:19:50] That's easy, that's all basic.
+[00:19:53] But what we need to do is think systems-based and take it to the next level.
+[00:19:58] Rather than randomly putting out some nice spiritual magazines in the waiting area, think about what interventions you have available in your community for your patients.
+[00:20:08] And I'll give you an example from my setting.
+[00:20:12] Those of you who are familiar with Wildwood know that health and healing is the journal Wildwood puts out.
+[00:20:16] Wildwood is right down the road from me.
+[00:20:18] So I have several different journals from them, and any patient who picks up 1 of those journals gets information about Wildwood Lifestyle Center, especially if they have any sort of lifestyle concerns.
+[00:20:29] Any patient who picks up a stop smoking magazine goes down a pathway that I'll show you in just a moment.
+[00:20:33] It's a pathway of care for patients who are smoking.
+[00:20:36] I put something about debt out there.
+[00:20:38] Rachel and I right now are piloting a Dave Ramsey Financial Peace University seminar with a couple at our church, and the goal would be in the future we'll have our church do some financial planning seminars that we'll then invite our patients to, every single 1 who picks up 1 of those magazines.
+[00:20:53] And finally, there's several magazines about fighting cancer, losing weight, et cetera, and all of those patients get an invitation to dinner with the doctor.
+[00:21:00] So think of your systems that you have in place to care for patients and make sure that the magazines you're putting out there Correspond to those and make sure you're following up if you happen to see which ones the patients pick up Sorry, I can't see here Those of you who are in private practice probably have the ability to change your intake forms.
+[00:21:21] I know all of us have a variety of intake forms to screen for smoking, diet, psychiatric or relationship needs, or spiritual needs.
+[00:21:29] In my setting, I can't modify that form, and so I have to make that up in other ways.
+[00:21:33] When the MA or RN is rooming the patient for you, again I came into a practice where there are already several MAs who have been doing colorectal work for quite some time, they can tell me before I walk in the room This patient has had a fissure for the last 2 weeks.
+[00:21:48] They've already failed fiber therapy and they want an operation.
+[00:21:51] Like, okay, sign them up while I go in there and talk with them.
+[00:21:54] They already know all that.
+[00:21:55] But what about spiritual care?
+[00:21:58] How many of us have trained our nurses and our MAs specifically to inquire about spiritual matters so that when they come out of rooming a patient, they can tell us, this patient is suffering from depression because they just lost their child a year ago and this is the anniversary of their death.
+[00:22:13] They wonder if God exists And they've been to 3, these different churches over the last few, I mean, how many of us are doing that?
+[00:22:19] I know I'm not.
+[00:22:20] But that's an example of what we should be doing to set in place systems of spiritual care.
+[00:22:26] I will say that my nurse does an excellent job of this.
+[00:22:29] I didn't train her.
+[00:22:30] She was already good at it.
+[00:22:32] And she comes out of the room and can tell me, you know, this patient came to see you specifically because they heard that you pray with your patients and that's why they wanted to see you.
+[00:22:39] And we need to think systems based and have our MAs and our nurses trained to identify these needs before we even walk in the room.
+[00:22:48] My observation about physicians is we all develop pathways of care, if you will.
+[00:22:53] For any common disease that you see in your clinic, you develop a short, you know, 30-second to a minute spiel that you give that goes through briefly in a simple manner the pathophysiology of the disease, talks about the treatment, and finally ends, do you have any questions?
+[00:23:07] I mean, we all do that.
+[00:23:09] We need to think systems based on how we can use these pathways of care to steer patients into spiritual discussions.
+[00:23:17] I'll give you a couple examples from my practice.
+[00:23:21] Turns out it's very easy for me in 1 regard.
+[00:23:24] It just so happens that pretty much every single disease that I see commonly, diverticulitis, hemorrhoids, fecal incontinence, colon cancer, they're all caused by not eating enough fiber.
+[00:23:36] And this is very useful.
+[00:23:38] How many of you know what kind of food has fiber in it?
+[00:23:42] What kind of food has fiber in it?
+[00:23:44] It turns out plants have fiber in them and how much how much fibers in any animal product you care to name?
+[00:23:50] 0.
+[00:23:51] So every single patient I see pretty much gets a 30-second lecture on the advantages of a plant-based diet, and we extend this beyond their hemorrhoids to also talk about their diabetes and their high blood pressure, et cetera.
+[00:24:01] It doesn't take long.
+[00:24:02] But then that leads into further discussions.
+[00:24:04] This is the fiber form I give them, and I do ask them what their Bristol stool scale is, and I ask them every single time so I know if they're getting enough fiber.
+[00:24:11] They think it's hilarious.
+[00:24:13] What about smoking cessation?
+[00:24:15] Every single patient who comes into my office, I ask them if they want to quit smoking, if they smoke.
+[00:24:22] And it turns out they all want to quit.
+[00:24:25] And so the next question is, great, give me your cigarettes.
+[00:24:28] And then you find out who really wants to quit.
+[00:24:32] And it's not all of them, but those who are willing to give me their cigarettes and their lighter right then and there, I have a specific pathway of care that we go down.
+[00:24:40] All I do is print off the PDF of the old five-day plan to quit smoking off the internet.
+[00:24:45] I got it from University of Wisconsin Healthcare System.
+[00:24:47] They still use it as their preferred system.
+[00:24:49] And so I just print it out and we go over it with the patient and I have a secret weapon.
+[00:24:54] You wanna see it?
+[00:25:00] You couldn't hear it, but that's Amy and Michael.
+[00:25:02] And I take cigarettes home with me and the lighter.
+[00:25:06] And we alternate who gets to throw away what, because they argue about that a little bit.
+[00:25:09] And Amy just threw away the lighter, and Michael just threw away some cigarettes.
+[00:25:12] And then we pray that Jesus will help that person quit smoking.
+[00:25:16] And he actually videos them throwing it away and then sends that video to the patient.
+[00:25:20] Yeah.
+[00:25:21] 1 patient thought that was such a good idea, she got all of her 3 kids to make videos as well.
+[00:25:26] And all throughout the first several days she was just watching videos all day long.
+[00:25:29] Mom, quit smoking.
+[00:25:31] Mom, quit smoking.
+[00:25:34] It works really well.
+[00:25:38] Finally, dinner with the doctor.
+[00:25:40] This is just an example flyer.
+[00:25:41] This goes every month and every single patient who has any lifestyle concern, I don't have time to give them an entire lecture on diabetes during a short office visit for hemorrhoids or fissure or something of that nature, but they all get a flyer and I encourage all of them to come and we'll talk about that in just a moment here.
+[00:25:58] Finally, follow up.
+[00:25:59] Again, we're trying to set smart goals and if you don't document you'll have no idea whether or not you met your goals.
+[00:26:05] It's important to do that.
+[00:26:07] I'll give you an example of a failure and that's dinner with the doctor.
+[00:26:10] Remember my goal is that how many of my patients would go to that?
+[00:26:14] 5%.
+[00:26:15] I've probably seen I don't know 900 patients my first year in practice and I sat down and looked at my numbers and I probably invited about 250 of those to dinner with the doctor.
+[00:26:24] So first of all that's a problem, that number is low.
+[00:26:27] 0 of those patients actually came to the event.
+[00:26:30] So I felt bad about that and I evaluated my system of care.
+[00:26:34] There were a variety of reasons for that.
+[00:26:36] First, I didn't always have a flyer to give them.
+[00:26:39] So I've worked with those who are actually running that event to make sure I have the flyers earlier.
+[00:26:46] Second, it's at a distance from my office.
+[00:26:48] Many patients probably don't want to drive there.
+[00:26:51] Third, some patients I forgot to ask.
+[00:26:54] And fourth, it's not always me giving the lecture.
+[00:26:57] Frequently, it's another physician and may not have something to do with Why it is they're actually seeing me.
+[00:27:02] And so I've changed my system of care.
+[00:27:04] Now, my MA, when they room the patient, is going to give every single patient a flyer, make sure we always have them available.
+[00:27:11] In the future, I need to run a program myself, probably from within my clinic, to actually get patients to come.
+[00:27:18] And so those are some of the changes that I've made.
+[00:27:21] It's not all failure though.
+[00:27:22] I'm really happy with praying with staff.
+[00:27:24] Rachel will talk about this in a moment because she's done a better job in taking it to the next level.
+[00:27:29] But praying with staff is very powerful and it's become a very meaningful time because several of my MAs have had serious life events, parents that are having strokes and struggling with addictions and things of that nature.
+[00:27:45] And so it's become a very meaningful time for us.
+[00:27:48] And I do think that we're praying 100% of the time.
+[00:27:51] And smoking cessation, I'm actually pretty excited about that.
+[00:27:54] I don't give any drugs.
+[00:27:56] I don't do any intensive lifestyle counseling like you could get within a more intense stop-smoking environment, all I do is give them a PDF document, talk with them for 5 to 10 minutes, and take their cigarettes home and throw them away and pray.
+[00:28:12] And currently anyway, about 50 to 60 percent of my patients are able to stop smoking and sustain that at least out for 2 or 3 months.
+[00:28:21] I have not measured long-term outcomes, but that's pretty good for a minimal amount of effort.
+[00:28:29] Rachel's gonna talk about urgent care.
+[00:28:31] So currently, I'm working 2 to 3 shifts a week at an urgent care.
+[00:28:37] And this is the reason I'm now working at an urgent care.
+[00:28:42] As a hospitalist, it was just the schedule was too chaotic for our family, much as I enjoyed it.
+[00:28:48] But I am enjoying the consistent schedule, and I'm very excited that with a consistent work environment, it's allowed me to actually execute some SMART goals.
+[00:28:58] So with urgent care, It's shift work.
+[00:29:01] It's acute care.
+[00:29:02] I don't control.
+[00:29:03] Excuse me.
+[00:29:04] It's acute care and I don't have control over my office setting I'm an employee I Also have minimal long-term follow-up the patients are in and they're out and they follow up with their pediatrician But I do have very consistent interactions with my staff.
+[00:29:22] So I've actually made it my goal to reach my staff.
+[00:29:26] So my first goal was to provide an invitation to church event to staff, which for me is a nurse and a secretary, with the goal of at least 1 attending 1 event in a six-month period.
+[00:29:37] My second goal was to pray before every shift with my staff.
+[00:29:42] So goal number 1, I met actually in 3 months.
+[00:29:45] 1 of my secretaries attended dinner with the doctor with her boyfriend and really enjoyed it and said she was going to continue attending.
+[00:29:53] Goal number 2, I met after 1 month.
+[00:29:56] Now goal number 2 was great because I work for a Christian organization and they actually encourage you to pray with your staff before work.
+[00:30:04] Even though most physicians actually don't do that, it was at least encouraged, so there was a precedent set.
+[00:30:12] I've met my goals now, so what do I do?
+[00:30:17] Well, let me tell you a little story.
+[00:30:19] I have 2 different nurses.
+[00:30:21] 1 of them just loves our prayer sessions.
+[00:30:24] I mean she talks about it, she's excited.
+[00:30:26] When I get there she's there to remind me right away.
+[00:30:30] The other 1 just didn't seem to really care.
+[00:30:32] I mean, she didn't say anything negative, but I could tell she really just didn't seem into it and was open that she wasn't a Christian.
+[00:30:41] She was polite, but didn't seem really into our prayer sessions.
+[00:30:45] 1 night, that nurse came to work and she looked completely stressed out.
+[00:30:50] Completely.
+[00:30:51] And she has a lot of reason to be stressed.
+[00:30:53] She has 3 children.
+[00:30:55] She and her husband just foreclosed on their house.
+[00:30:58] They now live with her in-laws and financial things are getting so tight, they're going to be declaring bankruptcy.
+[00:31:05] So, we had a bit of a lull in patience.
+[00:31:07] She comes to my room, she says, Dr.
+[00:31:08] Nelson, I am so stressed, and I've got to get an outlet.
+[00:31:13] What do you think about journaling?
+[00:31:17] And I said, journaling's great!
+[00:31:19] And for the next 15 minutes, I completely went off about how wonderful journaling is and I talked and talked and talked and talked and talked and talked about journaling.
+[00:31:28] And then we got busy with patients.
+[00:31:31] That night as I was praying, it suddenly hit me that I'd missed this great opportunity to meet her needs and witness.
+[00:31:39] Instead, I'd blown it just talking about journaling.
+[00:31:42] Well, I kind of argued with God.
+[00:31:43] I was like, God, I don't want to turn her off.
+[00:31:45] If I talked about praying, she probably wouldn't be interested because she's told me she's not a Christian, so I wouldn't want to offend her and we kind of got in this little argument.
+[00:31:54] Well, a few days later, this MA comes to me.
+[00:31:58] We had a bit of a lull in patience and she tells me, you know, Dr.
+[00:32:02] Nelson, I just wanted to tell you, I actually really appreciate our prayers before clinic.
+[00:32:08] I didn't grow up praying.
+[00:32:10] My parents never attended church, and I'd really kind of like to learn how to pray.
+[00:32:16] In fact, Dr.
+[00:32:17] Nelson, do you remember the night I came to you and I was completely stressed out and we talked about journaling?
+[00:32:24] Well, on my way to work that night, I was so stressed and I remembered how you pray before clinic and I always feel a little better after you pray.
+[00:32:33] So I actually said my very first prayer on my way to work that night.
+[00:32:40] I felt about this big.
+[00:32:45] I'm thankful God gave me an opportunity to redeem myself, or sorry, not myself, but redeem the time.
+[00:32:51] But I realized I needed to carry the goal to the next level and make another goal.
+[00:32:57] So I'm happy to tell you that I'm able to share Bible story CDs with this nurse.
+[00:33:02] She's anxious to learn about the Bible.
+[00:33:04] I'm also sharing some financial peace seminars with her.
+[00:33:09] In addition, with the rest of my staff, I've discovered the Ebola and ISIS crisis have been great opportunities to share.
+[00:33:16] We've been reading Psalms, like Psalm 91.
+[00:33:19] We've also had some discussions about Bible prophecy.
+[00:33:22] And I've been able to actually share links with them so they can learn about Bible prophecy for themselves.
+[00:33:28] So I'm really excited about taking it to the next level.
+[00:33:31] And we'll see where it goes.
+[00:33:36] So Ebola's good for something.
+[00:33:38] You can flip to the next slide.
+[00:33:42] So what about surgery?
+[00:33:43] How many of you in the audience do surgery in the operating room?
+[00:33:48] Okay, well this will be the short part of the talk then, I guess.
+[00:33:53] Not too many.
+[00:33:53] Those of you who do know, you have very limited control over the system.
+[00:33:56] There's so many systems of care around you, you just kind of go along.
+[00:34:00] My goal that I set was to pray with 100% of the patients who wanted it before surgery.
+[00:34:05] And that brings me to kind of a funny story.
+[00:34:08] I'll tell on myself, I guess.
+[00:34:11] It's a little humiliating in retrospect, I suppose.
+[00:34:14] So remember all those goals I had last time that I set just starting out in practice?
+[00:34:19] Well, this was 1 of them.
+[00:34:20] I want to pray with 100% of my patients who, you know, before surgery who want it.
+[00:34:24] And that first week I still remember my very first patient.
+[00:34:26] He came in and he had hemorrhoids, just like All of my patients have hemorrhoids.
+[00:34:32] And so I examined him, did that thing, I stepped out, let him get dressed.
+[00:34:36] I'm coming back in to tell him that he needs an operation for his hemorrhoids because they're so big, all the fiber in the world isn't going to cure him.
+[00:34:42] So I know now in retrospect, I'm sure this is the way it came across to him.
+[00:34:49] I walked back into the room and, you have hemorrhoids.
+[00:34:53] Let us pray.
+[00:34:57] And he politely declined.
+[00:35:00] Can you believe it?
+[00:35:03] And well, the rest of that week, my next patient had hemorrhoids too.
+[00:35:11] And they declined prayer as well.
+[00:35:13] And well, My first week was, I changed my system, we'll put it that way.
+[00:35:19] What works a lot better, I've discovered through a little trial and error, I have a prehabilitation sheet for surgery.
+[00:35:25] Any patient who's going to have an elective operation, especially big abdominal operations, I have a whole sheet that I give them.
+[00:35:32] Talks about optimizing their outcomes.
+[00:35:35] Talk about diet.
+[00:35:36] Talk about exercise.
+[00:35:38] Using an incentive spirometer pre-op.
+[00:35:40] Try to decrease their risk of nosocomial pneumonias.
+[00:35:43] We talk about a few other things and then we talk about stress reduction.
+[00:35:47] And 1 of the things I offer them as far as stress reduction goes is, I mean, I'm happy to pray with you before surgery if that's something that would be helpful for you.
+[00:35:55] I believe in prayer and I and most of my patients in Tennessee are Christian and they are very happy to have me pray with them.
+[00:36:05] In the operating room, of course, the patient's asleep, the way I like them.
+[00:36:09] And so you can't really witness to the patient.
+[00:36:14] I'm known as the doctor who only listens to classical music in the OR.
+[00:36:17] I don't know what statement that makes to people, but I just can't handle some of the other music that goes on in there.
+[00:36:22] And it's a great time to have spiritual discussions with staff.
+[00:36:25] This is also kind of funny.
+[00:36:26] What are we studying in Sabbath school right now?
+[00:36:29] Book of James, That's right.
+[00:36:31] So it's just recently here that we were starting out the book of James about letting patients have her perfect work, that you may be perfect and entire, wanting nothing.
+[00:36:43] And well, Rachel can tell you maybe that's the challenge of mine.
+[00:36:46] I don't know.
+[00:36:47] She can speak for me, I guess.
+[00:36:49] And I was just sharing with the scrub tech and the circulator that, you know, I shared the Bible text, and you know, I want to be a more patient person.
+[00:36:59] And They got this funny look in their face and they said, really Dr.
+[00:37:03] Nelson?
+[00:37:05] We can help you with that.
+[00:37:08] That's what they said.
+[00:37:09] And so it's a great time for spiritual discussions with staff.
+[00:37:15] This is an area I need to work on.
+[00:37:17] Post-op, I need to develop pathways of spiritual care more.
+[00:37:20] I have pathways for physical care for the vast majority of my patients, but I know that I have room for improvement here.
+[00:37:28] Even patients who didn't decide to quit smoking, If they have a major abdominal operation, they're stuck in the hospital 4 or 5 days, they just quit smoking.
+[00:37:36] Why not help them continue to quit smoking for the rest of their life?
+[00:37:42] I need to improve spiritual interventions that I give to my patients in the immediate post-operative period.
+[00:37:47] And in my case, clinical follow-up is fairly limited, especially for anorectal patients.
+[00:37:51] I see them pre-op, I see them in the operating room, and I usually see them only once post-op.
+[00:37:56] But that's a chance to reinforce whatever changes they've made and reinforce the need for them to come to dinner with the doctor or any other interventions that we've gone over with them.
+[00:38:08] As you've probably gathered from what Rachel and I have been sharing, the way our practices are set up, our goal is to extend our friendship and our relationship with our patients outside of our clinical practice because our clinical practice is fairly brief.
+[00:38:24] What we need to do is invite them to programs like financial planning seminars, like Dinner with a Doctor, other programs outside of our clinical setting so that we can form longer term relationships with them.
+[00:38:39] And so that's our goal.
+[00:38:41] Dinner with a Doctor and Bible studies are 2 of those.
+[00:38:45] Finally in conclusion, there was a wise surgeon, I know you've all heard this and applied it to your own settings, who was once asked how it was he always seemed to make the good decision, the right decision, whether it was in the office or in the operating room, he made the right decision.
+[00:39:03] And his answer was, experience.
+[00:39:08] Well then the next question is how do you get experience, and how do you get experience?
+[00:39:11] By making lots of?
+[00:39:13] Bad decisions.
+[00:39:14] Bad decisions, or I heard stupid decisions here as well.
+[00:39:18] Yeah, that's true.
+[00:39:18] And Rachel and I have done the same thing.
+[00:39:20] Rachel's going to briefly share our story and some of the complications that we've had along the way.
+[00:39:26] If you want our full story, go to the AudioVerse website.
+[00:39:30] Amen 2012.
+[00:39:33] The talk I gave, I actually told our full story.
+[00:39:36] But basically, gaining experience for us was very difficult.
+[00:39:40] And as we discovered, most of the time a system flaw isn't revealed until a period of crisis.
+[00:39:46] As medical students, Eric and I thought we were the gift, God's gift to the medical mission community.
+[00:39:52] We were actively giving Bible studies, we were sharing with patients.
+[00:39:56] In general, we thought we were doing a great job of witnessing.
+[00:40:00] But unfortunately, both of us had major flaws that we didn't realize we had.
+[00:40:05] We weren't aware of them.
+[00:40:06] And we really had smooth sailing through med school.
+[00:40:08] We were both AOA.
+[00:40:09] We were both top of our class.
+[00:40:11] Eric wanted urology.
+[00:40:12] I wanted dermatology.
+[00:40:14] And we thought we were doing great.
+[00:40:16] Then neither of us matched.
+[00:40:19] Not at all.
+[00:40:21] And then I did my backup plan, which was pediatrics.
+[00:40:25] Eric had no backup plan, so he applied for urology again and didn't match.
+[00:40:30] And he applied for it again and didn't match.
+[00:40:33] Those were really tough, depressing times for both of us.
+[00:40:38] And to make things worse, we both started getting bad evaluations about our interpersonal skills.
+[00:40:45] Now, the first few evaluations, we thought, well, we're just getting persecuted for righteousness sake.
+[00:40:51] And we thought.
+[00:40:55] But when you get 345 different people all saying the same thing, we begin to realize maybe we were the problem, not the evaluator.
+[00:41:11] So we had a period of real deep depression as we realized we had some basic interpersonal skills to develop.
+[00:41:21] Basic.
+[00:41:24] So we started reading Ministry of Healing in contact with others.
+[00:41:29] That's a great chapter, we read it many, many times.
+[00:41:32] We had a few sessions with a psychologist.
+[00:41:35] We had some trusted friends that we talked with, and we spent hours in prayer with God, and we slowly began to see our major blind spots.
+[00:41:47] And we discovered that complications can teach you if you're willing to learn from them.
+[00:41:51] I pray we did, and I pray we continue to.
+[00:41:58] Everyone is going to have some complications to air as Human.
+[00:42:02] Speaking of which, let's finish our story by talking about the healthcare system again.
+[00:42:10] Those of you who are familiar with the to Air is Human Institute of Medicine Report, remember it came out in 1999.
+[00:42:17] This is the first paragraph from it.
+[00:42:20] Health care in the United States is not as safe as it should be.
+[00:42:24] At least 44, 000 people, and perhaps as many as 98, 000 people, die in hospitals each year as a result of medical errors that could have been prevented.
+[00:42:35] Preventable medical errors in hospitals exceed attributable deaths to such feared threats as motor vehicle wrecks, breast cancer, and AIDS.
+[00:42:44] I'm sure Most of you remember the big public outcry that came along with this Institute of Medicine report.
+[00:42:51] And those of you who remember it, remember the main point of this report was the reason that patients unnecessarily die in hospitals had nothing to do with bad doctors, poor training, poor facilities, purposely abusive physicians who are trying to help their patients die.
+[00:43:10] It's none of that.
+[00:43:11] The whole reason that patients unnecessarily die is systems issues, poorly designed systems of care that could be improved.
+[00:43:23] Well, as in the medical, what about the spiritual?
+[00:43:27] There are thousands upon thousands dead in trespasses and sins.
+[00:43:32] Thousands are dying, unwarned and unconverted.
+[00:43:37] Who will render an account for these souls?
+[00:43:39] God calls for workers who will labor for those who know not the truth, who will rescue those who are out of the fold.
+[00:43:49] Thousands pass through our office every day who are unwarranted and unconverted.
+[00:43:54] And it is a systems issue that needs to be addressed.
+[00:44:01] I hope that we can learn some lessons from the ACGME.
+[00:44:04] We need to approach this in a systematic manner.
+[00:44:07] Sometimes I think that in the name of waiting for the Holy Spirit to speak to us, we just kind of ignore the patients until there's 1 that's so obvious that, yeah, we have to pray with them, or we have to reach out to them.
+[00:44:18] Friends, we need to put in place systems of care that encourage us, the healthcare providers, to do the right thing every single time.
+[00:44:27] I know we want to, but we haven't put the time into systematically planning to.
+[00:44:33] Our challenge to you today is very simple.
+[00:44:36] Put as much time and effort into your systems of spiritual care as you do into your systems of medical care.
+[00:44:47] The stakes are higher, as much higher as heaven is higher than the earth and the rewards are much greater, as much greater as an eternal reward is compared to anything that this earth has to offer.
+[00:45:01] Systems of care, spiritual systems of care.
+[00:45:05] Let's pray together.
+[00:45:10] Dear God, I ask that each person here will, in a very practical way, consider what the worldly children of this generation have to teach us about spiritual care.
+[00:45:26] Help us to put more time and effort into things that really matter compared to those who don't really understand what really matters and how much time and effort they put into their systems of medical care.
+[00:45:40] Help our eyes to be open to see things as they really are.
+[00:45:45] Help us to set very clear goals for ourselves.
+[00:45:48] Help us to evaluate ourselves.
+[00:45:50] Do we really have the level of competence that you expect for us as medical missionaries?
+[00:45:57] We thank you for this time together and we thank you for this conference that can give us time to think about these matters.
+[00:46:04] And I ask that each person here will, because of our time together, make changes that will result in souls saved for your kingdom.
+[00:46:12] In Jesus' name.
+[00:46:17] This media was produced by Audioverse for Amen, Adventist Medical Evangelism Network.
+[00:46:23] If you would like to learn more about Amen, please visit www.amensda.org.
+[00:46:31] Or if you

@@ -1,0 +1,833 @@
+[00:00:00] Well, thank you all for having me.
+[00:00:01] I do appreciate it.
+[00:00:03] My name's Peter Blackburn, as I said.
+[00:00:06] And I grew up in Colorado and went to Union College in Nebraska for undergraduate and then med school at the University of Colorado.
+[00:00:15] I was at Kettering for a transitional year, and then residency at the University of Colorado, and then, yeah, there you go, that's good, and then did a vitreo retinal fellowship at the University of Kentucky, and then ended up staying there, and so I've been there since about 2004.
+[00:00:32] So I get to teach medical students and residents and fellows and see a lot of patients in Appalachia and in central Kentucky.
+[00:00:42] So my theme for the talk really is God's faithfulness.
+[00:00:45] And this is sort of an introductory part of this.
+[00:00:49] And often, you know, we're asked for titles before we give a talk way in advance.
+[00:00:54] And then as you develop your talk, often your title has nothing to do with what your talk is about.
+[00:01:00] And so that's what's happened in this.
+[00:01:02] And so really if I was to rename this, it would be God's faithfulness.
+[00:01:06] And he's faithful no matter if we're faithful or not, he is faithful.
+[00:01:11] And so let's say a word of prayer.
+[00:01:13] Lord, I thank you so much for your love and your watch care and I ask that you would be with me this morning and so much that I've learned already here and I pray father that you would just send your Holy Spirit to be here in our room as we talk in your name I pray amen Psalms 37 says trust in the Lord and do good.
+[00:01:34] Dwell in the land and feed on his faithfulness.
+[00:01:37] Delight yourself also in the Lord and he shall give you the desires of your heart.
+[00:01:42] Commit your way to the Lord, trust also in him and he shall bring it to pass.
+[00:01:47] He shall bring forth your righteousness in the light and your justice as the noonday." So full disclosure, this is my first Amen Conference, so you all actually should welcome me rather than me welcoming you.
+[00:02:02] So yeah, there you go.
+[00:02:04] There you go.
+[00:02:06] And I've learned a lot.
+[00:02:07] This was a very, very nice presentation.
+[00:02:09] Thank you so much.
+[00:02:11] And lots that I've heard so far.
+[00:02:12] So I appreciate that.
+[00:02:14] And my contribution today, God willing, is that what God has really done in my life.
+[00:02:20] So it's more of a testimony over the last few years of what God has done in my life.
+[00:02:25] And so part of that presentation is talking about OCT, and I really didn't know who to expect to be here today, and so I thought maybe it would be a little bit of a primer.
+[00:02:34] It's obviously not.
+[00:02:35] We all have professionals, so yeah, so we can probably speed through that really quick because you guys probably know the same amount as what I'll be saying, so my apologies for that.
+[00:02:46] But I wanted you to understand OCT, or wanted anybody that was in here to understand OCT, because the story that I tell at the end is a really good juxtaposition of technology and God's faithfulness.
+[00:02:58] And so, OK, We'll move along here.
+[00:03:01] So Greg Lee is a fellow that used to work with me.
+[00:03:04] A really nice guy.
+[00:03:05] He's in Atlanta, Georgia now practicing.
+[00:03:08] But he sent this talk to me while we were in Mongolia, actually.
+[00:03:11] This is the talk that I presented for the residents in Mongolia.
+[00:03:15] I have no disclosures for this.
+[00:03:17] This is where I work at the University of Kentucky in the Shriners Building.
+[00:03:22] This is our team, and if you find my picture in there, you'll see that I look younger then than I do now, because that was quite a few years ago.
+[00:03:32] So OCT, and that's what we're gonna talk about in this first few minutes, and some of the things that OCT does for us.
+[00:03:39] So some of the history of OCT, it was developed in the early 90s at MIT and at Tufts in Boston.
+[00:03:47] And the first was the Stratus that came out.
+[00:03:50] I call it the Pac-Man OCT because it's so pixelated and gives you a little bit of information but not a lot.
+[00:03:57] In 2006, they came out with the Spectral Domain OCT which gave us a lot more information, and it's just a much higher level of information that we give.
+[00:04:07] If you do a PubMed search on OCT, you will find about 20, 000 articles between 2000 and now.
+[00:04:14] So It's a very common modality that people use to evaluate retinal disease.
+[00:04:21] This is sort of the physics of OCT, and we won't spend a lot of time on there.
+[00:04:25] In fact, it's easier if we look at a picture.
+[00:04:28] And so a ray of light comes into the eye.
+[00:04:30] It bounces off all of the ocular structures, it's then compared with a regular or a standard of ray of light, and it generates an A-scan.
+[00:04:42] And then when we put lots of A-scans together, what we get is, of course, a B scan.
+[00:04:51] And so when you have the B scan, then you can look at, that actually starts to look like an eye, and you have some different pathology that you can look at, like this nevus that we're looking at there.
+[00:05:01] So what does an A scan or B scan have to do with an OCT?
+[00:05:05] Well, the OCT is basically just lots of A scans that are performed by the computer.
+[00:05:11] And so the Stratus or the time domain OCT performs about 400 A scans per second.
+[00:05:17] And that's what gives us that pixelated figure.
+[00:05:19] And you can see the different layers of the retina.
+[00:05:22] You can see the choroid, different things like that.
+[00:05:25] Spectral domain OCT increases that number to about 18, 000 to 70, 000 A-scans.
+[00:05:31] And you can see this is the image that we get.
+[00:05:34] This is a pathology slide.
+[00:05:36] And you can see it's actually not bad, right?
+[00:05:39] And when we compare the pathology slide to the OCT that's generated.
+[00:05:44] And These are some more examples of different types of OCTs, the Sirius, the Heidelberg, and the OptiView.
+[00:05:51] If we look at the swept source OCT, which is sort of the standard now, you can see it's 100, 000 or 250, 000 A scans per second, and that's how we get this kind of detail.
+[00:06:02] We get this vitreous detail, which is optically clear.
+[00:06:06] You can see the choroidal vasculature really well.
+[00:06:09] And the retinal layers and the banding of the inner retina and the outer retina are very abundant.
+[00:06:15] So different types of scans that we do, you're probably familiar with some of these, the cube scan, the raster, the grid, all of those different types of scans that we use, and the different terminology that we use, hyperreflective, shadowing, windowing, all of these things.
+[00:06:28] It's really good at edema, fluid, and PEDs and things like that.
+[00:06:34] So the types of findings that we get, we can get.
+[00:06:38] So this is a patient with geographic atrophy and macular degeneration.
+[00:06:42] And you can see this window type defect where The scan just goes all the way through the choroid because there's nothing to stop it.
+[00:06:48] So it's like a punched out lesion in the macula.
+[00:06:52] Here we see an epiretinal membrane with this tractional forces that are placed on the retina and how the retina is pulled up into that.
+[00:06:59] You can see the color scheme up here where it shows the edema.
+[00:07:03] It's very good at, OCT is very good at looking at different types of leakage, intraretinal leakage and diabetic macular edema, also with age-related macular degeneration with these pigment epithelial detachments and subretinal fluid.
+[00:07:17] And so the hallmark and what we're going to talk about mostly today is vitreomacular adhesion or interface problems.
+[00:07:24] And you can see here is adhesion where there's, it's not evident to me, but I don't know if it is to you or not, but you can see how the vitreous is attached to the retina in this place.
+[00:07:34] Here it starts to pull a little bit more, and here we start to have a macular hole formation.
+[00:07:41] So the types of scanning errors that we can get, just to go through this quickly, you can get movement errors where the patient moves.
+[00:07:47] You can see here you have 2 foveas, not really anatomically correct.
+[00:07:51] Here you can get segmentation errors where the computer draws the line in the wrong area.
+[00:07:56] And so it might show edema where there's really no edema there.
+[00:07:59] So you have to look for that.
+[00:08:02] Decentration in macular edema is very common where they put the fovea in the wrong place.
+[00:08:08] They'll put it under the PED or something along those lines.
+[00:08:11] A blink defect gets in the way if you're trying to see something.
+[00:08:14] That's a blink that's in the middle of the scan, or vignetting, where the outer edges of the scan are just not strong enough to get you a good image.
+[00:08:24] OCTA is used a lot.
+[00:08:26] In fact, in San Francisco at our academy last week, I was a presenter that said, you have to have an OCTA to be able to practice retina.
+[00:08:34] I think that's overstating it a bit now, but it's really a good tool.
+[00:08:39] The concept of an OCTA or an OCT angiography is that it takes 2 total scans and then compares those to each other.
+[00:08:47] And any difference that it picks up is placed on movement of red blood cells.
+[00:08:53] And so they can magnify those, and we get, actually, like a fluorescein angiogram.
+[00:08:58] But it's a non-invasive test, So no dye has to be injected.
+[00:09:02] And yet we can see the vasculature here really well.
+[00:09:05] And you could look at different layers of the vasculature.
+[00:09:07] You can look at the inner retina.
+[00:09:09] You can look at the middle part of the retina, or the outer retina, and even into the choroid.
+[00:09:13] And you can see sort of the pathophysiology that is done that's really nice here.
+[00:09:18] You can see a branch retinal vein occlusion where there's no blood flow to the retina.
+[00:09:22] You can see a choroidal neovascular membrane, all non-invasively.
+[00:09:26] And so, oops, I went too fast.
+[00:09:29] Let's see.
+[00:09:31] Yeah.
+[00:09:31] And so what's nice about that is you can really show patients pathology and you can show it to them quickly.
+[00:09:37] You can say, hey, look, this is what's happening to your retina because of your diabetes.
+[00:09:41] The same thing is happening to your feet, it's happening to your kidneys, it's happening everywhere.
+[00:09:45] You need to control your sugars.
+[00:09:46] And so that's basically, that's my spiel that I give them.
+[00:09:49] Let's work harder because your A1C of 10 is not cutting it.
+[00:09:55] So intraoperative OCT is something that we're starting to use now.
+[00:09:58] I trialed 1 the other week and in the OR, it's not going to be readily available because it costs $200, 000.
+[00:10:05] But it's really cool technology because you can see what you've peeled, you can see the tissue that you've removed as you're doing it.
+[00:10:11] So it's real-time data.
+[00:10:14] Okay, so I'm going to, let's see, I'm going to fly through these cases actually really quickly till I get to the 1 that I want to talk about.
+[00:10:22] And so this is an 85-year-old with an epiretinal membrane.
+[00:10:25] Can't really see that on here.
+[00:10:27] You know, if you look just at the picture, things look really pretty normal, 2040 and 2025 in the left eye.
+[00:10:33] But if you look at the OCT, you'll see there's a little vitreomacular traction right there.
+[00:10:38] And he's 2040 in 2009.
+[00:10:41] And then we'll watch the progression as he gets a little worse at 2050.
+[00:10:45] And then a year later, he's 2040, but that is starting to release.
+[00:10:50] And here it's totally released, and he's back to 2025.
+[00:10:53] So here's VMT that has happened, released on its own.
+[00:10:57] We didn't have to do anything.
+[00:10:58] We just watched it over time.
+[00:11:00] And that happens.
+[00:11:02] So these are the different types of vitro, talk about posterior vitreous detachment and floaters and a normal aging process that can be accelerated by trauma or surgery or high myopia, inflammation, different things that produce a PVD.
+[00:11:18] Interruption of a normal PVD process can happen and can cause some of these anomalous things that will develop, or vitreoretinal interface problems.
+[00:11:30] Going through what happens in a PVD, the liquefaction of the vitreous, it starts as early as 4 years old, increases in the teens.
+[00:11:38] 20% of the vitreous at that point is actually liquefied.
+[00:11:42] By age 70, greater than 50% of the vitreous is liquefied.
+[00:11:46] There we go.
+[00:11:47] No worries.
+[00:11:48] Yeah, there you go.
+[00:11:51] So weakening of the vitreoretinal adhesions helps to produce some of these pathology states that we see.
+[00:11:58] And so when they all release, you get a complete PVD and Weiss ring formation.
+[00:12:03] When they don't all release, then you start to see vitreomacular adhesion or vitreomacular traction or macular hole formation.
+[00:12:10] So these are the different stages of a PVD, different pictures that we kind of look at.
+[00:12:15] And you can see as the vitreous separates.
+[00:12:19] PVD is not just an acute process.
+[00:12:21] It's a culmination of liquefaction and weakening of the vitreous adhesions and forming of a Weiss ring.
+[00:12:29] An anomalous PVD produces some of these things, like vitreous traction and epiretinal avascular proliferation.
+[00:12:36] And they're not mutually exclusive.
+[00:12:37] You can get both of those.
+[00:12:38] You can get vitreous traction and an at the same time.
+[00:12:43] So these are the different disease states and I've got pictures of them.
+[00:12:46] VMA and this is, oh this is terrible, but this just popped into my head.
+[00:12:53] You can all, if you're struggling to find a billing reason for an OCT, VMA is your answer because you can see that all the time.
+[00:13:00] Sorry, that was just my, well, that's terribly cynical in this setting, but there you go.
+[00:13:07] Let's see.
+[00:13:09] Vitreomacular traction, where you actually see some edema in the retina.
+[00:13:13] And then full thickness macular hole formation, where the vitreous has actually pulled the layers of the retina apart.
+[00:13:20] Formation, where you get this fibrous proliferation on the surface of the retina.
+[00:13:24] Most of those stay stable, and the vast majority of ERMs don't progress.
+[00:13:27] And you can just watch them, and they really don't need surgery.
+[00:13:31] Occasionally, they will.
+[00:13:34] Lamellar hole formation.
+[00:13:35] Again, most of these don't respond very well to surgery, and you end up just telling folks, this is what your vision is.
+[00:13:43] So the different stages, we have the gas stages of vitreomacular or of macular hole on this side and the new classification on this side.
+[00:13:50] If you guys were residents we'd quiz you about that but you're not so we'll just kind of leave it at that.
+[00:13:55] Yeah and so this was a case of a patient who had a macular hole here 2200, 57 year old female, decreased vision for a month.
+[00:14:05] She had, this was her OCT with a macular hole.
+[00:14:09] And she had surgery.
+[00:14:11] Her hole closed, and she got back to 2030.
+[00:14:13] So pretty good.
+[00:14:15] Her risk in her fellow eye is 3% to get a macular hole in that eye.
+[00:14:20] And so what we did was we watched her.
+[00:14:22] 1 month post-op in her left eye, she's 20-40.
+[00:14:26] 6 months later, in her non-operative, the contralateral eye, you can see this.
+[00:14:31] She's starting to develop a little vitromacular adhesion.
+[00:14:34] She's still 20-30.
+[00:14:36] 6 months after that, she's still 20-30, maybe just a little bit more pulling on that.
+[00:14:41] 2 years later, you really start to see that there's some traction and some edema, but she's still 20-30, so we keep watching.
+[00:14:50] 4 years post-operative surgery in the other eye, she's still 20-30, but she has increasing metamorphopsia because of this little bubble of fluid there.
+[00:15:00] And then 1 year after that, she's 2080 and she has this full thickness hole.
+[00:15:04] And so she is part of that 3% that went on to get a hole.
+[00:15:08] And so she- What would the difference if you had gone in and tried spelling?
+[00:15:12] You know, and I will do that if they're complaining enough.
+[00:15:15] If they're 2020 or 2030, and they kind of got to talk me into surgery and so I'll say look is your how bad is your metamorphopsia and if it's bad enough sure we'll do it.
+[00:15:29] Not very many of them in fact a lot of them were released And so that's why we kind of end up watching them.
+[00:15:35] In a perfect world, would you look back and say, if I had to do it over, I would have watched it?
+[00:15:40] Well, and absolutely.
+[00:15:42] Because, and the reason is that 2080i, you get that hole to close, they may not get back to 2030.
+[00:15:48] They may only get back to 2040 or 2050.
+[00:15:50] So you've made them wait and you've actually sacrificed a couple of lines of vision that they might have had if you would have operated earlier.
+[00:15:57] And so it's a balance that you have to make and it's a discussion with the patient.
+[00:16:01] Some people aren't bothered by 2040 vision, they're fine with it.
+[00:16:04] But some people, you know, your engineers, whatever, they're going to be bothered by that.
+[00:16:11] So this eye did well, but really only got back to 2050.
+[00:16:13] You can see this is really early post-op, there's a bubble in that eye.
+[00:16:17] So this is my friend, Jay Miller.
+[00:16:22] And Jay is a family practitioner in Sanford, Kentucky.
+[00:16:27] And he went to Union College about 10 years earlier than I did, and then went to Loma Linda.
+[00:16:34] And he delivers about 200 to 300 babies a year.
+[00:16:38] So you can see Jay, if you'd notice closely, he's got a port wine stain or a nevus flamus on that side.
+[00:16:45] Yeah.
+[00:16:46] And so if you could see even a little closer, you would see that he was part of the 20%.
+[00:16:51] So a port wine stain happens in about 0.3% of the population.
+[00:16:56] Of those that have it in a V1 distribution, only about 20% will get childhood glaucoma.
+[00:17:03] Well Jay was 1 of those and he had some treatment but he's totally blind in that left eye.
+[00:17:07] He has nothing.
+[00:17:08] So he's gone through life delivering babies with 1 eye and he's fine with that.
+[00:17:15] But he called me in August of this year and he said, Pete, I need to talk to you about my retina.
+[00:17:21] And I said, your retina?
+[00:17:22] Which 1?
+[00:17:23] And he said, my good eye.
+[00:17:24] And I said, uh-oh, what's going on?
+[00:17:26] So he had seen 1 of my colleagues and he had said, apparently I'm developing a hole in my retina and I can't see in the middle of, I'm missing part of my vision.
+[00:17:37] And so I'm concerned, right?
+[00:17:40] And so his OCT looked like this.
+[00:17:43] And he had this thing pulling up on his retina.
+[00:17:46] And so he was moderately concerned, symptomatic, obviously, saw my colleague and we both, my colleague and I talked and we said, you know, look, you're monocular, you've got this, let's see what happens and we'll just give it a few weeks.
+[00:18:00] So we had him come back a few weeks later and he looked like that.
+[00:18:04] So it had popped off, but he's got this hole.
+[00:18:06] He's actually still 2040, but the only reason he's 2040 is because he's looking around his scotoma.
+[00:18:12] So we're both really nervous and he's nervous, and his wife texted me at 5 a.m.
+[00:18:18] The next morning.
+[00:18:19] She's really nervous and appropriately so, right?
+[00:18:25] Because this is his livelihood, it's everything.
+[00:18:30] So I said, well, let's pray together.
+[00:18:32] So we prayed And he's a wonderful man, a man of God, and I just love the guy.
+[00:18:39] And at this moment, he had multiple things going on in his life with his practice, with at church, the devil was really after him.
+[00:18:47] And so we prayed together about how the devil was after him.
+[00:18:50] And he said, look I'm going to Philly to see my daughter and my grandkids.
+[00:18:54] Why don't I go?
+[00:18:54] I'll be back in a couple weeks and we'll talk.
+[00:18:56] I said, okay.
+[00:18:58] So he came, so we went to Philly And he came back and he saw my colleague again and we were texting as we were seeing it.
+[00:19:05] He said, you know, oh and I missed this part, the week before he came back he was anointed And we prayed over him and we just said, Lord, do with as you will.
+[00:19:20] And he kind of gave it up to God.
+[00:19:21] He said, God, whatever you want to have happen, please just let it happen.
+[00:19:24] I just want to be in your service.
+[00:19:27] And so he came back and he said, you know, I think it might be getting better.
+[00:19:30] And so he came back and it looked like that.
+[00:19:34] So still with this little chunk of vitreous pulled off, but his tissues coming back together.
+[00:19:39] And his vision was 20-25.
+[00:19:42] And he said, I still have the gray spot, but I can start to see through the gray spot.
+[00:19:46] And I told John Kitchens, my colleague, I said this is exactly what we wanted it to look like if we had operated on him.
+[00:19:53] And we said yeah that's right and Jay said yeah.
+[00:19:56] God is faithful, is he not?
+[00:19:58] But I ask you the question, would God still be faithful if that hole didn't close?
+[00:20:07] Yeah.
+[00:20:07] So how often does it happen?
+[00:20:09] So this only, good question.
+[00:20:11] This only happens 3% of the time.
+[00:20:13] So Jay Miller, my friend, and he told me, I'm not killing him, but I told him I was going to tell you this story.
+[00:20:18] And so he's got a condition in 1 eye that only .3% of the population has.
+[00:20:24] And then he got a macular hole in his good eye that only 3% of the population has.
+[00:20:29] And then his eye closed in only 3% of the folks that have that happen.
+[00:20:36] Pretty cool stuff, right?
+[00:20:38] Yeah, yeah.
+[00:20:40] So pretty cool stuff.
+[00:20:41] So, okay.
+[00:20:45] Yeah, okay.
+[00:20:47] So moving on.
+[00:20:48] That's...
+[00:20:49] So he didn't need a vitrectomy.
+[00:20:50] So we just, we just went on with that.
+[00:20:56] And yes, and cataract, and all those things.
+[00:21:00] So he's much better off to not have a vitrectomy in this case.
+[00:21:08] No, Jitria, yeah, I'm not a fan of Jitria.
+[00:21:11] So yeah, I don't think it works too well.
+[00:21:13] So good.
+[00:21:15] Any other questions?
+[00:21:16] Because we're going to leave OCT now and go into the spiritual realm.
+[00:21:20] Okay, all right.
+[00:21:21] So if you have your Bibles or your devices maybe turn to Matthew 14 22 through we're gonna concentrate on on this story And you'll find that in verse 22, Jesus is directing his disciples to get into a boat and go to the other side of the lake to Capernaum.
+[00:21:43] And you know what had just happened here.
+[00:21:45] He had fed 5, 000 men or 10, 000 to 20, 000 people, if you counted everybody.
+[00:21:52] And I don't wanna skip by that because he fed 20, 000 people with 2 fish and 5 loaves, remarkable, right?
+[00:22:00] 20, 000 people is the same number of people that squeeze into Rupp Arena to watch Kentucky play basketball.
+[00:22:05] And they're also the same number of people that fill most of our arenas to do anything, go to concerts, watch any type of sporting events.
+[00:22:14] I have on a weekly basis, about on every Wednesday night, about 20 people that come into my house.
+[00:22:21] And it takes, I can tell you this for sure, it takes about 6 pizzas, 6 large pizzas to feed all of those folks.
+[00:22:28] So I think that 5 loaves and 2 fishes probably wouldn't feed those 20 people that are in my house unless Jesus was there and then it would.
+[00:22:39] Well we take turns.
+[00:22:41] So these people that had just seen this were impressed with the power of God on display that day.
+[00:22:48] And so impressed that they wanted to do something about it.
+[00:22:51] They, if you look at the desire of ages, they wanted to make Jesus their king right then and there.
+[00:22:58] And they tried to, and they started organizing.
+[00:23:01] And guess who went with them?
+[00:23:02] The disciples.
+[00:23:03] The disciples wanted it too.
+[00:23:05] They were ready to join in the multitude.
+[00:23:07] So Jesus sees what's happening and he understands what the result will be.
+[00:23:11] He understands that there's controversy already with the Pharisees and the leaders at that time.
+[00:23:18] And he says there will be starting to fight, there might be bloodshed, a lot of bad things can happen, and it could even inhibit the development of my spiritual kingdom that I'm trying to have happen.
+[00:23:30] So he stops it from happening.
+[00:23:31] How does he stop it?
+[00:23:32] In verse 22, he says Immediately Jesus made his disciples get into the boat and go before him to the other side while he sent the multitude away Jesus immediately sent them away and wanted them to leave So if you continue to read the story in Desire of Ages in chapter 40, the disciples don't immediately leave.
+[00:23:54] They stay and they chat and they talk.
+[00:23:57] And that's not necessarily a good thing when humans talk, is it?
+[00:24:01] When we start to talk a lot.
+[00:24:03] Because what happens is they start to murmur and they start to become dissatisfied that Jesus didn't allow them to make him...
+[00:24:13] He didn't want to be king, but they wanted him to be king right then and they complained.
+[00:24:18] And the Desire of Ages says, the disciples talked until they brought on spiritual darkness on themselves.
+[00:24:25] Nobody else brought it on, but they brought it on themselves.
+[00:24:28] They reasoned, they even reasoned, could Jesus be an imposter?
+[00:24:33] That's how far they got with this spiritual darkness So again, they brought it upon themselves.
+[00:24:38] Why because they chose to linger in doubt.
+[00:24:42] They forgot what Jesus had just done for them in feeding of the 5, 000.
+[00:24:47] We would never do that, right?
+[00:24:49] We would never, ever linger in doubt or questions.
+[00:24:53] In fact, I heard this song mentioned this morning, and I thought of this song as I was thinking of this.
+[00:24:58] On Christ the solid rock I stand, all other ground is sinking sand.
+[00:25:03] We sing that on Sabbath morning, strongly, right?
+[00:25:07] But what happens on Tuesday?
+[00:25:08] What happens on Wednesday when we don't know the outcome?
+[00:25:11] When we read this story, we know how it turns out.
+[00:25:15] When in our own stories, we don't really know what's going to happen at the end of that story.
+[00:25:19] And so I was so glad to see that they're going to talk about the match.
+[00:25:24] There's a young, he's an intern, that's going to actually speak to the match.
+[00:25:28] The match has to be the worst day ever in a medical student's career.
+[00:25:33] There's so much stress, so much pressure on if you're going to match, and where you're going to match, and on these young families.
+[00:25:40] So I had a young medical student that called me.
+[00:25:46] I was a friend of a family and she wanted to do ophthalmology and she's just graduated from Loma Linda this past year.
+[00:25:52] And so she was so excited about ophthalmology.
+[00:25:55] She wanted this to be her career.
+[00:25:56] She wanted to do mission work, all of these things because she wanted to do cataract surgery for folks.
+[00:26:01] And she, But she expressed her concern because there was 1 thing standing in her way, the USMLE score.
+[00:26:09] And her Step 1 scores were not fantastic.
+[00:26:12] And so she was concerned.
+[00:26:13] And so we talked.
+[00:26:15] And we talked for a long time.
+[00:26:17] And I encouraged her, because actually I was 1 of those students, too, that was on the borderline.
+[00:26:23] And so I encouraged her to continue trying.
+[00:26:25] Well, she came and she spent a month with us.
+[00:26:27] And she did the rotation.
+[00:26:29] The residents loved her.
+[00:26:30] The attendings loved her.
+[00:26:31] And she did a lot to dissuade that score.
+[00:26:36] But at the end of the day, she still didn't match.
+[00:26:39] And she was heartbroken.
+[00:26:40] And she said, God, why have you done this to me?
+[00:26:43] You gave me this career, and now it's taken away, and I can't do it.
+[00:26:46] So we talked some more.
+[00:26:48] And so she decided that she was going to do a research year and try to try it again.
+[00:26:52] And so do some research and see if that would bolster, get her some letters and things.
+[00:26:56] And so she she graduated from Loma Linda, she moved out, she was ready to start.
+[00:27:00] And the day before she was to start her research year, she got a call from a residency program that said, you know, we've decided that we want to expand.
+[00:27:10] Would you be willing to move out here next week and start your residency?
+[00:27:15] And she was jumping up and down excited.
+[00:27:17] And she got in her car, she packed up her bags that had just been unpacked like the week before and she drove back.
+[00:27:24] God is faithful, is he not?
+[00:27:27] But would he have been faithful had she not matched?
+[00:27:30] Would he still have been faithful had that not happened?
+[00:27:34] So let's move on.
+[00:27:37] So what did Jesus do?
+[00:27:39] In verse 23 it says, and when he had sent the multitudes away, he went up on the mountain by himself to pray.
+[00:27:48] Did he pray for himself here?
+[00:27:50] The commentary goes on.
+[00:27:52] Let's see, hang on, I think I've got this 1.
+[00:27:54] Yeah.
+[00:27:55] When left alone, Jesus went up into a mountain apart to pray.
+[00:27:59] For hours he continued pleading with God, not for himself, but for men where those, but for men were those prayers.
+[00:28:07] He prayed for power to reveal to men the divine character of his mission, that Satan would not blind their understanding and pervert their judgment.
+[00:28:16] The Savior knew that his days of personal ministry on earth were nearly ended and that a few would receive him as their Redeemer.
+[00:28:24] In travail and conflict of soul, he prayed for his disciples.
+[00:28:28] So he wasn't praying for himself or anything like that.
+[00:28:31] He was praying for his followers.
+[00:28:34] And they needed it, right?
+[00:28:35] Because as he was praying, they were down talking, getting discouraged, and concentrating on disappointment.
+[00:28:41] The disciples had just witnessed a huge miracle.
+[00:28:44] They should have been filled with excitement over that, but they allowed disappointment to fill their minds instead of faith and hope.
+[00:28:51] They forgot the blessing.
+[00:28:53] God gave them something else.
+[00:28:55] God then gave them something else to occupy their minds.
+[00:28:58] We know what happens in the story, right?
+[00:29:00] They get in the boat, and then what happens?
+[00:29:03] A storm is approaching.
+[00:29:04] If you look at verse 24, but the boat was now in the middle of the sea, tossed by the waves, for the wind was contrary.
+[00:29:13] What a great word, right?
+[00:29:14] Contrary.
+[00:29:16] They were terrified.
+[00:29:17] They really didn't have far to go to where they were to meet Jesus, where they were supposed to meet Jesus, but the wind kept blowing them out, further out into the ocean.
+[00:29:26] And they went to the oars, but they weren't making any progress.
+[00:29:30] And so, the desire of ages goes on to say until the fourth watch of the night they toiled at the oars Then the weary men gave up gave themselves up for lost They just gave up they were done for in storm and darkness The sea had taught them their own helplessness, and they longed for the presence of their master.
+[00:29:50] At that moment, everything was forgotten, and they just needed Jesus.
+[00:29:54] They had forgotten all the murmuring that they had done before, and that storm had given them crystal clear focus that all I need is Jesus.
+[00:30:04] The story in the Desire of Ages goes on and it says this, Jesus had not forgotten them.
+[00:30:09] The watcher on the shore saw those fear- stricken men battling with the tempest.
+[00:30:15] Not for a moment did he lose sight of his disciples with deepest solitude his eyes follow the storm-tossed boat with its precious burden for these men were to be the light of the world as A mother tender love as a mother in tender love watches her child so the compassionate master watched his disciples.
+[00:30:34] When their hearts were subdued, their unholy ambition quelled, and in humility they prayed for help.
+[00:30:41] It was given them.
+[00:30:42] At the moment when they believe themselves lost, A gleam of light reveals a mysterious figure approaching them upon the water, but they know not that it is Jesus." So, interesting here, wow.
+[00:30:58] They didn't know that it was Jesus.
+[00:31:00] They just saw this figure walking and they were scared of it.
+[00:31:04] Is there so much there, right?
+[00:31:06] When we see our deliverance that's coming and we don't recognize it.
+[00:31:10] In fact, we're scared of it.
+[00:31:12] That never happens to us and people, right?
+[00:31:14] Where we see something that we're at first scared of but it ends up saving us later on?
+[00:31:19] I can tell you multiple times that that's happened in my life.
+[00:31:22] Jesus came to them in the middle of the night.
+[00:31:25] He had been watching them.
+[00:31:26] And did you catch this verbiage here?
+[00:31:28] As a mother in tender love watches her child, so the compassionate master watched his disciples.
+[00:31:35] Wow.
+[00:31:36] Have you ever seen a mother protecting her young?
+[00:31:40] Does the term Mama Bear ever come into your mind?
+[00:31:43] I have 1 of those in my house.
+[00:31:45] In our house, mama is the disciplinarian.
+[00:31:48] The girls know that if they really want something, they should come ask me first and see what dad says.
+[00:31:54] If they say my room is a mess, I tell them you better get that cleaned up or your mom's going to have a conniption.
+[00:32:03] But I would say this, if you are someone outside of the family and you have and you mess with 1 of those girls, oh heaven help you because all fire and brimstone is gonna come down on your head.
+[00:32:15] And in fact, Jesus watched after them as a mother and tender love watched her child.
+[00:32:23] That's how he watches us too, praise God.
+[00:32:27] So there's this, these are my girls and this is from a few weeks ago.
+[00:32:33] And so there's this 1 principal at their school who does not learn from repetition.
+[00:32:42] Every single, he is the 1 that makes the decision on whether kids get into the higher level math or the lower level math.
+[00:32:50] And each 1 of my kids has been put into the lower level math because of a single point score on a standardized test.
+[00:32:58] And every single time my wife calls and makes an appointment with that principal and he ends up changing his mind after that meeting.
+[00:33:06] And you would think that he would learn, right?
+[00:33:09] That maybe I shouldn't do this.
+[00:33:11] By the third 1, maybe we should just go ahead and put the...
+[00:33:14] No.
+[00:33:15] And I guarantee you he is thankful that we don't have 4 children.
+[00:33:19] And so, yeah, yeah.
+[00:33:23] And so in verse 27, Jesus says, be of good cheer.
+[00:33:27] It is I, do not be afraid.
+[00:33:30] Wonderful words of peace and reassurance that he gives the disciples.
+[00:33:33] Be of good cheer.
+[00:33:34] And Peter, what does Peter do?
+[00:33:37] He does a very typical Peter thing, correct?
+[00:33:40] He says, Lord, if it is you, command me to come to you on the water.
+[00:33:45] It's so Peter here.
+[00:33:46] Unthinking, brash, inappropriate.
+[00:33:49] The pejoratives could really go on and on with what he's doing.
+[00:33:52] But Jesus ignores that and says 1 word, come.
+[00:33:56] He answers in the affirmative, come on out.
+[00:33:59] Even though it's a crazy request, come on out.
+[00:34:02] And what happens next is stated just so flatly in verse 29.
+[00:34:07] And when Peter had come down out of the boat, he walked on the water to go to Jesus.
+[00:34:12] There's no exclamation point, there's nothing.
+[00:34:15] He just walked on the water.
+[00:34:16] And you have to say, really?
+[00:34:18] Come again, say that 1 more time.
+[00:34:21] Because this is a crazy story, that he walked on the water.
+[00:34:24] But we keep reading, don't we?
+[00:34:25] We know what happens.
+[00:34:27] In verse 30, it says, "'But when he says, saw the wind was boisterous, he was afraid, and beginning to sink, he cried out, saying, Lord, save me.
+[00:34:36] It's the same thing that happened earlier with the disciples, right?
+[00:34:40] He took his eyes off of Jesus and became concentrating on the other things, the discouragement that was happening around him.
+[00:34:50] And what happens?
+[00:34:52] Jesus immediately reaches out his hand and caught him and to say, oh you of little faith, why do you doubt?
+[00:34:59] I am here, don't worry, don't doubt, I am faithful.
+[00:35:04] And so and I had to ask 1 question, can you see wind?
+[00:35:08] The verse says he saw the wind.
+[00:35:11] Do we see wind?
+[00:35:12] You don't see wind.
+[00:35:13] No, he just got distracted and his focus was diverted from Jesus and the results of the wind.
+[00:35:20] So in October of 2015, our family decided to take a short-term mission trip.
+[00:35:28] And our church in Lexington had been talking about taking a trip for several years now.
+[00:35:34] And we thought it sounded like a wonderful opportunity.
+[00:35:38] And we'd always talked about it.
+[00:35:40] Our kids were starting to get to the age that where they could go.
+[00:35:43] Our youngest was 9 at that point.
+[00:35:45] We felt like that was an appropriate age to go someplace, you know, crazy.
+[00:35:51] And so, and before I tell the story, let me just tell you, our pastor at the time was Pavel Goya, and you may have heard him.
+[00:36:00] He was, he, since in 2016 he left us and he's now working for the General Conference.
+[00:36:06] He speaks at ASI and all over the denomination and if you've heard him speak in the last couple of years you may have heard this story, but I would caution you if you've heard the story it'll be from a different perspective and it's probably not the same story that you heard him tell and certainly not with the same flair and so but I'll do the best I can.
+[00:36:26] So Pavel was very instrumental and in our growth and our faith and certainly in my growth as a Christian.
+[00:36:33] He emphasized prayer and experiencing God in his ministry.
+[00:36:37] His stories of experiencing God and God's leading in communist Romania and later here in the US are remarkable.
+[00:36:45] And they're all in a book called 1 Miracle at a Time, the Pavel Goya story.
+[00:36:49] During that period, I started to pray a prayer.
+[00:36:53] And I said, God, please let me be involved in leading someone to Christ.
+[00:36:58] Let me see that happen on a spiritual, personal level.
+[00:37:02] Be careful what you pray for.
+[00:37:04] God answers those prayers.
+[00:37:06] Every heartfelt prayer gets an answer.
+[00:37:09] Well, the opportunity for this mission trip came.
+[00:37:12] And our kids were getting to that right age that I talked about.
+[00:37:16] And so they decided this trip was to Cuba.
+[00:37:19] And so we thought, what a great opportunity.
+[00:37:22] It's pretty close, not a lot of flying involved.
+[00:37:25] It's to a communist country.
+[00:37:27] They'll never have the opportunity to see this really again.
+[00:37:29] It's in the Caribbean, so it'll be warm.
+[00:37:31] We'll get to spend some time at the beach.
+[00:37:33] It's win, win, win, everything was go.
+[00:37:37] But before we even left for the trip, some things happened that should have clued me in that this was not going to be a typical trip.
+[00:37:46] The trip had been advertised that there would be, we would be going to these towns that did not have an Adventist presence or at least a very small Adventist presence.
+[00:37:54] And so we would be putting on an evangelistic series and a VBS all at the same time and in hopes that this would help to start a church in these towns.
+[00:38:05] So several weeks before the scheduled leaving date, we had a conference call where the teams were going to be divvied up.
+[00:38:12] So I was excited to see that we were in Guaymaro.
+[00:38:15] I wasn't totally excited because Guaymaro is down about 8 hours from Havana.
+[00:38:20] It's in the very southern tip of Cuba.
+[00:38:25] And I kind of wanted to see Havana.
+[00:38:26] So I was a little disappointed at that, but so be it.
+[00:38:29] But then I looked at below the Guaymaro name and I read the names.
+[00:38:34] There was only 5 names, me, my wife, and my 3 kids.
+[00:38:40] And I said, really?
+[00:38:42] I thought we were going to have a team.
+[00:38:44] And this team turns out to be us.
+[00:38:48] And I thought, my wife has never done this.
+[00:38:50] I was supposed to give 12 lectures in 10 days.
+[00:38:53] I had never done that.
+[00:38:55] I could give OCT lectures, but I can't give evangelistic lectures.
+[00:38:59] And So it was scary.
+[00:39:02] And in fact, if I would have known that that was how it was going to be, I would not have signed up.
+[00:39:07] God protects us sometimes from our own faults and failties, right?
+[00:39:12] But it was a little bit late to turn that down.
+[00:39:14] I had 1, and I wrote down, my wife and I were shook, and we were literally shook.
+[00:39:19] We talked about this for a couple of days, about trying to get out of this.
+[00:39:24] But I did have 1 possibility of getting out of this, and that's that I hadn't paid the entire fee yet, which was pretty considerable, right?
+[00:39:31] For 5 of us to go to Cuba for the flight, for the chartered flight, for the transfers and everything.
+[00:39:38] So I prayed about it.
+[00:39:39] I said, God, if you want us to go, please provide.
+[00:39:42] And that was it.
+[00:39:43] This was not a long prayer.
+[00:39:44] This was a short prayer because I really didn't want him to hear it.
+[00:39:47] I was hopeful that none of this would happen.
+[00:39:51] So the previous year I had my identity stolen.
+[00:39:55] And so this had delayed my tax return from getting back to me.
+[00:40:00] And so I had had to go through, if you've ever had your identity stolen, it's not fun.
+[00:40:04] And so I had to go through all these interviews and all this documentation to prove who I was.
+[00:40:10] And to be honest, I had kind of forgotten about my tax return that I hadn't gotten back from a year and a half earlier.
+[00:40:16] And so it came about a week or 2 weeks before we were supposed to go on the trip, about a week before I was supposed to make the final payment, and I opened the mail.
+[00:40:25] And there's a letter from the IRS.
+[00:40:27] And usually you don't like those letters, right?
+[00:40:30] So but I opened up the letter, and I looked at it, and I said, Lord.
+[00:40:37] Really?
+[00:40:38] You answer it like this.
+[00:40:39] There's a check, my long lost refund, but not just a check, to the very dollar for what I owed for that trip.
+[00:40:49] And I said, OK, God, you win.
+[00:40:52] I give.
+[00:40:52] I'm going.
+[00:40:53] I'm done.
+[00:40:55] So we went.
+[00:40:57] So my wife, my 16-year-old, my 13-year-old, and my nine-year-old at the time.
+[00:41:01] There's lots of stories, actually, on how we got there and the trip there, but I'm not going to tell you those because I need to concentrate on the real stories of what happened.
+[00:41:11] So we had some travel delays.
+[00:41:13] We got there late on a Friday evening.
+[00:41:16] The evangelism was supposed to start the next day.
+[00:41:19] We're supposed to have a Sabbath service and then an evening service.
+[00:41:21] And so we looked at the house.
+[00:41:23] It was tiny.
+[00:41:25] Think a San Francisco row house.
+[00:41:27] So long and skinny, really skinny.
+[00:41:30] Kitchen in the back, an eating area then, and then a front room, and that was it.
+[00:41:34] The front room was a sitting area, but it served as the sanctuary for the church.
+[00:41:39] If you open the door and open all the windows and people sat outside, it would hold maybe 20 people, 20, 25 people.
+[00:41:45] It was tiny.
+[00:41:48] I actually wasn't all that sad about that to be perfectly honest because that means fewer people and that was fine and I was good with that.
+[00:41:54] I was just kind of rolling with the punches you know and whatever happened happened it was good and I'm just going to enjoy the experience.
+[00:42:01] So we had 2 meetings on Sabbath, a church service which went fine, and then we had an evening meeting where we had 15 to 20 people that showed up, and then we had about 5 or 10 kids for my wife's VBS program.
+[00:42:13] So, but there was something happening in Guaymaro at the same time, and that's that it was Carnival.
+[00:42:19] And if you've ever been around Carnival, it's a big party.
+[00:42:23] It's a huge party.
+[00:42:25] And so right at the intersection where the house church was, directly diagonal was a nightclub.
+[00:42:31] And so the guys, the locals that we had met that were helping us do this meeting, they had rented out some speakers.
+[00:42:40] Some speakers.
+[00:42:44] And So to play our praise and worship music and to create some street attraction so that maybe some passerbys might want to come in.
+[00:42:52] And so you hear our praise and worship music playing and we're singing.
+[00:42:56] And then from across the street you hear the techno beat of the boom, boom, boom of the dance music.
+[00:43:03] And they kind of started a little competition.
+[00:43:05] Our guys would turn up the sound just a little bit, and then their guys would turn up the sound a little bit.
+[00:43:11] Pretty soon, both sound systems were maxed out in this intersection.
+[00:43:15] It was the great controversy right there, right?
+[00:43:18] So, and I say that in jest, but really it probably was, right?
+[00:43:22] There was angels around us and there was angels, evil angels around them.
+[00:43:26] Shoot, hang on.
+[00:43:28] And so our meeting went fine, We went back, we slept for the night, and we got up the next day, we came back, we had breakfast, we had worship, we were just kind of hanging out, planning the day, planning some visits on what we were going to do, and there's a knock on the door.
+[00:43:42] Hang on, I've lost my place.
+[00:43:46] And so, and who was at the door?
+[00:43:49] Couple of police officers.
+[00:43:51] And so, the locals come and they go and talk to the police.
+[00:43:54] And the Americans, me and my wife, we kind of go to the back and we're gonna hide and not, you know, kind of just look around the corner, what's going on?
+[00:44:00] And we could see the conversation, lots of Spanish.
+[00:44:03] You guys have been in rooms like this where the Spanish is flowing and it's fast and they're agitated and all of this and we're like something's going on and this isn't really good.
+[00:44:11] And so so they finish their conversation and they come back and they tell us we're shut down.
+[00:44:17] And I'm like, what?
+[00:44:19] We're shut down?
+[00:44:19] What does that even mean?
+[00:44:21] And so, well apparently, the organizer of the trip had gotten national permission to have these meetings, but we did not have local permission from the local police department to have these meetings.
+[00:44:34] And they said, if you continue to have people gathering in the house, you will be arrested, and your guests will be arrested.
+[00:44:42] Us.
+[00:44:43] God, I wasn't ready for this.
+[00:44:45] I can tell you, this is not what I had in mind for my mission trip where I was going to the Caribbean to see Cuban culture and hang out at the beach and do some good for you, but then go home.
+[00:44:54] This is not what I had in mind for my mission trip where I was going to the Caribbean to see Cuban culture and hang out at the beach and do some good for you but then go home.
+[00:44:55] This is not what I had in mind at all.
+[00:44:58] And it was a little chaos at that point in the house.
+[00:45:02] The Spanish folks, the Cubans, were all talking rapidly with what's going on.
+[00:45:06] And me and my wife were kind of talking in what's happening.
+[00:45:09] And we started making phone calls.
+[00:45:11] So we called to the local pastor.
+[00:45:13] We called to the district pastor.
+[00:45:15] We called to the conference people.
+[00:45:16] We called to the seminary folks in Havana.
+[00:45:19] Who can you talk to to allow us to have our meetings?
+[00:45:22] We've traveled all the way here.
+[00:45:24] We don't want to waste this 2 weeks that we're here.
+[00:45:26] And so lots of conversations over a few hour period.
+[00:45:31] But at the end of the day, there's nothing they can do.
+[00:45:34] They're canceled.
+[00:45:35] We're gonna get arrested if we continue to have the meetings.
+[00:45:39] So we're really disheartened.
+[00:45:40] We are focusing on the discouragement of the time.
+[00:45:45] And so I think to myself, well, I wanna salvage this week, at least for my kids, at least so that they have a good experience and not this bad taste in their mouth.
+[00:45:53] So I call Pavel, and he's in Havana.
+[00:45:55] I'm like, Pavel, can we come and do, let us just come and help you, and we'll just come to speak with you.
+[00:46:01] And Pavel says, nope, and is Romanian.
+[00:46:04] And I'm like, what, dude, you drug me all the way out here and you're gonna leave me out, you're leaving me out to dry?
+[00:46:10] Dude, I got nothing to do here, I'm gonna get arrested.
+[00:46:13] And he said, God sent you to work there, you better stay there and work.
+[00:46:17] And he said, you better pray.
+[00:46:19] And he's very emphatic.
+[00:46:22] And Paul is very persuasive, and he really should be a car salesman.
+[00:46:27] And, oh I'm sorry, this is on AudioVerse.
+[00:46:31] And so, but he was very persuasive to me.
+[00:46:34] And we had prayed, but we hadn't really prayed.
+[00:46:38] We hadn't done the really heart searching.
+[00:46:40] So I said, okay, let's pray.
+[00:46:41] And so we gathered all the people, all of our team.
+[00:46:46] Shoot.
+[00:46:47] And so we prayed the rest of the afternoon.
+[00:46:50] And we really poured our hearts out to God.
+[00:46:52] And we said, God, why are we in this situation?
+[00:46:55] You need to help us.
+[00:46:56] And not just us, but the local volunteers, they had given up time at their jobs with their family to come and volunteer for these meetings.
+[00:47:03] There was probably 10 of them that had done that.
+[00:47:06] And so we told God all of this.
+[00:47:08] And we said, God, please start to work for us.
+[00:47:11] And he started.
+[00:47:13] Later that evening, after our prayer session, 1 of our team members was out in the street walking around doing some shopping for some food for the next day.
+[00:47:21] And a police officer, 1 of the police officers that had been at the house came up to him.
+[00:47:25] And he said, you know, the reason you can't have your meetings is because you're not in an established church.
+[00:47:31] If you were in an established church, we couldn't have shut you down.
+[00:47:35] Ding, ding, ding, ding, ding, light bulbs.
+[00:47:37] So maybe we could find a church in the city that would allow us to use their facility.
+[00:47:43] Maybe if we go talk to those pastors, they'll allow us to rent from them.
+[00:47:47] You know, it's a small chance, but it's a chance, you know?
+[00:47:52] So we said, okay, let's pray about that.
+[00:47:53] So we prayed about that.
+[00:47:54] The next day, we go out and we talk to them.
+[00:47:56] There's not really very many churches in the city.
+[00:47:58] It's a communist Cuba, right?
+[00:47:59] But there are a few.
+[00:48:00] So we go to talk to all of them.
+[00:48:02] We visit with the Baptist pastor first and he says, nope, sorry we have services all week and it's busy so you can't really use our facility.
+[00:48:09] And then we go and we talk to the Pentecostals.
+[00:48:11] Nope, sorry, the person in charge isn't here, you need to talk to the district pastor, they won't be back for a week.
+[00:48:17] And then we even went and talked to the Catholics.
+[00:48:20] There was no chance that we were gonna be meeting in that church, I guarantee you that after that conversation.
+[00:48:27] So, I said, look, I called Pavel back, and I said, here's what we did, we prayed, we had this idea, but it's not working out.
+[00:48:36] Can we come talk with you?
+[00:48:37] Can we come share in your meetings?
+[00:48:39] No, you cannot come share.
+[00:48:41] You better pray again.
+[00:48:42] You better go pray some more.
+[00:48:44] And so I went, And so I went and we prayed some more.
+[00:48:48] And we said, Lord, let this work out.
+[00:48:50] Lord, make work for us.
+[00:48:51] Please give us a place.
+[00:48:53] We want to have these meetings.
+[00:48:55] And so the next day or later on that day, the Baptist pastor came back to us.
+[00:49:01] And he said, you know, our stuff isn't really starting for a couple of days.
+[00:49:05] If you want to have your meetings for a day or 2, that would that be okay.
+[00:49:09] You can do them that.
+[00:49:10] Well, it wasn't really the answer that we wanted, but praise the Lord we could have a couple of meetings.
+[00:49:15] And so we decided let's do it.
+[00:49:17] So everybody kicked into action.
+[00:49:19] Oh, I gotta hurry up.
+[00:49:21] And so we started making visits and phone calls, and we went over to the church and visited.
+[00:49:27] We were happy because it was actually a real church.
+[00:49:29] It held about 100, 125 people.
+[00:49:31] And it had speakers, and it had a screen, it had all the stuff that we needed and so we were excited.
+[00:49:36] So the next thing I had to do was figure out we'd missed a couple of meetings because of the delay and so I had to redo the order that I was going to present stuff.
+[00:49:46] And I said, well, if I wanna talk about everything that I wanna talk about, I need to talk about Sabbath.
+[00:49:50] So we're gonna talk about Sabbath that evening.
+[00:49:54] And so we showed up that night, and it was actually a decent-sized crowd.
+[00:50:01] We had probably 30 people or so that were there, more kids that were there for Dion's group.
+[00:50:10] And so I got up to speak and I looked out over the audience and I said, oh, there's a Baptist pastor.
+[00:50:17] I'm gonna talk about Sabbath.
+[00:50:19] And I thought to myself, how is this gonna go over?
+[00:50:22] And I shot up a quick prayer and I said, Lord, you inspired me to do this, I'm just gonna do it anyway, and I'm gonna say what I had planned to say.
+[00:50:31] And I did.
+[00:50:33] And it seemed well-received by the audience.
+[00:50:35] It actually was.
+[00:50:36] And I couldn't really read his facial expression.
+[00:50:38] He kind of had a poker face on, and it was fine.
+[00:50:40] So nothing bad happened.
+[00:50:42] There was no scene or anything.
+[00:50:45] But after the meeting, we were cleaning up, getting ready to go, and my translator and I were standing there, and I saw the Baptist pastor eyeing us.
+[00:50:55] And he came over and he said, can I talk to you guys for a minute?
+[00:50:57] And I was like, oh no, the foot is about to fall.
+[00:51:01] And he started talking.
+[00:51:02] And he said, you know, what you said from the Bible was good.
+[00:51:06] And it was prayerful.
+[00:51:08] And I think it was the truth.
+[00:51:11] And he said, you know, why don't you guys have the rest of your meetings here the rest of the week?
+[00:51:17] And so he gave us their facility to have our meetings there for that week and into the weekend and as long as we wanted, to be perfectly honest.
+[00:51:25] And so we had a place.
+[00:51:27] So we went back and we had a prayer meeting.
+[00:51:29] We really prayed because we had a praise meeting that night afterwards.
+[00:51:33] And so we were so excited.
+[00:51:35] And so, fantastic.
+[00:51:37] So we went back and we showed up the next night for our meeting and I walked in and it was packed.
+[00:51:43] Every seat was full.
+[00:51:45] There was people everywhere.
+[00:51:47] Dionne had brought a hundred sets of crafts and things and she thought I'll just use a few of them and I'll leave them with the kids to use.
+[00:51:54] They can use it for the next year at their little church.
+[00:51:57] She used every single 1 for those kids.
+[00:52:01] And what had the Baptist pastor done?
+[00:52:03] He had gone and invited his congregation to come to these meetings.
+[00:52:08] Lord, I am humbled.
+[00:52:10] I am really humbled at this point because I wanted to have a vacation.
+[00:52:14] I wanted to just have an experience and see Cuba, but you wanted to do something big.
+[00:52:20] And you had me go through this storm to get there.
+[00:52:24] Thank you, Lord, for doing that.
+[00:52:26] So 1 more, and then I, oh, man, I'm sorry.
+[00:52:30] I'll be done here quick.
+[00:52:31] OK, all right.
+[00:52:33] All right.
+[00:52:34] So the meeting's finished.
+[00:52:36] We got to the end.
+[00:52:37] And it came time to settle up with everyone.
+[00:52:41] So you have to pay the taxi drivers, you have to pay for the food, you have to pay everybody.
+[00:52:45] And so we were, so Deon had been in charge of the mission money and she had kind of kept track of that.
+[00:52:52] And so we went back to our room to divvy everything up and she started spreading out all the money on the bed.
+[00:52:57] And I was kind of over on this side, kind of getting ready for the evening meetings.
+[00:53:00] And she was making piles of money for this person, for this person, for this person.
+[00:53:05] And I saw her, and she started to get a little agitated, and she started counting things over and over again.
+[00:53:11] And I was like, what's going on?
+[00:53:13] And I didn't say anything, but I could see her.
+[00:53:16] I could see that happening, her counting.
+[00:53:19] And finally she came to me and she said, Pete, did you get the money?
+[00:53:23] It's always my fault.
+[00:53:24] Did you get the money, our personal money, confused with the mission money?
+[00:53:30] And I said, I don't think so.
+[00:53:31] And I went and I opened up the packet, my backpack, and I said, no, here's our personal money right here.
+[00:53:36] And here's the emergency money.
+[00:53:38] Pavel had given us some emergency money that we were, if we didn't spend, he said, don't spend it, but if you have to, spend it.
+[00:53:43] But if not, we're gonna give it to the pastors.
+[00:53:45] So I was like, okay, sounds good.
+[00:53:47] And so, and we hadn't touched that.
+[00:53:49] I still had all of that money right there.
+[00:53:52] And she looked at me and she said, we have 2, 000 extra dollars.
+[00:53:56] And I said, what?
+[00:53:59] She said, I kid you not, we have 2, 000 extra dollars that I don't know where it came from.
+[00:54:05] And so, and Pavel tells this story like this envelope that kind of didn't go down and he kept giving, and really that's what it was.
+[00:54:14] We don't have the envelope anymore, The envelope is gone.
+[00:54:17] But we had $2, 000 extra.
+[00:54:20] And so with that money, we were able to give each person that volunteered double.
+[00:54:26] And we were able to buy them a refrigerator.
+[00:54:29] The church Was cooking for 20 people and they didn't have a refrigerator.
+[00:54:33] So we were able to buy them a refrigerator we were able to buy them an oven an oven is a Cook is a just a pot warmer It's not it's not much but we were able to buy them an oven is what they 3 ovens actually And so we were able to do all these things because of that extra money.
+[00:54:53] God is good, right?
+[00:54:54] He is faithful.
+[00:54:56] Loaves and fishes, loaves and fishes.
+[00:54:58] He multiplies.
+[00:54:59] Praise the Lord.
+[00:54:59] And so, I'll wrap up quickly.
+[00:55:05] So, on the way back, we finished the meetings.
+[00:55:08] We had some baptisms.
+[00:55:09] I got to see that, and I was involved in that.
+[00:55:12] Lord answered that prayer.
+[00:55:16] And so we were on the flight back from Havana to Miami, and I was looking out over the water, and my thoughts were troubled.
+[00:55:26] And I actually just started crying and weeping.
+[00:55:29] And I said, God, I'm not the same.
+[00:55:32] I'm different today.
+[00:55:35] Why is that?
+[00:55:37] And the answer came to me that I had seen Jesus and I had seen Jesus working in a real powerful way.
+[00:55:45] And it upset me because I had seen these people volunteering that had come in and I knew in my heart how many meetings that I had missed because I was tired or because there was a ball game or some reason that I didn't give my full effort at some type of evangelistic meeting.
+[00:56:05] And yet, God used those people who gave everything.
+[00:56:11] And so, and I really resonated with what Brian said the other night, last night, when he talked about we have all these resources and we're supposed to use them.
+[00:56:22] You know, and I went through all the data and I actually looked at it and calculated the odds.
+[00:56:26] You know, there's 7.7 billion people in the world.
+[00:56:29] There's only 325 million in the United States.
+[00:56:32] And every 1 of us in this room are part of the 1% of the highest level of income in the richest country in the world.
+[00:56:41] Our odds are much more likely that we would be born in India, where there's 150 billion people, or China, where there's 150 billion people.
+[00:56:50] Our odds are much greater to get born in those countries where that standard of living, what you make per month is way lower.
+[00:56:59] In Cuba they live on $20 a month.
+[00:57:04] You know, I have a vice, and that vice is coffee.
+[00:57:07] Because it just is what it is.
+[00:57:10] I know I'm at Amen, and I'm talking about that.
+[00:57:12] But I tell you, I spend more a month on coffee than what those people live on.
+[00:57:18] And that hit me.
+[00:57:20] And I said, wow, Lord, I have a responsibility for that.
+[00:57:24] I really do have a responsibility for what you've given me and I will never mail it in to an evangelistic meeting again.
+[00:57:32] I promise you that.
+[00:57:33] And that's what I thought as I was driving, as I was flying back.
+[00:57:36] The other thing that I thought was this.
+[00:57:38] So I got to tell you this story.
+[00:57:41] So we talk about that responsibility.
+[00:57:45] So 1 of the translators, Jesus, it's amazing that his name is Jesus, but so they would walk us to our living complex and back each day.
+[00:57:56] In fact, 2 or 3 times a day because they were worried about our safety.
+[00:57:59] And so Jesus would walk with us.
+[00:58:01] And so 1 day I was walking with Jesus, it was about a mile and a half walk or 2 miles walk, so it's half an hour time to talk.
+[00:58:08] And so we were chatting.
+[00:58:10] And Jesus is an electrician in Cuba, but He can't practice, he can't do electrical work on the open because he's a Sabbath keeper.
+[00:58:20] And so because he's a Sabbath keeper, he has to function as an electrician underground.
+[00:58:25] He can do jobs, but it's always underground.
+[00:58:27] And so we were talking and chatting and whatnot, and he said, Pete, what does an electrician make in the United States?
+[00:58:37] And my heart kind of sank, actually, because I knew what he made, and we had just had our kitchen redone, and I had to hire an electrician, and I know what I paid him.
+[00:58:49] And I knew that that electrician made more in an hour than Jesus made in a month.
+[00:58:56] And so I just kind of hemmed and hawed and I really didn't answer his question and I just kind of tried to make it go away.
+[00:59:02] Jesus would not let it go away.
+[00:59:03] He was very direct and he said, no, how much do they make?
+[00:59:08] And so I had to tell him.
+[00:59:09] I said, well, I paid my guy 40 to 50 dollars an hour to come and do work for me.
+[00:59:16] And, you know, and he looked and I thought, I thought, oh, this is gonna be bad.
+[00:59:20] This is really gonna go over poorly.
+[00:59:22] And he looked at me and he thought for a moment and he said, you know what?
+[00:59:27] That's okay, because I have Jesus.
+[00:59:31] And I thought to myself, so I have to read you this verse.
+[00:59:36] So you've read Revelation 3, Revelation 3, 17, right?
+[00:59:40] This is where we're talking about Laodicea.
+[00:59:43] And have you ever thought about the juxtaposition of being the remnant people and yet living in the time of Laodicea and how those 2 things go together?
+[00:59:53] I'll leave that to the theologians to figure out, but those 2 things, how they work.
+[00:59:58] So it says, because You say I am rich and have become wealthy and have need of nothing and do not know that you are wretched Miserable poor blind and naked that's describing us so we think that we have all this stuff that we have all these things to give.
+[01:00:18] And yet, he says we're poor and blind and wretched.
+[01:00:23] Why?
+[01:00:24] Because sometimes we don't have Jesus.
+[01:00:27] We can have all the stuff in this world and not have Jesus and we don't have anything.
+[01:00:32] Jesus that day was way richer than I was.
+[01:00:37] And I miss that.
+[01:00:38] And I said I want to have Jesus because it doesn't matter what you have.
+[01:00:42] So sometimes we do all this mission work and we go and we do good things, and we do surgeries, and we give out glasses, and we take care of people, and it's good.
+[01:00:52] But sometimes those people are the missionaries to us because we need to have Jesus.
+[01:01:00] That's what I discovered that day, and that's why I'm different.
+[01:01:04] Let's pray.
+[01:01:05] Lord, I thank you so much for your love, and I just thank you that you showed me that during that trip, and I thank you that I will be different from that day onward.
+[01:01:14] Lord, be with us today as we continue to talk and help us to learn, help us to grow, help us to be more like you each day.
+[01:01:21] In your name I pray, Amen.
+[01:01:24] This media was brought to you by AudioVerse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[01:01:33] If you would like to know more about Audioverse, or if you would like to listen to more sermons, please visit www.audioverse.org.

@@ -1,0 +1,607 @@
+[00:00:00] Okay, it looks like we are now live.
+[00:00:02] I want to welcome everyone this afternoon to a special time Where we can get a covid19 update from dr.
+[00:00:12] Roger Schwelt Again, we're so thankful that you're willing to take time to give us this update and I'd like to begin with prayer asking that God will bless our time together.
+[00:00:25] So please bow your heads with me and then we'll turn the time over to him.
+[00:00:30] Let's pray.
+[00:00:32] Heavenly Father we are thankful for your goodness and your love.
+[00:00:36] We are thankful that you are in full control of all things.
+[00:00:40] And again, we just ask that you will bless our time together as we think upon these things and how We can be helpful in this time of crisis.
+[00:00:51] Thank you again.
+[00:00:52] We love you in jesus name.
+[00:00:53] Amen Okay, dr.
+[00:00:57] Schwell, thank you again for joining us the time is yours Thank you very much rodney so, good afternoon everyone and today is March 21st and we're talking about the COVID-19, which is the disease caused by SARS-CoV-2, the RNA virus, which has literally taken the world by storm, started in late December, and now we are more than halfway through March, and we're starting to see a pandemic.
+[00:01:30] Wanted to kind of bring you up to where we talked about last week and where we are this week.
+[00:01:35] Obviously, a lot of changes have happened in the last week, and they're all related to trying to work towards reducing the amount of demand that is going to be needed on the health care system here in the United States and around the world.
+[00:01:52] And we're seeing images on our newsfeed, on our televisions about what is going around the world.
+[00:02:00] We can see here in Italy, coronavirus patients, it says, on Apocalypse Ward, gasp in bubble helmets as army move bodies.
+[00:02:16] And you can see that these patients are being hospitalized in Italy and there has been a lot of issues regarding that right now Italy has surpassed China in the number of dead at least officially and also in terms of the number of infected.
+[00:02:38] I think what we're going to, what I, the purpose of what I'm going to do today is tell you where we are right now, what the strategies are that have been employed here in this country, what is the possible things on the horizon, and what we can do.
+[00:02:54] I think 1 of the most important things to understand right now is The way we're practicing medicine is not the same as we're going to be going forward.
+[00:03:06] There's going to be different rules.
+[00:03:09] I think a catchphrase would be, the good is not the enemy of the perfect.
+[00:03:15] What is the perfect?
+[00:03:17] The perfect is the world that we used to know in terms of how we practice medicine.
+[00:03:22] We had enough equipment, we had enough supplies.
+[00:03:27] We didn't use medication unless we had evidence for it.
+[00:03:32] We would need to have a randomized controlled trial, a double-blinded placebo-controlled trial before the FDA would approve a medication.
+[00:03:43] Those are all very good things in a very controlled situation.
+[00:03:47] But when you have an emergency situation, and by all counts, what we have right now is an emergency situation.
+[00:03:54] I'm a pulmonary critical care physician, and I work at a hospital.
+[00:03:58] And our hospitals, both of them that I work at, are preparing for an emergency situation.
+[00:04:04] We have had the benefit in this country of seeing other countries going through what we are about to go through, and there are certain things that we need to do to prepare for that.
+[00:04:14] And They are preparing for that.
+[00:04:17] But I wanted to show you what really we are up against and why we're under the isolation things.
+[00:04:23] Because it's very important for you to understand.
+[00:04:25] This video, in my estimation, the information I'm about to show you in this video is probably 1 of the most important videos that you're going to see all year in terms of what to do to prepare for that.
+[00:04:40] So please, if there's anybody that's around, sit them down and watch what we're about to go through because it's extremely important for you and your family and your loved ones.
+[00:04:49] So what I'm showing you here is a PDF that was, that is a study that was published from the Imperial College in Great Britain, looking at what they are preparing for in terms of hospitalization.
+[00:05:03] You can see here is a table looking at different age groups, 0 to 9.
+[00:05:08] And what I'm gonna do is I'm gonna blow this up a little bit more so you can see it better.
+[00:05:14] 0 to 9, the number, first column is the number of symptomatic cases requiring hospitalization.
+[00:05:21] The second column is the number of hospitalized cases requiring critical care.
+[00:05:26] And the last column is the infection fatality ratio.
+[00:05:29] This is based on the current estimates based on what they had seen.
+[00:05:34] So you can see here 0 to 9, very, very low cases all the way up finally to 80 plus years of age, the percent requiring hospitalization upward of 27 percent, percent requiring critical care, 70 percent of those upward of 27% percent requiring critical care, 70% of those hospitalized patients.
+[00:05:55] And then the infection fatality ratio is about 9.3%.
+[00:06:00] All to say this is if you take and you look at the population and you look at the number of people that are deemed to be infected, the, the statistics show that about 80%, that's a very important number, 80% of the people who will come down with this infection will not, will not need to seek medical attention at the hospital, but about 20% of those patients will need some sort of hospitalization or at least medical evaluation.
+[00:06:32] And in that 20%, about a quarter of them, so about 5% of the overall population, roughly, will need critical care, critical care beds.
+[00:06:45] Now that doesn't sound like a lot, just 20%, but we're talking about tens of millions of people in just the state of California, potentially, that might get infected.
+[00:06:58] And we're talking about even more millions of people in the United States, not to even mention worldwide.
+[00:07:05] And so when you multiply that 20% by a very, very large denominator, the entire fraction becomes so large that you could potentially and will overwhelm the ability for the healthcare resources to deal with you and to take care of you.
+[00:07:23] And that is why, and so there's 2 issues to this.
+[00:07:27] I wanna be very clear about this.
+[00:07:28] There is the demand side of the equation, the demand side being the population, the percentages that need care of the equation.
+[00:07:39] That is, how many hospital beds do we have?
+[00:07:41] How many ventilators do we have?
+[00:07:43] How many physicians do we have?
+[00:07:45] How many nurses, physician assistants, nurse practitioners, respiratory therapists, pharmacists, it's an all hands on deck situation.
+[00:07:54] And so they, obviously to quell or to prevent this huge surge from hitting the hospital all at the same time, which is what would happen if you had all of these people intermigrant and passing this virus, which is very infective all around.
+[00:08:13] It would be a huge tidal wave, tsunami hitting this hospital.
+[00:08:19] And so what they're trying to do is flatten out that curve.
+[00:08:24] And I'll show you here in the study as we scroll down some of the things you can see that they've done some calculations.
+[00:08:30] This is the sobering graph that I want you to understand.
+[00:08:35] Here, this black curve that's going up is the do nothing curve.
+[00:08:39] And you can see that the number of people that they're expecting over here on the far left is March 20, okay?
+[00:08:46] And as you can see here on March 20, that's where we are right now.
+[00:08:50] So this is obviously this is the common.
+[00:08:52] Many people are saying, you know, people die of the flu every year.
+[00:08:56] We haven't seen any deaths.
+[00:08:57] What is what is the big deal?
+[00:09:00] Why are we this is the government trying to usurp?
+[00:09:03] Power that very well may be in some situations, you know, the government is not monolithic There are a lot of people in the government But what they're doing is for a good reason because you can see if we do nothing there is a very very large tidal wave that is going to hit the healthcare system.
+[00:09:21] And so people who need that healthcare system for other things, not even COVID-19, let's say they get a pneumonia from another reason, or they have diabetic issues, or they have high blood pressure issues or they need surgery.
+[00:09:34] They have a gallbladder attack.
+[00:09:35] It's going to be so saturated that they're not going to be able to get that surgery.
+[00:09:41] Here if we close schools and universities, then we have the green curve.
+[00:09:45] So again, it's bad, but it's less bad than doing nothing.
+[00:09:51] What about case isolation?
+[00:09:53] Okay, this is what the effect would be.
+[00:09:55] If we did case isolation and household quarantine, this is what the yellow curve would be.
+[00:10:01] And if we did all of those case isolation, home quarantine, social distancing, a greater than 70 year olds, we could get this curve down to blue.
+[00:10:09] So there's a lot of things that we can do.
+[00:10:11] The problem is, is that this red line, which I haven't mentioned up to this point, is the capacity of our healthcare system.
+[00:10:19] At least according to this paper in the UK.
+[00:10:21] And the UK is not that much different from here in the United States.
+[00:10:25] So you can see that even though we're doing all of these things, there is going to be a huge problem.
+[00:10:31] And to bring it a little bit closer to home, I can quote what the governor of New York, Governor Cuomo said.
+[00:10:40] He's put out some actual numbers.
+[00:10:42] He's playing very fair.
+[00:10:43] He's telling you straight up.
+[00:10:44] It's very sobering.
+[00:10:46] They anticipate that they will need to have 37, 000 ventilators at the peak of their epidemic in New York State, and they have only 3, 000.
+[00:10:57] Okay?
+[00:10:58] They anticipate 110, 000 beds.
+[00:11:02] They only have 53, 000 beds.
+[00:11:04] And so we're trying to be very creative in medicine.
+[00:11:08] I'm part of a planning committee here locally about what we're going to do.
+[00:11:13] There is talk about taking ventilators and ventilating 2 people with 1 ventilator at the same time.
+[00:11:20] That way you can double the effect of a number of people while you're waiting for new ventilators to come in.
+[00:11:25] Of course, there are very famous CEOs who own very large car companies that are turning their companies over to making ventilators as quickly as they possibly can to meet this demand.
+[00:11:39] We are taking ventilators and ventilating 2 people.
+[00:11:42] Clearly, this is not the perfect.
+[00:11:45] This is the less than perfect that we're talking about.
+[00:11:49] You can see that this is what we're doing, and there's been a lot of attention being made to the supply side of this equation.
+[00:11:57] Again, the beds, the hospitals, the ventilators to meet this surge.
+[00:12:03] And we're also trying to do a lot on the demand side.
+[00:12:07] And how are we doing that?
+[00:12:08] It's with this isolation.
+[00:12:09] And that's the reason why I'm not there at Mentone Church for this presentation.
+[00:12:15] And you're not there and I can't see your faces.
+[00:12:16] And this is the reason why we're on the internet because viruses of this type, coronavirus, can't travel through the internet.
+[00:12:23] There are other viruses that can travel through the internet but that's why we have our antiviruses loaded on the computer and they don't kill.
+[00:12:33] So you can see here that there's a number of statistics that have gone into this and people are very up to date on what's going on.
+[00:12:41] They have a lot of different things.
+[00:12:42] And you can look at that study that was put out by the Imperial College.
+[00:12:47] So let's go back a little bit and talk, because when we're looking at something like this, we have to come up with an idea of why is this happening and what should we do about it?
+[00:12:58] And that's what I did when I was looking at this, is let's take a picture and look back at what it is that's going on.
+[00:13:04] Because when you're put into a situation like this, you have to think big.
+[00:13:10] You have to mobilize.
+[00:13:12] You have to have nothing.
+[00:13:14] There's nothing that is off the table in these kinds of situations.
+[00:13:18] So in my mind, I thought, well, when was the last time something like this happened in our country and what did we do about it?
+[00:13:24] And I'm taking back to the 1918 to 1919 pandemic of influenza, which was a horrible pandemic.
+[00:13:32] And it hit particularly the young and able.
+[00:13:35] When I say young, I'm talking about people in their 20s and 30s.
+[00:13:38] These are people that had just come back from the First World War, but they had just battled and they'd come home.
+[00:13:46] And this is when the Spanish flu epidemic hit and it hit hard.
+[00:13:50] To give you an idea, the case fatality rate was somewhere in the range of 10%.
+[00:13:55] For some individuals, for some classes, it was as high as 30%.
+[00:13:59] For instance, pregnant women suffered about 30% case fatality rate if they were to catch the influenza virus.
+[00:14:07] And so this paper that I'm showing you here goes back and looks at what it was that happened.
+[00:14:12] Now, this actually is a story that kind of meets up, with us today, because 1 of the medications that had just come out in the 1918 to 1919, actually about 20 years earlier in 1899 was Bayer aspirin.
+[00:14:28] And aspirin was a, of course it was an NSAID and it was a great medication that could be used to treat fever.
+[00:14:35] And so this paper goes over what it was that happened with psilocybates during that time.
+[00:14:41] They talk about the high case fatality rate, especially among young adults.
+[00:14:46] What we, what the philosophy was at that time was that a lot of people were dying of the flu.
+[00:14:51] They felt was because of the high beavers.
+[00:14:54] And, they felt that by giving more and more aspirin, they could treat the fever and save the patient.
+[00:15:01] So they obviously, sometimes they gave so much aspirin that the patient became toxic and they felt that a lot of people were dying.
+[00:15:07] Now they couldn't give this aspirin.
+[00:15:09] They knew they couldn't get aspirin to pediatric patients because they would develop Reye's syndrome.
+[00:15:14] And As it turns out, the young that did not get aspen actually had a better case fatality rate.
+[00:15:22] So just to show some of the highlights, when you look at the aspen regimens in 1918, we could see that by today's standard, they would have produced toxicity.
+[00:15:38] Salicylates cause immediate lung toxicity and may predispose to bacterial infection by increasing lung fluid and protein levels and impairing nucleus ciliary clearance.
+[00:15:47] That was another thing that they had found out.
+[00:15:50] And then they looked at the 2 kinds of deaths that they saw in this flu pandemic, those that died very quickly, which they felt might've been due to aspirin and those that died very slowly, from the virus produced pathology.
+[00:16:05] There was also official recommendations put out at the time to use aspirin, and this happened right before the early October death spike in 1918.
+[00:16:14] So there's a lot of evidence that people are putting together, some of them circumstantial.
+[00:16:18] So understand that aspirin was the standard of care in dealing with the flu epidemic.
+[00:16:27] So that led me to a little bit more understanding.
+[00:16:30] And there's this paper that was published in 2012, looking at fever management, the evidence versus current practice.
+[00:16:36] And what that they present 2 different types of concepts here, the concepts that saying that fever is harmful and that we should treat it.
+[00:16:45] And the other side of it, that the evidence that a fever is actually beneficial.
+[00:16:49] What I found interesting is a fever, it says here, exerts an overall adverse effect on the growth of bacteria and on the replication of viruses.
+[00:16:59] Okay.
+[00:17:00] And there's some papers to back that up.
+[00:17:03] It also enhances immunological processes, including activity of interleukin-1, T helper cells, cytolytic T cells, B cell, and immunoglobulin synthesis.
+[00:17:15] The mobility phagocytosis and killing of bacteria by polymorphonuclear leukocytes are significantly greater at temperatures above 40 degrees centigrade.
+[00:17:26] A fever is defined for those of you who don't know at 38 degrees centigrade.
+[00:17:31] And at that temperature, it says here, they have a direct positive effect on lymphocyte transformation, the generation of cytolytic cells, B cell activity, and immunoglobulin synthesis.
+[00:17:42] IL-1 is more active at febrile temperature than at afebrile temperature.
+[00:17:47] And interferon, a potent antiviral agent, has enhanced antiviral activity above 40 degrees.
+[00:17:53] And so what I think starts to emerge is this feeling, at least in me, that giving and treating a fever that is naturally generated when you have an infection may actually impair your ability to fight infection, but it could also be that during 1918 that they were receiving toxic doses of aspirin as well.
+[00:18:16] And so what I think we're headed towards here is let's go back to that curve, that tidal wave that's about to hit the healthcare delivery system that can't handle it.
+[00:18:27] Let me give you a little bit more illustration about what I'm talking about.
+[00:18:31] Earlier this week, there was some discussion from this, from the, the white house that hydroxychloroquine may be beneficial and should be used in the treatment of COVID-19 patients.
+[00:18:45] This is not based on a randomized placebo controlled trial.
+[00:18:50] This is based on a small study, although a very promising study out of the South of France that showed after about 5 or 6 days that hydroxychloroquine in combination with azithromycin was able to basically take 95% of the patients in the study that have no detectable virus whatsoever, as compared to the control arm, which still showed almost all of the patients having virus in them.
+[00:19:19] Again, what would we need to have to say that this is actually the medicine that we should use?
+[00:19:25] It should be a large randomized placebo controlled trial.
+[00:19:29] Even though we don't have that data, I can tell you personally that there are physicians in the hospital that are ready to use this medication to treat these patients if and when they show up.
+[00:19:42] Fortunately, I'm at a hospital where we haven't had yet a confirmed case, But we are ready and we expect those to happen in the next week or 2 based on what we're seeing at area hospitals.
+[00:19:53] The CDC understands that there is personal protective equipment that is now running out And they say on their own site that bandanas and scarves could be used as personal protective equipment.
+[00:20:08] Once again, highlighting this issue, we are in an emergency situation that the good is not the enemy of the perfect.
+[00:20:16] So what we're, do we have evidence that a scarf or a bandana might be beneficial?
+[00:20:21] No, but we have to realize that the goal in terms of medicine and being a practitioner is not to practice perfect medicine.
+[00:20:30] The goal is to save someone's life.
+[00:20:33] And so what we have to do is instead of saying we're going to practice medicine, and if you don't fit into our small box, then we're not going to treat you at all because the consequences of that is that we don't treat you at all.
+[00:20:46] What we have to do is we have to use our minds rationally and say, this is the benefit and this is the risk.
+[00:20:52] And if there's something that could potentially have benefits, but has very low risk, then that's something that we might be able to bring to the table.
+[00:21:00] But even in this situation, after the president announced the promising findings of hydroxychloroquine earlier this last week, within the same day, I called around to different pharmacies and that medication was unavailable, even though it had been available in the weeks prior.
+[00:21:19] And the 2 hospitals that I work at were unable to get those medications anymore from their pharmacy suppliers.
+[00:21:26] And so what we have here is the same situation that we're seeing in Costco.
+[00:21:32] As soon as there is an emergency, the toilet paper is gone.
+[00:21:35] The water is gone.
+[00:21:37] As soon as we find a medication, and we're very lucky in this situation because it could have taken us years to find the antiviral that does the thing.
+[00:21:45] And it might not have been in production and we might not have a good safety profile but here with hydroxychloroquine, this is a medication that's been around for decades.
+[00:21:54] We know exactly how it behaves.
+[00:21:56] We know exactly what the consequences of it are and we have factories that are already making it.
+[00:22:02] And still, even in that situation, even in the most optimistic situation, we're having a hard time trying to get that medication out to where it's needed in our current medical delivery system.
+[00:22:16] Fortunately, there is a factory that is saying that it's going to donate its supply, millions and millions of tablets to the medical infrastructure here in the United States.
+[00:22:26] And there's another factory that used to make it that will start making it immediately to meet that demand.
+[00:22:32] But the point is this, is that if we look at this from purely a supply side situation, if we look at it as only the only way to the solution is to isolate and ramp up medical causes, We're missing, I believe, a substantial area that we could affect change and reduce that.
+[00:22:52] And what is that?
+[00:22:53] Well, remember what I said at the very beginning, at the very beginning of this talk, I said that 80% of the patients that get this virus will not need medical attention.
+[00:23:05] And why is that?
+[00:23:06] And there's 1 simple answer.
+[00:23:08] The answer is because of their immune system.
+[00:23:11] And that's been the big black box that we haven't talked about.
+[00:23:15] Why is it that some people's immune system are able to fight this virus successfully to the point where they get a mild reaction and then they're able to get better?
+[00:23:25] And we know the answer to that because we've seen the data.
+[00:23:28] As you get older, we know that people's immune systems become weaker and weaker and weaker.
+[00:23:33] And that's exactly the population that we are seeing this at, is the elderly population.
+[00:23:38] And I think the reason for that is because of a whole host of reasons.
+[00:23:42] There's organ system issues, there's the immune system, of course.
+[00:23:47] But the question remains, and it's a very tempting question.
+[00:23:49] If we were to somehow augment the immune system in millions of people who are willing to do it, would we be able to prevent this surge from happening?
+[00:24:01] And I'm not saying that we would do this in isolation or exclusive to anything else.
+[00:24:05] As I mentioned, this is an all on the table situation.
+[00:24:09] All hands have to be on deck and all angles need to be evaluated.
+[00:24:13] So what I wanna talk about are 2 things that I believe that we personally, but also as advocates for patients and advocates for our family and people all over the world need to understand that I think that they can do to help them, first of all, avoid the hospital and number 2, by doing so avoid the search.
+[00:24:34] So these 2 things have to have very strict criteria, because remember, we can't even get hydroxychloroquine, which is made in a factory to the hospital.
+[00:24:45] There is a shortage of that.
+[00:24:46] And so this has to be something that you can't go to the supermarket for.
+[00:24:51] Otherwise there will be a run on the supermarket.
+[00:24:53] This is something that we're in isolation.
+[00:24:55] We can't go out and get this.
+[00:24:57] This has to be something.
+[00:24:58] There has to be something that would augment our immune systems in such a degree, even a slight amount would be beneficial, that we don't have to leave our homes for, and that we're able to do without leaving our house.
+[00:25:11] Remember, if 80% of all the patients who get sick don't have to go to the hospital, that if we are able to take that effect and only increase it by 5% to 85, what that would do is that would reduce by 25% the amount of patients that would need hospitalization.
+[00:25:32] So there could actually be mathematically a huge effect if everybody did it and there was even just a small effect in terms of that.
+[00:25:40] So what are the 2 things?
+[00:25:42] The first thing that I'm going to talk about, I have very good evidence for, no question about it.
+[00:25:48] The second 1, so that's perfect evidence for the first 1.
+[00:25:51] The second 1 that I have is I have less than perfect, maybe good evidence for, but as I said before, we're not in a situation right now where we can practice perfect medicine because the good is not the enemy of the perfect.
+[00:26:05] We don't have time for randomized placebo-controlled trials.
+[00:26:08] We have to look at everything and look at the good and look at the risks and make a determination.
+[00:26:14] Does the benefits outweigh the risks?
+[00:26:16] So let's talk about that.
+[00:26:18] The first thing that I wanna talk about is sleep.
+[00:26:22] So sleep is something that you don't have to go out to the store for, you don't have to buy it.
+[00:26:29] For those of you who are not in California, you may not be in isolation or New York, you may not be in isolation, but we are.
+[00:26:37] And now you have absolutely no excuse.
+[00:26:40] You don't have to get up early in the morning necessarily to beat traffic, to get into your work if you do work.
+[00:26:46] And since you don't have anywhere else to go and you have to come home, there's nothing else for you to do when you get home.
+[00:26:51] And so I want to show you briefly just 2 studies that are very, very powerful.
+[00:26:56] So the first study is a study here that has to do with effective sleep deprivation on response to immunization.
+[00:27:03] And basically what the results of this study showed was that when you are vaccinated in a sleep deprived situation, the antibody titers against that vaccination are less than half of what they are if you are getting a full night's sleep.
+[00:27:20] Okay.
+[00:27:21] Now that has obvious ramifications when we're talking about a virus, because in this situation, they actually use the vaccination of a virus to do it.
+[00:27:31] Okay.
+[00:27:32] So that was using healthy, healthy subjects.
+[00:27:38] The other 1 that I want to show you is this study that was published back in 2009, And it's called sleep habits and susceptibility to the common cold.
+[00:27:49] Okay.
+[00:27:50] And so we can see here that when this study, they took 153 healthy men and women, ages 21 to 55 or 14 consecutive days.
+[00:28:01] And they looked at 2 things, the duration of sleep and the efficiency of sleep.
+[00:28:06] And what they found, and during this process, what they did was they actually had a solution full of rhinovirus.
+[00:28:12] And I don't know who would do this study except for maybe starving students or something like that.
+[00:28:17] But basically you were sleep deprived and in 1 arm and the other arm, they were allowed to sleep as long as they wanted to.
+[00:28:24] And they took droppers and they dropped rhinovirus, everybody's nostrils and they monitored for symptoms of the flu.
+[00:28:33] Well, do you know that those that were sleep deprived were, sit down for this, not 20% more, not 50% more, not a hundred percent more, 3 times more likely to get a cold from the rhinovirus than those that had adequate sleep.
+[00:28:52] And so the conclusion was that poor sleep efficiency, so not just duration, but also efficiency in the weeks preceding an exposure to rhinovirus were associated with lower resistance to illness.
+[00:29:03] And I can, we can show you the reference for that as well.
+[00:29:08] What were the numbers there?
+[00:29:10] They divided the group into those that slept less than 7 hours a night and those that slept more than 8 hours a night.
+[00:29:18] And I know you're, you're thinking out there, well, I can't sleep.
+[00:29:22] I understand.
+[00:29:23] But now what we have, if you have insomnia, we need to work on that.
+[00:29:27] If, if on the other hand, if you're just choosing to go to bed later because you're working on things or on your internet or you're looking on your phone.
+[00:29:35] You don't have much of an excuse nowadays because there's not a lot of places to go.
+[00:29:38] And now there's a real reason to make this a high priority in terms of sleep.
+[00:29:43] So again, you're not gonna have to run out to the store to buy sleep.
+[00:29:46] If you're not going to get to the Costco and when you get to the shelf, realize that the shelf with all the sleep on it is gone.
+[00:29:53] This is something that you can have anytime you need to.
+[00:29:56] And this can really, more than you would think, protect you from getting a virus.
+[00:30:03] Okay.
+[00:30:03] So this is, there is some pretty good evidence regarding this.
+[00:30:08] Okay, the second thing that I wanted to talk about, and You know, this was something that I wanted to look at a little bit more deeply.
+[00:30:22] And I did.
+[00:30:22] And what we found out was that goes back to what we talked about in this first article, which was fever.
+[00:30:30] I started to think about this.
+[00:30:32] Fever is actually, or heat, is something that can kill viruses, as we talked about.
+[00:30:39] So we all know that during the summer months, people don't get colds.
+[00:30:43] I mean, that's why we call it a cold, because we get it in the winter months.
+[00:30:47] There's been some discussion and talk about how the virus is affected by heat.
+[00:30:53] And the hope is, is that as we move closer and closer into spring and summer, that the increased heat is going to dissipate the spread of this virus?
+[00:31:02] I certainly hope it does.
+[00:31:05] There is some interesting information that has come out about coronavirus.
+[00:31:11] There was a recent study that looked at its characteristics on surfaces, copper, metals, cardboard, et cetera.
+[00:31:22] What they found was that when you went from 68 degrees to 86 degrees, that was an increase of 18 degrees Fahrenheit, that the time span of survival of that virus was cut in half.
+[00:31:36] Okay.
+[00:31:36] So that's at 86 degrees.
+[00:31:38] What would happen if you raise that up to a hundred degrees?
+[00:31:40] I'm sure it would, it would shrink even more.
+[00:31:42] That has nothing to do with where the virus is, but the temperature that the virus is in.
+[00:31:47] So we started to think about fever and heat, and of course, started to think about what would happen if we did hydrotherapy.
+[00:31:57] So what is hydrotherapy?
+[00:31:58] Hydrotherapy is a situation where you use water to transmit heat to the specific area.
+[00:32:06] Before I get to that though, I want you to kind of zoom back with me and think about this.
+[00:32:12] So we are in a situation, in a completely different situation that we were in back in 1918.
+[00:32:18] Back in 1918, I think they realized that they may have killed a lot of people with aspirin.
+[00:32:25] And as a somewhat as a result of this, we started to introduce things in this country to make sure something like that would never happen again.
+[00:32:33] That's how we got the FDA.
+[00:32:34] That's how we started doing randomized placebo controlled trials.
+[00:32:38] We were not going to give medications to people if it wasn't going to be a benefit for them.
+[00:32:44] And so what turned out, probably not as a forethought, wasn't willful is that we started to develop medications that the only way these medications could get to market is if there was a randomized placebo controlled trial.
+[00:33:00] Well, these things were very expensive.
+[00:33:01] And the only way you could get these things to market was if there was a financial benefit to pay back that testing.
+[00:33:08] And so essentially what we have now today, because we've gone down this path in the last 100 years, is the only things that are indicated for diseases like this are medications that have to be made and have to be delivered and have to be assessed and checked for safety and prescribed by doctors.
+[00:33:28] And all of these things have a finite source.
+[00:33:31] In other words, if you overwhelm the system, then you cannot get any of this stuff.
+[00:33:36] And so what we needed to do as we talked about is look for something that is outside of that delivery system.
+[00:33:41] Because as I already described to you, hydroxychloroquine is becoming difficult.
+[00:33:46] And if we have a surge like this, how do we know that we're not gonna have that medication?
+[00:33:51] How do we know?
+[00:33:52] Hydrotherapy requires heat and it requires water.
+[00:33:57] And those 2 things are available in everybody's house at this point.
+[00:34:01] And if it's not, if we go to third world countries, there are fires, there's water, there's cool, there's cold water there as well.
+[00:34:08] So this is something potentially that would fit the criteria that we've talked about.
+[00:34:14] That criteria being that it doesn't have to be delivered.
+[00:34:16] You don't need to wait necessarily for a test to see if you have coronavirus.
+[00:34:22] You don't have to wait for a doctor to see you to necessarily give you the treatment of the medication.
+[00:34:29] And yet this can reduce the surge.
+[00:34:31] If we go back to the original papers that were published in the New England Journal of Medicine that looked at it, the median time from infection of the coronavirus to symptoms is about 5 days.
+[00:34:42] The median time from the initial onset of symptoms to shortness of breath requiring hospitalization is 7 to 8 days.
+[00:34:51] So we're looking here at about 7 to 8 days where you have symptoms that are getting worse, body aches, fever, perhaps shortness of breath eventually, where you may be spending precious time trying to get tested and trying to get a prescription for things that might not exist in that kind of a surge.
+[00:35:10] And so what to do?
+[00:35:12] Well, it's gotta be available in your home.
+[00:35:14] So Let's go back a hundred years and see what we were doing before the FDA existed, before there were ICUs, before there were ventilators.
+[00:35:22] What was the standard of care?
+[00:35:25] You'll be surprised to know that the standard of care at that time, and pretty much for probably hundreds of years in just about every culture was hydrotherapy.
+[00:35:34] You can see her here is a, an excerpt from a book that was published at the turn of the century.
+[00:35:40] And you can see here that the reports on the local application of cold in acute pneumonia with an analysis of 299 cases treated in this manner by physicians residing nearly in all parts of the United States.
+[00:35:53] This was a remarkable collection as the cases were distributed from the Atlantic to the Pacific coast and only 10 deaths were reported at death rate being 3.35%.
+[00:36:04] This is bacterial pneumonia.
+[00:36:05] This is not the Spanish flu.
+[00:36:07] But that, of course, is an incredible mortality rate.
+[00:36:11] This is what we did.
+[00:36:13] And so to say at this point that 1 should do nothing between the onset of symptoms to hospitalization would not be going back a hundred years.
+[00:36:24] It would be going back to the middle ages.
+[00:36:26] It would be going back even further than that.
+[00:36:28] I'm sure they were probably doing hydrotherapy in the middle ages.
+[00:36:31] So the question is, is we've gone down this road and now for some reason we think that the only thing that we can actually give, the only thing that is effective is stuff that the FDA has approved.
+[00:36:43] Let me just tell you right now at this point, I have absolutely no randomized placebo controlled trials that sleep works in coronavirus.
+[00:36:53] I have absolutely no randomized placebo controlled trials that show that hydrotherapy works in coronavirus.
+[00:37:00] If I had to sit here as the FDA chief and tell you, would I recommend these 2 things?
+[00:37:05] The answer would have to be no, because I don't have those things.
+[00:37:08] And that's what we need in a perfect medical world.
+[00:37:10] But we are no longer in a perfect medical world.
+[00:37:13] We are in a world where the CDC is recommending scarves and bandanas for personal protection if we run out of PPE.
+[00:37:23] And so the question is, what is the evidence for hydrotherapy in this kind of situation?
+[00:37:28] Something that is available to everyone at home.
+[00:37:33] Let's take a look and see what the clinical status is of hydrotherapy in an evidence-based retrospective 6 year review.
+[00:37:39] I don't want to go through all of this, but as you can see, I'm going to shrink it a little bit here so we can get the whole thing on there.
+[00:37:46] There is huge literature to go through.
+[00:37:51] Okay.
+[00:37:53] From not just Corona virus, there's physical fitness, conventional therapy.
+[00:37:58] I'm not going to, and you can see here, all of these studies that looked at for multiple sclerosis, for instance.
+[00:38:04] Anyway, I want to show you that this is not an area of field that hasn't been looked at.
+[00:38:09] It's definitely an area that's been looked at and we'll continue.
+[00:38:12] But what about our discussion here with about coronavirus?
+[00:38:16] Here's a study that I found that was done in human beings, not in mice, not in rats, but in human beings.
+[00:38:24] And it's called immune changes in humans during cold exposure effects of prior heating and exercise.
+[00:38:29] Before we go on, let me describe for you what the current, what the practice of hydrotherapy is.
+[00:38:38] Essentially what it is, is about 4 to 6 times a day.
+[00:38:42] Somebody who is suffering from a viral pneumonia gets for all intents and purposes, a very, very hot towel that is in boiling water, taken out, wrapped in other towels so it doesn't burn, and placed on the chest in the front, and on the chest or the back, here on the back, so that you're basically sandwiched between those 2.
+[00:39:04] It can also include a foot bath as well.
+[00:39:07] And the purpose of this is for this heat to basically penetrate down as deep as possible into the chest.
+[00:39:14] Some studies say as deep as 2 to 5 inches.
+[00:39:17] And you can imagine if you apply it from the back and the front, there's not, there's not going to be a lot of lung that is left over when you apply from both sides, 2 to 5 inches.
+[00:39:27] As it turns out in a study that was done looking at coronavirus and CT scans, high resolution CT scans.
+[00:39:34] The classical appearance of atypical pneumonia is ground glass opacifications that are peripherally placed in the lung.
+[00:39:43] So these would make themselves certainly amenable to heat coming from the outside.
+[00:39:47] They're in a perfect position to get that.
+[00:39:49] The reason why that that's the case is because the ACE2 receptor is located very, very deep into the, into the respiratory epithelium.
+[00:40:00] But here, these immune changes, during cold exposure, Oh, before we go on.
+[00:40:05] So the heat is placed for about 15 to 20 minutes.
+[00:40:08] Sometimes you have to change the towels out because they lose their heat.
+[00:40:11] And then at the end of that, a very cold towel, ice towel, is placed directly on the skin so that the cold can then cause vasoconstriction.
+[00:40:22] And what happens at that point is very interesting.
+[00:40:25] And this paper really documents what they found.
+[00:40:28] Anyway, they go through the study.
+[00:40:30] They talk about its blood sampling, immunophenotyping.
+[00:40:33] And what they find is I'll get down to the, the actual graphs is that these different things like leukocytes, granulocytes, lymphocytes, monocytes, all of these things after cold exposure go up dramatically.
+[00:40:47] What they, what we think is happening is there's something called demargination.
+[00:40:50] Usually the white cells are hanging around the edge of the vasculature.
+[00:40:54] And when there's basal constriction, they get knocked off and they go to their lymph nodes.
+[00:40:59] They get the information that they need and they go out and fight.
+[00:41:02] Let me give you a little bit of a, summary, of some of these cases, that we found.
+[00:41:08] So, going from warm to cold exposure, there was increased Lucas sites, increased granular sites, increased IL-6 and increased natural killer cells.
+[00:41:19] Now, what does that mean?
+[00:41:20] We have an army in this country, but the army, sorry, we have a military in this country, but the military is made up of the army, the Navy, the Air Force, the Marines, the Coast Guard, and on and on.
+[00:41:33] Each 1 of these things have a specific function, but they all work together to defend the country.
+[00:41:40] These parts of the leukocytes, the lymphocytes, the granulocytes, the interleukins, the plasma cells, the natural killer cells also work together under the umbrella of the immune system, but they all have a particular and different function.
+[00:41:54] There was, there's another study that shows that if you have daily, daily cold exposure, so if you have a hot shower, and then you have cold at the end of it.
+[00:42:02] These things increase cytotoxic T cells.
+[00:42:04] These are the things that go out and actually destroy the virally infected cells to get rid of it.
+[00:42:10] T lymphocytes, natural killer cells, cell mediated immunity, increases tumor necrosis factor alpha, IL2, IL6.
+[00:42:19] These are all things that we've documented with hot and colds, in, in terms of the cytokines.
+[00:42:28] So the question is, is these are statistically significant by the way.
+[00:42:32] And so, we get down to the bottom of this.
+[00:42:34] So they talk about natural killer cell activity, lymphocyte subsets, plasma hormone levels, they have absolutely no idea why this stuff is happening.
+[00:42:44] They have theories, but they don't know why it's happening.
+[00:42:47] And so you can see here more graphs and they all show the same thing that there is immuno benefits to cold exposure.
+[00:42:53] Why did they do this study?
+[00:42:55] You know what happens when, you know, your mom used to say, don't go out in the cold, you'll catch a virus, right?
+[00:43:01] You all remember that, right?
+[00:43:02] Well, this is what their conclusion was at the end of the study conclusions.
+[00:43:05] This study suggests that despite popular beliefs that cold exposure can precipitate a viral infection, the innate component of the immune system is not adversely affected by a brief period of cold exposure.
+[00:43:17] Indeed the opposite seems to be the case.
+[00:43:20] The fall in core body temperature resulting from cold exposure led to a consistent and statistically significant mobilization of circulating cells, an increase in natural killer cell activity and elevations in circulating IL-6 concentrations.
+[00:43:35] Moreover, in agreement with 1 of our hypotheses, prior exercise with a thermal clamp, this is where they heated them up, significantly augmented the leukocyte, granulocyte, and monocyte response to cold exposure.
+[00:43:48] Passive prior or prior passive heating and exercise with albepinemalfam also tended to augment the effect of cold exposure alone, but because of the small sample size and inner subject variability, these changes were not statistically significant.
+[00:44:02] So what about real time stuff?
+[00:44:04] Here's, here's a situation where they actually took mice and they gave them a toxic dose of toxoplasma gondii in their peritoneums.
+[00:44:13] And when they exposed them to cold water, the ones that were exposed to cold water actually survived statistically significantly longer from the infection than those that were not exposed to it.
+[00:44:25] Okay.
+[00:44:26] So do I have any randomized placebo controlled data?
+[00:44:29] I told you, I don't, I don't have any randomized controlled data at all.
+[00:44:33] But I want you to remember that going back to the Spanish flu, there was about a 10% mortality rates associated with the Spanish flu.
+[00:44:44] Okay.
+[00:44:45] So let's go to 1 of the Adventists publications called the Northern Union Reaper.
+[00:44:53] That doesn't sound like a very good name for a paper, but nevertheless, there is the paper.
+[00:44:58] So I want you to show you, And I'm going to read you this article that was printed at that time back in 1918 or thereabouts at the height of the Spanish flu.
+[00:45:09] Okay?
+[00:45:10] So this is in Hutchinson, Minnesota.
+[00:45:14] I don't have a randomized placebo control trial, But this is a very interesting case control study that I wanna show you, okay?
+[00:45:22] On the authority of Dr.
+[00:45:24] Fred Shepard, health officer of Hutchinson City, it may be stated that no public institution in the state of Minnesota has to date made a record in handling influenza, the worldwide epidemic that has swept millions into their graves.
+[00:45:41] Like that to the credit of Hutchinson Seventh-day Adventist Seminary.
+[00:45:47] The seminary with 120 of its 180 students and teachers housed under 1 roof, that is a disaster by the way for a flu outbreak, was invaded by the malady 3 weeks ago.
+[00:45:59] Symptoms of the malady developed with some 90 of these and under the direction of Dr.
+[00:46:05] H.E.
+[00:46:05] Larson, a graduate physician, member of the seminary faculty.
+[00:46:10] Every person showing indication of sickness was at once put to bed with a trained nurse taking temperature and watching for symptoms of the epidemic.
+[00:46:21] If those symptoms developed, the patient was required to remain in bed.
+[00:46:25] Remember we talked about sleep and rest.
+[00:46:30] There were no drugs to be given.
+[00:46:32] Think about that.
+[00:46:33] No drugs to be given.
+[00:46:34] This is an important statement because at the time, remember, aspirin was being used extensively.
+[00:46:41] Okay?
+[00:46:41] And let me just stay here a bit.
+[00:46:45] I know that many of you are on aspirin and it's for a good reason.
+[00:46:49] You might have a stent.
+[00:46:50] I'm not telling you to get off your aspirin.
+[00:46:52] It may be because you have a history of a stroke.
+[00:46:55] Please do not get on your aspirin.
+[00:46:57] Remember we talked about risk versus benefits.
+[00:47:00] The benefit that you're deriving if your physicians put you on aspirin could be much more than what we're talking about here.
+[00:47:06] So please, whatever you do, make sure you talk to your physician first.
+[00:47:09] You don't want to just follow 1 thing without thinking about other things as well.
+[00:47:14] If those symptoms develop, the patient was required to remain in bed.
+[00:47:17] There were no drugs to be given, but with complete rest and quiet went a carefully regulated diet and fomentations.
+[00:47:28] Fomentation is describing that hot towel I was talking about with the hydrotherapy.
+[00:47:32] So what did they do?
+[00:47:33] They did rest.
+[00:47:35] They did a very specifically regulated diet and they did fomentations.
+[00:47:39] Do you see anything about being tested for influenza?
+[00:47:44] I think it's a great idea.
+[00:47:45] If you have the opportunity to be tested for influenza, you should do it, but you don't have to do it to be able to do this.
+[00:47:51] If you're sick, you can do this.
+[00:47:53] If the opportunity is there for you to take hydroxychloroquine when you get to the hospital, that's great.
+[00:47:59] We have good, We have some data that shows that hydroxychloroquine could get rid of the virus within 6 days, which is a lot better than if you had nothing at all.
+[00:48:07] But the question is, is if there's a surge, what do we do in that situation?
+[00:48:11] I would rather do something than nothing.
+[00:48:13] Let's keep reading.
+[00:48:15] There were no drugs to be given, but complete rest and quiet when a carefully regulated diet and fomentations applied to the throat, chest and abdomen.
+[00:48:24] This treatment in almost every case reduced the temperature of patients and in a day or so they were apparently well.
+[00:48:32] But that did not end the matter with them.
+[00:48:34] The next danger was that of relapse.
+[00:48:37] To guard against this, every patient was required to remain a bed from 2 to 5 days after apparent full recovery, according to the state of their flu affliction.
+[00:48:48] Again, rest gives your immune system the strength that it needs to fight this virus.
+[00:48:56] So if you are not getting appropriate rest at this time, God has given you an excuse to do it.
+[00:49:03] He's shutting down the country so that you can get rest.
+[00:49:07] As a result of this system of handling a disease that is scoring thousands of victims every day, there has not been 1 case that could have been called serious or a single death at the seminary, although there were more than 90 persons affected.
+[00:49:25] The record is remarkable.
+[00:49:26] It makes the ordinary methods of dealing with the flu appear irrational.
+[00:49:30] We will add that we are indeed thankful to God for his protecting care and for the untiring efforts of Sister Louise Knutson, our seminary nurse, and for the assistance of the other nurses and helpers, the hydrotherapy treatments under the blessings of God are indeed helpful.
+[00:49:47] And as is recognized in this article, and that was by MP Nielsen.
+[00:49:53] So do we have anything today?
+[00:49:55] Is this even being done today?
+[00:49:56] I want, I was surprised to find that my old, I say old because it was many years ago.
+[00:50:03] My old professor, microbiology professor at Loma Linda University School of Medicine has published a book back in 2000.
+[00:50:12] Well, let's see, this is 2013, 2020.
+[00:50:15] He may have brought it out again, but it looks like this was published some time ago.
+[00:50:19] This is a book that he wrote at the time regarding not this SARS epidemic, but the SARS epidemic back in 2002, 18 years ago.
+[00:50:31] And that is a book that I will give Rodney a link to so he can share it with those that are there.
+[00:50:38] He basically goes through and describes, first of all, he describes his 2 failed attempts to get his letter into the New England Journal of Medicine and the Lancet.
+[00:50:46] It's no surprise.
+[00:50:49] But he also describes in detail how he treats some of these ailments.
+[00:50:53] And to that effect, this is not your only good resource.
+[00:50:56] I also want to, before we close this, because it is, we've got just a limited time, I'm going to end on an excellent resource if you guys don't know about it.
+[00:51:06] And that is this site that was sponsored by ASI that Rodney had a hand in as well that he can answer questions about called godcareseveryday.org.
+[00:51:16] You can get to it.
+[00:51:18] And on this site is just amazing, amazing resources.
+[00:51:25] The least, not the least of which is under natural remedies, which I'll click on here so you can see.
+[00:51:33] And you will see here, this first video is amazing, but the second video here really goes through very well in detail about exactly what is hydrotherapy and how does it work Again, do I have randomized placebo controlled data showing that it works?
+[00:51:52] I do not.
+[00:51:54] At this point, though, what we need to do is we need to flatten down that curve if we're going to save lives.
+[00:52:02] And right now, why I went to medical school, why all of you are interested in this as well, is I didn't go to practice perfect medicine.
+[00:52:10] I went to save lives.
+[00:52:12] And that's what we need to do at this point.
+[00:52:14] If the benefits outweigh the risks, If we're not here to practice, don't let the good be the enemy of the perfect.
+[00:52:25] So with that, Rodney, I will, should we have a prayer or should we open up for questions?
+[00:52:31] Yeah, I think we have maybe a couple of minutes for some questions.
+[00:52:36] I would like to ask a couple myself.
+[00:52:40] And those who specifically registered for this meeting on the Zoom invitation, you're welcome just to put a question or 2 in the chat window, but 1 of the questions that I had as I was looking through the different things you were sharing was that chart on maybe the first or second thing showed a surge coming potentially in the fall?
+[00:53:11] Okay, so this surge, this, okay, so first of all, I will clarify that this is a study put out by Great Britain for Great Britain.
+[00:53:20] And so, but I think there are some things that we can we can take from that.
+[00:53:29] They Great Britain has a slightly older population than we do, so it may be a little bit exaggerated compared to us, but they started with their epidemic at about the same time that we are, and so I think the surge is probably predicted for early May, late April.
+[00:53:46] There is a graph up here that kind of tells you where they actually look at Great Britain and the United States.
+[00:53:53] And their prediction is that deaths per 100000 population, they anticipate because of their slightly older population, that they're going to have a higher peak in terms of ratio, not in terms of total, of course, because they're a much smaller nation as a whole.
+[00:54:08] But yes, they do say that the US peak may come a bit later.
+[00:54:13] Now, this is based on data from February.
+[00:54:15] So it may be needed to be updated.
+[00:54:18] Okay.
+[00:54:19] Another question is regarding the temperature, the body temperature, and when the immune response was at its height, that showed 40 degrees centigrade.
+[00:54:31] That's 104.
+[00:54:33] That's a pretty intense fever.
+[00:54:37] So.
+[00:54:38] Yeah, so that's a good question.
+[00:54:40] So where was that?
+[00:54:43] That was Right here.
+[00:54:48] They said that the mobility phagocytosis and killing of bacteria by polymorphic nuclear leukocytes are significantly greater at temperatures above 40.
+[00:54:57] So here's the key though, Rodney, and I'm glad you're setting up this question, is the purpose is not to raise the core body temperature of the patient.
+[00:55:06] The purpose of this is to raise the local temperature where the virus and where the immune system needs to go.
+[00:55:12] So if the patient's temperature starts to rise, you can always put a cool towel to cool them off.
+[00:55:18] So the purpose of hydrotherapy and this heat transfer is to pick the portion of body that you want to get.
+[00:55:23] And we know that the SARS-CoV-2 virus loves the ACE2 inhibitors, sorry, the ACE2 receptors in the lung, and that's where they're going to stay.
+[00:55:32] So if we can keep the rest of the body cooled down but really apply a tremendous amount of heat to that area 4 to 6 hours, every 4 to 6 hours, this might be what we need to just, again, remember, we can just move that 80% up enough, that can have a tremendous impact in who goes to the hospital.
+[00:55:54] That's fantastic.
+[00:55:55] Thank you for clarifying that and sharing that with us.
+[00:55:59] Another question is regarding the sleep aspect.
+[00:56:03] I believe, and I agree with you that it seems like we have been given a perfect opportunity now because we're chronically sleep deprived and now we have to sleep.
+[00:56:15] I mean, we have the time to sleep anyways.
+[00:56:18] So in regard to sleeping, are there any better hours of the day or night for us to sleep or does it not really matter?
+[00:56:28] Just sleep wherever you can get it.
+[00:56:30] Okay.
+[00:56:30] So I know that there are a number of statements that people are probably aware of where the hours before midnight are twice as good as the hours after midnight.
+[00:56:41] What I would say is, it could be very, there's something called the circadian rhythm that says, okay, if you feel sleepy at this time, and this is the time that you feel like you should get up, then that's the time that you should really get your hours of sleep.
+[00:56:57] We may be in a situation because of all of the things that we've done for the past number of years, that we don't feel sleepy until 11 o'clock at night.
+[00:57:05] And we don't feel like we should get up until 7 or 08:00 in the morning.
+[00:57:08] I mean, I have a teenager that's like that.
+[00:57:10] I think we all kind of know how that works.
+[00:57:14] But What this is something that you will notice, generally speaking, people who are older, like to go to bed early and get up early people who are in their adolescence, like to go to bed late and get up late.
+[00:57:26] I wouldn't try to buck that at this point, I would say, go to bed when you feel like you're ready to go to bed, but don't try to stay up late and don't expose your eyes to light because that's gonna delay your circadian rhythm.
+[00:57:39] 1 thing you'll notice, if you are someone that would rather go to bed earlier, but you don't feel sleepy until later at night, As you start to get up in the morning and expose your eyes to light, your natural circadian rhythm will start to move that sleep time back.
+[00:57:52] And you'll start noticing that you'll get tired more easily in the early hours of the evening.
+[00:57:57] And those are the most important hours.
+[00:57:59] I think The key point here, Rodney, is that as soon as you feel like you're ready to go to bed, go to bed because there's a special kind of sleep that you get at the very beginning of the night called slow wave sleep.
+[00:58:11] And that is very important in restoring your immune system and restoring your health physically.
+[00:58:17] That's excellent.
+[00:58:18] We have 2 more questions.
+[00:58:20] We'll take Michelle's question about how much sleep is recommended.
+[00:58:26] So it's really dependent on age.
+[00:58:28] If you are an adult, you really should be getting more than 7 hours of sleep per night.
+[00:58:33] It's better if you get 8 hours of sleep per night.
+[00:58:36] If you're a school-aged child, a high school student, college student, then you really ought to be aiming for 8 to 9 hours of sleep.
+[00:58:44] High school students should be getting 9 hours of sleep per night.
+[00:58:47] And as we start to ramp down the age going into, you know, elementary school, kindergarten, toddlers, that number goes up even higher.
+[00:58:57] You know, that small baby sleep for a long time.
+[00:59:00] There is a very good reference on the, if you go to the AASM, which is the American Academy of Sleep Medicine, and you type in that, they will show you a nice graph where you just find your age and it will tell you what the optimal number of hours of sleep are.
+[00:59:15] Fantastic.
+[00:59:16] And finally, the last question from Joanne is a hot dry sauna is good while keeping the head cool.
+[00:59:23] That's in the form of a question.
+[00:59:25] So is a hot dry sauna good while keeping the head cool?
+[00:59:29] Yeah, that's kind of what we're doing here.
+[00:59:31] This is not, this is what we're talking about.
+[00:59:34] The, this is not the only way to do this.
+[00:59:36] It's probably 1 of the most, you know, the most aggressive and highest in amplitude, but doing a hot shower and getting cold water that can stimulate a hot, a hot spa and getting out and having a cold exposure.
+[00:59:52] You don't wanna do the cold for too long.
+[00:59:53] You don't wanna leave cold water and get a chill.
+[00:59:56] You wanna wipe it off right away and make sure that you're dry, that you're not overcooling yourself because that's not healthy.
+[01:00:02] But Rodney, you probably know more about this than I do.
+[01:00:05] And that site that I was looking at has a lot of good recommendations about exactly how to do this sort of stuff.
+[01:00:12] Yeah, we are planning to put more resources on that ASI website, God Cares Every Day.
+[01:00:20] So I just want to encourage those of you who are watching this to check that site on a regular basis, it will be updated and we can continue to learn and practice as we go.
+[01:00:34] I was just going to say 1 thing, Rodney.
+[01:00:37] I really truly believe that this is something that we need to do and we need to share it with as many people.
+[01:00:43] There are people dying right now for lack of knowledge all over the world because of this virus.
+[01:00:50] And if this does work, this is something that they need to be able to hear.
+[01:00:53] I don't know if it's gonna work, but it doesn't sound like there's a lot of risk in doing it so long as you don't burn yourself on the stove doing this.
+[01:01:00] So please share this with as many people as you possibly can.
+[01:01:04] If you could bring up the website for us on your browser, I'd just like to show our viewers.
+[01:01:10] You see at the very top, it says sharing resources.
+[01:01:13] That's 1 of those tabs.
+[01:01:15] We've developed a couple of things that we'd like to encourage you to share.
+[01:01:19] There's a Facebook Picture for your social media and then also if you want to print out Postcards and give people the postcard that will highlight this particular website You can give that website to people when you're going out and practicing social distancing, of course, but sharing this with people can be really a powerful tool.
+[01:01:46] You mentioned Dr.
+[01:01:48] Benjamin Lau, And we are planning at the Mentone Seventh-day Adventist Church, we were planning to have them in person tomorrow.
+[01:02:00] That's our regular health club day.
+[01:02:02] It's the fourth Sunday of every month.
+[01:02:05] But we are still planning to do our health club, but it's gonna be online.
+[01:02:10] So I would like to encourage you, if you're interested in participating in that online, We will, the information is there on our Facebook page, mentonechurch.org.
+[01:02:25] Also it's going to be on there, but you can register for that and we will have time tomorrow at 1pm with Dr.
+[01:02:34] Benjamin Lau and his wife Esther and they're gonna share with us so you can bring your questions to them tomorrow as well.
+[01:02:43] So I think That's everything for today.
+[01:02:47] Thank you again, Dr.
+[01:02:49] Schwelt.
+[01:02:49] We really appreciate your time to be with us and we will continue to do these kind of things next week.
+[01:03:00] We'll hopefully be able to do something again.
+[01:03:03] So any closing words to share with us and then if you would pray in conclusion.
+[01:03:11] I just can't say enough that I believe that the Lord is working.
+[01:03:15] He is bringing things together.
+[01:03:16] He has a plan.
+[01:03:17] Remember that people die for a lack of knowledge.
+[01:03:20] And this is the time that we are here.
+[01:03:25] We're here for this.
+[01:03:26] And so realize that we do nothing of ourselves on our own, but it's through the power of God.
+[01:03:32] And let's pray.
+[01:03:34] Dear Lord, please be with us as we spread your word and we elevate the right arm of the message and have it to go through to people who are desperate for hope and desperate for anything that is going to work.
+[01:03:51] Please let this message go out and be a salve for those who need it.
+[01:03:59] In my name, Amen.
+[01:04:03] Thank you for joining everyone.
+[01:04:04] Have a wonderful rest of the day.
+[01:04:15] Through free sermon audio and much more.
+[01:04:18] If you would like to know more about Audioverse or if you would like to listen to more sermons, please visit www.audioverse.org

@@ -29,10 +29,10 @@ cd /home/antonio/Transferências/bible-webapp
 bash start.sh
 
 # Terminal 2: Abrir no navegador
-firefox http://localhost:5000
+firefox http://localhost:8791
 ```
 
-Ou abrir diretamente: **http://localhost:5000**
+Ou abrir diretamente: **http://localhost:8791**
 
 ---
 
@@ -432,7 +432,7 @@ A app é **totalmente responsiva**:
 
 ## 🎉 Comece Agora!
 
-1. **Abrir app:** http://localhost:5000
+1. **Abrir app:** http://localhost:8791
 2. **Escolher ferramenta:** "Explorar referências"
 3. **Digitar versículo:** Mateus 3:16
 4. **Explorar:** Clique nos resultados

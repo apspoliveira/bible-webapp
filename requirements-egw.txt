@@ -2,7 +2,7 @@
 # Install with: pip install -r requirements-egw.txt
 
 # YouTube transcript extraction
-youtube-transcript-api>=0.6.1
+youtube-transcript-api>=1.0
 
 # YouTube channel video discovery and metadata
 yt-dlp>=2023.11.16

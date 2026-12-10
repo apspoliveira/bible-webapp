@@ -40,6 +40,13 @@
 
   var GROUPS = [
     {
+      label: 'Escola Sabatina',
+      icon: 'bi-journal-bookmark',
+      items: [
+        { href: 'escola-sabatina.html', title: 'Lição desta semana' }
+      ]
+    },
+    {
       label: 'Referências',
       icon: 'bi-diagram-3',
       items: [
@@ -81,6 +88,7 @@
 
   // Collections shown as round "stories" (home page, Discover page).
   var STORIES = [
+    { href: 'escola-sabatina.html', title: 'Lição ES', icon: 'bi-journal-bookmark' },
     { href: 'study-library.html', title: 'Livros', icon: 'bi-bookshelf' },
     { href: 'study-library.html?collection=prophecy', title: 'Ellen White', icon: 'bi-book' },
     { href: 'study-library.html?collection=magazine', title: 'Revistas', icon: 'bi-newspaper' },

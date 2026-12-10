@@ -46,10 +46,11 @@ import unicodedata
 
 from study_book_paths import book_path
 
-HERE = Path(__file__).resolve().parent
-OUTPUT_DIR = HERE / "data" / "study-books"
+HERE = Path(__file__).resolve().parent          # scripts/ (build_study_book.js lives here)
+ROOT = HERE.parent                              # the app folder (data/ lives here)
+OUTPUT_DIR = ROOT / "data" / "study-books"
 CATALOG_PATH = OUTPUT_DIR / "youtube.json"
-CACHE_DIR = HERE / "data" / "youtube"
+CACHE_DIR = ROOT / "data" / "youtube"
 ID_PATTERN = re.compile(r"youtube-[a-z0-9]+(?:-[a-z0-9]+)*")
 VIDEO_ID = re.compile(r"[A-Za-z0-9_-]{11}")
 SUBTITLE_LANGUAGES = {"eng": ["en", "en-orig", "en-US", "en-GB"], "por": ["pt", "pt-BR", "pt-PT", "pt-orig"],

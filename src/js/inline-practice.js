@@ -1,0 +1,231 @@
+// A small free-practice box that opens right under a "Prática livre" button
+// (Sabbath School page): the references go one per line, the verse is
+// written after each one and Tab completes the next word(s), exactly as in
+// index.html's free practice — but without leaving the page. The only option
+// is how many words each Tab completes. What is written stays in this
+// browser, per list of verses.
+window.InlinePractice = (function () {
+  'use strict';
+
+  var AC = window.BibleAutocomplete;
+  var WORDS_KEY = 'sabbathSchool.practiceWords.v1';
+  var TEXT_KEY = 'sabbathSchool.inlinePractice.v1';
+  var MAX_SAVED = 200;
+
+  function el(tag, className, text) {
+    var n = document.createElement(tag);
+    if (className) n.className = className;
+    if (text != null) n.textContent = text;
+    return n;
+  }
+
+  function wordsPerTab() {
+    var n = Number(localStorage.getItem(WORDS_KEY));
+    return n >= 1 && n <= 10 ? n : 1;
+  }
+
+  function hash(text) {
+    var h = 5381;
+    for (var i = 0; i < text.length; i++) h = ((h << 5) + h + text.charCodeAt(i)) | 0;
+    return (h >>> 0).toString(36) + ':' + text.length;
+  }
+
+  function readSaved() {
+    try { return JSON.parse(localStorage.getItem(TEXT_KEY) || '{}') || {}; } catch (e) { return {}; }
+  }
+
+  function save(key, text) {
+    try {
+      var all = readSaved();
+      all[key] = { t: text, at: Date.now() };
+      var keys = Object.keys(all);
+      if (keys.length > MAX_SAVED) {
+        keys.sort(function (a, b) { return all[a].at - all[b].at; })
+          .slice(0, keys.length - MAX_SAVED).forEach(function (k) { delete all[k]; });
+      }
+      localStorage.setItem(TEXT_KEY, JSON.stringify(all));
+    } catch (e) { /* storage full: the text stays on screen */ }
+  }
+
+  function lineOffsets(text) {
+    var lines = text.split('\n'), offsets = [], acc = 0;
+    for (var i = 0; i < lines.length; i++) { offsets.push(acc); acc += lines[i].length + 1; }
+    return { lines: lines, offsets: offsets };
+  }
+
+  function lineAt(offsets, caret) {
+    var idx = 0;
+    for (var i = 0; i < offsets.length; i++) { if (offsets[i] <= caret) idx = i; else break; }
+    return idx;
+  }
+
+  // lines: ["Gênesis 6:9", ...]; options.openFull(): opens the full free practice page.
+  function create(lines, options) {
+    options = options || {};
+    var key = hash(lines.join('\n'));
+    var box = el('div', 'ss-ipractice');
+    var bar = el('div', 'd-flex flex-wrap align-items-center gap-2 mb-1');
+    bar.appendChild(el('span', 'small fw-semibold', 'Prática livre · ' + lines.length + (lines.length === 1 ? ' versículo' : ' versículos')));
+    var label = el('label', 'small mb-0 ms-auto', 'Palavras por Tab');
+    var count = el('input', 'form-control form-control-sm ss-ipractice-count');
+    count.type = 'number';
+    count.min = '1';
+    count.max = '10';
+    count.value = String(wordsPerTab());
+    count.id = 'ipc' + Math.random().toString(36).slice(2, 8);
+    label.htmlFor = count.id;
+    bar.appendChild(label);
+    bar.appendChild(count);
+    var complete = el('button', 'btn btn-outline-primary btn-sm', 'Completar');
+    complete.type = 'button';
+    complete.disabled = true;
+    complete.title = 'Completar a sugestão (o mesmo que Tab)';
+    bar.appendChild(complete);
+    box.appendChild(bar);
+
+    var editor = el('div', 'form-control editable-area ss-ipractice-editor');
+    editor.contentEditable = 'true';
+    editor.spellcheck = false;
+    editor.setAttribute('role', 'textbox');
+    editor.setAttribute('aria-multiline', 'true');
+    editor.setAttribute('aria-label', 'Prática livre: escreva cada versículo à frente da sua referência');
+    var saved = readSaved()[key];
+    var initial = saved ? saved.t : lines.map(function (l) { return l + ' '; }).join('\n');
+    editor.textContent = initial;
+    box.appendChild(editor);
+
+    var foot = el('div', 'd-flex flex-wrap align-items-center gap-2 mt-1');
+    var status = el('span', 'small text-secondary me-auto', 'Escreva o versículo à frente de cada referência; Tab completa a palavra seguinte.');
+    foot.appendChild(status);
+    var restart = el('button', 'btn btn-link btn-sm p-0', 'Recomeçar');
+    restart.type = 'button';
+    foot.appendChild(restart);
+    if (options.openFull) {
+      var full = el('button', 'btn btn-link btn-sm p-0', 'Abrir na página de prática livre');
+      full.type = 'button';
+      full.addEventListener('click', function () { options.openFull(); });
+      foot.appendChild(full);
+    }
+    box.appendChild(foot);
+
+    function text() { return AC.stripCaretAnchors(editor.textContent); }
+
+    function update() {
+      AC.removeGhost(editor);
+      complete.disabled = true;
+      var offset = AC.getCaretOffset(editor);
+      var full = text();
+      AC.rebuildHighlightedWindow(editor, full, offset, 100);
+      var info = lineOffsets(full);
+      var idx = lineAt(info.offsets, offset);
+      var ref = AC.findReferenceContext(info.lines, idx);
+      if (!ref) { status.textContent = 'Coloque o cursor à frente de uma referência.'; return; }
+      var verse = AC.getVerseWords(window.BIBLE_PT || [], ref.book, ref.chapter, ref.verse);
+      if (!verse) { status.textContent = 'Referência não encontrada: ' + ref.book + ' ' + ref.chapter + ':' + ref.verse; return; }
+      var result = AC.computeSuggestion(full, offset, { words: verse.words, anchorOffset: info.offsets[idx] + ref.matchEnd }, true, Number(count.value) || 1);
+      if (!result) return;
+      status.textContent = verse.bookName + ' ' + ref.chapter + ':' + ref.verse + ' — ' + result.committedCount + ' / ' + result.total +
+        ' palavras' + (result.complete ? ' (completo!)' : '');
+      if (result.suggestion) {
+        AC.insertGhost(editor, offset, result.suggestion);
+        complete.disabled = false;
+      }
+    }
+
+    function persist() {
+      AC.removeGhost(editor);
+      var t = text();
+      save(key, t);
+      update();
+    }
+
+    function accept() {
+      if (AC.acceptGhost(editor)) persist();
+    }
+
+    editor.addEventListener('input', persist);
+    editor.addEventListener('keydown', function (e) {
+      if (e.key === 'Tab') {
+        e.preventDefault();
+        accept();
+      } else if (e.key === 'Enter') {
+        e.preventDefault();
+        AC.removeGhost(editor);
+        AC.insertPlainText('\n');
+        persist();
+      }
+    });
+    editor.addEventListener('paste', function (e) {
+      if (!e.clipboardData) return;
+      var t = e.clipboardData.getData('text/plain');
+      if (!t) return;
+      e.preventDefault();
+      AC.removeGhost(editor);
+      AC.insertPlainText(t.replace(/\r\n?/g, '\n'));
+      persist();
+    });
+    editor.addEventListener('pointerdown', function (e) {
+      if (e.target.classList.contains('ac-ghost')) e.preventDefault();
+    });
+    editor.addEventListener('click', function (e) {
+      if (e.target.classList.contains('ac-ghost')) accept();
+      else update();
+    });
+    editor.addEventListener('keyup', function (e) {
+      if (['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'Home', 'End'].indexOf(e.key) !== -1) update();
+    });
+    complete.addEventListener('pointerdown', function (e) { e.preventDefault(); });
+    complete.addEventListener('click', accept);
+    count.addEventListener('change', function () {
+      var n = Math.max(1, Math.min(10, Number(count.value) || 1));
+      count.value = String(n);
+      try { localStorage.setItem(WORDS_KEY, String(n)); } catch (e) { /* ignore */ }
+      editor.focus();
+      update();
+    });
+    restart.addEventListener('click', function () {
+      editor.textContent = lines.map(function (l) { return l + ' '; }).join('\n');
+      save(key, text());
+      focusFirst();
+    });
+
+    // Caret at the end of the first line that still has no verse written.
+    function focusFirst() {
+      editor.focus();
+      var full = text();
+      var info = lineOffsets(full);
+      var target = full.length;
+      for (var i = 0; i < info.lines.length; i++) {
+        var line = info.lines[i].trim();
+        if (/\d+:\d+$/.test(line)) { target = info.offsets[i] + info.lines[i].length; break; }
+      }
+      AC.setCaretOffset(editor, target);
+      update();
+    }
+
+    box.focusFirst = focusFirst;
+    return box;
+  }
+
+  // Shows the box under `button` (or hides it if it is already open).
+  function toggle(button, lines, options) {
+    if (!AC || !lines.length) return false;
+    var open = button.__inlinePractice;
+    if (open && open.isConnected) {
+      open.remove();
+      button.__inlinePractice = null;
+      button.setAttribute('aria-expanded', 'false');
+      button.classList.remove('active');
+      return true;
+    }
+    var box = create(lines, options);
+    button.insertAdjacentElement('afterend', box);
+    button.__inlinePractice = box;
+    button.setAttribute('aria-expanded', 'true');
+    button.classList.add('active');
+    box.focusFirst();
+    return true;
+  }
+
+  return { toggle: toggle, create: create };
+})();

@@ -169,6 +169,9 @@
       } catch (e) {
         return await translateViaMyMemory(text, signal);
       }
+      // 503: the local server has no translator installed — use the
+      // browser's own translator or the online service instead.
+      if (response.status === 503) return await translateViaMyMemory(text, signal);
       if (!response.ok) throw new Error(result.error || 'Erro HTTP ' + response.status);
       if (!result || typeof result.text !== 'string' || !result.text.trim()) {
         throw new Error('O tradutor devolveu um resultado inválido.');

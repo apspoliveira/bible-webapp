@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 import unicodedata
 
-STUDY_BOOK_DIR = Path(__file__).resolve().parent / "data" / "study-books"
+STUDY_BOOK_DIR = Path(__file__).resolve().parent.parent / "data" / "study-books"  # scripts/ -> app folder
 MAGAZINES = ("adventist-review", "elders-digest", "jats", "davarlogos")
 
 

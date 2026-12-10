@@ -1524,7 +1524,7 @@
       status.textContent = magazine
         ? 'Ainda não há revistas importadas. Descarregue os PDFs para uma pasta e execute: python import_magazine_pdfs.py <pasta> --magazine "Elders\' Digest" --language eng'
         : youtube
-          ? 'Ainda não há vídeos importados. Execute: python import_youtube_channel.py --channels data\\youtube\\channels.txt'
+          ? 'Ainda não há vídeos importados. Para juntar as transcrições já descarregadas (data/youtube/transcripts) execute: python3 scripts/import_youtube_transcripts.py — ou, para importar diretamente dos canais: python3 scripts/import_youtube_channel.py --channels data/youtube/channels.txt'
           : music
             ? 'Ainda não há letras de músicas importadas.'
           : poetry

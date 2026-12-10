@@ -2,7 +2,7 @@
 // whenever any listed file's content changes (including the data/*.js
 // bundles after re-running their build scripts) so clients pick up the new
 // version instead of serving stale cached assets forever.
-var CACHE_NAME = 'biblia-app-v119';
+var CACHE_NAME = 'biblia-app-v129';
 
 var ASSETS = [
   './',
@@ -15,6 +15,14 @@ var ASSETS = [
   'commentary.html',
   'study-library.html',
   'mark-bible.html',
+  'escola-sabatina.html',
+  'sabbath-school.css',
+  'sabbath-school.js',
+  'sabbath-school-refs.js',
+  'sabbath-school-study.js',
+  'sabbath-school-bible-search.js',
+  'free-practice-link.js',
+  'inline-practice.js',
   'crossrefs.css',
   'crossrefs-utils.js',
   'crossrefs.js',
@@ -123,12 +131,16 @@ self.addEventListener('fetch', function (event) {
 
   var url = new URL(event.request.url);
   if (url.hostname === 'notebook.googleapis.com' || url.hostname === 'accounts.google.com') return;
+  // Sabbath School lessons (API, covers, PDFs) change every week: never serve
+  // them from this cache. The page keeps its own offline copy in localStorage.
+  if (/(^|\.)adventech\.io$/.test(url.hostname)) return;
   if (url.origin === self.location.origin &&
       (url.pathname.indexOf('/data/commentary/') !== -1 || url.pathname.indexOf('/data/study-books/') !== -1 ||
        url.pathname === '/app-health' || url.pathname === '/commentary-index' || url.pathname === '/commentary-pdf' ||
        url.pathname === '/commentary-verse' || url.pathname === '/commentary-page' ||
        url.pathname === '/resource-books' || url.pathname === '/magazines' ||
-       url.pathname === '/dissertations' || url.pathname === '/youtube' || url.pathname === '/poetry')) {
+       url.pathname === '/dissertations' || url.pathname === '/youtube' || url.pathname === '/poetry' ||
+       url.pathname === '/youtube-listings' || url.pathname === '/youtube-verses' || url.pathname === '/youtube-item')) {
     return;
   }
 

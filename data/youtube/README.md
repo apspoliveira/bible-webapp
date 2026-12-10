@@ -24,18 +24,35 @@ data/youtube/
 
 ## 🚀 Quick Start
 
+### Fill missing channel listings
+
+From the repository root, run `python3 scripts/list_youtube_channels.py`.
+It saves missing listings under `data/youtube/listings/` and preserves existing
+ones. Re-run it to resume after a failure or interruption.
+
 ### 1. Download Transcripts
 
 ```bash
-# Test with 5 videos from each channel
+# Test with at most 5 videos from each channel
 python3 ../scripts/download_youtube_transcripts.py --limit 5
 
-# Download all videos from first channel only
+# Download all videos from first channel (no --limit)
 python3 ../scripts/download_youtube_transcripts.py --channel "https://www.youtube.com/@3abnaustraliaradio885"
 
 # Full download (warning: takes a very long time!)
 python3 ../scripts/download_youtube_transcripts.py
 ```
+
+`--limit` caps the number of videos inspected **per channel**; it is intended
+for tests and does not necessarily download the full channel. Progress records
+the limit used. To resume a full run, omit `--limit`: already stored transcripts
+are detected by video ID, including files inside channel subdirectories.
+The downloader prefers English, Portuguese or Spanish captions and falls back
+to another available language. Videos without captions cannot be downloaded.
+Unexpected API failures stop the run rather than marking the channel complete;
+rerun the same command after resolving the error.
+For long runs, `--pause 20 --wait-on-limit 60` waits 20 seconds between
+transcript requests and retries a blocked video after 60 minutes.
 
 ### 2. Build Search Index
 

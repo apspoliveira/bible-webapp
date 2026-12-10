@@ -1,0 +1,88 @@
+// Hands a list of Bible references over to the free practice editor
+// (index.html → "Ficheiro .md / prática livre"), one reference per line, so
+// that other pages (e.g. the Sabbath School lesson) can send their texts there.
+//
+// The list travels through localStorage (it can hold hundreds of verses, too
+// long for a URL); index.html?freePractice=import picks it up, adds the
+// references that the chosen practice tab doesn't have yet and removes it.
+window.FreePracticeLink = (function () {
+  'use strict';
+
+  var IMPORT_KEY = 'bibleFreePractice.import.v1';
+  var WINDOW_NAME = 'biblePractice';
+
+  function bible() { return window.BIBLE_PT || []; }
+
+  // passages: [{bookIdx, chapter, verseStart, chapterEnd, verseEnd}] →
+  // ["Gênesis 6:9", ...], one per verse, in order, without repeats.
+  function verseLines(passages) {
+    var lines = [];
+    var seen = Object.create(null);
+    (passages || []).forEach(function (p) {
+      var book = p && bible()[p.bookIdx];
+      if (!book) return;
+      var chapterEnd = p.chapterEnd || p.chapter;
+      for (var c = p.chapter; c <= chapterEnd; c++) {
+        var verses = book.chapters[c - 1] || [];
+        var from = c === p.chapter ? p.verseStart : 1;
+        var to = c === chapterEnd ? Math.min(p.verseEnd || from, verses.length) : verses.length;
+        for (var v = from; v <= to; v++) {
+          var line = book.name + ' ' + c + ':' + v;
+          if (!seen[line]) { seen[line] = 1; lines.push(line); }
+        }
+      }
+    });
+    return lines;
+  }
+
+  function open(lines, tabName) {
+    lines = (lines || []).filter(Boolean);
+    if (!lines.length) return false;
+    try {
+      localStorage.setItem(IMPORT_KEY, JSON.stringify({ tab: tabName || 'Prática livre', lines: lines, at: Date.now() }));
+    } catch (e) {
+      window.alert('Não foi possível passar os versículos para a prática livre: ' + e.message);
+      return false;
+    }
+    var win = window.open('index.html?freePractice=import', WINDOW_NAME);
+    if (win) win.focus();
+    else location.href = 'index.html?freePractice=import';
+    return true;
+  }
+
+  function openPassages(passages, tabName) {
+    return open(verseLines(passages), tabName);
+  }
+
+  // Used by index.html: returns {tab, lines} once, then forgets it.
+  function take() {
+    try {
+      var raw = localStorage.getItem(IMPORT_KEY);
+      localStorage.removeItem(IMPORT_KEY);
+      var data = raw ? JSON.parse(raw) : null;
+      if (!data || !Array.isArray(data.lines)) return null;
+      return { tab: String(data.tab || 'Prática livre'), lines: data.lines.map(String) };
+    } catch (e) {
+      return null;
+    }
+  }
+
+  // Lines from `lines` whose reference isn't on any line of `text` yet.
+  function missingLines(text, lines) {
+    var have = Object.create(null);
+    String(text || '').split('\n').forEach(function (line) {
+      var m = line.trim().match(/^(.+?\s\d+:\d+)(?=\s|$)/);
+      if (m) have[m[1]] = 1;
+    });
+    return lines.filter(function (line) { return !have[line.trim()]; });
+  }
+
+  return {
+    IMPORT_KEY: IMPORT_KEY,
+    verseLines: verseLines,
+    open: open,
+    openPassages: openPassages,
+    take: take,
+    missingLines: missingLines
+  };
+})();

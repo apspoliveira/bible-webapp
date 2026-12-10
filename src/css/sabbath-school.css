@@ -1,0 +1,521 @@
+/* Escola Sabatina (escola-sabatina.html) */
+
+.ss-header {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.ss-cover {
+  width: 72px;
+  height: 96px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  box-shadow: var(--app-shadow);
+  flex: none;
+}
+
+.ss-tabs-wrap {
+  position: sticky;
+  top: var(--ss-sticky-top, 0px);
+  z-index: 20;
+  background: var(--bs-body-bg);
+  padding: 0.5rem 0;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.ss-tabs {
+  --bs-nav-pills-link-active-bg: var(--app-primary);
+  flex-wrap: nowrap;
+  gap: 0.25rem;
+  white-space: nowrap;
+}
+
+.ss-tabs .nav-link {
+  border: 1px solid var(--bs-border-color);
+  padding: 0.35rem 0.8rem;
+}
+
+.ss-tabs .nav-link.ss-today:not(.active) {
+  border-color: var(--app-accent);
+  box-shadow: inset 0 -3px 0 var(--app-accent);
+}
+
+.ss-read-mark {
+  color: var(--bs-success);
+}
+
+.nav-link.active .ss-read-mark {
+  color: inherit;
+}
+
+.ss-content {
+  font-family: var(--app-reading-font);
+  font-size: 1.12rem;
+  line-height: 1.7;
+}
+
+.ss-content p {
+  margin-bottom: 1rem;
+}
+
+.ss-content blockquote,
+.ss-golden {
+  border-left: 4px solid var(--app-accent);
+  background: var(--app-accent-soft);
+  padding: 0.75rem 1rem;
+  border-radius: 0 var(--app-radius) var(--app-radius) 0;
+  margin: 0 0 1rem;
+}
+
+.ss-golden {
+  font-family: var(--app-reading-font);
+  font-size: 1.2rem;
+}
+
+.ss-content blockquote p:first-child {
+  font-family: var(--bs-body-font-family);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--app-accent);
+  margin-bottom: 0.35rem;
+}
+
+.ss-content a.verse,
+.ss-golden a.verse {
+  color: var(--app-primary);
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+[data-bs-theme="dark"] .ss-content a.verse,
+[data-bs-theme="dark"] .ss-golden a.verse {
+  color: #8cb8e0;
+}
+
+.ss-question {
+  background: rgba(var(--app-primary-rgb), 0.07);
+  border-left: 4px solid var(--app-primary);
+  border-radius: 0 var(--app-radius) var(--app-radius) 0;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem !important;
+}
+
+.ss-question code {
+  color: inherit;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 600;
+  white-space: normal;
+}
+
+.ss-answer {
+  font-family: var(--bs-body-font-family);
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.ss-plan .list-group-item {
+  cursor: pointer;
+}
+
+.ss-today-item {
+  border-left: 4px solid var(--app-accent);
+}
+
+.ss-chip {
+  border: 1px solid var(--bs-border-color);
+}
+
+.ss-question-list li a {
+  color: var(--bs-body-color);
+}
+
+.ss-egw .blockquote-footer {
+  margin-top: 0;
+}
+
+.ss-egw blockquote {
+  font-family: var(--app-reading-font);
+  font-size: 1rem;
+  border-left: 3px solid var(--bs-border-color);
+  padding-left: 0.75rem;
+}
+
+.ss-panel {
+  --bs-offcanvas-width: min(820px, 100vw);
+}
+
+.ss-verse-text {
+  font-family: var(--app-reading-font);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.ss-api-text h2 {
+  font-family: var(--bs-body-font-family);
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin: 0.75rem 0 0.25rem;
+}
+
+.ss-verse-text sup {
+  color: var(--app-accent);
+  font-weight: 700;
+}
+
+.ss-verse-text i.added {
+  opacity: 0.75;
+}
+
+.ss-passage {
+  border-top: 1px solid var(--bs-border-color);
+  padding-top: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+
+/* ---- deep study (sabbath-school-study.js) ---- */
+
+.ss-subtabs {
+  overflow-x: auto;
+  scrollbar-width: thin;
+  border-bottom: 1px solid var(--bs-border-color);
+  position: sticky;
+  top: -1rem;
+  z-index: 5;
+  background: var(--bs-body-bg);
+  padding-top: 0.25rem;
+}
+
+.ss-subtabs .nav-link {
+  white-space: nowrap;
+}
+
+.ss-entry {
+  border-bottom: 1px solid var(--bs-border-color-translucent);
+  padding: 0.35rem 0;
+}
+
+.ss-entry-name {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.ss-entry-body {
+  padding: 0.35rem 0 0.25rem 1rem;
+}
+
+.ss-res-text {
+  white-space: pre-wrap;
+  font-size: 0.93rem;
+  line-height: 1.55;
+}
+
+.ss-reading,
+.ss-acf {
+  font-family: var(--app-reading-font);
+}
+
+.ss-pericope {
+  font-weight: 600;
+  color: var(--app-accent);
+  margin-bottom: 0.25rem;
+}
+
+.ss-compare-verse {
+  padding: 0.4rem 0;
+  border-bottom: 1px dashed var(--bs-border-color-translucent);
+}
+
+.ss-compare-verse sup,
+.ss-context sup,
+.ss-chapter sup {
+  color: var(--app-accent);
+  font-weight: 700;
+}
+
+.ss-acf {
+  font-size: 1.05rem;
+}
+
+.ss-alt {
+  font-size: 0.9rem;
+  color: var(--bs-secondary-color);
+  padding-left: 1rem;
+}
+
+.ss-alt-label {
+  display: inline-block;
+  min-width: 2.4rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--app-primary);
+}
+
+.ss-context {
+  color: var(--bs-secondary-color);
+  font-size: 0.92rem;
+  font-family: var(--app-reading-font);
+}
+
+.ss-context-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--bs-secondary-color);
+  margin: 0.5rem 0 0.15rem;
+}
+
+.ss-chapter {
+  font-family: var(--app-reading-font);
+}
+
+.ss-in-passage {
+  background: var(--app-accent-soft);
+  border-radius: 0.25rem;
+  padding: 0 0.25rem;
+}
+
+.ss-orig-verse,
+.ss-comm-verse {
+  padding: 0.5rem 0 0.75rem;
+  border-bottom: 1px solid var(--bs-border-color);
+}
+
+.ss-occ-list {
+  max-height: 22rem;
+  overflow-y: auto;
+  font-size: 0.86rem;
+  padding: 0.25rem 0;
+}
+
+.ss-occ-line {
+  padding: 0.15rem 0;
+  border-bottom: 1px dotted var(--bs-border-color-translucent);
+}
+
+.ss-ref-list li {
+  font-size: 0.92rem;
+  margin-bottom: 0.4rem;
+}
+
+.ss-ref-text {
+  color: var(--bs-secondary-color);
+}
+
+.ss-bridge {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--bs-border-color-translucent);
+  font-size: 0.93rem;
+}
+
+.ss-stat {
+  border: 1px solid var(--bs-border-color);
+  border-radius: var(--app-radius);
+  padding: 0.6rem 0.75rem;
+  text-align: center;
+}
+
+.ss-stat-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--app-primary);
+}
+
+.ss-stat-label {
+  font-size: 0.8rem;
+  color: var(--bs-secondary-color);
+}
+
+.ss-deepen {
+  border-top: 1px solid var(--bs-border-color);
+  padding-top: 1rem;
+}
+
+a.ref {
+  color: var(--app-primary);
+  text-decoration: underline dotted;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+[data-bs-theme="dark"] a.ref {
+  color: #8cb8e0;
+}
+
+a.ss-chip.ref {
+  text-decoration: none;
+}
+
+.ref-card {
+  position: fixed;
+  z-index: 2000;
+  width: 340px;
+  max-width: calc(100vw - 16px);
+  max-height: 50vh;
+  overflow-y: auto;
+  padding: 0.6rem 0.75rem;
+  font-size: 0.88rem;
+  background-color: var(--bs-body-bg, #fff);
+  color: var(--bs-body-color, #212529);
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  font-family: var(--app-reading-font);
+}
+
+[data-bs-theme="dark"] .ref-card {
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.ref-card p {
+  margin: 0 0 0.35rem;
+}
+
+.ref-card sup {
+  color: var(--app-accent);
+  font-weight: 600;
+}
+
+.ref-card-title {
+  font-weight: 700;
+  color: var(--app-primary);
+  margin-bottom: 0.3rem;
+}
+
+.ref-card-actions {
+  display: none; /* clicks open the deep study instead */
+}
+
+/* ---- Bible for every paragraph ---- */
+
+.ss-para-bar {
+  border: 1px dashed var(--bs-border-color);
+  border-radius: var(--app-radius);
+  padding: 0.5rem 0.75rem;
+  font-family: var(--bs-body-font-family);
+}
+
+.ss-para-bible {
+  font-family: var(--bs-body-font-family);
+  font-size: 0.92rem;
+  margin: -0.5rem 0 1.25rem;
+  border-left: 3px solid var(--app-accent);
+  padding: 0.25rem 0 0.25rem 0.75rem;
+  background: var(--app-accent-soft);
+  border-radius: 0 var(--app-radius) var(--app-radius) 0;
+}
+
+.ss-para-bible > summary {
+  cursor: pointer;
+  color: var(--app-accent);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.ss-para-list {
+  list-style: none;
+  padding: 0.25rem 0.5rem 0 0;
+  margin: 0;
+}
+
+.ss-para-sentence {
+  font-style: italic;
+  color: var(--bs-secondary-color);
+  font-size: 0.82rem;
+  margin: 0.5rem 0 0.2rem;
+}
+
+.ss-para-item {
+  margin: 0 0 0.45rem 0.75rem;
+}
+
+.ss-para-verse {
+  font-family: var(--app-reading-font);
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+
+.ss-para-verse mark {
+  background: rgba(var(--app-primary-rgb), 0.16);
+  color: inherit;
+  padding: 0 0.1rem;
+  border-radius: 0.2rem;
+}
+
+.ss-reading-para {
+  padding: 0.4rem 0;
+  border-bottom: 1px dotted var(--bs-border-color-translucent);
+}
+
+@media (max-width: 576px) {
+  .ss-cover {
+    width: 54px;
+    height: 72px;
+  }
+
+  .ss-content {
+    font-size: 1.05rem;
+  }
+}
+
+/* Free practice list and automatic translation */
+.ss-practice-list { min-height: 10rem; white-space: pre; }
+.ss-para-practice { font-size: .8rem; margin: 0 0 .4rem .9rem; }
+.ss-tr-pending { opacity: .65; transition: opacity .2s; }
+.ss-tr-tools { margin: .15rem 0 .5rem; }
+.ss-tr-orig { font-size: .8em; font-weight: normal; color: var(--bs-secondary-color); }
+
+/* Weighted ranking of the paragraph verses */
+.ss-para-metrics { font-size: .75rem; color: var(--bs-secondary-color); margin: .05rem 0 .15rem; }
+.ss-weights summary { cursor: pointer; color: var(--bs-secondary-color); }
+.ss-weight { width: 8.5rem; }
+
+/* Inline free practice box (under a "Prática livre" button) */
+.ss-ipractice {
+  flex: 0 0 100%;
+  width: 100%;
+  margin: .4rem 0 .6rem;
+  padding: .6rem .7rem;
+  border: 1px solid var(--bs-success-border-subtle);
+  border-radius: .5rem;
+  background: var(--bs-success-bg-subtle);
+  text-align: left;
+  font-weight: normal;
+}
+.ss-ipractice-count { width: 4.2rem; }
+.ss-ipractice-editor {
+  min-height: 5rem;
+  max-height: 22rem;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  outline: none;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+.ss-ipractice-editor .ac-ghost { color: #9aa4af; cursor: pointer; }
+.ss-ipractice-editor .word-keyword { border-radius: 3px; padding: 0 3px; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .18); }
+.ss-practice-btn.active, .btn-outline-success.active { color: #fff; }
+
+/* YouTube transcripts */
+.ss-yt { border-top: 1px solid var(--bs-border-color); padding: .6rem 0; }
+.ss-yt:first-child { border-top: 0; }
+.ss-yt-line { margin: .35rem 0 .5rem; }
+.ss-yt-time { font-size: .8rem; font-weight: 600; text-decoration: none; margin-right: .2rem; white-space: nowrap; }
+.ss-yt-text { font-size: .9rem; margin-top: .15rem; }
+.ss-chip-lesson { background: var(--bs-success-bg-subtle) !important; border-color: var(--bs-success-border-subtle) !important; }
+.ss-yt-transcript summary, .ss-yt-full summary { cursor: pointer; }
+
+.ss-yt-verse { font-size: .9rem; margin: .15rem 0 0 .2rem; }
+.ss-yt-said summary { font-size: .8rem; color: var(--bs-secondary-color); cursor: pointer; margin-left: .2rem; }
+.ss-yt-said .ss-yt-text { margin: .25rem 0 0 .2rem; padding-left: .5rem; border-left: 2px solid var(--bs-border-color); }
+.ss-day-videos { border-top: 1px solid var(--bs-border-color); padding-top: 1rem; }

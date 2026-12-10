@@ -30,7 +30,9 @@ window.DataLoader = (function () {
     torrey: { files: ['data/torrey_refs.js'], globals: ['TORREY_TOPICS'], mb: 1.5 },
     egw: { files: ['data/egw_index.js'], globals: ['EGW_INDEX'], mb: 1 },
     da_pages: { files: ['data/da_pages.js'], globals: ['DA_PAGES'], mb: 0.05 },
-    bible_ms: { files: ['data/bible_pt_ms.js'], globals: ['BIBLE_PT_MS'], mb: 4 }
+    bible_ms: { files: ['data/bible_pt_ms.js'], globals: ['BIBLE_PT_MS'], mb: 4 },
+    kjv: { files: ['data/bible_kjv.js'], globals: ['BIBLE_KJV'], mb: 4.5 },
+    easton_pt: { files: ['data/easton_pt.js'], globals: ['EASTON_DICTIONARY_PT'], mb: 2.3 }
   };
 
   var inflight = {}; // group id -> Promise<boolean>

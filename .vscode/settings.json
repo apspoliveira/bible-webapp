@@ -1,0 +1,8 @@
+{
+    "claudeCode.environmentVariables": [
+        {
+            "name": "CLAUDE_CONFIG_DIR",
+            "value": "/home/antonio/.claude-home"
+        }
+    ]
+}

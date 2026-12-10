@@ -1,0 +1,168 @@
+#!/usr/bin/env python3
+"""Add the transcripts already downloaded to data/youtube/transcripts/ to the
+study library (study-library.html?collection=youtube), without contacting YouTube.
+
+download_youtube_transcripts.py saves each video as
+data/youtube/transcripts/<channel>/<title>_<videoId>.txt with "[mm:ss] text"
+lines. This script turns each one into a library item exactly as
+import_youtube_channel.py does (paragraphs of about 30 s, Bible references
+indexed, every paragraph linked to its moment in the video) and lists it in
+data/study-books/youtube.json. The channel name, title and duration come from
+the channel listings (data/youtube/listings/*.json); the language is guessed
+from the text. Videos already in the catalogue are skipped, so it can be run
+again after every download.
+
+    python3 scripts/import_youtube_transcripts.py [--dry-run]
+"""
+
+import argparse
+import json
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import import_youtube_channel as yt  # noqa: E402  (same catalogue, ids and paragraphs)
+from study_book_paths import book_path  # noqa: E402
+
+TRANSCRIPTS_DIR = yt.CACHE_DIR / "transcripts"
+LISTINGS_DIR = yt.CACHE_DIR / "listings"
+CHANNELS_FILE = yt.CACHE_DIR / "channels.txt"
+CUE = re.compile(r"^\[(?:(\d+):)?(\d+):(\d+)\]\s*(.*)$")
+FILE_NAME = re.compile(r"^(?P<slug>.*)_(?P<video>[A-Za-z0-9_-]{11})$")
+
+WORDS = {
+    "eng": set("the and of to is that it you in for this with was we are be not have he his they".split()),
+    "por": set("de que e o a não é um uma para com os em do da se no na mas por como você nós".split()),
+    "spa": set("de que y el la no es un una para con los en del se por como pero usted nosotros".split()),
+}
+
+
+def guess_language(text):
+    words = re.findall(r"[a-záéíóúâêôãõçñ]+", text.lower())[:3000]
+    scores = {lang: sum(1 for w in words if w in vocab) for lang, vocab in WORDS.items()}
+    # "de/que/la/no" are shared by pt and es: tell them apart by their own words
+    if scores["spa"] and scores["por"]:
+        pt = sum(1 for w in words if w in ("não", "você", "é", "uma", "nós", "também", "então"))
+        es = sum(1 for w in words if w in ("y", "el", "usted", "pero", "también", "entonces", "es"))
+        if pt >= es:
+            scores["spa"] = 0
+        else:
+            scores["por"] = 0
+    return max(scores, key=scores.get) if any(scores.values()) else "eng"
+
+
+def read_cues(path):
+    pieces = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        match = CUE.match(line.strip())
+        if not match or not match.group(4).strip():
+            continue
+        hours, minutes, seconds = int(match.group(1) or 0), int(match.group(2)), int(match.group(3))
+        text = re.sub(r"\s+", " ", match.group(4)).strip()
+        if not re.fullmatch(r"\[[^\]]*\]", text):
+            pieces.append((hours * 3600 + minutes * 60 + seconds, text))
+    return yt.group_paragraphs(pieces)
+
+
+def channel_urls():
+    urls = {}
+    if CHANNELS_FILE.exists():
+        for url in yt.read_channel_list(CHANNELS_FILE):
+            urls[yt.slugify(url)] = url
+    return urls
+
+
+def listing_index():
+    """videoId -> {channel, title, duration, source}."""
+    urls = channel_urls()
+    index = {}
+    for path in sorted(LISTINGS_DIR.glob("*.json")):
+        try:
+            listing = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        for video in listing.get("videos") or []:
+            if isinstance(video, dict) and yt.VIDEO_ID.fullmatch(str(video.get("videoId"))):
+                index.setdefault(video["videoId"], {
+                    "channel": listing.get("channel") or path.stem, "title": video.get("title") or "",
+                    "duration": video.get("duration") or 0, "source": urls.get(path.stem, ""),
+                })
+    return index
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser.add_argument("--dry-run", action="store_true", help="só mostrar o que seria importado")
+    args = parser.parse_args()
+    node = shutil.which("node")
+    if not node:
+        raise SystemExit("Node.js não está disponível no PATH.")
+    if not TRANSCRIPTS_DIR.is_dir():
+        raise SystemExit(f"Não há transcrições em {TRANSCRIPTS_DIR}.")
+
+    lock = yt.single_instance()  # noqa: F841  (one catalogue writer at a time)
+    catalog = yt.read_catalog()
+    imported_videos = {video["videoId"] for video in catalog}
+    taken = {video["id"] for video in catalog}
+    listings = listing_index()
+    # a video missing from the listings takes the channel name of the other
+    # videos in its folder
+    folder_channel = {}
+    for path in TRANSCRIPTS_DIR.glob("*/*.txt"):
+        match = FILE_NAME.match(path.stem)
+        meta = listings.get(match.group("video")) if match else None
+        if meta:
+            folder_channel.setdefault(path.parent.name, meta["channel"])
+    added = skipped = 0
+    for path in sorted(TRANSCRIPTS_DIR.glob("*/*.txt")):
+        match = FILE_NAME.match(path.stem)
+        if not match:
+            print(f"ignorado (nome sem id do vídeo): {path.name}")
+            skipped += 1
+            continue
+        video_id = match.group("video")
+        if video_id in imported_videos:
+            continue
+        paragraphs = read_cues(path)
+        if not paragraphs:
+            print(f"ignorado (transcrição vazia): {path.name}")
+            skipped += 1
+            continue
+        meta = listings.get(video_id) or {}
+        channel = meta.get("channel") or folder_channel.get(path.parent.name) or path.parent.name
+        title = meta.get("title") or match.group("slug").replace("-", " ").strip().capitalize()
+        language = guess_language(" ".join(p["text"] for p in paragraphs[:60]))
+        item_id = yt.video_item_id(yt.slugify(channel) or "canal", video_id, taken)
+        output_path = book_path(item_id, {"channel": channel}, base=yt.OUTPUT_DIR)
+        print(f"{'[simulação] ' if args.dry_run else ''}{channel} · {language} · {title}")
+        if args.dry_run:
+            continue
+        if output_path.exists():
+            raise FileExistsError(f"{output_path} já existe; não será substituído.")
+        output_path.parent.mkdir(parents=True, exist_ok=True)
+        source = {"language": language, "videoId": video_id, "paragraphs": paragraphs,
+                  "sectionSeconds": yt.SECTION_SECONDS}
+        with tempfile.TemporaryDirectory(prefix="youtube-") as temporary_dir:
+            source_path = Path(temporary_dir) / "transcript.json"
+            source_path.write_text(json.dumps(source, ensure_ascii=False), encoding="utf-8")
+            subprocess.run([node, str(yt.HERE / "build_study_book.js"), "--transcript", item_id, str(source_path),
+                            title, str(output_path)], cwd=yt.HERE, check=True, stdout=subprocess.DEVNULL)
+        catalog.append({
+            "id": item_id, "title": title, "channel": channel, "language": language, "videoId": video_id,
+            "date": "", "duration": meta.get("duration") or paragraphs[-1]["start"],
+            "source": meta.get("source", ""), "transcript": "legendas",
+        })
+        taken.add(item_id)
+        imported_videos.add(video_id)
+        yt.write_json(yt.CATALOG_PATH, {"version": 1, "videos": catalog})
+        added += 1
+    print(f"{added} vídeos acrescentados à biblioteca, {skipped} ignorados, {len(catalog)} no catálogo.")
+
+
+if __name__ == "__main__":
+    main()

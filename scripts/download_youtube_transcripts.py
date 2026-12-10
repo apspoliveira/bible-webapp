@@ -47,7 +47,7 @@ import hashlib
 try:
     from youtube_transcript_api import YouTubeTranscriptApi
     from youtube_transcript_api._errors import (
-        TranscriptsDisabled, NoTranscriptFound, VideoUnavailable
+        IpBlocked, RequestBlocked, TranscriptsDisabled, NoTranscriptFound, VideoUnavailable
     )
     HAS_YOUTUBE_API = True
 except ImportError:
@@ -113,7 +113,7 @@ class ChannelsFileParser:
             return channels
 
         with open(file_path, 'r', encoding='utf-8') as f:
-            for line in f:
+            for line_number, line in enumerate(f, 1):
                 line = line.strip()
 
                 # Skip comments and empty lines
@@ -121,13 +121,12 @@ class ChannelsFileParser:
                     continue
 
                 # Parse "Name - URL" format
-                if ' - ' in line:
-                    parts = line.split(' - ', 1)
-                    if len(parts) == 2:
-                        name = parts[0].strip()
-                        url = parts[1].strip()
-                        if url.startswith('http'):
-                            channels.append((name, url))
+                if ' - ' not in line:
+                    raise ValueError(f"Invalid channel on line {line_number}: {line}")
+                name, url = (part.strip() for part in line.rsplit(' - ', 1))
+                if not name or not url.startswith(('http://', 'https://')):
+                    raise ValueError(f"Invalid channel on line {line_number}: {line}")
+                channels.append((name, url))
 
         return channels
 
@@ -200,6 +199,11 @@ class TranscriptDownloader:
         self.logger = logger
         self.storage_dir = storage_dir
         self.storage_dir.mkdir(parents=True, exist_ok=True)
+        self.existing_video_ids = {
+            match.group(1)
+            for path in self.storage_dir.rglob("*.txt")
+            if (match := re.search(r'_([A-Za-z0-9_-]{11})$', path.stem))
+        }
 
         if not HAS_YOUTUBE_API:
             self.logger.warn("youtube_transcript_api not installed")
@@ -216,12 +220,16 @@ class TranscriptDownloader:
     def get_transcript_path(self, video_id: str, title: str) -> Path:
         """Get local path for transcript file."""
         safe_title = self.sanitize_filename(title)
+        safe_title = safe_title.encode('utf-8')[:200].decode('utf-8', errors='ignore')
         filename = f"{safe_title}_{video_id}.txt"
         return self.storage_dir / filename
 
     def transcript_exists(self, video_id: str, title: str) -> bool:
-        """Check if transcript already exists."""
-        return self.get_transcript_path(video_id, title).exists()
+        """Check for a transcript in the output directory or its channel folders."""
+        return (
+            video_id in self.existing_video_ids
+            or self.get_transcript_path(video_id, title).exists()
+        )
 
     def download_transcript(self, video_id: str, title: str = "") -> Optional[Dict]:
         """Download transcript for a single video.
@@ -256,7 +264,16 @@ class TranscriptDownloader:
             # Get transcript
             try:
                 api = YouTubeTranscriptApi()
-                transcript = api.fetch(video_id, languages=['en', 'pt', 'pt-BR'])
+                transcripts = api.list(video_id)
+                try:
+                    selected = transcripts.find_transcript(['en', 'pt', 'pt-BR', 'es'])
+                except NoTranscriptFound:
+                    selected = next(iter(transcripts), None)
+                    if selected is None:
+                        self.logger.warn("      ⊘ No transcript found")
+                        return None
+                    self.logger.info(f"      Using available language: {selected.language_code}")
+                transcript = selected.fetch()
                 # Convert FetchedTranscript to list of dicts
                 transcript_list = transcript.to_raw_data() if hasattr(transcript, 'to_raw_data') else list(transcript)
             except TranscriptsDisabled:
@@ -268,6 +285,8 @@ class TranscriptDownloader:
             except VideoUnavailable:
                 self.logger.warn(f"      ⊘ Video unavailable")
                 return None
+            finally:
+                time.sleep(RATE_LIMIT_DELAY)
 
             # Combine segments with timestamps
             full_transcript = ""
@@ -281,11 +300,9 @@ class TranscriptDownloader:
             # Save to file
             transcript_path.parent.mkdir(parents=True, exist_ok=True)
             transcript_path.write_text(full_transcript, encoding='utf-8')
+            self.existing_video_ids.add(video_id)
 
             self.logger.info(f"    ✓ Saved: {transcript_path.name}")
-
-            # Rate limiting
-            time.sleep(RATE_LIMIT_DELAY)
 
             return {
                 'video_id': video_id,
@@ -299,7 +316,7 @@ class TranscriptDownloader:
 
         except Exception as e:
             self.logger.error(f"      Failed: {e}")
-            return None
+            raise
 
 
 class ProgressTracker:
@@ -325,11 +342,13 @@ class ProgressTracker:
         with open(self.progress_file, 'w', encoding='utf-8') as f:
             json.dump(self.data, f, indent=2, ensure_ascii=False)
 
-    def mark_channel_complete(self, channel_url: str, video_count: int):
-        """Mark channel as processed."""
+    def mark_channel_complete(self, channel_url: str, video_count: int,
+                              limit: Optional[int] = None):
+        """Record how many videos were inspected for a channel."""
         self.data[channel_url] = {
             'completed_at': datetime.now().isoformat(),
-            'video_count': video_count
+            'video_count': video_count,
+            'limit': limit,
         }
         self.save()
 
@@ -422,7 +441,19 @@ class TranscriptOrganizer:
         return new_path
 
 
+def download_with_retry(downloader, video, logger, wait_minutes):
+    while True:
+        try:
+            return downloader.download_transcript(video['id'], video['title'])
+        except (IpBlocked, RequestBlocked):
+            if wait_minutes is None:
+                raise
+            logger.warn(f"YouTube blocked requests; retrying this video in {wait_minutes:g} minutes")
+            time.sleep(wait_minutes * 60)
+
+
 def main():
+    global RATE_LIMIT_DELAY
     parser = argparse.ArgumentParser(
         description="Download and store YouTube sermon transcripts"
     )
@@ -436,6 +467,20 @@ def main():
         '--limit',
         type=int,
         help='Limit videos per channel (for testing)'
+    )
+
+    parser.add_argument(
+        '--pause',
+        type=float,
+        default=RATE_LIMIT_DELAY,
+        help='Seconds to wait after each transcript request'
+    )
+
+    parser.add_argument(
+        '--wait-on-limit',
+        type=float,
+        metavar='MINUTES',
+        help='Wait before retrying when YouTube blocks requests'
     )
 
     parser.add_argument(
@@ -464,6 +509,11 @@ def main():
     )
 
     args = parser.parse_args()
+    if args.pause < 0:
+        parser.error('--pause must not be negative')
+    if args.wait_on_limit is not None and args.wait_on_limit <= 0:
+        parser.error('--wait-on-limit must be greater than zero')
+    RATE_LIMIT_DELAY = args.pause
 
     # Setup
     args.output_dir.mkdir(parents=True, exist_ok=True)
@@ -473,6 +523,11 @@ def main():
     logger.info("=" * 60)
     logger.info("YouTube Sermon Transcripts Downloader")
     logger.info("=" * 60)
+    if args.limit is not None:
+        logger.warn(
+            f"Limited run: at most {args.limit} videos per channel. "
+            "Run again without --limit to process all videos."
+        )
 
     # Check dependencies
     if not HAS_YOUTUBE_API or not HAS_YT_DLP:
@@ -535,7 +590,7 @@ def main():
                 continue
 
             # Download
-            transcript = downloader.download_transcript(video['id'], video['title'])
+            transcript = download_with_retry(downloader, video, logger, args.wait_on_limit)
             if transcript:
                 # Organize into channel directory
                 new_path = organizer.move_transcript(
@@ -561,7 +616,7 @@ def main():
                 logger.info(f"  Progress: {i + 1}/{len(videos)} videos")
 
         # Mark channel as processed
-        progress.mark_channel_complete(url, len(videos))
+        progress.mark_channel_complete(url, len(videos), limit=args.limit)
 
         logger.info(f"  Downloaded: {channel_downloaded}")
         logger.info(f"  Skipped: {channel_skipped}")

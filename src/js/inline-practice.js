@@ -110,7 +110,9 @@ window.InlinePractice = (function () {
 
     function text() { return AC.stripCaretAnchors(editor.textContent); }
 
-    function update() {
+    // advance: after typing/completing, a finished verse moves the caret to
+    // the next line with a reference (ready to write that verse).
+    function update(advance) {
       AC.removeGhost(editor);
       complete.disabled = true;
       var offset = AC.getCaretOffset(editor);
@@ -126,6 +128,14 @@ window.InlinePractice = (function () {
       if (!result) return;
       status.textContent = verse.bookName + ' ' + ref.chapter + ':' + ref.verse + ' — ' + result.committedCount + ' / ' + result.total +
         ' palavras' + (result.complete ? ' (completo!)' : '');
+      if (advance && result.complete && !full.slice(offset, info.offsets[idx] + info.lines[idx].length).trim()) {
+        var next = AC.nextOpenLineOffset(full, idx, window.BIBLE_PT || [], true);
+        if (next >= 0) {
+          AC.setCaretOffset(editor, next);
+          update(false);
+          return;
+        }
+      }
       if (result.suggestion) {
         AC.insertGhost(editor, offset, result.suggestion);
         complete.disabled = false;
@@ -136,7 +146,7 @@ window.InlinePractice = (function () {
       AC.removeGhost(editor);
       var t = text();
       save(key, t);
-      update();
+      update(true);
     }
 
     function accept() {

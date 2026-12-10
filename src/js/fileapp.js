@@ -522,7 +522,9 @@
     return idx;
   }
 
-  function updateFileAutocomplete() {
+  // advance: after typing/completing, a finished verse moves the caret to the
+  // next line that has a reference, ready to write that verse.
+  function updateFileAutocomplete(advance) {
     AC.removeGhost(els.fileEditor);
     els.fileCompleteBtn.disabled = true;
     var offset = AC.getCaretOffset(els.fileEditor);
@@ -563,6 +565,16 @@
     var anchorOffset = lineInfo.offsets[lineIndex] + refCtx.matchEnd;
     var context = { words: verseInfo.words, anchorOffset: anchorOffset };
     var result = AC.computeSuggestion(fullText, offset, context, state.lenient, state.wordCount);
+
+    if (result && advance && result.complete &&
+        !fullText.slice(offset, lineInfo.offsets[lineIndex] + lineInfo.lines[lineIndex].length).trim()) {
+      var next = AC.nextOpenLineOffset(fullText, lineIndex, BIBLE_PT, state.lenient);
+      if (next >= 0) {
+        AC.setCaretOffset(els.fileEditor, next);
+        updateFileAutocomplete(false);
+        return;
+      }
+    }
 
     if (result) {
       els.detectedReference.textContent = verseInfo.bookName + ' ' + refCtx.chapter + ':' + refCtx.verse +
@@ -700,7 +712,7 @@
     });
 
     els.fileEditor.addEventListener('input', function () {
-      updateFileAutocomplete();
+      updateFileAutocomplete(true);
       scheduleSave();
     });
 
@@ -723,7 +735,7 @@
 
     function acceptSuggestion() {
       if (AC.acceptGhost(els.fileEditor)) {
-        updateFileAutocomplete();
+        updateFileAutocomplete(true);
         scheduleSave();
       }
     }

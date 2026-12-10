@@ -14,10 +14,19 @@ always visible:
     │   ├── catalog.json
     │   ├── progress.json
     │   └── transcripts/<creator>/<title>_<identifier>.txt
-    └── podcasts/                   Adventist podcasts whose RSS feed links a transcript
-        ├── feeds.txt               the feeds to read (--discover fills it; edit freely)
-        ├── catalog.json            (<podcast:transcript>, Podcasting 2.0: Spotify for
-        └── transcripts/<podcast>/<title>_<id>.txt   Creators, Buzzsprout, Spreaker, Castos…)
+    ├── podcasts/                   Adventist podcasts whose RSS feed links a transcript
+    │   ├── feeds.txt               the feeds to read (--discover fills it; edit freely)
+    │   ├── catalog.json            (<podcast:transcript>, Podcasting 2.0: Spotify for
+    │   └── transcripts/<podcast>/<title>_<id>.txt   Creators, Buzzsprout, Spreaker, Castos…)
+    ├── 3abn/                       https://3abn.com/Series/ ("Programs by Request"): the
+    │   ├── catalog.json            program transcripts of Three Angels Broadcasting
+    │   └── transcripts/<series>/<title>_<program code>.txt   Network, with times
+    │                               (the videos are .wmv files, so the moments link to
+    │                               the transcript page)
+    └── amara/                      https://amara.org, team "adventist": subtitles of the
+        ├── catalog.json            Hope Channel project (Hope Sabbath School…; public API); Portuguese
+        ├── progress.json           when published, otherwise Spanish or the original
+        └── transcripts/<project>/<title>_<id>-<language>.txt
 
 Each transcript has one "[hh:mm:ss] text" line per cue, like the YouTube
 transcripts in data/youtube/transcripts/, so the same importer
@@ -31,12 +40,14 @@ data/youtube/channels.txt.
     python3 scripts/download_media_transcripts.py --platform audioverse --language ENGLISH --limit 50
     python3 scripts/download_media_transcripts.py --platform internet-archive
     python3 scripts/download_media_transcripts.py --platform podcasts --discover   # find feeds, then download
+    python3 scripts/download_media_transcripts.py --platform 3abn --platform amara
 """
 
 import argparse
 import concurrent.futures
 import email.utils
 import hashlib
+import html
 import json
 from pathlib import Path
 import re
@@ -51,10 +62,10 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parent.parent
 MEDIA_DIR = ROOT / "data" / "media"
 USER_AGENT = "bible-webapp-media-transcripts/1.0 (personal Bible study)"
-PLATFORMS = ("audioverse", "internet-archive", "podcasts")
+PLATFORMS = ("audioverse", "internet-archive", "podcasts", "3abn", "amara")
 # run when no --platform is given (the Internet Archive has few transcripts,
 # mostly KSDA radio hours, and takes hours to check: ask for it explicitly)
-DEFAULT_PLATFORMS = ("audioverse", "podcasts")
+DEFAULT_PLATFORMS = ("audioverse", "podcasts", "3abn", "amara")
 
 AUDIOVERSE_API = "https://graphql.audioverse.org/graphql"
 AUDIOVERSE_LANGUAGES = ("PORTUGUESE", "SPANISH", "ENGLISH")
@@ -394,6 +405,30 @@ def discover_podcasts(feeds_path, pause):
     log(f"Podcasts: {len(kept)} feeds adventistas com transcrições, {len(added)} novos em {feeds_path}")
 
 
+UNTIMED = ("text/plain", "text/html")
+
+
+def untimed_cues(text, duration, html_text=False):
+    """A transcript without times (plain text or HTML): sentences, each placed at
+    a time estimated from its position in the text and the episode length (or
+    150 words a minute when the length is unknown). Marked as approximate."""
+    if html_text:
+        text = re.sub(r"(?i)<br\s*/?>|</p>|</div>|</h\d>", "\n", text)
+        text = re.sub(r"<[^>]+>", " ", text)
+        text = text.replace("&nbsp;", " ").replace("&amp;", "&").replace("&quot;", '"').replace("&#39;", "'")
+    text = re.sub(r"^CH\d+ \w+ \d{8} \d{6} \d+:\s*", "", text, flags=re.M)  # Riverside channel stamps
+    words = len(text.split())
+    if not words:
+        return []
+    total = duration or words / 2.5
+    sentences = [s.strip() for s in re.split(r"(?<=[.!?…])\s+|\n+", text) if s.strip()]
+    cues, offset, length = [], 0, max(1, sum(len(s) + 1 for s in sentences))
+    for sentence in sentences:
+        cues.append((round(total * offset / length), sentence))
+        offset += len(sentence) + 1
+    return cues
+
+
 def parse_json_transcript(text):
     segments = json.loads(text).get("segments") or []
     return [(float(segment.get("startTime") or 0), str(segment.get("body") or "")) for segment in segments
@@ -436,7 +471,8 @@ def podcasts(args):
         new = 0
         for item in channel.findall("item"):
             transcripts = {node.get("type", "").lower(): node.get("url") for node in item.findall("podcast:transcript", NS)}
-            kind = next((kind for kind in TRANSCRIPT_PREFERENCE + ("application/json",) if transcripts.get(kind)), None)
+            kind = next((kind for kind in TRANSCRIPT_PREFERENCE + ("application/json",) + UNTIMED
+                         if transcripts.get(kind)), None)
             if not kind:
                 continue
             guid = text_of(item, "guid") or text_of(item, "link") or text_of(item, "title")
@@ -445,7 +481,10 @@ def podcasts(args):
                 continue
             try:
                 raw = http(transcripts[kind], attempts=2).decode("utf-8", "replace")
-                cues = parse_json_transcript(raw) if kind == "application/json" else parse_subtitles(raw)
+                if kind in UNTIMED:
+                    cues = untimed_cues(raw, podcast_duration(text_of(item, "itunes:duration")), kind == "text/html")
+                else:
+                    cues = parse_json_transcript(raw) if kind == "application/json" else parse_subtitles(raw)
             except Exception as error:  # noqa: BLE001
                 log(f"WARN: {transcripts[kind]}: {error}")
                 continue
@@ -462,6 +501,8 @@ def podcasts(args):
                 "url": text_of(item, "link") or text_of(channel, "link") or feed_url, "feed": feed_url,
                 "media": media_url, "mediaType": "video" if media_type.startswith("video") else "audio",
                 "license": licence, "contentType": "podcast", "transcript": save_transcript(platform_dir, podcast, title, item_id, cues),
+                # times estimated from the text (the feed gave a transcript without times)
+                "approximateTiming": kind in UNTIMED,
             }
             saved += 1
             new += 1
@@ -477,20 +518,223 @@ def podcasts(args):
     return saved
 
 
+# ---------------------------------------------------------------------- 3ABN
+
+TABN = "https://3abn.com/Series/"
+TABN_CUE = re.compile(r"^(?:(\d+):)?(\d{1,3}):(\d{2})\s+(.*)$")
+
+
+def tabn_text(raw):
+    try:
+        return raw.decode("utf-8")
+    except UnicodeDecodeError:
+        return raw.decode("latin-1")
+
+
+def tabn_cell(fragment):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", fragment))).strip()
+
+
+def tabn_series():
+    """{code: name} from the series index."""
+    page = tabn_text(http(TABN))
+    return {code: tabn_cell(name) for code, name in
+            re.findall(r'<A HREF\s*=\s*"([A-Za-z0-9]+)/index\.html">[^<]*</A>\s*<TD>\s*([^<]+)', page, re.I)}
+
+
+def tabn_programs(code):
+    """Programs of a series that have a transcript: [{code, duration, title, speakers}]."""
+    page = tabn_text(http(f"{TABN}{code}/"))
+    programs = []
+    for row in re.split(r"<TR>", page, flags=re.I)[1:]:
+        cells = re.split(r"<TD>", row, flags=re.I)[1:]
+        transcript = re.search(r'<A HREF\s*=\s*"([A-Za-z0-9]+)\.html">\s*Transcript', row, re.I)
+        if not transcript or len(cells) < 3:
+            continue
+        clock = re.match(r"(\d+):(\d+):(\d+)", tabn_cell(cells[1]))
+        people = tabn_cell(cells[3]) if len(cells) > 3 else ""
+        programs.append({
+            "code": transcript.group(1).upper(), "title": tabn_cell(cells[2]),
+            "duration": int(clock.group(1)) * 3600 + int(clock.group(2)) * 60 + int(clock.group(3)) if clock else 0,
+            "speakers": [re.sub(r"\s*\((?:Host|Co-?host)\)\s*", "", name, flags=re.I).strip()
+                         for name in re.split(r",\s*", people) if name.strip()],
+        })
+    return programs
+
+
+def tabn_title(title, series, code):
+    """Some rows say "No Information Available": the series and the programme code instead."""
+    if not title or re.fullmatch(r"(?i)no information available\.?", title.strip()):
+        return f"{series} ({code})"
+    return title
+
+
+def tabn_cues(page):
+    body = re.search(r"<TABLE ALIGN=CENTER>(.*?)</TABLE>", page, re.S | re.I)
+    cues = []
+    for line in re.split(r"<br\s*/?>", body.group(1) if body else "", flags=re.I):
+        match = TABN_CUE.match(tabn_cell(line))
+        if match:
+            cues.append((int(match.group(1) or 0) * 3600 + int(match.group(2)) * 60 + int(match.group(3)), match.group(4)))
+    return cues
+
+
+def three_abn(args):
+    platform_dir = MEDIA_DIR / "3abn"
+    catalog_path = platform_dir / "catalog.json"
+    catalog = read_json(catalog_path, {"platform": "3abn", "name": "3ABN", "url": TABN, "items": {}})
+    series = tabn_series()
+    log(f"3ABN: {len(series)} séries")
+    saved = 0
+    for code, name in sorted(series.items()):
+        try:
+            programs = tabn_programs(code)
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as error:
+            log(f"WARN: 3ABN {code}: {error}")
+            continue
+        time.sleep(args.pause)
+        new = 0
+        for program in programs:
+            if program["code"] in catalog["items"]:
+                continue
+            url = f"{TABN}{code}/{program['code']}.html"
+            try:
+                cues = tabn_cues(tabn_text(http(url, attempts=3)))
+            except (urllib.error.URLError, TimeoutError, ConnectionError) as error:
+                log(f"WARN: {url}: {error}")
+                continue
+            time.sleep(args.pause)
+            if not cues:
+                continue
+            title = tabn_title(program["title"], name, program["code"])
+            catalog["items"][program["code"]] = {
+                "title": title, "speakers": program["speakers"], "source": name, "series": name,
+                "language": "eng", "date": "", "duration": program["duration"] or round(cues[-1][0]),
+                # the videos are .wmv downloads (not playable in the browser):
+                # the moments open the transcript page
+                "url": url, "media": "", "mediaType": "video", "license": "© Three Angels Broadcasting Network",
+                "contentType": "transcript", "transcript": save_transcript(platform_dir, name, title, program["code"], cues),
+            }
+            saved += 1
+            new += 1
+            if new % 25 == 0:
+                write_json(catalog_path, catalog)
+            if args.limit and saved >= args.limit:
+                break
+        write_json(catalog_path, catalog)
+        if new:
+            log(f"3ABN {code} ({name}): {new} transcrições novas ({len(catalog['items'])} no catálogo)")
+        if args.limit and saved >= args.limit:
+            break
+    return saved
+
+
+# --------------------------------------------------------------------- Amara
+
+AMARA_API = "https://amara.org/api/videos/"
+AMARA_TEAM = "adventist"
+# Hope Channel's Bible teaching (Hope Sabbath School…); not the short mission
+# stories (Mission Spotlight), prayer dramatisations (United Prayer) or sign-language copies
+AMARA_PROJECTS = {"hope-channel"}
+# Portuguese first (the app's language), then Spanish, then the language spoken
+AMARA_LANG = {"pt-br": "por", "pt": "por", "es": "spa", "es-419": "spa", "es-mx": "spa", "en": "eng", "en-us": "eng",
+              "en-gb": "eng"}
+
+
+def amara_title(title, video_id):
+    """Titles that are file names ("…/HSS-2016-Q3-E08.mp4", "HSS_2020_Q4_EP03") become readable."""
+    episode = re.search(r"HSS[-_ ]?(\d{4})[-_ ]?Q(\d)[-_ ]?E(?:P)?0*(\d+)", title, re.I)
+    if episode:
+        return f"Hope Sabbath School — {episode.group(1)}, trimestre {episode.group(2)}, episódio {episode.group(3)}"
+    compact = re.search(r"HSS(\d{2})(\d{2})(\d{3})", title)  # HSS2502007: 2025, quarter 2, episode 7
+    if compact:
+        return f"Hope Sabbath School — 20{compact.group(1)}, trimestre {int(compact.group(2))}, episódio {int(compact.group(3))}"
+    if "/" in title or re.search(r"\.(?:mp4|mov|m4v)$", title, re.I):
+        name = re.sub(r"\.(?:mp4|mov|m4v)$", "", title.rsplit("/", 1)[-1], flags=re.I)
+        return re.sub(r"[-_]+", " ", name).strip() or video_id
+    return title.strip() or video_id
+
+
+def amara_language(video):
+    published = [lang["code"] for lang in video.get("languages") or [] if lang.get("published")]
+    order = ["pt-br", "pt", "es", "es-419", "es-mx", video.get("primary_audio_language_code") or "", "en", "en-us", "en-gb"]
+    return next((code for code in order if code in published and code in AMARA_LANG), None)
+
+
+def amara(args):
+    platform_dir = MEDIA_DIR / "amara"
+    catalog_path, progress_path = platform_dir / "catalog.json", platform_dir / "progress.json"
+    catalog = read_json(catalog_path, {"platform": "amara", "name": "Amara", "url": "https://amara.org", "items": {}})
+    progress = read_json(progress_path, {})
+    offset = 0 if args.recheck else progress.get("offset", 0)
+    saved = 0
+    while True:
+        query = urllib.parse.urlencode({"team": AMARA_TEAM, "limit": 50, "offset": offset})
+        page = json.loads(http(f"{AMARA_API}?{query}", timeout=180, attempts=6))
+        for video in page.get("objects") or []:
+            if (video.get("project") or "") not in AMARA_PROJECTS:
+                continue
+            code = amara_language(video)
+            item_id = f"{video['id']}-{code}" if code else ""
+            if not code or item_id in catalog["items"]:
+                continue
+            try:
+                raw = http(f"{AMARA_API}{video['id']}/languages/{code}/subtitles/?format=srt", timeout=180, attempts=4)
+            except (urllib.error.URLError, TimeoutError, ConnectionError) as error:
+                log(f"WARN: Amara {video['id']}: {error}")
+                continue
+            cues = parse_subtitles(raw.decode("utf-8", "replace"))
+            if not cues:
+                continue
+            urls = video.get("all_urls") or []
+            mp4 = next((u for u in urls if re.search(r"\.mp4(?:$|\?)", u)), "")
+            page_url = next((u for u in urls if "youtube.com" in u or "youtu.be" in u or "vimeo.com" in u), "")
+            project = (video.get("project") or "adventist").replace("-", " ").title().replace("Dvd", "DVD")
+            title = amara_title(video.get("title") or "", video["id"])
+            catalog["items"][item_id] = {
+                "title": title, "speakers": [], "source": project, "series": project,
+                "language": AMARA_LANG[code], "date": (video.get("created") or "")[:10],
+                "duration": round(video.get("duration") or cues[-1][0]),
+                "url": (page_url or f"https://amara.org/videos/{video['id']}/").replace("http://", "https://"),
+                "media": mp4.replace("http://", "https://"), "mediaType": "video",
+                "license": "", "contentType": "subtitles", "subtitleLanguage": code,
+                "transcript": save_transcript(platform_dir, project, title, item_id, cues),
+            }
+            saved += 1
+            if saved % 25 == 0:
+                write_json(catalog_path, catalog)
+            if args.limit and saved >= args.limit:
+                break
+            time.sleep(args.pause)
+        stopped = bool(args.limit and saved >= args.limit)
+        if not stopped:
+            offset += len(page.get("objects") or [])
+        done = not stopped and not (page.get("meta") or {}).get("next")
+        progress = {"offset": offset, "done": done, "total": (page.get("meta") or {}).get("total_count")}
+        write_json(catalog_path, catalog)
+        write_json(progress_path, progress)
+        log(f"Amara: {offset} vídeos vistos de {progress['total']}, {len(catalog['items'])} transcrições no catálogo")
+        if done or stopped:
+            break
+        time.sleep(args.pause)
+    return saved
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--platform", choices=PLATFORMS, action="append",
-                        help="plataforma a descarregar (repetível; por omissão audioverse e podcasts)")
+                        help="plataforma a descarregar (repetível; por omissão audioverse, podcasts, 3abn e amara)")
     parser.add_argument("--language", choices=AUDIOVERSE_LANGUAGES, help="AudioVerse: só esta língua")
     parser.add_argument("--limit", type=int, default=0, help="parar depois de N transcrições novas por plataforma")
     parser.add_argument("--page-size", type=int, default=50, help="AudioVerse: gravações por pedido")
     parser.add_argument("--pause", type=float, default=1.0, help="segundos entre pedidos")
-    parser.add_argument("--recheck", action="store_true", help="AudioVerse: voltar ao início para procurar novidades")
+    parser.add_argument("--recheck", action="store_true", help="AudioVerse e Amara: voltar ao início para procurar novidades")
     parser.add_argument("--discover", action="store_true",
                         help="podcasts: procurar feeds adventistas com transcrições e juntá-los a feeds.txt")
     args = parser.parse_args()
     for platform in args.platform or DEFAULT_PLATFORMS:
-        count = {"audioverse": audioverse, "internet-archive": internet_archive, "podcasts": podcasts}[platform](args)
+        count = {"audioverse": audioverse, "internet-archive": internet_archive, "podcasts": podcasts,
+                 "3abn": three_abn, "amara": amara}[platform](args)
         log(f"{platform}: {count} transcrições novas")
 
 

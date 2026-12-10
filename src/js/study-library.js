@@ -183,7 +183,7 @@
       document.getElementById('magazineCollection').href = 'study-library.html?collection=prophecy';
     } else if (youtube) {
       document.getElementById('studyPageIntro').textContent =
-        'Leia as transcrições dos vídeos e pregações importados (YouTube, AudioVerse, podcasts, Internet Archive), encontre os que citam uma passagem bíblica e abra o vídeo ou o áudio no momento exato.';
+        'Leia as transcrições dos vídeos e pregações importados (YouTube, AudioVerse, 3ABN, Amara, podcasts, Internet Archive), encontre os que citam uma passagem bíblica e abra o vídeo ou o áudio no momento exato.';
       document.getElementById('youtubeCollection').textContent = 'Espírito de Profecia';
       document.getElementById('youtubeCollection').href = 'study-library.html?collection=prophecy';
       document.getElementById('youtubeChannelField').classList.remove('d-none');
@@ -355,7 +355,8 @@
           ? window.BibleRefs.linkifySpanish(source.lines[line])
           : window.BibleRefs.linkify(source.lines[line]);
       // YouTube videos open at the moment on YouTube; other platforms
-      // (AudioVerse, Internet Archive) open the audio or video file at it
+      // (AudioVerse, Amara, Internet Archive…) open the audio or video file at it;
+      // without a playable file (3ABN) the line links to the transcript page
       var timed = source.youtube || source.media;
       if (timed && Array.isArray(timed.starts) && Number.isInteger(timed.starts[line])) {
         var seconds = timed.starts[line];
@@ -366,10 +367,22 @@
           : timed.media ? timed.media + '#t=' + seconds : timed.url;
         stamp.target = '_blank';
         stamp.rel = 'noopener';
-        stamp.title = source.youtube ? 'Abrir o vídeo neste momento' : 'Ouvir a partir deste momento';
-        stamp.textContent = '▶ ' + formatClock(seconds);
+        stamp.title = source.youtube ? 'Abrir o vídeo neste momento' : !timed.media ? 'Abrir a página original' : 'Ouvir a partir deste momento' +
+          (timed.approximate ? ' (momento aproximado: a transcrição não tem tempos)' : '');
+        stamp.textContent = '▶ ' + (timed.approximate ? '≈ ' : '') + formatClock(seconds);
         p.insertBefore(document.createTextNode(' '), p.firstChild);
         p.insertBefore(stamp, p.firstChild);
+      }
+      // articles from a website: the first line of each one links to its page
+      var article = Array.isArray(source.articles) && source.articles.find(function (item) { return item.start === line; });
+      if (article && /^https:\/\//.test(article.url)) {
+        var origin = document.createElement('a');
+        origin.href = article.url;
+        origin.target = '_blank';
+        origin.rel = 'noopener noreferrer';
+        origin.className = 'ms-2 small';
+        origin.textContent = 'Ler no site ↗';
+        p.appendChild(origin);
       }
       marks.commentary(p, ['study', source.id, line].join('.'));
       applyKeywordHighlights(p);

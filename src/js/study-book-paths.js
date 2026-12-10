@@ -7,7 +7,8 @@
 })(typeof self !== 'undefined' ? self : this, function () {
   'use strict';
 
-  var MAGAZINES = ['adventist-review', 'elders-digest', 'jats', 'davarlogos'];
+  var MAGAZINES = ['adventist-review', 'elders-digest', 'jats', 'davarlogos', 'revista-adventista', 'amazing-facts', 'novo-tempo',
+    'nuevo-tiempo', 'internet-archive'];
 
   function slugify(text) {
     return (String(text || '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '')

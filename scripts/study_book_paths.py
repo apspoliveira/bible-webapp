@@ -9,7 +9,8 @@ import re
 import unicodedata
 
 STUDY_BOOK_DIR = Path(__file__).resolve().parent.parent / "data" / "study-books"  # scripts/ -> app folder
-MAGAZINES = ("adventist-review", "elders-digest", "jats", "davarlogos")
+MAGAZINES = ("adventist-review", "elders-digest", "jats", "davarlogos", "revista-adventista", "amazing-facts", "novo-tempo",
+             "nuevo-tiempo", "internet-archive")
 
 
 def slugify(text):

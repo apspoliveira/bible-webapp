@@ -163,7 +163,8 @@ def _split_translation_chunks(text, max_chars=1500):
 
 
 PUBLIC_MEDIA_KEYS = ("id", "title", "channel", "language", "videoId", "date", "duration",
-                     "platform", "platformName", "source", "speakers", "url", "media", "mediaType", "license")
+                     "platform", "platformName", "source", "speakers", "url", "media", "mediaType", "license",
+                     "approximateTiming")
 
 
 def valid_media_entry(item):

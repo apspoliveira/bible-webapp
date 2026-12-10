@@ -40,7 +40,12 @@ TRANSCRIPTS_DIR = yt.CACHE_DIR / "transcripts"
 LISTINGS_DIR = yt.CACHE_DIR / "listings"
 CHANNELS_FILE = yt.CACHE_DIR / "channels.txt"
 MEDIA_DIR = yt.ROOT / "data" / "media"
-PLATFORM_NAMES = {"audioverse": "AudioVerse", "internet-archive": "Internet Archive", "podcasts": "Podcasts"}
+# platforms with programmes of every kind (concerts, cookery, children…): only the
+# transcripts that cite at least this many verses (Bible teaching) enter the library
+MIN_VERSES = {"3abn": 5, "amara": 5}
+REJECTED_PATH = MEDIA_DIR / "rejected.json"  # what was left out, so it is not rebuilt each time
+PLATFORM_NAMES = {"audioverse": "AudioVerse", "internet-archive": "Internet Archive", "podcasts": "Podcasts",
+                  "3abn": "3ABN", "amara": "Amara"}
 CUE = re.compile(r"^\[(?:(\d+):)?(\d+):(\d+)\]\s*(.*)$")
 FILE_NAME = re.compile(r"^(?P<slug>.*)_(?P<video>[A-Za-z0-9_-]{11})$")
 
@@ -134,6 +139,16 @@ def import_media(node, catalog, taken, dry_run):
 
 def _import_media(node, catalog, taken, dry_run, imported):
     added = skipped = 0
+    rejected = set(json.loads(REJECTED_PATH.read_text(encoding="utf-8"))) if REJECTED_PATH.exists() else set()
+    try:
+        return _import_platforms(node, catalog, taken, dry_run, imported, rejected)
+    finally:
+        if not dry_run and rejected:
+            yt.write_json(REJECTED_PATH, sorted(rejected))
+
+
+def _import_platforms(node, catalog, taken, dry_run, imported, rejected):
+    added = skipped = 0
     for catalog_path in sorted(MEDIA_DIR.glob("*/catalog.json")):
         platform = catalog_path.parent.name
         try:
@@ -143,7 +158,8 @@ def _import_media(node, catalog, taken, dry_run, imported):
             continue
         platform_name = platform_catalog.get("name") or PLATFORM_NAMES.get(platform, platform)
         for media_id, meta in sorted((platform_catalog.get("items") or {}).items()):
-            if (platform, str(media_id)) in imported or not isinstance(meta, dict):
+            if (platform, str(media_id)) in imported or not isinstance(meta, dict) or \
+                    f"{platform}/{media_id}" in rejected:
                 continue
             path = catalog_path.parent / str(meta.get("transcript") or "")
             paragraphs = read_cues(path) if path.is_file() else []
@@ -165,6 +181,8 @@ def _import_media(node, catalog, taken, dry_run, imported):
                 "media": meta.get("media") or "", "mediaType": meta.get("mediaType") or "audio",
                 "license": meta.get("license") or "", "transcript": "transcrição " + platform_name,
             }
+            if meta.get("approximateTiming"):
+                entry["approximateTiming"] = True
             output_path = book_path(item_id, entry, base=yt.OUTPUT_DIR)
             print(f"{'[simulação] ' if dry_run else ''}{channel} · {language} · {title}")
             if dry_run:
@@ -173,8 +191,18 @@ def _import_media(node, catalog, taken, dry_run, imported):
             output_path.parent.mkdir(parents=True, exist_ok=True)
             build_book(node, item_id, title, {
                 "language": language, "paragraphs": paragraphs, "sectionSeconds": yt.SECTION_SECONDS,
-                "media": {"platform": platform, "url": entry["url"], "media": entry["media"]},
+                "media": {"platform": platform, "url": entry["url"], "media": entry["media"],
+                          "approximate": bool(meta.get("approximateTiming"))},
             }, output_path)
+            if platform in MIN_VERSES:
+                verses = len(json.loads(output_path.read_text(encoding="utf-8")).get("references") or {})
+                if verses < MIN_VERSES[platform]:
+                    output_path.unlink()
+                    rejected.add(f"{platform}/{media_id}")
+                    skipped += 1
+                    if len(rejected) % 50 == 0:
+                        yt.write_json(REJECTED_PATH, sorted(rejected))
+                    continue
             catalog.append(entry)
             taken.add(item_id)
             imported.add((platform, str(media_id)))

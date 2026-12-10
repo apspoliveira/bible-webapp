@@ -1,0 +1,582 @@
+#!/usr/bin/env python3
+"""Download articles from Adventist websites and put them in the study library.
+
+Each site keeps what was downloaded under data/articles/<site>/ (one JSON file
+per issue: the articles' title, author, date, address and paragraphs), and
+each issue becomes a magazine "issue" in the study library
+(data/study-books/revistas/<site>/<id>.json, listed in
+data/study-books/magazines.json, shown in study-library.html?collection=magazine),
+one section per article, with a link back to the article's page.
+
+    ministry            Ministry, International Journal for Pastors (General
+                        Conference Ministerial Association), 1928 to today:
+                        https://www.ministrymagazine.org/archive/ (one issue per
+                        month). Its robots.txt asks for 10 s between requests, so
+                        the whole archive takes more than a day; it runs from the
+                        newest issue back and can be stopped and resumed.
+    licoes              Sabbath School lessons (Adventech API, MIT licence): every
+                        quarterly still served in Portuguese, Spanish and English (adult
+                        lesson, teacher, collegiate and Ellen White editions), one book each.
+    amazing-facts       Amazing Facts (WordPress API): the free books and the Bible
+                        studies, in English, Portuguese and Spanish.
+    internet-archive    Books printed by the Church's publishing houses (Review and
+                        Herald, Pacific Press, Southern Publishing…) that the Internet
+                        Archive gives in full text (OCR), not the lending-only ones.
+    ssnet               Sabbath School Net (https://ssnet.org): the daily lesson,
+                        teaching aids and commentary, one "issue" per quarter of
+                        the Sabbath School lesson (WordPress REST API).
+    revista-adventista  Revista Adventista (https://www.revistaadventista.com.br),
+                        in Portuguese: articles, columns, editorials, interviews
+                        and reports (not the news), one issue per month.
+
+    python3 scripts/import_article_sites.py                         # every site
+    python3 scripts/import_article_sites.py --site ssnet --site revista-adventista
+    python3 scripts/import_article_sites.py --site ministry --limit 3   # 3 issues
+    python3 scripts/import_article_sites.py --rebuild               # rebuild the books only
+"""
+
+import argparse
+import contextlib
+import fcntl
+import hashlib
+import html
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+
+from study_book_paths import STUDY_BOOK_DIR, book_path
+
+ROOT = Path(__file__).resolve().parent.parent
+ARTICLES_DIR = ROOT / "data" / "articles"
+MAGAZINE_CATALOG = STUDY_BOOK_DIR / "magazines.json"
+BUILDER = Path(__file__).resolve().parent / "build_study_book.js"
+USER_AGENT = "Mozilla/5.0 (compatible; bible-webapp-articles/1.0; personal Bible study)"
+SITES = ("ministry", "ssnet", "revista-adventista", "licoes", "amazing-facts", "internet-archive")
+MONTHS_PT = ("janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto",
+             "setembro", "outubro", "novembro", "dezembro")
+
+
+def log(message):
+    print(time.strftime("[%Y-%m-%d %H:%M:%S] ") + message, flush=True)
+
+
+def read_json(path, default):
+    try:
+        return json.loads(Path(path).read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return default
+
+
+def write_json(path, data, indent=1):
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(path.suffix + ".tmp")
+    temporary.write_text(json.dumps(data, ensure_ascii=False, indent=indent), encoding="utf-8")
+    os.replace(temporary, path)
+
+
+def http(url, timeout=60, attempts=4):
+    for attempt in range(attempts):
+        try:
+            request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+            with urllib.request.urlopen(request, timeout=timeout) as response:
+                return response.read().decode("utf-8", "replace"), response.headers
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as error:
+            if attempt == attempts - 1 or (isinstance(error, urllib.error.HTTPError) and 400 <= error.code < 500
+                                           and error.code != 429):
+                raise
+            wait = 15 * (attempt + 1)
+            log(f"WARN: {error}; nova tentativa em {wait} s")
+            time.sleep(wait)
+
+
+def clean(fragment):
+    text = re.sub(r"<br\s*/?>", " ", fragment, flags=re.I)
+    text = html.unescape(re.sub(r"<[^>]+>", "", text))
+    return re.sub(r"\s+", " ", text.replace("\xa0", " ")).strip()
+
+
+BLOCK = re.compile(r"<(p|h[1-6]|li|blockquote)\b[^>]*>(.*?)</\1\s*>", re.S | re.I)
+
+
+def blocks_of(fragment, out):
+    for match in BLOCK.finditer(fragment):
+        inner = match.group(2)
+        if re.search(r"<(p|li|h[1-6]|blockquote)\b", inner, re.I):  # a block inside another one
+            blocks_of(inner, out)
+            continue
+        text = clean(inner)
+        if text and not (out and out[-1] == text):
+            out.append(text)
+    return out
+
+
+def paragraphs_of(fragment):
+    fragment = re.sub(r"<(script|style|figure|button|svg|noscript|iframe)\b.*?</\1\s*>", " ", fragment, flags=re.S | re.I)
+    out = blocks_of(fragment, [])
+    if not out:
+        text = clean(fragment)
+        if text:
+            out.append(text)
+    return out
+
+
+def month_title(year, month):
+    return f"{MONTHS_PT[int(month) - 1]} de {year}"
+
+
+# ------------------------------------------------------------------ Ministry
+
+MINISTRY = "https://www.ministrymagazine.org"
+
+
+def ministry(args, site_dir):
+    """Newest issues first; an issue is downloaded once (its file in issues/)."""
+    pause = max(args.pause, 10.0)  # robots.txt: Crawl-delay: 10
+    issues_dir = site_dir / "issues"
+    index_html, _ = http(MINISTRY + "/archive/")
+    years = sorted({int(y) for y in re.findall(r'href="(?:https://www\.ministrymagazine\.org)?/archive/(\d{4})/"', index_html)},
+                   reverse=True)
+    changed, done = [], 0
+    for year in years:
+        if args.limit and done >= args.limit:
+            break
+        year_file = site_dir / "years" / f"{year}.json"
+        months = read_json(year_file, None)
+        if months is None or year >= time.gmtime().tm_year - 1:  # recent years may gain issues
+            time.sleep(pause)
+            page, _ = http(f"{MINISTRY}/archive/{year}/")
+            months = sorted({m for m in re.findall(rf'/archive/{year}/(\d{{2}})/"', page)}, reverse=True)
+            write_json(year_file, months)
+        for month in months:
+            if args.limit and done >= args.limit:
+                break
+            key = f"{year}-{month}"
+            # recent issues are published online article by article: read them again
+            if (issues_dir / f"{key}.json").exists() and (year < time.gmtime().tm_year - 1 or key in args.seen):
+                continue
+            args.seen.add(key)
+            time.sleep(pause)
+            page, _ = http(f"{MINISTRY}/archive/{year}/{month}/")
+            links = []
+            for link in re.findall(rf'href="((?:https://www\.ministrymagazine\.org)?/archive/{year}/{month}/[^"/#?]+)"', page):
+                link = link if link.startswith("http") else MINISTRY + link
+                if link not in links:
+                    links.append(link)
+            articles = []
+            for link in links:
+                time.sleep(pause)
+                try:
+                    articles.append(ministry_article(link, year, month))
+                except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError) as error:
+                    log(f"WARN: {link}: {error}")
+            articles = [item for item in articles if item and item["paragraphs"]]
+            write_json(issues_dir / f"{key}.json", {
+                "site": "ministry", "key": key, "title": f"Ministry, {month_title(year, month)}",
+                "language": "eng", "url": f"{MINISTRY}/archive/{year}/{month}/", "articles": articles})
+            build_books("ministry", [key])  # at once: the run can be stopped at any issue
+            done += 1
+            log(f"Ministry {key}: {len(articles)} artigos")
+    return changed
+
+
+def ministry_article(url, year, month):
+    page, _ = http(url)
+    body = re.search(r'<article class="[^"]*c-article__body[^"]*"[^>]*>(.*?)</article>', page, re.S)
+    if not body:
+        return None
+    title = re.search(r'<meta property="og:title" content="([^"]*)"', page)
+    names = []
+    for bio in re.findall(r'<div class="author-box author-head">.*?<div class="bio">(.*?)</div>', page, re.S):
+        strong = re.search(r"<strong>(.*?)</strong>", bio, re.S)
+        # "<strong>Marcos A. Salas Núñez, EdD,</strong> pastors…" or "Philip R. Li Calzi is pastor of…"
+        text = clean(strong.group(1)) if strong else re.split(r"\s+(?:is|was|serves|writes)\s+", clean(bio), maxsplit=1)[0]
+        name = re.split(r",\s*", text.strip(" ,"), maxsplit=1)[0].strip()
+        if 2 < len(name) <= 60 and name not in names:
+            names.append(name)
+    name = ", ".join(names)
+    return {"title": html.unescape(title.group(1)).strip() if title else url.rsplit("/", 1)[-1].replace("-", " "),
+            "author": name, "date": f"{year}-{month}", "url": url,
+            "paragraphs": paragraphs_of(body.group(1))}
+
+
+# ---------------------------------------------------------------- WordPress
+
+def wordpress_posts(base, pause, fields="id,date,link,title,content,categories,author", embed=False, rest_base="posts"):
+    page, total_pages = 1, None
+    while total_pages is None or page <= total_pages:
+        query = {"per_page": 100, "page": page, "orderby": "date", "order": "asc", "_fields": fields}
+        if embed:
+            query["_embed"] = "author"
+            query["_fields"] += ",_links,_embedded"
+        text, headers = http(f"{base}/wp-json/wp/v2/{rest_base}?" + urllib.parse.urlencode(query))
+        total_pages = int(headers.get("X-WP-TotalPages") or 1)
+        for post in json.loads(text):
+            yield post
+        if page % 10 == 0:
+            log(f"{base} ({rest_base}): página {page} de {total_pages}")
+        page += 1
+        time.sleep(pause)
+
+
+def wordpress_categories(base, pause):
+    names, page = {}, 1
+    while True:
+        text, headers = http(f"{base}/wp-json/wp/v2/categories?" + urllib.parse.urlencode(
+            {"per_page": 100, "page": page, "_fields": "id,name"}))
+        for item in json.loads(text):
+            names[item["id"]] = html.unescape(item["name"])
+        if page >= int(headers.get("X-WP-TotalPages") or 1):
+            return names
+        page += 1
+        time.sleep(pause)
+
+
+def wordpress_site(site_dir, site, name, base, language, pause, group, keep=lambda categories: True, embed=False,
+                   types=("posts",)):
+    """language: a code, or a function post -> code (None: leave the post out)."""
+    categories = wordpress_categories(base, pause) if "posts" in types else {}
+    issues = {}
+    for rest_base in types:
+        fields = "id,date,link,title,content,author" + (",categories" if rest_base == "posts" else "")
+        for post in wordpress_posts(base, pause, fields=fields, embed=embed, rest_base=rest_base):
+            cats = [categories.get(c, "") for c in post.get("categories") or []]
+            lang = language(post) if callable(language) else language
+            if not lang or not keep(cats):
+                continue
+            paragraphs = paragraphs_of((post.get("content") or {}).get("rendered") or "")
+            if not paragraphs:
+                continue
+            author = ""
+            if embed:
+                author = next((a.get("name") or "" for a in (post.get("_embedded") or {}).get("author") or []
+                               if isinstance(a, dict)), "")
+            post["_type"], post["_lang"] = rest_base, lang
+            grouped = group(post, cats)
+            key, title = grouped[0], grouped[1]
+            issue = issues.setdefault(key, {"site": site, "key": key, "title": f"{name}, {title}", "language": lang,
+                                            "url": base, "articles": []})
+            if len(grouped) > 2:
+                issue["magazine"] = grouped[2]
+            issue["articles"].append({"title": clean((post.get("title") or {}).get("rendered") or "") or "(sem título)",
+                                      "author": author, "date": (post.get("date") or "")[:10],
+                                      "url": post.get("link") or base, "paragraphs": paragraphs})
+    changed = []
+    for key, issue in issues.items():
+        path = site_dir / "issues" / f"{key}.json"
+        if read_json(path, None) != issue:
+            write_json(path, issue)
+            changed.append(key)
+    log(f"{name}: {sum(len(i['articles']) for i in issues.values())} artigos em {len(issues)} números "
+        f"({len(changed)} novos ou alterados)")
+    return changed
+
+
+QUARTER = re.compile(r"^(\d{4})([a-d])\s+(.+)$")
+
+
+def ssnet(args, site_dir):
+    def group(post, cats):
+        quarter = next((QUARTER.match(c) for c in cats if QUARTER.match(c)), None)
+        if quarter:
+            return f"{quarter.group(1)}{quarter.group(2)}", f"{quarter.group(1)}{quarter.group(2)} · {quarter.group(3)}"
+        year, month = post["date"][:4], post["date"][5:7]
+        return f"{year}-{month}", month_title(year, month)
+    return wordpress_site(site_dir, "ssnet", "Sabbath School Net", "https://ssnet.org", "eng", args.pause, group)
+
+
+RA_KEEP = {"Artigos", "Colunistas", "Editorial", "Entrevista", "Reportagem", "Bússola", "Em família", "Olhar RA",
+           "Estante", "Edição Atual"}
+
+
+def revista_adventista(args, site_dir):
+    def group(post, cats):
+        year, month = post["date"][:4], post["date"][5:7]
+        return f"{year}-{month}", month_title(year, month)
+    return wordpress_site(site_dir, "revista-adventista", "Revista Adventista", "https://revistaadventista.com.br", "por",
+                          args.pause, group, keep=lambda cats: bool(RA_KEEP.intersection(cats)), embed=True)
+
+
+# ----------------------------------------------------- Sabbath School lessons
+
+ADVENTECH = "https://sabbath-school.adventech.io/api/v2"
+LESSON_LANGS = {"pt": "por", "es": "spa", "en": "eng"}
+# the adult lesson and its teacher (pt), collegiate (cq) and Ellen White (er) editions
+LESSON_KINDS = re.compile(r"^\d{4}-\d{2}(?:-(?:pt|cq|er))?$")
+
+
+def licoes(args, site_dir):
+    """Every quarterly the Adventech API still serves, one book each (a section per day)."""
+    changed = []
+    this_year = time.gmtime().tm_year
+    for code, language in LESSON_LANGS.items():
+        quarterlies = json.loads(http(f"{ADVENTECH}/{code}/quarterlies/index.json")[0])
+        for quarterly in quarterlies:
+            qid = quarterly["id"]
+            key = f"{code}-{qid}"
+            if not LESSON_KINDS.match(qid) or (
+                    (site_dir / "issues" / f"{key}.json").exists() and int(qid[:4]) < this_year):
+                continue
+            time.sleep(args.pause)
+            lessons = json.loads(http(f"{ADVENTECH}/{code}/quarterlies/{qid}/index.json")[0]).get("lessons") or []
+            articles = []
+            for lesson in lessons:
+                time.sleep(args.pause)
+                try:
+                    days = json.loads(http(lesson["full_path"] + "/index.json")[0]).get("days") or []
+                except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError) as error:
+                    log(f"WARN: {lesson.get('full_path')}: {error}")
+                    continue
+                for day in days:
+                    time.sleep(args.pause)
+                    try:
+                        read = json.loads(http(day["full_read_path"] + "/index.json")[0])
+                    except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError) as error:
+                        log(f"WARN: {day.get('full_read_path')}: {error}")
+                        continue
+                    paragraphs = paragraphs_of(read.get("content") or "")
+                    if not paragraphs:
+                        continue
+                    articles.append({
+                        "title": f"{int(lesson['id']) if lesson['id'].isdigit() else lesson['id']}. "
+                                 f"{lesson.get('title') or ''} — {read.get('title') or day.get('title') or ''}".strip(" —"),
+                        "author": "", "date": day.get("date") or "",
+                        "url": f"https://sabbath.school/{code}/{qid}/{lesson['id']}/{day['id']}",
+                        "paragraphs": paragraphs})
+            if not articles:
+                continue
+            group = (quarterly.get("quarterly_group") or {}).get("name") or ""
+            write_json(site_dir / "issues" / f"{key}.json", {
+                "site": "licoes", "key": key, "language": language, "url": f"https://sabbath.school/{code}/{qid}",
+                "title": f"{quarterly.get('title') or qid} ({quarterly.get('human_date') or qid}"
+                         f"{' · ' + group if group else ''})",
+                "magazine": {"por": "Lição da Escola Sabatina", "spa": "Lección de Escuela Sabática",
+                             "eng": "Sabbath School Lesson"}[language],
+                "articles": articles})
+            build_books("licoes", [key])
+            log(f"Lições {key}: {len(articles)} dias")
+    return changed
+
+
+# ------------------------------------------------------------- Amazing Facts
+
+AF = "https://www.amazingfacts.org"
+# only the books and the Bible studies (doctrinal teaching), not the news, devotionals or blog
+AF_KINDS = {"free-book": "Livros", "bible-study": "Estudos bíblicos"}
+
+
+def af_language(post):
+    prefix = re.match(r"https://www\.amazingfacts\.org/([a-z]{2})/", post.get("link") or "")
+    return {None: "eng", "pt": "por", "es": "spa"}.get(prefix.group(1) if prefix else None)
+
+
+def safe_key(text):
+    return re.sub(r"-+", "-", re.sub(r"[^a-z0-9-]", "-", urllib.parse.unquote(str(text)).lower())).strip("-")[:60]
+
+
+def amazing_facts(args, site_dir):
+    def group(post, cats):
+        kind, lang, date = post["_type"], post["_lang"], post.get("date") or ""
+        title = clean((post.get("title") or {}).get("rendered") or "")
+        if kind == "free-book":
+            return f"{lang}-livro-{post['id']}", title, "Amazing Facts — Livros"
+        if kind == "bible-study":
+            series = [part for part in urllib.parse.urlparse(post.get("link") or "").path.split("/") if part][-2:-1]
+            series = series[0] if series else "estudos"
+            return (f"{lang}-estudos-{safe_key(series)}", urllib.parse.unquote(series).replace("-", " ").capitalize(),
+                    "Amazing Facts — Estudos bíblicos")
+        raise ValueError(kind)
+    return wordpress_site(site_dir, "amazing-facts", "Amazing Facts", AF, af_language, args.pause, group,
+                          types=tuple(AF_KINDS))
+
+
+# --------------------------------------------- Internet Archive (books, OCR)
+
+# only books from the Church's own publishing houses (not newsletters, scans of
+# private collections or books written against the Church)
+ARCHIVE_TEXTS = ('(publisher:"review and herald" OR publisher:"pacific press" OR publisher:"southern publishing" OR '
+                 'publisher:"seventh-day adventist publishing" OR publisher:"steam press of the seventh-day adventist" OR '
+                 'publisher:"signs of the times publishing" OR publisher:"international tract society") AND mediatype:texts')
+MIN_BOOK_VERSES = 50
+PERIODICAL = re.compile(r"\b(?:Vol|Iss|No)\.? ?\d|\bIndex\b|\d{4}-\d{2}-\d{2}", re.I)
+LENDING = {"inlibrary", "printdisabled", "lendinglibrary", "internetarchivebooks", "browserlending"}
+
+
+def archive_paragraphs(text):
+    paragraphs = []
+    for block in re.split(r"\n\s*\n", text.replace("\r", "")):
+        line = re.sub(r"-\n(?=[a-z])", "", block)  # words split at the end of a line
+        line = re.sub(r"\s+", " ", line).strip()
+        if len(line) > 1 and re.search(r"[A-Za-zÀ-ÿ]{2}", line):
+            paragraphs.append(line)
+    return paragraphs
+
+
+def internet_archive_books(args, site_dir):
+    identifiers, page = [], 1
+    while True:
+        query = urllib.parse.urlencode([("q", ARCHIVE_TEXTS), ("fl[]", "identifier"), ("fl[]", "collection"), ("fl[]", "title"),
+                                        ("rows", "1000"), ("page", str(page)), ("output", "json")])
+        docs = json.loads(http(f"https://archive.org/advancedsearch.php?{query}", timeout=180)[0])["response"]["docs"]
+        for doc in docs:
+            collections = doc.get("collection") or []
+            collections = collections if isinstance(collections, list) else [collections]
+            title = str(doc.get("title") or "")
+            # books only: no magazines (Liberty, Listen, Junior Guide…) or their indexes
+            if (not LENDING.intersection(collections) and not PERIODICAL.search(title) and
+                    not any(c == "periodicals" or c.startswith(("sim_", "pub_")) for c in collections)):
+                identifiers.append(doc["identifier"])
+        if len(docs) < 1000:
+            break
+        page += 1
+    progress_path = site_dir / "progress.json"
+    checked = set(read_json(progress_path, {}).get("checked") or [])
+    log(f"Internet Archive: {len(identifiers)} textos adventistas de acesso livre, {len(checked)} já vistos")
+    done = 0
+    for identifier in identifiers:
+        if identifier in checked:
+            continue
+        if args.limit and done >= args.limit:
+            break
+        time.sleep(args.pause)
+        try:
+            meta = json.loads(http(f"https://archive.org/metadata/{urllib.parse.quote(identifier)}")[0])
+            info = meta.get("metadata") or {}
+            names = [f["name"] for f in meta.get("files") or [] if f["name"].endswith("_djvu.txt")]
+            if names and str(info.get("access-restricted-item")).lower() != "true":
+                time.sleep(args.pause)
+                text = http(f"https://archive.org/download/{urllib.parse.quote(identifier)}/{urllib.parse.quote(names[0])}",
+                            timeout=180)[0]
+                paragraphs = archive_paragraphs(text)
+                language = str((info.get("language") if not isinstance(info.get("language"), list) else info["language"][0]) or "eng").lower()
+                language = "por" if language.startswith(("por", "pt")) else "spa" if language.startswith(("spa", "es")) else "eng"
+                if len(paragraphs) >= 5:
+                    def first(value):
+                        return (value[0] if isinstance(value, list) and value else value or "")
+                    title = re.sub(r"\s+", " ", str(first(info.get("title")) or identifier)).strip()
+                    year = str(first(info.get("date")) or "")[:4]
+                    creator = str(first(info.get("creator")) or "")
+                    url = f"https://archive.org/details/{identifier}"
+                    articles = [{"title": f"{title} — parte {n // 150 + 1}" if len(paragraphs) > 150 else title,
+                                 "author": creator if n == 0 else "", "date": year if n == 0 else "", "url": url,
+                                 "paragraphs": paragraphs[n:n + 150]} for n in range(0, len(paragraphs), 150)]
+                    if re.search(r"white,?\s+(?:ellen|e\.\s*g)", creator, re.I):  # already in the Spirit of Prophecy collection
+                        raise ValueError("Ellen G. White (já na coleção Espírito de Profecia)")
+                    key = safe_key(identifier)
+                    write_json(site_dir / "issues" / f"{key}.json", {
+                        "site": "internet-archive", "key": key, "language": language, "url": url,
+                        "title": title + (f" ({year})" if year.isdigit() else "") + (f" — {creator}" if creator else ""),
+                        "magazine": "Livros adventistas (Internet Archive)", "articles": articles})
+                    build_books("internet-archive", [key])
+                    verses = len(read_json(book_path(book_id("internet-archive", key)), {}).get("references") or {})
+                    if verses < MIN_BOOK_VERSES:  # not a Bible-study book (history, cookery, school books…)
+                        drop_book("internet-archive", key)
+                        raise ValueError(f"só {verses} versículos citados: posto de parte")
+                    done += 1
+                    log(f"Internet Archive: {title[:70]} ({len(paragraphs)} parágrafos, {verses} versículos)")
+        except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError) as error:
+            log(f"WARN: {identifier}: {error}")
+            continue
+        checked.add(identifier)
+        if len(checked) % 20 == 0:
+            write_json(progress_path, {"checked": sorted(checked)})
+    write_json(progress_path, {"checked": sorted(checked)})
+    return []
+
+
+# ------------------------------------------------------------ study library
+
+MAGAZINE_NAMES = {"ministry": "Ministry", "ssnet": "Sabbath School Net", "revista-adventista": "Revista Adventista",
+                  "licoes": "Lição da Escola Sabatina", "amazing-facts": "Amazing Facts",
+                  "internet-archive": "Livros adventistas (Internet Archive)"}
+
+
+@contextlib.contextmanager
+def catalog_lock():
+    """Several imports (one per site) may run at once: one writes the catalogue at a time."""
+    MAGAZINE_CATALOG.parent.mkdir(parents=True, exist_ok=True)
+    with open(MAGAZINE_CATALOG.with_suffix(".lock"), "w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        yield
+
+
+def book_id(site, key):
+    return f"magazine-{site}-{key.lower()}"
+
+
+def build_books(site, keys):
+    """Build the study books of these issues and list them in magazines.json."""
+    site_dir = ARTICLES_DIR / site
+    jobs, entries = [], []
+    for key in keys:
+        issue = read_json(site_dir / "issues" / f"{key}.json", None)
+        if not issue or not issue.get("articles"):
+            continue
+        identifier = book_id(site, key)
+        jobs.append({"id": identifier, "title": issue["title"], "output": str(book_path(identifier)),
+                     "source": {"language": issue["language"], "articles": issue["articles"]}})
+        entries.append({"id": identifier, "title": issue["title"], "magazine": issue.get("magazine") or MAGAZINE_NAMES[site],
+                        "language": issue["language"], "source": issue.get("url", ""), "articles": len(issue["articles"])})
+    script = ("const fs=require('fs'),path=require('path');const b=require(process.argv[1]);"
+              "const jobs=JSON.parse(fs.readFileSync(0,'utf8'));for(const j of jobs){"
+              "const data=b.buildArticlesBook(j.id,j.title,j.source);fs.mkdirSync(path.dirname(j.output),{recursive:true});"
+              "fs.writeFileSync(j.output+'.tmp',JSON.stringify(data));fs.renameSync(j.output+'.tmp',j.output);}")
+    for start in range(0, len(jobs), 100):
+        subprocess.run(["node", "-e", script, str(BUILDER)], input=json.dumps(jobs[start:start + 100]),
+                       text=True, check=True)
+    with catalog_lock():
+        update_catalog(entries)
+    return len(jobs)
+
+
+def update_catalog(entries):
+    catalog = read_json(MAGAZINE_CATALOG, {"version": 1, "issues": []})
+    if not isinstance(catalog, dict) or catalog.get("version") != 1 or not isinstance(catalog.get("issues"), list):
+        raise SystemExit(f"Catálogo de revistas inválido: {MAGAZINE_CATALOG}")
+    known = {entry["id"]: entry for entry in entries}
+    issues = [known.pop(item["id"], item) for item in catalog["issues"]]
+    issues += known.values()
+    issues.sort(key=lambda item: (item.get("magazine", ""), item["id"]))
+    write_json(MAGAZINE_CATALOG, {"version": 1, "issues": issues})
+
+
+def drop_book(site, key):
+    """Take an issue out of the library again (its downloaded file, its book and its catalogue entry)."""
+    identifier = book_id(site, key)
+    with catalog_lock():  # out of the catalogue first: serve.py checks every listed book exists
+        catalog = read_json(MAGAZINE_CATALOG, {"version": 1, "issues": []})
+        catalog["issues"] = [item for item in catalog["issues"] if item.get("id") != identifier]
+        write_json(MAGAZINE_CATALOG, catalog)
+    for path in (ARTICLES_DIR / site / "issues" / f"{key}.json", book_path(identifier)):
+        if path.exists():
+            path.unlink()
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser.add_argument("--site", choices=SITES, action="append", help="site a importar (repetível; por omissão todos)")
+    parser.add_argument("--limit", type=int, default=0, help="Ministry e Internet Archive: parar depois de N números ou livros novos")
+    parser.add_argument("--pause", type=float, default=1.0, help="segundos entre pedidos (a Ministry usa no mínimo 10)")
+    parser.add_argument("--rebuild", action="store_true", help="só reconstruir os livros a partir do que já foi descarregado")
+    args = parser.parse_args()
+    args.seen = set()
+    for site in args.site or SITES:
+        site_dir = ARTICLES_DIR / site
+        if args.rebuild:
+            keys = sorted(path.stem for path in (site_dir / "issues").glob("*.json"))
+        else:
+            keys = {"ministry": ministry, "ssnet": ssnet, "revista-adventista": revista_adventista, "licoes": licoes,
+                    "amazing-facts": amazing_facts, "internet-archive": internet_archive_books}[site](args, site_dir)
+        count = build_books(site, keys)
+        log(f"{site}: {count} números construídos na biblioteca")
+
+
+if __name__ == "__main__":
+    sys.exit(main())

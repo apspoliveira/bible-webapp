@@ -10,6 +10,8 @@ otherwise article titles are detected from the largest text on each page.
 """
 
 import argparse
+import contextlib
+import fcntl
 from collections import Counter
 import json
 import os
@@ -21,10 +23,10 @@ import subprocess
 import tempfile
 import unicodedata
 
-from study_book_paths import book_path
+from study_book_paths import book_path, STUDY_BOOK_DIR
 
 HERE = Path(__file__).resolve().parent
-OUTPUT_DIR = HERE / "data" / "study-books"
+OUTPUT_DIR = STUDY_BOOK_DIR  # data/study-books (this script lives in scripts/)
 MANIFEST_PATH = OUTPUT_DIR / "magazines.json"
 ID_PATTERN = re.compile(r"magazine-[a-z0-9]+(?:-[a-z0-9]+)*")
 HEADING_RATIO = 1.45
@@ -201,6 +203,15 @@ def read_manifest():
     return manifest["issues"]
 
 
+@contextlib.contextmanager
+def catalog_lock():
+    """The same lock as import_article_sites.py: one writer of magazines.json at a time."""
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    with open(MANIFEST_PATH.with_suffix(".lock"), "w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        yield
+
+
 def write_manifest(issues):
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     temporary = MANIFEST_PATH.with_suffix(".json.tmp")
@@ -248,9 +259,12 @@ def import_issues(pdf_paths, magazine, language, source_url=None, tesseract=None
         }
         if source_url:
             entry["source"] = source_url
-        issues.append(entry)
+        # other imports (import_article_sites.py) may be adding issues at the same
+        # time: read the catalogue again and add this one under the shared lock
+        with catalog_lock():
+            issues = [issue for issue in read_manifest() if issue["id"] != book_id] + [entry]
+            write_manifest(issues)
         existing.add(book_id)
-        write_manifest(issues)
         imported.append(entry)
     return imported
 

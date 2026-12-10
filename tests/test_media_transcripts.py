@@ -81,6 +81,13 @@ class PodcastTests(unittest.TestCase):
             self.assertIn("Leia João 3, versículo 16",
                           (Path(folder) / "podcasts" / item["transcript"]).read_text(encoding="utf-8"))
 
+    def test_transcripts_without_times_get_estimated_times(self):
+        cues = media.untimed_cues("<p><b>Aren</b> Hi, Ben.&nbsp;</p><p>Read John 3:16. Amen!</p>", 60, html_text=True)
+        self.assertEqual(cues, [(0, "Aren  Hi, Ben."), (24, "Read John 3:16."), (50, "Amen!")])
+        # Riverside stamps go; with no duration, 150 words a minute
+        self.assertEqual(media.untimed_cues("CH01 MAIN 20261128 235302 961: mean it. But what if?", 0),
+                         [(0, "mean it."), (1, "But what if?")])
+
     def test_json_transcripts_and_durations(self):
         self.assertEqual(media.parse_json_transcript(json.dumps({"segments": [
             {"startTime": 1.5, "body": "In the beginning"}, {"startTime": 3, "body": " "}]})), [(1.5, "In the beginning")])
@@ -102,6 +109,65 @@ console.log(JSON.stringify(cases.map(([lang, text]) => b.findReferences(b.spoken
         self.assertEqual(json.loads(result.stdout), [
             ["19.23.7"], ["58.1.19", "58.1.20"], ["44.8.28", "44.8.29", "44.8.30"], ["65.13.16"],
             ["42.3.16", "42.3.17"], []])
+
+
+class NewPlatformTests(unittest.TestCase):
+    def test_3abn_transcript_lines_become_timed_cues(self):
+        page = ("<TABLE ALIGN=CENTER>\n<TR><TD>\n00:01 Hello, friends.\n<br />\n59:58 Read John 3:16.\n<br />\n"
+                "1:02:03 Amen &amp; amen.\n<br />\n</TABLE>")
+        self.assertEqual(media.tabn_cues(page), [(1, "Hello, friends."), (3598, "Read John 3:16."), (3723, "Amen & amen.")])
+
+    def test_amara_prefers_portuguese_then_spanish_then_the_original(self):
+        def video(*codes, primary="en"):
+            return {"primary_audio_language_code": primary,
+                    "languages": [{"code": code, "published": True} for code in codes] + [{"code": "fr", "published": False}]}
+        self.assertEqual(media.amara_language(video("en", "pt-br", "es")), "pt-br")
+        self.assertEqual(media.amara_language(video("en", "es")), "es")
+        self.assertEqual(media.amara_language(video("en", "id")), "en")
+        self.assertIsNone(media.amara_language(video("id", "fr", primary="id")))
+
+
+class ArticleSiteTests(unittest.TestCase):
+    def test_paragraphs_keep_headings_and_lists_once(self):
+        import import_article_sites as articles
+        html = ("<div><h2>Título</h2><p>Leia <em>João 3:16</em>.</p><script>x()</script>"
+                "<ul><li>Um</li><li><p>Dois</p></li></ul><p>&nbsp;</p></div>")
+        self.assertEqual(articles.paragraphs_of(html), ["Título", "Leia João 3:16.", "Um", "Dois"])
+
+    def test_articles_book_has_one_section_per_article_and_its_address(self):
+        script = ("const b=require('./scripts/build_study_book.js');process.stdout.write(JSON.stringify("
+                  "b.buildArticlesBook('magazine-ssnet-2025c','T',{language:'eng',articles:["
+                  "{title:'One',url:'https://ssnet.org/a',author:'Ann',date:'2025-07-05',paragraphs:['See John 3:16.']},"
+                  "{title:'Two',url:'https://ssnet.org/b',paragraphs:['Romans 8:28']}]})))")
+        root = Path(__file__).resolve().parent.parent
+        book = json.loads(subprocess.run(["node", "-e", script], cwd=root, capture_output=True, text=True, check=True).stdout)
+        self.assertEqual([s["title"] for s in book["sections"]], ["One", "Two"])
+        self.assertEqual([a["url"] for a in book["articles"]], ["https://ssnet.org/a", "https://ssnet.org/b"])
+        self.assertEqual(book["lines"][0], "Ann · 2025-07-05")
+        self.assertEqual(book["references"], {"42.3.16": [1], "44.8.28": [book["sections"][1]["start"] + 1]})
+
+
+class TitleAndOcrTests(unittest.TestCase):
+    def test_readable_titles(self):
+        self.assertEqual(media.amara_title("cdn.hopetv.org.s3.amazonaws.com/.../HSS-2016-Q3-E08.mp4", "x"),
+                         "Hope Sabbath School — 2016, trimestre 3, episódio 8")
+        self.assertEqual(media.amara_title("HSS2502007", "x"), "Hope Sabbath School — 2025, trimestre 2, episódio 7")
+        self.assertEqual(media.amara_title("Lesson 1 - Crisis in Heaven", "x"), "Lesson 1 - Crisis in Heaven")
+        self.assertEqual(media.tabn_title("No Information Available", "Anchors of Truth", "AOT000001"),
+                         "Anchors of Truth (AOT000001)")
+
+    def test_ocr_paragraphs_join_lines_and_hyphenated_words(self):
+        import import_article_sites as articles
+        text = "THE SABBATH\n\nThe seventh day is the Sab-\nbath of the Lord\nthy God.\n\n12\n\n"
+        self.assertEqual(articles.archive_paragraphs(text), ["THE SABBATH", "The seventh day is the Sabbath of the Lord thy God."])
+
+    def test_all_capital_transcripts_have_their_references_found(self):
+        script = ("const b=require('./scripts/build_study_book.js');process.stdout.write(JSON.stringify("
+                  "['REVELATION CHAPTER 22, VERSE 20','JAMES CHAPTER 1 VERSES 19 AND 20','Read John 3:16'].map("
+                  "t=>b.findReferences(b.spokenReferences(b.detectionCase(t),'eng'),'eng'))))")
+        root = Path(__file__).resolve().parent.parent
+        found = json.loads(subprocess.run(["node", "-e", script], cwd=root, capture_output=True, text=True, check=True).stdout)
+        self.assertEqual(found, [["65.22.20"], ["58.1.19", "58.1.20"], ["42.3.16"]])
 
 
 if __name__ == "__main__":

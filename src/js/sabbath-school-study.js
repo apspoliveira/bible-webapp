@@ -906,7 +906,7 @@ window.SabbathStudy = (function () {
       { label: 'Livros de estudo', href: 'study-library.html?' + q.slice(1), icon: 'bi-bookshelf' },
       { label: 'Revistas', href: 'study-library.html?collection=magazine' + q, icon: 'bi-newspaper' },
       { label: 'Dissertações', href: 'study-library.html?collection=dissertation' + q, icon: 'bi-mortarboard' },
-      { label: 'Vídeos e áudios (transcrições do YouTube, AudioVerse, podcasts e Internet Archive)', href: 'study-library.html?collection=youtube' + q, icon: 'bi-collection-play' },
+      { label: 'Vídeos e áudios (transcrições do YouTube, AudioVerse, 3ABN, Amara, podcasts e Internet Archive)', href: 'study-library.html?collection=youtube' + q, icon: 'bi-collection-play' },
       { label: 'Poesia e hinos', href: 'study-library.html?collection=poetry' + q, icon: 'bi-feather' },
       { label: 'Letras de músicas', href: 'study-library.html?collection=music' + q, icon: 'bi-music-note-list' }
     ];
@@ -982,7 +982,9 @@ window.SabbathStudy = (function () {
     return v.media ? v.media + (start ? '#t=' + start : '') : pageHref(v);
   }
   function watchLink(v) {
-    var a = toolLink(v.platform === 'podcasts' ? 'Página do episódio' : 'Ver no ' + platformName(v), pageHref(v), platformIcon(v));
+    var label = v.platform === 'podcasts' ? 'Página do episódio' : v.platform === 'amara' ? 'Ver o vídeo' :
+      v.platform === '3abn' ? 'Transcrição na 3ABN' : 'Ver no ' + platformName(v);
+    var a = toolLink(label, pageHref(v), platformIcon(v));
     a.target = '_blank';
     a.rel = 'noopener noreferrer';
     if (v.license) a.title = 'Licença: ' + v.license;
@@ -993,11 +995,14 @@ window.SabbathStudy = (function () {
   }
 
   function momentLink(video, start) {
-    var a = el('a', 'ss-yt-time', '▶ ' + clock(start || 0));
+    // ≈: the transcript came without times; the moment is estimated from the text
+    var a = el('a', 'ss-yt-time', '▶ ' + (video.approximateTiming ? '≈ ' : '') + clock(start || 0));
     a.href = mediaHref(video, start);
     a.target = '_blank';
     a.rel = 'noopener noreferrer';
-    a.title = video.videoId ? 'Abrir o vídeo neste momento' : 'Ouvir a partir deste momento';
+    a.title = (video.videoId ? 'Abrir o vídeo neste momento' : video.media ? 'Ouvir a partir deste momento' :
+      'Abrir a transcrição na página original (sem vídeo para reproduzir aqui)') +
+      (video.approximateTiming ? ' (momento aproximado: a transcrição não tem tempos)' : '');
     return a;
   }
 
@@ -1142,7 +1147,7 @@ window.SabbathStudy = (function () {
   function dayVideos(container, day, options) {
     options = options || {};
     var body = el('div');
-    body.appendChild(loading('A procurar nas transcrições (YouTube, AudioVerse, podcasts, Internet Archive) os versículos relacionados com ' + (day.label || 'este dia') + '…'));
+    body.appendChild(loading('A procurar nas transcrições (YouTube, AudioVerse, 3ABN, Amara, podcasts, Internet Archive) os versículos relacionados com ' + (day.label || 'este dia') + '…'));
     container.appendChild(body);
     return dayRelations(day).then(function (rel) {
       var keys = Object.keys(rel);
@@ -1200,8 +1205,19 @@ window.SabbathStudy = (function () {
   // Videos that cite the clicked text; in each, every other verse cited near
   // the moments it does (by default anywhere in the video; the reader can
   // narrow the window), each nearby moment under the closest citation.
-  var NEAR_WINDOWS = [[21600, 'todo o vídeo'], [1200, '20 minutos'], [600, '10 minutos'], [300, '5 minutos'], [120, '2 minutos']];
-  var nearWindow = 21600;
+  // Filter: minutes before and after each citation of the clicked text in
+  // which other verses count (empty = the whole video); kept in this browser.
+  var WHOLE_VIDEO = 21600;
+  var NEAR_KEY = 'ssNearMinutes.v1';
+  function nearMinutes() {
+    var saved = null;
+    try { saved = JSON.parse(localStorage.getItem(NEAR_KEY) || 'null'); } catch (e) { /* none */ }
+    function ok(x) { return typeof x === 'number' && x >= 0 ? x : null; }
+    return saved && typeof saved === 'object' ? { before: ok(saved.before), after: ok(saved.after) } : { before: null, after: null };
+  }
+  function saveNearMinutes(m) {
+    try { localStorage.setItem(NEAR_KEY, JSON.stringify(m)); } catch (e) { /* ignore */ }
+  }
   var NEAR = { kind: 'near', label: 'citado perto' };
 
   function shortClock(seconds) {
@@ -1210,20 +1226,32 @@ window.SabbathStudy = (function () {
   }
 
   function buildYoutubeTab(pane, p) {
-    pane.appendChild(el('p', 'small text-secondary', 'Vídeos e pregações importados para a biblioteca (transcrições do YouTube, do AudioVerse, de podcasts e do Internet Archive) que citam este texto, com o momento exato (▶ abre o vídeo ou o áudio nesse segundo). Por baixo de cada momento estão os outros versículos que o vídeo cita perto dele, antes e depois, com a distância a que são citados. As transcrições em inglês são traduzidas automaticamente.'));
-    var controls = el('div', 'd-flex flex-wrap align-items-center gap-2 mb-2');
-    var label = el('label', 'small text-secondary', 'Versículos citados');
-    var select = el('select', 'form-select form-select-sm w-auto');
-    select.id = 'ssNearWindow' + Math.random().toString(36).slice(2, 8);
-    label.htmlFor = select.id;
-    NEAR_WINDOWS.forEach(function (w) {
-      var o = el('option', null, w[0] >= 21600 ? 'em todo o vídeo' : 'até ' + w[1] + ' antes e depois');
-      o.value = String(w[0]);
-      if (w[0] === nearWindow) o.selected = true;
-      select.appendChild(o);
-    });
-    controls.appendChild(label);
-    controls.appendChild(select);
+    pane.appendChild(el('p', 'small text-secondary', 'Vídeos e pregações importados para a biblioteca (transcrições do YouTube, do AudioVerse, da 3ABN, da Amara, de podcasts e do Internet Archive) que citam este texto, com o momento exato (▶ abre o vídeo ou o áudio nesse segundo). Por baixo de cada momento estão os outros versículos que o vídeo cita perto dele, antes e depois, com a distância a que são citados. As transcrições em inglês são traduzidas automaticamente.'));
+    var minutes = nearMinutes();
+    var controls = el('div', 'd-flex flex-wrap align-items-center gap-2 mb-2 ss-near-filter');
+    controls.appendChild(el('span', 'small text-secondary', 'Versículos citados até'));
+    function minutesInput(side, text) {
+      var input = el('input', 'form-control form-control-sm');
+      input.type = 'number';
+      input.min = '0';
+      input.step = '0.5';
+      input.placeholder = 'todos';
+      input.style.width = '6rem';
+      input.id = 'ssNear' + side + Math.random().toString(36).slice(2, 8);
+      input.setAttribute('aria-label', 'Minutos ' + text + ' do texto clicado (vazio: todo o vídeo)');
+      if (minutes[side] !== null) input.value = String(minutes[side]);
+      var lab = el('label', 'small text-secondary', 'min ' + text);
+      lab.htmlFor = input.id;
+      controls.appendChild(input);
+      controls.appendChild(lab);
+      return input;
+    }
+    var beforeInput = minutesInput('before', 'antes');
+    controls.appendChild(el('span', 'small text-secondary', 'e'));
+    var afterInput = minutesInput('after', 'depois');
+    var whole = el('button', 'btn btn-outline-secondary btn-sm', 'Todo o vídeo');
+    whole.type = 'button';
+    controls.appendChild(whole);
     pane.appendChild(controls);
     var body = el('div');
     pane.appendChild(body);
@@ -1231,13 +1259,34 @@ window.SabbathStudy = (function () {
     verseKeys([p]).forEach(function (k) { own[k] = 1; });
     var run = 0;
 
+    function readMinutes(input) {
+      var x = parseFloat(String(input.value).replace(',', '.'));
+      return isFinite(x) && x >= 0 ? x : null;
+    }
+    // the server looks within the wider side; each side is then applied here
     function show() {
       var current = ++run;
-      var seconds = Number(select.value) || nearWindow;
+      minutes = { before: readMinutes(beforeInput), after: readMinutes(afterInput) };
+      saveNearMinutes(minutes);
+      var limits = { before: minutes.before === null ? WHOLE_VIDEO : Math.round(minutes.before * 60),
+        after: minutes.after === null ? WHOLE_VIDEO : Math.round(minutes.after * 60) };
+      function inside(delta) { return delta < 0 ? -delta <= limits.before : delta <= limits.after; }
       body.replaceChildren(loading('A procurar nas transcrições…'));
-      youtubeVerses(Object.keys(own), 50, 50, seconds).then(function (data) {
+      youtubeVerses(Object.keys(own), 50, 50, Math.max(limits.before, limits.after, 1)).then(function (data) {
         if (current !== run) return;
         body.replaceChildren();
+        data.videos.forEach(function (v) {
+          v.hits.forEach(function (h) {
+            h.near = (h.near || []).filter(function (n) { return inside((n.start || 0) - (h.start || 0)); });
+          });
+          var refs = Object.create(null);
+          v.hits.forEach(function (h) {
+            (h.allRefs || []).forEach(function (r) { if (!own[r]) refs[r] = 1; });
+            h.near.forEach(function (n) { n.refs.forEach(function (r) { if (!own[r]) refs[r] = 1; }); });
+          });
+          v.nearCount = Object.keys(refs).length;
+        });
+        data.videos.sort(function (a, b) { return b.nearCount - a.nearCount || b.lineCount - a.lineCount; });
         if (!data.videos.length) {
           body.appendChild(el('p', 'small text-secondary mb-0', 'Nenhuma transcrição importada cita este texto (' + data.imported + ' transcrições importadas).'));
           return;
@@ -1308,7 +1357,10 @@ window.SabbathStudy = (function () {
           var row = el('div', 'd-flex flex-wrap gap-1 mt-1');
           row.appendChild(toolLink('Ler a transcrição', transcriptHref(v.id), 'bi-file-text'));
           row.appendChild(watchLink(v));
-          var pb = practiceBtn(Object.keys(own).concat(associated).map(passageFromRef).filter(Boolean), 'Prática livre com este texto e os citados perto');
+          // only the verses of this text that the video really cites (a single
+          // verse cited from a longer passage stays a single verse), then the nearby ones
+          var cited = (v.refs || []).filter(function (r) { return own[r]; });
+          var pb = practiceBtn(cited.concat(associated).map(passageFromRef).filter(Boolean), 'Prática livre com os versículos citados');
           if (pb) row.appendChild(pb);
           box.appendChild(row);
           body.appendChild(box);
@@ -1317,7 +1369,11 @@ window.SabbathStudy = (function () {
         if (current === run) body.replaceChildren(note('Não foi possível consultar as transcrições (o servidor local está ativo?).', 'warning'));
       });
     }
-    select.addEventListener('change', function () { nearWindow = Number(select.value) || nearWindow; show(); });
+    var timer = null;
+    [beforeInput, afterInput].forEach(function (input) {
+      input.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(show, 500); });
+    });
+    whole.addEventListener('click', function () { beforeInput.value = ''; afterInput.value = ''; show(); });
     show();
   }
 
@@ -1352,6 +1408,7 @@ window.SabbathStudy = (function () {
         body.appendChild(chipsBox);
         appendPractice(body, refs.map(passageFromRef), 'Prática livre com os textos do vídeo', 'btn btn-outline-success btn-sm ss-practice-btn mb-2');
         var video2 = { videoId: t.videoId || video.videoId, media: t.media, url: t.url, mediaType: t.mediaType, platform: t.platform,
+          approximateTiming: t.approximateTiming,
           platformName: t.platformName, language: t.language };
         var lessonLines = Object.keys(byLine).map(Number).filter(function (l) { return byLine[l].some(function (r) { return lessonKeys[r]; }); })
           .sort(function (a, b) { return a - b; });
@@ -2044,7 +2101,7 @@ window.SabbathStudy = (function () {
     practice.add('cited', 'Textos citados na lição', passages, true);
     // Videos about each day: transcripts citing verses related to that day.
     var dv = section('Vídeos que citam os versículos de cada dia', 'bi-youtube',
-      'Para cada dia: os vídeos e pregações importados (transcrições do YouTube, AudioVerse, podcasts e Internet Archive) que citam versículos relacionados com a lição desse dia — os textos do dia (verde), os textos encontrados para os seus parágrafos (amarelo) e as referências TSK desses textos (azul) — com o texto de cada versículo e o momento do vídeo.');
+      'Para cada dia: os vídeos e pregações importados (transcrições do YouTube, AudioVerse, 3ABN, Amara, podcasts e Internet Archive) que citam versículos relacionados com a lição desse dia — os textos do dia (verde), os textos encontrados para os seus parágrafos (amarelo) e as referências TSK desses textos (azul) — com o texto de cada versículo e o momento do vídeo.');
     days.forEach(function (d) {
       var box = el('div', 'mb-3');
       box.appendChild(el('h4', 'h6 text-secondary', d.label + ' — ' + d.title));

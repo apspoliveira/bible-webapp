@@ -10,7 +10,11 @@ becomes a section when the issue is imported.
               article order come from digitalcommons.andrews.edu/jats/ (whose
               PDF downloads refuse automated clients); the PDFs come from the
               society's own archive at atsjats.org, matched by title.
-  davarlogos  DavarLogos (publicaciones.uap.edu.ar). Articles are grouped by
+  kerygma     Kerygma (UNASP, Brazil; Portuguese), revistas.unasp.edu.br/kerygma.
+  jaas        Journal of Asia Adventist Seminary (AIIAS, Philippines; English),
+              journals.aiias.edu/jaas.
+  davarlogos  DavarLogos (publicaciones.uap.edu.ar). Like Kerygma and JAAS an Open
+              Journal Systems site. Articles are grouped by
               the language of their text (spa, eng, por), one folder each,
               because each import runs with a single --language.
 
@@ -33,7 +37,7 @@ import urllib.parse
 import urllib.request
 
 HERE = Path(__file__).resolve().parent
-MAGAZINE_DIR = HERE / "data" / "magazines"
+MAGAZINE_DIR = HERE.parent / "data" / "magazines"  # this script lives in scripts/
 USER_AGENT = "Mozilla/5.0 (compatible; study-library-importer)"
 DELAY = 0.5
 
@@ -247,60 +251,75 @@ def detect_language(pdf_path):
     return language if scores[language] else "spa"
 
 
-def davar_issue_ids():
+# Open Journal Systems (OJS) journals: base URL, the language most articles are
+# written in (the bound issues are grouped by language) and the galley label to
+# prefer when an article has several.
+OJS = {
+    "davarlogos": {"base": DAVAR_BASE, "language": "spa", "prefer": r"español|spanish|^\s*pdf\s*$"},
+    "kerygma": {"base": "https://revistas.unasp.edu.br/kerygma/", "language": "por", "prefer": r"portugu|^\s*pdf\s*$"},
+    "jaas": {"base": "https://journals.aiias.edu/jaas/", "language": "eng", "prefer": r"english|^\s*pdf\s*$"},
+}
+
+
+def ojs_issue_ids(journal):
+    base = OJS[journal]["base"]
     ids = []
     page_number = 1
     while True:
-        url = DAVAR_BASE + "issue/archive" + (f"/{page_number}" if page_number > 1 else "")
+        url = base + "issue/archive" + (f"/{page_number}" if page_number > 1 else "")
         try:
             page = fetch(url)
         except urllib.error.HTTPError as error:
             if error.code == 404 and ids:
                 break
             raise
-        found = [int(value) for value in re.findall(r"davarlogos/issue/view/(\d+)\"", page)]
+        found = [int(value) for value in re.findall(r'/issue/view/(\d+)"', page)]
         new = [value for value in dict.fromkeys(found) if value not in ids]
         if not new:
             break
         ids += new
         page_number += 1
-    print(f"DavarLogos: {len(ids)} números")
+    print(f"{journal}: {len(ids)} números")
     return ids
 
 
-def davar_issue(issue_id):
-    page = fetch(f"{DAVAR_BASE}issue/view/{issue_id}")
+def ojs_issue(journal, issue_id):
+    base = OJS[journal]["base"]
+    page = fetch(f"{base}issue/view/{issue_id}")
     heading = re.search(r"<h1>(.*?)</h1>", page, re.S)
     name = clean(heading.group(1)) if heading else f"Issue {issue_id}"
     articles = []
     for block in re.split(r'<div class="obj_article_summary">', page)[1:]:
         title = re.search(r'<h3 class="title">\s*<a[^>]*>(.*?)</a>', block, re.S)
         galleys = re.findall(
-            r'<a class="obj_galley_link pdf[^"]*" href="[^"]*/article/view/(\d+)/(\d+)"[^>]*>(.*?)</a>', block, re.S)
+            r'<a class="obj_galley_link pdf[^"]*" href="([^"]*)/article/view/(\d+)/(\d+)"[^>]*>(.*?)</a>', block, re.S)
         if not title or not galleys:
             continue
         # Prefer the galley in the journal's own language when several exist.
-        galleys.sort(key=lambda galley: 0 if re.search(r"español|spanish|^\s*pdf\s*$", clean(galley[2]), re.I) else 1)
-        article, galley, _label = galleys[0]
+        galleys.sort(key=lambda galley: 0 if re.search(OJS[journal]["prefer"], clean(galley[3]), re.I) else 1)
+        host, article, galley, _label = galleys[0]
         articles.append({
             "title": clean(title.group(1)),
-            "url": f"{DAVAR_BASE}article/download/{article}/{galley}",
+            "url": f"{host}/article/download/{article}/{galley}",
             "file": f"{article}-{galley}.pdf",
         })
     return name, articles
 
 
-def run_davarlogos(output_dir):
+def run_ojs(journal, output_dir):
     articles_dir = output_dir / "articles"
     names = Counter()
-    for issue_id in davar_issue_ids():
-        name, articles = davar_issue(issue_id)
-        base = safe_name(re.sub(r":\s*DavarLogos\s*$", "", name, flags=re.I).replace("Núm.", "Num"))
+    main_language = OJS[journal]["language"]
+    suffixes = {"spa": "_ES", "eng": "_EN", "por": "_PT"}
+    for issue_id in ojs_issue_ids(journal):
+        name, articles = ojs_issue(journal, issue_id)
+        base = safe_name(re.sub(r":\s*[^:]+$", "", name) if ":" in name else name)
+        base = safe_name(base.replace("Núm.", "Num"))
         names[base] += 1
         if names[base] > 1:
             base += f"_{issue_id}"
-        if any((output_dir / language / f"{base}{suffix}.pdf").exists()
-               for language, suffix in (("spa", ""), ("eng", "_EN"), ("por", "_PT"))):
+        if any((output_dir / language / f"{base}{'' if language == main_language else suffixes[language]}.pdf").exists()
+               for language in suffixes):
             continue
         by_language = defaultdict(list)
         for article in articles:
@@ -309,7 +328,7 @@ def run_davarlogos(output_dir):
                 continue
             by_language[detect_language(path)].append((article["title"], path))
         for language, files in by_language.items():
-            suffix = "" if language == "spa" else "_" + {"eng": "EN", "por": "PT"}[language]
+            suffix = "" if language == main_language else suffixes[language]
             count = bind_issue(output_dir / language / f"{base}{suffix}.pdf", files)
             if count is not None:
                 print(f"{name} [{language}]: {count} artigos")
@@ -317,7 +336,7 @@ def run_davarlogos(output_dir):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("journal", choices=["jats", "davarlogos"])
+    parser.add_argument("journal", choices=["jats"] + list(OJS))
     parser.add_argument("--output", type=Path, help="pasta de destino (predefinição: data/magazines/<revista>)")
     args = parser.parse_args()
     output_dir = args.output or MAGAZINE_DIR / args.journal
@@ -325,7 +344,7 @@ def main():
     if args.journal == "jats":
         run_jats(output_dir)
     else:
-        run_davarlogos(output_dir)
+        run_ojs(args.journal, output_dir)
     summary = {path.parent.name: 0 for path in output_dir.rglob("*.pdf") if path.parent.name != "articles"}
     for path in output_dir.rglob("*.pdf"):
         if path.parent.name != "articles":

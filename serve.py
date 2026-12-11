@@ -270,6 +270,231 @@ def youtube_public(item):
     return {key: item.get(key) for key in PUBLIC_MEDIA_KEYS if item.get(key) not in (None, "", [])}
 
 
+# ---------- the other collections of the study library, by Bible verse ----------
+#
+# /library-verses does for the books of one collection (Ellen G. White, study
+# books, magazines, dissertations, poetry, song lyrics) what /youtube-verses does
+# for the transcripts: the books that cite some verses, with the paragraphs that
+# cite them. Used by the verse tabs of escola-sabatina.html.
+
+STUDY_BOOKS_JS = Path(__file__).resolve().parent / "src" / "js" / "study-books.js"
+MUSIC_CATALOG = STUDY_BOOK_DIR / "music.json"
+# hymnals and songbooks that are grouped as poetry at their source (same list as study-library.js)
+SONG_BOOKS = {
+    "poetry-practicapoetica-sda-church-hymnal",
+    "poetry-practicapoetica-songs-of-hope-and-trust",
+    "poetry-practicapoetica-song-in-the-night",
+    "poetry-practicapoetica-joyful-sound-with-nature",
+    "poetry-practicapoetica-awake-and-sing",
+}
+LIBRARY_COLLECTIONS = ("prophecy", "study", "magazine", "dissertation", "poetry", "music")
+LIBRARY_INDEX_LOCK = threading.Lock()
+LIBRARY_INDEX = {}  # collection -> {"stamp", "books", "refs"}
+LIBRARY_REFERENCE_CACHE = {"loaded": False, "items": {}}
+LIBRARY_REFERENCE_CACHE_FILE = STUDY_BOOK_DIR / "library-references.cache.json"
+
+
+def _catalog_list(path, key):
+    try:
+        with path.open(encoding="utf-8") as source:
+            catalog = json.load(source)
+    except (OSError, json.JSONDecodeError):
+        return []
+    items = catalog.get(key) if isinstance(catalog, dict) else None
+    return [item for item in items if isinstance(item, dict) and isinstance(item.get("id"), str) and
+            isinstance(item.get("title"), str)] if isinstance(items, list) else []
+
+
+def _study_books_js():
+    """The entries of src/js/study-books.js: [{id, title, collection}]."""
+    try:
+        text = STUDY_BOOKS_JS.read_text(encoding="utf-8")
+    except OSError:
+        return []
+    books = []
+    for match in re.finditer(r"\{\s*id:\s*'([^']+)',\s*title:\s*(?:'((?:[^'\\]|\\.)*)'|\"((?:[^\"\\]|\\.)*)\")"
+                             r"(?:,\s*collection:\s*'([a-z]+)')?", text):
+        title = match.group(2) if match.group(2) is not None else match.group(3)
+        books.append({"id": match.group(1), "title": re.sub(r"\\(.)", r"\1", title), "collection": match.group(4) or ""})
+    return books
+
+
+def library_sources(collection):
+    """The catalogue files a collection is listed in (their times say when to rebuild its index)."""
+    return {"prophecy": [STUDY_BOOKS_JS], "study": [STUDY_BOOKS_JS, RESOURCE_BOOK_CATALOG],
+            "magazine": [MAGAZINE_CATALOG], "dissertation": [DISSERTATION_CATALOG],
+            "poetry": [POETRY_CATALOG, MUSIC_CATALOG], "music": [POETRY_CATALOG, MUSIC_CATALOG]}[collection]
+
+
+def library_catalog(collection):
+    """[{id, title, language?, group?}] of one collection (installed or not)."""
+    if collection in ("prophecy", "study"):
+        books = [dict(item, group="Espírito de Profecia" if collection == "prophecy" else "")
+                 for item in _study_books_js() if (item["collection"] == "prophecy") == (collection == "prophecy")]
+        if collection == "study":
+            books += _catalog_list(RESOURCE_BOOK_CATALOG, "books")
+        return books
+    if collection == "magazine":
+        return [dict(item, group=item.get("magazine") or "") for item in _catalog_list(MAGAZINE_CATALOG, "issues")]
+    if collection == "dissertation":
+        return _catalog_list(DISSERTATION_CATALOG, "dissertations")
+    books = _catalog_list(POETRY_CATALOG, "books") + _catalog_list(MUSIC_CATALOG, "books")
+    return [item for item in books
+            if (item["id"].startswith("music-") or item["id"] in SONG_BOOKS) == (collection == "music")]
+
+
+def read_library_book(item):
+    with book_path(item["id"], item, STUDY_BOOK_DIR).open(encoding="utf-8") as source:
+        data = json.load(source)
+    if (not isinstance(data, dict) or not isinstance(data.get("lines"), list) or
+            not isinstance(data.get("references"), dict) or not isinstance(data.get("sections"), list)):
+        raise ValueError("Invalid study book " + item["id"])
+    return data
+
+
+def library_index(collection):
+    """{"books": [catalogue entry], "refs": {"b.c.v": [(book index, line)]}} of the
+    installed books of a collection; rebuilt when its catalogue changes (each
+    book's references are kept by id and file time, also on disk)."""
+    stamp = []
+    for path in library_sources(collection):
+        try:
+            stamp.append(path.stat().st_mtime_ns)
+        except OSError:
+            stamp.append(None)
+    stamp = tuple(stamp)
+    with LIBRARY_INDEX_LOCK:
+        current = LIBRARY_INDEX.get(collection)
+        if current and current["stamp"] == stamp:
+            return current
+        if not LIBRARY_REFERENCE_CACHE["loaded"]:
+            try:
+                with LIBRARY_REFERENCE_CACHE_FILE.open(encoding="utf-8") as source:
+                    stored = json.load(source)
+            except (OSError, json.JSONDecodeError):
+                stored = {}
+            LIBRARY_REFERENCE_CACHE.update(loaded=True, items={
+                key: value for key, value in (stored.items() if isinstance(stored, dict) else [])
+                if isinstance(value, dict) and isinstance(value.get("references"), dict)})
+        cache = LIBRARY_REFERENCE_CACHE["items"]
+        books, refs, new, seen = [], {}, 0, set()
+        for item in library_catalog(collection):
+            if item["id"] in seen:
+                continue
+            seen.add(item["id"])
+            try:
+                mtime = book_path(item["id"], item, STUDY_BOOK_DIR).stat().st_mtime_ns
+            except OSError:
+                continue  # listed, but not installed on this computer
+            cached = cache.get(item["id"])
+            if cached and cached.get("mtime") == mtime:
+                references = cached["references"]
+                language = cached.get("language")
+            else:
+                try:
+                    data = read_library_book(item)
+                except (OSError, json.JSONDecodeError, ValueError):
+                    continue
+                references, language = data["references"], data.get("language")
+                cache[item["id"]] = {"mtime": mtime, "references": references, "language": language}
+                new += 1
+            index = len(books)
+            books.append(dict(item, language=item.get("language") or language or ""))
+            for ref, lines in references.items():
+                if YOUTUBE_REF.fullmatch(ref) and isinstance(lines, list):
+                    refs.setdefault(ref, []).extend((index, line) for line in lines if isinstance(line, int))
+        if new:
+            try:
+                temporary = LIBRARY_REFERENCE_CACHE_FILE.with_suffix(".tmp")
+                temporary.write_text(json.dumps(cache, separators=(",", ":")), encoding="utf-8")
+                temporary.replace(LIBRARY_REFERENCE_CACHE_FILE)
+            except OSError:
+                pass
+        LIBRARY_INDEX[collection] = {"stamp": stamp, "books": books, "refs": refs}
+        return LIBRARY_INDEX[collection]
+
+
+# Extra verse suggestions for paragraphs (meaning + verses cited together in
+# the library): scripts/verse_embeddings.py. The model loads on first use.
+SUGGESTER = None
+SUGGESTER_LOCK = threading.Lock()
+SUGGESTION_CACHE = {}
+SUGGESTION_CACHE_MAX = 5000
+
+
+def verse_suggestions(paragraphs, language):
+    """[{text, cited: [[b, c, v]]}] -> [{semantic, cocited}] (see verse_embeddings.Suggester)."""
+    global SUGGESTER
+    clean = []
+    for p in paragraphs:
+        cited = [[int(n) for n in c][:3] for c in (p.get("cited") or [])[:60]
+                 if isinstance(c, list) and len(c) == 3 and all(isinstance(n, int) for n in c)]
+        clean.append({"text": str(p.get("text") or "")[:4000], "cited": cited})
+    keys = [json.dumps([language, p["text"], p["cited"]], ensure_ascii=False) for p in clean]
+    missing = [i for i, key in enumerate(keys) if key not in SUGGESTION_CACHE]
+    if missing:
+        with SUGGESTER_LOCK:
+            if SUGGESTER is None:
+                from verse_embeddings import Suggester
+                SUGGESTER = Suggester()
+            found = SUGGESTER.suggest([clean[i] for i in missing], language)
+        if len(SUGGESTION_CACHE) > SUGGESTION_CACHE_MAX:
+            SUGGESTION_CACHE.clear()
+        for i, result in zip(missing, found):
+            SUGGESTION_CACHE[keys[i]] = result
+    return [SUGGESTION_CACHE[key] for key in keys]
+
+
+def library_verses(collection, wanted, limit=30, per_book=8):
+    """The books of a collection that cite any of the verses `wanted`, best first
+    (most of the verses, then most paragraphs), each with those paragraphs: its
+    section, the text and every verse the paragraph cites."""
+    index = library_index(collection)
+    found = {}
+    for ref in dict.fromkeys(wanted):
+        for book, line in index["refs"].get(ref, []):
+            entry = found.setdefault(book, {"refs": [], "lines": {}})
+            if ref not in entry["refs"]:
+                entry["refs"].append(ref)
+            entry["lines"].setdefault(line, []).append(ref)
+    ranked = sorted(found.items(), key=lambda kv: (-len(kv[1]["refs"]), -len(kv[1]["lines"]),
+                                                  index["books"][kv[0]]["title"]))
+
+    def clip(text, size=1500):
+        text = str(text)
+        return text if len(text) <= size else text[:size - 3] + "…"
+
+    books = []
+    for number, entry in ranked[:limit]:
+        item = index["books"][number]
+        try:
+            data = read_library_book(item)
+        except (OSError, json.JSONDecodeError, ValueError):
+            continue
+        lines = data["lines"]
+        sections = sorted((s for s in data["sections"] if isinstance(s, dict) and isinstance(s.get("start"), int)),
+                          key=lambda s: s["start"])
+        line_refs = {}
+        for ref, numbers in data["references"].items():
+            if YOUTUBE_REF.fullmatch(ref) and isinstance(numbers, list):
+                for line in numbers:
+                    if isinstance(line, int):
+                        line_refs.setdefault(line, []).append(ref)
+        hits = []
+        for line in sorted(n for n in entry["lines"] if 0 <= n < len(lines))[:per_book]:
+            section = ""
+            for candidate in sections:
+                if candidate["start"] > line:
+                    break
+                section = str(candidate.get("title") or "")
+            hits.append({"line": line, "section": section, "refs": entry["lines"][line],
+                         "allRefs": line_refs.get(line, [])[:300], "text": clip(lines[line])})
+        books.append({"id": item["id"], "title": item["title"], "group": item.get("group") or "",
+                      "language": data.get("language") or item.get("language") or "",
+                      "refs": entry["refs"], "lineCount": len(entry["lines"]), "hits": hits})
+    return {"collection": collection, "books": books, "total": len(found), "imported": len(index["books"])}
+
+
 def translate_local(text):
     try:
         import argostranslate.translate as argos
@@ -436,7 +661,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 
     def do_POST(self):
         request_path = urlsplit(self.path).path
-        if request_path not in ("/translate", "/translate-book", "/musixmatch/search", "/musixmatch/lyrics"):
+        if request_path not in ("/translate", "/translate-book", "/musixmatch/search", "/musixmatch/lyrics",
+                                "/verse-suggestions"):
             self.send_error(404)
             return
         host = self.headers.get("Host", "")
@@ -453,7 +679,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             self.translation_response(415, {"error": "O pedido deve conter JSON."})
             return
         length = self.headers.get("Content-Length", "")
-        max_body = 5 * 1024 * 1024 if request_path == "/translate-book" else 32768
+        max_body = 5 * 1024 * 1024 if request_path in ("/translate-book", "/verse-suggestions") else 32768
         if not length.isdigit() or not 1 <= int(length) <= max_body:
             self.translation_response(400, {"error": "Tamanho do pedido inválido."})
             return
@@ -461,6 +687,21 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             request = json.loads(self.rfile.read(int(length)).decode("utf-8"))
         except (UnicodeDecodeError, json.JSONDecodeError):
             self.translation_response(400, {"error": "JSON inválido."})
+            return
+        if request_path == "/verse-suggestions":
+            paragraphs = request.get("paragraphs") if isinstance(request, dict) else None
+            language = request.get("language") if isinstance(request, dict) else None
+            if (not isinstance(paragraphs, list) or not 1 <= len(paragraphs) <= 200 or
+                    not all(isinstance(p, dict) for p in paragraphs) or language not in ("por", "eng", "spa")):
+                self.translation_response(400, {"error": "Pedido inválido."})
+                return
+            try:
+                result = verse_suggestions(paragraphs, language)
+            except (OSError, RuntimeError, ValueError, ImportError) as error:
+                self.log_error("Verse suggestions failed: %s", error)
+                self.translation_response(503, {"error": str(error)})
+                return
+            self.translation_response(200, {"results": result})
             return
         if request_path.startswith("/musixmatch/"):
             if not isinstance(request, dict):
@@ -533,6 +774,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             return
         if request.path == "/youtube-item":
             self.serve_youtube_item(request)
+            return
+        if request.path == "/library-verses":
+            self.serve_library_verses(request)
             return
         if request.path == "/youtube-listings":
             self.serve_youtube_listings(request)
@@ -824,6 +1068,22 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             videos.sort(key=lambda v: (-v["nearCount"], -v["lineCount"], v["title"]))
             videos = videos[:limit]
         self.json_response({"videos": videos, "total": len(found), "imported": len(index["videos"])})
+
+    def serve_library_verses(self, request):
+        """Books of one study-library collection (`collection`) that cite any of
+        the verses in `refs` ("b.c.v,b.c.v", book index from 0): see library_verses."""
+        query = parse_qs(request.query)
+        collection = query.get("collection", [""])[0]
+        if collection not in LIBRARY_COLLECTIONS:
+            self.send_error(400, "Unknown collection")
+            return
+        wanted = [ref for ref in ",".join(query.get("refs", [])).split(",") if YOUTUBE_REF.fullmatch(ref)][:3000]
+        try:
+            limit = max(1, min(100, int(query.get("limit", ["30"])[0])))
+            per_book = max(1, min(50, int(query.get("hits", ["8"])[0])))
+        except ValueError:
+            limit, per_book = 30, 8
+        self.json_response(library_verses(collection, wanted, limit, per_book))
 
     def serve_youtube_item(self, request):
         """One imported transcript (by `id` or `videoId`): lines, start seconds, references."""

@@ -65,3 +65,14 @@ test('highlight escapes HTML and marks the matching words', () => {
   assert.ok(html.includes('<mark>Noé</mark>'));
   assert.ok(!html.includes('<mark>a</mark>'));
 });
+
+test('fuse merges ranked lists, drops cited verses and keeps one verse per neighbourhood', () => {
+  const out = api.fuse([
+    { weight: 1, keys: ['42.3.16', '44.6.23', '44.6.22'] },
+    { weight: 1, keys: ['44.6.23', '61.4.9'] },
+    { weight: 0, keys: ['1.1.1'] }
+  ], { '42.3.16': 1 }, 6);
+  // 44.6.23 is in both lists; 44.6.22 shares its neighbourhood; 42.3.16 is cited; weight 0 ignored
+  assert.deepEqual(Array.from(out), ['44.6.23', '61.4.9']);
+  assert.equal(api.fuse([{ weight: 1, keys: ['1.1.1', '2.1.1', '3.1.1'] }], {}, 2).length, 2);
+});

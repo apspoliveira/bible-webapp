@@ -9,6 +9,8 @@
 //     places and ideas the paragraph mentions.
 // Candidates from 2 and 3 are re-ranked by their similarity to the paragraph,
 // so only the ones that really speak to its content rise to the top.
+// fuse() then merges that ranking with the server's two extra lists
+// (meaning, verses cited together in the library: verse_embeddings.py).
 //
 // Pure functions over the data passed in, so it runs in Node tests too.
 window.SabbathBibleSearch = (function () {
@@ -289,5 +291,32 @@ window.SabbathBibleSearch = (function () {
     return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
 
-  return { fold: fold, stem: stem, tokens: tokens, buildIndex: buildIndex, search: search, searchParagraph: searchParagraph, highlight: highlight };
+  // Reciprocal-rank fusion of ranked lists of verse keys ("b.c.v"):
+  // lists [{weight, keys}], exclude {key: 1} (verses the paragraph cites).
+  // One verse per neighbourhood, as in search(). Best first, at most `limit`.
+  function fuse(lists, exclude, limit, k) {
+    k = k || 10;
+    exclude = exclude || {};
+    var score = Object.create(null), order = [];
+    lists.forEach(function (list) {
+      if (!list.weight) return;
+      (list.keys || []).slice(0, 50).forEach(function (key, i) {
+        if (exclude[key]) return;
+        if (score[key] === undefined) { score[key] = 0; order.push(key); }
+        score[key] += list.weight / (k + i + 1);
+      });
+    });
+    order.sort(function (a, b) { return score[b] - score[a]; });
+    var kept = [], seen = Object.create(null);
+    for (var i = 0; i < order.length && kept.length < (limit || 8); i++) {
+      var n = order[i].split('.');
+      var near = n[0] + '.' + n[1] + '.' + Math.floor(Number(n[2]) / 3);
+      if (seen[near]) continue;
+      seen[near] = 1;
+      kept.push(order[i]);
+    }
+    return kept;
+  }
+
+  return { fold: fold, stem: stem, tokens: tokens, buildIndex: buildIndex, search: search, searchParagraph: searchParagraph, highlight: highlight, fuse: fuse };
 })();

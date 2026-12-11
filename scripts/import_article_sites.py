@@ -103,29 +103,36 @@ def clean(fragment):
     return re.sub(r"\s+", " ", text.replace("\xa0", " ")).strip()
 
 
-BLOCK = re.compile(r"<(p|h[1-6]|li|blockquote)\b[^>]*>(.*?)</\1\s*>", re.S | re.I)
+# elements that start a new paragraph; everything else is inline text
+BLOCK_TAGS = r"p|div|h[1-6]|li|ul|ol|blockquote|section|article|header|footer|aside|table|tr|td|th|dl|dt|dd|pre|hr|figcaption"
 
 
-def blocks_of(fragment, out):
-    for match in BLOCK.finditer(fragment):
-        inner = match.group(2)
-        if re.search(r"<(p|li|h[1-6]|blockquote)\b", inner, re.I):  # a block inside another one
-            blocks_of(inner, out)
-            continue
-        text = clean(inner)
+def paragraphs_of(fragment):
+    """All the text of an HTML fragment, one paragraph per block element (nothing is left out)."""
+    fragment = re.sub(r"<(script|style|figure|button|svg|noscript|iframe|form|nav)\b.*?</\1\s*>", " ", fragment,
+                      flags=re.S | re.I)
+    fragment = re.sub(r"<!--.*?-->", " ", fragment, flags=re.S)
+    fragment = re.sub(rf"</?(?:{BLOCK_TAGS})\b[^>]*>", "\n\n", fragment, flags=re.I)
+    fragment = re.sub(r"<br\s*/?>", "\n", fragment, flags=re.I)
+    out = []
+    for block in re.split(r"\n\s*\n", fragment):
+        text = clean(block)
         if text and not (out and out[-1] == text):
             out.append(text)
     return out
 
 
-def paragraphs_of(fragment):
-    fragment = re.sub(r"<(script|style|figure|button|svg|noscript|iframe)\b.*?</\1\s*>", " ", fragment, flags=re.S | re.I)
-    out = blocks_of(fragment, [])
-    if not out:
-        text = clean(fragment)
-        if text:
-            out.append(text)
-    return out
+def chapters_of(fragment):
+    """A book's HTML split at its headings: [(heading or "", [paragraphs])]."""
+    parts = re.split(r"(<h[1-4]\b[^>]*>.*?</h[1-4]\s*>)", fragment, flags=re.S | re.I)
+    chapters = [["", paragraphs_of(parts[0])]]
+    for heading, body in zip(parts[1::2], parts[2::2]):
+        chapters.append([clean(heading), paragraphs_of(body)])
+    # some sites lost the breaks between paragraphs ("…este breve libro.Cuando Jesús…"):
+    # a sentence end after a small letter followed at once by a capital starts a new one
+    glued = re.compile(r"(?<=[a-zà-ÿ0-9][.!?…])(?=[A-ZÀ-Þ¿¡“])|(?<=[a-zà-ÿ][.!?]”)(?=[A-ZÀ-Þ¿¡“])")
+    return [(title, [part.strip() for paragraph in paragraphs for part in glued.split(paragraph) if part.strip()])
+            for title, paragraphs in chapters if paragraphs or title]
 
 
 def month_title(year, month):
@@ -240,7 +247,7 @@ def wordpress_categories(base, pause):
 
 
 def wordpress_site(site_dir, site, name, base, language, pause, group, keep=lambda categories: True, embed=False,
-                   types=("posts",)):
+                   types=("posts",), split=lambda post: False):
     """language: a code, or a function post -> code (None: leave the post out)."""
     categories = wordpress_categories(base, pause) if "posts" in types else {}
     issues = {}
@@ -265,9 +272,19 @@ def wordpress_site(site_dir, site, name, base, language, pause, group, keep=lamb
                                             "url": base, "articles": []})
             if len(grouped) > 2:
                 issue["magazine"] = grouped[2]
-            issue["articles"].append({"title": clean((post.get("title") or {}).get("rendered") or "") or "(sem título)",
-                                      "author": author, "date": (post.get("date") or "")[:10],
-                                      "url": post.get("link") or base, "paragraphs": paragraphs})
+            post_title = clean((post.get("title") or {}).get("rendered") or "") or "(sem título)"
+            entry = {"author": author, "date": (post.get("date") or "")[:10], "url": post.get("link") or base}
+            if split(post):  # a book: one section per chapter, so the table of contents lists them
+                for number, (heading, chapter) in enumerate(chapters_of((post.get("content") or {}).get("rendered") or "")):
+                    if not chapter:
+                        continue
+                    heading = heading if number else (heading or post_title)
+                    issue["articles"].append(dict(entry, title=heading if issue["key"].count("-livro-") else
+                                                  f"{post_title} — {heading}" if heading != post_title else post_title,
+                                                  paragraphs=chapter))
+                    entry = {"author": "", "date": "", "url": entry["url"]}
+                continue
+            issue["articles"].append(dict(entry, title=post_title, paragraphs=paragraphs))
     changed = []
     for key, issue in issues.items():
         path = site_dir / "issues" / f"{key}.json"
@@ -394,7 +411,7 @@ def amazing_facts(args, site_dir):
                     "Amazing Facts — Estudos bíblicos")
         raise ValueError(kind)
     return wordpress_site(site_dir, "amazing-facts", "Amazing Facts", AF, af_language, args.pause, group,
-                          types=tuple(AF_KINDS))
+                          types=tuple(AF_KINDS), split=lambda post: True)
 
 
 # --------------------------------------------- Internet Archive (books, OCR)

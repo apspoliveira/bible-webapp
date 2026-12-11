@@ -479,8 +479,8 @@ a:focus-visible {
 /* Leitura: texto dos livros, revistas e transcrições */
 #studyContent {
   font-family: var(--app-reading-font);
-  font-size: 1.08rem;
-  line-height: 1.75;
+  font-size: 1.12rem;
+  line-height: 1.7;
   max-width: 46rem;
 }
 
@@ -740,4 +740,59 @@ a:focus-visible {
   body.has-tabbar main > header a.btn.btn-outline-secondary {
     display: none;
   }
+}
+
+/* Leitura da biblioteca com o aspeto da lição da Escola Sabatina */
+#studyContent.study-reader {
+  font-size: 1.12rem;
+  line-height: 1.7;
+  max-width: none;
+}
+
+#studyContent.study-reader .study-block > p {
+  margin-bottom: 1rem !important;
+}
+
+#studyContent.study-reader .ref {
+  font-weight: 600;
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+}
+
+.study-title {
+  font-family: var(--app-reading-font);
+}
+
+#studyContent.study-reader .ss-para-bible {
+  margin-top: -0.5rem;
+}
+
+@media (max-width: 576px) {
+  #studyContent.study-reader {
+    font-size: 1.05rem;
+  }
+}
+
+#studyContent.study-reader .word {
+  padding: 0;
+}
+
+/* references read like the lesson's verse links, whatever the word marks */
+#studyContent.study-reader .ref,
+#studyContent.study-reader .ref .word {
+  color: var(--app-primary);
+  background: transparent;
+  box-shadow: none;
+}
+
+[data-bs-theme="dark"] #studyContent.study-reader .ref,
+[data-bs-theme="dark"] #studyContent.study-reader .ref .word {
+  color: #8cb8e0;
+}
+
+/* keyword highlighting (when switched on in the bar): a coloured underline, not boxes */
+#studyContent.study-reader .word.keyword-color {
+  color: inherit;
+  background: transparent;
+  box-shadow: none;
 }

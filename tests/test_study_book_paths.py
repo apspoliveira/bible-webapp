@@ -14,7 +14,7 @@ CASES = [
     ("magazine-adventist-review-ar-2019-01-january", None, "revistas/adventist-review"),
     ("magazine-jats-vol-33-no-1-2022", None, "revistas/jats"),
     ("magazine-davarlogos-vol-21-num-1-2022", None, "revistas/davarlogos"),
-    ("magazine-signs-of-the-times-1", None, "revistas/signs"),
+    ("magazine-signs-of-the-times-1", None, "revistas/signs-of-the-times"),
     ("youtube-3abn-portugues-frkodtq0h7g", {"channel": "3ABN Português"}, "youtube/3abn-portugues"),
     ("youtube-x-abc", None, "youtube/outros"),
     ("media-audioverse-restoration-ministry-12", {"platform": "audioverse", "source": "Restoration Ministry"},

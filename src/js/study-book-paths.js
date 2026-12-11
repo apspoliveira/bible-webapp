@@ -8,7 +8,21 @@
   'use strict';
 
   var MAGAZINES = ['adventist-review', 'elders-digest', 'jats', 'davarlogos', 'revista-adventista', 'amazing-facts', 'novo-tempo',
-    'nuevo-tiempo', 'internet-archive'];
+    'nuevo-tiempo', 'internet-archive',
+    // journals of Andrews University (download_journal_pdfs.py), several words long
+    'andrews-university-seminary-studies',
+    'andrews-university-seminary-student-journal',
+    'ellen-white-and-current-issues-symposium',
+    'ellen-white-issues-symposium',
+    'journal-of-adventist-libraries-and-archives',
+    'journal-of-adventist-mission-studies',
+    'journal-of-adventist-studies',
+    'journal-of-adventist-youth-and-young-adult-ministries',
+    'journal-of-applied-christian-leadership',
+    'perspective-digest',
+    'shabbat-shalom',
+    // General Conference Archives (download_gc_archives.py)
+    'review-and-herald', 'signs-of-the-times', 'present-truth', 'sabbath-school-quarterly', 'general-conference-bulletin'];
 
   function slugify(text) {
     return (String(text || '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '')

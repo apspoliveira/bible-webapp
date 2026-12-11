@@ -902,14 +902,131 @@ window.SabbathStudy = (function () {
   function libraryLinks(p) {
     var q = '&scope=all&bibleBook=' + p.bookIdx + '&chapter=' + p.chapter + '&verse=' + p.verseStart;
     return [
-      { label: 'Espírito de Profecia (Ellen G. White)', href: 'study-library.html?collection=prophecy' + q, icon: 'bi-book' },
-      { label: 'Livros de estudo', href: 'study-library.html?' + q.slice(1), icon: 'bi-bookshelf' },
-      { label: 'Revistas', href: 'study-library.html?collection=magazine' + q, icon: 'bi-newspaper' },
-      { label: 'Dissertações', href: 'study-library.html?collection=dissertation' + q, icon: 'bi-mortarboard' },
-      { label: 'Vídeos e áudios (transcrições do YouTube, AudioVerse, 3ABN, Amara, podcasts e Internet Archive)', href: 'study-library.html?collection=youtube' + q, icon: 'bi-collection-play' },
-      { label: 'Poesia e hinos', href: 'study-library.html?collection=poetry' + q, icon: 'bi-feather' },
-      { label: 'Letras de músicas', href: 'study-library.html?collection=music' + q, icon: 'bi-music-note-list' }
+      { collection: 'prophecy', label: 'Espírito de Profecia (Ellen G. White)', href: 'study-library.html?collection=prophecy' + q, icon: 'bi-book' },
+      { collection: 'study', label: 'Livros de estudo', href: 'study-library.html?' + q.slice(1), icon: 'bi-bookshelf' },
+      { collection: 'magazine', label: 'Revistas', href: 'study-library.html?collection=magazine' + q, icon: 'bi-newspaper' },
+      { collection: 'dissertation', label: 'Dissertações', href: 'study-library.html?collection=dissertation' + q, icon: 'bi-mortarboard' },
+      { collection: 'youtube', label: 'Vídeos e áudios (transcrições do YouTube, AudioVerse, 3ABN, Amara, podcasts e Internet Archive)', href: 'study-library.html?collection=youtube' + q, icon: 'bi-collection-play' },
+      { collection: 'poetry', label: 'Poesia e hinos', href: 'study-library.html?collection=poetry' + q, icon: 'bi-feather' },
+      { collection: 'music', label: 'Letras de músicas', href: 'study-library.html?collection=music' + q, icon: 'bi-music-note-list' }
     ];
+  }
+
+  // ---------- each collection of the study library in its own tab ----------
+  //
+  // serve.py indexes the Bible references of the books of every collection
+  // (/library-verses): the books that cite the verse, with the paragraphs
+  // that cite it; "Abrir no livro" opens study-library.html at that paragraph.
+  var LIBRARY_TABS = [
+    { id: 'egw', collection: 'prophecy', label: 'Ellen G. White', icon: 'bi-book', what: 'livros do Espírito de Profecia (Ellen G. White)', one: 'livro', many: 'livros', self: 'deste livro' },
+    { id: 'study', collection: 'study', label: 'Livros de estudo', icon: 'bi-bookshelf', what: 'livros de estudo', one: 'livro', many: 'livros', self: 'deste livro' },
+    { id: 'mag', collection: 'magazine', label: 'Revistas', icon: 'bi-newspaper', what: 'revistas e artigos importados', one: 'número', many: 'números', self: 'deste número' },
+    { id: 'diss', collection: 'dissertation', label: 'Dissertações', icon: 'bi-mortarboard', what: 'dissertações', one: 'dissertação', many: 'dissertações', self: 'desta dissertação' },
+    { id: 'poetry', collection: 'poetry', label: 'Poesia e hinos', icon: 'bi-feather', what: 'livros de poesia', one: 'livro', many: 'livros', self: 'deste livro' },
+    { id: 'music', collection: 'music', label: 'Letras de músicas', icon: 'bi-music-note-list', what: 'letras de hinários e músicas', one: 'hinário', many: 'hinários', self: 'deste hinário' }
+  ];
+
+  // "b.c.v" keys -> passages, consecutive verses of a chapter joined (João 9:1-41, not 41 chips)
+  function refRanges(refs) {
+    var list = refs.map(function (r) { return r.split('.').map(Number); })
+      .filter(function (n) { return n.length >= 3 && !n.some(isNaN); })
+      .sort(function (x, y) { return x[0] - y[0] || x[1] - y[1] || x[2] - y[2]; });
+    var out = [];
+    list.forEach(function (n) {
+      var last = out[out.length - 1];
+      if (last && last.bookIdx === n[0] && last.chapter === n[1] && n[2] <= last.verseEnd + 1) {
+        last.verseEnd = Math.max(last.verseEnd, n[2]);
+      } else {
+        out.push({ bookIdx: n[0], chapter: n[1], verseStart: n[2], chapterEnd: n[1], verseEnd: n[2] });
+      }
+    });
+    return out;
+  }
+
+  function libraryBookHref(collection, id, line) {
+    return 'study-library.html?' + (collection === 'study' ? '' : 'collection=' + collection + '&') +
+      'studyBook=' + encodeURIComponent(id) + '&sourceLine=' + line;
+  }
+
+  function buildCollectionTab(pane, p, spec) {
+    var shown = R.formatPassage({ bookIdx: p.bookIdx, chapter: p.chapter, verseStart: p.verseStart, chapterEnd: p.chapter, verseEnd: p.verseStart }, names());
+    pane.appendChild(el('p', 'small text-secondary', 'Parágrafos de ' + spec.what + ' da biblioteca que citam este texto. «Abrir no livro» mostra o parágrafo no seu contexto. Os textos em inglês são traduzidos automaticamente.'));
+    var body = el('div');
+    pane.appendChild(body);
+    var full = libraryLinks(p).filter(function (x) { return x.collection === spec.collection; })[0];
+    function footer() {
+      if (full) pane.appendChild(toolLink('Procurar ' + shown + ' na biblioteca completa', full.href, spec.icon, 'btn btn-outline-secondary btn-sm mt-2'));
+    }
+    var own = Object.create(null);
+    var keys = verseKeys([p]);
+    keys.forEach(function (k) { own[k] = 1; });
+    body.appendChild(loading('A procurar em ' + spec.what + '…'));
+    fetchJsonLocal('library-verses?collection=' + spec.collection + '&refs=' + keys.slice(0, 3000).join(',') + '&limit=40&hits=8').then(function (data) {
+      body.replaceChildren();
+      if (!data.imported) {
+        body.appendChild(note('Esta coleção (' + spec.label + ') não está instalada neste computador. Onde estiver, os parágrafos que citam o texto aparecem aqui.', 'warning'));
+        footer();
+        return;
+      }
+      if (!data.books.length) {
+        body.appendChild(el('p', 'small text-secondary mb-0', 'Nenhum dos ' + plural(data.imported, spec.one, spec.many) + ' cita este texto.'));
+        footer();
+        return;
+      }
+      body.appendChild(el('p', 'small text-secondary', (data.total > data.books.length ? 'Os ' + data.books.length + ' ' + spec.many + ', de ' + data.total +
+        ' que citam este texto, que mais o citam.' : plural(data.books.length, spec.one + ' cita', spec.many + ' citam') + ' este texto') +
+        ' (' + plural(data.imported, spec.one, spec.many) + ' na biblioteca).'));
+      var all = [];
+      data.books.forEach(function (b) { b.hits.forEach(function (h) { all = all.concat(h.allRefs || []); }); });
+      appendPractice(body, refRanges(all), 'Prática livre com todos os textos citados nesta aba', 'btn btn-outline-success btn-sm ss-practice-btn mb-2');
+      data.books.forEach(function (b) { body.appendChild(collectionBook(spec, b, own)); });
+      footer();
+    }).catch(function () {
+      body.replaceChildren(note('Não foi possível procurar nesta coleção (o servidor local serve.py está a correr?).', 'warning'));
+      footer();
+    });
+  }
+
+  // One book of a collection: title, where it comes from, and its paragraphs that cite the verse.
+  function collectionBook(spec, b, own) {
+    var english = b.language === 'eng';
+    var box = el('section', 'ss-yt');
+    var title = el('div', 'fw-semibold', b.title);
+    box.appendChild(title);
+    if (english || looksEnglish(b.title)) autoTranslate(title, 'name');
+    box.appendChild(el('div', 'small text-secondary', (b.group ? b.group + ' · ' : '') +
+      'cita este texto em ' + plural(b.lineCount, 'parágrafo', 'parágrafos') +
+      (b.lineCount > b.hits.length ? ' (os primeiros ' + b.hits.length + ' aqui)' : '') +
+      (english ? ' · em inglês (traduzido)' : b.language === 'spa' ? ' · em espanhol' : '')));
+    var cited = [];
+    b.hits.forEach(function (h) { cited = cited.concat(h.allRefs || []); });
+    appendPractice(box, refRanges(cited), 'Prática livre com os textos ' + spec.self,
+      'btn btn-outline-success btn-sm ss-practice-btn mt-1');
+    var ul = el('ul', 'list-unstyled mb-0');
+    b.hits.forEach(function (h) {
+      var li = el('li', 'ss-yt-line');
+      var head = el('div', 'd-flex flex-wrap align-items-center gap-1');
+      if (h.section) {
+        var sec = el('span', 'small fw-semibold text-secondary', h.section);
+        head.appendChild(sec);
+        if (english || looksEnglish(h.section)) autoTranslate(sec, 'name');
+      }
+      refRanges(h.allRefs || []).forEach(function (range) {
+        if (!BIBLE[range.bookIdx]) return;
+        var a = refLink(range);
+        a.className = 'ref btn btn-light btn-sm ss-chip';
+        head.appendChild(a);
+      });
+      li.appendChild(head);
+      var text = el('div', 'ss-yt-text', h.text);
+      li.appendChild(text);
+      if (english) autoTranslate(text);
+      var open = toolLink('Abrir no livro', libraryBookHref(spec.collection, b.id, h.line), 'bi-box-arrow-up-right', 'btn btn-link btn-sm p-0 small');
+      li.appendChild(open);
+      ul.appendChild(li);
+    });
+    box.appendChild(ul);
+    return box;
   }
 
   function buildLibraryTab(pane, p, links, extras) {
@@ -1117,7 +1234,7 @@ window.SabbathStudy = (function () {
     }
     var own = verseKeys(day.passages);
     own.forEach(function (k) { add(k, 'cited', 'texto ' + (day.label ? 'de ' + day.label : 'do dia')); });
-    return paragraphEngine().then(function (eng) {
+    return engineWith((day.root ? lessonParagraphs(day.root).map(paragraphInfo) : [])).then(function (eng) {
       if (day.root) {
         var background = dayBackground(day.root), cited = dayCited(day.root);
         lessonParagraphs(day.root).forEach(function (node) {
@@ -1293,6 +1410,14 @@ window.SabbathStudy = (function () {
         }
         body.appendChild(el('p', 'small text-secondary', (data.total > data.videos.length ? 'Os ' + data.videos.length + ' vídeos, de ' + data.total +
           ' que citam este texto, com mais versículos citados perto dele.' : plural(data.videos.length, 'vídeo cita', 'vídeos citam') + ' este texto.')));
+        var allCited = [];
+        data.videos.forEach(function (v) {
+          v.hits.forEach(function (h) {
+            allCited = allCited.concat(h.allRefs || []);
+            (h.near || []).forEach(function (n) { allCited = allCited.concat(n.refs); });
+          });
+        });
+        appendPractice(body, refRanges(allCited), 'Prática livre com todos os textos citados nesta aba', 'btn btn-outline-success btn-sm ss-practice-btn mb-2');
         data.videos.forEach(function (v) {
           var local = Object.create(null), when = Object.create(null);
           Object.keys(own).forEach(function (k) { local[k] = { kind: 'cited', label: 'este texto' }; });
@@ -1451,9 +1576,12 @@ window.SabbathStudy = (function () {
       { id: 'topics', label: 'Temas', icon: 'bi-tags', build: function (pane) { buildTopicsTab(pane, p); } },
       { id: 'dicts', label: 'Dicionários', icon: 'bi-journal-text', build: function (pane) { buildDictionariesTab(pane, p); } },
       { id: 'comm', label: 'Comentário', icon: 'bi-chat-square-text', build: function (pane) { buildCommentaryTab(pane, p, links); } },
-      { id: 'yt', label: 'Vídeos e áudios', icon: 'bi-collection-play', build: function (pane) { buildYoutubeTab(pane, p); } },
+      { id: 'yt', label: 'Vídeos e áudios', icon: 'bi-collection-play', build: function (pane) { buildYoutubeTab(pane, p); } }
+    ].concat(LIBRARY_TABS.map(function (spec) {
+      return { id: spec.id, label: spec.label, icon: spec.icon, build: function (pane) { buildCollectionTab(pane, p, spec); } };
+    }), [
       { id: 'lib', label: 'Biblioteca', icon: 'bi-bookshelf', build: function (pane) { buildLibraryTab(pane, p, links, options); } }
-    ]);
+    ]));
   }
 
   // ---------- the lesson's prose, paragraph by paragraph, against the Bible ----------
@@ -1527,6 +1655,96 @@ window.SabbathStudy = (function () {
     });
   }
 
+  // ---------- extra suggestions from the local server ----------
+  // /verse-suggestions (serve.py, scripts/verse_embeddings.py) gives, per
+  // paragraph, the verses closest in meaning (multilingual model, Bible of the
+  // paragraph's language) and the verses the library cites together with the
+  // ones it cites. They are fetched ahead for a whole page of paragraphs and
+  // merged in bibleForParagraph; without the server, today's search alone.
+  // Weights measured with scripts/eval_verse_suggestions.js.
+  var SUGGEST_WEIGHTS = { por: { current: 1, semantic: 0.5, cocited: 1 }, other: { current: 1, semantic: 1, cocited: 1 } };
+  var suggestions = Object.create(null);
+  var suggestionsOff = false;
+
+  function suggestionKey(text, cited, language) {
+    return (language || 'por') + '|' + (cited || []).map(function (c) { return c.join('.'); }).join(',') + '|' + text;
+  }
+
+  function infoKey(info) { return suggestionKey(info.semanticText || info.text, info.cited, info.language); }
+
+  // infos: [{text, cited, semanticText?, language?}] -> Promise, never rejected
+  function prefetchSuggestions(infos) {
+    if (suggestionsOff || typeof fetch !== 'function') return Promise.resolve();
+    var groups = Object.create(null);
+    infos.forEach(function (info) {
+      var text = info.semanticText || info.text;
+      if (!text || text.split(/\s+/).length < 4 || suggestions[infoKey(info)]) return;
+      var language = info.language || 'por';
+      (groups[language] || (groups[language] = [])).push({ key: infoKey(info), text: text, cited: (info.cited || []).slice(0, 60) });
+    });
+    var jobs = [];
+    Object.keys(groups).forEach(function (language) {
+      var list = groups[language];
+      for (var i = 0; i < list.length; i += 50) jobs.push({ language: language, list: list.slice(i, i + 50) });
+    });
+    return jobs.reduce(function (promise, job) {
+      return promise.then(function () {
+        if (suggestionsOff) return;
+        return fetch('/verse-suggestions', {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ language: job.language, paragraphs: job.list.map(function (x) { return { text: x.text, cited: x.cited }; }) })
+        }).then(function (r) {
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          return r.json();
+        }).then(function (data) {
+          (data.results || []).forEach(function (result, i) { if (job.list[i]) suggestions[job.list[i].key] = result; });
+        });
+      });
+    }, Promise.resolve()).catch(function () { suggestionsOff = true; });
+  }
+
+  function setSuggestions(info, result) { suggestions[infoKey(info)] = result; }
+
+  // today's ranking (best first) merged with the server's two lists
+  function fuseSuggestions(ranked, extra, info, exclude, limit) {
+    var w = info.language && info.language !== 'por' ? SUGGEST_WEIGHTS.other : SUGGEST_WEIGHTS.por;
+    function key(r) { return r.bookIdx + '.' + r.chapter + '.' + r.verse; }
+    var byKey = Object.create(null);
+    ranked.forEach(function (r) { byKey[key(r)] = r; });
+    var semantic = Object.create(null), from = Object.create(null);
+    var semKeys = (extra.semantic || []).map(function (v) { var k = v.slice(0, 3).join('.'); semantic[k] = 1; return k; });
+    var coKeys = (extra.cocited || []).map(function (v) { var k = v.slice(0, 3).join('.'); from[k] = v[3]; return k; });
+    var keys = window.SabbathBibleSearch.fuse([
+      { weight: w.current, keys: ranked.map(key) }, { weight: w.semantic, keys: semKeys }, { weight: w.cocited, keys: coKeys }
+    ], exclude, limit);
+    var words = null;
+    return keys.map(function (k) {
+      var r = byKey[k];
+      if (!r) {
+        var n = k.split('.').map(Number);
+        if (!BIBLE[n[0]]) return null;
+        if (!words) {
+          words = Object.create(null);
+          window.SabbathBibleSearch.tokens(info.text).forEach(function (t) { words[t] = 1; });
+        }
+        var matched = window.SabbathBibleSearch.tokens(verseText('BIBLE_PT', n[0], n[1], n[2]))
+          .filter(function (t, i, a) { return words[t] && a.indexOf(t) === i; });
+        r = { bookIdx: n[0], chapter: n[1], verse: n[2], reasons: [], matched: matched, score: 0 };
+      }
+      r = Object.assign({}, r, { reasons: r.reasons.slice() });
+      if (semantic[k]) r.reasons.push('sem');
+      if (from[k]) r.reasons.push('co:' + from[k]);
+      return r;
+    }).filter(Boolean);
+  }
+
+  // The engine, once the server's suggestions for these paragraphs are in.
+  function engineWith(infos) {
+    return paragraphEngine().then(function (eng) {
+      return prefetchSuggestions(infos).then(function () { return eng; });
+    });
+  }
+
   // Loads TSK + Easton (PT) and indexes the whole Bible once (~0.3 s).
   function paragraphEngine() {
     if (!engine) {
@@ -1534,7 +1752,10 @@ window.SabbathStudy = (function () {
         return new Promise(function (resolve) { setTimeout(resolve, 20); });
       }).then(function () {
         var index = window.SabbathBibleSearch.buildIndex(BIBLE);
-        return { forParagraph: function (info, limit) { return bibleForParagraph(index, info, limit); } };
+        return {
+          forParagraph: function (info, limit) { return bibleForParagraph(index, info, limit); },
+          prefetch: prefetchSuggestions
+        };
       });
       engine.catch(function () { engine = null; });
     }
@@ -1569,7 +1790,8 @@ window.SabbathStudy = (function () {
   function bibleForParagraph(index, info, limit) {
     var weights = getWeights();
     var key = (limit || 8) + '|' + info.text + '|' + info.cited.map(function (c) { return c.join('.'); }).join(',') + '|' +
-      (info.background || '').length + '|' + (info.dayCited || []).length + '|' + JSON.stringify(weights);
+      (info.background || '').length + '|' + (info.dayCited || []).length + '|' + JSON.stringify(weights) + '|' +
+      (suggestions[infoKey(info)] ? infoKey(info) : '');
     if (paraCache[key]) return paraCache[key];
     var exclude = Object.create(null);
     info.cited.forEach(function (c) { exclude[c.join('.')] = 1; });
@@ -1580,9 +1802,11 @@ window.SabbathStudy = (function () {
     });
     // Rank the candidates as the cross-references menu does and keep the best.
     weighCandidates(found.results, info, weights);
-    var chosen = found.results.slice().sort(function (a, b) {
+    var ranked = found.results.slice().sort(function (a, b) {
       return (b.weighted || 0) - (a.weighted || 0) || b.score - a.score;
-    }).slice(0, limit || 8);
+    });
+    var extra = suggestions[infoKey(info)];
+    var chosen = extra ? fuseSuggestions(ranked, extra, info, exclude, limit || 8) : ranked.slice(0, limit || 8);
     chosen.forEach(function (r, i) { r.rank = i + 1; });
     chosen.sort(function (a, b) { return (a.sentenceIndex || 0) - (b.sentenceIndex || 0) || a.rank - b.rank; });
     var results = chosen.map(function (r) {
@@ -1593,6 +1817,11 @@ window.SabbathStudy = (function () {
           badges.push({ kind: 'tsk', label: 'TSK de ' + BIBLE[n[0]].name + ' ' + n[1] + ':' + n[2] });
         } else if (why.indexOf('dic:') === 0) {
           badges.push({ kind: 'dic', label: 'Dicionário: ' + why.slice(4) });
+        } else if (why === 'sem') {
+          badges.push({ kind: 'sem', label: 'mesmo sentido' });
+        } else if (why.indexOf('co:') === 0) {
+          var m = why.slice(3).split('.').map(Number);
+          if (BIBLE[m[0]]) badges.push({ kind: 'co', label: 'citado com ' + BIBLE[m[0]].name + ' ' + m[1] + ':' + m[2] + ' na biblioteca' });
         }
       });
       if (r.matched.length >= 7) badges.unshift({ kind: 'quote', label: 'citação' });
@@ -1645,7 +1874,8 @@ window.SabbathStudy = (function () {
   }
 
   function badgeEl(b) {
-    var cls = b.kind === 'quote' ? 'text-bg-success' : b.kind === 'tsk' ? 'text-bg-primary' : 'text-bg-warning';
+    var cls = b.kind === 'quote' ? 'text-bg-success' : b.kind === 'tsk' ? 'text-bg-primary' :
+      b.kind === 'sem' ? 'text-bg-info' : b.kind === 'co' ? 'text-bg-secondary' : 'text-bg-warning';
     return el('span', 'badge ' + cls + ' fw-normal ms-1', b.label);
   }
 
@@ -1725,7 +1955,7 @@ window.SabbathStudy = (function () {
     var lastSentence = null;
     var multi = results.some(function (r) { return r.sentence !== results[0].sentence; });
     results.forEach(function (r) {
-      if (multi && r.sentence !== lastSentence) {
+      if (multi && r.sentence && r.sentence !== lastSentence) {
         lastSentence = r.sentence;
         var q = el('li', 'ss-para-sentence', '«' + (r.sentence.length > 140 ? r.sentence.slice(0, 137) + '…' : r.sentence) + '»');
         list.appendChild(q);
@@ -1755,7 +1985,7 @@ window.SabbathStudy = (function () {
     var paragraphs = lessonParagraphs(root);
     var status = options.status;
     if (status) status.replaceChildren(loading('A preparar a pesquisa na Bíblia inteira (TSK, dicionário e índice de 31 102 versículos)…'));
-    return paragraphEngine().then(function (eng) {
+    return engineWith(paragraphs.map(paragraphInfo)).then(function (eng) {
       var i = 0, total = 0;
       var background = dayBackground(root);
       var cited = dayCited(root);
@@ -1786,6 +2016,78 @@ window.SabbathStudy = (function () {
     });
   }
 
+  // Bible texts under any list of paragraphs (the reader of the study
+  // library): items [{ node, text, cited: [[b, c, v]] }]. The verses a
+  // paragraph cites come first ("citado no parágrafo", their consecutive
+  // verses joined), then those the engine finds for it, as in the lesson.
+  // options: status (element), open, limit, isCurrent() (false: stop, the
+  // page changed), after(node) (where the block goes).
+  function annotateParagraphs(items, options) {
+    options = options || {};
+    var status = options.status;
+    if (status) status.replaceChildren(loading('A preparar a pesquisa na Bíblia inteira (TSK, dicionário e índice de 31 102 versículos)…'));
+    var allCited = [];
+    items.forEach(function (it) { allCited = allCited.concat(it.cited); });
+    allCited = allCited.slice(0, 80);
+    var background = allCited.map(function (c) { return verseText('BIBLE_PT', c[0], c[1], c[2]); }).join(' ');
+    return engineWith(items.map(function (it) { return { text: it.text, cited: it.cited, semanticText: it.original, language: options.language }; })).then(function (eng) {
+      var i = 0, total = 0, annotated = 0;
+      return new Promise(function (resolve) {
+        function step() {
+          if (options.isCurrent && !options.isCurrent()) return resolve(total);
+          if (i >= items.length) {
+            if (status) status.replaceChildren(el('span', 'small text-secondary', plural(total, 'texto bíblico', 'textos bíblicos') + ' para ' +
+              plural(annotated, 'parágrafo', 'parágrafos') + '. Verde: citado no parágrafo; marcados a cor: palavras em comum com o parágrafo.'));
+            return resolve(total);
+          }
+          var it = items[i++];
+          var cited = citedResults(it.cited);
+          // it.original: the paragraph itself when it.text is not (another
+          // language: the engine reads the Portuguese of the verses it cites)
+          var found = it.text.split(/\s+/).length >= 4 || String(it.original || '').split(/\s+/).length >= 8 ?
+            eng.forParagraph({
+              text: it.text, cited: it.cited, background: background, dayCited: allCited,
+              semanticText: it.original, language: options.language
+            }, options.limit || 6) : [];
+          var results = cited.concat(found);
+          if (results.length) {
+            total += results.length;
+            annotated++;
+            var block = paragraphBlock(results, options.open);
+            var summary = block.querySelector('summary');
+            summary.replaceChildren(icon('bi-book'), document.createTextNode(' ' + plural(results.length, 'texto bíblico', 'textos bíblicos') +
+              ' sobre este parágrafo' + (cited.length ? ' (' + cited.length + ' ' + (cited.length === 1 ? 'citado' : 'citados') + ' nele)' : '')));
+            var anchor = options.after ? options.after(it.node) : it.node;
+            anchor.insertAdjacentElement('afterend', block);
+          }
+          if (status && i < items.length) status.replaceChildren(loading('A procurar textos bíblicos… (' + i + '/' + items.length + ')'));
+          setTimeout(step, 0);
+        }
+        step();
+      });
+    });
+  }
+
+  // [[b, c, v]] -> results for paragraphBlock: one per passage, consecutive verses joined
+  function citedResults(cited) {
+    var sorted = cited.slice().sort(function (x, y) { return x[0] - y[0] || x[1] - y[1] || x[2] - y[2]; });
+    var passages = [];
+    sorted.forEach(function (c) {
+      var last = passages[passages.length - 1];
+      if (last && last.bookIdx === c[0] && last.chapter === c[1] && c[2] <= last.verseEnd + 1) last.verseEnd = Math.max(last.verseEnd, c[2]);
+      else passages.push({ bookIdx: c[0], chapter: c[1], verseStart: c[2], chapterEnd: c[1], verseEnd: c[2] });
+    });
+    return passages.filter(function (p) { return BIBLE[p.bookIdx]; }).map(function (p) {
+      var parts = [];
+      for (var v = p.verseStart; v <= Math.min(p.verseEnd, p.verseStart + 5); v++) {
+        var t = verseText('BIBLE_PT', p.bookIdx, p.chapter, v);
+        if (t) parts.push((p.verseEnd > p.verseStart ? v + ' ' : '') + t);
+      }
+      if (p.verseEnd > p.verseStart + 5) parts.push('…');
+      return { passage: p, badges: [{ kind: 'quote', label: 'citado no parágrafo' }], text: parts.join(' '), matched: [], sentence: '' };
+    });
+  }
+
   // Exhaustive tab: the whole lesson text read against the Bible.
   function lessonBibleReading(out, days, rerun) {
     var sec = section('Leitura bíblica de todo o texto da lição', 'bi-journal-richtext',
@@ -1799,7 +2101,7 @@ window.SabbathStudy = (function () {
     var supportBody = el('div');
     support.body.appendChild(supportBody);
     out.appendChild(support.card);
-    return paragraphEngine().then(function (eng) {
+    return engineWith(days.reduce(function (all, d) { return d.root ? all.concat(lessonParagraphs(d.root).map(paragraphInfo)) : all; }, [])).then(function (eng) {
       body.replaceChildren();
       var counts = Object.create(null);
       var found = [];
@@ -2314,6 +2616,8 @@ window.SabbathStudy = (function () {
     libraryLinks: libraryLinks,
     versesOf: versesOf,
     paragraphEngine: paragraphEngine,
+    prefetchSuggestions: prefetchSuggestions,
+    setSuggestions: setSuggestions,
     setPractice: function (fn) { practiceHandler = fn; },
     weightsEditor: weightsEditor,
     getWeights: getWeights,
@@ -2324,6 +2628,7 @@ window.SabbathStudy = (function () {
       return info;
     },
     lessonParagraphs: lessonParagraphs,
-    annotateDay: annotateDay
+    annotateDay: annotateDay,
+    annotateParagraphs: annotateParagraphs
   };
 })();

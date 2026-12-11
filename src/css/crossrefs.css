@@ -195,15 +195,16 @@ body.meditation-mode .card {
 }
 
 body.meditation-mode #studyContent {
-  font-family: Georgia, 'Times New Roman', serif;
-  font-size: 1.15rem;
-  line-height: 1.85;
+  /* the same type as the Sabbath School lesson (app-shell.css) */
+  font-family: var(--app-reading-font, Georgia, serif);
+  font-size: 1.12rem;
+  line-height: 1.7;
   max-width: 46rem;
   margin: 0 auto;
 }
 
 body.meditation-mode #studyHeading {
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: var(--app-reading-font, Georgia, serif);
   text-align: center;
   margin-bottom: 1.25rem;
 }

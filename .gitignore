@@ -8,3 +8,5 @@ data/*.pdf
 data/commentary/
 data/study-books/
 data/magazines/
+# Local model and vectors for the verse suggestions (scripts/verse_embeddings.py, build_cocitation.py)
+data/models/

@@ -324,7 +324,8 @@
   }
 
   function applyKeywordHighlights(paragraph) {
-    if (!highlightKeywordsCheck || !highlightKeywordsCheck.checked) return;
+    // reading: off unless switched on in the bar (clean text, as in the lesson)
+    if (mode === 'reader' ? !paraPrefs().keywords : !highlightKeywordsCheck || !highlightKeywordsCheck.checked) return;
     if (!window.BibleHighlight || typeof window.BibleHighlight.computeSpans !== 'function') return;
     var wordEls = paragraph.querySelectorAll('.word');
     if (!wordEls.length) return;
@@ -343,6 +344,15 @@
     return (h ? h + ':' + String(m).padStart(2, '0') : String(m)) + ':' + String(s).padStart(2, '0');
   }
 
+  // English references are linked by BibleRefs.linkify on the numbers only
+  // ("Daniel <2:3>", as Thompson's lists need); here the book name goes into
+  // the first link too, as in the lesson ("<Daniel 2:3>").
+  function englishRefs(text) {
+    return window.BibleRefs.linkify(text).replace(
+      /((?:[1-3]\s?)?[A-Z][a-z]{1,13}\.?\s+)<a href="#" class="ref" (data-ref="[\d.]+")>/g,
+      '<a href="#" class="ref" $2>$1');
+  }
+
   function renderLine(container, source, line, isMatched) {
     var p = document.createElement('p');
     p.id = 'study-line-' + source.id + '-' + line;
@@ -353,7 +363,7 @@
         ? window.BibleRefs.linkifyPortuguese(source.lines[line])
         : source.language === 'spa'
           ? window.BibleRefs.linkifySpanish(source.lines[line])
-          : window.BibleRefs.linkify(source.lines[line]);
+          : englishRefs(source.lines[line]);
       // YouTube videos open at the moment on YouTube; other platforms
       // (AudioVerse, Amara, Internet Archive…) open the audio or video file at it;
       // without a playable file (3ABN) the line links to the transcript page
@@ -988,8 +998,163 @@
     }
   }
 
+  // ---------- reading like the Sabbath School lesson ----------
+  //
+  // Header (collection · book · chapter, title, byline with the article's
+  // site) and, under every paragraph, the Bible texts about it: the verses
+  // it cites first, then those the lesson's engine finds (SabbathStudy).
+  var PARA_PREFS_KEY = 'studyLibrary.paragraphBible.v1';
+  var paraRun = 0;
+  var citedCache = { source: null, lines: null };
+
+  function paraPrefs() {
+    try { return JSON.parse(localStorage.getItem(PARA_PREFS_KEY) || '{}') || {}; } catch (e) { return {}; }
+  }
+  function saveParaPrefs(prefs) {
+    try { localStorage.setItem(PARA_PREFS_KEY, JSON.stringify(prefs)); } catch (e) { /* private mode */ }
+  }
+
+  function citedByLine(source) {
+    if (citedCache.source === source) return citedCache.lines;
+    var lines = Object.create(null);
+    Object.keys(source.references || {}).forEach(function (key) {
+      var n = key.split('.').map(Number);
+      if (n.length < 3 || n.some(isNaN)) return;
+      (source.references[key] || []).forEach(function (line) {
+        (lines[line] || (lines[line] = [])).push([n[0], n[1], n[2]]);
+      });
+    });
+    citedCache = { source: source, lines: lines };
+    return lines;
+  }
+
+  function articleAt(source, line) {
+    return Array.isArray(source.articles) ? source.articles.find(function (item) { return item.start === line; }) : null;
+  }
+
+  // the first line of an article from a website is its byline (author · date) or its title
+  function isBylineLine(source, line) {
+    var article = articleAt(source, line);
+    if (!article) return false;
+    var text = String(source.lines[line] || '').trim();
+    var byline = [article.author, article.date].filter(Boolean).join(' · ');
+    var section = source.sections.find(function (item) { return item.start === line; });
+    return text === byline || (section && text === section.title.trim());
+  }
+
+  function prettyDate(text) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(text || '');
+    if (!m) return text;
+    return new Date(+m[1], +m[2] - 1, +m[3]).toLocaleDateString('pt-PT', { day: 'numeric', month: 'long', year: 'numeric' });
+  }
+
+  function readerHeader(index, start) {
+    var eyebrow = document.getElementById('studyEyebrow');
+    var meta = document.getElementById('studyMeta');
+    var heading = document.getElementById('studyHeading');
+    var collectionName = document.getElementById('studyPageTitle').textContent;
+    eyebrow.textContent = collectionName + ' · Capítulo ' + (index + 1) + ' de ' + data.sections.length;
+    eyebrow.classList.remove('d-none');
+    heading.className = 'h3 mb-1 study-title';
+    heading.textContent = data.sections[index].title;
+    meta.replaceChildren();
+    var article = start >= 0 ? articleAt(data, start) : null;
+    var parts = [data.title];
+    if (article && article.author) parts.push(article.author);
+    if (article && article.date) parts.push(prettyDate(article.date));
+    meta.appendChild(document.createTextNode(parts.join(' · ')));
+    if (article && /^https:\/\//.test(article.url)) {
+      var link = document.createElement('a');
+      link.href = article.url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.className = 'ms-2';
+      link.textContent = 'Ler no site ↗';
+      meta.appendChild(link);
+    }
+    meta.classList.remove('d-none');
+  }
+
+  function plainHeader() {
+    document.getElementById('studyEyebrow').classList.add('d-none');
+    document.getElementById('studyMeta').classList.add('d-none');
+    document.getElementById('studyHeading').className = 'h5';
+    content.classList.remove('study-reader');
+  }
+
+  function paragraphBible(items) {
+    var bar = document.getElementById('paraBibleBar');
+    var run = ++paraRun;
+    bar.replaceChildren();
+    bar.classList.remove('d-none');
+    var prefs = paraPrefs();
+    var on = prefs.on !== false;
+    var study = window.SabbathStudy;
+    var row = document.createElement('div');
+    row.className = 'd-flex flex-wrap align-items-center gap-3';
+    function switchEl(id, label, checked, onChange) {
+      var wrap = document.createElement('div');
+      wrap.className = 'form-check form-switch m-0';
+      var input = document.createElement('input');
+      input.className = 'form-check-input';
+      input.type = 'checkbox';
+      input.id = id;
+      input.checked = checked;
+      input.addEventListener('change', function () { onChange(input.checked); });
+      var l = document.createElement('label');
+      l.className = 'form-check-label small fw-semibold';
+      l.htmlFor = id;
+      l.textContent = label;
+      wrap.appendChild(input);
+      wrap.appendChild(l);
+      return wrap;
+    }
+    row.appendChild(switchEl('paraBibleOn', 'Textos bíblicos para cada parágrafo', on, function (checked) {
+      var p = paraPrefs(); p.on = checked; saveParaPrefs(p); render();
+    }));
+    row.appendChild(switchEl('paraBibleOpen', 'mostrar abertos', !!prefs.open, function (checked) {
+      var p = paraPrefs(); p.open = checked; saveParaPrefs(p);
+      Array.prototype.forEach.call(content.querySelectorAll('details.ss-para-bible'), function (d) { d.open = checked; });
+    }));
+    row.appendChild(switchEl('paraKeywords', 'destacar palavras-chave', !!prefs.keywords, function (checked) {
+      var p = paraPrefs(); p.keywords = checked; saveParaPrefs(p); render();
+    }));
+    bar.appendChild(row);
+    var status = document.createElement('div');
+    status.className = 'mt-1';
+    if (!on || !study) {
+      status.innerHTML = '<span class="small text-secondary">' + (study ? 'Ligue para ver, debaixo de cada parágrafo, os textos da Bíblia que cita e os que o fundamentam.' :
+        'A pesquisa bíblica não está disponível nesta página.') + '</span>';
+      bar.appendChild(status);
+      return;
+    }
+    bar.appendChild(study.weightsEditor(function () { render(); }));
+    bar.appendChild(status);
+    var language = data.language;
+    study.annotateParagraphs(items.map(function (it) {
+      // the engine compares Portuguese words: in other languages it reads the
+      // (Portuguese) text of the verses the paragraph cites instead
+      var cited = it.cited.slice(0, 40);
+      // short lines (captions, credits) only show the verses they cite
+      var text = language === 'por' ? (it.text.split(/\s+/).length >= 8 ? it.text : '') : cited.slice(0, 6).map(function (c) {
+        var book = window.BIBLE_PT[c[0]];
+        return (book && book.chapters[c[1] - 1] && book.chapters[c[1] - 1][c[2] - 1]) || '';
+      }).join(' ');
+      // the paragraph itself goes to the server's meaning search (any language)
+      return { node: it.node, text: text, cited: cited, original: language === 'por' ? '' : it.text };
+    }), {
+      status: status, open: !!prefs.open, limit: 6, language: language === 'por' ? 'por' : language === 'spa' ? 'spa' : 'eng',
+      isCurrent: function () { return run === paraRun && mode === 'reader'; }
+    }).catch(function () {
+      status.innerHTML = '<span class="small text-danger">Não foi possível preparar a pesquisa bíblica.</span>';
+    });
+  }
+
   function render() {
     if (!data) return;
+    paraRun++;
+    document.getElementById('paraBibleBar').classList.add('d-none');
+    plainHeader();
     stopAudioReading();
     translator.reset();
     marks.reset();
@@ -1022,11 +1187,23 @@
       var end = index + 1 < data.sections.length ? data.sections[index + 1].start : data.lines.length;
       var count = Math.max(1, Math.ceil((end - start) / pageSize));
       var from = start + readerPage * pageSize;
-      heading.textContent = data.sections[index].title;
+      readerHeader(index, readerPage === 0 ? start : -1);
+      content.classList.add('study-reader');
+      var items = [];
+      var lineRefs = citedByLine(data);
       for (var n = from; n < Math.min(from + pageSize, end); n++) {
-        renderLine(content, data, n);
-        addLineTranslation(content, data, n);
+        if (readerPage === 0 && n === start && isBylineLine(data, n)) continue; // shown under the title
+        if (!String(data.lines[n] || '').trim()) continue;
+        var block = document.createElement('div');
+        block.className = 'study-block';
+        content.appendChild(block);
+        renderLine(block, data, n);
+        var translation = document.createElement('div');
+        block.appendChild(translation);
+        addLineTranslation(translation, data, n);
+        items.push({ node: translation, para: block.firstChild, text: data.lines[n], cited: lineRefs[n] || [] });
       }
+      paragraphBible(items);
       saveReadingProgress();
       renderToc();
       document.getElementById('readerPosition').textContent = 'Parte ' + (readerPage + 1) + ' de ' + count +

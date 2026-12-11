@@ -42,6 +42,7 @@ COLLECTIONS = {
     "min": ("periodicals/min", "Ministry"),
     "ssq": ("ssq", "Sabbath School Quarterly"),
     "gcb": ("periodicals/gcsessionbulletins", "General Conference Bulletin"),
+    "yi": ("periodicals/yi", "Youth's Instructor"),  # its lessons are linked from ssnet.org's lesson archives
 }
 
 DATED = re.compile(r"^[a-z]+(\d{4})(\d{2})(\d{2})(?:-v(\d+))?(?:-(\w+))?$")

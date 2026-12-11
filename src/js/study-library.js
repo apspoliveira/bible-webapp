@@ -130,14 +130,15 @@
   var params = new URLSearchParams(location.search);
   var navigation = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
   var historyView = navigation && navigation.type === 'back_forward' && history.state && history.state.studyLibraryView;
-  var collection = ['prophecy', 'magazine', 'dissertation', 'youtube', 'poetry', 'music'].indexOf(params.get('collection')) !== -1 ? params.get('collection') : '';
+  var collection = ['prophecy', 'magazine', 'dissertation', 'literature', 'youtube', 'poetry', 'music'].indexOf(params.get('collection')) !== -1 ? params.get('collection') : '';
   var prophecy = collection === 'prophecy';
   var magazine = collection === 'magazine';
   var dissertation = collection === 'dissertation';
+  var literature = collection === 'literature';
   var youtube = collection === 'youtube';
   var poetry = collection === 'poetry';
   var music = collection === 'music';
-  var localOnly = magazine || dissertation || youtube || poetry || music;
+  var localOnly = magazine || dissertation || literature || youtube || poetry || music;
   if (prophecy) {
     document.getElementById('bookFilterField').classList.remove('d-none');
     document.getElementById('studyBookLabel').textContent = 'Livro do Espírito de Profecia';
@@ -166,6 +167,7 @@
       prophecy: { title: 'Espírito de Profecia', all: 'Todos os livros do Espírito de Profecia' },
       magazine: { title: 'Revistas', all: 'Todos os números das revistas' },
       dissertation: { title: 'Dissertações', all: 'Todas as dissertações' },
+      literature: { title: 'Literatura cristã', all: 'Todos os livros de literatura cristã' },
       youtube: { title: 'Vídeos e áudios', all: 'Todos os itens desta origem' },
       poetry: { title: 'Poesia', all: 'Todos os livros de poesia' },
       music: { title: 'Letras de músicas', all: 'Todos os hinários' }
@@ -199,6 +201,14 @@
         'Leia letras de hinários adventistas e pesquise referências bíblicas. As sugestões automáticas baseiam-se em palavras e podem não ter relação temática.';
       document.getElementById('musicCollection').textContent = 'Espírito de Profecia';
       document.getElementById('musicCollection').href = 'study-library.html?collection=prophecy';
+    } else if (literature) {
+      document.getElementById('studyPageIntro').textContent =
+        'Clássicos da literatura cristã (domínio público) e os teus próprios livros, com as referências bíblicas de cada parágrafo.';
+      var litColBtn = document.getElementById('literatureCollection');
+      if (litColBtn) {
+        litColBtn.textContent = 'Espírito de Profecia';
+        litColBtn.href = 'study-library.html?collection=prophecy';
+      }
     } else if (dissertation) {
       document.getElementById('studyPageIntro').textContent =
         'Leia dissertações do Seminário Teológico Adventista (Andrews University) ou encontre as que citam uma passagem bíblica.';
@@ -1033,6 +1043,20 @@
   }
 
   // the first line of an article from a website is its byline (author · date) or its title
+  // A line that is a heading inside the text ("CHAPTER XI", "BOOK FIRST.",
+  // "THE THIRD BOOK ON INWARD CONSOLATION", "Chapter 3 — The Law"): shown as a
+  // subheading, without the Bible verses box (it is not a paragraph).
+  var HEADING_WORD = /^(?:chapter|book|part|section|lesson|study|canto|cap[ií]tulo|parte|livro|li[cç][aã]o|sec[cç][aã]o|estudo|libro|lecci[oó]n)\s+(?:[ivxlcdm]+|\d+|first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|one|two|three|primeir[oa]|segund[oa]|terceir[oa])\b/i;
+  function isHeadingLine(text) {
+    var t = String(text || '').trim();
+    if (!t || t.length > 100 || t.split(/\s+/).length > 14) return false;
+    if (HEADING_WORD.test(t)) return true;
+    if (/[,;]$/.test(t)) return false;
+    var letters = t.replace(/[^A-Za-zÀ-ÿ]/g, '');
+    var upper = letters.replace(/[^A-ZÀ-Þ]/g, '').length;
+    return letters.length >= 4 && upper / letters.length > 0.8;
+  }
+
   function isBylineLine(source, line) {
     var article = articleAt(source, line);
     if (!article) return false;
@@ -1141,9 +1165,9 @@
         return (book && book.chapters[c[1] - 1] && book.chapters[c[1] - 1][c[2] - 1]) || '';
       }).join(' ');
       // the paragraph itself goes to the server's meaning search (any language)
-      return { node: it.node, text: text, cited: cited, original: language === 'por' ? '' : it.text };
+      return { node: it.node, text: text, cited: cited, original: language !== 'por' && it.text.split(/\s+/).length >= 8 ? it.text : '' };
     }), {
-      status: status, open: !!prefs.open, limit: 6, language: language === 'por' ? 'por' : language === 'spa' ? 'spa' : 'eng',
+      status: status, open: !!prefs.open, limit: 6, language: language === 'por' ? 'por' : language === 'spa' ? 'spa' : 'eng', book: data.id || '',
       isCurrent: function () { return run === paraRun && mode === 'reader'; }
     }).catch(function () {
       status.innerHTML = '<span class="small text-danger">Não foi possível preparar a pesquisa bíblica.</span>';
@@ -1195,13 +1219,14 @@
         if (readerPage === 0 && n === start && isBylineLine(data, n)) continue; // shown under the title
         if (!String(data.lines[n] || '').trim()) continue;
         var block = document.createElement('div');
-        block.className = 'study-block';
+        var subheading = isHeadingLine(data.lines[n]) && !(lineRefs[n] || []).length;
+        block.className = subheading ? 'study-block study-subheading' : 'study-block';
         content.appendChild(block);
         renderLine(block, data, n);
         var translation = document.createElement('div');
         block.appendChild(translation);
         addLineTranslation(translation, data, n);
-        items.push({ node: translation, para: block.firstChild, text: data.lines[n], cited: lineRefs[n] || [] });
+        if (!subheading) items.push({ node: translation, para: block.firstChild, text: data.lines[n], cited: lineRefs[n] || [] });
       }
       paragraphBible(items);
       saveReadingProgress();
@@ -1693,7 +1718,7 @@
     if (el) el.addEventListener('input', saveJournalEntry);
   });
   renderTreasures();
-  var catalogEndpoint = magazine ? 'magazines' : dissertation ? 'dissertations' : youtube ? 'youtube' : (poetry || music) ? 'poetry' : 'resource-books';
+  var catalogEndpoint = magazine ? 'magazines' : dissertation ? 'dissertations' : literature ? 'literature' : youtube ? 'youtube' : (poetry || music) ? 'poetry' : 'resource-books';
   // Older service workers cached this dynamic endpoint despite no-store.
   var clearOldYoutubeCache = youtube && window.caches ? caches.keys().then(function (names) {
     return Promise.all(names.filter(function (name) { return name.indexOf('biblia-app-') === 0; }).map(function (name) {
@@ -1719,7 +1744,8 @@
     });
   }).then(function (localBooks) {
     var idPattern = youtube ? /^(?:youtube|media)-[a-z0-9]+(?:-[a-z0-9]+)*$/ : (poetry || music) ? /^(?:poetry|music)-[a-z0-9]+(?:-[a-z0-9]+)*$/ : magazine ? /^magazine-[a-z0-9]+(?:-[a-z0-9]+)*$/ :
-      dissertation ? /^dissertation-[a-z0-9]+(?:-[a-z0-9]+)*$/ : /^resource-book-202[1-7]$/;
+      dissertation ? /^dissertation-[a-z0-9]+(?:-[a-z0-9]+)*$/ : literature ? /^literature-[a-z0-9]+(?:-[a-z0-9]+)*$/ :
+      /^resource-book-202[1-7]$/;
     localBooks.forEach(function (item) {
       if (!item || !idPattern.test(item.id) ||
           typeof item.title !== 'string' || !['eng', 'por', 'spa'].includes(item.language)) {
@@ -1747,7 +1773,9 @@
             ? 'Ainda não há letras de músicas importadas.'
           : poetry
             ? 'Ainda não há poesia importada. Execute: python import_poetry.py'
-            : 'Ainda não há dissertações importadas.';
+            : literature
+              ? 'Ainda não há livros de literatura cristã. Execute: PYTHONPATH=scripts .venv/bin/python scripts/import_literature.py (e ponha os seus EPUB/PDF em ~/Transferências/literatura-crista)'
+              : 'Ainda não há dissertações importadas.';
       return;
     }
     if (youtube) {
@@ -1804,6 +1832,7 @@
         return 'Teologia Sistemática, Ética e Hermenêutica';
       }
       if (poetry || music) return item.group || (music ? 'Músicas' : 'Poesia');
+      if (literature) return (item.origin === 'Os meus livros' ? 'Os meus livros — ' : '') + (item.group || item.author || 'Outros');
       if (youtube) {
         var vy = /^(\d{4})/.exec(item.date || '');
         return vy ? vy[1] : 'Sem data';
@@ -1818,7 +1847,10 @@
         if (year >= 2020) return mag + ' (2020–2025)';
         if (year >= 2010) return mag + ' (2010–2019)';
         if (year >= 2000) return mag + ' (2000–2009)';
-        return mag + ' (1994–1999)';
+        if (year >= 1994) return mag + ' (1994–1999)';
+        if (!year) return mag;
+        var decade = year - year % 10;  // older archives (GC Archives, 1850 onwards): one group per decade
+        return mag + ' (' + decade + '–' + (decade + 9) + ')';
       }
       if (prophecy) {
         if (/^egw-en-\d*mr|^egw-en-mr/.test(id)) return 'Inglês — Manuscript Releases (MR)';

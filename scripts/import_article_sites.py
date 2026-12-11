@@ -25,6 +25,24 @@ one section per article, with a link back to the article's page.
     ssnet               Sabbath School Net (https://ssnet.org): the daily lesson,
                         teaching aids and commentary, one "issue" per quarter of
                         the Sabbath School lesson (WordPress REST API).
+    ssnet-paginas       Sabbath School Net: the site's pages (lesson archives,
+                        resources, Bible study center, children and youth…),
+                        one book per menu section; the stores are left out.
+    ssnet-licoes        Sabbath School Net's old lesson archive (static HTML,
+                        1996 to today): per quarter the adult lesson, the
+                        teaching helps and the mission stories, one book each.
+    inlightofthecross   In Light of the Cross (William Earnhardt): Bible study
+                        guides and articles (WordPress), one book per year.
+    myplacewithjesus    My Place With Jesus: Bible lessons for children
+                        (WordPress pages and posts), one book.
+    itiswritten         It Is Written's Bible study guides (itiswritten.study):
+                        the 25 lessons are a data literal inside the Angular
+                        app's main script, read as data (js_literal.py), one
+                        book.
+    kidsbibleinfo       KidsBibleInfo (Amazing Facts): Bible topics, stories and
+                        common questions for children (from the sitemaps), one
+                        book each; its Bible guides live on bibleschools.com
+                        (student account) and are left out.
     revista-adventista  Revista Adventista (https://www.revistaadventista.com.br),
                         in Portuguese: articles, columns, editorials, interviews
                         and reports (not the news), one issue per month.
@@ -40,6 +58,7 @@ import contextlib
 import fcntl
 import hashlib
 import html
+import http.client as http_client
 import json
 import os
 from pathlib import Path
@@ -58,7 +77,8 @@ ARTICLES_DIR = ROOT / "data" / "articles"
 MAGAZINE_CATALOG = STUDY_BOOK_DIR / "magazines.json"
 BUILDER = Path(__file__).resolve().parent / "build_study_book.js"
 USER_AGENT = "Mozilla/5.0 (compatible; bible-webapp-articles/1.0; personal Bible study)"
-SITES = ("ministry", "ssnet", "revista-adventista", "licoes", "amazing-facts", "internet-archive")
+SITES = ("ministry", "ssnet", "ssnet-paginas", "ssnet-licoes", "inlightofthecross", "myplacewithjesus", "kidsbibleinfo", "itiswritten", "revista-adventista", "licoes", "amazing-facts",
+         "internet-archive")
 MONTHS_PT = ("janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto",
              "setembro", "outubro", "novembro", "dezembro")
 
@@ -88,7 +108,7 @@ def http(url, timeout=60, attempts=4):
             request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
             with urllib.request.urlopen(request, timeout=timeout) as response:
                 return response.read().decode("utf-8", "replace"), response.headers
-        except (urllib.error.URLError, TimeoutError, ConnectionError) as error:
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http_client.HTTPException) as error:
             if attempt == attempts - 1 or (isinstance(error, urllib.error.HTTPError) and 400 <= error.code < 500
                                            and error.code != 429):
                 raise
@@ -223,7 +243,24 @@ def wordpress_posts(base, pause, fields="id,date,link,title,content,categories,a
         if embed:
             query["_embed"] = "author"
             query["_fields"] += ",_links,_embedded"
-        text, headers = http(f"{base}/wp-json/wp/v2/{rest_base}?" + urllib.parse.urlencode(query))
+        try:
+            text, headers = http(f"{base}/wp-json/wp/v2/{rest_base}?" + urllib.parse.urlencode(query))
+        except urllib.error.HTTPError as error:
+            if error.code < 500 or total_pages is None:
+                raise
+            # one broken post makes the whole page fail: fetch it in tens and skip the bad ten
+            log(f"{base} ({rest_base}): página {page} dá {error.code}; a pedir em blocos de 10")
+            for small in range((page - 1) * 10 + 1, page * 10 + 1):
+                try:
+                    text, _ = http(f"{base}/wp-json/wp/v2/{rest_base}?" + urllib.parse.urlencode(
+                        {**query, "per_page": 10, "page": small}))
+                except urllib.error.HTTPError as small_error:
+                    log(f"WARN: bloco {small} (10 artigos) saltado: {small_error.code}")
+                    continue
+                yield from json.loads(text)
+                time.sleep(pause)
+            page += 1
+            continue
         total_pages = int(headers.get("X-WP-TotalPages") or 1)
         for post in json.loads(text):
             yield post
@@ -307,6 +344,240 @@ def ssnet(args, site_dir):
         year, month = post["date"][:4], post["date"][5:7]
         return f"{year}-{month}", month_title(year, month)
     return wordpress_site(site_dir, "ssnet", "Sabbath School Net", "https://ssnet.org", "eng", args.pause, group)
+
+
+SSNET_SECTIONS = {
+    "study-guides": "Guias de estudo e arquivo de lições", "books": "Recursos por tema",
+    "bible-study-center": "Centro de estudo bíblico", "bible-book-studies": "Estudos por livro da Bíblia",
+    "links": "Recursos e ligações", "about-us": "Sobre o Sabbath School Net", "adventist-issues": "Questões adventistas",
+    "children-resources": "Crianças e jovens", "juniors-teens": "Crianças e jovens", "youth-sabbath-school": "Crianças e jovens",
+    "collegiate-young-adult": "Crianças e jovens", "other-age-groups": "Crianças e jovens",
+}
+SSNET_SKIP = ("us-store", "canada-store", "uk-store", "wordpress-technical", "help-us", "email-lists", "fscontact-admi",
+              "sitemap", "my-account", "cart", "checkout")
+
+
+def ssnet_pages(args, site_dir):
+    def section(post):
+        path = urllib.parse.urlsplit(post.get("link") or "").path.strip("/")
+        return path.split("/")[0] if path else ""
+
+    def language(post):
+        first = section(post)
+        return None if first in SSNET_SKIP or "privacy" in (post.get("link") or "") else "eng"
+
+    def group(post, cats):
+        first = section(post)
+        if first not in SSNET_SECTIONS:
+            first = "other"
+        elif SSNET_SECTIONS[first] == "Crianças e jovens":
+            first = "children-youth"
+        return "paginas-" + first, SSNET_SECTIONS.get(first, "Crianças e jovens" if first == "children-youth" else
+                                                       "Outras páginas"), "Sabbath School Net — Páginas"
+    return wordpress_site(site_dir, "ssnet-paginas", "Sabbath School Net", "https://ssnet.org", language, args.pause,
+                          group, types=("pages",))
+
+
+SSNET = "https://ssnet.org"
+SSNET_PAGE = re.compile(r'href="([^"#?:]+\.html?)"', re.I)
+
+
+def http_text(url):
+    """Old static pages: UTF-8, or else Windows-1252 (their smart quotes)."""
+    for attempt in range(4):
+        try:
+            request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+            with urllib.request.urlopen(request, timeout=60) as response:
+                data = response.read()
+            break
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http_client.HTTPException) as error:
+            if attempt == 3 or (isinstance(error, urllib.error.HTTPError) and 400 <= error.code < 500):
+                raise
+            time.sleep(15 * (attempt + 1))
+    try:
+        return data.decode("utf-8")
+    except UnicodeDecodeError:
+        return data.decode("cp1252", "replace")
+
+
+def ssnet_quarters():
+    """(key, folder url) of every quarter of the static archive, oldest first."""
+    this_year = time.gmtime().tm_year
+    for year in range(1996, this_year + 1):
+        for quarter in "abcd":
+            yy = f"{year % 100:02d}{quarter}"
+            yield f"{year}{quarter}", (f"{SSNET}/qrtrly/eng/{yy}/" if year < 1999 else f"{SSNET}/lessons/{yy}/")
+
+
+def ssnet_page_title(page):
+    title = re.search(r"<title[^>]*>(.*?)</title>", page, re.S | re.I)
+    return clean(title.group(1)) if title else ""
+
+
+def ssnet_body(page):
+    body = re.search(r"<body[^>]*>(.*)</body>", page, re.S | re.I)
+    return paragraphs_of(body.group(1) if body else page)
+
+
+def ssnet_lessons(args, site_dir):
+    """The static lesson archive: one issue per quarter, a section per page
+    (lesson, teaching helps, mission story…); KJV/NKJV copies left out.
+    Past quarters are read once (their file in issues/)."""
+    changed = []
+    this = time.gmtime()
+    current = f"{this.tm_year}{'abcd'[(this.tm_mon - 1) // 3]}"
+    for key, folder in ssnet_quarters():
+        path = site_dir / "issues" / f"{key}.json"
+        if key > current:
+            break
+        if path.exists() and key < current:
+            continue
+        try:
+            index = http_text(folder)
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as error:
+            log(f"WARN: {folder}: {error}")
+            continue
+        time.sleep(args.pause)
+        pages, seen = [], set()
+
+        def collect(html_text, base):
+            for href in SSNET_PAGE.findall(html_text):
+                url = urllib.parse.urljoin(base, href)
+                if not url.startswith(folder) or re.search(r"n?kjv\.html?$", url, re.I) or url in seen:
+                    continue
+                seen.add(url)
+                pages.append(url)
+        collect(index, folder)
+        helps = folder + "helps/index.html"
+        if f'href="helps/' in index and helps not in seen:
+            try:
+                collect(http_text(helps), helps)
+                time.sleep(args.pause)
+            except (urllib.error.URLError, TimeoutError, ConnectionError):
+                pass
+        articles = []
+        for url in pages:
+            try:
+                page = http_text(url)
+            except (urllib.error.URLError, TimeoutError, ConnectionError) as error:
+                log(f"WARN: {url}: {error}")
+                continue
+            finally:
+                time.sleep(args.pause)
+            paragraphs = [p for p in ssnet_body(page) if len(p) > 1]
+            if sum(len(p.split()) for p in paragraphs) < 80:  # menus, covers, empty pages
+                continue
+            articles.append({"title": ssnet_page_title(page) or url.rsplit("/", 1)[-1], "author": "", "date": "",
+                             "url": url, "paragraphs": paragraphs})
+        if not articles:
+            continue
+        name = ssnet_page_title(index)
+        issue = {"site": "ssnet-licoes", "key": key, "title": f"Sabbath School Net, {key}" + (f" · {name}" if name else ""),
+                 "language": "eng", "url": folder, "magazine": "Sabbath School Net — Arquivo de lições",
+                 "articles": articles}
+        if read_json(path, None) != issue:
+            write_json(path, issue)
+            changed.append(key)
+        log(f"ssnet-licoes {key}: {len(articles)} páginas")
+    return changed
+
+
+def in_light_of_the_cross(args, site_dir):
+    def group(post, cats):
+        year = post["date"][:4]
+        return year, year
+    return wordpress_site(site_dir, "inlightofthecross", "In Light of the Cross", "https://inlightofthecross.com", "eng",
+                          args.pause, group, types=("posts", "pages"))
+
+
+def my_place_with_jesus(args, site_dir):
+    def language(post):
+        return "spa" if "/es/" in (post.get("link") or "") or "espanol" in (post.get("link") or "") else "eng"
+
+    def group(post, cats):
+        return ("estudos-" + post["_lang"], "Estudos bíblicos para crianças" + (" (espanhol)" if post["_lang"] == "spa" else ""))
+    return wordpress_site(site_dir, "myplacewithjesus", "My Place With Jesus", "https://myplacewithjesus.com", language,
+                          args.pause, group, types=("pages", "posts"))
+
+
+KIDS_BIBLE_INFO = "https://kidsbibleinfo.com"
+KIDS_SECTIONS = (("topics", "temas", "Temas bíblicos"), ("stories", "historias", "Histórias"),
+                 ("questions", "perguntas", "Perguntas frequentes"))
+
+
+def kids_bible_info(args, site_dir):
+    """Custom post types that the REST API does not list: their sitemaps, then
+    each page's <h1> and entry-content (Divi theme)."""
+    changed = []
+    for kind, key, title in KIDS_SECTIONS:
+        sitemap = http_text(f"{KIDS_BIBLE_INFO}/wp-sitemap-posts-{kind}-1.xml")
+        urls = [u for u in re.findall(r"<loc>([^<]+)</loc>", sitemap) if "sample-" not in u]
+        issue = {"site": "kidsbibleinfo", "key": key, "title": f"KidsBibleInfo, {title}", "language": "eng",
+                 "url": f"{KIDS_BIBLE_INFO}/", "articles": []}
+        for url in urls:
+            try:
+                page = http_text(url)
+            except urllib.error.HTTPError as error:  # the sitemap lists some pages that are gone
+                log(f"WARN: {url}: {error.code}")
+                continue
+            finally:
+                time.sleep(args.pause)
+            start = page.find('class="entry-content')
+            if start < 0:
+                log(f"WARN: sem conteúdo em {url}")
+                continue
+            end = min(i for i in (page.find("et_post_meta_wrapper", start), page.find("</article>", start), len(page))
+                      if i >= 0)
+            paragraphs = paragraphs_of(page[page.index(">", start) + 1:end])
+            heading = re.search(r'entry-category.*?<h1[^>]*>(.*?)</h1>', page, re.S)
+            if paragraphs:
+                issue["articles"].append({"title": clean(heading.group(1)) if heading else url.rstrip("/").rsplit("/", 1)[-1],
+                                          "author": "", "date": "", "url": url, "paragraphs": paragraphs})
+        issue["articles"].sort(key=lambda a: a["title"].lower())
+        path = site_dir / "issues" / f"{key}.json"
+        if issue["articles"] and read_json(path, None) != issue:
+            write_json(path, issue)
+            changed.append(key)
+        log(f"KidsBibleInfo, {title}: {len(issue['articles'])} de {len(urls)} páginas")
+    return changed
+
+
+IT_IS_WRITTEN = "https://itiswritten.study/"
+
+
+def it_is_written(args, site_dir):
+    """Each question: the question, its verses (text, then the reference) and
+    the explanation; the lesson's opening text first."""
+    from js_literal import parse
+    index = http_text(IT_IS_WRITTEN)
+    script = next(name for name in re.findall(r'src="([^"]+\.js)"', index) if name.startswith("main-es5"))
+    source = http_text(IT_IS_WRITTEN + script)
+    lessons = parse(source, source.index("[", source.index("var lessons = [")))
+    cards = {c["id"]: c for c in parse(source, source.index("[", source.index("lessonsCards: [")))}
+    issue = {"site": "itiswritten", "key": "guias", "title": "It Is Written, Guias de estudo bíblico", "language": "eng",
+             "url": IT_IS_WRITTEN, "articles": []}
+    for lesson in lessons:
+        steps = sorted(lesson.values(), key=lambda q: q.get("questionID", 0))
+        number = steps[0].get("lessonID") if steps else None
+        paragraphs = []
+        for step in steps:
+            if step.get("question"):
+                paragraphs.append(clean(step["question"]))
+            for verse in step.get("verses") or []:
+                paragraphs += [clean(part) for part in re.split(r"\n\s*\n", verse.get("body") or "") if clean(part)]
+                if verse.get("ref"):
+                    paragraphs.append(clean(verse["ref"]))
+            paragraphs += [clean(part) for part in re.split(r"\n\s*\n", step.get("body") or "") if clean(part)]
+        card = cards.get(number, {})
+        if paragraphs:
+            issue["articles"].append({"title": f"{number}. {card.get('title') or ''}".strip(), "author": "", "date": "",
+                                      "url": IT_IS_WRITTEN, "paragraphs": paragraphs})
+    path = site_dir / "issues" / "guias.json"
+    changed = ["guias"] if issue["articles"] and read_json(path, None) != issue else []
+    if changed:
+        write_json(path, issue)
+    log(f"It Is Written: {len(issue['articles'])} lições")
+    return changed
 
 
 RA_KEEP = {"Artigos", "Colunistas", "Editorial", "Entrevista", "Reportagem", "Bússola", "Em família", "Olhar RA",
@@ -510,7 +781,10 @@ def internet_archive_books(args, site_dir):
 
 # ------------------------------------------------------------ study library
 
-MAGAZINE_NAMES = {"ministry": "Ministry", "ssnet": "Sabbath School Net", "revista-adventista": "Revista Adventista",
+MAGAZINE_NAMES = {"ministry": "Ministry", "ssnet": "Sabbath School Net", "ssnet-paginas": "Sabbath School Net — Páginas",
+                  "ssnet-licoes": "Sabbath School Net — Arquivo de lições",
+                  "inlightofthecross": "In Light of the Cross (William Earnhardt)", "myplacewithjesus": "My Place With Jesus", "kidsbibleinfo": "KidsBibleInfo", "itiswritten": "It Is Written — Guias de estudo bíblico",
+                  "revista-adventista": "Revista Adventista",
                   "licoes": "Lição da Escola Sabatina", "amazing-facts": "Amazing Facts",
                   "internet-archive": "Livros adventistas (Internet Archive)"}
 
@@ -589,7 +863,9 @@ def main():
         if args.rebuild:
             keys = sorted(path.stem for path in (site_dir / "issues").glob("*.json"))
         else:
-            keys = {"ministry": ministry, "ssnet": ssnet, "revista-adventista": revista_adventista, "licoes": licoes,
+            keys = {"ministry": ministry, "ssnet": ssnet, "ssnet-paginas": ssnet_pages, "ssnet-licoes": ssnet_lessons,
+                    "inlightofthecross": in_light_of_the_cross, "myplacewithjesus": my_place_with_jesus, "kidsbibleinfo": kids_bible_info, "itiswritten": it_is_written,
+                    "revista-adventista": revista_adventista, "licoes": licoes,
                     "amazing-facts": amazing_facts, "internet-archive": internet_archive_books}[site](args, site_dir)
         count = build_books(site, keys)
         log(f"{site}: {count} números construídos na biblioteca")

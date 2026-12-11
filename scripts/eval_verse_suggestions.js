@@ -273,7 +273,7 @@ function appMethod(window, engine, suggestions) {
       semanticText: item.language === 'por' ? '' : item.text };
     const extra = suggestions[index + '|' + mode];
     if (extra) window.SabbathStudy.setSuggestions(info, extra);
-    if (text.split(/\s+/).length < 4 && !(extra && extra.semantic.length)) return [];
+    if (text.split(/\s+/).length < 4 && !(extra && Object.keys(extra.semantic || {}).length)) return [];
     return engine.forParagraph(info, LIMIT).filter((r) => r.passage)
       .map((r) => ({ b: r.passage.bookIdx, c: r.passage.chapter, v: r.passage.verseStart }));
   };
@@ -286,6 +286,22 @@ async function main() {
   const sample = option('--sample') ? JSON.parse(fs.readFileSync(option('--sample'), 'utf8')) : buildSample();
   if (option('--dump')) fs.writeFileSync(option('--dump'), JSON.stringify(sample));
   const current = currentPool(engine);
+  if (option('--pools')) {
+    // today's ranked pool for every paragraph and mode, for the experiments in Python
+    const pools = {};
+    for (let index = 0; index < sample.length; index++) {
+      const item = sample[index];
+      const kept = item.passages.filter((p, i) => i !== item.hidden);
+      for (const mode of ['esconder um', 'sem citações']) {
+        const cited = mode === 'esconder um' ? versesOf(kept) : [];
+        pools[index + '|' + mode] = current({ text: engineInput(window, item, cited), cited, item, index, mode })
+          .map((r) => r.b + '.' + r.c + '.' + r.v);
+      }
+      if (index % 500 === 0) console.error(`${index}/${sample.length}`);
+    }
+    fs.writeFileSync(option('--pools'), JSON.stringify(pools));
+    return;
+  }
   const report = {};
   report['atual'] = await evaluate(window, sample, async (q) => current(q).slice(0, LIMIT));
   if (option('--suggestions')) {

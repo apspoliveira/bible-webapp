@@ -36,6 +36,7 @@ import argparse
 from collections import Counter, defaultdict
 import difflib
 import html
+import http.client
 import json
 from pathlib import Path
 import re
@@ -65,7 +66,7 @@ def fetch(url, binary=False, attempts=3):
                 data = response.read()
             time.sleep(DELAY)
             return data if binary else data.decode("utf-8", "replace")
-        except (urllib.error.URLError, TimeoutError, ConnectionError) as error:
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException) as error:
             if isinstance(error, urllib.error.HTTPError) and error.code in (403, 404, 410):
                 raise
             if attempt == attempts - 1:

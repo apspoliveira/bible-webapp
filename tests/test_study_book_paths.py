@@ -7,6 +7,7 @@ from study_book_paths import folder
 CASES = [
     ("egw-en-da", None, "ellen-white"),
     ("dissertation-a-study-of-daniel", None, "dissertacoes"),
+    ("literature-spurgeon-treasury-of-david-1", None, "literatura"),
     ("lib-en-wv", None, "biblioteca"),
     ("resource-book-2024", None, "familia"),
     ("fm-planbook-2023", None, "familia"),

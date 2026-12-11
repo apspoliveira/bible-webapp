@@ -2,7 +2,7 @@
 // whenever any listed file's content changes (including the data/*.js
 // bundles after re-running their build scripts) so clients pick up the new
 // version instead of serving stale cached assets forever.
-var CACHE_NAME = 'biblia-app-v144';
+var CACHE_NAME = 'biblia-app-v151';
 
 var ASSETS = [
   './',
@@ -139,9 +139,9 @@ self.addEventListener('fetch', function (event) {
        url.pathname === '/app-health' || url.pathname === '/commentary-index' || url.pathname === '/commentary-pdf' ||
        url.pathname === '/commentary-verse' || url.pathname === '/commentary-page' ||
        url.pathname === '/resource-books' || url.pathname === '/magazines' ||
-       url.pathname === '/dissertations' || url.pathname === '/youtube' || url.pathname === '/poetry' ||
+       url.pathname === '/dissertations' || url.pathname === '/literature' || url.pathname === '/youtube' || url.pathname === '/poetry' ||
        url.pathname === '/youtube-listings' || url.pathname === '/youtube-verses' || url.pathname === '/youtube-item' ||
-       url.pathname === '/library-verses')) {
+       url.pathname === '/library-verses' || url.pathname === '/transcript-sources' || url.pathname === '/transcript-queue' || url.pathname === '/transcript-text' || url.pathname === '/live-status')) {
     return;
   }
 

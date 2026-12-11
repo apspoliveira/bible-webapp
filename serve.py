@@ -1,8 +1,10 @@
 """Loopback-only dev server for the webapp and local PDF resources."""
 import http.server
 import json
+import os
 import re
 import socketserver
+import subprocess
 import threading
 import unicodedata
 from functools import lru_cache
@@ -23,6 +25,7 @@ YOUTUBE_CATALOG = STUDY_BOOK_DIR / "youtube.json"
 POETRY_CATALOG = STUDY_BOOK_DIR / "poetry.json"
 YOUTUBE_LISTINGS_DIR = Path(__file__).resolve().parent / "data" / "youtube" / "listings"
 DISSERTATION_CATALOG = STUDY_BOOK_DIR / "dissertations.json"
+LITERATURE_CATALOG = STUDY_BOOK_DIR / "literature.json"  # scripts/import_literature.py
 COMMENTARY_FILES = {
     "intro": "SdaBc-1 (00) Introduction.pdf",
     "genesis": "SdaBc-1 (01) Genesis.pdf",
@@ -287,7 +290,7 @@ SONG_BOOKS = {
     "poetry-practicapoetica-joyful-sound-with-nature",
     "poetry-practicapoetica-awake-and-sing",
 }
-LIBRARY_COLLECTIONS = ("prophecy", "study", "magazine", "dissertation", "poetry", "music")
+LIBRARY_COLLECTIONS = ("prophecy", "study", "magazine", "dissertation", "literature", "poetry", "music")
 LIBRARY_INDEX_LOCK = threading.Lock()
 LIBRARY_INDEX = {}  # collection -> {"stamp", "books", "refs"}
 LIBRARY_REFERENCE_CACHE = {"loaded": False, "items": {}}
@@ -322,7 +325,7 @@ def _study_books_js():
 def library_sources(collection):
     """The catalogue files a collection is listed in (their times say when to rebuild its index)."""
     return {"prophecy": [STUDY_BOOKS_JS], "study": [STUDY_BOOKS_JS, RESOURCE_BOOK_CATALOG],
-            "magazine": [MAGAZINE_CATALOG], "dissertation": [DISSERTATION_CATALOG],
+            "magazine": [MAGAZINE_CATALOG], "dissertation": [DISSERTATION_CATALOG], "literature": [LITERATURE_CATALOG],
             "poetry": [POETRY_CATALOG, MUSIC_CATALOG], "music": [POETRY_CATALOG, MUSIC_CATALOG]}[collection]
 
 
@@ -338,6 +341,8 @@ def library_catalog(collection):
         return [dict(item, group=item.get("magazine") or "") for item in _catalog_list(MAGAZINE_CATALOG, "issues")]
     if collection == "dissertation":
         return _catalog_list(DISSERTATION_CATALOG, "dissertations")
+    if collection == "literature":
+        return _catalog_list(LITERATURE_CATALOG, "books")
     books = _catalog_list(POETRY_CATALOG, "books") + _catalog_list(MUSIC_CATALOG, "books")
     return [item for item in books
             if (item["id"].startswith("music-") or item["id"] in SONG_BOOKS) == (collection == "music")]
@@ -429,8 +434,9 @@ def verse_suggestions(paragraphs, language):
     for p in paragraphs:
         cited = [[int(n) for n in c][:3] for c in (p.get("cited") or [])[:60]
                  if isinstance(c, list) and len(c) == 3 and all(isinstance(n, int) for n in c)]
-        clean.append({"text": str(p.get("text") or "")[:4000], "cited": cited})
-    keys = [json.dumps([language, p["text"], p["cited"]], ensure_ascii=False) for p in clean]
+        book = p.get("book") if isinstance(p.get("book"), str) and len(p.get("book")) <= 200 else ""
+        clean.append({"text": str(p.get("text") or "")[:4000], "cited": cited, "book": book})
+    keys = [json.dumps([language, p["text"], p["cited"], p["book"]], ensure_ascii=False) for p in clean]
     missing = [i for i, key in enumerate(keys) if key not in SUGGESTION_CACHE]
     if missing:
         with SUGGESTER_LOCK:
@@ -662,7 +668,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def do_POST(self):
         request_path = urlsplit(self.path).path
         if request_path not in ("/translate", "/translate-book", "/musixmatch/search", "/musixmatch/lyrics",
-                                "/verse-suggestions"):
+                                "/verse-suggestions", "/transcript-save", "/transcript-skip", "/live-start", "/live-stop",
+                                "/live-clock"):
             self.send_error(404)
             return
         host = self.headers.get("Host", "")
@@ -679,7 +686,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             self.translation_response(415, {"error": "O pedido deve conter JSON."})
             return
         length = self.headers.get("Content-Length", "")
-        max_body = 5 * 1024 * 1024 if request_path in ("/translate-book", "/verse-suggestions") else 32768
+        max_body = 5 * 1024 * 1024 if request_path in ("/translate-book", "/verse-suggestions", "/transcript-save") \
+            else 32768
         if not length.isdigit() or not 1 <= int(length) <= max_body:
             self.translation_response(400, {"error": "Tamanho do pedido inválido."})
             return
@@ -687,6 +695,61 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             request = json.loads(self.rfile.read(int(length)).decode("utf-8"))
         except (UnicodeDecodeError, json.JSONDecodeError):
             self.translation_response(400, {"error": "JSON inválido."})
+            return
+        if request_path in ("/live-start", "/live-stop", "/live-clock"):
+            import live_transcribe
+            import manual_transcripts
+            session = live_transcribe.SESSION
+            if not isinstance(request, dict):
+                self.translation_response(400, {"error": "Pedido inválido."})
+                return
+            try:
+                if request_path == "/live-clock":
+                    session.clock(float(request.get("t") or 0), bool(request.get("playing")))
+                    result = {"ok": True}
+                elif request_path == "/live-start":
+                    video_id = manual_transcripts.video_id_of(str(request.get("videoId") or ""))
+                    if not video_id:
+                        raise ValueError("Vídeo inválido.")
+                    session.start(video_id, str(request.get("language") or ""))
+                    result = {"ok": True}
+                else:
+                    session.stop()
+                    status = session.status()
+                    result = {"saved": None, "count": status["count"]}
+                    if request.get("save") and status["lines"]:
+                        result["saved"] = manual_transcripts.save(
+                            status["videoId"], live_transcribe.as_text(status["lines"]),
+                            str(request.get("title") or ""), str(request.get("channel") or ""))
+            except (ValueError, TypeError) as error:
+                self.translation_response(400, {"error": str(error)})
+                return
+            except (OSError, RuntimeError, subprocess.SubprocessError) as error:
+                self.log_error("Live transcription failed: %s", error)
+                self.translation_response(500, {"error": str(error)})
+                return
+            self.translation_response(200, result)
+            return
+        if request_path in ("/transcript-save", "/transcript-skip"):
+            import manual_transcripts
+            if not isinstance(request, dict):
+                self.translation_response(400, {"error": "Pedido inválido."})
+                return
+            try:
+                if request_path == "/transcript-skip":
+                    manual_transcripts.skip(str(request.get("videoId") or ""))
+                    result = {"ok": True}
+                else:
+                    result = manual_transcripts.save(str(request.get("link") or ""), str(request.get("text") or ""),
+                                                     str(request.get("title") or ""), str(request.get("channel") or ""))
+            except ValueError as error:
+                self.translation_response(400, {"error": str(error)})
+                return
+            except (OSError, RuntimeError, subprocess.SubprocessError) as error:
+                self.log_error("Manual transcript failed: %s", error)
+                self.translation_response(500, {"error": str(error)})
+                return
+            self.translation_response(200, result)
             return
         if request_path == "/verse-suggestions":
             paragraphs = request.get("paragraphs") if isinstance(request, dict) else None
@@ -763,6 +826,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         if request.path == "/dissertations":
             self.serve_dissertations()
             return
+        if request.path == "/literature":
+            self.serve_literature()
+            return
         if request.path == "/youtube":
             self.serve_youtube()
             return
@@ -780,6 +846,14 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             return
         if request.path == "/youtube-listings":
             self.serve_youtube_listings(request)
+            return
+        if request.path == "/live-status":
+            import live_transcribe
+            since = parse_qs(request.query).get("since", ["0"])[0]
+            self.translation_response(200, live_transcribe.SESSION.status(int(since) if since.isdigit() else 0))
+            return
+        if request.path in ("/transcript-sources", "/transcript-queue", "/transcript-text"):
+            self.serve_transcript_queue(request)
             return
         if request.path in ("/commentary-index", "/commentary-pdf", "/commentary-verse", "/commentary-page"):
             self.serve_commentary(request)
@@ -923,6 +997,36 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.send_header("Content-Length", str(len(payload)))
         self.end_headers()
         self.wfile.write(payload)
+
+    def serve_transcript_queue(self, request):
+        """transcricoes.html: the sources (listings, the account's playlists) and
+        the next videos of one without a transcript (scripts/manual_transcripts.py)."""
+        import manual_transcripts
+        if urlsplit("http://" + self.headers.get("Host", "")).hostname not in ("127.0.0.1", "localhost"):
+            self.translation_response(403, {"error": "Servidor local não autorizado."})
+            return
+        try:
+            if request.path == "/transcript-sources":
+                result = {"sources": manual_transcripts.sources()}
+            elif request.path == "/transcript-text":
+                result = manual_transcripts.transcript(parse_qs(request.query).get("v", [""])[0]) or {"cues": [], "item": None}
+            else:
+                query = parse_qs(request.query)
+                first = lambda name: query.get(name, [""])[0][:300]  # noqa: E731
+                result = manual_transcripts.queue(first("source"), min_seconds=int(first("min") or 0) if first("min").isdigit() else 0,
+                                                  contains=first("q"), exclude=first("exclude"), order=first("order"),
+                                                  show=first("show"))
+        except ValueError as error:
+            self.translation_response(400, {"error": str(error)})
+            return
+        except RuntimeError as error:
+            self.translation_response(503, {"error": str(error)})
+            return
+        except Exception as error:  # the playlist needs the API: token, network…
+            self.log_error("Transcript queue failed: %s", error)
+            self.translation_response(503, {"error": "Não foi possível ler a playlist: " + str(error)[:200]})
+            return
+        self.translation_response(200, result)
 
     def serve_youtube_listings(self, request):
         """Channel video listings (data/youtube/listings/*.json), filtered by title.
@@ -1132,6 +1236,15 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(payload)
 
+    def serve_literature(self):
+        """Catalogue of the Christian literature collection (scripts/import_literature.py)."""
+        books = []
+        for item in _catalog_list(LITERATURE_CATALOG, "books"):
+            if (re.fullmatch(r"literature-[a-z0-9]+(?:-[a-z0-9]+)*", item["id"]) and
+                    item.get("language") in ("eng", "por", "spa") and book_path(item["id"], item, STUDY_BOOK_DIR).is_file()):
+                books.append({key: item.get(key) for key in ("id", "title", "language", "author", "group", "origin", "source")})
+        self.json_response(books)
+
     def serve_dissertations(self):
         dissertations = []
         if DISSERTATION_CATALOG.is_file():
@@ -1281,7 +1394,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 
 class ThreadingTCPServer(socketserver.ThreadingMixIn, socketserver.TCPServer):
     daemon_threads = True
-    allow_reuse_address = False
+    # Linux: rebind at once after a restart (connections in TIME_WAIT); it never lets a
+    # second server listen on the port. Windows' SO_REUSEADDR would, so not there.
+    allow_reuse_address = os.name != "nt"
 
 
 if __name__ == "__main__":

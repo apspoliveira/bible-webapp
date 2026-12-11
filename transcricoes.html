@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Importar transcrições</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="src/css/app-shell.css?v=4">
+<script src="src/js/app-shell.js"></script>
+<style>
+  #queueList .list-group-item { cursor: pointer; }
+  #queueList .list-group-item.active .text-secondary { color: inherit !important; }
+  #pasteBox { font-family: var(--bs-font-monospace); font-size: .85rem; min-height: 16rem; }
+  .step-number { display: inline-flex; width: 1.6rem; height: 1.6rem; border-radius: 50%; align-items: center;
+    justify-content: center; background: var(--bs-secondary-bg); font-weight: 600; margin-right: .4rem; }
+  #playerBox { aspect-ratio: 16 / 9; background: #000; border-radius: .5rem; overflow: hidden; }
+  #playerBox iframe, #playerBox > div { width: 100%; height: 100%; border: 0; }
+  #cueList { max-height: 22rem; overflow-y: auto; }
+  #cueList .cue { display: flex; gap: .6rem; padding: .25rem .4rem; border-radius: .35rem; cursor: pointer; }
+  #cueList .cue:hover { background: var(--bs-secondary-bg); }
+  #cueList .cue.now { background: var(--bs-warning-bg-subtle); }
+  #cueList .cue time { flex: 0 0 3.6rem; color: var(--bs-secondary-color); font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<main class="container py-4">
+  <header class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+    <div>
+      <p class="eyebrow mb-1">Transcrições</p>
+      <h1 class="h2 mb-1">Importar transcrições</h1>
+      <p class="text-secondary mb-0">Copie a transcrição do painel do YouTube e cole-a aqui: a app guarda-a na biblioteca com as referências bíblicas.</p>
+    </div>
+    <div class="d-flex flex-wrap gap-2">
+      <a class="btn btn-outline-secondary btn-sm" href="study-library.html?collection=youtube">Vídeos e áudios</a>
+      <a class="btn btn-outline-secondary btn-sm" href="index.html">Prática bíblica</a>
+    </div>
+  </header>
+
+  <div class="row g-3">
+    <aside class="col-lg-4">
+      <div class="card shadow-sm"><div class="card-body">
+        <label class="form-label fw-semibold" for="sourceInput">Canal ou playlist</label>
+        <input id="sourceInput" class="form-control" list="sourceOptions" placeholder="Escreva para procurar…" autocomplete="off">
+        <datalist id="sourceOptions"></datalist>
+        <details id="filters" class="mt-2 small">
+          <summary>Filtros da fila</summary>
+          <div class="row g-2 mt-1">
+            <div class="col-6"><label class="form-label mb-0" for="fMin">Duração mínima</label>
+              <select id="fMin" class="form-select form-select-sm">
+                <option value="">qualquer</option><option value="180">3 min</option><option value="600">10 min</option>
+                <option value="1200">20 min</option><option value="1800">30 min</option></select></div>
+            <div class="col-6"><label class="form-label mb-0" for="fOrder">Ordem</label>
+              <select id="fOrder" class="form-select form-select-sm">
+                <option value="">mais longos primeiro</option><option value="channel">a do canal</option></select></div>
+            <div class="col-12"><label class="form-label mb-0" for="fShow">Mostrar</label>
+              <select id="fShow" class="form-select form-select-sm">
+                <option value="">por transcrever</option><option value="done">já transcritos (para rever)</option></select></div>
+            <div class="col-12"><label class="form-label mb-0" for="fQ">Título contém</label>
+              <input id="fQ" class="form-control form-control-sm" placeholder="ex.: sabbath school, daniel"></div>
+            <div class="col-12"><label class="form-label mb-0" for="fExclude">Excluir títulos com (vírgulas)</label>
+              <input id="fExclude" class="form-control form-control-sm" placeholder="musical, music, concert, cooking, #shorts"></div>
+          </div>
+        </details>
+        <p id="sourceStatus" class="form-text mb-2"></p>
+        <div class="progress mb-3 d-none" id="sourceProgress" role="progressbar" aria-label="Progresso">
+          <div class="progress-bar" style="width:0%"></div>
+        </div>
+        <div id="queueList" class="list-group list-group-flush small"></div>
+      </div></div>
+    </aside>
+
+    <section class="col-lg-8">
+      <div class="card shadow-sm mb-3"><div class="card-body">
+        <h2 id="playerTitle" class="h5 mb-1">Escolha um vídeo à esquerda ou cole um link</h2>
+        <p id="playerChannel" class="text-secondary small mb-2"></p>
+        <div class="input-group mb-3">
+          <span class="input-group-text"><i class="bi bi-youtube" aria-hidden="true"></i></span>
+          <input id="linkInput" class="form-control" placeholder="https://www.youtube.com/watch?v=…" aria-label="Link do vídeo">
+          <button id="openBtn" class="btn btn-outline-danger" type="button"><i class="bi bi-box-arrow-up-right"></i> Abrir no YouTube</button>
+        </div>
+        <div id="playerBox" class="mb-2"><div id="player"></div></div>
+        <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+          <button id="liveStart" class="btn btn-sm btn-danger" type="button"><i class="bi bi-mic"></i> Transcrever enquanto ouço</button>
+          <button id="liveStop" class="btn btn-sm btn-success d-none" type="button"><i class="bi bi-check2"></i> Parar e guardar</button>
+          <button id="liveCancel" class="btn btn-sm btn-outline-secondary d-none" type="button">Cancelar</button>
+          <span id="liveStatus" class="small text-secondary">O computador ouve o vídeo a tocar aqui e transcreve-o (Whisper, local). Deixe o som ligado e não toque outros sons.</span>
+        </div>
+        <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+          <h3 class="h6 mb-0">Transcrição</h3>
+          <span id="cueStatus" class="small text-secondary"></span>
+          <input id="cueFilter" class="form-control form-control-sm ms-auto" style="max-width:14rem" placeholder="Procurar na transcrição…">
+          <a id="libraryLink" class="btn btn-sm btn-outline-secondary d-none" target="_blank" rel="noopener">Abrir na biblioteca</a>
+        </div>
+        <div id="cueList" class="small border rounded p-1"></div>
+      </div></div>
+
+      <div class="card shadow-sm mb-3 border-primary-subtle"><div class="card-body">
+        <h2 class="h6"><i class="bi bi-lightning-charge"></i> Captura num clique</h2>
+        <p class="small mb-2">Arraste este botão para a barra de favoritos do navegador (Ctrl+Shift+B mostra a barra):
+          <a id="bookmarklet" class="btn btn-sm btn-warning ms-1" href="#" title="Arraste para a barra de favoritos">📝 Guardar transcrição</a></p>
+        <ol class="small text-secondary mb-0">
+          <li>Escolha à esquerda o canal ou playlist (e os filtros) e carregue em <b>Abrir no YouTube</b> (abre noutro separador).</li>
+          <li>Na página do vídeo, carregue no favorito <b>📝 Guardar transcrição</b>: ele abre o painel da transcrição, envia o texto para esta app, guarda-o e abre o vídeo seguinte da fila.</li>
+          <li>Repita o clique em cada vídeo. Se o vídeo não tiver transcrição, a janelinha deixa saltá-lo.</li>
+          <li>Aqui, a transcrição do vídeo escolhido aparece por baixo do leitor: clique numa frase para ir a esse momento.</li>
+        </ol>
+        <p class="form-text mb-0">Se o navegador bloquear a janelinha, permita pop-ups de youtube.com. A app só recebe o texto que o YouTube lhe mostra quando carrega no botão; não percorre vídeos sozinha.</p>
+      </div></div>
+
+      <details class="card shadow-sm" id="manualCard"><summary class="card-header">Colar a transcrição à mão</summary><div class="card-body">
+        <h2 id="videoTitle" class="h6 mb-1">Escolha um vídeo à esquerda ou cole um link</h2>
+        <p id="videoChannel" class="text-secondary small mb-3"></p>
+
+
+        <ol class="list-unstyled small text-secondary mb-3">
+          <li class="mb-1"><span class="step-number">1</span>No YouTube, por baixo do vídeo: <b>…mais</b> → <b>Mostrar transcrição</b>.</li>
+          <li class="mb-1"><span class="step-number">2</span>Clique no painel da transcrição, <b>Ctrl+A</b> e <b>Ctrl+C</b> (ou selecione com o rato do primeiro ao último tempo).</li>
+          <li><span class="step-number">3</span>Volte aqui e cole na caixa (<b>Ctrl+V</b>).</li>
+        </ol>
+
+        <textarea id="pasteBox" class="form-control mb-2" placeholder="0:00&#10;Texto da transcrição…&#10;0:04&#10;…"></textarea>
+        <p id="pasteStatus" class="form-text"></p>
+
+        <div class="d-flex flex-wrap align-items-center gap-2">
+          <button id="saveBtn" class="btn btn-primary" type="button" disabled><i class="bi bi-check2"></i> Guardar e seguinte <span class="opacity-75 small">(Ctrl+Enter)</span></button>
+          <button id="skipBtn" class="btn btn-outline-secondary" type="button" disabled title="Este vídeo não tem transcrição ou não interessa">Saltar</button>
+          <div class="form-check ms-auto">
+            <input class="form-check-input" type="checkbox" id="autoSave">
+            <label class="form-check-label small" for="autoSave">Guardar logo ao colar</label>
+          </div>
+        </div>
+        <div id="result" class="mt-3"></div>
+      </div></details>
+      <p class="form-text mt-2">A app não acede ao YouTube de forma automática: só guarda o que copiar. As transcrições ficam em <code>data/youtube/transcripts/</code> e entram na biblioteca <a href="study-library.html?collection=youtube">Vídeos e áudios</a>.</p>
+    </section>
+  </div>
+</main>
+<script src="https://www.youtube.com/iframe_api"></script>
+<script src="src/js/transcript-import.js?v=14"></script>
+</body>
+</html>

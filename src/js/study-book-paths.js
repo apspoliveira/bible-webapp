@@ -22,7 +22,8 @@
     'perspective-digest',
     'shabbat-shalom',
     // General Conference Archives (download_gc_archives.py)
-    'review-and-herald', 'signs-of-the-times', 'present-truth', 'sabbath-school-quarterly', 'general-conference-bulletin'];
+    'review-and-herald', 'signs-of-the-times', 'present-truth', 'sabbath-school-quarterly', 'general-conference-bulletin',
+    'youth-s-instructor'];
 
   function slugify(text) {
     return (String(text || '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '')
@@ -33,6 +34,7 @@
   function folder(id, item) {
     if (/^egw-/.test(id)) return 'ellen-white';
     if (/^dissertation-/.test(id)) return 'dissertacoes';
+    if (/^literature-/.test(id)) return 'literatura';
     if (/^lib-/.test(id)) return 'biblioteca';
     if (/^poetry-/.test(id)) return 'poesia';
     if (/^music-/.test(id)) return 'musica';

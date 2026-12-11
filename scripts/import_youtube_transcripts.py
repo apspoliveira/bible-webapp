@@ -216,6 +216,7 @@ def _import_platforms(node, catalog, taken, dry_run, imported, rejected):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--dry-run", action="store_true", help="só mostrar o que seria importado")
+    parser.add_argument("--video", help="só este vídeo (id), sem as outras plataformas (transcricoes.html)")
     args = parser.parse_args()
     node = shutil.which("node")
     if not node:
@@ -244,7 +245,7 @@ def main():
             skipped += 1
             continue
         video_id = match.group("video")
-        if video_id in imported_videos:
+        if video_id in imported_videos or (args.video and video_id != args.video):
             continue
         paragraphs = read_cues(path)
         if not paragraphs:
@@ -275,7 +276,7 @@ def main():
         imported_videos.add(video_id)
         yt.write_json(yt.CATALOG_PATH, {"version": 1, "videos": catalog})
         added += 1
-    media_added, media_skipped = import_media(node, catalog, taken, args.dry_run)
+    media_added, media_skipped = (0, 0) if args.video else import_media(node, catalog, taken, args.dry_run)
     print(f"{added} vídeos do YouTube e {media_added} transcrições de outras plataformas acrescentados à biblioteca, "
           f"{skipped + media_skipped} ignorados, {len(catalog)} no catálogo.")
 

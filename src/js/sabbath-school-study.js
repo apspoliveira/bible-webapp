@@ -906,6 +906,7 @@ window.SabbathStudy = (function () {
       { collection: 'study', label: 'Livros de estudo', href: 'study-library.html?' + q.slice(1), icon: 'bi-bookshelf' },
       { collection: 'magazine', label: 'Revistas', href: 'study-library.html?collection=magazine' + q, icon: 'bi-newspaper' },
       { collection: 'dissertation', label: 'Dissertações', href: 'study-library.html?collection=dissertation' + q, icon: 'bi-mortarboard' },
+      { collection: 'literature', label: 'Literatura cristã', href: 'study-library.html?collection=literature' + q, icon: 'bi-journal-bookmark' },
       { collection: 'youtube', label: 'Vídeos e áudios (transcrições do YouTube, AudioVerse, 3ABN, Amara, podcasts e Internet Archive)', href: 'study-library.html?collection=youtube' + q, icon: 'bi-collection-play' },
       { collection: 'poetry', label: 'Poesia e hinos', href: 'study-library.html?collection=poetry' + q, icon: 'bi-feather' },
       { collection: 'music', label: 'Letras de músicas', href: 'study-library.html?collection=music' + q, icon: 'bi-music-note-list' }
@@ -922,6 +923,7 @@ window.SabbathStudy = (function () {
     { id: 'study', collection: 'study', label: 'Livros de estudo', icon: 'bi-bookshelf', what: 'livros de estudo', one: 'livro', many: 'livros', self: 'deste livro' },
     { id: 'mag', collection: 'magazine', label: 'Revistas', icon: 'bi-newspaper', what: 'revistas e artigos importados', one: 'número', many: 'números', self: 'deste número' },
     { id: 'diss', collection: 'dissertation', label: 'Dissertações', icon: 'bi-mortarboard', what: 'dissertações', one: 'dissertação', many: 'dissertações', self: 'desta dissertação' },
+    { id: 'lit', collection: 'literature', label: 'Literatura cristã', icon: 'bi-journal-bookmark', what: 'livros de literatura cristã', one: 'livro', many: 'livros', self: 'deste livro' },
     { id: 'poetry', collection: 'poetry', label: 'Poesia e hinos', icon: 'bi-feather', what: 'livros de poesia', one: 'livro', many: 'livros', self: 'deste livro' },
     { id: 'music', collection: 'music', label: 'Letras de músicas', icon: 'bi-music-note-list', what: 'letras de hinários e músicas', one: 'hinário', many: 'hinários', self: 'deste hinário' }
   ];
@@ -1662,7 +1664,18 @@ window.SabbathStudy = (function () {
   // ones it cites. They are fetched ahead for a whole page of paragraphs and
   // merged in bibleForParagraph; without the server, today's search alone.
   // Weights measured with scripts/eval_verse_suggestions.js.
-  var SUGGEST_WEIGHTS = { por: { current: 1, semantic: 0.5, cocited: 1 }, other: { current: 1, semantic: 1, cocited: 1 } };
+  // Weights of the reciprocal-rank fusion, tuned with scripts/eval_verse_suggestions.js
+  // on held-out library paragraphs (recall@6 on the test set, por / eng, one citation
+  // hidden · no citations): word search alone 0.27·0.32 / 0.17·0; with these lists
+  // about 0.58·0.72 / 0.59·0.76. The lists come from the server
+  // (verse_embeddings.Suggester): pt/kjv closest verses to the whole paragraph,
+  // sent_pt/sent_kjv sentence by sentence, knn the verses cited by the library's
+  // paragraphs closest in meaning (other books), cocited those cited with this one's.
+  var SUGGEST_WEIGHTS = {
+    por: { current: 1, pt: 0.5, kjv: 0.25, sent_pt: 0.5, sent_kjv: 0.25, knn: 1, cocited: 1 },
+    other: { current: 2, pt: 0.5, kjv: 1, sent_pt: 1.5, sent_kjv: 1, knn: 3, cocited: 1.5 }
+  };
+  var SEMANTIC_LISTS = ['pt', 'kjv', 'sent_pt', 'sent_kjv', 'knn'];
   var suggestions = Object.create(null);
   var suggestionsOff = false;
 
@@ -1670,7 +1683,7 @@ window.SabbathStudy = (function () {
     return (language || 'por') + '|' + (cited || []).map(function (c) { return c.join('.'); }).join(',') + '|' + text;
   }
 
-  function infoKey(info) { return suggestionKey(info.semanticText || info.text, info.cited, info.language); }
+  function infoKey(info) { return suggestionKey(info.semanticText || info.text, info.cited, info.language) + '|' + (info.book || ''); }
 
   // infos: [{text, cited, semanticText?, language?}] -> Promise, never rejected
   function prefetchSuggestions(infos) {
@@ -1680,7 +1693,7 @@ window.SabbathStudy = (function () {
       var text = info.semanticText || info.text;
       if (!text || text.split(/\s+/).length < 4 || suggestions[infoKey(info)]) return;
       var language = info.language || 'por';
-      (groups[language] || (groups[language] = [])).push({ key: infoKey(info), text: text, cited: (info.cited || []).slice(0, 60) });
+      (groups[language] || (groups[language] = [])).push({ key: infoKey(info), text: text, cited: (info.cited || []).slice(0, 60), book: info.book || '' });
     });
     var jobs = [];
     Object.keys(groups).forEach(function (language) {
@@ -1692,7 +1705,7 @@ window.SabbathStudy = (function () {
         if (suggestionsOff) return;
         return fetch('/verse-suggestions', {
           method: 'POST', headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ language: job.language, paragraphs: job.list.map(function (x) { return { text: x.text, cited: x.cited }; }) })
+          body: JSON.stringify({ language: job.language, paragraphs: job.list.map(function (x) { return { text: x.text, cited: x.cited, book: x.book }; }) })
         }).then(function (r) {
           if (!r.ok) throw new Error('HTTP ' + r.status);
           return r.json();
@@ -1711,12 +1724,18 @@ window.SabbathStudy = (function () {
     function key(r) { return r.bookIdx + '.' + r.chapter + '.' + r.verse; }
     var byKey = Object.create(null);
     ranked.forEach(function (r) { byKey[key(r)] = r; });
-    var semantic = Object.create(null), from = Object.create(null);
-    var semKeys = (extra.semantic || []).map(function (v) { var k = v.slice(0, 3).join('.'); semantic[k] = 1; return k; });
+    var semantic = Object.create(null), near = Object.create(null), from = Object.create(null);
+    var lists = [{ weight: w.current, keys: ranked.map(key) }];
+    SEMANTIC_LISTS.forEach(function (name) {
+      if (!w[name]) return;
+      var found = (extra.semantic || {})[name] || [];
+      var mark = name === 'knn' ? near : semantic;
+      lists.push({ weight: w[name], keys: found.slice(0, 10).map(function (v) { var k = v.slice(0, 3).join('.'); mark[k] = 1; return k; })
+        .concat(found.slice(10).map(function (v) { return v.slice(0, 3).join('.'); })) });
+    });
     var coKeys = (extra.cocited || []).map(function (v) { var k = v.slice(0, 3).join('.'); from[k] = v[3]; return k; });
-    var keys = window.SabbathBibleSearch.fuse([
-      { weight: w.current, keys: ranked.map(key) }, { weight: w.semantic, keys: semKeys }, { weight: w.cocited, keys: coKeys }
-    ], exclude, limit);
+    lists.push({ weight: w.cocited, keys: coKeys });
+    var keys = window.SabbathBibleSearch.fuse(lists, exclude, limit);
     var words = null;
     return keys.map(function (k) {
       var r = byKey[k];
@@ -1733,6 +1752,7 @@ window.SabbathStudy = (function () {
       }
       r = Object.assign({}, r, { reasons: r.reasons.slice() });
       if (semantic[k]) r.reasons.push('sem');
+      if (near[k]) r.reasons.push('knn');
       if (from[k]) r.reasons.push('co:' + from[k]);
       return r;
     }).filter(Boolean);
@@ -1819,6 +1839,8 @@ window.SabbathStudy = (function () {
           badges.push({ kind: 'dic', label: 'Dicionário: ' + why.slice(4) });
         } else if (why === 'sem') {
           badges.push({ kind: 'sem', label: 'mesmo sentido' });
+        } else if (why === 'knn') {
+          badges.push({ kind: 'knn', label: 'citado em textos parecidos' });
         } else if (why.indexOf('co:') === 0) {
           var m = why.slice(3).split('.').map(Number);
           if (BIBLE[m[0]]) badges.push({ kind: 'co', label: 'citado com ' + BIBLE[m[0]].name + ' ' + m[1] + ':' + m[2] + ' na biblioteca' });
@@ -1875,7 +1897,7 @@ window.SabbathStudy = (function () {
 
   function badgeEl(b) {
     var cls = b.kind === 'quote' ? 'text-bg-success' : b.kind === 'tsk' ? 'text-bg-primary' :
-      b.kind === 'sem' ? 'text-bg-info' : b.kind === 'co' ? 'text-bg-secondary' : 'text-bg-warning';
+      b.kind === 'sem' ? 'text-bg-info' : b.kind === 'knn' ? 'text-bg-light border' : b.kind === 'co' ? 'text-bg-secondary' : 'text-bg-warning';
     return el('span', 'badge ' + cls + ' fw-normal ms-1', b.label);
   }
 
@@ -2030,7 +2052,7 @@ window.SabbathStudy = (function () {
     items.forEach(function (it) { allCited = allCited.concat(it.cited); });
     allCited = allCited.slice(0, 80);
     var background = allCited.map(function (c) { return verseText('BIBLE_PT', c[0], c[1], c[2]); }).join(' ');
-    return engineWith(items.map(function (it) { return { text: it.text, cited: it.cited, semanticText: it.original, language: options.language }; })).then(function (eng) {
+    return engineWith(items.map(function (it) { return { text: it.text, cited: it.cited, semanticText: it.original, language: options.language, book: options.book }; })).then(function (eng) {
       var i = 0, total = 0, annotated = 0;
       return new Promise(function (resolve) {
         function step() {

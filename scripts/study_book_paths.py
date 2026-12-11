@@ -25,7 +25,7 @@ MAGAZINES = ("adventist-review", "elders-digest", "jats", "davarlogos", "revista
              "shabbat-shalom",
              # General Conference Archives (download_gc_archives.py)
              "review-and-herald", "signs-of-the-times", "present-truth", "sabbath-school-quarterly",
-             "general-conference-bulletin")
+             "general-conference-bulletin", "youth-s-instructor")
 
 
 def slugify(text):
@@ -39,6 +39,8 @@ def folder(book_id, item=None):
         return "ellen-white"
     if book_id.startswith("dissertation-"):
         return "dissertacoes"
+    if book_id.startswith("literature-"):
+        return "literatura"
     if book_id.startswith("lib-"):
         return "biblioteca"
     if book_id.startswith("poetry-"):

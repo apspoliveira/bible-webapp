@@ -1,0 +1,320 @@
+[00:00:00] Whenever we look at irrigation, first thing I ask people is, okay, what's your water source?
+[00:00:09] And that makes a big difference.
+[00:00:11] Then how many acres you're trying to irrigate.
+[00:00:14] You try to determine and eliminate guesswork.
+[00:00:20] And so you say, okay, surface water, storage tanks.
+[00:00:24] More and more people are going from storage tanks because they say, I don't have water rights.
+[00:00:28] I'm gonna truck the water in.
+[00:00:30] Well, okay.
+[00:00:32] Do you know how much water you really need?
+[00:00:35] And a lot of them having a clue.
+[00:00:39] Water quality, what do we need to filter out?
+[00:00:45] If we're doing drip or micro-irrigation, that's important.
+[00:00:50] What crop length are we talking?
+[00:00:52] If it's 2 weeks, probably you don't want to mess around with drip Overhead might be better, but if you're irrigating the season yeah big gun traveler pros and cons puts a lot of water down fast and hard, packs the ground.
+[00:01:09] A lot of people hate it for that reason but it's more labor friendly.
+[00:01:14] Linear pivot, cost goes up but you can get a lighter application.
+[00:01:22] The problem there is when you figure out on most pivots, as the water moves around, at the end of that pivot, the water's coming down as fast and hard as what it would in a big gun traveler because you're trying to get a certain amount of water on it a certain amount of time.
+[00:01:42] So you've got to watch it.
+[00:01:43] Wheel lines, the problem there, I had somebody talk this morning from Daystar Academy.
+[00:01:51] They have wheel lines that leak a lot.
+[00:01:55] The thing to look at there and at the end of the slideshow I'll have a few references for you to check out.
+[00:02:02] A lot of times if you're irrigating with wheel lines, your drains will leak, your gaskets will leak, your sprinklers may be getting wore out and leak, levelers may leak.
+[00:02:12] A lot of times your utility district or your state will have a program here in Oregon, it's called Energy Trust of Oregon, and it's paid for by your utility district, and if they're not part of it, then the utility district will also participate and give you money for gaskets, upgrading systems, so it's things to check out.
+[00:02:37] If you're irrigating with sprinklers now, you may look at checking with a lot of the resources we'll cover at the end of the topic of helping them fund your project.
+[00:02:50] Hand lines, same thing.
+[00:02:53] Labor, unless you're a solid set, and a lot of crops are solid set in the area.
+[00:02:58] Onions, especially most of those are solid set in this area.
+[00:03:01] Other areas, they're taped.
+[00:03:03] Micro sprinklers, we're seeing a lot of that in the new plantings, the hazelnuts and smaller crops like that to where they want a larger wetted pattern.
+[00:03:14] Drip tube, drip tape, Lay of the land is probably the biggest thing on drip.
+[00:03:23] Do you have slopes?
+[00:03:25] Are the slopes too excessive to use it?
+[00:03:28] Filtration wise, what are we filtering out?
+[00:03:30] Are we filtering out sand, algae?
+[00:03:35] A lot of that depends.
+[00:03:37] Sand media filter, if you got light sand, algae, they're great, they're heavy, they're expensive to maintain, take a lot of water to flush.
+[00:03:48] Disc filter, there's manual and automatic on those.
+[00:03:51] Those are good for algae, organics, because they have a larger path that takes the stuff through.
+[00:03:59] We'll cover all these topics.
+[00:04:01] Screen, same thing, there's automatic and manual.
+[00:04:05] How many of you know what soil water holding capacity is?
+[00:04:11] I used to not know what that is either.
+[00:04:14] Basically if you go to soil web survey they will allow you to map out your piece of ground you're trying to farm and you can tell how much water is going to be held and it's based on soil particle size so in 1 field you may have 4 different types of soil.
+[00:04:32] Each 1 may hold a different amount.
+[00:04:36] Rule of thumb is the average soil that I've worked with in this area, about a .2 inches per inch of water holding capacity.
+[00:04:47] And so you're at a depth, we figure about 18 inches.
+[00:04:50] So you calculate that and you say, okay, that's how much water we have available once we get that depleted out then we're we in the water holding capacities similar to taking a sponge and you soak it in a bucket and you hold it up and let it drip until the water stops running out.
+[00:05:10] And what's left in that sponge is what the water holding capacity of that soil is.
+[00:05:15] So when you start getting to the wilting point, that's where your plant roots can't extract any more water out of that soil and they start to wilt.
+[00:05:24] So we like to replenish it before it gets that far.
+[00:05:29] Agromet is a weather station put on by most of your local NRCS type people and by going to that you can tell what your ET rate is each day for the type of crop you're growing or a crop that you know is similar to what you're growing.
+[00:05:52] I was just at a hazelnut meeting yesterday and their research doesn't tell them how much water a hazelnut uses but fortunately with the people I've worked with that use soil moisture monitoring we figure out about a quarter inch a day about 7 inches a year is pretty close to what it takes and so that's a good resource for research.
+[00:06:20] Web soil survey.
+[00:06:23] That tells you your soil types.
+[00:06:25] That happens to be a picture of 1 of the fields that I have in grass right now.
+[00:06:29] As you can see, I've got 12I think 3 different types of soil in that 1 field.
+[00:06:36] And so each 1 reacts a little differently and that's what the map shows.
+[00:06:41] In actuality I probably got more because I have different spots that I can tell when I'm out there working the ground it doesn't behave the same as other spots but that's a good useful tool to outline things for you and there's the report that you can get by soil type tells you available water capacity and based on what your crop uses that will tell you how much water is available and how soon you need to replenish and if you're working with drip irrigation you like to put it on daily what's used, because if you go to the wilting point and have to put it back on, a lot of times if you're in sandier soil, it's going to want to channel down as fast as it can.
+[00:07:30] It's not going to stay in the soil profile like it should.
+[00:07:35] Then you have to start what they call pulse irrigate, and what means 5 minutes on, 20 minutes off, 5 minutes on, 20 minutes off, to try to push the water sideways in the soil to fill that capacity back up.
+[00:07:48] Dry land farming.
+[00:07:50] How many of you have tried vegetable gardening dry land farming?
+[00:07:55] 1 of the first customers that I had worked with, it's been 25, 30 years ago, Didn't know what irrigation was.
+[00:08:05] Raised produce that he hauled to Portland to the produce market.
+[00:08:10] Never irrigated.
+[00:08:12] Tatas, root crops, No problem.
+[00:08:17] Then he went to irrigation.
+[00:08:18] Your yield went up, quality was about the same.
+[00:08:23] Because when you have healthy soil, your water is not as big an issue.
+[00:08:30] And they've been, Oregon State's done quite a few trials on dry land vegetable farming.
+[00:08:39] Dry land farming means no supplemental water.
+[00:08:44] So in other words, you work the field, prevent compaction, improve the tilt of that soil to where your ability to store water is enough to make the plant survive the season and give a decent yield.
+[00:09:00] My granddad always used to talk about, you've got to mulch the soil.
+[00:09:06] You've got to mulch the soil.
+[00:09:07] And I didn't quite understand what he was talking about, but when you work with soil, You can control your evaporation and capillary action of that soil.
+[00:09:20] You have a water stored in the soil that percolates up in capillary action.
+[00:09:28] What he was talking about by mulch is, back in the days of horse farming, they would try to get a one-inch powder mulch on top of the soil of fine soil particles.
+[00:09:39] That would break the capillary action so the ground would hold the water better for the season.
+[00:09:47] And so a lot of people have gotten away from that because they're used to being able to dump as much water as they can on the ground, and that helps out.
+[00:09:56] Drip versus overhead.
+[00:09:57] The biggest thing there you gotta look at is which is better.
+[00:10:02] A lot depends on the money you have.
+[00:10:04] You know, what's it take to start out?
+[00:10:06] Some people will start out with overhead and graduate to drip.
+[00:10:10] If you're using overhead right now, you may say, okay, that's working for me, what can I do?
+[00:10:17] I'd like to go to DRIP because I think it would save me money.
+[00:10:19] I could put nutrients on as we go.
+[00:10:24] Look at the resources available to you to convert to DRIP.
+[00:10:29] Go to the NRCS website for your area.
+[00:10:34] Go to your soil and water conservation districts.
+[00:10:38] See what might be available.
+[00:10:41] A lot of times they will cost share the whole project, but you've got to get their permission before you start or they don't pay you a dime.
+[00:10:50] Overhead irrigation is great for cooling.
+[00:10:53] If you're irrigating a lot of, I talked to somebody today from Texas, Utah, any place like that to where you have wind, high temperatures, overhead irrigation is not as good as it could be because you're trying to cool the air and evaporate the water off before it ever gets to the ground.
+[00:11:13] A lot of crops are susceptible to bacterial blights with water applied from overhead.
+[00:11:21] We've had some guys with blueberries that were irrigating overhead that are going to drip and then others go the other way because they say, no, we gotta cool the crop.
+[00:11:29] So, you know, A lot depends on the crop you're trying to grow.
+[00:11:33] Filtration-wise, probably Deluxe is a sand media filter, just because of the ability to filter more out, but it's more costly.
+[00:11:48] 1 thing most people fail to realize on a filter system is that the automatic ones need a backwash.
+[00:11:58] If you're flowing about what the crop requires through the filter system and it goes into backwash your pressure drops.
+[00:12:07] Once you drop below about 35 psi your ability to flush that filter properly is not there and it can start causing some issues.
+[00:12:21] Anytime I use surface water I prefer to use sand media filter.
+[00:12:27] Most time people can't afford it so we end up going with a flushing screen filter.
+[00:12:36] They'll do just about the same, depending on what crops.
+[00:12:39] The biggest thing is algae with a screen filter is If you have algae and it starts to hang in the screen, time you get a pressure differential and the nozzles rotate around, sometimes they'll trim that off and a piece of that algae will float down the line.
+[00:12:58] So unless you're treating your drip, you may end up plugging.
+[00:13:02] So 1 of the questions in my other seminar, people said, what's your thoughts on using gray water for irrigating?
+[00:13:10] You say, okay, what do you mean by gray water?
+[00:13:14] Example, city of Canby where I work, I tend to pack my water because I don't want to drink it because I've talked to the guys in the water treatment plant and I says how good is the water I says do you detect any antibiotics or stuff like that in it oh yes we do So you know that's something to look at if you're looking for marketing a crop.
+[00:13:40] Are you growing a healthy crop using some surface water?
+[00:13:49] Are you, because if you're getting antibiotics from people's tablets, they flush down the toilet or exposed that way and they're sucking that river water up and treating it, they say yes, it meets all standards, but they can still detect different antibiotics in it.
+[00:14:07] Is it really the best water you can irrigate your crop with that you can feel comfortable eating?
+[00:14:16] Protecting drip system is all about filtration.
+[00:14:18] So if you have a good screen filter, like on the picture on the left, that helps keep you from sucking up too much stuff.
+[00:14:26] You might have settling ponds or a pre-filter before you go to another screen, that helps.
+[00:14:35] I've had systems where we put them in the well they said it's been reconditioned don't pump any sand then they call me up and says hey our filters plugging with sand I said I thought you just said you didn't have any sand well we thought we didn't either And some of that has to do with, if you're pumping from a well and you pump sand, is that sand coming when you first fire up?
+[00:15:01] Or is it pumping sand all the time?
+[00:15:04] If it's pumping sand just when you fire up you're drawing from that aquifer real strong and chances are what's happening there is that you're over pumping in the aquifer so if you were to slow the fill rate of your pipeline when you're starting up, you can probably get a VFD drive that says, okay, we got a line fill mode, so we're going to slow that process of filling the line by putting a pressure sustaining valve on the backside of the filter.
+[00:15:36] That's going to help the filter so if it goes into backwash, it's got the pressure needed to filter.
+[00:15:42] You're going to improve your water quality and be able to manage your system better.
+[00:15:49] Drip systems.
+[00:15:50] In the last class, somebody says, well, tell me about these boat emitters.
+[00:15:53] Well, in the bottom corner is a boat emitter, and it has a little diaphragm, and it's got a little trash screen on top, and that's what they call a boat emitter versus a cylindrical emitter.
+[00:16:04] What happens, they help protect the line.
+[00:16:07] Most everybody's going to a boat emitter because it's more cost effective because they use that same emitter for any size tubing they make.
+[00:16:17] So if they start out on tape of 5 8ths, 7 8ths, or 1 inch, they use the same emitter.
+[00:16:23] On the drip tubing, same thing, anywhere from the 15 millimeter all the way up to the 22 millimeter, you can use the same 1 so they don't need to stock so many parts to put a system together.
+[00:16:36] Your biggest friend on a drip system is monitoring the health.
+[00:16:45] And the easiest way to monitor health is when you first put that system in, if you have a water meter, good pressure gauges, good filtration, and you take a reading on each zone you irrigate, you can say, okay, we know that we're taking 100 gallons a minute.
+[00:17:03] 2 months from now we take a reading, well we're taking 110 gallons a minute.
+[00:17:08] Okay, what's happening?
+[00:17:10] Do you have a leak in the system somewhere that you need to go out and track?
+[00:17:14] Or Are you wearing orifices bigger so it's taking more water?
+[00:17:18] So a water meter is probably 1 of your best defenses for starting to check out and making sure you're flushing your laterals because if your water quantity is starting to drop, let's say if you're down to 75 gallons a minute instead of 100, you're plugging emission devices.
+[00:17:37] So then you say, okay, what do we do?
+[00:17:39] We need to flush the main lines, inject cleaners in, and I know a lot of you are organic, and you say, oh, we can't use this, we can't use that.
+[00:17:49] Then that's an issue that you got to find out what kind of a chemical can we put in there to help clean the emission devices that's still approved by a lot of the organic people.
+[00:18:06] So when you look at an emission device versus a micro sprinkler, the orifice size is a whole lot bigger on a micro sprinkler.
+[00:18:15] So if you have bad water, look toward the larger hole if you can.
+[00:18:21] But if it's due to the crop you're raising, if that's not possible, then you just gotta manage with filtration to try to get the water quality where you need it.
+[00:18:30] So filters, we've sort of halfway covered that.
+[00:18:37] They will fail.
+[00:18:39] I had 1 farmer that he's using a screen filter.
+[00:18:45] Calls me up, says, I got a problem.
+[00:18:48] I said, what's the problem?
+[00:18:49] He says, my filter's coming apart.
+[00:18:53] I said, OK, I'll come out.
+[00:18:54] So I went out there, and it's a stainless steel outer shell with a fine mesh screen bonded to the inside.
+[00:19:02] And it has little sweeper nozzles that rotate around to clean the screen off when it goes through a backwash.
+[00:19:09] Somehow and we don't know how he got 2 rocks in that filter.
+[00:19:15] He said while I was hearing a clunking noise when I was running, didn't bother to take anything apart And it ended up taking 4 holes in the screen.
+[00:19:25] And so he has to spend about $1, 000 to get a new screen.
+[00:19:30] And so he says, well, we'll just try to work that out in the future.
+[00:19:37] So how fine a screen do you really need?
+[00:19:39] It all depends on what you're working on.
+[00:19:45] And mesh and micron, mesh, as the number goes up, the screen size gets smaller because it's the number of wires per inch.
+[00:19:56] Micron on the other hand, as the number goes down, the particle size has to be finer to get through.
+[00:20:04] So you can go down to 1 micron, and that's what water treatment uses a lot of times.
+[00:20:12] How much TSS, total suspended solids, which might be clay particles.
+[00:20:18] I've fired up sand media systems in the springtime where the ponds have been murky and the water coming out going to the lines is murky which tells me when they shut down and that sits that that sediments going to settle out and so fortunately on that system they do double filtration.
+[00:20:38] They filter at the pump site and they filter in the field at the zone.
+[00:20:43] That way, just in case they break a mainline and they put a repair in.
+[00:20:49] If they didn't get all the pieces out, that secondary filter's gonna catch it before it gets into the drip system.
+[00:20:57] The TDS, total dissolved solids, that's a number that is somewhat relevant because the higher the number, the more issues you may have trying to filter it out.
+[00:21:06] And it's a matter of figuring out what are those solids that are dissolved.
+[00:21:14] So basically at the bottom on the left, we have the sand separator.
+[00:21:21] Those are troublesome with the new VFD drives because as you slow a pump down, your speed going in is slow, and so you're not getting the centrifugal action to spin the particles out to drop into the bottom can.
+[00:21:38] Sand media filter, if your pressure differential isn't right you can start getting some packing and buildup and I've had some issues on some of those east of the mountains.
+[00:21:52] Top one's a disc filter, great for taking organic stuff out, very bad for taking sand out because if you take them apart and pieces of sand get in there, you start getting bigger filtration area than what you want.
+[00:22:09] Bottom is green, prone to plugging.
+[00:22:13] So basically, What are you looking for in a filter?
+[00:22:16] It's a matter of how much money do you have to spend?
+[00:22:20] We can get the water as clean as you want it, depending on how much you want to spend.
+[00:22:23] And so a lot of times you say, okay, what's the best system that we can put in to do the job without a lot of trouble?
+[00:22:32] Mostly sand media filter in the bottom.
+[00:22:34] They've got at the upper right, you'll see these little wedge wire is what they call it that help filter out the particles from getting through.
+[00:22:42] And then when you go through a backwash, it fluffs the bed back up.
+[00:22:47] The 1 under is a screen filter of sorts.
+[00:22:51] Closer look at your disc, you can see the torturous path that that has to go through.
+[00:22:56] It's a wider area, so if you're working with algaes, they're less apt to get driven through like they would on a screen on the other side there.
+[00:23:06] Filter cake.
+[00:23:07] That's when you allow that sand media filter to absorb too many solids.
+[00:23:16] And when you, if you absorb enough, and if you don't have the right pressure and water available to backwash, you'll have what they call caking and it's not going to filter well.
+[00:23:27] It's going to start to channel and It'll cause lots of issues.
+[00:23:32] And so sometimes you'll even have to open up the inspection port and get in there with a shovel or a rake and break that top surface up and then do several back flushes to get it going.
+[00:23:43] So there's rough internals of a sand media filter on the left is when it's in operation.
+[00:23:50] The water comes from the top, goes down through out to the field.
+[00:23:53] When it goes into backwash, you need enough water to lift that bed to purge the particles out that would be caking to the top of it.
+[00:24:05] We already went through most of the sand media portion there.
+[00:24:10] On your filter media, if you look at it, you told me I had a pointer here somewhere.
+[00:24:15] They've got either a motor or a screw that works to turn nozzles, and those nozzles will rotate and clean the inside of that screen.
+[00:24:25] The 1 I sell quite a bit of is an Olsen filter made out of California.
+[00:24:30] 15 seconds for a recycle and takes about 15 gallons at most on a big filter, a small filter, maybe only 5 gallons.
+[00:24:39] And so if you're limited in water and it will work, that's a good 1 to look at.
+[00:24:47] As far as putting tape in, most people say, do I lay it on top or do I inject it in the ground?
+[00:24:57] If it's a short-term crop, laying on top might be okay if you don't have rodents, insects, or stuff crawling on top of the ground.
+[00:25:04] Otherwise, you're better off if you inject at least an inch in.
+[00:25:09] California, a lot of times, they'll be injecting that 12 inches down.
+[00:25:14] That way they can farm over the top of it.
+[00:25:15] They have everything laid in with GPS so when they farm, they know where they can run their tractors and where they can't.
+[00:25:22] So that way they're not packing on top of where the tape is laid.
+[00:25:29] That's a gopher damage on that.
+[00:25:31] We've had it to where we have seen insect damage on a nursery.
+[00:25:39] They fumigated the ground to kill everything, planted trees and put tape in.
+[00:25:45] The next March when they went to irrigate, they had leaks.
+[00:25:50] And get to looking at it and you see these little rough, jagged edges in the center, not on the edge.
+[00:25:56] Gophers usually will eat off the edge.
+[00:25:58] Insects will actually dig out the middle of the tape.
+[00:26:03] So, you just gotta watch what you have in the soil and realize that tape is thin.
+[00:26:11] If you have a big pressure on insects, heavier mill works, gophers, it don't matter how thick, they're gonna eat it.
+[00:26:23] How many of you are familiar with the way water works in soil?
+[00:26:29] On the far left, before irrigation, where your tubing is, there's a little bit of moisture, you put some irrigation on and it starts to want to drop down.
+[00:26:38] If you shut off, it starts to spread sideways and the more sand you have in your soil, the harder it is to push that water sideways.
+[00:26:48] And that's where pulse irrigation comes in a lot more.
+[00:26:53] Water meter's your friendly device.
+[00:26:57] It's gonna be monitoring the health of your field.
+[00:27:00] Some places it's required by water resources to keep track how much water you're taking out of the soil or out of the ground or streams.
+[00:27:12] Injection.
+[00:27:14] How many of you like to inject stuff into your drip.
+[00:27:19] Which method do you like the best?
+[00:27:23] Any response?
+[00:27:26] The top 1 is an LMI.
+[00:27:28] The bottom one's a stinner.
+[00:27:30] The stinner basically looks like a piece of surgical tubing that a roller runs around and it gives you a positive placement.
+[00:27:39] The top 1 is more of a pump that actually pumps based on flow into the system.
+[00:27:46] Either 1 works fine.
+[00:27:47] There are some applications where guys want to put more on than either of those 2 will.
+[00:27:51] Then you have to look for a regular pump that's going to overcome the pressure in the main line to pump in the quantity that you need to pump in.
+[00:27:59] So When you look at it, whenever you start working with injecting, make sure you've got a backflow device of some sort.
+[00:28:07] They make chemigation valve backflow devices.
+[00:28:12] Need a vacuum breaker somewhere so you've got a spot to suck air so you're not sucking backwards on the system.
+[00:28:22] Check valves on your chemicals so that when things shut off, you're not gonna have water flowing back into your tank and overflowing it.
+[00:28:30] Pressure reducing valves on a, this happens to be a Mozzie style siphon or a Venturi style injector.
+[00:28:40] Least expensive way to get started.
+[00:28:42] A lot of people work with them, they find them very well.
+[00:28:47] But like I say, what I've started to experience is people wanting to inject more and more stuff in as time goes on.
+[00:28:55] Okay, resources to consider.
+[00:28:58] NRCS, Soil and Water, Energy Trust, local PUD, are all sources that can help with cost share.
+[00:29:08] You just gotta see what's available.
+[00:29:09] I was talking with an NRCS rep yesterday, and he said that if you go to NRCS and to your state, they have a tool that will show you what's available for your area If you happen to be in a critical groundwater area they may Help switch to drip irrigation or improvements on the system to stop leaks or whatever.
+[00:29:33] So don't rule out any source.
+[00:29:38] Keep looking.
+[00:29:38] There's always people willing to give you money if you know where to look.
+[00:29:42] I know NRCS there for a while was paying a good portion of the cost of a high tunnel if you're willing to put 1 in in this area so you can grow a longer season.
+[00:29:54] So there's a map that I was talking about, the NRCS.
+[00:29:57] I just thought I'd do 1 of Oregon.
+[00:29:59] And if you were to click on any of those shaded areas, they would tell you what programs are available in those areas.
+[00:30:05] So if you find your state and go to it, you can see what's available in your area.
+[00:30:12] I don't know if many of you get into greenhouses, but the Toro Evolution timer is probably 1 of the best because it does have a misting feature.
+[00:30:23] In other words, you can have so many seconds on and 5 minutes off and have it go in a loop.
+[00:30:29] And if you're from a warm climate, it's 1 that you can have it do 1, you have it start like at 6 in the morning and have 1 scheduled till noon and then switch to a different schedule for the afternoon and shut off at night.
+[00:30:43] So it makes it very easy to, when you're trying to propagate something in a hotter climate to where you can have that moisture content keep where it is and they're fairly easy to program and I think we've sold those for 4 years now and we've had 2 that we've returned.
+[00:31:04] 1 to be reprogrammed or reflashed and 1 was broken when we got it because there was a part rattling it.
+[00:31:11] So not much problem with those.
+[00:31:15] If you get into designing Toro, you can go online to their website.
+[00:31:21] They have a tool to where you can get there and start plugging in tape lengths, elevations, run lengths, and It'll give you a chart like the 1 there in the middle.
+[00:31:35] Basically what that tells you is what your uniformity is.
+[00:31:38] I don't like to see more than maybe 2 colors maximum.
+[00:31:43] I was working on 1 earlier this week where I had 7 different colors.
+[00:31:48] Hillside for drip, and it wasn't gonna work well at all.
+[00:31:53] And they also have another 1 where you can calculate some of the other stuff.
+[00:32:00] You know, resources on the internet are great nowadays so if you don't have a irrigation dealer close by that can do it for you all you have to do is Look online and you can a lot of times get the resources you need Okay sprinklers There's more and more people trying to get into that market and what's the best out there?
+[00:32:29] I guess What I'd have to say there is look at the crop you're trying to grow.
+[00:32:34] Look at your weather conditions that you're looking at.
+[00:32:37] I know you're from Utah.
+[00:32:40] With the wind blowing and with, if you're trying to shoot a fine droplet through the air, you're gonna probably lose at least 50% through evaporation and blowing off target.
+[00:32:54] So in an application like that, I'd say, okay, let's look for 1 that produces a little coarser droplet, but not too coarse, that would get most of the water to the ground without much evaporation and a lot of times in the high wind areas they'll look at low angle sprinklers so that we're not traveling through the air quite as much and that helps also.
+[00:33:19] And rotaries, some of them are designed like Nelson Irrigation, they make their rotaries designed to shoot further in wind areas without distorting the pattern as much as what some of the impacts would do.
+[00:33:34] Any place where you're throwing water, especially can yards, you try to go head-to-head coverage just to get a uniform application.
+[00:33:45] When you go to the field irrigation, you assume that the outer third of your irrigated, wetted width is not irrigated fully.
+[00:33:57] So you need to make sure that other sprinkler from the next set covers that third.
+[00:34:02] And so that's why a lot of times, depending on the location you're at, we've seen anywhere from 40 to 60 foot between sets.
+[00:34:11] And what we find is the ones that have the 40 foot sets usually have a better job of coverage.
+[00:34:19] You get to the drier areas, your pipe are usually only 30 feet long instead of 40 feet long, so that helps too.
+[00:34:25] So it is a matter of trying to get head-to-head coverage.
+[00:34:30] And with the head-to-head, if you have wind blowing, chances are you're not blowing so far off target if you're doing them in zones that it's gonna affect your crop.
+[00:34:40] NRCS, if you go to NRCS national website, then the map, when you click on that, it shows the whole USA, and then you click on your state and then it'll bring you to the map that I just showed you that was okay the question was when you're working with a stream that has algae and you have a filter that tends to plug a lot, is there for a small farm is there a cost-effective way to improve your filtration without breaking the bank?
+[00:35:12] The answer there is yes Sort of.
+[00:35:16] I know that Willamette River, it has an algae bloom usually in May, June, and it will turn things green quickly.
+[00:35:23] We've got a lot of nurseries that run recycled water that have issues with plugging.
+[00:35:29] What we've done for some of them is we'll take that small filter and maybe put 3 of them in a row in a manifold with valving so that you can shut off 1 and service it while you're still running with the others.
+[00:35:45] And then put that back in line, go through all 3 of them, and you'll get maybe 3 times the run length.
+[00:35:51] And what also is happening is, in fact, you've slowed the velocity down across the screen, so you're not trying to drive this stuff through the screen, so it will work better and longer for you.
+[00:36:02] It depends on what you have available and what you can afford.
+[00:36:06] You know, if your main concern is just the algae, if you have no sand particles, then I would say the screen filter, the disc filter would be better.
+[00:36:17] If you have any sand, what happens is when you go to wash that filter out, if any sand particle gets caught between the high spots of the disc when you clamp it back together, you've increased the width of your filter and so you can plug quicker.
+[00:36:32] So if you just filter an algae out, it works fine with a disc filter.
+[00:36:36] You can stack the disc filters up.
+[00:36:39] The thing you gotta look at is screen filter versus disc filter.
+[00:36:43] Screen filter, usually you put the water inside and force it out.
+[00:36:47] On a disc filter you're taking the water from the outside and forcing it to the center and out.
+[00:36:52] And so if you switch, you know, like Omniad, they make both using the same housing so the only difference is the direction of flow they get hooked up.
+[00:37:02] The boat emitters I'm talking about are ones that are bonded inside the tubing, so it's not ones that you are gonna be poking in yourself.
+[00:37:10] That's a good question.
+[00:37:12] I got a pivot, I got an alfalfa field.
+[00:37:15] What's the best sprinkler?
+[00:37:16] What's the best height?
+[00:37:21] Question for you.
+[00:37:22] What location?
+[00:37:23] Eastern Oregon.
+[00:37:24] Okay.
+[00:37:25] Got a lot of wind?
+[00:37:27] Yes.
+[00:37:28] Okay.
+[00:37:30] What you look at there is what sprinkler works the best, and they're starting to do more and more of, I don't know if you're familiar with LEPA hoses.
+[00:37:41] They basically drag the hose on the ground and let the water out.
+[00:37:46] And that is 1 thing that some people are trying.
+[00:37:51] I know they've tried it in corn, it works somewhat, but not as good as they thought it would.
+[00:37:56] The idea is trying to get the water to the ground without flying through the air and to keep above the crop.
+[00:38:03] And so you sit there and you go, okay, with alfalfa, you're probably not getting over 2 foot high, so the lower you can get that sprinkler, then you gotta watch your spacing because if you're getting closer to the ground, you don't have the distance to arch that before it hits the ground.
+[00:38:23] So you have to look at a little bit of the sprinkler design to see which 1 works the best for the height you are above the ground.
+[00:38:32] Well, When I used to sell pivots, I always viewed the wobblers as a wore out rotator.
+[00:38:40] But that was my opinion.
+[00:38:43] But most all of them have wobblers.
+[00:38:46] The biggest thing you got to look at is your infiltration rate on a pivot or linear is because of the fact on a pivot your outside is moving so fast compared to the inside.
+[00:38:58] How far can I spread that water out so that I'm not hitting 1 spot so much at once because if you're dumping that inch or 2 of water on all at once is that ground going to be able to soak it in properly?
+[00:39:12] And so the further out you Put it and whether you use boom backs forward and backward of the machine to get those sprinklers spread out in a further pattern That makes a difference also.
+[00:39:24] I believe in something simple you know and the wobbler I Think Nelson has 1 now the I wab and There was no I wab is a senator but all the makers of sprinklers try to come up with something that's going to keep the droplet size fairly big so it doesn't evaporate before it hits the ground but you want it to spread out wide enough that you can get more surface area covered with that pattern to allow that water to soak in on target.
+[00:39:55] This media was brought to you by AudioVerse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:40:04] If you would like to know more about Audioverse or if you'd like to listen to more sermons, please visit www.audioverse.org

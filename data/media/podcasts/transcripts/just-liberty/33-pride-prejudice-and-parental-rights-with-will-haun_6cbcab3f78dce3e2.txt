@@ -1,0 +1,493 @@
+[00:00:15] Alan Reinach: Welcome to Just Liberty, where justice and liberty meet.
+[00:00:20] I'm Alan Reinach, president of the Church State Council, and I'm here
+[00:00:25] with my co host Bettina Kraus, editor of Liberty Magazine, and together
+[00:00:30] We're attempting to take back liberty from the political extremes
+[00:00:36] and talk about political extremes.
+[00:00:39] Our story today is a doozy.
+[00:00:42] Bettina Krause: Absolutely.
+[00:00:43] Alan Reinach: Would you go ahead and introduce our guest?
+[00:00:45] Bettina Krause: We're delighted to welcome to the show, William
+[00:00:47] Hahn, who is senior counsel at the Beckett Fund for Religious Liberty.
+[00:00:52] And this is an amazing law firm because it Uh, advocates on behalf of not just
+[00:00:59] one particular denomination or one religious group, but of all Americans,
+[00:01:04] uh, regardless of what they believe.
+[00:01:06] And it advocates for first amendment freedoms of religion.
+[00:01:10] Um, and you know, we are just delighted that you have made the
+[00:01:14] time to be on the show today Will.
+[00:01:17] William Haun: No, thank you.
+[00:01:17] It's my pleasure to be here.
+[00:01:19] Bettina Krause: So, the case that we're going to talk about today, it
+[00:01:21] caught my eye because so, so often when we talk about, um, conflicts between
+[00:01:27] parental beliefs and school curricula, the solution seems very difficult,
+[00:01:35] but it seemed in this instance that the solution was pretty obvious.
+[00:01:40] So, tell us, take us back to the beginning of this case.
+[00:01:43] How did it end up as, as this lawsuit?
+[00:01:47] William Haun: Sure, you're right that there is a kind of obvious solution here.
+[00:01:51] Let me try to introduce it this way.
+[00:01:54] In nearly all of the country, 47 out of 50 states, It is well established that
+[00:02:01] parents, precisely because they are the first teachers of their children and
+[00:02:05] the family is the first society, that when it comes to complex and sensitive
+[00:02:10] issues around gender and sexuality, that schools have to tell parents when
+[00:02:16] they're going to instruct children on those kinds of sensitive issues.
+[00:02:19] and provide the parents an opportunity to opt their children out of any
+[00:02:23] instruction that might infringe on their religious upbringing.
+[00:02:28] As I said, this is standard practice in 47 out of 50 states, and the three
+[00:02:34] that don't speak to that directly simply don't speak to the issue at all, so it's
+[00:02:38] not even like they go the other way.
+[00:02:40] Um, Montgomery County, Maryland was a part of that national consensus
+[00:02:44] for a long while, and not only on the issues of gender and sexuality,
+[00:02:49] but its public schools allowed for religious based opt outs to every
+[00:02:54] kind of instruction in its curriculum.
+[00:02:56] Halloween parties, Valentine's Day parties, music class, you
+[00:03:00] could receive alternative reading assignments if something were to
+[00:03:03] violate your religious upbringing.
+[00:03:06] Um, but, and even as to the books that are at issue here.
+[00:03:10] Uh, starting last year, or now in 2023, uh, Montgomery County Public Schools
+[00:03:15] set forth a series of books, which we call the Pride Storybooks, into its
+[00:03:20] elementary school curriculum, starting at pre K, which is meant to introduce
+[00:03:25] children to gender transitions, celebrate playground same sex romances, walk a
+[00:03:31] pre K student through a pride parade, help them identify lip rings and
+[00:03:36] underwear and sex work, and a sex worker.
+[00:03:39] All starting at four years old, and then also start, starting in third grade,
+[00:03:44] starting to talk to your parents about how to have a gender transition discussion.
+[00:03:49] And along with the books also came, uh, discussion guidance that
+[00:03:53] the board set forth to teachers to encourage, uh, teachers how
+[00:03:57] to have certain conversations.
+[00:03:59] So for example, if a child were to raise his hand and say, after reading
+[00:04:04] one of the books, I thought if you're born a boy, you're a boy, and if
+[00:04:07] you're born a girl, you're a girl.
+[00:04:09] The teacher is encouraged to say, that's hurtful, uh, that's, that's offensive, but
+[00:04:16] no one actually really knows who you are.
+[00:04:18] Doctors are just making a guess when you're born.
+[00:04:21] Only you really know.
+[00:04:23] Inside for, uh, the for almost the first year that these books were in
+[00:04:30] the Montgomery County Public School curriculum, consistent with that national
+[00:04:34] consensus and what Montgomery County does on every other aspect of its
+[00:04:38] curriculum, it told parents in advance when these books were going to be read.
+[00:04:42] And it provided an opportunity for parents to opt their children out of
+[00:04:46] those discussions and the reading.
+[00:04:48] But then, for reasons that were never publicly explained in March of 2023,
+[00:04:53] the board simply announced that in going forward in the new school year,
+[00:04:57] so the school year we're currently in, there would be no more advance notice to
+[00:05:01] parents when these books were being read.
+[00:05:03] In fact, parents would never be allowed to know even after the
+[00:05:06] fact if the books were read.
+[00:05:08] And there would obviously be no more ability to opt your children
+[00:05:11] out of reading or discussing them.
+[00:05:13] A number of our parents instead were told that if you would like to read the
+[00:05:17] book, and you can pre teach it to your child, uh, you're welcome to do that.
+[00:05:22] Totally glossing over the fact that for many of these families, introducing this
+[00:05:27] kind of content to a four year old or a five year old violates their religious
+[00:05:32] beliefs and their authority as parents.
+[00:05:34] So, a variety, a religiously diverse coalition put, uh, sued Montgomery County
+[00:05:39] Public Schools not to take the books out of the curriculum, not to ask the county
+[00:05:44] to adopt another curriculum of books, but simply to restore their ability to know
+[00:05:49] what their children are learning and to opt their children out of instruction
+[00:05:53] that violates their religious beliefs.
+[00:05:55] Alan Reinach: So Will, the first question I have is, both nationally
+[00:06:00] and locally, is the opt out privilege only based on religion?
+[00:06:06] Because with this curriculum, I think that there are a lot of parents who
+[00:06:11] don't necessarily profess a particular religious basis for objecting.
+[00:06:17] Who would find it objectionable?
+[00:06:20] William Haun: Right.
+[00:06:21] So, uh, there are definitely, the consensus I mentioned, the national
+[00:06:25] consensus, simply respects the authority of parents to direct
+[00:06:30] their children's upbringing.
+[00:06:31] And certainly when you're talking about an issue as complex and sensitive
+[00:06:35] as gender identity and sexuality, it goes to a child's self understanding.
+[00:06:39] Of course the parents have a preeminent role.
+[00:06:42] in those kinds of areas.
+[00:06:44] Uh, the law is most, I would say, deeply established when it comes to
+[00:06:48] religious upbringing, and certainly this touches on that directly.
+[00:06:52] But yes, we have parents who have made the point precisely that just as a matter of
+[00:06:56] anthropology, I mean, this is not how they are going to be directing their children's
+[00:07:01] understanding of the human person.
+[00:07:03] Bettina Krause: You know, so, so just to clarify, these parents are not
+[00:07:06] asking for these books to be removed.
+[00:07:10] Is that correct?
+[00:07:11] William Haun: That's right.
+[00:07:11] Right.
+[00:07:12] That's absolutely right.
+[00:07:12] I mean, the point of this lawsuit.
+[00:07:15] is to vindicate, as I said, and to restore that right to notice and opt out that
+[00:07:21] the county itself already acknowledged for the parents until March of 2023.
+[00:07:26] Um, now the democratic process where you run for school board and have
+[00:07:31] debates about what should be in the curriculum, I mean, that's a separate
+[00:07:34] question, but in terms of what the courts do and what this lawsuit is about.
+[00:07:39] This is about restoring that right, uh, for parents to know what their children
+[00:07:43] are learning and to opt their children out of religiously violative instruction.
+[00:07:49] Alan Reinach: You know, it's, it strikes me that we think too often of religious
+[00:07:55] liberty as, as kind of a very sort of national or global type of issue.
+[00:08:01] But really when it comes down to it, so often, uh, these challenges are, you know,
+[00:08:09] struggled through at a very local level.
+[00:08:12] Here you've got a county in a state, a county school board and a county policy.
+[00:08:19] And the battle for religious freedom here within the county.
+[00:08:24] William Haun: Yeah.
+[00:08:24] Well, it's a great point.
+[00:08:25] Um, Montgomery County is the most religiously diverse county
+[00:08:29] in the United States of America.
+[00:08:31] Really?
+[00:08:31] And it has around, yes, and it has around 160, 000 students
+[00:08:36] in all of its public schools.
+[00:08:38] I actually lived in the county for seven years.
+[00:08:40] It's huge.
+[00:08:41] Um, and so there is an opportunity here for the county.
+[00:08:47] To set a national example, a positive one.
+[00:08:49] Uh, it's a county that has many immigrants.
+[00:08:52] It's a county that has very broad religious accommodations.
+[00:08:55] Like I mentioned throughout its school curriculum and
+[00:08:58] accommodations that even applied to these books until March of 2023.
+[00:09:02] So it's really unfortunate.
+[00:09:04] But the national example of the county setting is this one, when it could be
+[00:09:08] setting one that reflects, uh, as the Supreme, or as Justice Alvito put it,
+[00:09:12] the spirit of practical accommodation that, uh, is a response to the, just the
+[00:09:17] fact of pluralism in the United States.
+[00:09:20] Bettina Krause: And that really goes to my next question, which
+[00:09:22] is what, what are the reasons that are being given for this sort of.
+[00:09:28] Digging the heels in and refusing to restore the opt out provision
+[00:09:33] is, you know, is there a stated reason why this, this clearly easy
+[00:09:39] solution is, is not being embraced?
+[00:09:43] William Haun: Well, like I said, when the opt outs were withdrawn, there
+[00:09:46] was no public explanation as to why, but what, uh, the county has said
+[00:09:51] in court is they've acknowledged the administ, they've said that there
+[00:09:55] would be administrative difficulties.
+[00:09:58] With the opt out, essentially the theory is we can't allow opt outs because
+[00:10:02] too many people would want to opt out.
+[00:10:05] Now, setting aside a lack of self awareness in a policy
+[00:10:09] like that, um, there's just simply no evidence behind that.
+[00:10:14] Like I said, there were opt outs to these books for the better
+[00:10:18] part of a year, and there wasn't any kind of Argument like that.
+[00:10:22] And moreover, as I mentioned, the national consensus about opting
+[00:10:26] out of sexuality instruction in general, Maryland law requires.
+[00:10:31] That if you want to opt out of these discussions and say the sex
+[00:10:35] ed portion of the health class, the public schools have to honor that.
+[00:10:39] They must do it.
+[00:10:41] And so we're in this kind of awkward situation now where if a senior or
+[00:10:46] junior in high school wants to opt out of a discussion about gender identity
+[00:10:51] in sex ed, Maryland law requires the Montgomery County honor that opt ed.
+[00:10:55] But if a four year old or a five year old is going to have a discussion
+[00:10:59] about gender identity in English language arts, they can't opt out.
+[00:11:03] And this does not make any sense.
+[00:11:06] Alan Reinach: So, Will, I, I gather, uh, that the case is before,
+[00:11:11] well, you've asked for the case to be heard by the Supreme Court.
+[00:11:15] The Supreme Court has not decided.
+[00:11:18] Uh, that suggests to me that the lower courts have ruled in favor
+[00:11:23] of Montgomery County and have said, Oh no, this doesn't really violate
+[00:11:28] the religious freedom of parents.
+[00:11:29] We're not telling the parents how to practice their religion
+[00:11:33] or what to teach their children.
+[00:11:35] Uh, so talk to us a little bit about what the lower courts did.
+[00:11:41] Uh, and, and where they got religious freedom wrong here.
+[00:11:45] Sure.
+[00:11:46] William Haun: Yeah, so you are right that both, uh, lower courts,
+[00:11:49] although with a dissent in the Fourth Circuit, uh, sided with the county.
+[00:11:54] And the basic logic of the court's decisions is that In order for the
+[00:11:59] parents religious exercise to be burdened, their children need to
+[00:12:04] actually not only have had the books be read to them, but also be forced
+[00:12:08] by their teachers to agree with them.
+[00:12:11] This is rather unusual reasoning, because what it's basically waiting for
+[00:12:16] is for a four year old or a five year old to be forced to take a position
+[00:12:21] on rather complex and sensitive issues like gender identity and sexuality
+[00:12:25] and then voice an opinion on it.
+[00:12:28] I'm not sure people who've ever interacted with four or five year olds can recall
+[00:12:32] discussions occurring like that.
+[00:12:34] Uh, but, but, but even setting aside the common sense point, legally it's
+[00:12:39] problematic, because the entire point of a Bill of Rights and the entire point
+[00:12:45] of the kind of relief we've asked for here, which is called a preliminary
+[00:12:48] injunction, which is you stop potentially unlawful conduct before the harm happens
+[00:12:54] so the court can actually figure out who's right and who's wrong without a
+[00:12:57] change in the underlying circumstances.
+[00:13:00] The whole logic behind that is you don't have to sit around and wait
+[00:13:04] until the toothpaste comes out of the tube before a court does something.
+[00:13:08] But as far as Montgomery County is concerned, we do have to sit around
+[00:13:12] and wait until the children's innocence is destroyed and the parents religious
+[00:13:17] liberty is violated, and then we'll decide whether or not they even had a
+[00:13:21] right to vindicate in the first place.
+[00:13:24] But at that point, the damage is done.
+[00:13:26] So you don't sit around and wait.
+[00:13:28] That's not how this works.
+[00:13:29] Fundamental rights work.
+[00:13:30] That's not how the courts work.
+[00:13:33] Alan Reinach: Well, but beyond that, I mean, so you're, your
+[00:13:37] response has to do with like the preliminary injunction process.
+[00:13:43] The county is also arguing fundamentally there's no violation of religious
+[00:13:47] freedom here to, uh, to teach the kids something that the parents, you know,
+[00:13:54] say violates their religious beliefs.
+[00:13:56] Can you speak to, to that issue and why that.
+[00:13:59] really is a violation of religious freedom.
+[00:14:02] William Haun: Right.
+[00:14:03] Their view is that they can expose your child once they get dropped off at public
+[00:14:08] school, or he or she gets dropped off at public school to virtually anything,
+[00:14:12] as a opposing council told the district court, once professional educators select
+[00:14:16] a curriculum, there's no free exercise claim, uh, that kind of surrendering
+[00:14:22] of your rights to the government.
+[00:14:25] is, is artificial.
+[00:14:26] It's not actually what goes on here.
+[00:14:28] Parents, public schools do have authority, but they have authority
+[00:14:31] that's delegated from the parents.
+[00:14:33] It's called authority in lieu of the parents.
+[00:14:36] And that only makes sense when you are actually operating in lieu of the parents.
+[00:14:41] But the entire premise of Montgomery County's policy here is to exclude the
+[00:14:46] parents from ever even knowing about what their children are learning.
+[00:14:51] So how can you say that you're operating in lieu of the parents when
+[00:14:54] you won't even tell them, you won't even give them a straight answer as
+[00:14:58] to whether these books are being read?
+[00:14:59] Parental exclusion is not operating in lieu of the parents.
+[00:15:04] Bettina Krause: So Will, um, what happens as a practical matter
+[00:15:08] if the Supreme Court denies, uh, says it will not hear this case?
+[00:15:14] What options do the parents have at that point?
+[00:15:18] William Haun: Yeah, if that does happen, we'll be sent back down to the trial court
+[00:15:23] where the county has asked the district court to dismiss the case completely.
+[00:15:27] We have opposed that because there are paths forward that the court
+[00:15:31] of appeals left for us to try to show the coercion that is happening
+[00:15:36] in the classroom with the books.
+[00:15:39] So we articulated what those paths might be and then it would be up to the district
+[00:15:43] judge to make that call and potentially we could have appeals beyond that point.
+[00:15:50] Alan Reinach: I'm, I'm still stuck on the idea that you give up your First Amendment
+[00:15:55] rights when your kid goes to school.
+[00:15:59] And I'm thinking about back in the Vietnam War era, there was a case,
+[00:16:03] I think it was called Tinker, about wearing, uh, protest armbands.
+[00:16:08] Black armbands, right?
+[00:16:09] Uh, protesting against the war.
+[00:16:12] And the Supreme Court said, yeah, you have a right to do that.
+[00:16:15] I mean, we've, we've acknowledged that students have
+[00:16:19] constitutional rights in school
+[00:16:22] William Haun: for decades now, right?
+[00:16:24] Well, that's right.
+[00:16:25] Students certainly do.
+[00:16:26] And the argument here is that somehow that doesn't extend to their parents,
+[00:16:32] even though all of the authority that the schools possess is dependent
+[00:16:36] upon a delegation from the parents.
+[00:16:39] And as, uh, Justice Alito said in a controlling opinion for
+[00:16:42] the Supreme Court, Morse v.
+[00:16:43] Frederick, it is a dangerous fiction to presume parents simply outsource to the
+[00:16:49] government, which is, that's what we're talking about with public schools, we're
+[00:16:52] talking about just an agent of the state, their authority to give their own children
+[00:16:57] any political, religious, ideological message that they want to hear.
+[00:17:01] That is simply not.
+[00:17:03] Part of the bargain with public schools, public schools are supposed to partner
+[00:17:06] with the parents in the education of their children and not impose
+[00:17:12] upon them the ideology of the day,
+[00:17:14] Bettina Krause: you know, the whole issue of Education has become such a
+[00:17:18] flashpoint for many of these issues not just in Montgomery County, Maryland, but
+[00:17:23] across the nation You know as someone who has engaged with this case What
+[00:17:29] would you say would be best practices for parents who find themselves in a
+[00:17:33] situation where they have a Religious objection to something that is being
+[00:17:38] taught to their elementary school child.
+[00:17:41] William Haun: Yeah You know, I am blown away truthfully by the courage of our
+[00:17:46] clients These are clients who, uh, sacrifice greatly for their children's
+[00:17:52] education, that want to see their public schools, which they pay taxes to support,
+[00:17:58] uh, to be the best that they can.
+[00:18:01] And so they are active in their public school meetings.
+[00:18:05] They are active in emailing and corresponding with their
+[00:18:08] teachers and school officials.
+[00:18:10] And I think that's really the first best line of defense,
+[00:18:13] is just open communication.
+[00:18:15] Because, honestly, one of the things that's just so unfortunate about the
+[00:18:18] record here is that the teachers of the students, in many cases, really
+[00:18:25] wanted to accommodate the parents.
+[00:18:27] And really tried to work with the parents to come up with reasonable
+[00:18:32] arrangements, even with the board policy.
+[00:18:34] There's a memo in this case that those principals, the elementary school
+[00:18:38] principals of Montgomery County Public Schools put together and said, Look,
+[00:18:43] this curriculum is going to be dismissive of children's religious beliefs.
+[00:18:48] It's going to shame.
+[00:18:49] Children who disagree and it's going to cut out the parents
+[00:18:53] from parts of their education.
+[00:18:54] You really shouldn't do this.
+[00:18:56] That's what the principles, like the principles, you put that
+[00:18:58] together and told the board that.
+[00:19:01] Didn't matter.
+[00:19:02] So, you know, that's really, I think, at the ground level, at the human
+[00:19:07] level, there is, between parent and teacher, there's still plenty of room
+[00:19:11] for a kind of constructive partnership.
+[00:19:14] Uh, and hopefully that can be the basis for a better outcome.
+[00:19:19] Alan Reinach: So, you know, your last comment, Will, raises
+[00:19:23] for me, um, interesting kind of legal explorations here, because
+[00:19:30] we talk about parental rights.
+[00:19:32] We talk about free exercise, the rights of parents, you know, in
+[00:19:36] terms of their own religion and directing the religion of the kids.
+[00:19:40] But there's also the Establishment Clause that I think at a minimum says that
+[00:19:46] the state and its institutions can't act in a way that is overtly hostile.
+[00:19:51] to people's religion.
+[00:19:53] And, and what these principles are acknowledging is that this policy
+[00:19:58] is overtly hostile to the religious values and beliefs of, of many
+[00:20:04] families in, in the community.
+[00:20:06] I, I'm, I'm going to be in court this afternoon on a case arguing the very
+[00:20:11] same issue in a very different context about, you know, the establishment clause
+[00:20:16] does not permit Hostility to religious beliefs is, is that, um, something
+[00:20:22] that has been part of this case at all?
+[00:20:24] Or, or at least do you agree that That there is that offense, that the
+[00:20:29] notion of separation of church and state means that the government can't
+[00:20:33] be directly hostile to our beliefs.
+[00:20:37] William Haun: Certainly if the, you know, if the school board is, you know,
+[00:20:41] trying to do things to exclude religious perspectives about the human person's
+[00:20:45] sexuality from discussion, and the principal's memo says this is going to
+[00:20:49] be dismissive of religious beliefs, yes, that does indicate hostility, and that
+[00:20:54] is inconsistent with Our traditions, I mean, and there are establishment
+[00:20:58] clause cases that have made similar points, and we've made the point here
+[00:21:03] with regard to the hostility from a free exercise standpoint, when this
+[00:21:07] curriculum was being put together, there were really unfortunate statements made.
+[00:21:12] By, uh, county officials, uh, one school board member accused
+[00:21:18] parents of, or a child of parroting the dogma of her parents.
+[00:21:22] Another, uh, county official referred, uh, lumped in these parents with white
+[00:21:28] supremacists and xenophobes simply because they wanted to direct their
+[00:21:33] children's religious upbringing.
+[00:21:35] The same school board member I mentioned said that if you want, basically, if
+[00:21:39] you want to opt your children out of the kindergarten reading of This book
+[00:21:42] about pride parades, that's just telling your child, here's another reason to
+[00:21:46] hate a person as if there just could not be a serious reason why these
+[00:21:51] parents would want to direct their own children's religious upbringing,
+[00:21:55] particularly when we're talking about four year olds, five year olds, highly
+[00:21:59] impressionable young children who instinctively trust authority figures.
+[00:22:04] I mean, that is, that kind of commentary is really unfortunate.
+[00:22:09] Bettina Krause: You know, there's a massive irony here because this curriculum
+[00:22:13] is, is clearly designed to promote.
+[00:22:17] inclusivity and to, um, you know, to help students, um, kinder to others.
+[00:22:26] And yet it is fostering the kind of inclusivity, which is actually hostile
+[00:22:31] to many members of that community.
+[00:22:35] You know, and it speaks to me of a larger issue that we face with
+[00:22:38] religious liberty these days, which is the accusation that it is merely
+[00:22:43] a cover for religious bigotry.
+[00:22:45] And it seems to me that we, as, you know, the magazine I edit, Liberty Magazine, you
+[00:22:51] know, the, the cases that you deal with.
+[00:22:55] One of our major goals needs to be to help people understand that
+[00:22:59] this is not mere religious bigotry.
+[00:23:03] William Haun: Well, I think an important way to illuminate that
+[00:23:06] is think about what the stakes are in these religious freedom cases.
+[00:23:11] Ultimately, what we're talking about is does this, does the civil government, does
+[00:23:16] the state, Does that get to be the only thing in all of society that gets to tell
+[00:23:21] you here morally is what the right answer to these ultimate difficult questions are?
+[00:23:27] Is that really the only entity in society that gets to say anything about that?
+[00:23:31] And then, and you're free maybe in the privacy of your own home, definitely not
+[00:23:36] when the children are around though, to whisper quietly a different point of view?
+[00:23:41] Are we going to treat religion like smoking, as if it's just something
+[00:23:44] that is just a social outcast?
+[00:23:47] That you definitely can't do in public and probably not when the children are around.
+[00:23:51] Like, is that, is that what we think of any other entity in society that
+[00:23:56] might say, Actually, here's what I think about this ultimate question.
+[00:24:00] And when we're talking about the authority of parents, I mean, that's
+[00:24:03] really kind of amazing because the parents are the first society.
+[00:24:06] They're the first teachers.
+[00:24:08] The schools wouldn't exist without them.
+[00:24:12] Alan Reinach: Well, the problem is, I see it, Will.
+[00:24:15] Is that for those who are purely secular, uh, religion really is just,
+[00:24:21] um, you know, either a harmless myth or very, very dangerous, um, you know,
+[00:24:28] cause of so many wars and violence throughout human history that there's
+[00:24:33] no reason to respect religious freedom.
+[00:24:37] Uh, but obviously for those of us.
+[00:24:39] who have an experience of faith, uh, we resonate with the things that James
+[00:24:45] Madison wrote about how religion is wholly exempt from cognizance by the
+[00:24:54] government, because it's a duty that we owe to our creator, which precedes any
+[00:25:00] obligations we have to civil society.
+[00:25:03] William Haun: Well this is the thing, right, uh, and I think even a pure,
+[00:25:07] I mean, Montgomery County, Maryland is not going to be confused with.
+[00:25:11] Texas, anytime soon.
+[00:25:12] But even, but even, even there, like I said, this is the most religiously
+[00:25:18] diverse county in the nation, and out of respect for their neighbor,
+[00:25:21] they had some of the most robust religious accommodation policies that
+[00:25:25] you could ask for in a public school.
+[00:25:27] So, I don't think that, you know, you necessarily have to take a particular
+[00:25:32] vision of religion and in order to be committed to religious freedom, I think
+[00:25:37] the county Is an evidence of that to some degree but to your point, um, this
+[00:25:42] gets to a very fundamental question Which is ultimately if our rights
+[00:25:47] don't come from a higher power than the state then where do they come from?
+[00:25:52] If they just come from the state, why can't the state take them away?
+[00:25:58] And if, now you may be okay with the fact that they're taking mine away
+[00:26:02] today because you don't like how I'm going to exercise my rights, but what
+[00:26:05] happens when turnabout becomes fair play?
+[00:26:08] I've, I've yet to hear a good answer to that.
+[00:26:11] Bettina Krause: No, absolutely.
+[00:26:11] I mean, democracy is not a good way to protect fundamental human rights.
+[00:26:17] The will of This is why
+[00:26:19] William Haun: we have a Bill of Rights, right?
+[00:26:20] I mean, this is why we don't get to vote away the freedom of speech with 51 49.
+[00:26:25] Um, this is, it takes much more than that.
+[00:26:28] Alan Reinach: Well, and this is why your organization and, uh, the Seventh
+[00:26:32] day Adventist advocacy for religious freedom acknowledges and protects
+[00:26:37] the rights of people of all faiths.
+[00:26:40] And we don't just advocate for our own rights, because, yeah, we
+[00:26:44] recognize that if you lose your rights, then my rights, um, come next.
+[00:26:49] William Haun: Yeah, I mean, the Becket Fund takes its bearings from the Second
+[00:26:52] Vatican Council's Declaration on Religious Freedom, Dignitatis Humanae, and it, that
+[00:26:58] document speaks in terms of the civil power, the civil government, saying, look,
+[00:27:04] when it comes to the ability to direct people's religious duties, the civil power
+[00:27:08] simply has no authority in that area.
+[00:27:11] Uh, it simply does not.
+[00:27:12] That is an authority that resides.
+[00:27:14] In a higher sphere and in our kind of society a society that has always been
+[00:27:19] a pluralistic society And a society that only has in the civil sphere
+[00:27:24] just that temporal power, there's just no authority over religion.
+[00:27:30] So that has to be left to the higher sphere.
+[00:27:32] Bettina Krause: And that is a good note on which to end our conversation.
+[00:27:35] Um, I have so enjoyed this, um, conversation.
+[00:27:39] And we will be thinking of the progress of the case that you're
+[00:27:42] involved with, Mahmood versus Taylor.
+[00:27:46] Um, and we will be thinking of you also as you engage in many, many
+[00:27:50] important religious liberty cases in, in the coming months and years.
+[00:27:55] So thank you so much, Will, for being with us today.
+[00:27:58] Alan Reinach: No, thank you.
+[00:27:59] It's my pleasure.
+[00:28:00] But Tina, after listening to this story, it's no wonder that there
+[00:28:04] is such a backlash on the right against the excesses on the left.
+[00:28:12] You know, I mean, I remember back when I was still in New York, back in, in the
+[00:28:17] early nineties, there was a big stake.
+[00:28:21] Over a book called Heather Has Two Mommies that was being introduced in kindergarten.
+[00:28:26] We're way beyond that now with what's happening in, in
+[00:28:30] Montgomery County, Maryland.
+[00:28:32] Bettina Krause: Absolutely.
+[00:28:33] When I read the facts of this case, Alan, I mean, I thought, is this a joke?
+[00:28:38] This has to be a joke.
+[00:28:40] In terms of the utter, um, refusal of the school officials
+[00:28:46] to compromise on their agenda.
+[00:28:49] And clearly, it is an ideological agenda in this case.
+[00:28:54] Otherwise, a common sense compromise would be welcomed.
+[00:29:00] By all.
+[00:29:01] But clearly this is, uh, an agenda that's been driven, I'm guessing, by, you know,
+[00:29:06] two or three individuals on that school board who just simply will not give way.
+[00:29:11] And that is unfortunate.
+[00:29:12] It's unfortunate not just for those kids and for the parents involved,
+[00:29:16] but also for our national discourse about these really difficult issues.
+[00:29:22] Alan Reinach: Well, the hubris, it strikes me, for people to
+[00:29:27] say, I have a right to impose.
+[00:29:31] My ideology on other people's kids and, and to, you know, to fight
+[00:29:38] for that, that level of intolerance is really quite astonishing.
+[00:29:45] Bettina Krause: It's ironic because people often accuse religious folk of
+[00:29:49] being zealous and refusing to compromise.
+[00:29:53] Well, that level of, of zeal is also evident on the left.
+[00:29:58] And it is a human failing to think that you are right, I am right, and my point
+[00:30:04] of view should prevail, come what may.
+[00:30:06] It's a good lesson to all of us to take other people's
+[00:30:11] objections and beliefs seriously.
+[00:30:15] And to really engage with them with a little bit of humility.
+[00:30:20] Alan Reinach: You know, it's, it's funny you use the term humility because that's
+[00:30:24] just what was going through my mind.
+[00:30:26] The most important lesson I learned in law school from a very successful
+[00:30:33] accomplished professor was humility.
+[00:30:37] The willingness to turn over an argument and look at it from many different
+[00:30:41] points of view and not assume that it's Your view of the facts and of the
+[00:30:47] law is correct, and that's a really important quality to be a good lawyer.
+[00:30:54] Well, it's a, it's a good quality, uh, for life, I think.
+[00:30:58] The Bible certainly agrees.
+[00:31:00] Bettina Krause: I was doing an interview, Alan, just the other day
+[00:31:02] with Professor Anazu, John Anazu, from Washington, uh, University in St.
+[00:31:07] Louis, and he's written a book on how to disagree, how to disagree, or learning
+[00:31:12] to disagree, I think the name is.
+[00:31:14] And he made exactly the point that you just made, that when he teaches
+[00:31:18] his law students, he tells them, you can't just go into the courtroom
+[00:31:22] and say, the other side has a stupid argument and they deserve to lose.
+[00:31:27] You actually have to go and you have to closely examine the other side's
+[00:31:31] argument, and you have to take it seriously, and you have to engage with
+[00:31:35] it, and then you have to go into court and say, the other side has a good
+[00:31:39] argument, but mine's better, here's why.
+[00:31:43] And, and I think that's a great lesson for us, I think.
+[00:31:47] Alan Reinach: Well, and, and that's what I'm trying to do with, uh,
+[00:31:50] a case that, uh, I'm going to be in court on this very afternoon.
+[00:31:55] Oh, really?
+[00:31:55] To engage with their argument, which, and my perception was,
+[00:31:59] they were not engaging with mine.
+[00:32:03] Bettina Krause: Well, good luck with that, Alan.
+[00:32:05] Hope, hope it goes well.
+[00:32:06] And thank you for joining us today.
+[00:32:08] And until next time, I'm Bettina Kraus, together with Alan Reineck.
+[00:32:12] And remember, eternal vigilance is the price of liberty.

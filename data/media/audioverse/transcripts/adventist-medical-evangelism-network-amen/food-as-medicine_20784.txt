@@ -1,0 +1,762 @@
+[00:00:00] I'm a physician and those of us that went to medical school, I realize that there are others here that didn't go to medical school, but those of us that went to medical school spent a lot of time in medical school learning things that we no longer remember.
+[00:00:13] Dr.
+[00:00:13] Small is here, he's a surgeon, but if you ask me any anatomical question, I think I'd be hard pressed to give an answer.
+[00:00:19] But we have to study all those things.
+[00:00:20] But certainly we have to study, you know, things like beriberi, biochemistry and so forth.
+[00:00:28] And we don't remember anything like that.
+[00:00:30] I've never seen a case of beriberi.
+[00:00:31] Has anybody ever seen a case of beriberi?
+[00:00:33] You have.
+[00:00:33] Must have been in the mission field someplace.
+[00:00:35] Here in the States?
+[00:00:37] Alabama.
+[00:00:37] Alabama, okay, well that would be possible.
+[00:00:38] That's sort of a mission field, I agree.
+[00:00:41] But you know, we do treat things like hypertension and diabetes and coronary artery disease and stroke and gout and those kinds of things.
+[00:00:50] And that's what we really need to look at.
+[00:00:53] The reason that's significant is that if you look at this data, In the United States, if the 10 most common causes of death, and this was actually reported from up to 2016, but beyond it's the same, if you look at that, the top 10 causes, 5 of them at least are related to our dietary and food choices.
+[00:01:17] And then if you look for risk factors for chronic disease and deaths, it is dietary risk factors.
+[00:01:27] The magnitude of our food choices is really hardly realized.
+[00:01:30] It's not tobacco use, high blood pressure, or anything like that.
+[00:01:34] And this other slide brings it home even further.
+[00:01:38] This was published in the JAMA in 2018.
+[00:01:40] And what you see here actually is that it's not genetics or anything like that.
+[00:01:45] People say it's my genes that I have all these diseases, but we realize that overall it is related to suboptimal dietary choices.
+[00:01:53] So I think that's why this is really important.
+[00:01:56] The majority of practitioners, we spend a lot of our time mopping up the floor instead of shutting off the faucet.
+[00:02:07] And I get really frustrated when I see physicians who don't agree or believe that somehow turning off the faucet is really important.
+[00:02:17] What we're going to talk about this afternoon is how to shut off the faucet.
+[00:02:21] So let's just look at this paper.
+[00:02:23] This paper was published in May of this year.
+[00:02:26] In May of this year in the Lancet, this is actually done every year, the Global Burden of Health, this Global Burden of Disease Study.
+[00:02:36] This was published in May, but the data was from 1990 to 2017.
+[00:02:41] The collaborators on this particular project are from all over the world, And included places in the United States, like the Mayo Clinic and Harvard School of Public Health, some of the collaborators on this.
+[00:02:54] In the paper that they published in JAMA, excuse me, in The Lancet in 2019, what we aren't eating is killing us.
+[00:03:02] Dietary risks are responsible for 11 million deaths, 255 million disability adjusted life years, cardiovascular disease deaths were followed by cancers and type 2 diabetes mellitus.
+[00:03:16] These are diseases related to dietary choices.
+[00:03:19] And then what aren't we eating that's killing us?
+[00:03:22] Whole grains, fruit, and nuts in moderation.
+[00:03:25] I list those 3 things first, 1, 2, and 3, because those 2 are not the most significant dietary absences that are the cause of or associated with these diseases.
+[00:03:36] Additionally vegetables and seeds and too much salt.
+[00:03:39] Now look at this though.
+[00:03:41] So far as looking at a diet related deaths by country, in terms of the lowest death rates, the United Kingdom ranked 23rd above Ireland, which was 24th, and Sweden, which was 25.
+[00:03:56] The United States ranked 43rd behind Rwanda and Nigeria.
+[00:04:03] That's really significant.
+[00:04:05] Now, how many of you were aware of the study that was published in the Annals of Internal Medicine in October just this month, right?
+[00:04:13] And I write this, I said This is a contrary view.
+[00:04:16] The Analyst of Internal Medicine, for those who don't know, is really the signature journal in internal medicine, and it's actually also the publication from the American College of Physicians.
+[00:04:30] How many of you belong to the American College of Physicians, the ACP?
+[00:04:32] Well, I do.
+[00:04:33] That is the premier organization for internists, and so I belong to that organization.
+[00:04:39] So this is what this study said.
+[00:04:42] Unprocessed—I'll just tell you the title, go over this really quickly— unprocessed red meat and processed meat consumption, dietary guideline recommendations from Nutri-Rex Consortium.
+[00:04:53] What this recommended is that the panel suggests that adults continue current unprocessed red meat consumption.
+[00:05:03] It got a weak recommendation with low certainty evidence.
+[00:05:06] It also recommended that they continue current processed meat consumption, again, a weak recommendation, low certainty evidence.
+[00:05:15] What is significant about that is that the major thing that they looked at was preferences of people in terms of diet.
+[00:05:25] That was a major factor in these recommendations.
+[00:05:29] Additionally, They said that people don't change anyway, so let them go ahead and eat their stuff.
+[00:05:34] So that's really interesting, right?
+[00:05:38] So this is the challenges in nutrition science that we face.
+[00:05:42] The challenges in nutrition science are several.
+[00:05:45] I just want to read these quickly because we have so much interesting material to go over today.
+[00:05:49] The totality of the evidence includes randomized controlled trials, epidemiologic studies, cohort studies, case control studies, and case series and reports, as well as systematic reviews and meta-analyses.
+[00:06:02] So this is the type of data involved in nutrition science.
+[00:06:06] And when we go over the stuff today, all the studies we go over will fit under 1 of these categories.
+[00:06:12] Additionally, the prospective cohort studies are the strongest observational evidence because the intervention, which is the dietary exposure, precedes the development of disease.
+[00:06:23] So that's the reason that prospective studies are best.
+[00:06:26] Every year, patients are bombarded with the latest new miracle diet book that claims to promote health, affect weight loss, and reduce disease risks.
+[00:06:37] How many of you have to hear your patient say, I've got this thing, what do you think, doc?
+[00:06:40] Should I do this or not?
+[00:06:41] Right?
+[00:06:42] And you get really confused.
+[00:06:43] And so clinicians must have an understanding of the specific common attributes of healthy dietary patterns to appropriately assess the literature in this area.
+[00:06:54] If you don't really appreciate what the common dietary recommendations are, then we're going to kind of not do a very good job.
+[00:07:00] The last thing that's significant when you look at challenges in nutrition science is the funding source.
+[00:07:07] Oftentimes it's the private sector and that is significant.
+[00:07:11] Okay, who can tell me what city this is?
+[00:07:14] Besides my twin sister.
+[00:07:17] She just mouthed it to me.
+[00:07:19] Does anybody know where this is?
+[00:07:21] It's not Singapore.
+[00:07:23] It's not Chicago.
+[00:07:25] Anybody else?
+[00:07:25] Did I hear?
+[00:07:31] What did you say?
+[00:07:32] Hong Kong.
+[00:07:33] Hong Kong, no.
+[00:07:33] You know, a lot of you guys are on the right continent, but this is Bangkok.
+[00:07:39] And I show this picture just because this actually in the middle here is a river.
+[00:07:42] I wish I had a light and everything too, but This is the river that goes through the city of Bangkok.
+[00:07:48] For our 29th wedding anniversary, my husband and I went to Thailand last year.
+[00:07:53] Had the most amazing time on the planet.
+[00:07:55] You can't have a better time, anytime, anywhere.
+[00:07:57] It was amazing.
+[00:07:59] Now, I show you this, and my husband planned the whole trips.
+[00:08:01] He plans everything and he planned a first class trip that could not be reproduced by anybody.
+[00:08:07] He is awesome.
+[00:08:09] But I show you that city because I want to show you this.
+[00:08:12] Whenever you look at nutrition studies, what you're looking at is what does the overall skyline show.
+[00:08:20] You notice that some of the buildings are short, some of them are medium height, some of them are skyscrapers, right?
+[00:08:25] So as you look at the nutrition literature, what you look at is the overall skyline.
+[00:08:30] What is the strength and weight of the evidence?
+[00:08:32] That's what you're really looking at.
+[00:08:34] When each individual study comes out and you grab hold of it, you may want to look at other studies and say, how do these studies fit in with what is the body of the whole literature?
+[00:08:45] All right.
+[00:08:46] So what I'm going to cover is this, and this will only be in certain points here.
+[00:08:53] Consensus views on nutrition.
+[00:08:55] What do Americans, I was going to take Filipinos out, I gave this talk in Philippines a couple years ago.
+[00:09:05] And so I really, I made some adjustments, a lot of adjustments to it as literature has increased but we're going to talk about cardiovascular disease and insulin resistance and briefly hit on cancer.
+[00:09:17] In the interest of time, this material really takes probably a couple hours or so, hour and a half to go over.
+[00:09:22] So whatever we can get done in an hour, we're gonna cover that.
+[00:09:25] It's gonna be very fast-paced, and so it will be on PDF so people can get that.
+[00:09:30] And key points about macronutrients and so forth.
+[00:09:33] So what we're going to do is this works really nicely for a wide variety of audiences.
+[00:09:40] And so the framework we're going to look at this nutrition science is, the framework is going to be what we will call the red box foods, the yellow box foods, and the green box foods.
+[00:09:52] So what does that mean?
+[00:09:55] If you look at these studies, the red box foods, The weight of the evidence and the broad consensus is that these foods promote harm.
+[00:10:08] It is very difficult to find a paper that would say contrary to the fact that they produce harm.
+[00:10:14] The green box foods are foods where there's broad consensus in the literature that these foods are health promoting.
+[00:10:21] It's very difficult to find a study that would say that these foods are not health promoting.
+[00:10:26] The yellow box foods are where the controversy is.
+[00:10:29] The yellow box foods in fact are, they look good compared to the red box foods.
+[00:10:34] I'm going to point you out to something here very significant.
+[00:10:37] Boy, did I wish I had a pointer.
+[00:10:39] Anyway, I might have come unprepared.
+[00:10:41] But anyway.
+[00:10:42] Do you have any of these in there?
+[00:10:44] No, there's nothing.
+[00:10:45] I can use this I guess.
+[00:10:47] There we go.
+[00:10:48] I'll use this.
+[00:10:49] So when you look at these yellow boxes, this is just a little bit of an aside.
+[00:10:53] You see this right here, eggs.
+[00:11:00] The Dietary Guidelines Advisory Committee in 2015 said that, you know, this is the initial pass, they said that eggs are fine because dietary cholesterol ingestion affects the serum cholesterol very little.
+[00:11:17] It's usually saturated fat and trans fat.
+[00:11:19] So go ahead and eat eggs.
+[00:11:21] This was the initial statement.
+[00:11:23] With that, the media picked it up and said butter is back.
+[00:11:30] Well, when they finally published their 2015-2020 guidelines, they said, actually, we should limit that, we shouldn't eat it that much, right?
+[00:11:39] And then when you look at some studies in cancer on whole milk, and we won't be able to get to cancer, I'm pretty sure, but looking at whole milk, in January of 2018, in the journal Prostate, there was a study that was published that whole milk probably contributes to the recurrence of cancers and also if the man is obese.
+[00:12:03] So there's lots of stuff.
+[00:12:04] So these yellow box foods really are debatable.
+[00:12:08] What we know in America is that the majority of people derive the majority of their calories from red and yellow box foods.
+[00:12:19] That's where the majority of Americans spend their time eating.
+[00:12:23] So we're going to be looking at that.
+[00:12:27] First of all, we're going to look at processed meat.
+[00:12:32] Processed meat is any meat that has been done something to, cured, smoked, fermented, whatever.
+[00:12:37] It includes all those things, hot dogs, bolognese, sausage, all that stuff.
+[00:12:43] This is processed food.
+[00:12:47] Red meat is any mammalian muscle meat.
+[00:12:51] So pork is not the other white meat.
+[00:12:54] Any mammalian muscle meat is red meat.
+[00:12:57] Okay, we're gonna skip added sugar because it's fairly easy to go over, but refined grains.
+[00:13:05] Has anybody heard that carbs are bad for you?
+[00:13:08] OK.
+[00:13:09] Has everybody heard, don't eat carbs, carbs are bad?
+[00:13:12] This is 1 of my Soapbox items.
+[00:13:17] So first of all, what we're going to look at is the anatomy of a grain.
+[00:13:21] The anatomy of a grain, the grain has 3 parts, the bran, the germ, and the endosperm.
+[00:13:26] This is the whole grain.
+[00:13:28] On the left of, On my left, we see the whole grains.
+[00:13:34] You see the wonderful quinoa under pseudo grains?
+[00:13:38] Quinoa is botanically a seed, but functionally it's a grain.
+[00:13:43] So these are very excellent things.
+[00:13:45] And in their totality, you can see that if they have all these parts, that's a grain.
+[00:13:51] Now, the problem is if you deplete the grain of the bran and the germ, you end up with a very nutritionally depleted product, but just the endosperm, it has 80% less fiber and 80% less nutrients, okay?
+[00:14:07] So, how many of you think this looks like a wonderful slice of loaf of bread?
+[00:14:12] It looks good, doesn't it?
+[00:14:13] Right.
+[00:14:14] Okay, so What's the issue though with this loaf of bread?
+[00:14:16] Does anybody want to shout it out?
+[00:14:18] What's the issue with this loaf of bread?
+[00:14:20] Unbleached.
+[00:14:21] Unbleached, OK.
+[00:14:22] So this is a, when you see wheat bread, multigrain, 7 grain bread, this is a marketing trick to get you to think that this is healthy bread.
+[00:14:34] Now the question is how do I know?
+[00:14:35] What is this product?
+[00:14:37] If you see unbleached, enriched, that means that this they have taken out the good stuff by refining processes.
+[00:14:47] Now they've added back 7 grains to what they already depleted.
+[00:14:52] So you recognize that the only difference between that and white bread is that it's not bleached.
+[00:14:58] That's the only difference.
+[00:15:00] So what you're looking for is whole grain.
+[00:15:02] The first point I want everyone to take away from here is when you go to buy bread in the store, the first word you want to have after ingredient is the word whole.
+[00:15:16] Then you know you can buy it.
+[00:15:17] Whole.
+[00:15:19] Okay.
+[00:15:19] If it says whole, buy it.
+[00:15:21] If it says unbleached, don't buy it.
+[00:15:23] If it says enriched, don't buy it.
+[00:15:25] All right.
+[00:15:26] That's the first thing.
+[00:15:27] And I have a couple of stories.
+[00:15:28] So Why is it that carbohydrates have such a bummer app?
+[00:15:34] If you look at my left-hand side and your left-hand side and your right-hand side, on the left-hand side is green box foods.
+[00:15:43] On the right-hand side is red box foods.
+[00:15:48] And so why would you want to lump lentils with candy and say don't eat carbohydrate?
+[00:15:54] Or why would you want to lump fruit with Fruit Loops?
+[00:15:59] It doesn't work.
+[00:16:01] And so carbohydrates, what I try to do is to get people to stop saying carbohydrate and instead talk about whole grain or refined grain.
+[00:16:11] It's much more clarifying for people when they begin to appreciate that.
+[00:16:15] Now, ultra-processed foods.
+[00:16:19] These ultra-processed foods are industrially prepared.
+[00:16:23] They are scientifically engineered to keep people coming back for more.
+[00:16:28] Additionally, they are highly palatable.
+[00:16:32] Highly palatable.
+[00:16:33] How do I know?
+[00:16:38] I'm a human being.
+[00:16:39] That's how I know.
+[00:16:41] Now, at this point, I'm going to give everybody a spoiler alert.
+[00:16:50] There was a very nice article.
+[00:16:52] It was actually a viewpoint that came out.
+[00:16:55] Actually, this is great.
+[00:16:57] This came out in JAMA October 22.
+[00:17:01] Who can tell me what October 22 is?
+[00:17:04] It's the Great Disappointment.
+[00:17:06] On October 22, published in JAMA of this year, just more than a week ago, they published an article on PBMA.
+[00:17:15] Who can tell me what PBMA is?
+[00:17:18] Raise your hand if you can tell me what PBMA is.
+[00:17:22] Did I hear somebody?
+[00:17:24] Plant-based meat alternatives.
+[00:17:29] Guess which 2 products they picked, specifically in this article.
+[00:17:34] Who said that?
+[00:17:35] Mike Hawley.
+[00:17:36] Mike, have you ever eaten Moondrop grapes before?
+[00:17:40] These are delicious, so guess what?
+[00:17:42] You get the bag of moon drop grapes.
+[00:17:46] Thank you.
+[00:17:47] You're welcome, Mike.
+[00:17:49] I'm a big fan.
+[00:17:52] So guess what?
+[00:17:53] You're welcome, Mike.
+[00:17:53] So guess what?
+[00:17:54] The Impossible Burger and Beyond Meat, those are highly processed.
+[00:18:00] It is true they're using plant protein.
+[00:18:02] 1 is using soy, the other using pea, beyond meat is using pea, the Impossible Burger is using soy protein.
+[00:18:09] But these are highly processed food.
+[00:18:12] The upshot of it is, do not think that just because it's plant-based does not mean it's ultra processed and carries the same problems that the others do.
+[00:18:21] It's interesting.
+[00:18:22] Has anybody eaten an Impossible Burger?
+[00:18:25] Does anybody like an Impossible Burger?
+[00:18:27] I can't stand it.
+[00:18:29] I thought Something's wrong with this.
+[00:18:31] They add heme to it.
+[00:18:34] Now, we don't know if the heme that is dangerous, and we'll talk about it as we go along, is the heme in meat is dangerous.
+[00:18:41] We don't know if the plant heme is bad or not.
+[00:18:44] But we do know that heme iron causes cancer.
+[00:18:49] And so that impossible burger is impossible.
+[00:18:52] Don't eat it.
+[00:18:54] OK.
+[00:18:54] So these foods are highly palatable.
+[00:18:57] And my recommendation is the impossible burger not be eaten.
+[00:19:00] Now, this is what I was talking about, the Dietary Guidelines Advisory Committee.
+[00:19:05] The Dietary Guidelines Advisory Committee is a team of nutrition scientists.
+[00:19:10] Those nutrition scientists come together every 5 years to determine what should Americans eat.
+[00:19:15] Remember I told you about the egg situation that happened already?
+[00:19:18] When they published the guidelines right here, for example, they said a diet higher in plant-based foods such as vegetables, fruits, whole grains, legumes, nuts and seeds, and lower in calories in animal-based foods.
+[00:19:32] The media missed this fact and said, butter is back, eat eggs, no problem.
+[00:19:39] But it is more health-promoting and is associated with less environmental impact than is the current US diet.
+[00:19:45] Every 5 years these guidelines are published, and this was published, and we're due for a new set of guidelines in 2020.
+[00:19:52] Or, like this nutrition writer, eat food, not too much, mostly plants, and that's what we're supposed to do.
+[00:20:00] And this is a secular guy that wrote this.
+[00:20:02] So what is a plant-based diet?
+[00:20:05] I tried to get away from words like vegan and vegetarian because it is very varied, varied what they actually mean.
+[00:20:15] So plant-based diet means that 1 derives their calories, for the most part, from health-promoting foods.
+[00:20:24] They eat in the green box.
+[00:20:26] And it's anywhere from 80% to 100%.
+[00:20:30] And the plate then is prioritized in a green box food area.
+[00:20:35] And look at all those nice, wonderful things there that we get to eat.
+[00:20:39] Now, the Mediterranean diet.
+[00:20:40] Let me just say something about the Mediterranean diet.
+[00:20:42] And people think about this kind of thing.
+[00:20:44] We think about the Mediterranean diet.
+[00:20:47] The Mediterranean diet actually comes from 3 areas, Greece, Crete, and southern Italy.
+[00:20:55] And that particular geographic area, people recognize that that population of people had less access to health care, yet they lived longer and they had less chronic disease.
+[00:21:09] So people said, let's study these people and see what is it about them.
+[00:21:13] They have no health care.
+[00:21:14] They have no chronic diseases.
+[00:21:15] They're living longer.
+[00:21:17] And they discovered several things.
+[00:21:19] This diet is not homogeneous.
+[00:21:21] It changes by region.
+[00:21:23] So it's really an issue of geography and time that determines the Mediterranean diet.
+[00:21:28] So if you look at this here for example, Let me see if I can get this, find the pointer.
+[00:21:34] Can't find the pointer.
+[00:21:35] You know, you hate that.
+[00:21:36] Ah, there we are.
+[00:21:37] Okay, so based on traditional dietary patterns, these people, the food, They got points for eating grains, beans, fruits, vegetables, olive oil, fish, and a small amount of wine.
+[00:21:52] And they lost points if they ate meat, including poultry and dairy products.
+[00:21:58] There were 2 major trials.
+[00:22:00] 1 of them was the PREDIMED trial which is a primary prevention trial.
+[00:22:05] Is anybody familiar with the PREDIMED trial and the issues surrounding that study?
+[00:22:09] It was published in the New England Journal of Medicine like in 2016 or so and then it was republished again in 2018 because there were some issues with randomization.
+[00:22:19] Families were saying, hey, I'll just tack myself onto this and this group without being randomized to that particular group.
+[00:22:24] But the PREDIMED study, there were several arms.
+[00:22:27] 1 of them was nuts.
+[00:22:28] The other was olive oil.
+[00:22:29] The Leon Hart Study was a secondary prevention trial, and so that's really important.
+[00:22:35] So this is what was found.
+[00:22:38] There are 3 papers I'm just going to bring up here.
+[00:22:41] And especially when we look at this paper right here, when they deconstructed the results of the Mediterranean diet, what they found was that more plants, better outcomes, more meat, worse outcomes, and fish, olive oil, and alcohol were not the primary benefit.
+[00:23:01] In other words, the benefit was related to plant-based food, particularly this 1, when they decontrolled that adherence study in particular.
+[00:23:09] So that is really significant.
+[00:23:10] It's the plant-based products that which we, the benefit is derived from.
+[00:23:16] So that's really significant.
+[00:23:20] Here's a quiz.
+[00:23:21] Now, I'm going to have a show of hands, OK?
+[00:23:24] So which of the following is the number 1 source of calories among Americans age 2 and up?
+[00:23:31] OK, so sugar-sweetened beverages, OK, or some.
+[00:23:36] Dessert, OK?
+[00:23:40] We have 2 hands, my twin sister who's been to my lecture before ASI and okay and breads, bagels and rolls.
+[00:23:49] Okay, a couple for breads, bacon, and rolls.
+[00:23:51] And cheese and cheese products.
+[00:23:55] Okay, great.
+[00:23:56] Well the answer, do you like dates?
+[00:24:00] The answer is dessert.
+[00:24:03] It's dessert.
+[00:24:04] Okay, so you get some.
+[00:24:07] I love dates.
+[00:24:09] Thank you.
+[00:24:09] You're welcome.
+[00:24:11] Okay.
+[00:24:14] So the first thing then is grain-based desserts.
+[00:24:18] Cakes, cookies, pies, cobbler, sweet rolls, pastries, donuts.
+[00:24:23] I don't like donuts, but I like pie.
+[00:24:26] And I love cookies.
+[00:24:28] Almost any kind of cookie will do.
+[00:24:31] Okay, now what is number 2?
+[00:24:35] What do you suppose number 2 is?
+[00:24:38] All right, number 2 is breads.
+[00:24:41] Now, having said bread, I hate that it says bread.
+[00:24:45] It needs to say refined bread, right?
+[00:24:48] This is white bread and rolls, mixed grain bread.
+[00:24:51] That's that nice brown thing, that unbeefed and enriched on it.
+[00:24:54] And then flavored bread.
+[00:24:56] I don't know what that is.
+[00:24:56] Is that pumpkin bread?
+[00:24:57] I don't know.
+[00:24:58] And bagels.
+[00:25:00] Now, what is number 3?
+[00:25:01] What do you suppose number 3 is?
+[00:25:07] So who said, somebody said?
+[00:25:09] Cheese.
+[00:25:11] Cheese?
+[00:25:12] What is it, chicken?
+[00:25:14] It's chicken.
+[00:25:16] It's chicken.
+[00:25:19] How many chickens, no, no, no, How many chickens are eaten every hour by Americans?
+[00:25:29] Over a million chickens are eaten every hour.
+[00:25:32] Almost 25, 000 chickens are eaten every single day by Americans.
+[00:25:37] How many of you have ever seen a chicken truck?
+[00:25:40] You know the big thing going down the road?
+[00:25:42] And don't you want to like, rather than unleash all the cages and let the chickens out?
+[00:25:47] You really do.
+[00:25:48] And you see the feathers flying, are you feeling so sorry for those poor chickens?
+[00:25:52] It's terrible.
+[00:25:53] Chicken.
+[00:25:54] Americans eat a lot of chicken, okay?
+[00:25:57] What's number 4?
+[00:26:00] What did you say?
+[00:26:03] Sugar sweetened beverages.
+[00:26:06] Now what is number 5?
+[00:26:09] It's not cheese.
+[00:26:12] I heard it before in the room.
+[00:26:13] Someone said it.
+[00:26:14] Pizza.
+[00:26:15] Pizza.
+[00:26:16] See, it's pizza.
+[00:26:18] And pizza is in its own category.
+[00:26:22] So this is interesting.
+[00:26:23] If you look at this list here on the board, what we notice is that the majority of Americans are deriving their calories primarily, they are prioritizing their plates on red box foods and yellow box foods.
+[00:26:38] What we aren't eating is killing us.
+[00:26:40] That's what was covered in the Global Burn-off Disease Study.
+[00:26:44] Additionally, I'll show you this interesting graphic.
+[00:26:47] And what you'll see here is what they say is 70% of our calories come from processed and ultra-processed food.
+[00:26:54] Now let me show you this.
+[00:26:55] So this here is obvious.
+[00:26:57] This is the industrially produced stuff, 58%.
+[00:27:00] You see all this stuff there, including pizza, soft drinks, and so forth like that.
+[00:27:06] 30 percent is supposed to be the healthier 1, because this is, that orange book is the unprocessed or minimally processed food.
+[00:27:14] When you look at this though, you notice that 14 percent is meat, milk, and eggs.
+[00:27:18] That's still bad.
+[00:27:20] And then 14% then is the root vegetables, but the fruit includes fruit juice.
+[00:27:26] And then at the top, that 12% is added sweeteners, sweeteners and animal fats and so forth.
+[00:27:31] Essentially, if you really break this down, probably maybe 10% of what we eat has any good for us whatsoever.
+[00:27:38] So that's really important.
+[00:27:40] So what we're going to look at then now, we're going to change gears and we're going to look at These entities will cover cardiovascular disease and insulin resistance for sure.
+[00:27:51] And I'll just make a brief word on cancer because we won't be able to get to obesity and the macronutrients in the time that we have.
+[00:27:59] The first thing we look at is cardiovascular disease.
+[00:28:02] And this study here from 1953, JAMA was around all that long.
+[00:28:08] This is what really got us onto things.
+[00:28:10] So if you look at the coronary arteries of a lot of us in the room, probably a lot of us have coronary artery disease.
+[00:28:16] And this was taken from these soldiers that saw action in Korea, U.S.
+[00:28:21] Soldiers that saw action in Korea.
+[00:28:23] These U.S.
+[00:28:23] Soldiers, the average age was 22.1 years old, and 77% of them had coronary artery disease when they did their autopsy.
+[00:28:32] So very significant.
+[00:28:34] And then, of course, we are very proud of the blue zones because here we see Loma Linda.
+[00:28:38] Many of us trained at Loma Linda for medical school and dental school and others and so forth.
+[00:28:44] But These are the blue zones.
+[00:28:46] And as you look at the blue zone areas, you recognize that these people enjoy extraordinary longevity.
+[00:28:53] And what is it that binds these blue zones together?
+[00:28:55] It is really what they eat.
+[00:28:57] In particular, it's the legumes and all these kinds of things that really bind them together.
+[00:29:03] If they have like poaching, meat and eggs and stuff, it's on the periphery of the plate and it's on special occasions like holidays and so forth.
+[00:29:11] So that's what really binds these blue zones together.
+[00:29:15] Again, what we're going to look at is how these red box, yellow box, and green box foods affect cardiovascular health.
+[00:29:23] That's how we're going to look at this.
+[00:29:25] And this particular study right here.
+[00:29:28] So Red and processed meat.
+[00:29:31] In the 2000s, red meat began to be recognized by the World Health Organization as a public health crisis.
+[00:29:45] If you were to put in PubMed red meat in 1970, you would get 8 hits on red meat in PubMed.
+[00:29:54] I put into PubMed this month, it's about 10 days or so, I just said let me try, red meat.
+[00:30:00] Almost 7, 000 articles came up on red meat.
+[00:30:04] And red meat, there are several different things that you see here.
+[00:30:07] Remember the study in the global burden of disease, red meat really favours significantly in causing harm.
+[00:30:14] So On the contrary, if you eat a meatless diet, the benefits are significant.
+[00:30:22] Dr.
+[00:30:22] Key, this gentleman right here, is from Oxford University.
+[00:30:26] He's an epidemiologist.
+[00:30:27] He was also involved in the EPIC Oxford study as well.
+[00:30:30] But what you see is that those who eat a plant-based diet enjoy significant benefits of reduction in mortality and incidence of cardiovascular disease as well as mortality from cardiovascular disease.
+[00:30:47] This study right here was a systematic review and meta-analysis.
+[00:30:52] This 1 was a prospective study as is this.
+[00:30:55] But this study here also looked at cancers in patients who had meatless diets and the risk of cancers was significantly decreased amongst those who ate plant-based diet as opposed to a diet that was in animal products.
+[00:31:12] This is awesome stuff.
+[00:31:14] So the question is, what is it about these red box foods, this meat, that causes problems?
+[00:31:23] And it turns out that the gut microbiome is extremely important with what we eat.
+[00:31:31] It has inordinate effect on our cardiovascular health.
+[00:31:36] There were at least 4 papers that I used as I looked at this data.
+[00:31:41] 1 of them was published in Nature in 2011.
+[00:31:45] That was a very elegant study.
+[00:31:47] And that 1 in nature gave people some, this material I'm about to tell you about.
+[00:31:52] And what was happening to the people was they were measuring this substance that we're going to discuss now, plus cholesterol, triglycerides, and glucose.
+[00:32:00] So what happens then when somebody eats, as you see here, cheese and eggs?
+[00:32:04] So cheese and eggs and some sort of meat.
+[00:32:08] In cheese and eggs and also fish, there's something called phosphatidylcholine.
+[00:32:15] And in meat, there's also L-carnitine.
+[00:32:18] The phosphatidylcholine can also occur in meat as well.
+[00:32:21] What happens when you eat that?
+[00:32:22] When you eat that, the gut flora will then digest or change that into trimethylamine.
+[00:32:31] It goes through the liver, and in the liver, it is oxidized to trimethylamine N-oxide.
+[00:32:38] Trimethylamine N-oxide is the substance that is very pro-inflammatory.
+[00:32:42] In fact, it increases platelet aggregation and several other things and results in cardiovascular disease.
+[00:32:50] So if you, if you look at this particular substance trimethylamine N-oxide, you can actually predict 30-day mortality or incidence and recurrence of cardiovascular disease.
+[00:33:04] So what they did in the journal Nature as well as in the journal Jet, the Journal of American College of Cardiology published in 2017, did a very similar research and would give people 1 little tablet.
+[00:33:19] They tried to convince vegan vegetarians to eat a steak.
+[00:33:25] What would you do?
+[00:33:27] They didn't either.
+[00:33:29] As I said, they gave them a tablet, 1 tablet, and check this TMAO to see if it went up or not.
+[00:33:36] And the fact of the matter, but just this 1 dose, nothing happened.
+[00:33:39] They didn't increase at all.
+[00:33:41] But in Nature and the paper in Jack, they gave the people, also in the New England Journal of Medicine, they gave them significant over like 2 months or so, more of this substance orally, and some they gave eggs to.
+[00:33:55] And those people actually developed atherosclerotic vessel disease.
+[00:34:00] So it's a very significant thing.
+[00:34:02] And when they measured cholesterol, total cholesterol, LDL cholesterol, triglycerides, blood sugar, those did not change.
+[00:34:10] What did change was TMAO.
+[00:34:12] There is something about the interaction of this meat with the gut microbiome that produces this toxic substance that causes cardiovascular disease.
+[00:34:24] Fascinating.
+[00:34:25] The Cleveland Clinic actually is the only place you can measure this.
+[00:34:29] You can send somebody's blood to the Cleveland Clinic.
+[00:34:33] Somebody just had a myocardial infarction in the emergency department.
+[00:34:36] Send a sample up to the Cleveland Clinic.
+[00:34:38] They'll run it and tell you what the chance of them developing an event in 30 days is.
+[00:34:43] Very, very elegant work.
+[00:34:45] I'm not going to let sugar off the table.
+[00:34:48] And I will be very honest and tell you my weakness.
+[00:34:51] Does anybody know my weakness for my twin sister?
+[00:34:53] My weakness is sugar.
+[00:34:55] You know, and I think I blame my parents for that.
+[00:34:59] When we were immigrants, When we came to the States, my parents are plant-based, but it was kind of crazy plant-based.
+[00:35:06] It was like, nothing that tastes good is good for you.
+[00:35:10] So we never had sugar.
+[00:35:11] My mother still can't make dessert, and she swears to me I can make cake.
+[00:35:15] I said, Mommy, you cannot make cake.
+[00:35:18] But they didn't give us any dessert.
+[00:35:19] When we tasted sugar, sugar is highly palatable.
+[00:35:23] And I think the majority of the 5 of us siblings enjoyed sugar, except I have 1 brother that wasn't a buyer of this.
+[00:35:32] Now what is the most dangerous aisle in the supermarket?
+[00:35:39] The cereal aisle.
+[00:35:41] Look at this beautiful array of colors of all these cereal boxes.
+[00:35:46] Isn't it amazing?
+[00:35:48] I'm going to tell you a funny story.
+[00:35:51] I was in the grocery store.
+[00:35:55] I need to actually tell you another interesting, well no, I'll tell you this 1 first here.
+[00:36:00] I was in the grocery store and this little, I don't know who she thought I was, this nice little old lady looking very puzzled came up to me with a can of beans.
+[00:36:11] And she said, can you help me?
+[00:36:13] And I said, well sure ma'am, what do you need?
+[00:36:16] I'm just shopping but I don't know.
+[00:36:18] I said what do you need?
+[00:36:19] She said well I was just diagnosed with diabetes and the doctor told me I can't eat salt.
+[00:36:26] Which beans should I get?
+[00:36:28] I said well do you have hypertension?
+[00:36:29] She says no.
+[00:36:31] I just have diabetes.
+[00:36:32] Are you sure you don't have diabetes?
+[00:36:33] She said, no, I have diabetes.
+[00:36:34] I said, ok, ma'am.
+[00:36:36] I said, I have a little lesson with her about canned food and salt and general what not.
+[00:36:40] You know, I didn't know what to tell her.
+[00:36:42] And so she said, thank you for helping me.
+[00:36:43] And she got some other kind of beans and she left.
+[00:36:45] Beans are good for you.
+[00:36:47] Now I come to the cereal aisle, and she's in the cereal aisle, and she's walking up and down the cereal aisle, and she says to me, ma'am, can you help me again, which cereal should I get?
+[00:36:57] I said, none.
+[00:37:01] And the fact of the matter is, well, she said to me, what should I get?
+[00:37:04] I said oatmeal.
+[00:37:05] I said, by the way, I don't like oatmeal, but buy oatmeal, it's good for you.
+[00:37:09] Well, these 2 studies are really important because what they tell us is that both of these tell us that, and let me just add some numbers on here.
+[00:37:19] If you look at the hazard ratio for various percentages of sugar intake, the average American eats at least 10% of their calories in sugar, simple sugar.
+[00:37:30] And it can go up as high as I don't know what.
+[00:37:32] But if you eat 10% of your calories and sugar versus 25% of your calories and sugar, the hazard ratio changes anywhere from 1.3 to 2.75.
+[00:37:42] That means 30% more chance of getting cardiovascular disease to 3 times that amount of eating sugar.
+[00:37:51] If you eat 10%, you know how we talk about number needed to treat?
+[00:37:55] We look at number needed to harm.
+[00:37:57] 10% of your calories and sugar, number needed to harm is 265.
+[00:38:02] In other words, 1 person in 265 people eating 10% of their calories in sugar will end up with cardiovascular disease.
+[00:38:10] Whereas the number needed to harm at 25% is 22 people.
+[00:38:14] That's significant, right?
+[00:38:16] And so sugar has a significant effect on cardiovascular disease.
+[00:38:22] So again, if it tastes good, don't eat it.
+[00:38:25] So here we see, this was published in Circulation, and the recommendation from the American Heart Association for sugar, you need to count.
+[00:38:36] For women, it's 6 teaspoons of added sugar a day.
+[00:38:41] That's not a whole lot.
+[00:38:43] That's like a mouthful or something.
+[00:38:47] And men, it's 9 teaspoons a day.
+[00:38:50] In soda pop, regular 20 ounce soda pop, 15 teaspoons is in the soda pop.
+[00:38:55] The average American eats 23 teaspoons of sugar a day.
+[00:38:59] Now for us Seventh-day Adventists, we love to say, I don't use sugar, I use, what's this stuff here called?
+[00:39:05] Agave.
+[00:39:06] Isn't that what we say?
+[00:39:08] Don't use sugar, we use agave.
+[00:39:09] My mom used to have us, she had us fooled.
+[00:39:13] She said she doesn't use sugar, she uses honey.
+[00:39:15] Well honey is on the list.
+[00:39:17] And she used to, can you imagine sweetening lemonade with honey?
+[00:39:20] You know, it was terrible.
+[00:39:24] You can't take it anywhere.
+[00:39:26] And sometimes she used brown sugar.
+[00:39:28] And she said, mommy, we can't take that anywhere.
+[00:39:31] But anyway, all this stuff is the same.
+[00:39:33] It's still sugar, added sugar.
+[00:39:36] So that's important.
+[00:39:39] This really relates here to trying to look at the dose response ratio for fruit.
+[00:39:50] If someone's going to eat fruit and vegetable intake and impact cardiovascular disease, what dose of fruit do you need?
+[00:39:58] And some patients need to speak in terms of dose because that's all they can think about.
+[00:40:01] I have to eat all this stuff.
+[00:40:03] This was a very elegant study actually and what they found out in this particular study that was published in the International Journal of Epidemiology, does anybody here know Sigvy Tonstad?
+[00:40:14] Anybody know Sigvy Tonstad?
+[00:40:15] His wife was 1 of the, she's an incredible researcher in this area, but she looked at 95 studies worldwide and it turns out that 2 and a half servings per day is what you need.
+[00:40:28] The greatest part of The curve is between that going from 0 to 2 and a half.
+[00:40:33] If we can get patients to go from 0 fruit a day to 2 and a half a day, there's clinical benefit in doing that.
+[00:40:39] And so, 2 and a half a day is this, I tell people 2 and a half a day is a small banana, an apple, and some broccoli.
+[00:40:46] Small banana, apple, and broccoli.
+[00:40:48] That's what you have to eat.
+[00:40:49] 2 and a half a day minimum.
+[00:40:51] When you look at cancer research, then they say 7 fruits a day is what you need.
+[00:40:55] But the benefit is significant.
+[00:40:57] So 8%, 2 and a half servings, decreases the risk of coronary heart disease by 8%, stroke 16%, and all-cause mortality 10%.
+[00:41:06] So very significant.
+[00:41:07] It turns out that this right here, the whole grains, whole grains actually seem to have the maximum benefit on cardiovascular health than anything.
+[00:41:16] In that paper on the global burden of disease, what I didn't tell you was that in terms of worldwide, whole grains are responsible for the greatest number of deaths, the lack of them, the greatest number of deaths in women worldwide, the lack of whole grains.
+[00:41:35] In men, it turns out it's fruit and high salt.
+[00:41:40] And then second after that is whole grains.
+[00:41:42] So whole grains are very important, and that seems to have the greatest benefit on health, although all these items, fruit, vegetables, everything.
+[00:41:49] This is going to be a disappointing slide for some of us, because plant-based diets can be healthy and unhealthy.
+[00:41:58] And so this is the group from the Harvard School of Public Health.
+[00:42:02] They've done a tremendous work.
+[00:42:03] And they look at 3 groups of studies all the time.
+[00:42:07] The nurses health study 1 and 2, and then the health professionals follow up study.
+[00:42:12] 4.8 million person years, That's a lot because over 20 years, over 200, 000 people were involved in this study.
+[00:42:19] So over 4.8 million person years of follow-up.
+[00:42:23] Plant-based diet.
+[00:42:24] So the whole thing is plant-based diets are good.
+[00:42:27] What they decided to do is the data they were getting didn't look great.
+[00:42:30] So the question is what's unhealthy, what's healthy plant-based diet?
+[00:42:34] So we know what's all the healthy is.
+[00:42:36] The unhealthy though is those mashed potatoes for Thanksgiving that's about to come up next month.
+[00:42:41] And french fries and juice and potato chips.
+[00:42:48] These are not good.
+[00:42:49] So all these, all these things, these are unhealthy plant-based diet.
+[00:42:54] But look at the data on that.
+[00:42:56] When you separate these things, you see these lines here, this red line here?
+[00:43:01] This is the healthy plant-based diet.
+[00:43:04] If you lump them all together overall, you look as if there's little benefit to eating a plant-based diet.
+[00:43:11] But when you look instead at the healthy plant-based diet, you actually have a 25% reduction in cardiovascular disease incidence, whereas with the unhealthy plant-based diet, you have a 32% increase in cardiovascular disease.
+[00:43:25] These cannot be lumped together.
+[00:43:26] We're talking about healthy plant-based versus unhealthy plant-based diet.
+[00:43:31] Now this is 1 of my most favorite things on the planet.
+[00:43:34] Why, what is it about plant-based food that confers health?
+[00:43:39] What's the mechanism?
+[00:43:44] So first of all it replaces disease-promoting foods, which is very good, but in their own right, these foods function as antioxidants.
+[00:43:53] They're rich in phytochemicals and polyphenols, which are really, really good in reversing disease.
+[00:44:01] Now, I'm going to talk to you about improved endothelial function in a minute.
+[00:44:05] But they also reduce inflammation.
+[00:44:08] They alter the gut microbes.
+[00:44:10] I talked about before the way the food interacts with the gut microbiome.
+[00:44:15] It lowers the blood pressure via high potassium, low potassium, it decreases lipids.
+[00:44:19] Let me tell you a story about this endothelial function issue.
+[00:44:23] I had a resident, I had 2 residents.
+[00:44:26] 1 of them was a vegan, wonderful guy, Very persuasive.
+[00:44:32] And there was another resident, brilliant guy, he was from the University of Kentucky.
+[00:44:37] We are in Ohio, everybody knows we're in Ohio.
+[00:44:40] We're not in California.
+[00:44:43] There are a lot of skinny people in Southern California.
+[00:44:46] And a lot of skinny people in Washington state, where I come from.
+[00:44:50] But we're from Ohio, and this resident was from the University of Kentucky.
+[00:44:55] So this resident, this is my other resident, who was an Adventist, said to him, you know something?
+[00:45:01] I think you should stop eating meat.
+[00:45:02] I think you should go on a plant-based diet.
+[00:45:04] Try it for a week.
+[00:45:05] The guy's, no, no, no, I'm not going to do that.
+[00:45:06] I'm going to die.
+[00:45:07] I'm from the South.
+[00:45:08] I eat meat and potatoes.
+[00:45:09] He goes, no, you need to try this.
+[00:45:12] Eat a plant-based diet just for 1 week.
+[00:45:15] So finally, this resident from Kentucky said, OK, I'll try it.
+[00:45:18] I'll go on a plant-based diet for a week.
+[00:45:20] Now, this happened about 4 or 5 years ago.
+[00:45:25] So after the week was up, this resident came to me and said, you know something?
+[00:45:30] Oh, by the way, I told you the guy was he was brilliant.
+[00:45:33] He came to me said, you won't believe this.
+[00:45:35] My mind is clear.
+[00:45:37] And I was like, I wonder why?
+[00:45:41] I don't understand.
+[00:45:42] I really didn't understand.
+[00:45:43] I've always been plant based.
+[00:45:45] So I don't know.
+[00:45:45] I said, what can I do to make my mind like really, really clear?
+[00:45:48] So he said, I had no clue why his mind was so cleared up until I studied this thing here.
+[00:45:56] So we all know that the endothelium is really a finely tuned piece of our body.
+[00:46:05] And the endothelium produces nitric oxide.
+[00:46:09] If you do something to damage the endothelium, it does not produce nitric oxide.
+[00:46:14] It Turns out that every fatty meal you eat is pro-inflammatory.
+[00:46:20] And what happens is normally, in a normal person, the endothelium, you produce nitric oxide, that endothelium will dilate, allow more blood flow, and so you feel good, right?
+[00:46:32] And But when you eat a pro-inflammatory diet, a diet that's high in meat, cheese, and all this kind of stuff, and beef, and I don't know, terrible things, it actually causes vasoconstriction of your blood vessels for at least 5 hours.
+[00:46:51] So you go to lunch, let's say you ate breakfast and they ate a bacon, cheese and something else on a roll.
+[00:47:00] And they have this pro-inflammatory response, the blood vessels constrict.
+[00:47:04] What happens in 5 hours?
+[00:47:06] It's lunchtime.
+[00:47:07] And then they eat all the same stuff all over again.
+[00:47:09] I've seen the stuff in the doctor's lounge, makes my head spin.
+[00:47:12] I'm like, are you really going to eat that?
+[00:47:13] Matter of fact, 1 day, I was so concerned.
+[00:47:18] I saw this doctor reaching for something to eat.
+[00:47:20] I said, that thing is going to kill you in an hour.
+[00:47:23] And he looked at me like I was crazy.
+[00:47:26] But I mean, it's like oozing with things.
+[00:47:31] And I was like, this is really bad.
+[00:47:32] So in 5 hours you eat the same thing again and you get more shutdown, right?
+[00:47:36] And then another 5 hours you eat supper.
+[00:47:41] None of us think about what the blood vessels are doing on an hourly basis.
+[00:47:47] We always think of coronary disease in terms of the lifetime thing.
+[00:47:50] We look at over years or months, but we don't think about the hour by hour regulation of our blood vessels to allow us to, the organs and so forth to function.
+[00:48:00] So this pro-inflammatory thing is very significant.
+[00:48:03] And when I figured out there was nitric oxide that was causing the problems, there's some other proteins also called NU5GC.
+[00:48:10] That's also another pro-inflammatory thing, plus the TMAO.
+[00:48:13] When you add the lack of nitric oxide, TMAO, and NU5GC, all these things, your brain is not functioning.
+[00:48:21] There's some guy, England or London or something's got talent.
+[00:48:25] What's the program?
+[00:48:27] Something's got talent.
+[00:48:28] That guy that runs that program.
+[00:48:30] Who?
+[00:48:31] Simon Collins.
+[00:48:31] Okay, yes.
+[00:48:32] He went plant-based.
+[00:48:34] You know what he said?
+[00:48:37] The first thing he said was, my mind has cleared up There's something about that if we have 1 reason as Seventh-day Adventist to be plant-based is that the Holy Spirit needs to talk to us.
+[00:48:51] And if it is possible that this stuff is making our minds clogged up so we can't even think, we need to abandon it and go to a plant-based diet.
+[00:48:59] This mechanism to me was just, opened my eyes, it was just astounding that there was actually a physiologic reason why the resident said my mind has cleared up.
+[00:49:08] So I think that's really significant.
+[00:49:11] Look at multiple randomized controlled trials have demonstrated the benefit of a vegan diet or plant-based diet and soy, nuts and fiber and so forth.
+[00:49:21] And if you look at all that, the benefit and decrease of total cholesterol as well as LDL cholesterol is significant.
+[00:49:28] I want to make a caveat with nuts.
+[00:49:30] I love nuts.
+[00:49:31] My sister and I were talking today.
+[00:49:33] My family has nuts somewhere in our genetic pool.
+[00:49:36] My family loves nuts.
+[00:49:38] I can eat nuts by the gallon.
+[00:49:40] Just reach my whole fist in there and grab nuts.
+[00:49:42] Eat all day long.
+[00:49:43] But you got to monitor that because they're very calorie dense.
+[00:49:46] And so that's the issue there.
+[00:49:48] All right.
+[00:49:49] Let me skip along.
+[00:49:50] Oh, no, no, I won't skip along.
+[00:49:52] Let me just, I just, this was published in a wonderful journal in Jack also recently and I just want to point to this juicing thing.
+[00:50:02] In case anybody has a question about juicing, juicing, the data on juicing is mixed.
+[00:50:09] But especially if you remove the pulp, then it is not recommended.
+[00:50:14] If you leave the pulp behind, again, the data is still mixed.
+[00:50:17] There is no strong data on juicing.
+[00:50:20] In other words, the studies that have been done on juicing have not been compared to a raw plant-based diet or other things like that.
+[00:50:27] So it's very difficult to tell if there's really significant benefit there or not.
+[00:50:31] Okay, and we talked about nuts and so forth on that side.
+[00:50:34] I'm going to talk about 1 of my favorite topics now, which is insulin resistance.
+[00:50:38] If there is a disease that we have to deal with every day as internists, it's diabetes and insulin resistance.
+[00:50:46] And I believe that the diet that is best for diabetics is not understood by the majority of physicians.
+[00:50:53] So again, we can look at the same framework, the red box foods, yellow box foods, green box foods, and we see how those foods really apply in this particular disease.
+[00:51:02] So half of adults in the US have diabetes or prediabetes.
+[00:51:07] And I'm just going to use this banana to symbolize fruit.
+[00:51:17] What happens when you eat a banana?
+[00:51:20] Piece of fruit.
+[00:51:22] So first of all, the glucose goes up.
+[00:51:25] And then, insulin is signaled, and it binds to its receptor, and through a series of intracellular intermediaries, GLUT4 goes to the surface and takes in glucose.
+[00:51:41] Let's say now that somebody develops diabetes.
+[00:51:46] And that person that has diabetes eats a banana.
+[00:51:51] The blood sugar goes up, it signals insulin, but insulin is not acting, and so the blood sugar stays up.
+[00:52:02] And now we blame the banana.
+[00:52:05] Is it the banana's fault?
+[00:52:07] The banana is an innocent bystander.
+[00:52:10] Now, the reason I get really worked up when I talk about this is this right here.
+[00:52:15] 1 of my colleagues, who I've worked with now for a very long time, almost 3 decades, told my residents, all the residents, that fruit is bad for everybody.
+[00:52:28] Why?
+[00:52:28] It's fructose.
+[00:52:29] All of fructose is bad.
+[00:52:31] I said, But that's not true.
+[00:52:35] He said, it's true.
+[00:52:35] I said, it's not true.
+[00:52:37] I said, there's something in his fiber.
+[00:52:39] And I mean, so when he left, I, I guess I, I made a presentation about food as medicine to my residents so they begin to get the point.
+[00:52:45] But this is, this is really important.
+[00:52:48] So what is it that causes insulin resistance?
+[00:52:53] Is it the fruit or what is it exactly?
+[00:52:57] So this is what's happening.
+[00:52:58] When you eat the banana, It stimulates production of insulin.
+[00:53:04] Insulin binds to its receptor, tyrosine kinase, which then phosphorylates the intracellular insulin receptor substrate.
+[00:53:13] That then binds to and activates a significant protein, phosphatidyl inositol 3, which then some more intermediaries sends GLUT4 to the surface and insulin is taken up.
+[00:53:25] But there is a problem inside the liver cell or the skeletal muscle cell, and That is the accumulation of fat, lipid subtypes.
+[00:53:35] We know what these are, these are diacylglycerol.
+[00:53:38] I'll skip these slides here in the interest of time.
+[00:53:42] Just to show this, this physician was at Yale, and this was published in the New England Journal of Medicine in 2014.
+[00:53:52] And this was really nice research.
+[00:53:55] Additionally, there's a diabetologist at the University of Texas San Antonio, Dr.
+[00:54:00] Ralph DeFranco, and he's done a lot of work.
+[00:54:03] He's an internationally known diabetologist.
+[00:54:05] He's done a lot of work in this same area here, in the same thing.
+[00:54:08] What happens now is fat accumulation in the skeletal muscle and the liver cells.
+[00:54:14] And Basically what you end up having is insulin resistance.
+[00:54:17] In the skeletal muscle there's decreased glucose uptake, and in the liver you now have gluconeogenesis and very little glycogenesis.
+[00:54:28] So this is the issue that causes this problem.
+[00:54:31] And so adiposity, excess calories, excess dietary fat, inflammation, oxidative stress, mitochondrial dysfunction, all these things are what is causing the problem.
+[00:54:39] It's the fat inside the skeletal muscle and the liver cell that is causing the problem.
+[00:54:45] It is not the fruit.
+[00:54:48] So it is really not evidence-based medicine to tell our patients not to eat fruit.
+[00:54:55] I had an experience recently.
+[00:54:58] It was like, This happened in August.
+[00:55:03] I was on the ward, I was attending on the ward.
+[00:55:07] And my resident just came out of the room shaking his head because I had a 29 year old young man that was, he had a very, very bad diabetic foot infection.
+[00:55:19] He had diabetes, he was very obese, and he was probably gonna lose his foot.
+[00:55:23] So the resident came out of the room and said, oh, this guy's noncompliant.
+[00:55:27] He keeps asking for fruit.
+[00:55:30] I said, give the man his fruit.
+[00:55:33] I couldn't believe it.
+[00:55:34] I mean, I just, I said, all right, so then I gave him a whole lecture.
+[00:55:37] I don't know that they really appreciated my lecture, but I gave him a lecture, and nonetheless, okay.
+[00:55:42] So the question then is, what is it that really causes insulin resistance?
+[00:55:48] If you look at the data, processed meat is the greatest cause of insulin resistance because of the excess fat that you find in meat.
+[00:55:57] And if you combine these 2 together, these 2 columns together, they far outweigh the sugar-sweetened beverages in causing diabetes and insulin resistance.
+[00:56:06] This really is the problem.
+[00:56:07] Now let's look at this here again.
+[00:56:10] If you look at this slide, this shows you all the various mechanisms that cause type 2 diabetes insulin resistance, the branched chain amino acids, increased saturated fats, advanced glycation end products, this is the heme iron, I told you about the impossible burger, that's got heme iron in it also, nitrosamine is a direct carcinogen and that's what's found in meat.
+[00:56:37] This media was brought to you by audio verse a Website dedicated to spreading God's Word through free sermon audio and much more If you would like to know more about Audioverse, or if you

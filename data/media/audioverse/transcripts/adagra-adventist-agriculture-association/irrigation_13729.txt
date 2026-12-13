@@ -1,0 +1,551 @@
+[00:00:00] My name is Rick Espana and I am the farm manager at Eden Valley Farm and my buddy here.
+[00:00:12] I'm Alan Seiler and I know some of you from the last class, but I'm from South Central Oklahoma with Better Together Farm.
+[00:00:19] And we both met at Bountiful Blessings Farm.
+[00:00:24] And it's just amazing to see how God has led our lives since then.
+[00:00:30] We will be going over irrigation systems, and I'm just gonna give you an overview of what we're going to be discussing.
+[00:00:42] First, we're going to deal with water source, and Alan is going to be presenting that, where our water comes from and what it's like.
+[00:00:53] Then we're going to go to what we call the pump house and the components of that.
+[00:00:59] Then There is the main water line and then I'll be dealing with the pump house, Alan will be dealing with the main water line.
+[00:01:11] And then we will have what we call the valve box.
+[00:01:18] The valve box is basically distributing the water to where you want the water.
+[00:01:27] And then the last part is going to be the types of systems once your water is out where you need it.
+[00:01:39] And then at the end we're going to have a time period for questions and answers.
+[00:01:45] All right, so Alan will be dealing with the water source.
+[00:01:48] Okay, so how many of you here are wanting to do this as a home garden?
+[00:01:53] Okay, and how many are wanting to do it, is there anyone here that wants to do it as far as a production system?
+[00:01:58] Okay, maybe in the future.
+[00:02:00] Okay, so when we're looking at water sources, there's a few things that we need to consider.
+[00:02:06] There are many different types of water sources that you can have.
+[00:02:09] Let me stand on this side.
+[00:02:10] So, for instance, this could be a well water.
+[00:02:13] This could be you are buying water off of a local water co-op, which then it comes pressurized automatically from their pump stations.
+[00:02:20] And so part of the pumping system is not necessary.
+[00:02:24] It could be coming from a gravity-fed stream that's up higher than you or a spring, or you could be like people in Washington and places like in the San Juan, Keene Valley, where they're pulling out of aquifers, sorry, not aquifers, they're pulling out of aqueducts and stuff like that.
+[00:02:42] Either it runs along the ridges of the mountain and flows down, or it runs along the side of their fields and they pump out of it.
+[00:02:47] So there's many different water sources.
+[00:02:49] 1 thing to take in consideration, if you are going to be doing anything beyond a residential situation, you really want to make sure what your water rights are for the particular land that you're looking at or that you even have currently.
+[00:03:01] So how do you find out what your water rights are?
+[00:03:03] It can be different from state to state.
+[00:03:06] But 1 of the good things to do is get in touch with your local water resource board.
+[00:03:11] Oklahoma, where I'm from, has, it's called the Oklahoma Water Board, and they can be found online.
+[00:03:18] And basically these people, they graph the aquifers in your area, they know about the surface water, ground water.
+[00:03:26] In Colorado, actually you can't even harvest water off your house, because the water is the domain of the public and so you even catching water off of your house is considered a I'm not sure if it's a felony or whatever type of situation but anyways it's not your right so you want to make sure wherever you're coming from that you actually have the right to the water that you're using and the quantities that you need it.
+[00:03:49] Another thing to think about is that how much water do I actually need?
+[00:03:52] Well, it depends on what you're growing.
+[00:03:54] If you're growing things like cactus, it's going to be a lot different than you're growing things like pecans or versus vegetable production, which is what we do.
+[00:04:04] If you're doing vegetable production, the rule of thumb is about 15 gallons a minute per acre of land that you're growing, okay?
+[00:04:12] So 15 gallons a minute per acre of land that you're growing.
+[00:04:17] And another thing to consider, so for instance if you're looking at a well or something, it's like, oh it has a good well on the property, well does it really have a good well?
+[00:04:25] Can it actually give you a minimum of 15 gallons a minute?
+[00:04:27] Most wells don't.
+[00:04:28] Some wells give beyond that, but you just want to know what your restrictions are because when it comes to water sourcing, that might mean you have to put in some sort of reservoir to capture that water overnight and then pump out of that reservoir during the day because you don't want to bleed your well dry and so on and so forth.
+[00:04:47] Another thing to think about, and this kind of gets into the pump house situation, but what PSI do I want this water at?
+[00:04:53] Most of these irrigation systems that we're gonna be looking at today here, like drip tape, which is this kind of stuff, we'll talk more about them, or micro sprinklers or stuff like that have a wide variation in the PSI that they need to actually run the system at their optimum performance.
+[00:05:10] So drip tape is about 10 PSI.
+[00:05:14] Systems like this, whether it's overhead irrigation or on ground overhead irrigation like these wobblers and such, they require at least 30 to 40 PSI to run those systems at their optimal level.
+[00:05:24] So you want to think when you're looking at a water source, I want at least 15 gallons a minute and I want to operate my system at the max.
+[00:05:31] You can always drop the PSI.
+[00:05:33] It's not always possible to get it higher.
+[00:05:36] So we recommend, or at least I recommend, and I think Rick would concur with me, is that you're looking at about 30 to 40 PSI in your system to be able to meet the needs of these variable overhead and systems that need these higher pressures.
+[00:05:53] That's about it for water source because there's a lot of variations.
+[00:05:57] We could go into details, but that's a good overview to get you started.
+[00:06:08] 1 thing about if you're running off of wells, you have to take into consideration what water you need for domestic use.
+[00:06:15] So it's not just irrigation, but what you need for both domestic and irrigation.
+[00:06:21] And also to take into consideration what is the flow at the driest time of the year, in case your water table really goes down.
+[00:06:36] Yeah, and so when I say 15 gallons a minute, that means 15 gallons a minute at least all year round, okay?
+[00:06:44] So the lowest time or the highest time.
+[00:06:46] You have to maintain that minimum.
+[00:06:51] It would be a water resource board.
+[00:06:54] Water resource board in Oklahoma.
+[00:06:55] It's called the Oklahoma Water Board.
+[00:06:57] If you put up, I don't know where you're from, are you from here in Texas?
+[00:07:00] Okay, so it would be probably the Oklahoma Water Texas Board or the something like that.
+[00:07:05] You can search it online.
+[00:07:08] So the trouble with the irrigation system class is that there's such a wide variety of water sources and needs It's hard to cover it all in just 1 hour.
+[00:07:22] So with the pump house...
+[00:07:27] How do you wreck your finger?
+[00:07:30] You don't want to share?
+[00:07:32] So our water source, whatever it is, is coming in to what we call a pump house.
+[00:07:39] And there are different components in this pump house.
+[00:07:42] It may actually have a pump.
+[00:07:45] Most of the time, your well will have a pump.
+[00:07:49] If you're on city water, that's already got pressure.
+[00:07:53] But there's some cases where you actually need to boost up the pressure.
+[00:07:58] So in my condition In Colorado, we are getting water 100% from a canal.
+[00:08:05] And so we bring that to a pump, and then we put a pump on that and boost up the pressure.
+[00:08:14] 1 of the most important things that you need in this setup here is your filter.
+[00:08:24] Filtration is very, very important because the systems you use out in the field can easily get clogged by small, small debris.
+[00:08:38] You want to put on here a pressure regulator, not a regulator, but a pressure gauge.
+[00:08:45] And it's just like a speedometer.
+[00:08:46] It just tells you how much pressure you're actually getting.
+[00:08:50] Just a real quick funny story.
+[00:08:51] It's actually about Rick when we were at the farm.
+[00:08:53] He was drinking out of the water hose and it was kind of clogged with something.
+[00:08:57] And so he was drinking, it was clogged.
+[00:08:59] They don't have a very good filtration system.
+[00:09:01] Clean it up and He screws off the cap of the thing to look at it and there's a little salamand in the top of the thing, so you want to make sure you have good filtration.
+[00:09:09] You remember that.
+[00:09:12] I didn't know at that point that we were getting water straight from the pond.
+[00:09:22] So the pressure gauge lets you know what's going on with your water.
+[00:09:27] If your pump is pumping, whether underground at the well or above ground here, your pressure gauge tells you if your pump is functioning appropriately or if there's some debris in your filter that's reducing the pressure.
+[00:09:46] I'm always watching my pressure gauge to see, because I have so many components running.
+[00:09:52] And so sometimes it's the pump, sometimes it's the filter.
+[00:09:56] Would you suggest putting a pressure gauge before and after the filter?
+[00:10:01] I actually have that.
+[00:10:02] I have 1 before and after.
+[00:10:05] I actually have several pressure gauges in different areas because I have water coming and I have extra filters in addition to my main filter.
+[00:10:19] So there are different types of filters and different qualities.
+[00:10:24] We have a baseline.
+[00:10:27] Yes, here's 1 that's got a screen, a fine mesh screen for trapping debris.
+[00:10:34] Sometimes this isn't enough.
+[00:10:35] This is probably the beginning type of filter.
+[00:10:38] There are also filters with plates and these plates capture debris and there are some that are sand filters, and they can vary in size from something like this to something that's big in size.
+[00:10:57] So I happen to have a sand filter, but we go through quite a bit of water.
+[00:11:03] How many acres do you have, as far as you know?
+[00:11:08] We're irrigating roughly, oh, the question is how much water, how much land are we irrigating?
+[00:11:16] And currently we're irrigating about 200 acres.
+[00:11:23] Yeah.
+[00:11:23] Yeah.
+[00:11:27] Then another thing that can be put into this pump house is an injector.
+[00:11:33] An injector is something that will add fertilizer or amendments to your irrigation system.
+[00:11:43] And this injector siphons from a bucket of solution.
+[00:11:49] And the water comes in here, and the pressure or the flow of the water will move a piston and that piston sucks up the liquid and adds it at a ratio that you can adjust here.
+[00:12:09] This one's 0.2 gallons to 2, sorry, 0.2% to 2% is the variation of concentration that it can do it.
+[00:12:18] So you can adjust it just by screwing this ring up or down.
+[00:12:23] Can I mention something a little bit about this?
+[00:12:24] Okay, so usually people will use this either to add fertilizer or in our cases, for instance, depending on your soil situation, you might not be able to hold certain elements within the system until because you're not very balanced.
+[00:12:37] And so something like this really comes in handy when you're not completely balanced, where you can inject those specific elements that you're deficient in to help keep them in solution because they're not going to hold in the soil.
+[00:12:49] So sometimes when people have a lot of compost and they apply a lot of compost, it can drop their copper levels.
+[00:12:54] And when they're trying to reduce the compost application so that they can get that copper back, they're going to be sorely copper deficient.
+[00:13:00] And so you can inject liquid copper through your irrigation line at very small percentages to just keep it in solution so that you are not dealing with the deficiency so severely.
+[00:13:11] So this is incredible.
+[00:13:12] And you can also treat your water with something like this if you have high bicarbonate levels.
+[00:13:18] I know you might not know what that means, but water systems have these things that will clog up the pores and stuff in your drip lines and such.
+[00:13:25] And sometimes you have to treat the water so that everything stays moving and fluid as you're trying to irrigate.
+[00:13:31] What is that called again?
+[00:13:32] An injector.
+[00:13:34] This is a piston injector that we're having here.
+[00:13:37] They have others that are siphon injectors.
+[00:13:39] They're called Mazze injectors.
+[00:13:40] They use the same principle of a carburetor.
+[00:13:43] When the air flows through, it has a vacuum and it sucks the fluid in.
+[00:13:47] This is a more accurate injector and it doesn't matter what the flow rate through it is, whether it's going through fast or slow, it will make sure that it will speed up or slow down to make sure the concentration is exactly the same all the time.
+[00:14:01] This is called a mix-write injector.
+[00:14:02] It's probably 1 of the best on the market right now, and the cheapest to maintain.
+[00:14:08] And where do you buy this?
+[00:14:10] Deerfield Supplies.
+[00:14:12] We have this catalog here at the end.
+[00:14:13] Oh, I put a whole bunch.
+[00:14:14] Maybe people picked them up.
+[00:14:15] But that's where I bought this specific injector from.
+[00:14:20] Get that number down if you here's some yeah here the catalogs you can take a catalog that's what they're here for there for you.
+[00:14:28] Yeah Deerfield supplies is out of Kentucky and the phone number is 270-265-2425.
+[00:14:42] It's a Mennonite owned and run company.
+[00:14:46] They're not online.
+[00:14:49] And it's the best company that we know of.
+[00:14:51] Their prices are at times half the prices where you find it elsewhere.
+[00:15:04] Another component to the pump house can be if you are in a more arid environment and need regular irrigation because you don't have the rainfall and putting in a timer for automated systems for turning on and turning off the valves.
+[00:15:31] Another consideration for the pump house is insulation.
+[00:15:37] If you're in a cold environment and you need to protect your water line from freezing.
+[00:15:43] If you do have a timer, you will need electricity unless you have a battery operated timer.
+[00:15:49] The injector doesn't use electricity.
+[00:15:52] They have ones that do.
+[00:15:54] Yes.
+[00:15:54] I wouldn't suggest getting those off the bath.
+[00:15:58] Some filtration uses electricity for automated backwash to clean out the filtration.
+[00:16:05] And the pressure gauge doesn't use electricity, it's just a dial that you add onto your line.
+[00:16:11] The pump, if you have a pump, that will use electricity and it needs to be a protected, a ground protected outlet.
+[00:16:23] Otherwise, that is the pump house and...
+[00:16:27] What about the timer or do you want to skip on it?
+[00:16:29] Oh yes, the timer.
+[00:16:31] There are different timers you can use.
+[00:16:34] There's simple ones you can get at Home Depot or Lowe's that are battery operated and you can program it so that it turns on and off when you want and then there are more sophisticated expensive timers like this 1 and the they can do this 1 you just have 1 outlet on it so that's all it controls.
+[00:17:03] It's just that 1 pipe that comes out.
+[00:17:07] This 1 is made for valves that are electronic and have a solenoid to open and close and you have timers that can run as many as 20 or more of these valves you can program in crazy ways you can connect sensors for moisture and a number of things yes definitely for a bigger system but again that would be more in arid environments or greenhouses where you don't have rainfall and you need regular irrigation.
+[00:17:47] Okay, so now we move on to the main line.
+[00:17:49] Now the main line is basically the main line that comes out of your pump house and goes to all your different fields.
+[00:17:56] So let me see the marker here and I'll try to draw this situation.
+[00:18:02] So let's say up here, let's say that this is your pump house.
+[00:18:05] And let's say that these, oh, that's a little big.
+[00:18:09] Let me scratch that out.
+[00:18:10] Let's say that these are your fields here.
+[00:18:12] Let's say you have 4 fields.
+[00:18:17] And that with this situation, your main line's coming out.
+[00:18:22] So basically you want your main line to be pretty central to all your fields, and then we're going to move to the valve box, but you're probably, your valve boxes would be in locations like this on the ends of your fields at a very, very close area.
+[00:18:37] So what we're talking about right now is this main line.
+[00:18:39] Now main lines can be a variety of sizes as far as the diameter.
+[00:18:46] Just a rule of thumb, if you're running a long distance, you want a bigger diameter main line.
+[00:18:50] If you're running a small distance, it can be smaller.
+[00:18:54] The problem is that the longer the distance you run that main line, you have what is called friction loss.
+[00:19:00] And what happens is that as the water passes through the pipes, it actually twirls along the edges, and it's kind of like a tornado effect or a vacuum effect.
+[00:19:09] And the farther you're pushing that water, the more resistance it's going to have along the way.
+[00:19:14] So it slows it down.
+[00:19:15] So you reduce your pressure, which, if you're running a long distance and you're having to maintain it at a 40 psi to the point of when you're actually connected, you're going to connect it to your field systems, you need to think about how am I going to maintain that psi to the point of where it actually comes out on the field.
+[00:19:32] Unless you have a super, super high pressure pump that can compensate for the smallness of that line, it's usually cheaper to have bigger pipe than a bigger pump.
+[00:19:42] A pipe is relatively cheap when it comes to irrigation.
+[00:19:45] It's really your mechanical situations that are going to cost you the most.
+[00:19:50] But if you're in a small area and you're just doing, let's say, the area from here to the wall there, just a little area, you probably could get away with a three-quarter inch line.
+[00:19:58] It's when you start running these long distances that you have to think about having, you know, 1 inch, 1 half inch, 2 inch as you start running those distances farther.
+[00:20:07] And oh, and you're going to want to run that pipe underground.
+[00:20:11] I did it some on top of the ground.
+[00:20:13] It's not a good idea.
+[00:20:14] You're just going to roll over it.
+[00:20:16] It's just always in the way.
+[00:20:18] So try to run as much of that main line under the ground as possible and it also means that you don't have to pick it up in the winter time.
+[00:20:24] It's just there.
+[00:20:25] But when you are putting it underground you need to be very strategic on how you place that so that it maximizes the efficiency of when you dig that, you don't have to come back in and do it again.
+[00:20:35] But sometimes you're not always gonna be able to do that, but if you can, it's best to do it that way.
+[00:20:42] So I think that takes care of the main line, Rick.
+[00:20:45] Now we're gonna move on to the valve box.
+[00:20:53] So there's a lot of questions that you will have for your own system.
+[00:20:59] And a lot of those questions can be answered at a plumbing supply house or the guy in the plumbing department at Home Depot or Lowe's or 1 of those places.
+[00:21:09] And they're usually very helpful.
+[00:21:11] If you find the right person, they'll answer every question you have on the parts and the size of the pipe that you need, the components that you'll need for your system.
+[00:21:23] Always try to plan with your ultimate garden or plots, farm, whatever you're growing, so that you're not limited by the system that you put in initially.
+[00:21:43] And the quality of what you buy will always make an enormous difference.
+[00:21:48] Buy is the best quality you can.
+[00:21:50] If you're limited because everything is expensive in the beginning stage, just keep in mind that if you're gonna buy less expensive now, then you'll want to upgrade later on so that you don't have the troubles of the poor quality.
+[00:22:05] The valve box, the main concern about valve box is location.
+[00:22:13] So You can have, let me explain what a valve box is.
+[00:22:18] A valve box is basically a manifold.
+[00:22:23] I think about, you have a pot of soup in the kitchen, but when you take it to the dining table you're going to be doling it out into bowls.
+[00:22:32] So you're distributing your water or your soup.
+[00:22:38] In this case, you may just have 1 garden plot, and so you just have 1 valve that comes and waters your garden.
+[00:22:47] In some cases you have to have several and Each 1 of these has its own valve.
+[00:22:56] This would be a manifold that you buy This is 1 you may be more familiar with.
+[00:23:08] And this is the same thing, but it's an automated valve instead of something that's fixed like this.
+[00:23:17] So what you would do with a system that's larger is you would have larger valves and you would build something like this out of pipe and valves.
+[00:23:28] So, So your water line comes in here and this is where that line is divided into parts, depending on how many plots or areas you need to water.
+[00:23:44] Now In the case of what Alan's drawn here, he has a main water line coming out and then he divides it and puts a valve in each 1 of these boxes.
+[00:24:03] Instead of having 1 box with all your valves in it, you may in this case have several boxes each with a valve because of the bigger area.
+[00:24:19] If you have, for example, let's say your filtration and pressure gauge is in 1 spot, and you want to have your valves in the same area, then if your plots are far out, then you have to run all these water lines out to those plots.
+[00:24:39] You're saying if you have a centralized valve box.
+[00:24:41] Yeah, up here.
+[00:24:42] You'll have to run it.
+[00:24:43] And then you run water lines out to those.
+[00:24:47] On the surface?
+[00:24:48] No, this would be underground.
+[00:24:50] Yes.
+[00:24:53] That, to me, is going to cost more and be more maintenance than if you run a line out there and have valves coming off of that line to each of the plots.
+[00:25:06] If you're doing automation, it's cheaper to run a pipe with all your wires to the different valves than to have all these pipes coming out with water lines.
+[00:25:20] Water lines are notorious for repair.
+[00:25:24] And so that's 1 thing to keep in mind.
+[00:25:28] I have a field that I'm developing and it has 8 quarter acre plots.
+[00:25:36] And so I'm going to run a pipe out there with the electrical wires and then I'm going to put a string in there in case I need to run some more wire at some later date.
+[00:25:50] And so I'm going to have a main line like that with boxes out at each plot.
+[00:26:00] Your valve boxes are underground for frost reasons.
+[00:26:04] If you're not dealing with frost, having them underground just keeps them out of the way for mowing or whatever.
+[00:26:17] How deep would you do that?
+[00:26:19] What's the variance of depth?
+[00:26:21] Yeah, it depends on what your frost depth is.
+[00:26:23] For some people, it's, you know, they just bury it 8 inches in California, and I have to do it 4 feet deep in Colorado.
+[00:26:33] And in more northern places, it might be a little deeper than that.
+[00:26:37] But that's also something you need to keep in mind, is the depth for frost protection.
+[00:26:45] There are also hydrants, frost-free hydrants, that stand about so high, and they have a plunger that goes down to the depth of that particular hydrant, and that is a source of water out in the field that is frost protected.
+[00:27:04] Just make sure you put it in a spot where you don't run into it and break it.
+[00:27:09] Yeah, that's a very good point.
+[00:27:11] Thank you for pointing that out.
+[00:27:13] Putting sand around your pipes is a buffer from either frost heave, rocks coming up, or like you say, yes, driving over and pushing rocks in.
+[00:27:26] When it's at deeper levels, it's not as much of an issue as more superficial levels.
+[00:27:35] All right.
+[00:27:35] I think the next topic is going to be the irrigation systems.
+[00:27:43] OK, so when we're talking about individual irrigation system, it will be specific.
+[00:27:47] But I just want to point out the reason that you want to have multiple valve boxes and of course multiple valves in those boxes is because irrigation systems are going to be dynamic in your field.
+[00:28:00] So for instance let's say that we have a large field that's of 20 beds, okay?
+[00:28:05] And let's say I'm growing lettuce in half of that and I'm growing okra in the other half.
+[00:28:08] I don't necessarily need maybe overhead irrigation, which will be at a different PSI.
+[00:28:13] I want to run it with drip irrigation.
+[00:28:15] You want to have the ability with individual valves to even within your fields be able to micromanage the zones in those fields.
+[00:28:23] So that's 1 of the big reasons why to have multiple valves and then let's say like I'm out in the field and everything has just been irrigated that morning but I have a seed bed, 1 bed, that I've just planted and I want to be able to irrigate that independently and not have to turn the entire system on to be able to do that.
+[00:28:39] Then I would like to have an extra valve in there that I can plug in a little hose or a little small system and be able to do that micromanaging that small area so that I can get it sprouted.
+[00:28:50] So by having, I think 4 is probably pretty ideal of valves per box because it gives you enough ones that you could run drip tape overhead, an extra 1 if you're gonna just water with the wand or plug in a small micro sprinkler or something like that.
+[00:29:05] It gives you some variation and variety of what you can do.
+[00:29:09] If you limit yourself here, it will limit, it's just going to take you more time to be able to manage that system.
+[00:29:15] And then also by putting on solenoid valves and having 1 main control computer system here to do it, you might not even have to go out to the field to be able to turn this on.
+[00:29:25] You could, they have it so nice in some ways, if you're doing a large production in the future, you can manage your whole irrigation system from your phone, okay?
+[00:29:33] And so you want to think about ways that you can lean up your system and not spend so much time on the things that aren't making you money, but just take up a lot of time.
+[00:29:41] And so that's just a plug for having multiple things like that, just a few points on that.
+[00:29:46] So let's move on now to our individual systems that we actually have to work with.
+[00:29:51] We're going to start with drip tape.
+[00:29:52] Who here has heard of drip tape?
+[00:29:54] Okay, who actively uses it?
+[00:29:59] Okay, so the people that have heard it use it.
+[00:30:01] Drip tape is a really, really, it's the cheapest irrigation system to put in because it's very simple.
+[00:30:08] Basically in a lot of systems you know it's just anyways let's go over this.
+[00:30:12] So basically for drip line irrigation you just need to make sure that your PSI doesn't go above 10 PSI.
+[00:30:20] So basically we buy these little pressure regulators here that we put in the line and it makes sure that the PSI does not go above 10 PSI Because if it does go above that it's probably going to burst and bust on you and then you'll be out of luck Okay, so that's the first thing in your system that you want to put the more flow The more water you have going into a particular area to be able to irrigate it the larger the regulator you're going to need.
+[00:30:47] This is the smallest regulator they sell, so if you're going to put it in a backyard situation, this is most likely what you're going to use.
+[00:30:53] The next thing is that you need to have some way to connect that pressure regulator to your line.
+[00:30:58] This is a poly line, it's very commonly used in drip irrigation, It's probably the most popular line to use, but there's connectors that you can get depending on the size of the line.
+[00:31:08] It can either be a compression coupling like this 1.
+[00:31:11] Actually, this is a lockdown coupling.
+[00:31:15] It just basically screws off this nut and then it has a barb that you push in and then it screws down on to it but they sell variety of different ones like this barb connections with the bigger pipe it usually is a barb I don't think I have 1 here it's actually it's more like this so you have a barb situation like this and then you push it into the line and then you take a CC clamp and I don't have do we have a CC clamp here yeah that's 1 and basically it looks like this okay and it ratchets down with the impact driver onto the line and it makes it a complete seal, okay?
+[00:31:55] After that, this is where drip line really shines, is that basically all you have to do is take a, this is called a pistol punch.
+[00:32:02] They have many different varieties of these things, but basically you take this, you punch it into the line and you make a hole, like I did here yesterday, but you basically twist it in, punch your hole in the line, And then the next thing you do is you take your little, this is called a P6A connector, they have different varieties.
+[00:32:26] I highly recommend this variety of connector.
+[00:32:29] It's made from an Israelite company, They're actually the ones that designed drip irrigation in the beginning, some Israelis, and this is a very high quality connector.
+[00:32:39] It won't break on you very much and it has really good seals and it has a little valve.
+[00:32:43] That's very important.
+[00:32:44] A lot of the systems that you'll see out there don't have valves like this on them, but if your line breaks and let's say you have to go and do something else, you want to make sure that the rest of your system can pressure up.
+[00:32:57] No, Home Depot or Lowe's, Maybe some places that sell it, but I am not aware that they sell this this would be a deer field or drip works Or there's different companies, but it would be this this place here They run about 2 dollars and 50 cents a piece But they're well worth it to get a good quality 1 because if your system breaks you want to be able to turn off what's causing the problem but not compromise your entire system.
+[00:33:23] And then after you get to that point basically once that's punched in you just screw your lock nut back on the little connector here and you just insert it.
+[00:33:34] Could you do this for it?
+[00:33:36] I know your finger is kind of a problem, but anyways, you just take it to the end, you kind of smooth out the edges and you insert it and then lock the nut back on top of it.
+[00:33:46] And after you get that done, do we have 1 of those that was already pre-done yesterday?
+[00:33:52] Basically you can fold the end of this drip irrigation and then cut a piece off and slide it over it and basically it seals up on the end.
+[00:34:01] So it's a very simple system.
+[00:34:02] It really doesn't take a lot of parts.
+[00:34:05] The downside to drip irrigation, the upside to drip irrigation first is that it conserves a lot of water.
+[00:34:10] So if you have limited PSI, pressure per square inch, of water, or you just have a limited water quantity that you can actually use, drip irrigation is going to be the most effective way to get that water to the source.
+[00:34:26] The downside of drip irrigation is that varmints like to chew on it and So you might have to be repairing these lines frequently and that's why they have things like this.
+[00:34:36] We have 2 of these here but they're little patch connectors and basically it's the same principle of putting the line onto this P6A connector except it's double sided with the barb so that you can cut out the problem part and patch this into it.
+[00:34:54] So that's pretty much drip irrigation.
+[00:34:56] The downside to drip irrigation, like I said, was varmints chew on it and also The second thing is that it doesn't really have a good leaching quality to the soil.
+[00:35:04] Now what's leaching?
+[00:35:05] Basically leaching is water moving through the soil strata and out.
+[00:35:09] Okay?
+[00:35:10] It moves through and out.
+[00:35:12] If your water is getting onto the soil too slow, you're not going to have that effect.
+[00:35:16] And so what some growers run into the problem with drip irrigation is that if your water is carrying a lot of elements in it that you don't want, that you need to force through your soil and get out, or if you're applying a lot of amendments to your soil to help balance it out, you need to make sure you have enough flow through your, flow, water flow through your soil to be able to take those elements, help them work in the soil and move them out.
+[00:35:41] Because if they build in the soil, they can cause a lot of trouble.
+[00:35:47] Okay, so that's the downside to drip irrigation and it also can clog sometimes, but it's not so, it hasn't been so much of a problem for us on that.
+[00:35:57] So moving on, overhead irrigation.
+[00:36:00] This is a product that's made by a company called Netathim, which means, in Hebrew, it means drop of water.
+[00:36:08] So this is an Israeli company.
+[00:36:09] You can get it in that catalog, too.
+[00:36:11] I bought pretty much all my stuff from Deerfield because their prices are very competitive and most likely cheaper than anything else you can buy.
+[00:36:20] So that's why we recommend them and they're also great to work with.
+[00:36:23] So basically what this would do is that you would put this in a greenhouse situation or a hoop house situation and the benefit for doing that is that when you're, if you're using drip tape you're always, people call it drip irritation, because it's always, it can always be in your way when you're trying to weed and stuff like that, so you really want to use it more on those permanent crops that like tomatoes and stuff that you're really not going to have a lot of weed competition with like you wouldn't want to use that on lettuce mix or lettuce heads maybe so much.
+[00:36:54] Lettuce heads work pretty well but it's just it can be a bit of a problem when you're having to do a lot of fine weeding because it kind of gets always in the way.
+[00:37:02] And in limited spaces, like in a hoop house, it kind of gets more in the way sometimes.
+[00:37:08] So something like this, an overhead system, is really nice.
+[00:37:12] There's many different systems.
+[00:37:14] This is just the 1 that I use currently.
+[00:37:16] And we use it in our hoop houses because it's up off the ground it's just not in the way and basically you would hang it on either your purling that runs the length of the house or on your cross connections if you have cross connections in the house some way hang it up there and then basically you turn it on and it does this nice little mist.
+[00:37:34] You're going to hang these about every 3 feet.
+[00:37:38] The reason for that is that you want overlap in the spray pattern so it gives a uniform watering to what you're doing.
+[00:37:45] And this system here can be more expensive.
+[00:37:47] As you can see, you have to buy each emitter.
+[00:37:51] You have to buy a pressure lock valve.
+[00:37:54] And we'll talk about this.
+[00:37:55] And there's just more parts to these systems, unlike just drip tape, where you just roll out the tape.
+[00:38:00] It already has the emitters laser printed basically onto the tape itself and it's already, you just roll it out, cut it off at the length you want and you're done.
+[00:38:09] With this it's just a little bit more expensive but these will last longer.
+[00:38:13] Drip tape you have to pretty much replace every year because the varmints will eat on it.
+[00:38:17] Okay?
+[00:38:19] So, and this will do a lot better leaching job for you.
+[00:38:23] So that's, this is, this is the system that you would probably use mostly in your hoop houses and greenhouses.
+[00:38:31] The next, sorry?
+[00:38:35] What about humidity?
+[00:38:38] Where do you guys grow?
+[00:38:40] Pennsylvania.
+[00:38:43] It depends on what application you're wanting to use it in.
+[00:38:46] So if you're wanting to use it in a hoop house, this is the way to go.
+[00:38:49] If you're using it out in the field, there's a few systems that you can use.
+[00:38:53] OK, it would be in the hoop house.
+[00:38:55] You can use these in the hoop house, too, except sometimes you're trying to maximize the square footage in your hoop houses.
+[00:39:02] And so if you can get that up off the ground, then it just stays out from what you're going to have to walk over.
+[00:39:08] In the field, this makes a lot more sense because you don't have any structure overhead to be able to do it with.
+[00:39:13] But very good question.
+[00:39:15] So if I have it, would it be an issue if I don't have it running permanently?
+[00:39:20] Would it be an issue?
+[00:39:22] As far as if you don't have it running permanently?
+[00:39:25] Humidity.
+[00:39:26] Humidity.
+[00:39:27] Actually, for instance, let's say that you're growing lettuce in the summertime, okay?
+[00:39:32] Actually, your lettuce is probably going to do much better if you overhead irrigate it than if you use drip tape.
+[00:39:37] Here's the reason why.
+[00:39:38] In hot temperatures, especially in a hoop house situation, you're going to have a lot of evaporation happening on those crops.
+[00:39:45] What we've done this summer in Oklahoma, and we're quite humid as well, and I would think that we'd probably be a little hotter than Pennsylvania as well, we get up to 103, 104 degrees during the summertime, is that we'll actually turn this thing on for 10 minutes during the middle of the day for every 2 hours and we miss those crops, okay?
+[00:40:04] And what happens is that you're basically putting an artificial sweat on those crops, it evaporates and evaporation cools.
+[00:40:11] And so it's a system to kind of mitigate the heat extremes in the day, especially in the hoop houses and field situations.
+[00:40:18] If you are doing tomatoes in your hoop houses though, I definitely wouldn't recommend doing overhead in there because you're probably going to have higher fungal situations.
+[00:40:27] I would do the drip tape on tomatoes and stuff like that.
+[00:40:30] But when it comes to green loving crops like Swiss chard, cabbage, kale, lettuce, things like that that you're trying to push through the summer, overhead is definitely the way to go for sure.
+[00:40:46] Cucumbers, oh that's a really good point.
+[00:40:48] Believe it or not, cucumbers actually thrive better with overhead irrigation.
+[00:40:53] We overhead actually went in there with a wand and I would water my cucumbers on their leaves every day from the top down.
+[00:41:00] And you would think that it would cause a lot of disease situation, but in actuality, they actually like a humidor environment.
+[00:41:08] If it's too dry, cucumbers will actually do poorly than better.
+[00:41:12] And that's the experience that we've experienced, and also Jean Martin, which is a guy that we read about, he actually overhead irrigates his cucumber plants.
+[00:41:20] So some of the plants that you might think wouldn't like water on their leaves actually do.
+[00:41:23] So it's something to research.
+[00:41:26] Would squash be like cucumbers?
+[00:41:27] Squash would be like cucumbers.
+[00:41:28] So overhead irrigating squash is actually not a bad idea.
+[00:41:34] You can experiment.
+[00:41:35] I don't know so much about those because we don't grow them on our place, but I would imagine since they're in the same family, they would probably perform better with that situation.
+[00:41:44] They probably would do very well with overhead.
+[00:41:46] With overhead, yeah.
+[00:41:48] And a lot of the things is too is that, and I don't know if this applies to tomatoes, but with the squash and stuff like that, a lot of these downy mildew diseases and stuff like that happen, I'm not sure about downy mildew, maybe it's powdery mildew.
+[00:42:00] Anyways, they put the spore on the plant, but if you're watering overhead every day, it washes those spores off.
+[00:42:06] And so if you do it consistently enough, you can actually mitigate some of those disease issues because you're actually keeping the water moving off of those leaves instead of letting the spores establish and actually start to grow.
+[00:42:18] And then it also brings the stress level down because that's just that much less water that those plants have to pull up themselves from the ground, which means that they have less work to do, which means that you're taking the stress off of them, makes them more disease resistant, more productive, they can put more energy into fruit production.
+[00:42:35] Now out in the field situation, you have 2, you have pretty much 2 options.
+[00:42:42] This is actually, this is from Deerfield.
+[00:42:45] We didn't, we didn't, these stainless steel stakes didn't come, we actually bought those off of a steel company.
+[00:42:54] I'm sorry, just a second.
+[00:42:57] So we put these stakes on, but this system, so the plastic part, okay, it's a half inch female hose thread that it comes with and basically you can put any type of head size in the top of this thing and then you just run this into the ground and then you can take this, punch a hole, it's the same punch a hole tool as the drip tape, punch it into your line that runs down your field and then you can pop these overhead risers in wherever you want them.
+[00:43:25] So just stick them in the ground.
+[00:43:27] And it's a very efficient way when you're moving from field to field and needing to move systems around.
+[00:43:32] This is a very efficient way because the old way to do it was to do it like this.
+[00:43:38] To basically bring in a coupling with a half inch female hose thread and then put a riser off of that and then screw in your thing on top.
+[00:43:47] Well, each time you make a hole like this, it's just more cost, you have to pay for this, this, and this.
+[00:43:52] With this situation, it's just a punch, a pop, and you're in, and you're done.
+[00:43:56] You don't have to put any fittings.
+[00:43:57] You don't have to use any CC clamps.
+[00:43:59] It's just a better way to do it.
+[00:44:02] The downside of these is that if you're doing a small production, these really aren't what you want.
+[00:44:08] Because, especially with the wobbler heads, when you're doing overhead irrigation, you have to think about spray pattern to get uniform coverage.
+[00:44:17] So you have to have a large enough field with enough of these to actually make it work.
+[00:44:21] So for instance, let's say that I'm here and you're there, which you are.
+[00:44:27] So let's say I'm a wobbler here and you're a wobbler there.
+[00:44:32] This is called a wobbler.
+[00:44:33] They're really great.
+[00:44:34] But basically what this does, it's going to throw a water spray and it's going to hit you about at your feet because it's shooting up.
+[00:44:41] It's really not going to water my feet very well.
+[00:44:43] But then you're there and you're shooting over to water me.
+[00:44:46] And so it's this cross-watering situation that's happening.
+[00:44:49] But let's say that we're in a row.
+[00:44:52] Our edges might not get watered.
+[00:44:54] The thing behind me, if I'm the last 1 in the field, might not get watered so well.
+[00:44:57] So you have to have a large enough field to have enough of these, because their spray pattern's so large, you need enough of them to get them, okay I'm covering you and you're covering me and I'm covering you and you're covering me and I'm covering you, just see how this works.
+[00:45:10] And so with this system you really want to have probably a field that's like 100 feet wide by 100 feet long or something like those dimensions for something like this to be most effective.
+[00:45:20] But if you don't have that, there's always smaller options.
+[00:45:24] I haven't used these myself, but this is something that Rick's going to be using, right Rick?
+[00:45:29] Okay, so this is a micro sprinkler, okay?
+[00:45:32] And they have smaller situations.
+[00:45:34] It is a barbed connection like the bigger 1.
+[00:45:36] It's just a smaller hose.
+[00:45:38] And you will put these probably every 3 to 4 feet as well, kind of like the overhead situation.
+[00:45:43] You can pass those around if people wanna look at them.
+[00:45:47] And...
+[00:45:48] You get those, the small and large 1 out of the catalog here?
+[00:45:52] This 1, I don't know where you, where'd you get that 1 from, Rick?
+[00:45:55] Is it?
+[00:45:55] I got it through an online company.
+[00:45:57] Yeah.
+[00:45:59] I buy mine I don't buy mine through where drip, Rick gets his, drip gets his.
+[00:46:05] I buy mine through a company called Irrigation Mart.
+[00:46:08] It's an online company and they sell these micro sprinklers.
+[00:46:11] So you just look in their website under micro sprinklers and you can find different ones like this.
+[00:46:18] Irrigation Mart.
+[00:46:20] Mart, like Wal-Mart, Irrigation Mart.
+[00:46:23] And basically this is just a smaller scale version of what the wobblers do.
+[00:46:28] Okay?
+[00:46:28] So basically This is, yeah, a really great candy.
+[00:46:33] No, just kidding.
+[00:46:35] This is the little wobbler tip here.
+[00:46:38] And as you can see, it can fit between, sorry, it can fit between my fingers.
+[00:46:42] I'm sorry, guys.
+[00:46:44] It can fit between my fingers.
+[00:46:45] So it's a very small, small-scale system where these really shine is in small applications.
+[00:46:52] So you would put these every 3 feet in the row or every 4 feet.
+[00:46:55] You might be able to do with 5.
+[00:46:57] You really need to make sure that when you're doing a system like this that you have at least 30 PSI because it won't have the coverage that you need.
+[00:47:05] The higher the PSI, the higher it's going to throw this water.
+[00:47:08] But a system short like this really work well in our operation.
+[00:47:12] Where did that go?
+[00:47:16] I'm going blind here.
+[00:47:17] Okay.
+[00:47:17] These really work well in our operation because they're close to the ground.
+[00:47:22] And why would you think that's really important for us?
+[00:47:28] We live in Oklahoma.
+[00:47:29] It always blows.
+[00:47:31] And so if your system is too high, it's going to blow to the next field.
+[00:47:34] I mean, your neighbor will be happy, but you're not going to get water on your garden.
+[00:47:38] And so these actually sit down about this far in the soil, so they only stick up about 6 to 8 inches off the ground.
+[00:47:45] And so for a ten-bed field, we could probably cover our 10-bed field with about 4 of these lines running down our field.
+[00:47:54] So every 2 beds roughly, 2 and a half, whatever that division would be.
+[00:48:00] 5 systems to get adequate coverage.
+[00:48:02] But the neat thing about these is that, let's say that you're sprouting turnips or radishes that you're direct seeding into your bed, okay?
+[00:48:10] These are going to put out a lot more water at 1 time than something like drip tape would, okay?
+[00:48:16] And so it's more intensive water, which means it's going to stay wet longer.
+[00:48:21] And someone might, you know, not agree with me on this, but for instance, let's say we're doing lettuce mix, and people will drill lettuce mix, like with a seeder or something like that, like a 6 row seeder.
+[00:48:30] We didn't find that very effective for us, so we actually sprinkle our seeds on the top.
+[00:48:34] And then, since they're on the top, I have to make sure I have consistent and a lot of water going on there.
+[00:48:39] I can't let that dry out for about 3 to 4 days before that lettuce sprouts.
+[00:48:43] So something like this that comes on at an incremental level, maybe twice a day, to get that stuff up and going is extremely important.
+[00:48:50] And because it's close to the ground, it doesn't blow.
+[00:48:53] We've had really good success, especially with our greens like lettuce mix.
+[00:48:57] If you're growing arugula, if you're growing dill, things like this in your bed, these are just really really nice because they put the water out well.
+[00:49:09] Micro sprinklers, irrigation Mart is the 1 that sells this.
+[00:49:13] Yeah micro sprinklers is what these are called.
+[00:49:16] So that pretty much, and of course all of these systems, if you have high PSI coming in your line, so for instance, let's say that I'm a grower, okay, and let's say I'm buying co-op water, which might come in at somewhere between 60 to 80 PSI, depending where you are and depending what the pumps are working at.
+[00:49:35] You're going to need to knock down the pressure because if the pressure gets too high even for these little systems, especially with these that is just more like a, you kind of squeeze it in there and it holds, okay, If you have too much pressure, they're going to just pop off the top.
+[00:49:49] So you're going to want to make sure for those systems that you still have a pressure regulator except instead of for 10 psi like this 1, it's going to be something for like 40 psi or 30 psi.
+[00:50:00] I think that pretty much covers the systems as far as...
+[00:50:03] Yes?
+[00:50:04] Well, I just have a small home garden.
+[00:50:09] But I used drip lines or soaker hoses or poly lines for many years and I was always facing repairs.
+[00:50:24] And then it described in the book, the mid ladder gardening course, of using actually PVC pipe, like little half inch PVC pipe and drilling with a tiny little 57 bit now that's a smaller bit than you can even find in Home Depot you have to order it online a tiny tiny tiny little bit and every 2 or 4 inches depending you can just drill you know at an angle and then You can put in that PVC pipe, but the thing of it is is it's durable You know I've had my PVC pipe in there for 4 or 5 years now, and not 1 single repair ever.
+[00:51:05] And it's gonna last for 20 years.
+[00:51:07] It's gonna last for a long, long time.
+[00:51:10] It's just very, very durable.
+[00:51:16] What was the drill bit size again?
+[00:51:18] Number 57.
+[00:51:19] Number 57 drill bit.
+[00:51:20] You know, there's many ways to skin a cat.
+[00:51:22] You know, 1 of the things is that when you're working on a market garden system like this, you have to have your infrastructure movable and flexible.
+[00:51:30] Something like PVC, unless it's a, your system I'm guessing just stays where it does every year.
+[00:51:35] You're not really yanking this out and moving it 50 feet or 100 yards or a mile away.
+[00:51:40] Okay, so with systems like that, that really works well.
+[00:51:45] With something that's dynamic, like what we're doing, we're moving crops around, we're having to move things out of field put movable hoop houses in we have to have a dynamic and movable system so something like that if you're going to have a I'm guessing a very standardized system that really doesn't move a lot yeah I don't know My experience with PVC is that in many ways it can be fragile, especially over time.
+[00:52:12] Do you use a UV treated PVC that won't get brittle over time?
+[00:52:22] Okay, yeah.
+[00:52:23] So just take these things into consideration, but thank you for sharing.
+[00:52:26] That's, it's valuable to just kind of get an idea of all the options out there.
+[00:52:33] 1 thing that you're going to have to figure out your design.
+[00:53:10] How are you going to get water to these individual spots, the layout?
+[00:53:18] And you may need to go and consult with somebody who has experience so that you can get the simplest layout possible.
+[00:53:27] 1 thing that is very important is you need to have as many valves as possible.
+[00:53:33] These irrigation companies sometimes will have consultants that work with you.
+[00:53:37] Yes, these irrigation companies online, you can call them, plumbing house supply, they have people who can often help you design what you need to set up.
+[00:53:57] Putting in as many valves as you can so that you can maintain a certain area without it affecting your whole system.
+[00:54:07] Sometimes you might have to turn off the water in the house if you don't have a good valve system for maintenance.
+[00:54:16] Then you have to determine what kind of system am I going to have in each of these areas.
+[00:54:22] So that's another thing you need to work into your design.
+[00:54:26] And start out as simple as possible because costs can go up really quick in these and then you run out of money to get the things you need.
+[00:54:34] So keep it simple and then as you learn the needs of your particular property then you can develop further your irrigation system.
+[00:54:44] And 1 thing I want to really stress is that you may leave here with more questions than you started with.
+[00:54:51] And the Holy Spirit is the best guide in any scenario.
+[00:54:57] The Holy Spirit can prompt you to make a decision between this size and that size.
+[00:55:03] The Holy Spirit can teach you things that you never imagined He would teach you.
+[00:55:09] And so always asking Him at every stage, what do I do here?
+[00:55:13] This person suggested that, this person suggested this.
+[00:55:16] Guide me so that I can have the system that you would want me to have.
+[00:55:24] Are there any questions?
+[00:55:27] All right.
+[00:55:30] Yes.
+[00:55:32] No, no dumb questions.
+[00:55:35] Yes.
+[00:55:37] She asked if I lived in the mountains.
+[00:55:39] Would you reward?
+[00:55:40] It's hard to say whether it's better at the top or the bottom.
+[00:55:47] Every scenario is different.
+[00:55:49] I'm at close to 6, 000 feet elevation, and somebody else could be at a lower elevation, but still have a mountain in Tennessee.
+[00:55:57] And so not all mountains are equal.
+[00:56:00] So you really have to check that particular location because Western Mountains versus Eastern Mountains, it's, yeah, what are your thoughts on that?
+[00:56:11] Also, some things you can do is you can always take a water test to see what the quality and what your water actually has with it.
+[00:56:18] And then if you have like a local extension agent that can get you in contact with someone that can interpret that analysis and help you figure out, okay, is this the best water quality or is it not?
+[00:56:29] Really take advantage of the Oklahoma, sorry, the water resource boards, take advantage of your local co-op people to best analyze, especially if you're buying land.
+[00:56:39] If you have land already, you're kind of stuck with it.
+[00:56:41] Even then, you want to test it to know what you're dealing with, but especially if you're buying land, to take these tests before you actually purchase it.
+[00:56:48] What's the quality of water?
+[00:56:49] How much water is it?
+[00:56:52] Where is it coming from?
+[00:56:53] What are any possible contaminants?
+[00:56:55] Do you have something upstream that's going to be causing problems for you downstream?
+[00:57:00] Anything like that are good things to think about.
+[00:57:05] Sometimes your water table at the top of the mountain will be lower down than at a lower position on the mountain.
+[00:57:12] It really varies.
+[00:57:14] The flood ruined a lot of things, let's put it that way.
+[00:57:18] Any other questions?
+[00:57:18] And if you think of a question later on, Alan and I are happy to answer.
+[00:57:29] Alright, Let's close with a word of prayer.
+[00:57:34] Father in heaven, thank you because you have sent your Holy Spirit to guide us into all truth whether it is about our walk with you or about simple things as irrigation.
+[00:57:45] And I pray Lord that you will guide each person here as they move forward in their their farming or agriculture experience.
+[00:57:54] Please prepare our hearts Lord for the Sabbath that's coming in Jesus name.
+[00:57:58] Amen.
+[00:58:00] This media was brought to you by AudioVerse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:58:09] If you would like to know more about AudioVerse or if you would like to listen to more sermons, Please visit www.audioverse.org.

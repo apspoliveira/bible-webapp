@@ -106,6 +106,13 @@
 
   var GROUPS = [
     {
+      label: 'Escola Sabatina',
+      icon: 'bi-journal-bookmark',
+      items: [
+        { href: 'escola-sabatina.html', title: 'Lição desta semana' }
+      ]
+    },
+    {
       label: 'Referências',
       icon: 'bi-diagram-3',
       items: [
@@ -131,9 +138,17 @@
         { href: 'study-library.html?collection=prophecy', title: 'Espírito de Profecia' },
         { href: 'study-library.html?collection=magazine', title: 'Revistas' },
         { href: 'study-library.html?collection=dissertation', title: 'Dissertações' },
-        { href: 'study-library.html?collection=youtube', title: 'YouTube' },
+        { href: 'study-library.html?collection=literature', title: 'Literatura cristã' },
+        { href: 'study-library.html?collection=youtube', title: 'Vídeos e áudios' },
         { href: 'study-library.html?collection=poetry', title: 'Poesia' },
         { href: 'study-library.html?collection=music', title: 'Letras de músicas' }
+      ]
+    },
+    {
+      label: 'Transcrições',
+      icon: 'bi-badge-cc',
+      items: [
+        { href: 'transcricoes.html', title: 'Importar transcrições do YouTube' }
       ]
     },
     {
@@ -149,13 +164,15 @@
   // Collections shown as round "stories" (home page, Discover page).
   var STORIES = [
     { href: 'angular-frontend/dist/angular-frontend/browser/index.html?view=inicio', title: 'App Angular', icon: 'bi-window-stack' },
+    { href: 'escola-sabatina.html', title: 'Lição ES', icon: 'bi-journal-bookmark' },
     { href: 'study-library.html', title: 'Livros', icon: 'bi-bookshelf' },
     { href: 'study-library.html?collection=prophecy', title: 'Ellen White', icon: 'bi-book' },
     { href: 'study-library.html?collection=magazine', title: 'Revistas', icon: 'bi-newspaper' },
-    { href: 'study-library.html?collection=youtube', title: 'YouTube', icon: 'bi-youtube' },
+    { href: 'study-library.html?collection=youtube', title: 'Vídeos e áudios', icon: 'bi-collection-play' },
     { href: 'study-library.html?collection=poetry', title: 'Poesia', icon: 'bi-feather' },
     { href: 'study-library.html?collection=music', title: 'Músicas', icon: 'bi-music-note-list' },
     { href: 'study-library.html?collection=dissertation', title: 'Dissertações', icon: 'bi-mortarboard' },
+    { href: 'study-library.html?collection=literature', title: 'Literatura', icon: 'bi-journal-bookmark' },
     { href: 'commentary.html', title: 'Comentário', icon: 'bi-chat-square-text' },
     { href: 'crossrefs.html', title: 'Referências', icon: 'bi-diagram-3' },
     { href: 'daily-crossrefs.html', title: 'Maratona', icon: 'bi-lightning' },
@@ -186,7 +203,7 @@
       { href: 'index.html', title: 'Início', icon: 'bi-house', active: page === 'index.html' || page === '' },
       { href: 'study-library.html?collection=poetry', title: 'Poesia', icon: 'bi-feather', active: page === 'study-library.html' && collection === 'poetry' },
       { href: 'study-library.html', title: 'Biblioteca', icon: 'bi-bookshelf', active: page === 'study-library.html' && collection !== 'youtube' && collection !== 'poetry' },
-      { href: 'study-library.html?collection=youtube', title: 'Vídeos', icon: 'bi-play-btn', active: page === 'study-library.html' && collection === 'youtube' },
+      { href: 'study-library.html?collection=youtube', title: 'Vídeos e áudios', icon: 'bi-play-btn', active: page === 'study-library.html' && collection === 'youtube' },
       { href: 'crossrefs.html', title: 'Referências', icon: 'bi-diagram-3', active: /crossrefs|tcr-chain|commentary/.test(page) }
     ];
     var bar = document.createElement('nav');

@@ -1,0 +1,776 @@
+[00:00:00] All right, good afternoon, everybody.
+[00:00:03] Can we start with a word of prayer?
+[00:00:05] All right, dear Jesus, thank you for this opportunity to come together, to be with folks that we can commune with, and maybe we can learn a little bit about medicine and a little bit about who you are and what you plan for our lives.
+[00:00:17] Thank you for all the blessings that you give to us, those that we know about and those that we don't.
+[00:00:21] Amen.
+[00:00:23] All right, my name is Olin Nettaberg.
+[00:00:24] This is my wife, Denae.
+[00:00:26] And we have been missionary physicians to Chad, Africa for the last almost 12 years now.
+[00:00:33] And this is a little bit of a presentation about gynecology.
+[00:00:39] I am an emergency physician and I married a gynecologist because I hate gynecology.
+[00:00:45] I can call her and say, I have a female between the ages of 15 and 45, and I don't want to touch her.
+[00:00:49] So dear, do you mind coming to see her?
+[00:00:51] Do we have any gynecologists in the?
+[00:00:53] Yes.
+[00:00:54] My patient may have a sprained ankle, but if she's between 15 and 45, it's clearly a GYN problem.
+[00:01:01] All right.
+[00:01:02] So my wife does vesicovaginal fistula repair, and so that's kind of what we decided we would talk about today and how we can witness through this specific surgical intervention.
+[00:01:16] Our Just FYI, when we do take a picture of patients, we let them know, is it okay if we use this picture to motivate and educate and inspire other people, mostly going to be in America but maybe other places, and they're always very enthusiastic to say yes.
+[00:01:32] Rarely they are not, and when they aren't, we just don't take their picture so their picture doesn't get mixed up with others.
+[00:01:38] So all of these people are given permission for their stories and their pictures to be shared.
+[00:01:42] I can start with the Bible verse Isaiah 64, 6, but We are all as an unclean thing, and all our righteousnesses are as filthy rags, and we all do fade as a leaf, and our iniquities, like the wind, have taken us away." Curious thing, I am not a Hebrew scholar.
+[00:01:59] I never went to seminary, but the filthy rags thing is actually, those are menstrual rags, is the Hebrew version of that.
+[00:02:08] And it got cleaned up in translation.
+[00:02:11] But we're not actually talking about menstruation issues with vesicovaginal fistulas, but it's all in that GYN, I don't care about it, refer it to my wife category.
+[00:02:19] I do care about it.
+[00:02:21] So a little bit about Chad.
+[00:02:23] I'm a numbers geek, statistics, I love those things.
+[00:02:26] So things kind of register in my head when I hear about them in numbers.
+[00:02:31] We first went to chat in 2009, and these are old statistics.
+[00:02:36] They have improved since then.
+[00:02:37] But when we first went, the maternal mortality rate was approaching 2%, meaning 1 in 50 pregnancies, the mother will die.
+[00:02:45] And based on the number of babies an average chatting woman has, 1 in 11 chatting women were dying from an obstetric complication.
+[00:02:55] And just very sobering numbers.
+[00:02:58] The government was proud that they had gotten the cesarean mortality rate down to 30%.
+[00:03:03] 30% of C-sections dying on the table.
+[00:03:06] A lot of the, when we first got there, there was a very small number of physicians in the country.
+[00:03:11] The government invested heavily in getting people to medical schools developed in the country and sending them off to other countries for training.
+[00:03:19] We have a lot of physicians in the country now.
+[00:03:22] They are not specialty trained.
+[00:03:24] But the typical story was, was you finished medical school today and tomorrow the government will send you off to a district where you're the only physician for a couple hundred thousand people, and you're expected to do C-sections.
+[00:03:38] And there are no anesthesiologists.
+[00:03:40] There is a nurse there that knows how to give some ketamine IV, and that's your anesthesia.
+[00:03:44] So the mortality rates could be because of untrained, inexperienced general practitioners doing surgery.
+[00:03:51] Nothing against general practitioners doing surgery, but usually those people have experience before they do anything solo.
+[00:03:58] Or it could be anesthesia complications.
+[00:04:00] We have seen a lot of death from, I don't know about a lot, but we've at least seen some death from anesthesia complications as well.
+[00:04:06] All very sad, all very sobering, almost all of it preventable.
+[00:04:11] Neonatal mortality rate, 12.5%.
+[00:04:13] 1 in 8 newborns dies during the newborn period at birth.
+[00:04:19] As an aside, those that do survive, 21% die before the age of 5.
+[00:04:24] More than 1 in 5 chadian babies die before they're 5 years old.
+[00:04:28] Again, these are old numbers.
+[00:04:29] Things have gotten better in the last 12, 13 years, but still, if not the bottom of health indicators near the bottom.
+[00:04:38] Just a couple years ago, I don't know what it was recently, but just a couple years ago, Chad was again at the top of the maternal mortality list worldwide.
+[00:04:45] So huge delay in obstetrical care.
+[00:04:47] Chad is actually the size of 3 Californias.
+[00:04:49] It's a big country.
+[00:04:51] No infrastructure.
+[00:04:52] There's 1 paved road in the country, and the dirt roads are better than the paved road.
+[00:04:57] It's very infrastructure poor.
+[00:04:59] Things like emergency medical services, ambulances, those don't exist.
+[00:05:04] And culturally, when you have a baby, who here's a mother?
+[00:05:09] All right.
+[00:05:11] Culturally, when you are having a baby, the 1 in charge of your delivery is your mother-in-law.
+[00:05:17] I don't know what your relationship is with your mother-in-law, but I know that wouldn't have gone over well with my wife and my mother.
+[00:05:24] I didn't want anybody there.
+[00:05:26] My mother was actually an OB nurse, but The mother-in-law is the 1 who is kind of dictating the terms of delivery.
+[00:05:36] When the mother-in-law fails, she will call in a skilled birth attendant.
+[00:05:43] And the skilled birth attendant is a very loose definition.
+[00:05:47] The majority of these people will be illiterate, but they have been trained culturally to be the person in their village, in their neighborhood, helping deliver babies.
+[00:05:58] When that individual fails at delivering a baby, they will then send the patient to a health center, which might be in that village, it might be in a neighboring village.
+[00:06:07] The health center will be staffed by somebody who's referred to as a nurse, but may or may not have any nursing education, may or may not actually have a high school diploma.
+[00:06:17] When that person fails, then they find a motorcycle or an ox cart or just a cart they can push the woman in, which is probably half the time how women arrive, and they will push the woman for 10, 20 kilometers, maybe more, to the hospital where she can actually then have her baby.
+[00:06:35] So the delay is always going to be several hours.
+[00:06:39] It is very often and frequently several days that the woman has been in labor before she comes to the hospital.
+[00:06:46] Very often the baby is dead before then.
+[00:06:50] And my wife is a huge believer in the vagina and vaginal births and avoiding C-sections for dead babies at almost any cost.
+[00:06:58] You do what?
+[00:06:58] Maybe 1 or 2 a year C-sections for dead babies?
+[00:07:01] Almost never.
+[00:07:03] If the uterus is ruptured, then you have to do it.
+[00:07:05] But the key is to decide if the uterus is ruptured or not.
+[00:07:09] But in all of these delays, what have I got?
+[00:07:12] OK, so in all of these delays, Well, we'll get to the anatomy of things later for the non-gynecologist such as myself.
+[00:07:23] Typical chatty, so just an idea of how far behind Chad is in terms of catching up.
+[00:07:30] And we are catching up, but we're still behind a lot of the world.
+[00:07:33] 45% of women have a baby before they turn 18 in Chad.
+[00:07:39] And yeah, they do these, the WHO has these questionnaires where they ask all these random questions, not random questions, but questions to people of different gender and of different age groups in various countries.
+[00:07:53] 1 of the questions that they ask is, is it okay for a husband to beat his wife?
+[00:08:00] And in Chad, a majority of the women ages 15 to 24 believe it is acceptable for a man to be his wife if she doesn't cook well, if she doesn't clean well, if she doesn't take care of the children, and if she doesn't have sex when and how he wants it to happen.
+[00:08:16] So it's very, very challenging to be a female.
+[00:08:19] It was named 1 year, it was named the worst country in the world to be a woman.
+[00:08:23] It's very, very challenging.
+[00:08:25] I know there are a lot of countries out there that are tough.
+[00:08:29] But Chad is among those that are very challenging.
+[00:08:32] This is a typical ambulance that's parked out in front of our hospital.
+[00:08:37] This is actually a good ride to the hospital.
+[00:08:42] It's a very, very, very underdeveloped country.
+[00:08:45] So a little pathophysiology of a fistula, you know, labor starts and that uterus is a super strong muscle and it squeezes the baby down to try to get it out of the birth canal.
+[00:08:56] Usually it's going to be head down.
+[00:08:58] And as that head goes down into the pelvis, That super strong uterus is squeezing.
+[00:09:02] There's the delay with the mother-in-law, the traditional birth attendant, the health center, then finally the hospital.
+[00:09:08] And that can be hours to days of delay.
+[00:09:11] And as that head is mashed down in the pelvis, it's going to be compressing all that tissue, preventing blood flow and circulation to that tissue until that tissue dies.
+[00:09:20] Necrosis sloughs off after delivery, assuming that the woman survives all that process.
+[00:09:25] And in the healing process, you can heal then with a whole attract, connecting a communication in between either the bladder and the, well, it can go anywhere from the bladder to the vagina.
+[00:09:40] You've seen a couple from the urethra to the vagina.
+[00:09:45] You've seen some from bladder to uterus.
+[00:09:47] Yeah, we repair it.
+[00:09:47] Bladder to cervix as well.
+[00:09:49] And I don't think we've seen.
+[00:09:51] Everybody give Olin a round of applause for the whole GYN.
+[00:09:54] This is an ER doctor talking right now.
+[00:09:57] Yes.
+[00:09:57] There's an ER doctor in the back who's healing my pain right now.
+[00:10:00] He's helping me with my talk.
+[00:10:02] Have we seen a rectovaginal fistula from childbirth delays?
+[00:10:05] Yes.
+[00:10:06] Yes.
+[00:10:06] Okay, so I've been told there's a rectum back here behind somewhere.
+[00:10:11] And you can even have a fistula created back there as well.
+[00:10:15] The patho-sociology, I'm not sure if that's a word or not, I may have just made it up, but there is a patho-physiology and a patho-sociology between these.
+[00:10:23] So a woman survives this horrible disease, this horrible childbirth, this traumatic, both physically and emotionally, childbirth.
+[00:10:33] Her baby is almost always, but not always, but almost always going to be dead at this point.
+[00:10:39] And she now has that tract open between the bladder and the vagina.
+[00:10:44] And right, You have kidneys up here.
+[00:10:46] I'm an ER doctor, so whatever the CT says, I just believe it.
+[00:10:50] But there are kidneys there.
+[00:10:50] We don't have CTs in China.
+[00:10:52] Yeah, we don't have those in China.
+[00:10:54] CT stands for cut where we are.
+[00:10:55] If you really want to see inside, you just have to cut.
+[00:10:59] So the kidneys are always making urine, right?
+[00:11:01] And they're going down these ureters, down into the bladder, and you've got this lovely sphincter down here.
+[00:11:06] But if you have a tract, a fistula going back to the vagina, that sphincter doesn't do anything.
+[00:11:12] As soon as the urine hits the bladder, it's going out that path of least resistance into the vagina.
+[00:11:16] The vagina can't hold anything.
+[00:11:18] It goes out and is running down the leg.
+[00:11:20] So a woman sits down for a minute.
+[00:11:21] When she stands up, there's a pool behind her.
+[00:11:23] She's walking.
+[00:11:24] It's running down her legs.
+[00:11:25] She's leaving a trail of drops behind her.
+[00:11:29] So she smells of urine.
+[00:11:31] It's a disease that you can't really hide.
+[00:11:34] You can put all the claws down there, but they're going to saturate pretty quickly.
+[00:11:38] It's pretty bad.
+[00:11:40] The husband usually don't, not always.
+[00:11:43] We have had some husbands that have stuck with their wives through it.
+[00:11:46] More often than not, probably most of the time, the husband will leave her.
+[00:11:51] And I know 0 Chadians who have given their daughter to a man to be married who have not received a dowry.
+[00:12:01] Every Chadian bride that I know of has been bought.
+[00:12:05] And it comes with a money back guarantee.
+[00:12:07] So if she is now not able to give more children or has this chronic disease, the man can take her back to her family and get his money back.
+[00:12:17] The family then has very bad feelings because the money they got and spent they have to return.
+[00:12:21] They now have this woman and a woman's value is significantly decreased in China if she's no longer producing babies or unable to care for babies.
+[00:12:32] And so it's really a challenging situation where this woman is often no longer loved and wanted in her husband's house, in her parents' house.
+[00:12:42] And this has happened where women have come to us after being found outside of their village, in a mud hut, in the rice fields, somewhere starving to death, very emaciated and cachectic, by the time somebody finds them, knows of us, knows of Denae, able to operate on them, and brings them to the hospital.
+[00:13:02] Unfortunately, this is a situation that's happened multiple times.
+[00:13:07] So our goal today is to prepare everybody to be able to surgically correct the most complicated of surgical fistulae, operating in a muffler with concrete or absent tissue, without the benefits of general anesthesia or trained assistants.
+[00:13:18] Pretty much if you sutured up a finger, you're ready to do this.
+[00:13:22] No, okay, so that's not really what we're going for.
+[00:13:26] So we've talked about kind of the pathology of these fistulas.
+[00:13:30] We're gonna spend a little bit talking about what happens at our hospital in very rural Chad.
+[00:13:37] And when I say rural, our region of a million people has no electrical grid and has no public water.
+[00:13:44] That's the kind of rural that we're in.
+[00:13:47] We'd like to maybe be able to comprehend the differences between medical mission work in a global setting and what daily practice in America might be like, and discuss if there are means to apply these principles in daily American practice.
+[00:13:59] I'm almost done talking, then I'm going to turn it over to my wife, who has some stories.
+[00:14:03] And I think at the end, we should have some time to chit-chat and discuss.
+[00:14:08] Usually your questions are more interesting than anything that I can say.
+[00:14:13] So who's been outside of America?
+[00:14:17] I think that's pretty much going to be everybody.
+[00:14:19] Who's been to Africa?
+[00:14:22] Who's been to Chad?
+[00:14:24] Yeah?
+[00:14:25] That's awesome.
+[00:14:26] I'm so sorry to hear that.
+[00:14:28] Yeah.
+[00:14:29] When were you in Chad?
+[00:14:31] It would have been 2014.
+[00:14:31] We were doing a propel.
+[00:14:33] We had left Béret and went on to...
+[00:14:36] Mundu, you were in Mundu.
+[00:14:37] I was in Mundu.
+[00:14:38] Okay, the big city, yeah.
+[00:14:40] Yeah, yeah.
+[00:14:41] Yeah, lots and lots and lots of...
+[00:14:43] I mean, malaria is, yeah, our number 1 disease that we deal with.
+[00:14:46] Yeah, so you have a little bit of an idea of what our lack of infrastructure and things are like.
+[00:14:53] The literacy rate is about 10%.
+[00:14:55] Literacy defined as you can read well enough that you could use that as part of your job.
+[00:15:00] 85% of Chad is agrarian.
+[00:15:02] You grow what you eat.
+[00:15:05] Yeah, so Chad is right there in the middle of Africa, kind of the edge of the Sahara, the edge of the Sahel desert.
+[00:15:15] You could draw this line right across there.
+[00:15:16] And the northern 2 3rds is very much so desert.
+[00:15:20] And down here is more what you think of typical sub-Saharan Africa.
+[00:15:24] And where we are is we're down in the southwest corner of the country right there.
+[00:15:30] This is our team.
+[00:15:31] This is our hospital staff.
+[00:15:32] We're at about 60, 70, I think, employees now at our hospital, 25 to 30 nurses.
+[00:15:40] This is doctors Eric and Megan Tricartan.
+[00:15:44] He is now doing pediatric surgery fellowship in Colorado.
+[00:15:47] Andrew.
+[00:15:48] What'd I say?
+[00:15:49] Eric.
+[00:15:50] Eric, I don't know where that came from.
+[00:15:51] That's Andrew.
+[00:15:53] This is Stacy Davenport.
+[00:15:55] She's a family practitioner who also did a year of OB fellowship.
+[00:16:00] And Sarah is not there.
+[00:16:02] Anyway, there's another physician, Sarah Belinsky, who actually presented at Amen.
+[00:16:07] I guess it would have been 2019 maybe.
+[00:16:10] But yeah, that is at least part of our team, the ones that showed up.
+[00:16:14] So typically when a woman comes to the hospital, you can make the diagnosis when you bring her into the room, because she's going to be standing up from a pool of urine, trailing a pool of urine behind her, and you can smell her.
+[00:16:26] And I don't have to examine her.
+[00:16:28] I can say, dear, there's a woman here between the ages of 15 and 45.
+[00:16:31] Can you just take care of it?
+[00:16:32] And today we'll want to know where it's coming from and all that before she agrees to operate.
+[00:16:37] They are often, like I said, very malnourished and neglected.
+[00:16:41] Or depressed and just not eating because they're going through a severe depression.
+[00:16:45] Or there's just a lot of malnutrition in Chad.
+[00:16:47] But doing an elective case on somebody who's already malnourished, we try to avoid that whenever we can.
+[00:16:53] And these are elective cases almost always, so they can be delayed to kind of optimize their nutrition.
+[00:16:58] We did have an active inpatient nutrition center a couple of years ago.
+[00:17:02] And sometimes these women would spend a month down there kind of getting as healthy as they could before surgery.
+[00:17:08] Pre-op labs, talk to the family and the patient, let them know kind of what's going to happen, what their expectations should be.
+[00:17:15] You know, we're not gonna operate and you go home the same day.
+[00:17:17] Be ready to actually stay in the hospital for a while.
+[00:17:22] Denae used to pay for all these surgeries herself.
+[00:17:24] We've had some very generous people help us out.
+[00:17:26] So that covers the expenses.
+[00:17:28] Everything we do is completely free for these women.
+[00:17:31] Their food, everything.
+[00:17:34] We get the pre-op labs that she wants.
+[00:17:37] She today does whatever voodoo that she does in the operating room to close the hole.
+[00:17:43] I've kind of understood that you kind of cut everything back to make it look the same, close the bladder, close the vagina, maybe if you get some ventilators.
+[00:17:49] He's ready.
+[00:17:49] He's ready to operate.
+[00:17:51] I know exactly how to call in a gynecology consult.
+[00:17:56] And then the cool part is...
+[00:17:59] What?
+[00:18:00] Go ahead.
+[00:18:01] No, you wanna take over?
+[00:18:02] All right.
+[00:18:03] Let's have that later.
+[00:18:05] All right, yeah, you have that later.
+[00:18:07] Yeah, go ahead.
+[00:18:07] All right, so now some specific stories of people that Dene has operated on and what the post-op course looks like.
+[00:18:17] He does let me talk sometimes.
+[00:18:20] Actually I prefer to be in the operating room and seeing patients, but I'm happy to share these stories because they're just amazing and I think you'll find that too.
+[00:18:30] Let's see if I can get this clicker to work.
+[00:18:33] This is a story about Louise, and she is the 1 in the middle, and that is her daughter on the right.
+[00:18:39] The person on the left is actually our guard, so imagine how scary that must be for a woman who comes to the hospital, and we didn't speak her language, so he had to translate for us her problems but you know they're so tired of having this problem that they're happy to have somebody translate that they don't even know and she age is kind of a relative factor in Chad as you will see people don't really know their age so they'll tell them they'll come in for an infiltrate infertility consult and they'll be 25 and you know they've been trying for 20 years to have children.
+[00:19:12] I'm like, wait, let's add this up again.
+[00:19:14] And their son who came with them is 35.
+[00:19:15] Yeah, so anyways, it's fine.
+[00:19:19] It's just not everybody's strong suit.
+[00:19:20] Nothing against Chadians.
+[00:19:21] It's just the village people, they don't have an education.
+[00:19:25] So age, they think, how old am I?
+[00:19:28] They must be older.
+[00:19:29] So they're instantly 40.
+[00:19:30] I'm 43.
+[00:19:31] So I'm like, no, I think you're older than me.
+[00:19:37] Most people's identification says they're born January 1st, 1940, or January 1st, 1950, or January 1st, 1960.
+[00:19:45] There's a lot of birthdays celebrated on January 1st.
+[00:19:47] Louise came in.
+[00:19:48] I don't really know her age, but she has an older daughter.
+[00:19:53] And the GYNs in the group will notice that she's had 3 children.
+[00:19:57] 1 of them is alive.
+[00:19:58] There's just a lot of death in Chad.
+[00:20:00] As we mentioned in the statistics earlier, there's just a lot of death.
+[00:20:03] And we see that.
+[00:20:04] A lot of the babies I deliver are passed away already.
+[00:20:07] So it's just a very difficult place to live.
+[00:20:11] And my first week there, I did 6 deliveries, my first week in 2010.
+[00:20:16] 1 live baby.
+[00:20:18] I just, I had never experienced that in residency.
+[00:20:21] Nothing prepared me for it.
+[00:20:22] And having lived there almost 12 years now, we just have seen a lot of death.
+[00:20:27] So she's, She's had her fistula for dipui.
+[00:20:32] That means since forever, basically.
+[00:20:35] So that's just a word people say like, well, I've had it for a long time.
+[00:20:39] So we estimated she had had her fistula for about 35 years.
+[00:20:42] And she is just the cutest lady.
+[00:20:44] She was so happy.
+[00:20:47] I wanted to talk to you about how we restore people physically.
+[00:20:50] So, Olin suggested this a little bit as he talked about it.
+[00:20:53] He's ready to do surgery, I think.
+[00:20:56] So, they present with total urinary incontinence.
+[00:21:00] So that means, as he already described, you're constantly leaking urine.
+[00:21:04] You also don't drink very much, so you're dehydrated, because if you drink, you're just going to leak it out.
+[00:21:09] So you're constantly leaking urine.
+[00:21:12] I do a history and physical.
+[00:21:13] The reason I put these labs up here and everything, In America, you would probably have a CT urogram, lots of different labs, a huge workup.
+[00:21:22] I see the woman, I put her up in stirrups, I do a physical exam.
+[00:21:26] Sometimes it's hard to see the hole, sometimes it's like a 4 centimeter hole.
+[00:21:30] So I put a foley in, I backfill them with, usually I just use water now, that's really sad, but you have to use something sterile in America.
+[00:21:37] But where we live, it's, you know, we're just trying to do an exam to tell if they have a hole or not.
+[00:21:43] And then we backfill their bladder, and you can see with your eyes if there is urine leaking out or liquid.
+[00:21:51] We pay for their labs pre-op.
+[00:21:53] These women do not have any money and so word has gotten around that if they come and show up they'll get everything paid for for free.
+[00:22:01] So the fistula part, the fistula surgery part, we have a lot of surgeries in Chad, so it's not just, we're not just doing fistula surgery.
+[00:22:13] Fistula surgery is less than 1% of the cases that we do.
+[00:22:17] We do a lot of GYN, a lot of general surgery stuff too.
+[00:22:19] So it's nice when we can group them all together and kind of get all of the women together.
+[00:22:24] And we do something called a fistula camp.
+[00:22:26] So we have about 20 patients usually or 10 to 20 If we can group them together and then they all come together and we do a week of fistula surgery.
+[00:22:35] If you have any questions about the actual surgery so we can complete the objective, I'm happy to share with you afterwards.
+[00:22:42] But for most non-GOINs, you just have to know that you can repair it surgically.
+[00:22:47] That's the main thing.
+[00:22:50] They usually stay about 2 to 3 weeks with the Foley catheter in.
+[00:22:54] I don't send them home because if they had a complication the Foley would get blocked and if they were home it would break the surgery.
+[00:23:03] Basically if your bladder is full it's gonna break the part that we just repaired.
+[00:23:07] So I have them stay at the hospital so if they have any problems, they can call me and wake me at 2 in the morning to go deblock their catheter.
+[00:23:15] This is Louise.
+[00:23:16] This is after she went through her surgery.
+[00:23:18] This is our pre-op area and our post-op area and that is her daughter with her and this is her when she was dry.
+[00:23:27] So it's just an incredibly rewarding surgery to do because I mean it's something simple that we can do to change their life.
+[00:23:35] And when I say change your life, you go, and we'll explain that a little bit later, but you go from being a complete outcast to then being restored.
+[00:23:46] This is Rebecca.
+[00:23:49] She actually lived really close to our hospital.
+[00:23:52] Can you go back a slide?
+[00:23:55] She'd point out, you see all those pink dresses?
+[00:23:58] All of those pink dresses except for the man and Denae.
+[00:24:01] They all had fistulas and they were all operated on at the same time or in the same week and they're all getting to go home and start new lives.
+[00:24:12] This is Rebecca.
+[00:24:16] We've been doing fistula surgery for 567 years.
+[00:24:21] The first 1 I saw, I remember I was like, we weren't trained for this in residency because in America we don't have them because we don't have really real delay in obstetrical care.
+[00:24:30] But when I saw 1, I was like, oh, this is what they talked about in the books, and then I have to look at it in a book and actually learn how to do it.
+[00:24:37] I didn't have somebody teaching me.
+[00:24:38] I actually learned from reading a book.
+[00:24:42] But she lived less than 10 miles away from the hospital, and she has had her fistula for 11 years, 10 years.
+[00:24:51] So she's in around 40, she's had 9 children and just I want you to notice that she has lost 5 children.
+[00:24:56] So she has 4 children but she has lost 5.
+[00:24:59] Just the amount it, People don't really like to hear our stories anymore because sometimes they can be very depressing because there's just a lot of death.
+[00:25:07] But it's just the reality and it's a world that's outside of this world that, I mean, I know there's death in this country too, but it's just a different world that you should be aware of.
+[00:25:18] So because I had a group coming over to do a video to try and bring awareness to what's going on in Chad, we made a radio announcement because I was looking for more fistula women and we had about 20 that week And these were 20 women that lived pretty close to the hospital that would not have been repaired if we wouldn't have put that radio announcement out.
+[00:25:37] So it was just amazing that she lived less than 10 miles away and she'd had this for 10 years.
+[00:25:42] And she did not know that it could be repaired with surgery.
+[00:25:48] And that is her in her new dress.
+[00:25:52] A lot of these women, as I mentioned, they have terrible histories with their losses.
+[00:25:56] As Olin mentioned too, in the village, they're outcasts.
+[00:26:00] And so they have a lot of mental health, which we're focusing more on this country, in this country.
+[00:26:07] We don't really get to deal with that as much where we live because we're so busy dealing with the physical that we often don't have as much time to talk to people as we would like.
+[00:26:15] However, when we do the camps together and we have about 20 women with the same problem, they can all talk to each other and they know that they're not alone.
+[00:26:23] So it's really great for them to be able to connect with each other.
+[00:26:27] Can you go back a few slides?
+[00:26:30] 1 more.
+[00:26:31] Sorry, 1 more.
+[00:26:32] So there you see her neighbors, the other women sitting on the ground.
+[00:26:36] If you see, they have Foley catheters coming out as well.
+[00:26:39] And they're all in the same boat hanging out there, all hoping to be healed shoulder to shoulder.
+[00:26:51] So I don't just do fistula repair, I also do obstetrical care, which it's another lecture, I think, but just a lot of terrible histories.
+[00:27:02] And like for instance last year, I know I induced a woman who was on her fifth or sixth baby all of the other 1 had been near-term demises and First time she had had a live happy baby, and I was so happy.
+[00:27:17] You know, the induction process, because they're not on a continuous monitor, is always a little bit scary, but you're just monitoring their labor, and if you can get them early enough, hopefully this baby will be alive.
+[00:27:29] But I just wanted to mention the picture you see is for losses.
+[00:27:33] So if a woman comes in and she has a loss, we don't have much to offer.
+[00:27:37] A lot of times we can't even communicate with them because they're speaking in a different language.
+[00:27:41] We communicate in French.
+[00:27:42] I don't know if we mentioned that or not, and Arabic.
+[00:27:44] So the official languages of CHAT are French and Arabic.
+[00:27:47] But there's over 200, over 100 local tribal languages.
+[00:27:53] We encounter at least 15 languages every day.
+[00:27:57] So it gets pretty exciting when you're trying to explain Kegels, for instance, so trying to get your...
+[00:28:03] A lot of charades, which are always fun in gynecology.
+[00:28:06] Or a woman's coming in and I'm trying to figure out what happened.
+[00:28:10] I'm like, did you have fluid?
+[00:28:12] I just do a lot of charades, so it gets interesting.
+[00:28:15] But this is 1, It's a picture of Jesus' second coming, Nathan Green little postcards.
+[00:28:21] And my friend, Becca, is a doula in America, and I used to talk to her about, all the time, about how sad it was to deliver all these demises.
+[00:28:32] And so we talked about making grief kits and she helped me with 1 of the first purchases that I got of these and we gave the baby footprints along with the Nathan Green postcard.
+[00:28:43] And we can't offer much but we can pray with a woman, we can give them the postcard.
+[00:28:47] And I always see it when I give it to the patient and I explain to them, you know, I'm discharging them.
+[00:28:52] I'm like, here's what we have from the hospital.
+[00:28:54] And I'll show them the little picture.
+[00:28:55] There's an angel handing their baby to the mom.
+[00:28:58] And I always see it in their eyes.
+[00:29:00] They're just so happy for that hope, you know, because we all have that hope, but a lot of people haven't heard.
+[00:29:09] Another woman I want to tell you about is Helen.
+[00:29:13] She actually had her fistula for 10 or 11 years.
+[00:29:18] She is a believer, and her husband is a pastor.
+[00:29:20] But 1 thing is, is she couldn't read.
+[00:29:23] So even though she was a pastor's wife and she was in the church, she didn't have a way to read the Bible.
+[00:29:30] So we offer this.
+[00:29:33] She's the second 1 from the left, her name is Helen.
+[00:29:37] So, we offer something called God Pods and they're audio Bibles that are solar rechargeable and they're a really great way.
+[00:29:45] So, all of my fistula patients that come in, they're waiting around for surgery until I can get time to operate on them.
+[00:29:52] So there's some of them wait, you know, several weeks or I'll have them go home and pay for their transportation and then come back when we're actually having a camp or sometimes I'll fit them into the schedule.
+[00:30:02] So every morning we have hospital worship.
+[00:30:05] And so they're literally camped on the hospital compound.
+[00:30:08] It's not like there's a hotel they can go to.
+[00:30:10] They're staying outside.
+[00:30:12] Usually it's not rainy season when they're around.
+[00:30:16] So we do have a television in our kind of waiting area.
+[00:30:21] You can see, I think, this is our waiting area.
+[00:30:24] Where's the pointer?
+[00:30:26] And there's a television up there.
+[00:30:27] So we have morning worship up here, and then the patients come in here and sit outside so that they can be a part of it.
+[00:30:34] Sometimes you'll see patients over here, like kind of listening.
+[00:30:37] And I love it when we usually translate it into, so it's from French and then into the local language and then sometimes also into Arabic so you'll have people across the street listening to it.
+[00:30:48] So it's a way to witness.
+[00:30:51] We also got the TV there.
+[00:30:53] Oh, and yeah, the TV in the middle too.
+[00:30:55] So we also play the Jesus movie, and it's in many different languages if you're ever going overseas and you have that.
+[00:31:03] It's a really great resource.
+[00:31:05] So, I wanted something that women and kids could read the Bible without being able to read.
+[00:31:15] And so, years ago, we were like, let's make a picture Bible.
+[00:31:18] So I had little kids drawing me pictures, and they just weren't good enough quality.
+[00:31:22] And then I found an organization called My Bible First.
+[00:31:25] And they make a picture Bible.
+[00:31:28] It's in English, but I saw that they had translated it into French for our friend who lived down the street from us.
+[00:31:33] And so I found different Bibles in the local languages and I wrote them out.
+[00:31:37] And this one's in Nongire.
+[00:31:40] And she actually printed them for me in the different languages.
+[00:31:44] So it's another resource if you're going on a mission trip, you can have picture Bibles that will be in their local language.
+[00:31:51] So it just has like a verse that somebody, a man could read that might be able to actually be literate.
+[00:31:58] And then the box is the God Pods.
+[00:32:00] They're the audio Bibles that are solar rechargeable.
+[00:32:04] And that's what 1 of them looks like.
+[00:32:08] And people don't have anything to do, like sometimes some of my patients, they'll be in the hospital for a month or so with, you know, a chronic wound or something, and they'll have this God pod that we'll be able to give them and that's what they do all day is listen to it.
+[00:32:22] And they love it.
+[00:32:22] It has songs on it and it has a lot of different things that you can put on it and not just the Bible.
+[00:32:29] And this is actually Louise and that's her with 1 of her picture Bibles.
+[00:32:33] And we're having a celebration at the end when we celebrated the women getting their new dresses.
+[00:32:41] The spiritual restoration, we talked a little bit about the picture Bibles and the God Pods, but we also pray before our surgery and on wards and it definitely works.
+[00:32:52] Especially I wanted to talk about some of the most difficult patients are the ones you pray for the most and you guys know that if you're dealing with difficult patients, you know, you just want to heal them or you just want to fix things and you can't always do that.
+[00:33:07] So, you know, they're the ones you spend the most time thinking about.
+[00:33:12] And oops, Most of my patients that have this problem are the ones that couldn't get to the hospital in the first time.
+[00:33:27] So their family might be the most poor or they might, you know, they might not have transportation to the hospital so they're never going to come because they couldn't get there in the first place which is why they had this problem because of lack of care or delayed care.
+[00:33:45] And then at the market, they can't get a job because they smell because nobody wants to be around them.
+[00:33:50] So, you know, they really have it bad off.
+[00:33:54] It's really just amazing to see the lives that they've lived.
+[00:33:58] Some of these women, you know, I'm coming up on my, I just had my 25th high school reunion.
+[00:34:04] And a lot of these women will have had it for 20 plus years and you're like, wow, all that time that, like since I graduated from high school, they've had this problem and they've been dealing with it every day at the market.
+[00:34:14] And these are the lucky ones, the ones that didn't die from from childbirth.
+[00:34:21] This is Falmanta.
+[00:34:23] She is a patient that, that's her first baby.
+[00:34:26] Her second baby was actually delivered at our hospital when I was gone and she had a uterine rupture, which is when your uterus completely tears in 2.
+[00:34:39] So a lot of times the baby will be floating in your abdomen, already passed away, and this is when they usually call me.
+[00:34:45] The normal delivery is the nurses deliver, but they usually call me when there's something wrong and you know 24 to 36 hours of of being Completely dilated and ready to deliver and then you can't deliver, you know Something's going to give and it's when the uterus ruptures is when they finally have less pain.
+[00:35:03] So she came to us with a uterine rupture.
+[00:35:06] She ended up getting a tubal ligation and then a fistula.
+[00:35:11] So she, her husband was like, you're no, you're of no good to me anymore.
+[00:35:16] So he left her and she's a single mom now with nothing to do.
+[00:35:22] Thankfully, she came back to us and we were able to fix her fistula and however, you know, she didn't have...
+[00:35:32] So even though I'm saying like your husband left you, you don't have a job, you can't have kids, I don't actually believe that that is a woman's worth.
+[00:35:39] This is just what happens to be there.
+[00:35:40] Obviously I don't believe that, so I don't want you to think that.
+[00:35:43] But this is just what it happens to be in Chad.
+[00:35:47] It's very sad and somehow you just have to support them and you have to even get on the man's side to support him helping her, even though you may not agree with everything he's doing because in the end you're still helping the woman.
+[00:36:00] So because she came to us, she's just a joy to be around, and we ended up working with her and she was close to the hospital, and she has helped me on several of my other fistula camps.
+[00:36:12] So, she came and helped provide food for the other ladies, and she also helped talk to them and tell them, you know, it's going to be okay.
+[00:36:19] A lot of them, they don't speak the same language.
+[00:36:21] They're scared.
+[00:36:21] They're coming in.
+[00:36:22] They're like, do they know what they're doing?
+[00:36:24] Is this going to be okay?
+[00:36:25] And so when you have healed fistula patients come around and they're like, it's going to be okay.
+[00:36:30] This is how it works.
+[00:36:31] This is what's going to happen.
+[00:36:32] It gives a lot of support to the other women.
+[00:36:35] And also, 1 of the other volunteers is paying for her son now to go to our church school.
+[00:36:43] The arrow is pointing out Falmata.
+[00:36:45] She is not in the outfit that everybody else is because she has already been through this, so she was in a previous camp.
+[00:36:52] But she's there to support the other women.
+[00:36:55] Isn't she Muslim?
+[00:36:58] She's undecided, but she does have, She did grow up Muslim, she has a Muslim name.
+[00:37:03] But her son is currently in our church school.
+[00:37:07] Yep.
+[00:37:07] Yeah.
+[00:37:08] So another thing that we do for them is we provide a new dress for them.
+[00:37:15] And the Bible verse I like is the 1 that we're dealing with this, that 1 that we have this week is that, I have come that they might have life, that they might have it more abundantly.
+[00:37:25] And for me, when we give them a new dress, it's not just fixing their surgery, it's not just fixing their fistula, it's not just, you know, helping them go home, it's giving them extra.
+[00:37:34] It's like that extra little bit of something that says, we love you and we want to see you succeed and we're so happy for you.
+[00:37:41] And it's just a really fun celebration.
+[00:37:43] I wish you all could be there.
+[00:37:48] So this is 1 of my women, this is some of our women that are picking out fabric.
+[00:37:52] In the beginning we didn't have a big group, so we had maybe 4 that I would do at a time and so I would just have them pick out their fabric individually.
+[00:38:01] Now we have a few of them.
+[00:38:02] They kind of come and pick it out with me.
+[00:38:05] This is the first big group that we did.
+[00:38:09] I did not instantly become a fistula surgeon expert.
+[00:38:15] I have learned a lot over the years through books and through what didn't work and what worked.
+[00:38:20] And I had several women that had urethras that were obliterated.
+[00:38:24] So because the baby's head was sitting down on the urethra where you pee from, it was gone.
+[00:38:32] So I tried to repair these in the beginning and then I realized you know it's really hard you really with fistula surgery you need to get it right the first time otherwise it's very difficult to repair.
+[00:38:42] So I wrote to many different, I had this book that's called Practically, what is it called?
+[00:38:48] It's a very, I'll get you the name later, but it's a book that shows how to do fistula repair.
+[00:38:57] And I wrote to the author, Dr.
+[00:38:59] Browning, And I was like, hey, he's from the UK.
+[00:39:01] I was like, do you think you could come to Chad?
+[00:39:03] I was writing all these different people, like who can come to Chad?
+[00:39:07] And they referred me to a Chadian surgeon that lives out in Abishay, which is like 2 days away, that had gone to Nigeria and done 50 fistula repairs.
+[00:39:16] And then he was now the expert.
+[00:39:18] So I wrote him and he came out to me and he actually helped me with my first group.
+[00:39:23] They're supported by several different fistula organizations but he helped me.
+[00:39:28] I learned a lot from him And then since then he's been busy doing other things so I continued on without him But I really did learn a lot from him on how to make every fistula Repair kind of look the same so that it was easier to repair But we had a good time.
+[00:39:43] We had 28 that first that first time he came out And this was this was in 2019.
+[00:39:50] I think it was right before I went on vacation I was like I need pictures of everybody before I go on vacation.
+[00:39:55] But this is the women in their new dresses.
+[00:39:57] You can see I'm encouraging them to drink water.
+[00:40:00] They all have their God pods and their picture bibles, and they're all very happy.
+[00:40:05] And the woman on the front row, second to the right, she looks like she's 90.
+[00:40:11] I don't know.
+[00:40:13] I don't actually know her age, but she had had it for a long time.
+[00:40:17] Her name was Agnes.
+[00:40:21] Thankfully we do things under spinal so it's not quite as dangerous as general anesthesia.
+[00:40:26] Thankfully and unthankfully sometimes.
+[00:40:30] In the back shaking her head.
+[00:40:33] Hey you just try and go quick.
+[00:40:39] Do you want to take over from here?
+[00:40:43] So I actually have a nurse that his name is Jonathan he he works I don't know who asked the question.
+[00:40:48] Sorry.
+[00:40:48] I was looking.
+[00:40:49] Okay.
+[00:40:49] Yeah, his name is Jonathan And he usually I'm doing it last minute cuz I've been operating and I'm like, oh man, you know, there's patients going home I got to get this picture and so usually I pay him a little bit extra but he works in the market as his side job.
+[00:41:02] He's 1 of our pediatric nurses, and he also is a tailor.
+[00:41:07] So I go to the market, pick out fabric, and actually the most recent ones, I'm like, can you just pick out something for me?
+[00:41:14] I'm too busy.
+[00:41:15] But they will come to me and say, by the way, I told Jonathan that he can take off for the next 2 days.
+[00:41:20] Good luck with that.
+[00:41:21] Yeah, he's in charge of the schedule.
+[00:41:22] So I have to figure out how to do pediatrics with that.
+[00:41:24] I'm like, he really needs to make my dresses.
+[00:41:28] Anyways, yeah, it's a lot of fun.
+[00:41:29] We're a small community around there.
+[00:41:33] But we wanted to talk about having life more abundant because this whole fistula program really reminds us of Jesus' time and we have to think about these are the outcasts for us in our village.
+[00:41:45] I mean there's many more people but we have to think back on Jesus' time.
+[00:41:50] Who are the outcasts then?
+[00:41:52] So, obviously, lepers, and Olin talked a little bit about the woman with flow, the woman who had been bleeding for 12 years.
+[00:42:02] Any other suggestions?
+[00:42:05] Anyone out there?
+[00:42:06] Psych illness.
+[00:42:09] Yeah, yeah.
+[00:42:11] Anyone else?
+[00:42:14] Mm-hmm.
+[00:42:14] We were trying to come up with a list of them.
+[00:42:20] So the verse that I have always liked, even before we went out into Chad, is Matthew 935.
+[00:42:28] And Jesus went about all the cities and villages, teaching in their synagogues, and preaching the gospel of the kingdom, and healing every sickness and every disease among the people." And if you just think about that, it is really just an amazing verse.
+[00:42:43] It really is amazing.
+[00:42:45] And you can imagine if that were going on now.
+[00:42:49] Whether we're able to heal our patients physically or not, we need to connect with them.
+[00:42:54] We need to connect them with a source of abundant life.
+[00:42:57] So a lot of, Many of the fistula patients we are able to heal, but there are those select few that you think about constantly, why couldn't I fix that patient?
+[00:43:08] So, you know, we're not God.
+[00:43:10] We can't do everything perfectly.
+[00:43:12] We can't fix everything, but we can connect them with the source of abundant life, which is God, which is Jesus.
+[00:43:21] Do you wanna talk about your spiritual questionnaire?
+[00:43:23] Sure, yeah.
+[00:43:25] I thought it was really cool when you read the verse about having life more abundant.
+[00:43:28] Did you notice the baby started clapping for it?
+[00:43:32] That was timing to a T.
+[00:43:35] So what we did at 1 point, we made these spiritual questionnaires that we engage our nurses, our nurses, our staff were excited to do these for patients that came to the hospital, especially the inpatients.
+[00:43:47] And it was simple, it was a half a page, and it was asking them, you know, do you, just a very simple spiritual questionnaire.
+[00:43:57] Not trying to get into doctrine or theology or any of that, but what is your spiritual background?
+[00:44:01] We're a 65% Muslim country, 35% Christian, 100% animist.
+[00:44:07] But everybody knows what religion they're supposed to be, but nobody actually has a Quran, has a Bible, knows really what they say.
+[00:44:16] They just know what religion they were told they were born into.
+[00:44:20] And this was kind of just getting an idea of what patients came from, from a spiritual aspect, and what they were open to.
+[00:44:28] And a lot of those patients then would want to have prayer.
+[00:44:33] They said they would like somebody at the hospital to come pray with them.
+[00:44:37] And I had a very good team of elders at our local church, and they spoke different languages of the surrounding area.
+[00:44:46] So if I had a patient that came in and spoke 1 language, I would text Henri and have him come pray with him.
+[00:44:52] If it was a different language, I'd text Pierre and have him come.
+[00:44:55] And our church elders were very engaged in that process.
+[00:45:00] And then at the end, there was another question at the end that said, would you like for us to follow up with you at your home?
+[00:45:08] Either with spiritual care or with medical care.
+[00:45:14] And a lot of them would eagerly solicit having a nurse come visit them in their home.
+[00:45:19] So we actually had 3 motorcycles that were donated to us for evangelism purposes.
+[00:45:25] And we would have our nurses sign up in teams of 2, Usually 2 that spoke the same language.
+[00:45:34] 1 would always have to be a nurse, and they might both be nurses, or 1 a nurse and 1, I don't know, an accountant, or whatever else the other 1 is.
+[00:45:42] And they would go travel some pretty significant distances, maybe up to 40, 50 kilometers to go visit these patients at home after they went back.
+[00:45:51] And then we tried to engage the pastors in those villages to then follow up with the patients once that patient was healed, and we kind of didn't really have a good medical excuse to go visit them anymore.
+[00:46:03] And it was a challenge because, like I said, Chad is 3 times the size of California and at 1 point, when we first got there, I think they had 5 or 6 ordained pastors for a country that size.
+[00:46:15] So it was a challenge.
+[00:46:16] And Adventist.
+[00:46:17] Adventist pastors, yeah.
+[00:46:19] It was a challenge getting lay members without a pastor there involved to go follow up in churches that weren't our local church.
+[00:46:27] But that was kind of our goal.
+[00:46:30] Uh-oh.
+[00:46:31] We're in a time crunch.
+[00:46:34] Anyways, it was exciting to find different ways that we could reach out.
+[00:46:38] I know not all of these things may apply to a hospital-based practice in America, Perhaps not even an office-based practice in America.
+[00:46:48] Basically it comes down to you don't want to just be churning through the numbers.
+[00:46:51] I actually do a lot of non-GYN cases as well, a lot of hernias, and they'll be in there for a day or 2.
+[00:46:57] I know not in America, but in Chad we keep them for a day or 2.
+[00:47:00] And it was like, what's the point of them?
+[00:47:02] What is the point of them being here if we don't teach them about spiritual things?
+[00:47:06] Like, what is the point?
+[00:47:07] So it was like, what's the point if I churn out 7 surgeries today?
+[00:47:11] It doesn't even matter.
+[00:47:12] So we're trying to make something lasting and impactful that can change the system, but it's hard when you have to have the team on board.
+[00:47:23] It's a lot of work to organize a team to get things done.
+[00:47:26] So we're trying, we're trying to come up with new things.
+[00:47:29] I don't know, are there pastors here?
+[00:47:33] So a pastoral skill set is actually a little bit different from a chaplain skill set.
+[00:47:37] We tend to overlap them, but they're not exactly a complete overlapping Venn diagram.
+[00:47:42] So 1 of the things we wanted to do was to organize some chaplaincy training for our local pastors and for lay leadership.
+[00:47:49] Cuz when you only have a small number of pastors for a vast geographic area, really lay led evangelism is what we really need to do.
+[00:47:59] So how can this relate to your practice?
+[00:48:01] You know, you might not have a different language than your patients.
+[00:48:05] You probably speak the same language.
+[00:48:07] You might be going on a mission trip, so the audio God pods and the picture Bibles might be something you should think about if you're going on a mission trip.
+[00:48:15] You could create a questionnaire asking your patients, I don't know if you're clinic-based or hospital-based, just some ideas to think about.
+[00:48:26] And the main message we wanted to kind of bring it down to is look for the outcast, look for the marginalized, look for people that might be in church or they might not feel like they can come to church or they might not feel like they can talk to you about spiritual things because you're better than them or they think that you think that or it's not actually true, but look for them and try and find ways to connect with them because it's all about connections and it's all about making that connection.
+[00:48:52] Get past the social stigmas and prayer works.
+[00:48:58] And actually people want to be prayed for.
+[00:49:01] Even, you know, they're busy, they put on a good smile, but, you know, people are yearning to be prayed for.
+[00:49:07] So if we open those pathways and talk to them and ask them about it, you know, most people will say yes.
+[00:49:17] And I'm sorry, I don't think we have much time for questions.
+[00:49:20] We have time.
+[00:49:21] We got, what, like 10 minutes, 8 minutes, 7 minutes?
+[00:49:23] Yeah.
+[00:49:24] What about pictures from your 2, 000 mile hike?
+[00:49:26] That's actually to follow after this.
+[00:49:30] Sorry, Castlebonus, we're getting ahead.
+[00:49:31] You know, We did talk a lot about death, and it actually is true.
+[00:49:33] It was a way, an outlet to kind of heal.
+[00:49:36] So I recommend it for everybody.
+[00:49:39] Everybody's stressed.
+[00:49:39] I think you should take a sabbatical, take 9 months off, and go hiking.
+[00:49:45] Any other questions?
+[00:49:45] Yeah.
+[00:49:46] That's a really interesting question.
+[00:49:49] It's been our life dream for 12 years.
+[00:49:53] We've been over there working in Chad, and it's hard to leave.
+[00:49:58] So I have a passion for public health.
+[00:50:02] I have a passion for other people doing public health.
+[00:50:05] And the prevention side of things is where it's at, right?
+[00:50:08] I mean, that's what really all of us, all medicine should be, is focused on preventive stuff, public health.
+[00:50:15] We've been fortunate to have a relationship with Loma Linda.
+[00:50:17] We've had several MPH, Masters in Public Health, that have finished.
+[00:50:21] And as soon as they finish, they come out to us for 1 state for 4 years.
+[00:50:27] And that's been amazing, because they'll go to all of the neighborhoods in our town of 60, 000 people, and eventually reach out to all of the villages in our district of 200, 000 people, giving week-long or two-week series on public health, from HIV, TB, hand hygiene, toilet hygiene, dental hygiene, just going down the list of things.
+[00:50:50] Including, there has been a strong initiative to train the traditional birth attendants.
+[00:50:56] And these are people that don't speak French, aren't literate, they only speak their local language, and they can only deal with picture handouts that we give them.
+[00:51:07] But we try to have these active training sessions, which hasn't happened in a while.
+[00:51:11] I have lots of ideas.
+[00:51:12] It's just implementing that into a bigger picture, it's hard.
+[00:51:15] 1 way is another country was using cell phones and when the woman is in labor They can text you and a motorcycle can go out to their village.
+[00:51:23] I also want to get early ultrasound everybody for free and If they can get a due date, then I can induce them at 39 weeks and prevent them from getting stuck at a village where the roads are blocked because they live in a flooded area during rainy season, they're blocked.
+[00:51:39] They just have to deliver out and they can't get to the hospital.
+[00:51:42] That's just the tip of the iceberg, but there's so much that you, pretty much anything you do will help.
+[00:51:50] So it's just a matter of getting people to help and figuring out how to implement that.
+[00:51:57] The public health, the preventative stuff isn't really our specialty, but we are very passionate about it.
+[00:52:02] Next door in Cameroon, Adra actually got a grant, it was 10, 12 years ago, they got this grant, they bought a land cruiser, they went from house to house in the surrounding villages, doing ultrasound, getting due dates, getting GPS coordinates and phone numbers from all those pregnant women.
+[00:52:18] And when they got a phone call from that GPS, from that phone number, they knew their coordinates and they could send out the Land Cruiser to get the patient and bring them to the hospital as soon as they went into labor.
+[00:52:28] You know, That's not without financial investments.
+[00:52:30] I think we should just induce everyone, but...
+[00:52:34] Yeah.
+[00:52:37] It is something that we need to do.
+[00:52:38] 1 of our goals is actually to have a surgical training program and a family practice training program.
+[00:52:48] Because right now what Chad has is a lot of general practitioners, and this is not against general practitioners at all.
+[00:52:54] But if we could get people formal training, if we get a formal surgical and family medicine programs there to train physicians, we could prevent a lot of this, or at least have good surgical care.
+[00:53:05] If they need C-sections.
+[00:53:06] And this is just a tip.
+[00:53:07] I mean, fistulas are like less than 1% of what we do in CHAD.
+[00:53:11] We do a lot of other things.
+[00:53:12] I was doing the math.
+[00:53:12] That's not true.
+[00:53:13] How many do you do a year?
+[00:53:15] I'm pretty sure it's less than 1%.
+[00:53:17] It's not very much.
+[00:53:19] It is very rewarding, and it is why when I go back from vacation every year, I look forward to seeing those women, because I know I can make a difference.
+[00:53:26] But it's less, I mean, we do a lot of other things too.
+[00:53:28] And we appreciate all specialties and all help in medical world.
+[00:53:31] Less than 1%, that would be less than 14 a year.
+[00:53:35] Anyway.
+[00:53:35] Yeah that's right.
+[00:53:37] He loves spreadsheets and math so I have a hard time arguing.
+[00:53:41] There's really no prenatal care so when I took my boards a few years ago, my oral boards, I had to write things down and I just have no labs, I have no, it's basically no prenatal care.
+[00:53:52] I mean, they say they're doing prenatal care, but out in the health centers, they're not even doing blood pressure checks.
+[00:53:56] So I'll have people come in seizing because There's just no prevention.
+[00:54:01] And what we do in America matters.
+[00:54:03] The preventative stuff that we do is saving lives.
+[00:54:06] And everybody complains about this country.
+[00:54:08] But it is so, so different than other parts of the world.
+[00:54:12] Also, malaria and general poor nutrition.
+[00:54:15] A lot of anemia because of malaria.
+[00:54:17] Yeah, I mean, how often do you see hemoglobin less than 4?
+[00:54:19] I figure there's a lot of things that kill the mothers.
+[00:54:22] 1 is malaria.
+[00:54:23] They die of anemia or just straight malaria.
+[00:54:26] Their liver goes bad.
+[00:54:28] I can't speak medical terms too, but I'm just used to...
+[00:54:30] The liver goes bad.
+[00:54:30] The liver goes bad.
+[00:54:32] You'll have to ask what the billing code is for the liver went bad.
+[00:54:34] This is why I can't practice in America.
+[00:54:36] We're gonna have to stay in Chad forever.
+[00:54:38] I also had a hard time with oral borders.
+[00:54:39] They're yellow.
+[00:54:41] Anyways, so malaria, diseases of hypertension in pregnancy.
+[00:54:48] We see eclampsia so many times, so seizing in pregnancy, and also hemorrhaging, women die of hemorrhaging, and those things just all of those things are preventable.
+[00:54:57] Just to give you an idea, our neighboring hospital 12 miles down the road is the regional hospital.
+[00:55:03] Officially, we're supposed to refer patients to them.
+[00:55:06] They have, multiple times we've received women coming from their hospital in a private car who had a C-section, but were referred to us with an open uterus and an open abdomen.
+[00:55:19] And the surgeon who began this, and I'm thinking of at least 2 cases, both of them were started for a dead baby.
+[00:55:26] It was written down, diagnosed, the baby is dead, And they still went ahead with a C-section and then had to refer us to the patient with open-ended...
+[00:55:33] But GYNs in the room know it's just a C-section though.
+[00:55:36] It's just a C-section.
+[00:55:38] I'm just kidding.
+[00:55:39] Everybody likes to say it's just a C-section, but in Chad especially, I mean, it's just so complicated all the time.
+[00:55:47] I'm scared even as a GYN and it's complicated.
+[00:55:53] Yes.
+[00:55:57] Yes, so when you go to nursing school you can decide if you want to go into the midwifery track or the general nursing track.
+[00:56:07] If you are a female, you get the midwifery diploma.
+[00:56:10] If you get a male, you get the general diploma.
+[00:56:12] You really did exactly the same thing.
+[00:56:15] It's basically experience.
+[00:56:17] As you know, you'll take an experienced nurse over 1 who's not, not necessarily, I shouldn't say that.
+[00:56:23] I'm going to get myself into trouble.
+[00:56:25] But a lot of obstetric is experience, and so they learn on the job.
+[00:56:30] The same with general practitioners who graduate in Chad, they learn on the job as well.
+[00:56:36] Well, we've had some very fresh medical school graduates who have come to us in Chad and we're like, all right, well, you know, I want you to spend a day or 2 with the midwife, learn everything you can with them about normal obstetric delivery, and then we'll get into the complicated stuff, and they refuse.
+[00:56:51] They say, we could never learn from a midwife as somebody who just finished medical school with really no obstetrical training.
+[00:57:00] It's a challenge.
+[00:57:01] But I would love to start.
+[00:57:03] We have a nursing school that we actually started in Barrie.
+[00:57:06] And we would love to do a tract.
+[00:57:08] We haven't gotten that far yet.
+[00:57:09] We'd love to just add on a year or 2 to make it a midwifery program.
+[00:57:13] It's just another 1 of those dreams that We need more people to help.
+[00:57:17] We've graduated female nurses, so they are midwives, but they don't actually have any midwifery training beyond their male counterparts.
+[00:57:26] Any other questions?
+[00:57:27] I don't want to make us late to the next presentation.
+[00:57:29] Any plans of doing a fellowship for the family practice to work in that country on having better tools or better help there?
+[00:57:35] Yeah, so first we need an actual family practice residency.
+[00:57:39] There are many.
+[00:57:39] So there's no family practice residency in the country.
+[00:57:42] Do you want it very or no?
+[00:57:44] Yeah, we could.
+[00:57:45] We want to.
+[00:57:45] We would love to.
+[00:57:46] And we actually had 3 American trained, and again, I'm a very American centric person mindset, but we had 3 American trained family practitioners and we were really excited about starting a family medicine program.
+[00:57:59] But life circumstances have happened and 1 has gone and another 1 is soon leaving.
+[00:58:06] And the 1 who's left is running the whole show.
+[00:58:08] There's no way she has time for that.
+[00:58:10] Every time we think we're set up to do a new outreach or a new program, then the team falls apart a little bit, and then you have to rebuild.
+[00:58:18] The team doesn't fall apart.
+[00:58:19] I mean, life happens, and folks have to return to America for very good reasons, or folks that were planning to come have very good reasons that they can't.
+[00:58:27] We don't judge anybody for not coming.
+[00:58:29] We judge everybody.
+[00:58:31] No, not publicly.
+[00:58:32] Not publicly.
+[00:58:33] We don't.
+[00:58:34] I mean, this is getting into a whole other topic, but we have children.
+[00:58:38] It's very hard to raise your children in Chad.
+[00:58:40] They can die of malaria.
+[00:58:41] All of our kids have had malaria multiple times.
+[00:58:43] It's a difficult place to live just from the fact of having kids, let alone yourself.
+[00:58:48] It takes 2 hours to cook a meal.
+[00:58:50] You can't just open up something and eat it.
+[00:58:52] It's a difficult place to live.
+[00:58:54] So, you know, it's not for everybody, but.
+[00:58:57] Our generator won't support a microwave, so Everything has to be cooked from scratch.
+[00:59:03] They do have a fellowship for family practice, an OB fellowship, where they spend a year doing C-sections.
+[00:59:08] It's a cesarean fellowship.
+[00:59:11] And Loma Linda, Carl, how long ago?
+[00:59:14] They started a global surgery fellowship for those going overseas.
+[00:59:19] You get like a month in ortho, a month in uro, a month in whatever.
+[00:59:25] Okay, yeah, but yeah You have to complete a surgery residency before you can get to that fellowship.
+[00:59:35] But we love the discussion, it's great.
+[00:59:37] Surgical care is a huge, I mean, there's lots of needs.
+[00:59:40] I think we need to wrap up.
+[00:59:41] I think we need to wrap up, yeah.
+[00:59:43] Sorry, we went over.
+[00:59:44] All right, let's have a prayer and then we'll carry on with our activities.
+[00:59:52] Dear God, thank you again for the chance to commune together.
+[00:59:55] Thank you for all that you give to us.
+[00:59:58] Thank you for the things that we learn, help our focus to always be on you today, tomorrow on the Sabbath, and throughout our lives as we interact with family, with friends, with community, and with patients.
+[01:00:10] Please forgive us for our sins and help us to keep you as the focus and center of all we do.
+[01:00:15] Amen.
+[01:00:30] More sermons, please visit www.audioverse.org.

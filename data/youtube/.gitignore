@@ -1,0 +1,52 @@
+# YouTube Transcripts - Git Configuration
+
+# Directory to hold transcripts (can be large, may exclude from git)
+# Uncomment the line below to exclude transcripts from git commits
+# (useful if storing transcripts separately via Git LFS or external storage)
+
+# transcripts/
+
+# Log files (temporary, not needed in version control)
+*.log
+download.log
+build.log
+
+# Cache files
+.cache/
+*.pyc
+__pycache__/
+.DS_Store
+
+# Python virtual environments
+venv/
+env/
+.venv/
+
+# Local development files
+*.tmp
+.local/
+
+# Large binary files (if using compressed archives)
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Keep these files (they should be in git):
+!progress.json
+!index.json
+!manifest.json
+!channels.txt
+!README.md

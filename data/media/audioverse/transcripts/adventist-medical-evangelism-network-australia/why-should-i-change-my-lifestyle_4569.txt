@@ -1,0 +1,543 @@
+[00:00:00] Look, it is a privilege to be invited here, and I was just reflecting what sort of things am I going to bring to this this afternoon.
+[00:00:09] You've got a terrific program here, which has, I think, been extremely supportive to the clinical groups, those that are working in clinical practice, whether it's the physicians or the dieticians or the chiropractors, pardon me, or the nurses.
+[00:00:24] Now my role as an academic and a researcher, What do I actually bring to the table?
+[00:00:31] Now I'm not sure if my… Let me have a look at that.
+[00:00:36] What I do want to talk about is the relationship between lifestyle, ageing and free radical damage.
+[00:00:41] What I'm hoping to do here is develop or at least present a perspective, a model if you like, for which you can start to see some of the things that Dr Schaefenberg, which Tim has talked about, and which Skip have all talked about in relation to health.
+[00:00:55] I want you to try and understand some of the mechanisms which might make us a little bit more intelligent about how we imply it.
+[00:01:01] I shouldn't apologise for anything up front, but it's something I can't help doing.
+[00:01:05] It may be a little bit simple for you.
+[00:01:07] I've tried to make it as clear as possible.
+[00:01:11] We're going to run through a couple of things here, and in half an hour it doesn't give me a lot of time to give detail, but please ask questions if there are more detail that you want.
+[00:01:20] Now a little bit of background.
+[00:01:21] We're actually the – well, I'm the head of the Australasian Research Institute.
+[00:01:25] I have had a full-time academic appointment at the University of New South Wales in pharmacology, as Nick was saying last night.
+[00:01:33] But about 8 years ago, we sort of eventually got a research centre at the Sands, saying this is an institution that has been around for over 100 years and we didn't actually have dedicated research, although ad hoc sort of stuff was going on.
+[00:01:50] But we felt that it was necessary to do it within the context of this hospital because this was a hospital that was established around keeping people well, and not only keeping people well but teaching them how to stay well.
+[00:02:00] Always an acute care facility, but we felt that we needed to do a little bit more work there.
+[00:02:06] So we actually got, we call it the pool house.
+[00:02:10] It's just next to the pool and it is a demandable.
+[00:02:14] We have 250 square metres of space.
+[00:02:16] We have our offices and that sort of thing in the front and our lab at the back.
+[00:02:20] But it's given us a space to work.
+[00:02:22] Now, we collaborate with a lot of people and because I still have some broad academic connections, I have some great collaborators that like to work with us.
+[00:02:32] But we have a motto, and that is discovering the science of wellness.
+[00:02:36] Now I hope that that means something to you at the end.
+[00:02:38] As I say, as I walk through, I want to be able to look at, in a sense, mechanisms producing these lifestyle diseases that we've talked about, and then hopefully take you through how that might look like, broadly speaking, at least in principle, about how we might be able to integrate that into our current healthcare practice.
+[00:02:55] So Sydney Adventist Hospital is our primary 95% stakeholder, and then Avondale Sanitarium and Adventist Health, all are members of our board.
+[00:03:08] Let me just have a look.
+[00:03:09] This is something that will be familiar to all of you, and this is not anything of a surprise.
+[00:03:13] Leading causes of death in Australia, 16 per cent are the ischemic heart diseases, 8 per cent, stroke, dementia, particularly Alzheimer's, 6 per cent.
+[00:03:23] The sort of respiratory diseases, around about 9 per cent, diabetes about 3 per cent, and then you've got a number of others.
+[00:03:30] This is sort of running to be around about 50 per cent of the diseases that cause death in Australia actually have a strong link to both age and lifestyle choices.
+[00:03:39] Now I want you to think, and I'll hopefully get you to think about what it means to actually have these diseases, this degenerative process, and why there is a link certainly between age and lifestyle choices.
+[00:03:50] But as Dr Schaffenberg was saying, we're all actually ageing, probably, at least in the community, a lot faster than what we need to.
+[00:03:57] What's the mechanism for that?
+[00:04:00] Well underpinning a lot of that, the research that's been around now for a little while but is becoming much more clear, this concept of oxidative stress.
+[00:04:08] Now, how many people have heard of oxidative stress?
+[00:04:11] Now if I say free radical damage, of course, everybody will have heard of it.
+[00:04:15] And Essentially, for the purposes of what I'm talking about now, oxidative stress is really when free radical damage has got to the point where it's actually causing more damage to the tissue than it can actually cope with and repair.
+[00:04:27] This is a case of lots of oxidative stress.
+[00:04:31] Certainly the pathophysiology when the – I call them the boffins that look in the laboratory and they sort of open apart that bit of vascular tissue that might be taken out by a vascular surgeon somewhere, looks at it and goes, oh, look at that.
+[00:04:42] We've got macrophage infiltration.
+[00:04:43] We've got lots of this sort of carbonyl formation here.
+[00:04:46] They go, that's all inflammation, oxidative stress.
+[00:04:50] So there's no question that this plays a significant role, and it seems to underpin that pathological process.
+[00:04:56] So it's actually what's driving the damage to the tissue.
+[00:05:00] So we'll talk about that.
+[00:05:03] But let me just quote from Ellen White, and I like this 1.
+[00:05:05] Our bodies are built up from the food we eat.
+[00:05:07] Those foods should be chosen that best supply the elements needed for the building up of the body.
+[00:05:12] In this choice, appetite is not a safe guide.
+[00:05:15] Through wrong habits of eating, the habit has become perverted, or the appetite has become perverted.
+[00:05:19] Often it demands food that impairs health and causes weakness instead of strength.
+[00:05:24] The disease and suffering that everywhere prevail are largely due to popular errors in regard to diet." Now if that were true when she wrote it, which is around the turn of last century, it is certainly true of today.
+[00:05:39] So while we've actually had, and there has been, lots of work that have been done particularly around the nutrition deficiency diseases, and then associated with the antimicrobials or the microbial diseases.
+[00:05:49] What we've got now has been pointed out over and over again in essentially every talk is that we've got diseases of overnutrition, particularly high calories.
+[00:05:57] Essentially, this is creating problems that the body can't handle.
+[00:06:01] It's not set up for it.
+[00:06:03] Hopefully we'll get a perspective on that shortly.
+[00:06:06] So just looking at it in relationship to age, you would all be aware of this, but I thought it would be good to put the statistics here in any case.
+[00:06:12] In terms of cancers, age distribution of all cancers in Australia, excluding some of the lung diseases, significantly increases after about middle age.
+[00:06:23] I'm going to show you some data that we published last year and how it relates to some of this.
+[00:06:28] But certainly cancer, and of course a Cancer is just a dysregulated genome, isn't it?
+[00:06:32] It's not like some people think.
+[00:06:34] This is this rogue cell that wants to take over the body and it's got its evolutionary advantage.
+[00:06:39] That, of course, it's a little deaf, dumb and blind cell which has had something damaged to the signal that it would have normally listened to and it can't hear it anymore, so the only thing it knows how to do is actually grow.
+[00:06:49] Then ultimately some of those can metastasise.
+[00:06:51] We know, of course, depending on the tissue, it can become lethal.
+[00:06:57] But notice that that has to happen as a result of damage that's occurred to the genome, which has not been repaired, and then the cell, the other fail-safe, it hasn't died where it should have died.
+[00:07:07] It's stayed alive.
+[00:07:09] So here you've clearly got an issue where somewhere around sort of the 58 mark, More damage is occurring than essentially is being repaired.
+[00:07:18] Is that right?
+[00:07:19] Certainly in relation to cancers.
+[00:07:22] Then you've got cardiovascular disease, again going up fairly steadily.
+[00:07:26] And this is we're getting a lot more people down here than we should.
+[00:07:30] But certainly going up again with age, and this is damage to the endothelium within the blood vessel, and as was mentioned before, this is related to plaques, et cetera.
+[00:07:38] I'll talk a little bit more about that later.
+[00:07:41] But notice also that it's actually also in the dementias.
+[00:07:46] Now this is the prevalence of Alzheimer's disease, which really starts to kick up after the age of 60.
+[00:07:52] Now a little bit of background for me.
+[00:07:54] I actually came, and my wife considers me a sceptic when it comes to any of the sort of complementary areas.
+[00:08:05] I remember working, and I was interested only in really the neurodegenerative diseases.
+[00:08:10] We actually developed, in the research that we did, we developed a treatment that did seem to work in terms of reducing oxidative damage.
+[00:08:17] So it was very clear that oxidative damage was occurring.
+[00:08:19] This seems to be a primary driver.
+[00:08:22] The areas that I teach, actually, are pharmacokinetics, and I'm sure all of you will have enjoyed those.
+[00:08:30] Really, I'm not sure why not.
+[00:08:32] But pharmacokinetics and actually the pharmacology of neurological disease or neurodegenerative disease.
+[00:08:39] So I was particularly interested in Alzheimer's and being able to stop those kind of degenerative processes.
+[00:08:45] Now we actually did develop a combination therapy that seemed to work.
+[00:08:49] We patented it and in fact even have sold it to a large multinational company.
+[00:08:56] But what was interesting about that is that it's almost pointless to actually give somebody a drug or at least something that might actually stop the process, almost pointless, when they already have started to develop mild cognitive impairment.
+[00:09:09] There is a significant loss of neurons at that stage and certainly neuronal connections before they even start to pick it up clinically.
+[00:09:17] What we need to do is actually pick it up way back here.
+[00:09:20] Now it's interesting, people like Dr Esselstyn, et cetera, which I'll show a little bit of his data later on, you can certainly reverse cardiovascular disease, but can you reverse Alzheimer's?
+[00:09:31] Certainly not once you've gone so far.
+[00:09:34] While there might be some, you can sort of get some and there are some progenitor cells we might be able to sort of wake up, it's almost certain that you won't be able to.
+[00:09:42] So you've actually got to come back way back here.
+[00:09:44] Now that was what actually introduced me to the whole idea of what's actually the risk factors for it.
+[00:09:48] How can you actually prevent this a lot earlier?
+[00:09:51] And of course the risk factors between cardiovascular disease, between Alzheimer's disease, is exactly the same with a couple of exceptions.
+[00:09:59] But they're essentially exactly the same.
+[00:10:01] And It makes sense because the damage that we're doing back here is ultimately accumulating and you'll end up with cancer, heart disease.
+[00:10:10] You keep doing it and you've got this privileged organ which I think God has sort of set as a relatively high priority.
+[00:10:16] Eventually that damage is going to continue working within that organ and ultimately you're going to end up with disease.
+[00:10:22] So the very things that we're talking about to save in terms of heart disease, you're also going to save in terms of the degeneration within the central nervous system unquestionably.
+[00:10:32] But what happens when we age?
+[00:10:33] So I'm just stepping you back and let's have a look at the concept.
+[00:10:37] Now I could have put a male up here, but I thought I would just put up a lady.
+[00:10:42] But you can see that from the age of around about 20 up to 70, though I think she's a fairly attractive seven-year-old.
+[00:10:49] There is clearly some changes that have gone.
+[00:10:51] At least typically we're looking at just the way it looks, and I'm just conscious of time.
+[00:10:56] When do I need to finish?
+[00:10:59] 10 past?
+[00:11:01] We've got all afternoon.
+[00:11:03] Okay, 15 minutes up the front here.
+[00:11:07] Okay.
+[00:11:09] All right.
+[00:11:09] So you can see that ultimately in terms of the skin, which of course is the body's largest organ, that there has been significant degeneration.
+[00:11:16] So structural degeneration, functional decline doesn't work quite as well as a barrier, doesn't have the same sort of elasticity.
+[00:11:24] This actually not only is occurring in the skin, but it's also occurring in other organs of the body too, am I right?
+[00:11:30] Now if we wanted to age the skin faster, what's the best way of doing it?
+[00:11:34] Yeah, get out into the sun.
+[00:11:36] The more time you spend out in the sun, the better.
+[00:11:37] You know what sort of damage you're doing?
+[00:11:40] You're of course damaging the DNA.
+[00:11:42] Now, I'm going to cover off on that shortly, but you're actually damaging the progenitor cells which are actually going to produce the next generation of cells for the skin.
+[00:11:49] You can do the same thing.
+[00:11:50] If I said, how would you actually damage the liver faster?
+[00:11:53] Everybody in the community knows this.
+[00:11:55] What would you do?
+[00:11:56] Drink lots of alcohol.
+[00:11:56] In fact, if you wanted to damage the brain faster, what would you do?
+[00:12:00] More alcohol as well.
+[00:12:01] In fact, it's interesting.
+[00:12:02] I have an honours student that was doing some work on that this year.
+[00:12:05] I don't have time to show you the results, but it was really quite fascinating.
+[00:12:08] By the way, in the US data, 80% of obese people have fatty liver.
+[00:12:15] And this is another thing which is actually setting up localised inflammatory activity around the liver.
+[00:12:24] So the point is that there are things that we're doing as we age.
+[00:12:28] Now we can actually increase this process or we can decrease it, correct?
+[00:12:32] Or at least decrease the...
+[00:12:33] I think we will all die at the end, unless Christ comes.
+[00:12:38] So there is actually, I think, an end.
+[00:12:39] Now there are some people who work in this.
+[00:12:41] We don't consider ourselves working in the aging research area.
+[00:12:45] We consider ourselves working in the lifestyle degenerative processes.
+[00:12:49] But there are some people in the aging area thinking, no, no, no, we'll be able to keep you living forever.
+[00:12:53] In fact, just as a little aside… I'm not sure.
+[00:13:01] But look, there was a company that actually in 2007 paid $720 million for a molecule, for the patents to a molecule.
+[00:13:08] It was actually by an Australian researcher who's in our department, which stimulated what they call, or what I call, the longevity enzymes.
+[00:13:17] Oh, longevity enzymes.
+[00:13:18] Does anybody know the Sirtuins?
+[00:13:19] Come across the Sirtuins?
+[00:13:21] Silent information regulators?
+[00:13:24] Okay.
+[00:13:24] I've just given 25 minutes, so I'm on.
+[00:13:27] But what's interesting there is that there are some people who think that you can keep living for a very long time.
+[00:13:33] We don't think that's the case, but we certainly can preserve health right up until older age.
+[00:13:40] What causes that cumulative damage that we saw in the skin and it's also occurring in other tissue?
+[00:13:45] What sort of things is happening?
+[00:13:46] I don't have to tell this audience that of course the body is made up of cells.
+[00:13:50] We've got our organs and they're all sort of arranged ultimately into cells.
+[00:13:54] Then within that cell, and you know of course these are turning over all of the time.
+[00:13:59] So every organ, apart from some very long-lived cells which are actually in the central nervous system.
+[00:14:03] But essentially your cells are turning over all of the time.
+[00:14:06] You've got what's in the skin lasts around about 4 or 5 days, cheek around about 7 days, about a week, gut 4 days, maybe 4 to 6 days, something like that.
+[00:14:18] And then you've got various blood cells living from 3 months up to a couple of years for some of the white cells, et cetera.
+[00:14:25] So around the body, but essentially the body is turning over all of the time.
+[00:14:29] So almost without question, every 15 years you are a completely different person.
+[00:14:34] Now the cells that you've made from the previous generation to the next generation, if they have accumulated some damage which hasn't been repaired, will the next generation work quite as well as the previous generation of cells.
+[00:14:47] They're not.
+[00:14:48] So in a sense, if we're accumulating damage here, and that's not being repaired, now there is direct DNA damage and there is also what's called epigenetic changes.
+[00:14:57] You've all heard of epigenetics?
+[00:15:00] Okay, so see these are some of the sort of patterns that are surrounding the genome which actually help it to switch on and switch off.
+[00:15:06] But in any case, it is actually ultimately still changes to the way the genes are expressed, which will actually make your organ work well or not work so well, depending on that coordinated process.
+[00:15:19] So that's with the DNA.
+[00:15:20] So ultimately, if we want to age faster, we should accumulate damage here.
+[00:15:25] Is that correct?
+[00:15:26] And if we want to age less fast, we should try and reduce the amount of damage which is occurring there.
+[00:15:31] Correct?
+[00:15:33] Okay.
+[00:15:34] I'm just using the term free radicals, but you'll forgive me.
+[00:15:37] Oxidative, lots of oxidants, some of them are pro-oxidants.
+[00:15:40] So we're talking about things here, and I won't put them up, but things like superoxide, hydrogen peroxide, hyperchlorous acid, that type of thing.
+[00:15:48] This is something that the body produces.
+[00:15:50] You can also take them in.
+[00:15:51] I'm going to mention advanced glycation end products later on.
+[00:15:53] Has anybody heard of advanced glycation end products?
+[00:15:55] Okay, so a few of you have.
+[00:15:57] We'll explain that a little bit more as well.
+[00:16:00] But these are things that can come in and actually damage the DNA and ultimately result in long-term tissue damage or long-term reduced function of that tissue.
+[00:16:10] So the higher the rate of DNA damage, the faster the ageing process.
+[00:16:16] We published this this year.
+[00:16:18] This was actually 1 of my honours students from last year.
+[00:16:22] What we did was we actually took – we had some great cooperation from our surgeons and we would actually have the poor little honours student there in theatre and within 10 minutes or he would just you know, there's always little bits and pieces left over from surgery, is that correct?
+[00:16:41] Stuff you don't need.
+[00:16:44] But just like a mechanic, I don't know where that bolt went, but you know.
+[00:16:51] So she would be there waiting for these little bits and pieces which were no longer necessary.
+[00:16:57] And so then we would process them very quickly because, of course, This research is hard to do because once you've excised something from the body it starts to degenerate very, very quickly and then of course you would get a very inaccurate reading.
+[00:17:09] So we were processing them.
+[00:17:10] We had them within liquid nitrogen.
+[00:17:12] We had them washed and within liquid nitrogen within 10 minutes.
+[00:17:15] In fact they were washed and at minus 80 within about 3 minutes of being excised.
+[00:17:20] So very good quality tissue.
+[00:17:22] This is all the way from eight-day-old circumcisions to a 78-year-old hip replacement.
+[00:17:30] Essentially nothing else was wrong with these patients.
+[00:17:31] This is just the males.
+[00:17:33] The males give us better results, actually, in fact, than the females.
+[00:17:37] This is from pelvic non-sun-exposed skin.
+[00:17:40] Our assumption is it's non-sun-exposed.
+[00:17:45] We did a number of measures here.
+[00:17:48] What we looked at was here we've actually just – this is DNA damage accumulating as you get older.
+[00:17:54] We also looked at different markers like protein carbonyls and et cetera, but I don't have time to show those.
+[00:17:59] But consistently we get an inflection point around about middle age, which suggests that there is a significant increase.
+[00:18:06] The ladies actually go up from 0 to, but they sort of head up a bit like that.
+[00:18:13] A little bit different to the males, but essentially the same thing.
+[00:18:15] So still statistically significant increase, an inflection point coming around about middle age.
+[00:18:20] What it's suggesting is that oxidative damage significantly increases after middle age.
+[00:18:25] At least that's the potential.
+[00:18:27] We also did it in a series of red blood cells, which I'm not showing the data here, but we saw exactly the same thing.
+[00:18:35] What it means is that within that period of time, within that 3 months or so, that you can certainly have a significant accumulation.
+[00:18:41] So you've got increased oxidative damage and it seems to accelerate after middle age.
+[00:18:46] So where do these free radicals come from?
+[00:18:48] Now of course, accelerating after middle age, isn't that consistent with what we're seeing with the degenerative diseases as well?
+[00:18:54] The increased risk of cancer, the increased risk of heart disease, increased risk of dementia, etc.
+[00:18:59] What it does mean, I think, at this point is that, is there a way in which you can reduce that?
+[00:19:04] I think yes there is.
+[00:19:06] 1 of the things that we wanted to actually go back and follow up is that we've got some people who are in their sort of 70s and, well, early 70s in this case, who really aren't tracking like all of their cohort, the average part of the cohort, they're actually tracking down the bottom.
+[00:19:19] We're doing a similar study actually looking at it within the central nervous system.
+[00:19:22] I have a PhD student who's been working with the anaesthetists again and 20 different surgeons to actually get CSF, which is done when people are doing spinals for various procedures.
+[00:19:36] We're seeing the same sort of thing, an accumulation within the central nervous system of these inflammatory oxidative markers.
+[00:19:42] But we've actually got some gaps.
+[00:19:46] 1 is in the sort of 20-year age group and the other is in the 40-age group.
+[00:19:51] So if there's anybody within this group who wants to volunteer for a spinal tap?
+[00:19:59] Seriously?
+[00:20:01] All right.
+[00:20:03] Yeah, we're getting a little bit desperate now.
+[00:20:04] We're thinking these are the only 2 gaps we've got, and in fact it's very hard to get those people because you don't find many coming in for surgery within those 2 age groups.
+[00:20:13] But yes, we haven't got ethics for that 1 yet.
+[00:20:17] So where do the free radicals come from?
+[00:20:19] How do they actually generate it?
+[00:20:20] Well, normal metabolism, so conversion of the sugars and fats into energy.
+[00:20:23] I'll remind you a little bit of the biochemistry again shortly.
+[00:20:26] Immune and inflammatory reactivity.
+[00:20:27] I'll go a bit faster.
+[00:20:30] So when the immune system is switched on, we know that that is an excellent source of being able to produce lots of free radical damage.
+[00:20:37] In the food, so this is where these advanced glycation end products come in.
+[00:20:41] And this is essentially when you have high sugars, and Particularly if you have heated high sugars and that type of thing, and you can eat them and you also produce them yourself.
+[00:20:50] So if your blood sugar is up, you will actually produce advanced glycation end products.
+[00:20:54] And if you heat your sugars and starches, you'll also end up with significant amounts from food.
+[00:21:00] Alcohol, terrific source.
+[00:21:03] And Then you can get these environmental sources.
+[00:21:06] Now apart from UV for the skin, I believe these are generally minor.
+[00:21:11] Some may argue against that.
+[00:21:13] I just don't want to get the population fixated on that.
+[00:21:16] There was a study done relatively recently looking at the amount of pesticides still available on food here in Australia in relation to pesticides from organic versus non-organic, and there wasn't much difference.
+[00:21:30] What is interesting though is that I think in a lot of the foods that we produce, and this is a little bit from what we had last night, a lot of the foods that we eat that are actually coming commercially produced, they are to some extent deficient in a whole lot of things.
+[00:21:42] I mean, some of the tomatoes taste a little bit better now, but There should be around about 300 different esters.
+[00:21:47] I know some of you will remember what an ester is, but it's 1 of those kind of usually nice smelly chemical molecules.
+[00:21:54] An ester makes the thing smell, and you can have an ester smelling like a banana and that type of thing.
+[00:21:59] But tomatoes used to have about 300 types to give a complex flavour.
+[00:22:02] What we're finding now is there's probably only about 80 or so left in there because they've been bred for various different things.
+[00:22:08] So as they've been modified, there's a lot of things that have been left out in order to give them tougher skin and last longer on the shelf and all that sort of stuff.
+[00:22:16] So I think going back to the heirloom varieties, and a lot of heirloom variety actually plants, you know, purple carrots and things like this, were actually much higher coloured.
+[00:22:24] Shame I don't have time to go into those.
+[00:22:27] Alright, so in any case, the greatest source of free radicals actually comes from the conversion of the calories we eat.
+[00:22:32] I'm using calories because I know the Australians still don't understand what it was, but if I used kilojoules I'm just not sure if our United States colleagues would be aware of what that means.
+[00:22:42] I'm just giving you a hard time.
+[00:22:44] Sorry.
+[00:22:46] It's the conversion of really the energy that we're taking in, into the energy cell needs.
+[00:22:50] Now, you might vaguely recognise this, second year biochemistry.
+[00:22:55] Sugars and fats, now of course I've collapsed about 30 different reactions down into 1 very simple 1, and I'm sure you all enjoyed biochem.
+[00:23:04] Sugars and fats, essentially this is all it's doing, and essentially this is all you really needed to know, was that these get converted, mixes with a bit of oxygen, can transfer electrons and that sort of thing down through that oxidative phosphorylation, gets that electrons coming through from the NADH, or at least produces the NADH, that's through oxidative phosphorylation, ultimately allows the ATP production with that proton pump, et cetera.
+[00:23:29] What you're left with is the carbon dioxide, which of course reads out and has an impact on our pH, and then of course water, which is used effectively by the body.
+[00:23:38] Now what's interesting here is that provided all the electrons are transferred efficiently, this is beautiful.
+[00:23:44] It works really nicely.
+[00:23:47] How many people have heard that the mitochondria is a source of free radicals?
+[00:23:51] Some of you?
+[00:23:52] Yeah, mitochondria is actually the major source of free radicals and oxidative damage.
+[00:23:56] So when people talk about ageing, they often talk about mitochondrial efficiency.
+[00:24:01] This is essentially why, Because you get some leakage of superoxide because it hasn't quite converted all of those electrons efficiently.
+[00:24:10] Some problems with complex 1, complex 4, etc.
+[00:24:13] So you get some of this superoxide coming out the other side.
+[00:24:16] Now that's okay provided the body can mop it up.
+[00:24:19] It has things like superoxide dismutase and catalase which mop it up, make it into water again and then it's all fine.
+[00:24:25] The trouble is if it's not, then it does damage again, not only to mitochondrial DNA but also more peripherally.
+[00:24:33] Probably as a result of catalase acting on it, hydrogen peroxide, and ultimately producing, because that diffuses out then, can diffuse out of the cell, diffuses into the mitochondrion.
+[00:24:42] With the presence of all the iron around histones and all that sort of thing, and you know that free iron is a great catalyst for free radical damage.
+[00:24:48] Were you aware of that?
+[00:24:50] It's probably 1 of the major sources of, in fact, red meat, ultimately doing damage within the gut.
+[00:24:55] So having free iron around is not a great idea, and that's why some of the iron supplements potentially can be dangerous.
+[00:25:01] So in any case, lots of damage occurring there.
+[00:25:05] I've got to put this plug in.
+[00:25:08] Our particular niche area, my particular niche area of research is actually around this molecule NAD, which most of you again recognise is in relation to that NAD-NADH redox couple.
+[00:25:17] What is interesting is there's 2 other important things that NAD is needed for.
+[00:25:21] 1 is DNA repair.
+[00:25:23] So you actually need NAD for an enzyme that's used to repair the DNA.
+[00:25:28] And the other thing is it activates… Remember I told you there was a company that paid $700 million to activate those genes?
+[00:25:35] NAD is the substrate.
+[00:25:36] A gene, of course, is just a factory.
+[00:25:38] You can have that factory.
+[00:25:39] You can produce a million factories, but if you don't have any NAD there, you've got no raw material to make the products that that factory is supposed to make.
+[00:25:47] So in fact we think, in fact we're fairly certain that the patent that was actually originally taken out is actually incorrect.
+[00:25:54] We've tried to get ours published a couple of times and anyway, we'll send it out again, but we've gone to Nature, BioTech and Nature this and anyway.
+[00:26:06] Maybe we're not quite as famous, but in any case, there's pretty good evidence that we're actually correct.
+[00:26:12] So it's actually this NAD that's needed, And NAD drops as you get older.
+[00:26:19] But you can also increase it.
+[00:26:21] And just without going into the detail, having lots of dark coloured fruits and veggies will get it increased because you do need it significantly for DNA repair and you lose an awful lot of it.
+[00:26:32] You need it for activating these longevity enzymes which are actually linked to cancer surveillance, antioxidant capacity and ultimately preserving cell health.
+[00:26:41] It actually links to a whole host of things there which I'm happy to talk about later if you want to ask questions.
+[00:26:46] So anyway, the point is also that if you'll get lots of sugars and fats, not only do you generate lots of this, doing lots of damage, you also tie this up, and it's been known for a long time, that the NAD-NADH ratio, if it's like this, which is where it goes, lots more NADH, when you have lots more calories, You end up with more NADH, so you've got less available NAD because this can't do it.
+[00:27:07] You've got less available NAD and that's thought to be a significant player in that mechanism of reduced cell health.
+[00:27:14] I hope I haven't bored you, But in any case, that's where it comes through from the diet.
+[00:27:18] That's why the diet is so important.
+[00:27:23] This was a study.
+[00:27:25] This is actually 1 of my other – it's actually research assistant, but Amanda was doing the study.
+[00:27:31] This is an honours student.
+[00:27:32] She's a fourth year med student at UNSW.
+[00:27:36] We are unquestionably the only group that was presenting to the faculty on the impact of ice cream on health.
+[00:27:46] We had a little bit more of a fancy title to try and match up against somebody who was doing G-protein coupled receptors and whatever it might be.
+[00:27:55] I felt a little bit nervous.
+[00:27:56] It's the first year we've done this to actually have a look at it within the diet and that type of thing.
+[00:28:03] But unquestionably, we gave ice cream, and I'm not showing you the ice cream just for time, but I'll just show you the dairy component or the fat component if you like, and the sugar component.
+[00:28:14] 40% increase within 2 hours, significant increase after 2 hours here with the sugar, and then rising up to about 30 per cent.
+[00:28:22] There's different mechanisms probably with the fat and sugar that actually increase, and this is oxidative damage.
+[00:28:27] So we're looking at the amount of lipid peroxidation.
+[00:28:30] So basically just as a marker within the tissue, how much tissue damage are we actually seeing within a relatively short period of time?
+[00:28:39] So what we are demonstrating here is that can you increase free radical damage?
+[00:28:47] If free radicals are doing lots of damage to ultimately produce the next generation of poorer cells and increasing our degenerative process and our risk for developing things like heart disease and diabetes and dementia, etc., then how soon?
+[00:28:59] Where does food actually fit in there?
+[00:29:01] My question was, you've got the epidemiologists, people like Gary Fraser, have done brilliant work showing this is the pattern of disease.
+[00:29:10] If people are eating this type of thing and living this type of way, then they're likely to develop these types of diseases.
+[00:29:17] And then you've got other colleagues of mine who are sort of working away, and they've taken bits of tissue of various types, and they've sort of looked at it in the lab and gone, oh, look at that.
+[00:29:26] There's lots of this type of damage, and it's all sort of associated with inflammation and oxidative damage and whatever.
+[00:29:31] I'm saying, yeah, but how does that link with that in a practical sense?
+[00:29:35] Like how much ice cream?
+[00:29:36] Could I have 1 ice cream a week, and is it okay?
+[00:29:40] Or could I have, say for example, a muffin at lunchtime and does it do me any damage?
+[00:29:48] Well I think really what it seems to show is that in fact, every time you eat something which is not good for you, that we already know if you have lots of them, you will do the damage, it is that it accumulates over time, but You actually do the damage straight away, and then you've got to repair it.
+[00:30:05] Then of course if you damage on top of it, and a lot of people don't have problems with that, they wake up in the morning and they have bacon and eggs and a coffee, and then at morning tea time they'll have a muffin and another coffee, and then at lunch time it'll be something else similar, and then the afternoon tea the same, and then the dinner the same, and then there'll be a nightcap of it.
+[00:30:21] There might be a beer on the way home, and then a wine before they go to bed.
+[00:30:26] All of those things are going to increase their oxidative damage, and in fact they never end up in any kind of postprandial state.
+[00:30:34] What we actually found with here, we looked at a whole host of different inflammatory markers and we looked at changes in CD11B and that type of stuff using flow cytometry, cetera.
+[00:30:46] But we actually found that inflammation actually kicks up a little bit longer after 4 hours.
+[00:31:01] What you're finding is that you're keeping yourself in a state where you take in lots of calories generally, and you'll end up in a state of oxidative damage, and then that prolonged inflammatory process, and then you'll do it again at the next meal.
+[00:31:14] So essentially You're always in this state of a subclinical inflammatory process.
+[00:31:18] It's not enough to make you feel sick, although I guarantee you won't feel as good as if you ate as we've been told by our colleagues here this morning.
+[00:31:27] But you won't actually be sick, but you will just not feel well.
+[00:31:32] And I think allowing your body to fast, allowing your body to essentially – incidentally, we actually compared this in an isocaloric way with, you know avocados have about the same energy density as ice cream.
+[00:31:44] So we also fed – we got the same group.
+[00:31:46] We actually – this is just a group from the community, 11 people, and they would come back every 2 weeks and we would feed them something and then they got to listen to me and there was all sorts of exciting things for them to do.
+[00:31:59] But yeah, they came back on a regular basis over the course of—we actually did finish off by feeding them McDonald's, but I haven't got those results there.
+[00:32:09] It's just because McDonald's are actually—I'll show you a little bit later—very high in advanced glycation end products as well as high in fat.
+[00:32:16] Okay, so significant increase in inflammation by—this is another marker of inflammation.
+[00:32:23] While we didn't see markers coming out until much later, this particular group, which I thought was worth putting up, actually saw inflammatory markers.
+[00:32:29] This is a chemokine ligand, which was actually increased within 30 minutes.
+[00:32:34] So depending on where you're looking at in the inflammatory process, we didn't look at this directly ourselves.
+[00:32:42] Okay, so this idea of advanced glycation end products.
+[00:32:45] So high calories is 1 thing.
+[00:32:46] Both sugars and fats seem to do it.
+[00:32:48] What about other things?
+[00:32:49] There's a lot of research that have been around these things called advanced glycation end products produced by sugars reacting with their amino acid groups in proteins and lipids, and That's terrific if you actually want to activate what we call the receptors for advanced glycation end products, which themselves actually stimulate oxidative damage.
+[00:33:08] In fact, people are getting so excited about this, there's a couple of drug companies that are out there now that have actually produced drugs against the receptor for advanced glycation end products because these get translocated into the central nervous system.
+[00:33:22] What's the problem there is it's thought to be a primary driver for developing dementia and Alzheimer's.
+[00:33:28] So age content of food has increased with cooking, we know that, and high blood age as concentration.
+[00:33:33] It has been linked to cardiovascular disease, dementia and stroke.
+[00:33:38] So and I will move faster, just so you get your look.
+[00:33:41] Cheddar cheeses give you about 1, 000, 1, 600 or so.
+[00:33:44] Parmesan cheese, I noticed there's some yesterday, 2, 500.
+[00:33:48] I didn't say anything.
+[00:33:49] Honestly, 1 of the great things is that in my position I tell them, look, I'm not a clinician.
+[00:33:55] It's not my responsibility to tell you what to do.
+[00:33:58] My responsibility is just to tell you, Look, this is what's there and this is what will happen.
+[00:34:03] What you do with it is entirely your business.
+[00:34:06] Okay, so milk only 12, so that's not bad.
+[00:34:09] Bread, 16.
+[00:34:10] I'll probably still toast my bread at 36.
+[00:34:15] If you fry the egg, 1200, but if you just make an omelette, 27.
+[00:34:22] Maccas, 1, 500 for the French fries.
+[00:34:26] And the potatoes, 17.
+[00:34:29] Bananas, Carrots, tomatoes, they're all pretty good.
+[00:34:32] Vegetables, if you grill them, broccoli, carrot and celery, not too bad.
+[00:34:38] A grilled steak, 6, 674.
+[00:34:41] And just in case you're tempted to go Maccas, 7, 801.
+[00:34:45] And it's interesting, for those pesco vegetarians, I don't know that I have a fillet here, but the fillet is around about the same as a Big Mac.
+[00:34:52] I don't think I have it.
+[00:34:54] I've just got the—this was a General American Dietitian Association, so I don't have an Australian burger here, but the Californian burger, veggie burger, was $1.98.
+[00:35:03] So high advanced glycation end products certainly increase free radical activity and they increase the potential.
+[00:35:09] The 1 you need on this list, the business area, is bacon fried 5 minutes, $91, 544.
+[00:35:17] Absolutely amazing.
+[00:35:18] I wish I had it.
+[00:35:19] It wasn't actually in that list, which is a shame, from that particular publication.
+[00:35:23] If you boil chicken, it's 900.
+[00:35:31] If you fry it, it's 9, 000.
+[00:35:32] If you barbecue it, it goes up to 18, 000.
+[00:35:34] Yeah.
+[00:35:34] So, I mean, you know, the Great Australian Barbecue.
+[00:35:36] We don't have 1.
+[00:35:39] Unfortunately, there is a lot of things that people are doing damage to themselves just from this.
+[00:35:44] And Remember that what you see clinically is what's been accumulating over decades.
+[00:35:51] Alright, so how do free radicals affect heart disease?
+[00:35:54] I'll do this quickly.
+[00:35:55] You're all aware of this.
+[00:35:56] It starts off with essentially a fatty streak, and then we've got promotion of that in plaque development with infiltration of macrophages, et cetera.
+[00:36:04] Then we've got a mature plaque developing with your fibrous cap.
+[00:36:10] And then at this point, and this has all been going on silently of course, over the course of 3 to 4 decades.
+[00:36:17] Of course, when you get to see them as clinicians, you're actually seeing this type of thing generally, or it might be just beforehand where they're sort of developing angina and that type of thing, so they've got restricted blood flow to various sites around the body.
+[00:36:30] But wouldn't it be great if we could keep them or at least get them back to here?
+[00:36:35] In fact, even pick them up before they got up to here.
+[00:36:38] Very expensive once they get to here.
+[00:36:45] Okay, so now I actually wasn't going to show you this 1, so I'm going to step through that 1 because I think I was going to show you the next 1.
+[00:36:53] We've missed out on 1 slide.
+[00:36:57] Okay, not sure how that happened.
+[00:36:59] But in any case, I had a better slide.
+[00:37:00] But in any case, this will do.
+[00:37:04] So I forget who was actually talking about it before, but essentially looking at it is the oxidised cholesterol, the oxidised LDL that seems to be the bad 1.
+[00:37:12] While it still will be initiated, this inflammatory process, with high levels of LDL, it's actually the oxidation process, which is why having that sort of postprandial oxidative activity is significant, because you've got a much greater potential for this.
+[00:37:25] This is actually picked up by a variety of cells, scavenger receptors, et cetera, into the endothelial space.
+[00:37:30] Now what happens is that there is… you get activation of VCAM and ICAM.
+[00:37:34] You ultimately get an infiltration of your white cells, which then they need to digest it.
+[00:37:40] It is an inflammatory process.
+[00:37:42] They are going to phagocytose it, get rid of it.
+[00:37:45] But unfortunately you also produce then its own kind of oxidative activity for that process.
+[00:37:51] Now more of those coming in, of course you generate foam cells and you end up getting a cycle of inflammatory oxidative activity, which just very quickly I've shown there, and then you get infiltration and that type of thing with free iron, which actually makes that even worse.
+[00:38:07] So ultimately this is a very… if you keep feeding this process, and I guess that was the key thing, If this were just occurring once a month or something like that, your body's actually able to cope with it and ultimately, I think, be able to get rid of the damaged material and you wouldn't ever end up with a mature plaque.
+[00:38:27] The trouble is if you're doing it on a regular basis, and I think that's at every meal, it's a little bit like somebody coming out and damaging your garden out the front.
+[00:38:36] If they just do it once, you won't even think about it.
+[00:38:38] You go and patch it up and that's all right.
+[00:38:40] But if they do it 3 times a day, you'll eventually have to bring in some heavy machinery in order to repair all of the damage, that machinery itself does a lot of damage, which is exactly what's happening here.
+[00:38:50] In fact, it gets to a point where you just go, it's all too much.
+[00:38:53] I can't repair it.
+[00:38:54] That seems to be what's happening generally here.
+[00:39:00] Bottom line is the mature plaque formed through repeated inflammatory oxidative damage at a rate greater than the body's capacity to repair it.
+[00:39:06] The primary stimulus for this inflammation occurs it seems at each meal.
+[00:39:10] We'd certainly argue that.
+[00:39:12] So anyway, key points.
+[00:39:13] Free radicals cause damage to the cell, increasing risk of heart disease, cancer and dementia.
+[00:39:17] High calorie foods, high fat and sugar increases free radical damage.
+[00:39:21] Foods with high advanced glycation end products, the fried foods, can increase free radical damage.
+[00:39:26] What happens if we reduce it?
+[00:39:27] Now you guys already know this and I'm not going to give you much more information here.
+[00:39:31] But Some of you may have seen this publication which came out in Science.
+[00:39:35] It's been expected for some years.
+[00:39:37] They've kept these macaques alive for a long period of time.
+[00:39:40] They actually had 2 groups.
+[00:39:43] They were fed exactly the same food here, which is interesting.
+[00:39:46] They were fed the same food, which wasn't too bad.
+[00:39:48] They had plenty of veggies and that sort of stuff in there.
+[00:39:51] These guys were allowed to eat whatever they liked when they liked.
+[00:39:54] These guys were given 30 per cent less food at discrete times.
+[00:39:58] In fact, I think both of them were given at discrete times of the day, actually.
+[00:40:02] But these were given 30% less.
+[00:40:03] In fact, they started off in the first month, they gave them 10% less.
+[00:40:06] So they got what every animal's baseline was.
+[00:40:09] Then each animal was the ones that ended up in this group here.
+[00:40:13] They gave them 10% less the next month, then 10% less, more or less the next 1, and then by that third month 30% less.
+[00:40:19] They kept them on that.
+[00:40:21] This is over the course of a number of decades.
+[00:40:24] What did they find?
+[00:40:26] Reduced mortality greater than 80% or at least 80% of the calorie restricted animals were still alive after 20 years compared to only 50% of this group, and delayed onset of things like diabetes, etc.
+[00:40:38] So 70% of these calorie restricted animals were free of any lifestyle disease at the end of the 20 year study compared to only 20%.
+[00:40:45] In other words, 80% of these animals already had some form of lifestyle disease, even the ones that were still alive, which just means that calorie restriction on its own has a significant impact.
+[00:40:58] So positive lifestyle changes certainly reduce free radical damage.
+[00:41:01] We know that based on grains and legumes, vegetables and fruit intake it reduces and reduced fat.
+[00:41:07] We do get a decrease in oxidative stress activity and it can reverse atherosclerosis.
+[00:41:12] Dr Esselstyn was mentioned before in his publications, I think are well known.
+[00:41:16] But there is no question that it is reversible.
+[00:41:19] What is surprising is that that is not more widely known.
+[00:41:25] Exercise increases antioxidant capacity.
+[00:41:27] It does.
+[00:41:27] It puts up things like superoxide, DBSPase, etc.
+[00:41:30] It decreases inflammation, decreases oxidative stress and reduces the stress response.
+[00:41:34] We don't have time to talk about that, unfortunately.
+[00:41:38] So main points, reducing calorie intake 10 to 30%, cut down high ages, eat a plant-rich diet, plenty of dark coloured fruits and veggies.
+[00:41:46] Happy to talk about that.
+[00:41:47] And exercise regularly.
+[00:41:48] The only thing that I'll add in here, a lot of ad vendors like we will do aerobic exercise.
+[00:41:53] I think it is very important for various reasons to actually do weight bearing exercise as well, particularly for middle age.
+[00:42:00] All right, so I just thought I'd show you this 1.
+[00:42:03] This is the published in circulation last year.
+[00:42:07] This is the number of deaths in thousands.
+[00:42:09] This is in the United States from 1900 to 2007.
+[00:42:12] And what I found fascinating from here is notice when it goes up.
+[00:42:14] So If we look at this as a marker of lifestyle disease, the death from cardiovascular disease, picks up right after 1900.
+[00:42:22] I just found this really interesting.
+[00:42:24] Ministry of Healing was published in 1905.
+[00:42:28] Of course, the very instruction that was going to tell us how to prevent lifestyle disease, not only for ourselves, but for everybody else.
+[00:42:34] I mean, every Adventist should be down here.
+[00:42:36] I should say, every Adventist and their friends should be down here.
+[00:42:41] Okay, so while I've only talked about this, of course you're aware of all of these others.
+[00:42:46] Some fascinating things that we've found in relation to particularly adolescent behaviour that should have shifted across too.
+[00:42:51] That's tea and coffee, so this is, sorry, the older version.
+[00:42:54] But caffeine intake for adolescents particularly and alcohol intake.
+[00:42:59] Damage within brain cells within 10 minutes, even below 0.05.
+[00:43:05] 1 of my honours students did that.
+[00:43:06] She got first class this year as well, so that worked well.
+[00:43:09] This is just the final model and I'll finish off with this 1.
+[00:43:12] Essentially the population and all of us assume we're physically well.
+[00:43:17] I think a strong argument can be made that if there is this oxidative inflammatory process, we will not be well.
+[00:43:23] In fact, that will actually create disease, continuing over decades.
+[00:43:26] You may or may not get a high cholesterol.
+[00:43:28] I think all of you are aware that probably 20% of people who develop cardiovascular disease actually have a normal or low cholesterol.
+[00:43:35] Develop acute clinical symptoms.
+[00:43:37] Obviously having a high cholesterol and any sort of oxidative background is much greater risk because you've got greater potential for oxidative damage and that sort of thing.
+[00:43:46] At that point the patient seeks the medical assistance.
+[00:43:48] Then there will be an intervention, whether it's pharmaceutical or a combination of various things.
+[00:43:53] There will be some generally tacit lifestyle intervention.
+[00:43:58] But mostly, unless we know that we've actually done something here, we're actually putting this patient back into a cycle of disease.
+[00:44:04] I've given the term medical recidivism.
+[00:44:07] They keep re-offending.
+[00:44:10] And that's really, look, at a financial point of view, and I've had people say this to me at the SAN, but don't we want that?
+[00:44:17] Make some more money.
+[00:44:18] Look, I think you'll have plenty of patients if you can even get 10 per cent of people back this way.
+[00:44:24] That's really where we want to take them, and I think that's where we should be spending our time.
+[00:44:29] But we actually don't know, I think, whether or not we brought them back there well enough, because once they are well, they will age well.
+[00:44:35] But it's this that's the issue.
+[00:44:37] How much of that do we look at?
+[00:44:39] The current medical model doesn't really do much in that.
+[00:44:42] The current medical model simply sends people back here.
+[00:44:45] Of course, the purpose of this conference, I know, with your practices, the intention is to actually take them back here.
+[00:44:51] But we need to deal with this, and I think it's a reasonable way of being able to look at it.
+[00:44:55] I think we can actually diagnose this.
+[00:44:58] Rather than actually – and with Dr.
+[00:45:01] Howe's patients, Leo and the 79-year-old lady.
+[00:45:04] They're already up here.
+[00:45:06] It would be great if we could have got them way back here, or at least here, to get them back and back to here.
+[00:45:14] So anyway, World Health Organisation, I'll leave that out.
+[00:45:17] State of complete physical, mental, social well-being.
+[00:45:19] So they're aware of what it all means now in terms of what real health is, which is the same definition as what we would have.
+[00:45:25] But essentially, Adventist healthcare should be the ones that are setting the – We should be setting the pattern.
+[00:45:32] You know, I tell them at the SANS, we need a lifestyle medicine, I prefer a lifestyle medicine research center there, because we should be taking the 50, 000 patients, and there are going to be 100, 000 soon, coming through those doors, and we should be able to at least navigate as many as possible through to a lifestyle centre, which is going to be able to show them how to stay well.
+[00:45:54] Now some of them might track back here, but if we could get even 5 per cent, we would be saving not only them a lot of heartache and problems, but we would also be saving, I think, the health care system and the insurers.
+[00:46:06] But this is really where we want to be able to get them, and so we need to be able to provide that facility, both within the clinic as well as in, and that is it.
+[00:46:15] All right, so I'll leave you with that 1.
+[00:46:16] My 0 minute tag has come up.
+[00:46:18] As we near the close of time, we must rise higher and still higher on the question of health reform and Christian temperance, presenting it in a more positive and decided manner.
+[00:46:25] We must strive continually to educate the people not only by our words but by our practice.
+[00:46:30] And I thought it was a great thing to get the tape out there today.
+[00:46:34] Precept and practice combined have a telling influence.
+[00:46:38] Thank you very much.
+[00:46:42] This media was brought to you by Audioverse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:46:51] If you would like to know more about Audioverse, or if you would like to listen to more sermons, please visit www.audioverse.org

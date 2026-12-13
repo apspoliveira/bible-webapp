@@ -1,0 +1,600 @@
+[00:00:00] Today I'll be talking about the management of thyroid disease as well as do a global ophthalmology update and share with you some of the things that the Loma Linda Eye Institute is doing to tackle global blindness.
+[00:00:14] My name is Jewel Sandy.
+[00:00:15] I am a oculoplastic specialist, so I am an ophthalmologist that specializes in plastic and reconstructive surgery of the eye.
+[00:00:26] I also have a fellowship in global eye care, global ophthalmology, and I do comprehensive ophthalmology as well.
+[00:00:33] I currently work at Trinity Health, which is in Western North Dakota, very far away.
+[00:00:40] I also serve as adjunct assistant professor at Loma Linda University, where I was working prior to moving to North Dakota.
+[00:00:49] I have no financial disclosures.
+[00:00:52] Okay, so before we get into thyroid eye disease, I just wanna, okay, I'm sorry, this is my objectives.
+[00:00:59] I'm gonna talk about diagnosis of thyroid eye disease, the management of it, and kind of give some updates to treatment, and then talk about global blindness and what Loma Linda is doing.
+[00:01:11] So a few caveats to consider as we discuss thyroid eye disease.
+[00:01:17] It's very complex.
+[00:01:20] Every patient is a little bit different.
+[00:01:23] Not everyone presents the same and the treatment involves a lot of moving parts.
+[00:01:31] You kind of have to approach each patient with obsessive detail, and it can be tough, especially with poor historians, but you want to know when what started, what date, how did you feel, how did you respond, when did they start something else, how did you feel?
+[00:01:46] So a lot of details.
+[00:01:49] And then it's a multidisciplinary approach.
+[00:01:52] Definitely need an endocrinologist at minimum.
+[00:01:56] As far as eyes concerned, usually you have a neuro-ophthalmologist, an oculoplastic specialist like me involved, and a strabismologist.
+[00:02:04] You can have radiation oncology, general surgery ENT, rheumatology, and sometimes the PCP to kind of manage the side effects of some of the treatments we give them.
+[00:02:16] So this is kind of a busy slide.
+[00:02:18] I'm not gonna belabor it, but just, I guess, on the pathophysiology level.
+[00:02:22] Basically, you get autoimmune recognition of the TSH receptor, and you have these that exist on the orbital fibroblasts.
+[00:02:33] And so you get activation of these, which then stimulate differentiation into myofibroblasts, which then give you the muscle enlargement and fibrosis that you see, as well as the diplocytes, which also give you the fat enlargement that you see.
+[00:02:49] You also have some interleukins and other, it's complex, but in theory, for the most part, this is basically what happens is TSH receptors on orbital fibroblasts get inactivated and you get a downstream effect.
+[00:03:05] Anatomically in the eye, just to kind of review, this is a sagittal view of the orbit.
+[00:03:11] So you have the eyeball and it's surrounded by fat, muscle.
+[00:03:15] The areas we're really concerned about are the muscles here, and then you have the fat.
+[00:03:20] So we talked about the myofibroblasts and the diplocytes that get activated.
+[00:03:25] And this is primarily what leads to the symptoms and clinical picture of thyroid eye disease.
+[00:03:33] So on the left here is an axial CT of the orbit, and this is of a normal orbit.
+[00:03:41] You have your globe, you have your eye muscles, and this is 1 in a patient with thyroid eye disease, and you can clearly see an expansion in this case of the medial rectus.
+[00:03:49] So that's 1 of the things that happens.
+[00:03:53] Additionally, because of the proliferation of fat and the expansion of the muscles, excuse me, You get, I wish I could point with this, this here.
+[00:04:06] Okay, great, thank you.
+[00:04:08] So you get proptosis, which is a forward movement of the globe, of the eyeball.
+[00:04:15] And I tell patients, you know, this happens, if you imagine your orbit is surrounded by bones, and when you start adding contents into the orbit, you get bigger muscles, you get more fat, bone cannot expand, so basically the eyeball has nowhere to go but forward.
+[00:04:34] And you also get upper lid retraction, which happens because you can get fibrosis of the levator muscle.
+[00:04:41] This then leads to more exposure of the surface of the eye, so you get, you know, foreign body sensation.
+[00:04:50] You can also get watering.
+[00:04:52] Part of this because the eyeball is pushed out, the eyelids are retracted.
+[00:04:57] And then as the disease progresses, like I said, the muscles get larger and they become fibrotic, so you get this restrictive strabismus.
+[00:05:06] So you have some muscles that move, others don't, which leads to double vision.
+[00:05:12] And then ultimately, if this process happens quickly enough, you can get compression of the optic nerve at the apex where it enters the orbit from the brain, which can cause compressive optic neuropathy, ultimately leading to loss of vision.
+[00:05:29] A little bit about the epidemiology of this.
+[00:05:32] 1 study showed that there's an incidence of about 19 in 100, 000.
+[00:05:36] Definitely a higher prevalence in women compared to men and it has a bimodal pattern at the age of diagnosis.
+[00:05:42] You have women that are younger like in their 20s and 30s that get it and then women that are older like in their 60s that get it.
+[00:05:50] Most patients have hyper thyroidism about 90% of the time.
+[00:05:55] Usually it's Graves disease, but in about 10% of the time you also have patients who are euthyroid or hypothyroid that also present with thyroid eye disease.
+[00:06:05] Risk factors include some genetic and immune conditions, but the biggest environmental 1 is smoking.
+[00:06:13] And so smoking is always the number 1 thing you ask patients who present with this.
+[00:06:19] Clinical evaluation, again like I said, history is very, very important.
+[00:06:24] It's very detailed.
+[00:06:26] You ask about every single symptom they've noticed when it started.
+[00:06:31] Sometimes they get diagnosed with systemic thyroid abnormality prior to the eye disease symptoms starting.
+[00:06:37] Other times it's the eye that bothers them first and then they're like, you know, I got diagnosed with hyperthyroid but you know a year or so before the past year My eye has been really bothering me.
+[00:06:47] And sometimes it's slow and progressive.
+[00:06:49] The proptosis or the bulging of the eyes is an immediate, but that's usually the first sign that people remember when they look at themselves and realize that they look different.
+[00:07:00] But we ask a lot of questions specifically about the symptoms as well.
+[00:07:04] So history is very important.
+[00:07:06] How do you diagnose it?
+[00:07:08] Basically the characteristic ocular abnormalities that I talked about prior, you have the proptosis, you have the lid retraction, you have the restricted eye movement.
+[00:07:19] We can also do labs, specifically check for TSH, free T4 and T3.
+[00:07:25] On occasion, I'm the 1 diagnosing the patient with hyperthyroidism because their eye symptoms present at first.
+[00:07:33] I also like to check, excuse me, the thyrotropin receptor antibody, which is a summation of the thyroid stimulating immunoglobulin and the thyrotropin-binding inhibitory immunoglobulin.
+[00:07:44] The thyroid stimulating immunoglobulin is very useful for diagnosis and also to follow the activity of disease.
+[00:07:50] So this is the main way I look at.
+[00:07:53] Sometimes if this is negative, and I highly suspect that a patient has thyroid eye disease, I will also either get the thyrotropin receptor antibody to check for both or specifically the thyrotropin binding inhibitor immunoglobulin.
+[00:08:07] Sometimes it's not always obvious that they have thyroid eye disease, but there's very specific like telltale signs such as lid lag, which is where the upper lid kind of lags behind as they look down.
+[00:08:22] Because some patients may not be very proctotic, they may not have any diplopia.
+[00:08:27] And they may not even notice anything's wrong, but on a routine eye exam, you know, I can notice this and then do more testing.
+[00:08:37] Imaging can also be helpful, especially if you're considering surgical intervention.
+[00:08:42] And a lot of times it would show enlargement of the muscles.
+[00:08:48] And the way the muscles enlarge is a little bit different from other inflammatory conditions of the eye, where for example, in non-specific orbital inflammation, for example, you have sparing of the tendons which you don't see in thyroid eye disease.
+[00:09:09] Clinical evaluation, you also want to look at the clinical activity score.
+[00:09:13] So this is a method of evaluating the severity of the disease that's kind of being born out of a new medication on the market, which I'll talk about.
+[00:09:22] But basically, when you initially see the patient, you ask them about the 7 things.
+[00:09:29] And This can be a little bit subjective, because for example, if a patient says they have pain, they have pain, whether it's like a little pain or a lot of pain, so that gives them a score, they feel pain when they move their eyes.
+[00:09:42] It also varies depending on when you see the patient.
+[00:09:46] Some days they have more eyelid swelling or eye redness than others.
+[00:09:52] And so even though this is kind of helpful, there's a lot of subjectivity to it.
+[00:09:56] So for example, a patient can tell you they have a lot of these things and can be rated to have a high clinical activity score where in reality their disease may not be so severe.
+[00:10:08] And then on subsequent visits, you then assess if there's any worsening of some of these symptoms and then you also score them accordingly.
+[00:10:18] So on initial evaluation, I also like to categorize this patient, are they a type 1 or type 2?
+[00:10:25] And this is a categorization that kind of helps you anticipate what the progression of the disease will be like.
+[00:10:32] So type 1 thyroid disease tend to be in more younger patients who have more of a fat involvement, while type 2 tends to be more older patients and they have more muscle and more of a restrictive diplopia.
+[00:10:47] You wanna know if it's acute or chronic.
+[00:10:50] Did the symptoms just start within the last few months?
+[00:10:52] Has this been going on for years?
+[00:10:54] And you want to know if it's active or inactive.
+[00:10:57] In general, you think if the disease is chronic, then it's probably inactive.
+[00:11:01] But unfortunately, some patients who smoke can have the disease for years and still have a lot of symptoms.
+[00:11:10] We also like to kind of do what, this is called a Randall's curve, which for the most part kind of charts out what the disease process could look like.
+[00:11:19] And not everyone follows this, but for the most part, if patients are not diagnosed early enough and the disease goes on, it can get to the point where they go into thyrotoxic or need emergency decompression.
+[00:11:34] While if patients are diagnosed early, treated early, kind of get to a euthyroid state, they're less likely to have some of these complications of thyroid eye disease.
+[00:11:46] So how do we treat?
+[00:11:47] The first thing is to tell them to quit smoking.
+[00:11:50] And for a lot of patients, I'm sure if you treat anyone, you know that can be the hardest thing to do.
+[00:11:56] But smoking cessation has been shown to decrease the severity of the disease, decrease how long it lasts, minimize scarring.
+[00:12:05] It lessens the chance of having your optic nerve involved, leading to blindness.
+[00:12:09] And people who stop smoking also have a better response to steroids.
+[00:12:13] So the first step is to quit smoking and then get them to euthyroid.
+[00:12:17] And there are a number of ways to do that.
+[00:12:21] Medication, surgery, some people get radioactive iodine, which as oculoplastic eye specialists, we tend to frown upon just because we see a lot of worsening of the eye symptoms.
+[00:12:32] So maybe some patients even develop thyroid eye disease that didn't have it before when they had radioactive iodine.
+[00:12:39] And in general, even though it's important for the patient to become euthyroid, it doesn't necessarily directly improve the thyroid eye disease per se.
+[00:12:47] So in some ways I kind of think about it about treating 2 separate diseases.
+[00:12:52] Some other measures you can do to help with some of the symptoms of dry eye and surface irritation, you use artificial tears, help them sleep with the head of the bed elevated.
+[00:13:02] For those that have persistent inflammation, pain, swelling, you can treat them with some catecho-steroids, some biologics.
+[00:13:12] And obviously, if they're having optic nerve damage, you need to do orbital decompression.
+[00:13:19] And then for the double vision, you can do occlusion therapy.
+[00:13:23] You can either have them wear a patch or have them put like some clear tape over 1 of their lenses.
+[00:13:29] You can also do prisms.
+[00:13:30] A lot of times we do temporary prisms, especially in the acute phase, because things are still changing.
+[00:13:36] And so, permanent prisms are pretty expensive.
+[00:13:38] If you put that in, a few months later, the double vision changes.
+[00:13:42] You're kinda chasing your tail there, so usually we do temporary prisms.
+[00:13:48] Tepazol is a new drug on the market to treat the acute phase, which I'll talk about in a moment.
+[00:13:53] So in the stable phase, which you know, on that chart I showed you prior, the disease is active probably for about 1 to 3 years.
+[00:14:04] So right around the 2 to 3 year mark, things kind of start leveling out.
+[00:14:08] And at this point, then you can start addressing some of these chronic changes that have happened from the thyroid eye disease.
+[00:14:15] So 1 of the biggest things that you know is most disturbing to patients both psychologically and for the eye function is the proptosis.
+[00:14:25] And like I said your eye, your orbit is made up of bones so there's really nowhere for the eyeball to go except for out.
+[00:14:32] So what we do is we do a decompression where we break bones around the orbit.
+[00:14:36] We can usually do the lateral and inferior and the medial wall of the orbit and very rarely the roof.
+[00:14:42] But by doing that, you create room for this increased fat and muscle and eyeball to stay in place.
+[00:14:49] It's an example of a patient before and after thyroid, I mean, orbital decompression.
+[00:14:54] 1 of the things that can happen though as you break the bones around the eye socket is you can then change the position of the eye muscles, which leads to double vision.
+[00:15:03] Some patients have double vision anyway because of the scarring and the enlargement of the eye muscles, but you want to do eye muscle surgery after you decompress so that you have accounted for any diplopia created from the decompression.
+[00:15:21] A lot of times what we're doing is recessing the muscles, so decreasing, How do I describe it?
+[00:15:32] Receding the attachment of the muscle from its original position, which in effect weakens its action, because in a kind of larger scarred muscle, you have increased action.
+[00:15:45] So that's what we do there.
+[00:15:46] And then finally you do eyelid surgery, basically to lower the eyelids, which also protects the eyeball a little bit more.
+[00:15:55] And the muscle surgery can affect the position of the eyelids, so you do eyelid surgery last.
+[00:16:02] Okay, so kind of newish medication on the market is Teprotumab.
+[00:16:09] It's a monoclonal antibody.
+[00:16:12] Like I mentioned before, you get activation of the TSH receptor on the orbital fibroblasts, your insulin growth factor 1 receptor co-localizes with the TSH receptor.
+[00:16:25] And so what cheputumab does is it blocks the binding site of the IGF-1 receptor.
+[00:16:33] And so by doing that, it basically halts the ensuing inflammatory process and treats thyroid eye disease.
+[00:16:42] So this is a drug that was FDA approved in early 2020.
+[00:16:47] In the original study they looked at 83 patients that had recently been diagnosed with thyroid eye disease.
+[00:16:52] They had received no prior treatment.
+[00:16:55] They were in the youth thyroid state and they were clinically active with which was defined as a clinical activity score of 4 or greater.
+[00:17:02] And this was the age range of 18 to 80.
+[00:17:05] So patients had a total of 8 IV infusions every 3 weeks.
+[00:17:09] The loading dose was 10 milligram per kilogram, and then the subsequent doses were 20 milligrams per kilograms for the following 7.
+[00:17:18] So the findings showed a decrease in proptosis, which is the bulging of the eyes, in the control group of 0.5 versus 2.8 millimeters.
+[00:17:29] They also showed a clinical activity score reduction to 0.1.
+[00:17:35] The control group had 20% of them showed reduction, a much higher percentage in the treatment group.
+[00:17:42] And then they also showed improved double vision, a little over a quarter in the control group versus almost 70% of the treatment group.
+[00:17:51] So it's significant to know that even in the control group that had no treatment, they also got an improvement in their symptoms.
+[00:18:00] So they did long-term follow-up to see, like we talked about thyroid eye disease, the active phase lasts over a few years, so how sustained is this improvement in treatment?
+[00:18:11] So at 52 weeks, they showed that the proptosis was improved as well as the diplopia.
+[00:18:17] And then the composite outcome, kind of complicated, but basically just saying that the improvement in the 1 eye was sustained without deterioration within any of these other parameters that they looked at.
+[00:18:31] So the original study looked at patients that had just recently been diagnosed with thyroid eye disease.
+[00:18:36] However, you already have a lot of patients with long-standing thyroid eye disease.
+[00:18:40] So some studies have shown a possible benefit from using tepeza, even in patients with chronic disease.
+[00:18:48] The study here on the left showed patients that had active disease, while this 1 on the right did not include clinical activity in their study.
+[00:19:00] You know, the consensus is still kind of out on this.
+[00:19:04] Patients with chronic disease, it makes sense that Tepazol won't work as well because theoretically you don't have any more activation of the thyroid receptors on the orbital fibroblasts, so then blocking of the IGF may not make that much of a difference.
+[00:19:20] So we're still yet to understand how effective this is on people that already have chronic thyroid eye disease.
+[00:19:28] The other thing to consider is that IGF is not just an isolated molecule, it's involved in many processes in the body.
+[00:19:36] In some ways, this medication is like a chemotherapeutic drug, you know, you receive it IV, and we're still kind of getting a better understanding of the side effect profile given how involved IGF-1 is in so many other processes in the body.
+[00:19:54] So what we do know is that you have to be cautious in patients who have diabetes because this can increase their blood sugars.
+[00:20:01] Patients who already have inflammatory bowel disease, it tends to make it worse.
+[00:20:07] And there's also some caution in patients with childbearing age as it infects your menstruation.
+[00:20:15] So this is kind of like the side effect profile that's listed clinically.
+[00:20:21] The most common 1 is muscle spasms.
+[00:20:23] And then kind of a footnote is menstrual disorders, which is actually a pretty high percentage, 23%.
+[00:20:29] And a lot of The studies have shown that women can have amenorrhea and dysmenorrhea while taking Topeza.
+[00:20:36] Nausea, alopecia, hypoglycemia, retinobowel.
+[00:20:41] Probably the most important 1, or last 1, disturbing 1 is hearing impairment.
+[00:20:48] And this has been shown in about 10% of patients.
+[00:20:52] Because this is so common, it's been studied quite a bit and most of the studies show that it's kind of like a temporary transient hearing loss, but it have been a few reports of permanent hearing loss.
+[00:21:05] There's been a suggestion that maybe, you know, patients on TAPEZA should be co-managed with ear, nose, throat doctors to, you know, follow the hearing, but it can be a little bit tricky because someone's perception of what they hear versus what you can assess clinically audiology by an audiology exam could be a little bit different.
+[00:21:24] But nonetheless, because there's been reports of permanent hearing loss, this is a serious side effect that we have to be aware about as we prescribe this medication.
+[00:21:34] Muscle cramps really disturbs a lot of people and L-carnitine supplements and this homeopathic supplement has been shown to help patients.
+[00:21:45] Mostly it's like a lower leg, kind of ankle pain that keeps you up at night and can be bothersome.
+[00:21:53] So the other thing to consider is this medication is very expensive.
+[00:21:57] So the medication comes in a 500 milligram, 1 time use vial.
+[00:22:02] The average adult in the US weighs about 80 kilograms.
+[00:22:05] So the first IV infusion is for 800 milligrams, and so you give them 2 vials.
+[00:22:12] And then the next 7 infusions, you're giving them 4 vials through the treatment, and it costs $14, 900 per vial.
+[00:22:23] So when you're doing a full treatment, you're looking at almost $450, 000 per patient.
+[00:22:29] So we definitely have to think about the cost of this to our medical system to help these patients.
+[00:22:37] Okay, so in general, in review, how do you treat thyroid eye disease?
+[00:22:43] So you always kind of have to weigh the risk versus the benefit.
+[00:22:48] When I see a patient I tend to start more conservatively, obviously depends on how they present, but definitely avoid or stop smoking if they're smoking.
+[00:22:57] We work with the endocrinologist to get them to a euthyroid state and if they're deficient in selenium or vitamin D, we supplement that.
+[00:23:04] Topical lubrication for those with dry eyes and irritation of the eye.
+[00:23:09] And then kind of serially monitor them.
+[00:23:11] I see them about every 3 to 4 months, especially if their symptoms are stable.
+[00:23:15] And I also follow their labs and the clinical activity score.
+[00:23:19] For patients that are having progressive disease, I actually also do oral and IV and sometimes periorbital steroids.
+[00:23:27] Orbital radiation is the possibility if there's contraindication to any of these above here.
+[00:23:32] And then Tepesa is a drug that does work, and there are definitely patients who are very symptomatic, and you let them know all the side effects, including hearing loss, and sometimes they still say, you know, it's worth it to me to not be able to have these symptoms anymore, and it's a medication that works.
+[00:23:50] You can also use Tuciluzuma, which is an antibiotic.
+[00:23:54] And then finally, for those that have compressive optic neuropathy, you can do orbital decompression.
+[00:24:01] And then those who are stable, whose symptoms are no longer changing, then we can look at a three-step approach basically to kind of get them back to their normal orbital anatomy, which is the compression strabismus surgery and eyelid surgery.
+[00:24:15] Okay, so I think I kind of reviewed some of these.
+[00:24:19] I guess the other really tick-home point is that many patients get better with time in thyroid control.
+[00:24:24] So you don't necessarily have to always treat them with steroids or biologics or surgery or TAPEZA.
+[00:24:32] We saw in the TAPEZA study that about a quarter of the control group got better in all of these parameters without any intervention.
+[00:24:40] So we don't necessarily need to jump to treatment.
+[00:24:43] I know personally when TAPEZA first came out, I was really excited about it.
+[00:24:48] And I had a number of patients who hadn't really been responding well to steroids.
+[00:24:52] I was really excited to put them on.
+[00:24:55] But you know, over the last couple years, we started to understand more the side effect profile of this medication.
+[00:25:01] And so it's making us a little bit cautious in that prescription for it.
+[00:25:04] And ultimately surgical intervention is still a mainstay for these patients, especially as they get to their chronic stage and it just kind of helps them get back to their normal orbital anatomy.
+[00:25:17] Okay, any questions before I switch gears?
+[00:25:20] Yes?
+[00:25:22] Are you talking about radiation for the thyroid or for the eye?
+[00:25:27] Right, so we're not, Yeah, we're not exactly sure why that is, and we're still trying to study that, but anecdotally we've just seen so many times where the inflammation in the eye just gets worse.
+[00:25:41] And so sometimes if I talk with the endocrinologist, and this is something that they absolutely think is necessary for the patient.
+[00:25:48] I actually pre-treat the patient with IV steroids like a couple weeks ahead of time or PO steroids prior to receiving radiation.
+[00:25:57] Hopefully to kind of taper, temper the, you know, ensuing, I know, increased inflammation that they'll get in the orbit.
+[00:26:05] Or if they don't, even if they don't have any eye disease yet and that's a little bit of a tough 1 to convince a patient to start taking steroids for something that's not bothering them.
+[00:26:13] It's like, but it'll most likely happen.
+[00:26:15] So we should try to preempt this.
+[00:26:18] But yeah, we're not completely sure.
+[00:26:22] Same reason as why this happens in the first place, you know.
+[00:26:25] So, yeah.
+[00:26:26] Sure.
+[00:26:28] Any other questions?
+[00:26:32] Okay.
+[00:26:33] Well, I'm going to switch gears a little bit and talk about global ophthalmology.
+[00:26:40] I don't know if this is like CME approved.
+[00:26:42] I mean, the first 1, this is more like mission work, which is why we're here.
+[00:26:49] So I'll talk about the state of global blindness, talk about the Vision 2020 initiative, and then talk about the Loma Linda University Institute Global Eye Program and specifically our work in Fiji and Sierra Leone.
+[00:27:04] Sure, why this is, okay, here we go.
+[00:27:06] Okay, so the estimates of blindness kind of vary, but currently it's anywhere between like, you know, 43 to 49 million people blind.
+[00:27:16] And you hear people say blind, well what does that mean for the eye professionals in the room?
+[00:27:20] Specifically means they're seeing 2, 400 or less.
+[00:27:26] Let's see if this will play.
+[00:27:28] This is just kind of, okay, this is just kind of simulating what it's like for someone who sees 2400 to make a cup of tea in the morning.
+[00:27:41] So we have basically millions of people who for them, this is their daily reality, where this is all that they can see of the world.
+[00:27:53] This is someone who only sees light trying to use a computer.
+[00:27:59] Really can't do much.
+[00:28:03] This is the reality of millions of people on the world.
+[00:28:08] A lot of studies have showed that people that are blind obviously have greater difficulty with daily living.
+[00:28:15] They are not very socially independent, They have higher rates of depression, twice the risk of premature death.
+[00:28:22] And there's a very strong correlation between people who are blind and elderly and having increased risk of falls, eventually leading to death.
+[00:28:30] That was actually very real to me.
+[00:28:31] My dad's dad, my grandfather was blind and he fell and literally 3 months later he died.
+[00:28:41] So it's a statistic that was a reality for me.
+[00:28:48] Blindness also has a huge economic burden.
+[00:28:52] These are numbers from 2010, so I'm sure there are more now, but we're looking at basically trillions of dollars, both in direct and indirect costs.
+[00:29:02] And indirect costs meaning the lack of productivity or the money that could be made by these patients who are not working.
+[00:29:11] So yeah, there's a really intimate correlation between poverty, blindness, and poverty and blindness basically.
+[00:29:19] So blindness condemns people to a life of poverty.
+[00:29:23] And we see that because as much as almost 90% of the global burden of blindness is in developing countries.
+[00:29:31] People who are poor are more likely to become blind because they have lack of access and ability to pay for health services.
+[00:29:39] They also have increased susceptibility to eye infections and disease.
+[00:29:43] And they also lack awareness of eye health.
+[00:29:46] And so they become blind.
+[00:29:47] And when they're blind, they have limited employment, limited opportunities.
+[00:29:51] They also have to pay more to seek treatment, to treat their eye conditions, and so this in turn leads to loss of work, lower standards of living, and then because of that reduced economic output, they stay poor, so then you continue this vicious cycle.
+[00:30:09] So kind of a global response to this increasing burden of blindness is the Vision 2020 Initiative.
+[00:30:22] In 1995, an analysis was done looking at the trends and projection in global blindness.
+[00:30:27] And based on a growing and aging population, it was estimated that by the year 2020, there would be 76 million people blind.
+[00:30:38] And when an analysis of the causes of blindness were done, it was shown that about 80% of the blindness was due to reasons that were either preventable or curable.
+[00:30:50] And again, that most of blind people lived in low and middle-income countries.
+[00:30:56] And so in recognition of this growing burden, this initiative was started with the goal to eliminate avoidable blindness by the year 2020.
+[00:31:04] As long as initiatives go, we never meet them, but it's something to work toward.
+[00:31:10] And this was initiated by the World Health Organization, so to encourage all the member organization, all the member countries, excuse me, to adapt this initiative.
+[00:31:20] And they're doing so by basically building comprehensive and sustainable programs, specifically in low and middle income countries and targeting these specific eye conditions as they're preventable.
+[00:31:35] So this graph shows projection of blindness.
+[00:31:40] So without this initiative, again, you know, by 2020, there'll be an estimated about 76 million people blind as the population grows and people live longer.
+[00:31:50] And the hope was that with this initiative you can actually decrease the trend.
+[00:31:56] So at about the halfway point 2010 an analysis of blindness was done which showed, excuse me, somewhere in the middles, maybe 35 million people blind in 2010.
+[00:32:12] And when this was analyzed on the graph, you show that for the first time in history, instead of blindness worsening as the population grew, you actually saw blindness decreasing.
+[00:32:24] This was very encouraging showing that this specific initiative to tackle the problem of blindness was having an effect.
+[00:32:34] So a few more statistics.
+[00:32:36] So the black numbers are for 2010 and then 2015 and then 2021.
+[00:32:43] So again, because of a growing and aging population, you expect the amount of people who are blind to increase over time.
+[00:32:51] But in 2015, we actually saw a decrease and so it looked like we're on track closer to meeting our goals.
+[00:32:59] And then We look at the data from 2021, it's still less than you would anticipate of like 80 million, but we saw an increase in the number of blind people.
+[00:33:07] And a lot of that we think is attributed to just COVID and just how many services were halted during that time.
+[00:33:14] Unfortunately, people didn't stop growing older or becoming blind during that time.
+[00:33:18] So we have some catching up to do.
+[00:33:22] And this is just a graph that kind of summarizes a lot of these things.
+[00:33:25] And when you look at not just blindness or visual impairment, which a lot of it is due to refractive error, which is simple glasses can fix.
+[00:33:34] You have over 253 million people that are affected.
+[00:33:38] Some other things to note is that about 90% of these people live in low and middle-income country, which I've talked about a lot, and about 55% are women.
+[00:33:49] And this is partly due to, because in a lot of low and middle income countries, women are the main caregivers.
+[00:33:55] They tend to seek care less or prioritize the health of their husbands or children in front of their own.
+[00:34:04] And so we see women more affected by blindness.
+[00:34:09] Okay, so for blindness specifically, which is a vision 2400 or less, Cataract is the leading cause of it.
+[00:34:18] And the fix for cataract is a surgery where you remove the cloudy lens, you replace it with a care lens a plant.
+[00:34:25] So the question is, how much surgery do we have to do to eliminate this preventable cause of blindness?
+[00:34:33] The challenge becomes your cataract surgeons.
+[00:34:36] So ophthalmologists do cataract surgery.
+[00:34:39] This is a distribution of ophthalmologists and you see a critical shortage, mostly in sub-Saharan Africa and Southeast Asia, and then some also in South America.
+[00:34:53] So for example, in Africa it has 10% of the global population and approximately 5 million people blind, but it also has 1% of the global health resources, with only 1% of ophthalmologists.
+[00:35:06] And so in this initiative, in addition to coming up with cost-effective disease control mechanisms, a big component was workforce development and infrastructure and technology development to try to address some of these inequities.
+[00:35:23] When we look at disease control, the cataract surgical rate is 1 of the parameters we look at, which basically is how many cataract surgeries are you doing per million people in a year.
+[00:35:36] And then the cataract surgical rate is also another way of assessing how effectively you're meeting the cataract burden of your population, meaning those who, what percentage of people who actually need surgery are getting surgery.
+[00:35:49] And then when we talk about workforce, the WHO recommends that you have 1 ophthalmologist for every 250, 000 people.
+[00:36:00] For example, in the US, we have 15 ophthalmologists for every 250, 000 people.
+[00:36:07] And in places like sub-Saharan Africa, you have 1 ophthalmologist for 1000000 people.
+[00:36:13] So we see how a lack of workforce contributes to the percentages of increased blindness in our middle and low-income countries.
+[00:36:21] And so these are just some of the ways in increasing your infrastructure and technology.
+[00:36:27] You have a lot of partnerships with NGOs and decentralization of services.
+[00:36:34] And even though there's a lot that has been done leading into 2020 to address blindness, there's still a lot of work to be done.
+[00:36:43] And so there's a big push from the WHO and some of these international agencies specifically to encourage governments to pay attention to blindness and to come up with programs that are focused on blindness prevention and also increasing partnerships with international agencies.
+[00:37:08] So Loma Linda Eye Institute, which is the eye department of Loma Linda University, in recognition of this need, wanted to contribute to the global efforts to cure blindness through vision screening, surgical outreach, and delivery of high-quality care.
+[00:37:25] And this work is consistent with the Eye Institute's mission of service to the global community, Loma Linda University's general goal of continuing Christ's teaching and healing ministry.
+[00:37:37] So the program was aimed at not only, you know, meeting the eye care needs, but also create an opportunity for residents and fellows, as it is a teaching hospital, to also learn new techniques and also share and do some teaching.
+[00:38:00] The program supported the key interventions of the Vision 2020 Initiative, and it had both a local and a global arm.
+[00:38:09] I'll focus more on the global work in Fiji and Sierra Leone.
+[00:38:14] So I'll start with Fiji.
+[00:38:16] Fiji is a country in the South Pacific.
+[00:38:19] It's made up of more than 300 islands, and about 100 of which are inhabited.
+[00:38:26] Fiji is well-known for its rugged landscapes, palm-lined beaches, and nice reefs and lagoons.
+[00:38:35] Its major islands are Viti Levu and Vunao Levu, and most of the population lives on these 2 islands, and the capital is Suva, which is on the Fitilivu Island.
+[00:38:54] Population of a little less than a million people.
+[00:38:58] About half of them are indigenous Fijians, and most of the others are Indian.
+[00:39:04] Tourism is their major industry and they speak English, Fijian and Hindu.
+[00:39:10] In terms of blindness, it's estimated about a percent of the population is blind, which is about 9, 000 people.
+[00:39:16] And most of that is due to cataract, diabetic retinopathy, and refractive error.
+[00:39:20] There are 10 ophthalmologists in the country, and a lot of healthcare is administered by the government, but they have limited resources, and there's limited access to care just because of the terrain and a lot of these islands separated by water.
+[00:39:37] So our institution's involvement in eye care in Fiji came from a partnership with the Beeves Foundation.
+[00:39:46] Dr.
+[00:39:46] Beeves and Mrs.
+[00:39:47] Beeves, Dr.
+[00:39:48] Beeves is an ophthalmologist and Mrs.
+[00:39:50] Beeves is a nurse.
+[00:39:51] They'd been doing work in Fiji for the last 25 years.
+[00:39:56] They were vacationing in Fiji and through their vacations got to realize how much there was a need for eye care and came back the next year on a small trip and then news spread and they kept getting more and more patients and over time their work expanded and they were kind of moved from island to island doing eye surgeries.
+[00:40:15] A few years ago they transferred ownership of the foundation to Loma Linda Eye Institute, and we had a combined trip to Fiji at the end of 2018.
+[00:40:26] So I'll kind of go quickly through this.
+[00:40:29] But basically, we had a combination of staff from Loma Linda as well as people that have been working with the BEAST Foundation go to Fiji.
+[00:40:37] We flew from California in Fiji Airways, which was nice.
+[00:40:40] It was a direct flight to Fiji.
+[00:40:44] We worked at the government hospital, Nandi government hospital in the city called Nandi, and we partnered with the eye hospital there only had ophthalmic nurses.
+[00:40:58] Ophthalmic nurses are not a professional group that we use here much in the US, but for most places around the world, they have ophthalmic nurses.
+[00:41:07] So they're basically nurses that do special training in eye care.
+[00:41:11] And some of them can then go on and actually learn cataract surgery, and they're called cataract surgeons.
+[00:41:16] But they're the ones that pretty much run this clinic.
+[00:41:18] So what happens is they treat basic conditions that come in and then screen patients for cataract and then you have groups like us come at certain times of the year and do a bunch of surgeries.
+[00:41:33] So on our first day there, we saw about 150 patients.
+[00:41:37] We got right off the plane and went straight to clinic.
+[00:41:40] Patients had been waiting there.
+[00:41:42] Some of them traveled for days to get there.
+[00:41:45] So we basically screened everyone and decided which patients actually qualified for surgery.
+[00:41:53] They were very excited at the possibility of being able to see better.
+[00:41:56] Did a lot of unpacking as well that first day and kind of get the aura set up.
+[00:42:02] That Saturday, so we got there on a Friday, that Saturday we went to church, 1 of the Adventist churches out there, which is wonderful.
+[00:42:09] Just 1 of the beautiful things about being an Adventist is no matter where you go in the world, you have a family.
+[00:42:16] You know, they had songs in Fijian, but the tunes were the same, like our hymns.
+[00:42:22] And people always tend to be happy on Sabbath.
+[00:42:25] So it's a lot of happy people.
+[00:42:27] I just love the way the men dress.
+[00:42:29] I'm sure it's very comfortable.
+[00:42:32] And there's good old potluck after church.
+[00:42:35] So we had a nice time with the church group there.
+[00:42:39] They have an Adventist University that we also got to visit later on that afternoon, which is just at the base of these beautiful mountains, just really beautiful.
+[00:42:48] We got to meet the, basically, kind of like 1 of the big pastors there and his family, and we spent the day with them.
+[00:42:57] And then on Sunday, we got to work.
+[00:42:59] We had 2 of our tables set up, so We had 2 surgeons operating at a time, 2 assistants.
+[00:43:04] And we had someone doing our blocks outside and we would just rotate.
+[00:43:11] We had quite a few of us on our team.
+[00:43:15] We had about 4 surgeons and a fifth 1 joined us later.
+[00:43:21] So we all just kind of rotated.
+[00:43:25] Some of us were in clinics, some of us would see post-op, some of us would get patients ready pre-op, and then some of us were in the OR.
+[00:43:33] This is us kind of gathering around to watch Dr.
+[00:43:36] Jacob Prabhakar, and I don't know if some of you know who he is, but he's a phenomenal surgeon.
+[00:43:40] He's probably the fastest surgeon in the world.
+[00:43:44] It is written, supports his work with Eyes for India.
+[00:43:49] So we were very lucky to have him.
+[00:43:51] This was my first time meeting him.
+[00:43:52] And you hear stories about what an amazing surgeon he is.
+[00:43:55] And it's like, oh, he does surgery in a few minutes.
+[00:43:58] You're like, OK, sure.
+[00:44:00] He really does.
+[00:44:01] And so we're all just kind of gathered around to watch him work.
+[00:44:05] But yeah, he does cataract surgery in like 3 minutes on average.
+[00:44:11] And here, a very good surgeon takes about 10 minutes to do surgery.
+[00:44:15] So it's pretty incredible.
+[00:44:16] He told us that most surgeries he's done in a day is 400 surgeries in a day.
+[00:44:22] And sometimes that's how many surgeries we do in a year here.
+[00:44:25] So when you think about that, it's just incredible.
+[00:44:28] But more importantly, he's a very devout Adventist who just loves the Lord, and he's just the kindest, most gentle soul, and it was just such a pleasure working with him.
+[00:44:40] So yeah, this is him doing his magic.
+[00:44:43] They do surgery a little bit differently in India.
+[00:44:46] We were doing FACO here as well.
+[00:44:48] So this is him with Dr.
+[00:44:50] Rausser, who was the chair of the ophthalmology department at Loma Linda.
+[00:44:55] So patients post-op, we check them the following day.
+[00:44:58] This is Dr.
+[00:44:59] Prabhakar here, just checking.
+[00:45:03] It was really nice learning from him.
+[00:45:05] The way we do surgery and clinic here, when you go to other places, you realize that we're really kind of ineffective.
+[00:45:12] We take a lot of time spending doing little things.
+[00:45:16] And over there, like a post-op patient here, we'll put them in the slate lamp, we examine them.
+[00:45:21] He just looks with the overhead light because it's like I have hundreds of patients to see every day.
+[00:45:25] I don't have time to put everyone into a chair under the scope.
+[00:45:29] And So it was really great learning from him.
+[00:45:34] We had some really nice coconuts to pass our days.
+[00:45:36] This is 1 of the groundskeepers at the hospital.
+[00:45:41] And yeah, it was really good.
+[00:45:42] We enjoyed it.
+[00:45:44] These are his kids that we got to be friends with.
+[00:45:49] The Fijian people are very warm and friendly and yeah we just really had such a wonderful time.
+[00:45:54] We also had amazing food every evening.
+[00:45:57] We had long days like 10-12 hour days so it was really nice to end the day with some delicious food.
+[00:46:05] We spent 6 days doing surgery and went to church on the following weekend and then the day before we left, because it was an overnight flight, we got to spend the day in an island.
+[00:46:16] It wasn't bad.
+[00:46:18] It was, they have these private islands where you can just go for the day and it's just you and your party.
+[00:46:22] So we chartered a boat and we went out there and it was just us hanging out for the day.
+[00:46:28] It was just a nice way to relax and end the trip.
+[00:46:32] And so the Fiji that we saw is very different from the Fiji you've seen photos.
+[00:46:36] I mean, we saw poor people, you know, and how they lived.
+[00:46:41] But this Fiji here on the day at the beach was the Fiji you think about.
+[00:46:45] It's just like perfect water.
+[00:46:47] You could see clear through.
+[00:46:50] Yeah, it was incredible.
+[00:46:52] So that was Fiji.
+[00:46:53] So during that time there, we screened 300 patients.
+[00:46:57] We did 138 cataract surgeries.
+[00:46:59] I did 1 plastics case, and then we distributed about 300 classes.
+[00:47:04] So our goals moving forward, and things have been kind of derailed with COVID, we're trying to kind of get back into things, is to continue to work on reducing the cataract backlog.
+[00:47:17] They have a lot of ophthalmologists comparatively for their 1 million population, but they're lacking in subspecialty care.
+[00:47:25] So we hope to subsidize some of that and then do some education as well with the residents and skills transfer.
+[00:47:34] Okay, so now I'll talk about Sierra Leone.
+[00:47:37] That's another 1 of our sites and this is a country that's near dear to me because that's where I was born and raised.
+[00:47:43] It's a small country on the west coast of Africa.
+[00:47:47] Sierra Leone is, you know, known for its lioness mountains, pristine beaches, and a rich culture.
+[00:47:56] Actually has a population of about 8 million people now and a life expectancy of about 55 years.
+[00:48:03] It is 1 of the poorest sub-Saharan African countries and most of the working age does agriculture.
+[00:48:11] They speak English which is the official language but it's only limited to the literate minority and then a lot of other traditional languages.
+[00:48:22] So we chose Sierra Leone because it's a country of great need.
+[00:48:25] Unfortunately, Sierra Leone has been marred by a history of a civil war, and more recently, the Ebola outbreak.
+[00:48:33] It's 8000000 people and you only have 6 ophthalmologists, poor healthcare infrastructure.
+[00:48:39] And then we also have some existing partnerships.
+[00:48:41] We have a Adventist Health Hospital in Watalo, which is outside of the capital.
+[00:48:48] The School of Medicine adopts a hospital or country every year that they support and so the 2019 class adopted Sierra Leone and the School of Behavioral Health has been doing some research there on like the effect of Ebola in the community and things like that and then for me personally it's where I'm from.
+[00:49:09] So I care in Sierra Leone.
+[00:49:11] A rapid assessment of avoidable blindness is a is a way to assess kind of like the prevalence and ideology of blindness in a community.
+[00:49:20] And so this was done for the whole country back in 2010.
+[00:49:23] They did a more recent 1 this year actually.
+[00:49:27] So we're still waiting on that data.
+[00:49:29] But back then it showed almost 6% of adults greater than 50 years old were blind.
+[00:49:36] And so we're looking at about 46, 000 people that are blind.
+[00:49:40] And most of it is avoidable.
+[00:49:42] Major causes were cataract and glaucoma and retina diseases also played a big role.
+[00:49:49] Refractive errors, which is glasses, were the leading cause of audio-visual impairment.
+[00:49:54] So that means that they can see better than being blind, but not great.
+[00:50:00] And a lot of the barriers of access to care were costs of surgery.
+[00:50:03] People didn't feel like there was a need to do anything or they just kind of accepted that blindness was just part of life or part of getting old.
+[00:50:11] A lot of people had a lot, a lot of people have fear about it.
+[00:50:15] You know, they think you're gonna take out the whole eye from the body when you do surgery, and then somehow magically put it back in, and the thought of that is very terrifying.
+[00:50:24] And then for a lot of women specifically, we found that cost was the most important factor.
+[00:50:29] Like I mentioned earlier, women have a higher percentage of blindness and you know they're basically managing the household and when they're thinking about where to allocate funds they don't see getting cataract surgery as something that's important and for men a lot of them were not aware that it's something that could be done about this.
+[00:50:48] The current infrastructure there, there are 6 ophthalmologists, 5 of them are doing surgery.
+[00:50:53] They also have 5 cataract surgeons.
+[00:50:55] These are nurses that have surgical training.
+[00:50:59] Over the last few years, we've developed a relationship with some of the key players in eye care there and trying to create more of a partnership with the National Eye Care Program.
+[00:51:12] Just looking at the country, it's kind of divided into the 4 different areas.
+[00:51:17] In the western area, you have 2 eye hospitals and then kind of 1 in each of the other 3 areas.
+[00:51:23] We decided to focus on the southern province, which is the second largest and second most populated city next to Freetown, which is the capital.
+[00:51:32] In general, we find that levels of blindness are higher outside of the capital because the capital has more access, people have more access to care in the capital.
+[00:51:42] And so we worked at the, and this is also happened to be where I was born, so I had more of a pull to do something there.
+[00:51:49] But we worked at the government hospital that was initially established by missionaries and then handed over to the government, mostly supported by sites savers.
+[00:51:59] The way the healthcare system works there is the staff is paid by the government, and they kind of supposed to like keep up the facility, but a lot of times they're not paid, and a lot of times They don't keep up the facility.
+[00:52:17] So the infrastructure was just really poor.
+[00:52:20] There was 1 ophthalmic nurse working there, but she would do maybe 5 cases every few months.
+[00:52:28] So you just had a lot of people with cataracts that were not getting care.
+[00:52:34] So we decided to do our first outreach at Bowe Government Hospital.
+[00:52:40] This was 2022, I forgot to add that, but we went there earlier this year And our goal was to do cataract surgeries at Bull Government Hospital, and then also do some oculoplastic surgeries at Connick Government Hospital, which is in Freetown, the capital.
+[00:52:57] So I went ahead of time before the group from the US joined us.
+[00:53:04] And I went to Bo, this is the government hospital, helped screen some patients before the rest of the team got there.
+[00:53:14] And then 1 of our doctors there, Dr.
+[00:53:17] Limbu from Nepal, I met him during my global ophthalmology fellowship, was really excited about the prospect of coming, was able to join us.
+[00:53:25] And just this trip happening itself was a miracle because even though COVID is kind of settled now in February, there was still so much uncertainty.
+[00:53:34] And if anyone had a positive COVID test, they couldn't travel or the whole team had to be quarantined.
+[00:53:40] So there was just so many question marks about whether we should go.
+[00:53:43] We had a lot of people pull out the last minute because of concerns about COVID.
+[00:53:48] So we definitely saw God's hand move in getting all of us together.
+[00:53:52] So Dr.
+[00:53:53] Limbo came from Nepal and he and I, he's also happened to be an oculoplastic specialist, went to Connard Hospital, I think this was the day the rest of the team from the US was traveling in.
+[00:54:04] And we saw oculoplastics patients that day.
+[00:54:07] So oculoplastics, for those of you that may have just come in, is a specialty that deals with the eyelid and eye socket.
+[00:54:13] So we see a lot of tumors and anything that basically affects the tissue around the eyeball.
+[00:54:21] Sadly, we actually saw a lot of kids that needed help.
+[00:54:25] We saw a lot of kids with retinoblastoma.
+[00:54:27] This is a tumor that basically leads to blindness, and you end up having to take out the eye because it has a very high rate of spread to the brain which can kill the patient.
+[00:54:41] So a lot of these kids had undergone some kind of chemo radiation already And so we had to then kind of clean things up and eventually we'll put in implants in the eye socket.
+[00:54:56] This was a little call with a keratochinthoma.
+[00:54:59] Some of the patients already had imaging that we could review, but some of them didn't.
+[00:55:04] And so early on in the trip, we evaluated them, sent them to get imaging, and our plan was to come back after we did the cataract surgery so then address some of these cases.
+[00:55:14] We were also able to do some teaching.
+[00:55:17] And so then the rest of the group, sorry, this picture got cut out.
+[00:55:22] That's not good.
+[00:55:24] Anyway, the rest of the group joined us from the US, which included 2 residents from Loma Linda.
+[00:55:32] Dr.
+[00:55:32] Ng was an attendant at Loma Linda.
+[00:55:34] He's now in Guam.
+[00:55:36] We had a medical missionary, Latoya, join us, and then Dr.
+[00:55:39] Limbu and his assistant, and then myself.
+[00:55:44] And This is like a video of us kind of going through the city, just trying to get through traffic.
+[00:55:55] Okay, we'll move on.
+[00:55:57] So we drove from Freetown to Bow, which is a 4 hour trip on the bus.
+[00:56:02] We're pretty tired when we got there.
+[00:56:04] We got there on a Wednesday and then we met a lot of patients waiting for us so we did some more screening.
+[00:56:11] Most of them had already been pre-screened but we need to get measurements to figure out what power lens to put in their eye.
+[00:56:16] So we did most of that that day.
+[00:56:18] And then this was our first day of surgery.
+[00:56:26] She's kind of patients lining up.
+[00:56:38] And then we got to work.
+[00:56:41] So Sierra Leone was very tough.
+[00:56:45] That first day we had a lot of power outages.
+[00:56:47] Sierra Leone's very hot, it's a tropical climate, and so we had to choose between air conditioning or our machines working, so we were very hot.
+[00:56:56] We sweated a lot, like we literally had salt granules on our skin.
+[00:57:02] That's how much we lost.
+[00:57:04] But we got through it and you know they were able to get a generator for us that worked most of the time.
+[00:57:11] We had 3 tables set up and there were 2 residents and 3 so 5 of us surgeons And so we just kind of rotated between the OR and clinic.
+[00:57:23] And so we operated for 4 days total.
+[00:57:28] We had a lot of good food to keep us going.
+[00:57:31] I was, you know, it was all vegetarian food, which was actually cooked by 1 of the pastor's wife, which was really nice.
+[00:57:40] And her friend, she's 1 of the, like the head of the women's Dorcas group, they call it.
+[00:57:47] And so they fed us really well.
+[00:57:51] The favorite part of our trip was seeing the post-ops.
+[00:57:53] This is kind of our group together with the patients.
+[00:57:58] Taking off that patch and then being able to see again.
+[00:58:00] It's just amazing.
+[00:58:02] Just seeing the joy on their faces.
+[00:58:05] This is 1 of my favorite moments.
+[00:58:09] See if this will play.
+[00:58:23] Taking off the patch on 1 of in his eyes after surgery.
+[00:58:25] Yeah, yeah, it's, yeah.
+[00:58:26] And this is, just, They're singing in their local language in Mende.
+[00:58:33] I don't speak it, but my dad speaks it.
+[00:58:35] He was telling me.
+[00:58:37] And they're praising God for his goodness.
+[00:58:41] And this was just a really important reminder of why we do this, you know, is to bring honor and glory to God, and for them to recognize it as well is very touching.
+[00:58:52] Okay, we also got to go to church in the town, this is a picture of us with the head pastor there, and Again, you know, happy kids on Sabbath.
+[00:59:02] That Sabbath we saw our post-ops.
+[00:59:05] This was the rest of the OR team.
+[00:59:07] What I really loved about our time there was we got to work with the Sierra Leoneans.
+[00:59:13] We, most of us in our group were surgeons and then the rest of them were our assistants.
+[00:59:18] So they did all the sterilization, they did all the blocks, and they worked really, really, really hard.
+[00:59:27] Where is this gentleman, Pafode?
+[00:59:29] He's right there.
+[00:59:31] He's probably in his 80s, just a sweet kind man, but he was, I mean we would do surgery sometime till 11 at night and he would stay after and clean all the instruments and he was there early in the morning before we got there make sure everything was ready, constantly had a smile on his face.
+[00:59:48] They're just so passionate about helping their people and helping others see.
+[00:59:54] It made us complain less.
+[00:59:57] And this is our surgical team.
+[01:00:00] So that's myself and Christina Andrew, which they're now attendings.
+[01:00:05] They were residents at La Molenda and Dr.
+[01:00:06] Limbu and Dr.
+[01:00:07] Ink.
+[01:00:09] This is us in front of the eye hospital.
+[01:00:12] This is the head nurse there, our host.
+[01:00:15] And she worked really hard.
+[01:00:16] Weeks before we came, she and I had been communicating.
+[01:00:20] They would go to villages, they would drive there, sometimes they had to walk, cross rivers, et cetera, to screen patients and let them know about the surgery.
+[01:00:29] So Yeah, their passion for eye care was just really, really encouraging and uplifting for all of us.
+[01:00:37] We had to have a little fun, of course.
+[01:00:39] So we spent a couple nights at the beach just to kind of rejuvenate.
+[01:00:47] And the rest of the team then left to come back to the U.S.
+[01:00:53] This is them on their last day before traveling.
+[01:00:57] They'd done a tour of the country and it was really hot, so we're like, it's fine, take your shirt off.
+[01:01:02] But this is a picture with Dr.
+[01:01:04] Mustafa.
+[01:01:04] She's the head of the National Eye Care Program.
+[01:01:08] And then Dr.
+[01:01:09] Limbu and I got back to work with our oculoplastics cases.
+[01:01:15] This is a patient with a teratoma.
+[01:01:16] Teratoma are kind of these mixed tumors that happen.
+[01:01:20] And for some reason, they're really common in Sierra Leone.
+[01:01:22] I'm actually hoping to kind of study the epidemiology of that a little bit better.
+[01:01:27] But these patients, we have to take their eyes out because it's very painful.
+[01:01:30] It was really sad in this case, because she also had the start of 1 in the other eye.
+[01:01:34] So eventually, both of them will have to come out.
+[01:01:38] And then, yeah, we saw a lot of interesting things.
+[01:01:42] And so this is us in the OR.
+[01:01:45] We were able to, again, work with the serial unions there.
+[01:01:47] You know, a lot of our goal is to teach so that they're able to address some of these issues on their own, especially when it comes to subspecialty care.
+[01:01:55] This is just me working with 1 of their, she's a doctor, but she hasn't done her ophthalmology residency yet, but we'll be doing that soon.
+[01:02:05] And this is us and the rest of the OR team there.
+[01:02:09] We have the 2 ophthalmologists here, and then the rest of the staff, and then we have the 1 doctor who's going into ophthalmology training.
+[01:02:18] I went back to Bowe, cause I stayed a little bit later, and just to check up on some of our post-ops, and they were all just so happy, and that made us all happy as well.
+[01:02:30] So ultimately we screened about 300 patients.
+[01:02:32] We did 180 cataract surgeries and we did about 20 oculoplastic procedures during our 10 days there.
+[01:02:41] Moving forward, we hope to continue to improve the cataract surgery rate with high volume cataract outreach and also increase the public awareness of eye services.
+[01:02:50] So before we came there were a lot of announcements on the radio and just even personally a lot of people in the church didn't know that these things can be done so I had to tell them a lot of times, go to the eye clinic, go to the eye clinic.
+[01:03:04] They can help you.
+[01:03:06] We wanna move away from having people think that only when an outside group comes can they get help, but to also increase their confidence in the doctors there.
+[01:03:17] Because they do very good work.
+[01:03:18] They just have limited resources, so they can only do so much.
+[01:03:23] We're also hoping to develop an I unit at the Adventist Hospital there, and then support donations of I equipment and consumables, and then work on training personnel, specifically with some specialty support.
+[01:03:36] And then the spiritual component, we're hoping on our next trips to be able to partner more with the local churches.
+[01:03:42] They have a medical missionary movement there where They do a lot of education on diet and lifestyle that we do here in a local cultural setting, how to make their foods.
+[01:03:54] And we're already in discussion about how we can incorporate some of these aspects as we do our medical outreach.
+[01:04:01] And that's all I got.
+[01:04:02] Thank you.
+[01:04:05] This media was brought to you by AudioVerse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[01:04:15] If you would like to know more about Audioverse, or if you

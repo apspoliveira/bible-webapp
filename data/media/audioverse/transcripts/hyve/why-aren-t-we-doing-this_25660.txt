@@ -1,0 +1,284 @@
+[00:00:00] Hi guys and welcome back to the Hive Podcast.
+[00:00:03] I'm Vince and I have another guest here with me today.
+[00:00:06] I'm very excited that Lyndon is joining me.
+[00:00:09] Lyndon, thank you so much for being here with us.
+[00:00:11] It's great to be here, man.
+[00:00:13] Thank you for inviting me.
+[00:00:14] Of course, yeah.
+[00:00:14] Lyndon is the owner of ARK Digital Agency, that's a UK based agency that helps people with their marketing and automation.
+[00:00:25] So basically what Linden is doing is helping business owners, small and medium sized business owners to basically accelerate their business by taking the analytics they have, the data that they have, and then turning them into real results.
+[00:00:38] Now, Lyndon, I'm very grateful that you are here and I just wanted to ask you kind of the first question that came to my mind as we were chatting before recording this.
+[00:00:49] Why do so many businesses fail?
+[00:00:51] You have your business, you have your experience, but there's tons of examples out there that show us, okay, a lot of businesses fail, even with an Adventism.
+[00:01:01] Why is that?
+[00:01:03] I mean, it's a solid question, and there were many answers to that question, but I think for me the most common reason why businesses fail is because they create a product that nobody wants.
+[00:01:13] And I think that's a very common thing.
+[00:01:15] The problem is when you're creating something, you get passionate about the thing you're creating.
+[00:01:19] You really like it.
+[00:01:20] In fact, you love it.
+[00:01:21] You think this is going to change the world.
+[00:01:23] The most common statement these days is the next Uber.
+[00:01:27] And you're really passionate about it.
+[00:01:28] We don't want to get started on it.
+[00:01:30] We want to build on it.
+[00:01:32] Then you start it, and you're going around saying, hey, this is the thing.
+[00:01:35] And you realize no one's picking up your product.
+[00:01:37] No one's actually picking up what it is that you're giving.
+[00:01:41] And at this point, you've got a choice, essentially.
+[00:01:44] You can either drop it completely and move on to something different.
+[00:01:46] But what we should be doing in that situation is OK what is it the customer actually wants because he may not be too far off.
+[00:01:53] You may not be too far off.
+[00:01:55] You know using Uber as an example.
+[00:01:57] What if Uber began with starting text and said right.
+[00:02:00] Imagine you can text someone and the car comes to you and if you try to do that people are like I don't want to text a car that's weird and you just stopped rather than maybe developing an app and doing it that way and moving forward in that vein.
+[00:02:13] So I think The most common reason why businesses fail is because they aren't actually meeting the needs of the actual customer, the target customers they're aiming for.
+[00:02:24] That's why I would say it's 1 of the most top ones.
+[00:02:27] Wow, that's really true.
+[00:02:29] And You know, you as a business owner, you have had the experience or you are experiencing this right now.
+[00:02:37] You're solving someone's problem because you have a functioning business now.
+[00:02:41] Now tell me, how did you get started with ARK Digital Agency?
+[00:02:45] What was the problem that you were solving and how did it all start?
+[00:02:49] Man, I was a young man then.
+[00:02:51] I was a young man.
+[00:02:53] How did it all start?
+[00:02:54] So, for a long time I've been freelance building websites for people.
+[00:03:00] And my best friend, I was gonna say best friend at the time, but still, yeah, my best friend, he was building WordPress websites.
+[00:03:07] And we actually didn't know when we got together.
+[00:03:10] It was like, oh, you do this, I'll do this.
+[00:03:13] And we realized that with all our clients, their hosting needs, so where the website is stored and uploads and does all this stuff.
+[00:03:20] They were really difficult to understand, the prices were varied, the interface was terrible and we wanted to do something about it.
+[00:03:27] So what we decided to do is to actually start a hosting company.
+[00:03:31] So we did just that.
+[00:03:33] We had a super clean, super simple website explaining what all the different elements are.
+[00:03:38] They had what we now call as tool tips, you hover over it and understand what it is you're getting, what is it you're paying for.
+[00:03:44] Really simple pricing structure and we started from there.
+[00:03:50] What was the problem right there when you actually started to this hosting company?
+[00:03:55] Like if you had to kind of describe that problem that you were solving for the people back then, what was that?
+[00:04:01] Here's the thing, If I'm honest, when we first started, I don't think we knew enough about business then.
+[00:04:05] What I think is the clients that came, came for the simplicity.
+[00:04:10] We believed we were solving a problem where they would understand what hosting is about.
+[00:04:14] That's what we believed the problem was.
+[00:04:16] The actual problem was the simplicity of how it worked.
+[00:04:19] The ease and simplicity of joining a hosting company, having someone to sort everything out for them.
+[00:04:24] So the problem that we actually were resolving, I feel at the time wasn't the problem we thought we were resolving.
+[00:04:32] So the problem we resolved in the end was the simplicity, the ease of just joining our platform and being a hosting client with us.
+[00:04:40] I think that was the problem that we solved from there.
+[00:04:45] So we're doing that.
+[00:04:54] And then you continued, right?
+[00:04:56] Yeah, so the challenge then was all the customers that we'd said, you know what, We're only going to focus on hosting now.
+[00:05:02] They wanted to come back to us.
+[00:05:03] We partnered with different developers and they wanted to continue to work with us.
+[00:05:08] But if you're going to go back into a field, you want to do something different, you want to grow, you want to improve.
+[00:05:14] Our method of improving was adding additional features.
+[00:05:16] So yes, we'll build the website.
+[00:05:18] Yes, we'll host the website, but what's going to maintain the website for you?
+[00:05:21] We're going to keep it up and running.
+[00:05:22] We're going to remove spam.
+[00:05:23] We're going to do various different bits and pieces to help your website continue.
+[00:05:27] And they loved it.
+[00:05:30] You know, customers came back, we carried on building it, and it was 1 of our options.
+[00:05:34] And at the time, we were doing a lot more to market who we are and what we were doing.
+[00:05:38] We had a much more active campaigns and so on.
+[00:05:41] And some of our clients saw that and liked what they saw and asked, can we do this?
+[00:05:46] And we never really thought about it.
+[00:05:47] We're more than happy building and maintaining websites and so on.
+[00:05:51] But we said we gave it a shot and we built a digital agency, built a methodology where we can take the existing data because that's what we did, have a look at what is the analytics telling us, what's the data telling us, what's the tracking information telling us And be able to tailor and direct our message to those who wanted to hear it, who were more likely to be able to join our services and so on.
+[00:06:13] We did the same thing for our clients.
+[00:06:15] And over time, after learning and developing our products, we became our digital agency, which we are today.
+[00:06:21] And we continue to support clients.
+[00:06:23] We were able to expand and work in Europe and some clients in the US and Canada and so on, helping them to reach their target market, reach with their message across that sized audience.
+[00:06:36] So that was really exciting and we've been doing it ever since.
+[00:06:40] Cool man.
+[00:06:41] Are you expensive?
+[00:06:43] If I want to do that, I want to build my website and kind of reach more audiences.
+[00:06:47] I'm just thinking about people listening right now.
+[00:06:49] Yeah, can we get in touch with you or are you like high-end, you know, pricing point?
+[00:06:56] It's a good question.
+[00:06:57] It's a good question.
+[00:06:59] The way we look at it is this.
+[00:07:01] There was a friend of mine I met a while ago Clubhouse used to be all the range and I met somebody on Clubhouse and he had this business model called skin in the game.
+[00:07:10] All his clients he would sign up for free and they pay based on or he gets paid based on what he's able to achieve.
+[00:07:20] And I thought that was an incredible model a very brave model 1 which I have not accommodated just to clarify but I think it was a really awesome brave model.
+[00:07:30] Yeah.
+[00:07:30] But the way I look at it is this.
+[00:07:32] If we're going to work with a client, we similarly need to make sure that we can reach success for that client.
+[00:07:39] If you come to us with a clear business strategy, even a business model, a retention strategy, a customer journey, a branding strategy, a marketing strategy, that therefore means that our workload is less, which means our products are more affordable.
+[00:07:56] But if you're going to come to us in the early stages of your business, and we're going to work with you, We want to make sure that success works both ends so what that means is we may Invest heavier in you to be able to get you to that point But we can make sure that when we invest our time as well as your time.
+[00:08:15] We're gonna get an end product.
+[00:08:17] So It's the the key thing is when it comes to how much we charge and how much you know, investment that the client has put in with us, what we look at it is what is the product you're going to get out of it?
+[00:08:30] And we're going to make sure you're going to get the highest quality product possible and on occasions yes that does mean it's a higher cost but the investment is relative to the end product you get at the end.
+[00:08:41] Yeah well that sounds fair.
+[00:08:43] Yeah I like that.
+[00:08:45] That's awesome.
+[00:08:45] Now you've been doing this for a while now, right?
+[00:08:47] I mean you were joining Hive when we just started off and now you're more focusing on your business right now.
+[00:08:54] And I mean, I don't know, how many years has it been now?
+[00:08:57] Oh man, we started in 2015.
+[00:09:00] Whole thing started in 2015.
+[00:09:03] That was as Arc Web Hosting.
+[00:09:05] So you went past the five-year mark then.
+[00:09:09] That's great.
+[00:09:09] We did.
+[00:09:10] It wasn't necessarily as much of a celebration because if you think about it, what we've offered, what we've achieved, what we've done has changed the most since we became a digital agency.
+[00:09:18] So we aren't necessarily celebrating too much.
+[00:09:21] Maybe when we reach a five-year mark with a digital agency, then that could be a thing.
+[00:09:25] We'll see.
+[00:09:26] We'll see.
+[00:09:27] Yeah.
+[00:09:28] Well, it's great, man.
+[00:09:29] But looking back at that time, I mean, you've had this experience both with the digital agency but also with building websites and being there for your clients.
+[00:09:37] What's your, I would say, what's the number 1 struggle, the number 1 problem that you've actually come across as you were working as an Adventist Christian business owner with other people?
+[00:09:50] What's the number 1 struggle?
+[00:09:52] That's a very good question, a very good question.
+[00:09:55] And I'm going to be tactful when I share this.
+[00:09:57] I'm going to be very tactful as I share this.
+[00:10:00] For me, 1 of the biggest struggles working with adventists themselves, and that's not necessarily because Adventists are bad or whatever else let me explain When you first start out your biggest Your biggest people that you can tap into is your network So you're reaching out to your network and saying, hey, I now do this, you know, if you or anybody, you know, would like that kind of service, let me know and we'll work together.
+[00:10:25] And naturally, as an Adventist back then, I didn't have the network I have now.
+[00:10:30] Hive wasn't invented yet.
+[00:10:31] Jesse was still busy doing whatever he was doing.
+[00:10:34] So it didn't exist So the only network I had was the network I had here in the UK but the 2 elements of stigma you have with Adventist is They're not willing to to pay because it's a faith-based service.
+[00:10:46] It's God's this is God's involved.
+[00:10:47] Therefore.
+[00:10:48] It should be free The second element is the end product isn't very good.
+[00:10:52] And the 2 could coincide.
+[00:10:54] If you're not paying for something then naturally the end product is not going to be great.
+[00:11:00] And that for me was the biggest challenge.
+[00:11:02] But when it comes to you, unless your product is literally geared specifically towards Adventists, then your focus shouldn't necessarily be on the Adventists and their approach and what it works like.
+[00:11:16] Let me give an example.
+[00:11:17] We recently worked for, I say recently, it was a couple months back now.
+[00:11:21] We worked for a client in London who is Adventist based.
+[00:11:25] And they really wanted to work with the Adventists, but naturally they had their reservations.
+[00:11:30] So they got in contact with someone who then got in contact with me and said, look, we really want to we really want to someone to help us with with this website we want to build.
+[00:11:40] And at the end of the project, they shared with me their skepticism about working with an Adventist.
+[00:11:48] But the important thing is, throughout the entire project, they were a client.
+[00:11:53] Yes, they were Adventists.
+[00:11:54] Yes, they were from an ethnic minority.
+[00:11:57] But they were a client.
+[00:11:59] We didn't change our approach as we would do with any other client.
+[00:12:03] We had the same meeting structures we normally did.
+[00:12:06] We had the same milestone meetings as we normally did.
+[00:12:09] The pricing was the same as it normally is.
+[00:12:11] This person is a client.
+[00:12:13] And when they understand that what we're dealing with is a client and not an Adventist or not a specific a specific category then they understand what we are dealing with professionals at the end of the day.
+[00:12:23] And that's 1 of the key things I would say to encourage anyone who's starting out in this field in this game if you're working with Adventists.
+[00:12:31] Treat them as a client.
+[00:12:32] Treat them as a product.
+[00:12:34] Go through all the customer journey steps they may find it funny as I came I would go to church together I hear you but you're still going for the steps to protect your product your brand and their end product you skip a couple steps the product isn't as good You're now back to square 1 in that the quality is low.
+[00:12:55] Or you skip a couple of steps and then you might have an issue with payment.
+[00:12:58] Whereas if you do all the steps it's supposed to do, then you won't necessarily have those challenges.
+[00:13:04] So I think, especially starting out as faith-based and reaching out to my network, that was some of the key kind of issues that I faced.
+[00:13:11] But if you treat them as a regular client throughout your entire customer journey, then there's a much, much higher likelihood you'll be okay.
+[00:13:20] Yeah, that's true.
+[00:13:23] I think it's very important, especially for those of us listening right now who have an idea who want to just get started.
+[00:13:28] And then we have our Adventist network that's out there.
+[00:13:31] And we want to start by reaching out to them say hey look look at this idea look at what I have are you interested in signing up are you interested in joining right and then and then maybe you know that could be for customers but also for business partners we don't treat them the way we should treat them and there needs to be a level of professionalism, which when I look at the Bible, I look at God, I look at the sanctuary, I look at how he's treating his people, there's a level of order, there's a level of professionalism involved that actually surpasses what we see in the world.
+[00:14:04] So I don't really understand why we have this idea of like, okay, let's just like treat everyone as, you know, it's just a friend from church, you know, like you say, and then like the quality suffers and we don't want to pay anyone for anything.
+[00:14:16] I mean, we're not going anywhere with this, right?
+[00:14:19] I mean, it's funny you mention that because it's something I'm very, very passionate about.
+[00:14:22] And there was 2 verys in there for a reason.
+[00:14:26] When you look, as you said, historically in the Bible and the importance of the quality and the control and the importance of the impact and all the other steps around the Bible, it was super important, super important.
+[00:14:37] And there's a message that my sister shared with me, and for the life of me, I wish I could remember both the speaker and the church that he spoke from, but he shared some of the incredible things that, I mean skipping past the Bible, even from Adventist perspective, our pioneers and what they did in founding the church, the printing press, some of these incredible projects were put on.
+[00:15:02] For those of you who are older to remember, we have a product called Net 98, where we're streaming live all over the world at the same time as an Adventist faith.
+[00:15:11] And then it's kind of, it almost seems like it's kilted off, you know?
+[00:15:16] Like now for us, for when we're doing a church campaign if you want people to attend your church campaign, right?
+[00:15:23] Our most common methodology is door-to-door Okay, let's let's go crazy, right?
+[00:15:27] I mean obviously in the u.s.
+[00:15:29] When we listen to it Depending on the size of the church you may attend a church of thousand members You know my local church on the books maybe 120 130 members and that could be quite large for some I think the average in the UK I think is somewhere between 30 to 40 members.
+[00:15:41] I think I could be wrong, but I think And so you let's go crazy you pinned off say 500 flyers 500 flyers to deliver door-to-door right and you post these flyers in door-to-door Printing of the flyers maybe cost you around 50 60 quid.
+[00:15:57] Maybe I don't know but you feel you've made able to make that impact But the real real situation is you've delivered 500 flies blindly to people's doors just based on their car to assuming that the locality allows them to attend.
+[00:16:12] If you invested that same amount of money with a sponsored ad same amount of money sponsored ad on the Internet right and you invited these or you invited a specific category individuals targeted as irrelevant to the audience.
+[00:16:27] You save more money, but reach a wider audience.
+[00:16:32] But we don't do this.
+[00:16:34] And it's like, why don't we do this?
+[00:16:36] Why are we not using the same methodologies and the same tools that the businesses are using to reach their target audience?
+[00:16:44] You know, if I was good to go into a board meeting if you were to go into board me and say I think we should be a be testing on our email campaigns assuming of course your church doesn't email campaign what is a what even is that you know but this is standards This is normal in the business world.
+[00:17:02] And it's actually a problem I'm looking to solve.
+[00:17:06] I didn't share with this beforehand, but I am in the process of doing market research and finding market fit for a Christian organization which does just this.
+[00:17:20] Because the world, the world has all these tools, but they're selling you a product.
+[00:17:26] Where we're selling you, as we like to joke and call it, life after death insurance.
+[00:17:34] We're not selling, we're sharing the good news, but we're not using all the tools that are available to share that good news.
+[00:17:43] So yeah, something I'm really passionate about.
+[00:17:45] Yeah, this is really important.
+[00:17:48] And I think that we just have to kind of wake up.
+[00:17:51] I feel like a lot of people actually woke up during COVID and the pandemic and realized, okay, now that things are fundamentally different, we actually need to change the paradigm.
+[00:17:59] We need to change the way we do evangelism.
+[00:18:02] I've been looking out on social media, even Spotify and YouTube, random people from church and even my own friends, they suddenly started to start their own podcast or start a blog, start whatever it is, right?
+[00:18:17] So just becoming a little more creative.
+[00:18:19] I feel like that should have happened 10, 20, 30 years ago because we see that in the world and we see how people are using these technologies, like we say, but we're not really using it.
+[00:18:30] So I think that's a really major takeaway here to really acknowledge the possibility, the technical features that are out there and just the new strategies that are out there and actually use them for God's glory to help really reach the world.
+[00:18:45] Now the last question I have here, I think we recognize this need and we're going to have actually other guests here on this show who share also more on the topic of innovation within Adventism because I'm very excited that we already have people who are doing this and who are very very passionate and skilled about it.
+[00:19:01] But I want to ask you just final question here, what is the last step that, or I should say, what's the first step that you should take, or that I should take, that we should take as a church to really become more innovative?
+[00:19:16] Man, Vince, you can't deal with the big ones here man, you can't deal with the big questions.
+[00:19:21] What's the first step a church can do to be more innovative?
+[00:19:24] Here's the thing, innovation is this big scary word, right, and you touched on it just a moment ago earlier on when you mentioned what was going on.
+[00:19:32] If someone says innovate you're thinking wow, you know, I'm gonna make a Christian blog, like a new app, like a new website service where you know when you post it says hallelujah, you know, and you can join anyone with an adventist.org email address can automatically sign up.
+[00:19:50] People creating a Christian podcast already are innovating.
+[00:19:57] Innovating isn't about reinventing the wheel.
+[00:20:01] It's about using the wheel in a slightly different way than what has been used before.
+[00:20:08] All right, let me give an example.
+[00:20:11] 1 of the things, there's a speaker called Justin Kim, Pastor Kim, he works for the GC and we were attending an event together and he said something which kind of semi blew my mind.
+[00:20:22] Many young people, and I say young, I've just turned 32 or something, I'm leaving that field, but many young people, they struggle with their local churches and they want to make changes and improvements and they say, you know, the church should do this, we should be doing this a lot more, we should be figuring this out and they say this when they, you know, on the Sabbath when they're not at church They've maybe gone to church once in that month.
+[00:20:49] But the church needs to do this.
+[00:20:51] And yet, the church doesn't even know who they are.
+[00:20:54] And it's fair enough that you hear the questions, but who are you?
+[00:20:58] Like, why, you know?
+[00:21:00] Imagine if the young people were innovative enough to just attend the church, practice attendance ministry as Pastor Kim said.
+[00:21:08] Just attend.
+[00:21:09] In order for you to change the game, you need to be in the game.
+[00:21:13] You can't change the game when you don't show up.
+[00:21:16] You know, as a player, if you don't show up to training, you're not gonna be able to get on the field.
+[00:21:21] But if you show up for training time and time again, it's got a higher likelihood to be able to get in the field.
+[00:21:26] When you get on the field, you can make a difference.
+[00:21:28] So once again, innovation could be just attending your church service.
+[00:21:33] In a similar way, as you said, creating blogs, creating podcasts, that is innovation.
+[00:21:38] That is, you're doing something different which other people aren't doing.
+[00:21:43] Innovation, you can't be able to deliver flies and postbox that's not innovation.
+[00:21:48] But you imagine having I'll tell you what is it's another thing that we've done here in the NEC we've sent out a mail shot into a local community with a card saying we're praying for you and nowhere on the card does it say that we are Adventist?
+[00:22:02] It just says we're praying for you, email us your prayer requests.
+[00:22:06] That's it.
+[00:22:07] All right?
+[00:22:08] And maybe this has been done some months before, I don't know, in the UK or in the NEC, it's the first time I've ever heard of it.
+[00:22:13] And luckily our church has chosen to be the church to kind of spearhead this.
+[00:22:17] Loads of postcards sent in saying, look, we're just praying for you.
+[00:22:20] Got a prayer request, email us.
+[00:22:21] And with people emailing us and contacting us, and then we can reach out to them.
+[00:22:25] The only way you'd know it's Adventist is if you're aware of the Adventist branding structure and having the 7 templates with the seventh column in a different color.
+[00:22:33] Other than that, you'd have no idea.
+[00:22:36] You're taking an original concept, posting a letterbox isn't new, but doing a mail shop with just the idea of a praying for you, that's innovation.
+[00:22:45] So my recommendation to you is you don't need to do something crazy, not to reinvent the wheel, you don't need to do something out there, but just take something you already have and adapt it slightly and learn how you can reach a potentially different audience or the same audience in a different way.
+[00:23:02] That's what I would say.
+[00:23:03] That's a very long answer of a way of getting there.
+[00:23:06] It is so important, man, and we want to appeal to you right now listening.
+[00:23:09] There's something on your heart right now that God is calling you to do.
+[00:23:13] It might not, as Lyndon says, reinventing the wheel.
+[00:23:16] It might just be using the wheel that you have in a slightly different way, and that's how we can get started.
+[00:23:22] We can also get called to literally reinvent something, like when we look at the pioneers of our church, when we look at the history of just Christianity, right?
+[00:23:31] Of God's people in the past.
+[00:23:33] That could be something that you could also kind of get called to do, but no matter where you are, I think it's important that you start, even if it's just, like Lyndon said, attending your church, being innovative when it comes to local evangelism, just being there for the people around you and then using the ideas and the talents that God gave you to really start making a difference.
+[00:23:55] And small steps at a time count.
+[00:23:58] And Lyndon, I just want to thank you so much for encouraging us today, for being on the show with me.
+[00:24:03] It's been a pleasure, it's been a privilege, and it's been really practical, I think, and that's so important because we want to make this relevant for the people here.
+[00:24:14] And just, yeah, thank you again for joining.
+[00:24:17] Any last words?
+[00:24:18] I think the thing that I always end up with pretty much any interview, any talk, any presentation on business is please go and make mistakes.
+[00:24:28] Make lots of mistakes.
+[00:24:30] Don't worry about, you know, does my website look okay?
+[00:24:33] And, you know, have I set this up?
+[00:24:36] And how's my email signature looking?
+[00:24:37] Is my logo the right color?
+[00:24:39] Just go and do it.
+[00:24:41] And you're gonna make mistakes and that's okay.
+[00:24:43] The more mistakes you make, the better you'll learn from it.
+[00:24:46] You know, the saying is, sailors learn best from high winds and rough seas.
+[00:24:52] They don't learn from smooth sailing.
+[00:24:54] Go out there, do your thing, make mistakes, learn from mistakes, grow from your mistakes.
+[00:24:58] But if you don't do anything, you won't get anywhere.
+[00:25:01] So make as many mistakes as you can.
+[00:25:03] ♪♪♪ ♪♪♪ ♪♪♪ Are you looking for free and practical resources to grow your missional business?
+[00:25:21] Go to HiveInternational.org slash resources for free templates, videos, presentations, and worksheets.
+[00:25:29] You'll Find marketing tips, sales techniques, and special advice on how to share the gospel with your customers.
+[00:25:36] Just go to hiveinternational.org slash resources.
+[00:25:41] ♪♪♪ ♪♪♪ ♪♪♪ Thank you.
+[00:25:54] Thank you.
+[00:25:59] Thank you.
+[00:26:02] You

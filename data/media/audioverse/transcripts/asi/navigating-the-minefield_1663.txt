@@ -1,0 +1,651 @@
+[00:00:00] Well, good morning.
+[00:00:00] Our time is limited, so we will begin.
+[00:00:03] I will introduce myself.
+[00:00:04] I'm Lou Walton.
+[00:00:06] If you have come to know me as a writer and speaker on religious topics, I perhaps should reintroduce myself.
+[00:00:14] I am also a tax trial attorney.
+[00:00:16] I try tax cases in federal court and senior counsel in the tax department to the firm of Buckhalter Nehmer in Los Angeles.
+[00:00:26] Those are relevant credentials simply because what we're talking about this morning has much to do with taxation.
+[00:00:34] Our topic is tax-exempt entities navigating the minefield, how you bring them into being, how you run them, and how, hopefully, you avoid getting into trouble because there are traps there into which you can fall.
+[00:00:51] And what we're talking about this morning revolves extensively around a term which in Adventism is almost as frequently used as other terms such as second coming, Sabbath, spirit of prophecy, and vegetarianism.
+[00:01:08] And that term is 501c3.
+[00:01:12] Now, there are in the Internal Revenue Code thousands of provisions, starting with Section 1, which defines the marginal tax brackets we all pay in various forms and entities and representations, all the way down through the 7000 series of the Code, which has to do with federal tax crimes.
+[00:01:33] Most people could not cogently recite a single provision of the Internal Revenue Code except for Section 501C3.
+[00:01:44] That 1 we know well.
+[00:01:47] Adventists are entrepreneurs and I appreciate that about them.
+[00:01:51] They are constantly thinking up new and innovative ways in which to do the Lord's work, which is good.
+[00:02:00] And in order to do that effectively, it is very, very helpful to become a tax-exempt entity, which opens doors to a whole galaxy of advantages to you.
+[00:02:11] For example, exemption from taxation both on the federal and state level.
+[00:02:20] In instances where there may be securities regulations that impinge on you, you may be exempt from securities regulation.
+[00:02:30] It opens the door for donors to your entity to get tax deductions on Schedule A of their return under Section 170 of the Code.
+[00:02:41] You may be eligible for donations for which the donor can deduct for estate and gift tax purposes.
+[00:02:50] You may be eligible for reduced mailing rates and in certain states for property tax exemption.
+[00:02:58] So there's a whole galaxy of advantages that you enjoy as a tax-exempt entity.
+[00:03:04] So Adventists will come up with some new and better way to do the Lord's work, and the first thing they will say is, I'm going to get me a 501c3.
+[00:03:14] And Those are the magic terms that open the door for you.
+[00:03:18] What are you talking about?
+[00:03:20] Why is it C-3?
+[00:03:22] Simply because section 501 of the Internal Revenue Code, subparagraph C, has over 20 different kinds of entities that the law recognizes as being entitled to tax deduction, tax exemption, and deduction for donations all the way from some collective bargaining entities through homeowners associations and now we get down to sub, sub part C of, of section 501, sub paragraph 3, which allows exemption for charitable, religious, educational, scientific, literary, public safety, amateur sports, and societies for the prevention of cruelty to children and animals.
+[00:04:04] That's the basket you're falling into.
+[00:04:06] All of those things are deemed by Congress to be worthy of a tax exemption under Section 501c3.
+[00:04:15] So lots of advantages to it.
+[00:04:17] And before I go on, I need to make it real clear.
+[00:04:23] I do not represent any of you in this room, to my knowledge.
+[00:04:28] I cannot represent you in the absence of a relationship memorialized in writing, you know, as a retention letter by my firm.
+[00:04:39] So I want to be very, very clear.
+[00:04:41] I am not intending this morning to give any of you specific legal advice.
+[00:04:46] You need to get competent professional help where you are.
+[00:04:53] Okay?
+[00:04:53] That's the only legal advice I'm going to give you this morning.
+[00:04:56] Get represented by somebody in your area who knows this stuff and knows it well.
+[00:05:01] Our purpose this morning is to give you a background by which you can more intelligently decide if you want to maybe pursue the option of an exempt entity and then more intelligently relate to the tax professionals who will be giving you assistance.
+[00:05:17] Bear in mind also I'm a California lawyer, I'm licensed nowhere else except in the federal tax system.
+[00:05:22] I practiced before the IRS as well.
+[00:05:24] And bear in further mind that what I'm giving you is the law as it exists today.
+[00:05:29] That doesn't mean tomorrow it won't change.
+[00:05:32] And in today's fluid environment, it could change by this afternoon.
+[00:05:37] Okay.
+[00:05:39] Alright.
+[00:05:40] There are lots of advantages to enjoying tax-exempt status.
+[00:05:44] There are disadvantages as well.
+[00:05:46] And as you think about whether you want to go down that route, think not only of the advantages but of the disadvantages, some of which can be encapsulated under the concept that when you go tax-exempt, you are in a quasi partnership with whom?
+[00:06:02] Uncle Sam.
+[00:06:05] Because Uncle Sam will say you don't have to pay tax on your income, with some exceptions we'll get to, your donors can deduct from their income tax the gifts they make to you, which means then that in a sense you are using government money and with government participation can come what?
+[00:06:28] As banks and auto manufacturers have learned, significant government intrusion.
+[00:06:36] So think that through before you make the decision to go into tax-exempt statuses.
+[00:06:42] You may be prohibited from engaging in certain activities.
+[00:06:46] Certain commercial activities may be deemed to be unrelated business income.
+[00:06:50] Go too far down that road, you'll lose your tax-exempt status, as did the publishers of Christianity Today, the Presbyterian Reformed Publishing House, which was doing so much commercial work, the IRS finally said, you're acting like a commercial publisher, you're no longer tax exempt, and they won in court.
+[00:07:09] So there are disadvantages.
+[00:07:11] There are a lot of record keeping requirements that if you do not do them right, you can wind up in either a little bit of trouble or a whole lot of trouble depending on just how badly you ignored them.
+[00:07:24] There are reporting requirements every year.
+[00:07:26] Typically you will have to file a return called Form 990 or if you're deemed to be a private foundation, form 990 PF, or if you're engaging in enough business that the government says that's unrelated business income, that's not in furtherance of your exempt purposes, you gotta file a 990T and report that and take it into income and pay income tax on it.
+[00:07:49] So there are a lot of technicalities here.
+[00:07:52] You may have to file with your state's Attorney General as some exempt entities have to do in California.
+[00:08:02] You open your records to public review and there are severe sanctions for misbehavior.
+[00:08:11] Let me give you just a little hint of some of the technicalities you get into when you embark on a tax-exempt entity.
+[00:08:19] For example, just as an example, how do you handle tax-deductible gifts?
+[00:08:24] Well, the donor under Section 170 of the Code can deduct those on his or her Schedule A as a charitable deduction to you.
+[00:08:33] And gifts by check to you, which will frequently come in real late in the year, are deemed to have been made when the donor signs the check and puts it in the mail.
+[00:08:45] And oftentimes, they'll do that late in the day on December 31.
+[00:08:50] You then have to issue a receipt.
+[00:08:54] Your receipt will be dated in the next year, but the donor will be seeking a deduction for the prior year.
+[00:09:00] You get into timing issues like that.
+[00:09:03] Gifts by check are ordinarily deemed made and deductible when the check is delivered or mailed to the charitable organization, regardless of when you receive it.
+[00:09:12] Same thing with a credit card deduction and donation.
+[00:09:17] How do you handle donations coming in to you?
+[00:09:24] Internal Revenue Code Section 501c3 and the Treasury regulations that interpret it require you, require you to provide a contemporaneous written acknowledgement of receipt of the gift.
+[00:09:40] Now when the gift is made on December 31 and you provide your contemporaneous receipt on January 2 of the next year, already you begin to see that there are some timing problems and issues there.
+[00:09:51] If somebody gives you over $250 in cash, you have to give a written receipt and you should put on that receipt Whether or not the donor received anything in response for it.
+[00:10:05] Sometimes people will send out little gifts.
+[00:10:07] You've got to account for that.
+[00:10:09] If you aren't doing that, if your donors are simply making donations to you, then you should put on there a notification that no goods or services were received by the donor except for intangible religious benefits.
+[00:10:23] Be sure the notation's on the receipt.
+[00:10:25] If your donors don't get that receipt, there's a time bomb ticking.
+[00:10:30] About a year later when they come under audit or 2 years, they're going to come back to you and say, where's the receipt I was supposed to get and why isn't that notation on there?
+[00:10:38] And you're liable to have some very unhappy people out there.
+[00:10:41] So record keeping requirements are extremely important.
+[00:10:46] Gifts under $250 don't require that.
+[00:10:49] And if people aggregate gifts that ultimately add up to over $250 but no single gift is that large, you don't have to provide a receipt.
+[00:11:00] A receipt.
+[00:11:02] If they give you a gift of property in excess of $5, 000, they have to have it appraised by a qualified appraiser in order to enjoy a tax deduction.
+[00:11:12] You are not and should not assume the responsibility of valuing that property.
+[00:11:18] That is not your role, you're sticking your neck out to do it.
+[00:11:21] Okay, just an example of some of the record-keeping issues that you face when you go into partnership with Uncle Sam in a tax-exempt entity.
+[00:11:30] So, point number 1 of what we want to say this morning is you make the decision.
+[00:11:34] Do I want to do this or don't I want to do it?
+[00:11:37] And as I'll be pointing out in my presentation this afternoon, back when the leaders of the 9 largest banks in America were summoned to the office of the Secretary of the Treasury, they were told, we will be handing you billions of dollars and we will be buying stock in your bank.
+[00:11:56] Some of the bankers said, we don't want it.
+[00:11:59] And Secretary of the Treasury said, that's tough.
+[00:12:02] You're going to sign the document.
+[00:12:04] And all 9 of them did.
+[00:12:07] Sometimes you don't have a choice as to whether to get involved with Uncle Sam.
+[00:12:12] Here you do and make that decision wisely.
+[00:12:14] Is this the type, are the advantages here sufficient to overcome the disadvantages?
+[00:12:20] That's a decision only you can make.
+[00:12:23] Point number 2, how do you get 1 of these things started?
+[00:12:26] How do you form a tax exempt entity?
+[00:12:31] This morning I'm going to be discussing just 1 way to do it.
+[00:12:34] You can do it as a sole proprietorship, as an LLC, as some sort of lesser entity than a corporation.
+[00:12:43] I'm going to discuss and recommend using the corporate form for simplification of our presentation, plus I think it's the better way to go.
+[00:12:50] It's the more formalized way to go.
+[00:12:52] So you form a corporation, or as 1 of my clients came in 1 day years ago, said, I want to form an incorporation.
+[00:13:00] Well, what's the very first thing you do?
+[00:13:03] Now, let me find out just how, I don't want to talk down to you.
+[00:13:06] I don't want to say things you already know.
+[00:13:08] What's the first thing you do when you form a corporation?
+[00:13:10] What's the first decision you make?
+[00:13:12] Huh?
+[00:13:14] You got to decide what you're going to call it.
+[00:13:16] Okay?
+[00:13:17] You select a name.
+[00:13:20] Then do you just happily put that name into a whole complex structure called corporate articles, your corporate charter, and send it off to the Secretary of State?
+[00:13:30] No you don't, because somebody else might have got there ahead of you with that name.
+[00:13:36] If for example you decide here is how I'm going to help the Lord's work.
+[00:13:40] I'm going to form the foundation for the preservation of health through the gluten burger diet.
+[00:13:47] End of quote.
+[00:13:47] That's the name of your corporation.
+[00:13:49] What if just 2 weeks before somebody else got the same idea and you go to register your corporation and there are the things that's already formed in somebody else's name, Foundation for the Preservation of Health through the gluten burger diet.
+[00:14:02] You inquire of the Secretary of State, you reserve a name in advance so you know it's good, and be real careful that you don't intentionally or unintentionally infringe on the intellectual property of somebody else.
+[00:14:17] For example, using somebody else's name in your title that may be subject to prior rights, either copyright or other commercial rights.
+[00:14:27] I think we're all aware that the Adventist Church has subjected the term Seventh-day Adventist and reasonable derivatives thereof to copyright protection and to use that term may run you afoul of other issues which you would just as soon avoid.
+[00:14:44] So as You choose your name, choose it carefully, don't unintentionally step on a pre-existing proprietary name.
+[00:14:52] Number 2, you've got to select an agent for service of process.
+[00:14:56] A corporation is not a living, breathing person.
+[00:14:59] You can't find the thing, it just exists in the records of your state's secretary of state.
+[00:15:05] So most states, if not all, require that when you form 1, you designate a living person on whom anybody who wants to sue you can serve, basically summons and complain in a lawsuit.
+[00:15:17] So you've got to designate a person as the designated agent for service of process.
+[00:15:24] Number 3, draft your articles of incorporation.
+[00:15:31] And let me tell you how not to do it.
+[00:15:34] Don't decide you're going to form a charitable organization, but you'll want to save a little bit of money in lawyer and accounting fees.
+[00:15:43] So you say to yourself, wait a second, Didn't Archie several years ago form a tax-exempt entity called the Foundation for the Preservation of Health through the Gluten Burger Diet?
+[00:15:54] Yeah, it comes to me that he did.
+[00:15:56] Well, let's call Archie, let's get a copy of his Articles of Incorporation, have him copy them, send them over to us, and we'll just scratch out what doesn't apply to us and put our name in.
+[00:16:08] Don't do it.
+[00:16:10] Do this thing right.
+[00:16:13] Draft your articles, have them drafted competently by somebody who knows how to do it, because if you mess this up, what's going to happen?
+[00:16:22] A lot of people say, well, I want to do something for the Lord, I want to do something very special, I want to form a tax-exempt entity, and then they do things in such a slipshod way that the unintended result of all of their efforts is to bring discredit on the work of God rather than credit, if you wind up with a tangled mess that it takes several lawyers to untangle, You haven't brought credit on anybody and the real risk here is you've taken donor's money and you've basically dissipated it in mismanagement.
+[00:16:54] Now we'll get to the rights and liabilities of that in a few minutes.
+[00:16:58] Get this thing done right for the small amount that it costs you to get your articles drafted properly, do so, this is not a legal Zoom type of enterprise.
+[00:17:10] It needs to be looked at specifically.
+[00:17:13] The purposes for which you're forming this corporation will be highly specific to you, to your ideas of spreading the gospel, the ways in which you do that, the services you will be providing, all of these are highly specific.
+[00:17:27] They don't lend themselves to cookie cutter reproduction.
+[00:17:33] Now here's something else you need to be aware of.
+[00:17:35] In the old days, you could get what's called an advance ruling from the IRS.
+[00:17:42] You would send your whole package in, you would apply for tax exempt status, they would issue an advance ruling, which is good typically back in those days for a year, okay?
+[00:17:54] At the end of which time, you have to take further affirmative steps to be sure that the IRS still considers you to be the entity that they gave you the advance ruling on.
+[00:18:05] I can't tell you how many times I've looked in minute books, all I found were the articles, sometimes certified, sometimes not even certified by the Secretary of State.
+[00:18:16] A copy of their Form 1023, maybe, if they can find it in their file, that's the application by which you seek tax exemption.
+[00:18:24] And a copy of the initial determination letter, an advance ruling from the IRS saying that for the next 12 months we consider you to be tax exempt.
+[00:18:33] And 5 years have gone by, there is not a single entry in there for board minutes, no annual reporting, no nothing.
+[00:18:41] It is as if people think that when they got that advance ruling it was like Tetzel's indulgence.
+[00:18:48] When the money dropped in the chest, your soul flew free.
+[00:18:52] Well, it doesn't work that way.
+[00:18:54] If you're going to do this, do it right.
+[00:18:58] Get yourself a checklist, which we're going to be going through this morning and follow it religiously.
+[00:19:03] You gals in the audience wouldn't presume to put a dinner together without following the recipe carefully and getting it right and if you don't the result shows up in embarrassing reality on your dinner table.
+[00:19:15] You don't want to take that chance so you do it right.
+[00:19:17] We need to do the same thing when we're going through the process of forming 1 of these tax exempt entities.
+[00:19:23] So draft your articles of incorporation, get competent help, and then what's the next thing you do?
+[00:19:30] Please.
+[00:19:31] You said previously you could get an advance ruling letter, is that no longer the case?
+[00:19:35] That's no longer the case.
+[00:19:36] You do not get advance rulings anymore.
+[00:19:38] We'll talk about that in a moment.
+[00:19:39] The question was previously you could get an advance ruling, is that no longer the case?
+[00:19:44] And the IRS has promulgated a new Treasury regulation which leaves a room open for a lot of concern about during that period from when you file your application for exemption to when you get some kind of ruling from the service, what about the donations made to you?
+[00:20:00] There's kind of a hiatus there.
+[00:20:02] There's room for concern.
+[00:20:03] I am inclined to think that, you know, rationality will prevail and people who in all honesty and good faith make donations to somebody who's properly filed an application for exemption will probably have those honored on their tax return but but there's a little bit of uncertainty with respect to that.
+[00:20:21] Okay so you made a decision you're going to incorporate, you draft your articles of incorporation, you do that correctly, they're tailored for your intended purpose for the intended services you will provide, what's the next thing you do?
+[00:20:38] Pardon?
+[00:20:39] File them!
+[00:20:40] Send them typically to your Secretary of State in whatever jurisdiction you're located.
+[00:20:46] And when you file them, what are you going to ask for?
+[00:20:50] You're going to, in California they'll provide free of charge up to 2 certified copies.
+[00:20:56] You are going to send along a little extra check and say, Mr.
+[00:20:59] Or Ms.
+[00:21:00] Secretary of State, send me 4 or 5 certified copies of my articles, 1 of which is going to go where?
+[00:21:11] In your minute book.
+[00:21:14] In your minute book.
+[00:21:16] Another 1 you'll probably need for your non-profit mailing permit.
+[00:21:21] Okay?
+[00:21:23] Another 1 you'll probably need for any local licenses or permits.
+[00:21:28] Another 1 you will probably need for any local tax exemption.
+[00:21:31] In California we have the franchise tax board.
+[00:21:34] You're going to want to be able to prove not only to the federal government but to your state that you're tax exempt.
+[00:21:40] You're going to be wanting to do what?
+[00:21:42] Open a bank account and the bank will probably want to see certified articles.
+[00:21:51] So you'll need several copies of that thing and just do so up front.
+[00:21:54] You can always go back and get them later but that takes probably from 2 to 4 weeks depending on how slowly people work.
+[00:22:02] In California with, you know, with state officials working on IOUs for a while, it got a little slow getting things, particularly if, as Governor Schwarzenegger has done, the people to whom you're asking for these services are furloughed from 1 to 4 days a month.
+[00:22:19] So do it up front.
+[00:22:21] Send a little extra money, get your extra certified copies, you don't have to go back, do it later and wait.
+[00:22:28] All right, you've got your minute book, You have your certified articles of incorporation.
+[00:22:33] What's the next thing you just might want?
+[00:22:35] What's the next document you might want for your organization?
+[00:22:39] A set of bylaws because those are the governing blueprint for how you're going to do business.
+[00:22:46] Get a professional to draft them.
+[00:22:48] Once again, this ain't legal Zoom.
+[00:22:50] You have a specific idea that you're going to use in the Lord's work.
+[00:22:54] You have very specific applications of what you're going to be using the law to accomplish.
+[00:23:00] Get your bylaws done properly.
+[00:23:03] Put a copy in the minute book.
+[00:23:06] You will want to select a tax year and a method of accounting.
+[00:23:10] Very important, don't forget to do that.
+[00:23:13] Now you say, method of accounting, tax year, we're tax-exempt, aren't we?
+[00:23:17] Sure, But every year you've got to file, even as a tax exempt organization, you have got to file a return called Form 990.
+[00:23:34] That's if you're lucky.
+[00:23:35] That's if the service determines you're a public charity as opposed to a private foundation.
+[00:23:40] We'll get to that in a second.
+[00:23:42] You wind up being a private foundation, you'll have to file a 990 PF.
+[00:23:49] And if you fall into another gopher hole and you engage in business beyond the scope of your exempt purpose and you develop unrelated business income, you've got to file a Form 990-T.
+[00:24:03] Okay?
+[00:24:05] So you will have to determine a fiscal year.
+[00:24:08] You're going to have to determine an accounting method.
+[00:24:12] And all of that is up front.
+[00:24:15] All of that's going to wind up where?
+[00:24:18] In the minutes of the first meeting of your board of directors.
+[00:24:26] You will also have to secure a what?
+[00:24:30] Employer ID number, EIN.
+[00:24:36] You've got to secure an employer ID number even if your organization is very small and for the moment you don't intend to employ anybody.
+[00:24:46] Why do you need an EIN?
+[00:24:48] Because that becomes the number by which the IRS recognizes your organization.
+[00:24:53] If you don't have a number, and this in today's tax society, it don't exist.
+[00:24:59] You can send your name into the IRS.
+[00:25:01] The first thing they respond with is, what is your social security number?
+[00:25:05] What's your taxpayer identification number?
+[00:25:07] In the case of an entity, they want an employer ID number and you apply for that on IRS form SS4.
+[00:25:17] Okay?
+[00:25:18] Very easy to do online.
+[00:25:20] You can do it online, you can do it over the telephone, but don't neglect to do it because if you neglect to do it and then you fill out your application for tax exemption, there's going to be 1 big huge hole on the first page of form 1023 that has to be filled in before you can file it.
+[00:25:37] So you got to get your EIN.
+[00:25:40] Alright, what's another thing you might want to do early on Once you have formed your tax exempt entity, you'll want to apply for tax exemption not only from the federal government, but if your local state has income tax, you want also to be exempt from that.
+[00:25:58] So you'll want to apply for state income tax exemption.
+[00:26:02] Often states will, you know, honor a federal determination.
+[00:26:06] You file with them a copy of your determination letter by the federal government.
+[00:26:11] Other housekeeping details to do business.
+[00:26:15] You may want to have an office, a local municipality may require you to have a local license or permit to do that, file for that.
+[00:26:23] And some states, as in California, say that if you are deemed to be a public benefit corporation, which is what you're hoping to be, you also have to file with the state attorney general so he or she is aware you're out there and standing now as an exempt, tax-exempt entity in the status of kind of a trustee of funds for somebody out there in the public for whom you are the benefactor.
+[00:26:57] Okay?
+[00:26:59] Public benefit is what you want to try to convince the IRS you are.
+[00:27:03] If you fail there, they will deem that you're a private foundation and you run afoul of a whole lot of issues like a 2% annual excise tax you've got to pay and a lot of returns you've got to file and a lot of very, very specific regulations that you otherwise wouldn't have to encounter if you're deemed to be public benefit.
+[00:27:23] So let's summarize up till now.
+[00:27:26] Question, sir?
+[00:27:27] When you say public benefit, does that mean?
+[00:27:31] Your question is basically, does public benefit mean public benefit within the United States?
+[00:27:36] And the answer is yes.
+[00:27:39] You can then be of benefit to populations overseas and entities overseas, but if you do not benefit a population within the United States, it becomes irrelevant for U.S.
+[00:27:53] Tax purposes.
+[00:27:56] Some public benefit corporations become conduits, you know, for sending funds overseas, but you do have to have an on-site domestic constituency.
+[00:28:05] Okay, so the point I'm making here is, is there just a little bit of detail here?
+[00:28:11] Now I've hit this very fast and very light.
+[00:28:15] What you have here doesn't begin to be a comprehensive checklist of all the things you have to do.
+[00:28:19] Do you understand that this is the type of thing where you need to stop, slow down, look at the checklist, look at what the law and the regulations require, do it right, or to put it in the vernacular on this 1, you want to measure twice and cut once.
+[00:28:36] Get it right the first time.
+[00:28:38] I can't tell you how many charitable entities that I have represented where corners were cut, where people simply were sloppy, the mindset seems to be, I'm doing the work of God.
+[00:28:51] I can't be bothered with this stuff.
+[00:28:53] And the problem is, you can't be bothered with it.
+[00:28:57] But sooner or later, Uncle Sam is perfectly capable of bothering you.
+[00:29:02] Now, stay ahead of the power curve, and you're going to find life a whole lot happier and a whole lot simpler.
+[00:29:07] OK, point number 1, do you want to do this?
+[00:29:09] If you do, point number 2, how do you do it?
+[00:29:11] How do you get it started?
+[00:29:12] This was a very quick trip through.
+[00:29:14] Now point Number 3, once you have your exempt entity filed with the Secretary of State so you have become something, a living, breathing organization out there recognized by the state, we've got to go through startup details.
+[00:29:31] What's next?
+[00:29:31] What would be the first thing you would want to do?
+[00:29:34] Well, you'd want to hold your first meeting of the Board of Directors.
+[00:29:38] Now, if the Articles of Incorporation don't specify the names of the directors, then the incorporators will have to meet to name them.
+[00:29:45] But you will need to have a board of directors who will then meet and here are the actions they'll want to take at your first meeting.
+[00:29:54] I'm going to run through this rapidly because we don't have a lot of time to dwell on it, but here are the actions that at your first meeting of the board of directors you'll want to consider.
+[00:30:04] Number 1, please.
+[00:30:05] How many members?
+[00:30:07] The question is how many members, and that will vary from state to state.
+[00:30:12] California, typically 3, but it'll vary from 1 jurisdiction to another.
+[00:30:16] All right, number 1, the board of directors will have to determine that the corporation is duly formed.
+[00:30:22] Well, the first thing they do is say, yeah, we're duly formed.
+[00:30:25] We accept the fact the corporation exists.
+[00:30:28] Number 2, they will want to record in the minutes of the corporation that the meeting is held, duly held, due to, pursuant to valid notice.
+[00:30:39] Meetings that are held without adequate notice under the Articles and Bylaws are invalid meetings.
+[00:30:45] They'll want to certainly record that a quorum was present.
+[00:30:50] They will want to approve any minutes of the meeting.
+[00:30:56] They should direct the filings already certified by the Secretary of State to become a part of the minute book.
+[00:31:04] In other words, the Board of Directors is now ratifying all this stuff that you have done, but in doing so, they have now created a set of minutes, your first organizational minutes, where any reviewer, IRS, or any critical onlooker can go back and say, yeah, this was done, this was done, this was done on this date by these people, pursuant to a meeting properly and validly called where a quorum was present.
+[00:31:30] Are you following me?
+[00:31:30] Is this making sense?
+[00:31:32] Alright.
+[00:31:35] The directors will adopt bylaws, a corporate seal, and they will go through a whole list of directorial resolutions.
+[00:31:45] Number 1, authorizing the opening of a bank account.
+[00:31:48] Okay?
+[00:31:48] Pretty important.
+[00:31:50] If you're not going to open a bank account, if you don't need to open a bank account, you didn't need to do all this stuff in the first place.
+[00:31:57] Because this is all about money, which is then going to be transferred into some viable project that will help people and in helping people help the work of God.
+[00:32:08] Okay?
+[00:32:09] So you'll want to open a bank account.
+[00:32:11] You'll want to select accountants.
+[00:32:14] We work really closely with the public accounting community.
+[00:32:17] My son is not only a tax attorney but is a CPA and I we just work hand in glove with the public accounting community.
+[00:32:25] Very important you get a qualified trained professional on this thing.
+[00:32:32] I strongly recommend against TurboTax.
+[00:32:34] It didn't work for Geithner.
+[00:32:36] Okay?
+[00:32:37] It probably, I'm not putting down on the product, but I'm saying in in organizing a tax-exempt entity, it's more complex than maybe doing your own income tax.
+[00:32:47] You'll want to establish an accounting year.
+[00:32:49] The director should pass a resolution with respect to that.
+[00:32:53] They should resolve authorizing you to apply for an employer ID number.
+[00:32:57] They should authorize your maintaining books and records.
+[00:33:02] They should authorize the corporations paying for its startup expenses.
+[00:33:08] Because you will have encountered some with paid professionals, and until a director's authorized payment, It's not proper to take money out of the corporate bank account to pay for that stuff.
+[00:33:21] And then you probably, if you're going to have employees, will want to register.
+[00:33:25] They should authorize your registering with your state's employment development department.
+[00:33:31] Okay?
+[00:33:33] And you just might want to secure a non-profit mailing permit.
+[00:33:38] All of that stuff, if it's in your minute books, looks business-like.
+[00:33:42] You know when the action was taken.
+[00:33:43] You have authority for taking the action.
+[00:33:46] You have avoided what?
+[00:33:48] You've avoided the problem later of an auditor coming in and saying, well you did this, this, and this, Mr.
+[00:33:53] President of, you know, Gluten Burger Inc.
+[00:33:56] Foundation.
+[00:33:59] But where's your authority?
+[00:34:02] By the way, you paid your son as an independent contractor for doing the following things for the foundation.
+[00:34:12] Where's your authority?
+[00:34:14] Did the board vote on this?
+[00:34:16] Did they review it?
+[00:34:17] Were they made aware of the relationship between you and your son?
+[00:34:21] Did they explore the possibility of getting a better deal from a non-related party?
+[00:34:25] Do you understand the kind of vortex you can get sucked into if you don't have record keeping that shows you went through this thing item by item, the board made intelligent informed decisions.
+[00:34:38] Okay?
+[00:34:39] Any questions on that?
+[00:34:40] Am I making myself reasonably clear?
+[00:34:42] Yes, what we're trying to do is navigate you through the minefield so you don't step on 1 of these things.
+[00:34:48] Okay.
+[00:34:50] Yes, sir?
+[00:34:52] It is very clear that you can go to 419.
+[00:34:55] Yeah, some of the things that the directors should memorialize.
+[00:35:00] And I recognize I'm talking fast because I'm also looking at my clock.
+[00:35:04] Nothing makes me more nervous than to be trying a case in court and as I'm trying the case, the judge is writing down and looking up at the clock, okay, because I know and she knows that the case was, you know, to have ended by a certain time and so I'm kind of hurrying in order to make the time.
+[00:35:21] But let's go over that real quickly here.
+[00:35:23] Resolutions the director should adopt.
+[00:35:26] Authorizing, actually ratifying the filing of the articles with the Secretary of State.
+[00:35:32] Okay?
+[00:35:33] Bylaws, they should adopt those.
+[00:35:38] Bank accounts, authorize the opening of those.
+[00:35:43] Select your paid professionals, accountants and legal counsel.
+[00:35:49] Establish an accounting year, which typically probably will be a calendar year, but it may be different.
+[00:35:57] Secure your employer ID number.
+[00:36:04] Authorize startup expenses.
+[00:36:07] You will have hopefully hired some competent professional to help put this together for you.
+[00:36:12] He or she deserves to be paid.
+[00:36:14] That, however, should be authorized by the Board of Directors, as should every other major issue.
+[00:36:20] Register with your state's Employment Development Department.
+[00:36:25] Secure a non-profit mailing permit.
+[00:36:31] 1 other that I didn't mention earlier is determine a formal address for the principal office.
+[00:36:42] Now, all of this could sound terminally silly if we step back 10 yards and recognize that an awful lot of this is going to be happening around the kitchen table.
+[00:36:51] Okay?
+[00:36:54] A lot of these foundations when they get started are very informal, very small, and therein lies the risk because the board of directors may be dad, mom, and junior.
+[00:37:05] And we'll get to form 1023 in just a few minutes when they ask you, are you, is your board of directors all related?
+[00:37:14] The IRS, by the way, has an enforcement campaign ongoing now because a lot of abuses have taken place in the name of tax exempt organizations.
+[00:37:24] People have used tax exempts in order to take private money and somehow recirculate it for private benefit.
+[00:37:30] The service just hates that.
+[00:37:32] They're looking at it with a magnifying glass.
+[00:37:35] That's why form 1023 asks a lot of embarrassing questions, including when you hire your top 5 people, anybody earning over $50, 000 a year, did you do a community study to determine whether their salaries are even reasonable in Comparison with the kind of salaries other people in like positions in the community are earning Services really tightening up on using these things for what is called private inurement.
+[00:38:02] That is taking tax-exempt money and somehow carefully filtering that thing back into somebody's private hands.
+[00:38:10] Okay, enough said on that for the moment.
+[00:38:13] Board of Directors will Also, let me continue in response to your question, we're moving forward prospectively, elect a chairman of the board, that makes sense, and a president, or both, you know, it's and or, a secretary and a chief financial officer.
+[00:38:33] And finally, they will authorize the doing of what?
+[00:38:40] Applying for tax-exempt status.
+[00:38:45] Because you ain't there yet.
+[00:38:47] Just because you're non-profit doesn't mean you're recognizably tax exempt.
+[00:38:52] In today's society, a lot of for-profits are also non-profit.
+[00:38:56] You following me?
+[00:38:58] Just because you filed articles with the Secretary of State that says, we're a non-profit, no part of the proceeds of this foundation shall be applied to private endowment.
+[00:39:08] You go through all of the boilerplate language required by 501c3 and the regs and then you get that thing filed.
+[00:39:14] Are you now exempt, a tax exempt?
+[00:39:16] No, you're not.
+[00:39:17] What do you have to do next?
+[00:39:19] Please, question.
+[00:39:29] You don't have to have 3 separate, but president and secretary typically have to be 2 different people.
+[00:39:35] Okay?
+[00:39:35] And again, I'm giving you California law.
+[00:39:37] And the question was basically if you have 3 people, can 1 person serve, you know, in the various capacities, president, CFO, secretary.
+[00:39:46] In California, the secretary should be a separate and discreet individual.
+[00:39:56] Okay.
+[00:39:57] Let me very, very quickly talk about the liabilities of directors.
+[00:40:02] Here's where you can get hurt.
+[00:40:07] Typically a director of a nonprofit corporation has to act in what he or she believes to be the best interests of the corporation, including reasonable inquiry that an ordinarily prudent person in a like position would use.
+[00:40:26] Period.
+[00:40:27] End of quote.
+[00:40:28] That's the nuclear option.
+[00:40:30] What have I just said?
+[00:40:32] What I've said is that the law has created a standard for you as the director of a non-profit corporation of a tax-exempt entity.
+[00:40:40] That anybody can Monday morning quarterback later.
+[00:40:46] That's my wife's phone by the way.
+[00:40:48] We will discuss this at further detail later on.
+[00:40:55] And wouldn't you know, she answered the thing.
+[00:41:04] Alright, The reasonable prudent person standard is nothing more than a court with the luxury of looking backward at everything you did.
+[00:41:13] The court can say, well, under those circumstances, we would have done the following.
+[00:41:18] When under the gun, you might not have met that standard.
+[00:41:21] There's the risk you run.
+[00:41:23] The reasonable prudent standard is 1 that you're required to operate under as a director of a non-profit.
+[00:41:30] Those are fateful words because they allow an awful lot of second guessing of what's going on there.
+[00:41:37] I 1 time sat on the board of a very, very large non-profit corporation where management was stealing from it.
+[00:41:45] I could see it, I could smell it, you lift the lid, the thing stank.
+[00:41:49] I could not get the board to take action on that thing.
+[00:41:52] I tried everything I could until the IRS came along and said, we found out about it and your tax exemption is now at issue.
+[00:42:01] And I fought like a tiger to keep that entity from losing its exemption.
+[00:42:09] The guy that was stealing went to federal prison and after that he went to state prison.
+[00:42:15] Now do you suppose under those circumstances there can be officer and director liability?
+[00:42:20] You bet your life.
+[00:42:22] We saved that 1, but you can't always save them.
+[00:42:25] Okay, so, you've got to be very, very careful as an officer and director that you act in good faith and you do the things that are necessary, and as you make your decisions, as you memorialize this stuff in the minute book, think to yourself, if I were looking at this thing from the outside, from the luxury of the future, and anything goes wrong here, have my actions been reasonable, prudent, have I reasonably inquired if I were sitting in judgment on myself as a separate and apart individual, how would I judge my behavior?
+[00:43:01] That suggests you just might want to have insurance.
+[00:43:04] So another action that the board might take would be to authorize, at the very least, commercial general liability insurance.
+[00:43:14] You probably would also want to have coverages for the employees.
+[00:43:18] If you're going to have employees, you'll want to have workers' comp coverage.
+[00:43:21] Most states will require that.
+[00:43:24] You might seriously want to consider getting directors and officers' liability coverage that would cover you for claims we just talked about in the moments preceding here.
+[00:43:36] And you might also want to have professional liability insurance if, for example, you're a clinic and you're doing any kind of hands-on procedure.
+[00:43:44] You're doing massage, you're doing diabetic testing.
+[00:43:49] So there's a finger prick.
+[00:43:51] Be sure that you have licensed people doing this kind of thing, and it would be very, very wise for you to have professional liability insurance in case 1 of the individuals whom under the corporate charter you exist to benefit doesn't later come back and say I was feeling great till I went in there and that gal put her hands on me and I've been walking crooked ever since.
+[00:44:15] Okay?
+[00:44:17] Professional liability insurance.
+[00:44:19] A good idea for the board to adopt that.
+[00:44:22] Be aware that there is a federal law called the Volunteer Protection Act of 1997.
+[00:44:27] You'll find it in 42 U.S.
+[00:44:29] Code 14-501 and following where there is limited federal protection for volunteers who are providing services to a non-profit entity and it's kind of limited to the following circumstances.
+[00:44:43] If the volunteer was acting within the scope of his or her responsibilities.
+[00:44:48] They're very easy to later go back and say, well you stepped outside the scope of your responsibilities.
+[00:44:54] But if you're acting within the scope of your responsibilities, the Volunteer Protection Act helps.
+[00:44:59] If the volunteer held an irrequisite license or certification, as for example a phlebotomist, When you're doing diabetic testing, you need to have a licensed individual there doing those finger sticks.
+[00:45:08] That will help to protect you under the Voluntary Protection Act of 97.
+[00:45:14] You've got to be really sure the damage to the corporation or public did not result from willful or criminal misconduct, gross negligent, reckless misconduct, or conscious flagrant indifference to the rights and safety of the individual involved.
+[00:45:29] That's what the code section says.
+[00:45:31] And if I'm a plaintiff's lawyer, that's the first thing I'm going to allege in my lawsuit that you didn't do.
+[00:45:38] It's easy.
+[00:45:39] All you need is a couple hundred dollars for a filing fee.
+[00:45:41] You can file these lawsuits easy.
+[00:45:43] And 1 of the early allegations in the lawsuit would be on or about a certain date.
+[00:45:48] The plaintiff was injured by so and so corporation and their employees who operated with willful, gross negligent, misconduct, and a conscious flagrant indifference to the rights and safety of the plaintiff.
+[00:46:02] Now you're defending a lawsuit where you may be, you know, at least pled out of the umbrella of protection of the Volunteer Protection Act of 1997.
+[00:46:11] So all I'm saying is it's there, it's designed to kind of make it safer to be a volunteer but it has holes in it.
+[00:46:18] And it doesn't cover the operation of a motor vehicle, so if you're a volunteer for a tax exempt and you have a traffic accident, you're not protected.
+[00:46:29] Okay, let's move on very quickly looking at the time.
+[00:46:32] Record keeping and reporting requirements.
+[00:46:36] We've talked about the importance of having good records.
+[00:46:41] Especially keep your financial records real clear.
+[00:46:46] Terribly important that you do that.
+[00:46:48] If you're ever audited, if your tax exempt is audited, you're going to want to have financial records that are clear that don't require a lot of embarrassing explanation.
+[00:47:04] Yes, sir.
+[00:47:10] Receipts for donations are sometimes done by email.
+[00:47:13] It can be printed out on the other end easily enough and the timing is now conveniently subject to verification because of your email records.
+[00:47:23] So, yes, I see no problem in issuing receipts by email.
+[00:47:27] We're moving to that now.
+[00:47:29] We're moving rapidly into an era in which people can effectively wind up signing documents without meaning to.
+[00:47:36] Simply by responding to an inquiry, for example, about a contract, and you sign off on that thing and hit send and you may have been deemed to have issued an electronic signature that would validate an otherwise invalid unenforceable oral contract.
+[00:47:56] Be really careful.
+[00:47:57] That's a whole different arena we're talking about.
+[00:48:01] But yeah, we're moving into an era in which you can easily make that mistake.
+[00:48:05] All right.
+[00:48:07] Yes?
+[00:48:08] The receipts, you mentioned the timing.
+[00:48:10] What is the timing between the time someone gives a gift and you have to send a receipt?
+[00:48:15] Reasonable time.
+[00:48:16] The question is how soon do you have to send a receipt after somebody sends you a gift?
+[00:48:21] And if it's over $250, you have to do so within a reasonable time.
+[00:48:26] Commercially reasonable time would probably deem that to be within 2 weeks.
+[00:48:29] I wouldn't make it more than a month.
+[00:48:31] And you have some very upset donors if you exceed that period of time.
+[00:48:35] Yes.
+[00:48:37] All right, let's talk about now applying for exemption.
+[00:48:39] We're going to have to really scoot through this, but point number 4.
+[00:48:43] Number 1, we've made the decision whether to go or not go with the tax exempt, we decided we're going to apply.
+[00:48:48] Number 2, we formed the thing.
+[00:48:50] Number 3, what we've just been talking about is your start-up evolution, the things you've got to do.
+[00:48:56] Now, let's talk about applying for an exemption.
+[00:49:00] Nonprofit status does not automatically ensure an exemption.
+[00:49:05] You have to affirmatively apply for it.
+[00:49:08] And here is how you do it.
+[00:49:10] There is Form 1023.
+[00:49:15] All 26 pages of it, plus a checklist.
+[00:49:20] I'm going to run through a little bit of this because I want to emphasize on you how seriously the service takes this stuff and how concerned they are that tax-exempt entities might be misused for personal benefit.
+[00:49:32] Form 1023 ought to be done by a qualified tax professional.
+[00:49:40] You will have to list the primary contact person, officer, director, or trustee who will be signing this thing under penalty of perjury.
+[00:49:51] You are making representations to the government under penalty of perjury, you better get it right.
+[00:49:57] Bear in mind that's where Martha Stewart went bad.
+[00:50:03] If she'd come out and said, sure I did it and I recommend everybody else do it, she might not have gone to federal prison, but when she tried to play it cute with respect to truth or lack thereof, with respect to the federal government, you get into real trouble.
+[00:50:17] You've got to list your website.
+[00:50:19] They assume you will have some.
+[00:50:21] It is an optional requirement.
+[00:50:23] Your email address is optional.
+[00:50:25] Your website is not.
+[00:50:26] You are assumed to have a website.
+[00:50:28] You have to list it there.
+[00:50:30] You have to give a narrative of your activities.
+[00:50:32] You have to tell the government, here's what we propose to do.
+[00:50:36] Here is the population group we propose to benefit.
+[00:50:41] Here are the people we're gathering together and their expertise that can deliver the goods in a way that justifies a tax exemption.
+[00:50:50] They don't even give you room to write it here in Part 4, they just tell you what to write.
+[00:50:54] They assume you will attach a lengthy narrative of what it is exactly you propose to do.
+[00:51:02] And then part 5 gets really charming.
+[00:51:07] Compensation and other financial arrangements with your officers, directors, trustees, employees, and independent contractors.
+[00:51:16] Listen to question 1A.
+[00:51:18] List the names, titles, and mailing addresses of all of your officers, directors, and trustees.
+[00:51:24] For each person, list their total annual compensation.
+[00:51:29] What's the IRS worrying about here?
+[00:51:31] Let me diagram it for you if I can find an eraser.
+[00:51:41] Yeah, let's diagram it.
+[00:51:51] Here is the donor as the IRS conceives him to be.
+[00:51:57] Okay, the proverbial fat cat.
+[00:52:03] He gives money to the exempt organization, which is nominally designed to benefit a population group.
+[00:52:18] And the larger the better.
+[00:52:22] The service prefers to see a large population group benefited by this.
+[00:52:28] What they're concerned about is some of that money comes out to guess who?
+[00:52:37] This guy's daughter who has taken on as an employee for a hundred and 50000 a year.
+[00:52:45] Let's give her some hair.
+[00:52:46] Okay.
+[00:52:50] Who then hires her son for $80, 000 a year.
+[00:53:03] Who also hires her mother for a substantial sum, who contracts with him, who's say just ABC, a building contractor, to engage in building projects, for example, the new office for the exempt organization.
+[00:53:27] This is what the service is concerned about, Money flowing from a private party to a nominally exempt entity and then trickling back through various means, either to the donor or to unintended improper beneficiaries.
+[00:53:46] Now with that little drawing in mind, let's go through some of the questions.
+[00:53:51] They got 4 whole pages of this stuff in Form 1023.
+[00:53:56] First 1 is listing the names of the officers, directors, and trustees.
+[00:54:00] Item B in Part 5.
+[00:54:02] List the names, titles, and mailing addresses of each of your 5 highest compensated employees receiving more than $50, 000 per year.
+[00:54:12] And $50, 000 ain't that much anymore.
+[00:54:17] Item C, List the names, business, and mailing addresses of your 5 highest compensated independent contractors who will receive more than $50, 000 a year.
+[00:54:32] Now listen to the follow-up questions.
+[00:54:36] Are any of your officers, directors, or trustees related to each other through family or business relationships?
+[00:54:47] That's what we're drawing here.
+[00:54:52] If yes, identify the individuals and the relationships.
+[00:54:57] Question B, do you have a business relationship with any of your officers, directors, or trustees other than through their position as an officer, director, or trustee.
+[00:55:07] In other words, does this guy have a partner?
+[00:55:10] Let me draw it for you and we'll do it in another color here.
+[00:55:15] This guy's got a partner, also conceived by the IRS as being a fat cat, okay, who is in some way going to benefit from the exempt entity.
+[00:55:30] See, this is A and B partnership.
+[00:55:35] And the partner here now benefits.
+[00:55:38] He's not a family member so he doesn't have to be disclosed as a relative, but the question's entitled to poke into that area of potential abuse.
+[00:55:46] You got a business relationship with any of these people.
+[00:55:53] Are any of your officers, directors, or trustees related to your highest compensated employees?
+[00:56:00] You see 1 by 1 doors slamming shut here through which we could play little games and used to play games with the IRS.
+[00:56:08] And this thing is the subject of a national enforcement campaign.
+[00:56:12] They're looking for this kind of thing.
+[00:56:14] Yes, sir.
+[00:56:15] Under what circumstances do we fill this out?
+[00:56:20] Under what circumstances do what?
+[00:56:23] To fill this.
+[00:56:25] You typically fill it out more than once.
+[00:56:29] You typically fill it out once unless you change the purpose for your organization or the way you operate it.
+[00:56:38] If you fill this thing out and give the IRS a profile and you say, this is who we are, this is what we're going to do.
+[00:56:46] We're in the business of providing massage services for people suffering from fibromyalgia and it's free.
+[00:56:53] You later decide you know there are a lot of kids in the inner city who need laptops and so you expand now from giving massage services to fibromyalgia victims to providing laptops for inner city kids, you've changed the purposes, the IRS will say you need to submit a new 1023, we've got a rule on it, change your purposes, change your mode of operation and the IRS can on their own motion revoke your tax exempt status.
+[00:57:21] Not that what you're doing in the new activity is bad, it's just different.
+[00:57:27] And they don't like to be surprised.
+[00:57:29] The IRS is very surprise adverse.
+[00:57:32] Yes, sir.
+[00:57:33] The key when you make the trade at the beginning is just put as many possible things in as possible.
+[00:57:37] Radio stations, schools, possible- Well, he has suggested that the way you get around this is basically rephrase my old college history professor's typical exam question, please explain the causes, events, and results of the universe.
+[00:57:54] Sounds real good until you get down to your narrative in which you're going to say how you do each of these things and the reviewer who reviews this thing at IRS Covington, Kentucky is going to say, okay, that is either a protester or he's playing games with us.
+[00:58:12] And back it comes.
+[00:58:14] Okay?
+[00:58:15] That's the likely result of that.
+[00:58:16] I don't mean to dwell on this extensively, but I just want you to get a feel for how snoopy, you know, Uncle Sam is getting with respect to this type of thing and the possible abuses that can occur.
+[00:58:29] And perhaps enough said on that.
+[00:58:31] On page 11, I'm sorry, page 12 is where you sign this thing.
+[00:58:40] Let's assume you're the incorporator, let's assume you're the 1 applying.
+[00:58:45] Just above your signature line it says, I declare under penalties of perjury, I am authorized to sign this application.
+[00:58:53] I have examined it and to the best of my knowledge, it is true, correct and complete.
+[00:59:01] And the next thing that appears there is your signature and the date.
+[00:59:07] Be careful because what you're signing is done under penalty of perjury.
+[00:59:11] They will hold you to it.
+[00:59:12] Okay, enough of Form 1023.
+[00:59:15] If you're curious about how complex this is, here are the instructions for the form, another 38 pages.
+[00:59:21] Together with, I think it's something like 12 pages of a suggested conflict of interest policy which you should adopt and which your board of directors is 1 of the initial meeting actions your board should take, they should adopt a conflict of interest policy designed to make this kind of thing impossible.
+[00:59:44] Let's move on very quickly because time is short.
+[00:59:48] We've talked about getting the exemption.
+[00:59:54] 1 thing you hope to do is to describe a scope of activities that benefits enough people that the IRS will see you as a public charity, public benefit corporation, as opposed to a private foundation.
+[01:00:10] 1 question, please.
+[01:00:12] I just wanted to ask you, the board says it's going to be a grassroots board, but how does the executive committee take on that?
+[01:00:19] The question basically is, can you delegate a lot of board discretion to an executive committee and the answer is of course you can.
+[01:00:29] Very proper that you do that but when the executive committee has made major decisions, I strongly urge at the very next board meeting, you go back, review, completely describe them, and ratify them.
+[01:00:43] That way nobody's neck is hanging out.
+[01:00:45] It's far better to ratify, And you can do this in retrospect.
+[01:00:48] Let me add 1 other thing with respect to this.
+[01:00:51] If you get behind, and it's easy to do, you get busy, you're understaffed, and you get behind on your board meetings and your board minutes, please, please don't go back and create them as if they had been made back then.
+[01:01:09] You know the easiest mistake to make there would be to do it on your computer, save it, And all the government has to do is capture your hard drive and say, wait a second, the date stamp on this thing is March of 2009 and you're purporting this to be board actions as of, you know, September 2006.
+[01:01:27] Now you're involved in creating fraudulent minutes.
+[01:01:31] What you want to do is instead ratify.
+[01:01:33] Say the following actions were taken in September of 2006, the board ratifies these as of 2009.
+[01:01:41] There are right ways and wrong ways to do things.
+[01:01:44] Please, You know, this ought to be self-evident.
+[01:01:47] What does the good book talk about in the 10 Commandments about the idea of being honest?
+[01:01:53] And everything we do, as was the case with Daniel, should be transparent as sunlight.
+[01:01:59] He rose to the top of 2 world empires, antagonistic empires.
+[01:02:04] He rose to the top of both partly because he was so transparently honest.
+[01:02:08] If he had to face death, he would gladly do it, but he wasn't giving up his principles.
+[01:02:12] And in doing the Lord's work, we ought to do it in the same way.
+[01:02:16] Some of these IRS regulations are onerous, they're time consuming, but the intent is to avoid misuse of the system and I think we can all respect that, even though sometimes we find it a little bit of a heavy yoke to bear.
+[01:02:31] I respect, I'm adverse to my counterparts in government, we go hammer and tongs in federal court, but I respect them, I know the job they have to do, I treat them with respect, and once we're not adverse to each other on a federal tax case, we're friends.
+[01:02:51] And you believe me, you get a lot further doing that.
+[01:02:54] When you call the IRS up and the word gets out in the service center, you're talking to Walt and you're talking, you know, whatever, whatever he says you can take it to the bank, it's true.
+[01:03:04] He's not gonna play games with you.
+[01:03:05] It's extremely important to have that relationship.
+[01:03:07] You can get a whole lot more for your clients when you do that than if you come across basically being dishonest.
+[01:03:13] So, just basic honesty is all I'm urging.
+[01:03:17] Okay, let's move on to 1 more area here as time is about to expire on us and that is the concept of unrelated business income.
+[01:03:28] It is very easy if you're engaging in any sort of commercial activity, to maybe step outside the bounds of what the IRS says is really related to your exempt purpose.
+[01:03:39] For, let me give you a very simple example.
+[01:03:41] Let's assume you're a museum.
+[01:03:44] You're a museum of Native American culture and art.
+[01:03:48] It is perfectly proper for you to sell from your museum store items of Native American manufacture, culture, art, and so forth, entirely related to your corporate purpose.
+[01:04:02] But if some of what you sell in your museum store are trinkets made in the People's Republic of China, even though they may have the word Navajo written across them, At some point when you're merely selling souvenirs, the IRS is going to say, wait a second, give us a break.
+[01:04:21] That is unrelated to your exempt purpose.
+[01:04:25] That is unrelated business income.
+[01:04:28] Okay?
+[01:04:29] Let's talk a little bit about that because if you engage in any commerce at all, it's very easy to fall into that trap.
+[01:04:35] That's another trap in the minefield.
+[01:04:37] There are 3 criteria under which your tax-exempt entity can be taxed, can be subject to income tax.
+[01:04:47] Number 1, you're engaging in something that's a trade or business.
+[01:04:53] For example, a hospital's pharmacy dispenses drugs.
+[01:04:59] That's a trade or business.
+[01:05:01] But is it unrelated business income?
+[01:05:03] Well, let's go on to step number 2.
+[01:05:06] The activity has to be regularly carried on.
+[01:05:11] Okay?
+[01:05:12] And number 3, it has to be not substantially related to your exempt function, to the charitable functions that you started up to do.
+[01:05:22] Alright, now, let's put some flesh on that skeleton.
+[01:05:25] We've created a skeleton here, let's put some flesh on it.
+[01:05:30] 1 of the strongest evidences of unrelated business income is a profit motive.
+[01:05:35] The selling, for example, of trinkets, nominally in the name of Native Americans, but having nothing to do with legitimate Native culture, that's clearly a profit motive.
+[01:05:45] Selling souvenirs is a profit motive.
+[01:05:47] Selling Native American genuine artifacts is obviously a legitimate extension of the culture you're seeking to make people aware of.
+[01:05:58] When you solicit somebody, VFW used to do this all the time, and sometimes I think some of our entities too too, they'll send out a little item and basically request a donation.
+[01:06:11] The value of the item that was given to the donor should be subtracted from the tax deductible balance.
+[01:06:20] If the item that you send out is worth a buck and you're asking for 5, then the donation really amounts to $4.
+[01:06:26] I think that's reasonably clear.
+[01:06:28] All right, regularly carried on.
+[01:06:32] The second item here as to whether your business is regularly carried on is simply the frequency and continuity with respect to which it's done.
+[01:06:41] And there are some examples here that are quite interesting.
+[01:06:44] There was a symphony orchestra that was tax-exempt and every year they'd have a benefit concert, be with you in just a moment, and they would have a concert book and so they would sell advertising in that but their efforts to sell this advertising went on all year long even though the concert only happened once a year and the IRS said the

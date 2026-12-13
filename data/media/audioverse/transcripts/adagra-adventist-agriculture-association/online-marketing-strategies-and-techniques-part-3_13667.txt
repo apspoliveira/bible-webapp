@@ -1,0 +1,457 @@
+[00:00:00] All right.
+[00:00:01] You're doing the research to identify those long tail keywords.
+[00:00:05] You take the keywords.
+[00:00:07] You create pages that are designed to attract traffic based on those keywords.
+[00:00:13] Then on that page that you're creating, you're going to have some type of action that will move people in further into your website and convert them into customers.
+[00:00:25] No, they are in your website.
+[00:00:27] In your website, yes.
+[00:00:29] And depending on what you do, and we'll talk a little bit about landing pages later on and probably be this afternoon before we get to it, but the landing pages will be stripped of all navigational elements where they only have 1 choice, to do the action you've asked them to do or to leave.
+[00:00:47] So these pages are not just sitting there doing nothing.
+[00:00:52] There's a specific strategy behind having them.
+[00:00:57] So that, because it doesn't do any good if somebody just comes and reads the page and goes away.
+[00:01:02] We want to convert them into a customer.
+[00:01:05] And all these pages are part of this space that you're talking about.
+[00:01:10] Yes, yes.
+[00:01:11] So let me get out of this Slideshow.
+[00:01:18] All right.
+[00:01:21] So the reason for the ominous music thing there was keyword research is when you are doing it professionally, It's time consuming.
+[00:01:33] I have a person on our staff that this is all she does, is keyword research.
+[00:01:39] And she spends 20 hours a week doing keyword research and she's able to manage about 1 client per week for me.
+[00:01:49] So she puts in 20 hours easily.
+[00:01:52] And we're talking about churches and school clients.
+[00:01:55] So this is not businesses.
+[00:01:58] So you would think that it's short and easy to do for something like a school.
+[00:02:04] But when we do the research, we're researching what's happening in your local area.
+[00:02:09] We're looking for local geographical nicknames for areas.
+[00:02:16] There's a place where we had the little micro farm in Washington, little town in Idaho across the river, and everybody just called it orchards.
+[00:02:33] There were a lot of orchards up in there but that's where what everybody called it.
+[00:02:36] It's not on the map or of course it may be by now that was 30 years ago but it was it was just orchards.
+[00:02:44] So if I were doing keyword research for something in that area, I would definitely include the term orchards in as a geographic term.
+[00:02:56] Keywords and that's what she's been doing primarily keywords but because this AdWords planning tool is what she's been using primarily, although I'm about to pick up a tool for her called spyfu.com.
+[00:03:18] And we're going to pick that up just because I get too much work coming in and I can't afford for her to spend 20 hours on every client when they're coming in so quickly.
+[00:03:31] So SpyFu is good.
+[00:03:34] If you want to see, here's another 1 that if you want to see what your competitors are doing, you know you can look at your competitors and figure out what keywords their strategy is built around.
+[00:03:49] There's a tool called SEMrush.
+[00:03:55] M as in market.
+[00:03:57] SEMrush.com.
+[00:04:01] And they, with that tool, I don't think they have a free option on that 1, but it's got a 30-day free trial, I believe.
+[00:04:10] But you can actually look at your competitors' websites and track their online marketing strategy.
+[00:04:16] And the benefit to you to doing that is you can see if there's any gaps.
+[00:04:22] What are they not doing?
+[00:04:25] So, you know, there's and there's all kinds of tools out there, but those are the, those are the top ones.
+[00:04:30] Unfortunately, they're not necessarily cheap either, but which is why Kim was spending so many hours using the keyword planning tool because you go back and you they have the section for getting the trends and numbers, but then you have to go back and look for more ideas.
+[00:04:49] And you put in a bunch of keywords and look for ideas.
+[00:04:52] And then you get those ideas and you put them into the box again and get even more ideas.
+[00:04:56] And so pretty soon you can have a hundred pages of keyword ideas that you're using to build out your website planning strategy.
+[00:05:07] Okay, let's move off of this 1 and get into actual websites.
+[00:05:12] By now, you should have your strategy figured out and you should be about ready to build your website.
+[00:05:19] The first thing you're going to need to do is you're going to need to choose a domain name.
+[00:05:26] Now, there are some considerations to choosing your domain name.
+[00:05:33] The first consideration is that it's really hard to get the domain name you want because chances are somebody else has already got it.
+[00:05:44] So it takes creativity and time to do this.
+[00:05:50] If you have designed your, developed your strategy already, you have your marketing strategy all figured out, you have your brand figured out, if you have a name for your farm that's probably your best bet.
+[00:06:04] Hillsidefarms.com.
+[00:06:06] Of course, there are 500 hillsidefarms.com, hillside farms in the US.
+[00:06:11] So now what do you do?
+[00:06:15] You're going to have to find something else to add to the domain name somehow.
+[00:06:20] And I would suggest that you don't call it hillsidefarms123.com.
+[00:06:26] You know like you see so often with email addresses.
+[00:06:30] You're going to have to be creative.
+[00:06:33] You've got something like, I think it's still 64 characters.
+[00:06:38] I wouldn't unless it was, if I were trying to position myself as the expert, I might use my name.
+[00:06:46] Let's say if I'm, for a while I mentioned, earlier I mentioned that I was a business consultant, that I wasn't doing it much anymore, but when I was active with it, I used my personal website, my domain name, David L.
+[00:07:03] Sharp.
+[00:07:04] There's, I don't know, there's hundreds of David Sharps out there and half of them are in copywriting or marketing of some kind so it's it's really a weird thing I don't know what it is but but I used David L Sharp dot-com.
+[00:07:18] If I were selling artichokes I wouldn't do that because my name doesn't have anything to do with artichokes.
+[00:07:26] Unless I have developed my own hybrid called the David L.
+[00:07:30] Sharp hybrid artichoke, then I might do it.
+[00:07:34] But this is where it takes a lot of creativity, a lot of thinking, a lot of brainstorming.
+[00:07:41] You may have to ask some other folks to get involved with helping you come up with names.
+[00:07:47] If you already have a name for your farm, start with that and maybe add a geographical term to it.
+[00:08:00] So maybe it's Hillside Farms, California.
+[00:08:04] Or maybe it's Hillside Farms, Savannah.
+[00:08:09] Or something of that nature.
+[00:08:15] It's going to be tricky, And I wish that there was a way to tell you how to make it simple, but it's not.
+[00:08:24] It seems like every time I want to start a new project and I get to the point where I'm ready to do a domain name, I have to go through 50 domain names to find 1 that I want and it's almost never the 1 that I'd like to the most because somebody else has got it.
+[00:08:43] I'll show you here in just a minute.
+[00:08:46] I would highly recommend that you stay away from any domain other than a .com, .org, or .net.
+[00:08:55] In fact, when you register the domain name, I would get all 3 of those and never mind the rest of them.
+[00:09:00] Rest of them, I have not seen many, if any, domains ending in .biz, .info, .name, .any of the other things other than .com, .net, .org.
+[00:09:21] And if somebody else has the .com name, move on because that's what everybody types in by default.
+[00:09:32] For example, when we started our organization, we called it Good News Advocates.
+[00:09:39] Again, it was because it was the only domain name that we could find that was anywhere close to what we were trying to do.
+[00:09:49] So we got all 3, goodnewsadvocates.org, .com, .net, and as our organization evolved, we decided that the .com domain, part of the goodnewsadvocates.com, would be our commercial operation, because we've got a commercial operation to help support us where we provide services to companies.
+[00:10:14] Our .org domain, we decided, would be our ministry, our non-profit domain.
+[00:10:21] GoodNewsAdvocates.com, GoodNewsAdvocates.org, our business.
+[00:10:27] It was an unrelated business type of thing.
+[00:10:31] Commercial where we're offering commercial services as opposed to our free services that we were offering to churches and schools.
+[00:10:39] Well what happens?
+[00:10:40] Everybody's typing in, what was the name of that?
+[00:10:45] GoodNewsAdvocates.com.
+[00:10:46] You know, they just type in goodnewsadvocates.com and they'd end up on our commercial site rather than on our non-profit site.
+[00:10:54] And it didn't matter what I did to try to train people otherwise, they always typed in .com.
+[00:11:01] So if you find hillsidefarms.com is taken but .net, hillsidefarms.net is not taken, move on.
+[00:11:09] Don't try to capture the .net and use that because people will still type in .com and they're going to go to this other website, not yours.
+[00:11:19] So.
+[00:11:21] So how did you rebrand that?
+[00:11:23] Change the name to Center for Online Evangelism.
+[00:11:26] Just that whole different name.
+[00:11:27] We rebranded completely.
+[00:11:29] And now goodnewsadvocates.com is our, is our, still our commercial operation.
+[00:11:38] Okay, somebody asked about how to check a domain.
+[00:11:49] I use namecheap.com.
+[00:11:50] Domain.
+[00:11:50] I use Namecheap.com.
+[00:11:55] To get a domain name you have to use a registrar.
+[00:12:00] You have to use a company that registers and controls domain names.
+[00:12:04] I've been using Namecheap since...
+[00:12:08] Since I don't know when.
+[00:12:10] It's been 10 years at least and I've been very happy with them.
+[00:12:15] You said .com.
+[00:12:18] Namecheap.com.
+[00:12:21] This is a registrar?
+[00:12:23] This is a registrar.
+[00:12:25] Now you can use GoDaddy.
+[00:12:28] You can use any number of registrars.
+[00:12:32] Enum is another 1.
+[00:12:33] In fact, enum is probably behind all of the others, but is actually underneath the 1 that's actually providing the services and these are white labeled services.
+[00:12:48] Let's, they've changed things a little bit.
+[00:12:54] No, no, those are different services.
+[00:12:58] Sure, I'll show you in a minute.
+[00:13:04] They control that they sell They control that they sell control the domain names.
+[00:13:10] And, and this is just where you go to get a domain name.
+[00:13:15] Yes, yes.
+[00:13:17] Now and as you can see, as you can see, you can see that they not only do they have domains, but they have hosting services, and a few other things.
+[00:13:28] I don't use them for anything but, but domain names.
+[00:13:31] So I can't speak to the quality of their other services.
+[00:13:35] Okay, you see this box here, it says register a domain name and then there's a search box.
+[00:13:42] If you're doing what I was just suggesting, you're not going to have just 1 domain name to check, you're going to have a whole handful.
+[00:13:50] So click on bulk options and then you can enter up to 50 name options right there.
+[00:14:01] And what I would suggest is clicking on this 1, search these extensions, and then make sure you're searching .com, .net, and .org.
+[00:14:12] The rest I'm not too worried about.
+[00:14:14] Okay.
+[00:14:15] There's the bulk options.
+[00:14:17] It's, and I don't know if, I would assume that GoDaddy has a bulk search option as well.
+[00:14:24] I just like to use the bulk option because it saves me a lot of time.
+[00:14:29] I do my brainstorming up front and then I enter in the domain names and go from there.
+[00:14:37] And then like I said, make sure that you've checked .com, .net and .org and not worry about the rest of it.
+[00:14:46] And I'll just show you what you get.
+[00:14:52] Remember, I said I micro farm journal was reviving.
+[00:15:05] And let's see.
+[00:15:10] That's, that's what I would suggest that it's because Those types of services are about you and what you offer.
+[00:15:21] Whereas if you have a farm or other type of business, it's more, it's not tied to a person as much.
+[00:15:28] What the product doesn't give.
+[00:15:30] Yeah.
+[00:15:31] Can a for-profit business use ORG?
+[00:15:37] Technically they shouldn't, but it's done.
+[00:15:41] But what I would suggest is instead of using it, if you're not a non-profit, instead of using it, I would still buy it to keep somebody else from Snagging it because those 3 extensions dot-com dot org and net are the most commonly used and they're the ones that most commonly show up in search results.
+[00:16:03] And you know, like I said, the .info, the .biz and so on don't show up as much in search rankings and I don't know that it's anything against those extensions, it's just they don't show up much.
+[00:16:22] It could but it gets, that's not the reason I'm suggesting that you pick up all 3.
+[00:16:29] I would say just use 1.
+[00:16:31] In this case, the microfarmjournal.com is going to be the main site.
+[00:16:38] The only reason I have purchased microfarmjournal.net and .org is so that nobody else comes in and buys those and puts up a competing site that becomes confusing.
+[00:16:52] And it's also the reason why I picked up Microfarm Journal as a domain name.
+[00:16:58] Not because I want to, not because I'm going to do something different, but because it's the, I'm just controlling it.
+[00:17:06] Mm-hmm.
+[00:17:06] Globally.
+[00:17:07] It can be accessed from anywhere in the world.
+[00:17:10] You can do pretty much whatever you want to, except control what people's perceptions of it are.
+[00:17:17] So, you know, if you want to do it that way, yeah.
+[00:17:21] As far as the legal aspects of it, yeah.
+[00:17:27] That I would hesitate to comment on because I don't want to get stuck giving legal advice since that's not my strength.
+[00:17:36] Yes, ma'am.
+[00:17:37] Yes.
+[00:17:38] Because domain names do not have spaces in them.
+[00:17:42] They all have to be crammed in together.
+[00:17:45] All right.
+[00:17:45] So I'm going to scroll down here and ignore all Wow.
+[00:17:50] They've really expanded all of these are extensions, by the way, like the.com ending of a domain name.
+[00:17:56] So ignore all those.
+[00:17:58] I'm going to click search.
+[00:18:03] No, no, there's a difference.
+[00:18:05] The domain name.
+[00:18:08] Well, it's.
+[00:18:10] Yeah, you can see up here.
+[00:18:12] Okay.
+[00:18:13] This area that I'm highlighting right there, name cheap.com.
+[00:18:17] That's the domain name.
+[00:18:21] Okay, that's just the that's trying to think of an it's the foundation of the whole thing.
+[00:18:33] This entire string of characters here is the URL.
+[00:18:38] URL means Uniform Resource Locator.
+[00:18:43] And it just tells where to go find that page.
+[00:18:49] There's no weight in extension names.
+[00:18:52] I just was reading an article about that last night because I had a question myself.
+[00:18:56] There is no weight on the domain names.
+[00:18:58] Google has said over and over again that they don't give any preference to anything.
+[00:19:03] However, what they say and what you see is a little bit different.
+[00:19:07] And what we see is that it's rare for anything other than a country level domain, you know, like, like, dot co.uk for Britain, or dot ly for Libya, or dot r u for Russia.
+[00:19:23] So, for those of you that aren't speaking this language continuously, do you understand what I'm talking about by I'm talking about by country extensions.
+[00:19:34] OK.
+[00:19:39] In England, the Amazon domain name would probably be amazon.co.uk instead of amazon.com.
+[00:19:53] And in Libya or in Russia, it might, if they had 1 in Russia, it would be amazon.ru because it's a Russian country level domain.
+[00:20:02] So country level domains and the 3 top level domains of .com, .org, and .net are the ones that seem to rank the highest the most consistently.
+[00:20:13] Occasionally, you'll see the .us and .gov for government sites, those will show up high.
+[00:20:22] But I just don't see .info, .biz, anything else showing up.
+[00:20:30] And your experience may vary.
+[00:20:32] You just have to watch.
+[00:20:34] Google says no, there's no weight given to those extensions.
+[00:20:42] But I just haven't seen it play out that way.
+[00:20:45] I think that's, well, see, there's 1 of the factors that is at play here is that when you look at a website, at a listing on the search result, part of what you do when you click through, part of what you're looking at is does this look like a credible result?
+[00:21:04] .Biz, .info and some of these other extensions do not have a good reputation because when they first came out they were you know lots of scam and spammy sites and junk stuff And so they just don't have the credibility now that the .com, .org, and .net domains have.
+[00:21:25] Yes, and that's what I do.
+[00:21:28] I buy all 3, and then I have the .net and .org.
+[00:21:32] I send them to redirect.
+[00:21:37] And you do that in the account, in your registrar's account you do that redirect and you'd have to follow their tutorials because it's different for each 1 of them and it changes.
+[00:21:48] So I saw a question.
+[00:21:52] Okay.
+[00:21:56] .Edu, you must be an educational institution, you must be a higher education And you have to be, I think you have to be an academy or higher, a high school or higher.
+[00:22:06] And you have to prove it.
+[00:22:08] So, okay.
+[00:22:10] So you can see here in my results that these 3 already are taken, which I already knew because they're mine.
+[00:22:21] And then you can see all these other extensions here that they're available and if I wanted I can just click on on the cart and then go through the checkout process.
+[00:22:32] There's the widgets are Us.
+[00:22:33] See, somebody's even got Widgets R Us registered, but they haven't registered .net or .org, contrary to my advice.
+[00:22:45] But what would happen if you got widgets-r-us.org?
+[00:22:49] People are gonna type in widgets, they're gonna try to find Dave at widgets-r-us.com.
+[00:22:55] And I'm not at .com, I'm at .org, and it just causes too much conflict.
+[00:23:00] So I would avoid, like I said, if somebody's got the dot com, move on, next choice.
+[00:23:09] And get all 3 and then go through the tutorials in the, at the materials in the, at the registrar to find out how to redirect the to, to the dot com.
+[00:23:30] Get them as well and just redirect them.
+[00:23:34] Okay, so are we clear on domain names and issues and all that around them?
+[00:23:38] This is a very important thing because your domain name, you should pick it and stick with it.
+[00:23:47] Don't be switching around domain names every 3 months.
+[00:23:51] Put some thought into this and if you've already got a domain name, you know, there's a good chance that you want to stay with it unless there's a really good reason to rebrand.
+[00:24:05] You know, we've had conversations about yours and ended up deciding to just leave it as is.
+[00:24:11] When you make the change, you're going to lose any juice that you had with Google on the old domain name.
+[00:24:20] It's gonna be like you're starting from scratch.
+[00:24:22] So make sure you make the decision knowing what the consequences are and make sure that you're happy with the name because like I said, you're going to want to stick with it.
+[00:24:35] All right, you've got your domain name registered and now you need a platform, you need a place to put your website.
+[00:24:45] You need to, before you find a place to put your website, I would recommend that you choose how you are going to publish your, what you're going to use, what software are you going to use to create your website?
+[00:25:04] I'm going to just say right up front, stick with WordPress.
+[00:25:10] WordPress is the most common.
+[00:25:14] There's, I think It's into the billions now of websites.
+[00:25:18] It's open source, free software.
+[00:25:21] It has so many people working on improvements and so on that it's become the standard for websites now.
+[00:25:31] It started out as a blog platform, but it is customizable to do just about anything you want and if it's something you don't, that, something that you want it to do that it doesn't do, you can probably find a plug-in to add to it and it will do whatever you want.
+[00:25:51] You can make WordPress sit up and dance for you.
+[00:25:56] It's software.
+[00:25:57] And we're going to talk about where you put it and all of that here in just a minute.
+[00:26:01] Please do not go to WordPress.com and sign up for an account and think that you've got a website now because there are some issues that you don't want to be dealing with.
+[00:26:11] You're going to want to have your own website that you control the server and everything else.
+[00:26:17] So, what Milton was talking about, there's WordPress.com where people can sign up and get an account and start blogging, a little bit like Blogspot, if any of you are familiar with the old Blogspot days.
+[00:26:32] WordPress.org is where the software is.
+[00:26:35] However, I'll tell you in a minute where you don't even have to go there to pick up the software.
+[00:26:40] So don't stress too much about installation and all that kind of thing because they're shortcuts now.
+[00:26:47] So what you're going to be doing in essence is you're going to be getting a piece of software and you're going to be installing it on another computer that's not yours and that's where your website's going to be.
+[00:27:04] And I'll get into that in just a moment.
+[00:27:07] Let me tell you real quick a couple of other options that you have.
+[00:27:12] You can build an html.org is where you will go if you go to either 1.
+[00:27:19] But I'm going to show you how not to do that.
+[00:27:24] HTML is the language that web pages are written in, or 1 of them.
+[00:27:34] An HTML website is not quite as popular as it was.
+[00:27:41] You have to have special programs to edit.
+[00:27:44] You have to have somebody who knows how to handle the coding and it is not something that just anybody can do.
+[00:27:52] 1 of the nice things about WordPress is that anybody can learn how to use the interface and put content on the website.
+[00:28:00] HTML, not so much.
+[00:28:02] There's, You have to, you really have to put some effort into HTML.
+[00:28:08] Multi-site platforms are an option and WordPress.com is 1 of those.
+[00:28:14] These are often free or low cost and they have some advantages in that they are very easy to use generally.
+[00:28:24] These are where you have a company that has many websites that are all using the same software.
+[00:28:34] You sign up and they automatically give you, I mean they automatically generate an account and you can just go right in there and start moving things around and so on.
+[00:28:44] Some of the options are Wix, Weebly, and Squarespace.
+[00:28:48] I would recommend against them.
+[00:28:52] They're easy, some of them look very nice, but you are building a house on rented land.
+[00:29:01] You don't have any You don't have any control over it.
+[00:29:06] And just recently, I think that it was Wix, Google went in and de-indexed all of the Wix or a good portion of the Wix sites.
+[00:29:19] And de-indexed means it's not in the search engines at all.
+[00:29:24] So a lot of people who had put a lot of work into their websites woke up 1 morning and they're not showing up in Google, which means no search traffic.
+[00:29:34] The only way they get traffic is people typing in their domain name directly or from a link from somewhere else.
+[00:29:41] No search traffic.
+[00:29:45] And the functionality is limited too.
+[00:29:47] So if you get to the point where you decide you want to hire somebody to come in and work on your website so that you can take it up a notch and get a little more reach into your market, if you have a Wix or Weebly or Squarespace or WordPress.com site, they're probably going to say, you know what?
+[00:30:07] It's not going to happen because we don't like to work on those kinds of sites because, like I said, they have limited functionality.
+[00:30:14] They're just not.
+[00:30:17] Anytime you get something that's extremely easy to use, you can figure that there's a reason it's easy to use.
+[00:30:24] It's going to have some hobbles put on it, so to speak.
+[00:30:30] It's just not going to do everything possible.
+[00:30:33] Hosting account.
+[00:30:34] You're going to need a hosting account.
+[00:30:36] So we've got the domain, we've chosen the platform or the software that we're going to run the website on.
+[00:30:43] Now that software has to have a place to be.
+[00:30:46] It can't be on your computer or at your desk.
+[00:30:49] It's just not going to work.
+[00:30:51] So there are companies called hosting companies, web hosting companies that will sell you space on their computers.
+[00:31:02] And typically, your primary restriction is how much space are you renting on their hard drive?
+[00:31:11] And that is going to be the constraint that determines how big your website could be.
+[00:31:18] Somebody was asking about how big the site, whether you were charged by page or what.
+[00:31:22] You're charged by gigabyte of disk space.
+[00:31:29] And This web hosting company, they maintain the servers, the web server, the computer that holds all the information and takes, you know, when you click on a search result in Google, it sends the request to the web server through a couple of other channels, but we'll just shorten it here.
+[00:31:51] It goes straight, it goes to the web server.
+[00:31:53] The web server sends back the page, the text, the files, the images, the information that you see as a web page.
+[00:32:02] OK, so all that information has to live somewhere.
+[00:32:05] And there has to be a file clerk that's taking the information and passing it out to all the people who are looking at your website.
+[00:32:13] That's what the web server does.
+[00:32:15] And so we talk about web server and it's a little ambiguous here, but I'm talking about the hardware and the software that takes care of passing all the information out.
+[00:32:28] So you're going to need a hosting account.
+[00:32:31] And I'm going to recommend, as we've already talked about that, I'm going to recommend 2 sites.
+[00:32:42] There are others.
+[00:32:44] These are 2 that I have worked with, HostGator and SiteFive, and you can take either 1 of those and add the .com onto it and end up at their website.
+[00:32:55] They have different types of hosting packages available and they also have good tutorials on how to set up a website, how to handle everything.
+[00:33:11] They also, both of these, have good support systems, support staff.
+[00:33:18] I have started lately leaning towards Site 5.
+[00:33:25] They have a little bit better tech support, but they are very, both of them are good.
+[00:33:30] You can get them on the phone, you can do a live chat, you can email them, and you can ask them questions and often they'll just go right in and fix the problem for you.
+[00:33:39] Yes, you can go to their, these are companies that have server farms, you know, the rooms full of servers in various parts in the country and even around the world and Then and they will sell you space on that And this is where you your website will actually live there They well the hosting account often the server at least at the level you're going to be working at, 1 computer, 1 actual physical machine may have a hundred different websites on it.
+[00:34:16] And it's just got software that's really good at passing out the file information properly.
+[00:34:23] Well, that's a simplification but you're, they have different packages and you just, so you don't have to say, oh, I need, I need 2.7 gigabytes and so can you please rent me that much.
+[00:34:35] No, they have a package and so it says this package will allow 2 websites.
+[00:34:42] This package, you can have as many websites on it as you want.
+[00:34:46] This package has even more.
+[00:34:47] So there's different levels.
+[00:34:50] And are these written by month, or by day, or by year?
+[00:34:53] By month.
+[00:34:54] By month, although often you can get a discount if you pay for it by the year.
+[00:35:02] I have an account with both of these companies right now.
+[00:35:06] And with both of them I have what's called a reseller account, which allows me to have multiple websites for each account.
+[00:35:15] So the 1 on site 5, I think I've got 3 different websites on that.
+[00:35:21] And on my HostGator account, I've got 4 websites on it and getting ready to add another 1.
+[00:35:26] So it's shared hosting.
+[00:35:29] And If you were dealing with e-commerce, like we were talking about a while ago, this would not work.
+[00:35:36] You need something more than the shared hosting that we're talking about.
+[00:35:42] And so this is another reason for not getting into the e-commerce too much.
+[00:35:46] But it's a monthly fee.
+[00:35:48] My reseller accounts are running $25 a month.
+[00:35:53] And for both of them, for each 1 is $25 a month.
+[00:36:01] Yeah.
+[00:36:02] And I can have as many websites on it as I can cram into the space.
+[00:36:07] You can get, I think they've got an option, I think HostGator has or did have 1 that would handle 2 websites and I think it was $9.95 a month.
+[00:36:19] But I never did like the interface for handling it.
+[00:36:23] It didn't give me enough options.
+[00:36:24] So I always liked the reseller account and I had always had enough websites active so that it made sense to have those.
+[00:36:32] It will, unless you have a lot of business.
+[00:36:38] If you have, and I don't know what the threshold is, but e-commerce places a lot of demands.
+[00:36:43] If you've ever watched your computer, if you have a lot of programs open it starts getting slower and slower.
+[00:36:50] E-commerce has a demand on the system like that just because of all the different activities that are happening.
+[00:36:57] So yes it will work for a smaller operation but if you are running a lot of orders through the system, you're probably going to need a higher level.
+[00:37:13] Both of these companies have it available, but you're going to pay $50 a month for it instead.
+[00:37:20] A domain name will cost you $10 to $20 a year.
+[00:37:25] Yeah, now you can also, GoDaddy is also a host and I should just mention them because you're going to see a lot of sites running on it.
+[00:37:35] I don't like it because, I don't like them because they have some issues in the terms of service that allows them to shut things down that I don't like.
+[00:37:44] So, you know, you kind of got to watch.
+[00:37:50] This is a case of a really good marketing company.
+[00:37:54] I just happen to not like some of the things that they do.
+[00:38:00] And some people won't use them because they have issues with their advertising.
+[00:38:04] So it's just all issues that you have to consider.
+[00:38:09] You can, I can't?
+[00:38:11] I'm on a satellite connection and my satellite is so slow that if I did that, people would never come back to my website.
+[00:38:19] If you have fiber optic, if I lived in Chattanooga where I could get 100 megabit per second internet, which for those of you who do not know, that's kind of like the speed of light, And so it's really, really, really fast.
+[00:38:36] Yeah, if you have really good fast internet, you can do that.
+[00:38:39] But we'll talk about page speed in a minute here, and that's something that you have to kind of watch for too.
+[00:38:45] Are we semi-clear?
+[00:38:48] Okay, see, they've got 1 here.
+[00:38:50] They've got an account here that starts at 556 a month.
+[00:38:55] So they've even dropped their prices.
+[00:39:00] Okay, they've got a WordPress hosting.
+[00:39:02] This VPS is something, that seems a little odd price there, but the VPS hosting is something that you'd wanna do for e-commerce and just start there.
+[00:39:17] Mine's the reseller account.
+[00:39:21] And I think it's the aluminum.
+[00:39:26] Yeah.
+[00:39:29] So see, It doesn't look like all that much, but I have 4 websites on it right now that are doing just fine.
+[00:39:41] There are options that you've got.
+[00:39:43] WordPress hosting, I'm not sure what they've got.
+[00:39:47] So 1 of the restrictions, see, average monthly site traffic.
+[00:39:52] Most of you, unless you're doing something globally, are not likely to have 100, 000 visitors per month.
+[00:39:59] So this starter might not be a bad place to start.
+[00:40:04] However, what you might do is you might run out of disk space because that's only 1 gigabyte.
+[00:40:10] And if you are putting a lot of pictures of your produce and your farm on your website, then you're going to start using up disk space.
+[00:40:18] So, and if you have videos and things of that nature, although videos you would probably want to host on YouTube or Wistia or some other hosting site so that you didn't use up so much of your space.
+[00:40:34] But well, it's got to be somewhere.
+[00:40:36] The disk space has to be somewhere.
+[00:40:42] So yes, YouTube videos you can embed.
+[00:40:44] You can actually embed onto a web page.
+[00:40:47] It's just adding a little snippet of code into it.
+[00:40:51] Videos usually are done that way.
+[00:40:53] Yeah.
+[00:40:54] But images, typically you want to keep on your computer because the speed for loading the page is a factor that Google looks for very carefully.
+[00:41:07] I thought I might be able to make it until lunchtime without running out the battery, but it's not happening.
+[00:41:13] By the way, if I get Carried away and not paying attention to the time and it hits 12 o'clock.
+[00:41:18] Let me know so that I can stop Installing CMS is a is an acronym for content management system.
+[00:41:26] You're going to be using WordPress.
+[00:41:28] I hope Word Hostgator and site 5 have a spot and I'm I'll just tell you about it.
+[00:41:40] They have tutorials that show you how to do it easily.
+[00:41:43] You can go in and click a couple of buttons.
+[00:41:46] It automatically installs WordPress for you, adds a couple of very important pieces of information, and you're ready to go.
+[00:41:57] Content management system.
+[00:42:00] So this is a process that has to happen.
+[00:42:05] But like I said, if you use either of these hosting companies, they have a button that you can push and it literally, it's like 1 push of a button, enter in your email address, click go, and it installs.
+[00:42:22] And then you can start working on your site.
+[00:42:26] Yeah, there's a button that you push the button and it starts a script that does the installation for you.
+[00:42:33] Yes, because we were talking about how to, this is the shortcut I was saying, you don't even need to go to WordPress.org because these 2 companies will have it automated set up for you.
+[00:42:47] It makes life so much easier.
+[00:42:49] I can set up a, now I can set up a WordPress website in under an hour, including the registering a domain, getting the site installed, getting a theme set up, which we'll talk about in a minute, and getting the security set up and all ready to add content in less than an hour.
+[00:43:08] So it's got a lot of automation available now.
+[00:43:14] A theme I did not talk about and I need to tell you about real quickly.
+[00:43:19] WordPress is the package of software.
+[00:43:22] It's like the software engine.
+[00:43:26] WordPress uses themes which is another piece of the package that determines what the site looks like.
+[00:43:37] So, this is why you look at the web and so many websites look different from each other because they're using different themes.
+[00:43:45] And then there are themes that are customizable so that you can make the theme look like whatever you want it to.
+[00:43:51] I recommend highly that you use what's called a premium theme.
+[00:43:55] There are themes that you have to pay for.
+[00:43:58] And they run, I've paid $200 for 1 and I've paid $45 for 1.
+[00:44:06] So it varies.
+[00:44:08] The 1 I'm using right now is from Elegant Themes and it's called Divi.
+[00:44:13] And it's 1 of the easiest to use themes I've ever used in my life.
+[00:44:18] I love it and I can make it look, every website looks different because it's so customizable.
+[00:44:25] Premium themes you need to use because of security issues.
+[00:44:30] A premium theme developer is much more likely to be careful about security holes.
+[00:44:36] There are millions of attacks on websites, hacking attacks on websites every day.
+[00:44:46] It's just a fact of life.
+[00:44:48] You're going to have to pay attention to security on your website.
+[00:44:52] This is another reason I use WordPress is because there are 2 really good plug-ins and literally, not literally, skip this and your website's going to die.
+[00:45:08] It's going to happen at some point because there are server farms set up in Russia and in the Ukraine And all they do is attack websites, looking for vulnerabilities, looking for ways to hack the website, take over control of it.
+[00:45:24] Your hosting company will handle some of that, will handle some of the security.
+[00:45:30] But there are also many holes that can happen on your side where it becomes your responsibility.
+[00:45:37] So you must pay attention to the security.
+[00:45:40] Fortunately, with WordPress, there's buttons to push.
+[00:45:46] First thing is, again, use the premium theme because somebody that you've paid money to is more likely to pay attention to that.
+[00:45:54] And I would strongly, strongly recommend that you use a reputable security plugin.
+[00:46:01] You can use iThemes security, or you can use WordFence.
+[00:46:10] Or, if you are safety-minded, you can use both.
+[00:46:13] They play well together.
+[00:46:17] In fact, often they're complementary.
+[00:46:21] I often will run both of them to make sure that the vulnerabilities are all covered and then I'll disable 1 of them because running both of them sometimes will reduce the page load.
+[00:46:35] It slows down the responsiveness of my website.
+[00:46:39] Okay, any questions about this?
+[00:46:43] These 2 plug-ins have lists that they do an audit of the site and then they tell you, you need to fix this, you need to fix that and then they tell you how to fix it so I'm not going to go into great detail on them because they're fairly self-explanatory.
+[00:47:00] If you follow it, you can't break it.
+[00:47:03] Well they can take your website about your farm and turn it into a recruiting page for Islamic Jihad.
+[00:47:14] It's done all the time.
+[00:47:18] I was looking at some sites before I went to ASI in Spokane this year and 1 of the ministry's websites had been hacked and was a big recruiting page for ISIS.
+[00:47:31] So you know the black flag and beheading and all that stuff.
+[00:47:38] Then they can also turn your page into something that when a visitor comes and looks at your page it will download a virus into their computer and take over their computer.
+[00:47:53] There's all kinds of stuff that you don't want to know half of it.
+[00:47:57] But yeah, It's important.
+[00:48:01] If something like that happens to you, can it be fixed?
+[00:48:05] Yes.
+[00:48:06] If you're careful.
+[00:48:09] If you've done things right, you need to always have a backup.
+[00:48:12] You need to have regularly scheduled backups.
+[00:48:15] And these 2 plugins will help you schedule backups.
+[00:48:21] And then you need to work with the hosting company.
+[00:48:25] Their support department can help you recover.
+[00:48:28] Or they may say, you know what?
+[00:48:30] Sorry, it's too much damage.
+[00:48:32] We can't do it.
+[00:48:33] So.
+[00:48:33] And then you just wipe that off?
+[00:48:35] Yeah, and that's why you need that backup.
+[00:48:38] You go to the backup that didn't have the viruses in it or the malware or whatever.
+[00:48:45] Is the backup your database backup or is it something you're paying for through the system?
+[00:49:00] Pressed and emailed to me and it's stored on my computer.
+[00:49:05] Once in a while that happens.
+[00:49:07] It doesn't matter, you can do everything and these guys spend hours looking for new ways.
+[00:49:13] And so once in a while there'll be a new hole that they find and before you can get it fixed on your computer you know you've got the virus or your site gets hacked and sometimes you do you lose everything and so 1 of the things to do is not only keep a backup But whenever you write a web page, create a web page, save the text somewhere on your computer so that you've got a file somewhere.
+[00:49:40] You can store your backups there, but it's still vulnerable.
+[00:49:45] All right, the schedule says that we're done for the morning.
+[00:50:00] If you would like to know more about Audioverse, or if you

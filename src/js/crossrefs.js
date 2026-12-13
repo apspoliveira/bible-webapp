@@ -2880,6 +2880,27 @@
       populateVerses();
       els.verse.value = String(verseNumber - 1);
       populateEndChapters();
+      // Optional end of the passage (escola-sabatina.html links whole passages).
+      var toChapter = Number(params.get('toChapter') || chapterNumber);
+      var toVerse = Number(params.get('toVerse'));
+      if (params.has('toVerse') && books[bookIndex].chapters[toChapter - 1] &&
+          (toChapter > chapterNumber || (toChapter === chapterNumber && toVerse >= verseNumber)) &&
+          toVerse >= 1 && toVerse <= books[bookIndex].chapters[toChapter - 1].length) {
+        els.endChapter.value = String(toChapter - 1);
+        populateEndVerses();
+        els.endVerse.value = String(toVerse - 1);
+      }
+      // sources=all: every source that works without private local indexes
+      // (the Desire of Ages source needs data/egw_index.js and stays as set).
+      if (params.get('sources') === 'all') {
+        ['includeTsk', 'includeThompson', 'includeCommentary', 'includeProphecy', 'includeStudyBooks',
+          'includeMagazines', 'includeDissertations', 'includeYoutube'].forEach(function (key) {
+          if (els[key] && !els[key].checked) {
+            els[key].checked = true;
+            els[key].dispatchEvent(new Event('change', { bubbles: true }));
+          }
+        });
+      }
       onSubmit({ preventDefault: function () {} });
     }
   }

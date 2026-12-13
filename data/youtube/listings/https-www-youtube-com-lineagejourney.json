@@ -1,0 +1,4225 @@
+{
+ "channel": "Lineage Journey",
+ "videos": [
+  {
+   "videoId": "_g6GATS_2DY",
+   "title": "The Forgotten History of Radical Abolitionist Adventists",
+   "duration": 3770.0
+  },
+  {
+   "videoId": "c4eC9GYNrQk",
+   "title": "Who Were the Waldenses? Faith, Mission, and Persecution",
+   "duration": 3855.0
+  },
+  {
+   "videoId": "-NJRxDjZM_Q",
+   "title": "The Forgotten Heroes of Vietnam: Adventists Who Refused to Kill",
+   "duration": 643.0
+  },
+  {
+   "videoId": "3IhsKa2PveY",
+   "title": "The Forgotten Seventh-day Adventist Medics of the Vietnam War",
+   "duration": 3692.0
+  },
+  {
+   "videoId": "Ik1jkuvfFwA",
+   "title": "He Tried to Reject the Truth… But This Book Changed Everything!",
+   "duration": 610.0
+  },
+  {
+   "videoId": "vciLipwrSh8",
+   "title": "He Read It in the Bathtub. The Next Morning, He Called a Church.",
+   "duration": 2750.0
+  },
+  {
+   "videoId": "HEM7rrhczzU",
+   "title": "God of Love or God of Control? | Ty Gibson on Calvinism, Arminianism, and Free Will",
+   "duration": 3922.0
+  },
+  {
+   "videoId": "vLxOmehWNQQ",
+   "title": "Lineage Podcast | Stories That Shape Our Faith, Identity & Purpose",
+   "duration": 74.0
+  },
+  {
+   "videoId": "fcS1JwT65zE",
+   "title": "Isaac Newton, Science & God: Does Mathematics Point to a Creator?",
+   "duration": 2497.0
+  },
+  {
+   "videoId": "dYkM-dTQsII",
+   "title": "Isaac Newton, Science & God: Does Mathematics Point to a Creator?",
+   "duration": 2497.0
+  },
+  {
+   "videoId": "Q9nvdas_ps0",
+   "title": "Marie Durand | Women in Christian History",
+   "duration": 2452.0
+  },
+  {
+   "videoId": "ZPCUMiYkV5I",
+   "title": "Susanna Wesley | Sisters of Light Podcast",
+   "duration": 2432.0
+  },
+  {
+   "videoId": "zKPMoh1I2Gc",
+   "title": "Margaret Wilson | Women in Christian History",
+   "duration": 2453.0
+  },
+  {
+   "videoId": "di6D7Gtl_T4",
+   "title": "Jenny Geddes | The Sisters of Light Podcast",
+   "duration": 2494.0
+  },
+  {
+   "videoId": "5xnY_Czwdhc",
+   "title": "Scandinavian Reformation | The Sisters in Arms Podcast",
+   "duration": 2346.0
+  },
+  {
+   "videoId": "MDVrRuMNqyk",
+   "title": "The Sevilla Three | The Sisters in Arms Podcast",
+   "duration": 2337.0
+  },
+  {
+   "videoId": "-foikrdKkkE",
+   "title": "America at 250 | The Long Road to Freedom",
+   "duration": 338.0
+  },
+  {
+   "videoId": "CAi5sLkMM4U",
+   "title": "Louise De Coligny | The Sisters in Arms Podcast",
+   "duration": 2399.0
+  },
+  {
+   "videoId": "_MDqmBYr_BQ",
+   "title": "Lady Jane Grey | The Sisters in Arms Podcast",
+   "duration": 2501.0
+  },
+  {
+   "videoId": "6eaPKAEmDDg",
+   "title": "Katherine Parr | The Sisters in Arms Podcast",
+   "duration": 2737.0
+  },
+  {
+   "videoId": "7U7A5NYY9FY",
+   "title": "Anne Askew | The Sisters Of Light Podcast",
+   "duration": 2473.0
+  },
+  {
+   "videoId": "sAEeAw_O9sM",
+   "title": "Lavinia Della Rovere | The Sisters in Arms Podcast",
+   "duration": 2423.0
+  },
+  {
+   "videoId": "R5ZprniiolA",
+   "title": "Rene Duchess of Ferrara | Sisters of Light Podcast",
+   "duration": 2558.0
+  },
+  {
+   "videoId": "aYTVpazI-fs",
+   "title": "Marie Durand | Women in Christian History | Lineage | Episode 22",
+   "duration": 2452.0
+  },
+  {
+   "videoId": "IIPecEdp4gc",
+   "title": "Susanna Wesley | Sisters of Light Podcast | Lineage | Episode 21",
+   "duration": 2432.0
+  },
+  {
+   "videoId": "KMZwZXedwk8",
+   "title": "Marie Durand: The Survivor in the Tower",
+   "duration": 448.0
+  },
+  {
+   "videoId": "Sjn82ZR09a8",
+   "title": "Margaret Wilson | Women in Christian History | Lineage | Episode 20",
+   "duration": 2453.0
+  },
+  {
+   "videoId": "TbFJfqZo2B0",
+   "title": "Susanna Wesley: The Mother of Methodism",
+   "duration": 437.0
+  },
+  {
+   "videoId": "lAiBf5FuSew",
+   "title": "Margaret Wilson: Drowned for her Faith",
+   "duration": 373.0
+  },
+  {
+   "videoId": "9U-b5FlM-qQ",
+   "title": "Jenny Geddes | The Sisters of Light Podcast | Lineage | Episode 19",
+   "duration": 2494.0
+  },
+  {
+   "videoId": "LaOPJylXY1E",
+   "title": "Jenny Geddes: The Stool That Sparked a Riot",
+   "duration": 432.0
+  },
+  {
+   "videoId": "wA_jvQ-Uyy8",
+   "title": "Scandinavian Reformation | The Sisters in Arms Podcast | Lineage | Episode 18",
+   "duration": 2346.0
+  },
+  {
+   "videoId": "QBcGt60KOqU",
+   "title": "Women of the Scandinavian Reformation",
+   "duration": 337.0
+  },
+  {
+   "videoId": "Ibseo9IAGTs",
+   "title": "The Sevilla Three | The Sisters in Arms Podcast | Lineage | Episode 17",
+   "duration": 2337.0
+  },
+  {
+   "videoId": "REL3DD-naA0",
+   "title": "The Sevilla Three: Tortured for Their Faith",
+   "duration": 473.0
+  },
+  {
+   "videoId": "1mi_sNxbSSI",
+   "title": "Louise De Coligny | The Sisters in Arms Podcast | Lineage | Episode 16",
+   "duration": 2399.0
+  },
+  {
+   "videoId": "s0gB603MDA4",
+   "title": "Louise De Coligny: Beneath the Blade of Blood",
+   "duration": 360.0
+  },
+  {
+   "videoId": "4Fccaeyq-hk",
+   "title": "Lady Jane Grey | The Sisters in Arms Podcast | Episode 15",
+   "duration": 2501.0
+  },
+  {
+   "videoId": "cjU8XXnANmE",
+   "title": "Lady Jane Grey: The Girl Who Stole the Throne",
+   "duration": 413.0
+  },
+  {
+   "videoId": "iLGJSm931k4",
+   "title": "Katherine Parr | The Sisters in Arms Podcast | Episode 14",
+   "duration": 2737.0
+  },
+  {
+   "videoId": "-qPWYkVeNM8",
+   "title": "Katherine Parr: The Queen's Gambit",
+   "duration": 481.0
+  },
+  {
+   "videoId": "CWeAQYIPD48",
+   "title": "Anne Askew | The Sisters Of Light Podcast | Episode 13",
+   "duration": 2473.0
+  },
+  {
+   "videoId": "CYJ2zTFtcPE",
+   "title": "Anne Askew: Tortured in the Tower",
+   "duration": 440.0
+  },
+  {
+   "videoId": "W08QHPYlXwY",
+   "title": "Lavinia Della Rovere | The Sisters in Arms Podcast | Episode 12",
+   "duration": 2802.0
+  },
+  {
+   "videoId": "D8FGIOKpujg",
+   "title": "Lavinia Della Rovere: The Woman Who Defied the Pope",
+   "duration": 358.0
+  },
+  {
+   "videoId": "MGrw00OsSw4",
+   "title": "Olympia Moratta | Sisters of Light Podcast | Episode 11",
+   "duration": 2424.0
+  },
+  {
+   "videoId": "ppaPbPcDa3U",
+   "title": "Lineage Journey: Past Present and Whats Next - 3ABN Today 2026",
+   "duration": 3390.0
+  },
+  {
+   "videoId": "iV6FYTwwILY",
+   "title": "Olympia Morata: The Quill and Sword",
+   "duration": 374.0
+  },
+  {
+   "videoId": "apJTNbZwcdA",
+   "title": "Rene Duchess of Ferrara | Sisters of Light Podcast | Episode 10",
+   "duration": 2558.0
+  },
+  {
+   "videoId": "fUP8NMKdiqs",
+   "title": "Rene Duchess of Ferrara: The Duchess Who Would Not Yield",
+   "duration": 365.0
+  },
+  {
+   "videoId": "40K_mgYXrJ8",
+   "title": "Elizabeth of Denmark | Sisters of Light Podcast",
+   "duration": 2525.0
+  },
+  {
+   "videoId": "HAlZaCE_IYg",
+   "title": "Elizabeth of Denmark | Sisters of Light Podcast",
+   "duration": 2525.0
+  },
+  {
+   "videoId": "HJAMyFZ6dE8",
+   "title": "Elizabeth of Denmark: Escape By Night",
+   "duration": 372.0
+  },
+  {
+   "videoId": "hMyNArZFkRQ",
+   "title": "Marie Dentière | Sisters of Light Podcast",
+   "duration": 2603.0
+  },
+  {
+   "videoId": "lJlQYNU7rUc",
+   "title": "Marie Dentière | Sisters of Light Podcast",
+   "duration": 2602.0
+  },
+  {
+   "videoId": "w_syVIckM64",
+   "title": "Marie Dentière: The Woman on the Wall",
+   "duration": 435.0
+  },
+  {
+   "videoId": "lj5tHld_1_g",
+   "title": "Margaret Navarre | Sisters of Light Podcast",
+   "duration": 2809.0
+  },
+  {
+   "videoId": "jBmII6wuCGo",
+   "title": "Margaret Navarre | Sisters of Light Podcast",
+   "duration": 2809.0
+  },
+  {
+   "videoId": "R_4t1TALcVo",
+   "title": "Margaret Navarre: The Queen Who Tamed Her Foes",
+   "duration": 355.0
+  },
+  {
+   "videoId": "wHyrYQ-98aM",
+   "title": "Katharina Zell | Sisters of Light Podcast",
+   "duration": 2517.0
+  },
+  {
+   "videoId": "nf0qxIbcUXo",
+   "title": "Katharina Zell | Sisters of Light Podcast",
+   "duration": 2517.0
+  },
+  {
+   "videoId": "uI9cz_vmStU",
+   "title": "Katharina Zell: A Haven for Asylum Seekers",
+   "duration": 375.0
+  },
+  {
+   "videoId": "NHFR97YgVZE",
+   "title": "Katrina Von Bora | The Sisters of Light Podcast",
+   "duration": 2379.0
+  },
+  {
+   "videoId": "vphxAuhNRiI",
+   "title": "Katrina Von Bora | The Sisters of Light Podcast",
+   "duration": 2379.0
+  },
+  {
+   "videoId": "qQ8NxHLli_w",
+   "title": "Katharina Von Bora: Martin Luther Meets His Match",
+   "duration": 448.0
+  },
+  {
+   "videoId": "s1_3ojGdOAI",
+   "title": "Arugula von Grumbach | The Sisters of Light Podcast",
+   "duration": 2536.0
+  },
+  {
+   "videoId": "udSg-C2rfVI",
+   "title": "Arugula Von Grumberk | The Sisters of Light Podcast",
+   "duration": 2536.0
+  },
+  {
+   "videoId": "WX2Y9Q5c5cw",
+   "title": "Argula Von Grumbach: The Advocate",
+   "duration": 369.0
+  },
+  {
+   "videoId": "s6WJAeQWM8I",
+   "title": "Anna Reinhard | The Sisters of Light Podcast",
+   "duration": 2321.0
+  },
+  {
+   "videoId": "VRzKPV8TsLM",
+   "title": "Anna Reinhart: Twice Wed in Secret",
+   "duration": 411.0
+  },
+  {
+   "videoId": "jjLgPhLrIdA",
+   "title": "Anne of Bohemia | The Sisters of Light Podcast",
+   "duration": 2497.0
+  },
+  {
+   "videoId": "Nl82qw-Iqzc",
+   "title": "Anne of Bohemia: The Queen's Legacy",
+   "duration": 358.0
+  },
+  {
+   "videoId": "MEiBRQ5eflk",
+   "title": "Perpetua | The Sisters of Light Podcast",
+   "duration": 2592.0
+  },
+  {
+   "videoId": "BTSY4v-K4Nw",
+   "title": "Perpetua: Martyred In the Arena",
+   "duration": 453.0
+  },
+  {
+   "videoId": "WSxQUKUpZ1k",
+   "title": "Women in Christian History | Lineage Journey",
+   "duration": 72.0
+  },
+  {
+   "videoId": "19hlSIMrQjE",
+   "title": "California | Locations From the Sky",
+   "duration": 205.0
+  },
+  {
+   "videoId": "5H5nNz3t3f8",
+   "title": "New Hampshire | Locations From the Sky",
+   "duration": 250.0
+  },
+  {
+   "videoId": "rOJ9MNKHVMk",
+   "title": "📺 Lineage Live New Series, Rebrand, Illustrated GC & More!",
+   "duration": 2634.0
+  },
+  {
+   "videoId": "F6ujROYSTls",
+   "title": "Jackson, Michigan | Locations From the Sky",
+   "duration": 168.0
+  },
+  {
+   "videoId": "ULJOJRN5zhE",
+   "title": "A. T. Jones & E. J. Waggoner: Biographies and Early Ministry",
+   "duration": 455.0
+  },
+  {
+   "videoId": "CYe0tGSfiT0",
+   "title": "Washington, New Hampshire | Locations From the Sky",
+   "duration": 318.0
+  },
+  {
+   "videoId": "t3IUf_miKlM",
+   "title": "Illustrated Great Controversy Reaches Trump & Texas Governor!",
+   "duration": 2125.0
+  },
+  {
+   "videoId": "-qmfV8nVUiU",
+   "title": "Portland Head Light, Maine | Locations From the Sky",
+   "duration": 335.0
+  },
+  {
+   "videoId": "puM4F6MOZN4",
+   "title": "How History Helps with Anxiety!",
+   "duration": 331.0
+  },
+  {
+   "videoId": "ieVBaIPnN3w",
+   "title": "Who Named Lineage?",
+   "duration": 188.0
+  },
+  {
+   "videoId": "J3O4HfycLwM",
+   "title": "Is History Boring?",
+   "duration": 398.0
+  },
+  {
+   "videoId": "uLH2EOjA5NI",
+   "title": "Colossae, Turkey | Locations From the Sky | Colossians 1:9–23 | Lineage",
+   "duration": 345.0
+  },
+  {
+   "videoId": "0Eh9f5BsCLE",
+   "title": "Philadelphia | Locations From the Sky | Rev 3:7–13 | Lineage",
+   "duration": 261.0
+  },
+  {
+   "videoId": "QcEZzZuy5M0",
+   "title": "Istanbul, Turkey | Locations From the Sky | Acts 19:1-20 | Lineage",
+   "duration": 372.0
+  },
+  {
+   "videoId": "xling1c3OBo",
+   "title": "The Last Day in Israel | ISRAEL [Vlog 47] | Behind the Scenes | Lineage",
+   "duration": 209.0
+  },
+  {
+   "videoId": "oVcTgDvczp4",
+   "title": "Filming in Galilee | ISRAEL [Vlog 46] | Behind the Scenes | Lineage",
+   "duration": 284.0
+  },
+  {
+   "videoId": "lKsKGIim4K0",
+   "title": "Two Streams of Thought",
+   "duration": 300.0
+  },
+  {
+   "videoId": "1d3e4_LhxP4",
+   "title": "A. T. Jones & E. J. Waggoner: Later Years",
+   "duration": 400.0
+  },
+  {
+   "videoId": "TGdgkHTEsvQ",
+   "title": "What Might Have Been: 1893 - 1901",
+   "duration": 461.0
+  },
+  {
+   "videoId": "AWqx4A5zsRo",
+   "title": "The 1893 General Conference Session",
+   "duration": 333.0
+  },
+  {
+   "videoId": "kbJsBbl7xsQ",
+   "title": "Revivals: 1889-1890s",
+   "duration": 315.0
+  },
+  {
+   "videoId": "fY6snG5XGwo",
+   "title": "Religious Liberty & Sunday Law",
+   "duration": 334.0
+  },
+  {
+   "videoId": "tAdjHFvFDyA",
+   "title": "The 1888 General Conference Session: Part 2",
+   "duration": 416.0
+  },
+  {
+   "videoId": "pUVFVvynT1M",
+   "title": "The 1888 General Conference Session: Part 1",
+   "duration": 421.0
+  },
+  {
+   "videoId": "TPGaR1FjoBI",
+   "title": "The Preceding Years of 1888",
+   "duration": 324.0
+  },
+  {
+   "videoId": "V3f4M807aOw",
+   "title": "A.T. Jones & E J Waggoner: Biographies and Early Ministry",
+   "duration": 60.0
+  },
+  {
+   "videoId": "xWtJssGiZS4",
+   "title": "The 1888 Message: The Preceding Decades 1840s - 1880s",
+   "duration": 358.0
+  },
+  {
+   "videoId": "ZSyA_ejdfXg",
+   "title": "The 1888 Message",
+   "duration": 357.0
+  },
+  {
+   "videoId": "NiYEljs0O64",
+   "title": "The Illustrated Great Controversy",
+   "duration": 80.0
+  },
+  {
+   "videoId": "QCOaSRMo5QE",
+   "title": "Mission, Its History and Role in the Adventist Church | Gary Krause",
+   "duration": 3126.0
+  },
+  {
+   "videoId": "acg01eHNwGk",
+   "title": "Mission, Its History and Role in the Adventist Church | Gary Krause",
+   "duration": 3126.0
+  },
+  {
+   "videoId": "oEWujMdu5b8",
+   "title": "William Tyndale   The Impact on the English Reformation   Sukeshinie Goonatilleke   FINAL 1",
+   "duration": 3071.0
+  },
+  {
+   "videoId": "zbRRjuV1eW0",
+   "title": "William Tyndale | The Impact on the English Reformation | Sukeshinie Goonatilleke",
+   "duration": 3071.0
+  },
+  {
+   "videoId": "lmexm31eeLs",
+   "title": "Jesus Boat | ISRAEL [Vlog 45] | Behind the Scenes | Lineage",
+   "duration": 265.0
+  },
+  {
+   "videoId": "Y3UJVN-i7Us",
+   "title": "How Were Doctrines Developed? | Merlin Burt | The Lineage Journey Podcast",
+   "duration": 3766.0
+  },
+  {
+   "videoId": "BwtIm5QKsXU",
+   "title": "How Were Doctrines Developed? | Merlin Burt",
+   "duration": 3766.0
+  },
+  {
+   "videoId": "oWncHVKnCqY",
+   "title": "The other-side of the Jordan | ISRAEL [Vlog 44] | Behind the Scenes | Lineage",
+   "duration": 294.0
+  },
+  {
+   "videoId": "QxXJ72zODE8",
+   "title": "The Health Message and Its Impact on Mission | Peter Landless | The Lineage Journey Podcast",
+   "duration": 3592.0
+  },
+  {
+   "videoId": "TQaXE_tq7tE",
+   "title": "The Health Message and Its Impact on Mission | Peter Landless",
+   "duration": 3592.0
+  },
+  {
+   "videoId": "cQs2wh6avVA",
+   "title": "Filming in Nazareth | ISRAEL [Vlog 43] | Behind the Scenes | Lineage",
+   "duration": 345.0
+  },
+  {
+   "videoId": "cwKr3jByODQ",
+   "title": "Thomas Bilney | Sukeshinie Goonatilleke Final | The Lineage Journey Podcast",
+   "duration": 2028.0
+  },
+  {
+   "videoId": "lak2Z4Tpp78",
+   "title": "Thomas Bilney | Sukeshinie Goonatilleke",
+   "duration": 2028.0
+  },
+  {
+   "videoId": "JT_13-REiJo",
+   "title": "The Wedding At Cana | ISRAEL [Vlog 42] | Behind the Scenes | Lineage",
+   "duration": 227.0
+  },
+  {
+   "videoId": "GCJEGDYbzUM",
+   "title": "The Moravians: Their Role and Impact | Dojcin Zivadinovic | The Lineage Journey Podcast",
+   "duration": 3167.0
+  },
+  {
+   "videoId": "6E6fT-aYUFg",
+   "title": "The Moravians: Their Role and Impact | Dojcin Zivadinovi",
+   "duration": 3167.0
+  },
+  {
+   "videoId": "1mWe2zZ5gmA",
+   "title": "Mount Carmel | ISRAEL [Vlog 41] | Behind the Scenes | Lineage",
+   "duration": 239.0
+  },
+  {
+   "videoId": "XfT-xj5eDu8",
+   "title": "John Wesley: Founder of Methodism | Eugene Prewitt | The Lineage Journey Podcast",
+   "duration": 2923.0
+  },
+  {
+   "videoId": "PNsc_b4J60I",
+   "title": "John Wesley: Founder of Methodism | Eugene Prewitt",
+   "duration": 2923.0
+  },
+  {
+   "videoId": "5NXRiGaC2hg",
+   "title": "Mount Carmel, Israel | Locations From the Sky | 1 Kings 18:19-39 | Lineage",
+   "duration": 397.0
+  },
+  {
+   "videoId": "ov6Uwvn_RXI",
+   "title": "En Gedi | ISRAEL [Vlog 40] | Behind the Scenes | Lineage",
+   "duration": 318.0
+  },
+  {
+   "videoId": "9eZ3sTVQbYs",
+   "title": "The Reformation, Law and Logic | Don Mackintosh | The Lineage Journey Podcast",
+   "duration": 3065.0
+  },
+  {
+   "videoId": "D9oTzIC9z5w",
+   "title": "The Reformation, Law and Logic | Don Mackintosh",
+   "duration": 3065.0
+  },
+  {
+   "videoId": "7w1Ig7RBmtM",
+   "title": "Bethlehem & Hebron | ISRAEL [Vlog 39] | Behind the Scenes | Lineage",
+   "duration": 266.0
+  },
+  {
+   "videoId": "kjTbPM1xAVM",
+   "title": "Jerusalem, Israel | Locations From the Sky | Luke 23:39-24:8 | Lineage",
+   "duration": 300.0
+  },
+  {
+   "videoId": "ZLDv_hoyXD8",
+   "title": "Dothan Pit, Israel | Locations From the Sky | Genesis 37:12-28 | Lineage",
+   "duration": 287.0
+  },
+  {
+   "videoId": "ZK-Bo_uZZ7M",
+   "title": "Jericho | WEST BANK, PALESTINE [Vlog 38] | Behind the Scenes | Lineage",
+   "duration": 285.0
+  },
+  {
+   "videoId": "fo783LrCCWE",
+   "title": "'What Do We Owe God? Tithe And Stewardship' - Marcos Bomfim  | The Lineage Journey Podcast",
+   "duration": 2967.0
+  },
+  {
+   "videoId": "TV4s-svMEjQ",
+   "title": "'What Do We Owe God? Tithe And Stewardship' - Marcos Bomfirm",
+   "duration": 2967.0
+  },
+  {
+   "videoId": "80gvZmx4psk",
+   "title": "The Corinth Canal, Greece | Locations From the Sky | 1 Corinthians 9:19-27 | Lineage",
+   "duration": 227.0
+  },
+  {
+   "videoId": "Vp9xXQZ-SDc",
+   "title": "The Ramparts Walk | ISRAEL [Vlog 37] | Behind the Scenes | Lineage",
+   "duration": 468.0
+  },
+  {
+   "videoId": "h0Rz4E8VVKE",
+   "title": "Corinth, Greece | Locations From the Sky | Acts 18:1-18 | Lineage",
+   "duration": 278.0
+  },
+  {
+   "videoId": "IqXteN5veLU",
+   "title": "The Pool of Bethesda | ISRAEL [Vlog 36] | Behind the Scenes | Lineage",
+   "duration": 335.0
+  },
+  {
+   "videoId": "xZcspgyQQ44",
+   "title": "John Wycliffe: The Morning Star | Eugene Prewitt | The Lineage Journey Podcast",
+   "duration": 3098.0
+  },
+  {
+   "videoId": "kI8xzoDo51o",
+   "title": "John Wycliffe: The Morning Star | Eugene Prewitt",
+   "duration": 3098.0
+  },
+  {
+   "videoId": "KaLMTnkJp9w",
+   "title": "Jerash, Jordan | Locations From the Sky | Mark 5:1-20 | Lineage",
+   "duration": 278.0
+  },
+  {
+   "videoId": "TCMruvODvos",
+   "title": "King David's Statue | ISRAEL [Vlog 35] | Behind the Scenes | Lineage",
+   "duration": 186.0
+  },
+  {
+   "videoId": "Nom9QytxLzU",
+   "title": "Tel Mar Elias, Jordan | Locations From the Sky | 2 Kings 2:1-11 | Lineage",
+   "duration": 187.0
+  },
+  {
+   "videoId": "nmiNJDvYxJ8",
+   "title": "Ancient Moab, Jordan | Locations From the Sky | Genesis 19:30-39 | Lineage",
+   "duration": 218.0
+  },
+  {
+   "videoId": "UUO4L3RxpLo",
+   "title": "William Miller and Millerite Adventism | Merlin Burt | The Lineage Journey Podcast",
+   "duration": 3492.0
+  },
+  {
+   "videoId": "91bl4X25nDM",
+   "title": "William Miller and Millerite Adventism | Merlin Burt",
+   "duration": 3492.0
+  },
+  {
+   "videoId": "cGefW0FN_bI",
+   "title": "Samson's Grave | ISRAEL [Vlog 34] | Behind the Scenes | Lineage",
+   "duration": 413.0
+  },
+  {
+   "videoId": "isC1-5PNVRg",
+   "title": "Mount Nebo, Jordan | Locations From the Sky | Deuteronomy 34 | Lineage",
+   "duration": 226.0
+  },
+  {
+   "videoId": "CRpwtK_VKlk",
+   "title": "The Caves of Adullam | ISRAEL [Vlog 33] | Behind the Scenes | Lineage",
+   "duration": 291.0
+  },
+  {
+   "videoId": "3rjmDIEPDo4",
+   "title": "Filming in the Brook of Elah (David & Goliath) | ISRAEL [Vlog 32] | Behind the Scenes | Lineage",
+   "duration": 188.0
+  },
+  {
+   "videoId": "_a_ew3bWiOs",
+   "title": "Stuck in the Valley of Elah | ISRAEL [Vlog 31] | Behind the Scenes | Lineage",
+   "duration": 482.0
+  },
+  {
+   "videoId": "q785UBLa818",
+   "title": "The Development of Religious Liberty | Stephen Allred | The Lineage Journey Podcast",
+   "duration": 4616.0
+  },
+  {
+   "videoId": "A5DDYNKrZew",
+   "title": "The Development of Religious Liberty | Stephen Allred",
+   "duration": 4616.0
+  },
+  {
+   "videoId": "9_Tc2uj4sK4",
+   "title": "Nazareth | Locations From the Sky | Luke 4:16-30 | Lineage",
+   "duration": 242.0
+  },
+  {
+   "videoId": "dqsTdjVgny8",
+   "title": "Bethlehem | Locations From the Sky | Luke 2:1-20 | Lineage",
+   "duration": 239.0
+  },
+  {
+   "videoId": "_hvwrTXb5js",
+   "title": "Insights into 'Keepers of the Flame' - Dr  Allan Lindsay | Lineage Journey",
+   "duration": 987.0
+  },
+  {
+   "videoId": "-RTwBizCvZ0",
+   "title": "Machaerus | Locations From the Sky | Mark 6:14-29 | Lineage",
+   "duration": 244.0
+  },
+  {
+   "videoId": "vSUdtjz4_ew",
+   "title": "John Wesley & The Origin of Methodism | Dojcin Zivadinovic | The Lineage Journey Podcast",
+   "duration": 3397.0
+  },
+  {
+   "videoId": "Rld_GiQm0IE",
+   "title": "John Wesley & The Origin of Methodism - Dojcin Zivadinovic",
+   "duration": 3397.0
+  },
+  {
+   "videoId": "2ae-J_n9kJM",
+   "title": "The 'David & Goliath' Valley | ISRAEL [Vlog 30] | Behind the Scenes | Lineage",
+   "duration": 350.0
+  },
+  {
+   "videoId": "FYFCu3QSaOI",
+   "title": "Luxor | Locations From the Sky | Exodus 3:1-6, 10-12 | Lineage",
+   "duration": 201.0
+  },
+  {
+   "videoId": "ONj3PRBYfAw",
+   "title": "Lineage Journey | 3ABN Today Live Interview 2024",
+   "duration": 6890.0
+  },
+  {
+   "videoId": "dxziLeBGSPg",
+   "title": "Lineage on ‘3ABN Today’ Interview (2024)  |  Behind the Scenes",
+   "duration": 659.0
+  },
+  {
+   "videoId": "kUyRfZT7Mxk",
+   "title": "Ellen White in Australia: Ministry and Impact | Dr. Allan Lindsay | The Lineage Journey Podcast",
+   "duration": 3085.0
+  },
+  {
+   "videoId": "HNuqQoPKwow",
+   "title": "Ellen White in Australia: Ministry and Impact | Dr. Allan Lindsay",
+   "duration": 3572.0
+  },
+  {
+   "videoId": "ZGTv6eUshkg",
+   "title": "Dialogue Among the Stones | ISRAEL [Vlog 29] | Behind the Scenes | Lineage",
+   "duration": 399.0
+  },
+  {
+   "videoId": "4vsiEXHHOjM",
+   "title": "More Dialogue In The Wilderness | ISRAEL [Vlog 28] | Behind the Scenes | Lineage",
+   "duration": 317.0
+  },
+  {
+   "videoId": "vE9rrKuOqiI",
+   "title": "Dialogue In The Wilderness | ISRAEL [Vlog 27] | Behind the Scenes | Lineage",
+   "duration": 406.0
+  },
+  {
+   "videoId": "7WCzG0oAZig",
+   "title": "The Dead Sea | ISRAEL [Vlog 26] | Behind the Scenes | Lineage",
+   "duration": 279.0
+  },
+  {
+   "videoId": "IEZr7kybaZk",
+   "title": "The Role, History and Impact of Missions | Dr. David Trim | The Lineage Journey Podcast",
+   "duration": 4184.0
+  },
+  {
+   "videoId": "ytFpFlLYyN8",
+   "title": "The Role, History and Impact of Missions | Dr. David Trim",
+   "duration": 4184.0
+  },
+  {
+   "videoId": "YGgb_JsBkvI",
+   "title": "Lineage in Your Language",
+   "duration": 48.0
+  },
+  {
+   "videoId": "1gqRMCAlVRc",
+   "title": "Athens | Locations From the Sky | Acts 17:16-34 | Lineage",
+   "duration": 307.0
+  },
+  {
+   "videoId": "f4GVUN-0C9Q",
+   "title": "VERIA & VERGINA | GREECE | Behind the Scenes | Lineage",
+   "duration": 344.0
+  },
+  {
+   "videoId": "9-lzMhfXRkA",
+   "title": "The History of the Scriptures | Doug Batchelor | The Lineage Journey Podcast",
+   "duration": 3100.0
+  },
+  {
+   "videoId": "M7H_Sg5ac3k",
+   "title": "The History of the Scriptures | Doug Batchelor",
+   "duration": 3100.0
+  },
+  {
+   "videoId": "mCY2y1GGlM4",
+   "title": "CAVE OF THE APOCALYPSE | Behind the Scenes | Lineage",
+   "duration": 260.0
+  },
+  {
+   "videoId": "kU915zOj3Gs",
+   "title": "THE LAST DAY ON PATMOS | Behind the Scenes | Lineage",
+   "duration": 368.0
+  },
+  {
+   "videoId": "HVgnaaJNjjM",
+   "title": "PSILI AMMOS BEACH, PATMOS | Behind the Scenes | Lineage",
+   "duration": 212.0
+  },
+  {
+   "videoId": "HxGIjh6iJz0",
+   "title": "Patmos | Locations From the Sky | Revelation 1 | Lineage",
+   "duration": 328.0
+  },
+  {
+   "videoId": "RO0UDHR_nUs",
+   "title": "CAPPADOCIA, TURKEY | Behind the Scenes | Lineage",
+   "duration": 328.0
+  },
+  {
+   "videoId": "9S5G9U02ZWs",
+   "title": "JOHN'S ISLAND, PATMOS | Behind the Scenes | Lineage",
+   "duration": 414.0
+  },
+  {
+   "videoId": "6Gej5p7MXdw",
+   "title": "DIALOGUE IN PATMOS, GREECE | Behind the Scenes | Lineage",
+   "duration": 214.0
+  },
+  {
+   "videoId": "rJwAY733Xbk",
+   "title": "SUNRISE FILMING IN PATMOS | Behind the Scenes | Lineage",
+   "duration": 311.0
+  },
+  {
+   "videoId": "Oyf_o6MU99o",
+   "title": "ROME TO PATMOS | Behind the Scenes | Lineage",
+   "duration": 230.0
+  },
+  {
+   "videoId": "HbgR7tdx3NQ",
+   "title": "Cappadocia | Locations From the Sky | Acts 2:1-13 & 1 Peter 1:1-2  | Lineage",
+   "duration": 308.0
+  },
+  {
+   "videoId": "ttEJihofmio",
+   "title": "THE ROMAN FORUM & ARCH OF TITUS, ITALY | Behind the Scenes | Lineage",
+   "duration": 290.0
+  },
+  {
+   "videoId": "rB738-GF_AU",
+   "title": "DRIVING THE AMALFI COAST, ITALY | Behind the Scenes | Lineage",
+   "duration": 239.0
+  },
+  {
+   "videoId": "ofPfxeZklsQ",
+   "title": "THE PAPAL BASILICA, ITALY | Behind the Scenes | Lineage",
+   "duration": 210.0
+  },
+  {
+   "videoId": "5dWKOsYQEW0",
+   "title": "THE CATACOMBS, ITALY | Behind the Scenes | Lineage",
+   "duration": 288.0
+  },
+  {
+   "videoId": "ztnlgVt_dvs",
+   "title": "THE TREVI FOUNTAIN & ST PETER'S BASILICA, ROME | Behind the Scenes | Lineage",
+   "duration": 322.0
+  },
+  {
+   "videoId": "0XvGja6luFA",
+   "title": "DIALOGUE ON THE RIVER TIBER, ROME | Behind the Scenes | Lineage",
+   "duration": 349.0
+  },
+  {
+   "videoId": "zbBepVDbank",
+   "title": "THE ROMAN FORUM & MAMERTINE PRISON, ROME | Behind the Scenes | Lineage",
+   "duration": 361.0
+  },
+  {
+   "videoId": "zP1m_uEOAx0",
+   "title": "The Controversy Ended | The Great Controversy | Chapter 42 | Lineage",
+   "duration": 381.0
+  },
+  {
+   "videoId": "qNVA6g5WjP8",
+   "title": "Desolation of the Earth | The Great Controversy | Chapter 41 | Lineage",
+   "duration": 302.0
+  },
+  {
+   "videoId": "ws9GnUQQJ08",
+   "title": "God's People Delivered | The Great Controversy | Chapter 40 | Lineage",
+   "duration": 325.0
+  },
+  {
+   "videoId": "78D2BC0pyKk",
+   "title": "The Time of Trouble | The Great Controversy | Chapter 39 | Lineage",
+   "duration": 310.0
+  },
+  {
+   "videoId": "yW8jluUYGdI",
+   "title": "The Final Warning | The Great Controversy | Chapter 38 | Lineage",
+   "duration": 337.0
+  },
+  {
+   "videoId": "fo5ayZR1O5c",
+   "title": "The Scriptures a Safeguard | The Great Controversy | Chapter 37 | Lineage",
+   "duration": 310.0
+  },
+  {
+   "videoId": "9QMHEWuRDf0",
+   "title": "The Impending Conflict | The Great Controversy | Chapter 36 | Lineage",
+   "duration": 334.0
+  },
+  {
+   "videoId": "kZn7R7dFyeY",
+   "title": "Liberty of Conscience Threatened | The Great Controversy | Chapter 35 | Lineage",
+   "duration": 343.0
+  },
+  {
+   "videoId": "jfm4NhH7rhc",
+   "title": "Snares of Satan | The Great Controversy | Chapter 32 | Lineage",
+   "duration": 320.0
+  },
+  {
+   "videoId": "8BE4MwpJw6s",
+   "title": "Can Our Dead Speak to Us? |  The Great Controversy | Chapter 34 | Lineage",
+   "duration": 327.0
+  },
+  {
+   "videoId": "C0YYLJNJs-A",
+   "title": "The First Great Deception | The Great Controversy | Chapter 33 | Lineage",
+   "duration": 326.0
+  },
+  {
+   "videoId": "SPGCQpQek8Y",
+   "title": "Agency of Evil Spirits | The Great Controversy | Chapter 31 | Lineage",
+   "duration": 319.0
+  },
+  {
+   "videoId": "w3ty4F87kKE",
+   "title": "Enmity Between Man and Satan | The Great Controversy | Chapter 30 | Lineage",
+   "duration": 307.0
+  },
+  {
+   "videoId": "Pv7keO-RHo0",
+   "title": "The Origin of Evil | The Great Controversy | Chapter 29 | Lineage",
+   "duration": 350.0
+  },
+  {
+   "videoId": "7VO4lTsIPQE",
+   "title": "Facing Life's Record | The Great Controversy | Chapter 28 | Lineage",
+   "duration": 342.0
+  },
+  {
+   "videoId": "x5O-TlyrADw",
+   "title": "Modern Revivals | The Great Controversy | Chapter 27 | Lineage",
+   "duration": 327.0
+  },
+  {
+   "videoId": "exwJzSvbjzg",
+   "title": "A Work of Reform | The Great Controversy | Chapter 26 | Lineage",
+   "duration": 330.0
+  },
+  {
+   "videoId": "sMBI1zpLiwY",
+   "title": "God's Law Immutable | The Great Controversy | Chapter 25 | Lineage",
+   "duration": 367.0
+  },
+  {
+   "videoId": "_P_W89mgSEI",
+   "title": "In The Holy of Holies | The Great Controversy | Chapter 24 | Lineage",
+   "duration": 339.0
+  },
+  {
+   "videoId": "phV6X-FxxKM",
+   "title": "What is the Sanctuary? | The Great Controversy | Chapter 23 | Lineage",
+   "duration": 353.0
+  },
+  {
+   "videoId": "XMVAWpjgFqE",
+   "title": "Prophecies Fulfilled | The Great Controversy | Chapter 22 | Lineage",
+   "duration": 326.0
+  },
+  {
+   "videoId": "CiHUAoCiUzk",
+   "title": "A Warning Rejected | The Great Controversy | Chapter 21 |  Lineage",
+   "duration": 270.0
+  },
+  {
+   "videoId": "40cTyLsM9No",
+   "title": "A Great Religious Awakening | The Great Controversy | Chapter 20 | Lineage",
+   "duration": 285.0
+  },
+  {
+   "videoId": "t7GjhC5J84c",
+   "title": "Light Through Darkness | The Great Controversy | Chapter 19 | Lineage",
+   "duration": 287.0
+  },
+  {
+   "videoId": "JTBzo2PdX-c",
+   "title": "An American Reformer | The Great Controversy | Chapter 18 | Lineage",
+   "duration": 420.0
+  },
+  {
+   "videoId": "TvP-t90helk",
+   "title": "Heralds of The Morning | The Great Controversy | Chapter 17 | Lineage",
+   "duration": 361.0
+  },
+  {
+   "videoId": "F0SH80kbxBo",
+   "title": "The Pilgrim Fathers | The Great Controversy | Chapter 16 | Lineage",
+   "duration": 448.0
+  },
+  {
+   "videoId": "iwVEMCwQvIs",
+   "title": "The Bible & The French Revolution | The Great Controversy | Chapter 15 |  Lineage",
+   "duration": 500.0
+  },
+  {
+   "videoId": "JzUT6bYARdY",
+   "title": "Later English Reformers | The Great Controversy | Chapter 14 | Lineage",
+   "duration": 442.0
+  },
+  {
+   "videoId": "-jEronRgwko",
+   "title": "The Netherlands & Scandinavia | The Great Controversy | Chapter 13 | Lineage",
+   "duration": 448.0
+  },
+  {
+   "videoId": "99_RAyAMnE4",
+   "title": "The French Reformation | The Great Controversy | Chapter 12 | Lineage",
+   "duration": 380.0
+  },
+  {
+   "videoId": "4ZLe6ixlXfY",
+   "title": "Protest of the Princes | The Great Controversy | Chapter 11 | Lineage",
+   "duration": 310.0
+  },
+  {
+   "videoId": "G0T-I4Q2oXI",
+   "title": "Progress of Reform in Germany | The Great Controversy | Chapter 10 | Lineage",
+   "duration": 262.0
+  },
+  {
+   "videoId": "7MFBfC_2qo0",
+   "title": "The Swiss Reformer | The Great Controversy | Chapter 9 | Lineage",
+   "duration": 384.0
+  },
+  {
+   "videoId": "IXJd40mqyJ8",
+   "title": "Luther Before the Diet | The Great Controversy | Chapter 8 | Lineage",
+   "duration": 335.0
+  },
+  {
+   "videoId": "X_VzyUlatXk",
+   "title": "Luther's Separation from Rome | The Great Controversy | Chapter 7 | Lineage",
+   "duration": 449.0
+  },
+  {
+   "videoId": "_tjvvEKjOKM",
+   "title": "Huss and Jerome | The Great Controversy | Chapter 6 | Lineage",
+   "duration": 517.0
+  },
+  {
+   "videoId": "ZHN8q6YrJfQ",
+   "title": "John Wycliffe | The Great Controversy | Chapter 5 | Lineage",
+   "duration": 408.0
+  },
+  {
+   "videoId": "9QOQqEq_mVE",
+   "title": "The Waldenses | The Great Controversy | Chapter 4 | Lineage",
+   "duration": 433.0
+  },
+  {
+   "videoId": "aIQsFMbLj1Y",
+   "title": "An Era of Spiritual Darkness | The Great Controversy | Chapter 3 | Lineage",
+   "duration": 330.0
+  },
+  {
+   "videoId": "zyQfRm2ivGA",
+   "title": "Persecution in the First Centuries | The Great Controversy | Chapter 2 | Lineage",
+   "duration": 336.0
+  },
+  {
+   "videoId": "hqxivq-m3t0",
+   "title": "The Destruction of Jerusalem | The Great Controversy | Chapter 1 | Lineage",
+   "duration": 387.0
+  },
+  {
+   "videoId": "Ml1ISmnU00s",
+   "title": "Lineage | The Great Controversy | Trailer",
+   "duration": 65.0
+  },
+  {
+   "videoId": "w3qOY3fCNxQ",
+   "title": "Smyrna | Locations From the Sky | Revelation 2:8-11 | Lineage",
+   "duration": 193.0
+  },
+  {
+   "videoId": "k7D3pt2YUQU",
+   "title": "DIALOGUE AT THE COLOSSEUM | Behind the Scenes | Lineage",
+   "duration": 277.0
+  },
+  {
+   "videoId": "mHNg9rjsGD8",
+   "title": "Thyatira | Locations From the Sky | Revelation 2:18-29 | Lineage",
+   "duration": 242.0
+  },
+  {
+   "videoId": "TrofAV_p0Uw",
+   "title": "SUNDAY FILMING IN ROME | Behind the Scenes | Lineage",
+   "duration": 534.0
+  },
+  {
+   "videoId": "EEc6UN02rJI",
+   "title": "Ephesus | Locations From the Sky | Revelation 2:1-7 | Lineage",
+   "duration": 150.0
+  },
+  {
+   "videoId": "f3DPQaeUecA",
+   "title": "THE PANTHEON & COLOSSEUM | ROME | Behind the Scenes | Lineage",
+   "duration": 406.0
+  },
+  {
+   "videoId": "eh2ixaWDwVw",
+   "title": "Lineage | Ulrich Zwingli and Communion #lineagetours #lineagejourney #zwingli #holycommunion #shorts",
+   "duration": 61.0
+  },
+  {
+   "videoId": "8_HRZGjwROQ",
+   "title": "Pergamos | Locations From the Sky | Revelation 2:12-17 | Lineage",
+   "duration": 240.0
+  },
+  {
+   "videoId": "ZKXfmCgumLg",
+   "title": "ON ST PAUL'S ISLAND | MALTA | Behind the Scenes | Lineage",
+   "duration": 396.0
+  },
+  {
+   "videoId": "Zs97bHB_xCo",
+   "title": "Laodicea | Locations From the Sky | Revelation 3:14-22 | Lineage",
+   "duration": 209.0
+  },
+  {
+   "videoId": "7S0lARjE8Pw",
+   "title": "ST PAUL'S COASTLINE | MALTA | Behind the Scenes | Lineage",
+   "duration": 238.0
+  },
+  {
+   "videoId": "faiq-9GxluI",
+   "title": "Antioch, Turkey | Locations From the Sky | Acts 11:19-30 | Lineage",
+   "duration": 235.0
+  },
+  {
+   "videoId": "865Nk54-73M",
+   "title": "THESSONALIKI | GREECE | Behind the Scenes | Lineage",
+   "duration": 277.0
+  },
+  {
+   "videoId": "XI5XdFuDS34",
+   "title": "Philippi, Greece | Locations From the Sky | Acts 16:11-40 | Lineage",
+   "duration": 342.0
+  },
+  {
+   "videoId": "fmfzHhfRn3w",
+   "title": "THE CITY OF PHILIPPI | GREECE | Behind the Scenes | Lineage",
+   "duration": 384.0
+  },
+  {
+   "videoId": "sBHS0-fMiNQ",
+   "title": "Sardis | Locations From the Sky | Revelation 3:1-6 | Lineage",
+   "duration": 230.0
+  },
+  {
+   "videoId": "G4vcvh9a1lA",
+   "title": "SABBATH IN ITALY | ROME | Behind the Scenes | Lineage",
+   "duration": 299.0
+  },
+  {
+   "videoId": "yWn6Q97VXiQ",
+   "title": "St Paul's Island, Malta | Locations From the Sky | Acts 27 & 28 | Lineage",
+   "duration": 207.0
+  },
+  {
+   "videoId": "Ljdia_z0p3k",
+   "title": "MEDINA CATHEDRAL | MALTA | Behind the Scenes | Lineage",
+   "duration": 241.0
+  },
+  {
+   "videoId": "egKxlHXDNx4",
+   "title": "The Excavated City Of Arad | ISRAEL [Vlog 25] | Behind the Scenes | Lineage",
+   "duration": 428.0
+  },
+  {
+   "videoId": "ntJAZyLnZMY",
+   "title": "LYDIA BAPTISTERY | GREECE | Behind the Scenes | Lineage",
+   "duration": 208.0
+  },
+  {
+   "videoId": "wREIu3gNUx0",
+   "title": "Mount of Olives | ISRAEL [Vlog 24] | Behind the Scenes | Lineage",
+   "duration": 567.0
+  },
+  {
+   "videoId": "mkec9dd2C00",
+   "title": "ANTIOCH | TURKEY | Behind the Scenes | Lineage",
+   "duration": 415.0
+  },
+  {
+   "videoId": "4E3HxVZ7QFg",
+   "title": "John: The Beloved & Patmos | Pentecost to Patmos | Episode 15 | Lineage",
+   "duration": 359.0
+  },
+  {
+   "videoId": "x2rlUw1XceA",
+   "title": "Peter: Calling, Consecration & Crucifixion | Pentecost to Patmos | Episode 14 | Lineage",
+   "duration": 337.0
+  },
+  {
+   "videoId": "QXDKDNqGICA",
+   "title": "Paul: Arrest & Trial in Rome | Pentecost to Patmos | Episode 13 | Lineage",
+   "duration": 304.0
+  },
+  {
+   "videoId": "tSO2Tb7IszA",
+   "title": "Paul: Shipwrecked On Malta | Pentecost to Patmos | Episode 12 | Lineage",
+   "duration": 327.0
+  },
+  {
+   "videoId": "9go5PFptsTo",
+   "title": "Paul: Before Felix & Agrippa | Pentecost to Patmos | Episode 11 | Lineage",
+   "duration": 314.0
+  },
+  {
+   "videoId": "Y69Gl-UlkJI",
+   "title": "Paul: Uproar in Ephesus | Pentecost to Patmos | Episode 10 | Lineage",
+   "duration": 320.0
+  },
+  {
+   "videoId": "azmZD6qgpto",
+   "title": "Paul: Ministry in Corinth | Pentecost to Patmos | Episode 9 |  Lineage",
+   "duration": 305.0
+  },
+  {
+   "videoId": "LIAxojSwG3Y",
+   "title": "Paul: Ministry in Athens | Pentecost to Patmos | Episode 8 | Lineage",
+   "duration": 276.0
+  },
+  {
+   "videoId": "3R97noSLVSE",
+   "title": "Paul: The Road to Damascus | Pentecost to Patmos | Episode 3 | Lineage",
+   "duration": 306.0
+  },
+  {
+   "videoId": "XyKYGX-C_os",
+   "title": "Paul & Silas: The Work in Thessaloniki & Berea | Pentecost to Patmos | Episode 7 | Lineage",
+   "duration": 275.0
+  },
+  {
+   "videoId": "g_mK8LiKFoA",
+   "title": "Paul & Silas: Preaching in Philippi | Pentecost to Patmos | Episode 6 | Lineage",
+   "duration": 328.0
+  },
+  {
+   "videoId": "XufUuQ23Kjg",
+   "title": "Antioch: And They Were Called Christians | Pentecost to Patmos | Episode 5 | Lineage",
+   "duration": 268.0
+  },
+  {
+   "videoId": "xgmp2kB316c",
+   "title": "Peter: Delivered From Prison | Pentecost to Patmos | Episode 4 | Lineage",
+   "duration": 301.0
+  },
+  {
+   "videoId": "LRShxKepWvc",
+   "title": "The Stoning of Stephen | Pentecost to Patmos | Episode 2 | Lineage",
+   "duration": 280.0
+  },
+  {
+   "videoId": "J5HJrG3s6WI",
+   "title": "Pentecost | Pentecost to Patmos | Episode 1 | Lineage",
+   "duration": 322.0
+  },
+  {
+   "videoId": "vCpuZFxkOK4",
+   "title": "Filming in Jerusalem | ISRAEL [Vlog 23] | Behind the Scenes | Lineage",
+   "duration": 469.0
+  },
+  {
+   "videoId": "rt1U3mEtv0k",
+   "title": "First Shabbat in ISRAEL [Vlog 22] | Behind the Scenes | Lineage",
+   "duration": 420.0
+  },
+  {
+   "videoId": "nljU9_vv3_Y",
+   "title": "James & Ellen White’s Marriage: A Deeper Look | Chantal Klingbeil | The Lineage Journey Podcast",
+   "duration": 3113.0
+  },
+  {
+   "videoId": "591vrdctqjM",
+   "title": "James & Ellen White’s Marriage: A Deeper Look - Chantal Klingbeil",
+   "duration": 3113.0
+  },
+  {
+   "videoId": "9Ybgq1w4358",
+   "title": "Heights & Canyons | JORDAN [Vlog 21] | Behind the Scenes | Lineage",
+   "duration": 368.0
+  },
+  {
+   "videoId": "ZRO7zy6L4Hs",
+   "title": "Music in Religious History | Erwin Nanasi | The Lineage Journey Podcast",
+   "duration": 3933.0
+  },
+  {
+   "videoId": "60sarkFqkDs",
+   "title": "Music in Religious History | Erwin Nanasi",
+   "duration": 3933.0
+  },
+  {
+   "videoId": "-Qy9oJHrNNQ",
+   "title": "STUCK IN JORDAN [Vlog 20] | Behind the Scenes | Lineage",
+   "duration": 447.0
+  },
+  {
+   "videoId": "BpIwffMVQEo",
+   "title": "Mount Hor | Petra | Part ii - JORDAN [Vlog 19] | Behind the Scenes | Lineage",
+   "duration": 803.0
+  },
+  {
+   "videoId": "r54va9l8Ik4",
+   "title": "Adventists, Abolition & The Beast of Revelation 13 | Kevin Burton | The Lineage Journey Podcast",
+   "duration": 4808.0
+  },
+  {
+   "videoId": "at9i7DcYlYc",
+   "title": "Adventists, Abolition & the Beast of Revelation 13 | Kevin Burton",
+   "duration": 4808.0
+  },
+  {
+   "videoId": "IMSUHuV2uGg",
+   "title": "Petra | Part i - JORDAN [Vlog 18] | Behind the Scenes | Lineage",
+   "duration": 363.0
+  },
+  {
+   "videoId": "pV3StApXm4g",
+   "title": "Lot's Cave - JORDAN [Vlog 17] | Behind the Scenes | Lineage.",
+   "duration": 217.0
+  },
+  {
+   "videoId": "yn9km6Nbqg4",
+   "title": "Tell Mar Elias & Jerash - JORDAN [Vlog 16] | Behind the Scenes | Lineage",
+   "duration": 272.0
+  },
+  {
+   "videoId": "Kl_tmgHzHu0",
+   "title": "The Ascension of Jesus | Manger to Messiah | Episode 23 | Lineage",
+   "duration": 302.0
+  },
+  {
+   "videoId": "-6tqgcdPZvM",
+   "title": "Radical Reformation | Dojčin Živadinovic | The Lineage Journey Podcast",
+   "duration": 3532.0
+  },
+  {
+   "videoId": "3DOjb3IJPMQ",
+   "title": "Radical Reformation | Dojčin Živadinovic",
+   "duration": 3532.0
+  },
+  {
+   "videoId": "G4WfPWhblYs",
+   "title": "The River Jordan & The Garderenes - JORDAN [Vlog 15] | Behind the Scenes | Lineage",
+   "duration": 335.0
+  },
+  {
+   "videoId": "C2Jrh7tVSdI",
+   "title": "Machaerus' Coastline - JORDAN [Vlog 14] | Behind the Scenes | Lineage",
+   "duration": 229.0
+  },
+  {
+   "videoId": "D6hX65VYoPw",
+   "title": "The Sabbath in History | M. Lee | The Lineage Journey Podcast",
+   "duration": 2962.0
+  },
+  {
+   "videoId": "iujJE7K26W4",
+   "title": "The Sabbath in History | M. Lee",
+   "duration": 2962.0
+  },
+  {
+   "videoId": "uXwmDAyLcU4",
+   "title": "The Fortress Of Machaerus - JORDAN [Vlog 13] | Behind the Scenes | Lineage",
+   "duration": 406.0
+  },
+  {
+   "videoId": "TRqdBsqGGD4",
+   "title": "Peter Restored by Jesus at Galilee | Manger to Messiah | Episode 22 |  Lineage",
+   "duration": 321.0
+  },
+  {
+   "videoId": "N4GExUMwXsA",
+   "title": "The 1919 Bible Conference | Dr. Michael W Campbell | Lineage Journey Podcast",
+   "duration": 3411.0
+  },
+  {
+   "videoId": "N1vCZ34Xumk",
+   "title": "The 1919 Bible Conference | Michael W Campbell",
+   "duration": 3346.0
+  },
+  {
+   "videoId": "EQVhh1UX4c8",
+   "title": "The Walk to Emmaus | Manger to Messiah | Episode 21 | Lineage",
+   "duration": 303.0
+  },
+  {
+   "videoId": "7KKlrK3gOZI",
+   "title": "Jesus: He Is Risen | Manger to Messiah | Episode 20 | Lineage",
+   "duration": 361.0
+  },
+  {
+   "videoId": "Yb0dXjfYEf4",
+   "title": "Campus Ministry Through Time | Israel Ramos | The Lineage Journey Podcast",
+   "duration": 2711.0
+  },
+  {
+   "videoId": "Z0_BBc02zos",
+   "title": "Campus Ministry Through Time | Israel Ramos",
+   "duration": 2711.0
+  },
+  {
+   "videoId": "0sticwfNWfM",
+   "title": "Calvary: Jesus' Sacrifice for the World | Manger to Messiah | Episode 19 | Lineage",
+   "duration": 357.0
+  },
+  {
+   "videoId": "L9lrFj6IhPs",
+   "title": "In Pilate's Judgment Hall | Manger to Messiah | Episode 18 | Lineage",
+   "duration": 317.0
+  },
+  {
+   "videoId": "sEC85Ua5ois",
+   "title": "Black History & Adventism | Dr Ben Baker | The Lineage Journey Podcast",
+   "duration": 3411.0
+  },
+  {
+   "videoId": "A2dOWMHvQi0",
+   "title": "Black History & Adventism | Ben Baker",
+   "duration": 3411.0
+  },
+  {
+   "videoId": "BEUDWZTigSs",
+   "title": "The Garden of Gethsemane | Manger to Messiah | Episode 17 | Lineage",
+   "duration": 323.0
+  },
+  {
+   "videoId": "psXt08pKl0w",
+   "title": "Signs of the Times: Matthew 24 | Manger to Messiah | Episode 16 | Lineage",
+   "duration": 309.0
+  },
+  {
+   "videoId": "YkCkwCOccN8",
+   "title": "Foreign Missions & The History of Sabbath School | Justin Kim | The Lineage Journey Podcast",
+   "duration": 2785.0
+  },
+  {
+   "videoId": "zKb0dnf4c4Q",
+   "title": "Foreign Missions & The History of Sabbath School | Justin Kim",
+   "duration": 2785.0
+  },
+  {
+   "videoId": "w2HZj1EnXrY",
+   "title": "Mount Nebo - JORDAN [Vlog 12] | Behind the Scenes | Lineage",
+   "duration": 550.0
+  },
+  {
+   "videoId": "Gjn7fVmatI4",
+   "title": "Manger to Messiah - Short Break, back soon!",
+   "duration": 50.0
+  },
+  {
+   "videoId": "jriX5Bq3ZMA",
+   "title": "Egypt to Jordan - Jasper Gets Denied Entry [Vlog 11] | Behind the Scenes | Lineage",
+   "duration": 479.0
+  },
+  {
+   "videoId": "Ear5Q5F7QTE",
+   "title": "The 1888 Message | Dee Casper | The Lineage Journey Podcast",
+   "duration": 2926.0
+  },
+  {
+   "videoId": "nOZkO9aLB-8",
+   "title": "The 1888 Message | Dee Casper",
+   "duration": 2926.0
+  },
+  {
+   "videoId": "w8tY_pxEyLw",
+   "title": "The Good Samaritan | Manger to Messiah | Episode 15 | Lineage",
+   "duration": 360.0
+  },
+  {
+   "videoId": "ZDMZGDkj-G0",
+   "title": "Jesus Raises Lazarus from the Dead | Manger to Messiah | Episode 14 | Lineage",
+   "duration": 333.0
+  },
+  {
+   "videoId": "EHxP3hfW9_g",
+   "title": "The Celtic Church | Don Mackintosh | The Lineage Journey Podcast",
+   "duration": 2714.0
+  },
+  {
+   "videoId": "sUF6FQhxE28",
+   "title": "The Celtic Church | Don Mackintosh",
+   "duration": 2714.0
+  },
+  {
+   "videoId": "ElhYyOlYpGA",
+   "title": "Jesus: Feeding the 5,000 | Manger to Messiah | Episode 13 | Lineage",
+   "duration": 256.0
+  },
+  {
+   "videoId": "4jtq79LFJSE",
+   "title": "Jesus Heals the Demoniacs | Manger to Messiah | Episode 12 | Lineage",
+   "duration": 263.0
+  },
+  {
+   "videoId": "sFo1XQSkxvI",
+   "title": "Women of the Reformation | Suki Goonatilleke | The Lineage Journey Podcast",
+   "duration": 3277.0
+  },
+  {
+   "videoId": "2efqNt-dytU",
+   "title": "Women of the Reformation | Suki Goonatilleke",
+   "duration": 3277.0
+  },
+  {
+   "videoId": "XUi7hYR8P4U",
+   "title": "Jesus: \"Peace, Be Still\" | Manger to Messiah | Episode 11 | Lineage",
+   "duration": 237.0
+  },
+  {
+   "videoId": "I_IO86QeSjM",
+   "title": "Jesus & The Sermon On The Mount | Manger to Messiah | Episode 10 | Lineage",
+   "duration": 285.0
+  },
+  {
+   "videoId": "f-GHMu7ujcM",
+   "title": "Doctrine Restored | Sebastien Braxton | The Lineage Journey Podcast",
+   "duration": 2937.0
+  },
+  {
+   "videoId": "sOIhHUDw-i8",
+   "title": "Jesus: Calling the Disciples | Manger to Messiah | Episode 9 | Lineage",
+   "duration": 250.0
+  },
+  {
+   "videoId": "P-rJ2sbiaYk",
+   "title": "Jesus Rejected in Nazareth | Manger to Messiah | Episode 8 | Lineage",
+   "duration": 271.0
+  },
+  {
+   "videoId": "TV7bFN8T0oU",
+   "title": "John the Baptist | Manger to Messiah | Episode 7 | Lineage",
+   "duration": 304.0
+  },
+  {
+   "videoId": "wizXWhOvjMY",
+   "title": "The Doctrine Restored | Sebastien Braxton",
+   "duration": 2937.0
+  },
+  {
+   "videoId": "73PXbAflk6s",
+   "title": "Jesus & The Pool of Bethesda | Manger to Messiah | Episode 6 | Lineage",
+   "duration": 267.0
+  },
+  {
+   "videoId": "T8SZpHF288g",
+   "title": "Jesus: The Wedding at Cana | Manger to Messiah | Episode 5 | Lineage",
+   "duration": 269.0
+  },
+  {
+   "videoId": "sXisZYxi8cg",
+   "title": "Jesus: Baptism & Wilderness Experience | Manger to Messiah | Episode 4 | Lineage",
+   "duration": 290.0
+  },
+  {
+   "videoId": "XJz6iG_nptE",
+   "title": "Jesus: The Temple Visit | Manger to Messiah | Episode 3 | Lineage",
+   "duration": 246.0
+  },
+  {
+   "videoId": "TVhlymi2RNA",
+   "title": "The Wise Men | Manger to Messiah | Episode 2 | Lineage",
+   "duration": 256.0
+  },
+  {
+   "videoId": "TXh_YLTOiLs",
+   "title": "The Birth of Jesus Christ | Manger to Messiah | Episode 1 |  Lineage",
+   "duration": 263.0
+  },
+  {
+   "videoId": "BjTXiwvMVYE",
+   "title": "The Bent Pyramid & Rameses Temple - Egypt [Vlog 10] | Behind the Scenes | Lineage",
+   "duration": 293.0
+  },
+  {
+   "videoId": "OFKyVrdWfrA",
+   "title": "The Last Egyptian Sunset - Egypt [Vlog 9] | Behind the Scenes | Lineage",
+   "duration": 353.0
+  },
+  {
+   "videoId": "zLDGMVHG9s4",
+   "title": "The Giza Plateau - Egypt [Vlog 8] | Behind the Scenes | Lineage",
+   "duration": 208.0
+  },
+  {
+   "videoId": "f-ciAIPShiE",
+   "title": "La primera imprenta adventista en Rochester | Episodio 17 | Temporada 2 | Linaje",
+   "duration": 299.0
+  },
+  {
+   "videoId": "RkdmPxSKDto",
+   "title": "Madison College y ASI | Episodio 44 | Temporada 2 | Linaje",
+   "duration": 313.0
+  },
+  {
+   "videoId": "DPDwHq7F-AU",
+   "title": "Ellen White - Primeros años | Episodio 7 | Temporada 2 | Linaje",
+   "duration": 274.0
+  },
+  {
+   "videoId": "wi2UFWJ92CY",
+   "title": "La muerte de Henry White en Fort Howland | Episodio 15 | Temporada 2 | Linaje",
+   "duration": 318.0
+  },
+  {
+   "videoId": "ul-PtRRIayM",
+   "title": "Kellogg y Ellen White | Episodio 24 | Temporada 2 | Linaje",
+   "duration": 275.0
+  },
+  {
+   "videoId": "slWrAybVfOM",
+   "title": "Los predicadores de las parcelas de patatas | Episodio 6 | Temporada 2 | Linaje",
+   "duration": 291.0
+  },
+  {
+   "videoId": "r_fxK7BHaUA",
+   "title": "Hazen Foss y William Foy - Fiel e infiel | Episodio 9 | Temporada 2 | Linaje",
+   "duration": 316.0
+  },
+  {
+   "videoId": "qOV5aS-LSjs",
+   "title": "Nathaniel Faulkhead - De mason a adventista | Episodio 40 | Temporada 2 | Linaje",
+   "duration": 240.0
+  },
+  {
+   "videoId": "pQPvkZULyw0",
+   "title": "Anna Knight - misionera pionera | Episodio 45 | Temporada 2 | Linaje",
+   "duration": 319.0
+  },
+  {
+   "videoId": "nzQc8vZGlDc",
+   "title": "William Miller - Estudio y llamado al ministerio | Episodio 4 | Temporada 2 | Linaje",
+   "duration": 303.0
+  },
+  {
+   "videoId": "lwpkiqN3hq0",
+   "title": "El gran despertar | Episodio 2 | Temporada 2 | Linaje",
+   "duration": 325.0
+  },
+  {
+   "videoId": "iN7qol-s1dw",
+   "title": "Literatura evangelistica y George King | Episodio 23 | Temporada 2 | Linaje",
+   "duration": 260.0
+  },
+  {
+   "videoId": "go1Jsx9OcH0",
+   "title": "El conflicto de los siglos | Episodio 20 | Temporada 2 | Linaje",
+   "duration": 308.0
+  },
+  {
+   "videoId": "gL7TRfdKhrU",
+   "title": "Urias Smith - Una vida de servicio | Episodio 19 | Temporada 2 | Linaje",
+   "duration": 306.0
+  },
+  {
+   "videoId": "bKzfHkgZy2w",
+   "title": "John Andrews - El hombre mas capaz de nuestras filas | Episodio 27 | Temporada 2 | Linaje",
+   "duration": 312.0
+  },
+  {
+   "videoId": "WMG_x0u7Yt8",
+   "title": "Hiram Edson - El lugar de nacimiento de la teologia | Episodio 13 | Temporada 2 | Linaje",
+   "duration": 302.0
+  },
+  {
+   "videoId": "WLMwbh2P0Fo",
+   "title": "William Miller: Primeros años y conversión | Episodio 3 | Temporada 2 | Linaje",
+   "duration": 332.0
+  },
+  {
+   "videoId": "W1XIJMsNZPU",
+   "title": "Joseph Bates y el pacto del sabado | Episodio 11 | Temporada 2 | Linaje",
+   "duration": 320.0
+  },
+  {
+   "videoId": "UkFiG8VWLb8",
+   "title": "El nacimiento del espiritismo y el estado de los muertos | Episodio 14 | Temporada 2 | Linaje",
+   "duration": 330.0
+  },
+  {
+   "videoId": "Nb3TXAtErNY",
+   "title": "El nacimiento de los ministerios juveniles | Episodio 28 | Temporada 2 | Linaje",
+   "duration": 325.0
+  },
+  {
+   "videoId": "Mt3MkEBcMpE",
+   "title": "Frederick Wheeler y Raquel Oakes | Episodio 10 | Temporada 2 | Linaje",
+   "duration": 331.0
+  },
+  {
+   "videoId": "KsQYQi7h_TM",
+   "title": "Annie Smith - Corta vida gran impacto | Episodio 18 | Temporada 2 | Linaje",
+   "duration": 316.0
+  },
+  {
+   "videoId": "IFXPeFZ1woI",
+   "title": "De una vision a la pagina impresa | Episodio 41 | Temporada 2 | Linaje",
+   "duration": 313.0
+  },
+  {
+   "videoId": "Hyzj_xZDpgQ",
+   "title": "Eugene Farnsworth y Ellen White | Episodio 16 | Temporada 2 | Linaje",
+   "duration": 275.0
+  },
+  {
+   "videoId": "FifqyAZwrBg",
+   "title": "La estrella de la manana | Episodio 43 | Temporada 2 | Linaje",
+   "duration": 321.0
+  },
+  {
+   "videoId": "BK0OS_3-Sqo",
+   "title": "Mayflower y el nacimiento de EEUU | Episodio 1 | Temporada 2 | Linaje",
+   "duration": 307.0
+  },
+  {
+   "videoId": "6I_G1lUuFvE",
+   "title": "Ellen White - Primera visión y llamado al ministerio | Episodio 8 | Temporada 2 | Linaje",
+   "duration": 252.0
+  },
+  {
+   "videoId": "6Do1eq3khY4",
+   "title": "Por encima de la ley - Abolicion de la esclavitud | Episodio 46 | Temporada 2 | Linaje",
+   "duration": 308.0
+  },
+  {
+   "videoId": "0eWzyzIxPmM",
+   "title": "El sabado y los jovenes de Paris Hill Maine | Episodio 12 | Temporada 2 | Linaje",
+   "duration": 283.0
+  },
+  {
+   "videoId": "0KOnVpG0y_E",
+   "title": "The Great Disappointment | Episode 5 | Season 2 | Bloodline",
+   "duration": 308.0
+  },
+  {
+   "videoId": "-0gKMSTUm3I",
+   "title": "Edson White - su conversion y ministerio | Episodio 42 | Temporada 2 | Linaje",
+   "duration": 266.0
+  },
+  {
+   "videoId": "zqH6rTBfRhM",
+   "title": "Buchevangelisation und George King | Folge 23 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 269.0
+  },
+  {
+   "videoId": "xTspDwHKPlo",
+   "title": "Avondale College | Folge 38 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 345.0
+  },
+  {
+   "videoId": "xTngCrgfaQY",
+   "title": "Die Geburt adventistischer Erziehung | Folge 22 | Staffel 2 | Lineage (Deutch)",
+   "duration": 298.0
+  },
+  {
+   "videoId": "wrRw7TxYkxg",
+   "title": "Loma Linda | Folge 48 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 347.0
+  },
+  {
+   "videoId": "sQbZRfC-qcw",
+   "title": "Feuer in Battle Creek 1902 | Folge 47 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 301.0
+  },
+  {
+   "videoId": "p0KnQkh57aE",
+   "title": "Die Anfänge des Adventismus in Australien | Folge 37 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 336.0
+  },
+  {
+   "videoId": "hjNfD4Rg_MQ",
+   "title": "Ellen Whites Ruf nach Australien | Folge 35 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 327.0
+  },
+  {
+   "videoId": "hddHWWhKQTA",
+   "title": "Czechowski & Tramelan - Frühes Wirken in Europa | Folge 25 | Staffel 2 | Lineage  (Deutsch)",
+   "duration": 301.0
+  },
+  {
+   "videoId": "hE9u91NTT1E",
+   "title": "Elmshaven – Vision und Enkelkinder | Folge 50 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 286.0
+  },
+  {
+   "videoId": "fQ0tbZ6YXDc",
+   "title": "Von der Vision zur gedruckten Seite | Folge 41 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 320.0
+  },
+  {
+   "videoId": "bX9V1A4rSAk",
+   "title": "Elmshaven – Ellen White und A. G. Daniells | Folge 49 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 271.0
+  },
+  {
+   "videoId": "b56M2AoiH40",
+   "title": "Der fähigste Mann in unseren Reihen | Folge 27 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 320.0
+  },
+  {
+   "videoId": "_hJQ-8_y1oE",
+   "title": "S. N. Haskell – Vom Seifenmacher zum Pionier | Folge 33 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 345.0
+  },
+  {
+   "videoId": "ZmtzYuye5hY",
+   "title": "James und Ellen Whites Ehe | Folge 29 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 339.0
+  },
+  {
+   "videoId": "ZaJUtlG6Q5s",
+   "title": "Slavery, the Civil War, and Ellen White | Episode 21 | Season 2 | Lineage",
+   "duration": 352.0
+  },
+  {
+   "videoId": "ZUAurtz5-gQ",
+   "title": "Früher Adventismus in England | Folge 34 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 365.0
+  },
+  {
+   "videoId": "Y-IOT2XW6NU",
+   "title": "Ellen White und Sunnyside | Folge 39 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 294.0
+  },
+  {
+   "videoId": "WGSNZIBVmr0",
+   "title": "J. N. Loughborough - Was machst du hier, Elia? | Folge 30 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 308.0
+  },
+  {
+   "videoId": "VyC2ehCdIGw",
+   "title": "Die Anfänge des Adventismus in Neuseeland | Folge 36 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 375.0
+  },
+  {
+   "videoId": "RiU79S44VRU",
+   "title": "Junge Pioniere – Tod und Ehrung | Folge 31 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 288.0
+  },
+  {
+   "videoId": "RhYNbRgTJzk",
+   "title": "Jakob Erzberger - Europas vergessener Pionier | Folge 26 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 328.0
+  },
+  {
+   "videoId": "LzEVsTmFlHo",
+   "title": "Adventisten, Sklavereigegner & Oakwood | Folge 46 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 313.0
+  },
+  {
+   "videoId": "HCS5UBSLz5U",
+   "title": "Nathaniel Faulkhead – Vom Freimaurer zum Adventisten | Folge 40 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 248.0
+  },
+  {
+   "videoId": "GSnRyJLBT30",
+   "title": "Madison College und ASI | Folge 44 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 322.0
+  },
+  {
+   "videoId": "BwbIHeaZjxU",
+   "title": "Die Geburt der adventistischen Jugendarbeit | Folge 28 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 334.0
+  },
+  {
+   "videoId": "BhybFrrzcvU",
+   "title": "Anna Knight – Pionierin in der Mission | Folge 45 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 327.0
+  },
+  {
+   "videoId": "3S7hj2NEndw",
+   "title": "Die Generalkonferenz von 1888 | Folge 32 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 426.0
+  },
+  {
+   "videoId": "14xhgFajN5U",
+   "title": "J. H. Kellogg und Ellen White | Folge 24 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 284.0
+  },
+  {
+   "videoId": "0EoyA_YyFIk",
+   "title": "„The Morning Star“ | Folge 43 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 330.0
+  },
+  {
+   "videoId": "-dq5juyDU28",
+   "title": "Edson White – Conversion and Service | Episode 42 | Season 2 | Lineage",
+   "duration": 275.0
+  },
+  {
+   "videoId": "wQLgenBV3JM",
+   "title": "Ellen White - Early Years | Episode 7 | Season 2 | Lineage",
+   "duration": 283.0
+  },
+  {
+   "videoId": "rUp77PVBa_A",
+   "title": "Die Mayflower und die Geburt Amerikas | Folge 1 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 316.0
+  },
+  {
+   "videoId": "lzn5oa46-nI",
+   "title": "Eugene Farnsworth und Ellen White | Folge 16 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 284.0
+  },
+  {
+   "videoId": "KY2Y5lkggAE",
+   "title": "Die Geburt des Spiritismus und der Zustand der Toten | Folge 14 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 339.0
+  },
+  {
+   "videoId": "DAXMvDbChV0",
+   "title": "Der Große Kampf | Folge 20 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 317.0
+  },
+  {
+   "videoId": "Cwicx0XyeEM",
+   "title": "The Preachers of the Potato Field | Episode 6 | Season 2 | Lineage (German)",
+   "duration": 301.0
+  },
+  {
+   "videoId": "qlswMzKt4lk",
+   "title": "Die Sache mit dem Sabbat und die Jugend von Paris Hill | Folge 12 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 287.0
+  },
+  {
+   "videoId": "jtPEjn5Psyw",
+   "title": "Henry Whites Tod in Fort Howland | Folge 15 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 327.0
+  },
+  {
+   "videoId": "hEnPblKA5Tk",
+   "title": "William Miller - Early Years and Conversion | Episode 3 | Season 2 | Lineage",
+   "duration": 341.0
+  },
+  {
+   "videoId": "cST9m0XGp0E",
+   "title": "Annie Smith - ein kurzes Leben mit großen Auswirkungen | Folge 18 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 325.0
+  },
+  {
+   "videoId": "bXQLMv7hBjM",
+   "title": "William Miller - Study and Calling | Episode 4 | Season 2 | Lineage",
+   "duration": 311.0
+  },
+  {
+   "videoId": "YEGP4SHttP4",
+   "title": "Die erste adventistische Druckpresse in Rochester | Folge 17 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 308.0
+  },
+  {
+   "videoId": "TcI0wWmdubs",
+   "title": "Joseph Bates und der Sabbat | Folge 11 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 329.0
+  },
+  {
+   "videoId": "TPPRhGzqfUc",
+   "title": "Die große Erweckung | Folge 2 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 335.0
+  },
+  {
+   "videoId": "FDEtfL6DWa4",
+   "title": "Ellen White - erste Vision und Berufung | Folge 8 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 261.0
+  },
+  {
+   "videoId": "96x49zCp69Q",
+   "title": "Frederick Wheeler, Rachel Oakes und der Sabbat | Folge 10 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 340.0
+  },
+  {
+   "videoId": "8seI-kx5VkU",
+   "title": "Uriah Smith - ein Leben des Dienstes | Folge 19 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 315.0
+  },
+  {
+   "videoId": "7Sup1ikjbOc",
+   "title": "Hazen Foss und William Foy - untreu und treu | Folge 9 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 325.0
+  },
+  {
+   "videoId": "72CH5Y9m7mI",
+   "title": "Hiram Edson - Der theologische Geburtsort | Folge 13 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 306.0
+  },
+  {
+   "videoId": "2rkleuk2rVo",
+   "title": "Die große Enttäuschung | Folge 5 | Staffel 2 | Lineage (Deutsch)",
+   "duration": 316.0
+  },
+  {
+   "videoId": "AH6_TTXYe7s",
+   "title": "Madison and ASI | Lineage Journey",
+   "duration": 264.0
+  },
+  {
+   "videoId": "QnbGeEyOqyI",
+   "title": "Waldensian | Lineage Journey",
+   "duration": 927.0
+  },
+  {
+   "videoId": "P68_cT2P_mk",
+   "title": "Placards and Protest In France | Episode 27 | Lineage",
+   "duration": 295.0
+  },
+  {
+   "videoId": "yn9K2z6qy9k",
+   "title": "John Calvin: Early Years In France | Episode 26 | Lineage",
+   "duration": 335.0
+  },
+  {
+   "videoId": "kFMrAkHwumc",
+   "title": "Martin Luther & Wartburg Castle | Episode 24 | Lineage",
+   "duration": 239.0
+  },
+  {
+   "videoId": "jAzjhj4rQqg",
+   "title": "Waldenses - A Mission Movement | Episode 7 | Lineage",
+   "duration": 280.0
+  },
+  {
+   "videoId": "gNR9w4_w5dA",
+   "title": "Nicolas Ridley & Hugh Latimer | Episode 36 | Lineage",
+   "duration": 343.0
+  },
+  {
+   "videoId": "_wWQQTXK-kA",
+   "title": "George Wishart, le précurseur oublié | Dans la lignée des héros de la foi | Saison 1 | Épisode 32",
+   "duration": 320.0
+  },
+  {
+   "videoId": "_EfVzRFUyPo",
+   "title": "Martin Luther: The Protest Is Not Over | Episode 42 | Lineage",
+   "duration": 320.0
+  },
+  {
+   "videoId": "SqT-YN5BrVs",
+   "title": "William Tyndale | In the Line of Heroes of Faith | Season 1 | Episode 31",
+   "duration": 332.0
+  },
+  {
+   "videoId": "R_q1gJwlDa4",
+   "title": "John Wesley & George Whitfield | Episode 46 | Lineage",
+   "duration": 299.0
+  },
+  {
+   "videoId": "Q0Li9qOJb68",
+   "title": "Martin Luther & The Diet of Worms | Episode 23 | Lineage",
+   "duration": 316.0
+  },
+  {
+   "videoId": "HTfFnYkta5U",
+   "title": "Martin Luther: Protest of the Princes | Episode 25 | Lineage",
+   "duration": 292.0
+  },
+  {
+   "videoId": "C6vQISJt_jw",
+   "title": "John Knox: Showdown At Holyrood | Episode 34 | Lineage",
+   "duration": 257.0
+  },
+  {
+   "videoId": "8rZ9j07rhrc",
+   "title": "The Mayflower | Episode 41 | Lineage",
+   "duration": 272.0
+  },
+  {
+   "videoId": "3srvI1AfIsg",
+   "title": "John Wesley: The Origins of Methodism | Episode 45 | Lineage",
+   "duration": 296.0
+  },
+  {
+   "videoId": "2OjpQj06zVs",
+   "title": "Martin Luther & The Papal Bull | Episode 22 | Lineage",
+   "duration": 299.0
+  },
+  {
+   "videoId": "dCfLKndjnLg",
+   "title": "La Prima Stampa Avventista a Rochester | Episodio 17 | Stagione 2 | Lineage (Italiano)",
+   "duration": 299.0
+  },
+  {
+   "videoId": "RrDuSNPpPdQ",
+   "title": "Eugene Farnsworth e Ellen White | Episodio 16 | Stagione 2 | Lineage (Italiano)",
+   "duration": 275.0
+  },
+  {
+   "videoId": "FnkuyeqrAsQ",
+   "title": "La Morte di Henry Whites a 'Fort Howland' | Episodio 15 | Stagione 2 | Lineage (Italiano)",
+   "duration": 317.0
+  },
+  {
+   "videoId": "wsOMhzs9B5w",
+   "title": "La nascita dello spiritismo e lo stato dei morti | Episodio 14 | Stagione 2 | Lineage (Italiano)",
+   "duration": 330.0
+  },
+  {
+   "videoId": "z9H8m-Gl8PA",
+   "title": "Hiram Edson: La Culla Teologica | Episodio 13 | Stagione 2 | Lineage (Italiano)",
+   "duration": 302.0
+  },
+  {
+   "videoId": "YvKK3CGoTHU",
+   "title": "Il Sabato Ed il Giovane di Paris Hill (Maine) | Episodio 12 | Stagione 2 | Lineage (Italiano)",
+   "duration": 283.0
+  },
+  {
+   "videoId": "mQ45dSVk1Hw",
+   "title": "Il Patto del Sabato e le Conferenze del Sabato | Episodio 11 | Stagione 2 | Lineage (Italiano)",
+   "duration": 328.0
+  },
+  {
+   "videoId": "dOOAY9_OhCY",
+   "title": "Frederick Wheeler, Rachel Oakes, & Il Sabato | Episodio 10 | Stagione 2 | Lineage (Italiano)",
+   "duration": 331.0
+  },
+  {
+   "videoId": "5xXzyyaQBFA",
+   "title": "The Red Sea - Egypt [Vlog 7] | Behind the Scenes | Lineage",
+   "duration": 325.0
+  },
+  {
+   "videoId": "84u9Q5PJLkI",
+   "title": "Josiah: Israel Reformed | Kings to Captivity | Episode 6 | Lineage",
+   "duration": 260.0
+  },
+  {
+   "videoId": "y-ofyXVbfRA",
+   "title": "Hezekiah: Reform, Regret & Repentance | Kings to Captivity | Episode 5 | Lineage",
+   "duration": 256.0
+  },
+  {
+   "videoId": "eo5e5onVJyg",
+   "title": "Naaman: The Dip of Faith | Kings to Captivity | Episode 4 | Lineage",
+   "duration": 234.0
+  },
+  {
+   "videoId": "D6EH3D2qvqM",
+   "title": "Elijah: Showdown at Mount Carmel | Kings to Captivity | Episode 3 | Lineage",
+   "duration": 292.0
+  },
+  {
+   "videoId": "LCxtSoWSkYU",
+   "title": "Trailblazers | ASI",
+   "duration": 4714.0
+  },
+  {
+   "videoId": "8NETdy7DRwo",
+   "title": "Jeroboam: A Kingdom Divided | Kings to Captivity | Episode 2 | Lineage",
+   "duration": 273.0
+  },
+  {
+   "videoId": "zOU_EZU3PQA",
+   "title": "Solomon: The Building of the Temple | Kings to Captivity | Episode 1 | Lineage",
+   "duration": 267.0
+  },
+  {
+   "videoId": "nH5_HKZJGBo",
+   "title": "Moses Wells - Egypt [Vlog 6] | Behind the Scenes | Lineage",
+   "duration": 347.0
+  },
+  {
+   "videoId": "DmQcgMiYcy8",
+   "title": "The Cave Church - Egypt [Vlog 5] | Behind the Scenes | Lineage",
+   "duration": 330.0
+  },
+  {
+   "videoId": "3SzfJrQIBwk",
+   "title": "Literature | An Impetus for Revival and Reformation",
+   "duration": 985.0
+  },
+  {
+   "videoId": "CLNhs3gpxjU",
+   "title": "The Land of Joseph - Egypt [Vlog 4] | Behind the Scenes | Lineage",
+   "duration": 430.0
+  },
+  {
+   "videoId": "gBHEgvNz9hk",
+   "title": "The Nile & Pyramids - Egypt [Vlog 3] | Behind the Scenes | Lineage",
+   "duration": 546.0
+  },
+  {
+   "videoId": "GKchN92TKmg",
+   "title": "The Temples of Luxor - Egypt [Vlog 2] | Behind the Scenes | Lineage",
+   "duration": 439.0
+  },
+  {
+   "videoId": "Y-kVR8iwUac",
+   "title": "The Journey - Egypt [Vlog 1] | Behind the Scenes | Lineage",
+   "duration": 913.0
+  },
+  {
+   "videoId": "XrL8MeAe5FI",
+   "title": "SARDIS | Behind the Scenes | Lineage S03",
+   "duration": 660.0
+  },
+  {
+   "videoId": "4h0B9_Vel34",
+   "title": "PHILADELPHIA | Behind the Scenes | Lineage S03",
+   "duration": 346.0
+  },
+  {
+   "videoId": "rYXEfdfJ5hc",
+   "title": "THYATIRA | Behind the Scenes | Lineage S03",
+   "duration": 326.0
+  },
+  {
+   "videoId": "0v4b2SP7C5s",
+   "title": "PERGAMOS | Behind the Scenes | Lineage S03",
+   "duration": 438.0
+  },
+  {
+   "videoId": "6NHWaXCOop4",
+   "title": "LAODICEA | Behind the Scenes | Lineage S03",
+   "duration": 899.0
+  },
+  {
+   "videoId": "J-JAORZywQk",
+   "title": "SMYRNA | Behind the Scenes | Lineage S03.",
+   "duration": 726.0
+  },
+  {
+   "videoId": "2o9XBzGsM3w",
+   "title": "EPHESUS | Behind the Scenes | Lineage",
+   "duration": 503.0
+  },
+  {
+   "videoId": "5ehXm0pZzIU",
+   "title": "Laodicea: The Lukewarm Church",
+   "duration": 313.0
+  },
+  {
+   "videoId": "AmyREHT3hEs",
+   "title": "Philadelphia: The Faithful Church",
+   "duration": 301.0
+  },
+  {
+   "videoId": "xOIpgLfEQDw",
+   "title": "Sardis: The Dead Church",
+   "duration": 276.0
+  },
+  {
+   "videoId": "n7_0s-U393o",
+   "title": "Thyatira: The Apostate Church",
+   "duration": 336.0
+  },
+  {
+   "videoId": "udzWshBpEfk",
+   "title": "Pergamos: The Compromised Church",
+   "duration": 303.0
+  },
+  {
+   "videoId": "IAJhPEUQrsk",
+   "title": "Smyrna: The Persecuted Church",
+   "duration": 299.0
+  },
+  {
+   "videoId": "3_cIPCTXqf4",
+   "title": "Ephesus: The Loveless Church",
+   "duration": 306.0
+  },
+  {
+   "videoId": "26YqRAPvk5w",
+   "title": "The 7 Churches of Revelation",
+   "duration": 310.0
+  },
+  {
+   "videoId": "8fxx0XEM3VQ",
+   "title": "Lineage Staffel 2 Trailer (Deutsch)",
+   "duration": 86.0
+  },
+  {
+   "videoId": "y6WxjbSjLRg",
+   "title": "Lineage | The 7 Churches of Revelation | Trailer",
+   "duration": 79.0
+  },
+  {
+   "videoId": "2Epv0ViwOFI",
+   "title": "GAIN | How To Create Film Content That Shares The Gospel | Lineage Journey",
+   "duration": 1568.0
+  },
+  {
+   "videoId": "tJeHad3WluE",
+   "title": "The Potato Preachers, USA | Behind the Scenes | Lineage",
+   "duration": 327.0
+  },
+  {
+   "videoId": "NwpwLT1Ksi4",
+   "title": "Roosevelt, New York, USA | Behind the Scenes | Lineage",
+   "duration": 443.0
+  },
+  {
+   "videoId": "mdk7L6MIM54",
+   "title": "Rochester, New York, USA | Behind the Scenes | Lineage",
+   "duration": 761.0
+  },
+  {
+   "videoId": "6qm39JTptnk",
+   "title": "Australia Pt.2 | Behind the Scenes | Lineage",
+   "duration": 776.0
+  },
+  {
+   "videoId": "ItE9c2ixhV4",
+   "title": "Hiram Edson Farm Pt.2 | Behind the Scenes | Lineage",
+   "duration": 469.0
+  },
+  {
+   "videoId": "RMAke_LuVHM",
+   "title": "Hiram Edson Farm | Behind the Scenes | Lineage",
+   "duration": 318.0
+  },
+  {
+   "videoId": "Mqb04B5P9TQ",
+   "title": "3ABN Digital Interview | Lineage Journey",
+   "duration": 1737.0
+  },
+  {
+   "videoId": "EvFpaW_d_t0",
+   "title": "Ohio & Pennsylvania | Behind the Scenes | Lineage",
+   "duration": 331.0
+  },
+  {
+   "videoId": "Rke2k1c29uM",
+   "title": "Atlantic Union College, USA | Behind the Scenes | Lineage",
+   "duration": 376.0
+  },
+  {
+   "videoId": "uSjaQev_6zw",
+   "title": "Hazen Foss e William Foy - Infedele e Fedele | Episodio 9 | Stagione 2 | Lineage (Italiano)",
+   "duration": 316.0
+  },
+  {
+   "videoId": "pUKaQspUjus",
+   "title": "Ellen White - Prima Visione e Chiamata al Ministerio | Episodio 8 | Stagione 2 | Lineage (Italiano)",
+   "duration": 252.0
+  },
+  {
+   "videoId": "DdVE71ylH0Q",
+   "title": "Ellen White - I Primi Anni | Episodio 7 | Stagione 2 | Lineage (Italiano)",
+   "duration": 274.0
+  },
+  {
+   "videoId": "8JhHwuuJg2E",
+   "title": "I Predicatori Del Campo Di Patate  | Episodio 6 | Stagione 2 | Lineage (Italiano)",
+   "duration": 288.0
+  },
+  {
+   "videoId": "HmEh9ozcB5o",
+   "title": "La Grande Delusione | Episodio 5 | Stagione 2 | Lineage (Italiano)",
+   "duration": 308.0
+  },
+  {
+   "videoId": "35uq2JdKZXo",
+   "title": "William Miller - Studio e Chiamata al Ministerio | Episodio 4 | Stagione 2 | Lineage (Italiano)",
+   "duration": 303.0
+  },
+  {
+   "videoId": "EvFld_IXwOA",
+   "title": "Il Grande Risveglio | Episodio 2 | Stagione 2 | Lineage (Italiano)",
+   "duration": 325.0
+  },
+  {
+   "videoId": "dDG6gz7WSiw",
+   "title": "William Miller - Giovinezza e Confessione | Episodio 3 | Stagione 2 | Lineage (Italiano)",
+   "duration": 332.0
+  },
+  {
+   "videoId": "fOKNdFHCVnA",
+   "title": "Oakwood | Behind the Scenes | Lineage",
+   "duration": 386.0
+  },
+  {
+   "videoId": "ekcdCLdau-Q",
+   "title": "Sobota Preble, Farnsworth i Bates | Rodowód | Odcinek 11 | Sezon 2 (Polish Dubbing)",
+   "duration": 331.0
+  },
+  {
+   "videoId": "WOeqYIRgr4I",
+   "title": "Rodowód | Sezon II Zwiastun serii (Polish)",
+   "duration": 89.0
+  },
+  {
+   "videoId": "ckUW1IHq9ZY",
+   "title": "Frederick Wheeler i Rachel Oakes Preston | Rodowód | Odcinek 10 | Sezon 2 (Polish Dubbing)",
+   "duration": 342.0
+  },
+  {
+   "videoId": "7BdD_FLBpIQ",
+   "title": "The Great Awakening | Lineage | Episode 2 | Season 2 (Polish Dubbing)",
+   "duration": 336.0
+  },
+  {
+   "videoId": "PyJ4DqZgQMc",
+   "title": "Mayflower i narodziny Ameryki | Rodowód | Odcinek 1 | Sezon 2 (Polish Dubbing)",
+   "duration": 321.0
+  },
+  {
+   "videoId": "dMheprkFPDw",
+   "title": "Wielki bój  | Rodowód | Odcinek 20 | Sezon 2 (Polish Dubbing)",
+   "duration": 319.0
+  },
+  {
+   "videoId": "VLK5OTEJgEg",
+   "title": "Uriah Smith Życie wypełnione służbą | Rodowód | Odcinek 19 | Sezon 2 (Polish Dubbing)",
+   "duration": 316.0
+  },
+  {
+   "videoId": "75gAHUVjhys",
+   "title": "Annie Smith Krótkie życie, wielki wpływ | Rodowód | Odcinek 18 | Sezon 2 (Polish Dubbing)",
+   "duration": 327.0
+  },
+  {
+   "videoId": "FyCNEBYp4wI",
+   "title": "Pierwsza adwentystyczna prasa drukarska | Rodowód | Odcinek 17 | Sezon 2 (Polish Dubbing)",
+   "duration": 310.0
+  },
+  {
+   "videoId": "APFBI3t8lPQ",
+   "title": "Eugene Farnsworth i Ellen White | Rodowód | Odcinek 16 | Sezon 2 (Polish Dubbing)",
+   "duration": 286.0
+  },
+  {
+   "videoId": "4vhMrYCmKT0",
+   "title": "Śmierć Henry’ego White’a | Rodowód | Odcinek 15 | Sezon 2 (Polish Dubbing)",
+   "duration": 328.0
+  },
+  {
+   "videoId": "nuHxKqc5d3s",
+   "title": "Narodziny spirytyzmu i stan umarłyc | Rodowód | Odcinek 14 | Sezon 2 (Polish Dubbing)",
+   "duration": 341.0
+  },
+  {
+   "videoId": "7BNG-fXIo2U",
+   "title": "Hiram Edson Miejsce teologicznych narodzin| Rodowód | Odcinek 13 | Sezon 2 (Polish Dubbing)",
+   "duration": 313.0
+  },
+  {
+   "videoId": "h6WErYUyoIw",
+   "title": "Sobota i młodzież z Paris Hill | Rodowód | Odcinek 12 | Sezon 2 (Polish Dubbing)",
+   "duration": 294.0
+  },
+  {
+   "videoId": "XWAmppE03Yg",
+   "title": "Ellen White Pierwsze widzenie i powołanie do służby | Rodowód | Odcinek 8 | Sezon 2 Polish Dubbing",
+   "duration": 262.0
+  },
+  {
+   "videoId": "ZBBJr1njqEE",
+   "title": "Hazen Foss and William Foy: Stubbornness and Obedience | Lineage | Episode 9 | Season 2",
+   "duration": 327.0
+  },
+  {
+   "videoId": "fIn97JoV0Ng",
+   "title": "Ellen White Wczesne lata | Rodowód | Odcinek 7 | Sezon 2 (Polish Dubbing)",
+   "duration": 284.0
+  },
+  {
+   "videoId": "cDJJtWu-12w",
+   "title": "Ziemniaki wiary | Rodowód | Odcinek 6 | Sezon 2 (Polish Dubbing)",
+   "duration": 302.0
+  },
+  {
+   "videoId": "Fj-043Q2v9E",
+   "title": "Wielkie rozczarowanie | Rodowód | Odcinek 5 | Sezon 2 (Polish Dubbing)",
+   "duration": 318.0
+  },
+  {
+   "videoId": "ZRDIRYUBweA",
+   "title": "William Miller Studia biblijne i powołanie | Rodowód | Odcinek 4 | Sezon 2 (Polish Dubbing)",
+   "duration": 313.0
+  },
+  {
+   "videoId": "2iyk9sOpvk0",
+   "title": "William Miller Wczesne lata i nawrócenie | Rodowód | Odcinek 3 | Sezon 2 (Polish Dubbing)",
+   "duration": 342.0
+  },
+  {
+   "videoId": "uoZqHvNl0l8",
+   "title": "Ginevra: il centro internazionale della Riforma | Lineage - Episodio 29 (Italian Dubbing)",
+   "duration": 260.0
+  },
+  {
+   "videoId": "7MOzw-cJYow",
+   "title": "La stampa dietro alla Riforma | Lineage - Episodio 17 (Italian Dubbing)",
+   "duration": 291.0
+  },
+  {
+   "videoId": "abTujmeKZmY",
+   "title": "New Zealand & Australia | Behind the Scenes | Lineage",
+   "duration": 393.0
+  },
+  {
+   "videoId": "BJghoAEEjdQ",
+   "title": "Newbold & Stanborough Park, England | Behind the Scenes | Lineage",
+   "duration": 198.0
+  },
+  {
+   "videoId": "8g7fHpe0wFo",
+   "title": "Switzerland | Behind the Scenes | Lineage",
+   "duration": 627.0
+  },
+  {
+   "videoId": "nDieYFL8fS4",
+   "title": "Special Season 3 Lineage Announcement",
+   "duration": 55.0
+  },
+  {
+   "videoId": "mmmcz0ehmiI",
+   "title": "David & Saul: The Pursuit to Ein Gedi | Creation to Kings | Episode 14 | Lineage",
+   "duration": 259.0
+  },
+  {
+   "videoId": "lB_Oas-jvk4",
+   "title": "Season 3 | Creation to Kings | Lineage Journey | DVD",
+   "duration": 13.0
+  },
+  {
+   "videoId": "QDyQGZ5gKys",
+   "title": "Season 2 | Lineage Journey | DVD",
+   "duration": 13.0
+  },
+  {
+   "videoId": "Wq2DIlpr8K4",
+   "title": "David & Goliath | Creation to Kings | Episode 13 | Lineage",
+   "duration": 297.0
+  },
+  {
+   "videoId": "ZbcVrLb0w-4",
+   "title": "The Cities of Refuge | Creation to Kings | Episode 12 | Lineage",
+   "duration": 228.0
+  },
+  {
+   "videoId": "6Yg_X-0rWBA",
+   "title": "The Judges | Creation to Kings | Episode 11 | Lineage",
+   "duration": 285.0
+  },
+  {
+   "videoId": "dF_IfzixbYo",
+   "title": "Joshua: The Battle of Jericho | Creation to Kings | Episode 10 | Lineage",
+   "duration": 297.0
+  },
+  {
+   "videoId": "-kviyw8u1s8",
+   "title": "Moses: The Death of a Great Leader | Creation to Kings | Episode 9 | Lineage",
+   "duration": 289.0
+  },
+  {
+   "videoId": "49i5ANeuZ30",
+   "title": "Aaron: Mount Hor & The Anointing of Eleazar  | Creation to Kings | Episode 8 | Lineage",
+   "duration": 278.0
+  },
+  {
+   "videoId": "6639gQaPrXg",
+   "title": "Joshua & Caleb: The 12 Spies & 40 Years in the Wilderness | Creation to Kings | Episode 7 | Lineage",
+   "duration": 284.0
+  },
+  {
+   "videoId": "1Ru6qEuMyCw",
+   "title": "Egypt Behind the Scenes #ShotOniPhone",
+   "duration": 104.0
+  },
+  {
+   "videoId": "LmkJZxT5pzI",
+   "title": "Joseph & Jacob: The Birth of a Nation | Creation to Kings | Episode 4 | Lineage",
+   "duration": 292.0
+  },
+  {
+   "videoId": "QjYRnYHR46Q",
+   "title": "Moses: The Passover & The Exodus | Creation to Kings | Episode 6 | Lineage",
+   "duration": 267.0
+  },
+  {
+   "videoId": "s0fXA-vh0fo",
+   "title": "New Reformation Study Guide Series on Apple Books! | Lineage Journey",
+   "duration": 35.0
+  },
+  {
+   "videoId": "tniXZD8Ha2E",
+   "title": "Moses: Let My People Go | Creation to Kings | Episode 5 | Lineage",
+   "duration": 309.0
+  },
+  {
+   "videoId": "wRURupyJz4Q",
+   "title": "Lot: Sodom & Gomorrah | Creation to Kings | Episode 3 | Lineage",
+   "duration": 297.0
+  },
+  {
+   "videoId": "3dTYibQJVVk",
+   "title": "Abraham: The Faithful Father | Creation to Kings | Episode 2 | Lineage",
+   "duration": 282.0
+  },
+  {
+   "videoId": "ehmiQUV7mHc",
+   "title": "Adam & Eve, Noah's Ark & The Flood | Episode 1 | Creation to Kings | Lineage",
+   "duration": 343.0
+  },
+  {
+   "videoId": "DDnyMjC3dCg",
+   "title": "Lineage Season III - Introduction",
+   "duration": 70.0
+  },
+  {
+   "videoId": "ESZMafH2EJU",
+   "title": "Lineage | Season III | Trailer",
+   "duration": 80.0
+  },
+  {
+   "videoId": "YgLZ0lGYvJs",
+   "title": "Lineage Journey : Meet the team",
+   "duration": 5262.0
+  },
+  {
+   "videoId": "Hn3Qz4sYoo0",
+   "title": "The Anabaptists | Lineage",
+   "duration": 308.0
+  },
+  {
+   "videoId": "ezv7HzJAGtE",
+   "title": "Lineage S03 Behind The Scenes - Day 27-28",
+   "duration": 61.0
+  },
+  {
+   "videoId": "fVRYj7YjrAw",
+   "title": "Lineage S03 Behind The Scenes - Day 25-26",
+   "duration": 61.0
+  },
+  {
+   "videoId": "NqXQasq4odQ",
+   "title": "Lineage S03 Behind The Scenes - Day 21-24",
+   "duration": 61.0
+  },
+  {
+   "videoId": "mGRzs4mlhKI",
+   "title": "Lineage S03 Behind The Scenes - Day 18-20",
+   "duration": 61.0
+  },
+  {
+   "videoId": "0VZznHXXV1k",
+   "title": "Lineage S03 Behind The Scenes - Day 15-17",
+   "duration": 61.0
+  },
+  {
+   "videoId": "JRqm7Fz2rJQ",
+   "title": "Lineage S03 Behind The Scenes - Day 12-14",
+   "duration": 61.0
+  },
+  {
+   "videoId": "ANDOOTAY8eo",
+   "title": "Lineage S03 Behind The Scenes - Day 9-11",
+   "duration": 61.0
+  },
+  {
+   "videoId": "HC3tI2nnoH0",
+   "title": "Lineage S03 Behind The Scenes - Day 7-8",
+   "duration": 61.0
+  },
+  {
+   "videoId": "pk-vOGrlS-M",
+   "title": "Lineage S03 Behind The Scenes - Day 5-6",
+   "duration": 61.0
+  },
+  {
+   "videoId": "LJCacoK-ynw",
+   "title": "Lineage S03 Behind The Scenes - Day 4",
+   "duration": 61.0
+  },
+  {
+   "videoId": "CQ2KW9pb6-M",
+   "title": "Lineage S03 Behind The Scenes - Day 3",
+   "duration": 61.0
+  },
+  {
+   "videoId": "vQDC_Kgu_w0",
+   "title": "Lineage S03 Behind The Scenes - Day 2",
+   "duration": 61.0
+  },
+  {
+   "videoId": "nBn6CoDp0mg",
+   "title": "Weimar University | Special Episode | Lineage",
+   "duration": 430.0
+  },
+  {
+   "videoId": "SPgaEUAZX18",
+   "title": "Ellen White's Later Years & the SDA Church | Lineage | Broadcast 11 | Season 2",
+   "duration": 1712.0
+  },
+  {
+   "videoId": "IGsF3Mp8Y9c",
+   "title": "The Fires of Battle Creek, Oakwood, Loma Linda & Elmshaven | Lineage | Broadcast 10 | Season 2",
+   "duration": 1713.0
+  },
+  {
+   "videoId": "SyIAURdbe7s",
+   "title": "The Birth of Work in the South & The Self Supporting Work | Lineage | Broadcast 9 | Season 2",
+   "duration": 1712.0
+  },
+  {
+   "videoId": "gzt6eHSsIgM",
+   "title": "Early Adventism in Australia and New Zealand | Lineage | Broadcast 8 | Season 2",
+   "duration": 1712.0
+  },
+  {
+   "videoId": "q95n0tKApJs",
+   "title": "Early Pioneers, 1888, Britain & Australia | Lineage | Broadcast 7 | Season 2",
+   "duration": 1712.0
+  },
+  {
+   "videoId": "igIa6udhTbQ",
+   "title": "European Adventism, Youth Ministries & The Whites Marriage | Lineage | Broadcast 6 | Season 2",
+   "duration": 1712.0
+  },
+  {
+   "videoId": "XEIOsxSGPIg",
+   "title": "Slavery, Education, Health, Publishing & Europe | Lineage | Broadcast 5 | Season 2",
+   "duration": 1712.0
+  },
+  {
+   "videoId": "9MeQ1zSdMEM",
+   "title": "The First Press, the Smith’s & The Great Controversy | Lineage | Broadcast 4 | Season 2",
+   "duration": 1712.0
+  },
+  {
+   "videoId": "l2cvWNJocgQ",
+   "title": "Adventism: The Early Formation of Key Beliefs | Lineage | Broadcast 3 | Season 2",
+   "duration": 1712.0
+  },
+  {
+   "videoId": "y_zcxbPxkP0",
+   "title": "Prophets, Visions, Sabbath & Potatoes | Lineage | Broadcast 2 | Season 2",
+   "duration": 1712.0
+  },
+  {
+   "videoId": "PCgRM1GLGsY",
+   "title": "The Mayflower, Great Awakening & Great Disappointment  | Lineage | Broadcast 1 | Season 2",
+   "duration": 1712.0
+  },
+  {
+   "videoId": "S856acw6qJU",
+   "title": "Lineage Coloring Book Trailer",
+   "duration": 51.0
+  },
+  {
+   "videoId": "-EGyrRmZlKI",
+   "title": "ASI Lineage Spotlight | 2019",
+   "duration": 453.0
+  },
+  {
+   "videoId": "FPeVbR4Fhcs",
+   "title": "The Seventh Day Adventist Church: Past, Present & Future | Episode 52 | Season 2 | Lineage",
+   "duration": 368.0
+  },
+  {
+   "videoId": "AiFmKFQTUGY",
+   "title": "The Death of Ellen White | Episode 51 | Season 2 | Lineage",
+   "duration": 301.0
+  },
+  {
+   "videoId": "-Frf42oOgjM",
+   "title": "Elmshaven: Vision & Grandchildren | Episode 50 | Season 2 | Lineage",
+   "duration": 277.0
+  },
+  {
+   "videoId": "CwGPe2ytuZ0",
+   "title": "Lineage 3ABN Interview |  Behind the Scenes",
+   "duration": 319.0
+  },
+  {
+   "videoId": "0WC7FkjpS_Q",
+   "title": "The Mayflower and the Birth of America | Episode 1 | Season 2 | Lineage",
+   "duration": 307.0
+  },
+  {
+   "videoId": "t3eUUUcLuyg",
+   "title": "Elmshaven: Ellen White & A.G. Daniells | Episode 49 | Season 2 | Lineage",
+   "duration": 262.0
+  },
+  {
+   "videoId": "25hUeYq22hk",
+   "title": "Loma Linda University | Episode 48 |  Season 2 | Lineage",
+   "duration": 338.0
+  },
+  {
+   "videoId": "yj5eF5_WdMU",
+   "title": "The 1902 Battle Creek Fire | Episode 47 | Season 2 | Lineage",
+   "duration": 293.0
+  },
+  {
+   "videoId": "VTXItyYmxNU",
+   "title": "3ABN Today | Lineage Journey",
+   "duration": 3003.0
+  },
+  {
+   "videoId": "16EqibaTEWg",
+   "title": "Adventists: Slavery Abolition & Oakwood University | Episode 46 | Season 2 | Lineage",
+   "duration": 304.0
+  },
+  {
+   "videoId": "KIQjiO4S1Zs",
+   "title": "Anna Knight: Pioneer Missionary | Episode 45 | Season 2 | Lineage",
+   "duration": 319.0
+  },
+  {
+   "videoId": "f_w4ciU-4z8",
+   "title": "Madison College & ASI | Episode 44 | Season 2 | Lineage",
+   "duration": 313.0
+  },
+  {
+   "videoId": "r2bHo0dlhnk",
+   "title": "Lineage in New Zealand",
+   "duration": 162.0
+  },
+  {
+   "videoId": "bjJOurqcq2E",
+   "title": "Lineage Needs Your Support",
+   "duration": 181.0
+  },
+  {
+   "videoId": "YnaDAhmlU6k",
+   "title": "The Morning Star | Episode 43 | Season 2 | Lineage",
+   "duration": 321.0
+  },
+  {
+   "videoId": "-NnXvfxJvdA",
+   "title": "Edson White: His Work & Conversion | Episode 42 | Season 2 | Lineage",
+   "duration": 266.0
+  },
+  {
+   "videoId": "5DkL2w--ABU",
+   "title": "School Kids Build Lego Models of Lineage Episode",
+   "duration": 67.0
+  },
+  {
+   "videoId": "-lHra-xj6v8",
+   "title": "How Books For The Seventh Day Adventist Church Were Created | Episode 41 | Season 2 | Lineage",
+   "duration": 313.0
+  },
+  {
+   "videoId": "BydN3MeO_3M",
+   "title": "Nathaniel Faulkhead: From Freemason to Adventist | Episode 40 | Season 2 | Lineage",
+   "duration": 240.0
+  },
+  {
+   "videoId": "EgjH5MKhI9M",
+   "title": "Ellen White & Sunnyside | Episode 39 | Season 2 | Lineage",
+   "duration": 285.0
+  },
+  {
+   "videoId": "-eW8YrNagEM",
+   "title": "Atheist Teacher uses Lineage during History class at Catholic School",
+   "duration": 141.0
+  },
+  {
+   "videoId": "Dtp_Z6TAl-c",
+   "title": "Avondale College, Australia | Episode 38 | Season 2 | Lineage",
+   "duration": 337.0
+  },
+  {
+   "videoId": "WUoFcNvk41I",
+   "title": "Australia & New Zealand - Behind the Scenes and Bloopers",
+   "duration": 146.0
+  },
+  {
+   "videoId": "O4gQKPlRWV0",
+   "title": "The Birth of Adventism in Australia & Sanitarium  | Episode 37 | Season 2 | Lineage",
+   "duration": 327.0
+  },
+  {
+   "videoId": "SJsSC8A7KvM",
+   "title": "The Birth of Adventism in New Zealand | Episode 36 | Season 2 | Lineage",
+   "duration": 366.0
+  },
+  {
+   "videoId": "2G3BUDWxF00",
+   "title": "Ellen White Called to Australia | Episode 35 | Season 2 | Lineage",
+   "duration": 318.0
+  },
+  {
+   "videoId": "0j3W9ORecUk",
+   "title": "Early Adventism in England | Episode 34 | Season 2 | Lineage",
+   "duration": 356.0
+  },
+  {
+   "videoId": "-BHNLte3ifE",
+   "title": "S.N. Haskell: Soap Maker to Pioneer | Episode 33 |  Season 2 | Lineage",
+   "duration": 336.0
+  },
+  {
+   "videoId": "_QoODwDEuSs",
+   "title": "The 1888 General Conference Session | Episode 32 | Season 2 | Lineage",
+   "duration": 417.0
+  },
+  {
+   "videoId": "dtA53LzGQEk",
+   "title": "Young Pioneers: Death & Honour | Episode 31 | Season 2 | Lineage",
+   "duration": 279.0
+  },
+  {
+   "videoId": "cXZCfVOYF9Y",
+   "title": "Loughborough | Behind the Scenes | Lineage",
+   "duration": 128.0
+  },
+  {
+   "videoId": "PMjR5jgMjmA",
+   "title": "John Loughbourough: What Doest Thou Here Elijah? | Episode 30 | Season 2 | Lineage",
+   "duration": 299.0
+  },
+  {
+   "videoId": "xptaA89Re7U",
+   "title": "James & Ellen White's Marriage | Episode 29 | Season 2 | Lineage",
+   "duration": 330.0
+  },
+  {
+   "videoId": "XBtuqZGEMjo",
+   "title": "Leah Joy | Testimony",
+   "duration": 98.0
+  },
+  {
+   "videoId": "rONunp5L7Fc",
+   "title": "Madison Goodge | Testimonial",
+   "duration": 194.0
+  },
+  {
+   "videoId": "4B89tBGYS80",
+   "title": "Norman McNulty | Testimonial",
+   "duration": 55.0
+  },
+  {
+   "videoId": "suFApx-yp20",
+   "title": "GYC 18 Booth Highlights",
+   "duration": 43.0
+  },
+  {
+   "videoId": "yLB88I4FI38",
+   "title": "The Birth of Ministries in Adventist Youth | Episode 28 | Season 2 | Lineage",
+   "duration": 325.0
+  },
+  {
+   "videoId": "3ZdQb85lrO8",
+   "title": "J.N. Andrews: The Ablest Man in Our Ranks | Episode 27 | Season 2 | Lineage",
+   "duration": 312.0
+  },
+  {
+   "videoId": "x52-JNs-Phc",
+   "title": "Jakob Erzberger: Europe's Forgotten Pioneer | Episode 26 | Season 2 | Lineage",
+   "duration": 319.0
+  },
+  {
+   "videoId": "yJN7ClJs7nA",
+   "title": "Czechowski & Tramelan: Early Work in Europe | Episode 25 | Season 2 | Lineage",
+   "duration": 292.0
+  },
+  {
+   "videoId": "FqrTxx7I8RM",
+   "title": "William Tyndale T-Shirt",
+   "duration": 16.0
+  },
+  {
+   "videoId": "v4dCsebk_es",
+   "title": "John Wesley T-Shirt Promo",
+   "duration": 16.0
+  },
+  {
+   "videoId": "-uB1U66m-oI",
+   "title": "Martin Luther T-Shirt Promo",
+   "duration": 16.0
+  },
+  {
+   "videoId": "RrjfmKklb8Q",
+   "title": "Lineage T-Shirts Teaser",
+   "duration": 16.0
+  },
+  {
+   "videoId": "_JCIy8bJdqQ",
+   "title": "J. H. Kellogg & Ellen White | Episode 24 | Season 2 | Lineage",
+   "duration": 275.0
+  },
+  {
+   "videoId": "oBY0xMUGT5M",
+   "title": "Literature Evangelism & George King | Episode 23 | Season 2 | Lineage",
+   "duration": 260.0
+  },
+  {
+   "videoId": "_B-YUZQjTMM",
+   "title": "The Birth of Adventist Education | Episode 22 | Season 2 | Lineage",
+   "duration": 290.0
+  },
+  {
+   "videoId": "uFZMgmqJw8I",
+   "title": "Slavery, the Civil War & Ellen White | Episode 21 | Season 2 | Lineage",
+   "duration": 343.0
+  },
+  {
+   "videoId": "c2jO48NvY50",
+   "title": "The Great Controversy: Ellen White | Episode 20 | Season 2 | Lineage",
+   "duration": 308.0
+  },
+  {
+   "videoId": "4JbNBbSn2yk",
+   "title": "Uriah Smith: A Life of Service | Episode 19 | Season 2 | Lineage",
+   "duration": 306.0
+  },
+  {
+   "videoId": "5HRwOoF4BK0",
+   "title": "Annie Smith: Short Life, Huge Impact | Episode 18 | Season 2 | Lineage",
+   "duration": 316.0
+  },
+  {
+   "videoId": "D3L1vlmzyrY",
+   "title": "The First Adventist Press in Rochester | Episode 17 | Season 2 | Lineage",
+   "duration": 299.0
+  },
+  {
+   "videoId": "56cp3njb7c8",
+   "title": "Eugene Farnsworth & Ellen White | Episode 16 | Season 2 | Lineage",
+   "duration": 275.0
+  },
+  {
+   "videoId": "sJo7LZ5urus",
+   "title": "Henry White's Death at Fort Howland | Episode 15 | Season 2 | Lineage",
+   "duration": 318.0
+  },
+  {
+   "videoId": "7ktXCe27GTM",
+   "title": "The Birth of Spiritualism & the State of the Dead | Episode 14 | Season 2 | Lineage",
+   "duration": 330.0
+  },
+  {
+   "videoId": "uXoa9oiYVH0",
+   "title": "Hiram Edson: The Theological Birthplace | Episode 13 | Season 2 | Lineage",
+   "duration": 302.0
+  },
+  {
+   "videoId": "yh4JMEeaC0A",
+   "title": "The Sabbath & the Youth of Paris Hill Maine | Episode 12 | Season 2 | Lineage",
+   "duration": 283.0
+  },
+  {
+   "videoId": "GxVBPIOUApo",
+   "title": "Joseph Bates & the Sabbath Pact | Episode 11 | Season 2 | Lineage",
+   "duration": 320.0
+  },
+  {
+   "videoId": "qx18GkJt2NA",
+   "title": "The Sabbath: Frederick Wheeler & Rachel Oakes Preston | Episode 10 | Season 2 | Lineage",
+   "duration": 331.0
+  },
+  {
+   "videoId": "hSEmO1iYGxo",
+   "title": "Hazen Foss & William Foy | Unfaithful and Faithful Prophecy | Episode 9 | Season 2 | Lineage",
+   "duration": 316.0
+  },
+  {
+   "videoId": "dhTMSSCzeKg",
+   "title": "Ellen White: First Vision & Call to Ministry | Episode 8 | Season 2 | Lineage",
+   "duration": 252.0
+  },
+  {
+   "videoId": "AdBXP7Ugmf0",
+   "title": "Martin Lutero: la protesta dei principi | Lineage - Episodio 25 (Italian Dubbing)",
+   "duration": 292.0
+  },
+  {
+   "videoId": "W6n-YoE72kA",
+   "title": "Martin Lutero: prigioniero nel castello | Lineage - Episodio 24 (Italian Dubbing)",
+   "duration": 239.0
+  },
+  {
+   "videoId": "EdGVyH3iwVA",
+   "title": "Martin Lutero: eccomi | Lineage - Episodio 23 (Italian Dubbing)",
+   "duration": 316.0
+  },
+  {
+   "videoId": "MT1RN-ATk7s",
+   "title": "Martin Lutero: la bolla papale | Lineage - Episodio 22 (Italian Dubbing)",
+   "duration": 299.0
+  },
+  {
+   "videoId": "zR9QD86bEos",
+   "title": "Martin Lutero le 95 tesi | Lineage - Episodio 21 (Italian Dubbing)",
+   "duration": 300.0
+  },
+  {
+   "videoId": "oGIycjjnC6E",
+   "title": "Ulrich Zwingly e la Riforma in Svizzera | Lineage - Episodio 20 (Italian Dubbing)",
+   "duration": 308.0
+  },
+  {
+   "videoId": "ZRp-2y7DwmY",
+   "title": "Ellen White: Early Years | Episode 7 | Season 2 | Lineage",
+   "duration": 274.0
+  },
+  {
+   "videoId": "Woa5CoEe0C4",
+   "title": "Roku & Apple TV Apps l Lineage Journey",
+   "duration": 10.0
+  },
+  {
+   "videoId": "zOUjCLxYJ4c",
+   "title": "The Potato Preachers: Leonard Hastings & Silas Guilford | Episode 6 | Season 2 | Lineage",
+   "duration": 291.0
+  },
+  {
+   "videoId": "OHokAblgCLg",
+   "title": "The Great Disappointment | Episode 5 | Season 2 | Lineage",
+   "duration": 308.0
+  },
+  {
+   "videoId": "Zh2vHtE7qUg",
+   "title": "Marie Durand, Methodism and World Missions | Lineage | Broadcast 9",
+   "duration": 1712.0
+  },
+  {
+   "videoId": "yui81oBxLSM",
+   "title": "Luther: From his Birth to Wittenberg | Lineage | Broadcast 4",
+   "duration": 1712.0
+  },
+  {
+   "videoId": "wJpcr3kMQFU",
+   "title": "John Huss, Jerome and the Gutenberg Press | Lineage | Broadcast 3",
+   "duration": 1712.0
+  },
+  {
+   "videoId": "f7SuNdefl80",
+   "title": "Constantine, the Celtic Church and the Waldenses | Lineage | Broadcast 1",
+   "duration": 1712.0
+  },
+  {
+   "videoId": "WKBsHNmzC2M",
+   "title": "Scandinavia, Scotland and the Scriptures | Lineage | Broadcast 6",
+   "duration": 1712.0
+  },
+  {
+   "videoId": "U0sk2Sf3E7g",
+   "title": "Invasions, Takeovers, Massacres and New Horizons | Lineage | Broadcast 8",
+   "duration": 1712.0
+  },
+  {
+   "videoId": "T_JgDmPSSK0",
+   "title": "John Knox, Oxford Martyrs, Chanforan and St Bartholomew's | Lineage | Broadcast 7",
+   "duration": 1712.0
+  },
+  {
+   "videoId": "9NMdQvTdO_U",
+   "title": "From the Waldneses to Wycliffe | Lineage | Broadcast 2",
+   "duration": 1712.0
+  },
+  {
+   "videoId": "0fWqjGqI1hw",
+   "title": "Martin Luther and John Calvin | Lineage | Broadcast 5",
+   "duration": 1712.0
+  },
+  {
+   "videoId": "PGIV_TfPR_g",
+   "title": "William Miller: Study & Call to Ministry | Episode 4 | Season 2 | Lineage",
+   "duration": 303.0
+  },
+  {
+   "videoId": "97lz-9Qm8Tc",
+   "title": "William Miller: Early Life & Conversion | Episode 3 | Season 2 | Lineage",
+   "duration": 332.0
+  },
+  {
+   "videoId": "eYauWqE4wmA",
+   "title": "Giovanni Calvino: l'opera a Ginevra | Lineage - Episodio 28 (Italian Dubbing)",
+   "duration": 274.0
+  },
+  {
+   "videoId": "Y1IWsO4jzXs",
+   "title": "I manifesti e la protesta in Francia | Lineage - Episodio 27 (Italian Dubbing)",
+   "duration": 308.0
+  },
+  {
+   "videoId": "YyOSNXq9zXc",
+   "title": "John Calvin: Early Years in France | Lineage - Episode 26 (Italian Dubbing)",
+   "duration": 335.0
+  },
+  {
+   "videoId": "PytwytxuSec",
+   "title": "Lineage Journey Appeal",
+   "duration": 60.0
+  },
+  {
+   "videoId": "LJbdPlguR4c",
+   "title": "The Great Awakening | Episode 2 | Season 2 | Lineage",
+   "duration": 325.0
+  },
+  {
+   "videoId": "lUeokj1WbZ0",
+   "title": "The Mayflower & The American Reformation | Episode 1 | Season 2 | Lineage",
+   "duration": 310.0
+  },
+  {
+   "videoId": "R6gAwSGz_pk",
+   "title": "Worcester Cathedral, 360",
+   "duration": 59.0
+  },
+  {
+   "videoId": "Us2rCd1KQAI",
+   "title": "William Tyndale Statue, London, 360",
+   "duration": 60.0
+  },
+  {
+   "videoId": "XPUZrhz0iy4",
+   "title": "William Tyndale Monument, Nibley, England 360",
+   "duration": 60.0
+  },
+  {
+   "videoId": "7Cah9FYX1aE",
+   "title": "Wartburg Castle, Germany, 360",
+   "duration": 158.0
+  },
+  {
+   "videoId": "_hGHajRipDA",
+   "title": "Tower of London, 360",
+   "duration": 59.0
+  },
+  {
+   "videoId": "c5d-eiEoUQU",
+   "title": "Tower of Constance, Marie Durand, 360",
+   "duration": 124.0
+  },
+  {
+   "videoId": "f8q2ka-S3fM",
+   "title": "St Pierre Cathedral, John Calvin's Church, 360",
+   "duration": 164.0
+  },
+  {
+   "videoId": "1MqZ_AubJ9o",
+   "title": "St Pauls Cathedral, London, 360",
+   "duration": 62.0
+  },
+  {
+   "videoId": "xchXOCLm3QQ",
+   "title": "St Marys Church, Oxford, England, 360",
+   "duration": 52.0
+  },
+  {
+   "videoId": "2yW87xsyPKk",
+   "title": "St Giles Cathedral, Edinburgh, Scotland, 360",
+   "duration": 82.0
+  },
+  {
+   "videoId": "dvcroZR3MfI",
+   "title": "St Andrews Golf Course, Scotland",
+   "duration": 47.0
+  },
+  {
+   "videoId": "KvklpsZiSic",
+   "title": "St Andrews Castle, Scotland, 360",
+   "duration": 184.0
+  },
+  {
+   "videoId": "ImtXSZFWdwc",
+   "title": "The Reformation Wall, Geneva, Switzerland, 360",
+   "duration": 46.0
+  },
+  {
+   "videoId": "fSj4f_mtT2s",
+   "title": "Protest of the Princes, Memorial Church,  Speyers, 360",
+   "duration": 157.0
+  },
+  {
+   "videoId": "oD6Z_-srOTQ",
+   "title": "Parliament & Westminster Abbey, London, England,  360",
+   "duration": 68.0
+  },
+  {
+   "videoId": "sf2w_R41Yws",
+   "title": "Olaf & Laurentius Petri Monument, Sweden, 360",
+   "duration": 75.0
+  },
+  {
+   "videoId": "XYSdHPGh8yw",
+   "title": "Mount Castelluzzo, Waldensian Martyr Cliff, 360",
+   "duration": 158.0
+  },
+  {
+   "videoId": "Rc1kOjd7OIs",
+   "title": "Mayflower Memorial, Plymouth, England 360°",
+   "duration": 39.0
+  },
+  {
+   "videoId": "sgtb1qmr_mM",
+   "title": "Mary Jones Home, Wales, 360",
+   "duration": 72.0
+  },
+  {
+   "videoId": "UY6mA7hHcM8",
+   "title": "Martyrs' Memorial, Oxford , 360",
+   "duration": 39.0
+  },
+  {
+   "videoId": "i49_ZNjTkEw",
+   "title": "Martyrs' Cross, Oxford, England 360°",
+   "duration": 41.0
+  },
+  {
+   "videoId": "beZR6etcJYI",
+   "title": "Marie Durand Home, 360",
+   "duration": 64.0
+  },
+  {
+   "videoId": "U3NkIoZ6_P8",
+   "title": "John Wesley Birthplace, Epworth, 360",
+   "duration": 64.0
+  },
+  {
+   "videoId": "Aa7CiBNc8hY",
+   "title": "Hans Tausen Church & Reformation Sites, Denmark, 360",
+   "duration": 58.0
+  },
+  {
+   "videoId": "qYuh4vJ6_E4",
+   "title": "Grossmünster, Zurich, Zwingli Church, 360",
+   "duration": 158.0
+  },
+  {
+   "videoId": "C-T___m7who",
+   "title": "Diet of Worms, Worms, 360",
+   "duration": 120.0
+  },
+  {
+   "videoId": "7krChttvUEs",
+   "title": "City & Parish Church, Wittenberg, Martin Luther Preached, 360",
+   "duration": 70.0
+  },
+  {
+   "videoId": "r7m4mggaDvE",
+   "title": "Chanforan, Waldesnsian Valleys, 360",
+   "duration": 57.0
+  },
+  {
+   "videoId": "qIbdXHT1WXQ",
+   "title": "All Saints' Church, Wittenberg, 360",
+   "duration": 62.0
+  },
+  {
+   "videoId": "kkbMAbJxkDQ",
+   "title": "Lineage | Season II | Trailer",
+   "duration": 85.0
+  },
+  {
+   "videoId": "5WCTEf_NTB0",
+   "title": "Arc de Triomphe, Paris, France 360",
+   "duration": 52.0
+  },
+  {
+   "videoId": "LyBseyfEyKI",
+   "title": "John Wesleys Church & Home, 360",
+   "duration": 101.0
+  },
+  {
+   "videoId": "YAP1Vy4ajgA",
+   "title": "Martin Lutero: il giusto vivrà per fede | Lineage - Episodio 19 (Italian Dubbing)",
+   "duration": 304.0
+  },
+  {
+   "videoId": "2KzYRKRVfUM",
+   "title": "Martin Lutero: la scoperta della Parola | Lineage - Episodio 18 (Italian Dubbing)",
+   "duration": 300.0
+  },
+  {
+   "videoId": "WBStoGyHtIg",
+   "title": "John Wycliffe: testimone mondiale | Lineage - Episodio 16 (Italian Dubbing)",
+   "duration": 187.0
+  },
+  {
+   "videoId": "cURXu7EcWcE",
+   "title": "La riforma boema: le guerre hussite | Lineage - Episodio 15 (Italian Dubbing)",
+   "duration": 326.0
+  },
+  {
+   "videoId": "Ad1wutibK_4",
+   "title": "I Valdesi, un movimento missionario | Lineage - Episodio 7 (Italian Dubbing)",
+   "duration": 280.0
+  },
+  {
+   "videoId": "cV8aVqy2Hdo",
+   "title": "La Magna Carta | Lineage - Episodio 10 (Italian Dubbing)",
+   "duration": 268.0
+  },
+  {
+   "videoId": "QDiCixmixjo",
+   "title": "La Riforma in Boemia: Huss e Gerome | Lineage - Episodio 12 (Italian Dubbing)",
+   "duration": 360.0
+  },
+  {
+   "videoId": "KxNZgwVJwlQ",
+   "title": "John Wycliffe: la stella del mattino | Lineage - Episodio 11 (Italian Dubbing)",
+   "duration": 295.0
+  },
+  {
+   "videoId": "91ZCZeNlzgE",
+   "title": "La riforma boema: bruciati per la loro fede - Lineage - Episodio 14 (Italian Dubbing)",
+   "duration": 148.0
+  },
+  {
+   "videoId": "2J4vRDLO5Fw",
+   "title": "La riforma boema: il processo di Huss e Gerome | Lineage - Episodio 13 (Italian Dubbing)",
+   "duration": 344.0
+  },
+  {
+   "videoId": "X-OY0f7Q8-Y",
+   "title": "Il massacro degli Albigesi | Lineage - Episodio 9 (Italian Dubbing)",
+   "duration": 358.0
+  },
+  {
+   "videoId": "5dbEBGDTvPA",
+   "title": "I Valdesi, lux lucet in tenebris | Lineage - Episodio 8 (Italian Dubbing)",
+   "duration": 309.0
+  },
+  {
+   "videoId": "rKs0G-L6d-s",
+   "title": "I Valdesi, gente delle valli | Lineage - Episodio 6 (Italian Dubbing)",
+   "duration": 251.0
+  },
+  {
+   "videoId": "9hcX7RWRvU4",
+   "title": "Dinooth e Columbanus | Lineage - Episodio 5 (Italian Dubbing)",
+   "duration": 324.0
+  },
+  {
+   "videoId": "93E-HpO6rPQ",
+   "title": "University of Erfurt, Martin Luther University, 360",
+   "duration": 70.0
+  },
+  {
+   "videoId": "MdmUUtyVQZk",
+   "title": "St. Augustine's Monastery, Martin Luther Monastry, 360",
+   "duration": 116.0
+  },
+  {
+   "videoId": "45TBTenOHWY",
+   "title": "St Andrews Church, Martin Luther Preached, 360",
+   "duration": 137.0
+  },
+  {
+   "videoId": "vUaon5ZBsNU",
+   "title": "St Peter Church, Martin Luther Baptism 360",
+   "duration": 70.0
+  },
+  {
+   "videoId": "1M91kGf_yJ8",
+   "title": "Martin Luthers House, 360",
+   "duration": 101.0
+  },
+  {
+   "videoId": "7S7pUooc0ks",
+   "title": "The Gutenberg Press, Mainz, 360",
+   "duration": 113.0
+  },
+  {
+   "videoId": "B3Qqava63Sc",
+   "title": "John Wycliffe Ashes, Lutterworth, 360°",
+   "duration": 72.0
+  },
+  {
+   "videoId": "mfK16Qt0nh8",
+   "title": "Jan Ziska Statue, Vitkov Hill, 360",
+   "duration": 38.0
+  },
+  {
+   "videoId": "1GqfwaKI-tg",
+   "title": "Jerome & Huss Martyr Site, 360",
+   "duration": 88.0
+  },
+  {
+   "videoId": "njfHQXbsAS4",
+   "title": "La Marea si Rigira | Lineage - Episodio 4 (Italian Dubbing)",
+   "duration": 298.0
+  },
+  {
+   "videoId": "_g3aoxjfV0g",
+   "title": "L' Isola Santa | Lineage - Episodio 3 (Italian Dubbing)",
+   "duration": 260.0
+  },
+  {
+   "videoId": "IjLfoO979IQ",
+   "title": "The Brave Heart of Scotland | Lineage - Episode 2 (Italian Dubbing)",
+   "duration": 319.0
+  },
+  {
+   "videoId": "obsG22_BtcQ",
+   "title": "Costantino | Lineage - Episodio 1 (Italian Dubbing)",
+   "duration": 270.0
+  },
+  {
+   "videoId": "-GhUfhX-lP8",
+   "title": "Waldensi spotykają reformatorów | Rodowód 35 (Polish Dubbing)",
+   "duration": 283.0
+  },
+  {
+   "videoId": "ZSbzhGkMafo",
+   "title": "Ridley i Latimer zapalają światło | Rodowód 36 (Polish Dubbing)",
+   "duration": 345.0
+  },
+  {
+   "videoId": "7aj84V4C22Y",
+   "title": "Thomas Cranmer – Tchórzostwo i odwaga | Rodowód 37 (Polish Dubbing)",
+   "duration": 352.0
+  },
+  {
+   "videoId": "89i0oZPaUZk",
+   "title": "Noc św. Bartłomieja | Rodowód 38 (Polish Dubbing)",
+   "duration": 298.0
+  },
+  {
+   "videoId": "lKGtu7dj4ms",
+   "title": "Hiszpańska Armada | Rodowód 39 (Polish Dubbing)",
+   "duration": 357.0
+  },
+  {
+   "videoId": "4C69hAiSNOE",
+   "title": "Spisek prochowy | Rodowód 40 (Polish Dubbing)",
+   "duration": 322.0
+  },
+  {
+   "videoId": "3I8fANhdfGE",
+   "title": "Mayflower | Rodowód 41 (Polish Dubbing)",
+   "duration": 274.0
+  },
+  {
+   "videoId": "2f9ZlGr8M7E",
+   "title": "Marcin Luter – Protest trwa | Rodowód 42 (Polish Dubbing)",
+   "duration": 323.0
+  },
+  {
+   "videoId": "JUWaWwiXE6g",
+   "title": "Rzeź waldensów na górze Castelluzzo | Rodowód 43 (Polish Dubbing)",
+   "duration": 342.0
+  },
+  {
+   "videoId": "qIdpM1c_m4s",
+   "title": "Marie Durand – Szlachetny opór | Rodowód 44 (Polish Dubbing)",
+   "duration": 318.0
+  },
+  {
+   "videoId": "uaLfkk4ECEo",
+   "title": "Narodziny metodyzmu | Rodowód 45 (Polish Dubbing)",
+   "duration": 299.0
+  },
+  {
+   "videoId": "UBcWvvqEV30",
+   "title": "Rodowód | Zwiastun Filmu (Polish Subtitles)",
+   "duration": 95.0
+  },
+  {
+   "videoId": "b75YIOXyPR8",
+   "title": "John Wesley i George Whitefield | Rodowód 46 (Polish Dubbing)",
+   "duration": 301.0
+  },
+  {
+   "videoId": "ga8BJIvScV0",
+   "title": "Mary Jones i misja światowa | Rodowód 47 (Polish Dubbing)",
+   "duration": 335.0
+  },
+  {
+   "videoId": "gs6zydkwU_I",
+   "title": "Czy reformacja się skończyła? | Rodowód 48 (Polish Dubbing)",
+   "duration": 279.0
+  },
+  {
+   "videoId": "obAe42TOZZw",
+   "title": "3ABN Lineage Team Interview",
+   "duration": 3443.0
+  },
+  {
+   "videoId": "RjzrIzX5hGE",
+   "title": "Entire Lineage Series DVD",
+   "duration": 22.0
+  },
+  {
+   "videoId": "dzK_f1EMwnY",
+   "title": "Lineage DVD 48 Episodes + Behind The Scenes Extras",
+   "duration": 19.0
+  },
+  {
+   "videoId": "3lxaorAQepc",
+   "title": "Season 1 | Lineage Journey | DVD",
+   "duration": 13.0
+  },
+  {
+   "videoId": "JoC-_nAduoI",
+   "title": "Are you a Missionary? | Iona | Deleted Scene | Lineage",
+   "duration": 114.0
+  },
+  {
+   "videoId": "Dsru2iJQyfI",
+   "title": "Faith FM Radio Interview",
+   "duration": 990.0
+  },
+  {
+   "videoId": "nknsW_TJhRE",
+   "title": "Is the Reformation Over?",
+   "duration": 277.0
+  },
+  {
+   "videoId": "1bKYjKtKaGE",
+   "title": "Mary Jones & World Mission",
+   "duration": 333.0
+  },
+  {
+   "videoId": "JSO91_7JY2Q",
+   "title": "France | Behind the Scenes | Lineage",
+   "duration": 683.0
+  },
+  {
+   "videoId": "fYOAdX1CmgI",
+   "title": "John Wesley & George Whitefield",
+   "duration": 299.0
+  },
+  {
+   "videoId": "LQgNuFq9cJs",
+   "title": "John Wesley: The Origins of Methodism",
+   "duration": 296.0
+  },
+  {
+   "videoId": "IDrZJH-2mEc",
+   "title": "Massacre at Castelluzzo | Behind the Scenes | Lineage",
+   "duration": 680.0
+  },
+  {
+   "videoId": "B3auQAdWPBY",
+   "title": "Marie Durand: Righteous Resistance",
+   "duration": 315.0
+  },
+  {
+   "videoId": "pvN-KYHCiYw",
+   "title": "The Waldenses: Massacre at Castelluzzo",
+   "duration": 333.0
+  },
+  {
+   "videoId": "LEk45f0ubAw",
+   "title": "Martin Luther | Ninety-Five",
+   "duration": 2763.0
+  },
+  {
+   "videoId": "zUAUpsyhiUI",
+   "title": "Martin Luther: The Protest Is Not Over",
+   "duration": 320.0
+  },
+  {
+   "videoId": "5TKHnVGUoPU",
+   "title": "Remembering The Reformation | Behind The Scenes",
+   "duration": 56.0
+  },
+  {
+   "videoId": "JHtOtbqf3dE",
+   "title": "The Mayflower",
+   "duration": 272.0
+  },
+  {
+   "videoId": "mSmt0dQ0vxE",
+   "title": "John Knox – Decydujące starcie w Holyrood | Rodowód 34 (Polish Dubbing)",
+   "duration": 259.0
+  },
+  {
+   "videoId": "LVU0G851b2c",
+   "title": "John Knox – Największy szkocki reformator | Rodowód 33 (Polish Dubbing)",
+   "duration": 274.0
+  },
+  {
+   "videoId": "I70Z4qMx_m0",
+   "title": "George Wishart – Zapomniany szkocki apostoł | Rodowód 32 (Polish Dubbing)",
+   "duration": 322.0
+  },
+  {
+   "videoId": "pRltqURAL0g",
+   "title": "William Tyndale | Rodowód 31 (Polish Dubbing)",
+   "duration": 334.0
+  },
+  {
+   "videoId": "YPLT_gFLEzE",
+   "title": "Reformacja w Skandynawii | Rodowód 30 (Polish Dubbing)",
+   "duration": 337.0
+  },
+  {
+   "videoId": "YXCEHOWiwJ4",
+   "title": "Genewa – Międzynarodowe centrum odnowy religijnej | Rodowód 29 (Polish Dubbing)",
+   "duration": 262.0
+  },
+  {
+   "videoId": "qfyy4XLAp68",
+   "title": "Afera plakatów i protesty we Francji | Rodowód 27 (Polish Dubbing)",
+   "duration": 310.0
+  },
+  {
+   "videoId": "ErbyM6VBTGw",
+   "title": "Jan Kalwin: Wczesne lata we Francji | Rodowód 26 (Polish Dubbing)",
+   "duration": 337.0
+  },
+  {
+   "videoId": "ewuEthtk9E0",
+   "title": "Jan Kalwin – Działalność w Genewie | Rodowód 28 (Polish Dubbing)",
+   "duration": 276.0
+  },
+  {
+   "videoId": "awwdM0uxc1Y",
+   "title": "Marcin Luter: Protest książąt | Rodowód 25 (Polish Dubbing)",
+   "duration": 294.0
+  },
+  {
+   "videoId": "o2XrPIAmdWs",
+   "title": "Marcin Luter: Więzień na zamku | Rodowód 24 (Polish Dubbing)",
+   "duration": 241.0
+  },
+  {
+   "videoId": "tBE4pNarX7E",
+   "title": "Marcin Luter: Tak oto stoję | Rodowód 23 (Polish Dubbing)",
+   "duration": 318.0
+  },
+  {
+   "videoId": "JQT4yDMQQro",
+   "title": "Marcin Luter: Bulla papieska | Rodowód 22 (Polish Dubbing)",
+   "duration": 301.0
+  },
+  {
+   "videoId": "UDTgiU-v17M",
+   "title": "Marcin Luter: 95 tez | Rodowód 21 (Polish Dubbing)",
+   "duration": 302.0
+  },
+  {
+   "videoId": "p7TBd1iGE0U",
+   "title": "Guy Fawkes & The Gunpowder Plot",
+   "duration": 320.0
+  },
+  {
+   "videoId": "tDvIPBD4Ti4",
+   "title": "Wolta | Rodowód 4 (Polish Dubbing)",
+   "duration": 300.0
+  },
+  {
+   "videoId": "WIyZHXj52Mo",
+   "title": "Święta Wyspa | Rodowód 3 (Polish Dubbing)",
+   "duration": 262.0
+  },
+  {
+   "videoId": "UBszs4LOQEc",
+   "title": "Czeska reformacja – Wojny husyckie | Rodowód 15 (Polish Dubbing)",
+   "duration": 328.0
+  },
+  {
+   "videoId": "Hzr3vVXFAqQ",
+   "title": "Czeska reformacja – Proces Husa i Hieronima | Rodowód 13 (Polish Dubbing)",
+   "duration": 346.0
+  },
+  {
+   "videoId": "8qfGCcS9wCY",
+   "title": "Marcin Luter – Odkrycie Słowa Bożego | Rodowód 18 (Polish Dubbing)",
+   "duration": 303.0
+  },
+  {
+   "videoId": "zC_akpYHjYM",
+   "title": "Prasa drukarska a reformacja | Rodowód 17 (Polish Dubbing)",
+   "duration": 294.0
+  },
+  {
+   "videoId": "y97WGcqF_U0",
+   "title": "Waleczne serce Szkocji | Rodowód 2 (Polish Dubbing)",
+   "duration": 316.0
+  },
+  {
+   "videoId": "x788th1b3ds",
+   "title": "Waldensi – Ruch misjonarzy | Rodowód 7 (Polish Dubbing)",
+   "duration": 282.0
+  },
+  {
+   "videoId": "pP9cO4AF6YU",
+   "title": "Dinothus i Kolumban Młodszy | Rodowód 5 (Polish Dubbing)",
+   "duration": 326.0
+  },
+  {
+   "videoId": "lVrVx0lxKUw",
+   "title": "Czeska reformacja – Hus i Hieronim | Rodowód 12 (Polish Dubbing)",
+   "duration": 363.0
+  },
+  {
+   "videoId": "_ff7l3X-ViU",
+   "title": "Ulrich Zwingli – Reformacja w Szwajcarii | Rodowód 20 (Polish Dubbing)",
+   "duration": 310.0
+  },
+  {
+   "videoId": "ZWA-GHirV-M",
+   "title": "Wielka Karta Swobód – Fundament wolności | Rodowód 10 (Polish Dubbing)",
+   "duration": 270.0
+  },
+  {
+   "videoId": "Wfu0Gre6lCE",
+   "title": "Marcin Luter – Sprawiedliwy z wiary żyć będzie | Rodowód 19 (Polish Dubbing)",
+   "duration": 306.0
+  },
+  {
+   "videoId": "OX5EAQz-j6A",
+   "title": "Waldensi – Lux Lucet In Tenebris | Rodowód 8 (Polish Dubbing)",
+   "duration": 297.0
+  },
+  {
+   "videoId": "IgYNQP54Gzo",
+   "title": "Waldensi – Ludzie dolin | Rodowód 6 (Polish Dubbing)",
+   "duration": 253.0
+  },
+  {
+   "videoId": "G2DFn4zHUcY",
+   "title": "Rzeź albigensów | Rodowód 9 (Polish Dubbing)",
+   "duration": 361.0
+  },
+  {
+   "videoId": "CZ2wv3gprng",
+   "title": "Czeska reformacja – Spaleni za wiarę | Rodowód 14 (Polish Dubbing)",
+   "duration": 151.0
+  },
+  {
+   "videoId": "8VKngLTeXTk",
+   "title": "Konstantyn – Kompromis i spór | Rodowód 1 (Polish Dubbing)",
+   "duration": 271.0
+  },
+  {
+   "videoId": "86BJT7M6VbQ",
+   "title": "Jan Wiklif – Jutrzenka reformacji | Rodowód 11 (Polish Dubbing)",
+   "duration": 297.0
+  },
+  {
+   "videoId": "1Ct-lE8Q5GI",
+   "title": "Jan Wiklif – Świadek na cały świat | Rodowód 16 (Polish Dubbing)",
+   "duration": 189.0
+  },
+  {
+   "videoId": "dD5GiCg-an8",
+   "title": "The Spanish Armada",
+   "duration": 355.0
+  },
+  {
+   "videoId": "umuYzdBkMGc",
+   "title": "Saint Bartholomew's Day Massacre",
+   "duration": 295.0
+  },
+  {
+   "videoId": "ZTK8sk09N6I",
+   "title": "Thomas Cranmer",
+   "duration": 350.0
+  },
+  {
+   "videoId": "xqF7UcxzenI",
+   "title": "Waldensian Valleys | Behind the Scenes | Lineage",
+   "duration": 730.0
+  },
+  {
+   "videoId": "ry0ZroAsQLg",
+   "title": "Nicholas Ridley & Hugh Latimer",
+   "duration": 343.0
+  },
+  {
+   "videoId": "SgemVo_74e0",
+   "title": "The Waldenses Meet the Reformation at Chanforan",
+   "duration": 281.0
+  },
+  {
+   "videoId": "T5H8dktD5Ng",
+   "title": "Edinburgh | Behind the Scenes | Lineage",
+   "duration": 748.0
+  },
+  {
+   "videoId": "C6Yj78Tkiys",
+   "title": "John Knox: Showdown at Holyrood",
+   "duration": 257.0
+  },
+  {
+   "videoId": "1vj0azZKvNI",
+   "title": "John Knox: Leading the Scottish Reformation",
+   "duration": 272.0
+  },
+  {
+   "videoId": "R16qw5qZ3tk",
+   "title": "St Andrews | Behind the Scenes | Lineage",
+   "duration": 496.0
+  },
+  {
+   "videoId": "paoyCzx4uqc",
+   "title": "George Wishart",
+   "duration": 320.0
+  },
+  {
+   "videoId": "SY3XSS_-ax8",
+   "title": "William Tyndale",
+   "duration": 332.0
+  },
+  {
+   "videoId": "XU5ST9ogBLk",
+   "title": "Scandinavian Reformation",
+   "duration": 344.0
+  },
+  {
+   "videoId": "PWw-tiZwIUg",
+   "title": "Geneva: International Hub of Reform",
+   "duration": 260.0
+  },
+  {
+   "videoId": "bR1g7SzxZHk",
+   "title": "John Calvin: The Work in Geneva",
+   "duration": 274.0
+  },
+  {
+   "videoId": "n3NfwquLtsA",
+   "title": "Placards and Protest in France",
+   "duration": 308.0
+  },
+  {
+   "videoId": "Qxj97VS1WZo",
+   "title": "John Calvin: Early Years In France",
+   "duration": 335.0
+  },
+  {
+   "videoId": "zu-QbDA1DVA",
+   "title": "Martin Luther: Protest of the Princes",
+   "duration": 292.0
+  },
+  {
+   "videoId": "Q0Prmj8ydBk",
+   "title": "Martin Luther & Wartburg Castle",
+   "duration": 239.0
+  },
+  {
+   "videoId": "3C3qRHBtfgc",
+   "title": "Martin Luther & The Diet of Worms",
+   "duration": 316.0
+  },
+  {
+   "videoId": "7tY77Hvt8Rk",
+   "title": "Martin Luther & The Papal Bull",
+   "duration": 299.0
+  },
+  {
+   "videoId": "1ygYbSOpylI",
+   "title": "Martin Luther: 95 Theses",
+   "duration": 300.0
+  },
+  {
+   "videoId": "MouHu57uT4I",
+   "title": "Ulrich Zwingli",
+   "duration": 308.0
+  },
+  {
+   "videoId": "vDDjhkUoAzA",
+   "title": "Martin Luther: The Just Shall Live By Faith",
+   "duration": 304.0
+  },
+  {
+   "videoId": "TIxVouVHtsY",
+   "title": "Martin Luther Discovers the Bible",
+   "duration": 300.0
+  },
+  {
+   "videoId": "OahKXQ6VS2Y",
+   "title": "The Gutenberg Press",
+   "duration": 291.0
+  },
+  {
+   "videoId": "0nSxt4tBhTM",
+   "title": "John Wycliffe's body is dug up and burnt....",
+   "duration": 187.0
+  },
+  {
+   "videoId": "t0GIgJJ70R4",
+   "title": "Jan Žižka - Hussite Wars",
+   "duration": 325.0
+  },
+  {
+   "videoId": "0nup3vD8Zyg",
+   "title": "Burned for Their Faith",
+   "duration": 148.0
+  },
+  {
+   "videoId": "1in0Z3zZWnU",
+   "title": "Konstanz, Germany, 360 Video",
+   "duration": 185.0
+  },
+  {
+   "videoId": "Jf5TKzgH6wo",
+   "title": "Trial of John Huss & Jerome in Constance",
+   "duration": 344.0
+  },
+  {
+   "videoId": "Fqw0wIu7F7M",
+   "title": "Prague, Huss & Jerome, 360",
+   "duration": 168.0
+  },
+  {
+   "videoId": "lZ6ao7uLND0",
+   "title": "John Huss & Jerome",
+   "duration": 360.0
+  },
+  {
+   "videoId": "gMuhAs3yCQs",
+   "title": "John Wycliffe Church & Monument, 360",
+   "duration": 173.0
+  },
+  {
+   "videoId": "FcXfwSUo920",
+   "title": "John Wycliffe",
+   "duration": 295.0
+  },
+  {
+   "videoId": "3fEIedi99g4",
+   "title": "Magna Carta Memorial, 360 Camera",
+   "duration": 102.0
+  },
+  {
+   "videoId": "RMTeCyksY5o",
+   "title": "The Magna Carta",
+   "duration": 268.0
+  },
+  {
+   "videoId": "vJ2AqxCcC0k",
+   "title": "Faith FM Australia Interview",
+   "duration": 1174.0
+  },
+  {
+   "videoId": "kr5yvC66KSg",
+   "title": "Beziers, France 360° Video",
+   "duration": 159.0
+  },
+  {
+   "videoId": "dHfv9EuAFu8",
+   "title": "The Albigensian Massacre",
+   "duration": 358.0
+  },
+  {
+   "videoId": "2_t-yMlBNvU",
+   "title": "Waldensian Cave 360",
+   "duration": 108.0
+  },
+  {
+   "videoId": "VJJDXzsP1YE",
+   "title": "College of the Barbs, Waldensian Valleys, 360",
+   "duration": 129.0
+  },
+  {
+   "videoId": "ThYOyjXKnKg",
+   "title": "Waldensian Church, 360",
+   "duration": 68.0
+  },
+  {
+   "videoId": "OIzosf1KUY8",
+   "title": "Bangor-On-Dee, Wales 360° Video",
+   "duration": 145.0
+  },
+  {
+   "videoId": "2Mk72-5QBsY",
+   "title": "Waldenses: Lux Lucet In Tenebris",
+   "duration": 295.0
+  },
+  {
+   "videoId": "C7XuYUR9vuI",
+   "title": "Waldenses: A Mission Movement",
+   "duration": 280.0
+  },
+  {
+   "videoId": "VLldz5MlAAE",
+   "title": "Waldenses - People of the Valleys",
+   "duration": 251.0
+  },
+  {
+   "videoId": "TUmTIbgylCk",
+   "title": "Dinooth & Columbanus",
+   "duration": 324.0
+  },
+  {
+   "videoId": "UEbzLc37ZlQ",
+   "title": "Whitby 360 Video",
+   "duration": 138.0
+  },
+  {
+   "videoId": "WeQYB4tIDAk",
+   "title": "Whitby Synod",
+   "duration": 298.0
+  },
+  {
+   "videoId": "UxUFn3aF6Rk",
+   "title": "Holy Island",
+   "duration": 260.0
+  },
+  {
+   "videoId": "oQNKGJaBygg",
+   "title": "Holy Island 360° Video",
+   "duration": 180.0
+  },
+  {
+   "videoId": "ooIQVHhslpg",
+   "title": "Columba Bay, Iona 360 Video",
+   "duration": 128.0
+  },
+  {
+   "videoId": "yIdHlLaMflM",
+   "title": "St Columba & Iona Scotland",
+   "duration": 314.0
+  },
+  {
+   "videoId": "sUu93e41nUM",
+   "title": "York, England 360°",
+   "duration": 112.0
+  },
+  {
+   "videoId": "E20tbiVCAJc",
+   "title": "Constantine The Great",
+   "duration": 270.0
+  },
+  {
+   "videoId": "JrdAJEWSTxg",
+   "title": "Lineage | Season I | Trailer",
+   "duration": 95.0
+  }
+ ]
+}

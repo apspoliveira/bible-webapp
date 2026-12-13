@@ -1,0 +1,628 @@
+[00:00:00] Well, good afternoon everyone and we can get started with the second session.
+[00:00:10] Just wanted to really appreciate it that last session.
+[00:00:14] Your story was amazing.
+[00:00:17] I live in fear and trembling when I'm on airplanes that they'll make that announcement and I've had to answer a time or 2 and I was like, oh, what do I do now?
+[00:00:27] Being the I guy because I identify with that.
+[00:00:31] What else can I do?
+[00:00:33] The other thing that I really appreciated so much about the last talk was I'm actually was pretty jealous of you Dr.
+[00:00:42] Beckner because I'm Peter Blackburn if you haven't met me I work at the University of Kentucky.
+[00:00:49] And so I'm in an academic practice.
+[00:00:52] And so there's 25 or 30 providers, ophthalmologists and optometrists, and 4 or 5 ophthalmic ophthalmology residents.
+[00:01:07] We have probably 4 or 5 different fellows in different specialties of ophthalmology, medical students and some optometry residents as well.
+[00:01:15] And so it's a big practice and lots of people of different faiths.
+[00:01:19] And so there's really not opportunity to share your faith as a practice because it's, you know, it's at an academic institution, a state institution.
+[00:01:30] And so that's really limited.
+[00:01:31] And so your ability to share your faith is really you and what you can provide with your relationship with that patient and with the people around you.
+[00:01:42] And so, yeah, so it's, I'm a little jealous of that because what you do with your practice is really neat.
+[00:01:51] So in any case, yes, I'm Peter Blackburn.
+[00:01:55] I'm at the University of Kentucky.
+[00:01:56] I'm a vitreoretinal surgeon there, specialize in vitreoretinal disease.
+[00:02:01] Been there for about 20 years now.
+[00:02:05] And this morning, so I'm always a little torn here with this.
+[00:02:12] We're gonna talk about some ophthalmology.
+[00:02:15] And so this is a talk that I've modified that's given to residents.
+[00:02:19] And so we're gonna talk about macular degeneration.
+[00:02:22] We're gonna breeze through that.
+[00:02:23] In fact, I'm gonna set a timer that we're only gonna spend so much time with that.
+[00:02:28] And then we're gonna talk about some new drugs that are available for macular degeneration.
+[00:02:32] And then over half the talk, we're gonna talk about something that I've been walking through that I think is applicable to our practices.
+[00:02:41] We'll spend the remainder of the time talking about that.
+[00:02:45] And So this is where I work.
+[00:02:47] This is the university.
+[00:02:48] It's a little bit blurry of an image.
+[00:02:52] But that's the Chandler Medical Center at the University of Kentucky in Lexington on their campus.
+[00:02:58] This is the verse that I've chosen for the talk today.
+[00:03:02] This is in Matthew and his discipleship portion of Matthew where he is spending some time talking about the authority of Jesus.
+[00:03:15] And Jesus in this story has authority over disease.
+[00:03:18] In other parts, there's authority over nature, because he calms the sea in the same section.
+[00:03:27] There's authority over sin, there's authority over a lot of things.
+[00:03:30] But in this 1, it's authority over physical disease.
+[00:03:33] And I resonated with this.
+[00:03:36] So when he entered into the house, the blind men came to him, and Jesus said to them, do you believe that I am able to do this?
+[00:03:42] And they said to him, yes, Lord.
+[00:03:44] Then he touched their eyes, saying, according to your faith, be it done to you.
+[00:03:49] And their eyes were opened.
+[00:03:50] I've often wondered what disease process that was and how they were opened and what happened physically to those eyes that enabled them to see.
+[00:03:59] It's something that I've actually spent a lot of time thinking about and wondering about and actually what physically happened and what changed in their physical exam that enabled them to be able to see somewhat.
+[00:04:11] So let's pray this morning if we can.
+[00:04:13] Lord, I thank you so much for your watch care and your love, and for bringing us together today as medical professionals, ocular caregivers.
+[00:04:24] And Lord, I just pray that your spirit might be here with us today, that you might guide and bless and we might be brought closer to you today and that we might be able to share you in our practices.
+[00:04:34] In Jesus' name I pray, amen.
+[00:04:37] All right, there goes the timer because we don't really want to spend too much time with this, this academic pursuit, but we will do so.
+[00:04:48] So macular degeneration is a very common disease, common and it's a large cause of blindness worldwide.
+[00:04:57] The dry form, which you see here, is about 80 to 85% of all cases.
+[00:05:02] And the wet kind of macular degeneration takes up the remainder of 15 to 20%, and accounts, the smaller part accounts for 80% of the vision loss.
+[00:05:12] So the smaller part of wet macular degeneration really causes most of the problems with it.
+[00:05:19] The earliest signs are accumulation of these drusen, which we see in the retina, and may be the first sign of macular degeneration.
+[00:05:28] It's mostly asymptomatic.
+[00:05:29] It's a common morphologic type.
+[00:05:32] The neovascular type, these are the drusen.
+[00:05:36] Neovascular type is when abnormal blood vessels start to grow underneath the retina and bleed and leak fluid.
+[00:05:44] It's a result of abnormal angiogenesis that happens.
+[00:05:47] It's a result of overproduction of VEGF, vasoendothelial growth factor, which is a common treatment.
+[00:05:55] The treatment for this is blockade of VEGF with through injections into the eye.
+[00:06:01] And it's really revolutionized how we've started to treat macular degeneration over the last 20 years.
+[00:06:07] There's another variant of dry macular degeneration called geographic atrophy.
+[00:06:13] And where these scars develop centrally in the central macula.
+[00:06:17] Doesn't really respond at all to anti-VEGF treatment, causes profound vision loss, and at present there's no treatment available for this.
+[00:06:28] So the macular degeneration is a leading cause of vision loss in those over 60.
+[00:06:34] It results in increased fall risk, increased risk of depression, need for long-term care if people aren't able to care for themselves with this.
+[00:06:43] And I looked up this and the cost to the American healthcare system, I don't know about this number, I found 250 billion in 2008.
+[00:06:53] It's high.
+[00:06:54] It's a lot.
+[00:06:55] I'm not sure that's exactly where it's at, but it's a lot.
+[00:06:59] And so, And you'll see why when we talk about the injections that are done monthly or every other month.
+[00:07:04] That usually costs about $2, 000 to $4, 000 per injection.
+[00:07:08] And so it's a big factor that's rising as our population ages.
+[00:07:14] There's no cure for AMD.
+[00:07:18] There is preventative care, though, and proactive things that can be done that can limit vision loss.
+[00:07:24] The disease progression can be slowed.
+[00:07:26] There's modifiable risk factors.
+[00:07:29] Smoking is a big thing that makes it worse.
+[00:07:32] Dietary changes can help.
+[00:07:34] Cardiovascular risk factors, if we take care of those, can certainly help.
+[00:07:38] The age-related eye disease study, or AREDS, you may have read about that, recommended a specific combination of vitamins that can help slow down progression of disease.
+[00:07:50] So when we look at epidemiologic things, there's 200 million people worldwide that have some type of AMD.
+[00:07:57] In the U.S., there's about 10 million people, And it is steadily increasing.
+[00:08:02] The main risk factor is age, those being over 60.
+[00:08:07] Cigarette smoking, increased body mass index, hypertension, hyperlipidemia, and genetics are the main risk factors.
+[00:08:14] There's a US twin study that was looked at, they looked at cigarette smoking and omega-3 fatty acids as a protective factor.
+[00:08:24] But smoking, smokers have a two-fold increased risk of developing macular degeneration, and other studies would tell you a four-fold risk.
+[00:08:32] In the Rotterdam study, smokers, even 20 years after they quit, still had an increased risk of macular degeneration.
+[00:08:40] So it's really important that we talk about smoking with our people that have macular degeneration.
+[00:08:46] When it comes to omega-3s and omega-6s, fatty acids, they are protective.
+[00:08:50] Those are prevalent in fish, also in nuts and seeds, flax, chia, walnuts, and plant oils, flax seed, and soybeans as well.
+[00:09:00] Treating hyperlipidemia is really important in people that have macular degeneration.
+[00:09:04] It increases risk of neovascular disease as well as geographic atrophy.
+[00:09:09] There's been some gender studies that have been done and show a predilection for females as having it more, although it's been a little bit disputed lately in the literature.
+[00:09:20] Race is a factor as well.
+[00:09:22] European ancestry are more likely to develop macular degeneration, whether it's early, intermediate, or late, more likely than Asians or Africans.
+[00:09:31] Europeans are also more likely to get geographic atrophy as well as the exudative component.
+[00:09:39] Hispanics are less likely than Europeans.
+[00:09:43] However, the Los Angeles Latino study did show that the prevalence of those 80 years or older is 8%, so it's a big number as the older you get even if you're Hispanic.
+[00:09:53] Some of the signs of macular degeneration, there can be no symptoms early on in the disease.
+[00:10:00] The first symptoms that most people find, yeah, are simply the presence of drusen.
+[00:10:06] And so people will come in for a normal exam and they'll find that they have drusen and you talk to them and you ask them a little bit and usually some of their family already has macular degeneration to some degree.
+[00:10:18] Other symptoms, distortion, metamorphopsia, increased blurring at near, decreased contrast sensitivity.
+[00:10:27] Wet AMD, oh, this is where we talk about drusen.
+[00:10:30] So wet AMD can can give really some rapid loss of vision and severe distortion, large scotomas if they get hemorrhaging.
+[00:10:39] Geographic atrophy is usually very slow and sometimes people don't really even notice that they've got it late in the disease.
+[00:10:46] The Amsler grid you may have familiar with that it's got a dot right in the middle in all the squares.
+[00:10:51] That's a way that people can monitor their vision at home and enable them to catch wet AMD a little bit earlier.
+[00:10:58] We classify AMD based upon druzen, actually.
+[00:11:02] And so these are small hard drusen or medium-sized drusen.
+[00:11:06] These actually carry a little lower risk.
+[00:11:09] And so people can have these for a long time and not have vision loss at all.
+[00:11:14] The larger the drusen, these sort of confluent larger drusen, they carry an increased risk of turning into the wet form of the disease.
+[00:11:24] Let's see, the Beaver Dam study shows people that have these kinds of drusen actually have about a carry a 30% risk of advancing into the wet form of the disease.
+[00:11:35] And so these are Drusen on OCT.
+[00:11:37] You're probably familiar with these OCT scans.
+[00:11:40] But they go along in the, underneath the RPE layer in Brux membrane.
+[00:11:45] And those were, it's always nice when I show the resonance when there's arrows, when you ask, where's the abnormality and there's an arrow pointing to it, they love that.
+[00:11:55] So this 1 has the arrows.
+[00:11:59] And so Here's a little graph of the different categories, early AMD with small hard druzen, intermediate AMD with a bigger druzen, and then advanced disease with geographic atrophy and exudative disease.
+[00:12:12] Let's see.
+[00:12:15] Again, we're not going to spend a lot of time with this.
+[00:12:17] I'm down to 17 minutes, so that's good on this.
+[00:12:21] Because I know that we tend to, when we talk about this, I start to drone and I watch people as their eyes get heavier and heavier, especially when we show PAS slides.
+[00:12:30] This will drive you crazy.
+[00:12:32] So I'm going to skip forward actually to this.
+[00:12:35] So if we were to look at genetics, there actually are, this is interesting, there are a few genes that are associated with AMD, the first of which was the complement factor H gene that was identified, and then the non-complement mediated age-related susceptibility gene.
+[00:12:54] However, this is really important.
+[00:12:56] Routine genetic testing really isn't done right now, because it really doesn't change how we manage the disease.
+[00:13:01] And so if there's people that come around to your office and they try to give you little brochures about genetic testing, don't do that yet cuz it's not out, it doesn't really help at this point.
+[00:13:12] Yes, so don't expose your patients to that increased expense that they already expend a lot of money on that.
+[00:13:21] Let's see.
+[00:13:24] So this is just a big scheme.
+[00:13:26] I was shown this scheme as a medical student and Was shaking in my boots that they were going to ask me to identify all of those things that go down on the right side because there's 10 layers of the retina and that's 1 of the favorite questions Of medical students is can you name all the 10 layers in macular degeneration?
+[00:13:43] Really the most important.
+[00:13:44] Oh, I have to stay here.
+[00:13:45] Let's see if I can use this.
+[00:13:46] Yeah, yeah, yeah.
+[00:13:48] So, this is, I think there's a lot of application to our Christian life.
+[00:13:52] The important cells that allow us to see are these cells right in here.
+[00:13:57] These are photoreceptors.
+[00:13:59] So, light comes in here, goes through all of these layers and hits the photoreceptors.
+[00:14:04] And then that's what makes the electric stimulus that then passes back out through here and goes to the optic nerve and then goes to the brain.
+[00:14:11] So really the cool part is these photoreceptors, the outer layers are what get damaged in macular degeneration.
+[00:14:20] This layer right here, the RPE layer, this is what takes care of the retina metabolically.
+[00:14:25] So brings blood, brings nutrients, takes away waste products, all of those things.
+[00:14:30] These are like the support people in your life that help you to be live really like a good Christian You need RPE cells in your life to help you to be able to live a Christian life And so someday I'll write a sermon about that, but I think that that's really cool So this little layer right here is Bruck's membrane.
+[00:14:49] And so this is what kind of gets damaged and destroyed and allows, this is the choriocapillaris, the main blood supply of the retina.
+[00:14:56] And so when there's little gaps in Bruck's membrane, blood vessels can kind of grow up through that into the RPE and then leak fluid into this area.
+[00:15:06] And that's what damages the retina and causes us to not be able to see very well in macular degeneration.
+[00:15:12] I don't have any H&E slides of that, But as you can see, I really did like pathology when I was a resident.
+[00:15:20] This is a little schematic of how neovascularization happens.
+[00:15:24] You can see Bruck's membrane living happily right there, separating the vascular blood supply from the photoreceptors.
+[00:15:32] And here you can start to see a blood vessel starting to grow up through Bruck's membrane.
+[00:15:36] And here you can start to see it bleeding and leaking fluid into the photoreceptors and damaging them so they don't really work so well.
+[00:15:43] So we'll see some pictures of that in a minute.
+[00:15:46] Let's see, That was the fast and dirty pathophysiology of macular degeneration.
+[00:15:51] Let's go through some of the imaging that we use with macular degeneration.
+[00:15:54] This is a fluorescein angiogram, the gold standard, the hallmark of what we've done used to evaluate macular degeneration and other vascular diseases.
+[00:16:03] The abnormal part of this is this right here.
+[00:16:06] This is leakage into the retina.
+[00:16:08] This is all normal.
+[00:16:09] These are the normal arteries and veins.
+[00:16:11] This is the optic nerve that connects our eye to our brain.
+[00:16:15] But this is not supposed to be there.
+[00:16:16] This is supposed to be black.
+[00:16:17] And so this is a choroidal neovascular membrane or the exudative form of macular degeneration.
+[00:16:23] That's a fluorescein angiogram.
+[00:16:24] This is an angiogram that's used with ICG or endocyanin green.
+[00:16:28] And so You can actually, we can identify different types of membranes using ICG.
+[00:16:35] Instead, more occult membranes and we're actually able to look at through blood.
+[00:16:39] We actually don't do much of this at all anymore.
+[00:16:41] We actually use this type of modality imaging to evaluate macular degeneration.
+[00:16:46] So this is an ocular coherence tomography tomogram.
+[00:16:49] And so we're able to get a cross section of the retina through this.
+[00:16:52] And so if you were to just think about this, this is inside the eye, this is outside the eye in the orbital space.
+[00:17:00] And this is all those different layers of the retina that we saw on the stain before.
+[00:17:04] And this is pretty normal.
+[00:17:06] This is, well, this is normal.
+[00:17:07] This is a little drusen that lives right there.
+[00:17:09] So that's the dry kind of macular degeneration.
+[00:17:12] Here you can see all sorts of drusen sort of underlying the outer layer of the retina.
+[00:17:18] Here, this is an interesting 1.
+[00:17:19] This is geographic atrophy.
+[00:17:21] And so here you can see the difference.
+[00:17:23] See how this is?
+[00:17:24] This is normal.
+[00:17:26] This is abnormal.
+[00:17:27] And so what happens is this layer right here, the RPE layer basically disappears between here and here.
+[00:17:34] And so the echo, the light waves suddenly pass through there a lot easier here than they do here.
+[00:17:41] So that's the abnormal part of that.
+[00:17:43] So it's basically missing part of the outer layers of the retina, and that's why people can't see.
+[00:17:48] This is exudative disease here and here, where this blood vessel has grown up into the retina and is now bleeding and leaking fluid and scarring and causing all sorts of bad problems and people can't see with that.
+[00:18:00] So this is the modality that we use to diagnose macular degeneration that we also use to evaluate treatment.
+[00:18:08] People, often patients come in and they say, why do I have to get this scan every single time that I come in?
+[00:18:14] Well, we basically look at this scan and evaluate what we need to be able to do next for patients.
+[00:18:20] Whether we need to do a shot or not a shot, how soon they need to come back, all of those things.
+[00:18:24] And to be honest, this is actually all I need to be able to decide what to do.
+[00:18:29] I don't actually even have to see the patient.
+[00:18:31] If I saw just this, then I could tell them what we needed to do, which is actually bad because then you don't spend very much time talking to your patient, which is the most important thing that we do.
+[00:18:40] So in any case, this is really important on what we decide to do.
+[00:18:44] This is something called OCTA.
+[00:18:45] How much time do we have?
+[00:18:46] 10 minutes left in this part, okay.
+[00:18:49] And so this is a non-invasive test, so a picture that looks like an angiogram.
+[00:18:55] So there's no dye that goes into the vein, there's none of that, no risk.
+[00:19:00] When they were talking, they stepped out, but when they were talking about anaphylaxis or allergic reaction, I was thinking, oh my goodness, this is what happens when I inject fluorescein into somebody's eye and I'm terrified that we're gonna have to call an ambulance and come get them because that's exactly what happens.
+[00:19:17] Well, this test, we don't have to inject anything into the vein.
+[00:19:21] So this is a picture where we're able to compare different pictures and how light passes through different structures and based upon that, the computer is able to generate an image that looks like an angiogram.
+[00:19:36] And so it's really cool technology, and we're able to evaluate different types of vascular lesions, again, the positive arrow sign here, but shows us that different types of abnormal blood vessels that are growing underneath the retina.
+[00:19:50] So really cool technology that we're able to use with this.
+[00:19:53] Okay, so I think we're on to treatment now.
+[00:19:56] So, yeah.
+[00:19:57] No, I know.
+[00:19:58] But I've timed myself because I don't wanna spend much time with this because this is really boring for a lot of people.
+[00:20:05] Yeah, no, I'm good.
+[00:20:07] So what we used to do when I first graduated, it started in this.
+[00:20:12] We used to use burning laser or laser to treat choroidal neovascular membranes.
+[00:20:18] And so we would burn these things, the ones that I just showed you with a laser.
+[00:20:22] And what it would leave patients with is these big scars like this.
+[00:20:26] And you can imagine that if this is in your macula, you really can't see very well.
+[00:20:30] And so people didn't really see any better.
+[00:20:33] If you were to look at them, when they did the study, so 10 years after they had the laser, they actually did see better than the matching controls that didn't have any laser, but they didn't see very well.
+[00:20:45] And so that's the end result of laser coagulation of these lesions, is it just didn't work very well in helping patients.
+[00:20:51] So when I graduated in 2001, it was just starting the era of injectable medicines into the eye.
+[00:21:00] And so, and Dion hates this picture, my wife Dion hates this because it shows what happens and she can't stand that I do this every day.
+[00:21:08] And so needle coming into the eye, injecting some sort of substance, some type of medicine into the eye, this abnormal blood vessel growing here.
+[00:21:16] So this medicine is able to diffuse through the retina and get in underneath the retina and treat those abnormal choroidal neovascular membranes and get them to regress and not bleed and not leak.
+[00:21:27] And so that's really cool.
+[00:21:28] And so there was several medicines that have been developed.
+[00:21:34] The first 1 is something called Macugen, which actually isn't available anymore, but it was the first anti-VEGF medicine developed in 2004.
+[00:21:42] And it worked okay.
+[00:21:43] To be honest, we didn't really know how to use it.
+[00:21:46] And so we used it some and it helped blood vessels to go away.
+[00:21:49] So it was OK.
+[00:21:50] The next medicine was something well let's skip on to loose that was developed specifically for in the eye was something called Lucentis or ran a busy map came out in 2005 I believe.
+[00:22:03] But it is hang on.
+[00:22:05] I got to look at this.
+[00:22:08] Ranibizumab is a recombinant humanized monoclonal antibody fragment.
+[00:22:13] And so it neutralizes all forms of VEGF-A.
+[00:22:17] And so it binds to that VEGF-A and gets rid of it.
+[00:22:21] And so it worked really well at getting these things to regress and go away.
+[00:22:26] Unfortunately, it only lasts for about 4 to 6 weeks or about 8 weeks.
+[00:22:30] And so it has to be re-injected that amount of time.
+[00:22:33] And what we found was you can't really just inject this 3 times and be good.
+[00:22:37] You kind of have to go on injecting.
+[00:22:39] And so people, when you tell them that you're going to need this on and off for the rest of your life, it's really a hard discussion to have.
+[00:22:49] And so, once they've had a few shots and they realize it's not the end of the world, and that they can actually see because we do these shots, and that they would lose their vision if we didn't do these shots, it becomes a little bit easier.
+[00:23:01] But this is Lucentis and it was first developed.
+[00:23:03] I'm going to go backwards to Avastin.
+[00:23:05] Bevacizumab is actually, we use it off-label.
+[00:23:09] It was first developed for colon cancer.
+[00:23:13] It binds to all VEGF-A isoforms.
+[00:23:17] And so it works really well.
+[00:23:18] And there was the CAT control trial.
+[00:23:21] Some of you have read about that.
+[00:23:22] The CAT control trial compared Avastin to Lucentis, and they found to be equivalent.
+[00:23:27] The really good thing about this, Genentech makes both of these.
+[00:23:30] They don't like this, that Avastin costs a whole lot less than Lucentis does.
+[00:23:36] And so for people that are underinsured or have no insurance at all, we can use Avastin and really get good results with that at a low cost.
+[00:23:45] Unfortunately, it's a once-a-month drug and so you see those patients a lot.
+[00:23:50] The next drug that came out in about 2011 is something called Aflibricept.
+[00:23:55] And it is something called VEGF-TRAP.
+[00:23:59] And so It binds to VEGF-A and platelet-derived growth factor.
+[00:24:04] And it's about an eight-month drug, and it works pretty well, too.
+[00:24:08] OK, speeding right along, because I can see your eyeballs rolling back in the back of your head.
+[00:24:14] And so let's go on before we talk about Vibismo.
+[00:24:16] Hang on.
+[00:24:17] So this compares all of the drugs.
+[00:24:20] That's Macugin, Bevacizumab, Ranibizumab, Aflibricept.
+[00:24:25] Those are the ones that we've had for a while, since 2011.
+[00:24:29] And in actuality, Aflibricept will last anywhere from 8 to 10 weeks.
+[00:24:32] So you may not have to see them quite so frequently.
+[00:24:35] And so a new 1 came out about 5 years ago called Brolacizumab, or I can't remember the trade name.
+[00:24:45] But in any case, it didn't last very long because it had some devastating complications.
+[00:24:50] And so people got an occlusive vasculitis.
+[00:24:56] And so there's only about 0.1% of retina surgeons that will use brolocizumab.
+[00:25:01] And they shouldn't be if they are, because it doesn't work very well.
+[00:25:04] And so that's 1.
+[00:25:06] Then furicimab is the most recent 1.
+[00:25:08] And so furicimab just came out about 2 years ago.
+[00:25:12] And, oh, not yet.
+[00:25:14] That's vabismo or furicimab.
+[00:25:16] And so it is, it's really cool.
+[00:25:19] It binds to 2 different receptors.
+[00:25:22] So it binds to VEGF-A and ANG2.
+[00:25:24] ANG2 is a novel receptor that we have found to be highly active in different vascular diseases, macular degeneration.
+[00:25:33] And it is actually a longer drug.
+[00:25:36] You can use it, and it'll be efficacious for 3 to 4 months.
+[00:25:40] And so you can do a shot, and you can say to your patient, I won't have to see you for 4 months, which is a wonderful thing for these older patients that often have to get a ride to get there.
+[00:25:49] So you're disrupting 2 people's lives to come and see you.
+[00:25:52] They have to get a shot every time.
+[00:25:54] So this is a really nice development in the treatment of macular degeneration.
+[00:26:00] So there's 1 more that I actually am not going to talk a lot about because it has just come out, and that's ILEA HD.
+[00:26:09] ILEA HD is 8 milligrams of ILEA instead of 2 milligrams of ILEA.
+[00:26:15] And so, it has the same sort of situation as furosemab.
+[00:26:18] And so the hope is that that will give us another something to be able to use longer term for people with vascular diseases.
+[00:26:27] And so that's what we have to treat exudative macular degeneration.
+[00:26:31] I have 3 minutes left to do this.
+[00:26:33] OK.
+[00:26:35] So I want to talk a little bit about this, these 2 drugs.
+[00:26:38] There's 2 drugs that have just been approved for treatment of geographic atrophy, and so the more severe kind of dry macular degeneration.
+[00:26:46] These drugs, 1 is called Sifovre and 1 is called Izerve.
+[00:26:52] And, let's see, hang on.
+[00:26:55] Yeah, Izerve, whoops, I went too fast.
+[00:26:58] And so these drugs are a lot like glaucoma treatment.
+[00:27:01] What you're doing is you're trying to prevent vision loss.
+[00:27:05] And so because if you catch macular degeneration early enough, then you can prevent them from going on to that devastating geographic atrophy part, where they lose a lot of vision.
+[00:27:16] The problem is that you're not able to wean these people off of drugs.
+[00:27:20] So they're going to get an injection every month or every other month forever.
+[00:27:26] And so we have to know that this works pretty well.
+[00:27:30] And to be honest, there's no drug reps here.
+[00:27:33] I'm not sure we're there yet.
+[00:27:35] And so I think this shows a lot of promise.
+[00:27:38] They block complement either, they work on the complement cascade, if you remember that from immunology.
+[00:27:45] Cyfo-Vray blocks complement C3 and C3b.
+[00:27:48] Izerve blocks C5.
+[00:27:51] Izerve works a little bit better.
+[00:27:54] The reason that I'm not real excited about this is that if you look at their primary endpoint, their primary endpoint is vision.
+[00:28:00] Or no, sorry, geographic atrophy growth.
+[00:28:03] And so it did limit the growth of the geographic atrophy.
+[00:28:07] Their secondary endpoint is vision.
+[00:28:10] The people that went on these drugs saw the exact same as their controls 2 years later.
+[00:28:15] And so we haven't made a big difference as of yet in vision.
+[00:28:21] That's really what we all care about is vision.
+[00:28:23] And so we can control how big the geographic atrophy, and we may find a difference in 5 years.
+[00:28:29] But the 2 year data just doesn't support that.
+[00:28:31] And so I'm holding off for a little bit.
+[00:28:35] I know that there are some retina doctors that are plunging right in and starting treatment on this.
+[00:28:39] I'm going to hold off for a bit and just see what happens over the next couple of years to see what happens.
+[00:28:44] So That's actually all we're going to say about macular degeneration.
+[00:28:48] So I want to give if there's any questions about anything.
+[00:28:50] I'm happy to Entertain those now if you want to talk about any of these drugs or anything with macular degeneration The 1 that had 16 weeks Versus the Avastin.
+[00:29:03] Mm-hmm.
+[00:29:04] Is there 3 times price so it's about the same price point as ILEA.
+[00:29:12] And so it's about 2 to 2, 500 an injection.
+[00:29:17] In comparison to probably 5 to 700 for an Avastin.
+[00:29:23] It does work better at drying out and it does, you don't have to do as many shots.
+[00:29:28] So if you were to add up the number of shots, it's probably pretty close actually to the same.
+[00:29:36] Ha, there's my timer, sorry.
+[00:29:39] But it's close, yeah.
+[00:29:41] So I, you know, to me, most people, it's worth it to them, Yeah.
+[00:29:48] Yeah, just a quick question on the naturopathic side of this discussion.
+[00:29:53] Do you have any input or any comments on the effectivity of mesozeoxanthin as the most potent of the 3 macular pigments, as it relates to the effectivity of injections lasting longer in the eye?
+[00:30:07] You know, no studies of it have been done to know for sure how that works.
+[00:30:13] But I think It's definitely an important discussion to have with every single macular degeneration patient that you have.
+[00:30:24] So if you look at the ARED study, they did not find that it was really efficacious to put people on those dosages that had mild to moderate dry AMD.
+[00:30:35] So it's really, it does work for people with advanced disease, soft drusen.
+[00:30:40] So on those people, I definitely talk to them.
+[00:30:42] If they have mild disease, I tell them, Look, if you eat some of these kind of things, you'll probably absorb it better than taking a pill.
+[00:30:50] Take A1A day for sure.
+[00:30:52] If you wanna take these, it's not gonna hurt anything.
+[00:30:56] That's the discussion that I have with folks.
+[00:30:58] Yeah, yeah.
+[00:31:00] Thank you so much for the seminar.
+[00:31:02] I wanted to ask you, what are the combination of vitamins that you mentioned at the beginning that can prevent the macular degeneration?
+[00:31:12] Also, I wanted to know if it is true that if we reduce the intake of sugar will also help.
+[00:31:22] So take the last 1 first.
+[00:31:25] Certainly controlling any cardiovascular risk factor helps.
+[00:31:28] The ones that are most directly linked are hypertension and hyperlipidemia.
+[00:31:33] Controlling diabetes, it has its own set of ocular side effects, which we didn't even talk about that today, diabetic retinopathy.
+[00:31:43] But indirectly, it certainly affects macular degeneration as well.
+[00:31:47] So controlling sugar and controlling how much sugar you intake is important in all of those things.
+[00:31:54] Vitamin C, vitamin E, zinc, zeaxanthine, Yeah, lutein.
+[00:32:02] Yeah, those are the ones that are in the ARED study.
+[00:32:04] And so I often, I just have the samples of the Preservision in my office and I hand those to folks.
+[00:32:11] Now, I will tell them that, look, this is the most expensive 1 that you can get.
+[00:32:15] And so if you can find the same combination in a different, less expensive vitamin, then take it.
+[00:32:23] Because it's a big cost.
+[00:32:24] And all of these people are on a limited income.
+[00:32:28] And not all of them can actually tolerate the vitamin.
+[00:32:30] It does cause some nausea, and it does cause some diarrhea in some folks.
+[00:32:35] And so I tell them, take as much as you can, as you can tolerate, and then talk to them about the foods that actually have this in them, because they'll digest those a whole lot better than they will in a pill.
+[00:32:46] So that's a discussion that I have.
+[00:32:48] Yeah.
+[00:32:50] Did I see something about, like I know you had cholesterol, hypertension.
+[00:32:57] Was obesity on there as well?
+[00:32:58] Obesity is on there, Yeah, in 1 of the studies.
+[00:33:01] How much do you go into that with the patient?
+[00:33:05] Yeah, so.
+[00:33:07] Like, is it big tobacco talk, too?
+[00:33:10] It's probably not as big of a talk as I do with tobacco.
+[00:33:15] And in fact, if anybody's ever been in a retina clinic, your time is limited.
+[00:33:21] And so, I definitely have the tobacco talk.
+[00:33:26] I probably don't mention obesity as much as I should.
+[00:33:29] But I think if you have the time, it's definitely worth having that discussion.
+[00:33:34] So.
+[00:33:36] Yeah, yeah, yeah, yeah, yep.
+[00:33:41] All right, okay, so we're gonna move on then, I think, to the part of what makes Amen Conference really cool is that we talk about sharing Jesus in our practices.
+[00:33:54] And so over the last year or 2, I've had this thing that an ongoing conversation, we have a Wednesday night group in our house every Wednesday night.
+[00:34:07] It's like having prayer meeting.
+[00:34:09] We call it house fellowship.
+[00:34:11] And so they come to somebody's house, usually ours, and we eat dinner together.
+[00:34:15] We have Bible study together.
+[00:34:17] And we just talk and talk about our Christian life.
+[00:34:22] And we pray together for different things that are happening.
+[00:34:24] So often patients will come up that I've had during the week and I explain their situation and we pray for them.
+[00:34:32] So 1 thing that we often, we've heard stories about how we pray for patients and what we pray for with those patients.
+[00:34:43] We pray for, I pray for peace, I pray for God to move in their lives, I pray that God would reveal himself to these people through this disease process, that they would come to know him better by what's happening to them that's brought them into my office.
+[00:35:01] I was asked in our house fellowship 1 time, do you pray for them to be healed?
+[00:35:09] I do, but I had to be honest with myself.
+[00:35:13] When I pray for someone to be healed, it's always I have a catch.
+[00:35:19] And it's like, yes, I pray for you to be healed, but I actually understand your disease process and I understand the odds that are going to happen that your God would have to work against.
+[00:35:34] And so there's always this caveat when I pray for somebody for them to be healed.
+[00:35:39] And that if it's your will, that's the thing, right?
+[00:35:43] Is it your will, God, for this person to not have this disease anymore.
+[00:35:49] So my friend, who has his PhD now, and he works in the Philippines teaching at the seminary in the Philippines, he didn't really understand that.
+[00:36:03] I tried to explain it to him.
+[00:36:04] And I think it's this, when the eye is a black box and it sees and you pray for it to see, it's a lot easier to understand, oh, well, God just made it work, and it sees.
+[00:36:19] But the more that you understand about the eye, and the more that you know about it, you understand that, oh, man, there's a lot of things that have to get fixed for that person to be able to see.
+[00:36:30] You know, sometimes it even involves the brain.
+[00:36:32] It's like you need a brain transplant We talk about you know I talk about with with patients like you know the retinas part of your brain And it's the central nervous system And so you actually need a new brain to be able to see and we're like we're not able to do that and so I'm I'm mixing this conversation that I have that is the problems with you being able to see and yet I want to pray for you and I want to pray for you to be able to see, for God to work for you to be able to see.
+[00:36:59] So my friend recommended a book to me.
+[00:37:04] If I could recommend a couple of books to you.
+[00:37:07] This 1 is by Craig Keener.
+[00:37:09] He's a professor at Asbury University.
+[00:37:11] And it's called Miracles Today.
+[00:37:14] And so I read that book and had, and it's a wonderful book.
+[00:37:18] I also read 2 books that have probably by an author that you know, Pavel Goya, in his book 1 Miracle After Another.
+[00:37:28] And then he wrote a second book And I can't remember the name of that 1.
+[00:37:31] Can anybody help me with that?
+[00:37:33] Oh, I've got it here.
+[00:37:36] Hang on.
+[00:37:36] Let's see.
+[00:37:38] Yeah.
+[00:37:39] Oh, that was, yeah, that's another good 1.
+[00:37:42] It's another 1 about miracles.
+[00:37:44] Miracles do happen.
+[00:37:46] That's the second 1 about miracles.
+[00:37:48] So all of those books help.
+[00:37:52] And so let me just give you a little synopsis of some of the things that I learned from those books.
+[00:38:00] So miracles as defined by theologians today and by Keener in his book is a divine action that transcends the ordinary course of nature and so generates awe.
+[00:38:15] So it's an unusual event.
+[00:38:19] And so it's something that you would not expect to happen on its own.
+[00:38:23] And that's a somewhat subjective definition, right?
+[00:38:27] Not everyone views, when you view a happening, not everyone views that happening in the same way.
+[00:38:33] 1 person can be blown away by something that's really simple that happens.
+[00:38:38] And some people are skeptical over a patient that's healed of cancer, right?
+[00:38:42] So it kind of depends on your world view and how you view miracles and how you view God.
+[00:38:49] David Hume, which is, he's a 17th century writer, defined a miracle as this, a violation of the natural law, very cut and dried.
+[00:39:01] So he's a pessimist.
+[00:39:02] He's a skeptic.
+[00:39:05] And I don't know that I would go with that.
+[00:39:06] There's problems with that.
+[00:39:08] Because barely any of the biblical miracles ever claimed to do any of this in actuality.
+[00:39:14] If we Think about the parting of the Red Sea that's described in Exodus 14.
+[00:39:21] We actually see, if you read that text in Exodus 14, 21, God used a strong wind that came and the seas parted.
+[00:39:31] And so meteorologists would call this a wind set down.
+[00:39:35] And so and that's what happened when the seas parted.
+[00:39:38] But if you read the story, so God used natural happenings that were not against the natural law, but hardly anyone would argue that moving water in such a way as to part the sea, letting all of the Israelites pass at the same time as when their lives depended on it, that doesn't look very much like a natural happening, does it?
+[00:40:02] No.
+[00:40:03] We would define that as a miracle even though God used the natural things of the world.
+[00:40:09] So theologians today, a miracle is a special divine action.
+[00:40:15] That's their definition.
+[00:40:16] That differentiates miracles from divine actions that happen more generally, because God is working.
+[00:40:23] God worked to bring us all here, but we wouldn't necessarily say that that was a miracle, although in some cases, maybe it was.
+[00:40:29] We hear the story today.
+[00:40:32] And so how do we define that?
+[00:40:35] And we really, if we use sort of a spectrum to look at God working, that helps us to define a little bit.
+[00:40:43] If we think of maybe long and short hair, Samson had really long hair and I'm losing my hair at the top.
+[00:40:50] And so if we look at the sides of that spectrum as an analogy, you know, there's a big difference between long hair and really short hair.
+[00:40:59] But the closer that you get to the middle, it's harder to define the difference between long hair and short hair.
+[00:41:06] And if we apply that to God working, then sometimes it's a little murky in the middle, but we can say, oh, well, this was a miracle, and this was Maybe not so much of a miracle, but God works in this way.
+[00:41:18] So at the end of the day, we can say this.
+[00:41:21] Miracles don't always happen, but sometimes they do.
+[00:41:25] Sometimes they do.
+[00:41:27] So perhaps the definition of a miracle could come down to a worldview.
+[00:41:31] 2 people can view the exact same event, but there's 2 different versions of it, 2 different explanations of why it happened.
+[00:41:40] 1 person would say that's a miracle, the other person would say, oh it was just lucky, or that was happenstance.
+[00:41:47] Often our preconceived notions color how we view an event.
+[00:41:51] Keener would say this, many people in the West today embrace a worldview of unbelief, usually with a more respectable title than that.
+[00:42:00] Because of this, they would prefer any possibility, any possible naturalistic explanation, or even no explanation at all, rather than admitting that God has acted in some way, shape, or form.
+[00:42:13] So there are biblical examples of world view that colors how we view an event as looked at.
+[00:42:20] If we think, we can think of Pharaoh, right?
+[00:42:22] He had all of these plagues happening to him, and yet he was unable to admit that there was a God that was stronger than him or stronger than his God's working.
+[00:42:32] And So he didn't change his actions because of that.
+[00:42:35] Or we can think of Jesus raising Lazarus.
+[00:42:39] He was dead for 4 days.
+[00:42:41] His body had begun to decompose.
+[00:42:43] There was no question that he was dead, yet there he was talking to them.
+[00:42:48] And so you would think that anyone that viewed that would be converted immediately, right?
+[00:42:53] If you saw somebody raised from the dead, and yet we read in John 11, 45, 46, many of the people who were with Mary believed in Jesus when they saw this happen.
+[00:43:03] But some went to the Pharisees and told them what Jesus had done.
+[00:43:08] They didn't believe.
+[00:43:09] In fact, they told on Jesus because they wanted to see him killed.
+[00:43:12] They weren't converted at all, and yet they witnessed the exact same miracle.
+[00:43:17] You would think that everyone would have been converted.
+[00:43:20] In the Bible, divine signs get the attention of those who are open, if we're open to those, but bring to the surface the hostility of those who are not open.
+[00:43:31] The biblical standard for a sign, sign success, is not that it convinces everyone, but it is that it gets their attention.
+[00:43:39] And often in the process it exposes the attitude of the heart.
+[00:43:44] That's what happens when we see a miracle.
+[00:43:46] So does medical science rule out miracles?
+[00:43:50] Most medical professionals are trained either explicitly or with this assumption in mind that actually God doesn't necessarily work anymore.
+[00:43:59] That's how we're trained.
+[00:44:01] At least that's how I was trained in a public institution and exposed to all the time.
+[00:44:08] And so that's kind of the mindset that some of us take and yet we can see God working in our patients every day.
+[00:44:16] So prior to David Hume, actually most scientists were actually theologians, and so they were, they kind of had this God view in mind as they did science, and actually, so science and theology aren't necessarily opposed, they really can work together.
+[00:44:33] So science is good at measuring things and not good at describing divine purpose or human meaning.
+[00:44:40] Again, from Keener, he says this, science can tell you how much cyanide will kill your friend or whether a nuclear weapon should work, but science as science does not tell you whether it's right to kill your friend or right to fire the nuclear weapon.
+[00:44:56] All it does is measure things, and we have to, our world view helps us to see what God is doing.
+[00:45:03] So I wanted to say this because at the end of the day, after my friend talked to me and I read this book, I decided that there's 1 more chapter in here that I didn't get into that talks about this, that God is working constantly in and around us every single day.
+[00:45:22] And sometimes God is working so much and yet we fail to see that.
+[00:45:27] We can look right past those things.
+[00:45:30] And so I decided that I was going to start looking for things.
+[00:45:33] Looking for people who see, but shouldn't really see.
+[00:45:38] And so, and interview them a little bit after I saw them.
+[00:45:42] So I wanna present just a couple of cases to you today, okay?
+[00:45:45] And so, the first 1 is BW.
+[00:45:49] And she is a 21 year old female.
+[00:45:52] And I remember her, not actually even for her disease process, but because she's the same age as my middle daughter.
+[00:45:59] And they actually went to college the same year.
+[00:46:01] I've seen her for about 10 years now.
+[00:46:03] I first saw her as a 13 year old.
+[00:46:06] And so she has something called POSE, or presumed ocular histoplasmosis, which is a disease process that makes these abnormal blood vessels grow under the retina, just like macular degeneration, which we saw earlier.
+[00:46:20] And so I'm gonna play a little game with, especially the medical professionals in the room, and I wanna show you a picture.
+[00:46:26] And so, as you look at this picture, What would you guess the vision of this patient to be?
+[00:46:35] So I hear 2400, I see 2200, yeah, okay.
+[00:46:42] So this is my friend, BW, and she sees 2025 through this eye.
+[00:46:49] Her other eye is 2020.
+[00:46:51] And so I talked to her the other day.
+[00:46:54] We've never had this discussion before.
+[00:46:56] And so I said, how do you, I said, do you look off to the side to read the chart?
+[00:47:01] And she said, no, I look right at it.
+[00:47:03] I said, really?
+[00:47:04] Yeah, she said, I look right at it.
+[00:47:06] I said, are you cheating?
+[00:47:07] Do you peek out of the other eye?
+[00:47:08] And she said, no, I don't peek.
+[00:47:10] And I've seen her for 25 years, and she's had shots in her eyes.
+[00:47:15] She was the most brave 12-year-old that I've ever seen, because she opened up her eye and she let me do the shot with no trouble at all.
+[00:47:22] And so, in fact, I did a shot about 6 months ago when it started to show a little activity.
+[00:47:29] But I asked her that day, I said, so do you ever pray for your vision?
+[00:47:33] And she said, so she opened up to me and she said, you know, the first time you made the diagnosis, my parents took me to my church and they anointed me.
+[00:47:42] And so, you can say that God doesn't work.
+[00:47:46] This is a miracle.
+[00:47:48] This I should not see 2025.
+[00:47:50] Okay, so let's go on.
+[00:47:51] So then my next case is this.
+[00:47:54] So NL is a 66-year-old female who I've seen for about the past 10 years.
+[00:48:00] She has diabetes.
+[00:48:03] She struggles with control of her diabetes.
+[00:48:06] But her A1C probably stays about between 7 and 8, so it's not terrible.
+[00:48:11] Could be better.
+[00:48:13] And so I've treated her, and I have treated her with everything.
+[00:48:16] I've treated her with Avastin, I've treated her with Ilea.
+[00:48:19] I even put some of the steroid implants in her eye.
+[00:48:22] Her edema always looks like this.
+[00:48:25] I cannot get it to be any less than about half of this.
+[00:48:29] So she's knowing that she's had this for 10 years.
+[00:48:32] This is 1 eye, this is the other eye.
+[00:48:35] Medical professionals in the room, tell me what her vision is.
+[00:48:40] I think that's reasonable, yeah.
+[00:48:43] Any other guesses?
+[00:48:45] I've biased you because of how I'm telling these stories, haven't I?
+[00:48:49] You're hedging your bets.
+[00:48:50] Yeah.
+[00:48:51] So in this, this is actually her worse eye.
+[00:48:54] She's 2050 in this eye, but in this eye, she's 2025.
+[00:49:00] And she has maintained 2025 over the years with this amount of edema, and I've never gotten it to get less than this.
+[00:49:07] And I think that the reason is, is because her outer retina has stayed relatively intact despite having this.
+[00:49:15] And so I've actually talked with, and you can see her outer retina looks good here as well.
+[00:49:21] I've talked to some of my colleagues about her, and we've kind of asked the question, well, why do some patients like this?
+[00:49:29] And so I asked her, I said, do you ever pray about your vision?
+[00:49:31] She says, I pray about my vision every day.
+[00:49:34] Cuz I'm terrified that I'm gonna wake up and not be able to see.
+[00:49:38] And so, and I said, I understand that.
+[00:49:40] And so we pray together then about her vision and about how she's doing.
+[00:49:45] And I, and you know, and she does, we do shots occasionally.
+[00:49:50] She'll dip down and we'll do a shot, and her edema will get a little worse.
+[00:49:55] But most of the time I come in and I say, I say Nancy, I said, you got a lot of edema but you're really still doing well, so we're not gonna do a shot today.
+[00:50:03] And she celebrates as she's walking out of the room.
+[00:50:06] Okay, so my last patient, yeah, we're getting close.
+[00:50:08] My last patient is D.E.
+[00:50:10] This is the first 1 I asked.
+[00:50:11] He's a 70 year old male.
+[00:50:14] He was diagnosed with Ocular Histoplasmosis when he was a young man.
+[00:50:18] He's from Kentucky.
+[00:50:20] Now he's 70, and he's been diagnosed with age-related macular degeneration.
+[00:50:26] His pictures look like this.
+[00:50:28] Do I have a second eye?
+[00:50:30] Yeah.
+[00:50:31] So, let's hear some guesses.
+[00:50:34] How about this 1?
+[00:50:39] Everybody's scared to guess, because they're gonna know.
+[00:50:46] So this is his worst eye.
+[00:50:48] This eye is actually 2400.
+[00:50:50] What about this eye?
+[00:50:55] This eye is 2030.
+[00:50:57] And I said, David, I said, are you a person of faith?
+[00:50:59] And I was kind of nervous actually to have this conversation with him because he was the first 1.
+[00:51:05] I said, so are you a person of faith?
+[00:51:08] He said, yeah, I am.
+[00:51:09] I said, do you ever pray about your vision?
+[00:51:11] He's like, yeah, I pray every day about my vision.
+[00:51:13] And because he knows, He's got 1 eye that he can't drive with.
+[00:51:17] He knows that if this eye gets to where the other eye is, he can't drive, he won't be able to see his grandkids.
+[00:51:22] The whole list of things goes on if it starts to look like the other eye.
+[00:51:27] And he's like other people.
+[00:51:30] He'll look like this for a while, pretty inactive, and then he'll get active and he'll bleed and he'll get some fluid, and we'll have to do a few shots.
+[00:51:37] He actually, he's a snowbird, so he goes down to Florida every year.
+[00:51:41] So he's 6 months in Kentucky, 6 months in Florida, and he gets seen at Baskin-Palmer.
+[00:51:46] The folks at Baskin-Palmer do a shot every single time, and he gets frustrated with that.
+[00:51:51] So he likes it when he's in Kentucky because sometimes we'll do a shot and sometimes we won't.
+[00:51:59] So we prayed about his vision after that and asked the Lord to continue to enable him to be able to see.
+[00:52:06] And so I show you these cases because there are miracles around us every day and all we have to do is look and open our eyes to those things that are happening.
+[00:52:19] And if we actually take the moment, oh this is the other thing that you talked about Dr.
+[00:52:24] Beckner, is listening to that voice in your head.
+[00:52:29] Should I pray with this patient or should I not?
+[00:52:32] I'm an hour behind but do I listen to that voice and still pray?" Sometimes the voice is screaming in your head and you say, I have to pray with this person.
+[00:52:41] I cannot get out of this room.
+[00:52:43] Sometimes the voice is a little smaller.
+[00:52:45] And actually those are the ones because those are the ones that really don't want to pray about their vision.
+[00:52:50] They want to pray about something else that's happening in their life and they really they just want to talk about that and they know that you're rushed because they've been in your waiting room for the last hour and a half so they know and but they still would like to talk about it if you'll give them that opportunity.
+[00:53:06] Let's pray.
+[00:53:07] Lord God, I thank you so much for the opportunity to take care of patients.
+[00:53:12] Lord, you have given us all skills, and we've honed those skills over years.
+[00:53:18] And Lord, you want us to use those skills to further your kingdom.
+[00:53:22] I pray, Lord, that as we go out of this meeting, it's a mountaintop-type meeting, Lord, where we get energized and we wanna do work for you.
+[00:53:33] But Lord, help us in the moments that it's a little hard, in the patient that smells a little bit, in the patient that yells a little bit, when we don't have time, help us to listen to the voice and ask and say, would you like me to pray with you today?
+[00:53:49] Is there something that I can pray about you?
+[00:53:51] Help us to listen to that voice.
+[00:53:53] In Jesus name I pray, Amen.
+[00:53:58] This media was brought to you by AudioVerse, a website dedicated to spreading God's word through free sermon audio and much more.
+[00:54:00] If you would like to know more about AudioVerse or if you would you next time.
+[00:54:15] Www.audioverse.org.

@@ -1,0 +1,400 @@
+[00:00:00] Now I want to talk about base saturation, what that is, percent base saturation, and then of course soil nutrient balancing, or should we say percent base saturation balancing.
+[00:00:12] Okay.
+[00:00:14] Now If you get this book right here, it talks a tremendous amount about base saturation balancing.
+[00:00:19] That's Michael Listera's book, The Ideal Soil Handbook.
+[00:00:22] So I'm going to talk about that now.
+[00:00:24] So we spoke earlier about cation exchange capacity, soil nutrients in the soil solution, and these nutrients exchanging with the plant roots.
+[00:00:34] So, base saturation is the measure of total bases in the soil.
+[00:00:42] So when you go back and you look at this and you take that sample, we're going to say how many bases.
+[00:00:48] Does anybody remember from chemistry class what a base is?
+[00:00:52] Base, those are the positively charged, the cations.
+[00:00:56] So when we say base saturation of the soil, we're asking how many bases, cations, how many cations are in that soil.
+[00:01:08] When we say percent base saturation, that is the percent of the soil's cation exchange capacity that is occupied by a given nutrient, say calcium or magnesium, etc.
+[00:01:23] Base saturation and percent base saturation are not necessarily the same thing in the literature.
+[00:01:30] I just want to share that for you.
+[00:01:32] I'm going to focus mostly on percent base saturations because base saturation usually does not include aluminum and hydrogen because well of course what is pH?
+[00:01:47] The negative log of the concentration of hydrogen ions.
+[00:01:51] Right, that's what it is in chemistry.
+[00:01:53] So pH is just a measure of either the hydrogen or the hydroxides.
+[00:01:59] If we're less, or really it's actually most of the hydrogens.
+[00:02:03] So if we have a pH less than 7, then that means we have more hydrogen ions than we have hydroxide ions floating in our solution, right?
+[00:02:15] Which is in this case, our soil solution.
+[00:02:18] If we are greater, a pH is greater than 7, then we have more hydroxides than we have hydrogens.
+[00:02:25] Okay, so we don't really focus on hydrogen because we consider it an acid.
+[00:02:32] And aluminum drives acidity, like I talked about earlier.
+[00:02:36] So again, we don't look at aluminum.
+[00:02:39] Now, here is a soil sample taken from a field in New England.
+[00:02:47] This was taken at Logan Labs Soil Report back in 16 from a field in New England.
+[00:02:54] This field is actually a grass field.
+[00:02:58] In other words, it's just been a pretty lawn for the better part of 20 years, maybe.
+[00:03:05] Before that, it was farmed.
+[00:03:08] It has a pH of 6.4, which is a critical thing a lot of people usually look at.
+[00:03:14] I'm sorry, it has a cation exchange capacity of 6.4, which is right here in the center you see 6.24.
+[00:03:22] And then we see our calcium, magnesium, potassium, and then sodium.
+[00:03:26] And then these are referred to as our exchangeable cations.
+[00:03:29] Then you have your anions, which is sulfur and phosphorus.
+[00:03:33] Then you have your base saturation percent.
+[00:03:36] Now, we talked about the percent base saturation.
+[00:03:41] What we're talking about, like I said, is here in this example, we have 42.22% calcium.
+[00:03:47] What does that mean?
+[00:03:49] That means when they look to see how many, you see value found, which is right here, 1, 404 pounds to the acre, they concluded at a depth of 8 inches that 1, 404 pounds to the acre of calcium was enough to saturate 42.22% of this soil's cation exchange capacity.
+[00:04:11] Have I lost anybody?
+[00:04:14] OK, good.
+[00:04:15] Wonderful.
+[00:04:16] So when we look at magnesium, we see 9.22%.
+[00:04:20] The same case for magnesium, when they say it's 9.22% base saturation, that means that the value found, 184 pounds, was 9.2%, saturated 9.22% of that 6.24 on top.
+[00:04:39] Does that make sense?
+[00:04:40] Now, you could have, now every soil has a different cation exchange capacity.
+[00:04:47] You never know what it's gonna be until you test it.
+[00:04:49] So when you come up to me and you ask me questions, anything along the lines of what do you think it is, or I got a farm over somewhere, any idea what my CEC is?
+[00:04:59] No idea.
+[00:05:01] Nobody ever really knows.
+[00:05:02] It varies drastically.
+[00:05:04] You come and you ask me questions about, I have this problem or that problem, what could it be?
+[00:05:11] Until I see something like this, I really don't know what to tell you.
+[00:05:18] And the thing is, when you get your soils tested, folks, a lot of the exchange universities and some of the other laboratories, they don't test them like this and they don't give you all that information.
+[00:05:31] And when you don't get this much, you look at it, you think, that's a lot of information.
+[00:05:35] But really, if you don't get this information, then you don't really know.
+[00:05:40] They're giving you incomplete information, and it's hard to make decisions.
+[00:05:43] And I'll give you examples.
+[00:05:45] I didn't have any.
+[00:05:46] I couldn't dig up any anyway.
+[00:05:49] Some of the labs I've had tested in the past, or some of the samples that I had tested in the past from different laboratories, but they'll do something like maybe just test calcium, and then maybe magnesium and potassium.
+[00:06:00] They don't bother with sodium at all.
+[00:06:02] You see this in this example, they say that they found 27 pounds and then they tell us that our base saturation of sodium is 0.69.
+[00:06:10] That's very, very little, very, very little.
+[00:06:16] But if you just told me, if you don't even bother to test it, and say this soil was from the coast somewhere, and it's getting a lot of sea water on it, and you don't even bother to test for sodium, sodium could have been 40% of your base saturation.
+[00:06:37] And all you look at is how much calcium, magnesium, and potassium you have, then you're not doing yourself a favor, are you?
+[00:06:46] If you're in a desert and saline soils, you could have the same thing.
+[00:06:51] Sodic soils especially.
+[00:06:54] The soil is not considered sodic until it's more than 10% base saturation, 10 to 15%.
+[00:06:58] But they don't usually Describe it that way.
+[00:07:01] They'll say more than 100 pounds or 200 pounds to the acre, whatever number they give you.
+[00:07:06] But really, that's not what's so important as much as it is what's your base saturation.
+[00:07:10] Because if you have 200 pounds of sodium to the acre, but you have a base saturation, I mean, a cation exchange capacity of 90, then that's not really a big deal.
+[00:07:19] You understand what I mean?
+[00:07:21] Because your percent, I mean, I'm not going to do the math.
+[00:07:23] I'm just going to throw a number out there, for example.
+[00:07:25] It could be 2% or it could be 3% base saturation, which is not a big deal.
+[00:07:30] Not a big deal at all, folks.
+[00:07:32] So you see what this is about is balancing your percents of base saturation that is here.
+[00:07:40] Albrich's approach was not have this many pounds and you'll always be good no matter what.
+[00:07:47] No, it was balancing the available nutrients in the soil but in order to balance that you need to know what the soil can carry.
+[00:07:55] Here's another soil sample.
+[00:07:57] The first off this this 1 was taken in New England right?
+[00:08:01] About 40 inches of annual rainfall and I don't know what they're supposed 15 feet of snow or whatever it is so they get a lot of precipitation every year.
+[00:08:11] Alright so low pH, so my argument here is that low soil pH is something I wanted to get to a lot of times a Tremendous amount of the literature that you read from extension agents and everywhere else really argue and really push pH Oh, I got to get my pH down or I got to get it up or oh the pH needs to be this and the pH Needs to be that I handed out some books yesterday on production guides, and they'll tell you, hey, you want to grow strawberries, you need a pH of 6.5.
+[00:08:34] You want to grow blueberries, you need a pH of 4.5.
+[00:08:36] You want to grow tomatoes, they really like it at 6.5 to 7 or whatever, and they tell you all these pHs, but really, what the, it's naked information, and it really doesn't matter.
+[00:08:47] I'm growing tomatoes and I grow tomatoes very well, very excellent, beautiful tomatoes at 7 to 8.
+[00:08:55] Why?
+[00:08:56] Because I don't really focus on hydrogen.
+[00:08:58] It's not that important.
+[00:09:00] All that pH is telling you is what your base saturation of hydrogen is.
+[00:09:04] Which normally we like to keep around 10% and that usually equals 6.5, a pH of 6.5.
+[00:09:10] But it's not that super important.
+[00:09:12] I'm growing in artificial soils.
+[00:09:13] If you're growing in real soils, it gets more complicated.
+[00:09:16] But still, that's not that critical.
+[00:09:18] So we'll look at the pH here.
+[00:09:20] You've got a 5.2, a 6.1, a 5.9, a 5.2 at the top.
+[00:09:24] You look down here at your base saturations of hydrogen.
+[00:09:26] You've got 39%.
+[00:09:28] What does that tell you?
+[00:09:29] That's an acid soil.
+[00:09:31] I'm sorry, those are the Cs, yeah, no, those are the pHs there, 5.2, 6.1, 5.9, 5.2.
+[00:09:37] So what do you see in the 5.2 here and the 5.2 over here?
+[00:09:41] They both have 39% base saturation in the soil of hydrogen.
+[00:09:45] What is that telling you?
+[00:09:47] It tells you your pH.
+[00:09:49] It's, it's, it's, linear, I mean it's, they're exactly related.
+[00:09:53] You don't really need to dwell so heavily on pH.
+[00:09:57] Folks, really, it's overrated.
+[00:09:59] You got to get the thing balanced.
+[00:10:00] Both these soils, what do they need?
+[00:10:02] Everybody would jump to lime.
+[00:10:04] Would they even bother to tell you what type of lime you need?
+[00:10:07] Probably not.
+[00:10:09] So what does lime mean to you?
+[00:10:11] Calcium?
+[00:10:12] I got 1 answer, it was calcium.
+[00:10:14] Do I have any other answers?
+[00:10:17] I'm sorry?
+[00:10:18] A cation, that's very true.
+[00:10:20] Any other answers?
+[00:10:21] What does lime mean?
+[00:10:22] How many people actually, how many farmers or growers, gardeners are in here?
+[00:10:27] There's a few.
+[00:10:28] I'm sure you guys have used lime, right?
+[00:10:30] You go and you lime your soil, right?
+[00:10:32] Why do you lime your soil?
+[00:10:35] To raise the pH, people say, right?
+[00:10:37] How do you know what lime you're using?
+[00:10:40] You ever look at the bag of lime to see what it says?
+[00:10:44] Is it domitic limestone?
+[00:10:45] Is it calcitic limestone?
+[00:10:49] What's the percent, the calcium carbonate equivalent, et cetera, et cetera?
+[00:10:53] Those things are important.
+[00:10:55] So when you get that bag of lime, and you decide, okay, you go to the store, I know Tractor Supply Corp.
+[00:11:01] Has sold some lime, they put it on sale, they put it up front and center in the springtime.
+[00:11:05] There's a lime for you, go ahead, it's 4 bucks for a 50 pound bag.
+[00:11:09] And it's on sale, blah, blah, blah, you buy it.
+[00:11:11] I look at the back of the bag, I find 20% calcium, 10%, 11%, 13% sometimes magnesium.
+[00:11:18] Well, both that calcium and magnesium in the limestone, I'm sorry, in the bag of lime, are bonded to a carbonate.
+[00:11:27] That's why it's called calcium carbonate, magnesium carbonate.
+[00:11:30] It's the carbonate that reduces that pH.
+[00:11:36] It's the calcium and the magnesium knocking that hydrogen off of the colloid that make that hydrogen available to bond with the carbonate to go away and raise your pH.
+[00:11:47] Does that make sense?
+[00:11:49] All right.
+[00:11:52] So, dolomitic limestone, for example.
+[00:11:55] Look at this, you can't really make it out, but I don't have a pointing stick, and this guy doesn't really, there it is.
+[00:12:00] So you look at the magnesium that's right here, 9.2% base saturation, you go straight across here, 5.78 base saturation.
+[00:12:13] Which 1 really needs magnesium across these 4 here?
+[00:12:16] I'd say this 1 right here, right?
+[00:12:18] First you need to know your, well, I'll take a step back.
+[00:12:21] Where should your magnesium be, is the first question you need to ask.
+[00:12:25] And if you don't know the answer to that question, then you probably shouldn't be using dolmitic limestone.
+[00:12:32] Or, Where should your calcium be?
+[00:12:35] Which of these 4 really need calcium?
+[00:12:38] Well, you need an answer as to where your calcium ought to be.
+[00:12:41] So you see, this is where William Albert comes in.
+[00:12:44] He figured out in the 1930s, In the 1930s he was arguing that the food that was being grown in the 1930s.
+[00:12:53] It's it's what year is it?
+[00:12:56] 2019?
+[00:12:57] So 80 years ago.
+[00:13:01] 80 years ago folks.
+[00:13:03] Before your grandfather, well for some of us that's my grandfather was just a little boy, but for some of us, it's before our parents and grandparents were born.
+[00:13:13] That was a long time ago.
+[00:13:15] And he was saying in the 1930s that the agricultural production system of the 1930s and 20s was deficient in nutrition.
+[00:13:25] And that we were headed for a crisis of disease in this country.
+[00:13:31] In the 1930s they were arguing this.
+[00:13:34] So he began to really study disease in animals, livestock, etc.
+[00:13:40] And how to get rid of it.
+[00:13:42] And he started to look for answers in the soil.
+[00:13:45] And that's where he came up with soil mineral balancing.
+[00:13:51] What should be in that soil?
+[00:13:54] So, I'll fast forward to his conclusions.
+[00:13:57] For calcium, you can't really see it in This, what it says right there, 60 to 70%.
+[00:14:02] For magnesium, 10 to 20%.
+[00:14:05] For potassium, 2 to 5%.
+[00:14:07] For sodium, 0.5 to 3%.
+[00:14:10] For hydrogen, 10 to 15%.
+[00:14:15] Does that make sense?
+[00:14:17] So again, like we say here, the pH is very low here, which will always correlate with a very high base saturation, always.
+[00:14:27] It's always that way.
+[00:14:29] So when we want to balance these soils, we need to be looking at calcium and magnesium, potassium and sodium, and we need to actually try to hit the mark on each and every single 1.
+[00:14:39] So for certain crops and certain soils, you need to change what you want.
+[00:14:44] So if you got a clay soil, You really want to run a higher base saturation of calcium to try to flocculate those soils because calcium flocculates soils.
+[00:15:01] It opens them up.
+[00:15:02] The reason why it does so more so than magnesium is because calcium, if you remember those plates that I talked about, when we start looking at plates like this, if you're filling these plates with calcium, Calcium is a bigger molecule than magnesium.
+[00:15:18] And I know you guys are thinking, and I'm talking at the elemental level now, we're talking about angstroms here.
+[00:15:24] But if 65% of this, or even 68 or 70% of that is calcium, That's a much bigger molecule than hydrogen, for sure.
+[00:15:37] Hydrogen is tiny, extremely tiny.
+[00:15:40] So this is 40% hydrogen.
+[00:15:42] You can see how those plates are all gonna come closer together.
+[00:15:45] You understand?
+[00:15:46] It pulls them closer together.
+[00:15:48] So when you put calcium in the ground, it actually flocculates that clay and opens and spreads them out and it makes that clay less sticky and it actually starts to change the color in the clay.
+[00:15:57] Darkening it up, usually.
+[00:16:00] So this is 1 of the reasons why with clay soil it varies, but usually like it says here we want to be 60 to 70% and I have actually gone and pushed some soils as high as 80%.
+[00:16:15] So if I'm working with alkalinic soils, what am I missing out of that 100%?
+[00:16:22] Remember, alkalinic soils means a high pH, which means no hydrogen, which means that 10% is probably missing.
+[00:16:31] So now I gotta account for that 10% and I have to essentially say, well, I know I'm not gonna get this soil to be acidic overnight.
+[00:16:38] I'm going to have to try to balance this, the rest of that 90%, take that 10% and spread it amongst the calcium, potassium, and magnesium And usually what I do is I go after the calcium because it's really, really hard to get that calcium down.
+[00:16:53] I had a question over here in the middle somewhere.
+[00:16:58] Okay, so we'll move on.
+[00:17:00] Alright, so soils, here's a soil, same soil here.
+[00:17:04] Soil's taken from a field, all right, extremely low pH on both fields.
+[00:17:12] Oh, here's another interesting thing, another interesting point.
+[00:17:16] These 2 samples that are on the far right, they were taken from the same field, the same alfalfa field.
+[00:17:22] And I just wanted to bring it out.
+[00:17:24] Look at the drastic differences in this field.
+[00:17:27] And I recall, as I remember that This very back portion here, the alfalfa didn't come up more than like a foot.
+[00:17:36] And it was never mowed all year long.
+[00:17:38] It did terrible.
+[00:17:40] Look at it.
+[00:17:41] It's pH of 5.2.
+[00:17:43] It's base saturation 39% of calcium.
+[00:17:47] You have 45% here, I'm sorry, of hydrogen, 45.47 of calcium here, and then of course the neighboring field had 61.27.
+[00:17:56] So in other words, 1 was limed, the other 1 wasn't.
+[00:17:58] Why?
+[00:17:59] I don't know.
+[00:18:00] But as I said yesterday, when 50% or less of those cations in your, when less than 50% of the cations in the soil, I'm sorry, when calcium is less than 50% of the cations in your soil, your roots start to fall apart.
+[00:18:17] That makes sense?
+[00:18:17] Your root health tanks, big time.
+[00:18:21] So 45.47% base saturation of calcium, that means you're gonna have weak roots.
+[00:18:29] And a crop like alfalfa, a legume with nodules forming in those roots to fix nitrogen to actually grow that crop.
+[00:18:35] If you've got weak roots in your pasture fields or in your alfalfa fields, you are not gonna get good nitrogen fixation.
+[00:18:41] If you do not get good nitrogen fixation, you're not gonna get good alfalfa.
+[00:18:45] Make sense?
+[00:18:47] And these soils like this with low calcium are soils that are very, very, very susceptible to root pathogens.
+[00:18:55] Omicete pathogens, ascomycete pathogens, I talked about pythium, I talked about root rots, crown gals, et cetera, et cetera.
+[00:19:03] Anything associated with the roots, any soil pathogen period that's going to attack your roots is going to have a heyday when you've got 45% or less, or 50% or less, of base saturation of calcium.
+[00:19:16] You've got to get that number up.
+[00:19:20] So again, here's some thonium humus looking at these base saturations.
+[00:19:26] If you were to say 100% base saturation of hydrogen, you'd have nothing but hydrogen on that colloid.
+[00:19:31] So essentially what you have in these 40% of that is hydrogen.
+[00:19:35] So it's really, you don't, you really don't want to go down that road.
+[00:19:40] How much time we got left here?
+[00:19:42] OK.
+[00:19:42] So this now, now we're going to move a little closer to home.
+[00:19:47] Well, not home, but I guess home.
+[00:19:49] I took these samples in the 4 Corners area, for those of you that are not familiar with this, that is Arizona, New Mexico, Colorado, and Utah.
+[00:19:57] So these samples were taken in the 4 Corners area, I think this 1 was in Arizona, the other 2 were in New Mexico, but they were within like 30 minutes of each other.
+[00:20:05] Anyhow, so we look at these samples now.
+[00:20:07] We're moving to a completely different part of the country.
+[00:20:10] So, first off, what do you have for base saturation of hydrogen?
+[00:20:15] 0, straight across the board.
+[00:20:17] Why?
+[00:20:18] It's alkalinic soils.
+[00:20:19] There's not ever going to be any hydrogen on your colloids.
+[00:20:22] OK, great.
+[00:20:23] Now, next.
+[00:20:24] PH of the soil, 8.1, 8.7, 8.7.
+[00:20:28] Very alkalinic.
+[00:20:30] Yet the natives have been farming these lands for I don't know long time.
+[00:20:33] They'll tell you forever, but I think it's really more like a thousand years So I don't know how they did it, but they've been doing it for a thousand years in these soils.
+[00:20:42] So something They're doing something right Now we look at calcium Desired value, 6, 446 pounds to the acre.
+[00:20:55] Value found, 7, 838 pounds to the acre.
+[00:20:58] What does that tell you right there?
+[00:21:00] You're in a calcareous soil.
+[00:21:04] Calcareous soil, that means a lot of calcium.
+[00:21:07] This 1 right, all these fields are really close to each other.
+[00:21:10] They're all very similar, but this 1 right here, in the yellow, has been farmed for 70 years maybe, on and off.
+[00:21:20] It was originally settled by the Mormons, and they started farming right along the San Juan River.
+[00:21:26] While these other 2 fields are virgin land, never been farmed.
+[00:21:31] And what's interesting is, 1, look at the cation exchange capacity how it's gone down.
+[00:21:37] What you're really seeing is a reduction in the actual nutrients in the soil.
+[00:21:41] And 2, is the change in pH from 8.7 to 8.1.
+[00:21:47] A reduction in the pH.
+[00:21:50] So how do you get a reduction in that pH is largely to do with the fact that you're growing something.
+[00:21:56] Because remember like we saw in that video, what do the roots do?
+[00:21:59] What do plants do through their roots?
+[00:22:01] They send out hydrogen ions in exchange for cations, right?
+[00:22:04] So when you're growing something and when you're constantly growing something, those are crops are constantly putting hydrogen ions into the soil system and taking cations out.
+[00:22:14] So out here in the desert you can simply by years of growing, reduce your pH.
+[00:22:20] Of course, it takes years to do that.
+[00:22:22] It doesn't happen overnight.
+[00:22:23] But you can see those trends out in the desert.
+[00:22:26] And of course, you still don't have any base saturation.
+[00:22:31] And also, these are sandy soils.
+[00:22:34] Why do you have such a high cation exchange capacity in a sandy soil?
+[00:22:41] Normally it's down at less than 10.
+[00:22:44] It's because there's a lot of salts built up in this soil.
+[00:22:47] In other words, when you sample these soils, they are very, they're saline soils.
+[00:22:54] They have a lot of salts built up from years and years of just no rain.
+[00:22:59] Things weathering and sitting in these soils.
+[00:23:00] So that's why you tend to see high exchange capacities.
+[00:23:03] But really what it's telling you is that these nutrients are there and plant available.
+[00:23:07] It's just that they're not going anywhere because it doesn't rain and nobody's growing anything.
+[00:23:11] So they just sit there.
+[00:23:13] But anyhow, this is the condition you have going on.
+[00:23:15] You have a sandy soil with a low cation exchange capacity, actual cation exchange capacity, but you have a lot of salts in the soil.
+[00:23:22] So when you take those types of soils in to be sampled, often times they come back with these excesses.
+[00:23:27] So if you don't get the right type of soil test, They just tell you, hey, you should have this many pounds or that many pounds.
+[00:23:34] You don't really see those imbalances.
+[00:23:36] You don't have a way to account for them.
+[00:23:38] This is why it's so important that you get the right type of testing and the right type of laboratory and that they do the right type of extraction methods.
+[00:23:47] So I wanted to talk a little bit about the order of cation affinity.
+[00:23:50] Now what this is, is cation's affinity to be held onto the colloid.
+[00:23:55] In other words, which ones are held on stronger?
+[00:23:57] Remember we saw the video where the potassium was not quite so strong and the calcium would be a little bit stronger than the, what was the last 1 there, I don't remember.
+[00:24:06] Iron was the 1 that held on at the very end.
+[00:24:09] Well here's some examples of copper, nickel, lead, cobalt, calcium, zinc, manganese, and magnesium.
+[00:24:18] It's just electron conductivity, but you don't really need to focus on that.
+[00:24:22] Essentially it's telling you how hard it's held onto there.
+[00:24:25] What's interesting is lead.
+[00:24:28] Lead-contaminated soils.
+[00:24:30] What does that do to your soil?
+[00:24:32] Okay, so anyhow, if you get too much lead in your soils, it tends to actually hold on to the colloids and it's very, very difficult to get lead out of your soil.
+[00:24:41] So when you're dealing with lead-contaminated soils, sometimes you have to over-amend them with things.
+[00:24:46] But then, when you over-amend them with things, you may loosen up that lead.
+[00:24:50] That lead may end up in your crop and then it may end up in you.
+[00:24:55] So that's, I won't go into farming and lead contaminated soils, but it's just an interesting thing to note.
+[00:25:01] Of course, aluminum and hydrogen aren't there because they tend to drive acidity.
+[00:25:06] Okay, there are plants that can take, what do they call it?
+[00:25:12] Bioremediation is what they call it.
+[00:25:16] Where they can uptake lead.
+[00:25:19] There's a whole thing.
+[00:25:20] Yes, because lead arsenate was used real heavily as a whole pesticide.
+[00:25:24] So now they look at lead.
+[00:25:30] And then, again, part of the reason why they don't also why so hard for many plants uptake them is because it's held on there So strong into the soil that it can't release them But if you start to really dump a lot of fertilizers on there and knock them loose You can actually see lead go into some of these crops that are really would never really take up lead.
+[00:25:46] But there's, I don't, it's been a while since I've gotten into gardening and farming and lead arsenate soils, but for many, many years, they use lead arsenate to fight different pests and diseases in orchards particularly.
+[00:26:02] And a lot of those fields are no longer orchards and often times they sell them off and they build homes on them or whatever.
+[00:26:08] And a lot of the urban sprawl has been in farmland, old farmland.
+[00:26:11] And that old farmland is heavily contaminated with lead arsenic.
+[00:26:15] And people don't know that.
+[00:26:16] So then they buy these fields and these homes, and then they try to go outside and garden in it, and they don't realize that they're gardening in soils that are contaminated with lead and arsenic and other heavy metals.
+[00:26:26] OK, so the question is about CEC and trying to make CEC, increasing your CEC in your soil, in other words trying to get a bigger cup.
+[00:26:35] My first recommendation for you would be to try first balance what you have, okay?
+[00:26:45] That's going to help you largely.
+[00:26:46] Whatever your CEC currently is, get that balanced.
+[00:26:49] Then it's a matter of growing and introducing organic matter and trying to increase your humus, because your humus has a tremendous, accounts for a tremendous portion of your organic, of your exchange capacity.
+[00:27:01] Secondly, certain things like coconut core, peat moss, vermiculite, etc.
+[00:27:09] Can also have very high CEC levels.
+[00:27:12] So if you can, you know, these things are expensive though.
+[00:27:15] So my best recommendation for outdoor production and not Indoor production is to try to find nurseries that are getting Rid of, you know, that, you know, do a lot of deal with a Lot of transplants because what they'll do is that they only Ever use it once.
+[00:27:28] They'll go out, they'll buy the peat moss or coca corn.
+[00:27:32] Usually it's a peat moss mixed with something else.
+[00:27:36] They'll grow, they'll start whatever plants they're gonna start, then they'll transplant them, and then those whole trays with the soil and everything gets dumped outside, and it's a waste for them, and they have mountains of this stuff, and then they're usually just looking for people to take it away.
+[00:27:47] And this stuff is excellent nutrition.
+[00:27:49] I mean if you get it you get that stuff and you put it into soils like that like the 1 you're describing a clay soil with a low CEC or even a sandy soil with a low CEC and you introduce high levels of peat moss into that soil Not only are you gonna really flocculate that soil, increase the moisture retention, but you're also gonna increase your cation exchange capacity in that soil.
+[00:28:11] The artificial soil media that I put together is a mixture of compost, peat moss, and coconut core, and it's usually around 27, a CC of 27.
+[00:28:22] So if you're dealing with a 5 or something and you start to amend, slowly you will increase that number.
+[00:28:28] But it's a tremendous amount that you need, and it's not necessarily practical to be purchasing it at all.
+[00:28:34] If it's just a garden and it's just maybe a few hundred square feet, it's not a big deal.
+[00:28:38] But when you're talking about acres, that's just not practical.
+[00:28:42] You gotta accept what you have.
+[00:28:45] Okay, the question is, can we overdo anything if we add a significant amount of hardwood tree leaves that may fall?
+[00:28:55] My only concern would be the same as composting excessively, that you could increase your potassium too high, especially if you have a low CEC soil.
+[00:29:04] That's the challenge, just compost only in a low CEC soil.
+[00:29:08] Is that compost is usually, I mean, I could, it'd probably take me a second to find it, but anyway, I always test my compost.
+[00:29:16] And I have found some compost that is extremely high in potassium.
+[00:29:21] Also, if your compost is coming from municipal waste, like restaurants, well, what do people, people like food that has been salted.
+[00:29:30] So what's usually in that compost?
+[00:29:33] A lot of sodium.
+[00:29:34] You can get your sodium out of whack and it'll start blocking your potassium and eventually you got a mess.
+[00:29:40] So if you don't know the compost that you're putting in your ground, you've got to be real cautious with it.
+[00:29:46] That's my recommendation.
+[00:29:49] You overdo compost and you're going to be in trouble.
+[00:29:52] But the good thing is that with potassium, if you do get too much potassium in there, is that most crops take up a lot of potassium.
+[00:29:58] So if you put conservative amounts every year, There's a pretty good chance you're going to take up most of that potassium.
+[00:30:02] So then you don't have to amend with potassium.
+[00:30:04] You can just keep adding compost.
+[00:30:07] All right.
+[00:30:07] So the question is, when you have a, I guess, do you assume that the CEC is 100% saturated at all times?
+[00:30:15] And the answer is yes.
+[00:30:17] And then what are you doing when you add, in his example, calcium?
+[00:30:20] If he wants to increase calcium, so you add a large amount of calcium to the soil.
+[00:30:24] What is that going to do?
+[00:30:26] Well, that is going to knock something off.
+[00:30:30] The only way that I could say it is, you know, if I had blue water and green water or whatever and I mixed them all together, you know, I mean, they don't all fit in 1 bottle, right?
+[00:30:39] So this is as big as the bottle is.
+[00:30:42] So we'll say it's just clear, but I want to add some other thing to it.
+[00:30:45] When I pour it in there, it's going to change the color and the excess is going to fall out, right?
+[00:30:49] That's exactly what you're doing in the soil.
+[00:30:52] That's why you shouldn't dump huge amounts of fertilizers at 1 time when you have these serious imbalances.
+[00:30:59] It's something you've got to kind of sit down and think about what's practical and what you can actually afford to do.
+[00:31:04] So when you're actually farming, especially folks that are doing row crops or big acreage, you can't afford to dump these massive amounts of fertilizers down like you possibly could afford if you're just working on a garden that's maybe just a few hundred square feet.
+[00:31:15] When it's just a few hundred square feet, it's not a big deal.
+[00:31:18] You can do 10, 000 pounds to the acre equivalent of lime with just 1 bag maybe.
+[00:31:23] Or 2 bags or whatever.
+[00:31:25] It doesn't take a whole lot.
+[00:31:27] So yes, it does ultimately leach.
+[00:31:29] The ideal is to try to put some down.
+[00:31:32] If you're really out of whack, then you have to just accept the fact that you're gonna leach some of that out, and where it goes is usually to the lower layers of the soil.
+[00:31:39] So what I wanted to talk in the next hour was, you know, a lot of calculating, you know, how to calculate how much calcium to put down or how much magnesium to put down per acre.
+[00:31:49] And then of course taking into consideration the depth of your soil, how deep you're plowing, how deep you're working it, and then other mathematical equations that we have to talk about there.
+[00:32:00] Okay, the question is he grows alfalfa and when phosphorus is cheap he'll add extra.
+[00:32:07] Of course, if he's got the money to be able to do that.
+[00:32:10] And will it be there next year is your question.
+[00:32:14] The answer is, If you don't overdo phosphorus, yes, because phosphorus does not move.
+[00:32:22] When you put it in the ground, it does not go anywhere.
+[00:32:25] However, the exception is the upper Mississippi River Delta where corn belt, corn country, they dump so much phosphorus on the ground that it's leaching into the waters, into the rivers, especially the Mississippi River.
+[00:32:39] When you get to the point where you're leaching phosphorus, you have an insane amount of phosphorus in the ground.
+[00:32:44] You needed to stop adding phosphorus a long time ago.
+[00:32:48] So yes, it shouldn't, but yes, it could.
+[00:32:52] It all depends on where you are.
+[00:32:54] You need to know where you are with phosphorus.
+[00:32:57] This media was brought to you by AudioVerse, A website dedicated to spreading God's Word through free sermon audio and much more.
+[00:33:06] If you would like to know more about Audioverse, or if you would like to listen to more sermons, please at www.audioverse.org.

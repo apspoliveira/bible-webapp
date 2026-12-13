@@ -1,0 +1,954 @@
+[00:00:00] So I'm Anthony Bosman, I'm at Andrews University, I'm a professor of mathematics there.
+[00:00:04] And today, we're on our fourth in the series, we're talking about if God knows what we're going to do, are we really free?
+[00:00:11] We're gonna talk about foreknowledge and free will.
+[00:00:13] You know, you've never wrestled with this question before, Right?
+[00:00:15] Yeah, it's a question many of us come up against, or maybe we're friends that we come up against when we're trying to talk to them about faith.
+[00:00:21] So here's the problem.
+[00:00:21] I just want to define the problem for us in the first minute.
+[00:00:26] In order to be truly free, right, if I'm really free, then I need to be able to have a choice that I can do A or B, whatever A and B are, right?
+[00:00:36] So maybe your choice is like, what color shirt I'm going to wear in the morning.
+[00:00:39] Is it going to be a blue shirt or a red shirt?
+[00:00:41] Maybe it's a much more significant choice.
+[00:00:43] Am I going to live for God?
+[00:00:45] Am I going to not live for God, whatever the choice is.
+[00:00:48] To be truly free, you need to have a choice.
+[00:00:50] I'm going to be able to do A or B.
+[00:00:53] But if God already knows everything, if God knows the future, then God knows I'll choose A, say.
+[00:01:01] So if God knows I'll choose A, then God knows I'm gonna choose A.
+[00:01:05] God can't be wrong.
+[00:01:06] God's knowledge is infallible.
+[00:01:07] God doesn't make mistakes.
+[00:01:08] So if God knows I'm gonna choose A, then I can't choose B.
+[00:01:13] Hence, if God knows the future, I'm not truly free.
+[00:01:17] That's the problem.
+[00:01:18] Does that make sense?
+[00:01:19] It's like tomorrow morning when we wake up, I'm either going to put on a blue shirt or a red shirt.
+[00:01:25] If God already knows tomorrow I'm going to put on a blue shirt, then I can't put on a red shirt.
+[00:01:30] So if God knows that, how am I really free?
+[00:01:33] That's how the problem is often presented.
+[00:01:36] So I want to suggest that there are 3 ways that people have tried to work this out.
+[00:01:43] If you accept that is a problem, if you think that, okay, God knows the future, therefore I can't be free, there are 3 ways that people try to resolve this.
+[00:01:52] If you believe God's foreknowledge is incompatible with human freedom, there are 3 approaches.
+[00:01:57] 1 is just atheism.
+[00:01:58] Like, I guess that's a problem, So let's just not believe in God.
+[00:02:02] Now there's no 1 who knows my future, everything is set, let's just reject God.
+[00:02:07] A second 1 is determinism.
+[00:02:09] Our choices are determined.
+[00:02:11] You swallow the pill, I guess that's true.
+[00:02:13] God knows the future, Our choices are determined, we can't do otherwise.
+[00:02:17] I'm going to choose A tomorrow, I'm not going to choose B.
+[00:02:20] It might seem like I'm free, that's just an illusion.
+[00:02:23] I can't do otherwise.
+[00:02:25] And so you'll find some, you know, atheism takes you outside of Christianity, but within the Christian traditions, you'll find some, some within various parts of Calvinism and others will embrace determinism.
+[00:02:37] Number 3 is open theism.
+[00:02:41] Have you heard of open theism before?
+[00:02:43] This might be less familiar to you.
+[00:02:44] This is those that go the opposite direction.
+[00:02:47] Well, I am truly free.
+[00:02:49] So they're going to deny that God has complete knowledge of our future choices.
+[00:02:53] God must not know the future.
+[00:02:55] Maybe he can make predictions.
+[00:02:56] Maybe he can guess.
+[00:02:57] Maybe God knows, like, oh, I know this guy really likes blue, so it's 95% chance I'll put on a blue shirt tomorrow.
+[00:03:04] But God doesn't have complete knowledge of our future.
+[00:03:07] Those are 3 different ways people gauge this problem when they say if God's foreknowledge is incompatible with human freedom, we can either reject God, we can reject human freedom, or we can reject foreknowledge, right?
+[00:03:20] Now what I want to do today is I'm going to review the biblical data with you and we're going to ask, does scripture teach that God has foreknowledge?
+[00:03:28] Does scripture teach that we have free will?
+[00:03:30] But first of all we should answer this question, well, maybe we should be atheists, right?
+[00:03:35] Now, hopefully, if you've been in any of these presentations up to this point, you came to the first 1.
+[00:03:39] We talked about creation, we talked about science.
+[00:03:41] We saw there's good reason to believe in God.
+[00:03:44] Nevertheless, I just wanted to briefly argue that atheism isn't as satisfying as it might initially seem.
+[00:03:52] I want to give you the voices of 3 atheists talking about free will.
+[00:03:56] The first 1 is Sam Harris.
+[00:03:57] Have you heard of Sam Harris before?
+[00:03:59] So this is his, He wrote a book on free will, and this is his argument in the book.
+[00:04:04] Free will is just an illusion.
+[00:04:06] He's not alone in arguing that.
+[00:04:08] Jerry Coyne, another well-known atheist thinker, he argues it this way.
+[00:04:14] Our Thoughts and actions are the outputs of a computer made of meat.
+[00:04:20] What a beautiful description of what it is to be human.
+[00:04:23] You are a computer made of meat, right?
+[00:04:27] Our brain, your brain is just a computer made of meat.
+[00:04:30] A computer that must obey the laws of physics.
+[00:04:32] Oh, that's kind of going back to the last presentation.
+[00:04:34] So you just have a programmed brain that has to obey the laws of physics, and so you don't have any free will, right?
+[00:04:41] It's just an illusion.
+[00:04:42] Here's 1 more, Richard Dawkins.
+[00:04:45] I have a materialist view of the world.
+[00:04:49] Everything is just material, it's natural, there is no supernatural, right?
+[00:04:53] I think that things are determined in a rational way by antecedent events, that what happened before determines what's gonna come next.
+[00:05:00] It's just the working out of if A then B.
+[00:05:04] This commits me to the view that when I think I have free will I am deluding myself.
+[00:05:11] The overwhelming atheist conclusion on this is that there is no God, everything is but natural.
+[00:05:16] If everything is but natural, then we're just following mathematical laws of nature, and therefore we have no free will.
+[00:05:24] So if you're worried that belief in God undermines free will, well, atheism is not going to be a way of escape, Right?
+[00:05:30] Because you have the problem there as well.
+[00:05:34] What does the Bible teach about God's knowledge of the future?
+[00:05:40] Here's 1 verse, a particularly significant 1.
+[00:05:42] Isaiah 46 9-10.
+[00:05:46] God declares, I am God and there is none like me.
+[00:05:51] This is actually a really important verse going back to the discussion of Trinity in a previous presentation as well, right?
+[00:05:56] Because we said before that there are some who think that only the Father is God and the Son is kind of like a, he's like God but he's not fully God, right?
+[00:06:05] No, no, no, there's only 1 God.
+[00:06:07] I am God and there's none like me.
+[00:06:08] There was 1 God, Father, Son, and Holy Spirit.
+[00:06:11] You don't have some who are quasi-gods.
+[00:06:13] There's only 1 true God, the Father, Son, Holy Spirit.
+[00:06:16] I am God and there was none like me, but notice how God demonstrates that he is God.
+[00:06:21] What is the thing that makes God God?
+[00:06:24] Declaring the end from the beginning.
+[00:06:27] And from ancient times, things not yet done.
+[00:06:31] It's God's knowledge of the future that distinguishes him, that distinguishes the true God from all of the false gods.
+[00:06:39] And notice how exhaustive it is.
+[00:06:41] It's not just that God declares a couple things about the future, but it's that he declares the end from the beginning.
+[00:06:48] Does that mean God just knows what the last 5 minutes of the movie are and what the first 5 minutes of the movie?
+[00:06:54] No, no, no.
+[00:06:55] The end from the beginning means everything in between, right?
+[00:06:59] It's not like he just read the last chapter and the first chapter.
+[00:07:02] No, the end from the beginning, it's a merism.
+[00:07:04] It's, you know, it's the end, the beginning, everything, from the end to the beginning, the whole thing.
+[00:07:08] God knows the whole thing.
+[00:07:12] Quick aside.
+[00:07:14] I find it notable that the construction here is the end from the beginning.
+[00:07:18] In the next session, which will be after lunch, we're going to talk about living forever in eternity.
+[00:07:23] And I'm going to suggest in that session that the reason that this says the end from the beginning is God created with the end in mind.
+[00:07:33] God knew the end he wanted.
+[00:07:34] What was the end that God wants?
+[00:07:36] Loving communion with God.
+[00:07:38] It's the love of Trinity to be shared with creatures.
+[00:07:41] For God to create 1 who is other than God who can enjoy the love that existed within the Trinity God.
+[00:07:47] And so God declaring the end from the beginning is, I knew the goal I had in the end, loving community, and so what I did is I created a plan to achieve that from the beginning.
+[00:07:59] Here's 1 more verse.
+[00:08:02] Acts 15 verse 8.
+[00:08:03] This is both the Old Testament and the New Testament testifies to God's foreknowledge.
+[00:08:07] Known to God from eternity are all His works.
+[00:08:12] Not just a couple of the things God might think about doing, but It's everything.
+[00:08:16] It's exhaustive from the end to the beginning.
+[00:08:19] All His works God knows.
+[00:08:21] It's an exhaustive picture of God's foreknowledge.
+[00:08:25] In Isaiah 41, we have what's called the trial of the gods.
+[00:08:30] And this is where Yahweh, the God of Israel, is bringing the other gods, the pagan gods, to trial.
+[00:08:37] Right?
+[00:08:38] He's bringing charges against them.
+[00:08:41] And he's saying, okay, let's test these other gods.
+[00:08:44] Let's see if they're worthy of worship.
+[00:08:47] And notice what's said in Isaiah 41, verses 22 and 23.
+[00:08:53] Let them, these other gods, bring forth and show us what will happen.
+[00:09:00] Let them show the former things what they were, that we may consider them.
+[00:09:04] So how are we going to test if they're actually God?
+[00:09:07] See if they can show us what will happen and what has happened.
+[00:09:11] Right?
+[00:09:12] God says, I am God, there was none like me, knowing the end from the beginning.
+[00:09:17] You want to test these other gods?
+[00:09:18] See if they can show you what will happen and see if they can tell you what has happened.
+[00:09:22] See if they, you know, remember the when I formed the earth.
+[00:09:27] That we may consider them and know the latter end of them.
+[00:09:30] Going on.
+[00:09:30] Or declare to us the things to come.
+[00:09:34] Show the things that are to come hereafter that we may know that you are gods.
+[00:09:41] The test in Isaiah, God proves that he is God, and he shows that the others are not God, is that only God knows the future, the others are not able to tell the future.
+[00:09:52] You can make predictions, you can make guesses, but only God knows exhaustively what will come.
+[00:09:58] That's what distinguishes the true God from the false gods.
+[00:10:01] So when we look at those options of, okay, we have foreknowledge and we have free will.
+[00:10:06] Are we going to give up foreknowledge?
+[00:10:09] Well, it seems like scripture teaches that God has an exhaustive account of foreknowledge.
+[00:10:14] Actually, that's what distinguishes God from the false gods.
+[00:10:18] Psalm 139, it goes on to show the level of God's details.
+[00:10:23] Not just that God knows what's going to happen to the earth as a whole, but God knows each 1 of us intimately.
+[00:10:30] Psalm 139, it begins, oh Lord, you have searched me and known me.
+[00:10:35] You know when I sit down, when I rise up, you discern my thoughts from afar.
+[00:10:39] God doesn't just know what's happening in the world out there.
+[00:10:41] God knows what's happening in our inner worlds, in our minds, right?
+[00:10:44] God discerns our thinking.
+[00:10:46] It goes on, Even before a word is on my tongue, behold, O God, you know it all together.
+[00:10:55] Even before I speak, right?
+[00:10:57] God already knows what you're going to say.
+[00:10:59] It goes on, Your eyes saw me unformed in substance, yet when I wasn't yet formed, before I was born, in your book were written, every 1 of them, the days that were formed for me, when as yet there was none of them." God knew all the days of your life before any of them occurred.
+[00:11:22] This is a big picture of God's foreknowledge.
+[00:11:25] Now, you might start feeling the tension, like, well, how could I be free then?
+[00:11:29] Feel that, right?
+[00:11:30] We're going to come back and talk about that.
+[00:11:31] But the picture you see is the biblical picture that before you were born, God saw your entire life story.
+[00:11:38] It's not that it just has the picture of the entire cosmos, but it's down to the detail of you, of your thoughts, of your words, all the days of your life, God foreknew them.
+[00:11:49] This might feel scary.
+[00:11:50] This might feel daunting.
+[00:11:51] I find this incredibly comforting.
+[00:11:54] There's nothing that's going to come in my life that's going to catch God by surprise.
+[00:11:57] I find this incredibly comforting.
+[00:11:59] In times when I'm uncertain, in times when I don't know what the future is going to hold, when I have questions about schooling or my job or whatever it might be, God knows it all already.
+[00:12:10] There's nothing that catches God by surprise.
+[00:12:12] Feel the force of that.
+[00:12:15] Jesus has foreknowledge.
+[00:12:19] Jesus exhibited His foreknowledge.
+[00:12:22] In Matthew 26, as He approached His crucifixion, He showed many demonstrations of foreknowledge.
+[00:12:31] Beginning in verse 20, when it was evening, this is at the Last Supper, this is at the Last Supper, but even the events leading up to the Last Supper, he showed foreknowledge, didn't he?
+[00:12:41] Even when, because what he tells his disciples to do, he's like, go over and You're going to run into this guy with a donkey and you're going to ask him for—he had knowledge of what was going to happen, even planning the Last Supper.
+[00:12:51] But at the Last Supper, when it was evening, Jesus reclined at table with the 12, the 12 disciples.
+[00:12:57] And as they were eating, Jesus said, "'Truly I say to you, 1 of you will betray me.
+[00:13:05] Jesus foretold the betrayal of Judas.
+[00:13:09] Then he goes on.
+[00:13:10] Jesus said to them, you will all fall away because of me this night.
+[00:13:15] And then we see when the crucifixion takes place and the disciples scatter.
+[00:13:20] "'For it is written, I will strike the shepherd and the sheep of the flock will be scattered.'" This was foreknown not only by Christ a couple of nights before, It was foreknown hundreds of years before.
+[00:13:33] Right?
+[00:13:33] He's quoting from Scripture now.
+[00:13:35] But after I am raised up, I will go before you to Galilee.
+[00:13:39] Peter answered him, Though they all fall away because of you, I will never fall away.
+[00:13:46] And then Jesus says, Truly I tell you, this very night, before the rooster crows, you will deny me 3 times.
+[00:13:52] What I want you to notice here is Jesus isn't just making a general that like this is gonna be rough for you guys right like you know you may act in some questionable ways.
+[00:14:03] It's precise.
+[00:14:06] It's not that Jesus is just like, Peter, I know you're unreliable.
+[00:14:09] No, it's a detailed account that Jesus does.
+[00:14:12] Before the Rooster crows, you're going to deny me 3 times.
+[00:14:15] That is detailed foreknowledge.
+[00:14:18] God's foreknowledge is both exhaustive, but it's also detailed.
+[00:14:23] It's complete.
+[00:14:23] He knows it down to the very precise details.
+[00:14:30] Okay.
+[00:14:32] Scripture says God has foreknowledge from the end to the beginning, from eternity is known all his works.
+[00:14:39] In Psalm he knows all the days of our life.
+[00:14:41] Jesus has foreknowledge.
+[00:14:43] By the way, this is Jesus passing the test of divinity, right?
+[00:14:46] In Isaiah, the test of divinity was if you want to show that you're God, demonstrate that you have foreknowledge.
+[00:14:53] What is Jesus doing here?
+[00:14:54] He demonstrates his foreknowledge.
+[00:14:56] And so while Christ is going through the events leading up to his crucifixion, When Judas is betraying Him, when the disciples are abandoning Him, even when Peter's denying Him, they're all witnessing of His divinity.
+[00:15:11] You catch that?
+[00:15:12] They're fulfilling His predictions.
+[00:15:14] They're showing that, oh, he actually passed the test of Isaiah 41, that Christ, that if you are God, you have knowledge of the future.
+[00:15:21] Christ has detailed knowledge of the future.
+[00:15:23] So even those who betrayed him and abandoned him and denied him, in doing so, they became 3 witnesses to the divinity of Christ.
+[00:15:33] Even those opposed to God end up witnessing that He is God.
+[00:15:38] Okay, these are the texts that demonstrate God's exhaustive foreknowledge.
+[00:15:44] But there are a couple of verses in the Bible that people point to and they say, doesn't this show that God doesn't really know that what's coming, that God gets surprised?
+[00:15:53] Here's 1 of them.
+[00:15:54] It's in Jeremiah chapter 19, verses 4 through 5.
+[00:16:00] God speaking, the people Israel have forsaken me and have profaned this place by making offerings in it to other gods and have built the high places of Baal to burn their sons in the fire as burnt offerings to Baal.
+[00:16:16] And then God says, which I did not command or decree, nor did it come into my mind.
+[00:16:23] And so some people point to verses like this, there's a couple of them, and they say, look, it looks like it's saying Israel is doing something that caught God by surprise.
+[00:16:33] It did not come into my mind.
+[00:16:36] Is God ever caught surprised?
+[00:16:40] How would you make sense of this verse?
+[00:16:42] I want to hear from you.
+[00:16:42] 1 or 2 people.
+[00:16:43] Yeah.
+[00:16:45] Oh.
+[00:16:46] Very good.
+[00:16:47] So you're saying it did not come to, what did not come to his mind?
+[00:16:49] Well, if you actually look at the structure, the thing that did not come to his mind is I did not command or decree.
+[00:16:57] It's God is saying, not only did I not command or decree this, I would have never thought to demand or decree this.
+[00:17:05] Like it was just wasn't a thought that would have ever occurred to me to tell you to go and make these offerings and to burn your children in fire.
+[00:17:13] Right.
+[00:17:13] God's like that is a thought that would have never occurred to me.
+[00:17:16] That is what this, God's not saying that he didn't know this was going to happen.
+[00:17:20] I mean, all throughout scripture, God predicts and anticipates the unfaithfulness of Israel and what's gonna happen when they're unfaithful.
+[00:17:26] It's not a surprise to him that he's unfaithful.
+[00:17:28] Well, God's gonna say, what's surprising about it is it's something I would have never thought for you to do.
+[00:17:33] It's something I would have never commanded you to do, something I would have never asked you to do.
+[00:17:36] I knew you were to be unfaithful, but it never came into my mind to command such things of you.
+[00:17:41] It's entirely repulsive to you.
+[00:17:44] So God's surprise isn't that the future, that something happened that caught him unaware, it's that it's so repulsive to God's character, right?
+[00:17:52] It's so repulsive.
+[00:17:53] God is shocked in the sense that I would have never thought he'd ask you to do that.
+[00:17:59] 1 more though.
+[00:18:01] How about when the Bible talks about God's regret?
+[00:18:04] For example, leading up to the flood, it states that the earth was so wicked, it was so evil in Genesis 6 verse 6, the Lord regretted that he had made man on the earth.
+[00:18:17] Does that mean that when God created, He didn't know that sin was going to happen and this just caught Him by surprise?
+[00:18:27] How should we understand this verse that talks about God's regret?
+[00:18:31] Does regret mean that God didn't know it was coming?
+[00:18:34] How would you understand it?
+[00:18:39] Yes?
+[00:18:39] So you're saying the regret is not referring to God not knowing, but it's God being so deeply pained, right?
+[00:18:48] These are God's children And He is grieved that they're acting this way.
+[00:18:52] I think there's good support for that.
+[00:18:53] Notice how the verse continues.
+[00:18:55] The Lord regretted.
+[00:18:58] It grieved Him in His heart.
+[00:19:00] The Hebrew word for regret just means a deep emotional grief.
+[00:19:04] You can see right there in the verse, it's not that God didn't know this was going to happen.
+[00:19:08] As we've already seen in previous presentations, the plan of salvation was from before the foundation of the earth.
+[00:19:15] God has known his works from eternity.
+[00:19:17] He knows the end from the beginning.
+[00:19:19] But just because God knows what's going to happen doesn't mean that he's unemotional about it.
+[00:19:25] Right?
+[00:19:25] Some people have this picture that because God knows the future, when things happen, God's like just entirely unmoved by it.
+[00:19:33] It's just like, oh, I knew you were going to do that, so...
+[00:19:37] No, God knew it was coming, but still the experience of it happening moves him deeply.
+[00:19:45] Is there a movie that really moves you?
+[00:19:48] Or a TV show?
+[00:19:51] Is there a movie or TV show that really moves you that you've seen more than once?
+[00:19:56] Yeah?
+[00:19:57] Yeah, I have a couple movies I just cry in.
+[00:20:00] A couple of them are math movies, but we don't have to.
+[00:20:03] You know, like there's a beautiful mind.
+[00:20:04] I don't know if you've seen a beautiful mind.
+[00:20:06] He's trying to like work out this math problem.
+[00:20:08] He can't, he gets frustrated.
+[00:20:09] And I just get, you know, it moves me.
+[00:20:10] I'm like, I know the feeling, man.
+[00:20:14] But If you've seen the movies or TV show or whatever it might be, you may have seen it before.
+[00:20:19] You may already know this thing's coming.
+[00:20:21] But why are you still moved by it?
+[00:20:25] Because you're so invested in the characters.
+[00:20:28] That's what it is.
+[00:20:29] It's like you get this emotional investment in the characters where it's like, you know, whatever the show is, maybe you're a fan of The Office or whatever it is, you're so invested in Jim and Pam, even though you know what's like the ups and the downs of the relationship, it's like when you watch it again for the third time, it's like, my goodness, it still hits.
+[00:20:46] So it's not that it's a lack of knowledge.
+[00:20:49] God feels emotion because he's so invested in humanity.
+[00:20:54] God, knowing the future doesn't make him less invested in humanity.
+[00:20:57] He knows our entire stories.
+[00:21:01] Okay.
+[00:21:02] God, the Scripture teaches that God has exhaustive foreknowledge.
+[00:21:07] So rules out the open theism option, but how about determinism?
+[00:21:11] Does that mean we just don't have free will?
+[00:21:14] What does Scripture teach about free will?
+[00:21:17] Here's 1 verse, Deuteronomy 30 verse 19.
+[00:21:22] Again Yahweh speaking, I call heaven and earth as witnesses today against you that I have set before you life and death.
+[00:21:31] I've set before you 2 options, blessing and cursing.
+[00:21:36] And then God pleads, therefore choose life that both you and your descendants may live.
+[00:21:45] Really sounds like free will, right?
+[00:21:49] 2 options, option A and option B, life and death.
+[00:21:54] And then God pleads with them, choose life.
+[00:21:58] If we didn't have free will, If we're just like, you know, robots or we're just going to be following the dictates of whatever is determined, then some of us are just determined to choose life and some of us are determined to choose death.
+[00:22:11] Why would God be pleading with His people to choose life unless they actually have an authentic choice to make, right?
+[00:22:18] What other verses come to your mind that teach free will?
+[00:22:21] Where in scripture do you see free will being taught?
+[00:22:29] Yeah.
+[00:22:32] Adam and Eve.
+[00:22:34] Yeah, that's a very good, 2 trees, 2 choices.
+[00:22:37] Very good.
+[00:22:38] Yeah, what's another 1?
+[00:22:40] When God says, I am not willing that any should perish.
+[00:22:44] God doesn't want any to perish, and yet we know that some will.
+[00:22:50] Right?
+[00:22:51] What that's showing is that God doesn't always get what God wants.
+[00:22:55] Right?
+[00:22:56] 1 of the biggest evidences of the fact that God's given us free will, that God hasn't determined everything, is that Scripture teaches God doesn't always get what God wants.
+[00:23:04] Let me show 1 more example of that.
+[00:23:07] Isaiah 65 verse 12.
+[00:23:09] He says, I called, you did not answer.
+[00:23:12] I spoke, you did not listen.
+[00:23:15] But you did what was evil in my eyes.
+[00:23:18] You chose what I did not delight in.
+[00:23:20] You chose what I didn't want you to.
+[00:23:22] Here's another 1.
+[00:23:24] Matthew chapter 23.
+[00:23:25] This is Jesus speaking now.
+[00:23:26] Verse 37.
+[00:23:28] Jerusalem, Jerusalem, The 1 who kills the prophets and stones those who are sent to her.
+[00:23:34] How often I wanted to gather your children together.
+[00:23:37] This is what he wanted.
+[00:23:39] As a hen gathers her chicks under her wings.
+[00:23:42] But you were not willing.
+[00:23:45] There's something God wanted but God couldn't achieve because the people were exercising their free will against it Any other examples come to mind a free will in the Bible?
+[00:23:55] Yeah John 3 16 he gave his only sons that whoever believes in him shall not perish good.
+[00:24:02] What else?
+[00:24:02] Yeah Noah pleading with them All the time we have the prophets pleading for people to make a choice and they're not doing that choice.
+[00:24:12] Good.
+[00:24:12] What else?
+[00:24:15] I stand in the door and knock.
+[00:24:16] I don't kick it in, right?
+[00:24:18] I don't come in with a SWAT team.
+[00:24:21] I knock.
+[00:24:21] It's an invitation.
+[00:24:23] And whoever answers, it's left to your free choice.
+[00:24:26] Good.
+[00:24:28] Voice in the wilderness.
+[00:24:29] Great.
+[00:24:29] All throughout Scripture.
+[00:24:30] 1 more.
+[00:24:31] Yep.
+[00:24:33] Choose you today who you serve.
+[00:24:34] And in the back?
+[00:24:36] Elijah with?
+[00:24:39] Mount Carmel.
+[00:24:39] Unpack that a little bit more.
+[00:24:45] Ah, very good.
+[00:24:45] The call to choose, if Jehovah's God, choose him.
+[00:24:49] He's sending a choice to the people.
+[00:24:51] All throughout scripture, how do you read scripture in Nazi?
+[00:24:53] Choice, choice, choice, choice.
+[00:24:55] So here's what I want to suggest.
+[00:24:58] We have determinism.
+[00:24:59] You'll find that in some expressions of Calvinism.
+[00:25:02] That teach that God knows the future, that is definitely exhaustive foreknowledge, but therefore conclude you can't do otherwise.
+[00:25:08] You don't have free choices.
+[00:25:09] Your choices are determined, right?
+[00:25:11] They might feel like you're making a choice, but that choice was determined.
+[00:25:15] On the opposite end, you have open theism, where God doesn't know the future, He can just predict the future.
+[00:25:22] He's limited foreknowledge.
+[00:25:23] He knows your tendencies, He knows some things, but He doesn't know exhaustively the future.
+[00:25:29] And yet they affirm, your actions are really free.
+[00:25:32] Those are the 2 extremes.
+[00:25:34] What the biblical data shows is that God knows the future entirely, definitive, exhaustive, foreknowledge, the end from the beginning.
+[00:25:44] God knows it all and yet still we're really free.
+[00:25:49] We have choices to make and you can do otherwise.
+[00:25:53] And so you have in Christianity, you have some who pull to 1 end like, oh because God knows the future we're not free, and those on the other end say, well we are really free so God must not entirely know the future.
+[00:26:03] But the biblical data says, no, both are true.
+[00:26:06] God knows the future entirely, exhaustively, and yet we have real choices to make.
+[00:26:11] And we can do otherwise.
+[00:26:12] We can choose A or B.
+[00:26:13] God presents us with real options.
+[00:26:15] We have a real choice.
+[00:26:18] So how do we resolve the apparent tension between these 2?
+[00:26:23] Right?
+[00:26:23] How is it that God can know the future entirely and yet we have choices?
+[00:26:29] Okay, That's the question we want to ask.
+[00:26:32] If God already knows how we're going to choose, how are we still free to choose?
+[00:26:40] Jacob Arminius, theologian, he put it this way.
+[00:26:46] A thing does not come to pass because it has been foreknown and foretold, but it is foreknown and foretold because it is yet to come to pass.
+[00:27:00] Did you catch it?
+[00:27:01] What he's saying is, it's not that God knows what you're going to do and that determines your action.
+[00:27:10] It's that your future free actions are what determines what God knows.
+[00:27:15] Right?
+[00:27:16] God doesn't, you don't act a particular way because God knows it.
+[00:27:19] Rather, God knows it because that's how you act in that way.
+[00:27:24] Now it gets a little bit weird because it involves the future.
+[00:27:27] But if you take the future out of it, if you just think about the present, right?
+[00:27:31] If I'm just watching 2 guys over there and they start doing some foolishness, does me knowing that they're doing it cause them to do any foolishness?
+[00:27:40] Or if they do some righteousness, whatever it might be.
+[00:27:45] Me observing, me simply having knowledge of what's taking place, doesn't cause anything about it.
+[00:27:52] What's unique about God is that unlike us who just have knowledge of the present, God also has knowledge of what you will do in the future.
+[00:28:01] But just like our knowledge of the present doesn't cause those things to happen in the present, God's knowledge of the future isn't causing those things to happen in the future.
+[00:28:11] Even John Calvin recognized this.
+[00:28:15] You have some followers of Calvinism branch out in a way that comes in, and many reject this, but Calvin recognized.
+[00:28:21] He said, I will freely admit that foreknowledge alone, that God knowing the future, imposes no necessity on creatures.
+[00:28:28] It doesn't determine the action of creatures.
+[00:28:31] And he goes on, yet not all assent to this.
+[00:28:33] So he recognized that there was some disagreement within his camp on this issue.
+[00:28:38] So both Arminius and Calvin agreed on this point, although today Calvinism and Arminianism tend to be on opposite ends of this debate.
+[00:28:47] Let's try to unpack this a little bit more.
+[00:28:51] You might object.
+[00:28:53] But given that God already knows that I'm going to choose A instead of B, red shirt instead of blue shirt, whatever it is, given that God already knows I'm going to choose A instead of B, is it still possible for me to choose B?
+[00:29:09] That's the objection.
+[00:29:10] If God knows that tomorrow I'm going to put on the red shirt, when I get to tomorrow, can I instead put on the blue shirt?
+[00:29:17] That's the objection.
+[00:29:18] Let's try to unpack this a little bit.
+[00:29:22] First, you're free to choose B, but if you do choose B tomorrow, put on the blue shirt, then God would have known that you were going to choose B.
+[00:29:35] See how it works?
+[00:29:36] It's your actions that are determining God's knowledge, it's not God's knowledge that's determining your actions.
+[00:29:45] And so God would have only known that you're going to choose A if in fact you're going to choose A.
+[00:29:51] If tomorrow you choose B, then God would have known that you would choose B.
+[00:29:56] So the objection becomes when you ask if God already knows that I'm going to choose A instead of B, that means that given that I'm freely going to choose A instead of B, can I still choose B?
+[00:30:09] Well, no, if you freely choose A instead of B, you can't choose B, but God knows that you're gonna choose A instead of B if you're going to choose A instead of B if you're going to choose A instead of B.
+[00:30:19] So what limits your future, what limits you from not choosing B is the fact that you choose A.
+[00:30:25] It's not God's knowledge of the fact that you choose A.
+[00:30:29] Wrap our minds around that.
+[00:30:32] Man this stuff can get mind boggling.
+[00:30:35] The simple idea is that knowledge of a thing doesn't cause it, doesn't determine it, right?
+[00:30:40] You can know something, I have knowledge what's happening in the world around me, I'm not causing that to take place.
+[00:30:45] God has a special kind of knowledge where God knows what's going to happen in the future, but he's not causing that.
+[00:30:51] Rather, it's our free choices that are determining what God knows today.
+[00:30:56] What I want to do for the last 15 minutes or so is engage 1 chapter of the Bible that often comes up in these conversations.
+[00:31:10] And that's Romans chapter 9.
+[00:31:12] Has anyone wrestled with Romans chapter 9 before?
+[00:31:15] Yeah?
+[00:31:16] Okay.
+[00:31:16] If you haven't, you should.
+[00:31:18] I remember when I was, I think it was my sophomore year, when I was a student at university.
+[00:31:23] I had some good friends, Calvinist friends, and we were talking about predestination, and they're like, it's right there, it's in Romans chapter 9.
+[00:31:30] And so I went home and I read Romans chapter 9 and I'm like, oh, you know what?
+[00:31:36] I kind of see what they're saying.
+[00:31:38] In Romans 9 it says things like God says, I will have mercy on whom I will have mercy, so then It depends not on human will.
+[00:31:46] That's Romans 9, verses 15 and 16.
+[00:31:50] God's choosing who he's going to have mercy on, it doesn't depend on human will.
+[00:31:54] Or Romans 9, verse 18.
+[00:31:56] So then he has mercy on whoever he wills, and he hardens whomever he wills.
+[00:32:01] I guess God's just making choices, not depending on human will.
+[00:32:04] God just makes His choices.
+[00:32:06] Or verses 20 and 21, And who are you, O man, to answer back to God?
+[00:32:11] Has the potter no right over the clay to make out of the same lump 1 vessel for honorable use and another for dishonorable use?
+[00:32:21] I was talking to my Calvinist buddies and they're like, read Romans 9?
+[00:32:24] I read Romans 9.
+[00:32:25] I'm like, I think I might have to convert, you know?
+[00:32:27] Like it's right there.
+[00:32:30] I wrestled with this.
+[00:32:31] And that probably is the right spirit.
+[00:32:33] Like we should come to scripture with the possibility that we're wrong about some things.
+[00:32:38] We should come to scripture saying, God, teach me.
+[00:32:40] I don't want to be just believing what I believe based on tradition.
+[00:32:42] I don't believe based on what my parents taught me.
+[00:32:44] I want you to teach me.
+[00:32:46] And if I'm wrong about some things and need to make some change in my life, lead me.
+[00:32:49] That's the right spirit to come to scripture.
+[00:32:52] But as I've studied Romans 9 more, I've come to the conclusion, not only does it not teach that God just predestined some for salvation and some for damnation and we no longer have any human will in it.
+[00:33:05] It actually teaches quite the opposite.
+[00:33:07] And so what I want to do with us is break down Romans 9.
+[00:33:09] Sound good?
+[00:33:11] Now, we could spend a whole hour and a half in Romans 9, but hopefully, hopefully, that will give us enough tools that you can go back and study it out in more detail.
+[00:33:20] So first let's back up.
+[00:33:22] What is the context of Romans chapter 9?
+[00:33:24] Whenever you jump into a verse, you shouldn't just read that 1 verse of God has mercy on whom he wills, it depends on human will.
+[00:33:30] If you just take that 1 verse, you know, you can do all kinds of dangerous things if you pull out isolated verses of the Bible.
+[00:33:37] But what is the context?
+[00:33:39] If we look at the opening of the chapter, a few things stand out.
+[00:33:43] The chapter begins by Paul expressing his burden for the nation of Israel.
+[00:33:50] Paul is an Israelite of Israelites.
+[00:33:52] And he has an incredible burden for it.
+[00:33:54] Romans 9 states, Paul is writing, Paul says, I have great sorrow and unceasing anguish in my heart.
+[00:34:02] He actually goes on to say, I could be accursed for the sake of my brethren.
+[00:34:06] Right, like, if it was an option, I would give up my salvation so that Israel could be saved.
+[00:34:11] He goes on, my brothers, my kinsmen, according to the flesh.
+[00:34:15] He has this longing for Israel.
+[00:34:18] What's causing his upset?
+[00:34:19] What's causing his grief about Israel?
+[00:34:24] They've rejected Messiah.
+[00:34:27] Right?
+[00:34:27] Paul is trying to wrestle with, not all, right?
+[00:34:30] Many, Paul himself, many Jews accepted Christ as Messiah, but as a whole, the religious system, the religious leaders, they had rejected the Messiah.
+[00:34:41] By the way, that was against God's will too.
+[00:34:44] Jesus said to the Pharisee that the will of God for them, do you know this?
+[00:34:52] Jesus states that the will of God for the Pharisees was that for them to accept Messiah.
+[00:34:58] They actually resisted what God's hope, ambition, plan for them was.
+[00:35:03] So Paul has this incredible burden for Israel.
+[00:35:08] But then he goes on.
+[00:35:09] He's trying to make sense of how could it be that Israel has rejected Messiah, that The religious system as a whole, the nation as a whole has rejected Messiah.
+[00:35:19] And so what he does is he says there's a difference between true Israel and the national ethnic identity of Israel.
+[00:35:28] So here's his line, Romans chapter 9.
+[00:35:31] It is not the children of the flesh who are the children of God, but the children of the promise.
+[00:35:40] Not everyone just born with the right DNA is automatically a child of God.
+[00:35:45] It's those who have the promises of God, those who claim the promises of God.
+[00:35:50] He then goes on.
+[00:35:53] God still has a plan for Israel.
+[00:35:54] God still has a purpose for Israel.
+[00:35:57] God's purpose of election might continue, Not because of works, but because of him who calls.
+[00:36:02] Thinks God's still gonna do something with Israel, and then there's an issue of fairness he brings up.
+[00:36:09] Is there injustice on God's part?
+[00:36:12] By no means.
+[00:36:13] That's the context of Romans 9.
+[00:36:15] Let's see how that colors the way we read now some of those problematic passages.
+[00:36:21] If we read them in the context of Israel having rejected Messiah, but Paul saying that not all those who are children of flesh are children of God, only the children of promise, how does it change the way we read Romans 9?
+[00:36:34] Let's look at Romans 9 verses 15 and 16.
+[00:36:38] For God says to Moses, I will have mercy on whom I will have mercy, and I will have compassion on whom I have compassion.
+[00:36:47] So then, it depends not on human will or exertion, but on God who has mercy." Paul's making the point that God doesn't have to have mercy on the entire nation of Israel.
+[00:37:00] He can choose who he has mercy on.
+[00:37:03] God has that freedom.
+[00:37:04] God has freedom to have mercy on whom he wills.
+[00:37:06] Don't think that just because you're a descendant of Abraham, a genealogical descendant, that you're guaranteed to God's mercy.
+[00:37:15] No, God can choose.
+[00:37:17] But what is the basis of God's choice?
+[00:37:19] How does God choose?
+[00:37:21] God has the freedom to have mercy on whom He will.
+[00:37:24] Here Paul is pulling from a statement of God to Moses.
+[00:37:29] If you go back to the Old Testament context, Exodus 33 verse 19, the immediate text is Israel has been rebelling, Israel's rebelling with the golden calf, right?
+[00:37:41] God brought them out of Egypt, he brought them into the promised land, but along the way Israel rebels against God with the golden calf.
+[00:37:49] Does it make sense why Paul would be quoting from this?
+[00:37:52] Because just now Israel had rejected Messiah in a similar way, that they were rebelling against God.
+[00:37:56] So he pulls from this example of Israel's rebellion with the golden calf, and then Moses intercedes.
+[00:38:04] And when Moses is interceding, God reveals that he is merciful.
+[00:38:08] But the mercy is not merited.
+[00:38:09] It's not based on the merits of the people.
+[00:38:11] I will have mercy on whom I will have mercy.
+[00:38:15] So the point that's being made here is just like how in the Old Testament when Israel was rebellious, God could either show mercy or withhold mercy, so too now Israel has no exclusive claim on God's mercy.
+[00:38:31] They've rejected Messiah, God can either be merciful or not towards them.
+[00:38:35] God is free.
+[00:38:38] As we continue in verse 17-18 of Romans 9, Paul then pulls from a second Old Testament example.
+[00:38:47] The Scripture says to Pharaoh, for this very purpose I have raised you up, that I might show my power in you, and that my name might be proclaimed in all the earth.
+[00:39:00] So then he has mercy on whomever he wills, and he hardens whomever he wills.
+[00:39:05] If you just take this line that he has mercy on whomever he wills and hardens whomever he wills, you might think it's about God choosing some to be saved and some to be lost.
+[00:39:14] But the quote that he pulls from, the example he pulls from, is the story of Pharaoh.
+[00:39:20] Why was Pharaoh hardened in that account?
+[00:39:24] If we go back to Exodus 8-10, in chapter 8, You have that Pharaoh's hardened his own heart.
+[00:39:34] Moses comes, he presents a plea, and Pharaoh hardens his heart.
+[00:39:38] Chapter 8 verses 15 and 32.
+[00:39:41] Then the language pivots.
+[00:39:43] The Lord has hardened Pharaoh's heart.
+[00:39:47] There is something going on here with God hardening his heart, but it's not an arbitrary choice, because as God states in Exodus 3, verse 19, God knew the king of Egypt would not let the people go unless they were compelled by a mighty hand.
+[00:40:01] So God knew that Pharaoh was going to harden his heart.
+[00:40:06] The point is, when God hardened Pharaoh's heart, he took into account 3 choices.
+[00:40:14] His free choice not to let the people go, and his free choice to harden his own heart.
+[00:40:19] And then God used that as part of a plan to make a demonstration of the power of God over the various Egyptian gods bringing Israel out as a new nation.
+[00:40:30] So what do we have so far?
+[00:40:33] The context was, is a nation of Israel.
+[00:40:36] The nation of Israel has rejected Messiah.
+[00:40:41] Paul is saying how could this happen?
+[00:40:43] Well first off, just as When Israel was rebellious in Exodus chapter 32, God was free to be merciful or not.
+[00:40:54] Now God is free to be merciful or not towards the nation of Israel.
+[00:41:00] God hardens hearts and He has mercy on some.
+[00:41:03] But, he quotes Pharaoh, it's not an arbitrary choice.
+[00:41:07] Pharaoh, he knew, was going to freely choose not to let the people go, and Pharaoh hardened his own heart.
+[00:41:14] So now we come to Romans chapter 9, verses 19-21.
+[00:41:17] You will say to me, why does he still find fault?
+[00:41:21] Who can resist his will?
+[00:41:23] Who are you to answer back to God?
+[00:41:25] What will what is molded say to the molder?
+[00:41:28] Will the clay say to the potter, why have you made me like this?
+[00:41:32] Has the potter no right over the clay to make out of the same lump 1 vessel for honorable use and another for dishonorable?
+[00:41:40] Your first impression might be the potter's doing this arbitrarily.
+[00:41:44] The potter's just, ah, with this person, save this person's loss.
+[00:41:48] It's not about people, it's about nations.
+[00:41:50] But it seems like it's arbitrary.
+[00:41:52] But what's going on here in Romans 9 is Paul is pulling from the language of Jeremiah.
+[00:41:58] Jeremiah 18, the image of the potter with the clay.
+[00:42:02] And notice why the potter makes some vessels 1 way and others another way.
+[00:42:09] He goes on, he says, Jeremiah 18 verse 3, I went to the potter's house.
+[00:42:15] This is what Paul's imagery is being pulled from.
+[00:42:17] And there he was working out his wheel.
+[00:42:20] And the vessel he was making of clay spoiled in the potter's hand.
+[00:42:25] So he reworked it into another vessel as it seemed good to the potter to do.
+[00:42:31] The potter's in control.
+[00:42:32] He's sovereign over this.
+[00:42:33] But it's not an arbitrary choice.
+[00:42:36] It's because something went wrong with the vessel in his hand.
+[00:42:38] It's spoiled.
+[00:42:39] But notice how Jeremiah explains the meaning of this.
+[00:42:43] Then the word of the Lord came to be, O house of Israel, can I not do with you as this potter has done?
+[00:42:52] Behold, like the clay in the potter's hand, so you are my hand.
+[00:42:56] This is the imagery that Paul's pulling from to explain what's going on with Israel's rejection of Messiah.
+[00:43:03] But notice what comes next.
+[00:43:05] God speaking, if at any time I declare a nation or a kingdom that I will pluck up and break down and destroy it.
+[00:43:15] If I say I'm gonna destroy this, like he said to Nineveh, and if that nation concerning which I have spoken turns from its evil, will I not relent from the disaster I have intended to do it?
+[00:43:28] And then the next verse, And if at any time, Jeremiah chapter 18 and verse 9, I declare concerning a nation or a kingdom, that I will build and plant it, and if it does evil in my sight, not listening to my voice, then I will relent of the good I had intended to do it.
+[00:43:47] Return everyone from his evil way and amend your ways and your deeds.
+[00:43:53] The image of the clay in the potter's hand isn't the image of the potter doing arbitrary choices.
+[00:43:59] It's the Potter has some plan for this.
+[00:44:02] But if the clay resist, the potter's free to change, right?
+[00:44:07] And so if God has some good plan for a nation, but they repel against him, then he's free to change that purpose.
+[00:44:17] And that's what the image from Jeremiah that Paul pulls from.
+[00:44:21] He says, what's going on with Israel?
+[00:44:22] God had such great promises and blessings for Israel.
+[00:44:27] God is free to be merciful to who he wants though.
+[00:44:29] So that's not guaranteed.
+[00:44:31] It's not guaranteed just because God showed mercy to Israel in the past, will continue to in the future.
+[00:44:35] And now God is saying, Paul is pulling from Jeremiah to say, just like that pot in the potter's hand that God had good plans for, God wanted to build and plant it.
+[00:44:47] It rejected Messiah.
+[00:44:48] It did evil, not listening to my voice.
+[00:44:53] And then there's the prayer, the hope, return from your evil way.
+[00:44:58] Notice how Romans 9 concludes.
+[00:45:01] What shall we say then?
+[00:45:04] That Gentiles, those not in Israel, who did not pursue righteousness have attained it.
+[00:45:09] That is a righteousness that is by faith.
+[00:45:12] But that Israel, who pursued a law that would lead to righteousness, did not succeed in reaching the law?
+[00:45:18] Why?
+[00:45:18] He's wrestling with why is Israel rejected Messiah when so many of the Gentiles have accepted him?
+[00:45:24] And notice his answer.
+[00:45:26] It's not that because God arbitrarily decided that these Gentiles deserve mercy, that they get mercy, but Israel doesn't get mercy as an arbitrary decision.
+[00:45:36] No, there's a reason for it.
+[00:45:38] They did not pursue it by faith.
+[00:45:41] God is free to show mercy to whomever he will, But when those whom he is showing mercy to, when those whom he is blessing, resist, like the image of the potter and the clay, then God is also free to, instead of showing mercy, to withhold that mercy, right?
+[00:45:59] So he's showing the freedom of God over Israel, and that just because you have a particular national identity doesn't mean that you're entitled to God's mercy.
+[00:46:09] Rather you need to pursue it by faith.
+[00:46:13] This is not a statement of predestination.
+[00:46:15] This is not a statement that God has predestined in the past if you lost or if you saved.
+[00:46:20] Rather, this is a statement that God cooperates with our free choices.
+[00:46:27] If we go back to Romans 8, there's a beautiful image of how this plays out in the plan of redemption.
+[00:46:33] We're close with this.
+[00:46:35] And we know that for those who love God, all things work together for good.
+[00:46:40] But notice what it says then, for those who are called.
+[00:46:44] For those he foreknew, he also predestined to be conformed to the image of his Son." Now what some do is they think that foreknowledge and predestination are the same thing, right?
+[00:46:57] That God foreknowing something is predestining it.
+[00:47:00] But here in Romans, it separates them out into 2 different things.
+[00:47:05] God foreknows, and then he predestines.
+[00:47:09] What does God foreknow?
+[00:47:11] He foreknows all the days of your life.
+[00:47:14] He knows all of your choices.
+[00:47:16] He takes that into account.
+[00:47:18] He looks into what you will freely decide and then based on what you will freely decide, He predestines.
+[00:47:25] He looks and He says, ah, you freely respond in faith so you are predestined to be conformed to the image of the Son.
+[00:47:32] God's predestining is based on him foreknowing, looking to see what choices you will make.
+[00:47:40] Will you respond in faith, or will you harden your heart as Pharaoh did?
+[00:47:46] Okay, let's close there.
+[00:47:49] That was a lot, right?
+[00:47:51] Let me say a word of blessing.
+[00:47:53] We're going to have some Q&A and then we can get some lunch.
+[00:47:55] Let's pray.
+[00:47:57] Father God, what an incredible image that you know the future.
+[00:48:02] You're not caught by surprise.
+[00:48:05] You're not thrown off.
+[00:48:06] Nothing catches you off guard.
+[00:48:09] You're invested.
+[00:48:10] You're emotionally invested.
+[00:48:11] You're grieved.
+[00:48:12] You're pained when we sin and rebel against you.
+[00:48:16] Yet, you know the end from the beginning.
+[00:48:19] And what that means is you created a plan for each 1 of our lives.
+[00:48:23] You made a plan to recognize our weaknesses, our tendencies, and yet you know how to reach us to bring us into conformance to your son.
+[00:48:31] So we just pray God that we can respond in faith, that we won't be like Pharaoh, harding our hearts against you.
+[00:48:40] Rather we can be soft in recognizing that you have a good plan for our lives, good works that you determined ahead of time for us to walk in.
+[00:48:48] Father, thank you for the gift of freedom.
+[00:48:50] Thank you that we can rest secure in your foreknowledge and help us enjoy this lunch.
+[00:48:54] In Christ's name we pray.
+[00:48:54] Amen.
+[00:48:56] Okay.
+[00:48:57] Questions.
+[00:48:58] Do we have a mic?
+[00:48:59] Do we have someone who can help me with the mic?
+[00:49:01] Nope.
+[00:49:01] If you need to sneak out to grab some testimony time or lunch, that's great.
+[00:49:05] Otherwise, we can get a few questions.
+[00:49:08] Here we go.
+[00:49:09] All right, question.
+[00:49:10] I think 1 of the things I struggle with is because if I knew that something bad was going to happen and I had the power to change it, then why don't I change it?
+[00:49:22] Oh, that's good.
+[00:49:23] Because, you know, like that's the difference between you knowing that something is happening but you having no power to do anything about it.
+[00:49:30] But if you have the power to do it, then why don't you do it?
+[00:49:33] That it counts.
+[00:49:33] And if God is good, why bad things happen?
+[00:49:35] Right, right, right.
+[00:49:36] So, so, this is reducing to the problem of evil, right?
+[00:49:42] Now, this is not just a problem of foreknowledge.
+[00:49:45] It's not just that God knows bad things will happen.
+[00:49:48] God knows bad things are happening.
+[00:49:51] Right?
+[00:49:52] So it's not just an issue of in the future if God knows something bad will happen, why does He prevent it?
+[00:49:57] There are bad things happening right now.
+[00:49:58] And you ask the same question, why doesn't God stop those bad things from happening right now?
+[00:50:03] Even if God didn't have foreknowledge, this would still be a problem.
+[00:50:07] Well, why isn't God preventing the evil that's taking place in the world at this moment that he knows is happening?
+[00:50:12] Or why is it not that the moment the gun is pulled, that God stops and intervenes?
+[00:50:18] For that, we need an account of theodicy.
+[00:50:20] Why does God permit evil to happen?
+[00:50:22] And that's beyond the scope of this presentation, but all I want to do is suggest that it's no different from the problem of current evil, right?
+[00:50:34] It can make sense to you that there's reason why God would permit evil right now because he respects the free decisions of creatures, because he's given a moral arena, because of the cosmic conflict.
+[00:50:45] If you can understand why God would permit evil right now, there's a whole story there we could get into for why he does, then it's no different than why God would prevent, would allow evil in the future.
+[00:50:57] Right?
+[00:50:57] The same, it's the same problem either way.
+[00:50:59] God knows it's going to happen, why doesn't He stop it?
+[00:51:01] God knows it is happening, why doesn't He stop it?
+[00:51:04] It's the same problem either way.
+[00:51:05] So I don't think foreknowledge creates a unique problem here.
+[00:51:08] I think just the problem that God sees evil happening now is the same problem, but if you can resolve that with an account of theodicy, of why God in the cosmic conflict allows evil for a time in order to achieve an end free from evil Then then I think we have a resolution to that now what foreknowledge does though is it gives you an extra resource God might allow evil now because he knows in the end evil will come to an end.
+[00:51:40] If you don't have foreknowledge and you're trying to deal with the problem of evil, There's no guarantee that there will be an end to it.
+[00:51:48] Right?
+[00:51:49] Foreknowledge actually allows God to give a guarantee that evil will come to an end and it will never arise again.
+[00:51:55] Without foreknowledge, there's the risk that evil could always pop up again.
+[00:52:00] Catch God by surprise.
+[00:52:02] With God's foreknowledge, God can know I'm going to manage the universe in such a way that while I permit evil for a time, it comes to an end so that in the future, it's after that, there's never evil again.
+[00:52:17] If God doesn't know the future, then all the God can say is, well, we'll put out the evil crises as they pop up, and there may be crises forever, right?
+[00:52:25] So foreknowledge actually gives you a new tool to resolve the problem of evil that you wouldn't have without it.
+[00:52:31] So I think you still have the problem without foreknowledge, but what foreknowledge does is it gives you a new tool in your arsenal to make sense of it.
+[00:52:38] We're going to talk about this in the next presentation.
+[00:52:40] So this afternoon we're talking about living forever and 1 of the problems we're going to talk about is evil coming back a second time.
+[00:52:46] And we'll talk about that and the role of foreknowledge in that.
+[00:52:52] I think the fact that God allows evil shows that He allows free choice because if He stops evil, free choice would no longer be a thing.
+[00:52:59] The very existence of evil is evidence of our free will.
+[00:53:03] Do you think that because God lives in the fourth dimension, because he created a three-dimensional world, shows that he can see through, in, and around, he can see our thoughts, and that's how he knows what we're going to do, but doesn't necessarily control it because he can see our thoughts, like we can't understand that?
+[00:53:19] Yeah.
+[00:53:19] So I certainly agree that God knows our thinking.
+[00:53:22] We saw that in the Psalms.
+[00:53:23] He knows what we're gonna say before we even say it.
+[00:53:25] He knows our innermost thoughts.
+[00:53:27] Certainly agree that God knows what's gonna happen before time.
+[00:53:30] When you start asking questions of how does God know it, right?
+[00:53:34] I don't know if scripture reveals how God has foreknowledge.
+[00:53:37] It's kind of like asking how is God omnipotent?
+[00:53:40] How is God all-powerful?
+[00:53:41] Does he go to the gym every day for eternity?
+[00:53:44] You know, I don't think that's what...
+[00:53:45] Scripture doesn't give us an account of how God has these things it just affirms that God does and so I'll affirm God has the power God's omnipotent he has foreknowledge knows all the futures omniscience but I'm not sure if I can give you an account of how God has that knowledge and I'm okay I'm not God right I'm You can come up with different ideas of how it might work out, but those are just speculations, right?
+[00:54:09] We got some more hands we can maybe get.
+[00:54:16] I was wondering if Jesus in his human form on earth had exhausted foreknowledge.
+[00:54:21] Oh, that's a great question because Jesus says statements that indicate limited knowledge, right?
+[00:54:27] Not even the Son knows, so only the, not the angels, not the Son, only the Father knows the time of the Second Coming.
+[00:54:35] Right?
+[00:54:35] So you certainly have indications of Jesus having limited knowledge.
+[00:54:38] I think that fits in with Philippians 2 where he humbles himself in the form of a servant So He gives up some of those divine attributes.
+[00:54:48] He's exercising His, even His power, He's exercising the reliance upon the Father.
+[00:54:53] So the purpose of the plan of salvation when He takes upon humanity, He does seem to give some of that up.
+[00:54:58] I think you're right.
+[00:54:59] He exercises it through reliance upon the Father.
+[00:55:02] And yet at the same time, that Philippians 2 says that Christ has humbled himself, taken the form of a servant, although he was in the form of divinity, you also have that In him dwelt the Godhead bodily.
+[00:55:18] So we have to keep these things.
+[00:55:20] He's fully human and he's fully God.
+[00:55:22] And so yes, in his humanity, he's relinquished some of that and he's relied upon the Father and the Spirit.
+[00:55:28] And yet also, you have moments his divinity flashes through.
+[00:55:31] When they come to arrest him in the garden, they ask him, if it's you, and he responds, I am.
+[00:55:38] And they fall back.
+[00:55:39] His divinity flashes through.
+[00:55:41] And so we should avoid making Christ altogether human.
+[00:55:46] Yes, there is a sense in which the incarnation limits on those powers, but you also see, as Divinity of Plaster 3 reminds us, that He is still fully God.
+[00:55:54] Let's get a couple more hands in.
+[00:55:56] Is this microphone working?
+[00:55:57] Because I can't...
+[00:55:58] I was just going to say, with predestination, to me, the way I read it is that God predestined the whole world to be saved.
+[00:56:05] God is not willing that any should perish.
+[00:56:08] Yeah, because if he wishes what he wishes, he would let every human being be saved.
+[00:56:12] But we know that God doesn't always get what he wants.
+[00:56:15] Right, because he says, for whosoever believes in him, God so loved the world, but whosoever believes in him.
+[00:56:22] So it's really, and when he hardens the heart, you know, for me, I look at it also as, God doesn't want to harden our heart.
+[00:56:29] He wants our hearts to be made to flesh, not stone.
+[00:56:33] But if we keep opposing the Holy Spirit and the Holy Spirit withdraws, then we really have no way of softening.
+[00:56:39] And so it's like Pharaoh kept rejecting the plagues that were put in front of him.
+[00:56:45] He hardened his heart to a point that he really grieved away the Holy Spirit.
+[00:56:49] And God was free then to use Pharaoh's rebellion to demonstrate his own power.
+[00:56:55] Right?
+[00:56:55] So like Pharaoh had his free will choice.
+[00:56:58] But God said, if you're going to be resisting me, then I'm going to make this an occasion to put on the show of a lifetime, to show that I am superior to all of the Egyptian deities you've been worshiping, that I am the 1 true God, and He uses Pharaoh's rebellion to accomplish that.
+[00:57:12] He didn't desire Pharaoh's rebellion, he didn't long for it.
+[00:57:15] If Pharaoh had cooperated with God, that would have been incredible, right?
+[00:57:18] But when Pharaoh choose to harden his heart, harden his heart, harden his heart, God said, okay, then we're going to go with this and we will put on the show of a lifetime, showing God superiority, orientating the other gods.
+[00:57:30] Yep.
+[00:57:30] So I was wondering if there are some people who are destined to, let's say, not go to heaven, go to hell.
+[00:57:36] Yeah.
+[00:57:37] What was the point of God creating them if they are just going to end up like dead?
+[00:57:42] Well, I don't believe that because I believe God's willing, God longs for all to be saved.
+[00:57:47] Now, I believe God foreknows that some will reject him, just like Judas, right?
+[00:57:53] Jesus didn't want Judas, Jesus watched the deed of Judas.
+[00:57:56] Right, you can imagine Jesus longing for Judas, but Jesus foreknew, Scripture foretold that the betrayal had taken place.
+[00:58:04] So God foreknows that someone will reject Him, and yet He still cries out, longs to choose life.
+[00:58:11] This thing was like, I see them going off the rail, but God is still reaching out to them.
+[00:58:16] I just don't think that God made them or destined them to go to hell.
+[00:58:21] Another way to look at it is like the word translated predestined can also be translated preordained.
+[00:58:30] Yeah.
+[00:58:32] It's preordained but he didn't predetermine.
+[00:58:35] That's how a lot of people look at it.
+[00:58:37] They think it's a predetermination that God has determined for sure, you know, and then they translate that to all cases, and that is not true.
+[00:58:48] Right, so first he foreknows, yes, takes into account the free will creatures, the decisions of creatures, and then he makes his plan.
+[00:58:55] He ordains a plan, taking into account our free choices.
+[00:58:59] Okay, couple last questions.
+[00:59:01] If you guys need to slip out, that's fine, but I'll hang out for a couple last questions.
+[00:59:06] So God's knowledge that I'm going to choose option B doesn't force me to choose option B, right?
+[00:59:11] Right.
+[00:59:12] He just knows that I'm going to choose B.
+[00:59:14] It's actually you choosing B that determines that God knows that.
+[00:59:16] What if he tells me beforehand that I'm going to choose B?
+[00:59:19] Do I have the choice to deliberately choose A instead if he tells me?
+[00:59:25] Yeah, yeah, yeah.
+[00:59:25] So now you get into an issue of, it's not foreknowledge, but like, prophecy and revelation.
+[00:59:31] Right?
+[00:59:32] That once it's prophesied, once God communicates to you, you are going to choose B.
+[00:59:38] This is a different problem, right?
+[00:59:42] It can get tricky there.
+[00:59:44] It can.
+[00:59:44] So I think God in his wisdom is very discerning in what he reveals through prophecy.
+[00:59:50] Let's just leave it at that.
+[00:59:51] We can get into a whole, we can get into this.
+[00:59:54] But let's just leave it that God is discerning in what he reveals of his foreknowledge.
+[00:59:59] God hasn't told us, God hasn't given us the book of the plan of the universe.
+[01:00:03] That would create some problems.
+[01:00:04] If you can read a book and you're like, ah, I'm going to, and then you do that.
+[01:00:08] So there was a problem with what God reveals in terms of how that impacts free will.
+[01:00:13] That was like Judas, right?
+[01:00:14] Because he told Judas he was going to betray him.
+[01:00:17] So did he actually have the choice to not betray Jesus?
+[01:00:20] But he didn't tell Judas until Judas had already made that decision.
+[01:00:24] He had already committed to it.
+[01:00:26] And so I think when Jesus says that, Judas had already committed to the path.
+[01:00:31] I don't think Judas' free will is trampled on there.
+[01:00:34] He already made the free will decision.
+[01:00:37] If we are able to cause the butterfly effect somehow, would it change God's knowledge?
+[01:00:46] No, because God already takes into account how you would have done your butterfly effect.
+[01:00:50] So yeah, you're saying that you can do a little thing that can impact something else, it can impact something else, it can impact something else, but God already understands all that.
+[01:00:58] Yeah, give me a couple more, sure.
+[01:01:05] Even if I was to make that choice, God, Even if I was to make that choice, God, even if I was to make that choice, God exerting some type of force and saying, okay, I harden your heart, period, is exerting some type of force upon my own free will.
+[01:01:17] Secondly, in the existence of God, I have no choice but to make a choice.
+[01:01:23] Even if I were to harden you, even if I made that choice, any type of caste around that God makes there is still an attempt to prohibit one's free choice.
+[01:01:44] Yeah, maybe you can like give me an example or something.
+[01:01:46] I'm trying to find...
+[01:01:47] Well, we were with Pharaoh, so we were like, okay, Pharaoh, heart in his own heart.
+[01:01:55] Okay, so I was saying that any exertion of force upon our choices or our ability to make a choice or change our mind period from a perspective of God doing it to us is a Prohibitation upon our own free will okay.
+[01:02:10] I understand I say what you're saying.
+[01:02:11] I think so you're saying yeah, you're just concerned if God's going to be doing anything that would all like limit your freedom.
+[01:02:19] And I'm going to say God has that right.
+[01:02:21] God respects our free will to the place that we can choose life or death.
+[01:02:25] God's given us a lot of free will.
+[01:02:27] But you make choices all the time that impact the free will of those around you.
+[01:02:32] To be in relationship with other people, we're all making choices that are limiting the options of those around us.
+[01:02:37] God has a right to be an agent in the world and to make choices and to act and intervene that can limit some of your options or create more options.
+[01:02:45] So we shouldn't say that God has to respect our free will so totally.
+[01:02:49] God can't do any action whatsoever.
+[01:02:51] No, God can act.
+[01:02:52] He still honors our choice that we can choose life or death.
+[01:02:55] He gives us our free will, but don't think like God has no...
+[01:02:58] Your parents have a right to make choices that impact you.
+[01:03:01] You have a right to make choices that impact your children, you make choices that impact your significant other, you make choices that impact those around you, it can put some, it can act in your life.
+[01:03:10] Sure, now however, when God, God limiting the outcome of something is completely different from God limiting the thought process of.
+[01:03:21] So God saying, okay, I harden your heart is not saying, okay, I'm affecting the manifestation.
+[01:03:26] I'm affecting how your actions or what your actions or the potential of your actions going through.
+[01:03:33] It's saying that, okay, no, I'm attacking or I'm exerting power upon the thought of you doing it.
+[01:03:41] And that's free will, that's challenging free will, period.
+[01:03:46] You wanna pass the mic over?
+[01:03:49] So Pharaoh, God hardening Pharaoh's heart is what he's attacking.
+[01:03:56] If there's other examples of God exerting that hardening people's heart, that would be an attempt on...
+[01:04:04] So maybe, I could see your concern more if the text led by saying, God's hardening Pharaoh's heart.
+[01:04:12] The text leads with God saying, I know he's not going to let the people go, and then Pharaoh hardens his heart, Pharaoh hardens his heart, Pharaoh hardens his heart, it feeds with Pharaoh's own choice before there's any mention of God hardens Pharaoh's heart.
+[01:04:25] Once again, regardless if I chose to be in this position, anything holding me down in that position period from an external force is limiting my own ability.
+[01:04:36] Yeah, so maybe we should talk more after because I'm not sure if I'm feeling the force of your objection the way that you want to express it.
+[01:04:46] Yeah, let's talk more.
+[01:04:47] I think there's something there.
+[01:04:48] I want to unpack it with you.
+[01:04:51] Let's get more questions in.
+[01:04:54] Okay, I'm going to try to use my little English I have.
+[01:04:59] So Jeremiah says, for I know the plans I have for you, right?
+[01:05:02] Yes.
+[01:05:03] Plans to prosper you.
+[01:05:05] Yeah.
+[01:05:05] Yeah.
+[01:05:06] So that 1 day somebody told me, yeah, I don't like the way that church teaches that because it doesn't give you free will.
+[01:05:17] It's like God already knows what's going to happen to your life.
+[01:05:21] And he already has a plan for you.
+[01:05:23] So my question is, because he's- I think this is where foreknowledge helps so much.
+[01:05:27] God makes a plan for your life, taking into account your free will choices.
+[01:05:32] God can look ahead into your life and see how would you choose.
+[01:05:37] And within the parameters of your own choice, God says, how can I bring about maximum blessing while honoring your choice?
+[01:05:45] That's exactly my question.
+[01:05:46] So my question was, so I know that my choices, well, some of them can be like good and better, you know, like not like wrong and bad, like good and better.
+[01:05:57] Does he adjust like when I choose or like way before I was born?
+[01:06:03] Like he already knew.
+[01:06:04] Before, before, but he looked into and see what choices you would make, right?
+[01:06:07] So you can think of it as like playing out live, but from eternity, God has known all of his works.
+[01:06:12] He's known.
+[01:06:13] So it's like God has draft A.
+[01:06:16] And if you make all these great choices, your life is going to be beautiful.
+[01:06:19] But God knows, okay, there's going to be...
+[01:06:21] And so there's draft B and draft C and draft...
+[01:06:23] You know, maybe there's a thousand drafts by the time we get to how that actually plays out in your life.
+[01:06:28] God knows that from eternity past.
+[01:06:30] So he's making his plan, accommodating, taking into account your freedom.
+[01:06:35] Thank you.
+[01:06:36] Okay, maybe we do 1 last question over here, but then I want to make sure we honor the other programs taking place, so we'll cut it off with this last question.
+[01:06:45] Okay, 2 last questions.
+[01:06:48] I didn't have a question.
+[01:06:49] I was kind of touching on an answer to their question.
+[01:06:56] I suppose I see the language of that verse where the Lord hardened Pharaoh's heart as just the presence of God hardened his heart.
+[01:07:07] He was prideful to the fact that the Lord was moving through Moses.
+[01:07:13] And Moses mentioned that God said, let my people go.
+[01:07:16] And so he was prideful and didn't want to.
+[01:07:19] So with God doing all these miraculous things, rather than having a softening influence on Pharaoh, it had a hardening influence on Pharaoh.
+[01:07:27] Maybe, but I think God is also free, right?
+[01:07:31] Let's not insist on our freedom so much that we deny God's freedom.
+[01:07:35] And so when Pharaoh says, I am not going to listen to you, God.
+[01:07:38] I'm going to rebel.
+[01:07:38] I'm going to harden my heart.
+[01:07:40] Then God's free to say, OK, then we're going to go with this.
+[01:07:45] We're going to let it loose.
+[01:07:46] We're going to, you know, God is free to act too.
+[01:07:49] And so scripture teaches that we are free, but let's not make ourselves into such gods that we say, no God, you cannot do anything in the world.
+[01:07:58] Right?
+[01:07:58] Like, you can't touch my life.
+[01:08:00] God can step in in some pretty major ways.
+[01:08:03] Yeah.
+[01:08:03] I think a fascinating component in this discussion is the power of prayer in the context of God's foreknowledge and will.
+[01:08:10] Like, Isaiah clearly told Hezekiah point blank, you're going to die.
+[01:08:16] Yeah.
+[01:08:16] And he said, he could have just said, well, it's God's will that I'm going to die.
+[01:08:20] But he prayed and put it before God and God said, OK.
+[01:08:25] I mean, God knew he was going to give him 15 more years.
+[01:08:27] Right.
+[01:08:28] Yes.
+[01:08:28] But he also is sometimes the prophet, even the prophets.
+[01:08:32] You have an interaction Moses that's similar where God's like, let's just give up on Israel, right?
+[01:08:37] And we can do it with you offspring, Moses.
+[01:08:39] And then Moses intercedes.
+[01:08:41] And it's not that God didn't know this was going to happen, but It seems like these kinds of exchanges is God's knowing, like, I'm going to state this to evoke this reaction from you, and something's gonna come out of this, right?
+[01:08:53] Like, Moses gets to now act this role of intercessor, a beautiful preview of Christ, right?
+[01:08:58] That we wouldn't have had otherwise.
+[01:09:00] And so I think when you have these interactions between divinity and humanity, when God comes to the garden, where are you?
+[01:09:06] It's not that he didn't know.
+[01:09:07] So when God asks a question, it's not because he doesn't know what's going to happen.
+[01:09:10] Or when God says something, he doesn't know what, it's not that he doesn't know what's going to happen next, but he's setting up a chain of events.
+[01:09:15] We have a millennium to look back and see how God did this.
+[01:09:19] Okay, we're out of time.
+[01:09:20] Do you mind if we just close?
+[01:09:21] And I was talking to you guys individually, we can talk more, but I want to honor the other programs taking place.
+[01:09:25] So let's end the Q&A there.
+[01:09:26] I'll shut down the recording.
+[01:09:29] And this afternoon, If you want to, our last session will be on living forever.
+[01:09:34] Are we going to get bored living forever?
+[01:09:36] And the problem of will sin arise a second time?
+[01:09:38] All these other questions about eternity we'll be hitting this afternoon.
+[01:09:41] I'll see some of you later this day.
+[01:09:44] This media was produced by Audioverse for GYC, Generation Youth Christ.
+[01:09:50] If you would like to learn more about GYC, please visit gycweb.org.
+[01:09:56] Or if you would like to listen to more sermons, download the free AudioVerse app or visit audioverse.org.
+[01:10:15] You

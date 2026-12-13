@@ -1,0 +1,641 @@
+[00:00:15] Alan Reinach: Welcome back to just Liberty, where Liberty and Justice meet.
+[00:00:20] Sometimes Justice and Liberty meet, I'm, I'm not quite sure.
+[00:00:23] I'm Alan Ronak, president of the Church State Council, and here with me is
+[00:00:28] Betina Kraus, the amazing editor of Liberty Magazine, the best and oldest
+[00:00:35] magazine devoted to religious liberty.
+[00:00:38] We are trying to take back religious liberty from the political extremes.
+[00:00:43] Today we have a guest talking about one of three religion cases, uh, before
+[00:00:50] the Supreme Court, a case involving a, uh, potentially a Catholic charter
+[00:00:57] school in the state of Oklahoma.
+[00:01:01] And this would be the first, if it's approved, the first religious
+[00:01:05] charter school ever, uh, to be funded here in the United States.
+[00:01:09] So, Betina, why don't you introduce our guest.
+[00:01:13] Bettina Krause: I'm delighted that we have with us today attorney Todd
+[00:01:15] McFarland, who is Deputy General Counsel for the General Conference
+[00:01:19] of Seventh Day Adventist and who is, and this is his most important role.
+[00:01:25] He is the legal advisor for Liberty Magazine.
+[00:01:28] I'm sure, Todd, that that comes right up the top of your cv.
+[00:01:32] Right?
+[00:01:33] Todd McFarland: It is one of my more cherished roles.
+[00:01:35] That is true.
+[00:01:36] Bettina Krause: Thank you.
+[00:01:37] I appreciate that.
+[00:01:39] Well, we are here to talk about a case, which is very much in the news at present.
+[00:01:44] It's about a charter school in Oklahoma that is, um, a
+[00:01:49] Roman Catholic charter school.
+[00:01:52] Um, Todd, why don't you start us out by setting up the case?
+[00:01:57] What, what are we talking about here when we talk about St. Isador Roman
+[00:02:01] Catholic Charter School in Oklahoma?
+[00:02:04] Todd McFarland: Sure.
+[00:02:04] So, uh, Santa Isador and the Educational Association as Associ, uh,
+[00:02:08] with it applied to become a charter school in the state of Oklahoma.
+[00:02:13] Uh, Oklahoma, like a lot of states, has a program by which private organizations,
+[00:02:18] uh, can apply to become, uh, and provide, uh, schooling, uh, is is part of the
+[00:02:25] educational system that the state runs.
+[00:02:28] Uh, so applied for it.
+[00:02:30] It met all the academic criteria, uh, but it was, and is a religiously
+[00:02:35] affiliated institution and not just religiously affiliated name,
+[00:02:38] but religiously affiliated in, its, in what it's going to do.
+[00:02:42] And it's, it's, uh, it wants to indoctrinate Catholic beliefs into
+[00:02:47] the, uh, into the students and otherwise be a religious school.
+[00:02:51] And so on that basis, it was denied, uh, a charter school.
+[00:02:55] Uh, grant, um, or, you know, license and therefore it brought a suit
+[00:03:01] claiming the state of Oklahoma.
+[00:03:02] I discriminated against it, uh, because it turned it down because
+[00:03:05] of its religious nature, and I don't think there's any question.
+[00:03:08] That's why it was turned down.
+[00:03:10] So there isn't really an issue here of, oh, well you didn't have the right
+[00:03:12] number of teachers, or you didn't have X, Y, or ZI should also say this
+[00:03:16] was going to be a virtual school.
+[00:03:18] Alan Reinach: Well, I find that part of it very curious.
+[00:03:21] Because some years ago, uh, when the issue of vouchers was before the Supreme
+[00:03:27] Court and the court still cared about the distinction between pervasively
+[00:03:32] sectarian schools and schools that were not so religious, uh, I had submitted
+[00:03:39] a brief and pointed out that, um.
+[00:03:42] The way that faith is transmitted in religious schools is not just by teaching
+[00:03:47] the beliefs, but it's in the community.
+[00:03:50] It's kind of, you know, in the air that you breathe as part
+[00:03:53] of a, a, a faith community.
+[00:03:56] Uh, court didn't care, uh, but, um, the idea that you would have a Catholic
+[00:04:02] school that would want to be teaching.
+[00:04:07] Um, I, I think you, you know, remotely, you certainly lose that
+[00:04:11] element of community, hard to create that same sense of community.
+[00:04:15] I. In that way.
+[00:04:16] Right.
+[00:04:17] Todd McFarland: Well, again, I, I, I don't think it's for the US Supreme
+[00:04:19] Court to decide, you know, make that kind of determination, right?
+[00:04:22] Like that is for them to do, they felt like they could deliver that.
+[00:04:25] There's a lot of Christian, you know, online schools out
+[00:04:28] there and virtual schools.
+[00:04:30] There's also brick and mortar schools.
+[00:04:32] There are pluses and minuses to both.
+[00:04:34] But, you know, I, I, you know, I. Again, I don't think that's a legal
+[00:04:38] issue before the court, nor do I think it's one that courts should delve into
+[00:04:42] whether or not, well, you say you want to have a religious community, but is
+[00:04:45] this really the right way to do that?
+[00:04:47] I think that's absolutely religious institution to decide.
+[00:04:50] No, fair enough.
+[00:04:51] And, and
+[00:04:51] Bettina Krause: so the.
+[00:04:52] And, and the issue really that is capturing most attention,
+[00:04:57] especially in the media, is the issue of state funding for, or the
+[00:05:01] religious mission of the school.
+[00:05:03] Um, you know, there is a long, decades long tradition or understanding
+[00:05:09] that the establishment clause would preclude that type of funding that
+[00:05:14] has been changing over recent years.
+[00:05:17] Um, Todd.
+[00:05:20] Help us understand, um, the specific legal issues that are presented to the Supreme
+[00:05:27] Court with this case now, and also maybe talk about the Oklahoma State Supreme
+[00:05:33] Court's, uh, uh, decision in this case.
+[00:05:36] Todd McFarland: Sure.
+[00:05:36] So Oklahoma's, uh, the Supreme Court decided that this violated
+[00:05:41] both the Oklahoma, well, primarily the Oklahoma Constitution.
+[00:05:45] And Oklahoma Constitution has a, as a provision, uh, that says that no
+[00:05:50] money, no government money can go to essentially a religious organization.
+[00:05:55] And they said this violated that.
+[00:05:57] They also said that this was a public school, uh.
+[00:06:00] And we're gonna talk about this, uh, in more in depth, I think, but that
+[00:06:04] this was essentially a state actor.
+[00:06:06] And so they said, listen, our, our constitution prohibits this.
+[00:06:10] Um, and also it would violate the US Constitution, and they
+[00:06:15] presided to some other provisions in the Oklahoma State law.
+[00:06:19] At the Supreme Court though, none of that really matters, right?
+[00:06:22] Uh, it's not that it is it, it's not that it's irrelevant, but a
+[00:06:26] state can't call something, uh, and just be that, be the end of it.
+[00:06:30] In other words, you need to be able to look behind it and see if
+[00:06:32] that really is what's going on.
+[00:06:34] And that's what the plaintiffs in this case are challenging.
+[00:06:37] They're saying, listen, well, first of all, they're saying that the Oklahoma
+[00:06:39] constitutional provision is itself unconstitutional, or the US across it.
+[00:06:44] So despite the, uh, the Oklahoma Supreme Court's protestations to
+[00:06:48] otherwise, they're claiming this is something called a blame amendment
+[00:06:51] or a baby blame amendment, which was this amendment that was an early 20th
+[00:06:55] century that was very anti-Catholic.
+[00:06:58] The Oklahoma Supreme Court distinguished that, you know, and instead it's not.
+[00:07:02] But again, that's what the plan of care claiming and it does have.
+[00:07:05] Very broad restriction on religious organizations doing government funding.
+[00:07:10] Um, so what the US Supreme Court will be looking at in the two riches it's
+[00:07:14] gonna be asking is, first of all, and this is a term of art, is this charter
+[00:07:19] school, uh, going to be a state actor?
+[00:07:22] Uh, and if it answers that in the affirmative, then it
+[00:07:25] really is the end of the case.
+[00:07:27] This case, I believe, I feel like it had been mist portrayed in the media.
+[00:07:32] As far as what the issue is, everyone's like, oh, this is the, you know,
+[00:07:35] this is an Establ MCC clause case, and this is about the MCC clause.
+[00:07:39] The Supreme Court rules in favor of the school, but there's no question that if
+[00:07:45] this school were a public school, like the state of Oklahoma says it is, or says,
+[00:07:49] say the Oklahoma Supreme Court says it is, then it violates the establishment clause.
+[00:07:53] So there really is no.
+[00:07:56] Establishment clause per se, jurisprudence to be made here.
+[00:07:59] Where the establishment clause does get involved more is in
+[00:08:03] this, if it is not a state act.
+[00:08:04] Then the second question is, is well, can the state of Oklahoma distinguish
+[00:08:09] between religious and non-religious schools and, and who it gives the
+[00:08:14] benefits to, and what the plaintiffs in this case are making argument.
+[00:08:17] There was a similar case, I shouldn't say similar.
+[00:08:20] There was a, a case a couple of years ago called Carson versus Macon.
+[00:08:23] In that particular case, the state of Maine, because it's a rural state, because
+[00:08:28] it doesn't have public schools everywhere, said, listen, for certain parts of the
+[00:08:31] state, it is easier and cheaper for us to just pay the full tuition for a
+[00:08:37] student to go to any private school that they cho choose, and we'll pay that.
+[00:08:41] Uh, but that's any private school they choose except if it's a religious school.
+[00:08:46] So you could be a secular school.
+[00:08:48] And so it was a clear distinction there between the two.
+[00:08:51] And the US Supreme Court said that's discrimination.
+[00:08:54] And so there's follow-up litigation related to that based on what
+[00:08:57] the state of Maine did later.
+[00:08:58] But then that is the second question is, well, can the state still
+[00:09:02] discriminate against religious, educational institutions?
+[00:09:06] Um, even if.
+[00:09:07] They would constitutionally be allowed to do this.
+[00:09:10] So those are the, those are the two issues before the court.
+[00:09:13] Alan Reinach: So let me kind of back up to perhaps a, a basic question here.
+[00:09:19] Who gets to decide whether the school is a state actor or not?
+[00:09:25] It sounds like the Oklahoma Supreme Court said, you know, under our system
+[00:09:30] of education and how we do things.
+[00:09:33] This is a state actor and it can't be religious.
+[00:09:36] The state gets to decide, you know, who gets to act on behalf
+[00:09:40] of the state as a public school.
+[00:09:42] So
+[00:09:43] Todd McFarland: yeah, so that is a federal question.
+[00:09:45] It is a federal constitutional question, state doctrine, doctrine, which.
+[00:09:50] By the way, implicates a whole range of things, right?
+[00:09:53] Like if you're a state actor, that just brings in a whole lot of case law and
+[00:09:58] a whole lot of, uh, responsibilities.
+[00:10:00] Uh, and the whole weight of the constitution restricts you, et cetera.
+[00:10:05] And that is, it is not, it is absolutely not a state question.
+[00:10:09] It is a federal question.
+[00:10:10] And back in the, in the days.
+[00:10:12] We absolutely, you know, we're okay with that.
+[00:10:15] So, for instance, I'll take an example of, uh, the Alabama High
+[00:10:18] School Athletic Association n Entity I've sued before, like it is, it
+[00:10:22] is in one sense a private entity.
+[00:10:25] So in other words, the employees there are not, are not, uh, state employees.
+[00:10:30] It is not funded directly by the state.
+[00:10:33] The state legislature, the state governor, uh, does not determine,
+[00:10:36] you know, what it does, but.
+[00:10:38] It was found to be a state actor.
+[00:10:40] Oh, back in the civil rights area, when they wouldn't let
+[00:10:42] any of the black schools in.
+[00:10:44] No one complained then.
+[00:10:45] No one said then, oh, the state of Alabama gets to decide who's a state actor.
+[00:10:49] No, no, it is and always has been a federal question.
+[00:10:52] And I would say on this particular point, even the defendant's, right?
+[00:10:57] The, the, the, the, the school and A CLU and those that are representing
+[00:11:00] them, they don't disagree with that.
+[00:11:02] They know that whether or not you're a. State Act or not, has to be
+[00:11:05] something that the feds will decide.
+[00:11:07] You have to be able to look behind what the state says.
+[00:11:10] It's so, it's again, the state of Oklahoma and the Oklahoma courts get to decide
+[00:11:15] that through their system, but ultimately they, you know, we are the Supreme Court.
+[00:11:19] US Supreme Court is the one that decides that.
+[00:11:22] Alan Reinach: And, and if you would just expand for a minute on kind of the
+[00:11:26] broader significance of why it matters.
+[00:11:29] I mean, one thing that.
+[00:11:30] You know, you're bringing to mind for me is if you're a state actor,
+[00:11:35] then you can't violate people's freedom of speech, for example,
+[00:11:39] Todd McFarland: right?
+[00:11:40] Yeah.
+[00:11:40] You can't violate the freedom of speech.
+[00:11:42] You can't violate the religious rights.
+[00:11:44] You, you, you're subject to 1983, this law that gives you
+[00:11:47] liability, all of the provisions of US Constitution apply to you.
+[00:11:52] And on one hand, you know.
+[00:11:54] You talk about if you, you know, for a private organization, you actually do
+[00:11:58] want to be able to quote, violate people's religious belief or religious beliefs.
+[00:12:02] You wanna be able to violate their speech rights.
+[00:12:04] It's not that you're violating 'em, they just don't have it in that context.
+[00:12:07] Right.
+[00:12:08] The restrictions that are on the federal government when it comes to religion
+[00:12:11] and speech, if that applied the private organizations, it would destroy them.
+[00:12:15] Right?
+[00:12:15] I mean, a, a, a, a, a religious organization by its nature has to
+[00:12:19] discriminate on the basis of religion.
+[00:12:21] I mean.
+[00:12:21] Catholic Church has to hire Catholic priests.
+[00:12:24] You know, the Adventist church has to hire Adventist pastors, et cetera.
+[00:12:28] And even on speech rights, you know, an organization has the right to say what
+[00:12:32] we're gonna talk about and what we're not.
+[00:12:34] And so, you know, importing those into a private organization, and
+[00:12:38] this is one of the concerns that I have, it really destroys that
+[00:12:42] organization's private character.
+[00:12:44] In fact, it makes it really into a public entity.
+[00:12:49] Bettina Krause: I wanna change tack just slightly and we'll come back to this case.
+[00:12:53] Um, again, but Todd, can you explain to us, um, the Seventh Day Adventist
+[00:12:59] church's stance on, um, issues of separation of church and state and
+[00:13:05] how we have interacted in, um, some of these legal cases in the past, um,
+[00:13:12] especially at the Supreme Court level.
+[00:13:15] I sort of wanna understand, um, from a legal perspective how the
+[00:13:19] Adventist Church tends to frame issues of the state funding,
+[00:13:25] religion and religious enterprises.
+[00:13:28] Todd McFarland: Well, so there's about five different questions in
+[00:13:31] there, but sir, let me talk about the, you know, the establishment
+[00:13:34] clause and the free exercise.
+[00:13:35] So the church has historically and continues to advocate for a stronger
+[00:13:40] separation between government and, and PRI and, and religion.
+[00:13:45] And that is a stance that we have, have had since our founding,
+[00:13:48] since, you know, the 1860s and well into the early 20th century.
+[00:13:52] And we continue to have.
+[00:13:53] The challenge has become in a modern era, what does that mean?
+[00:13:58] What does that look like?
+[00:13:59] So for instance, we started healthcare systems and hospitals, you know, well
+[00:14:04] before the 1960s of Medicare and Medicaid.
+[00:14:08] But when the federal government got into the healthcare business and
+[00:14:11] now dominates that with billions of.
+[00:14:13] Tens of billions of dollars each year.
+[00:14:15] You cannot run a hospital system and not interact with federal
+[00:14:20] Medicare and Medicaid programs.
+[00:14:22] Right.
+[00:14:22] So, yes, back when we founded our hospitals, you know, the
+[00:14:25] idea of the government getting involved with the Anthem.
+[00:14:27] Now if you wanna run a healthcare system, you know, you can have a full
+[00:14:31] separation between the government and there because, you know, you
+[00:14:34] just can't run it without, you know, having Medicare and Medicaid patients.
+[00:14:37] Same thing with higher education.
+[00:14:39] Our higher educational institution started well before federal student
+[00:14:43] loans, well before accreditation, before those, now you have those programs
+[00:14:47] and because the federal government has come in with its financing to
+[00:14:50] to be in the space to be recognized.
+[00:14:54] You have to, uh, you have to interact with the federal government in some way.
+[00:14:58] You also see the federal government regulating entities a lot more than they
+[00:15:03] were, you know, back when we were founded.
+[00:15:04] It's everything from Fair Labor Standards Act, the Occupational
+[00:15:07] Safety and Health to, you know, fire codes and all that kind of stuff.
+[00:15:12] Generally speaking, and I do mean very generally.
+[00:15:15] Those may or may not, uh, implicate, you know, a religious belief, but
+[00:15:20] they've certainly been misused by, uh, by government, uh, to restrict
+[00:15:24] religious, you know, religious practice.
+[00:15:26] And they can certainly have a negative effect there.
+[00:15:29] So we do believe in a strong separation.
+[00:15:32] The separation that existed when we were founded just as not possible
+[00:15:36] in a modern era, just because of the expansion of government and the
+[00:15:40] different parts of those in our lives.
+[00:15:42] Uh, there's also the other side, you know, it seems like both sides only
+[00:15:45] wanna talk about one half of the First Amendment or the religion clause of
+[00:15:48] the First Amendment, either the free exercise of the establishment clause,
+[00:15:51] and you saw a time period of the Supreme Court, especially back in the 1970s.
+[00:15:56] You know, everything was an establishment cause violation, but yet there was
+[00:16:00] never a free exercise violation.
+[00:16:02] Nowadays we do see more free exercise violations and establishment cause
+[00:16:06] violations and, you know, different sets of people, uh, are now upset about that.
+[00:16:11] The Adventist Church has tried to have a middle approach that balances the two of
+[00:16:16] those, but that can be difficult depending on the situation you're talking about.
+[00:16:21] Alan Reinach: Well, my primary rule of thumb is that both clauses work
+[00:16:24] together to protect religious freedom.
+[00:16:27] And if you are somehow, uh, analyzing them to be in conflict, uh, you're
+[00:16:32] probably on the wrong track.
+[00:16:37] My basic overarching philosophy here,
+[00:16:41] Bettina Krause: I think you should, um, let the Supreme Court know maybe
+[00:16:44] that would help them in their decision.
+[00:16:46] Well, you know, I
+[00:16:46] Alan Reinach: can't anymore, Todd, only Todd can't.
+[00:16:49] Todd McFarland: No, no, no, no, no.
+[00:16:50] I talk first of all, and maybe we should talk about the structure
+[00:16:53] that we have on this, right?
+[00:16:55] And so the structure of the church has, is there is, you know, officer General
+[00:16:58] Counsel does take the lead in what we're gonna say before the US Supreme Court
+[00:17:01] and other, you know, amicus briefs.
+[00:17:04] And I'll explain what that is in the second.
+[00:17:06] But there's a whole committee, you know, uh, chaired by vice presidents
+[00:17:10] from the GC and the NAD, uh, with representation that looks at these issues
+[00:17:14] and considers them, I would also say the Amicus Committee, generally speaking.
+[00:17:18] It's simply making administrative decisions to sign on briefs on well
+[00:17:22] established church principles that we've had, uh, here and isn't really,
+[00:17:27] you know, the vast majority of the cases were not cutting new ground.
+[00:17:31] Right.
+[00:17:32] Um, but yeah, there are times that come up and, you know, I think Carson versus
+[00:17:36] Macon is a perfect example of that, right?
+[00:17:39] Like.
+[00:17:40] You know, the government has decided to pay people's tuition to a private
+[00:17:43] school, so there is no public school for them to send them to.
+[00:17:47] So then parents are said, well, I can either send them to a secular
+[00:17:50] school, essentially, but why should I, why should I not be able to choose
+[00:17:54] to send them to a religious school if that's what the parents want?
+[00:17:58] If the government's already decided they're gonna pay for private
+[00:18:01] schooling, then should they be able to discriminate against, um,
+[00:18:05] against religious institutions?
+[00:18:06] And parents do have the right to raise their kids.
+[00:18:09] They also have a constitutional right to send their kids to
+[00:18:12] the school of their choice.
+[00:18:13] What they don't normally have is the right to make the government pay for it.
+[00:18:17] But when the government does decide to pay for, it does, the government
+[00:18:21] does get to decide to discriminate against, you know, a religious school.
+[00:18:24] And Supreme Court said, no, it doesn't.
+[00:18:27] But there were a lot, you know, the same people who are opposing, you know, saying
+[00:18:31] Isador becoming a charter school, who felt that, uh, the government should be
+[00:18:35] able to, to exclude religious schools.
+[00:18:38] Alan Reinach: So what, let me go here, Todd.
+[00:18:41] One of the basic principles of our Adventist church's policy on
+[00:18:46] these issues has been, uh, that we should not become dependent.
+[00:18:51] On government funding income streams.
+[00:18:54] So let's take a look at, for example, this Oklahoma Rowan Catholic Charter School.
+[00:19:00] Right now, if it's approved, it's operating in what we would call
+[00:19:04] a red state environment that is sympathetic to the traditional
+[00:19:10] values of a Catholic school.
+[00:19:12] But what would happen in a few years if, uh, the politics and
+[00:19:17] the culture in Oklahoma shifted and it became a blue state?
+[00:19:22] And it became much more friendly, say to, uh, LGBT interests and, and, and concerns.
+[00:19:29] And it began to mandate as in, in its curriculum, uh, curriculum like the one
+[00:19:35] at issue in Montgomery County, Maryland that is very, um, you know, supportive
+[00:19:42] of L-G-B-T-Q values and very uh.
+[00:19:47] If not outright hostile.
+[00:19:49] Certainly not inclusive of people of faith.
+[00:19:53] You know what, what happens when, uh, you have a school that's getting money
+[00:20:00] and yet the, the state insists on, you know, we have certain curriculum
+[00:20:05] guidelines and curriculum values that we insist every school getting
+[00:20:09] money should, um, uh, should follow.
+[00:20:14] Todd McFarland: Well, I think that's part of the challenge.
+[00:20:15] And that also intersects with the litigation that's going on in
+[00:20:18] Maine post Carson versus Macon.
+[00:20:20] Right?
+[00:20:20] And that is, what kind of strings can you put on there?
+[00:20:24] And you know, no one really debates the, that they can set, you know, what I would
+[00:20:28] call true educational curriculums, right?
+[00:20:30] Like you gotta teach a math course, you gotta teach a history course,
+[00:20:33] you gotta teach English, you gotta teach social studies, you gotta
+[00:20:36] teach whatever, you know, and you've gotta meet these certain, you know.
+[00:20:40] Uh, you know, educational requirements where it becomes a problem is exactly
+[00:20:45] what you're talking about on the areas.
+[00:20:47] When you go beyond that and you try going into ideological issues.
+[00:20:51] And try to enforce that.
+[00:20:52] And I would say what the plaintiffs here would say, uh, is that
+[00:20:56] the government can't do that.
+[00:20:58] It has to allow these religious institutions to be religious.
+[00:21:01] They can insist that they cover certain, you know, certain subjects
+[00:21:04] and meet and certain testing criteria.
+[00:21:06] But the actual content of it, uh, is up to, is up to them.
+[00:21:10] And quite frankly, that's.
+[00:21:12] Really what we already still have, right?
+[00:21:14] Like even the, you know, the private schools that received no
+[00:21:17] government funding, they're still not free of government interference.
+[00:21:20] Like you still have to register, you still have to get some form of accreditation.
+[00:21:24] You still have to get some kind of licensing.
+[00:21:26] And so it's not like the state of Oklahoma or any state is gonna completely get out
+[00:21:30] of telling a religious school what to do, even if it gives it zero funding.
+[00:21:35] In fact, to some extent, and we've seen this in other Supreme Court
+[00:21:39] cases, the funding issue is a misnomer.
+[00:21:42] Because you know what?
+[00:21:43] If the state of Oklahoma decides, or Montgomery County, Maryland says, you
+[00:21:47] know what, we're just gonna directly impose this curriculum requirement on
+[00:21:50] LGBT issues like MO on all schools.
+[00:21:54] Uh, forget the funding issue.
+[00:21:55] If you're gonna teach here, just like you've gotta teach two plus two
+[00:21:58] equals four, you've gotta teach that.
+[00:22:00] A same sex marriage is an equal expression of love as a heterosexual
+[00:22:05] marriage and is equivalent in all ways.
+[00:22:07] And, you know, and.
+[00:22:10] You know, I would hope the Supreme Court would say that they can't put
+[00:22:13] that requirement in, but the arguments that are being made in saying there's
+[00:22:16] a Dora, and you know, in that charter school would generally speaking, allow
+[00:22:21] the government to do that because what the Supreme Court has said repeatedly is.
+[00:22:24] The difference between what the court can make as a funding condition and what
+[00:22:29] the, what the, what the state can make as a funding condition and what can they
+[00:22:32] can directly require is very narrow.
+[00:22:35] So in other words, if they can do as a funding condition, they can
+[00:22:37] probably just require directly.
+[00:22:41] Bettina Krause: Now there's gonna be a lot of people listening to this podcast,
+[00:22:43] Todd, who don't hold law degrees.
+[00:22:46] Surprise, surprise.
+[00:22:47] Todd McFarland: Yeah.
+[00:22:47] Bettina Krause: Um, they, those
+[00:22:48] Todd McFarland: lucky souls.
+[00:22:50] I think everyone on this call has a law degree.
+[00:22:54] Bettina Krause: They're, they're more pure than than us.
+[00:22:56] Todd McFarland: Yes.
+[00:22:56] Is
+[00:22:57] Alan Reinach: it a degree or a penalty?
+[00:22:59] Yes.
+[00:23:01] Bettina Krause: You know, and one of the issues that we're talking
+[00:23:03] about, that they're just complex.
+[00:23:04] They're complex whether you hold a law degree or not.
+[00:23:07] Yeah.
+[00:23:07] Um, and so I wanna sort of back up to like the 10,000 foot level again.
+[00:23:13] Mm-hmm.
+[00:23:13] And, and go back to this case, um, that we're talking about.
+[00:23:18] The fact that the Adventist Church, which has for, you know, more,
+[00:23:21] more than 150 years stood for this principle of meaningful, however,
+[00:23:25] that looks within the, the current context, but meaningful church state
+[00:23:30] separation for a variety of reasons.
+[00:23:33] Um, we've stood for that principle, the fact that we have not engaged
+[00:23:38] in this particular, uh, case.
+[00:23:41] What are we saying with that?
+[00:23:43] Is that, is that an expression of support for the idea of a fully
+[00:23:47] state funded Roman Catholic school?
+[00:23:49] Todd McFarland: So, no, it, it, isn't it a statement that the establishment clause
+[00:23:53] for the most part is not on the agenda?
+[00:23:56] And the reason I say that is, is that if the school is a state actor, then
+[00:24:01] it violates the establishment clause.
+[00:24:03] If the petitioners, in this case, if St. Isadora was arguing, oh no, we're a
+[00:24:07] state actor, but this doesn't violate the establishment clause, first of all, it
+[00:24:11] would be a pretty over the top argument.
+[00:24:13] Even that would, no matter who's on the Supreme Court.
+[00:24:15] And second, we would, I, I mean, again, I'm not the committee, but
+[00:24:19] we would almost certainly, uh, file a brief that says, no, no, no, no.
+[00:24:23] If this is a state actor, but.
+[00:24:26] Where the question becomes is just because the government gives an
+[00:24:29] entity money to conduct a service, doesn't make them a state actor.
+[00:24:34] And we see this in a whole lot of situations, right?
+[00:24:37] So for instance, you know, before U-S-C-I-D got shut down or had the
+[00:24:42] government would give grants to all kinds of religious organizations to conduct
+[00:24:45] their service, you know, conduct their business, but they were not state actors.
+[00:24:48] They were Adventist, you know, employees.
+[00:24:50] They employed Seventh Day Adventist in their headquarters.
+[00:24:53] They did a whole lot of things.
+[00:24:55] If they were a government actor, they couldn't do same thing.
+[00:24:58] Alan made reference to vouchers before, right?
+[00:25:00] We talk about direct versus indirect aid, but you know, religious schools
+[00:25:05] have been getting money from the government in a whole host of ways for
+[00:25:09] a very long time, and we haven't said that violates the establishment clause.
+[00:25:13] So for instance, farm right?
+[00:25:15] Free and reduced meals.
+[00:25:16] So the government, you know, has an interest in paying, you know, for
+[00:25:19] kids who, who, who you know, who, who, who come from, you know, low income
+[00:25:23] households and paying for meals.
+[00:25:25] Would it violate the establishment clause for them to pay for that
+[00:25:28] meal in a, you know, in a religious school as opposed to a public school?
+[00:25:31] So there's all these different funding streams, I mean.
+[00:25:34] I went to one of our Adventist higher educational institutions,
+[00:25:37] Southern Adventist University.
+[00:25:39] I could not have done that given my parents' background and so forth,
+[00:25:43] economically, could not have done that except for federal, uh, student
+[00:25:47] loan and Pell Grant programs.
+[00:25:49] Um, and if, if I, if, if Adventist schools have been excluded from that,
+[00:25:53] I would've had to gone to, you know, a, a state higher educational institution.
+[00:25:57] So, um.
+[00:25:58] You know, now it is true that charter schools, this would be the first sort
+[00:26:03] of religious charter school nationwide.
+[00:26:05] Uh, but the reason, you know, that we did not weigh in on this directly was
+[00:26:10] because on the, on the establishment clause, the direct establishment clause,
+[00:26:14] the questions, is it a state actor?
+[00:26:16] Is it not a state actor?
+[00:26:17] Once you determine that, you determine most establishment clause questions.
+[00:26:21] Then the second question.
+[00:26:23] Joe I record.
+[00:26:23] And the second question about, well, can the state ban this even if it doesn't
+[00:26:28] violate the establishment clause?
+[00:26:30] I think that's a secondary issue, and we don't join every case.
+[00:26:33] Right.
+[00:26:34] Alan Reinach: All right, so there's two issues here.
+[00:26:36] You said if the court decides this is not a state actor.
+[00:26:42] Well, you said if it decides it is a state actor, then the establishment clause issue
+[00:26:47] is pretty obvious and, and you think, uh,
+[00:26:51] Todd McFarland: you know, no, I don't think the other side is agrees they lose.
+[00:26:55] Okay.
+[00:26:56] Alan Reinach: But the question is, what if the court says this is not a state actor?
+[00:27:01] Right.
+[00:27:02] Then isn't there plenty of wiggle room on both sides?
+[00:27:06] The court could go either way on that.
+[00:27:08] Todd McFarland: Well then the question becomes, if it isn't a state actor,
+[00:27:11] then can the state of Oklahoma choose to exclude religious organizations
+[00:27:16] under its, you know, program?
+[00:27:18] Even though funding, it wouldn't violate the establishment clause,
+[00:27:22] can they just simply underneath their own constitution prohibit doing this?
+[00:27:26] And that creates.
+[00:27:27] It creates a very challenging sort of discrimination problem, right?
+[00:27:32] Like we talked about in Carson versus Maine.
+[00:27:34] It, because if they can exclude this particular religious organization, uh,
+[00:27:38] from participating in the program, you know, can they, could they, could they
+[00:27:42] exclude, you know, Adventist community services if there is a, you know,
+[00:27:46] tornadoes in Oklahoma for coming in and setting up a warehouse and participating
+[00:27:49] in relief because it is in fact, you know, religious organization now.
+[00:27:54] There is a difference there in that a CS and and so forth, they do not
+[00:28:00] as part of providing the services.
+[00:28:03] You know, evangelize or intense, you know, like it's not a condition.
+[00:28:07] They, they serve everyone who needs help.
+[00:28:08] They don't make it a condition.
+[00:28:09] You'd be an administer, you know, here's your food and here's your Bible study.
+[00:28:13] Right.
+[00:28:14] But still where, you know, where would the power of the state of
+[00:28:17] Oklahoma or another state be?
+[00:28:19] And again, you know, not to put this in political terms, but there's a
+[00:28:22] lot of blue states that would like to kick out basically all the religious
+[00:28:26] organizations or force them to become essentially secular organizations,
+[00:28:30] but religious in name only.
+[00:28:33] Alan Reinach: So, I know time is fleeting, but I guess the follow
+[00:28:36] up is there's a lot of states that have these general prohibitions
+[00:28:41] on funding of religion and Right.
+[00:28:44] Some of those prohibitions are thought to have come from a very anti-Catholic era.
+[00:28:51] Um Yep.
+[00:28:52] Hence known as Blaine Amendments after Senator Blaine and, and his
+[00:28:57] efforts back in the latter part of.
+[00:29:01] Uh, the 18 hundreds, but not all of these were motivated by anti-Catholic bigotry.
+[00:29:09] Um, I don't know much about Oklahoma's provision, but, you know, let, uh, if
+[00:29:15] in fact I. It was simply, uh, motivated by views on separating church and
+[00:29:21] state rather than bigotry As such, why wouldn't it be okay for Oklahoma to
+[00:29:29] say, you know, this is our tradition of, uh, separating church and state and
+[00:29:35] respecting the independence of religious schools, that they're not gonna be state
+[00:29:40] funded and it's not discrimination.
+[00:29:43] Todd McFarland: Well, so first of all, it is, I mean, the word discrimination
+[00:29:47] is kind of a term of art that usually what people mean when they say
+[00:29:50] discrimination is unlawful or invidious or inappropriate discrimination, right?
+[00:29:55] Like you're always making distinctions and differences.
+[00:29:57] I. You know, that just becomes the question of how much using taxpayer
+[00:30:02] funded money, can you exclude certain groups from participating in a program
+[00:30:07] that's available to everyone else?
+[00:30:09] Because the problem is these secular institutions, these secular schools,
+[00:30:13] and not like, these are some, you know, religiously neutral place, right?
+[00:30:17] They're gonna be teaching values, they're gonna be teaching things that touch on.
+[00:30:21] Issues of religion and faith and morality.
+[00:30:24] We see that we've now referenced that three or four times
+[00:30:26] from a mood case, right?
+[00:30:28] Where, you know, Montgomery County, Maryland is by its own terms
+[00:30:32] trying to indoctrinate kids into its view of marriage and family.
+[00:30:36] And those are issues that religion has been talking about a whole lot longer
+[00:30:39] than Montgomery County's ever been around.
+[00:30:42] Or even the state of Maryland.
+[00:30:43] And so, you know, if these were sort of just neutral places where you came
+[00:30:49] in, you learned some math, you learn how to do calculus, you learn how to do
+[00:30:52] whatever, you know, and you went home.
+[00:30:55] But that's not what schools really have ever been about.
+[00:30:58] And it's certainly not what schools are about today.
+[00:31:00] So, you know, again, I wanna be clear, we didn't come in on either side of this.
+[00:31:04] Um, 'cause there are, I think, compelling arguments going both ways.
+[00:31:09] Um, and I. It is, you know, like you said, funding a religious school.
+[00:31:14] It does seem, you know, counterintuitive.
+[00:31:17] But the reality is we do it in a bunch of other ways already with voucher
+[00:31:21] programs and other state funding.
+[00:31:25] Bettina Krause: So this is gonna be, uh, a topic of conversation that we
+[00:31:28] pick up another time because clearly this issue is not gonna go away.
+[00:31:33] Um, I guess we're gonna get a decision, Todd, from the Supreme Court come June.
+[00:31:38] Todd McFarland: I predict it will be on, uh, June, the
+[00:31:42] calendar here on, uh, June 27th.
+[00:31:44] That's the last Friday or June 26th.
+[00:31:46] That's the end of the term.
+[00:31:47] And given when this is being argued, end of April, it will, in my view,
+[00:31:52] it will come down either the last day or one of the last two or three days.
+[00:31:56] Bettina Krause: And whatever the decision is, it's gonna give us a
+[00:31:58] lot of fodder for further discussion.
+[00:32:00] I
+[00:32:01] Todd McFarland: don't think you're gonna run out of things
+[00:32:02] to talk about on the podcast.
+[00:32:03] Well,
+[00:32:03] Alan Reinach: Todd, Todd, you're at law school, um, gave you something that
+[00:32:07] mine didn't, which is a crystal ball.
+[00:32:10] Todd McFarland: There you go.
+[00:32:11] No, I, what they did give me was a, uh, a calendar, uh, and the
+[00:32:16] fact that the Supreme Court, um, it's predictable in this way.
+[00:32:19] I mean, always, by the way, is the possibility it could continue
+[00:32:22] to the next term, but that would be extremely unlikely, right.
+[00:32:26] Bettina Krause: Okay.
+[00:32:26] Well thanks again Todd.
+[00:32:27] Really good to talk with you and I think, I hope that our listeners now have a
+[00:32:32] clearer grasp on some of the legal issues involved in what is gonna be, um, pretty
+[00:32:37] much a blockbuster case, I imagine.
+[00:32:40] Todd McFarland: Yep.
+[00:32:41] Bettina Krause: So Alan, you know what was running through my mind as we were talking
+[00:32:44] about this issue with Todd was that when Liberty magazine was first published, when
+[00:32:49] it first rolled off the presses in 1906, that one of the central issues that we
+[00:32:55] were talking about that we had an interest in was this issue of how far the state
+[00:33:01] should support religious enterprises.
+[00:33:04] And this issue of funding for religious enterprises was at the center.
+[00:33:08] Of that discussion.
+[00:33:10] Um, but what Todd's um, analysis of this case really drove home for me is
+[00:33:15] just how complex that issue has become.
+[00:33:18] It's become increasingly difficult to frame it in those very broad,
+[00:33:23] uh, black and white terms.
+[00:33:25] Which is not to say that the principle still doesn't stand and still shouldn't be
+[00:33:30] supported, but it just means that we need to get comfortable, I guess with nuance.
+[00:33:35] What do you think?
+[00:33:37] Alan Reinach: Well, I guess for me, you know, the notion that we don't fund
+[00:33:42] religion, that religion depends upon God and upon the commitment of its members.
+[00:33:48] Um, we've lost that.
+[00:33:51] Right?
+[00:33:51] Yeah.
+[00:33:52] Yes.
+[00:33:53] You know, I, I'll just say this, years ago when I was confronted by a colleague,
+[00:34:00] uh, who reported that, you know, our working class minority, um, families
+[00:34:07] could not afford religious school and their kids were not in church school,
+[00:34:12] and we had a discussion about tithing because what we found out was if.
+[00:34:21] Church members who, not just the ones on the books, but who were really committed
+[00:34:26] and regularly attending, if we would faithfully support our own church and
+[00:34:32] our own schools, even to the extent of, you know, what the Bible, you know what
+[00:34:39] we say, we believe in terms of tithing.
+[00:34:43] We could, we could provide a scholarship.
+[00:34:46] For every kid who wanted a religious education.
+[00:34:50] It's never been about money, it's always been about commitment.
+[00:34:55] And what's always been in the back of my mind are the corporate sponsorships in
+[00:35:01] the great cathedrals of Europe where ha you know, because, uh, religion has waned.
+[00:35:09] When it has had government support, when the government pays the salaries of the
+[00:35:15] clergy and it's post-Christian and, and I fear that, you know, we're, the embrace
+[00:35:23] of the state is the death of spirituality.
+[00:35:27] It's the death of the church, so
+[00:35:30] Bettina Krause: yeah.
+[00:35:31] As good old Ben Franklin.
+[00:35:33] Could it, you know, if bad religion, if religion is bad,
+[00:35:36] it needs government support.
+[00:35:38] If it's good, it'll stand on its own two legs.
+[00:35:40] That is a very loose paraphrase.
+[00:35:42] You may imagine it's
+[00:35:42] Alan Reinach: loose.
+[00:35:43] Uh, yeah.
+[00:35:44] Something about if God doesn't see fit to support it, then
+[00:35:46] maybe it's a bad religion.
+[00:35:48] Right?
+[00:35:49] Bettina Krause: Yeah, exactly.
+[00:35:51] Alan Reinach: Okay.
+[00:35:51] On that note.
+[00:35:53] Bettina Krause: On that note.
+[00:35:54] Until next time, this has been just Liberty and we are continuing on
+[00:36:00] our project to extract religion from the political extremes.
+[00:36:04] I'm Bettina Kraus with Alan Renick, and remember, eternal
+[00:36:08] vigilance is a price of liberty.

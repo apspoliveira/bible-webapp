@@ -1,0 +1,482 @@
+[00:00:00] All right, I'd like to welcome you This is the class on pests and disease, so if that's not where you want to be You might want to investigate, but we've got a lot to cover this morning in a short amount of time, so I'd like to get started.
+[00:00:17] My name is Bob Gregory, and I'm the owner and operator of Berea Gardens Agriculture Center where we do market farming and training and also have a seed bank.
+[00:00:28] I'll explain a little bit more in a couple of moments as we go along, but I'd like to start with a word of prayer this morning.
+[00:00:35] Father in heaven, I'm grateful for the liberty to assemble here with my brothers and sisters and to discuss this important topic of agriculture.
+[00:00:43] I pray that you'll be with us this morning, that you'll guide me in what I share and that you'll allow that your Holy Spirit would provide the information to each of these individuals that they need that will be helpful to them too.
+[00:00:56] In Jesus name I pray, amen.
+[00:01:01] A couple of folks were asking me, you know, since I'm talking about bugs, you know, do I really know what I'm talking about or is this just theory?
+[00:01:09] And the reality is that I've been at this, actively engaged in agriculture for over 50 years.
+[00:01:15] I served for a period of time as a managing large-scale monoculture agriculture out in the western states.
+[00:01:24] I'm originally from northern California, Butte County area.
+[00:01:28] Worked for a large seed co-op out there for a number of years.
+[00:01:31] Ended up getting a pest control advisor's license, and ended up taking extension courses at UC Davis and University of California, and became an agronomist, and worked for a variety of different enterprises out there on a very large scale and did lots and lots of pest and disease consulting, controlling, and the budgets that were involved were enormous and I'm glad to be free of all that now and to take all of those experiences and the exposures to the nasty stuff that I used to work with and walk away from that and be able to share with you some of the principles that I gleaned because of those purposes.
+[00:02:16] It's interesting I think to examine sometimes how the Lord prepares us for things.
+[00:02:21] And as I look upon my background or my history, even though it was so vastly different than what I'm doing today, those were important preparations for what I'm sharing with you today.
+[00:02:33] I want to talk first about plant disease.
+[00:02:35] Plant disease is something that we're all faced with, especially in the humid parts of the country, which is where we are in West Virginia.
+[00:02:44] And I think because we have people here from all over the place too, it's really important to recognize that we need to understand what plant disease is.
+[00:02:53] Because oftentimes people complain of what they think is a disease in their plants that's actually not a disease at all.
+[00:02:59] So We have to understand what plant disease is.
+[00:03:02] And the simplest definition of plant disease is any deviation from normal growth that is sufficiently pronounced and permanent to cause impaired quality or value.
+[00:03:13] Now, that can be a lot of different things.
+[00:03:15] But the first thing that we need to know is, according to that definition, is what is normal?
+[00:03:23] And frankly, that's a little more complicated than it may sound, because plants have the capacity to express what's called an ecotype.
+[00:03:33] And essentially the same plant grown in a slightly different environment can express itself very, very differently.
+[00:03:41] The slide here shows an example of 4 different ecotypes.
+[00:03:46] These plants are all normal.
+[00:03:47] It's the same plant, but it's normal, but under different growing conditions.
+[00:03:52] And, you know, an example that I can give you is if I took 1 of the tropical plants here from Florida up to where I live in West Virginia and stuck it in my backyard, it's probably not going to do very well.
+[00:04:02] And this is true even in micro environments and in small geographic areas.
+[00:04:09] So, you know, if you're growing a broccoli, for example, and you're looking at the picture on the seed catalog of the broccoli head that they're showing you, which is usually the ideal, and your broccoli doesn't quite measure up to that, you may think that you've got a problem, when you don't really have a problem at all.
+[00:04:28] Your plant is simply expressing the ecotype for the environment that it's in.
+[00:04:32] And this is 1 of the reasons why we have globalized agriculture today, because portions of the planet have been identified where the food crops that we grow grow most efficiently and most successfully.
+[00:04:47] If you go to the Salinas Valley of California, all you're going to see is some lettuce and strawberries these days.
+[00:04:53] And most of the lettuce that is consumed in the United States today comes from only 2 different growing regions.
+[00:05:00] That's because those 2 growing regions provide the best ecotype for the market.
+[00:05:05] So don't, you know, don't shame yourself for having a problem when you don't have a problem.
+[00:05:10] Just understand that plants do have different ecotypes.
+[00:05:13] If your carrots aren't growing the way they do in the seed catalog.
+[00:05:16] It could be because you're just in a climate and in an environment where a normal carrot is different than what the picture says.
+[00:05:23] Okay?
+[00:05:25] We have both living causes of plant disease and unliving causes of plant disease.
+[00:05:31] The biotic causes of plant disease are the ones that we're usually most concerned about.
+[00:05:36] We think of things like fungi, bacteria, virus, nematodes, parasitic plants as being problems when it comes to disease.
+[00:05:45] But we also have a lot of abiotic causes of plant disease.
+[00:05:49] Things like temperature, too high or too low, light, too intense or too much shade, water, too much, too little, soil nutrition, anomalies with air, water, and soil pollution, and mechanical damage are all examples of abiotic causes of plant disease.
+[00:06:07] And in order to really get a handle on what's going on in our gardens, we've got to have the capacity to understand there's a wide range of things that could be going on out there.
+[00:06:18] You know, I often get pulled aside in the foyer of the church on Sabbath morning and someone will whisper in my ear, Bob, you know, my tomato plants, the leaves on the bottom part of my tomato plants are turning brown.
+[00:06:31] What do I spray?
+[00:06:33] And you know, that frankly really annoys me.
+[00:06:37] Because there's about a thousand different variations as to why those leaves could be brown.
+[00:06:43] And I have no idea.
+[00:06:45] It's like walking into the doctor's office saying, doc, I've got a headache.
+[00:06:48] What's wrong with me?
+[00:06:49] And he doesn't know whether you've got a brain tumor or you're just dehydrated.
+[00:06:53] He's got to go through some steps to diagnose what the issue is.
+[00:06:57] And in order to go through those steps, we have to understand the history of the crop.
+[00:07:02] It's very important to know things about what was growing in that field previously to the crop that's growing there.
+[00:07:08] What the weather has been historically up until the problem developed itself.
+[00:07:14] We want to know if any particular fertilizer treatments were made in that area or weren't made in that area that were made in other areas.
+[00:07:22] The same protocols that we go through in trying to solve medical problems for ourselves are the protocols that we follow in trying to diagnose what plant diseases and plant issues are.
+[00:07:33] And ultimately, there are options for actually testing the plant, sending a portion to the plant to the laboratory to identify whatever the pathogen might be that is causing the issue or causing the problem.
+[00:07:47] So I don't want you to underestimate the power of prayer in all of this, because really, as we approach our gardens, whether we're just doing regular tasks in maintenance and in the production of what's going on, or we're out there specifically to address a problem, it's very important to pray before we go to our gardens.
+[00:08:11] And in terms of pests and disease, it's extremely important to pray for the protection of our gardens.
+[00:08:18] You know, when we're working out there in the garden, we're engaged in an activity that Satan does not want us to engage in.
+[00:08:27] He does everything that he can to discourage us.
+[00:08:31] And society as well, because of the way the seed catalogs airbrush all of the items that they have pictured there.
+[00:08:41] And when we plant our crop, if it doesn't come up to the standard of what that picture is, we think we've done something wrong.
+[00:08:47] We've got opportunities for a sense of failure all along the line, and granted, there are opportunities for genuine failure.
+[00:08:55] But we want to recognize that discouragement is the enemy's number 1 way of keeping us from doing what it is that we've been called to do.
+[00:09:04] So please be aware of that and prayerfully approach things in your garden.
+[00:09:09] When you have issues to deal with in your garden, pray about those issues.
+[00:09:14] Ask for insight.
+[00:09:15] But by all means, on a daily basis, usually twice a day, we pointedly pray for the protection of our crops.
+[00:09:23] And I think that's 1 of the reasons why we've had such great success.
+[00:09:26] We have seen evidence of the Lord's moving on our behalf.
+[00:09:30] When neighbors' crops all around us have been devastated with cucumber beetles.
+[00:09:35] There have been seasons we haven't seen a single cucumber beetle.
+[00:09:39] And my neighbor will ask me, you know, well what are you spraying, Bob?
+[00:09:41] I'm not spraying anything.
+[00:09:43] Well, what are you doing?
+[00:09:43] We're praying.
+[00:09:45] No, come on, really, what are you doing?
+[00:09:48] Seriously, we're just praying.
+[00:09:50] And it's been quite a witness to a number of our neighbors within the community to share that too.
+[00:09:56] Whenever we enter our gardens, we should be observant.
+[00:09:59] We should be looking for what's going on.
+[00:10:01] And those skills of observation are very important to cultivate, but there's something that always should be in our minds, in our gardens, when it comes to being sensitive to pests and disease.
+[00:10:13] And that's what I call the disease triangle.
+[00:10:15] That's what's written up here.
+[00:10:17] In order for us to have disease problems in our garden, 3 things have to come together.
+[00:10:24] We have to have a host for the problem, for the disease or the pathogen.
+[00:10:30] We have to have the right environment for the pathogen, and we have to have the presence of the causal agent or the pathogen itself.
+[00:10:39] All 3 of those things have to be in harmony for disease to take place.
+[00:10:44] So Consequently, this gives us 3 different opportunities to manage disease, and most of the time, we're only looking at 1.
+[00:10:54] And the major strategy for controlling diseases in agriculture today is to attack the pathogen, to call in the B-52 bombers and nuke the pathogen.
+[00:11:08] Bob, what do I spray with?
+[00:11:11] Is a question I frequently hear and I really don't like that question because this although it's commonly the first tactic that people take and although it's the tactic that the nurseries where you buy your supplies from love you to take because the markup on their pesticide products is enormous, This should be our last result, our final result, and that's why I use the analogy of the B52 with the nuc, because that's a serious step.
+[00:11:42] If you're spraying your crops, it's a serious step, and It's an indication that you really have failed in 2 other potential areas of controlling pests or disease.
+[00:11:53] And that is to manage the host or manage the environment.
+[00:11:58] What do I mean by managing the host?
+[00:12:00] The first and foremost line of defense when it comes to plant disease is our crop selection.
+[00:12:08] Selecting plants that have genetic resistance or natural resistance to the pathogens that we know are in our environment.
+[00:12:19] All right, how are you going to know what pathogens are in your environment if you're a novice gardener?
+[00:12:24] Well, 1 of the best resources that you have as a novice gardener are the farmers markets in your local area.
+[00:12:34] Because if you pay attention, we talked about seeds in the last segment, if you want to know what to grow, go to the farmers markets, find out what they're growing.
+[00:12:42] Because they're probably growing things that are suitable for your climate, for your area, that have disease resistance characteristics for your given area.
+[00:12:53] And farmers love to talk about what they do and how they do it and why they do it.
+[00:12:57] And most of them would be very happy to share with you information about how to select varieties for, for, for, you know, the, the conditions that you have there.
+[00:13:07] Plant selection by far and away the number 1 concern when it comes to dealing with, with diseases.
+[00:13:13] The genetic variation within crops is enormous and the wrong varieties and the wrong environment can guarantee that you're going to have disease problems every year.
+[00:13:26] So understanding this is really important.
+[00:13:30] Other ways that we can manipulate the host have to do with plant spacing.
+[00:13:35] If we are in an area where we have lots of moisture and we're crowding our tomatoes too close together, so that there's not a free movement of air through the tomatoes, That's going to increase the amount of humidity.
+[00:13:48] And plant spacing is an option that we have for manipulating the host, too.
+[00:13:53] Orienting our rows is a way of manipulating the host, so that our rows are oriented so that there's the maximum air movement through the rows of crops that we're growing so that they dry out faster after a heavy dew in the morning.
+[00:14:11] These are all examples of manipulating the host.
+[00:14:15] Our environment, you know, if we're growing outside, we've got a very few choices about what we can do to manipulate the environment.
+[00:14:22] But 1 of the most important ways that we impact the environment in agriculture is how we irrigate, how we manage our water.
+[00:14:32] And in areas where fungal diseases are the biggest problem, and I know I'm kind of harping here on fungal diseases, but they really are the first and foremost problem in agriculture.
+[00:14:43] Fungal disease, particularly water mold diseases, damage more crops by far than any insect problem.
+[00:14:53] And the fungal disease issues are the reasons why so many pesticides are used on our food today.
+[00:15:00] And for every pound of insecticides that's used on the planet to produce food today, about 10 pounds of fungicide is used.
+[00:15:07] So it is the most serious problem in crop production, both post-harvest and pre-harvest.
+[00:15:15] But managing our water can be an important tactic, an important avenue for how we deal with plant disease because if we're in an area where there is lots of humidity and lots of moisture, using something like drip irrigation or soaker hoses can be an advantage where we're not keeping the foliage of that plant wet any longer than necessary.
+[00:15:35] And sprinkler irrigation in an area that is high in humidity is usually not a pretty good idea, because you're gonna continue to extend the period of time that that foliage is wet, and some diseases like Botrytis sinera only need 6 hours of a saturated surface in order to germinate.
+[00:15:54] If you can break that six-hour cycle, you'll never have that problem.
+[00:15:58] And you know there are other pathogens too that have similar characteristics, but the longer period of time that the plant stays wet, the greater your risk of infection from fungal diseases, particularly water molds.
+[00:16:12] So, you know, developing strategies.
+[00:16:14] If you must use sprinkler irrigation, for example, do it at night when the dew is falling and the plants are wet anyway and you don't extend the period of time that the plants are wet.
+[00:16:25] Things like pruning the lower branches of your tomato plants will be helpful in reducing problems with late blight.
+[00:16:34] So that, you know, the disease typically starts at the bottom of the plant and migrates up because the bottom of the plant is what dries out last.
+[00:16:42] And, you know, there are lots of questions that I get about mulching tomato plants and if you're going to mulch tomato plants in a wet environment, don't use an organic mulch.
+[00:16:52] Use a heavy paper mulch or some other method of mulch that does not hold and retain moisture.
+[00:17:02] In fact, where we are in West Virginia, we have so much humidity in the summer and heavy dews, I don't mulch at all.
+[00:17:08] I like bare ground under my tomato plants so that they dry out quickly.
+[00:17:12] And I strip the lower leaves up to about 18 inches on those plants to keep them up off the ground and keep them dry.
+[00:17:18] Those are some examples of how to make use of this disease triangle.
+[00:17:23] But realistically, if you are plagued with problems and are not successful in having to pull out the spray bottle all the time, it's helpful to have this disease triangle in mind because you're missing lots of opportunities for controlling problems before they even occur.
+[00:17:44] And the reality is that in making use of the disease triangle, especially in terms of applying this to pest pressure, we've been able to go through the last 4 years on our farm without applying any fungicide and without applying a single insecticide, whether organic or otherwise.
+[00:18:03] We haven't sprayed anything on our farm for 4 years, and we haven't had significant crop loss either.
+[00:18:11] And part of the reason for that is because I've employed the things that I'm sharing with you this morning.
+[00:18:16] Now this requires understanding and experience in your gardens.
+[00:18:21] It means paying attention to lots of the subtleties in your garden.
+[00:18:24] And that means that you have to sharpen your observation skills, because you need awareness for what's going on out there.
+[00:18:32] And you need the Holy Spirit to help you and assist you if you don't have a lot of experience in doing this.
+[00:18:38] But by keeping that disease triangle in mind, when you're out in the garden and developing the skills, over time, you will come to a comprehension of what's happening in your garden that you won't otherwise.
+[00:18:50] If you follow the treadmill of, you know, of the worldly method of agriculture today, it's a treadmill that puts you on a continual process of looking for that ideal product to spray on your gardens.
+[00:19:03] And frankly, even most organic gardeners that I encounter today are no better at this than conventional growers.
+[00:19:10] They're still looking for what to spray on our gardens.
+[00:19:12] They're using the same paradigm.
+[00:19:14] They're just using a different set of materials to accomplish the task.
+[00:19:19] And if we are focused, and if we learn prayer and sharpen our powers of observation, we'll find that we can head off most problems in the garden before they become a problem.
+[00:19:31] And 1 of the things that I suggest too is we consider gardening often times especially you with you families with younger children we consider it to be a social time and there is a place for that there's no question about that.
+[00:19:45] It can be a great opportunity for the family to get out there and to work together and to really enjoy fellowship and the joy of the garden.
+[00:19:53] But there is a time when we simply need quiet, focused time with the Holy Spirit in the garden individually.
+[00:20:02] That's essential to me.
+[00:20:03] And that's going to be essential to you in allowing the Holy Spirit to divert your attention to those areas in the garden that need improvement.
+[00:20:11] That's how he teaches us and instructs us.
+[00:20:14] There have been Many, many times when in the morning I've gone out through the garden after prayerfully approaching it and the Holy Spirit has directed my attention to something that would have otherwise escaped my attention.
+[00:20:26] Whether it's a small insect outbreak or the first evidence of maybe a spot on the garden that's too wet, that has some susceptibility to fungal disease, your attention will be drawn.
+[00:20:36] And as you gain experience over time and build on that experience, the Holy Spirit is there to help you.
+[00:20:45] We've heard a number of messages this morning talking about the importance of agriculture in education and in our lives.
+[00:20:51] And I am firmly convicted over time that agriculture is a necessary component of all of our lives.
+[00:20:59] I'm not saying that we're all called to be full-time farmers, but we are all called to agriculture.
+[00:21:05] I think that's necessary for us because there are so many lessons in agriculture that we can't learn any other way.
+[00:21:13] And 1 of them is that humble, quiet opportunity to allow the Holy Spirit to speak to us.
+[00:21:21] And we need that every day.
+[00:21:23] I think it's as important to me to spend devotional time in the garden every day as it is to spend devotional time in God's Word.
+[00:21:31] And I'm not talking about being out there for 3 or 4 hours every day.
+[00:21:34] No, I'm called to agriculture.
+[00:21:36] It's my vocation and Not all of us are called to that many of you were called to other tasks and other duties and because it's my calling Doesn't mean it needs to be your calling too But even at times when I have opportunity to be doing other things, I'll always spend a thoughtful 20 or 30 minutes in the garden every day.
+[00:21:57] I need that.
+[00:21:58] It's part of what strengthens me.
+[00:22:02] It's part of what keeps me connected to the Holy Spirit.
+[00:22:05] And when I don't have that time, it's just like the days that I get up and I don't dive into the word of God for 15 or 20 minutes and establish my connection for the day.
+[00:22:15] I get really disjointed, I'm out of sorts, Things just don't seem right.
+[00:22:20] And for me, it's as important to have that devotional time in the garden as it is to be in God's Word.
+[00:22:27] And especially if we want assistance in these times in dealing with the ever-increasing problems that we're faced with.
+[00:22:34] Because the problems of pests and diseases are increasing astronomically.
+[00:22:40] Most of you are probably aware that among human diseases, we see a dramatic increase in various different things going on.
+[00:22:48] The same thing is happening in the natural world.
+[00:22:50] There are no less than 10 absolutely novel fungal diseases that have stricken agriculture in the last 5 years.
+[00:22:58] That means these things have never been seen before.
+[00:23:01] There are numbers of viruses that are striking agricultural crops that have never been identified before.
+[00:23:07] Pests are increasing in virulence.
+[00:23:10] And because of our globalized economy, we have more invasive species now than ever.
+[00:23:16] The marmated stink bug is just now invading West Virginia.
+[00:23:21] It's coming down from Pennsylvania.
+[00:23:23] It's a serious plague for us that wasn't there just 2 or 3 years ago.
+[00:23:28] So we need the cooperation of the Holy Spirit in order to have success, lest we rely on the worldly methods of producing poison and not food.
+[00:23:37] And that requires quiet time for each of us in the garden, too.
+[00:23:41] The other thing I'm going to suggest to some of you is journaling in the garden.
+[00:23:46] If you're new to agriculture, a journal can be very, very helpful.
+[00:23:51] And I don't mean just keeping a diary so that you can refer to it, you know, next year to see what you did on that day the year before, because Agricultural calendars and our annual calendar are not the same thing.
+[00:24:07] It's not a matter of establishing a routine or looking back to see what you did before.
+[00:24:11] It's simply to help you sharpen your skills of observation.
+[00:24:15] If you're out there in the garden and you're jotting down what conditions you see, what the weather is that day, what's happening, it helps to condition your mind to be more observant.
+[00:24:27] It gives you a reason to observe what's out there and can kind of help keep you focused too.
+[00:24:32] And it can be a really helpful tool to increase your opportunities to observe.
+[00:24:40] I think of all the things that I did in the course of my career, 1 of the things that made me very valuable to growers was that I had almost innately a really excellent set of skills and observation that the Lord gave to me.
+[00:24:58] I would see things that other people didn't see.
+[00:25:01] Because of that, I was able to head off problems for growers and save them lots and lots of dollars and that's part of what made me valuable in the agriculture industry.
+[00:25:11] And over time I've been amazed myself at how the Lord has revealed things to me that are really quite subtle in the garden.
+[00:25:19] And it's because I've cultivated that power of observation.
+[00:25:24] I want to go back to this slide for just a minute to emphasize that fungi are the single biggest problems that we face in the garden.
+[00:25:34] Far and away here in the eastern part of the United States, I've seen diseases here on a large scale that I never even saw out on the West Coast.
+[00:25:43] But fungal diseases are something to really concern yourself with here.
+[00:25:48] And that means managing that disease triangle from all 3 sides, really.
+[00:25:54] And that means selecting varieties that are resistant to fungal diseases and managing the host plants in a way that allows for, you know, optimum air circulation and drying of the plants, whether it's row orientation or row spacing or pruning.
+[00:26:14] It implies that we also want to be very sensible about how we irrigate the plant from the environmental side of it and keep moisture off the leaves as much as possible and in the soil where the where the roots can use it.
+[00:26:27] Even other things, you know, most fungal diseases break into the plant by brute force.
+[00:26:33] And what I mean by that is when the spore germinates, it sends out a little peg that is somewhat like the radical of a seed when it germinates that can actually break through the cell wall and break into the tissue of the plant.
+[00:26:50] And the plant's natural resistance to that invasion, and it's an invasion essentially by brute force, it doesn't require an injury to enter the plant, The plant's natural resistance to that brute force entry is the waxy cuticle that's on the surface of the leaf.
+[00:27:09] 1 of the the treadmill problems that people get into is they will apply some sort of a protectant or a spray to protect the plant against fungal infection.
+[00:27:21] Copper is widely used for this.
+[00:27:23] And they damage that waxy cuticle to the point where the fungi actually have quite an easy time breaking into the plant.
+[00:27:29] And they put themselves on a treadmill then of having to make multiple applications of sprays, you know, whether they're organic or otherwise, to control the fungal disease.
+[00:27:39] And this is really, you know, really kind of a devastating thing to happen because you're continually with each spray application, you're weakening the plant more and more and more.
+[00:27:49] And 1 of the things that I want to really emphasize to you folks is that any spray application that you make on a plant has side effects.
+[00:27:58] Even grandma's garlic and pepper spray mix for repelling the Japanese beetle.
+[00:28:03] It has side effects on your plants.
+[00:28:05] And 1 of the side effects for most everything, including water, is that you damage that waxy cuticle, which opens the plant up to potential invasion from fungi and from bacteria.
+[00:28:17] Yes sir?
+[00:28:17] Is it also foliar feeds?
+[00:28:20] Yes it is.
+[00:28:21] Foliar feeds actually really damage the cuticle because they're salt compounds and they're usually highly chelated compounds that are intended to penetrate the leaf surface.
+[00:28:33] So yes, foliar feeds definitely fit into that category.
+[00:28:39] I do not.
+[00:28:39] My philosophy is that if I have the soil chemistry operating properly and I have appropriate moisture in the soil, I should never need a foliar feed.
+[00:28:49] I have some other reasons for not using foliar feeds too.
+[00:28:53] 1 of those is that if you become dependent on foliar feeding your plants, your root systems do not grow as elaborately as they should.
+[00:29:02] And if you happen to go through a period of drought, you have a lot more drought stress in plants that are foliar fed.
+[00:29:07] And the texture of the plant, too, at harvest is slightly different.
+[00:29:11] I found that you don't accumulate the minerals intercellularly.
+[00:29:17] There's a lot of minerals intracellularly in foliar fed plants, but the shelf life, I think, is diminished too, to some degree, by foliar feeding.
+[00:29:26] So, it's not a practice that I make use of.
+[00:29:28] If you have a nutrient deficiency and you're correcting a deficiency, and you need it done quickly, that's an opportunity to make use of a foliar feed for a specific purpose.
+[00:29:41] And I'm not opposed to doing that if it's necessary, but as a general course of a production activity, no, I don't agree with the need for it or the expense.
+[00:29:55] All right, so the general consensus that I want to get across here is that we can manipulate our crops to the disadvantage of diseases.
+[00:30:05] And when I evaluate disease in the crop too, when it comes to fungal diseases, I want to evaluate that on a broad population basis.
+[00:30:19] You know, oftentimes we'll go out into the garden and we'll look at an individual plant and something is wrong with that individual plant, but the rest of the population of the garden looks pretty decent, and there may not be problems there, but our focus goes to the struggling plant there and if we identify that there's a problem there and decide that we're going to bring out the heavy artillery and spray the whole field so the whole field doesn't end up looking like that plant, we can actually end up causing ourselves a lot more harm.
+[00:30:50] We have to be thoughtful and attentive to recognizing, A, what the problem is.
+[00:31:00] B, will the treatment for the problem that we see have a more consequential cost than leaving the problem untreated.
+[00:31:09] For example, if the plant looks a little bit sick can we just pull that plant out and eradicate it from the field or do we need to spray the whole field?
+[00:31:16] If you're spraying the whole field, there's the cost to the future health of that plant because of damaging the waxy cuticle.
+[00:31:23] There's other costs for the side effects of the spray material.
+[00:31:28] There's the cost of the spray material itself and the time that you're using to do that.
+[00:31:32] So these are all things that need to come into your evaluation process before you pull out that weapon and start shooting.
+[00:31:40] Again, plant selection is the most important thing that we can do to avoid problems with disease.
+[00:31:47] Plant timing is also very important and by timing what I mean is when you put the plant in the ground.
+[00:31:56] We have horribly humid, hot, and miserable July weather in West Virginia.
+[00:32:04] And we tend to plant our tomatoes early so that we can get an early crop to market.
+[00:32:10] But those plants, once a plant fruits, by the way, it's a lot more susceptible to disease than when it's in a juvenile phase.
+[00:32:16] So once we push those tomato plants to get our early crop to market, I can almost count on the fact that those tomato plants are going to absolutely collapse in July.
+[00:32:27] Usually by then we've got the first flush of fruit off, we pick some of our tomatoes for canning, and the plants may still have fruit on them, but we'll get 1 of those thunderstorms that comes in that drops a 90 degree rain, and we've got an 80 degree nighttime temperature, and that disease just explodes.
+[00:32:43] And When that happens, I do something most of my neighbors think is a little weird.
+[00:32:50] I pull my plants out.
+[00:32:52] We get that first flush of fruit off.
+[00:32:54] I pull that crop out and I've got other plants started in the greenhouse that are in a juvenile phase that I then put in the ground in mid-January.
+[00:33:03] And being juvenile, they have a lot more resistance to those weather conditions.
+[00:33:07] And then by the end of August and into September, I've got a flush of good quality tomatoes again.
+[00:33:12] So that's an example of using timing for crop management, too.
+[00:33:18] And we already mentioned water management.
+[00:33:22] Air flow is very important.
+[00:33:24] Crop rotation is really important.
+[00:33:25] If you're not practicing crop rotation, that's critically important to keep your lands, both your soil and your plants healthy.
+[00:33:33] And sanitation is also a good idea in the garden.
+[00:33:36] And by sanitation, what I mean is just keeping things cleaned up, keeping diseased materials out of your garden area, you know, keeping it clean and tidy.
+[00:33:45] I'm very much a stickler for having an organized, orderly environment in the garden, because I need all the help that I can get from holy angels.
+[00:33:56] They will flee chaos.
+[00:33:59] This is 1 of the big differences that I have with my new age friend who's also an organic gardener, but he kind of likes the haphazard, you know, let nature take its course kind of philosophy, and he runs into a lot more problems than I do, and I honestly believe it's because I have the assistance of angels attending me.
+[00:34:17] Was there a question back here?
+[00:34:19] Depends on the disease.
+[00:34:21] That's kind of disease and time specific.
+[00:34:26] I can give you more information on that later.
+[00:34:30] I keep forgetting which button I'm supposed to push here.
+[00:34:32] All right.
+[00:34:33] OK, so we've discussed kind of the high points there of getting our disease control.
+[00:34:38] And most people are interested in doing bug control.
+[00:34:41] You know, folks either love or hate dealing with insects.
+[00:34:45] And some of my more secular friends love fighting the insects, because it gives them a chance to put on that big backpack sprayer and go out there and shoot something.
+[00:34:54] And there's perhaps joy in that for them, but it's certainly not my idea of what I want to do.
+[00:35:02] Our first line of defense in the garden absolutely is prayer.
+[00:35:05] And I could spend probably 45 minutes here giving you testimonies about how we have seen the evidence of praying for the protection of our gardens has manifested itself.
+[00:35:18] But it is tangible, it is real, and by all means do it.
+[00:35:23] Do not avoid this.
+[00:35:24] If you're not going to take this step, don't bother going out in the garden, honestly, because we need that protection and we need that association with the Lord as we go through these activities.
+[00:35:37] Otherwise, it's just factory work, folks, and we miss out on the blessing that is there for us to have.
+[00:35:45] The second most important factor is having healthy plants.
+[00:35:48] So I'm going to assume from here on forward that you've, you know, taken the trouble to understand what a healthy soil is and that you've got your nutrients balanced in the soil and that your crops are healthy and growing properly.
+[00:36:01] We're going to eliminate nutrient deficiencies as part of our problems here, but healthy plants are more resistant to insect damage.
+[00:36:11] Now what word did I just use?
+[00:36:13] Did I say immune?
+[00:36:15] I did not say immune.
+[00:36:16] I said they are resistant to insect damage.
+[00:36:20] I have never in the course of my 50 some years of agriculture and crop consulting seen an instance where healthy plants alone provided immunity to insects.
+[00:36:35] And anyone that tells you that, I would be very suspect to know that that's the only thing that needs to be accomplished in order to have healthy plants.
+[00:36:45] It just isn't the case.
+[00:36:48] Healthy plants will be far more resistant to insects.
+[00:36:52] But if there's a hungry bug out there that happens to target your particular crop and your plants are all healthy, He may go for the weakest 1 among the healthy ones, but he's still going to eat on that plant.
+[00:37:06] Weak plants are more susceptible to insect damage, but healthy ones are not immune, okay, but it does help.
+[00:37:15] What I'm trying to convey here is that just having a healthy soil does not excuse you from the responsibility of having good pest control strategies too.
+[00:37:25] And some people do that and I don't want you to fall into that pitfall.
+[00:37:30] The most important thing about dealing with pest problems is to know your enemy.
+[00:37:37] Know your enemy.
+[00:37:38] You've got somebody out there that's battling with you for a resource.
+[00:37:42] You're fighting over territory.
+[00:37:45] And if you want to have success in the battle, just as in military situations, you want the best intelligence on the enemy you can get.
+[00:37:54] You want to know what his life cycle is.
+[00:37:56] You want to know what kind of mouth parts he has.
+[00:37:59] Is it a sucking insect, a chewing insect, or a rasping insect.
+[00:38:04] You want to scout vigorously and look for the first forward troops that may be infesting your crop.
+[00:38:11] And you want to know all kinds of details about what this insect's life cycle is and what it enjoys and what habitats it likes and what temperatures it likes and when it might appear and where are you going to find all that information?
+[00:38:25] I'm starting to sound like I'm giving you homework, huh?
+[00:38:28] And that's just the case.
+[00:38:30] If we want to have success in our gardens, we've got to be good students.
+[00:38:34] We heard this morning about the balance between the understanding of the academic aspects of education and the practical aspects of education.
+[00:38:43] And those academic aspects do have a role too, and that comes in digging in and researching what the pests are and what its preferences are in our environment.
+[00:38:53] I say this because, you know, I used to work in the rose industry and I talked to homeowners all the time that had a recipe for killing aphids on plants.
+[00:39:05] You know, aphids are little soft-bodied, green, sucking insects that love roses.
+[00:39:11] And everybody I talked to had a home brew for controlling aphids.
+[00:39:17] And they would tell me what their homebrew was.
+[00:39:19] In many cases, it was really caustic stuff and caused a whole lot more harm to the plant than the aphids would.
+[00:39:25] But they would look at me with their smiling faces and share the recipe.
+[00:39:30] And they'd say, this stuff really works.
+[00:39:32] And I would just nod my head politely and agree with them.
+[00:39:35] Because I know what the life cycle of the aphid is, and I know that if they didn't do anything, that aphid was going to disappear the next day or within 2 days anyway.
+[00:39:43] Simply by understanding its life cycle.
+[00:39:46] Since all of these insects go through stages of metamorphosis, we need to know what their habits and what their life cycle is and whether they're a problem or not.
+[00:39:56] Insects also have some avenues of potential attack.
+[00:40:00] 1 of them is a nervous system.
+[00:40:02] That's what most pesticides target.
+[00:40:04] Most commercial pesticides target the nervous system with very, very toxic compounds that are neurotoxic to you and I also, and are also fat soluble, and present quite a serious danger to us.
+[00:40:17] As organic growers, we don't use those things, but they are out there.
+[00:40:20] But even organic growers use some insecticides that target the nervous system of insects.
+[00:40:28] They have a digestive system, too.
+[00:40:30] This provides us an avenue of attack for poisoning the insects.
+[00:40:33] They have a respiration system.
+[00:40:35] They have small holes in their exoskeleton called spiracles that gas simply passes through.
+[00:40:41] And if we plug up those spiracles, we can suffocate them.
+[00:40:45] And they have an exoskeleton.
+[00:40:47] Their skeleton's on the outside of the body, and that's an avenue of attack too, because we can use things like an insecticidal soap to soften up that exoskeleton and really have the insect just collapse on its own, under its own weight.
+[00:41:00] This is a harlequin beetle, by the way, in this picture here, for those of you that don't know.
+[00:41:06] What I want to suggest to you in terms of dealing with pests is that you develop a strategy before the gardening season gets here.
+[00:41:15] Decide what strategies you're going to follow and make your plant selection choices also based on those that might have more resistance to insects and I'm going to give you an alternative option here in just a minute that you'll see is really kind of interesting Practice crop rotation.
+[00:41:32] This is really important to keep pest problems reduced.
+[00:41:35] A lot of our garden pests actually overwinter underground.
+[00:41:39] They'll feed on our plants, they'll lay their eggs on their plants, the eggs will hatch and the insects will pupate.
+[00:41:46] They'll migrate underground as larvae and remain there through the winter and then emerge in the spring.
+[00:41:52] And if we're planting its favorite food right there, again, we've just given it a buffet to feast on.
+[00:41:59] So it's important to practice crop rotation.
+[00:42:01] And when I say crop rotation, I'm talking about rotating crops by families of plants, not rotating from a tomato to a pepper because that's the same family.
+[00:42:12] Rotating your crops to an entirely different family of plant, That's really important.
+[00:42:18] Crop timing is also a great tool to use in your strategies for insect control.
+[00:42:24] And the example that I'll give you is eggplant.
+[00:42:26] We grow lots of eggplant.
+[00:42:28] We grow fabulous eggplant.
+[00:42:29] The restaurants love it.
+[00:42:31] The CSA that we sell to loves it, our customers love it, and we're the only ones that really succeed in growing nice quality eggplant.
+[00:42:40] And the reason for that is that most of the other growers try to get their eggplant in the ground as soon as they can.
+[00:42:46] It's a heat loving plant so they try to put it in after they think the ground has warmed up enough and you know so that they can get the crop coming in as soon as possible.
+[00:42:57] And often times that is simultaneous with the emergence of a pest called a flea beetle.
+[00:43:04] And flea beetles absolutely love eggplant.
+[00:43:07] I mean, they will skeletonize it overnight.
+[00:43:10] So what we do is instead of trying to have the first eggplant, we just try to have eggplants.
+[00:43:16] So I wait about 3 weeks after I see that first emergence of flea beetles to set our eggplants out.
+[00:43:25] That's after the first generation has gone through its cycle and has either found a host and reproduced and moved on by then, or it has starved to death by then.
+[00:43:35] We set our eggplants out 3 weeks later than everybody else.
+[00:43:38] We have no pressure from flea beetles.
+[00:43:42] So timing is an important tool, too, that we can make use of in scheduling things.
+[00:43:48] Now, we don't get the earliest eggplant, but we get the best eggplant, and we get it for a long season into the fall.
+[00:43:54] So it works very well for us.
+[00:43:57] The next method I want to mention is 1 that I'm really excited about, and this is trap cropping.
+[00:44:03] This is a term that applies to using a plant to attract the pest to keep it from consuming the plant that you want to produce.
+[00:44:13] And this is Not my idea, but I've worked with this pretty extensively over the years and I started applying these methods in West Virginia and I got West Virginia Extension Service and West Virginia University really interested in this and they've actually funded a $100, 000 study around the state to demonstrate the effectiveness of trap cropping on curcurbit crops.
+[00:44:36] And essentially what we do is we have set up field trials all around the state using a host crop that I know is susceptible to a cabbage looper.
+[00:44:49] We're growing broccoli, a gypsy variety of broccoli, and we're using as a trap crop Jersey Wakefield cabbage, because I've noticed over time that if I put a cabbage plant about every 50 feet down the row in my broccoli that the cabbage loopers, the adults, will lay their eggs on the cabbage and leave the broccoli alone.
+[00:45:12] And they're absolutely going to destroy that cabbage plant, but I know that that's going to be the case.
+[00:45:16] And once it's fully infested, I just cut it off and drop it in a bucket of soapy water.
+[00:45:21] But by using the interplanting of the trap crop within the crop that I'm growing, I've been able to go for 4 years now without using any insecticide whatsoever on the farm.
+[00:45:33] And we're kind of excited about that.
+[00:45:35] I've got examples of trap crops with with with broccoli and other brassicas, but we also have trap crops for some of the beans that we grow.
+[00:45:44] And you know what we're trying to get dialed in on is the exact relationship between the pest the micro environment that we're in and the varieties that we are growing because you know I could give you a list of what I'm using, but I'm reluctant to do that because the trap crop only works for the specific varieties of food crops that I am growing.
+[00:46:15] If I'm growing Waltham broccoli instead of gypsy broccoli, I don't get the same effect.
+[00:46:21] So this is something that we have to become experienced with over time.
+[00:46:26] Again, our skills of observation are important.
+[00:46:28] But if you should happen to plant, I suggest we all plant test varieties every year too.
+[00:46:33] And if you plant a test variety of a bean, for example, that ends up being a magnet for the Mexican bean beetle, and is something that you realize you can't grow for a commercial crop, don't despair because you've just discovered a new trap crop that maybe can help you protect your other varieties of plants.
+[00:46:53] And we use trap crops extensively.
+[00:46:55] I have trap crops that I use in the high tunnels.
+[00:46:57] I have them that I use outdoors too for beans and for cucurbit family stuff.
+[00:47:05] We have trap crops for aphids and our lettuce varieties that we grow in the high tunnel.
+[00:47:11] And this is an area that's really under investigated.
+[00:47:17] And I'm really excited to see that UVA has or WVA has chosen to invest a little money in helping us to figure out some ways that we can make this strategy work better.
+[00:47:30] Did you have a comment?
+[00:47:34] Yeah about every 50 feet.
+[00:47:36] What I found on our farm is if I put the the trap crop about every 50 feet down the row that that's adequate spacing.
+[00:47:43] I don't need to do it any closer than that.
+[00:47:47] Well yeah generally you know it's gonna get infested so you know I want to dispose of it so it doesn't spread.
+[00:47:56] Yeah, it's been a very effective means for us.
+[00:48:00] Yes, another question.
+[00:48:02] Well, again, go back to what I said earlier, and that is to know your enemy.
+[00:48:07] Our enemies have life cycles.
+[00:48:09] And if the first life cycle happens to occur when I'm putting my seedling crops out there, I'm going to plant my trap crop at the same time as my seedling crops.
+[00:48:19] It may become very badly infested.
+[00:48:21] I may have to pull that plant and put another 1 back in its place.
+[00:48:25] You know, the practical application of this is I always have a few seedlings of my trap crops growing in the event that 1 gets totally infested, I need to replant for a subsequent cycle of that insect.
+[00:48:39] But you've got to time your plantings in the insect cycles also to get the maximum benefit from this.
+[00:48:47] But oftentimes, I'll simply plant the cabbage the same time I plant my broccoli.
+[00:48:52] The cycle of cabbage looper works its way through.
+[00:48:57] And by the time the larvae are totally infesting that head of cabbage, the pressure from the adults laying eggs is gone.
+[00:49:05] So I just destroy the cabbage and just do it 1 time.
+[00:49:10] So it's a matter of observing and paying attention to what's going on.
+[00:49:18] I recommend, as part of your strategy, that even though I haven't sprayed for 4 years for any insects on my farm, and when we do spray we use organic materials, I still have the organic materials to spray if I need to.
+[00:49:33] And this is really important.
+[00:49:35] You don't want to be a warrior going into battle whose arsenal is 5 days away mail ordered or down at the local nursery supply store, which might be a two-hour drive.
+[00:49:47] You need those things when you need them.
+[00:49:50] So always keep your materials fresh and ready to go, even though you don't need them.
+[00:49:56] I've thrown out a lot of pesticides over the last few years because I maintain this policy that I want to have the diapel when I need it.
+[00:50:02] I want to have the fungicides when I need them.
+[00:50:05] But by God's grace, if I don't use them, about every 5 years I'll take them to the local waste disposal site for those things and refresh the supplies so that it stays viable.
+[00:50:19] But I don't want to be caught without it in the event that I need it.
+[00:50:22] You had a question?
+[00:50:27] I have no, well, there's there's benefit.
+[00:50:31] Let me let me talk about predators here for a minute.
+[00:50:34] I'm not 1 that subscribes to buying predatory insects for release in your gardens.
+[00:50:40] I did a lot of work with UC Davis with ladybugs and aphids in the nursery industry, And what we discovered is it's not very cost effective because in order for, you know, in order to have a sufficient population of predators, you, you have to have a sufficient population of pests already well established, that means that you're sustaining some damage before you introduce the predators, and then as the predators consume the pest, the population of the pest drops, and then the predator population drops, and you can never get these cycles in balance.
+[00:51:16] So you're always dealing with a level of insect pressure that is unacceptable in most cases.
+[00:51:21] And this occurred both indoors, in greenhouse environments, and outdoors.
+[00:51:26] Now some high-scale hydroponic greenhouses simply use a method of predators.
+[00:51:32] When they notice they have a problem, they'll release the predators into the environment and they consider that, you know, that's kind of a one-shot deal.
+[00:51:40] They know those predators are going to be gone and they invest a lot of money in doing that.
+[00:51:44] It's expensive but people appreciate it because they're not spraying their crops.
+[00:51:49] I'm not a big advocate for introducing predators but what I am a big advocate for is maintaining a lot of biological diversity around your gardens that can host natural predators and that can be done a variety of different ways.
+[00:52:03] You know, where we are, we live in the middle of the woods in West Virginia, so we've got, you know, we're surrounded by thousands of acres of very diverse environment.
+[00:52:13] In more developed and urban and monoculture areas, planting a diversity of species for landscape plants can help with that, yes.
+[00:52:23] The other thing I want to mention just briefly, we're getting a little bit short on time here, but I want to talk a little bit about repellents too.
+[00:52:30] There's a lot of products out there that are being sold today.
+[00:52:36] And after selling tens of thousands of pounds of pesticides over the course of my career, I've kind of reached the point where I'm just not a product guy.
+[00:52:47] You know, I'm not big on trying the newest or the latest thing.
+[00:52:51] I know too much about the industry.
+[00:52:52] I know too much even about the natural stuff that's used.
+[00:52:55] And my choice is just not to use it.
+[00:52:59] I'm not saying that has to be your conviction, because frankly, we have a responsibility to care for our crops but I'm not at all interested in the newest stuff and most of it is marketing and very little substance and that's true as I told some of you yesterday with a lot of the inoculants that are being sold today for For improving your soil and it's very true with with things like repellents in in the gardening industry most of them are not worth the investment And although they may work for a brief period of time, their residual potential to keep things working just isn't there.
+[00:53:39] And I haven't found them to be cost effective.
+[00:53:42] I'm trying to advance my slide here.
+[00:53:43] It's not advancing.
+[00:53:47] Thank you, Cabell.
+[00:53:50] I say that, and I say we have a responsibility to care for our plants, and with this slide we'll close the presentation, but this is from Selected Messages, Book 3, page 321.
+[00:54:01] And you know, when I was teaching agriculture at a university or a college and we had a number of students that were you know very dedicated students of the spirit of prophecy when they first read this, their jaws just about hit the floor.
+[00:54:20] And this came from Selected Messages, Book 3, page 329, where she wrote, this earth has been cursed because of sin, and in these last days vermin of every kind will multiply.
+[00:54:31] These pests must be killed, or they will annoy and torment and even kill us and destroy the work of our hands and the fruit of our land.
+[00:54:39] In places there are ants which entirely destroy the woodwork of houses.
+[00:54:43] Should not these be destroyed?
+[00:54:45] Fruit trees must be sprayed that the insects which would spoil the fruit may be killed.
+[00:54:51] God has given us a part to act, and this part we must act with faithfulness.
+[00:54:56] Then we can leave the rest with the Lord." Now, certainly Ellen White was an organic grower, right?
+[00:55:02] She must have been using organic sprays here.
+[00:55:05] Well, frankly, they hadn't been developed at that time.
+[00:55:08] And many of the common compounds that were in use in the period of time when this was written were things like lead arsenate and mercury-based compounds that were used as insecticides, heavy, potent nicotine compounds, things that were very, very highly toxic and highly neurotoxic.
+[00:55:30] And yet what she's saying here is we have to weigh the benefit of the food against the potential hazard or the risk of what we're applying to that food.
+[00:55:38] And that's what each of us has to do as an individual.
+[00:55:41] That's why I can't be your conscience and say, look, you know, don't spray with that.
+[00:55:46] If you, you know, If you have the information necessary to make an intelligent decision and you choose to spray for that, I'm not going to stand in judgment of you.
+[00:55:57] My choice is not to spray anything, but that's because that's my choice.
+[00:56:01] That's my perspective.
+[00:56:02] I've had so much exposure over the course of my life, I have health issues because of it.
+[00:56:07] That doesn't mean that you don't have to take actions that you deem appropriate.
+[00:56:13] As long as it's prayerfully done, I think the Holy Spirit will lead you and guide you to what needs to be done.
+[00:56:18] But don't make the term organic production holy to you.
+[00:56:23] This is, I think, a potential pitfall for many people as We want to demonstrate that we want to please the Lord.
+[00:56:33] We want to do things according to his will.
+[00:56:35] We want to do things his way.
+[00:56:37] But there's kind of an extra step that some folks take that kind of make what we're doing holy in the sense that we're only going to use the open pollinated varieties and not use the hybrids.
+[00:56:48] We're only gonna use the tested, organically certified stuff on our crops instead of that terrible poison that they make out there.
+[00:56:58] Even though some of the organically certified stuff is just as toxic.
+[00:57:03] We don't want to deceive ourselves.
+[00:57:06] So, you know, if we approach it prayerfully with the right motives, we understand that gardening is not just a physical exercise, but a spiritual experience too.
+[00:57:15] The Holy Spirit is there to cooperate with us and will guide us into His truth.
+[00:57:19] Thank you very much.
+[00:57:21] This media was brought to you by AudioVerse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:57:30] If you would like to know more about Audioverse, or if you

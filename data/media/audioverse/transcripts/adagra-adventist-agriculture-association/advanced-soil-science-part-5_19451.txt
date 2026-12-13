@@ -1,0 +1,428 @@
+[00:00:00] OK, so we talked a lot about CECs and other things.
+[00:00:04] So really what we're going to focus on right now is on the cations and a soil sample that you might get back.
+[00:00:12] And how do you work with that?
+[00:00:14] What do you do with that soil sample?
+[00:00:16] How do you extrapolate valuable information from essentially a document that's been emailed to you or mailed to you.
+[00:00:22] So in this particular example, I'm using a soil.
+[00:00:27] It's a high precipitation soil that's in an environment that rains a lot, sees a lot of precipitation.
+[00:00:35] So you see that you have a high pH.
+[00:00:37] But again, like I mentioned earlier, this is, I'm sorry, that's a CEC.
+[00:00:42] We have a low pH.
+[00:00:44] That's a high base saturation of hydrogen.
+[00:00:47] But we have a CEC of 6.24.
+[00:00:50] And then of course they tell us how much they found, the value found in the soil, the desired value of calcium, then you have magnesium, desired value, et cetera, et cetera, potassium and sodium.
+[00:01:03] Sodium, this particular lab typically doesn't give you a desired value of sodium because most people don't really care to put sodium down in their soils.
+[00:01:15] And of course, that really depends on your production, where you are.
+[00:01:18] So they don't just go off and assume that you're in an area where it's safe to use sodium.
+[00:01:23] Because some people have water quality issues.
+[00:01:26] Some people are in arid regions where you don't really want to be adding sodium to a soil that is probably never gonna wash off.
+[00:01:36] So they don't make those assumptions.
+[00:01:37] Other labs might.
+[00:01:38] Some labs don't even bother testing for sodium.
+[00:01:41] So people ask me, is this lab good enough or is that lab or the other lab good enough?
+[00:01:46] And the question that, the answer that I always give is you need a laboratory where you know that, for 1, preferably they're using a molecular extraction for phosphorus and for some of the other nutrients, which is usually ammonium acetate extraction.
+[00:02:02] And then It's really important that you get total cation exchange capacity, not just cation exchange capacity.
+[00:02:09] There's quite a difference.
+[00:02:10] So total cation exchange capacity is they actually tested and tried to figure out how many colloids, negative colloid exchange sites are on that soil.
+[00:02:21] You really need to know that, because if you don't know that, you really don't know everything else.
+[00:02:28] You don't know your base saturations.
+[00:02:29] And if you don't know your percent base saturations, then how do you balance your soil?
+[00:02:36] It's incomplete information, folks.
+[00:02:38] It's all it really is.
+[00:02:40] So then you look at things like organic matter are pretty important as well.
+[00:02:47] Sulfur is very important.
+[00:02:49] Phosphorus is important.
+[00:02:50] Calcium, magnesium, potassium and sodium are important.
+[00:02:52] And then you have their base saturations.
+[00:02:54] And then you have the boron, iron, manganese, copper, zinc and aluminum.
+[00:02:58] This is pretty much your major trace elements and your major nutrients and macronutrients.
+[00:03:05] So that's where you really, really need to start.
+[00:03:08] So this, what you're looking at, is a basic test.
+[00:03:12] You got to get things right with a basic test first.
+[00:03:16] And then start looking to get more expensive tests to seek for micronutrients and trace minerals like boron and copper and I'm sorry not boron, cobalt and iodine and others that you can test for.
+[00:03:32] I just had it in my mind, but it slipped my mind.
+[00:03:34] But we're going to look at this, and I'm going to walk you through what I would normally do with something like this.
+[00:03:40] And of course, what we're going to actually be going through now is what this book talks about, largely what this book talks about.
+[00:03:48] So first, our first goal is we saw all our different base saturations and they were not where I, where at least I would like to see them.
+[00:03:55] So the goal for this example is I'm simply going to try to set up a base saturation of 65% of calcium, 15% for magnesium, 4% base saturation for potassium, 2% for sodium, and then we'll aim for 10% of hydrogen.
+[00:04:11] Now in some examples, if I was using something out in the desert where it's an alkaline soil, you know pH is above 7, I have nothing, I have no percent base saturation for hydrogen, I would have to manage a little bit differently, I wouldn't reserve this for hydrogen, but I don't want, it's not desirable for you to knock off all your hydrogen, off your colloids and totally saturate it.
+[00:04:34] It's really not a condition you want to put your soil under.
+[00:04:38] You really need that there for exchanging nutrients.
+[00:04:44] And of course, there's 5% for all the other cations.
+[00:04:47] So a lot of labs don't test for this right here.
+[00:04:49] So if you go back, this actually comes up.
+[00:04:53] Exchange of other bases, 7%.
+[00:04:57] So that's pretty much telling me that Things other than calcium, magnesium, potassium, sodium, and hydrogen are on your colloids.
+[00:05:05] This could be all these other nutrients that are down here and others that perhaps you didn't even test for.
+[00:05:13] We know what our goal is, so Now I need to know total CEC.
+[00:05:18] Pounds of each cation needed to fully, which is essentially how many pounds of a particular given cation it takes to fully saturate a CEC of 1.
+[00:05:29] That make sense?
+[00:05:31] All right.
+[00:05:32] So, iron and manganese tend to complex in the soils and are not necessarily occupying space in the colloids.
+[00:05:38] So sometimes, they're not really referred.
+[00:05:41] We don't really associate a base saturation with them because they're complexed.
+[00:05:44] They're not really bonded.
+[00:05:46] They precipitate it into something that you need to break loose through microbial processes.
+[00:05:54] Molybdenum is also taken up as an anion, so again it's not on the colloid.
+[00:05:59] Cobalt was not tested, so we won't worry about it.
+[00:06:01] Aluminum drives acidity so we don't really refer to it as a colloid even though it can be on the colloid, but we saw that our aluminum was really not that high so that probably means I have a, aluminum is not what's driving the acidity in the soil.
+[00:06:16] Anion exchange capacity is negligible so again we won't take a look at that.
+[00:06:20] So what we know is a cation exchange capacity or the CEC of 1 micromole per 100 grams of soil is simply telling us that .001 moles of negative ionic charges per every 100 grams of soil exists in that particular sample.
+[00:06:39] A CEC of 1 is telling us that you have .01 moles of negative ionic charges for every 100 grams of soil.
+[00:06:52] Okay, so 100 grams of soil can hold .001 moles of negative ion charges.
+[00:06:59] That make sense?
+[00:07:01] Now, if we make the assumption that 1 acre, 6 inches deep, weighs on an average of 2000000 pounds, or we can look at this as 907, 200 grams, then we know that we have 907, 200 grams per the acre.
+[00:07:22] So if we have a CEC of 1, we would multiply this by 0.00001 moles per gram of soil.
+[00:07:31] So that would give me ultimately 9, 072 moles of negative charges per acre, 6 inches deep.
+[00:07:40] Now, if I were to go 12 inches deep, I'd have to double that.
+[00:07:44] If I were to go even deeper than that, 18 inches deep, then I'd have to triple that.
+[00:07:49] So you see where the depth of the soil that you're working dictates really what your multipliers are going to be when you're trying to figure out your desired nutrient levels per acre.
+[00:08:00] So he's asking about taking a soil sample and what depth do you put that probe in.
+[00:08:06] So if you see on Logan Labs, they always ask in a paper the depth of the soil sample.
+[00:08:10] And you can write just about anything you want.
+[00:08:12] And this 1 I did 8 inches, but I've kind of gotten to the point where I...
+[00:08:16] Well, okay.
+[00:08:17] This is outdoor fields.
+[00:08:18] I'm sorry.
+[00:08:19] I won't say that.
+[00:08:20] I was going down the wrong road.
+[00:08:21] So in media, I just use 6 inches, even though I really don't go 6 inches.
+[00:08:25] I'd make a media, and then I send it off and I say it's 6 inches, just for the purpose of.
+[00:08:29] Just for the purpose, yeah, because it's uniform.
+[00:08:30] Just for the purpose of calculations.
+[00:08:32] In other words, I want easy numbers.
+[00:08:33] I want 6 inches But when I'm working with outdoors, it's critical that you test it exactly What you work it So if you're working your soil 8 inches deep you better test it 8 inches deep if you're only doing 6 inches then test it 6 inches don't go 10 inches deep and then send it off to be tested and then it comes back and it's some number that you wouldn't have expected because that's really incomplete information.
+[00:08:59] A second thing I'll add is, when you're taking soil samples, if you're doing it yourself, it's, you know, you're never going to get a real perfect representation of what's going on with your soil.
+[00:09:09] The best you can do is take the best possible number you can.
+[00:09:14] So When you're taking soil samples, you really want to be, to the best of your ability, submitting a sample that properly represents the soil you're attempting to work with.
+[00:09:26] Okay?
+[00:09:27] So, It's typically recommended that you take 15 probes, or core samples, for every sample you submit to the lab.
+[00:09:37] So if you're going to say you're working 1, 000 square feet, well, then you probe that 1, 000 square feet 15 times.
+[00:09:46] If you're testing 20 acres, then you test those 20 acres 15 times and you distribute it randomly throughout those 20 acres.
+[00:09:53] You don't focus in 1 area, otherwise you're going to get incomplete information.
+[00:09:57] Now, when we start looking at extremes, okay, some people will ask sometimes, well, what's the biggest area I should consider testing?
+[00:10:06] In other words, I have, perhaps somebody will ask, I have 100 acres of field that I work, how should I test it?
+[00:10:13] Do I really need to be testing every acre?
+[00:10:15] Or do I need to be testing every thousand square feet or do I need to test the whole thing as 1?
+[00:10:21] Well it's generally believed that you should test you should break it down in quadrants no larger than 20 acres no matter how big your farm is.
+[00:10:30] That's a big chunk but the thing is the bigger the farm is you know the more money it takes to really fix it.
+[00:10:38] So you have to think about what crops you're growing.
+[00:10:40] And I don't think anybody in here is really farming that big, large scale.
+[00:10:44] I don't know, maybe Somebody is.
+[00:10:45] But on that large scale of a farming, yeah, you can't afford to be testing every acre or, you know, I mean, just the sampling, the going out there.
+[00:10:53] I mean, if you're farming a thousand acres just to go out and sample every single acre, who's got time for that?
+[00:10:59] And then if you got to pay for the labor, the labor is going to eat you up.
+[00:11:01] You try to get cheap labor, they're not gonna take good samples.
+[00:11:04] And you're gonna get incomplete data.
+[00:11:06] It's not really gonna, I mean, it's just not useful.
+[00:11:09] So you have to do it in a means that's practical.
+[00:11:11] So if you're just got a little small family garden, well then you just test a little small family garden.
+[00:11:16] And if you're growing different crops, then maybe you wanna test the garden differently.
+[00:11:19] Maybe you got a bed that you're growing 1 thing and a bed that you're growing something else.
+[00:11:22] You might wanna test them differently.
+[00:11:24] Maybe you got 1 bed that's doing exceptionally well, but the other bed is doing really sorry.
+[00:11:29] Then you probably wanna test them differently.
+[00:11:33] So with orchards, I like to go as deep as practical.
+[00:11:40] So the problem is that a lot of your activity tends to be in the top 6 to 8 inches.
+[00:11:48] So when you start to test below that you're going below the a horizon down into the you know maybe the B horizon and you're testing soil even you're testing something different so if you put your core in the ground and you put it in there 2 feet deep or whatever, you pull it out and you look at the changes and characteristics, each 1 of those is a horizon.
+[00:12:09] So as you have a change, you need to test each horizon separately.
+[00:12:14] Because If you try to mix all that up and send it off in 1 sample, you don't know what you're getting.
+[00:12:19] It might be that the top is perfect, the bottom's a mess.
+[00:12:23] So you mix them all together, you get this result.
+[00:12:26] Now you say, oh, I need to do a bunch of this or the other thing, and the reality is The top 8 inches are doing great, and you probably have most of your activity going on there.
+[00:12:33] So you'll probably be OK.
+[00:12:35] You come and you dump a whole bunch of excess fertilizers that throw it out of whack, and you may end up having problems.
+[00:12:40] So I always would recommend to test it per horizon with perennials like that.
+[00:12:48] With big acreage crops, big field crops, Web Soil Survey is your best friend.
+[00:12:53] You go on Web Soil Survey, you look up your fields, you look up the different soil series that you have.
+[00:13:00] Almost every single square foot in the United States has been mapped.
+[00:13:03] So the government through the, they changed the name on it, what do they call it now?
+[00:13:08] National Conservation Resources Service through the USDA has mapped almost all the soils in the United States.
+[00:13:14] There's only a few places where they haven't done it.
+[00:13:17] The southeastern quadrant of Oregon hasn't been mapped yet.
+[00:13:21] There's nothing out there if you know Oregon.
+[00:13:24] Most of Alaska hasn't been mapped yet.
+[00:13:26] A few parts of Idaho and a couple other places.
+[00:13:30] It's all mostly in the west, you know, just these rural places out in the middle of nowhere where nobody's farming or nobody's doing anything, so they put it off towards the end.
+[00:13:38] But, I mean, if you own it, it's mapped.
+[00:13:42] That simple.
+[00:13:43] It's mostly government, federal land that hasn't, and state lands that haven't been mapped.
+[00:13:47] So you go on to Web Soil Survey.
+[00:13:49] You Google that.
+[00:13:50] You hit the Launch Survey tab.
+[00:13:51] You put your address in there.
+[00:13:52] It'll take you right to your garden, your farm.
+[00:13:54] And you can pull up these maps, and you can look at the different series.
+[00:13:58] In fact, you know what?
+[00:13:59] I got a little bit of extra time because let's do that.
+[00:14:02] I'll walk you guys through this.
+[00:14:05] All right, so we're going to go to Google.
+[00:14:07] So I just type Web Soil Survey.
+[00:14:10] Look, it comes up before I'm done.
+[00:14:13] Type on websoilsurvey.nrcs.usda.gov.
+[00:14:18] And here we go.
+[00:14:20] Now, this is the United States.
+[00:14:21] Canada's mapped its soils.
+[00:14:22] Mexico's mapped most of its soils.
+[00:14:24] Australia's mapped about 80% or 30% or 40% of their soils.
+[00:14:29] Most developed nations have mapped their soils.
+[00:14:31] Most of Europe is mapped.
+[00:14:32] You just need to figure out who, if you're not from the United States, you need to figure out who you're, or how you get that data.
+[00:14:37] If that data is not available for you online, then you need to go to a local, get with your local Ministry of Agriculture, or whatever it is you got, wherever you're from, and they'll tell you where your maps are, or if you happen to end up a missionary overseas somewhere, do that.
+[00:14:55] But for the sake of us in the United States, I think, is anybody in here not from the United States?
+[00:15:00] And so you look now and you see how he has 3 different soil series in here.
+[00:15:04] You have the 9B, the 27B, and the 9C.
+[00:15:07] Well, the 9C is off in the road, so you're probably not going to worry about that 1.
+[00:15:10] So we'll assume that his interest is this field right here for the purpose of this demonstration.
+[00:15:17] Now we're looking at this field here.
+[00:15:19] I'm not sure how big it is, but anyhow, you see you have 27b to the north and 9b to the south.
+[00:15:24] These are 2 different soil series.
+[00:15:26] I can come over 9b over here is called Casadero silty clay loam, 0% to 8% slopes, et cetera.
+[00:15:33] And then the other 1 is 27B, which is Mershan silt loam.
+[00:15:38] So right away, it tells me these 2 are clay loam and then a silt loam.
+[00:15:42] So you're going to see a difference just right there.
+[00:15:44] You know you have a difference in your sand and your silt clay.
+[00:15:47] I can click on some of these, and they can tell me other things like estimated cation exchange capacity, the mineralogy down to multiple horizons, different other precipitation issues, whether or not the soil water logs.
+[00:15:59] I mean, there's a ton of information I can figure out about your farm.
+[00:16:02] I could probably figure out more about your farm, the soils on your farm, than you presently know about it now, without ever even going there.
+[00:16:09] Which is interesting that so much of that information is there.
+[00:16:11] However, it is simply just math.
+[00:16:14] That doesn't mean that it's 100% accurate, but it's surprisingly accurate.
+[00:16:21] The way that they collect this data is that they put different laser and x-ray technology on airplanes and they fly over and they zap everything and they figure out the mineralogy and that's how they draw the lines, and they say, okay, well this is different than that, and then they send the soil scientist out to start taking samples of that area and figure out what that soil is.
+[00:16:38] And then once he figures out what it is, then he submits that information and it's entered into the map.
+[00:16:43] So that's where they drew out these lines.
+[00:16:45] So this is, they've been doing this.
+[00:16:47] They started mapping soils in the United States in the 1908 or 1918 or something like that.
+[00:16:53] I mean, over 100 years ago.
+[00:16:55] They started and they started out in the Northeast and eventually they made it all the way west And that's where we finally got to the point where we've mapped most of the 48 states, except for a few very rural, sparsely populated areas.
+[00:17:09] So anyhow, everybody in the United States has their soils mapped.
+[00:17:12] And you can figure out a tremendous amount of stuff.
+[00:17:15] So my suggestion was simply to go to your farm, look and see what the different soil series are, and test those differently.
+[00:17:23] OK, so back to where we were.
+[00:17:25] Another refresher.
+[00:17:26] We're looking at the top 6 inches only.
+[00:17:28] We're going to assume the top 6 inches weighs 2, 000 pounds.
+[00:17:32] And That's a pretty rough number.
+[00:17:34] But for the most part, soils don't really change in weight that much.
+[00:17:38] They're practically all without any moisture in them or about 0.46 grams per centimeter cubed.
+[00:17:45] That's the average density of all soils globally.
+[00:17:48] And so that doesn't really change much.
+[00:17:51] So you can be pretty confident with a 2000000 pounds per acre 6 inch deep, which is referred to as an acre-furrow slice.
+[00:18:00] That doesn't really change much.
+[00:18:02] So no matter your production system, most likely that's going to be that way.
+[00:18:06] OK, so we figured out that it takes 9, 070 or a soil that is 6 inches deep with a cation exchange capacity of 1, has 9, 072 moles of negative ion sites between the colloids and the humus.
+[00:18:25] So we'll move forward.
+[00:18:26] Okay.
+[00:18:28] That's great.
+[00:18:28] So we figured that out.
+[00:18:30] Awesome.
+[00:18:31] Now, how many pounds of a given nutrient does it take, for example, calcium or magnesium to fully saturate every single colloid and that top 6 inches of that acre with calcium?
+[00:18:46] Well, the way you figure that out is you take the atomic mass of calcium, which is 40 grams per mole, and then, of course, you got 9, 072 moles.
+[00:18:54] Now, calcium has a plus 2 ion, which means you need half as much, so you divide by 2.
+[00:18:59] And then, of course, you end up with 90, 720 grams of calcium.
+[00:19:04] That's not more kilograms.
+[00:19:05] You divide that number by 453.
+[00:19:08] It gives you pounds to the acre, which gives you about 400.
+[00:19:11] That's where that number comes from.
+[00:19:14] So you'll see that number in this book from Michael Listera.
+[00:19:19] And people ask, well, where did that number come from?
+[00:19:21] Did he just pull it out of a hat?
+[00:19:22] No, he didn't just pull it out of a hat.
+[00:19:24] This is the math and the chemistry where these numbers come from.
+[00:19:28] So the 400 pounds to the acre is what it takes 400 pounds to the acre to fully saturate that of calcium of magnesium.
+[00:19:36] Here's all the math atomic mass is 24.3.
+[00:19:39] It takes 243 pounds of magnesium elemental magnesium for the acre to accomplish the same thing.
+[00:19:46] And we can look at a whole spread here of potassium is 39 grams.
+[00:19:50] Now, remember potassium only has a plus 1 charge, so we don't divide it by 2.
+[00:19:55] And this is why potassium...
+[00:19:58] Okay, so that's supposed to be 780.
+[00:20:00] Anyhow, if you did the math, you would not get that number nor that number.
+[00:20:04] Of course, the 453.6 stays the same because that's what a pound weighs.
+[00:20:09] But I guess for the sake of this experiment or this demonstration, I can take the 39 and divide it by, or actually multiply it by, 9, 072 and that equals 353, 808.
+[00:20:25] You divide that by 453.6, that's 780 pounds.
+[00:20:31] So I'm going to write these numbers over here on the board because we're going to use them here in a minute.
+[00:20:36] Calcium is 400, magnesium is 243, potassium is 780, and then sodium is going to be 460, I believe.
+[00:20:54] I'll double check.
+[00:20:55] I'm going off my memory.
+[00:20:57] I actually just put it all in an Excel spreadsheet and let Excel do all the math so sometimes I forget.
+[00:21:04] So we'll go ahead and do it again 23 grams times 9072 divided by 453.6 and I get 460 exactly.
+[00:21:14] Alright awesome.
+[00:21:15] Okay so we'll skip to the next slide.
+[00:21:17] Understanding the calculations now.
+[00:21:19] So these are the numbers just for those 4 main ones that we're looking at.
+[00:21:23] So CEC times pounds of a desired cation times a desired percent base saturation equals the pounds per acre of an element in cations desired, or cations of an element desired, or I'm sorry, elements of a certain cation desired.
+[00:21:38] So we look at then at this example, if we have a CEC of 10, we multiply that by 40 pounds to the acre for calcium, and then you multiply that by 65% because we're shooting for a base saturation of 65%.
+[00:21:52] That should equal 2, 600 pounds to the acre of calcium.
+[00:21:57] And then you subtract our value found, say the soil sample says we have 1, 000 pounds.
+[00:22:06] So if you subtract 1, 000 pounds from 2, 600 pounds, you know that that particular acre needs 1, 600 pounds to the acre of elemental calcium.
+[00:22:15] That make sense?
+[00:22:16] That's a lot of calcium.
+[00:22:17] Well, it's just an example.
+[00:22:20] It does happen.
+[00:22:21] But that's a lot of calcium, right?
+[00:22:24] Now, this is just numbers now.
+[00:22:26] So again, you go out.
+[00:22:28] That's just elemental calcium.
+[00:22:30] You go out and you buy lime, and the lime says it's only 32% calcium.
+[00:22:34] You've got to take that 1, 600 pounds and divide it by 0.32.
+[00:22:39] You'll find out you're going to need about 3 times that.
+[00:22:44] Yeah, about 4, 500 pounds.
+[00:22:45] You're talking about over 2 tons to the acre of lime, just to satisfy the need of calcium.
+[00:22:51] And this particular example.
+[00:22:53] That's a lot of calcium.
+[00:22:54] But that's how you calculate these numbers.
+[00:22:57] So looking at something like that versus, I'll give you an example of a guy, 1 of the gentlemen I spoke with down by Albany, Oregon.
+[00:23:07] He, no, Salem, east of Salem, he was, he did green beans and sweet corn, I think, that he sold to NorPak.
+[00:23:14] And, you know, He says he called out the extension or the consultant.
+[00:23:17] I don't remember if he was from Wilbur Ellis or CPS or where he came from.
+[00:23:21] But anyway, wants to find out, hey, so what should I do with my ground?
+[00:23:26] How do I farm it?
+[00:23:26] And the ag consultant says, oh, well, you want to put 2, 000 pounds to the acre of lime, and you want to do this, and you want to do that.
+[00:23:33] Why do I need lime?
+[00:23:34] My pH, he looks at the pH, and he says, pH is fine.
+[00:23:37] Why do you want me to put lime down?
+[00:23:38] Well, it's just what everybody does.
+[00:23:43] You see?
+[00:23:44] When you're getting that kind of advice, it sets you up for failure, in my book.
+[00:23:51] But really, you need to know how to make these guesses, this guesstimate.
+[00:23:56] And he had a really high, I forget, his soil was like a CEC of 30 or 35 or something like that.
+[00:24:03] So that naturally at 65% or 68% base saturation, well, we'll do an example.
+[00:24:12] So say we got a soil out in Salem.
+[00:24:15] You tell me it's got a base a CEC of 35 right CEC and Then you want to know well how much calcium do you need so you say well you multiply that by 400?
+[00:24:26] Pounds to the acre and then you tell me well, I don't know It's got a base saturation of 68%.
+[00:24:32] Okay, so we multiply that by 68% So what do we have?
+[00:24:37] Well, let's do the math It's gonna be a lot promise Somewhere around 12, 000 pounds or something like that 9520 pounds to the acre what I say 9520 of Calcium here So you could see if you have a CEC of 35 versus a CEC of 5, in fact, I'll do this example just for the sake, you can see this is gonna be what, divide by 7.
+[00:25:04] It's the only thing that's gonna be different.
+[00:25:06] You have 1, 360 to achieve the same thing.
+[00:25:11] So you see how your bucket is a lot smaller.
+[00:25:15] You see how in the example of a CEC of 5 versus a CEC of 35, you have 7 times more calcium in that soil to achieve the same, usually the same pH or the same percent base saturation.
+[00:25:28] That's where this balancing comes in.
+[00:25:30] So if you come in a soil like this soil here, that's 5, and you tell me, well, the extension agent says you should dump, you know, 2, 000 pounds to the acre of lime at the beginning of season, which is going to equate to what?
+[00:25:42] About 600 pounds of elemental calcium.
+[00:25:44] Well, If you're looking for about 1360 to be happy and you dump that much calcium down, you're going to throw things out of whack big time in a hurry, you know, in a hurry, folks.
+[00:25:54] I'll get back to what I was talking about earlier now balancing and we'll get back on track here.
+[00:26:00] We'll talk about this scenario.
+[00:26:02] This is a field out in western Massachusetts.
+[00:26:08] Thankfully, I don't have these CECs at 35.
+[00:26:10] So sometimes people ask, hey, what should be?
+[00:26:12] The higher the CEC, the better, right?
+[00:26:15] Well, yes, if it's not out of whack, as you saw in this example, if you got a huge number, that's really nice, I guess, but it's not balanced, then, man, you're going to pay good money to get that balance.
+[00:26:27] And all of a sudden, it's not really that practical.
+[00:26:29] So you're going to be fighting a lot of these issues until you finally get it right.
+[00:26:33] I know some of the farms in the valley that have have taken them maybe 10 to 15 years to get it right just because their CECs are so high.
+[00:26:40] But you know once they get it right, man it produces great.
+[00:26:43] Whether it's an orchard or vegetable production, I think Persephone Farms is 1 of them and they're out in Lebanon, Oregon.
+[00:26:50] Another 1 over in Peoria, Berry Producer in Peoria, Oregon.
+[00:26:54] It's same scenario.
+[00:26:55] Another 1 over in just across the Willamette River in Philomath, Oregon.
+[00:27:00] I think it's gathering together or better together, 1 or the other, I don't remember.
+[00:27:03] Similar scenario, but, you know, the guy that manages that farm, they got about 120 acres of vegetable production, happened to go through all the same schooling I did and then I, anyway, we got down to talking And he's another person that tells me, you know what?
+[00:27:18] Just like they told me, they told him when I was in school, this Albrecht method doesn't work.
+[00:27:22] But we use it.
+[00:27:22] I use it.
+[00:27:23] It works.
+[00:27:25] I mean, it just, it works, folks.
+[00:27:27] But it just, you got to find ways to use this in a, that's practical.
+[00:27:32] You just can't jump to extremes.
+[00:27:35] I have done these major additions like that, but usually only in greenhouses or something else where I'm pushing it hard.
+[00:27:43] I wanna get it there overnight.
+[00:27:45] But these big acreages like that, with crops that just don't make money, no.
+[00:27:49] You're not going to get your money back.
+[00:27:52] You know, it's not practical.
+[00:27:55] But if you can learn how to do this, little by little, you can get that thing in the right direction.
+[00:28:02] Okay, so here I did some math.
+[00:28:05] Now, we took this sample, we saw what values we found, and then of course what our base saturations are.
+[00:28:12] We're gonna calculate what we got in there, and then we're gonna calculate what we should have, and then we're gonna make changes, et cetera, so first thing I wanna note is when I took this soil sample, I said 8 inches.
+[00:28:25] Okay, so when I put that on the paper, I came up with, I came up with, I'm sorry, I came up with 8 inches, so now because I have 8 inches, remember the numbers that we originally came up with was for 6 inches.
+[00:28:43] So essentially, I have to take that number that I submitted as my depth of my soil sample and divide it by 6 inches.
+[00:28:51] So if you submit 12, then you divide by 6.
+[00:28:55] So you'd have to have that multiplier in there to adjust for the depth of your soil sample.
+[00:29:01] So I have my CEC of 6.24 times 8 divided by 6 times 400 pounds per the acre of calcium times 65% equals 2, 157 pounds to the acre of calcium.
+[00:29:14] The value that was actually found was 1, 404.
+[00:29:17] What is needed is 1, 754.
+[00:29:23] This field here, now we're going to look at magnesium.
+[00:29:25] We have all the same math, except we're multiplying it by 243 and a 15% base saturation.
+[00:29:31] That tells us we're looking for about 302 pounds to the acre.
+[00:29:35] We look at what value we actually found, which was 184.
+[00:29:38] We see that we need 118 pounds.
+[00:29:42] You look at CEC 6.24, and same math, et cetera, 780 times for potassium.
+[00:29:48] And then at 4%, you need 258.
+[00:29:51] So even though this number is so big, you really only need a small percentage.
+[00:29:55] So it works out to be quite small.
+[00:29:58] And then, of course, I need 140 pounds.
+[00:30:01] So let's see, the sodium, again, it's also deficient.
+[00:30:06] Ends up working out to 53 pounds to the acre would be recommended in this particular soil.
+[00:30:12] And this field, I actually just limed it.
+[00:30:14] I just put 4, 000 pounds to the acre.
+[00:30:17] And it was a dolomitic lime.
+[00:30:20] And now it's forget what it was at now 68 and 18 or something like that.
+[00:30:25] Definitely corrected itself within a year but like I said the CEC is only 6.24.
+[00:30:32] You can do that on a low CEC soil.
+[00:30:34] So like the video I talked about that I played earlier today, you know, you have to just keep making more additions as they're necessary.
+[00:30:42] With a bigger CEC soil, you can grow these crops and you can pull a lot of mineralogy out, and if you pull it out and you take it away from the farm, you should have gotten paid for it.
+[00:30:52] So if you grew a product and you sold it, you should have got paid for it, therefore you should have the money to put the nutrients back in.
+[00:31:00] If you didn't do that, then you buy the property and it's already empty.
+[00:31:06] And it's like buying a brand new car with no engine and transmission in it.
+[00:31:11] You feel like you got robbed, right?
+[00:31:14] But If you got a good deal on it, I guess it's worth it.
+[00:31:17] You just get an engine put in there.
+[00:31:18] You'll be all right.
+[00:31:23] OK, good question.
+[00:31:24] What if something is in excess?
+[00:31:26] OK, so if we have an excess, It depends on what it is.
+[00:31:32] So, I don't know, pick 1.
+[00:31:35] I'll let you choose a scenario.
+[00:31:36] Maybe you have something in mind.
+[00:31:38] Magnesium.
+[00:31:39] Magnesium, okay.
+[00:31:41] That's a very common scenario where magnesium is in excess, yet calcium is deficient.
+[00:31:46] And the reason is usually because they're using the wrong type of limestone usually dolmitic instead of the calcitic or they just use dolmitic always and it just builds up the magnesium after a while.
+[00:31:59] So some Some farmers tend to do that where they do it out of habit.
+[00:32:02] They just, oh, well, I've always used Dolmitic, I'm gonna use Dolmitic, or they don't really understand that there's a difference between the 2.
+[00:32:08] Either scenario can give you a soil like that.
+[00:32:11] So when you come in and you look to amend this, you need to, when you add a pure calcitic limestone, it'll begin to actually bump the magnesium off the colloids, allowing it to leach and leave the system through some other means.
+[00:32:26] But it also tends to knock the calcium and the sodium off if you dump it in excesses.
+[00:32:31] But in this particular example, we had a 36 or 39% base saturation of hydrogen, and hydrogen's always gonna be the first 1 to run off the colloid.
+[00:32:40] So when I add, if I were to, like in this example, I saw that the pH was so low, I had such a high base saturation of calcium, I felt very comfortable going in and dumping the amounts that would be necessary to balance the whole thing.
+[00:32:52] And in 1 year, I was able to correct it.
+[00:32:54] Okay.
+[00:32:56] Well, pH, if the pH is low, then you can, you know, it gives you room to get away with dumping these excessive amounts.
+[00:33:05] But if you have a high pH, that means that the rest of it is something else is tied up.
+[00:33:10] It could be potassium, magnesium.
+[00:33:11] Something is out of whack, right?
+[00:33:13] I don't think I have a good test to show you, but we'll just say that the pH in this soil is 8 or 7 even, and magnesium maybe is 39.
+[00:33:24] Actually, I had that 1 from that greenhouse.
+[00:33:28] In this example, I have a pH of 8.8.
+[00:33:32] Base saturation of calcium is 36, of magnesium is 20, and of potassium is 38, of sodium is 2.7, and of hydrogen, of course, is 0.
+[00:33:41] And other bases is 2.6.
+[00:33:44] So in this example, if I were to dump a lot of calcium, a lot of calcitic lime, which I actually use straight calcium carbonate, food grade calcium carbonate in this system because it's finely ground and reacts quickly.
+[00:33:58] So I use that.
+[00:34:00] What that's going to do is bump this potassium off and probably I'll see some of that magnesium knock off as well.
+[00:34:06] What I'm going to do is end up putting a lot of those nutrients into the soil solution.
+[00:34:11] Because I have a crop in there that's currently hungry for potassium and magnesium, I can expect it to actually take it up.
+[00:34:16] So what I did is you have to arrest your additions of potassium that normally you'd make to swell up that fruit and just go ahead and let whatever gets bumped off the colloid be taken up by the crop.
+[00:34:30] But if it wasn't in a greenhouse, you'd end up with high salts in the soil.
+[00:34:36] And it gets real difficult when you do that because with such high pHs, it oftentimes takes a long time for the carbonate to break down.
+[00:34:48] If you don't, if you have bad water quality, which tends to be an issue when you have real serious imbalances in your soils, in an arid environment where you would have such a high pH.
+[00:35:04] OK, so he's asking about what would happen with something like phosphorus.
+[00:35:08] He's been building phosphorus.
+[00:35:12] Now, phosphorus is not a cation.
+[00:35:15] It's an anion.
+[00:35:16] And so any reactions you have with that phosphorus, if you're using synthetic forms of phosphorus, is it rock phosphate?
+[00:35:29] OK, so Rock phosphate, depending on what type of rock phosphate it is, it's already bonded to calcium.
+[00:35:35] So it doesn't really want to bond to magnesium.
+[00:35:38] So it's kind of in the soil doing its own thing.
+[00:35:41] So when you come in with lime, you're going to be affecting your magnesium, your potassium, and everything else that's on the colloid, and phosphorus is not on the colloid.
+[00:35:49] So it's not likely that you're gonna affect phosphorus.
+[00:35:51] How about copper, or something else?
+[00:35:53] Copper, the trace, the more trace ones, yes, there is, but because there's such an, oh.
+[00:36:02] Copper is highly unlikely because copper actually stays on to the colloid with much stronger affinity than calcium.
+[00:36:07] And it's such a small amount that it's not likely, I mean, the first quitters are gonna be your monolalent cations, which is gonna be sodium and potassium.
+[00:36:17] They're gonna be the first ones to get bumped off the colloid to make way for something like calcium in that scenario.
+[00:36:23] Especially in this scenario, if you have an insane amount of potassium, that potassium's gonna get knocked off.
+[00:36:29] And if you're in a desert soil, you're just gonna be precipitating probably potassium sulfate.
+[00:36:36] What you might have to fight with is low sulfur in the event that you had this scenario in your type of production system outdoors in a desert environment.
+[00:36:45] That's probably what I would expect to find.
+[00:36:47] How you got your potassium this high, you know, I don't know, maybe you got a lot of potassium in that soil or something, I don't know, something like that.
+[00:36:54] But this is a greenhouse, it's kind of maybe not a good example for what you're bringing up because there's so many different things that actually change in the system.
+[00:37:15] To more sermons, please visit www.audioverse.org.

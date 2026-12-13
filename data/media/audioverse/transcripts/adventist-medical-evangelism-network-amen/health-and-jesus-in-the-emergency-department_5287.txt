@@ -1,0 +1,767 @@
+[00:00:01] Okay, good afternoon.
+[00:00:03] We got some handouts that we're setting out right now.
+[00:00:07] My name's Larry Cohen.
+[00:00:10] It's an honor to be here at the AMEN Conference.
+[00:00:14] This is my First Amen Conference.
+[00:00:17] It's something that I really am excited about.
+[00:00:23] I'm excited about being a part of this group.
+[00:00:28] Let me open up with just a little bit of prayer first.
+[00:00:31] Bow our heads.
+[00:00:33] Heavenly Father, thank you for this opportunity for us to meet together for this weekend.
+[00:00:38] I pray that we can all get some information that will help us to take care of our patients better and help us to lead them to you.
+[00:00:46] We ask this in Jesus' holy name, amen.
+[00:00:50] Like I said, my name's Larry Cohen.
+[00:00:53] I'm an emergency physician from Colorado Springs, Colorado.
+[00:00:57] I work in the busiest emergency department in the state.
+[00:01:01] Up until a year ago, we were the city hospital and now about a year ago, we were leased out to the University of Colorado Health System.
+[00:01:13] We're not a teaching facility at this point.
+[00:01:15] We do have some medical students that rotate through, and our surgical department has residents rotating through.
+[00:01:21] But we see over 100, 000 people in our ED every year.
+[00:01:26] We're going to approach probably 110, 000 this year.
+[00:01:28] We're a level 2 trauma center, actually trying to get level 1 status.
+[00:01:31] We're a chest pain center, stroke center, all this stuff.
+[00:01:35] So we see a lot of patients.
+[00:01:38] We have about 130 hours of physician coverage a day with 30 hours of mid-level providers.
+[00:01:45] I'm strictly a clinician, and I only work nights.
+[00:01:49] And I do about 160 to 170 hours a month.
+[00:01:52] So I know emergency medicine.
+[00:01:54] I'm not an academic person, but periodically I do have to read the literature, I guess, to stay up.
+[00:02:02] So anyways, the title of the talk, basically, Heart Attacks, Trauma, Alcohol, Mental Illness, Health, and Jesus in the Emergency Department.
+[00:02:12] And I think Jesus really went to the people.
+[00:02:17] And he would be very comfortable around my emergency department with all the people that are sick and all the mental illness and the drunks and the murderers.
+[00:02:31] Mark 2 7, when Jesus heard it he saith unto them, they that are whole have no need for the physician but they that are sick.
+[00:02:38] I come not to call the righteous but sinners to repentance.
+[00:02:41] And my emergency department is full of them.
+[00:02:45] I have no financial disclosures, although I was actually going to do the, be Rip Esselstyn's on-site physician at their Engine 2 thing that Dr.
+[00:02:58] Carney was talking about up in Colorado because she does not have a Colorado license.
+[00:03:03] And they were going to come up to Colorado and do their Whole Foods thing up at Estes Park.
+[00:03:10] They got a little nervous about the altitude, 8, 500 feet.
+[00:03:14] Well, I mean, somebody may get a little bit of mountain sickness, but I don't expect much in the way of high altitude pulmonary edema or cerebral edema.
+[00:03:24] But they asked me to put up some protocols.
+[00:03:26] So I put up protocols for the worst case scenario.
+[00:03:29] They actually turned out, after I sent them the protocols, they went to Sedona, Arizona.
+[00:03:34] And it's a good thing because if they would have come there, I think the fact that what they're doing, I think God is blessing them.
+[00:03:42] If they would have come to Estes Park, they would have had to evacuate halfway through because of the floods.
+[00:03:47] So anyway, so I do, along with my wife, June, we do facilitate the CHIP program, which most of you are probably familiar with, complete health improvement program.
+[00:04:03] We've been doing that for about 8 years now.
+[00:04:06] Started by Dr.
+[00:04:06] Honsdale.
+[00:04:08] But the real leader of the program is this man, Harold Burden.
+[00:04:13] So the thing about CHIP and health and preventative medicine in general is, you know, you want to help people.
+[00:04:21] And we get more people from the community than we do church members.
+[00:04:24] If any of you are familiar with doing programs like this, that's what happened.
+[00:04:28] And the next slide is a slide of 1 of the guys from our church who went through our first program.
+[00:04:34] You know, he looked at pictures of me when I was almost 200 pounds and had a little bit more hair but I was still gray.
+[00:04:40] You know, he goes, that's me, I don't want to be that.
+[00:04:43] And I did have a bypass about 11 years ago, so I'll talk more about that tomorrow.
+[00:04:48] But he took the program and sure enough, there he is about 6 months ago in our hospital after his heart attack because he fell off the program.
+[00:04:56] Yeah, he's trying to get back on it again.
+[00:04:58] But I'm from Colorado.
+[00:05:01] This is just a few miles from our home.
+[00:05:04] This is Garden of the Gods with Pikes Peak in the background.
+[00:05:07] A lot of things to do.
+[00:05:08] We like to go hiking around.
+[00:05:10] If you like doing a stair climber, this is the incline.
+[00:05:15] It's about .9 tenths of a mile, just under a mile.
+[00:05:18] It's got a 2, 100 foot gain.
+[00:05:21] And it's about average grade is 40%.
+[00:05:27] And if you're an elite Olympic athlete, you can do it in about 18 minutes, That mile in 18 minutes.
+[00:05:32] Pardon?
+[00:05:33] Is that Red Rock?
+[00:05:35] Red Rock?
+[00:05:36] No, this is in Manitou Springs, right outside of Colorado Springs.
+[00:05:40] So, it's a fun workout.
+[00:05:45] Most people don't go down it.
+[00:05:46] It's very steep.
+[00:05:47] I've gone down it a couple times.
+[00:05:51] You lose your step.
+[00:05:52] And we get a lot of people in the emergency department from there having heart attacks.
+[00:05:56] It's a long extrication.
+[00:05:58] You have a heart attack midway or halfway up, it's an hour before you can get to the hospital.
+[00:06:04] And we got Pike's Peak.
+[00:06:05] There's the summit, my wife and daughter.
+[00:06:08] We like to do things as a family, especially hiking.
+[00:06:12] This is, my son and I like to hike.
+[00:06:15] This is up outside of Vail, kind of up in the mountains.
+[00:06:18] And we went and took a hike up and he says, I'll beat you down, Pop.
+[00:06:25] So, he did.
+[00:06:28] Took me 45 minutes to get down.
+[00:06:31] But I could look out our window, we can see bears, we see foxes, we see deer, we see smoke sometimes and fire sometimes.
+[00:06:41] So yeah, we had to be evacuated for about an hour, for about a week from the fire last year, about 2 miles from where we live, over 300 homes got burnt down.
+[00:06:53] So we were really lucky.
+[00:06:54] So I'm blessed, I would say.
+[00:06:57] Anyways, let's get on to this.
+[00:06:59] I'm going to go ahead and talk about ways to identify or address spiritual care in a busy emergency department practice, very different than private practice or even in-hospital practice.
+[00:07:11] I'll look at some clinical opportunities in the emergency department for introducing an intensive lifestyle change, And then we'll look at some burnout and some ways to improve us.
+[00:07:22] Now, how many of you are emergency physicians or work in the emergency department?
+[00:07:26] Nurses?
+[00:07:28] Not too many nurses.
+[00:07:29] OK, good, because nurses can play such a big role.
+[00:07:34] You probably can't hear this.
+[00:07:41] A typical night in my emergency department.
+[00:07:44] 2 things that really kind of get under my skin is this kind of screaming and sometimes baby screaming.
+[00:07:49] We're also the children's hospital so like I said I work nights and where I work there's 3 of us overnight and we're so busy and we're different care units and the area that I take care that I work in it's got 10 regular bed plus 3 trauma beds But I also have to take care of the lockdown units, which is another 10 beds.
+[00:08:13] And that's where we put our drunks, our psychs.
+[00:08:17] Every now and then we have Jesus locked up in there.
+[00:08:24] So this is my lockdown unit.
+[00:08:27] You can see I'm LC.
+[00:08:30] Alcohol, cocaine, substance abuse, suicide, alcohol.
+[00:08:33] And this is all at once.
+[00:08:35] Then on the other side, I have the regular medical people, shortness of breath, chest pain, altered mental status, and trauma.
+[00:08:45] And then this is typical.
+[00:08:46] Well, actually, this is a tox screen.
+[00:08:48] You can see all the positives, amphetamine, opiate, cocaine, THC.
+[00:08:52] This is not typical for my department.
+[00:08:54] Usually there's alcohol on board too, so.
+[00:09:00] For even the Son of Man came not to be ministered unto, but to minister and to give his life a ransom for many." And I think that basically that's what we should be doing too.
+[00:09:10] As Christians, as Christian physicians, nurses, allied health people, We are there to help people, to show them God through us.
+[00:09:25] Deep reflection is not really typically part of what we do as an emergency medicine.
+[00:09:30] So Dr.
+[00:09:32] Michael Berolin, he's an internist bioethicist at Tel Aviv University, stated, emergency medicine is comprised of discipline practice of routines and guidelines under conditions of uncertainty, pressure, and time limits.
+[00:09:45] More than any other area, emergency physicians learn to act automatically, faster than the speed of philosophical thinking.
+[00:09:51] And that's really it.
+[00:09:53] And we have a very different job compared to the primary care physician.
+[00:09:58] Our patients come in by ambulance.
+[00:10:00] They come in by police.
+[00:10:01] Family members bring them in.
+[00:10:02] They have an acute change in their health.
+[00:10:06] We don't have the luxury of knowing the patients and their family, their values.
+[00:10:10] They don't have built a trust.
+[00:10:13] They pick a primary doctor.
+[00:10:14] They don't pick us.
+[00:10:15] And sometimes it's almost adversarial when you first go in to see a patient.
+[00:10:20] We're the enemy at certain points.
+[00:10:23] We work in a very open environment.
+[00:10:27] Where I'm at, every ambulance that comes in, they pretty much get frisked down.
+[00:10:34] And we have very stressful work schedules where a private doctor can cancel his work schedule if he needs to.
+[00:10:40] We're open 24 hours a day, 7 days a week.
+[00:10:44] William Osler stated, nothing in life is more wonderful than faith, the 1 great moving force which we can neither weight in the balance nor test in the crucible.
+[00:10:55] So addressing spiritual care in a busy emergency department, especially in a place like mine, not all of us have get to work or work in an Adventist health system or any other religious health system where, you know, somebody comes in and goes, I'd like to pray with you.
+[00:11:12] So is it even feasible, especially when you think about patient complaints, people's rights.
+[00:11:20] But these surveys, different surveys, what they've shown is the majority of people believe in God.
+[00:11:25] Many of them pray for their health, ask others to pray for them.
+[00:11:30] Many people read the Bible outside and pray outside of church.
+[00:11:35] This Pew study in 2007, this is over 35, 000 people, US adults, questioned, the majority of people believe in God or a higher spirit.
+[00:11:49] What's interesting to me, I come up from a Jewish background, if you can't tell by my name Cohen, 83%, but it doesn't surprise me that less than half are absolutely certain that there's a God.
+[00:12:01] And I'll talk a little bit more about that tomorrow too, in my testimony.
+[00:12:05] We take people that are acute, we see people that are acutely terminal, chronically terminal, acutely ill or injured, they have chronic illness, mental health issues, substance abuse issues, we see it all.
+[00:12:17] Unfortunately, some of it is pretty devastating for everybody around.
+[00:12:24] Most of the research done for spiritual care looks at palliative patients, hospice patients, elderly patients, patients terminally ill, cancer patients, how you take care of getting a spiritual history in your office practice or in the hospital floor.
+[00:12:45] There's no research that I've found on emergency department spiritual care assessment and intervention, which might be, if you're into research, might be a good thing to do.
+[00:12:58] But these are some basic things.
+[00:13:01] And the big thing is listen carefully and empathetically, you know, clarify their patient's concerns.
+[00:13:07] We've talked about that this morning.
+[00:13:11] There was a great talk this morning about how to approach this.
+[00:13:15] So there is a 2002 JAMA article discussing religious and spiritual issues at the end of life, a practical guide for physicians.
+[00:13:25] It's not bad.
+[00:13:26] And then I also have, I don't think those got passed out, but this, It's kind of hard to read in your handout, but I do have a copy of this over here.
+[00:13:36] But these are basically tools, like the HOPE tool, the FICA tool, the SPIRIT tool, on how to do a history, a spiritual history, what questions they ask and how to ask them.
+[00:13:46] So if you need some help in that, hopefully, it might be something that you can use.
+[00:13:55] Our job in the emergency department is to take care of their immediate physical injury.
+[00:14:00] I mean, if somebody comes in and you don't take care of something, if they die, you haven't helped them, obviously.
+[00:14:06] We want to get their symptoms under control, especially pain.
+[00:14:10] You know, people that are dying, you know, I mean, we give a lot of pain medications to the chronically dying.
+[00:14:18] But if you get their pain under control, you can get them relaxed, get their anxiety under control, you might be able to get them to open up and talk to you, find out, get some cues, the cues of their fear of dying, their spiritual cues.
+[00:14:34] They're afraid to die.
+[00:14:36] They're anxious about it, they're feeling hopeless, they feel like they don't, they're useless, nobody wants them.
+[00:14:44] You know, these are cues that, hey, we can, there is a better way, you know, And you can open up and you can start talking to them.
+[00:14:50] Unfortunately, again, our time is limited.
+[00:14:54] The big thing is patient-focused care on the patient.
+[00:14:59] And the best way to do it is become compassionate and caring.
+[00:15:02] Compassion means to suffer with.
+[00:15:04] So you want to be on that journey with them.
+[00:15:08] And this is not saying anything that you don't already know.
+[00:15:12] But again, for us in the emergency department, Sometimes we don't have that luxury.
+[00:15:19] So being fully attentive, very hard sometimes.
+[00:15:21] You go in to see a patient, and you're getting a history.
+[00:15:24] Your phone goes off.
+[00:15:26] The guy in trauma 2, his blood pressure just dropped down to 70.
+[00:15:30] We do point of care troponins.
+[00:15:33] They're required to call us with every troponin.
+[00:15:36] Your chest pain patient in 7, his troponin's 0.
+[00:15:39] OK.
+[00:15:41] Or you're thinking about everything.
+[00:15:43] You've got 4 or 5 really bad patients going on.
+[00:15:46] Or you've got that bad lacerations.
+[00:15:47] It's been sitting there for 2 hours, you haven't had a chance to get to.
+[00:15:50] All this is going through your mind, so are you giving full 100% attention to that patient?
+[00:15:56] It's hard.
+[00:15:56] It's very hard sometimes.
+[00:15:59] You want to develop an atmosphere of trust and focus on the whole person.
+[00:16:06] And they talked about the patient's story this morning.
+[00:16:09] That is so important.
+[00:16:10] And you can sometimes get it from the family, especially if the patient can't talk to you.
+[00:16:15] Their story, each person is different.
+[00:16:18] We had a guy that was coming in every night for a month, practically, intoxicated.
+[00:16:25] There's no such thing as a junk tank anymore.
+[00:16:27] Oh, they're drunk?
+[00:16:27] They throw them in the ER because they don't want somebody to wake up dead the next morning because they missed something.
+[00:16:33] So this guy.
+[00:16:34] And 1 night, 1 of the guys was talking to him as he was sobering up and getting ready to go.
+[00:16:38] And he goes, you know, I'm from New York.
+[00:16:41] And when I'm around my family, I don't drink.
+[00:16:44] Aha.
+[00:16:45] So we all got a collection.
+[00:16:48] Next time we came in, the plan was, 1 of the guys, sure enough, he shows up in the morning and say, hey, how would you like to go to New York?
+[00:16:55] Yeah.
+[00:16:56] So the guy, 1 of our partners drove him up to Denver, got him on a bus.
+[00:17:00] He said, talking to the guy, it was 100% different.
+[00:17:05] He was a nice guy.
+[00:17:08] He was fun to be with.
+[00:17:11] We see these patients in a microcosm of their life.
+[00:17:15] They're dirtbag.
+[00:17:16] They're scumballs.
+[00:17:17] I mean, we don't like some of these patients.
+[00:17:19] And sometimes it's hard to like them.
+[00:17:22] God loves them, though.
+[00:17:24] So that's when I'm really getting, we'll talk about my burnout later, but getting stressed, I have to think, you know, who is this person?
+[00:17:36] And every person is different.
+[00:17:38] I don't care who it is.
+[00:17:41] Sometimes it's hard, you know, when they come bring somebody for medical clearance because during the arrest, they got a little bump on the head, like the guy that killed, murdered 2 young people.
+[00:17:54] And am I supposed to?
+[00:17:56] I'm glad I don't have to judge him.
+[00:18:02] But we need to focus on the inherent dignity of the people, regardless of their physical conditions or mental condition.
+[00:18:10] Praying with patients, I think, is so important.
+[00:18:14] We don't always have that time.
+[00:18:15] I've had patients though, the family said, can we pray with you?
+[00:18:18] Would you pray with us?
+[00:18:20] And I don't know why they ask me.
+[00:18:22] A lot of my partners don't get asked, as far as I know.
+[00:18:25] And yes, sometimes I'll say, I'll be praying for you.
+[00:18:29] Can I have a prayer with you right now?
+[00:18:31] Most time, it's taken pretty positively.
+[00:18:33] We saw 92% of Americans, US adults, believe.
+[00:18:38] And it's like she said earlier, what does it hurt?
+[00:18:42] But again, we have to do this in a loving, non-threatening, non-coercive manner because we don't want to violate the patient's trust in us.
+[00:18:50] If the first thing we do, they think, he said, I'm going to pray for it.
+[00:18:55] Every time I do a procedure, pretty much, I don't care how many times I've done it, I pray that it goes well.
+[00:19:02] I don't think the patient wants to see, or the family wants to see me praying, please let me get the spinal tapper.
+[00:19:07] Please let me get the central line.
+[00:19:09] I mean, they're going to, you know.
+[00:19:12] And when they say, oh, that was a nice job, I'll tell them, I prayed to God that it would go well.
+[00:19:18] And I try not to take credit for any of those procedures.
+[00:19:21] And we do a lot of them.
+[00:19:26] We do, unfortunately, too many thoracotomies in our emergency department.
+[00:19:31] But I like what Ellen White said, the view held by some that spirituality is a detriment to health is a sophistry of Satan.
+[00:19:39] The religion of the Bible is not detrimental to the health of either body or mind.
+[00:19:43] The influence of the spirit of God is the very best medicine for disease.
+[00:19:47] Heaven is all health, and all the more deeply heavenly influences are realized, the more sure will be the recovery of the believing invalid.
+[00:19:54] The true principles of Christianity open before all a source of inestimable happiness.
+[00:20:01] Religion is a continual wellspring from which the Christian can drink at will and never exhaust the fountain.
+[00:20:09] Now Christ's method alone will give true success to reaching the people.
+[00:20:14] He mingled with man as 1 who desired their good.
+[00:20:17] He showed sympathy for them.
+[00:20:19] He ministered to their needs.
+[00:20:21] He won their confidence.
+[00:20:22] Then he bade them follow me." That was from Ellen White in Ministry of Healing.
+[00:20:31] Creating an environment of compassion where patients feel their emotional and spiritual needs are met is the heart of holistic care.
+[00:20:42] The emergency department is very vulnerable, however, because of the intensity of the illnesses people have, the dynamics of the department.
+[00:20:49] You know, sometimes it's very difficult and we can't always be perfect.
+[00:20:54] You know, we want to be perfect, but we can't always be.
+[00:20:57] And you have to take care of yourself, too.
+[00:20:59] We have too many tasks and not enough time, sometimes it can be very discouraging.
+[00:21:05] Patient satisfaction surveys are big.
+[00:21:07] The hospital administration wants to capture the consumer.
+[00:21:11] The patients do speak of the importance of the practitioners meeting their emotional and spiritual needs.
+[00:21:20] Actually, there's been some studies showing patients place a high priority on spirituality.
+[00:21:31] And so you're not going to be faulted for doing that.
+[00:21:38] It makes the patients happier.
+[00:21:41] The hospital scores go up.
+[00:21:43] We get these press Ganey scores on how well you do.
+[00:21:46] It's amazing.
+[00:21:48] I think I give a lot of pain medicine, and I never seem to make patients give them enough.
+[00:21:53] Pain's not controlled.
+[00:21:54] Now, I had a gentleman not too long ago comes in.
+[00:21:58] He says he's got bad arthritis on his knees.
+[00:22:01] The tramadol his doctor gives him, just not helping.
+[00:22:03] That guy weighed 450 pounds.
+[00:22:06] I said, you know why they were hurting?
+[00:22:07] He goes, I know.
+[00:22:08] He goes, but the only thing that helps is the Percocet.
+[00:22:13] And I said, you know, if you lose some weight, you know, get on a better healthy diet.
+[00:22:19] He said, well, they're talking about doing a gastric bypass.
+[00:22:23] But then he told me, because I don't know why I'm so fat, I hardly eat anything.
+[00:22:27] You know, but can I have my Percocets?
+[00:22:31] But you know, we deliver high-tech care for diagnosing, treating, monitoring the people.
+[00:22:38] You know, this calls ever more for a humanistic approach to treat the whole person.
+[00:22:44] You know, They come in there, they're frightened, they feel abandoned, they're powerless, they're panicked.
+[00:22:50] Their whole life is crumbling before them, or sometimes they think it is.
+[00:22:54] May not be.
+[00:22:55] But everybody comes to the emergency room, it's emergency for them.
+[00:23:00] And some of them are very sick, and it's scary.
+[00:23:04] So we don't want them to feel depersonalized.
+[00:23:07] We have to make them feel comfortable.
+[00:23:09] And that's where sometimes the nurses do a great job, some more than other.
+[00:23:15] But this is where a nurse can really step in and continue and really hold their hand, sometimes just touching somebody.
+[00:23:24] It can be a luxury in the emergency department, treating the patient, mind, body, and spirit.
+[00:23:30] But it's a commitment we have to be willing to make.
+[00:23:34] We have such an influence on our patients.
+[00:23:39] And they get to know you.
+[00:23:41] They understand what kind of person you are.
+[00:23:43] They like you.
+[00:23:44] You give them some trust.
+[00:23:46] And you can do a little bit better caring.
+[00:23:49] Again, got to listen, confront their reality, be a fellow pilgrim on their journey.
+[00:23:58] But you have to remember, it is a privilege.
+[00:24:00] It's a privilege to be part of their patient's care.
+[00:24:04] And when you start getting into their spiritual aspect, you know, that's very intimate.
+[00:24:08] And that's, you got to take that and believe that as a privilege.
+[00:24:12] Talk about some research.
+[00:24:13] There is research, a lot of research in religion and health.
+[00:24:18] And this study, well, let's see, before 2000, from the 19th century, more than 1, 200 empirical studies have examined the relationship between religion and health.
+[00:24:33] Since 2000, more than 3, 000 studies have shown.
+[00:24:36] And basically, the majority of these studies show some overwhelming evidence that indicators of religiosity, spirituality, faith are markers of personal and population health.
+[00:25:00] Most studies are cross-sectional so they really can't show between cause and effect.
+[00:25:05] However, the prospective clinical trials do support the findings from the cross-sectional studies.
+[00:25:12] And a lot of the study, and maybe more of this research because of the Joint Commission, who basically say patients have a fundamental right to their spiritual values.
+[00:25:22] So that's kind of when somebody says, you know, why are you talking about religion with patients?
+[00:25:27] I go, well, the Joint Commission says we should.
+[00:25:30] You know, oh, okay.
+[00:25:31] You know, We don't want to upset them.
+[00:25:36] Strawbridge did a 28-year perspective assessment of more than 5, 000 adults.
+[00:25:41] What they found was weekly attendance of religious service decreased the relative risk of dying by 23%.
+[00:25:49] The effect in women was approximated to the effect of not smoking.
+[00:25:53] So, Koenig did a follow-up study that basically confirmed it with nearly 4, 000 community-dwelling adults, age 64 to 101.
+[00:26:06] Similar effect, and again, it was strongest in women.
+[00:26:12] The National Health interview survey of multiple cause of death, There was a random survey done of more than 20, 000 Americans.
+[00:26:19] What they found was that whites who regularly attended services lived 7 years average longer than those who did not, and was twice, 14 years longer for blacks.
+[00:26:33] After controlling for multiple covariates and explanatory factors, the dying during the eight-year follow-up was 50% higher than those who never attended religious services and those who attended more than once a week.
+[00:26:44] And that is right once a week.
+[00:26:47] It's kind of this religious attendance associated with adult mortality in the United States in a graded fashion.
+[00:26:56] People who never attended exhibit a 1.87 times the risk of death during the follow-up period than those who never attended.
+[00:27:04] This translates into a seven-year difference in life expectancy at the age of 20.
+[00:27:13] This was a good study by Lutendorf in health psychology.
+[00:27:17] What he did is he looked at 557 adults.
+[00:27:21] It was a prospective study on religious attendance and serum interleukin 6.
+[00:27:25] What they found was frequent attendance reduced the risk of dying in the six-year follow-up by 78%.
+[00:27:34] And it seemed to be mediated by decreased levels of serum interleukin 6.
+[00:27:40] High interleukin 6 levels are an indicator of immune system dysfunction.
+[00:27:44] And This might give a biological mechanism why religious attendance may influence health.
+[00:27:51] I mean, God knew what he was doing when he made us.
+[00:27:58] And then again, religious beliefs are going to influence many medical decisions, like DNR, end-of-life care, advanced directives.
+[00:28:09] The physical health benefits make sense, given what's known about the effects of negative emotions on health outcomes and the quality of life, particularly people with heart disease and cancer.
+[00:28:22] I mean, science is great for showing this, but Ellen White also stated that.
+[00:28:28] The relation which exists between the mind and the body is very intimate.
+[00:28:31] When 1 is affected, the other sympathizes.
+[00:28:34] The condition of the mind affects the health of the physical system.
+[00:28:37] If the mind is free and happy from a consciousness of right doing and a sense of satisfaction in causing happiness to others, it creates a cheerfulness that will react upon the whole system, causing a freer circulation of the blood and a strong and a toning up of the entire body.
+[00:28:52] The blessing of God is a healing power and those who are abundant and benefiting others will realize the wondrous blessing in both heart and life.
+[00:29:01] So it benefits them, it benefits us.
+[00:29:05] So how do we address spiritual care in the emergency department?
+[00:29:08] You know, in times of illness, you know, people really start questioning about life and death, things like that.
+[00:29:14] We see patients from every different specialty.
+[00:29:16] You know, from, you know, How many times do we see a miscarriage?
+[00:29:19] We might see 4 or 5 in a night.
+[00:29:22] It's the same routine for us.
+[00:29:23] It's so emotional.
+[00:29:24] I mean, I forget.
+[00:29:26] Every now and then, a woman actually cries because she's miscarrying.
+[00:29:30] Not necessarily the 15-year-old.
+[00:29:32] And I forget, these people want to have these babies.
+[00:29:34] And this is hard on them.
+[00:29:36] Sometimes they come in, you tell them they're pregnant, and say, well, I'm going to get myself an abortion.
+[00:29:42] These are big spiritual and philosophical and ethical things that we have to do and think about.
+[00:29:50] Every shift is a potentially a mass casualty situation.
+[00:29:55] Sometimes we get overwhelmed.
+[00:29:56] Flu season is a great example.
+[00:29:58] But you should have a plan, The best you can.
+[00:30:01] We have protocols for everything.
+[00:30:03] Have a plan on how you're going to approach spiritual issues in your patients.
+[00:30:08] Time is very precious in the emergency department.
+[00:30:11] You have to be non-judgmental.
+[00:30:14] Understand that they're scared when they come in.
+[00:30:16] We're very comfortable in the emergency department.
+[00:30:17] It's our home.
+[00:30:19] There's nothing scary about a monitor going off.
+[00:30:22] I mean, how many times does the alarm go off on the monitor because somebody moved around?
+[00:30:27] Or they're going, what's going on up there?
+[00:30:30] Blood pressure, it's 150.
+[00:30:32] It's OK.
+[00:30:34] When it just said, when the one's gone, let me know, OK?
+[00:30:38] We want to address your physical problems first, OK?
+[00:30:44] Like Ellen White said, you know, and then we can ask, And then we can say, let's talk about God.
+[00:30:50] Certainly don't coerce our views.
+[00:30:52] And be compassionate.
+[00:30:53] Let the door open for discussion.
+[00:30:56] You have to find the best way for your personality and for your practice.
+[00:31:00] Not everybody.
+[00:31:01] I mean, I'm the type of guy that I go boom, boom, boom, boom, boom.
+[00:31:05] I see anywhere from 25 to 35 patients in a nine-hour shift.
+[00:31:11] Granted, my drunks don't take so long, but I've started thinking, what can I do for these guys?
+[00:31:17] They're unconscious.
+[00:31:22] Get a little track or little steps to Christ.
+[00:31:26] Put it in their pocket.
+[00:31:28] They may burn it to keep themselves warm at night.
+[00:31:30] I don't know.
+[00:31:31] They're homeless.
+[00:31:33] But you never know.
+[00:31:34] Look at what happened.
+[00:31:35] Doug Batchelor found a Bible in a cave, and look what happened.
+[00:31:38] You don't know who you're going to affect.
+[00:31:41] How about people that are dying?
+[00:31:43] Some of my friends say, well, the codes were keep calling.
+[00:31:48] They'll go, go to the light, go to the light.
+[00:31:51] You know, I say, get in their ear.
+[00:31:53] They may still hear it.
+[00:31:54] You can still accept Jesus.
+[00:31:56] He can be your savior.
+[00:31:57] Matthew 20, 1 through 16, The workers in the vineyard last is first.
+[00:32:03] Doesn't matter when you accept them.
+[00:32:06] My brother was a Christian long before I was.
+[00:32:09] And my father was dying of cancer.
+[00:32:12] And he told me, yeah, I told dad, we grew up Jewish.
+[00:32:16] I talked to him about Jesus and trying to get him to accept Christ.
+[00:32:23] And now I was married to a Christian.
+[00:32:26] I'll talk about that again tomorrow.
+[00:32:28] But I got mad at him for doing that.
+[00:32:31] I go, really?
+[00:32:31] You need to do that while he's on his deathbed?
+[00:32:33] You know, to this day, I hope he accepted them.
+[00:32:38] Good book, actually 2 books, Handbook of Religion and Health, first and second editions by Harold Koenig.
+[00:32:45] These are books that he takes all the literature, the last, you know, really a hundred and some years.
+[00:32:52] 1 from 2000, first edition, it was before 2000, looks at all the literature he goes through, he critiques how well done they are, how good, And just fantastic books.
+[00:33:03] The second edition came out in 2012, and it's really all the studies from 2000 on.
+[00:33:11] And then, Be Christlike.
+[00:33:12] I mean, Love these people.
+[00:33:16] Love these the best you can.
+[00:33:21] We're going to go on now to talk about a little lifestyle medicine.
+[00:33:26] Of course, at the scientific assembly up in Denver that Asa put on, Here was our welcome breakfast.
+[00:33:32] Now, they do try to talk about wellness for us.
+[00:33:36] But I think we'd make our ER patients a lot happier if we'd put that out in the waiting room, too.
+[00:33:41] But we've actually changed things.
+[00:33:43] We see over 100, 000 patients a year.
+[00:33:48] We hardly ever have a waiting time over 2 hours.
+[00:33:52] So maybe because we don't have, you know, most people that have that kind of volume, they have residents and stuff, so we don't have residents, but we've changed some things, some for the good, not so good.
+[00:34:04] But we don't have super long waits anymore usually.
+[00:34:07] I used to come in at night, and there'd be people there 456 hours.
+[00:34:11] Now, almost never, which is nice.
+[00:34:15] So introducing a health-intensive lifestyle change in the emergency department.
+[00:34:21] We all know that a healthy lifestyle, the right diet, the right exercise can not only prevent but arrest and reverse disease.
+[00:34:30] The medical literature is daily coming out with science that proves it.
+[00:34:37] And what they're doing?
+[00:34:38] Confirming the Bible.
+[00:34:40] So I'm just going to go through some case studies that are real patients in my emergency department that I started over the years trying to introduce them to a healthy lifestyle.
+[00:34:54] Mary Smith, 68 year old lady brought in by her daughter, because her daughter went over the house, blood pressure was 160 over 90, rushed her to the ER.
+[00:35:03] No physical complaints, medical history was negative, Physical exam only posited that blood pressure 162 over 92.
+[00:35:11] Looked at her med list.
+[00:35:12] Multiple vitamins, fish oil supplements, vitamin B, complex supplements, CoQ10, vitamin D, calcium, vitamin E.
+[00:35:19] Asked about her diet.
+[00:35:20] She ate out at least 5 times a week.
+[00:35:22] Did not cook foods herself.
+[00:35:24] Basically packaged foods that she'd cook up.
+[00:35:28] So I talked to them about 10 minutes.
+[00:35:30] Had some time and went over and said, you don't really need to be put on medicine.
+[00:35:34] I don't need to give you medicine now to bring your blood pressure down.
+[00:35:36] It's not dangerously high.
+[00:35:38] If I do, I could maybe make things worse.
+[00:35:42] And I thought it went well.
+[00:35:44] And They even sent a letter to the hospital.
+[00:35:48] All that doctor did was talk about diet and didn't address or treat my mother's dangerously high blood pressure.
+[00:35:56] Alright, this 29-year-old guy comes in.
+[00:36:00] I woke up at 1 in the morning, had a nice big greasy dinner with right upper quadrant epigastric pain going to his right, going to the flank.
+[00:36:11] And he's had it before, never lasted this long.
+[00:36:14] He was pretty sick, kind of nauseated.
+[00:36:16] A lot of tender.
+[00:36:17] There's vital signs, not out of whack.
+[00:36:20] Little overweight.
+[00:36:22] Tender, right upper quadrant, positive Murphy's sign.
+[00:36:26] Y count 16, 000.
+[00:36:27] LFTs, bilirubin up a little bit, normal eye pace.
+[00:36:31] Ultrasound was positive for stones and cold cystitis.
+[00:36:34] Glucose was 290.
+[00:36:35] I told them that you may have diabetes.
+[00:36:38] Well, my parents had diabetes.
+[00:36:40] Well, I took about 3, 4 minutes to talk to them.
+[00:36:43] I said, listen, you don't have to have it.
+[00:36:46] You can possibly prevent going on medicine or get off the medicine ones because they're going to start you on medicine while you're in the hospital.
+[00:36:52] And maybe you won't have to do it.
+[00:36:54] And he goes, yeah, really?
+[00:36:55] How?
+[00:36:55] You go on a low-fat, plant-based diet and exercise.
+[00:37:00] That's what he said to me.
+[00:37:01] I'd rather take the pill.
+[00:37:03] OK.
+[00:37:04] So next 1 was a 32-year-old guy, fever and rectal pain for a couple days, no other complaints.
+[00:37:10] Past medical history was negative.
+[00:37:12] Review system, he said poly or polydipsia.
+[00:37:15] I said, for how long?
+[00:37:16] For some time.
+[00:37:17] Mother had type 2 diabetes, a lot of complications.
+[00:37:19] She had an MI.
+[00:37:20] She had a right leg amputation from it.
+[00:37:25] So he was familiar with diabetes and its outcome.
+[00:37:30] So what he did, vital signs like that, a little Fab Brial, had a physical exam, pericollapsis, and here was his labs, Y count 18, 000, sugar was 565, everything else.
+[00:37:42] Okay, well, it was a busy, busy night.
+[00:37:45] But I go, I remember what happened last time.
+[00:37:47] I took 3 minutes to talk to this guy.
+[00:37:48] I sit down for 15, 20 minutes with him and his wife.
+[00:37:51] His wife is also 250 plus pounds.
+[00:37:54] 2 beautiful kids, 1416.
+[00:37:57] Nice family, you know.
+[00:37:58] And you just wanted to help them.
+[00:38:00] And I started talking about diet.
+[00:38:01] I talked about, you don't have to do this.
+[00:38:04] You can go on an easy health program that would just very simple, legumes, vegetables, fruit, some nuts, whole grains.
+[00:38:17] And you can get some exercise.
+[00:38:19] You can lose this weight.
+[00:38:21] You can get healthy.
+[00:38:22] You may not have to have the same problem your mother did.
+[00:38:24] And they look like they're getting excited about it.
+[00:38:27] And the wife's getting excited.
+[00:38:30] You know, hey, this could be it for us.
+[00:38:34] And then he said to me this, but I like my meat.
+[00:38:38] And as he said that, I looked at his wife, and it's like he plunged a knife into her chest.
+[00:38:42] You like your meat more than you like your family.
+[00:38:45] So last 1 was a 58-year-old guy comes in with chest pain.
+[00:38:50] He had a prior PE, pulmonary embolism, from after he had a bicycle accident and broke his pelvis.
+[00:38:57] He was basically reproducible, not really non-radiating, non-pleuritic.
+[00:39:03] He had a past medical history of the PE, high cholesterol, pelvic fracture, and a TIA.
+[00:39:10] He was on Coumadin.
+[00:39:11] He couldn't take statins because of the side effects.
+[00:39:15] I diagnosed him with chest wall pain.
+[00:39:19] But while he was in there, he was kind of quiet.
+[00:39:21] He was a nice guy.
+[00:39:23] He rode bikes.
+[00:39:23] I ride bikes.
+[00:39:24] I do triathlon.
+[00:39:25] So I went back and talked to him.
+[00:39:27] And about the fourth time, He goes, you know, the first time you came in, when you left, I told my wife, oh, no, here's that doctor that talks about diet.
+[00:39:37] Well, we're just about to start, this is like early Sunday morning.
+[00:39:41] We're about to start our first CHIP class for that, you know, our first night of our CHIP class that season, so on Monday.
+[00:39:50] So I told him, we're doing this health program.
+[00:39:53] It's 4 weeks.
+[00:39:54] I told him a little bit about it.
+[00:39:55] And he goes, he shows up, and he takes the class.
+[00:39:59] So What he told me, his cholesterol went from 260 down to 120.
+[00:40:04] He said, on that, on metastatin, it never went down that far.
+[00:40:10] And he got, he had me come and talk to his church on health and things like that.
+[00:40:15] And he's trying to do health programs over there.
+[00:40:17] So what are some opportunities we have?
+[00:40:21] The 1 that I find that listen the most right then, and seem the most excited, are my acute coronary patients, especially the guy having the STEMI, the MI, the heart attack.
+[00:40:32] The guy come in 50 years old, you get the EKG, and he shows him having acute MI.
+[00:40:39] The wife will usually say, but he's in such good condition.
+[00:40:43] He's so healthy.
+[00:40:44] And I'll say, yes, ma'am, until 10 seconds ago.
+[00:40:46] Huh.
+[00:40:47] And I tell them it doesn't happen overnight.
+[00:40:50] I go, but there's, and then this is where I was blessed with my bypass.
+[00:40:55] I tell you, I had a bypass 11 years ago.
+[00:41:00] And had I known then what I know now, I would not have had the bypass, because I wouldn't have had a heart attack.
+[00:41:06] I just had symptoms.
+[00:41:08] But with that, I tell them, with that, I do triathlons.
+[00:41:10] I do marathons.
+[00:41:11] And they look at me.
+[00:41:12] They say, hey, he looks fit.
+[00:41:19] So those are the ones that are really listening.
+[00:41:22] But every patient's an opportunity, whether they're obese, hypertensive, have diabetes, have autoimmune disease, cancer.
+[00:41:30] We can talk, we can help everyone.
+[00:41:33] And what I usually do is I have a page printed out and I change it up periodically.
+[00:41:37] The top I have our website for the CHIP program.
+[00:41:39] It says local Colorado Springs.
+[00:41:41] They say local, oh it's here in town.
+[00:41:43] And with that though, and I do tell them that, you know, it's not that my wife and I facilitate it, but we don't make any money from it.
+[00:41:50] In fact, I will tell them it costs us money.
+[00:41:52] We actually pour money into it.
+[00:41:54] We do it through our church.
+[00:41:56] And it's a ministry that we do.
+[00:41:58] I give the New Start website, Dr.
+[00:42:00] McDougall's website.
+[00:42:01] Give some books like Goodbye Diabetes by Wes Youngberg, Prevent and Reverse Heart Disease by Esselstyn, his son's NUT Diet book.
+[00:42:11] And get a lot of feedback from that, a lot of positive feedback.
+[00:42:14] And even letters to the hospital saying, hey, this doctor really cared about me.
+[00:42:20] More so than he didn't give me my pain medicine.
+[00:42:24] And my partners, I'll get, I'll get, find notes in my box, call this guy, he's interested in your health program, you know, Because they know what I do.
+[00:42:32] I've got a couple of cardiologists that have come actually talk.
+[00:42:38] They believe in it.
+[00:42:39] They come and talk to me at our graduation.
+[00:42:42] 1 guy goes, I haven't seen him for a bit, cardiologist.
+[00:42:45] I see him walk in.
+[00:42:46] He's coming, and I'm leaving for work.
+[00:42:49] He looks healthy.
+[00:42:50] He looks slim and trim.
+[00:42:52] And he goes, hey, Larry.
+[00:42:54] Have you ever heard of Engine 2 diet?
+[00:42:56] That's what I'm doing.
+[00:42:57] Oh, yeah, I've heard of that.
+[00:43:02] But be an example.
+[00:43:03] It's kind of hard to help people, you know, eat healthy and not doing it yourself.
+[00:43:08] I mean, we have to be honest with ourselves as them.
+[00:43:10] So, all right.
+[00:43:12] First, next we're going to go on to a little about burnout.
+[00:43:16] How much?
+[00:43:16] I think 220, or 420?
+[00:43:19] 10 minutes?
+[00:43:20] Okay.
+[00:43:24] And Pastor Finley talked about this this morning, which I thought was great.
+[00:43:28] Loss of, what is burnout?
+[00:43:29] It's loss of enthusiasm for work or kind of emotional exhaustion, feelings of cynicism, depersonalization, and a low sense of personal accomplishment.
+[00:43:39] And as he said this morning, it's the burnout among The prevalence of it among U.S.
+[00:43:47] Physicians is alarming.
+[00:43:49] And then they did, physicians in specialties in front line of medicine, specifically emergency medicine are at the highest risk.
+[00:43:59] We work long hours and we have greater struggles with our work-life integration.
+[00:44:06] And like you said this morning, after you adjust for hours worked per week and level of education, higher degrees seem to reduce the risk of burnout outside the field of medicine, where a medical degree increases the risk.
+[00:44:21] So it's not mirroring societal trends.
+[00:44:25] And then it is more common.
+[00:44:27] What's interesting is, and Pastor Finley mentioned this today, nearly 1 out of 2 physicians report at least 1 symptom of burnout.
+[00:44:36] And what is also interesting is what's low.
+[00:44:41] Preventative medicine has 1 of the lowest rates of burnout.
+[00:44:44] And If you get really struggling, teach a health program.
+[00:44:50] It's amazing.
+[00:44:51] I tell the people after I've done after 4 weeks.
+[00:44:54] I remember the very first CHIP program we did.
+[00:44:56] At the end of that program, I told them I got more satisfaction out of doing that program than a night at work, even if I put 4 chest tubes in and crack open a chest.
+[00:45:06] Because people are happy.
+[00:45:07] And the thing is you get to know them too.
+[00:45:10] And the Medscape did a similar survey this past March.
+[00:45:15] And again, emergency medicine, we're number 1 for burnout.
+[00:45:21] And what it does is it erodes professionalism, it influences the quality of care, increased risk for medical errors, promotes early retirement, then affects our private lives with broken relationships, problematic use with alcohol and drugs.
+[00:45:39] I mean, I believe it can even happen to an Adventist.
+[00:45:42] And suicide ideation.
+[00:45:45] I think job stress and poor or inadequate treatment for mental illness is probably 1 of the reasons why physicians have such a higher than average rate of suicide.
+[00:45:56] In the last 4 years, we've had 5 physicians in our town commit suicide.
+[00:46:00] 1 was an emergency physician.
+[00:46:02] And when I was in the Air Force, we worked in the emergency department at the Air Force Academy.
+[00:46:10] He was my medical director.
+[00:46:12] You would never see the guy without a smile.
+[00:46:14] Happy go lucky.
+[00:46:15] But also, as an emergency physician, he knows how to kill himself.
+[00:46:19] And he took, I think, 200 out of van, went in the garage, turned on the car, and it worked.
+[00:46:27] And what does it lead to?
+[00:46:29] Loss of interest in our work.
+[00:46:31] The attraction that we once had, all of a sudden, we want to avoid it.
+[00:46:39] We almost loathe going to work.
+[00:46:42] We're angry much of the time, where something that normally wouldn't bother you, you just deflect it, really just sets you off.
+[00:46:49] Unable to find joy in your life, things that once were fun, you no longer find enjoyable.
+[00:46:53] Going on a vacation is a chore.
+[00:46:55] When you come back, you're no more refreshed than when you left.
+[00:46:58] So what do we do?
+[00:46:59] We make a good living.
+[00:47:00] We can buy toys.
+[00:47:01] We try to buy that piece.
+[00:47:03] And what we wind up doing is, oh gosh, I have no retirement left.
+[00:47:08] So we can spend ourselves into debt.
+[00:47:13] And then, of course, the physical and emotional problems, anxiety, depression, headaches, loss of appetite, loss of sex interest.
+[00:47:23] We can become isolated, which can lead to depression, and even worse, leads to alcohol, substance abuse.
+[00:47:32] We can get prescriptions written for drugs all the time We get poor physician patient communication which can lead to poor decision-making increased malpractice risk Deny we're great at denial.
+[00:47:43] You know even when it's florid.
+[00:47:45] You know say well.
+[00:47:45] I'm going to be okay You know it's no different than the patient with chest pain denying that chest pain is his heart, only to deny it and delay treatment that would be beneficial, and then suffer the consequences that come in 18 hours after his MI.
+[00:48:04] No difference for our burnout.
+[00:48:07] So why are we at risk?
+[00:48:10] In medicine, it monopolizes our time, my being.
+[00:48:13] My success is basically my job.
+[00:48:17] We become over-responsible.
+[00:48:20] We exist in a fishbowl.
+[00:48:21] I mean, every patient we see, somebody's going to see, some other doctor's going to review it.
+[00:48:26] And, you know, we get the worst feedback from the people that never stepped foot in the emergency department.
+[00:48:37] We have a poor sense of community.
+[00:48:39] It's a hospital-based practice, so we don't have much control over nursing, techs, things like that.
+[00:48:46] The intensity of the work by case, types, by volume, and the unpredictability of both.
+[00:48:52] And then we have to make rapid decisions and sometimes usually with little information.
+[00:48:57] You know, the shift works, circadian rhythms are off, you know, I mean, loss of sleep or lack of sleep is going to affect us, both mentally and physically.
+[00:49:10] There's rare appreciation for our work by both patients and colleagues.
+[00:49:14] A perfect example, A guy comes in, dislocated ankle, I reduce, get it back, put him in a splint center, orthopedist.
+[00:49:20] Orthopedist joked with me a year later, hey, remember that guy that you reduced his ankle?
+[00:49:24] Yeah.
+[00:49:25] He goes, oh, man, he has a beautiful cabin up in the mountains.
+[00:49:28] And he lets me use it at any time.
+[00:49:29] He thanks me so much for fixing his ankle.
+[00:49:31] He goes, all I did was put a cast on him.
+[00:49:33] You reduced it.
+[00:49:34] So that's kind of typical for us.
+[00:49:37] But we're not in it for the accolades, I guess.
+[00:49:41] Unexpected, unrealistic expectations for us by the patient, the family, hospital staff, administration, as well as, unrealistically, ones that we set for ourselves.
+[00:49:53] And we leave little margin for ourselves personally with all we do.
+[00:49:58] Any little thing, an illness, unplanned personal problem can just put us over the edge.
+[00:50:04] And we also have problems with establishing healthy boundaries.
+[00:50:08] Sometimes it's hard for us to say no.
+[00:50:10] Hey, can you be on the committee?
+[00:50:12] Sure.
+[00:50:12] Can you do that extra shift?
+[00:50:13] Sure.
+[00:50:14] You know, where our profession becomes more important than our personal lives.
+[00:50:21] And then there's organizational contribution.
+[00:50:23] I'll go through this kind of fast.
+[00:50:24] The workload, I mean, you can only do so much at once.
+[00:50:29] Lack of control of the work setting.
+[00:50:31] Breakdown of the workplace as a supportive community.
+[00:50:35] Reward system.
+[00:50:38] Fairness, like scheduling.
+[00:50:40] You know, hey, I'm going to get all the good shifts.
+[00:50:42] You're going to get all the poor shifts.
+[00:50:45] And values set on us by our difference in values between us and administration are the departments.
+[00:50:51] Dr.
+[00:50:52] Cohen, I mean, I got a letter a couple months ago, Dr.
+[00:50:55] Cohen orders too many CAT scans.
+[00:50:57] My medical director tried to tell him, well, Dr.
+[00:50:58] Cohen only works in our critical care, he, he sees all the sick patients, all the trauma, he orders more CAT scans.
+[00:51:06] Because as opposed to some of the other people, they'll work in our less acute areas and things like that.
+[00:51:13] So I just laughed at that.
+[00:51:15] That's a problem, though, when a diet can put stress on you.
+[00:51:19] So how do we deal with burnout?
+[00:51:21] Understand and admit that you're at risk.
+[00:51:23] The title MD should not mean malignant denial.
+[00:51:35] We need to really educate ourself about it.
+[00:51:38] The ASAP.org website has a wellness book for emergency physicians that you can download.
+[00:51:42] It's a pretty good book.
+[00:51:45] Some of it's kind of hokey, but it's not bad.
+[00:51:48] And then understand that you can't see the early signs yourself.
+[00:51:53] But how many times do you see a partner being burned out?
+[00:51:57] Do you say anything to them?
+[00:51:58] I say be proactive.
+[00:52:00] 1, pray.
+[00:52:01] I mean, God can help us so much.
+[00:52:03] And remember, go back to where you were.
+[00:52:06] We used to be like this job, and there's a reason we like this job.
+[00:52:10] And get to know the patients.
+[00:52:12] I mean, When I really feel down about it, I start thinking about that.
+[00:52:20] I say, I like this patient.
+[00:52:21] And I talk to them, and I pray with them.
+[00:52:24] And all of a sudden, it's fun going to work.
+[00:52:27] Get a burnout buddy, whether it's your wife, your husband, a co-worker, a good friend, say, hey, if you see me starting to go off, let me know.
+[00:52:37] And at that point, get some professional help if needed.
+[00:52:41] You know, learn to develop emotional honesty.
+[00:52:44] Here they're talking about, you know, cry.
+[00:52:48] You know, a bad situation comes and, you know, you may have to have, you know, some sort of mass casualty debriefing with everybody.
+[00:52:57] We had a kid come in.
+[00:52:59] They shouldn't have brought him in.
+[00:53:00] He was dead, 3 years old.
+[00:53:02] Uncle stabbed, killed, 6 months old and nearly decapitated the kid.
+[00:53:08] Kid came in, antibiotic to the trach that the slasher did.
+[00:53:13] It was a terrible, terrible thing.
+[00:53:15] 1 of our techs had been there for 6, 7 years, big, grueling guy.
+[00:53:18] We had to let him off for a week.
+[00:53:21] He couldn't handle it.
+[00:53:23] Debriefing is good.
+[00:53:23] So we have to develop a balance.
+[00:53:27] Physical balance, staying healthy, eating right, exercise, emotional balance, spiritual balance.
+[00:53:34] So go to church, pray, read the Bible, read Ellen White.
+[00:53:39] It's so important.
+[00:53:41] Relationship balance, work and career balance.
+[00:53:45] Again, remember why you went into emergency medicine.
+[00:53:50] You know, this humanity, this reconnection with them, you know, we want to be, you know, when you were born, did you know, little Dr.
+[00:54:00] Cohen, here he is.
+[00:54:01] You know, we've been doctors, you know, all of our lives, just didn't get the title until we graduated medical school.
+[00:54:09] If you have any conflicts with the hospital or your group, face those issues.
+[00:54:14] Be proactive.
+[00:54:15] And if you really are having a problem, take time off.
+[00:54:20] So, what's my definition of a good day?
+[00:54:22] What really makes me flip?
+[00:54:26] A day without a registered letter.
+[00:54:33] You know, I got a...
+[00:54:37] In fact, I'm supposed to do a deposition on a lawsuit because this guy the day before saw a patient with a TIA, referred him to the TIA clinic.
+[00:54:46] We come the next day, having a stroke.
+[00:54:48] I mean, he got the CAT scan, and boom.
+[00:54:51] I mean, it was a massive stroke.
+[00:54:53] Well, I'm getting sued because my dictation said, I reviewed Dr.
+[00:54:58] So-and-so's record.
+[00:55:02] Well, I'm getting sued as his supervisor, because I said I reviewed, you know, so.
+[00:55:08] And I go, can't you, I told the lawyers, can't you just say, hey, he, you know, he diagnosed it, he admitted him, you know.
+[00:55:15] They're going to try to get you scared to say something bad about the other doctor.
+[00:55:18] So there is need of coming close to people by personal effort.
+[00:55:22] If less time were spent sermonizing, more time were spent in personal ministry, greater results would be seen.
+[00:55:28] The poor are to be relieved, the sick cared for, the sorrowing and the bereaved comforted, the ignorant instructed, the inexperienced counseled, we are to weep with those who weep and rejoice with those that rejoice.
+[00:55:38] Accompanied by the power of persuasion, the power of prayer, the power of the love of God, this will not, cannot be without fruit.
+[00:55:47] Ellen White, Ministry of Healing.
+[00:55:52] This media was brought to you by Audioverse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:56:01] If you would like to know more about Audioverse, or if you

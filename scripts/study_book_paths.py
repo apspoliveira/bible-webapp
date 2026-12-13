@@ -8,8 +8,24 @@ from pathlib import Path
 import re
 import unicodedata
 
-STUDY_BOOK_DIR = Path(__file__).resolve().parent / "data" / "study-books"
-MAGAZINES = ("adventist-review", "elders-digest", "jats", "davarlogos")
+STUDY_BOOK_DIR = Path(__file__).resolve().parent.parent / "data" / "study-books"  # scripts/ -> app folder
+MAGAZINES = ("adventist-review", "elders-digest", "jats", "davarlogos", "revista-adventista", "amazing-facts", "novo-tempo",
+             "nuevo-tiempo", "internet-archive",
+             # journals of Andrews University (download_journal_pdfs.py), several words long
+             "andrews-university-seminary-studies",
+             "andrews-university-seminary-student-journal",
+             "ellen-white-and-current-issues-symposium",
+             "ellen-white-issues-symposium",
+             "journal-of-adventist-libraries-and-archives",
+             "journal-of-adventist-mission-studies",
+             "journal-of-adventist-studies",
+             "journal-of-adventist-youth-and-young-adult-ministries",
+             "journal-of-applied-christian-leadership",
+             "perspective-digest",
+             "shabbat-shalom",
+             # General Conference Archives (download_gc_archives.py)
+             "review-and-herald", "signs-of-the-times", "present-truth", "sabbath-school-quarterly",
+             "general-conference-bulletin", "youth-s-instructor")
 
 
 def slugify(text):
@@ -23,6 +39,8 @@ def folder(book_id, item=None):
         return "ellen-white"
     if book_id.startswith("dissertation-"):
         return "dissertacoes"
+    if book_id.startswith("literature-"):
+        return "literatura"
     if book_id.startswith("lib-"):
         return "biblioteca"
     if book_id.startswith("poetry-"):
@@ -40,6 +58,11 @@ def folder(book_id, item=None):
     if book_id.startswith("youtube-"):
         channel = slugify((item or {}).get("channel"))
         return "youtube/" + (channel or "outros")
+    if book_id.startswith("media-"):
+        # transcripts from other platforms: media/<platform>/<organisation>
+        item = item or {}
+        platform = slugify(item.get("platform")) or book_id.split("-")[1]
+        return f"media/{platform}/" + (slugify(item.get("source")) or "outros")
     return "livros"
 
 

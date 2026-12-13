@@ -1,0 +1,377 @@
+[00:00:00] Welcome everyone to the, I guess, first breakout session of this afternoon.
+[00:00:06] And I want to thank you for making the effort to have lunch over there and then walk here and be here on time.
+[00:00:15] That's very nice of you.
+[00:00:16] And I want to start by asking the Lord to help us today in this meeting.
+[00:00:21] Let's pray.
+[00:00:23] Dear Lord, thank you so much for the opportunity to be here together.
+[00:00:28] Thank you for the medical ministry, how it is in Jesus, and also thank you for the marriage ministry.
+[00:00:34] And I want to invite your Holy Spirit to be with us to speak through me.
+[00:00:38] I want to thank you for all the participants that are here gathered together, and I pray that we can all support each other and be blessed today.
+[00:00:46] Thank you, Lord, in Jesus' name.
+[00:00:48] Amen.
+[00:00:50] So for those of you who don't know me my name is Esteban and I'm coming from Loma Linda from the cardiology fellowship and I am very excited about cardiology and I remember some time ago I told my wife Annie that the reason why I'm doing cardiology fellowship is to get to know her heart better.
+[00:01:18] So I am still in the process.
+[00:01:22] And I don't consider myself an expert on this topic, but I'm very interested in this topic, which is, as you can see on the screen, navigating spouse's satisfaction during medical training and practice, a case report and review of the literature.
+[00:01:37] So I have a very short case report, very short experience, as you can imagine.
+[00:01:42] But I hope that the review of the literature and other cases can add some strength to the presentation.
+[00:01:50] And I have a few objectives.
+[00:01:53] I do want to go over some actual scientific evidence on this topic.
+[00:01:58] I also, in the context of course of an AMEN conference, want to identify some ways in which this topic relates to the medical missionary work.
+[00:02:10] As you know, the theme for this year is Touched by Grace.
+[00:02:13] So that is an amazing, I think, reality to grasp and apply to this topic as well.
+[00:02:19] And then I want to share some practical insights from both personal experience and experience of some mentors and people that I appreciate.
+[00:02:29] And then I will love if all of us can finally grab some concepts or some ideas that we think we could implement in our own personal experience.
+[00:02:39] And before I move on, I wanted to say that everybody is welcome to be in this meeting or listen to it through audio verse, whether you are married or single or any of the, both, I don't know how you could say that, but if however is your journey on this topic, whether it's very exciting or very more on the painful side, I want to be very sensitive and hopefully that everyone is blessed and somehow can be encouraged by the presentation.
+[00:03:13] Before I go into the scientific part, which may be sometimes slightly heavy after lunch, I wanted to make you smile with a picture of our puppy.
+[00:03:23] And her name is Potato.
+[00:03:26] And it's a vegan name.
+[00:03:30] And if you have time, this actually is a good time, like our friends are doing in the back, to scan the QR code, either now or at the end of the presentation, because if you are interested in getting CME credits for watching a puppy, you need to scan the QR code.
+[00:03:48] Okay, so to make this CME credits a little bit stronger, I wanted to share with you a very interesting article.
+[00:03:56] There is a number actually of articles regarding physician or medical marriages throughout multiple years.
+[00:04:05] I just try to limit myself to year 2024 and 2025 because depending on the year you study, different things were happening in the world and in the medical world, so the statistics can be a little bit different.
+[00:04:16] So I'll just give you the maybe the latest statistics that I was able to find.
+[00:04:21] So this is a group from University of California Irvine that had a genius idea of collecting emails from US physicians across the country and sending a survey to as many as possible so that they hopefully could get a representative study of the US physician Mary's situation.
+[00:04:45] And the topic was center around marital satisfaction factors.
+[00:04:52] These were the demographic characteristics of the people that responded the survey.
+[00:04:57] I don't know if you responded the survey or not, but there's a number of physicians that responded it.
+[00:05:04] 40% male, 60% female, so pretty good female representation on this study.
+[00:05:10] Those were the ethnicity background.
+[00:05:14] Majority of them were MDs followed by DOs.
+[00:05:18] And then majority of them were attending physicians followed by residents and then retired and fellows.
+[00:05:25] Majority of them were in academic practice and some of them in private practice, and those were their specialties.
+[00:05:31] So this is an interesting figure that they came up with.
+[00:05:37] According to this, of course it's not a comprehensive statistics and has some limitations, but at least what they were able to gather in 2024 was that 86% of physicians are married, at least with this sample.
+[00:05:52] And some never married or some not currently married.
+[00:05:56] From the ones that are married, about a quarter of physicians are married to another physician.
+[00:06:04] So doctor to doctor marriage.
+[00:06:06] And about 75, 1 is doctor and the other is a non-doctor.
+[00:06:12] 1 out of 9 ever married physicians married multiple times.
+[00:06:19] Yes.
+[00:06:20] And then the physicians that are not married anymore or that ended their first marriage, 7 out of 8 ended the first marriage because of divorce rather than death or another reason.
+[00:06:38] So it's an interesting statistics.
+[00:06:40] And then how old are the physicians when they get married, at least on our age?
+[00:06:46] 27.8 years old.
+[00:06:48] That's the average of the first wedding for a physician in the US.
+[00:06:54] I did it later.
+[00:06:57] OK, so they came up with a list of distressing factors and also strengthening factors for the marriage of these physicians that answered from across the country.
+[00:07:09] So the distressing factor number 1 from all these physicians was stress from job.
+[00:07:16] Second, work hours.
+[00:07:18] Third, children.
+[00:07:20] Fourth, sex.
+[00:07:21] And you can see them also identified between female and male physicians that were responding.
+[00:07:26] Very similar distribution between male physicians and female physicians.
+[00:07:31] Only a few exceptions.
+[00:07:34] For example, female physicians tend to consider more the stress from the spouse's job as a distressing factor.
+[00:07:44] So the same as the spouse's work hours.
+[00:07:47] So for male physicians, that was not as much problematic, apparently, as for female physicians.
+[00:07:53] They really felt that it was distressing the stress that came from their husband's work and hours of work, in this case.
+[00:08:03] Now, these are the more strengthening factors that were helpful for the marriage relationship of these physicians.
+[00:08:08] The first 1, both in female and male physicians, was strong communication.
+[00:08:13] The second 1 was finances.
+[00:08:16] The third 1, children.
+[00:08:17] And then there were some others with small differences as well between male and female as you can see there.
+[00:08:23] Some factors were actually both, either distressing factors or strengthening factors depending on the situation.
+[00:08:31] This is the same factors but by specialty, which was pretty similar across most medical specialties.
+[00:08:39] These are the strengthening factors.
+[00:08:43] I don't know if this was like a survey situation or if it has like a real application, but surgeons tend to think that children are a helpful factor in their marriage, versus psychiatrists that they had a much less similar opinion about children.
+[00:09:00] But I don't think we necessarily can generalize that, but that happened in that specific survey.
+[00:09:09] Additionally, this is more from this year, there was Another study, this was done at the Mayo Clinic, so this is not across the country, this is just at Mayo, Rochester, Minnesota type clinic, that investigated spousal support and physician work-life integration and burnout.
+[00:09:30] So you know, according to the statistics they quote in the paper, 60% of US physicians report burnout.
+[00:09:40] And about 30% of US physicians feel like they have a good work-life balance type of life, which they called work-life integration.
+[00:09:49] So burnout, as you know, is a very big problem where you feel emotionally exhausted, you feel that you are not achieving well, and it's related with a number of problems in our profession.
+[00:10:01] Versus having a work-life integration, a positive level of a work-life integration, helps for a lot of things beyond wellness.
+[00:10:10] There is some studies that prove that actually even employee retention is higher and a number of other things.
+[00:10:16] So they came up with this question, as you can see here.
+[00:10:19] Is support from a spouse or partner associated with work-life integration and burnout among physicians?
+[00:10:26] So basically, if my wife is supportive to me, or for the ladies, if the husband is supportive to her, is that helpful?
+[00:10:34] Does that provoke less burnout and a better life-work balance?
+[00:10:37] You will think yes, of course, hypothetically, but they tried to prove it scientifically with some surveys and statistics.
+[00:10:45] So they were able to interview 661 married or partnered faculty physicians from the Mayo Clinic.
+[00:10:54] And I'll just give you a short version of the results, but you can see the paper.
+[00:11:00] So the answer was yes.
+[00:11:01] And as you can see, so the dark lines are burnout.
+[00:11:06] This and this, the x-axis, is how often the spouse is supportive of the physician.
+[00:11:12] So if it is less than often, so the spouses that were not very supportive of the physician, the amount of burnout of that amount of physicians was up to about 60%, versus the more supportive they were, actually you see in general there is a tendency that there is less and less burnout, and the opposite happens with the work-life integration.
+[00:11:31] The more supportive your wife is of you as a physician or your husband, the more and better work-life balance you have.
+[00:11:39] And how did they come to that conclusion?
+[00:11:41] They used some validated surveys and studies.
+[00:11:44] And I'm not going to go over all the questions, but I thought it was very interesting to do anonymous secret participation of our group with the same or very similar questions that they use in this study, but I just selected the most key questions, in my opinion, for time's sake.
+[00:12:03] So if you have your phone with you, this is a very easy exercise and it's completely anonymous and not difficult.
+[00:12:11] You can scan that QR code with your phone, click on the center of the screen and then you will see a link and You should not need to register or do any complicated things you should be able to go and see this question right away on your phone and The question is over the past 1 year my spouse or partner has been supportive of my career?
+[00:12:34] It's a very general question and of course it can have multiple angles and ways to answer, but try to think on it as comprehensively as possible and you can answer anytime.
+[00:12:44] I see some people are answering, thank you very much.
+[00:12:47] So the options are always, most of the time, never, occasionally or rarely, sometimes and often.
+[00:12:56] So if you are married, you can answer it.
+[00:12:58] Also, if you are in a relationship, like maybe dating or have a fiance, you can also answer the question based on the same parameters.
+[00:13:04] And if you prefer not to answer, that's completely fine as well.
+[00:13:08] So I'm just going to give a few more seconds.
+[00:13:10] And I would like to get just an idea of our room.
+[00:13:17] As I said, this is anonymous.
+[00:13:18] So we cannot see who answered which question.
+[00:13:22] And as you answer, it's been updated live through all the room as a group.
+[00:13:29] So during the past 1 year, so basically 2025 mainly, my spouse or partner has been supportive of my career.
+[00:13:36] Okay, thank you so much.
+[00:13:38] I think we have a few participants, actually probably a good percentage of the room already that are answering.
+[00:13:44] I'm just going to take a picture for my records.
+[00:13:47] I see that there is a split between most of the time and always.
+[00:13:54] So 66% of this room think that their partner have been supportive of their career for the past 1 year.
+[00:14:01] And as we get more updated answers, it's slightly changing, but it's about the same trend.
+[00:14:07] 30% sometimes, 13% often, and 6% never.
+[00:14:14] Okay, Let's go to the next question.
+[00:14:17] It's not too many questions, but I wanted to do a few questions.
+[00:14:21] You can see it on your screen, and if you lose it, you can scan the QR code again.
+[00:14:25] I feel burnout from my work.
+[00:14:28] Never.
+[00:14:29] A few times a week, a few times a month, once a month or less, a few times a year or less, or every day.
+[00:14:42] So of course, we all have different type of works and different dynamics in our life.
+[00:14:48] So this can be very answered in different ways.
+[00:14:52] I feel burnout from my work, currently or during the last year or so.
+[00:15:00] Every day, Yeah.
+[00:15:02] You can also say out loud your answers if you want.
+[00:15:04] It's going to be less anonymous, but welcomed.
+[00:15:09] OK, very good.
+[00:15:10] So I think that we have a good percentage of the room as well.
+[00:15:14] And We see that there is a little bit more than 50% of the current group that says that a few times a year or less or never.
+[00:15:25] So it seems to be a very happy group of people today.
+[00:15:28] That's nice.
+[00:15:31] Amen to that.
+[00:15:33] Now let's go to this 1.
+[00:15:35] I have become more insensitive to our people since I took this job.
+[00:15:39] Whatever is your current job, I have become more insensitive to our people since I took this job.
+[00:15:47] Never a few times a year or less, once a month or less, a few times a month, once a week, a few times a week, or every day, I'm very insensitive to people.
+[00:15:58] Thank you for participating.
+[00:15:59] I see you are answering fast.
+[00:16:01] That's good.
+[00:16:03] I would like maybe if we can have 2 more people before we say the statistics.
+[00:16:08] I have become more insensitive to our people since I took this job.
+[00:16:14] OK, very good.
+[00:16:14] This is also working here.
+[00:16:16] So majority of answers is a few times a year or less, 29%.
+[00:16:23] Never 21%, and once a month or less, 21%.
+[00:16:27] Thank you for all the honesty.
+[00:16:32] OK, last question.
+[00:16:36] My work schedule leaves me enough time for my personal family life.
+[00:16:41] This is the last question.
+[00:16:42] And for the new members, welcome.
+[00:16:44] Well, now actually there's a very nice group.
+[00:16:46] You can scan the QR code and anonymously answer this question from your personal experience.
+[00:16:52] My work schedule leaves me enough time for my personal family life.
+[00:16:57] Wow, we are having some interesting split in this question.
+[00:17:03] And we are having more answers this time as well.
+[00:17:05] There's new participants, so thank you for that.
+[00:17:08] You can answer disagree, neutral, strongly disagree, strongly agree, agree.
+[00:17:12] OK, I think we have already a good amount of answers from the audience.
+[00:17:16] I see that 47% of this room, participants think that their work schedule actually doesn't leave them enough time for personal or time or family life.
+[00:17:30] And then let's say they strongly agree or agree will be 17% think that their schedule actually leaves them enough time for personal or family life.
+[00:17:45] So the first question that I presented about whether you felt supported by your partner or spouse, that was just a support question.
+[00:17:53] Second and third question had to do with burnout.
+[00:17:56] Those were exactly the same questions that the Mayo Clinic asked all the faculty physicians to evaluate their burnout.
+[00:18:01] And this last question was to evaluate the work-life integration.
+[00:18:06] So I see there's some new answers now, so I'll try to get the most updated answer.
+[00:18:12] Very good.
+[00:18:14] Okay, So let me do a small statistical analysis in my mental CPSS or something like that.
+[00:18:23] It's very interesting because about 60% of this room think that their spouses are supportive.
+[00:18:30] And about 60% of this room have low levels of burnout.
+[00:18:35] So very interesting, very direct correlation.
+[00:18:37] Of course, I didn't do any complex statistics as you can see, so we could probably dig more into that and do some further analysis, but that gives us an idea of the same thing that these authors concluded.
+[00:18:48] So congratulations actually to all these participants and whether you answer in 1 way or the other, thank you for participating.
+[00:18:56] This also came this year in JAMA from Stanford.
+[00:19:00] So they also were thinking about their physicians and their burnout and their marriages.
+[00:19:06] And they created a two-day physician wellness conference.
+[00:19:12] Not as good as an AIMEN conference, but they tried to help physicians with their wellness.
+[00:19:18] So they just rented a resort close to Stanford, and all physicians that wanted could go to this resort and for 2 days spend into different activities with their spouses on basically marriage and physician wellness.
+[00:19:33] And these were the 3 main points that they were emphasizing during that time together at the resort.
+[00:19:40] First 1 was at the base spending time together, foundational to all other aims to focus on.
+[00:19:47] The second 1 was turning towards, so intentional things that you could do or say towards your spouse to let them know that you're actually turning towards them emotionally.
+[00:19:56] And the third 1 was communication, being empathetic, present, getting away from distractions, et cetera.
+[00:20:03] So they had 2 groups.
+[00:20:05] 1 was able to go through this experience.
+[00:20:07] The other 1 was a delayed group, so had the same intervention, but later.
+[00:20:11] And they studied before and after to see if an intervention like this could help with their physician well-being and interpersonal relationships.
+[00:20:20] And they concluded that it was actually significantly helpful.
+[00:20:25] All the, as you can see here in kind of the summary of the results, the group that actually was the intervention group showed improvement in the impact of work in personal relationships, improvement in burnout, and improvement in self-evaluation versus the other group that didn't show any improvement.
+[00:20:46] So this also tells us that it's nice to come to conferences like this with your spouse, where you have these type of activities and can share together.
+[00:20:53] And then the last 1 that I wanted to present, also from this year from BMC Medical Education, has to do with spirituality.
+[00:21:00] Transforming narratives of physician identity, formation, and healing, a longitudinal qualitative study of physician stories about spirituality and medicine.
+[00:21:10] So these were basically physicians from 1 center that were followed from the beginning of residency to 20 years into their practice.
+[00:21:17] And they were interviewed periodically to get stories about spirituality.
+[00:21:22] And the stories were about multiple things that some of them are not related to the presentation, but I just wanted to point out that 7% of the spiritual stories that these physicians over 20 years told the interviewers had to do actually not with patients, not even with the physician himself, but with the physician's family.
+[00:21:46] So, this kind of gave me 2 thoughts.
+[00:21:51] 1 was that everything we are saying in this conference and all during these years about how important it is to apply Christ's healing method to our patients also applies to our own families.
+[00:22:02] That's 1.
+[00:22:04] And the second point was, I wonder in my personal life and in your personal life, what percentage of spiritual encounters are actually with your patients versus with your family?
+[00:22:15] Because 90% with patients, 70% with family in these positions.
+[00:22:20] And I think of course both are important and special, but sometimes it also tells us about our priorities.
+[00:22:27] I wanted to mention some Bible verses in this context as well.
+[00:22:33] Like Ecclesiastes says, 2 are better than 1.
+[00:22:36] And of course, immediately tells us about the support that 1 can give to the other.
+[00:22:41] Galatians says, carry each other's burden so that you can fulfill the law of Christ.
+[00:22:48] Also, Solomon wrote that a cord of 3 strands is not quickly broken.
+[00:22:53] And this is where I want to start introducing this topic of grace, as we heard yesterday in the presentation how God tells us that his grace is sufficient for us.
+[00:23:04] And I think that in marriage, this is 1 of the most amazing scenarios for us to enjoy and perceive God's grace.
+[00:23:12] I also wanted to speak about the home to transition a little bit to the medical missionary focus of the talk and see how this actually should be our first sanitarium.
+[00:23:24] A ministry of healing tells us the restoration and uplifting of humanity begins in the home.
+[00:23:30] The Review and Herald tells us the first missionary work is to see that love, light, and joy come into the home circle.
+[00:23:37] And Adventist Home also tells us, the first work of Christians is to be united in the family.
+[00:23:45] I also, before I go into speaking about the husband and about the wife, wanted to ensure I mention this, that Ellen White and the Spirit of Prophecy did encourage when God calls women to be physicians as well, because a lot of the quotes tend to be directed towards male physicians and their wives, So I just wanted to include all of this as well.
+[00:24:05] That it says, there are those who should seek an education that will fit them to act as the part of physician, speaking to the sisters.
+[00:24:13] A man and his wife who are both physicians, we have marriages, like 25% that are both physicians, can accomplish great good by laboring together.
+[00:24:22] Or sometimes, maybe the case that they are not physicians, that 1 is physician and the other not, for example the husband is physician and the wife not, And they can also do an amazing work.
+[00:24:31] They said their work together will be as precious as fine gold in councils on health.
+[00:24:37] And in manuscript releases it says, the wife is to stand by the side of the husband as his equal, sharing all the responsibilities of life.
+[00:24:47] So I also wanted to share from my own home sanitarium some things.
+[00:24:52] And this is us, our little family.
+[00:24:59] 1 year ago, actually a little bit more than 1 year ago, God gave me the biggest blessing of being married to Annie, who's also here, by the way.
+[00:25:09] And it was right in the middle of my medical training.
+[00:25:12] I was just started with my cardiology fellowship, first year.
+[00:25:21] So our dating and fiance was basically, fiance stage was basically doing residency.
+[00:25:27] So thank you Dr.
+[00:25:28] Schuarts for letting me do that while I was doing residency at Kettering.
+[00:25:33] And then as we got married, we basically started a new chapter in California, from Ohio to California.
+[00:25:40] And I have been so amazed that even though I went to multiple marriage seminars and relationship seminars and read Adventist home and messages to young people and all of that, I can tell you that every single blessing that you hear in every marriage seminar and all the promises of the Bible and of the Spirit of prophecy about the blessings of marriage are 100% true.
+[00:26:04] But it really takes to get married to see how true they are.
+[00:26:08] And I think that those of you who have been married for longer than me can testify about that probably in a stronger way.
+[00:26:16] But I could be here.
+[00:26:17] I know that Dr.
+[00:26:18] Morita, I think is the second speaker, and she already arrived.
+[00:26:21] So if she was not here, I could tell you the entire afternoon, story after story, about how Annie has been the most supportive medical partner from a medical standpoint I have ever had.
+[00:26:33] And I'm going to just speak on maybe a couple of experiences.
+[00:26:39] But right now, this is my last year of fellowship.
+[00:26:43] So it's kind of the other part of the story.
+[00:26:46] And we, the Lord has put in our heart to apply to another fellowship so that we never stop studying.
+[00:26:53] And it's an interesting process and this time I'm living this process with her interview by interview, hospital by hospital, email by email by email.
+[00:27:06] And God is good, and this is a conference that speaks about grace, and we need to share, I think, God's grace.
+[00:27:12] We have received 27 invitations so far to interview in 27 institutions across the country.
+[00:27:18] And even though that's a blessing, that also comes with some logistics.
+[00:27:21] And I can tell you how helpful my wife has been into every interview, every program, every arrangement of my food, my clothes, my schedules.
+[00:27:33] She actually has a pink, it's fine, pink notebook that she gave me.
+[00:27:41] And every time when I have to start an interview, she sets up the whole apartment so it's as nice as possible for the background of the interview if it is a virtual interview.
+[00:27:50] She opens this notebook, she writes the name of the program, which is sometimes a very complicated name of very specific hospital, she knows it, she writes the date and then under the title she writes a short sentence of encouragement.
+[00:28:04] And that's for me to type notes during the interview.
+[00:28:07] So I love interviewing now.
+[00:28:09] It's now 1 of my favorite activities.
+[00:28:12] And...
+[00:28:13] I want to hire.
+[00:28:14] I want to hire her.
+[00:28:16] Yeah, I think everybody would like to hire her.
+[00:28:19] So that is very special.
+[00:28:20] Then at the end of the interview, she comes and we debrief about the interview.
+[00:28:26] And then this is the most exciting part.
+[00:28:28] She says, now let's look at apartments in this part of the US.
+[00:28:32] And we sit down, we go to Google Maps or somewhere, and we look what's the area and what to do.
+[00:28:37] This, for example, another very daily lifestyle example.
+[00:28:41] This is the first time that I'm speaking for AMEN.
+[00:28:44] And also I'm helping with a few activities for the conference, and interviewing at the same time.
+[00:28:51] In fact, 20 minutes after coming to this speech, I finished my interview for today with a program in Washington, D.C., and then I came back and started speaking.
+[00:29:00] So it was an interesting weekend, and I was thinking about multiple things at the same time yesterday in a meeting with the program committee of AIMEN.
+[00:29:09] And I all of a sudden get a message in my phone, and it was a message from Annie that was texting from the room to the other room where I was having this meeting.
+[00:29:18] And it was the sweetest, 1 of the sweetest messages she has ever texted me.
+[00:29:22] It was about this long, and so I had to read it at the end of the meeting.
+[00:29:27] But it had 6 points of encouragement, with a title and a little paragraph developing each point on why she thought that God had called me here, on what I mean for her, how she's praying for me, things that can be challenging and how she thinks that these things could be addressed by God's grace, but in great detail and then a conclusion at the end.
+[00:29:48] It was almost like a doctoral thesis type of message.
+[00:29:50] It was very, very well done.
+[00:29:53] So I really appreciate that.
+[00:29:55] Then I have to think how to answer to such a message, but it's a very special experience.
+[00:30:00] So as some of you know, my wife is a plant-based chef.
+[00:30:08] And I didn't know that she was a chef when I got to know her at the beginning.
+[00:30:12] And then I realized that she was a chef and I had No complaints about it.
+[00:30:16] And I can't tell you how many blessings it is to have a spouse that really supports your nutrition while you go through training.
+[00:30:27] Because before, when I was single, which I was single the rest of my life before I met her.
+[00:30:35] I will still eat, and I will try to eat as healthy as possible.
+[00:30:38] But to have high quality, extremely good nutrition on a daily basis, is something really, really precious and that I don't take it for granted.
+[00:30:49] So if you want to have the same nutrition as me, go to chefani.com.
+[00:30:54] And enough talking, let's get cooking.
+[00:30:56] That's how she says it.
+[00:30:59] Okay.
+[00:31:01] So I know I need to wrap up soon.
+[00:31:05] So there is multiple things that I could share from what I have seen the Lord calling me that I need to improve as a husband and learn.
+[00:31:13] As I said, I don't consider myself an expert.
+[00:31:16] I just started this journey, so I'm interested in learning.
+[00:31:18] But these are some of the areas and I'm going to talk about 1 of them.
+[00:31:22] So of course the marriage has to be centered in Jesus, we have to have time for personal and couple devotional life, have our Sabbath time, love has to be at the center with all this love language situation and even in the little things.
+[00:31:34] We have to set up our priorities which help us to see when to say yes or no even for medical commitments.
+[00:31:39] Communication is very important not just in general but hopefully having protected time for the communication, ministry doing together, planning ministry and celebrating.
+[00:31:49] We love celebrating with Annie.
+[00:31:51] We have an anniversary or celebration for almost anything.
+[00:31:54] So we constantly have dates and celebrations.
+[00:31:56] And I really encourage you to make up new reasons to have anniversaries and celebration in addition to the traditional ones.
+[00:32:03] But the 1 that I wanted to emphasize today was about smiling.
+[00:32:08] And that's why I put it in orange.
+[00:32:11] So I think that, of course, We as husbands or wives, you can put it in your own context, think about financial situations, which is very important to be a good provider, protecting, of course, your spouse, if you have children, et cetera, et cetera.
+[00:32:29] But, And that is extremely important, and I am 100% in agreement with that.
+[00:32:33] But something that I think that God really encourages us, as husbands, I'm going to speak from the husband's standpoint but you can apply multiple principles either way, is to really try to make the home happy.
+[00:32:46] It says in Adventist home, the father should do his part to our making home happy.
+[00:32:51] It says in page 213, you are to learn daily of Christ.
+[00:32:58] Never, never are you to show a tyrannical spirit in the home.
+[00:33:02] The man who does this is working in partnership with satanic agencies.
+[00:33:08] It continues saying in the same book, Adventist Home, bring your will into submission to the will of God.
+[00:33:14] Do all in your power to make the life of your wife pleasant and happy.
+[00:33:19] Sometimes we do all in our power to pass the exam, to pass boards, to get a good job.
+[00:33:25] But I wonder if myself or any of us really do all in our power to make our wife or our spouse happy.
+[00:33:32] And I think when we do all that is in our power, with God's help, we can do actually a lot of things.
+[00:33:38] Of course, sometimes things go wrong at work.
+[00:33:41] And I completely understand.
+[00:33:43] Sometimes we drive home with all of these things going on in our mind, and it can be slightly more challenging or sometimes very more challenging to be super happy when you arrive home.
+[00:33:53] And Spirit of Prophecy says, same book, page 214, do not allow the vexations of your business to bring darkness into your home life.
+[00:34:02] If when little things occur that are not exactly as you think they should be, you fail to reveal patience, long forbearance, kindness, and love, you show that you have not chosen as a companion him who so loved you that he gave his life for you that you may be 1 with him." So Spirit of Prophecy really encourages us to pray when we have these things.
+[00:34:27] Pray right away, help me, O God, to resist temptation.
+[00:34:31] And this is the last 1.
+[00:34:32] Whatever may be his calling and his perplexities, let the father take into his home the same smiling countenance and pleasant tones with which he has all day greeted visitors and strangers.
+[00:34:44] Of course, at work when you have meetings, when we are speaking with our boss, we may be absolutely tired and destroyed, but we still smile and do our best face.
+[00:34:51] The same thing should be at home.
+[00:34:54] So there is multiple couples, including multiple couples present in this room that really have inspired me.
+[00:35:02] And as we are wrapping up into the last minute of the seminar, I would like to have some participation from couples that I think are much more advanced than Annie and I that are just starting on this journey, and that we can be blessed by them.
+[00:35:17] So I want to invite Janessa, that is here.
+[00:35:21] Janessa is married to Agen, that is flying as fast as he can, but the plane is not as fast as he wish.
+[00:35:27] So Janessa is going to represent both of them, and she is going to share 2 questions.
+[00:35:32] How long have they been married?
+[00:35:34] And second question, if they could tell us 2 key things that have strengthened their medical marriage.
+[00:35:40] And of course as you know both of them are doctors as well, agent, dentist, and doctor.
+[00:35:46] All right, so we've been married just 3 and a half years, and our things that have strengthened come from my hubby, so I'm reading these on his behalf.
+[00:35:56] But number 1 is build a sense of shared experience.
+[00:36:01] Although it's usually 1 spouse who's going through training, the other is also invested in the process.
+[00:36:09] Saying things like, we're doing residency or we matched to fellowship aren't just words, they build togetherness.
+[00:36:18] And number 2, create habits that bring you both close to God together.
+[00:36:23] Training can be intense, but praying together in the morning and before bed can really make a difference.
+[00:36:31] And he chimed in a third, even though you said 2.
+[00:36:35] That's just make time to be together when the time exists.
+[00:36:38] Make the most of the time you have off to do things together.
+[00:36:43] Thank you so much.
+[00:36:44] How many of you are going to be praying for Adrian and Janessa?
+[00:36:47] Amen.
+[00:36:48] They have been such an inspiration for us at Loma Linda.
+[00:36:51] Well, now that they are in Texas, and I'm sure they continue to be a blessing.
+[00:36:55] I think this mic is still working.
+[00:36:57] And I must say that for me, Amen is an extremely special conference, because this is where several years ago, I met for the first time my first program director in residency in the US, who's Dr.
+[00:37:12] Schuhart.
+[00:37:13] So I'm very grateful to her and her husband, both from an academic standpoint, but also from a marriage standpoint.
+[00:37:18] And I asked them if they could share some things from their experience as well, and they also shared more than 2.
+[00:37:25] First 1, weekly date night.
+[00:37:29] Husband surprise your wife with twice a year with a random event, like a Christmas parade.
+[00:37:35] Christmas parade, I like that.
+[00:37:37] I may need to take that into consideration.
+[00:37:40] We may ask them for pictures, maybe.
+[00:37:43] 2, weekly financial summits.
+[00:37:46] This creates a financial vision and goals.
+[00:37:48] That's actually very important and I think is very helpful.
+[00:37:51] Third, daily worship together and maintain a robust devotion and life every morning.
+[00:37:56] Amen to that.
+[00:37:58] And fourth, study each other's love language.
+[00:38:01] That is a very fascinating journey and I think even if you know the name of your spouse's love language, you can always know actually more practical applications of it.
+[00:38:09] So to wrap up, I just wanted to make a small appeal and ask you to just think and pray in your mind for a few seconds, whether you are married, single, well married, however your situation is, whether it's going great, whether it's going not as good.
+[00:38:24] I think that touched by grace includes everyone.
+[00:38:29] And I think that this is a huge blessing that God wants to bring in 1 way or another to your life.
+[00:38:34] So maybe think and pray about 1 thing, or maybe 2 things that you can maybe apply to your personal experience out of what these couples have shared, what we have shared from the presentation, and pray in your mind to the Lord that He can make it happen.
+[00:38:51] And as you do that, I'm also going to say an audible prayer for the audience in general.
+[00:38:57] Let's pray.
+[00:38:58] Dear Lord, thank you so much for the blessing of marriage.
+[00:39:01] Everything you do is good and very good.
+[00:39:04] Thank you also for the blessing of medical ministry.
+[00:39:06] And thank you that even though sometimes the world seems to show that those 2 things, medical marriage and medical ministry, are not so friendly to each other sometimes, Thank you that we know that in your perfect plant and in your perfect blueprint, it is very possible to be a husband and a wife and to be a physician at the same time and to do both things in Christ, both things in grace, both things in compassion, both things in 1 spirit, and both things with happiness and joy.
+[00:39:35] I pray a blessing for each 1 of the members of this meeting that are participating here and whether they have had a long happy marriage or maybe they are in the single part of their story enjoying life with you or maybe they are going through a difficult moment, I pray that if this cannot be just 1 more meeting but that you can really strongly impress their hearts with a blessing that you want to give them.
+[00:39:59] In the name of Jesus, amen.
+[00:40:02] Thank you so much for participating.
+[00:40:04] I'm going to finish by saying that my best advice for single doctors is marry a chef.
+[00:40:12] Thank you very much.
+[00:40:16] This media was brought to you by Audioverse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:40:25] If you would like to know more about Audioverse, or if you would like to listen to more sermons, Please visit www.audioverse.org.

@@ -566,7 +566,9 @@
     return idx;
   }
 
-  function updateFileAutocomplete() {
+  // advance: after typing/completing, a finished verse moves the caret to the
+  // next line that has a reference, ready to write that verse.
+  function updateFileAutocomplete(advance) {
     AC.removeGhost(els.fileEditor);
     els.fileCompleteBtn.disabled = true;
     normalizeEditorBlocks(els.fileEditor);
@@ -619,6 +621,16 @@
     }
     var context = { words: verseInfo.words, anchorOffset: anchorOffset };
     var result = AC.computeSuggestion(fullText, offset, context, state.lenient, state.wordCount);
+
+    if (result && advance && result.complete &&
+        !fullText.slice(offset, lineInfo.offsets[lineIndex] + lineInfo.lines[lineIndex].length).trim()) {
+      var next = AC.nextOpenLineOffset(fullText, lineIndex, BIBLE_PT, state.lenient);
+      if (next >= 0) {
+        AC.setCaretOffset(els.fileEditor, next);
+        updateFileAutocomplete(false);
+        return;
+      }
+    }
 
     if (result) {
       els.detectedReference.textContent = verseInfo.bookName + ' ' + refCtx.chapter + ':' + refCtx.verse +
@@ -756,7 +768,7 @@
     });
 
     els.fileEditor.addEventListener('input', function () {
-      updateFileAutocomplete();
+      updateFileAutocomplete(true);
       scheduleSave();
     });
 
@@ -774,7 +786,7 @@
 
     function acceptSuggestion() {
       if (AC.acceptGhost(els.fileEditor)) {
-        updateFileAutocomplete();
+        updateFileAutocomplete(true);
         scheduleSave();
       }
     }
@@ -835,9 +847,65 @@
     });
   }
 
+  // ---------- References sent by other pages (FreePracticeLink) ----------
+
+  async function importFromLink() {
+    var params = new URLSearchParams(location.search);
+    if (params.get('freePractice') !== 'import' || !window.FreePracticeLink) return;
+    params.delete('freePractice');
+    var query = params.toString();
+    history.replaceState(null, '', location.pathname + (query ? '?' + query : '') + location.hash);
+    var tabBtn = $('tab-file-btn');
+    if (tabBtn && window.bootstrap) window.bootstrap.Tab.getOrCreateInstance(tabBtn).show();
+    var data = window.FreePracticeLink.take();
+    loadFreeTabsState();
+    if (!data || !data.lines.length) {
+      await openFile(getActiveFreeTabEntry());
+      return;
+    }
+    var tab = state.freeTabs.find(function (t) { return t.name === data.tab; });
+    if (!tab) {
+      tab = { id: 'tab-' + Date.now() + '-' + (state.freeTabs.length + 1), name: data.tab };
+      state.freeTabs.push(tab);
+    }
+    state.activeFreeTabId = tab.id;
+    saveFreeTabsState();
+    var entry = createFreePracticeEntry(tab);
+    var text = normalizeNewlines(await entry.read());
+    var added = window.FreePracticeLink.missingLines(text, data.lines);
+    if (added.length) {
+      text += (text && !/\n$/.test(text) ? '\n' : '') + added.map(function (line) { return line + ' '; }).join('\n');
+      try {
+        entry.write(text);
+      } catch (e) {
+        setSaveStatus('Erro ao guardar a prática livre: ' + e.message, true);
+      }
+    }
+    if (state.currentFile && state.currentFile.id === tab.id) state.currentFile = null;
+    await openFile(entry);
+    // Caret at the end of the first reference sent, ready to write the verse.
+    var target = data.lines[0].trim();
+    var offset = 0;
+    var lines = text.split('\n');
+    for (var i = 0; i < lines.length; i++) {
+      var line = lines[i].trim();
+      if (line === target || line.indexOf(target + ' ') === 0) {
+        offset += lines[i].length;
+        AC.setCaretOffset(els.fileEditor, offset);
+        updateFileAutocomplete();
+        break;
+      }
+      offset += lines[i].length + 1;
+    }
+    setSaveStatus(added.length
+      ? added.length + (added.length === 1 ? ' versículo acrescentado' : ' versículos acrescentados') + ' a «' + tab.name + '» (guardado neste navegador)'
+      : 'Estes versículos já estavam em «' + tab.name + '»');
+  }
+
   function init() {
     cacheEls();
     bindEvents();
+    importFromLink().catch(function (e) { setSaveStatus('Erro ao receber os versículos: ' + e.message, true); });
 
     if (!window.FileStorage.hasFSA) {
       setupIndexedDbMode();

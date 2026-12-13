@@ -1,0 +1,443 @@
+[00:00:00] We're going to move now a little more quickly into some fundamental understandings.
+[00:00:06] I want to talk to you about the cell.
+[00:00:09] Because the cell, some people think of it as just a little sack, a little paper bag if you like.
+[00:00:15] And in the paper bag are trundled all these elements of the cell, fats and proteins, carbohydrates, and that's the cell.
+[00:00:22] The cell is much more wonderful than just a bag of fluids.
+[00:00:29] You See, the cell, all cells derive from a fertilized ovum.
+[00:00:36] I want you to spend just a moment or 2 thinking about the magnificence of how we came to be.
+[00:00:45] There was a cell in your mother's ovary that divided in such a way that unlike the usual division where it replicated itself, it actually halved the number of chromosomes in the nucleus.
+[00:01:03] We'll be talking about this in a little more detail.
+[00:01:06] And so instead of 46 chromosomes in that ovum, we now had a 23 chromosome bearing cell called the oocyte.
+[00:01:18] And the sperm, similarly, came from spermatogony that were created in the testes of the male.
+[00:01:25] And the cells also underwent this division.
+[00:01:30] This division is called a meiosis, not mitosis.
+[00:01:35] So you can see, I'm wondering the pointer, which has got the light.
+[00:01:42] The middle 1 here?
+[00:01:43] Yeah.
+[00:01:44] So The unfertilized egg was a gamete carrying a half set.
+[00:01:49] It met with the spermatozoa, also a gamete, carrying a half set, 23.
+[00:01:55] And the new set, now coming together of 46 chromosomes, represents a new and unique individual's makeup.
+[00:02:03] It's called the zygote.
+[00:02:05] Now, this is not exactly the same half that your father acquired from his father, nor is it exactly the same half that your mother acquired from his mother.
+[00:02:18] Because prior to this breaking down to the 23 chromosomes, there's a kind of musical chairs, and they swap, and they move over, and they swap genetic material, and some chromosome moves.
+[00:02:32] And then when the division takes place, the division is not maternal and paternal.
+[00:02:37] It's a random division of those chromosomes.
+[00:02:41] Now as the chromosomes divide, the male chromosome is called a Y chromosome, which is a little tiny chromosome.
+[00:02:48] And the X chromosome is a bigger chromosome, has more genetic material on it.
+[00:02:54] Depending whether this gamete or sperm here got the Y chromosome from your father, or he got the X chromosome, which must have come from his mother.
+[00:03:07] Depending on which sperm it is that meets with the maternal gamete will be whether it's a boy or whether it's a girl.
+[00:03:18] So in some cultures, this is very important for men to understand, because the men will blame the women when they don't produce a son.
+[00:03:26] But the problem is that they're not shooting male sperms.
+[00:03:31] You see?
+[00:03:32] The problem is a male determinant of the gender of your offspring, not the female.
+[00:03:38] Because she has an X chromosome.
+[00:03:40] And if the male gives her another X, it's a girl.
+[00:03:43] If she gives him a Y, it's going to be a boy.
+[00:03:47] So gender selection comes from that.
+[00:03:50] Now, this is what we call a tip, a sort of a stylized cell.
+[00:03:56] The stylized cell is the cell membrane.
+[00:04:02] It contains the nucleus.
+[00:04:05] It contains the nucleolus, it contains many, what we call, organelles.
+[00:04:12] This cell is so tiny that you can't see it with the naked eye.
+[00:04:18] It has to be magnified by the electron microscope 26, 000 times before you'll be able to see some of the elements we're talking about here.
+[00:04:31] So these are magnified 26, 000 times for us to see them.
+[00:04:36] And so we have all kinds of different things.
+[00:04:38] We have a vesicle here.
+[00:04:39] We're going to talk about this.
+[00:04:40] We have endoplasmic reticulum that is rough, endoplasmic reticulum that is smooth.
+[00:04:45] All right, See, smooth.
+[00:04:47] And we have here, we have mitochondria.
+[00:04:50] Very interesting thing about the mitochondria.
+[00:04:52] We're going to talk a bit about this.
+[00:04:53] Mitochondria come from the mother.
+[00:04:57] Mitochondria don't come from the male.
+[00:05:00] So in other words, when they looked at mitochondria, they said people seem to have all the same mitochondria.
+[00:05:10] And then they did find another kind.
+[00:05:13] So there's probably been some mitochondrial mutation.
+[00:05:16] But basically, that's why they talk about Eve, because they say the mitochondrial line goes all the way back to Eve.
+[00:05:27] Now, the fertilized egg begins to divide by a process called mitosis.
+[00:05:34] So it now replicates itself.
+[00:05:37] It doesn't produce with a half nucleus.
+[00:05:40] It produces now with 46 cells.
+[00:05:43] And so when you look at an embryo, if you work in a fertility clinic, as I have worked many times, you look down the microscope at a fertilized egg, and it starts to divide.
+[00:05:56] In in vitro fertilization, they would take an egg.
+[00:05:58] They will fertilize it in vitro.
+[00:06:00] That means in the test tube, test tube babies.
+[00:06:03] It starts to divide.
+[00:06:04] And it divides maybe till it's 16 cells.
+[00:06:07] And then it is implanted back into the uterus of the mother.
+[00:06:11] That may be a mother whose tubes were tied or whose tubes were damaged with endometriosis or pelvic inflammatory disease or whatever has damaged it.
+[00:06:20] So the fertilization, instead of taking place in the tube, is taking place in the petri dish.
+[00:06:26] And now that egg is put back in.
+[00:06:28] But those 16 cells that we are looking at and calling an embryo, those 16 cells, each 1 of them, if you separated them all apart, would of itself be able to divide and create a new baby.
+[00:06:43] It would, of course, be an identical baby because they're all from the same cell.
+[00:06:49] But we could have not twins, not triplets, not quadruplets, not sextuplets, but you could go on by dividing the cell in the test tube.
+[00:07:02] These cells that have this capacity to create a whole person are called totipotent stem cells.
+[00:07:12] Now, you may begin to understand some of the argument that arises when we talk about stem cells, when you understand that all of those cells could be totipotent stem cells.
+[00:07:23] They are capable not only of just making a brain or an eye or an ear or a tongue or a liver or a kidney or transforming to gut, a heart, blood vessels, blood, they are capable of transforming into a whole person.
+[00:07:39] And that is why the embryonic stem cell is so sought after by the scientists, because it has this total capacity.
+[00:07:51] Now, of course, as the cells divide, they do split the chromosomes.
+[00:07:57] If you look at this, this is a chromosome pair.
+[00:08:00] These chromosomes have split.
+[00:08:03] So now, when they divide, there are 46 chromosomes here.
+[00:08:10] But they divide down here.
+[00:08:11] You see, as we come up the division here, these are preparing for the cell to undergo mitosis.
+[00:08:18] They're making a mirror image of each other all the way along the chromosome.
+[00:08:23] And when that cell divides, there will be an exact replication of the chromosomes that were in the cell that they came from.
+[00:08:34] There's the little Y chromosome, and here's the X chromosome.
+[00:08:39] This gives you an explanation as to why some diseases are called X-linked diseases.
+[00:08:46] Haemophilia, the kings of Spain, the royal household of Spain had a lot of haemophilia.
+[00:08:52] Probably Queen Victoria's line also had haemophilia.
+[00:08:56] In fact, those royal lines, and it was carried on the X chromosome.
+[00:09:00] It was only, or not only, but nearly always seen only in the male because if the defect was here, if it was a male, there was not another compensatory portion of the chromosome to compensate for the deficiency.
+[00:09:18] And so the males would show what we call a sex-linked disorder.
+[00:09:23] Really carried, though, on the X chromosome.
+[00:09:28] Now, if a woman were to have 2 defective X chromosomes, maybe she would get the disease.
+[00:09:35] But a woman menstruates, she does all these.
+[00:09:37] So those kind of women probably would not reproduce, whereas the male can reproduce because he doesn't come across with it.
+[00:09:47] Now, red blood cells lose their nuclea.
+[00:09:50] The nucleus is a clustered mass of those chromosomes that I've just shown you.
+[00:09:54] Red blood cells lose their nuclea as they mature, but most cells preserve the nucleus as they mature, because it carries all the information required for every physiological function possible.
+[00:10:08] And as cells become different and do what we call differentiation, as a nerve cell becomes a nerve cell and a cardiac cell becomes a cardiac cell, it's because that portion of the cell's nuclear physiology is switched on that makes it into a nerve cell.
+[00:10:26] And that portion of the nerve's nucleus is switched on that makes it into a heart cell.
+[00:10:31] But even in the nucleus of the heart cell, there is that portion of genetic material that could have made it into a nerve cell.
+[00:10:39] But as it matures, as it goes further and further down the line, those cells lose the capacity to become totipotent and go into any kind of cell.
+[00:10:50] And they can only form into the sort of cell that they have been dedicated to.
+[00:10:54] We then have what we call adult stem cells.
+[00:10:59] This is different from the embryonic stem cell.
+[00:11:02] It's important for you as pastors to understand this if you're going to engage in the debate very logically about stem cell research and so forth.
+[00:11:13] Here we look at white blood cells.
+[00:11:15] White blood cells have a nucleus.
+[00:11:17] Here's the nucleus.
+[00:11:19] The red blood cell does not have the nucleus.
+[00:11:22] Why?
+[00:11:23] It wants to make more space for hemoglobin, which is the carrying capacity of oxygen and carbon dioxide.
+[00:11:32] And so this cell is packed full.
+[00:11:34] Now, the cell is also a biconcave disk, which gives a wider surface for the transference of oxygen and carbon dioxide across its surface.
+[00:11:44] It has been found to be the optimal surface for the transfer of oxygen across that membrane.
+[00:11:51] And as we say to the pastors in this course when we're teaching it, just look at a red cell and know how fearfully and wonderfully you have been made, because this cell has been designed to take oxygen to your brain, to your heart, to your gut, to your kidney.
+[00:12:09] The cell has been designed.
+[00:12:11] The design is so meticulous that we know there have to be a designer.
+[00:12:18] Nerve cells, muscle cells, lung cells, they've all got the common nucleus.
+[00:12:21] But some parts are switched on and others off.
+[00:12:24] So the cell differentiates according to the nuclear activity.
+[00:12:29] There's the picture of that cell again.
+[00:12:31] Stem cells have not yet begun the process of differentiation.
+[00:12:36] So they have the capacity to differentiate.
+[00:12:39] If they are embryonic stem cells, they have the capacity to develop into any kind of tissue.
+[00:12:45] If they are adult stem cells found in the heart or found somewhere else, they have only the capacity to develop into the tissues of which they are the stem cells.
+[00:12:57] This means, and this has been done, That somebody who has a failing heart, perhaps they've had a heart attack, and the portion of the wall has become fibrous.
+[00:13:07] It now tends to flap like a useless little sail in the wall of the heart.
+[00:13:14] And the efficiency of the ejection fraction is poor.
+[00:13:17] They have taken some of these cardiac stem cells and injected them into those failing hearts.
+[00:13:25] And they found that the stem cells in the milieu of the heart can regenerate themselves and start to produce healthy stem cells to replace those cells that were lost.
+[00:13:37] So stem cell therapy has a basis that is very, very intriguing to the scientists.
+[00:13:46] The ethical problems come with when they're wanting to do embryonic stem cells because we say, where are you going to get those stem cells?
+[00:13:55] So as a church we have no problem with somebody doing a bone marrow tap and taking out stem cells from my bone marrow and washing them and culturing them and lining them up and separating them and then using those stem cells because they don't sacrifice any body for that.
+[00:14:13] But when it comes to embryonic stem cells, they may be going to take these cells from an embryo that could have developed into a life.
+[00:14:22] Therein lies the ethical dilemma.
+[00:14:25] And of course, the argument is, well, these cells are going to die anyway.
+[00:14:31] Because people went in, they couldn't get pregnant, So they underwent in vitro fertilization.
+[00:14:38] They produced 8 of these eggs.
+[00:14:43] We fertilized them.
+[00:14:44] We found that we all ate fertilized and all looked good, but we didn't want her mother to have 8 babies.
+[00:14:50] So we put 3 in, and she had 2.
+[00:14:53] And then we did it again, and she had another 1.
+[00:14:57] And now she doesn't want any more babies.
+[00:15:00] But here we have these embryos in the refrigerators, keeping these babies on ice.
+[00:15:09] What are we going to do with these cells?
+[00:15:11] And the mother is having to pay to keep those cells alive.
+[00:15:16] And so the scientists are saying, we can put those to good use.
+[00:15:21] And then people are saying, that's an abortion, because you are not letting those cells have their whole potential.
+[00:15:31] And the argument rages about embryonic stem cell research and so forth.
+[00:15:39] I'm not able to settle that issue in your mind.
+[00:15:42] You have to settle that issue in your own mind.
+[00:15:45] But these are ethical decisions that we as Adventists and pastors in particular need to be cognizant of.
+[00:15:52] White cells differentiate themselves into all different kinds.
+[00:15:54] We have here the nucleus is dividing in different ways or taking a different shape.
+[00:16:00] And we call the cells different because of that.
+[00:16:03] There's a question.
+[00:16:04] Yes, sorry.
+[00:16:11] OK.
+[00:16:12] I think I understand his question.
+[00:16:13] What he's asking is, could it be possible to find specialized cells in other areas than where they're supposed to be?
+[00:16:22] Is that correct?
+[00:16:24] Is that your question?
+[00:16:25] So in other words, could we find nerve cells in the stomach?
+[00:16:34] Well, of course, the question is a little bit difficult to answer because nerve cells are found normally in all of those tissues.
+[00:16:43] Yeah.
+[00:16:45] We find nerve cells in the gut.
+[00:16:47] We find nerve cells in our skin.
+[00:16:50] It's not just here that nerve cells.
+[00:16:53] But to answer his question a little more clearly, I think, and get to his point, sometimes we see in young babies when they are just born a condition called neuroblastoma.
+[00:17:08] This is a tumor of nerve tissues that have not migrated necessarily in the embryological formation to the correct sites.
+[00:17:21] And so we do see failure sometimes of the cells to migrate to where they're supposed to be.
+[00:17:30] The interesting thing, though, is that if we take stem cells and put them into a tissue such as the heart, or into the brain, or into bone, or wherever it is, they tend to differentiate into the tissue in which place they find themselves.
+[00:17:50] So there are factors, obviously, in that tissue that are nurturing the cell to become the sort of cell that it's got to be there.
+[00:18:00] Yeah.
+[00:18:01] Exactly.
+[00:18:05] We put the bone marrow cell into the bloodstream, but it finds its way to the bone marrow.
+[00:18:15] We are fearfully made.
+[00:18:18] We are wonderfully made.
+[00:18:20] We are only scratching the surface of understanding how fearfully and wonderfully made we are.
+[00:18:26] But I'm going to have to push on because of the time limits.
+[00:18:31] So stem cell differentiation, when it's injected in the heart, they become heart cells.
+[00:18:36] And if it's injected into the lungs, it will become a lung cell.
+[00:18:41] Now, I'm not talking about the major functions.
+[00:18:43] We're going to talk about that later when we get into the systems.
+[00:18:47] But cells, I'm talking about here as a stereotypic cell.
+[00:18:52] This is the basic cell.
+[00:18:55] This is the cell.
+[00:18:55] Oops, something's happened.
+[00:18:58] Every activity of the human organism derives from the function of cells.
+[00:19:04] Even my pointing my finger, even my talking, my movement, everything is coming from the function of cells in my brain that are sending messages down through the nerves to my muscles and I am doing that and I'm at the same time balancing.
+[00:19:20] Just think about the complexity of what you are seeing happen before your very eyes.
+[00:19:26] As I talk, as I move, as I balance, They say that a man can't do more than 1 thing at the same time.
+[00:19:34] Look at me.
+[00:19:35] Yeah?
+[00:19:36] Of course we can.
+[00:19:37] We can all do more than 1 thing at the same time because we are so intricately and beautifully made.
+[00:19:45] Every cell requires energy to do its function.
+[00:19:50] And every cell requires to get rid of the metabolic products of that energy utilization.
+[00:20:00] These metabolic end products are not toxins.
+[00:20:07] They are the natural products of metabolism.
+[00:20:11] Now if we accumulate too many, just as we can drown if we get water fills the boat, of course we could be in trouble.
+[00:20:18] But there are so many people in health ministries are talking about detoxifying your body.
+[00:20:25] They're talking about giving you daily enemas.
+[00:20:28] There's people that talk about chelating, giving you substances to bind the chemicals and wash them out of your blood.
+[00:20:34] We don't need in the healthy state detoxification because God has given us such a beautiful system and sometimes for us to try to detoxify the body is like taking a great big power driving screw screwdriver and thinking we can fix a finely made Swiss watch Let's be careful what we do because God has made us beautifully and lovely in in everything Evolutionists who suggest that life came into existence by itself are confronted with the problem of a cell.
+[00:21:12] It's all very well for an evolutionist to say, well, when the temperature was just right, and the protoplasm, the proteins, and the hydrocarbons, and the whatever it was in that primal evil sludge of the ocean was just right, you see, then life came.
+[00:21:29] Life is much more than a hydrocarbon.
+[00:21:33] Life is much more than a protein.
+[00:21:34] Life is much more than a hydrocarbon.
+[00:21:34] Life is much more than a protein.
+[00:21:35] Life is much more than a strand of DNA.
+[00:21:39] Life requires this complex cell.
+[00:21:43] They might say, well, look at the virus particle.
+[00:21:45] Even a virus particle is very complex.
+[00:21:47] But they might point to a virus particle and say, these could come together and form cells.
+[00:21:53] But they forget that even viruses require the nuclear apparatus to replicate themselves.
+[00:22:02] So there is a problem here.
+[00:22:05] Now, that's not that we couldn't believe that there can come changes through mutations.
+[00:22:11] It's not to say that there couldn't be some natural selection.
+[00:22:15] We've done that all the time.
+[00:22:16] You look at the wheat that was found in the tombs of Pharaoh.
+[00:22:18] Sure, it was wheat.
+[00:22:19] But the wheat today has been naturally selected, genetically modified, if you wish, by a process of selecting the best grains, the grains that grew shorter and had more product on the surface.
+[00:22:31] So over the centuries, the 4, 000 years, we have seen a change in the natural selection, not natural selection, the intelligent selection of those elements, and we have seen change.
+[00:22:45] All dogs don't look like the first dogs.
+[00:22:47] I mean, I had a Yorkshire Terrier.
+[00:22:49] It didn't look like a Great Dane, because men have selected the characteristics.
+[00:22:54] But the basic apparatus for a dog was there.
+[00:22:59] And If you left 100 dogs of 100 different breeds and let them all just breed for willy nilly, willy nilly, you would soon find we had what looked like a wild dog again.
+[00:23:10] So the thing is, we have to look at all of this.
+[00:23:14] And I believe, and it's my personal testimony, that I cannot conceive of what we're talking about over these next few days ever taking place without the hand of the creator determining just how it was going.
+[00:23:30] If we're going to understand the basic understanding of a cell, we have to understand just a little bit of its organization.
+[00:23:35] A lot of this is in your notes.
+[00:23:37] But no cell exists in a vacuum.
+[00:23:40] No cell can exist just by itself.
+[00:23:44] An amoeba, you say, It can exist by itself.
+[00:23:46] No.
+[00:23:47] The amoeba can only exist in a pond.
+[00:23:50] And a pond has to have the products that the plants have produced.
+[00:23:56] It has to have things that the sunshine has produced.
+[00:23:58] It has to have materials, chemicals in there.
+[00:24:00] So a cell can't exist by itself.
+[00:24:03] A cell has an environment.
+[00:24:05] And every cell of our body lives in the environment.
+[00:24:08] And the organs and the systems are so fashioned to support each other by providing the necessary what Claude Bernard, the famous physiologist, called the milieu intérieur.
+[00:24:22] It was the internal milieu for the cells.
+[00:24:27] A cell typically has 2 major parts, the nucleus and the cytoplasm.
+[00:24:31] The nucleus I showed you is enclosed with a nuclear membrane.
+[00:24:35] The cytoplasm is the rest of what's included in the cell membrane.
+[00:24:40] And the material inside the cytoplasm is called protoplasm.
+[00:24:46] Water, electrolytes, proteins, lipids, and carbohydrates are all found in the protoplasm.
+[00:24:52] Water is found to represent 75% of the cellular content of all cells except fat cells.
+[00:25:02] Because in fat cells, 70% to 80% of the cell is fat.
+[00:25:07] So it's only 75% of what's left that is water in the fat cell.
+[00:25:12] But that's why water is so important and such an important part of our health education.
+[00:25:19] Electrolytes are ions.
+[00:25:22] Now, if you take sodium chloride, salt, you see a grain of salt.
+[00:25:26] You drop it into the water.
+[00:25:28] It will split itself into sodium atoms and chlorine atoms.
+[00:25:35] And of course, there will be some sodium chloride in there.
+[00:25:38] But there will be a constant movement between splitting into sodium and into chloride.
+[00:25:43] The sodium carrying a charge and the chloride carrying a charge have electrical potentials.
+[00:25:54] What we need to understand is that if we took a bottle of water and divided it with a semi-permeable membrane, a semi-permeable membrane would only allow water to go through the thing, but not some of the other elements.
+[00:26:12] So if we put albumin in 1 side of a semipermeable membrane, which the albumin can't go through the membrane.
+[00:26:19] What it does, it exerts an osmotic pressure across that membrane and draws more water into the site.
+[00:26:25] And so we would see the water levels divided by this membrane.
+[00:26:29] We would see the water level rise on the side in which we had put the protein.
+[00:26:36] That pressure is called the osmotic or oncotic pressure.
+[00:26:41] The cell wall functions as a semipermeable membrane in many instances.
+[00:26:46] Not all, but it functions some way that way.
+[00:26:49] And so the regulation of sodium chloride and calcium and bicarbonate and phosphorus and sulfate, the regulation of these is extremely important to life.
+[00:27:01] We are not just a bag of sodium potassium.
+[00:27:05] They are beautifully, infinitely, cleverly, magnificently regulated.
+[00:27:13] There are enzymes, people have won Nobel Prizes for describing a simple, tiny little mechanism, the sodium potassium pump across the membrane.
+[00:27:25] Talking about that capacity, they won the Nobel Prize for it because it was such an intricate.
+[00:27:33] But it was just 1 tiny, tiny fleck in the complexity of the human body.
+[00:27:39] But we gave them a Nobel Prize because it was so magnificent.
+[00:27:45] Proteins contribute up to 10% to 20% of the cell mass.
+[00:27:49] And then so do muscle fibers.
+[00:27:52] And the globular proteins are different from the structural proteins.
+[00:27:58] Now, protein is something that vegetarians always worry about.
+[00:28:02] Let me tell you, vegetarians, you don't have to worry about protein.
+[00:28:08] In fact, when we get somebody who has kidney failure and we're trying to restrict protein, we have the devils of a time trying to get the protein low enough, regardless of what kind of diet we put the people on.
+[00:28:21] So protein is not an issue at all in the vegetarian diet.
+[00:28:27] And I watched, and then Tini was adding extra protein.
+[00:28:31] You know, She said, well, I'm putting in, what was the gluten?
+[00:28:37] She was adding gluten-rich flour to the bread.
+[00:28:39] And I'm saying to myself, don't worry, teeny, there's enough protein in there.
+[00:28:43] You don't need to add the protein.
+[00:28:46] Because it's almost impossible, if you're eating enough calories to keep alive, of whole foods, that you can't get enough protein.
+[00:28:56] So the proteins are built and rebuilt and built and rebuilt, and the body knows how to manage them and take care of them.
+[00:29:03] Does this all the time.
+[00:29:05] Fats.
+[00:29:06] Lipids are not fats.
+[00:29:08] Lipids are substances that can be dissolved in a fat solvent.
+[00:29:13] Well, of course, a fat's dissolvable in a fat solvent.
+[00:29:16] But it also includes other structures.
+[00:29:19] But lipids are very important because they form the cell walls.
+[00:29:22] Carbohydrates form the energy.
+[00:29:25] When people tell you you don't need any carbohydrates, well, you don't if you're going to just sit there and do nothing.
+[00:29:32] But if you're going to have energy, you need some carbohydrates.
+[00:29:34] People criticize sugar.
+[00:29:36] The problem with sugar is that it's got a lot of fructose, half of a sugar, a teaspoon of sugar, half of it's glucose, and half of it's fructose.
+[00:29:45] And the liver doesn't cope well with the fructose.
+[00:29:47] But it's not that it's bad to have some energy.
+[00:29:50] It's that it's a quantitative thing.
+[00:29:53] You're wise to reduce the amount of sugar because carbohydrates are present in so many things.
+[00:29:58] If we eat whole foods, we will usually not have a problem.
+[00:30:02] But remember when it comes to carbohydrates, that honey, sugar, maple syrup, they're all the same.
+[00:30:12] Don't let somebody kid you into believing that they can add half a cup of honey any less problematically than they can introduce half a cup of sugar.
+[00:30:24] Or maybe a little less.
+[00:30:25] Half a cup of honey is less than a half a cup of sugar.
+[00:30:28] But basically, the sugar is just sugar.
+[00:30:30] See?
+[00:30:31] Whether the bees made it, or the sugar cane made it, or the sugar beet made it, sugar is a sugar.
+[00:30:38] And we eat too much of it.
+[00:30:40] But we need to have this rational approach to how we look at these things.
+[00:30:45] Now, it's not just a bag of chemicals.
+[00:30:48] I'm going to move through this.
+[00:30:49] I'd like you to look at this picture here.
+[00:30:52] This is a diagram of a cell wall.
+[00:30:55] Here we have, in this cell wall, we have these closed pegs.
+[00:31:00] They're not really closed pegs, but they look like closed pegs.
+[00:31:02] You see these?
+[00:31:04] This is called a phospholipid.
+[00:31:09] And the membrane of the cell is a bilayered membrane.
+[00:31:19] Now, these tails, they are called hydrophobic tails.
+[00:31:28] People who have rabies, People who have rabies are said not to like water.
+[00:31:36] They've got a phobia for water, hydrophobia.
+[00:31:42] They don't like it.
+[00:31:44] The tails of these phospholipid molecules don't like water.
+[00:31:50] So that means that these molecules of phospholipid align themselves spontaneously with the hydrophilic, that's the water-loving edge, on this side and this side.
+[00:32:06] And in between them where there is less water or no water, the tails line up.
+[00:32:12] So we have a self-aligning cell membrane.
+[00:32:19] And this cell membrane is the barrier between the outside world and the cell.
+[00:32:28] If we were to look at this membrane in another picture, we would see that embedded in the cell membrane, here the hydrophobic, hydrophilic parts of the membrane, embedded in here are certain inclusions.
+[00:32:45] These might be some of the integral proteins, you see, embedded in the membrane.
+[00:32:51] Then we find little bits of cholesterol.
+[00:32:53] It's important to have some cholesterol because cholesterol is a component of the cell wall.
+[00:33:00] And then we have something here which is called, diagrammatically drawn of course, an iron channel.
+[00:33:06] This is where the sodium can be pumped out of the cell, and the potassium is pumped into the cell by means of sodium potassium ATPase, which is an enzyme that is pumping it.
+[00:33:23] And so this cell is vitally alive in its membrane even, maintaining the cell memory.
+[00:33:30] When somebody gets sick and they're starting to die, we say, oh, their sodium is going low.
+[00:33:36] It's a sick cell syndrome because the cell is failing to pump the sodium out of the cell.
+[00:33:44] We may find that potassium is down or rises because it's failing to pump the potassium into the cell, the sodium potassium enzyme that regulates that.
+[00:33:56] And of course, when that happens, the cell cannot function well.
+[00:34:00] Why am I saying this?
+[00:34:01] I'm showing this to you to show, and this is a diagrammatic representation of what is happening in 3000000000000 cells within your body.
+[00:34:12] Every day, every moment, that's why we say, in him we live and move and have our being, because this is indeed a miracle.
+[00:34:21] Do you believe in miracles?
+[00:34:23] I believe in miracles.
+[00:34:24] I am a miracle.
+[00:34:26] See, I am a miracle.
+[00:34:29] And so, when we believe like this, it strengthens our witness.
+[00:34:35] Cell wall proteins, mainly glyco, that means sugar proteins, they are the outer layer.
+[00:34:41] And they're put in to the membrane, as I've shown you.
+[00:34:45] Active transport is where energy is used to transport sugars in or out of the cell or other proteins in or out.
+[00:34:53] The cell is so complex.
+[00:34:55] The cell wall carbohydrates sometimes influence.
+[00:34:58] They have negative charges.
+[00:35:01] All I'm wanting you to understand is that this is so complex.
+[00:35:09] And when we talk sometimes in health ministries without an understanding of the complexity of what we're talking about, we really are not understanding how fearfully and wonderfully made we are.
+[00:35:24] And so it's important for us, and especially as teachers, to recognize that there are all of these things.
+[00:35:31] Now, I'm not going to go through each 1 of these.
+[00:35:34] I don't have time to talk to you about them.
+[00:35:36] But I will talk to you a little bit about mitochondria, just a few minutes about mitochondria.
+[00:35:47] Mitochondria are the powerhouses of the cells.
+[00:35:52] Mitochondria, I don't know if I've got a picture there next.
+[00:35:54] Yeah, there's an electron photograph of a mitochondrion.
+[00:35:58] Mitochondria, plural, mitochondrion, 1 of them.
+[00:36:02] You will see here inside this are these plates.
+[00:36:07] On these plates, there are lined up various enzymes, cytochrome oxidases, enzymes that will oxidate, enzymes that will permit the formation of energy to be made.
+[00:36:24] Energy is made by binding phosphate molecules to a substance called adenosine.
+[00:36:30] So we have an adenosine phosphate combination, adenosine monophosphate, 1 phosphate, adenosine diphosphate, 2 phosphates, adenosine triphosphate, which is the preferred energy storage, ATP, adenosine triphosphate.
+[00:36:46] The bonds between the adenosine and the phosphate are very high energy bonds.
+[00:36:53] And when we break them, energy is released.
+[00:36:56] And that energy can be used and translated into the use of the cell.
+[00:37:01] I'm doing it right now, moving my arms.
+[00:37:04] It is requiring energy from the ATP.
+[00:37:07] Are you beginning to get a little bit of the wonder of how fearfully we are, how fearfully made we are?
+[00:37:14] We hope you are.
+[00:37:15] We hope by the time you come to this, you're going to say, my god, my god, what a wonderful creator you are that you make.
+[00:37:22] And I'm only talking in the broadest generalities, because they could take you and make you study about 1 little tiny function on 1 of these crysta here for maybe 6 years to get your PhD.
+[00:37:40] So this is how fearfully and complex we are.
+[00:37:44] I think It's quite easy for you to read in the cell.
+[00:37:47] You'll read about cilia on our bronchial tree, cilia that move and waft like that, woo, move, and waft.
+[00:37:56] And how you smoke a cigarette and the cilia are paralyzed.
+[00:38:01] You'll read about the mitochondria self-replicating.
+[00:38:05] You'll read about the nucleus.
+[00:38:07] We're going to tell you more about the nucleus as we go through, controlling everything.
+[00:38:12] We'll talk about the code, perhaps.
+[00:38:15] This is the double helix.
+[00:38:18] Watson and Crick, in 1953, won the Nobel Prize because they designed how it worked.
+[00:38:26] What a wonderful pattern it is of triplet types of coding using 4 bases.
+[00:38:34] You see, here we have the 4 bases, thymine, adenine, guanine, and cytosine.
+[00:38:40] And these are added to a deoxyribonucleic acid.
+[00:38:45] A ribonucleic acid uses ribose, not deoxyribose.
+[00:38:50] Little tiny changes cause major, major effects.
+[00:38:53] So the precision has to be exact.
+[00:38:59] In fact, Just to give you a little example, some of you heard about sickle cell disease.
+[00:39:03] Sickle cell disease is caused by the substitution of isoleucine for valine on position number 146 of the hemoglobin chain.
+[00:39:14] 1 amino acid wrong, and we've got sickle cell disease.
+[00:39:19] So we are talking here about something that is so precise, so glorious, so magnificent, that I believe we have to say, creator God, how wonderful is your name in all the earth.
+[00:39:37] When we put that Hubble telescope and look into space and sees it goes on forever, We know that we can turn an electron microscope onto our bodies and the wonders of the human body never cease.
+[00:39:53] So we go from the tiniest to the furthest and that is my God and yours beyond our comprehension.
+[00:40:04] Any questions?
+[00:40:06] Yeah?
+[00:40:07] I really believe that these things… Well, I'll tell you, when I talked to them, I spoke to 1 of the professors at your university who's a good friend of mine, he said to me in a very patronizing way, he said, Alan, you stay to medicine and we'll take care of theology.
+[00:40:26] And what I really was trying to say to him was that in the training of a pastor there is a great necessity for you to know more than Greek and Hebrew.
+[00:40:36] Because as you get out into pastoral ministry, you're going to find that the relevance of your Greek and Hebrew, if you are a pastor as opposed to a theologian, It will gradually over time shrink, shrink, shrink.
+[00:40:50] You will know a few very important key words and key phrases for your theology.
+[00:40:56] But you're going to find that your understanding of health, your understanding of the social sciences, your understanding of counseling, your understanding of how to cope with somebody who's undergoing physical violence in the home, how to cope with the addictions, how to cope with the kid who's got problems, how to talk to a parent who says her boy is masturbating and you don't know what to do about it because nobody's ever dared to mention the word because it's a dirty word.
+[00:41:22] So you see, when you come to pastoral ministry, that's when you're going to appreciate, oh, there is a big gap in our education.
+[00:41:32] And we just wish that there was more room for all of these things, for counseling, for social services, and the time constraints.
+[00:41:42] The time constraints are such that they say we can't squeeze this in, We can't produce the pastors that we would want you to be.
+[00:41:50] So I would think that you're going to have to ask for this.
+[00:41:53] But the problem is if they add another year to your training, you're going to complain about that too.
+[00:41:58] Yeah.
+[00:41:58] I think the benefit of that, though, with the MDs or the MDCs, they're looking for more out there than they are in the health ministry.
+[00:42:08] Yeah.
+[00:42:08] You know, this is part of the problem of the divide between the pastors and those who would engage in health ministry.
+[00:42:15] And I believe that the pastors need to be given a fundamental training and understanding so that they can help the members.
+[00:42:23] Because the members are very willing to do health ministry, but they often come without a background in health.
+[00:42:30] And our pastors are very willing that we should do ministry, but they come without a background in health as well.
+[00:42:37] And so it's left then to those who are interested, zealous, and we don't really know whether there is a standardized agreement among the churches to what health actually is all about.
+[00:42:51] What we're doing here is there's a necessity extremely small and very basic.
+[00:42:58] But we're just hoping to whet your appetite as to the importance of physiology.
+[00:43:03] Because Ellen White said that we should teach, of all the sciences, of all the sciences that we should teach our children, it should be physiology.
+[00:43:12] Now, it's getting more and more complex because we're finding more and more.
+[00:43:16] But that is the fundamental science of health that we need to teach our children.
+[00:43:21] And so if we can just whet your appetite in this course, that you will go back and you say, wow, I'm going to buy Physiology for Dummies, because those dummy series are good books.
+[00:43:33] And learn some basic stuff.
+[00:43:36] It will enrich your ministry.
+[00:43:38] When you make illustrations, you can use these illustrations in your ministry.
+[00:43:42] It will enrich it.
+[00:43:44] And when the medical people sit there and say, oh, he got that right.
+[00:43:46] Yeah, good man, our pastor, he knows what he's talking about, you see?
+[00:43:50] So when we can see that that takes place, I think it would be a blessing.
+[00:43:58] This media was produced by AudioVerse for the NAD Health Summit.
+[00:44:04] If you would like to learn more about the NAD Health Summit, please visit www.NADHealthSummit.com Or, If you would like to listen to more free online sermons, please visit www.audioverse.org.

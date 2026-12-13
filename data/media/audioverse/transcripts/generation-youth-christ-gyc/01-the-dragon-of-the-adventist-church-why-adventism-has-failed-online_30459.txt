@@ -1,0 +1,445 @@
+[00:00:00] So, our first presentation for this morning is entitled, The Dragon of the Adventist Church, Why Adventism Has Failed Online.
+[00:00:11] I won't tell you too much about it, just because we're gonna actually go into it.
+[00:00:14] After that, Clive here is gonna be doing 1 called, Bell, the Dragon, and Digital Design.
+[00:00:22] How many of you know that there is a 14th chapter in the book of Daniel?
+[00:00:30] At least in the apocryphal version.
+[00:00:32] And there's a really humorous story in there that ties neatly into what we're looking at in this presentation, which is how idols shackle digital designs or how things of the past might be holding us from really progressing with digital ministry.
+[00:00:50] After that, I'll be doing a presentation called the damsel in distress.
+[00:00:56] I'm trying to rescue design from the dragon's lair.
+[00:00:58] So what can we do on a practical level?
+[00:01:01] What can we do in terms of our own local church ministry, in terms of the products and the information that we're putting online that can give Adventism the beautiful face that it deserves.
+[00:01:16] And then we'll be doing a presentation together called How to Train Your Dragon, Unshackling Adventist Creatives.
+[00:01:26] So you're going to want to really be here for that 1.
+[00:01:28] That's the really, really practical 1.
+[00:01:30] We've got loads of different things happening here.
+[00:01:33] And all of this is leading to the fifth 1.
+[00:01:36] And this is why we suggest that you try and stick around.
+[00:01:39] We're going to have a panel on our fifth and final seminar called the Dragon's Den.
+[00:01:46] And essentially in this panel, what we're going to be doing is we're going to have you present.
+[00:01:53] Present what?
+[00:01:54] Throughout these seminars, we want you to be thinking of your own digital ministry ideas.
+[00:02:03] As far-fetched and as seemingly ludicrous as they might be, we want you to dream, we want you to think, we want your innovation caps to be on and for you to present in front of a panel of people that have been successful in digital and design ministry, your ideas.
+[00:02:20] You guys have watched Shark Tank before?
+[00:02:23] This is holy Shark Tank.
+[00:02:25] Okay?
+[00:02:25] So that'll be our fifth seminar.
+[00:02:28] We're going to talk a little bit about that the more we go through each of these seminars.
+[00:02:32] At the front of each kind of section of the room, apart from that 1 right over there, sorry, there's papers for you to sign up to have a slot in the fifth seminar, alright?
+[00:02:44] And this can be a little bit nerve-wracking, like, oh I don't want to stand up in front of everyone.
+[00:02:49] Yeah I get it.
+[00:02:52] Do it anyways.
+[00:02:53] Do it anyways.
+[00:02:54] And hopefully throughout these seminars you're going to be encouraged enough that you're like, I want to see where I can go with my ideas because ideas are everything.
+[00:03:05] Ideas are everything.
+[00:03:07] We want to tap into your imagination and your creativity and and maybe and this would just be a dream Maybe we can have ministries starting in this very room today.
+[00:03:21] We say Amen.
+[00:03:22] That's what we're hoping for.
+[00:03:24] Okay, so those are the seminars that we've got lined up.
+[00:03:29] Those are our 5 concluding here with kick-starting your digital ministry at Dragon's Den.
+[00:03:35] Now that's the English version of Shark Tank.
+[00:03:37] Clive and I are from England and so we wanted to stay true to our roots.
+[00:03:40] We appreciate you guys though.
+[00:03:42] And so really really looking forward to that.
+[00:03:45] We're gonna start with our first presentation but first of all let's have a word of prayer.
+[00:03:51] Father in heaven, Lord, we thank you so much for bringing us all here to GYC.
+[00:03:57] What a blessing it has already been and I'm sure will be.
+[00:04:01] Lord, many faced difficulties traveling, maybe even other difficulties in getting here, and yet here we all are, and we just pray and ask that this room would be filled to the brim with your spirit, that you would lead our discussions, our conversations, our thoughts, our ideas, that you would bless us with wisdom.
+[00:04:23] And that Father, in this room today and in all the rooms here where the seminars are, that your name will be glorified and we'll be 1 step closer to being in heaven with you.
+[00:04:34] We pray this in Jesus name, amen.
+[00:04:39] So welcome everyone, I am Clive Coutet again.
+[00:04:42] So a little bit about us before we actually start.
+[00:04:45] Both of us, myself and Dean, as you can hear, are from England, but we don't actually live there.
+[00:04:51] We live in this beautiful place in Northern California called Weimar University.
+[00:04:57] And Dean serves as...
+[00:04:59] I am the vice principal and boys Dean at Weimar Academy.
+[00:05:03] And I serve as the media director, but our journeys didn't really start here.
+[00:05:08] Our journey started 12, 13 years ago.
+[00:05:13] Dean was a newly baptized member of the Seventh-day Adventist Church, and I had just come back into the church after being distant for many teenage years and we both came into this into the church almost like with a fire in our bellies to do something And we're going to be telling you a little bit more about the origins of the next ministry that we started, but it was called The Preaching Place.
+[00:05:37] I don't know if anyone had heard of that, but it was 1 of YouTube's first social media media ministries.
+[00:05:44] We managed to accumulate numerous amounts of views and likes and subscribes and so forth going back like 12 years ago there wasn't anyone really doing what we were doing so this is a picture of myself my wife Dean and I have a good friend Leigh This was probably about 12 years ago.
+[00:06:03] I promise that is me.
+[00:06:06] It is, yep, it is.
+[00:06:08] It is.
+[00:06:09] But as well as that, since moving away from England, or even since we kind of stopped doing the Preaching Place ministry, We both took endeavors to start other ministries as well.
+[00:06:20] So here's some of the ones that I serve in.
+[00:06:21] I don't know if anyone has heard of Lineage Journey.
+[00:06:26] Praise the Lord, thank you.
+[00:06:28] But Lineage Journey was founded 2016.
+[00:06:32] Now Dean said something previously that maybe this could be somewhere in this session where you kick-start your next ministry or your ministry in the first place, right?
+[00:06:42] This was a journey I had to go on.
+[00:06:44] Lineage was something that was in my heart and in my mind for a number of years before it actually was able to get kickstarted.
+[00:06:52] Actually, it was probably around 2013, 2014 when the idea first came.
+[00:06:57] And then it didn't actually take fruition until 2016.
+[00:07:02] So we're going to try and give you some of those tools where you can actually take some of those ideas and actually, you know, kick-start them to actually make it happen or, you know, give you direction or advice on how that can work.
+[00:07:17] So after lineage, I'll let you introduce the next 1.
+[00:07:22] Sure, so about 2019 then, my friend Christian and I started a podcast called the why they did that podcast.
+[00:07:32] And no cheers, okay.
+[00:07:33] And so the podcast was really started because my friend and I had a desire whilst we were in school to still be in ministry.
+[00:07:45] How many of you are students right now?
+[00:07:48] The idea of being a student and still finding time to do ministry can sometimes be quite polarizing.
+[00:07:56] Like I should be involved but my studies are so important.
+[00:08:00] We just got to the point, not that school was easy, it certainly wasn't, where we just felt an itch.
+[00:08:06] We felt like we had to do something and so we started a podcast called the Why They Did That podcast because we couldn't really find many Adventist podcasts and we wanted to take stories about the Bible and just put them out there and show how ancient stories of the past could be so relevant to our people too, especially to our young people today.
+[00:08:28] And so that took off and we're actually recording the fourth season here at GYC this week so super excited for that.
+[00:08:37] And the last 1 is an app that took a lot of time and a lot of mental strength to actually work on.
+[00:08:49] And I don't know if anyone has heard of Luminate app, but we started a Kickstarter campaign probably at the beginning of this year, and we needed to raise close to $350, 000 to make this happen and the Lord made it happen and our MVP which is our minimal viable product actually launched in the App Store today.
+[00:09:13] So the way this app works is it is the writings of Ellen White And you're able to choose different voices.
+[00:09:22] You're able to choose background music.
+[00:09:24] You're able to not just go to a book and search for a particular topic.
+[00:09:28] We've actually done that for you and categorized some of the topics and some of the stories.
+[00:09:32] So you can just go into the app and find some of these topics and be able to listen freely.
+[00:09:38] We can repeat them, we can add different types of music, you can change different accents, the list goes on.
+[00:09:45] What books are available right now?
+[00:09:47] So right now, today we launched Steps to Christ and The Great Controversy.
+[00:09:51] They're the only 2 books that are available right now.
+[00:09:54] We were actually aiming to launch the app in March, but we wanted to get it out for GYC, so that's why those 2 books are the only ones available.
+[00:10:01] But this is another journey that I had to take in terms of believing that we could actually do this.
+[00:10:07] The idea for this 1 came to me probably in 2016 when I started Lineage actually.
+[00:10:16] And it was a journey.
+[00:10:18] And I remember when I first moved to Weimar, we were driving to Death Valley, actually, to do some filming for another project I was working on.
+[00:10:26] And I was sharing this idea with some of the students in my car.
+[00:10:29] And they were like, we would actually listen to this.
+[00:10:31] And I was like, right, we actually have to get this going.
+[00:10:34] And about 2 years ago, we started the groundwork, and here we are today.
+[00:10:38] So that's a little bit about us and what we're kind of been up to and what we're doing.
+[00:10:44] And I guess now is the point where we go into our presentation.
+[00:10:50] So how Adventists were the pioneers of visual presentation?
+[00:10:55] Did you know that our Adventist pioneers were almost innovating beyond that we can imagine?
+[00:11:02] Think about it.
+[00:11:03] We're in church right now, and sometimes we struggle with what the poster looks like, or even how the live stream is, or even how some of the way our churches showcase media in general.
+[00:11:19] You know, for lineage for example, the reason why the idea came to my mind is because I was studying the great controversy and I was really struggling to find practical ways and able to, sorry, practical resources that was gonna be able to help me as I studied the book.
+[00:11:34] So for example, everything I was looking online, I'll type in Martin Luther online, it was either like an hour long or really, really old.
+[00:11:42] And I was like, well, I want to find something that's going to impact me right now.
+[00:11:45] And it's going to give me practical information right now and leave me with something to think about.
+[00:11:51] Like how is this, how is the information of Martin Luther relevant to me today?
+[00:11:55] Right?
+[00:11:56] Our pioneers were doing this.
+[00:12:01] So I ask you the question, why is digital evangelism so important?
+[00:12:06] I've got a couple of videos that I'm going to play for you and then I'm going to dive into some of the pioneer stories.
+[00:12:25] So we just walked around the back of our clinic and we see the community where everyone's living and it's a sight for sore eyes.
+[00:12:36] This is their reality, you know?
+[00:12:49] Just to give you some context, I was on a mission trip and I was doing some media.
+[00:12:52] We got to this really nice facility.
+[00:12:54] I'll just jump to the audio.
+[00:12:56] But right, like you walk into this, it was a massive house, massive building.
+[00:13:00] But as you looked around the corner of the house, it was just straight slum.
+[00:13:06] The contrast was ridiculous.
+[00:13:09] Anyways, but we had a lot of women and children and the crowd was aggressive.
+[00:13:17] Okay, back to the context.
+[00:13:19] So I was on this mission trip and you guys can see the conditions that people are living in, right?
+[00:13:26] This is like extreme poverty, right?
+[00:13:29] The people don't have houses, they don't have clean water, they don't have the basic needs to survive.
+[00:13:38] But as I walked around this campsite, or this slum, should I say, this is what I saw everywhere.
+[00:13:47] How does that make sense?
+[00:13:50] You don't have money for food.
+[00:13:53] You don't have money for actually a brick house or a wooden house to be able to save you from the elements of outside.
+[00:14:01] But you're able to get satellite dishes.
+[00:14:05] I remember when myself and Dean went on our first ever missionary trip.
+[00:14:08] We went to Kenya in 2011.
+[00:14:11] And this is before social media even boomed.
+[00:14:16] It was accessible, but it hadn't boomed yet.
+[00:14:18] Right.
+[00:14:19] And I remember we were in this community 4 hours away from the main city of Nairobi.
+[00:14:27] So we're in basic farmland.
+[00:14:29] There was people who were extremely poor.
+[00:14:32] We were hearing stories of mothers having to prostitute themselves in order to provide for their families.
+[00:14:38] But everybody there, including the little kids, had access to smartphones.
+[00:14:44] And then we went back to England, and all of a sudden, you remember this, we just started getting numerous amounts of Facebook requests.
+[00:14:53] Like for people that we just didn't know their names but we recognized their faces.
+[00:14:56] And we're like, how is this possible?
+[00:14:58] And then I remember when we were there, they were able to listen to like secular music that we would play in London.
+[00:15:06] And I was like, how are they able to access all of this when they're living in complete poverty?
+[00:15:11] Here is another quick video.
+[00:15:13] As I was on the train in India, and I'm going past these slums, I slowed it down.
+[00:15:19] Look at the conditions of the houses, but look what's all around the houses.
+[00:15:24] Mercy!
+[00:15:26] But yet, as Adventists, we don't take this as seriously as we should.
+[00:15:32] We sometimes settle for second best.
+[00:15:35] We sometimes just focus on or allow things to pass just because we need something, rather than actually putting time and effort into programming, into TV, into graphics, into marketing, and so forth.
+[00:15:50] But this is what is able to get into people's homes when sometimes we as Christians are unable to.
+[00:15:56] When you create something good on health, for example, it's able to get into their homes when we are unable to.
+[00:16:02] So going back to the pioneers now, has anyone heard of Charles Fitch?
+[00:16:09] Okay, some of you have heard of him, great.
+[00:16:10] Some of you may not have.
+[00:16:12] Charles Fitch was an incredible guy.
+[00:16:14] He was a Millerite, so he didn't quite make it into you know Seventh-day Adventist pioneers but he was an Advent pioneer and right before 1844 on October 22nd a few days before he actually died and he died because he was constantly going outside to baptize people, even though he was sick, in the cold water.
+[00:16:36] And then he would travel home.
+[00:16:38] And because of the Millerite movement and the 1844, the 22nd of October, 1844, coming up so quickly, There was a real desire and burden to get this news out to as many people as possible.
+[00:16:49] So as he's now walking back home, he sees a group of people.
+[00:16:53] And when he sees them, they're like, we want to get baptized.
+[00:16:56] So he's sick, he's shivering, he probably has pneumonia.
+[00:16:59] And he takes them back into the cold water and baptizes them.
+[00:17:01] Spends, I think it was like 10 people he baptized.
+[00:17:04] Then he leaves again, cold, shivering.
+[00:17:07] And he sees another group of people, and he goes back and baptize them.
+[00:17:12] Anyway, after this point, he traveled for a few days and eventually died because of what he had been doing.
+[00:17:18] But his wife was encouraged because you know they believed you know October 22nd was coming in a few days time so they were all encouraged because they knew they would see each other again.
+[00:17:27] But their commitment for the message was causing them to do everything possible to reach as many people as possible.
+[00:17:35] Now, why do I mention Charles Fitch?
+[00:17:38] Not many people may know this, but he was almost a pioneer of what we call Advent Media.
+[00:17:45] Everyone here probably has heard of Daniel chapter 2 and the statue and remember Knezar's dream?
+[00:17:52] And he would take a carved out wooden image of the statue to every presentation he would go to and he would physically stand there and point at the different elements.
+[00:18:04] He created this model of the statue and he would use it for evangelism and people would say that it made things so much clearer for them because they had a physical creative representation of the dream of Daniel chapter 2 or the statue should I say.
+[00:18:21] But then we go on.
+[00:18:23] Another man called Apollos Hale, he was an Advent pioneer as well and he was he was together at the same time as Charles Fitch.
+[00:18:31] At this point in time, this is probably 1842, early 1843, they were probably their mid-30s and they decided to work together.
+[00:18:42] So Apollos Hale was a Methodist episcopal preacher in New England.
+[00:18:46] He joined the Millerites and contributed significantly as a lecturer, writer, and co-designer of the widely distributed and used 1843 charts.
+[00:18:59] Now, This may be all very boring to many people, but this right here is almost the first visual representation of what Adventists, not simply Adventists, the Advent movement used to get the message out there.
+[00:19:15] And they would take this to all kinds of places.
+[00:19:18] They would take this to every seminar they went to and they'll post it and they'll put it on the street.
+[00:19:23] When we say post it, they weren't posting it on Facebook.
+[00:19:25] They were posting it on the wall.
+[00:19:26] And then they were literally showing people, you know, as we get, as we post our stuff on social media platforms and we were getting likes and thumbs up and hearts, they were getting reactions in the crowd, they were getting likes and thumbnails and hearts from people physically in the audience because it actually finally made sense to people who were being able to understand these topics.
+[00:19:47] They were using what was available to them at the time to do what?
+[00:19:52] Spread the gospel.
+[00:19:56] Now, I'm gonna come down here, but I can't do that.
+[00:20:02] The third Selection Message says, he had been turning it over in his mind and felt that if something of this kind could be done, it would simplify the subject and make it much easier for him to present it to the people.
+[00:20:15] This is in reference to Apollos Hell and Charles Fitch, who came together to actually put this chart together to show people.
+[00:20:23] This was the reasoning behind it that almost tells me that whatever we do, should do what?
+[00:20:30] Simplify the subject and make it easier for us to be able to present the message to a dying world.
+[00:20:37] That's the whole point of what we do for media.
+[00:20:39] We're not doing it just to be able to create something amazing and get all the reactions possible.
+[00:20:45] The goal is evangelism.
+[00:20:47] The goal is to be able to reach people in the forms of media that's applicable to them.
+[00:20:53] So right back then in 1843, that chart was almost revolutionary.
+[00:20:59] Printing was a thing then, but graphics and design in terms of a Christian context wasn't something that was big.
+[00:21:07] We were used to just studying the Bible and studying the Word, but not necessarily having these visual representations.
+[00:21:13] Now given the 1843 chart wasn't the first chart, There was actually a few that was developed before then, but this was the most complete 1 and this was the 1 that was eventually taken on by the Millerites and used consistently.
+[00:21:27] So here's a picture for example of William Miller using this chart as he preached.
+[00:21:33] And people, they'll literally post it, just like I said, behind him as he preached.
+[00:21:37] He'll preach from the word, and he'll point back and reference this chart.
+[00:21:45] This was actually the main visual that the Millerites would use.
+[00:21:57] So this is what Ellen White says in the present truth, November 1850, the Lord showed me that the 1843 chart was directed by his hand and that no part of it should be altered That the figures were as he wanted them So that chart was created by God himself, but he used he he inspired You know these men to put this chart together to be able to be used to spread the gospel.
+[00:22:22] And we're going to be going in my second, in our second seminar, this is the next 1, we're going to go in a little bit more detail of how we work hand in hand with God to be able to create stuff.
+[00:22:37] And then this says, these brethren had fulfilled a prophecy given by Habakkuk 2 468 years before where it says, and the Lord answered me and said, write the vision and make it plain upon tables that he may run that read of it.
+[00:22:53] Now, when you actually break that down, when you look at that text right there, that he may run that read of it, it's almost like it's made it easier for you to understand, so now you can take that message and take it to as many people as possible in a quick digestible form because it's easy to understand.
+[00:23:10] This thing now became so plain to all that it was unanimously voted to have 300 of these charts lithographed full width that those who felt the message may read and run with it.
+[00:23:22] So they decided to make 300 copies of it so that it could be used throughout the Millerite movement to be able to spread the gospel as easily as possible.
+[00:23:31] Now, from moving forward from 1843, in 1851 is when we had our first printing press and then from there on we start to take the literature work more more seriously.
+[00:23:43] We had George King who was the first literature evangelist.
+[00:23:46] And they were using basically these methods of printing, of graphics, of books that we didn't have as an Advent movement before then.
+[00:23:55] They were taking all these available technologies to them and they were able to use it to spread the gospel.
+[00:24:02] Now, when we look back further in history, we look at something like the Gutenberg Press, right?
+[00:24:08] When that was created, it was almost a kickstarting of the Reformation.
+[00:24:13] Without that technology, without the press, who knows what would have happened to the Reformation at that point.
+[00:24:18] It was almost like God inspired Johann Gutenberg to create that press so that we could get Bibles to people in different languages all across their known world, which was, you know, Europe and I guess Asia as well.
+[00:24:33] So in 1860, Stephen Haskell created the Track Society and in 1874, Stephen Haskell and James White launched their first book, which was called true missionary.
+[00:24:47] We were pioneering from early on.
+[00:24:50] We were doing things that people in other Christian denominations weren't doing.
+[00:24:54] We were almost like the leaders.
+[00:24:56] When we had the printing presses, they were sometimes the best in the world.
+[00:25:00] Not because they created the most amazing product, but because they were functional and we were trying to get the message out as much as possible to as many people as possible.
+[00:25:08] But something seems to have happened over time where we're not so focused on the quality or the innovation anymore.
+[00:25:19] Something happened where things started to change, where we were just focusing on 1 particular aspect and not necessarily all aspects.
+[00:25:27] And I'm gonna pass it over to Dean now, who's gonna be sharing a little bit more about that.
+[00:25:33] Just beforehand, just for our helpers at the back, I counted about 30 seats that were still free and I see some people are still coming in.
+[00:25:41] I'm gonna be that really annoying person and ask those of you that are here, if there are seats kind of in the middle of your row, if you wouldn't mind just pushing in so that when people do come in, they can just take the seats on the edge.
+[00:25:56] Thank you so much.
+[00:25:57] So how, given what Clive just presented, how did we get to perhaps the current state that we're in, or how did a movement that had so much progress and so much velocity in terms of innovation, how did it stagnate so much?
+[00:26:19] How is it that Adventists, in many ways, became digital dragons?
+[00:26:28] I believe, and this might be the most un-adventist thing that you hear at GYC.
+[00:26:36] I can't imagine there would be too many of those but this this is probably up there.
+[00:26:41] I think it might be because along the way we started to over emphasize the message and under emphasize the package.
+[00:26:53] Let me break that down for you.
+[00:26:54] The message that we've had, the Adventist message, the 3 angels message, the everlasting gospel, the news that Jesus is coming soon and that this is our time to get ready and to tell the world that that message has always been powerful it has always been powerful at the beginning of this movement as Clive was illustrating we had we knew the pioneers knew that they had something amazing in their hands, something worthwhile, something that they truly did have to tell the world.
+[00:27:28] And they were as quick as possible in adopting whatever means were available to get this message as dissipated as quickly as possible out there to as many people as possible.
+[00:27:43] 1 of the ways that they did this was through these large tent camp meetings and they would prop up these big tents and they would have flyers all over the the towns and the villages and people would flock in they'd hear the message they'd get baptized that sounds very archaic.
+[00:28:01] When was the last time, has anyone been to an actual tent camp meeting let's say in the last 5 years?
+[00:28:07] A few of you.
+[00:28:10] The reason why this was so innovative back in that time is because it simply just wasn't something that people were used to seeing.
+[00:28:17] They would go into the parks and see huge tents and think huh what is this?
+[00:28:22] They would see flyers posted all over you know town centers and they were oh it's intriguing.
+[00:28:28] Now if let's say in your local town if someone propped up a big tent and you put a flyer out and said come and hear the advent message, how many people do you think would come?
+[00:28:38] Probably not very many, maybe that says more about your town than mine, probably not very many, but the reason for that is, is it's just not as innovative as it was.
+[00:28:48] It's not as striking as it was.
+[00:28:50] It had its time and the time has moved on.
+[00:28:53] Would you agree?
+[00:28:55] The time has moved on.
+[00:28:56] So what can we do?
+[00:28:59] I think 1 of the reasons why it was so successful was not merely because it was novel, but it was because of the way in which the early advent people went about their business.
+[00:29:11] They did not simply put flyers up or or put flyers you know under people's doors or attach them onto their their car handles they did more than that the people that they invited were not strangers to them they were people that they knew when these preachers would come and erect these tents they would go to their friends they would go to their families they would go to their neighbors people that they knew people that they had relationships with and they would say, hey something's happening here, something significant and I want you to come with me.
+[00:29:46] I don't know how many evangelistic seminars you guys have been to at your local churches.
+[00:29:50] I've been to a fair few and what always struck me was that we would have in sabbath afternoons, we would have outreach events because the evangelist is coming right And so we would go door to door and hand out flyers and say, hey, please, you know, can you come to this event because we want to baptize you.
+[00:30:07] And what was interesting was when those seminars came around, the vast majority of people that went on outreach that Sabbath because it was mandatory, they weren't even at the meetings themselves.
+[00:30:20] So the people would walk in and they would be scanning the room, looking around to see where the person that invited them was.
+[00:30:27] They weren't there.
+[00:30:29] You know, so they might have awkwardly sat down for about 10 or 15 minutes, felt completely out of place and left and that was it.
+[00:30:35] That was their Adventist experience.
+[00:30:39] The early Advent pioneers were personal people.
+[00:30:43] They weren't just preachers.
+[00:30:44] There were people that went from a house to house to house.
+[00:30:47] There were people not just on the outside of the house, on the inside of the house, having house meetings, healing the people, bringing things to their communities which would benefit them not just in a spiritual sense, Providing opportunities for them to make money for their families so they would be in a position where they didn't have to spend so much time working but they could come to those tent meetings.
+[00:31:10] They were personal.
+[00:31:13] They were not postmen which is kind of the Ministerial Strategy that many of us have adopted We're postman.
+[00:31:24] We put it in the box.
+[00:31:25] Maybe they'll read it.
+[00:31:27] Maybe they won't that's not my problem Right.
+[00:31:29] I did my job.
+[00:31:30] I put it there and now it's up to the Lord.
+[00:31:35] Right?
+[00:31:35] We give the Lord our 1 cents when we have a hundred dollars in our pocket and we say work with that please make my church grow.
+[00:31:45] I think over time we started to over emphasize the message and under emphasize the package and this is what I mean.
+[00:31:53] And I'm not saying that the package, don't misunderstand my words, the package is not more important than the message.
+[00:32:00] It's not more important.
+[00:32:02] But there needs to be a balance in emphasis.
+[00:32:07] Think about this.
+[00:32:08] How many of you received any gifts for Christmas this year?
+[00:32:12] A fair few of you.
+[00:32:13] If you receive a gift, How many of you have received a gift at some point that was wrapped in your life?
+[00:32:20] Some of you aren't putting your hands up.
+[00:32:21] That's either really sad or you're just really tired.
+[00:32:23] I'll assume it's the latter.
+[00:32:25] When you receive this gift and the wrapping paper, like as you pick it up, the wrapping paper starts to fall apart and it's already got like holes in it and the tape wasn't even covering the seams.
+[00:32:41] Do you think, oh boy this gift must be fire, this must be amazing, whatever's in here I can't wait to open it I know what you're thinking you're probably thinking my auntie bought me socks again right because if you buy someone socks for Christmas no offense to those of you that bought socks for Christmas when you open it you kind of have to kind of like oh socks thank you so much I don't have this color, you know?
+[00:33:12] It doesn't excite you.
+[00:33:14] Now, when you walk in and you see this thing and it's pristinely wrapped.
+[00:33:19] There's not a crease in the paper.
+[00:33:21] It has this elaborate bow on top and it has a little cardboard that has your name written so nicely on it.
+[00:33:27] You think, okay, this is the gift.
+[00:33:32] This is what I'm most looking forward to open it because the package itself Tells you how much the person that gave it to you values it Are you with me?
+[00:33:46] That's what the package does The package tells you how much this is worth.
+[00:33:52] And so it doesn't make sense to take this amazing gift and to just haphazardly wrap it up and throw it around and eventually say, oh, by the way, this is for you.
+[00:34:02] Please appreciate it.
+[00:34:07] We started to become reliant on the means of delivering the message.
+[00:34:12] When things like the printing press took off, like Black Clive said, there's no reformation without it.
+[00:34:18] If we couldn't get the words out if we couldn't get the Bible printed in masses then there is no Reformation however sometimes these blessings can become curses to us because we allow the means themselves to be the evangelists.
+[00:34:38] God has called us to be evangelists.
+[00:34:42] He hasn't called YouTube to be evangelists or Instagram to be evangelists.
+[00:34:46] The idea is that we have these these things that we can use but it still has to be you.
+[00:34:52] There is no quick fix for evangelism.
+[00:34:56] There is nothing that you can do it just I'm gonna put 5 minutes worth of work in here and I'm going to see a hundred souls in the kingdom.
+[00:35:04] It doesn't work like that.
+[00:35:06] And so what we do now for evangelism is so opposite to what Jesus did.
+[00:35:16] Think about it.
+[00:35:17] It's so opposite.
+[00:35:19] We go around and we just hand things to people.
+[00:35:24] And we do it in such a way, and you've probably seen some of the tips.
+[00:35:28] Would you mind standing up?
+[00:35:29] Where when you go, you're going, you know, you see someone, you go door to door, Hi, my name is Dean, can I have a free gift for you right and you're too forceful sorry and you just you almost force them to digest it literally right just pushing it in and and they say they have no choice but to take it now of course you've wounded them you know they're like is there a sharp edge to this can can anyone see a time when Jesus's ministry looked like that When Jesus just went around and started just throwing out, heal yourself cards, you know, touch the hem of this card and you'll be healed?
+[00:36:11] His ministry was personal.
+[00:36:15] His ministry was small scale.
+[00:36:17] His ministry was small scale, worked in a small radius.
+[00:36:24] And he knew that if he could just reach some of those people, then eventually those people would reach other people and so on and so forth and it would have this ripple effect.
+[00:36:35] Jesus ministry was not impersonal.
+[00:36:39] It was not about just getting things in people's hands, getting things in people's homes and those quotes that we like to use you know Ellen White says as long as the book is in the house, you know, eventually they'll read it, right?
+[00:36:51] If the time will come, they'll read it.
+[00:36:55] But it depends really, doesn't it?
+[00:36:57] Because if the person that gave it to them was a nuisance, and they put it in their house thinking that they were going to throw it away and it got lost.
+[00:37:07] It's going to be hard for them to read but when it was their friend that gave them that book that they put in their house, When it was someone that they know, when they're like, wow, things are changing, just like my friend said.
+[00:37:19] And he gave me this book.
+[00:37:21] Maybe it says more about it.
+[00:37:22] Ah, now it has a purpose.
+[00:37:26] These things were not meant to do the work for us.
+[00:37:29] They were meant to assist us in doing the work.
+[00:37:32] So that when we go home to home, so that when we're sitting down with the people, when we're interacting with them, when we're building relationships with them, that when we've got to move state, or we've got to go there, we've got to do this, we can say, listen, everything I learned is in here.
+[00:37:48] Read it.
+[00:37:50] Now these things have infinite more value because they are associated with a personal and living relationship And that's what I mean when I say that we started to over emphasize the message and under emphasize the package Because for many of us when it comes to evangelism, it's just about let's just get the words out there If that was the case then we need to have like a megaphone factory so that we can just start walking around send megaphones to every country in the world and just walk around if we're speaking loud enough then in a few days Jesus should come back because all he's waiting for is the gospel to go to the whole world right So let's just blast it out there.
+[00:38:36] Case in point, the Great Commission.
+[00:38:41] What is the Great Commission?
+[00:38:47] What is the Great Commission?
+[00:38:49] Can anyone tell me?
+[00:38:52] To go into all the world, and to do what?
+[00:38:56] To preach the gospel?
+[00:38:59] Is that what it says?
+[00:39:02] How many of you brought your Bibles today?
+[00:39:05] There's loads of seats around here by the way people go to Matthew chapter 28 you're looking for it just try and find Matthew 27 this is 1 chapter ahead of that.
+[00:39:24] Matthew chapter 28, from verse 16.
+[00:39:29] Then the 11 disciples went away into Galilee, to the mountain which Jesus had appointed them.
+[00:39:35] When they saw him, they worshipped him, but some doubted.
+[00:39:37] And Jesus came and spoke to them and said, All authority has been given to me in heaven and in earth.
+[00:39:42] Go therefore and do what?
+[00:39:45] Go and do what?
+[00:39:47] They say, go and preach the gospel.
+[00:39:49] He said go and make disciples.
+[00:39:55] Making disciples is very different to preaching the gospel.
+[00:40:01] They're not the same thing.
+[00:40:04] Preaching the gospel is part of making disciples, but it is not the whole thing.
+[00:40:11] There's 3 things mentioned in here that I want to emphasize.
+[00:40:14] Make disciples of all nations, baptizing them in the name of the Father, the Son, and the Holy Spirit, and teaching them to observe all things I have commanded you." So I'm looking at these 3 things here.
+[00:40:26] These 3 things.
+[00:40:27] The first 1 is the preaching.
+[00:40:31] The first 1 is the preaching.
+[00:40:32] On any given Sabbath, your church pastor will stand up there on the pulpit and deliver a message that will hopefully bring you closer to God.
+[00:40:38] Amen?
+[00:40:40] What makes this sermon actually, or not just actually, but what makes it more effective is if it's your pastor.
+[00:40:47] If it's someone that you know.
+[00:40:49] If it's a man that not only stands up here on Sabbath and brings you the Word of God but on Tuesday you went out with him and did something, on a Wednesday he was in your house and he was praying with your parents because your dad just lost his job and on Thursday he's out helping the community and then he stands up there on Sabbath and you're like that's a man I want to listen to.
+[00:41:08] Are you with me?
+[00:41:09] Because it's not just the message, it's not just the words, because we're not just ears.
+[00:41:15] Have you realized how many can see me right now?
+[00:41:19] Their visual is important.
+[00:41:22] We're not just, it's not just about the words.
+[00:41:24] We want to be able to see it as well.
+[00:41:29] We want to be able to see it.
+[00:41:32] And that's why this is not just a book of teachings.
+[00:41:36] This is a book that illustrates and and shows us visually using our imagination what the life of Jesus looked like and not just the words that he said.
+[00:41:47] So we preach, yes.
+[00:41:49] We baptize.
+[00:41:51] Perhaps the most personal thing you will ever do in your life is get baptized.
+[00:41:59] Because what's more personal than saying I'm going to give up my person.
+[00:42:03] I'm going to give up all that I have, every dream, every aspiration I may have wanted before, everything that I was clinging to, I'll give it up so that Jesus can live in me.
+[00:42:12] Can I ask you a question?
+[00:42:13] How many of you in a major or minor, a significant or an insignificant way, have played a part in leading someone to be baptized.
+[00:42:23] How many of you here today?
+[00:42:24] Praise the Lord.
+[00:42:25] Put your hand up that God has used you.
+[00:42:27] Praise the Lord.
+[00:42:29] How many of you forgot that person that was baptized because of what you did.
+[00:42:36] Because it's etched in our mind, it's so personal that we led someone to Jesus.
+[00:42:42] Their life, maybe their family's life, maybe their offspring's life has been changed forever.
+[00:42:48] Generations could be changed because of what God did through you.
+[00:42:54] It's 1 of the most personal things you can do.
+[00:42:57] How many of you ever dropped a tract off at someone's house and then 3 days later showed up and baptized them.
+[00:43:05] That doesn't really sound like ministry, does it?
+[00:43:09] Because in order to get to this stage, personal relationships have to be built.
+[00:43:16] They have to be the main point.
+[00:43:19] If anything is, if there's room for anything to not be so personal, it could be this.
+[00:43:25] We live in a different time now, where teaching is something that is done, not predominantly online, but places like Zoom and all of those horrible math labs, they're all online, right?
+[00:43:37] And so you can, sorry if I offended any of you, but yeah, math's not the 1.
+[00:43:44] This is something that can be a little bit more impersonal and still be effective.
+[00:43:49] However, as a teacher, I can tell you that nothing has been more effective in my 6 years of teaching, nothing has been more effective than building relationship with the student.
+[00:44:03] Nothing.
+[00:44:05] I've gone through the entire Bible with some of those classes.
+[00:44:08] And at the end of graduation, when they stand up and they give their little goodbye speech, they rarely talk about the class.
+[00:44:15] They'll bring up a way that you helped them or a way that you did this or a way that you you know took some time outside the classroom to say this to them or to do this with them those are the things that they remember.
+[00:44:25] This was also what the disciples did when Jesus left they went out and they built relationships did they preach to the masses yes were many of them baptized yes But the reason why Peter was able to stand up there and be so effective is because many of those people recognized him as a fisherman just a few years ago.
+[00:44:44] And they had seen the growth in his life and we're like wow if Jesus can do that to him imagine what he can do for me.
+[00:44:55] Making disciples the commission that we've been given is a personal thing and so we're not we're not here at this seminar to give you quick fixes.
+[00:45:07] We're not here to give you a link that you can post on Facebook and then everyone will come and want to sign up for Bible studies.
+[00:45:15] What we want to do is show how you can take your ideas for ministry and how you can use them in a digital context whilst maintaining the personal aspect.
+[00:45:29] Lineage is amazing.
+[00:45:30] You get to sit down and watch loads of videos.
+[00:45:32] You know what makes it even more amazing?
+[00:45:34] When you see Adam Ramden walking around.
+[00:45:37] Or when you see Clive, if you know that he was the guy behind the camera.
+[00:45:40] And you're like, wow, those guys are real!
+[00:45:44] I can touch them, I shouldn't because it's inappropriate, but they're real.
+[00:45:49] And you see these things and you're like, wow.
+[00:45:51] And so when someone in your life is demonstrating the character of God, that's powerful.
+[00:46:00] Sure, someone up here can stand and preach about it, but when you get to see it, it makes it all the more real It says the officers who were sent to Jesus came back with the report that never man spoke as he spake but the reason for this was that never man lived as he lived.
+[00:46:25] Had his life been other than it was he could not have spoken as he did.
+[00:46:30] His words bore with them a convincing power.
+[00:46:33] Why?
+[00:46:34] Because they came from our heart pure and holy full of love and sympathy Benevolence and truth and so this is the illustration we're using You have the words Jesus had the words but what made Jesus words so effective was the package.
+[00:46:55] The package, the life that he lived, the person that he was, the character that he demonstrated, meant that when he went to stand up on a mountain with no microphone, every ear was attentively listening to hear what this person had to say.
+[00:47:20] Jesus, the whole point, the whole point of this is to awaken a desire for the words to be received in such a way that people believe they can be trusted.
+[00:47:39] For the message to be packaged in such a way that people think, Wow, I can't wait to open that.
+[00:47:48] I can't wait to see what's inside.
+[00:47:50] I can't wait until that gift changes my life.
+[00:47:57] The message of Jesus, the reason why Jesus stood out was not merely because of the words that he spoke but because of the way that he lived.
+[00:48:08] And that's the take-home point that I want you to understand.
+[00:48:11] The Adventist message was flying through the air literally because the pioneers themselves were desperate to see people saved not just desperate to have full churches.
+[00:48:29] Are you with me?
+[00:48:30] Those things those are not the same.
+[00:48:34] They were praying daily for God to give them the Spirit in measures that they had never experienced before.
+[00:48:42] So that when they went into brother so-and-so's house and sister so-and-so house that they could actually change their life.
+[00:48:54] That's ministry.
+[00:48:57] Now how can we take that and put it in such a way online that it still works and that it's still personal.
+[00:49:10] That's the next seminar.
+[00:49:13] So we're going to take a break, 5 minutes, and then we will be back for part 2.
+[00:49:18] Clive will be presenting on Bell, the Dragon, and digital design.
+[00:49:26] This message was recorded in partnership with Audioverse at the GYC Conference Break Forth in Phoenix, Arizona.
+[00:49:33] GYC, a supporting ministry of the Seventh-day Adventist Church, seeks to challenge and inspire young people to take sacrificial initiative for Christ and to see Jesus finish the work in this generation.
+[00:49:46] For other resources like this, visit us online at gycweb.org.
+[00:50:00] You

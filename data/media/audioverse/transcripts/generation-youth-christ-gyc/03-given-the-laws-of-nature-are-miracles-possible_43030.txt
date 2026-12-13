@@ -1,0 +1,879 @@
+[00:00:00] So we're continuing this seminar on questioning faith, and I think we can jump in.
+[00:00:04] We have, we still have 1 or 2 minutes.
+[00:00:06] So maybe as we're getting started here, I'm curious, who here is your first GYC?
+[00:00:13] Wow, quite a few of us.
+[00:00:15] Your first time at GYC, that's incredible.
+[00:00:17] Who here is a seasoned veteran of GYC?
+[00:00:20] Who's been to at least 3?
+[00:00:22] At least 3.
+[00:00:23] Okay, keep your hand up if you've been to at least 5.
+[00:00:27] Wow, 5, okay.
+[00:00:29] If you've been to 6, Anyone been to 6?
+[00:00:32] A couple hands?
+[00:00:33] 7?
+[00:00:35] Okay, I think you take the cake.
+[00:00:36] How many?
+[00:00:37] 8!
+[00:00:38] My goodness, very good.
+[00:00:39] Okay, so if you're here for the first time or for the eighth time, I hope you're having a good experience here at GYC.
+[00:00:46] Have they announced what's going to be next year?
+[00:00:47] Have they made an announcement?
+[00:00:49] OK, they're going to announce it tomorrow.
+[00:00:51] So we'll stay posted for that.
+[00:00:56] OK, this is we've been talking about questioning faith, questions about faith, questions I've wrestled with, questions perhaps you or your friends have wrestled with, trying to make sense of God, the universe, and eternity.
+[00:01:07] Yesterday we talked about faith in science, has science proven or disproven that there's a creator, and what was God doing before the universe, talked about God as Trinity and what God was doing in his eternal nature.
+[00:01:21] Today we want to talk about God's interaction with the world, are miracles possible given the laws of nature?
+[00:01:28] We have scientific world follows law and order, are miracles possible?
+[00:01:32] And then right after that, our next presentation will be on if God knows what we're going to do, are we really free?
+[00:01:38] If God knows the future, right?
+[00:01:40] God has foreknowledge, if he knows what's going to happen, do we have free will?
+[00:01:46] And then we have lunch.
+[00:01:47] I think it's the time for testimony, then we have lunch, and then we'll come back with the last session on won't we get bored living forever?
+[00:01:54] Right, forever is an awfully long time, and other questions about eternity.
+[00:01:58] Really excited about where we're building up to with that.
+[00:02:02] But it looks like it's 10.
+[00:02:06] So let's go ahead and get started.
+[00:02:10] For the recording, I'm Anthony Bosman.
+[00:02:11] I'm a professor of mathematics at Andrews University, chair of the mathematics department.
+[00:02:15] And this is session 3, Given the Laws of Nature, Are Miracles Possible?
+[00:02:22] Are Miracles Possible?
+[00:02:23] Last week I was listening to a little snippet of a Christmas message someone was giving talking about Christmas And as they were going through the Christmas story, they got to the part of the story that talks about the angel coming to Mary, the angel saying to Mary that you will give birth, the angel and Mary going, how is this possible?
+[00:02:42] I'm a virgin.
+[00:02:43] The angel saying the Holy Spirit will come upon you.
+[00:02:46] And the speaker, when talking about the Christmas story, they said, of course now we know better that virgins don't give birth to babies.
+[00:02:56] And I just thought it was such a curious comment for someone to make.
+[00:03:01] But it expresses a sentiment that maybe you've heard in some form before, that the authors of the Bible, they were superstitious, everyone back then believed in all kinds of things like virgins giving birth, or the dead coming back to life, or people walking on water, or that water could be turned into blood, or into wine, or that animals talk, snakes or donkeys or whatever it is.
+[00:03:26] So back then, people were superstitious, had all these superstitious beliefs.
+[00:03:30] But now, thanks to science and reason, we know better.
+[00:03:35] Have you come across a sentiment in any forum that back then they were kind of superstitious, had all these myths?
+[00:03:41] But now, we know better.
+[00:03:45] What's curious about this sentiment is when you look at the account, Mary being told that she's going to give birth, what was Joseph's reaction?
+[00:04:02] Right.
+[00:04:04] This wasn't something that everyone's like, oh, okay, I guess virgins just give birth.
+[00:04:08] This is a thing that happens in the world.
+[00:04:10] No, he knew where babies came from.
+[00:04:14] This isn't a discovery of modern science people have known for thousands of years that someone who, you know, how babies are made, right, this isn't a new discovery.
+[00:04:26] Or the dead coming back to life.
+[00:04:28] Yes, you know, we've had lots of great advances in medical science the last couple of decades.
+[00:04:34] But it's no mystery, no surprise, that when someone's dead, they stay dead.
+[00:04:41] So this sentiment that now we know better, my goodness, for all of human history, people have known these things, that the dead stay dead, that you can't walk out on water, that animals don't talk, right?
+[00:04:53] These are not surprises, these are not recent discoveries of science.
+[00:04:57] So there's something suspicious about this account of now we know better.
+[00:05:02] So what I want to do today is I want to examine where the sentiment came from.
+[00:05:06] Where do we get this idea that now we are so much more enlightened, that now we know better than the biblical authors, and then examine the possibility of miracles.
+[00:05:17] So what I want to do is I want us to engage with an influential philosopher who wrote in the 1700s, 18th century, David Hume.
+[00:05:28] What David Hume was doing was he was writing in the Enlightenment and he really led the charge against miracles.
+[00:05:35] He had a chapter of his book, An Inquiry Concerning Human Understanding, where he made an argument against miracles.
+[00:05:41] And it really shaped the West to think, well, maybe David Hume's right, Maybe miracles are not as plausible as we once thought.
+[00:05:51] So here's David Hume's argument.
+[00:05:53] David Hume writing, he says, a miracle is a violation of the laws of nature.
+[00:06:00] And as firm and unalterable experience has established these laws, the proof against a miracle from the very nature of the fact is as entire as any argument from experience can possibly be imagined.
+[00:06:15] So a lot of words there.
+[00:06:16] What is he saying?
+[00:06:17] He's just saying to summarize, 1, he's defining a miracle as a violation of the laws of nature.
+[00:06:23] But 2, the laws of nature cannot be violated.
+[00:06:26] They're firm and unalterable.
+[00:06:28] Therefore, Miracles are impossible.
+[00:06:32] That's his argument.
+[00:06:34] Many people found this quite convincing.
+[00:06:36] A huge impact on the West and people thinking about the plausibility of miracles.
+[00:06:43] I want to hear from you.
+[00:06:45] What is your reaction to this argument of David Hume's?
+[00:06:49] When you see this, is it compelling?
+[00:06:52] Is there anything questionable about it?
+[00:06:55] How would you respond to this?
+[00:06:58] Everything is natural, no possibility for the supernatural.
+[00:07:02] Right, So some kind of critique David Hume saying, David Hume's just showing that if God doesn't exist the miracles are not possible, but that's not perhaps altogether surprised, altogether new.
+[00:07:12] Any other reactions or responses to this?
+[00:07:15] Yeah.
+[00:07:19] So then maybe you would push back on the second premise, the laws of nature cannot be violated.
+[00:07:24] Yeah.
+[00:07:26] Okay.
+[00:07:26] Yeah.
+[00:07:27] What do we have here?
+[00:07:28] Okay.
+[00:07:29] So we've developed and understand the laws of nature.
+[00:07:32] OK, this is all great.
+[00:07:33] What we're going to do is we're going to interact with this today.
+[00:07:36] But first I want to show you just the cultural impact of David Hume.
+[00:07:40] So here's a copy or a depiction of the Jefferson Bible.
+[00:07:45] Have you heard of the Jefferson Bible before?
+[00:07:47] Yeah.
+[00:07:47] What is the Jefferson Bible?
+[00:07:48] Thomas Jefferson, influenced by the Enlightenment, influenced by thinkers like David Hume, says, you know, there's some really good stuff in the Bible.
+[00:07:56] Jesus has some really good stuff to teach us, but now that we know that those miracles are all superstitious and impossible, we need to cut them out.
+[00:08:06] So what he did is he took the Bible and he just cut out all the miraculous parts.
+[00:08:10] You know, like hold on to the good moral teachings of Jesus, but we're gonna cut out those sections that seem, you know, incredulous, that are miraculous, because now we know, now we know that's not possible.
+[00:08:24] And so he cut together, he paced together his version of the Jefferson Bible, which is the moral teachings of Jesus, the ethical teachings of Jesus, but removing the supernatural.
+[00:08:34] Pretty bold move, right?
+[00:08:37] And you know, I was thinking about this this morning, where it's like, man, that's pretty incredibly clean up and actually removing sections of the Bible.
+[00:08:45] And it's like, how could someone do that?
+[00:08:48] And yet, I was wondering if perhaps, while maybe we don't cut out sections of the Bible, when we read the Bible, maybe we kind of do something similar ourselves.
+[00:08:58] There's portions of the Bible where it's like, yeah, I don't know how plausible that bit is, or that seems a bit odd.
+[00:09:05] And we kind of edit, right?
+[00:09:07] Like some portions we just kind of, let's gloss over that bit, and let's spend more emphasis on this other bit.
+[00:09:14] And I think Thomas Jefferson was being a bit more explicit and what a lot of Christians do all the time, where it's, well, because of the cultural situation I'm located in, some bits of the Bible seem more plausible than others, so let me ignore the less plausible bits and pay more attention to those things that resonate with me.
+[00:09:34] And if you don't get anything out of today, I hope you get that this is a dangerous practice, right?
+[00:09:41] We're each located in some kind of cultural milieu where you have a set of ideas and influences upon us.
+[00:09:48] It may be Thomas Jefferson who's thinking about David Hume.
+[00:09:51] It may be you listening to TikTok, whatever it is.
+[00:09:54] You have some plausibility structure of what I think is plausible and what I think is not plausible.
+[00:09:58] And if you lived in a different time or read different sources, you might have different ideas on what is plausible and what is not plausible.
+[00:10:04] And that influences how we read the Bible.
+[00:10:06] And hopefully, our goal as Christians is to reverse that.
+[00:10:10] Rather than have our culture dictating what is plausible and therefore going to the Bible and filtering it through that lens, we want the Bible to influence our thinking of how we think about culture and engage with the world around us.
+[00:10:21] So we wanna reverse that process.
+[00:10:23] Okay, but let's go ahead.
+[00:10:24] Let's look at this question of miracles and see what I want us to do today.
+[00:10:28] Are miracles in fact violations of the laws of nature as David Hume argues?
+[00:10:33] In order to answer that question, I first want us to engage the question, what are nature, and then second, what is a miracle, right?
+[00:10:40] So let's go ahead and try to engage these questions.
+[00:10:44] For David Hume, he just, a miracle by definition is a violation of a law of nature.
+[00:10:48] A law of nature is something that can't be violated, therefore by definition miracles are not possible.
+[00:10:53] It's a little bit too quick, a little bit too easy.
+[00:10:55] Let's go ahead and see what are laws of nature.
+[00:10:58] And so when I was trying to think about what's the best source to get into, I was reminded of a paper.
+[00:11:04] I took a class in the philosophy of mathematics and science, and there was a paper I came across in this class that just rocked my world.
+[00:11:11] It was written by Eugene Wigner.
+[00:11:14] He was a Nobel Prize winning theoretical physicist.
+[00:11:17] He published this in 1960.
+[00:11:19] And in this paper, it's called The Unreasonable Effectiveness of Mathematics in the Natural Sciences.
+[00:11:25] What Wigner was doing in this paper was he's saying there's something quite curious about our ability to do science.
+[00:11:31] This goes back to our first presentation.
+[00:11:33] In particular, this is what Wigner argues.
+[00:11:37] He says, it is a miracle, what is the word, it is a miracle that in spite of the baffling complexity of the world, It's a complex place out there, right?
+[00:11:48] Certain regularities in the events could be discovered.
+[00:11:53] He says it's completely surprising, miraculous that we can describe regularity in the world.
+[00:11:58] It's not all just chaos.
+[00:12:00] He goes on to argue it is not at all natural that laws of nature exist, much less that humanity is able to discover them.
+[00:12:13] So his point is when you just look out at the world, like pretend like you never went to a science class, you never did any math, you just go out and look at the world.
+[00:12:21] It seems like a wild place out there.
+[00:12:25] And he says, yet we have this incredible ability to find regularities.
+[00:12:31] We can predict the orbit of planets and the trajectory of flying objects or whatever it might be.
+[00:12:37] It's that these laws of nature, it's surprising that there are laws of nature.
+[00:12:42] He doesn't just use the word surprising, he used the word miracle.
+[00:12:45] In fact, in this paper, he's writing as a scientist, not as a person of faith, but in this paper when he's talking about the fact of laws of nature, he uses the word miracle not just 1 time, but a dozen times.
+[00:12:58] So here's David Hume, and he's like, miracles are the functions of the laws of nature.
+[00:13:03] But then here come the scientists, and they're like, no, actually, the laws of nature are themselves miraculous.
+[00:13:09] When I read this, man, this awakens something in me.
+[00:13:14] So let me give you 1 example, 1 example of this.
+[00:13:17] Who knows this equation?
+[00:13:18] You recognize this?
+[00:13:19] What is this equation?
+[00:13:20] Gravity, right?
+[00:13:21] This is Newton's law of universal gravitation, right?
+[00:13:25] So we have force, the force of gravity is you have a gravitational constant.
+[00:13:29] We talked about this constant fine tuning in our first presentation.
+[00:13:32] We have the mass of the various objects, be it the Earth and the Moon or the Earth and the Sun, and then the square of the distance between them.
+[00:13:40] OK, so here is our law of gravity.
+[00:13:46] When Newton came up with this law, he was looking at the data, the astronomical data they had, and according to the data, this was about 90, 95% accurate.
+[00:13:58] He comes up with this mathematical description that fits the data they had to about 90, a little bit over 90% accuracy, right?
+[00:14:05] Like it was close to the data.
+[00:14:08] It comes up, let me get the best fit to the astronomical data I have.
+[00:14:13] What you might think would happen is as you would get more and more and more data, you'd be like, well, that was a pretty good guess given the data you had, but as we get more data, we find out that actually that's not the best fit.
+[00:14:27] This happens all the time.
+[00:14:28] You can imagine you have some data, You try and find a description of it, but then you get more and better dating like that description is rubbish But for Newton the opposite happened.
+[00:14:38] He had the astronomical data about 90% accuracy But as we've gotten more and better astronomical data, this is accurate not only to 90th percent, but like 99.999.
+[00:14:49] There's some very small relativistic effects, throw it off, but it's incredibly accurate.
+[00:14:54] A simple mathematical formula, it might look complicated, but all it is is multiplication and division.
+[00:15:00] It's a simple mathematical formula that describes the orbit of the planets, that describes the falling of objects on Earth, right?
+[00:15:07] This simple equation.
+[00:15:09] In fact, what happened was, you know, Newton describes his law of gravity.
+[00:15:13] We go out, we observe Uranus, discover the planet Uranus, but we notice that the trajectory of Uranus is a little bit off from where it should be.
+[00:15:24] It's not quite following the law of gravity.
+[00:15:26] It's like Newton came up with this little mathematical description of how the world should work.
+[00:15:31] We go out, we look at Uranus, we see it's a little bit off from where it should be.
+[00:15:36] Well, there's 2 possibilities.
+[00:15:38] 1 possibility is Newton's equation is just wrong, right?
+[00:15:41] I mean, why should nature conform to some kind of mathematical equation?
+[00:15:46] The other more radical possibility is the equation is correct, but there's something tugging on Uranus that's pulling off its trajectory a little bit.
+[00:15:57] There's an extra planet, 1 which we hadn't been able to observe at that point.
+[00:16:01] And so people, based on just the equation, based on mathematics, hypothesized the existence of this extra planet Neptune.
+[00:16:09] And then 50 years later, we went out and had telescopes strong enough to discover it.
+[00:16:14] Neptune was the first planet discovered now with a telescope or with mathematics.
+[00:16:17] This is a pretty cool fact about Neptune.
+[00:16:20] And so what I'm trying to show with this story is that it's not just that we come up with little descriptions that are kind of close estimates of nature, but actually not all that accurate.
+[00:16:31] It's that nature conforms incredibly well to these mathematical descriptions.
+[00:16:36] And so what Wigner was arguing in this article is there's something truly miraculous going on that there was these incredibly precise mathematical descriptions of nature and that we're able to understand them, right?
+[00:16:49] Maybe you're like, well, I don't know if I can understand this.
+[00:16:51] Come to Andrews.
+[00:16:52] We'll teach you.
+[00:16:53] You can understand them.
+[00:16:55] Come take some math classes with me.
+[00:16:56] It'll be great.
+[00:16:57] Okay, so he goes on.
+[00:16:59] I want to read to you the conclusion of Wigner's article.
+[00:17:02] The whole article is just fantastic.
+[00:17:03] But this is his conclusion.
+[00:17:04] He's going to use the word miracle again.
+[00:17:06] He's used it a dozen times.
+[00:17:07] He's so amazed by this.
+[00:17:08] He says, the miracle of the appropriateness of the language of mathematics for the formulation of laws of physics, the fact that we can describe the universe in mathematical terms is a wonderful gift which we neither understand nor deserve.
+[00:17:24] We just don't understand why the universe is structured in such a way that we can make sense of it, right?
+[00:17:30] Nor do we deserve this.
+[00:17:31] I mean, I read this and it just, it resonates with me, it's like, it's a gift of grace, right?
+[00:17:36] It's God's grace on humanity that we're able to understand the world the way it is.
+[00:17:41] I mentioned in the first session that I had a roommate in college.
+[00:17:45] He was studying physics, I was studying mathematics, we were both preparing to go off to PhD programs, and both taking these philosophy of math and science classes.
+[00:17:55] And he, coming from a completely secular background, we both were taking these classes, we both read this paper, and he, after reading this and wrestling with this, came to me 1 night in our dorm room, and he said, this is what keeps me up at night.
+[00:18:09] He said, coming from a secular background, you know, atheist, I have no explanation for this.
+[00:18:15] And then he says, I'm prompted by me.
+[00:18:17] He says to me, I know how you make sense of this.
+[00:18:21] Right?
+[00:18:22] So this is my atheist roommate, friend of mine, who's like, I'm trying to make sense of why we have physics.
+[00:18:29] And I can't, but I understand why you as a Christian can make sense of it.
+[00:18:34] Okay, so the first observation, the first point I wanted to make today is simply that the laws of nature themselves are miraculous, right?
+[00:18:42] They're an incredible gift.
+[00:18:44] In the Christian worldview, there's a really good job of making sense of why we have laws of nature because there's a creator God who ordered the universe and why we can understand them because we're made in the divine image.
+[00:18:58] Number of scientists have recognized though it's not just the fact that we have laws of nature, but something more is going on.
+[00:19:07] Stephen Hawking puts it this way.
+[00:19:09] He says, all these laws of nature, all of these, they're just a set of rules and equations.
+[00:19:16] They're just math.
+[00:19:19] This is just symbols.
+[00:19:20] It's just math.
+[00:19:22] But then he asked the question in his book, A Brief History of Time.
+[00:19:25] What is it that breathes fire into the equations and makes a universe for them to describe.
+[00:19:35] It's like, these are equations, but it's just math.
+[00:19:37] Math doesn't actually do anything, it just sits there.
+[00:19:40] It describes the world, but what actually animates them?
+[00:19:43] What breathes fire into the equations and makes a universe for them to describe.
+[00:19:47] He goes on, the usual approach of science of constructing a mathematical model cannot answer the questions of why there should be a universe for the model to describe.
+[00:19:56] Why is there a universe?
+[00:19:58] And why does the universe go to all the bother of existing?
+[00:20:01] Sometimes we talk about how the universe is governed by the laws of nature.
+[00:20:07] But these laws have no power to govern.
+[00:20:11] These laws, these mathematical equations have no power over the universe.
+[00:20:15] The moon is not moving because of some equation.
+[00:20:18] The Earth is not an orbit around the sun because of some equation.
+[00:20:21] All the equations are describing what's happening in the universe.
+[00:20:26] They're not actually animating it.
+[00:20:28] So Hawking and others ask, OK, We have these descriptions, but what breathes fire into him?
+[00:20:34] What creates the universe?
+[00:20:35] What actually governs the universe?
+[00:20:38] And it's like he's asking the question, it's like, well, the answer is right there sitting in front of you, man, if you can just.
+[00:20:45] So look at how the scripture accounts for this.
+[00:20:49] Throughout scripture, we see that God established the universe in an orderly way.
+[00:20:54] In Proverbs 3, 19, the Lord by wisdom, not through chaos, not through disorder, but the Lord through wisdom founded the earth.
+[00:21:02] By understanding, he established the heavens.
+[00:21:05] Through his understanding he made the universe in an orderly way.
+[00:21:08] Jeremiah goes even further.
+[00:21:10] He made a covenant with day and night and fixed the order of heaven and earth.
+[00:21:16] Scripture teaches this fixed regularity to the world which is why the pioneers of modern science came out of a Christian worldview.
+[00:21:23] They expected there to be order in nature because Scripture had declared that God had made the nature in an orderly way.
+[00:21:29] So they went out expecting to find it, people like Newton, and indeed they were able to.
+[00:21:34] Oh, anyone know what this top equation is?
+[00:21:36] This is a harder 1, this is bonus points.
+[00:21:39] Predates Newton.
+[00:21:42] Another major figure, astronomer, it's Kepler.
+[00:21:45] It's his third law of planetary motion.
+[00:21:48] Newton's law of gravity actually can be used to derive Kepler's planetary motion.
+[00:21:53] But both Kepler and Newton and Maxwell and all these great pioneers of modern science, they were acting out their conviction that they believed that God had indeed fixed some kind of order to heaven and earth and therefore they could go out and describe it and model it.
+[00:22:08] Hebrews 1 verse 3 takes it a step further.
+[00:22:12] It's not that God created the universe in an orderly way and stepped away.
+[00:22:16] That would be deism.
+[00:22:17] The deist believed that God made the universe and then he stepped out, gone.
+[00:22:22] Done, no longer involved.
+[00:22:24] But the biblical picture is that God, through the Son, not only created the universe, but also the Son is Hebrews 1, verse 3, sustaining all things by his powerful word.
+[00:22:36] That's the answer to Stephen Hawking's question.
+[00:22:39] What is it that breathes fire into the equations actually?
+[00:22:43] Who's actually governing the universe, right?
+[00:22:45] This is describing it, but what's actually the power that animates the world?
+[00:22:50] It's the Son.
+[00:22:51] The Son is sustaining all things.
+[00:22:53] S-O-N.
+[00:22:54] The Son of God is sustaining all things by His powerful Word.
+[00:22:59] God creates the world through the word, and then God sustains the world through the word.
+[00:23:05] He does it in an orderly way, a way that we can describe mathematically.
+[00:23:08] That's incredible.
+[00:23:09] But the mathematics isn't what's driving the world, the mathematics is just describing how God is governing the world.
+[00:23:15] Good, clear, happy, beautiful.
+[00:23:18] Okay.
+[00:23:20] So, why is this important?
+[00:23:22] I think many Christians have a belief which we inherited from the Enlightenment that we petition the world.
+[00:23:29] There's the natural world, those bits that are explained by science, and then there's the supernatural, those things that are explained by God.
+[00:23:38] We say things like, well, we know God did this because there's no scientific explanation.
+[00:23:45] So we're pitting them against each other.
+[00:23:46] It's like, oh, I know God did something miraculous because science can't explain it.
+[00:23:51] So it's like those things that science can explain, that's the natural world, they all make sense, they run on their own, and then God's out here and he does the things that science can't explain.
+[00:24:00] The problem with this view is that over time we explain more things, right?
+[00:24:06] Like lightning, what is that?
+[00:24:09] Must be the gods.
+[00:24:11] But now, oh, now we have explanation of how lightning occurs.
+[00:24:15] And so if your view is God's only involved with the things we can't explain by science, then over time, as science explains more and more, God gets pushed out of the picture, right?
+[00:24:27] God's just involved with those things that science can't.
+[00:24:30] So you have this diminishing view of God.
+[00:24:33] But that's not the biblical picture.
+[00:24:35] The picture is not that God is just involved with the things science can't explain.
+[00:24:39] Rather, the biblical picture is that God is sustaining everything.
+[00:24:43] So look at Psalm 104.
+[00:24:46] Bless the Lord, O my soul.
+[00:24:48] O Lord my God, you are very great.
+[00:24:51] And then it describes creation.
+[00:24:53] You are clothed with splendor and majesty, covering yourself with light as with a garment, stretching out the heavens like a tent.
+[00:25:01] So there it is, describing creation.
+[00:25:02] But then it goes on.
+[00:25:03] It's not just that God created.
+[00:25:05] Psalm 104, verse 10, you make springs gush forth in the valleys and flow between the hills.
+[00:25:16] It's describing God as being involved in the everyday activity of the world.
+[00:25:22] Now, we have a scientific description of how water flows, right?
+[00:25:28] We have a mathematical account of that.
+[00:25:32] And so if you think now that we have a mathematical account, I guess God is no longer involved with it.
+[00:25:38] If you pit those 2 against each other, you'll always have a diminished view of God.
+[00:25:42] But the biblical view is that having a scientific account is not at odds with God being involved with it.
+[00:25:49] Rather, God is doing this in an orderly fashion that the science is describing.
+[00:25:54] So, yes, we can describe how water flows, but that doesn't deny the fact that still God is intimately involved.
+[00:26:00] You make springs gush forward.
+[00:26:02] Or if you jump down to verse 14, you cause the grass to grow.
+[00:26:07] You cause the grass to grow for the livestock, right?
+[00:26:11] You might think that now that we understand photosynthesis, we no longer need to appeal to God.
+[00:26:16] No, no, no, no.
+[00:26:17] That's like saying, who has an iPhone?
+[00:26:20] Android.
+[00:26:21] Who has an iPhone?
+[00:26:22] Okay, you guys can all upgrade to Android later.
+[00:26:24] But with your iPhone, it's like thinking, since I understand the inner workings of the iPhone, it's like Steve Jobs must not exist.
+[00:26:35] He must have never existed.
+[00:26:36] It's like you can both have an explanation of the agent behind it, Steve Jobs, and the incredible engineering team at Apple, as well as a scientific account of how it works.
+[00:26:47] Or you have an artist who's painting an incredible image and it's like, well now that I understand the theory of color, let's just forget about the artist.
+[00:26:57] No, no, no.
+[00:26:58] It's your theory of color of how the artist is painting and making the colors go together that helps you appreciate just an incredible brilliance of the activity of the artist.
+[00:27:06] So much so God makes the springs gush forth in the valleys.
+[00:27:10] God causes the grass to grow.
+[00:27:11] As we develop scientific accounts for these it just gives us a deeper appreciation for how God is involved in sustaining the world.
+[00:27:20] 1 more example from the New Testament, teachings of Jesus.
+[00:27:24] Here Jesus in Matthew 6, Sermon on the Mount.
+[00:27:27] Look at the birds of the air, verse 26.
+[00:27:30] They neither sow nor reap nor gather into barns, and yet your heavenly Father feeds them.
+[00:27:37] Jesus sees God as active in the world.
+[00:27:41] If you jump down to verse 30, it describes the various lilies of the field.
+[00:27:47] God so clothes the grass of the field.
+[00:27:50] The biblical account is not that there's the domain of the natural and the domain of God is up here, but that everything is the domain of God.
+[00:27:57] God is Lord of heaven and earth.
+[00:28:00] Good?
+[00:28:01] Clear?
+[00:28:02] Okay.
+[00:28:04] So here's Ellen White speaking, Testimonies for the Church, Volume 8.
+[00:28:08] Her engagement with this is just so beautiful.
+[00:28:11] She says, God does not annul His laws, but he is continually working through them, using them as his instruments.
+[00:28:24] They are not self-working, right?
+[00:28:26] The equations of themselves have no power.
+[00:28:28] They're not self-working.
+[00:28:31] God is perpetually at work in nature.
+[00:28:34] She, nature, is his servant, directed as he pleases.
+[00:28:40] Nature in her work testifies to the intelligent presence and active agency of a being who moves in all his works according to his will.
+[00:28:52] The hand of infinite power is perpetually at work guiding this planet.
+[00:28:58] It's like, yes, we have a mathematical account of how the earth is moving around the sun.
+[00:29:03] But God is at work.
+[00:29:05] He is the 1.
+[00:29:06] He is the power.
+[00:29:07] There's no self-working power in the equations.
+[00:29:10] God is the power that animates the world.
+[00:29:13] So God does not annul His laws, but He is continually working through them.
+[00:29:19] After all, God established the laws of nature.
+[00:29:21] Right, we saw that in Jeremiah.
+[00:29:22] He made His fixed covenant with heaven and earth.
+[00:29:25] So God has established laws of nature, now He's working through His laws.
+[00:29:30] There's a deep analogy here with the moral law of God, right?
+[00:29:36] God gave us a moral law, but when the sin problem arose, God didn't say, well, let's just abolish the law and act contrary to it.
+[00:29:44] Rather, God redeemed us in a way that upholds the law.
+[00:29:49] In exactly the same way, God has established laws of nature and he is able to work through them.
+[00:29:58] 1 example, The Exodus account, Exodus 14 verse 21.
+[00:30:05] Crossing of the Red Sea.
+[00:30:07] We're going, the water parts, how do we do this?
+[00:30:12] If you look at the Exodus account, Exodus 14 verse 21, There's a detail you may not have noticed before.
+[00:30:18] Moses stretches out his hand over the sea, and then notice what it says.
+[00:30:22] The Lord drove the sea back by a strong east wind.
+[00:30:27] Now there's 2 ways to read the Exodus account.
+[00:30:32] 1 way is God did it, God parted the Red Sea.
+[00:30:36] The other way is, well, there's a scientific description.
+[00:30:38] There was a strong east wind that came in all night and made the sea dry land and the waters were divided, Exodus 14, 21.
+[00:30:47] But what Exodus 14, 21 does is it doesn't divide those 2 accounts.
+[00:30:52] God did it or the natural account of this wind came through.
+[00:30:55] Rather, it's God acted through nature in order to accomplish his purposes.
+[00:31:04] Ellen White says he doesn't annul his laws, but he's working through them.
+[00:31:08] You can give both a scientific account, but also an agent account.
+[00:31:13] God is the 1 doing it.
+[00:31:14] So why is this important?
+[00:31:16] Sometimes you might, for example, the New Testament instructs us to pray for the sick.
+[00:31:21] Say you pray for someone who's sick and they get better.
+[00:31:25] Often our mindset is if the doctor says there's no scientific explanation for this, there's no scientific explanation, then that means that God performed a miracle.
+[00:31:35] But you know what, even if there is a scientific explanation, God could still be at work in that.
+[00:31:40] Right, that's what I'm trying to get us to see today.
+[00:31:42] That it's not that it's just when there's no scientific account, that's when God's working.
+[00:31:46] No, God is working through all things.
+[00:31:49] And so you can pray for someone and they can recover and there can be an account of how the immune system fought the...
+[00:31:56] And that's still a miraculous act of God.
+[00:32:00] Let me give you 1 more statement.
+[00:32:02] This is C.S.
+[00:32:02] Lewis.
+[00:32:03] He has a fantastic book on miracles with the ages of this problem.
+[00:32:06] He says it's inaccurate to define a miracle as something that breaks the laws of nature.
+[00:32:11] Ellen writes, language, God doesn't annul his law.
+[00:32:13] It doesn't break the laws of nature.
+[00:32:16] He says it doesn't.
+[00:32:17] Then he gives an example.
+[00:32:18] If God creates a miraculous spermatozoon in the body of a virgin, he's referring to the virgin birth of Christ, it doesn't proceed to break any laws.
+[00:32:28] The laws at once take over.
+[00:32:30] Nature is ready.
+[00:32:31] Pregnancy follows according to the normal laws and 9 months later a child is born.
+[00:32:39] God has through his power injected something new into the system.
+[00:32:42] Nature is not a closed system.
+[00:32:44] God is Lord over nature so he can inject something new, as the text says, the power of the Holy Spirit comes upon Mary.
+[00:32:50] But when he injects that new information, it then proceeds to develop according to the laws of nature.
+[00:32:56] He's not breaking his laws, rather he's working with and through them.
+[00:33:04] Now, some are quite bothered by this.
+[00:33:06] The fact that God can inject something new into the natural system.
+[00:33:11] It's like they think, the Deus view, God should just stay out of it.
+[00:33:14] Like what is God doing poking and injecting new information, new causal powers into this system.
+[00:33:22] But you and I do the same thing all the time.
+[00:33:27] There's a law of gravity.
+[00:33:28] You have this teacup on the side of the table that's about to fall down, right?
+[00:33:33] Is it gonna fall down and crash?
+[00:33:36] It might, unless I can catch it.
+[00:33:39] I am an agent, I'm a person.
+[00:33:41] I can stick my hand there.
+[00:33:43] I haven't violated the law of gravity, have I?
+[00:33:46] No, it's still pulling down, but now I've exerted an opposite force pointing up, preventing it, so I'm not violating the laws of nature.
+[00:33:54] You and I are free agents.
+[00:33:55] We can act in the world.
+[00:33:56] We don't violate the laws of nature, but we can act with our free will.
+[00:34:01] In the same way, God can step into the system, right?
+[00:34:07] So when we think, like, what is God doing stepping in, intervening?
+[00:34:10] Well, he gave us the power to.
+[00:34:12] Surely he himself should have that power as well.
+[00:34:15] So God, be it through the Virgin Birth or whatever other miraculous account it is, it's God stepping into the system.
+[00:34:22] Nature is not a closed system.
+[00:34:23] He's not violating the laws.
+[00:34:25] He's acting respecting the laws, but he's adding something new to the system, something new that wasn't taken account of before.
+[00:34:33] David Hume, 1 more time.
+[00:34:36] Perhaps his first arguments for why miracles are impossible are faulty.
+[00:34:40] Perhaps that's what we've been able to argue.
+[00:34:42] God can act in the world without violating his laws, without annulling his laws, but by using them as his instruments.
+[00:34:49] But David Hume has a second objection.
+[00:34:53] Okay, maybe they're not impossible, but are they credible?
+[00:34:56] Are they believable?
+[00:34:58] Right?
+[00:34:58] I mean, all of us can think of ridiculous miracle accounts we've probably heard, some that are quite fantastical, and maybe we're like, I'm not sure about that, so that's a little bit over the top.
+[00:35:08] So here's David Hume's objection to the credibility of miracles, to if they're believable or not.
+[00:35:15] He says, when anyone tells me that he saw a dead man restored to life, I immediately consider with myself whether it be more probable, more likely, that this person should either deceive or be deceived or that the fact which he relates should really have happened.
+[00:35:35] He's saying if someone comes to you and tells you a miracle account, he says what I have to think about myself is what's more likely, the miracle really happened, or that this person is lying, that they're deceived, or that maybe themselves are duped, that they have been deceived.
+[00:35:49] And then he goes on to argue, if the falsehood of his testimony would be more miraculous than the event which he relates, so this is a comparison, what's more likely, that he's lying or that the opinion could actually happen?
+[00:36:02] Well, it says, if the falsehood, if the lie would be more miraculous than the fact he relates, then and not until then, will he pretend to command my belief or opinion.
+[00:36:13] I only believe him If it's more absurd that he's lying, then it's absurd that the miracle actually happened.
+[00:36:19] Right, that's his argument.
+[00:36:21] So he's taking this posture of skepticism, that when someone comes and tells you that a miracle has taken place, he's saying, be skeptical of it.
+[00:36:31] And he thinks if you're skeptical, it will always come down on the side that people are just lying or they themselves are duped.
+[00:36:38] So he's embracing a form of radical skepticism.
+[00:36:41] Now I think he goes too far with his skepticism.
+[00:36:44] The New Testament does teach us to be discerning.
+[00:36:46] Not skeptical, but discerning, right?
+[00:36:48] Test all things, hold fast to that which is true.
+[00:36:50] So we should be discerning, but even under David Hume's criteria of radical skepticism, I believe that there are miracles that pass the test.
+[00:37:00] And I wanna look at just 1 miracle.
+[00:37:03] He says the options are the person's either lying to you, or they're deceived, or the miracle actually happened.
+[00:37:09] He thinks it's always the case that they're lying or they've been lied to.
+[00:37:13] But let's look at just 1 miracle.
+[00:37:16] The miracle that's at the center of the Christian faith.
+[00:37:21] What makes sense of the evidence surrounding the resurrection of Christ?
+[00:37:27] Is it best understood as the story of the resurrection was a lie by the disciples or they themselves have been duped?
+[00:37:33] Or is there actually good reason to believe in the resurrection of Christ?
+[00:37:37] I want to show you just 7 pieces of evidence that I have found compelling enough that I think it even passes David Hume's radical skepticism.
+[00:37:45] Even someone as skeptical as David Hume should be able to look at the evidence around the resurrection of Jesus Christ and say, hey, there's something compelling here.
+[00:37:52] Here's the first piece of evidence.
+[00:37:55] What makes sense of the fact that of the many Jewish sects and messiahs, There are others who claim to be Messiah as well.
+[00:38:01] We see this in Acts 5.
+[00:38:02] This is the account of, oh yeah, this other guy rose up and he claimed to be a Messiah figure.
+[00:38:07] Then the Romans killed him.
+[00:38:08] And then he died.
+[00:38:09] His following died out.
+[00:38:10] There were a number of these.
+[00:38:13] In part, there were a number of these, particularly in the first century, because of the prophecy of Daniel anticipating the arrival of Messiah.
+[00:38:19] So there was a number of so-called messiahs at that time.
+[00:38:23] But of all those various sects and supposed messiahs of the first century, only Christianity not only survived, but flourished.
+[00:38:32] What makes sense of the fact?
+[00:38:33] What is the historical cause that would lead to the flourishing of Christianity?
+[00:38:39] Second piece of evidence.
+[00:38:41] The idea of a crucified Messiah was considered foolish by both the Greeks and the Jews.
+[00:38:47] We see this recorded in 1 Corinthians.
+[00:38:49] That the Jewish and Greek audience thought it was absurd.
+[00:38:52] So here they had a Messiah figure who had been crucified.
+[00:38:56] That should have been the death of the movement.
+[00:38:58] That should have been the death of the Jesus following.
+[00:39:01] But instead, Christianity comes to flourish.
+[00:39:06] Peace of Advent number 3.
+[00:39:08] What makes sense of the fact that they lived in a culture that mocked the idea of resurrection?
+[00:39:12] In Acts 17, Paul goes to Mars Hill, he's in Athens, he's preaching, he's telling them about Jesus, they're like, oh, this is interesting, this is interesting.
+[00:39:21] Then he gets to the resurrection, and they're like, oh, well, you've lost us now.
+[00:39:25] Right, this has gone too far.
+[00:39:27] At 1732, half the crowd is, you know, resurrection, we can't accept that.
+[00:39:34] So it doesn't seem like the kind of lie you would make up to grow a movement, right?
+[00:39:39] If it's an absurd idea that everyone's mocking, it doesn't seem like the kind of lie that would take off.
+[00:39:46] Piece of evidence number 4.
+[00:39:48] The disciples in Mark 4, the death of, in Mark 14, of the crucifixion of Christ, the disciples are afraid, right?
+[00:39:56] They're fearful.
+[00:39:57] There's this humorous account of 1 who runs away and someone grabs his robe and he ends up running right naked, right?
+[00:40:02] They're terrified.
+[00:40:04] And yet something happened.
+[00:40:05] What was it that turned them from being afraid to bold?
+[00:40:10] Not just bold, willing to go out and preach this message, but bold in the face of persecution, willing to face violent deaths like most of the apostles did.
+[00:40:19] Number 5.
+[00:40:22] If this was just a lie, if the disciples were trying to propagate a lie, why would the account be that the first eyewitnesses of the resurrection were women, given the fact that in the first century, the testimony of women's weren't even allowed in court.
+[00:40:36] Right, like when you need an eye witness, you couldn't call a woman because women weren't considered reliable.
+[00:40:39] So if you're trying to make up a lie, why would you make up a lie where you made your witnesses people who were not perceived as being reliable in your culture.
+[00:40:50] Number 7, what is it that explains how Paul, number 6, what is it explains how Paul, who was adamantly opposed to Christianity, the spread of Christianity, trying to stamp it out, converts?
+[00:41:02] If it's not an encounter with the resurrected Christ, what makes sense of it?
+[00:41:06] And number 7, we have record of the resurrection being taught soon afterwards and numerous eyewitnesses confirming it.
+[00:41:15] 1st Corinthians 15 records an account of 500 eyewitnesses, and this can be dated back to just a few years of historical events.
+[00:41:24] So what makes sense of all these things?
+[00:41:26] David Hume's bringing skepticism, and he says, well, you have to ask the options.
+[00:41:30] Maybe they're lying, maybe it's a deception, or maybe it actually happened.
+[00:41:33] When I look at the evidence for the resurrection in particular, the central miracle in the Christian faith, I find it overwhelming, right?
+[00:41:42] I don't think this is a lie.
+[00:41:43] This is not the kind of lie you would make up.
+[00:41:45] And if it is a lie, I don't think it would have been successful.
+[00:41:48] What else explains the success of Christianity, the Paul's conversion, all of these pieces of evidence?
+[00:41:53] We could name many more.
+[00:41:56] Okay, so David Hume has argued for skepticism, that Miracles are not possible, nor are they believable.
+[00:42:02] I've tried to suggest that not only are they possible, but also they're credible, particularly the resurrection of Christ.
+[00:42:09] But that then leads to a final question I want us to ask today.
+[00:42:12] And that is, why don't we see miracles happen more often?
+[00:42:17] Why isn't it like every day you just have the story of some crippled person getting up and walking?
+[00:42:22] Why don't we see miracles happen more often?
+[00:42:25] OK, so let me hear from 2 or 3 of you.
+[00:42:27] Quick, 1 sentence thought, why aren't we seeing more miracles?
+[00:42:30] Yeah?
+[00:42:31] I would suggest that it didn't happen very often back then, too.
+[00:42:34] It happened often in the biblical times.
+[00:42:37] Ah, very good.
+[00:42:38] So you're saying they don't happen often now, but they didn't happen often back in the biblical times either.
+[00:42:43] We'll come back to that in a second.
+[00:42:44] I think you're spot on.
+[00:42:45] It wasn't an everyday occurrence that virgins were giving birth or that dead men were coming back to life.
+[00:42:55] Less need for miracles.
+[00:42:57] So just as we see God can work both through nature as well as in miraculous ways, God can be working through medical technology, God can be giving people wisdom and discernment to apply medical techniques.
+[00:43:08] That's beautiful.
+[00:43:09] 1 last thought.
+[00:43:17] Ah, so we're living in this misinformation age, right?
+[00:43:20] A time of misinformation where a lot of miracles can be falsified.
+[00:43:25] We'll come back to that too in a second.
+[00:43:27] Okay, very good.
+[00:43:30] Miracles in the Bible.
+[00:43:31] Here's an attempt to graph out the various miracle accounts in the Bible.
+[00:43:36] Now, it's a little bit hard to, you know, when is it a miracle, when is it not, but here's a good attempt at it.
+[00:43:42] And so what we have here on this line on the bottom are the biblical books.
+[00:43:46] And what you see is you see spikes according to how much miraculous activity is taking place in that part of the Bible.
+[00:43:54] Of the Bible, 95% of the biblical text is not miracles.
+[00:43:57] 95% is not.
+[00:43:59] It may be wisdom, It may be instruction, it may be songs, it may be just historical accounts.
+[00:44:04] It may be God working through providence in history, but it's not particular miraculous accounts.
+[00:44:10] But there are some times where you see some spikes.
+[00:44:13] So you help me out.
+[00:44:15] Where are these spikes at the beginning?
+[00:44:17] You have creation and the flood.
+[00:44:20] And then here's a big spike in Exodus.
+[00:44:21] What's that?
+[00:44:23] The plagues in the Exodus, right?
+[00:44:25] And then in Numbers, you have a few miraculous accounts during the wilderness wanderings.
+[00:44:29] A couple more scattered throughout.
+[00:44:30] But the next big spike here is in the book of Kings.
+[00:44:34] What's going on there?
+[00:44:36] You have in particular, which prophet?
+[00:44:40] Elijah and then Elisha.
+[00:44:42] Who did more miracles?
+[00:44:44] Elisha did twice as many, right?
+[00:44:46] If you count them up, Elijah did 7, Elisha did 14, why twice as many?
+[00:44:52] Because he prayed to have a double measure of the Spirit.
+[00:44:55] So beautiful thing, you have the spike and the second spike that's twice as tall.
+[00:44:59] A couple more throughout, but very few, right?
+[00:45:01] Very few.
+[00:45:02] And then we get to Daniel.
+[00:45:04] We have some miraculous activities there, with the lion's den and so forth.
+[00:45:07] And then we have the gospel accounts, a whole lot of miraculous activity there, and in the early church in the book of Acts.
+[00:45:16] What I wanted you to notice is that if we look at these miracles in the Bible, they happen in about 3 clusters.
+[00:45:24] 3 clusters.
+[00:45:25] The first is the books of Moses, the events surrounding the giving of the law.
+[00:45:31] The first 5 books, the books of Moses, cluster of miracles, particularly around the giving of the law, right?
+[00:45:38] Leading Israel out of Egypt, leading them to Sinai, that's where you have the biggest spike of miracles there, but the books of Moses, the miracles around the law.
+[00:45:47] Then we have miracles of the prophets, right?
+[00:45:50] Elijah, Elisha, also Daniel, right?
+[00:45:53] But especially Elijah and Elisha, you have the prophets.
+[00:45:58] And then the New Testament, You have miracles with Christ and the Apostles, with the proclamation of the Gospel.
+[00:46:07] And so I want to suggest that in the Bible, it's not that there's miracles happening all the time.
+[00:46:12] Actually in the Psalms, there's a Psalm that refers to remembering God's miraculous works of old.
+[00:46:18] It's been a long time since you...
+[00:46:21] It's not happening all the time.
+[00:46:23] Rather, that miracles tend to accompany prophetic revelation.
+[00:46:28] Moses and the giving of the law, the prophetic reforms of Israel and the message of the prophets, and then the events surrounding Christ and the Apostles.
+[00:46:39] So miracles tend to be occurring alongside verifying, ah yeah Moses and the prophets, It's confirming the prophetic identity and message of these individuals.
+[00:46:51] Jesus says this himself in John 5, verse 36.
+[00:46:55] He says, For the works that the Father has given to me to accomplish, the very works that I am doing bear witness about me that the Father has sent me." So there's a function, there's a role of miracles to confirm the prophetic voice, to confirm the prophetic message that's being given.
+[00:47:12] It happens at times of revelation.
+[00:47:16] However, Jesus also recognized that there's a limit to this.
+[00:47:21] In Luke 16.31, he tells a parable, and in it he states that if they do not hear Moses in the prophets, neither will they be convinced if someone should rise from the dead.
+[00:47:33] And incredibly, that comes to happen, right?
+[00:47:34] The religious leaders who had rejected Moses and the prophets, who weren't listening to the testimony of Moses and the prophets, ended up rejecting the resurrection of Christ.
+[00:47:44] So what's going on here?
+[00:47:46] I think this teaching of Jesus is teaching us that miracles accompany the prophetic witness, but if you rejected the prophetic witness, then miracles would do no good, right?
+[00:47:59] So God wants our faith to be grounded not on the miraculous, but on what he's revealed through the prophets, through the law and the prophets, through the gospel.
+[00:48:09] That that should be the foundation of our faith.
+[00:48:10] And at the time when he provided this revelation, he provided confirmation of it.
+[00:48:15] But for today in the everyday Christian life, our faith should be based on what's been revealed through Moses, the books of Moses, through the prophets, and particularly in the gospel, in the New Testament.
+[00:48:25] And that if you're not paying attention to that, if you don't hear Moses and the prophets, then it doesn't matter how many miracles are taking place around you.
+[00:48:33] So 1 major purpose of miracles is miracles accompany and verify the prophetic message, but the emphasis of scripture is that our confidence should be in the prophetic message, not in the miraculous.
+[00:48:46] There's a second purpose of miracles there as well.
+[00:48:49] And I believe a second purpose of miracles is that miracles reveal God as creator.
+[00:48:54] That God is the 1 who put the laws of nature in place.
+[00:48:57] That God is the 1 who's constantly working through the laws of nature.
+[00:49:00] Miracles remind us of that.
+[00:49:03] So let me just look at the first 3 major miracles in the Bible.
+[00:49:06] You have creation, which is the template, God as creator, but then in God's next mighty acts through both the flood and the Exodus, It echoes, it's a redoing of the creation account.
+[00:49:20] He's reminding the people that he is creator.
+[00:49:23] Let me show you this.
+[00:49:24] So in creation, creation began when the earth was formless, right?
+[00:49:30] Genesis 1 verse 2, the earth was without form and void.
+[00:49:33] It was dark.
+[00:49:34] Darkness was over the water of the earth.
+[00:49:37] In the flood account, what God does in the flood account is He undoes the creation.
+[00:49:43] You have the waters have been separated above and below in creation.
+[00:49:46] God brings those waters back together.
+[00:49:49] They're the animals that God had filled the earth with.
+[00:49:51] God removes the animals from the earth, putting them into the ark.
+[00:49:54] He's undoing creation.
+[00:49:57] In the Exodus, you have a similar undoing of creation that takes place.
+[00:50:02] The plagues, you can see, the plagues are a kind of reversal to creation.
+[00:50:09] God is showing that he is creator, that he is superior to the Egyptian gods, so you have, they worshiped Ra as being the God of the sun.
+[00:50:18] And God's like, well, you're worshiping Ra as the sun god?
+[00:50:21] I'm the 1 who gave you the sun.
+[00:50:23] To make that point, I'm going to block it out with darkness.
+[00:50:26] It's returning the earth to that state of without form and void of darkness.
+[00:50:31] You have the various plagues that come on to various animal life.
+[00:50:35] The last plague of Exodus is the taking away of the firstborn.
+[00:50:39] In creation God gives his firstborn Adam but then in the Exodus he shows he's able to undo that because he is still God of creation.
+[00:50:48] In creation, what you then have is after the formless earth, you have the spirit over the waters.
+[00:50:54] Anyone here know the Hebrew word for spirit?
+[00:50:57] Ruach, which also means wind.
+[00:51:01] Ruach is the spirit or the wind of God over the waters.
+[00:51:05] Genesis 1, verse 2.
+[00:51:06] What happens in the flood?
+[00:51:09] You have an undoing of creation, but right at the center of the account, God remembers Noah, he has grace on him, and he sends a wind into the waters.
+[00:51:18] God is acting as creator again.
+[00:51:20] What happened in Exodus?
+[00:51:21] We just read it.
+[00:51:23] How did God divide the Red Sea when he led them out of Egypt?
+[00:51:26] By sending a strong wind from the east.
+[00:51:30] God is acting out his role as creator again.
+[00:51:33] In the creation account, God separates the land from the sea.
+[00:51:36] In the flood account, you have your dry land reappears and in the Exodus account, the wind clears the waters revealing dry land.
+[00:51:45] In the creation account, God creates Adam.
+[00:51:47] In the flood account, God has his second Adam, Noah.
+[00:51:52] There's incredible parallels between Adam and Noah.
+[00:51:54] How many sons are listed of Adam?
+[00:51:56] 3, now there were other children as well, but 3 are named, right?
+[00:52:00] Of those 3, how many were faithful?
+[00:52:03] 2, right, 1 was unfaithful.
+[00:52:05] What happens, and the 1 who was unfaithful was cursed, right?
+[00:52:08] How about Noah?
+[00:52:09] How many sons do we have?
+[00:52:11] 3, and 1 of them is unfaithful and he's cursed, right?
+[00:52:15] Incredible parallels between the 2 of them.
+[00:52:17] In the Exodus account, God also has a son.
+[00:52:20] He calls Israel his firstborn son.
+[00:52:22] So Israel has played the role of Adam, God bringing out Israel to be his firstborn son.
+[00:52:28] That's Exodus 4, verse 2.
+[00:52:30] In the creation account, God gives His covenant, creates a covenant with humanity to rule over the earth.
+[00:52:36] In the flood, after the flood, God renews His covenant with Noah.
+[00:52:41] And in the Exodus account, Exodus 6 verse 4, I establish my covenant with them to give them a new land, the promised land of Canaan.
+[00:52:50] You can have a fall in all of the accounts.
+[00:52:51] I mean, here I have like half a dozen parallels.
+[00:52:54] We could triple the length of this list.
+[00:52:56] Read through these accounts.
+[00:52:57] The flood and the Exodus closely parallel what God's activity in creation is.
+[00:53:04] How about Jesus?
+[00:53:06] Ellen White states that in Zion of Ages, page 406, every miracle that Christ performed was a sign of his divinity.
+[00:53:13] Help me out.
+[00:53:14] Can you think of a couple miracles of Christ that revealed his power over creation?
+[00:53:20] Yeah.
+[00:53:23] Resurrection of Lazarus.
+[00:53:25] Very good.
+[00:53:25] So God is the God of life, just like you can create Adam out of nothing, he's able to raise a man from the dead.
+[00:53:31] Very good.
+[00:53:32] What's another 1 that reveals Christ's creative power?
+[00:53:36] Calming the storm.
+[00:53:37] Yeah, that's an excellent 1.
+[00:53:39] Even the winds and the waves obey him.
+[00:53:41] His power over the waters.
+[00:53:44] There was a hand here?
+[00:53:46] Walking on water.
+[00:53:46] Yeah, so when he walks on water, the disciples are terrified.
+[00:53:51] And what does he say?
+[00:53:52] Do not be afraid.
+[00:53:54] I am, invoking the divine name.
+[00:53:56] And the disciples respond, truly this is the Son of God.
+[00:54:00] What seems to be going on there is a reference to Psalm 107, which talks about Yahweh walking on the waters.
+[00:54:07] And so when they see Christ walking on the waters and He pronounces out, I am, it clicks for them.
+[00:54:12] Truly this is the Son of God.
+[00:54:14] Okay, 1 last 1.
+[00:54:17] Transforming water into wine.
+[00:54:18] Same thing in the Exodus.
+[00:54:19] You have transforming the water into blood.
+[00:54:22] It's God's power over the created order.
+[00:54:24] Very good.
+[00:54:25] So all throughout we see God's power as creator.
+[00:54:28] So the question I wanted to ask is as we think about the current moment of history that we're in, if miracles testify to God as creator, do you think that with the proclamation of the 3 angels message, calling people to remind them that God is creator, should we expect there to be miraculous activity as well?
+[00:54:54] Eliot argues, and you shall receive power, page 203.
+[00:54:57] She says, the great work of the gospel is not to close with less manifestation of the power of God that marked its opening.
+[00:55:07] Remember that spike we saw at the gospel?
+[00:55:09] All the miracles not only of Christ but also of the disciples?
+[00:55:12] She says it's not to close with less power than the manifestation of God that marked the opening of the gospel in the book of Acts.
+[00:55:21] She goes on, miracles will be wrought.
+[00:55:25] The sick will be healed and signs and wonders will follow the believers.
+[00:55:31] Not only is it that miracles are possible and they're credible, but they should be expected.
+[00:55:36] We should expect miracles.
+[00:55:39] Yet then she warns, pulling from Revelation 13, Satan also works just like in the Exodus account, right?
+[00:55:48] Moses performed mighty miracles of God, but then there were the magicians that performed their false signs and wonders.
+[00:55:55] Satan also works with lying wonders, that misinformation we talked about, With lying wonders, even bringing down fire from heaven, that's Revelation 13, reference to Revelation, in the sight of men.
+[00:56:09] Thus the inhabitants of the earth will be brought to take the stand.
+[00:56:14] 2 sets of miraculous signs that will be dividing the people of Earth.
+[00:56:21] Okay, this gets me excited, right?
+[00:56:23] We should expect to see miracles again.
+[00:56:26] And so what I want to close with is the greatest miracle.
+[00:56:30] As Ellen White reflects on us expecting to see miracles again, she sees there's 1 miracle in particular that is the greatest miracle.
+[00:56:38] And this is something I believe each 1 of us can experience.
+[00:56:41] I don't know if you will, here at GYC, in your life, will be healing someone who's sick or doing 1 of these other signs and wonders.
+[00:56:47] But there is a greatest miracle every 1 of us can tap into.
+[00:56:51] So Ellen White writes, All unbelievers have asked, Why are there not more and more miracles?
+[00:56:56] Why are miracles not wrought among the people who claim to be God's people?
+[00:57:00] Why aren't there more miracles?
+[00:57:01] Here's her response.
+[00:57:02] Brethren, the greatest miracle that can be wrought is the conversion of the human heart.
+[00:57:08] The New Testament says conversion is going from being dead to being alive.
+[00:57:12] It's literally a resurrection.
+[00:57:15] Conversion is going from nothing to something.
+[00:57:17] It's God's creative activity.
+[00:57:19] She goes on, When this, the greatest of our miracles, is wrought within our hearts, when we experience this greatest miracle of conversion, we shall see the workings of other miracles.
+[00:57:31] Right?
+[00:57:32] We'll be able to see God's activity in the world when we experience this conversion of heart.
+[00:57:37] So I want to end you with that, I want to end with that today, this encouragement for each 1 of us to experience the greatest of miracles, the conversion of the human heart.
+[00:57:46] Let me say a word of prayer, and then we'll have 5 minutes of Q&A as we begin to transition to the next seminar.
+[00:57:51] Father God, indeed there are skeptics.
+[00:57:56] And perhaps some of us in our culture, we are influenced by the skeptical voices.
+[00:58:01] Are miracles possible?
+[00:58:02] Are they plausible?
+[00:58:04] Yet you are a creator.
+[00:58:07] You brought the world into existence.
+[00:58:09] From nothing you brought something.
+[00:58:11] You established the laws of nature.
+[00:58:14] Truly they are your servants.
+[00:58:16] You are able to act in the world.
+[00:58:17] You have acted in the world decisively in the person of Christ.
+[00:58:21] The evidence for it is overwhelming.
+[00:58:23] And you invite us to to be a part of your miraculous work.
+[00:58:26] First of all, by us becoming the subject of your miraculous work.
+[00:58:30] For us as dead people to become alive in Christ.
+[00:58:32] We pray for the miracle to happen in our own hearts every day and for us to be able to participate with you, to partner with you in seeing that miracle spread to those around us.
+[00:58:41] Father God, we're excited for the work you're going to do in these last days, but We don't want our faith to be grounded on the miraculous or the spectacular.
+[00:58:48] Rather, we want our faith grounded in every word that proceeds from you.
+[00:58:51] After all, you govern the universe through your word.
+[00:58:54] So teach us to trust your word.
+[00:58:55] It's in Christ's name we pray.
+[00:58:57] Amen.
+[00:58:58] Okay, time for a couple questions.
+[00:59:00] And if you need to transition to the next seminar, that's fine, but we can take 1 or 2 questions.
+[00:59:05] And then our next seminar in this room is going to be on, if God knows the future, if God knows what we're going to do, are we really free?
+[00:59:13] So, my man with the mic, where's he at?
+[00:59:16] I have the mic here, so let's do this.
+[00:59:20] Here you go.
+[00:59:22] So my question is, like Tohu Bohu, the like, the...
+[00:59:27] Yeah, the aphrochoid.
+[00:59:28] Yeah.
+[00:59:29] Was that also a creation of God?
+[00:59:31] No.
+[00:59:33] So, explain your question, but what do you mean by it?
+[00:59:36] Well just it was at the beginning over something.
+[00:59:39] Yes.
+[00:59:40] It's like my understanding, it's confusing to me.
+[00:59:43] Yeah.
+[00:59:43] I've been trying to figure it out.
+[00:59:45] The Tohu Bohu, the formless void.
+[00:59:47] Yes.
+[00:59:48] It seems like uncreation.
+[00:59:50] So is that outside of something God's created?
+[00:59:53] And it's just confusing to me.
+[00:59:54] So that's why I was wondering, what is that?
+[00:59:57] What is the formless void?
+[00:59:58] Right, so in Genesis 1, verse 1, God creates everything.
+[01:00:04] God creates the heaven and the earth.
+[01:00:05] New Testament affirms, nothing was made that was not made by him.
+[01:00:08] God creates everything.
+[01:00:09] God creates everything, visible and invisible, Hebrews says, right?
+[01:00:12] So he's creative at all.
+[01:00:13] There's nothing outside of that exists independent of God's creation.
+[01:00:17] He creates everything.
+[01:00:19] Genesis 1 verse 1.
+[01:00:19] Now Genesis 1 verse 2, the earth is there without form and void.
+[01:00:24] How do we understand that?
+[01:00:25] Well what happens in the days of creation, and we talked about this in our first session, is what God does is he gives form to the earth.
+[01:00:33] He divides the light from the darkness.
+[01:00:35] He divides the waters above from the waters below.
+[01:00:37] He divides the land from the waters.
+[01:00:39] So he's giving form to the thing that is without form.
+[01:00:42] He fills the void, right?
+[01:00:45] He fills the waters above and the waters below with fish and birds.
+[01:00:48] He fills the land with animals and vegetation.
+[01:00:50] So the days of creation, he's got to take something that's unformed and giving it form, and then filling the empty space, the void, with all kinds of life and those things that make life.
+[01:01:01] Okay.
+[01:01:01] So the unformed was still a creation?
+[01:01:05] Unformed doesn't mean it's evil or contrary to God or outside of creation.
+[01:01:09] It just means it wasn't yet ready for human flourishing, right?
+[01:01:12] It wasn't developed.
+[01:01:13] What God does in creation is He takes something that's undeveloped and He transforms it into something that can allow human flourishing and human community.
+[01:01:21] Let's get 1 more question in.
+[01:01:24] Maybe we can get a couple and then we will get ready for the next 1.
+[01:01:31] My question is on Genesis.
+[01:01:36] I like the chart with the parallels between the flood and the creation.
+[01:01:42] No, that shows where there are miracles in the different...
+[01:01:45] Ah, yes.
+[01:01:46] Miracles throughout the Bible.
+[01:01:47] So there in Genesis under the law.
+[01:01:50] Would you, would the Tower of Babel be a miracle or a judgment?
+[01:01:56] Because language is also kind of created there.
+[01:02:00] Ah yes, so, well you certainly have God's judgment, right, taking place.
+[01:02:06] But it is a miraculous thing.
+[01:02:07] God comes into the system and He brings something new.
+[01:02:10] He confuses the languages.
+[01:02:12] That wouldn't have happened if God didn't do it, right?
+[01:02:15] So it's miraculous.
+[01:02:16] Many of the miracles are forms of judgment, like in the Exodus as well.
+[01:02:19] The Exodus is a judgment upon Egypt.
+[01:02:22] Now, how does the judgment work?
+[01:02:24] Why does God turn water into blood?
+[01:02:26] What is God doing?
+[01:02:29] What judgment does is judgment reveals the true nature of the thing being judged.
+[01:02:34] Egypt was this great nation, benefited from the Nile, and God says, no, you're a nation of bloodshed.
+[01:02:40] I'm going to reveal that you're a nation of bloodshed, I'm going to take that water and turn it into blood.
+[01:02:45] Right?
+[01:02:45] So judgment often reveals the nature of the thing being judged.
+[01:02:49] And I believe the same thing happens throughout Scripture and in Revelation as well.
+[01:02:53] God's judgment upon the wicked is revealing the nature of the things that He judges.
+[01:02:58] We have time for maybe 1 last question right here.
+[01:03:00] If we can pass the mic to gear up for next.
+[01:03:03] So for miracles like walking on water or like resurrection, would you say that those are like temporary annulments of natural laws or just represent that natural laws are more complex than we can currently comprehend?
+[01:03:13] Right, right.
+[01:03:15] Natural laws are far more complex than we can understand.
+[01:03:16] I mean, this is Newton's equation, but even that is just an approximation to it's further refined by Einstein.
+[01:03:22] In each generation, understanding of natural law, the laws of nature increases and increases.
+[01:03:27] God's understanding is infinite.
+[01:03:28] He has a perfect understanding.
+[01:03:29] So God, Elohim has a great quote in Patriarchs and Prophets, which he says, how vast the field that God can act in accordance with his own laws yet beyond human comprehension.
+[01:03:40] Our understanding of the law is limited in people, but God has an incredibly vast field because his understanding is so much more superior.
+[01:03:47] He can act in harmony with his law, just like how in redemption he acted in harmony with his moral law, even if it's beyond our comprehension.
+[01:03:54] Okay, it's 11.
+[01:03:55] I think we need to gear up for the next 1.
+[01:03:57] When's the next talk supposed to begin?
+[01:03:58] 11.05?
+[01:04:00] 11.05.
+[01:04:00] So let's pause there, get some stretches, get some restroom break.
+[01:04:03] We can chat individually for a minute if you like, and then we'll come back in a minute for the next talk.
+[01:04:11] This media was produced by Audioverse for GYC, Generation Youth Christ.
+[01:04:17] If you would like to learn more about GYC, please visit GYCweb.org.
+[01:04:23] Or, if you would like to listen to more sermons, download the free AudioVerse app or visit AudioVerse.org.

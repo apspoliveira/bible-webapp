@@ -154,11 +154,47 @@ function buildPdfBook(id, title, source) {
   return { version: 1, id, title, language: source.language, pdf: { emptyPages }, lines, sections, references };
 }
 
+// Sermons read references aloud: "Proverbs 23, verse 7", "James chapter 1
+// verses 19 and 20", "Apocalipse capítulo 13, versículo 16", "Juan 3, versículo
+// 16". Rewrite them as "Proverbs 23:7", "James 1:19, 1:20"… so findReferences
+// sees them (only for detection: the transcript keeps what was said).
+const SPOKEN = {
+  eng: { chapter: 'chapter', verse: 'verses?', to: 'to|through|thru', and: 'and' },
+  por: { chapter: 'cap[ií]tulo', verse: 'vers[ií]culos?|verso', to: 'a|at[eé]', and: 'e' },
+  spa: { chapter: 'cap[ií]tulo', verse: 'vers[ií]culos?|verso', to: 'a|al|hasta', and: 'y' }
+};
+function spokenReferences(text, language) {
+  const words = SPOKEN[language];
+  if (!words) return text;
+  const book = '((?:[1-3]|I{1,3})?\\s*[A-ZÀ-Ý][a-zà-ÿ]{1,13})';
+  const pattern = new RegExp(book + '\\s*,?\\s+(?:(?:' + words.chapter + ')\\s+)?(\\d{1,3})\\s*[,.]?\\s+(?:' + words.verse +
+    ')\\s+(\\d{1,3})(?:\\s*(?:(-|–|' + words.to + ')|(,|' + words.and + '))\\s*(\\d{1,3}))?(?!\\s*:)', 'g');
+  return text.replace(pattern, function (all, name, chapter, verse, to, and, last) {
+    return name + ' ' + chapter + ':' + verse + (last ? (to ? '-' + last : ', ' + chapter + ':' + last) : '');
+  });
+}
+
+// Some transcripts (older 3ABN captions) are all in capitals: "REVELATION 1,
+// VERSE 7". Book names are only recognised capitalised, so such a line is read
+// as "Revelation 1, Verse 7" for the detection (the text itself is kept).
+function detectionCase(text) {
+  const letters = text.replace(/[^A-Za-zÀ-ÿ]/g, '');
+  const upper = letters.replace(/[^A-ZÀ-Þ]/g, '').length;
+  if (letters.length < 8 || upper < letters.length * 0.8) return text;
+  return text.toLowerCase().replace(/(^|[^a-zà-ÿ])([a-zà-ÿ])/g, function (all, before, first) {
+    return before + first.toUpperCase();
+  }).replace(/\b(?:Chapter|Verses?|To|Through|Thru|And|Cap[íi]tulo|Vers[íi]culos?|Verso|E|Y|A|Al|Hasta|At[ée])\b/g,
+    function (word) { return word.toLowerCase(); });
+}
+
 // A video transcript: one line per paragraph, each with the second it starts at,
 // so the reader can link the line back to that moment in the video.
 function buildTranscriptBook(id, title, source) {
-  if (!source || !LANGUAGES.includes(source.language) || typeof source.videoId !== 'string' ||
-      !/^[A-Za-z0-9_-]{11}$/.test(source.videoId) || !Array.isArray(source.paragraphs) ||
+  const media = source && source.media;
+  const youtube = source && typeof source.videoId === 'string' && /^[A-Za-z0-9_-]{11}$/.test(source.videoId);
+  const otherPlatform = media && typeof media === 'object' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(String(media.platform)) &&
+    media.platform !== 'youtube' && typeof media.url === 'string';
+  if (!source || !LANGUAGES.includes(source.language) || !(youtube || otherPlatform) || !Array.isArray(source.paragraphs) ||
       !source.paragraphs.length || !source.paragraphs.every(function (item) {
         return item && Number.isInteger(item.start) && item.start >= 0 &&
           typeof item.text === 'string' && item.text.trim();
@@ -180,12 +216,52 @@ function buildTranscriptBook(id, title, source) {
     const lineNumber = lines.length;
     lines.push(item.text.trim());
     starts.push(item.start);
-    findReferences(item.text, source.language).forEach(function (ref) {
+    findReferences(spokenReferences(detectionCase(item.text), source.language), source.language).forEach(function (ref) {
       if (!references[ref]) references[ref] = [];
       references[ref].push(lineNumber);
     });
   });
-  return { version: 1, id, title, language: source.language, youtube: { videoId: source.videoId, starts }, lines, sections, references };
+  // YouTube keeps its `youtube` block; other platforms (AudioVerse, Internet
+  // Archive…) get `media`: where the page and the playable file are.
+  const where = youtube ? { youtube: { videoId: source.videoId, starts } }
+    : { media: { platform: media.platform, url: media.url, media: typeof media.media === 'string' ? media.media : '',
+      approximate: media.approximate === true, starts } };
+  return Object.assign({ version: 1, id, title, language: source.language }, where, { lines, sections, references });
+}
+
+// Articles from a website (one magazine issue, one quarter…): each article is a
+// section; its first line says who wrote it and when, and `articles` keeps the
+// address of each article (by the line its section starts at) so the reader
+// can link back to the original page.
+function buildArticlesBook(id, title, source) {
+  if (!source || !LANGUAGES.includes(source.language) || !Array.isArray(source.articles) || !source.articles.length ||
+      !source.articles.every(function (item) {
+        return item && typeof item.title === 'string' && item.title.trim() && typeof item.url === 'string' &&
+          /^https:\/\//.test(item.url) && Array.isArray(item.paragraphs) && item.paragraphs.length &&
+          item.paragraphs.every(function (text) { return typeof text === 'string' && text.trim(); });
+      })) {
+    throw new Error('Invalid articles data.');
+  }
+  const lines = [], sections = [], references = {}, articles = [];
+  function add(text, detect) {
+    const lineNumber = lines.length;
+    lines.push(text);
+    if (!detect) return;
+    findReferences(text.normalize('NFC'), source.language).forEach(function (ref) {
+      if (!references[ref]) references[ref] = [];
+      references[ref].push(lineNumber);
+    });
+  }
+  source.articles.forEach(function (item) {
+    const start = lines.length;
+    sections.push({ title: item.title.trim(), start });
+    articles.push({ start, url: item.url, author: String(item.author || ''), date: String(item.date || '') });
+    const byline = [item.author, item.date].filter(Boolean).join(' · ');
+    add(byline || item.title.trim(), false);
+    item.paragraphs.forEach(function (text) { add(text.replace(/\s+/g, ' ').trim(), true); });
+    add('', false);
+  });
+  return { version: 1, id, title, language: source.language, articles, lines, sections, references };
 }
 
 function buildBook(id, title, source) {
@@ -250,10 +326,11 @@ if (require.main === module) {
   const ocr = args[0] === '--ocr';
   const pdf = args[0] === '--pdf';
   const transcript = args[0] === '--transcript';
-  if (ocr || pdf || transcript) args.shift();
+  const articles = args[0] === '--articles';
+  if (ocr || pdf || transcript || articles) args.shift();
   const [id, input, title, outputArg] = args;
   if (!id || !/^[a-z0-9-]+$/.test(id) || !input || !title) {
-    console.error('Usage: node build_study_book.js [--ocr|--pdf|--transcript] <id> <source> <title> [<output.json>]');
+    console.error('Usage: node build_study_book.js [--ocr|--pdf|--transcript|--articles] <id> <source> <title> [<output.json>]');
     process.exit(1);
   }
   // Default: the collection's folder (study-book-paths.js); importers that know more pass the path.
@@ -266,11 +343,12 @@ if (require.main === module) {
   const source = fs.readFileSync(input, 'utf8');
   const data = ocr ? buildOcrBook(id, title, JSON.parse(source)) :
     pdf ? buildPdfBook(id, title, JSON.parse(source)) :
-      transcript ? buildTranscriptBook(id, title, JSON.parse(source)) : buildBook(id, title, source);
+      transcript ? buildTranscriptBook(id, title, JSON.parse(source)) :
+        articles ? buildArticlesBook(id, title, JSON.parse(source)) : buildBook(id, title, source);
   fs.mkdirSync(path.dirname(output), { recursive: true });
   fs.writeFileSync(output, JSON.stringify(data), { encoding: 'utf8', flag: 'wx' });
   const restored = JSON.parse(fs.readFileSync(output, 'utf8'));
-  if (ocr || pdf || transcript ? JSON.stringify(restored) !== JSON.stringify(data) :
+  if (ocr || pdf || transcript || articles ? JSON.stringify(restored) !== JSON.stringify(data) :
     restored.lines.join('\n') !== source.replace(/\r\n?/g, '\n')) {
     throw new Error('Source text verification failed.');
   }
@@ -278,4 +356,4 @@ if (require.main === module) {
     ' sections and ' + Object.keys(data.references).length + ' referenced verses.');
 }
 
-module.exports = { findReferences, buildBook, buildOcrBook, buildPdfBook, buildTranscriptBook };
+module.exports = { findReferences, spokenReferences, detectionCase, buildBook, buildOcrBook, buildPdfBook, buildTranscriptBook, buildArticlesBook };

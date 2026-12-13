@@ -1,0 +1,779 @@
+[00:00:00] Father in heaven, thank you for this privilege to be able to join together and talk about something that we believe is of the greatest importance, and so we just pray that you would bless Jamie with discernment, with wisdom, to contextualize what needs to be shared, and that you would just bless her indeed, and that you would bless us with information that we need as well.
+[00:00:18] We ask this in Jesus' name.
+[00:00:21] Amen.
+[00:00:22] Amen.
+[00:00:23] Yeah, and it's great to be able to speak to you guys.
+[00:00:26] So just a little bit background about me.
+[00:00:29] So I have about 12 years of experience in digital strategies.
+[00:00:33] I spent 5 years at the Baltimore Symphony as their digital communications manager.
+[00:00:39] And then I went on to the Smithsonian Associates and actually ran their social media and email communication system for about 5 years before being recruited for the North American Division.
+[00:00:51] And I'm actually part of a newer department that started about 2 years ago.
+[00:00:56] It's social media and big data.
+[00:00:58] I'm the social media aspect of the department.
+[00:01:01] And so a big part of my job, about 50% of my job is running campaigns for the North American Division, special campaigns, working for different departments, helping different conferences and unions to kind of optimize what they're doing.
+[00:01:15] And then the other 50% of what I do is creating resources and training because I firmly believe that the next great awakening is going to be a digital 1.
+[00:01:24] We have incredible tools.
+[00:01:26] We can reach the world, but we're just distracted.
+[00:01:29] And we're using them for things that don't matter.
+[00:01:31] And so we've created a whole resource website and you'll see the URL for that throughout this presentation.
+[00:01:39] It's sdadata.org.
+[00:01:41] Everything there is free.
+[00:01:43] There's videos, there's training courses.
+[00:01:45] We add new content almost weekly when I'm not traveling.
+[00:01:50] We're coming up with a couple of new resources, actually in the next couple of weeks, we're gonna have a whole series on YouTube Ministries.
+[00:01:58] We actually partnered with Justin Toe for that.
+[00:02:01] And then we're also gonna do some guidelines and stuff for search engine optimization on your website.
+[00:02:06] So bulk of our focus has been social media but we're starting to expand because we understand that there is a great need for this type of training and resources in the context of our faith and what we're trying to do for our shared mission.
+[00:02:22] Ultimately, social media is about connecting with others and it speaks to this basic human need to connect and to share.
+[00:02:31] And relationship is important.
+[00:02:34] I'm going to share some very practical tips for effectively reaching your audience and maximizing your engagement.
+[00:02:41] Gonna talk a little bit about ads and engaging in something that I call member care or community care, how the church can be the voice that answers back because we know people are Googling for God, they're Googling for, you know, their sincerest needs and answers.
+[00:02:58] And we have a place in this.
+[00:03:00] We have a powerful message that needs to get out there.
+[00:03:05] So, social media is a vital tool for accomplishing our mission in the 21st century.
+[00:03:12] And my purpose is to simply empower and equip you to use technology to effectively communicate your message and meet the needs of your community.
+[00:03:23] I already talked a little bit about who I am.
+[00:03:25] So this year, it's estimated that about 33% of the world's population is going to be on social media.
+[00:03:35] Depending on how we respond to this, this is either a huge opportunity or a huge challenge.
+[00:03:44] I believe that if we commit to be digital disciples and use our digital influence that we have, and it doesn't matter whether you're talking to 4 people or 45, 000 people, you have influence, but together we can amplify the 3 angels message online with a loud voice.
+[00:04:03] And as I said before, the problem is we've just been distracted and using it more for division.
+[00:04:10] So we know there's a great need for resources and training.
+[00:04:15] So hopefully this session will give you powerful resources, helpful resources, and get you started on the right track.
+[00:04:22] Again, refer to our website.
+[00:04:24] We have tons of information on there.
+[00:04:27] And all of that is for you.
+[00:04:29] So just going to talk about a couple of managing work accounts.
+[00:04:33] Now, some of you might be individuals, you might be doing stuff for the church, maybe some of you do work for like an official ministry or conference, these are just really good principles.
+[00:04:45] And as I told D before, I'm going to send him this presentation, and he's going to make sure it gets shared with everyone and is available to everyone.
+[00:04:55] So you'll have this as kind of a checklist.
+[00:05:01] What I do, because so much of my world is on social media, I actually have 2 separate Facebook accounts and I do this with all of my work accounts are separate from my personal social media.
+[00:05:14] And that's just to help create that work-life balance because I really believe in guarding the edges of my day and you know making sure there's balance especially for someone like me whose entire job is online and For Facebook pages.
+[00:05:29] So if you have an official page for your ministry or your church, it's absolutely necessary that you have more than 1 person as an admin on that page.
+[00:05:40] And this stems back from when I was actually at the symphony.
+[00:05:44] There was a situation, I believe it was the Colorado Symphony, where they had a gentleman who basically had all the keys and all the passwords for all of the back-end API of the website and the CRM and all of the basically information tools that they needed to conduct business online and that man was literally hit by a bus and so What happened after that they were locked out of everything and they had to get a company to basically hack in And for them that was a lot of financial loss.
+[00:06:17] For us on a church level, it could mean that we lose access to our communication tools if we don't have a backup admin if something happens to someone.
+[00:06:28] So it's just ideal that you have multiple people with full administrative rights on your page to prevent any kind of lockout or any kind of those situations because it's really difficult to work with Facebook to regain access.
+[00:06:42] Now never connect work profiles to private email addresses or even personal work email addresses.
+[00:06:48] This is for official accounts, whether it's like a church account or some kind of ministry or business.
+[00:06:54] What this means is your personal Gmail account should not be how you access those accounts.
+[00:07:02] If you work for an organization that has email servers, you can actually set up something like a dedicated social media address that many people have the access to.
+[00:07:13] So in the case of the North American Division, we have socialmedia at nadadventist.org.
+[00:07:19] Many people have access to that email inbox.
+[00:07:24] So if something were to happen to me or someone else, or we got locked out, IT can actually go in there and regain access to our accounts.
+[00:07:33] So it's just a safety measure.
+[00:07:35] And then you can connect, once you create an email like that, that's just sort of a standard email for your organization's social media accounts, you can connect to things like Twitter and Instagram and Hootsuite to it.
+[00:07:46] And if you want to know some more, we have a document online and there's a URL that just gives a whole series of best practices and guidelines.
+[00:07:56] You're welcome to take a picture of any of the screens as we go through the presentation.
+[00:08:03] Just a brief thing about copyright laws so we can avoid trouble.
+[00:08:07] These are important, just some highlights.
+[00:08:09] Again, there's more information about this on our website.
+[00:08:12] But the thing to remember is just because it's on the internet, It doesn't necessarily mean it's in the public domain, so you can't claim it as your own.
+[00:08:22] It's generally okay to share content that's on social media.
+[00:08:26] That is, of course, the purpose of social media, but we shouldn't share something in such a way that infringes upon somebody else's intellectual property, meaning you write a really great blog post, I copy it onto my website and claim I wrote it and then share it from me.
+[00:08:45] So it's really about making sure that credit is given to where credit is due.
+[00:08:51] Understand that you're giving up some of your ownership rights when you post online.
+[00:08:55] I believe like Instagram for example actually owns your images.
+[00:08:58] I've never actually seen them use them, but technically that is written into the terms and conditions.
+[00:09:06] And when you use post, when you create post, make sure you use either public domain, fair use or purchase stocked images to avoid copyright infringement.
+[00:09:15] And we actually have resources on our website of where you can get free and low cost images that are high quality that I would recommend people look at.
+[00:09:24] And again, we have more resources online.
+[00:09:28] So now, what you really came here for is strategy and how can we take this tool that the devil has used to distract us, to pit us against each other and oftentimes cause depression and cause all these other issues, when it's really meant to connect us.
+[00:09:47] And it's our job as Christians to connect with people and to connect with God.
+[00:09:53] And this is a powerful resource.
+[00:09:55] And so if you want to get results, you need a well planned out plan.
+[00:10:00] You need to have a strategy.
+[00:10:02] You need to know why you're on social media and what you're trying to achieve.
+[00:10:06] Because oftentimes, you know, we get on social media and we think, because I need to be on social media.
+[00:10:12] I just need to be.
+[00:10:13] But there's no direction.
+[00:10:15] There's no plan.
+[00:10:16] There's no strategy.
+[00:10:17] You have to set a goal and then work towards those goals instead of just kind of doing it at random.
+[00:10:24] Because if you do it at random or you treat social media like an afterthought, it's going to perform like an afterthought.
+[00:10:32] And so, and these principles I'm going to discuss are scalable to any size ministry.
+[00:10:38] And so I hope we, when you walk away from this presentation, you'll just have a basic understanding of framework and strategy.
+[00:10:46] Just a quick outline.
+[00:10:48] The first things you want to, and we'll break this down in coming slides, but the first things you want to do is determine your key performance goals.
+[00:10:55] How are you going to gauge success?
+[00:10:58] You know, first of all, you have to determine what your goal is and then how to measure that goal.
+[00:11:03] Who your audience is.
+[00:11:05] You can't reach everyone all the time, so you have to focus and target your messages to a particular audience.
+[00:11:13] What your platforms or channels are going to be for communication, a timeline and a budget.
+[00:11:19] And next, you develop a content strategy.
+[00:11:22] What kind of content?
+[00:11:23] What are you going to share online?
+[00:11:25] How are you going to achieve your goal?
+[00:11:27] And how are you going to convey your messages?
+[00:11:30] You can create partnerships, other ways to just leverage and expand your digital influence.
+[00:11:36] And of course, finally optimize and manage.
+[00:11:38] You wanna make sure that you're tracking and measuring results, even if it's just baseline big picture numbers.
+[00:11:45] And then managing that engagement, because again, social media is social.
+[00:11:50] It's about connection.
+[00:11:52] And we know every year millions of people are Googling for God.
+[00:11:55] They pour out their hearts on social media before they'll talk to a friend.
+[00:12:00] We want to be the voice that answers back when they have questions, when they have spiritual questions, when they have concerns.
+[00:12:06] This is a way that we can really minister to people.
+[00:12:10] We know I'm not an evangelist.
+[00:12:13] I'm certainly not an expert in that area, but I spend a lot of time with evangelistic experts and 1 of the things they tell me is that friendship evangelism is usually the most powerful form of evangelism.
+[00:12:25] And the way I see social media is it's a way to scale up your friendship evangelism.
+[00:12:31] It's a way to reach more people consistently and to engage with them in a meaningful way where they're comfortable, where there's that sort of anonymity and that sense of safety behind social media and online.
+[00:12:52] So why do people use social media?
+[00:12:55] And this is just looking at the top nonprofits.
+[00:12:58] We use it to share news.
+[00:13:00] As a church, we have some very good news to share.
+[00:13:03] Increased brand recognition.
+[00:13:05] Who are we?
+[00:13:06] What's our mission?
+[00:13:07] What's our purpose?
+[00:13:09] Educate about a cause.
+[00:13:12] Fundraise, which might not be as relevant for us, but recruit volunteers.
+[00:13:17] If you have a community event coming up and you need volunteers, it's a great way to get the word out.
+[00:13:22] Recognize donors or recruit employees.
+[00:13:24] Not all of these are relevant for the church all the time, but they are helpful.
+[00:13:31] But before you write a single post, it's important to know who you are writing for.
+[00:13:39] Once you decide your target audience, you can then go deeper and you can investigate, you can seek to understand their needs, their interests and perceptions.
+[00:13:47] You know, the things to consider are location, especially if you're a church it's probably very location specific.
+[00:13:52] You're trying to probably reach people within you know 5 miles of your church.
+[00:13:58] You know you have the age, are you trying to reach, you might have multiple audiences depending on who you are.
+[00:14:05] You might be trying to reach teens and you might be trying to reach singles or millennials and you might be trying to reach the 55 plus demographic.
+[00:14:13] But decide who they are and decide which approach is the best to communicate to them.
+[00:14:19] Gender, if you're women's ministries or you're teen ministries, or you're very specific, you want to reach teen boys in the city, really think about it.
+[00:14:28] So you can actually almost use this as like a checklist, a workbook to write out who your audience is.
+[00:14:34] Consider race and language.
+[00:14:36] I think we're getting better at it, but when I first joined the North American Division, there are a few campaigns, particularly for like Pathway to Health in LA, where we really wanted to reach people from all different backgrounds and languages, but we didn't have a campaign strategy for it.
+[00:14:52] So we wanted to reach the Spanish-speaking community, but none of the posts were in Spanish.
+[00:14:58] And so this is something to consider there.
+[00:15:01] Interest.
+[00:15:02] What are they interested in?
+[00:15:04] What are their core values?
+[00:15:06] What can you offer that they're seeking, essentially?
+[00:15:10] And then, you know, finding ways to minister to, you know, some of their basic needs or those longings that you know, every human has.
+[00:15:19] Adventist, when we're speaking we have to really decide you know whether or not are we speaking to Adventist or are we speaking to non Adventist because the answer to that question should change the words you use.
+[00:15:32] So if I'm speaking to a non-Adventist friend, I will encourage them to join me on Saturday for worship.
+[00:15:39] I won't necessarily call it Sabbath, or if I'm doing posts and stuff online, and we're trying to reach out to the community, and we're starting a prophecy series on Sabbath, I'll invite them to join us on Saturday at 4pm for a prophecy series, because they're not going to know what Sabbath is.
+[00:15:56] Or even if you're trying to reach evangelicals versus the unchurched, The way you're going to speak is going to be different.
+[00:16:02] And so really think about the language that you should use based on who your audience is, and be very specific about it.
+[00:16:15] 1 tool that I think really helps people really, you know, conceptualize this is this idea of creating something called a persona.
+[00:16:24] A persona is a fictional character that communicates the primary characteristics of a group or segment of your audience and takes into their consideration needs, demographics, motivations, and environments.
+[00:16:37] The best personas, honestly, are often created by just getting out there and talking to your audience.
+[00:16:42] We have a lot of assumptions, but if we actually spend the time getting to know the kind of people we're trying to reach, it can be very enlightening.
+[00:16:51] And of course, we have social media insights and information and other things that can actually help you shape your persona, but get to know your audience.
+[00:17:02] Really get to know them, understand what their drivers are.
+[00:17:05] And if you understand what their core values are, what they're seeking, then you can align your ministry to serve them in a more relevant way.
+[00:17:16] And that'll get your content to stand out probably more than anything.
+[00:17:23] To reach your audience, you have to go where they spend their time.
+[00:17:26] So you want to choose a platform that aligns with your target audience.
+[00:17:31] This is just kind of a quick summary of the different platforms.
+[00:17:35] There's more information if you follow the link that I've provided there, the short link.
+[00:17:40] But just in general, everyone's on Facebook.
+[00:17:43] It's kind of the new website.
+[00:17:45] A trend that I highly recommend right now is that your church's website is more evangelistic in nature.
+[00:17:52] It's more outward facing.
+[00:17:53] It's more static.
+[00:17:55] And you use your Facebook as more of a second website that's the more dynamic content where people can go.
+[00:18:01] Your church members are more likely to go to Facebook or social media to check what you're doing than the website.
+[00:18:06] We really don't visit our own websites because we don't need to because we're already a member.
+[00:18:11] So really think about using Facebook as a way to strengthen the community of your church, for example.
+[00:18:18] Twitter skews younger male.
+[00:18:19] It's really great for live events and news and stuff like that.
+[00:18:24] Instagram appeals to an audience under 25 if you're trying to reach young people.
+[00:18:29] Snapchat is the second most used platform behind Facebook and it's favored by teens, but it has growing audiences of all demographics.
+[00:18:38] And Pinterest is commonly used by women of all ages and planners.
+[00:18:42] So, you know, depending on who you're trying to reach, you wanna know where they're spending their time and where it makes sense for you to spend your time.
+[00:18:50] So you want to fish where the fish are, essentially.
+[00:18:55] So 1 thing to really keep in mind is you can get overwhelmed by all the possibilities and you can spread yourself too thin.
+[00:19:04] So again, like we were talking about before, decide who your target audience is because you can't reach everyone because if you try to reach everyone you'll end up reaching no 1.
+[00:19:13] And that also means decide which key platforms you should be on.
+[00:19:16] Don't try to be on all of them because it'll be very difficult for you to manage.
+[00:19:21] So you want to start with just a few platforms that make sense for your ministry, your available human resources, and your goals.
+[00:19:30] Many of you might be volunteers, so you might only have a few hours a week to spend on something, and you might find that Facebook is the most relevant choice.
+[00:19:39] Or you might, as a church communicator, you might spend a lot of your time on Facebook so that we have that digital drive by appeal, and I'll explain that in a moment.
+[00:19:50] And then you might have your youth, and your youth leader running the Instagram account, or your Snapchat account, or something for the younger generation within your church.
+[00:20:01] You also don't have to do it all.
+[00:20:03] You can also delegate and allow some young people to really grow their skills and minister in a way that they're comfortable with, honestly.
+[00:20:13] I know, I've also heard this from pastors and seasoned evangelists and stuff that back in the day, we used to talk about drive-by appeal for your church.
+[00:20:23] Like if somebody drove by your church, does it look welcoming?
+[00:20:26] Would people want to stop and come in?
+[00:20:29] And it's the same with real estate.
+[00:20:30] Like if they drive by the house, are they interested in the house?
+[00:20:34] It's the same now, except it's in the digital space.
+[00:20:37] So if people search your church or your ministry or your organization online, does the content they find have drive by appeal?
+[00:20:46] Like would they wanna come and experience your mission, your message in person based on what they're seeing on your social media and what they see on your website?
+[00:20:54] And that's why I think websites really do need to be more outward facing.
+[00:20:58] They need to be evangelistic because you're not communicating necessarily to your members, your committed members, you're communicating to the outside world.
+[00:21:07] And then with Facebook, we know that like 2 million or 2 billion searches every month are people search businesses pages on Facebook before they actually visit the business.
+[00:21:21] They check it out.
+[00:21:22] And so if they visit your church on Facebook, is there content there that shows them, oh, these people are really active, they look really friendly, like does your social media have that drive by appeal that would encourage someone to come and sit in the pews on Sabbath?
+[00:21:42] So we have to really think of it in kind of a holistic way.
+[00:21:46] So and this takes us to this concept of the rule of 7.
+[00:21:50] The rule of 7 states that a person needs to be exposed to a message at least 7 times before they take action.
+[00:21:56] And you can use, you know, multiple touch points.
+[00:22:00] And I always say, you know, digital is not in place of traditional.
+[00:22:04] It's a way to amplify what we're doing.
+[00:22:07] It's a way to scale it up at a very low cost.
+[00:22:10] So you might have a print messaging, you might have your emails going out, you might have information on your website, You might also be using social media and podium announcements.
+[00:22:20] And just keep reinforcing the message.
+[00:22:23] Oftentimes, what I see is that people send out information, but they send it out too late, and they send out too little.
+[00:22:31] You have to expect that everybody is just as oversaturated as you by the media.
+[00:22:38] So you have to keep reinforcing your message.
+[00:22:41] You have to have those reminders.
+[00:22:43] We know that people have to see something at least 7 times.
+[00:22:46] And now it's been estimated in some cases they have to see it even more nowadays before they'll actually remember and take action.
+[00:22:54] So just keep that in mind.
+[00:22:55] You know, if you're trying to invite someone to an upcoming event, you know, maybe forward the email to them, mention it in person, send them a text message, invite them on social media, or talk about how excited you are about the event on social media.
+[00:23:11] So we can use this rule of 7 in many different ways.
+[00:23:15] And we can bridge and use both traditional and digital to accomplish this reinforced message that we're trying to convey.
+[00:23:28] And this kind of just goes back to that cutting through the clutter.
+[00:23:33] There's a really interesting statistic that says that the average adult is exposed to over 3, 000 marketing messages a day.
+[00:23:44] But because there's so much, we kind of, it's in the subconscious, We kind of filter it out.
+[00:23:49] So again, rule of 7, you have to keep reinforcing the message.
+[00:23:52] And you have to make sure your message stands out.
+[00:23:55] It has to serve their need or pique their curiosity in some way.
+[00:23:59] And I actually have a whole presentation on how to write for social media, which I talk about how do you fish, because before you start writing your content, you also can look and see what kind of content you should be writing, what people are searching for.
+[00:24:14] So you can go to, of course, our website and download that presentation.
+[00:24:20] I'm pretty excited about that 1.
+[00:24:24] So in summary, determine your purpose and your goals.
+[00:24:29] Why are you on social media?
+[00:24:31] Who are you trying to reach?
+[00:24:33] And what are you trying to reach them with?
+[00:24:36] What are you trying to accomplish?
+[00:24:38] Develop personas so you can empathetically understand your audience, understand what their drivers are.
+[00:24:45] And if you really understand their needs, that just makes you better equipped to fulfill those needs.
+[00:24:51] Choose the right platforms, channels, strategize for internal versus external communication.
+[00:24:57] Again, that's like, are you speaking to Adventist?
+[00:25:00] Are you speaking to non-Adventist?
+[00:25:02] Are you speaking to ex-Adventist?
+[00:25:03] Are you speaking to evangelicals?
+[00:25:05] Or are you speaking to the unchurched?
+[00:25:07] Who are you speaking to?
+[00:25:09] And use that integrated approach to cut through the clutter, that rule of 7.
+[00:25:15] So you want to determine your performance metrics.
+[00:25:18] And so this again, it just ties to your goals.
+[00:25:20] So if you're trying to recruit volunteers for an event that you do every year, start early with your communications.
+[00:25:27] Reinforce the message.
+[00:25:29] Utilize this rule of 7.
+[00:25:31] And then track the number of volunteers you get.
+[00:25:34] And that's a very simple baseline, it's a very simple metric you can use.
+[00:25:38] Same with registration attendance, if you're trying to increase your digital awareness and influence, it could be increasing followers or likes, it could be increasing traffic to your website.
+[00:25:49] It could be an increase in people just talking about what you're doing.
+[00:25:52] There's a lot of different ways to measure your goals, but what you measure kind of depends on what your goals are.
+[00:26:02] For, you know, and this is separate actually for then a ongoing content strategy, but if you want to promote an event, like an event or some kind of opportunity, you wanna make sure you give it enough lead time.
+[00:26:18] And I see this all the time in the church.
+[00:26:20] Because we're so overbooked, we have, especially like pastors and church staff, like there's so much going on.
+[00:26:27] And then those of us that are volunteers for our church, we have our work life, we have a personal life, and then we're trying to organize events.
+[00:26:33] Lead time is important.
+[00:26:36] So if you have an event that's in 2 months, start planting the seeds for the event 2 months, not the week before.
+[00:26:44] You will, you know, if you want to grow a garden, it's really hard to plant a seed and harvest the next week.
+[00:26:51] So you have to start sowing the seeds, you have to start creating that awareness about the event.
+[00:26:56] And it might take 4 weeks for the people to get those 7 messages, that 7 rule of 7, you know, that rule of 7 to get them to take action, to sign up, or to write in their calendar that they're going to come.
+[00:27:09] So just make sure that you have enough lead time to invite people because it makes a huge amount of difference.
+[00:27:15] In the time I've been at the North American Division, we've now taken several annual events and we've pushed back the communication schedule.
+[00:27:26] And we've seen huge improvements and results.
+[00:27:30] The conferences that I've been promoting for them have seen significant increases in registration by simply backing up when we start communicating and then communicating consistently and using multiple channels.
+[00:27:46] It makes a huge difference.
+[00:27:48] So if you're just trying to be, you know, you're trying to just improve your own friendship evangelism, the way this could work would be, you know, I can use myself as an example.
+[00:27:58] So every year I actually plan a camping rafting trip in Ohio pile for young adults in the DC metropolitan area.
+[00:28:08] I start, it's in August, I start promoting it in May.
+[00:28:13] And we get about 60 And ultimately about 60 young people come, and it's this huge event that we do, and it's a lot to manage.
+[00:28:22] But if I'm gonna get as many people as possible, I start talking about it in May.
+[00:28:28] I talk to people face to face.
+[00:28:30] I invite them via text.
+[00:28:31] I send out emails to everyone who's gone in the past and I encourage them to invite their friends.
+[00:28:36] So, you know, I utilize that word of mouth.
+[00:28:39] And, you know, I reinforce it with, you know, monthly emails or reminders to sign up and register.
+[00:28:46] And I, you know, I have my Facebook event on my personal Facebook page and I encourage people to invite others and then I post to the event to encourage people to sign up because people will want to go but they forget to do the forms that I know that they want to go and so they can get the additional information.
+[00:29:03] So I even use the rule of 7 when it comes to personal ministry opportunities.
+[00:29:08] And it's that constant reminder.
+[00:29:11] And when you do that, and when you're very strategic and intentional about doing that, you will increase how many people actually end up coming or being involved and being blessed.
+[00:29:22] And you know, year over year, I, you know, it's a lot of work to do, but I, I am blessed by putting it together because just the stories that come back from those who get to come and experience it.
+[00:29:35] And, but that's not possible unless I'm intentional.
+[00:29:40] So just, you know, for those of you doing personal ministries, this is applicable even to you.
+[00:29:47] And this means get organized.
+[00:29:50] I talked before about if you treat social media, if you treat your strategy as an afterthought, it's going to perform like an afterthought.
+[00:29:57] Develop a calendar.
+[00:29:59] You can download this calendar, actually.
+[00:30:01] I make it available to you and you can, you know, alter it for your purposes.
+[00:30:06] If you're lucky enough to have a team, you can share it online with Google Dots with your team and you can strategize together so you're not posting on top of each other.
+[00:30:15] You can schedule your post in advance so you can have that flexibility.
+[00:30:20] Because sometimes the best times to post, which is usually evening on like social media, isn't the best time for you to be on social media.
+[00:30:28] You should be with your family, but you can schedule those posts.
+[00:30:32] And you can also plan across your multiple platforms at once.
+[00:30:34] You can plan when your email communications are gonna go out or when you and the personal ministries team are gonna give out flyers, knock on doors, and you can sort of plan your social media with your traditional content together and see where the different touch points are going to be and be very strategic about it.
+[00:30:53] So like 1 week you might focus on flyers and then the next week you're going to send out the email and do a boosted post on Facebook.
+[00:31:01] And so it's just very strategic and intentional.
+[00:31:07] Now when we talk about content strategies, you want to develop your content strategy and your team to implement it.
+[00:31:14] And This is going to be developed around your goals, what your message is, and who your audience is.
+[00:31:20] So once you have those foundations of who your goals are, who you're trying to reach, why you're trying to reach them, then you develop the content.
+[00:31:31] Once you understand your audience and what they need, This is where the content comes in.
+[00:31:36] You got to know your voice, you know, but be human and authentic.
+[00:31:40] Create diversity of content.
+[00:31:42] Some people might be more interested in videos.
+[00:31:44] Others, they just want a quick devotional thought or quick reminder and share the event or whatever.
+[00:31:50] You know, promote your message and your message in different ways.
+[00:31:54] Don't keep saying the same thing over and over again.
+[00:31:57] Tell it from different perspectives.
+[00:31:59] I also for many years was a music teacher on the side.
+[00:32:03] I'm a classical musician.
+[00:32:05] And 1 of the things that my mentors taught me from a very young age is when you're teaching, learn to say things 5 different ways until your student gets it.
+[00:32:16] You have to expect, when you introduce a new concept, you have to expect to teach it to them at least 5 times, and maybe more like 7 nowadays, going back to the rule of 7.
+[00:32:29] And Every time you reinforce it and you teach it to them, you reinforce the original way you taught it, but then also reframe it and teach it in a different way and say it in a different way to see what clicks with the student.
+[00:32:44] And so Keep it interesting by telling it from different perspectives.
+[00:32:49] Be strategic, like we talked about before.
+[00:32:51] Optimize and adapt.
+[00:32:54] Pay attention.
+[00:32:55] See what your audience actually responds to, and then create more content like that, and respond to them.
+[00:33:01] And of course, actively engage.
+[00:33:03] You know, if people, you know, if you're promoting a an event that you're doing, a campout or something like that, and you post it on your Facebook page, and somebody messages you and asks for more details, and you don't respond, that's a lost opportunity.
+[00:33:18] And for those of you who are working in a church setting or a ministry setting, the good news is that a great amount of what you produce for your church ministries is content.
+[00:33:29] You have sermons every week, studies for your small groups, blog posts, messages from the pastor, videos and pictures from events.
+[00:33:37] Always look for content that you're already creating and just repackage it into your digital strategy and your overall strategy.
+[00:33:46] It can be rather inexpensive, so you're just kind of repurposing what you're using, but it can be time-consuming.
+[00:33:53] But think about determining what your valuable content is.
+[00:33:57] It should be something that helps your audience in a tangible way, either emotionally, physically, spiritually, or psychologically.
+[00:34:05] Again, you're trying to meet their needs.
+[00:34:08] You're trying to be relevant.
+[00:34:10] And I always say, can you imagine if every church on Sabbath live-streamed their sermons?
+[00:34:17] We would take over on the various social media platforms.
+[00:34:22] Combined, we would have a massive digital influence.
+[00:34:26] So I just encourage you to think about ways that you can expand your influence and leverage what you're already doing.
+[00:34:34] Learn to write for social media.
+[00:34:36] So this link here is that guide I was talking about that goes into in much more in depth into the science and the psychology and philosophy behind you know how to reach people online and how to not only fish where the people are, but also cast the kind of bait that they're looking for.
+[00:34:57] So I highly recommend that you visit the Complete guide for writing for social media and download that presentation.
+[00:35:05] But just some quick guidelines.
+[00:35:07] Get to the point and focus your message.
+[00:35:10] Try to not write a four-paragraph post.
+[00:35:15] Try to keep short, snackable content.
+[00:35:17] Remember, people are getting a lot of stuff thrown at them constantly, and we're inundated, and we have shorter attention spans.
+[00:35:24] So think snackable.
+[00:35:26] Really distill it down to what the point is, something that they can chew on.
+[00:35:31] Less is more, include a call to action.
+[00:35:34] And a call to action could be simply visit our website, read, you know, like and share with your friends.
+[00:35:40] Just ask them to do something.
+[00:35:43] Because we know statistically that if you ask them to do something they are 60% more likely to actually do something.
+[00:35:51] All you have to do is ask.
+[00:35:53] And that also includes include a link.
+[00:35:55] It drives me crazy, but I see these posts that are like, we're ready, we're launched, register today.
+[00:36:03] Okay, where?
+[00:36:06] Provide the link.
+[00:36:08] You know, make it easy for them because again, we're dealing with busy people who have a lot going on.
+[00:36:12] They don't want to have to try and search on Google to find your content.
+[00:36:17] Make it easy for them.
+[00:36:18] I almost include a link in every post I put up.
+[00:36:23] Use the language of the platform, tag relevant accounts, and of course use relevant hashtags.
+[00:36:28] And there's more information about that on our website.
+[00:36:33] Also, choose good photos.
+[00:36:36] You know, not like bad blurry photos or really dated photos.
+[00:36:40] I mean, 1 of the issues I see with the church is we use a lot of imagery that's very dated.
+[00:36:45] That it just looks old and just doesn't have that modern, fresh, relevant look.
+[00:36:51] Be sensitive to what people are actually looking for and what will appeal to them.
+[00:36:57] Keep it visual, less text is more.
+[00:36:59] We live in a highly visual society.
+[00:37:03] Images really do tell a thousand words, so really be careful with what kind of images you use.
+[00:37:11] There's, you know, you can take your own, you can use stock images, And the resource down in the footer of this slide is where we've actually compiled a list of really good stock imagery resources that are either very cheap, like a dollar an image, or free.
+[00:37:27] People respond if you invoke an emotional response or tell a story.
+[00:37:31] People are captivated by stories.
+[00:37:34] People are attracted to bright colors and group shots.
+[00:37:37] We are social by nature.
+[00:37:39] Keep a consistent look, brand, and color palette if you're sort of like a church or a ministry or something like that.
+[00:37:46] Be creative and use contrast to help your image stand out and just but also keep it simple.
+[00:37:52] You know again we live in a very cluttered noisy environment you know just clean fresh compelling images will really help attract people to your message.
+[00:38:04] Sorry, I have to take a drink.
+[00:38:09] So this brings me to what is often referred to as the 80-20 rule.
+[00:38:15] And there's another 80-20 rule, and that says that 20% of the people do 80% of the work.
+[00:38:21] I think most of us that work for the church know that that's true.
+[00:38:24] There's a lot of very hardworking people in all walks of life.
+[00:38:30] But this 80-20 rule is actually about viewing social media as a conversation.
+[00:38:37] So we're so tired of marketing.
+[00:38:41] We're so oversaturated.
+[00:38:42] When you have someone that's like, join us, join us, join us, or bye, bye, bye.
+[00:38:47] Like it's just, you know, all these like hard sells all the time.
+[00:38:51] If you really want people to be interested in what you're offering, you would not hard sell them.
+[00:38:59] So like if you have a ministry or even an event that you're working on and you're really excited about and you got together at potluck, you're not going to hard sell people on it face to face.
+[00:39:08] So remember, social media should be conversational.
+[00:39:11] It's like you're talking to a friend.
+[00:39:15] If you're talking to a friend, you're going to talk about what your goals are with your ministry and why you're excited and what your ambitions are and why you think it's important and what you have planned and why you think it matters and how God is impacting you.
+[00:39:30] You make it very human.
+[00:39:31] Well, the same is true for social media.
+[00:39:34] Just be authentic, transparent, and human.
+[00:39:37] Create that value in your content.
+[00:39:40] Tell them why it's important.
+[00:39:43] Why does it matter?
+[00:39:44] Why does it matter to you?
+[00:39:45] Make it personal, and they'll be much more invested.
+[00:39:51] Make partnerships where you can.
+[00:39:52] If you're working with other organizations or other people, ask them to also share about it and talk about it.
+[00:40:00] This will just help magnify your digital influence and the awareness of whatever it is that you're doing.
+[00:40:07] And we know that people trust referrals from a human being, a friend, someone they know, over a brand anyway.
+[00:40:15] And This is just an idea of who you can work with.
+[00:40:19] Make sure your partnerships are mutually beneficial.
+[00:40:21] So if you ask someone to share, make sure you're willing to share for them as well.
+[00:40:28] If you're more of an organization or a brand and you're doing a specific event, you can create something that I call a promotions packet.
+[00:40:36] This just makes it super easy.
+[00:40:38] Usually, social media managers, communication managers, we wear mini hats and we're stretched pretty thin.
+[00:40:44] So all this is is just a Word doc with pre-made social media posts and images that they can copy and share.
+[00:40:52] It just makes it easy for them.
+[00:40:53] So instead of them trying to write about your mission or your message, you give them the words that they can use, they can adapt it, but it just makes it easy and it helps you to control and to keep a consistent message.
+[00:41:08] Again, you can download information and example if you follow that link at the bottom.
+[00:41:17] There's also this idea of a pod.
+[00:41:20] You can create a pod and it would be my dream that every church was a pod.
+[00:41:24] You're probably asking, what's a pod?
+[00:41:27] A pod comes from the term of like a dolphin pod.
+[00:41:31] So dolphins swim in these pods of collaboration and they work collectively as a community for protection, for hunting advantages, all that kind of stuff.
+[00:41:43] So same thing on social media.
+[00:41:44] Pod is basically a group of pages and contents and people who agree to engage and share the content.
+[00:41:52] So, and how this could work with a church is that if you train your church members to visit your Facebook page once a week and engage, like, or share any of the content.
+[00:42:04] That's a free and easy way to expand your reach and your influence, but it's also a way for them to get involved in a very easy way of ministry.
+[00:42:15] So if they share a thought from the official Facebook page once a week, they might not feel that comfortable in the digital space.
+[00:42:23] But if they're sharing content in their news feeds, it's going to go to their friends.
+[00:42:27] And it's a very easy barrier to entry for those that are on social media to be involved and become a digital discipleship is just simply by sharing spiritual content.
+[00:42:41] And the way I, you know, would like to see this ultimately happen is that the churches are divided into content creators, distributors, and engagers.
+[00:42:52] And this really, I think, starts with empowering the tech savvy and the young members of your church.
+[00:42:58] Until even a few years ago, I felt like there wasn't a place for me in the church and people with my types of skill sets.
+[00:43:06] I think that's changing, but we need to do more.
+[00:43:09] Like make them feel that the church values their times and talents because we need those times and talents right now.
+[00:43:15] We need it.
+[00:43:17] And so you can form a team of content creators.
+[00:43:20] You most likely have various church members who could specialize in certain areas.
+[00:43:25] So especially young people, they can share for your Pathfinders Club and all kinds of stuff.
+[00:43:30] They can really drive that and it's a ministry training tool for them.
+[00:43:36] And it can also be a powerful personal ministry opportunity for those people who are very empathetic and they want to answer your inbox and your messages and they want to kind of facilitate conversations online.
+[00:43:48] You can determine ways to engage in what I call digital door knocking by meeting the needs of people within your community in a digital space or around a digital tool.
+[00:44:00] So this means you could create content that's specifically helpful for the people in your local community, or you can provide opportunities to help people.
+[00:44:10] I know a lot of churches do ESL training courses.
+[00:44:14] Maybe your church can also do digital tools training courses for those who just like elderly who just want to learn how to use their iPad.
+[00:44:21] That's a form of digital door-knocking that shows you care.
+[00:44:26] You can also you know post your upcoming community events on Facebook and train your members to share and invite their friends and neighbors to events automatically so you can create this culture of sharing and content engagement again so they can all be digital disciples.
+[00:44:43] And it just helps the church's mission, it helps expand the message, because literally anybody who's on social media can share your content.
+[00:44:51] They can like your content and they can share it to their news feeds and friends and you can set up like training events for your church members who are willing to do this.
+[00:45:02] And probably, you know, people are always interested in, you know, sort of, you know, looking up to people and people setting the example.
+[00:45:12] So you can be your own social media ambassador for your congregation.
+[00:45:17] We each have a network of followers, we each have an influence, and what we do with that influence matters.
+[00:45:23] So how we speak to people online matters because people know we work for the church, and so we might be the only representative of the church and by extension God that they see.
+[00:45:34] And so the way we use our digital influence matters, but we can also be like the face behind a ministry or a cause.
+[00:45:41] We can be the human aspect of it that people trust.
+[00:45:45] You know, we're not working in a silo.
+[00:45:47] Empower your team.
+[00:45:48] Show them what you're doing.
+[00:45:50] And you know, it can be very powerful.
+[00:45:52] Like I've even found this with my own personal church.
+[00:45:55] I've started sharing events and encouraging other people to share events and then they all start doing it, too.
+[00:46:01] It started out what I was just doing it and then the other church members saw and then now we have like 10 or 15 other people who share events.
+[00:46:09] And it all starts with me sharing an event and they're like, Oh, I should do that too.
+[00:46:13] And it just you're setting the example and you're creating a culture of sharing and inviting and you know just see where it goes.
+[00:46:24] 1 thing I found that Adventists really are good at sharing if you if you just kind of activate that power that we have.
+[00:46:35] Now, this is something that has become a burden on my heart.
+[00:46:39] And I have a blog article link down there that you guys can refer to, but it's this idea of member care, people care, community care.
+[00:46:47] So member doesn't necessarily mean church member.
+[00:46:50] It's just a way to meet people's needs because simply having a social media presence is not enough anymore.
+[00:46:59] Your audience expects a response when they engage with you, and often within a few hours.
+[00:47:05] Every opportunity to connect is an opportunity to advance the Kingdom of God.
+[00:47:12] So let's not waste our digital influence.
+[00:47:16] Social media provides a unique opportunity for long-term member care that can serve to enhance the relationships that you're cultivating with your members, as well as the community that your ministry serves.
+[00:47:29] It's a customer service tool.
+[00:47:32] And you can really, you know, you can create a reputation online, as a ministry, as an organization that truly cares about the people it serves.
+[00:47:42] I'm going to talk a little bit more about that.
+[00:47:44] And I've mentioned this a little bit before.
+[00:47:47] People are literally googling for God or they're looking for content related to our mission, related to our message.
+[00:47:55] They might not know it, but they are.
+[00:47:57] There are millions of Google searches every year for things like, is God real?
+[00:48:02] What happens when we die?
+[00:48:04] How do I know I'm saved?
+[00:48:05] Why is there so much suffering in the world?
+[00:48:07] And the list goes on.
+[00:48:08] And oftentimes, you know, it takes the death of a celebrity or 2, like, you know, in recent weeks, for people to even kind of wake up and realize, people are willing to pour out their hearts on Google and search for their answers.
+[00:48:24] Like we've become a very detached society.
+[00:48:27] We can't talk to our friend, but we'll talk to a stranger online because there's that sense of anonymity and people are searching for companionship online.
+[00:48:36] They're searching for understanding.
+[00:48:38] They're searching for information and it's just easier for them to speak online than it is in person.
+[00:48:45] So there is a great need for the kind of content that we can provide.
+[00:48:51] So I think it's time for us to step into that arena.
+[00:48:56] We know that at any given time between 22 and 28% of people are in crisis.
+[00:49:02] You know, This could be loss of life, depression, anxiety, job insecurity, food insecurity, illness, any multitude of things.
+[00:49:13] That amounts to 80 plus million people online.
+[00:49:19] 80 plus million people in the US and Canada.
+[00:49:21] You have to forgive me, it's like 7 in the morning where I am.
+[00:49:24] So they're searching for answers online.
+[00:49:29] You know, when it comes, we have a powerful health message.
+[00:49:33] There are millions of health questions being searched online every single day.
+[00:49:40] And we have this powerful information on longevity and health and lifestyle.
+[00:49:47] We can use digital communications to really push out that information and put good content out there for people to find.
+[00:49:55] There's just so much that we have to offer.
+[00:49:58] But unfortunately, we spend a lot of time talking to ourselves.
+[00:50:04] There are 2 areas online that people search for primary alone, and that is religion and pornography.
+[00:50:12] Both of those are really ultimately about connection.
+[00:50:15] So this again, we can fulfill these needs.
+[00:50:18] We can put good content out there to help people that are searching.
+[00:50:25] You know, not everybody is ready to come to church and not everybody is even willing to discuss their issues with someone in person.
+[00:50:32] But again, we as the church, as the church bodies, as the hands of Christ, we can be the voice that answers back.
+[00:50:44] And I just can't stress that enough.
+[00:50:47] Like there's so many, like there's so many pages where people will, I'm floored by the kind of things that people will message.
+[00:50:54] We have all these different ministries now, like Gorgeous to God, which is geared towards teen girls, that what they are willing to share online with you is shocking.
+[00:51:04] But they have no 1 else to talk to.
+[00:51:07] And I am so glad that we have this ministry because the messages that come in are heartbreaking.
+[00:51:13] And these are teen girls, they have no 1 they feel like they can talk to, they're afraid of being judged, and yet now we're serving them, we're answering them back.
+[00:51:22] We have counselors and trained people who know how to speak to them, and we're ministering to them in a very real and relevant way because it's addressing the things that they're searching for.
+[00:51:36] So the thing to keep in mind, you know, we know that, as I said before, evangelism, the best evangelism is based on relationships.
+[00:51:48] But our identity online has to go beyond how much we know and the message we want to share.
+[00:51:56] And it has to be based on how much we care if we're serious about digital evangelism.
+[00:52:01] And this is, you know, it's a brand.
+[00:52:03] And, you know, it's weird to think about what we do is like branding or marketing, but it really is what we're doing.
+[00:52:10] When we're communicating the gospel, we have a brand, we have an identity as the Adventist church.
+[00:52:17] And we have a marketing strategy, and that marketing strategy is evangelism, and that can take many different forms.
+[00:52:24] And our brand is based entirely on a person's experience.
+[00:52:29] The way we view brands is based on our experience with that brand.
+[00:52:34] And so that's why we really have to be very cognizant of how people view the Adventist brand.
+[00:52:42] We still know that, you know, word of Mouth is always gonna be the most powerful word, form of communication.
+[00:52:51] And social media is an extension of your church brand and voice online.
+[00:52:55] It is what can start that word of mouth going.
+[00:52:58] And your brand is how your church is perceived.
+[00:53:01] Strong digital brands create a connection and take a comprehensive approach to member experience.
+[00:53:09] You want to treat your members online as though you're talking to them face to face.
+[00:53:12] Again, like you're speaking to a friend and that you truly care about them.
+[00:53:17] Their online interactions with you should make them want to experience your faith and your mission in person.
+[00:53:25] And then you have to have a strategy for when they come in person.
+[00:53:28] So when they come for that onsite experience, when they walk into the doors of your church.
+[00:53:33] It should be a continuation of the positive relationship you've built with them online.
+[00:53:38] This applies also in reverse.
+[00:53:40] People come to your church, they have a great experience, they go home, they're not really sure who to talk to, they weren't sure, you know, so they send you a Facebook message, they don't get a response, you've broken that connection, you've damaged your brand with them, and so suddenly they don't think, oh, they don't really care about me.
+[00:53:59] So we have to really be mindful of all those touch points of how we're serving people.
+[00:54:04] Because how your online followers perceive your ministry influence their perception of not only the Adventist church corporately, but God.
+[00:54:12] So even if you haven't put any effort into creating or managing your brand, in the absence of your story, your audience will fill in the gaps themselves.
+[00:54:22] And your digital voice may be the only opportunity your followers have to see Christ's love demonstrated in their lives.
+[00:54:32] So, what this means is be available, respond, listen, learn, be empathetic, always frame your responses with the salvation of others in mind first.
+[00:54:47] Focus on building your relationships and of course if you're having a live event and people might be engaging with you online or there might be a customer service issue or somebody has a question, make sure you have that live event strategy so that you're connected and you can respond.
+[00:55:04] Our brand is something that we must guard 24-7, so be prepared to resolve and manage problems quickly.
+[00:55:12] We know that young people especially are more likely to express displeasure online than any other group.
+[00:55:23] So we have to have this mindset of online customer service that we can address those needs, that we can say that we hear you and do that in a timely fashion.
+[00:55:32] We created a response assessment guide for you to help with that.
+[00:55:37] But this isn't just about the negative, it's also about the positive.
+[00:55:41] We need to be prepared to respond to positive comments.
+[00:55:45] Social media is about building relationships in the community, so ignoring the positive is actually a lost opportunity to connect.
+[00:55:53] So think about it this way, if you view social media as an in-person conversation, if somebody goes up to you in church and confesses that they're struggling with depression after the loss of their husband.
+[00:56:03] Would you stare blankly at them and never respond?
+[00:56:08] No, you'd respond.
+[00:56:09] The same is true if somebody pours out their heart to you on social media.
+[00:56:13] Respond and be very mindful of how you respond.
+[00:56:17] So I understand that we have about 15 minutes left.
+[00:56:21] I can talk a little bit about boosted posts and stuff like that or we can just go to questions.
+[00:56:27] What do you guys think?
+[00:56:29] What is your preference?
+[00:56:30] Would you like to open up for questions on practical things or would you like for her to go into the topic of how to do boosted posts to kind of increase your awareness?
+[00:56:38] How many people are in a category where they're administrating a Facebook page for a church or for a ministry and would like to have that information?
+[00:56:45] We have access to get it to you if you can't do it now.
+[00:56:48] You can still get it later.
+[00:56:51] So we have 1 individual.
+[00:56:54] I will make sure we get you resources to know how to do it then afterwards.
+[00:56:58] And then maybe we can open it up for practical questions that you guys may have, and maybe any other practical information that she may have.
+[00:57:04] Yes?
+[00:57:05] Well, she hit on this just briefly 1 or 2 slides ago.
+[00:57:12] She's emphasizing a lot about responding when you're online.
+[00:57:18] I haven't opened an online account yet because I'm a little timid.
+[00:57:23] I've been watching other people's and there's a lot of response about the haters and the negative comments And it seems as I watch other people post that the excessive amount of response tends to be negative.
+[00:57:42] So how do you deal with that both yourself, I mean, okay, go to prayer, all of that.
+[00:57:49] Not speaking in bumper stickers.
+[00:57:52] How do you deal with the news?
+[00:57:54] That's a great question.
+[00:57:55] Jamie's actually made a resource for that too.
+[00:57:57] There's kind of like this filtration, it's like a wire chart, there's kind of a filtration to kind of tell you, like how do I respond to this?
+[00:58:03] Can you pull that up?
+[00:58:03] It's the response guide.
+[00:58:05] It's actually, hold on, it's right there.
+[00:58:07] I only heard part of her question.
+[00:58:08] Can you rephrase?
+[00:58:09] She said that.
+[00:58:10] But this little, this URL right here is actually like a wire chart.
+[00:58:15] Okay, this thing right here, if they go to this link, if you write this down, this is actually a web link, if you see these bit.lys, it's actually a web link.
+[00:58:22] If you find it exactly as it's written into your search bar, you can get it there.
+[00:58:28] Her question was that she hasn't opened an account yet but is thinking about it but what she is seeing is that most of people are talking about negative critical communication and knowing how to handle it and so maybe you could give us some principles on that.
+[00:58:45] Yeah, I think the big thing to remember is, I feel like negative communication falls into 2 categories.
+[00:58:52] Some is reasonable and you can address it and it should be addressed.
+[00:58:56] And then some of it is just people being nasty, they're trolls.
+[00:59:02] And this wire chart we put together is to kind of help you decide, okay, is this something I respond to or is this something I ignore, hide, or block?
+[00:59:11] Not everybody can be reasoned with online and honestly, it's not the best place to try.
+[00:59:16] This is why we shouldn't talk about politics, why we shouldn't talk about certain things online, because it strips away that nonverbal communication.
+[00:59:24] 93% of our, it's generally accepted that 93% of our communication is nonverbal.
+[00:59:30] And so when we're typing online, it automatically puts people on the defensive.
+[00:59:34] They think they're being attacked.
+[00:59:37] And but also some people just like the troll.
+[00:59:40] Like I actually have a troll and I can't unfriend him.
+[00:59:43] So I just don't talk to him because of you know, Adventist culture reasons.
+[00:59:47] He has to stay in my friend group.
+[00:59:50] But I just don't respond to him, ever.
+[00:59:54] Sometimes no response is the best response because it kind of gets people to think about what they just said.
+[01:00:00] And sometimes people just want to be a provocateur.
+[01:00:02] And so it's really good to kind of gain that discernment between someone who's a troll, someone who's a rager, you can't reason with them.
+[01:00:10] You know, if someone's commenting on your page and you're not sure, go to their Facebook page or go to their Twitter feed and see what kind of content they're generally posting.
+[01:00:18] If it's all hateful, if it's all negative, if it's all antagonistic, don't bother.
+[01:00:25] You're not going to change their mind.
+[01:00:27] I know when it comes to politics, they did, I think the marketing firm Rantic did a massive study and they found that overwhelmingly, it didn't matter whether you were independent, didn't matter whether you were conservative, didn't matter if you were liberal, and actually it was more so if you were liberal, that it is unlikely, 80% of people, 85% of people will not change their mind on a political situation based on a Facebook post or a social media post.
+[01:00:57] In fact, it almost becomes like a confirmation bias.
+[01:01:04] Like they'll repel more.
+[01:01:07] And so you're not going to change anybody's mind via social media.
+[01:01:13] What you can do is you can catch the fish who are looking.
+[01:01:17] And so when someone's a rager, when they're overtly negative, you're not going to change your mind that way if you don't try to reason with them.
+[01:01:31] And if someone's hostile to you, if they're being abusive to you, or abusive on your page and saying things that are wrong or mean or whatever, just block them.
+[01:01:41] Just block them.
+[01:01:42] Because you're not gonna change your mind, you're not gonna reason with them.
+[01:01:45] But now let's talk about the kind of negative comments you should respond to.
+[01:01:49] Sometimes it's just misinformation and you can turn a negative into a positive.
+[01:01:55] You can talk with this person and say, you know, I'm really sorry that you feel this way and I always check, click on their page and I check to make sure that they're not like a rager or something like that because some people will try and trick you and you know stuff like that.
+[01:02:09] So I'll check them out first and then I'll start to engage and I usually start with empathy and I say you know I'm really sorry this happened Can you tell me a little bit more?
+[01:02:21] Or I'm sorry you feel that way.
+[01:02:24] This is what happened.
+[01:02:26] I'm sorry you got that impression.
+[01:02:28] Try and correct them if they're wrong, but in a loving, empathetic way and trying to understand where they got this information or this impression.
+[01:02:36] If it's like a customer service issue, you know, like we found out when we were doing hope trending is 1 of the first campaigns I did a couple years ago, there was somebody who complained on social media that they were asked to leave because their baby was crying in the back of the audience during the taping and they felt dejected.
+[01:02:57] And that wasn't our policy at all.
+[01:03:00] We didn't know that happened.
+[01:03:02] The usher had asked them to leave and the usher should not have done that.
+[01:03:07] And so I was able to turn a negative into a positive because I connected with her.
+[01:03:13] I immediately apologized and I said, I am so sorry, I'm gonna reach out to the ushers or whatever and find out what's going on.
+[01:03:20] I reached out to my contact at PMC, we talked about it, they had a meeting with the ushers, we invited her back.
+[01:03:28] She came back and she wrote me a follow up message later.
+[01:03:32] She's like, thank you.
+[01:03:33] Like I was feeling like, you know, there's so many places that young mothers and stuff get the side eye whenever we show up, and it was really nice to see that my church, you know, that was not your policy for us to be kicked out, that this was just 1 person.
+[01:03:51] And so you can turn a negative into the positive.
+[01:03:55] And sometimes, and this really takes discernment, and I think it takes experience, but sometimes the people that respond negatively on spiritual messages and stuff like that, they're hurt.
+[01:04:07] And 1 of the other campaigns that we've worked on, I Believe Bible, there was a message that I remember, and the young man who runs sort of the member care aspect of I Believe Bible had been engaging with this person and the person's final response to them was, you know, I'm an atheist.
+[01:04:26] Ultimately, I don't agree.
+[01:04:28] But honestly, this is the first time I have ever felt heard by a Christian, and that my opinion was respected, and that I was valued as a human being.
+[01:04:42] And that speaks values to how we treat others online.
+[01:04:46] Like I want everybody who disagrees with us to still like us.
+[01:04:51] And so when you have those negative comments, it's, you know, it takes practice, I think it takes discernment, but it takes a huge amount of empathy.
+[01:05:03] But try and turn the negatives into a positive.
+[01:05:06] You might not change their mind, but if you can give them a good experience with someone from the church, you might plant a seed.
+[01:05:16] I hope that helps.
+[01:05:18] Yeah.
+[01:05:19] Well, there's another dimension to it, but I don't want to take up all the time.
+[01:05:23] Yeah, let me open to other questions and then we'll see.
+[01:05:26] Any other questions you guys may have on practice?
+[01:05:33] I have a question.
+[01:05:35] Nice and loud, super loud, because she's on the microphone.
+[01:05:37] Yeah, I was just wondering if you could maybe suggest what are some of the best ways to get views like on Facebook or on YouTube?
+[01:05:54] Did you catch that Jamie?
+[01:05:57] I know.
+[01:05:58] Okay, some of the best ways to get views and responses on social media for videos and posts?
+[01:06:04] Oh yeah.
+[01:06:05] So create content that's highly shareable.
+[01:06:08] For videos, 90% of videos are watched on silent.
+[01:06:13] So make sure you have closed captionings.
+[01:06:15] Facebook makes it easy to have that closed captioning.
+[01:06:20] Also with Facebook, make sure your videos are what we call natively hosted.
+[01:06:24] So you're not linking to a YouTube video.
+[01:06:27] You're actually uploading the video directly to Facebook because Facebook actively suppresses outside video platforms.
+[01:06:34] It wants you to use its platform.
+[01:06:36] So if you upload directly to Facebook, if you use live video, you're gonna automatically get more views.
+[01:06:41] But make sure you have the closed captionings for, you know, if you if you have a page, it's very easy to add those closed captions.
+[01:06:48] The other thing is, I see this all the time where people will post a video and it's just a video.
+[01:06:56] There's no teaser sentence.
+[01:06:57] I don't know what it's about.
+[01:06:59] Why should I watch it?
+[01:07:00] So make sure you, going back to that writing guide for social media, pique their interest.
+[01:07:07] You know, say what is the video is about and why I should watch.
+[01:07:10] What we mean people engage with content online because oftentimes or they share content online because they think it's going to make somebody else's life better.
+[01:07:19] It's 1 of the top 95% of people say they share content online to improve the lives of others.
+[01:07:25] So how is this video going to answer that nagging question?
+[01:07:29] How is this video going to fulfill your need?
+[01:07:31] How is this video going to make your life easier or better?
+[01:07:35] You know, basically, what are they going to get out of the video?
+[01:07:38] And that'll help also increase your views.
+[01:07:40] But again, if you download that writing guide, we actually, and we have a whole bunch of resources on our website for videos as well, but keep it short, keep it to the point, make it relevant, and you know, download the guide because it actually talks about how you can find topics that people are actually looking for.
+[01:07:57] And then for, you know, I suggest if you have a YouTube page, upload to both YouTube and your social media separately.
+[01:08:04] YouTube is great because you can add keywords and all kinds of stuff that'll make it more searchable in the Google search engines and stuff like that.
+[01:08:12] So, you'll find ways to speak the content that'll help improve people's lives, but make it clear how it's going to improve those lives.
+[01:08:23] She just answered his question by saying, make sure your Facebook is not linked to your YouTube.
+[01:08:31] Yeah, I'll answer that.
+[01:08:32] I'm actually doing that tomorrow.
+[01:08:34] But the Facebook actively suppresses videos that aren't distributed by Facebook itself.
+[01:08:41] So for instance, when you make a video on YouTube, by doing So you can get a link that you can email someone or post that will take you directly to that video.
+[01:08:50] But on Facebook, if you put a YouTube link in your post, Facebook literally hides those videos.
+[01:08:57] They make them less visible.
+[01:08:59] And so the algorithms they have for how they've set up Facebook, they suppress those because YouTube is a competitor.
+[01:09:05] So the best way to get more views is to upload the video directly to Facebook and directly to YouTube.
+[01:09:12] That's the way that they operate.
+[01:09:13] So it's unfortunate, frustrating, petty, and ridiculous, But that's just the nature of the game.
+[01:09:19] And even just by you having a Facebook page for your church, for a ministry, or whatever, Facebook actually suppresses your viewership just by having 1.
+[01:09:30] The way that you get increased views, even though you have people that follow you, there's a percentage of people that follow you that actually will see those posts that you make on a daily basis, unless you pay to play.
+[01:09:42] You pay, and that's the boosting thing that she's talking about.
+[01:09:45] You actually have to increase your awareness.
+[01:09:47] Or, this is why it's important, she mentioned, to have people who are your church members and others actively go to your page and share from your page.
+[01:09:55] And once Facebook recognizes that people are responding to this, then it makes it more visible.
+[01:10:00] And that's your backdoor way to get it.
+[01:10:03] Yeah, 1 thing and that's why you want to make your content highly shareable.
+[01:10:06] So less than 10% of your fan base will actually see your boost, your post in your newsfeeds unless you create something that's highly shareable and you also it's play to pay.
+[01:10:15] So you want to boost just a little bit to at least your own fans and that will improve your viewership and stuff because it'll get served to their newsfeeds.
+[01:10:23] And you don't have to spend a lot of money.
+[01:10:25] Like a small ministry can spend a couple hundred dollars a year and that would serve you well.
+[01:10:31] But it's, you know, Facebook ultimately has this, I think I have a slide in here.
+[01:10:39] Now maybe it's not in this presentation, but there's this idea of Facebook 0.
+[01:10:45] And the goal is that Facebook is a business and it needs to make money.
+[01:10:49] So it wants pages to pay for your digital influence, but you don't have to pay a lot.
+[01:10:56] So that's good.
+[01:10:56] So if you have a video that you really want people to watch, boost it for 5 or 10 bucks to your fans and maybe you know some people strategically local and that'll improve also improve your viewership.
+[01:11:12] So that's just kind of the nature of the beast there unfortunately.
+[01:11:16] Any other questions?
+[01:11:18] Good questions that we've had.
+[01:11:20] Maybe 1 more.
+[01:11:22] Okay she's asking what's the best time of day to post on Facebook?
+[01:11:26] The patterns.
+[01:11:26] It depends on your Facebook channel.
+[01:11:28] So there's actually, there are industry standards And so typically I think between 3 and like 6 or 7 p.m.
+[01:11:37] Is the best time to post on Facebook.
+[01:11:39] But that's them looking all across the whole industry.
+[01:11:43] I have found that Adventists don't necessarily quite fit into those categories.
+[01:11:48] So this is where it's really good to go into your pages insights tab and there's on the left hand navigation bar there's a there's a tab called post.
+[01:11:59] Click on post and it shows your visitations, your traffic, your audience by day and by week.
+[01:12:07] So you can see if you click on like Monday, it'll show you the curve of when people are visiting your page.
+[01:12:13] So if you're like, well, I wanna post every Monday something for Monday Motivational, you can go to post in your Insights tab and you can see when people are actually visiting the page.
+[01:12:23] And I have found that Adventists are online in the morning and they're looking at content, so we should put out devotional content.
+[01:12:29] And actually the top days for Adventists on social media from what I've seen and I've accessed to probably about 50 or 60 pages for Adventism is like Friday and Saturday we're online.
+[01:12:40] So it's a really good time to post content and spiritual messages and stuff like that.
+[01:12:45] But it has to be, you have to become an expert on your audience.
+[01:12:49] Like I can't sit here and say when the best time for you to post on Facebook is.
+[01:12:53] You have to look at your data.
+[01:12:54] You have to look at that tab.
+[01:12:56] Facebook makes it really easy for you to find the information.
+[01:12:59] Just go in there, look and see when your audience is online.
+[01:13:03] What I do is there tends to be this little, it tends to go like a sine curve where it goes up and then it'll go down.
+[01:13:12] What I do is before the peak, when it peaks for the day, I usually schedule post about 2 hours before the peak because then you get the whole upswing and then the higher downswing.
+[01:13:23] So that's usually when I schedule.
+[01:13:27] Cool.
+[01:13:28] Great question.
+[01:13:32] Well, in a summation question, has this been helpful?
+[01:13:34] Just to kind of give some practical back-end information on how these things work.
+[01:13:38] It's more complicated than maybe people would think.
+[01:13:42] And the best way you learn is by getting dirty and trying.
+[01:13:45] And the people who succeed, it's just like entrepreneurship.
+[01:13:48] You succeed by failing and you learn from your lessons and you adjust accordingly.
+[01:13:53] So find out what people are actually responding to and do what they're looking for.
+[01:13:57] That's kind of the way you really have to work.
+[01:14:00] But there are best practices, there are lessons that we can piece together, and that's kind of what Jamie has been doing, is assembling as much information as possible from within our faith and from society in general to kind of give us a head start so that you don't have to start from scratch.
+[01:14:14] And the website they have, sdadata.org, I'm calling it up.
+[01:14:18] Yeah, is absolutely chock full of free resources for your church to use, for you to use, and it's 1 of the best resources we have in the Seventh Day Adventist Church period of digital resources.
+[01:14:32] So it would be wise to do that.
+[01:14:34] At DigiEvangelism is where you can find them on any social media handles, whether it be Facebook, Twitter, Instagram, and then the actual website again is sdadata.org.
+[01:14:45] It's in the bottom of this slide, if they can see it.
+[01:14:48] On the bottom right, so the handle there is at Digi Evangelism.
+[01:14:51] That's what their Facebook page would be, or Twitter, Instagram, and then the actual website there.
+[01:14:58] Jamie, thank you so much for being willing to donate some of your Canadian mourning to us.
+[01:15:04] And yes, it's really good for me to hear this again to be reminded of some of these.
+[01:15:09] And I'm glad that the church was smart enough to hire you.
+[01:15:14] So if there are- Me too, and actually D as a side note, you should download the writing guide for social media.
+[01:15:20] I think you would find it fascinating.
+[01:15:21] It's a mix of psychology and, you know, science, but it's also a little bit of art and philosophy.
+[01:15:29] It's basically how I write for social media.
+[01:15:32] And it's been in my brain because I'm always reading psychology books and you know just studying how humans behave and It's just it just breaks it down for audiences and stuff I think you would actually find it really interesting because it's also it takes advantage a lot of crowd mentality.
+[01:15:48] And then 1 thing I would say too is like you know if you you can email me you can message me directly on Facebook I'm pretty responsive I do you know guard the edges of my day I don't check at night evening or like the weekends but during the work week I will respond very quickly.
+[01:16:04] I treat it like email, so if you have questions, check out the website, if there's some, there should be something there that will help you.
+[01:16:11] If you're not sure, shoot me a message and I'll tell, and ask your question and I'll refer you to certain links or I'll create a resource if it's needed.
+[01:16:19] But ultimately, a lot of what I do, everything I do, you can Google and you can learn.
+[01:16:24] But what I'm doing is I'm kind of curating the most relevant content for the church and I'm translating it because what I figured out very early is, I can't say marketing, I have to exchange the word marketing for evangelism or awareness.
+[01:16:37] And so I'm taking a lot of this knowledge that I learned outside the church, and I'm just translating it for my audience, which is you.
+[01:16:46] I'm speaking the language that makes sense for you.
+[01:16:50] Cool.
+[01:16:51] Well, thank you for your time, Jamie.
+[01:16:54] And we'll close in prayer and then we'll let you resume your morning.
+[01:16:59] Father in heaven, just thank you again for this privilege to be able to worship you to gather some tools today and some strategies and some philosophies that will better enable us to take the publishing work forward in this new area so just bless each person who's here and each person who will listen to it later to have practical tools they will need to be better mission-minded, digitally present members in the Seventh-day Adventist Church.
+[01:17:25] Bless Jamie and her responsibilities for the rest of this day, and bless us, Lord, with our responsibilities here.
+[01:17:30] We ask this now in Jesus name, Amen.
+[01:17:45] About Audioverse, or if you

@@ -1,0 +1,557 @@
+[00:00:08] You are about to enjoy a presentation recorded at the 2022 Michigan Conference Camp Meeting held at Cedar Lake, Michigan.
+[00:00:15] We pray that the Lord will bless you as you listen.
+[00:00:18] Heavenly Father, I thank you so much for this absolutely beautiful day.
+[00:00:23] I thank you for the opportunity you give us to be here together, to enjoy fellowship and rest and inspiration here at camp meeting.
+[00:00:33] But Lord, we also want to be equipped for service.
+[00:00:35] We want to have the tools, the mindset, the courage to go forward as you direct.
+[00:00:40] Please, Lord, bless our conversation in this time.
+[00:00:44] Help the technology to be cooperative.
+[00:00:47] Help the Holy Spirit to intervene and overtake whatever we lack, and most importantly Lord we want to do good service for you so we can finish this work and hasten the coming of Jesus.
+[00:00:58] We pray it all in Jesus name.
+[00:01:00] Amen.
+[00:01:02] Alright, now I don't know, let me just, how many of you have tried to log on to BibleStudyOffer.com in the last, I don't know, 3 or 4 days?
+[00:01:11] Has anyone here done that?
+[00:01:13] I'm not shaming you if you haven't, but...
+[00:01:16] Okay, so how was that interaction?
+[00:01:19] I'm sorry, I went to the website and it didn't work.
+[00:01:21] Exactly, you went to the website and it didn't work.
+[00:01:25] Okay, now we've never had this happen in the history of BibleStudyOffer.com until the literal days we're doing a seminar on BibleStudyOffer.com at camp meeting and I'm like, all right let's go to BSO, BibleStudyOffer.com, click and now let me tell you the backstory of why that is, okay?
+[00:01:42] Right now, I mean literally right now, we are transitioning from the old BibleStudyOffer.com, which is not just a new logo, which by the way, don't you like the new logo?
+[00:01:54] The branding looks so nice.
+[00:01:56] Tell Brother Cook that we appreciate him.
+[00:01:59] There's a group called Types and Symbols that we've hired out, and they do fantastic work.
+[00:02:04] There's other projects you've probably seen and don't even know it's them doing it across the Adventist branding ecosphere, and they're doing a great work, and we appreciate what they've done with the look, the aesthetic of the fonts and logo and all that kind of stuff.
+[00:02:17] So it's a good job.
+[00:02:18] And I can't tell you how many people have come up, like, oh, I like that so much.
+[00:02:22] It's so clean, it's so simple, it's so engaging.
+[00:02:25] Praise the Lord, that's what we're going for.
+[00:02:26] So, yeah, so right now, we're transit, the bigger part of the, you've seen those pictures of like say a plant and you just see this much but underneath it's all the roots that go down or like an iceberg that's got the tip and most of its underground right most of Bible study offer comm it's being worked on right now is not the visual that you can see.
+[00:02:50] It's not the paper products and the t-shirts and the apparel and the gear.
+[00:02:54] All of that is great and I'm jazzed about it.
+[00:02:57] But there's this whole labyrinth of technology underneath it that I know I've got techier people in the room than I do and I'm gonna just slaughter all the terms.
+[00:03:07] I am NOT your tech support guy, okay?
+[00:03:10] But I live in this world now so I gotta mediate somehow, okay?
+[00:03:16] When BibleStudyOffer.com was originally built, it was put together, it was launched in 2016, so it was built around 2015, on a platform called Drupal 7.
+[00:03:29] Is there anyone who's ever heard the word Drupal before?
+[00:03:33] All right, you know Drupal.
+[00:03:35] Drupal 7 is, it's like a car but it's a Model T now compared to a Tesla, right?
+[00:03:42] It, and you think like, man, 6 years ago, that's not long.
+[00:03:46] 6 years in technology is decades, okay?
+[00:03:49] It's just, so it was, it was, get a little long in the tooth and it was having some, you know, support issues and so we needed not only to rebrand Bible Study Offer, we wanted to change some of the functionality of the internal workings itself, okay, and we wanted to upgrade those and improve them.
+[00:04:05] But to start with, what we had to do, to be clear, what we had to do, I had to find some people who knew what to do, all right?
+[00:04:14] And Let me tell you, if you want to make money right now, in the Seventh-day Adventist Church, you want to have job security, go into like web development and design and coding and all that kind of stuff.
+[00:04:24] There is a world of work available for you right now.
+[00:04:28] And well, I digress.
+[00:04:30] It took a long time to hunt down the right team, but just like for the branding, we got types and symbols and contracted with them and they did a great job.
+[00:04:37] We found another firm called Research and Design who does this.
+[00:04:41] Now they're not exclusively Seventh Avenus, but they're very Seventh Avenus friendly.
+[00:04:45] They're Seventh Avenus on staff and they've worked on other Seventh Avenus projects for like the North American Vision, the General Conference, I believe, other, you know, Review and Herald, these kind of things.
+[00:04:53] So we said we want to do this thing well, we need the people who know what they're doing and not us just duct taping stuff together all the time.
+[00:05:00] So all of that process has been going, but 1 of the things we had to do before we could start, all right, fix this, fix this, fix this, was to transition everything that was existing from Drupal 7 up to Drupal 9.
+[00:05:14] Okay, Now, I don't know how you do that, but apparently it's not as easy as just copy and paste, right?
+[00:05:21] You have to like, there's new functionality, different ways you go about doing things.
+[00:05:25] So, anyway, a lot of that work has been going on.
+[00:05:29] So when people say, hey, when's the new Bible study offer gonna be?
+[00:05:31] It's like, I don't even know how to answer that question right now.
+[00:05:34] It's all in transition.
+[00:05:35] Now, 1 of the things you've experienced if you tried to log on this week and saw that the site, biblesubbyoffer.com was down, was because in that transition, as I understand it, some pieces and parts got moved over and disconnected somehow and it didn't work seamlessly.
+[00:05:53] So we're currently right in this very moment trying to make sure that that resolves.
+[00:05:58] Now, all of it is gonna be nice and smooth by our launch date on July 23, that Sabbath, right?
+[00:06:03] That's the first Sabbath that's going to be live.
+[00:06:05] And it'll all be worked out because it's all going to be on 1 network, it's all going to be nice.
+[00:06:09] But right now we're straddling the fence between the old and the new and we're having some of those things fall through the cracks a little bit.
+[00:06:15] So it's not that all is lost or anything like that.
+[00:06:18] It's just in the process of being rebuilt and reformatted.
+[00:06:21] So let's take a look at a couple of things.
+[00:06:24] First of all, on the left is a screenshot.
+[00:06:28] I wanted to at least get a screenshot in case our internet connection didn't see it.
+[00:06:31] You can see what the old and new looks like.
+[00:06:34] The current BSO website you're probably familiar with looks just like this, and the new BSO website's going to look like this.
+[00:06:41] Okay?
+[00:06:42] So we're very excited about the look and feel of it.
+[00:06:47] What we're going to do here, I'm going to show you a chart that I'm going to hope will make sense.
+[00:06:54] Right now, when someone goes to BibleStudyOffer.com, they are, ooh, thank you Pastor Bob.
+[00:07:04] Yeah, I should have done this week.
+[00:07:06] You get some candles and some soft music, a fireplace going, like have a living room kind of vibe in here.
+[00:07:11] Kind of, that's good.
+[00:07:12] Get that institutional stuff away.
+[00:07:14] All right.
+[00:07:15] When someone goes to BibleStudyOffer.com, they are completely disconnected from the Seventh-day Adventist Church, from any ministry, they're just a complete stranger.
+[00:07:26] They run into BibleStudyOffer.com and they're faced with 2 simple choices.
+[00:07:31] Would you like to study either Landmarks of Prophecy or It is Written?
+[00:07:38] And you click on 1 of those 2 and then we'll walk through that process.
+[00:07:42] That's the most basic interaction you can have with BibleStudyOffer.com.
+[00:07:46] It's just the man off the street.
+[00:07:47] They're not behind the scenes, they're not a coordinator, they're not a study leader, they're not a supervisor, they don't have, they're just interacting at that point-blank on the very tip of the spear, okay?
+[00:07:56] That is a registrant.
+[00:07:58] Now when we go to this next slide, I don't know if you can see this clearly, but this is kind of the layout of the layers of people, of leadership, the leadership roles in BibleStudyOffer.com.
+[00:08:11] The most basic being the registrant themselves.
+[00:08:18] They stepped into the BibleStudyOffer.com ecosystem and they're looking around and they're just looking at the front end of the website.
+[00:08:25] That's all they can see.
+[00:08:27] Does someone who's a complete stranger to BibleStudyOffer.com have a login to get in behind the scenes?
+[00:08:33] No.
+[00:08:34] So between this role right here, the registrant, this imaginary line here is the front end of BibleStudyOffer.com.
+[00:08:44] They run into that, Okay?
+[00:08:46] Now, the next person up used to be the coordinator.
+[00:08:55] So whenever this person would register, say, I'd like a Bible study please, that would go to the coordinator and then the coordinator would get a study leader out, but the study leaders didn't have their own accounts.
+[00:09:10] So they didn't have any way to interact with the website except through the coordinator logging in for them.
+[00:09:16] See what I'm saying?
+[00:09:17] So that was 1 of the technical issues that we wanted to resolve this time is like what if we could put the registration will still go to the coordinator and they will deploy a study leader but the study leader then has a direct connection to the BSO website and the registrant.
+[00:09:36] So the connective tissue is tighter between the registrant and BibleStudyOffer.com.
+[00:09:43] Now we're going to talk about why that's important in just a minute, but basically we have the registrant, the least interactive because they only deal with the front end, then you have the study leader who's going to interact directly with them and communicate with the coordinator.
+[00:09:57] Now in the new BibleStudyOffer.com, the study leader does not have access to all the Bible study interests in your local church.
+[00:10:05] They only have access to their corner of the shop.
+[00:10:09] Okay, so when the coordinator of your local church assigns a registrant to a Bible study leader, that's what the Bible study leader can see.
+[00:10:19] So when they log in, they're gonna be able to, of course, see the regular front end of Bible study offer, but then they log into it to get behind the curtain, if you will, they don't see, they can't order merchandise, they can't make any adjustments and edits, they can't move people around, they don't have that administrative ability, but what they do have is the connection to the study individuals, the registrants, the interests who've been assigned to them.
+[00:10:49] So an individual study leader will not have a very complicated experience with BibleStudyOffer.com, even on the back end.
+[00:10:56] All they're going to have is the front end, just like everybody else in the world, and when they log in, they'll have a list of, here are my students, here are my study interests, and I'm gonna follow up with them.
+[00:11:08] Now you combine that individual connection with that mobile friendly interface and then you can be on your smartphone connected to the back end of Bible study offer following up your Bible study interest and right there in your car or on the on the walk out to your car you could just log click click and so yep we just did lesson 3 click and just submit just like that yes sir it's not an app it's a very mobile friendly web browser.
+[00:11:40] Okay, so I don't know anything about app world but I'm sure I'll lose all of my hair when it comes to transitioning to app if that ever happens, but for the time being for 99% of the people it will function as though it's an app.
+[00:11:52] So what I would recommend you do if you're a study leader is just save that little login link on your home screen on your phone So it looks like and it functions like an app.
+[00:12:04] You just click a 1 button, whoop, it pops up and you can see, all right, here are my 4 people who've been assigned to me.
+[00:12:09] I just met with Brother John and click, there we go.
+[00:12:13] So Behind the veil, if you will, behind the scenes, the next most limited restricted access is the study leader who only has access to their study interests.
+[00:12:26] Are we all on the same page there?
+[00:12:28] Okay, so hopefully we can have a whole sea of study leaders who aren't gonna be accidentally editing things and moving things and deleting or anything like that.
+[00:12:38] They don't have administrative access except for the assigned study interest for them.
+[00:12:43] In fact, you could have your church coordinator might have 25 different interests, and 5 to this study leader, 5 to this 1, and they're doled out among them.
+[00:12:53] The coordinator, however, can see all of them.
+[00:12:57] Does that make sense?
+[00:12:59] Okay.
+[00:13:00] Yes, ma'am.
+[00:13:03] Yes, absolutely, And in fact, I'm gonna hazard a guess that in most churches, the coordinator is gonna be right in the muck with the study leaders, right?
+[00:13:13] In fact, we talked yesterday at what's the least amount of people you can have to have an effective bible school and you I mean I guess in a technical level you could do it all by yourself but you probably at least 1 1 other person to help me out but it most churches are probably gonna have a very small core group of people who are at least starting this Now the goal is to have people, especially a coordinator who understands what they're doing, and you can help recruit other people to be study leaders and say, look, it's not intimidating, it's not overwhelming, it's incredibly simple, we just need frontline workers, okay?
+[00:13:43] And then see what you would ideally wanna see is 1 coordinator and a study leader.
+[00:13:48] Hey, we've got another study leader and another study leader.
+[00:13:51] And so your whole church, wouldn't it be wonderful if the active members of the church were all eager and willing and able to follow up on a Bible study interest.
+[00:14:03] So the whole church becomes a Bible school.
+[00:14:09] We've got representatives in your area ready to help you out, you know, and we can say that forthrightly, honestly, it'd be great.
+[00:14:17] So anyway, the registrant sees nothing on the back end.
+[00:14:20] The study leader only sees their portion of the assigned interests given up by the coordinator.
+[00:14:27] The coordinator oversees everything in the local church.
+[00:14:32] So they are responsible to receive the interests and dole them out to the study leaders.
+[00:14:38] Hang on just a second.
+[00:14:39] They are also responsible to order materials and they can do administrative things like if someone was incorrectly assigned to their local church and it needs to be moved to another 1 they can actually do some of the editing and shifting around okay now let me tell you and it's gonna get better as we go along but 1 of the coolest features about the new Bible study offer comm is a little tab that says Masquerade As.
+[00:15:08] I know.
+[00:15:10] It's okay.
+[00:15:12] I know you don't understand.
+[00:15:13] I'm learning it too.
+[00:15:15] But as I've seen it demoed now, it's 1 of the coolest features in the world.
+[00:15:21] And that is that as we go up the chain of responsibility and expanded access, the person above, If the someone below them is having a trouble, like they have a study leader that says, I don't know how to put a note in.
+[00:15:37] I don't know how to click.
+[00:15:39] There's something I don't know.
+[00:15:41] Well, instead of the coordinator having to say, what do you see on your screen?
+[00:15:44] Tell me this.
+[00:15:46] They can sit there and just say, well, let me just be you for just a second.
+[00:15:49] They can masquerade as that person and then function as that person in their place.
+[00:15:56] And as you go up, conferences, all the way up to the leadership vibes, we can get into anything along the line.
+[00:16:03] So when someone calls, I need help with this thing, how do, well let me just help you out and I can be you while I'm on the phone with you.
+[00:16:10] I can masquerade as that individual and edit on their behalf.
+[00:16:16] It's pretty slick.
+[00:16:17] I'm pretty excited about that.
+[00:16:19] Everything that's in your sphere, you have editing capability.
+[00:16:22] So it's like, I wanna, oh, I clicked it.
+[00:16:23] Oh, I clicked the wrong thing.
+[00:16:24] Just undo it and fix it.
+[00:16:25] So anything, you are responsible for your corner of the shop but you can't accidentally, you know, order $500 worth of stuff.
+[00:16:33] Like, oh, that mistake, we let the coordinator make.
+[00:16:39] All right, does that make sense though?
+[00:16:41] All right, 1 of the hiccups that we're having on this day at this moment is now, by the way, if you go right now to BibleStudyOffer.com, it's back up and running as of last evening, okay?
+[00:16:53] But 1 of the things that hasn't repopulated is the Bible study interest.
+[00:16:57] So now we're getting texts and phone calls like, oh, my Bible studies are gone.
+[00:17:01] It's like, they're not gone, they're just not visible, we're just having to connect the tissue on the back end right now.
+[00:17:06] All that data exists and it will be imported and populated in the new BSO, so it's not going to be wiping the slate clean and finding new interests, just to be clear about that.
+[00:17:17] Now 1 of the things I do want to be clear about and we haven't gotten to this yet but since we jumped the gun here, the every local church that's currently using BibleStudyOffer.com will need to re-register to continue being part of the BibleStudyOffer.com network.
+[00:17:34] There's been enough behind the scenes changes and whatnot that we need everyone to basically log in.
+[00:17:40] I'd like to join Bible Study.
+[00:17:42] Well, I've already been here for 5 years.
+[00:17:43] Well, yes, but we're on a new platform now and it's going to need to be reactivated, re-upped, which is a technical thing we need to do, but also it's a helpful tool to remind people they're going to be acting, you're basically going to get an email that says, welcome to BibleStudyOffer.com.
+[00:18:01] Here's what it means to be part of the Bible study offer.com ministry and remind people of the expectations and the processes, basically a refresh for everybody.
+[00:18:11] But all your old data will be there, we just need to start new when the relaunch happens.
+[00:18:16] So for most everyone in here, these are the 2 areas that are the most vital in the local church.
+[00:18:24] The highest level of administrative leadership at the local church is the BSO coordinator, okay?
+[00:18:30] And then you have a sea of study leaders, and those are the 2 positions.
+[00:18:33] Now what I want to share with you, I'll go up this chain more and show you how it works, okay?
+[00:18:38] But, conference manager, because right now, believe it or not, BibleStudyOffer.com has a presence in I think 26 different conferences, which is great, but then we need someone who's gonna oversee the conferences, because now we have like, A, coordinators for a single church, but what if there's multiple churches?
+[00:18:58] Or in the Michigan conference, there's 180-something churches.
+[00:19:02] Well, then we need a conference-level manager who can be the helper to all the coordinators.
+[00:19:09] Does that make sense?
+[00:19:10] So where do the coordinators go for help?
+[00:19:13] Well if we have 1 coordinator for every church and just in Michigan we have a hundred and 80 churches.
+[00:19:18] And then you have 20 other conferences that might have even say a dozen in each 1.
+[00:19:23] Well now we're in the hundreds of local sites and it would be bad if every time a coordinator had a hiccup marker I got a text message.
+[00:19:33] It's just too much.
+[00:19:34] So we need to do the Jethro model, have captains over tens and fifties and hundreds, you know, that kind of thing.
+[00:19:39] And that's where this model comes in.
+[00:19:41] So the conference manager will oversee all the churches assigned to them in their conference.
+[00:19:45] That means they're the administrator of the coordinators in their conference.
+[00:19:50] Does that make sense?
+[00:19:52] Okay.
+[00:19:53] But because we have multiple conferences, we have the supervisor role, which is going to end up being Pastor Howard, myself, and Stephanie Howard for the time being, and Jim Howard.
+[00:20:04] Basically, you know, throw a rocket at Howard and you're going to hit 1.
+[00:20:09] But that's where we are right now.
+[00:20:12] But there is a level even higher than us, and they've labeled it super administrator.
+[00:20:19] Dun dun dun.
+[00:20:21] But they're the people who are the developers who actually can go in the back end and actually meddle with like the tectonic plates that this thing is built on.
+[00:20:31] I don't want access to that.
+[00:20:34] I don't want to accidentally destroy this.
+[00:20:36] I want people who know what they're doing and a very few of those who have access to this level, okay?
+[00:20:42] But basically the Russian doll of BibleStudyOffer.com is seen in this flow chart from the registrant who just sees the front end, the study leader who only sees their assigned interests, the coordinator who oversees those leaders and probably does their own study leading themselves, right, for that church and they order materials and they do all the administrative functions on the local church level.
+[00:21:05] Then you have the conference manager who has multiple churches full of coordinators and then you have Bible Study Offer itself who's overseeing all the conferences.
+[00:21:14] Even from this level, which is where I'm super pumped about, if there were someone in a local church, a coordinator, even a study leader said, I'm having trouble with this, I can click that, I can look at their, you know, on the screen and see them and say, let me masquerade as you real quick.
+[00:21:31] Click that 1 click and now I'm interacting with Bible Study Offer as though I am that study leader, as though I am that coordinator.
+[00:21:38] So we can fix things straight away.
+[00:21:40] When someone now registers to get Bible Studies on BibleStudyOffer.com, the very first thing we have for them is you've just registered while you're waiting for these to arrive why don't you share with another friend so encouraging hey why don't you click this and say hey you know invite someone because who wants to study alone So why don't you get your family member, a friend, a neighbor to come along with you.
+[00:22:04] And so what if we can start using the Bible Study Interest themselves to recruit other ones?
+[00:22:09] Very briefly.
+[00:22:09] Just a quick question.
+[00:22:11] What if we got a Bible study by asking someone, right?
+[00:22:14] Yeah.
+[00:22:15] Should I put them on there Because it's a Bible study, go and keep track of it.
+[00:22:20] Yeah, I would, I mean, how people, every church, before BibleStudyOffer.com existed, you were supposed to have an interest coordinator.
+[00:22:29] Right.
+[00:22:29] That's a function, In fact, are there any interest coordinators in the room today?
+[00:22:33] Okay, excellent.
+[00:22:34] Now, interest coordinator is oftentimes, they're so closely connected, and especially in a small church, will end up being the personal ministries leader.
+[00:22:42] Okay, let's just call it like it is.
+[00:22:45] But if you read through the church manual, which I implore you, I beseech you, at least read the section called the work of the board.
+[00:22:54] And it outlines, and there's another page that has the interest coordinator, but if you'll notice that the interest coordinator is supposed to give a report every month to the church board about all the new interests that are...
+[00:23:05] So let's walk through this for just a second.
+[00:23:07] Just as we walk through the flow chart, let's walk through the interest process here.
+[00:23:11] Let's say that at your local church, you do a health outreach event.
+[00:23:15] Let's say a health expo or something, okay?
+[00:23:17] And you have the different, you have the new start acronym laid out.
+[00:23:20] You have like 8 different stations for nutrition and exercise, water, you know the whole spiel.
+[00:23:25] And by the way, when people go through that, they're here for physical health.
+[00:23:28] That's why they showed up.
+[00:23:30] And it might take, you know, hey, my blood pressure is too high, my weight's a little this, I got some issues, maybe I'm not getting enough sleep.
+[00:23:38] And they realize, man, there's some changes I need to make in my life if I'm going to be physically more healthy.
+[00:23:43] Well, and they get the last 1, trust in God, they think, hey, is there another aspect of your life that could also use a little reforming?
+[00:23:52] And let's say you have 30 people attend your health ministry outreach.
+[00:23:58] And at the end of the trust in God station, there's 3 of them that say, you know what?
+[00:24:04] My spiritual health is off too.
+[00:24:08] I used to go to church, hadn't been in 20 years.
+[00:24:14] Just like I need to lose weight, I need to start...
+[00:24:16] Yeah, I'd be interested in Bible studies.
+[00:24:19] Praise the Lord.
+[00:24:20] They fill out the little card, give their information.
+[00:24:22] What happens to them?
+[00:24:23] Now, the pretend Bible study offer didn't exist.
+[00:24:26] What would you do with those interest cards 99% of people would prayerfully and carefully deliver them to the pastor.
+[00:24:35] No way.
+[00:24:36] That many?
+[00:24:37] And say, thank you so much.
+[00:24:38] We're so excited for the work you get to do, right?
+[00:24:42] Right?
+[00:24:43] Let me read to you.
+[00:24:45] And if someone can beat me to it, that's fine, but I've got the church manual right here in my notes app.
+[00:24:51] And if you look up the term interest coordinator, let's see, listen to this job description as it's written in the church manual.
+[00:25:03] Interest coordinator?
+[00:25:06] By the way, that's not interesting coordinator.
+[00:25:08] That's not their job, isn't to make things interesting.
+[00:25:12] Yeah, it says this.
+[00:25:15] Interest coordinator.
+[00:25:16] And you'll find this on page...
+[00:25:19] Let's see, what page is this?
+[00:25:22] 86, okay, page 86 of the church manual.
+[00:25:25] An interest coordinator should be elected to make sure that interests developed through the church's missionary outreach are cared for promptly.
+[00:25:33] I love that they added promptly in there.
+[00:25:35] Not just cared for generally, but promptly.
+[00:25:38] Now, notice also, what is the purpose of the church's outreach functions?
+[00:25:42] It's to gain interests.
+[00:25:45] Okay, now, this person's a member of the board and the person Ministries Council and works directly with the pastor and chairperson of that council.
+[00:25:51] Duties of this office include, and there are only 3 things, the interest coordinator.
+[00:25:56] Number 1, keeping an organized list of all interest received by the church.
+[00:26:03] Okay, so if you had a vacation Bible school, you had a health outreach, you had this, oh, we're collecting a bunch of interests, a list of them.
+[00:26:10] So that's number 1, just keeping the list.
+[00:26:14] Duty number 2, assisting the pastor and chairperson of the personal ministries council in enlisting and recruiting qualified members for follow-up service.
+[00:26:24] So not only here are our interests but we ought to connect those interests to members who will follow up with them.
+[00:26:32] That's duty number 2.
+[00:26:34] Duty number 3, presenting to the board a monthly report, which by the way, you wouldn't ever have a board meeting without a financial report.
+[00:26:45] We keep track of money to the penny.
+[00:26:48] But when it comes to people who are interested in salvation, we have to recalibrate our priorities.
+[00:26:58] Now that's not to say that money is unimportant, but it serves the greater purpose of winning souls for Christ.
+[00:27:07] Presenting to the board a monthly report on the number of interests received and followed up.
+[00:27:11] So you would say to the report, alright, last month we had these 2 outreach initiatives, we got 3 new interests, Their names are this and this and this, and the people working with them now are sister, sister, and brother, so-and-so.
+[00:27:23] Praise the Lord.
+[00:27:24] That's my report.
+[00:27:25] It takes 2 minutes.
+[00:27:27] Now, the last line.
+[00:27:31] When an interest is sufficiently developed, it should be shared with the pastor.
+[00:27:44] Imagine A pastor has a church full of members who are workers.
+[00:27:51] Right?
+[00:27:52] They're not just watchers.
+[00:27:53] They're workers.
+[00:27:55] And you have a member come up to you and say, I'd like you to meet my new friend.
+[00:28:02] And you say, oh that's great.
+[00:28:04] Is this your first time visiting the church?
+[00:28:06] No, actually I've been coming for a while now.
+[00:28:08] I've been studying with and they said it's about time I should meet you.
+[00:28:14] I'd like to get baptized.
+[00:28:18] Instead of taking all the soul winning work and expecting it to be primarily the pastor's responsibility, that is primarily the responsibility of the members of the church to work in cooperation with the pastor.
+[00:28:31] Okay?
+[00:28:32] Now, all of this was before Bible study offer even existed.
+[00:28:35] That's just part of our DNA.
+[00:28:38] Bible study offer is simply a tool to help facilitate those responsibilities we already had to start with.
+[00:28:46] Does that make sense?
+[00:28:47] So Bible study offer is simply a better shovel but we were supposed to dig a ditch for years.
+[00:28:54] It's just a more helpful tool.
+[00:28:56] So when it comes back to your question, when people keep that, an interest coordinator for example, would keep a list of interests.
+[00:29:02] A lot of churches will do it on an Excel spreadsheet.
+[00:29:06] Some might just have a handwritten note if they do it at all.
+[00:29:09] Other people might use disciple software or something like that.
+[00:29:11] All of which are totally legitimate.
+[00:29:14] You could, if you wanted to, use Bible study offer because people will say, well, this is an interest generated by Bible study offer, so it's not a real Bible study interest, Bible study offer interest.
+[00:29:23] Bible study offer isn't intended to be merely an interest generator.
+[00:29:28] It's supposed to be this tool that can help you run a Bible school.
+[00:29:33] So that, for instance, well what about a young person who made a decision at camp?
+[00:29:38] Well great, you can put them in there.
+[00:29:40] In fact, we've been partnering with Camp Asaba for the last several years because they used to, when those hundreds of decisions are made by those young people at camp?
+[00:29:49] Well, they need to go back to a local church and they used to literally have a physical little index card that they would mail in an envelope to the local church, praying that someone would pick up that card and follow up with the kid.
+[00:30:00] And they were always mailed to the pastors.
+[00:30:04] Well what if we could instantly say, hey we just finished up with teen camp and your church has 3 young people who made decisions for baptism they need to be followed up with and prepare them.
+[00:30:14] Well and it goes through the Bible Study Offer channel plus we now have Children's Studies or what, so the tools are there, the mechanism are there to help facilitate the work we've already been doing.
+[00:30:24] I cannot emphasize this enough, Bible Study Offer is not launching some new work, It's just a better tool to do the work we've been supposed to be doing all along.
+[00:30:34] That's, yeah.
+[00:30:36] So anyway, this is the flowchart of responsibility, and we are only 15 minutes away.
+[00:30:43] Now, what I wanted to show you is this clever thing.
+[00:30:45] We talked about the mobile friendliness.
+[00:30:46] This is what it will look like I'll show well let's go let's let's do this first let's hop out of here and let's see if our internet works you know you've had those preachers say pray for me as I preach let's see pray for us as our internet gets up and running.
+[00:31:03] All right.
+[00:31:04] This is the new BibleStudyOffer.com interface, okay.
+[00:31:09] So the old 1, or the current 1 I should say, looks like this.
+[00:31:13] Let's just go back here.
+[00:31:14] That's the coordinator.
+[00:31:15] This is what people would see when they log in.
+[00:31:17] Let me just kind of wheel around here.
+[00:31:20] And you're hopefully familiar with this page, right?
+[00:31:26] So they've got the 2 choices, and All they see is the logo and this, hey, you can request a free Bible studies.
+[00:31:35] The 2 options.
+[00:31:37] And if we all know that there's a menu up here, I should log out, but in fact, let me log out just to show you what it looks like.
+[00:31:47] All right, this is, and there's this little menu tab, and if you click on it, it opens up a secret menu.
+[00:31:53] There you go.
+[00:31:54] And then you can log in.
+[00:31:56] Now, there are frequently asked questions, you know, tucked away in there, But if someone had a question about this, they'd have to know to go to the menu to open up a secret thing that open.
+[00:32:07] Oh, I see.
+[00:32:08] You see what I'm saying?
+[00:32:09] It's a little bit not as overt.
+[00:32:13] So what we wanted to do is fix that up.
+[00:32:15] There's several things we wanted to fix on here.
+[00:32:17] The login is there.
+[00:32:19] And so as you go beyond the wall, if you will, to get into, by the way, what we're gonna see now is a pretend church that we use just for sampling, just to have fun, Elder Howard put it in Hawaii.
+[00:32:37] So it's the Honolulu Church or something, but this is what it looks like when you log in as your coordinator currently on BibleStudyOffer.com.
+[00:32:47] You have your Bible Study Requests tab or you can order supplies and get resources, okay?
+[00:32:52] And then inside of Bible Study Requests you have the new ones, the active 1, inactive, and baptized.
+[00:32:58] And so, You know, this is the interface.
+[00:33:03] The new BibleStudyOffer.com, let's take a look at see what are some of the differences here.
+[00:33:07] First of all, the FAQ is right there, but also as you scroll down, it's got a more dynamic and you go back to tying to branding together with the function of the website, 1 of the things I love about the logo, and I've mentioned this before, it's not just a Bible, and it's not just even an open Bible.
+[00:33:30] It's got scribbling in it, highlighting, little pencil marks.
+[00:33:33] You're gonna see that motif running all through this, right?
+[00:33:37] The idea, what does that convey?
+[00:33:41] Action, it's dynamic.
+[00:33:43] Like it's a very simple thing, but it shows what we want you to do is open your Bible and look at it and read it and study it and gain information from it, right?
+[00:33:52] So that's already in this, and so that idea, that highlighter and pencil mark concept is woven through everything in the website now, okay?
+[00:34:02] So even in the imagery used here, like, oh, it's like a highlighter thing and a hand-drawn note and it's kind of like more dynamic fonts and this kind of stuff and like there's this picture of a of a path but you've written on it, You know, this idea we're taking a journey with God.
+[00:34:19] We believe God's Word is for everyone.
+[00:34:20] We're committed to delivering all of our studies to you for free.
+[00:34:25] Notice it doesn't say mailing them or downloading them.
+[00:34:29] It just uses the word delivering them.
+[00:34:31] Okay?
+[00:34:32] So, you could either say you will receive, which is true, or we will deliver, but it doesn't say check your mailbox or it doesn't say check your inbox.
+[00:34:43] It's going to be brought to you, right?
+[00:34:45] So we're not gonna explicitly say, now be clear, we're not going to put in the mail, we're going to have somebody knock on your door.
+[00:34:51] But that is what we mean by delivering all of our studies to you for free.
+[00:34:57] By the way, you'll see that free is a big deal, because people are very used to stuff not being free these days, but we wanna demonstrate that there are no strings attached, nothing is hidden here.
+[00:35:07] Now, for instance, so when you go to the prophecy studies, notice that a little highlighter pops on, it's clear.
+[00:35:13] Prophecy studies.
+[00:35:15] Notice we talked about the 3 categories instead of 2 options.
+[00:35:19] Okay.
+[00:35:20] Now the reason we have 3 is because we have the children studies and the reason we move to categories instead of specific study series is because there are some churches who don't want to use the It is Written or the Amazing Facts study guides.
+[00:35:33] They love whatever these other ones are.
+[00:35:36] But at the currently, the Bible study offer doesn't allow you to use anything except for those 2 because that's what we promised.
+[00:35:43] Well now we've tweaked it so that you're gonna get a series of studies that's focused on prophecy.
+[00:35:50] Well, that could be the Landmarks of Prophecy.
+[00:35:53] It could be some other prophecy series that you know and love and are familiar with.
+[00:35:57] Great, put it to use.
+[00:35:59] So when you click on this 1, it says here, by the way, our prophecy series combines Bible study guides with companion videos.
+[00:36:06] Notice we've dropped the specific DVD nomenclature.
+[00:36:11] It's still video and DVDs currently exist and probably will continue to exist for a transitionary period of time, but the next thing we're also doing is there will be hidden pages.
+[00:36:24] No 1 will ever be able to actually see them by searching them out and clicking them, but on each study guide or the accompanying review card, there will be a QR code.
+[00:36:36] When you scan that, when the Bible study interest can scan that, it takes them automatically to a video which used to be the DVD, okay?
+[00:36:48] So the exact same video will be available, but it's not gonna go to it on YouTube.
+[00:36:53] It's not gonna be opening up the World Wide Web, so you don't accidentally run into joesihateadventist.com.
+[00:37:02] And you're not gonna be like, oh, here's all the studies you can do.
+[00:37:05] Well let me skip ahead to the mark of the beast.
+[00:37:07] Slow down.
+[00:37:09] It's going to be an interface with 1 video embedded on it.
+[00:37:12] It's just the 1 that goes with that study.
+[00:37:14] That's all you see.
+[00:37:16] And so they can have it.
+[00:37:17] You can give them that piece of paper and they're getting the video with it By getting that piece of paper, okay.
+[00:37:24] Now if they want DVDs, they're still available But the world is transitioning away from that media to streaming and downloadable and you know online interactive.
+[00:37:34] Sister Jordan.
+[00:37:37] It's coming.
+[00:37:38] It doesn't currently exist but it's part of the new thing but we're thinking the best place to put them will be on the review card that goes with the Bible study guides for a couple of reasons.
+[00:37:47] Number 1, we don't have to, you know, hey, amazing facts, could you change all of your Bible study guides to include this QR code on them?
+[00:37:56] Also, so that puts it inside of our control a little bit, but the other Ancillary benefit of that is you encourage study leaders to use the review cards.
+[00:38:06] If you want the video, it goes through the review card, right?
+[00:38:08] And so you're keeping that interactive a little bit better.
+[00:38:12] If you notice, QR codes are all over this campus now.
+[00:38:16] I think that's a really interesting thing.
+[00:38:18] QR codes aren't new.
+[00:38:20] They've been around for what, a decade now or more?
+[00:38:24] But they were cool, but when the smartphones first came out, you had to get a separate QR code reader app, so you had to open 2 different things.
+[00:38:35] But I think it was only the last couple of years that iPhones made it part of integrated into the camera function, so your camera is always looking for them.
+[00:38:43] So if you just open your camera and point it in front of any QR code.
+[00:38:47] It just, you know, said, would you like to open this way?
+[00:38:49] Click!
+[00:38:50] There you go.
+[00:38:51] So that kind of integration into the smartphone is why QR codes are coming back with a vengeance now, because it's just so ubiquitous and handy.
+[00:38:59] All right, let's keep going.
+[00:39:00] So, our prophecy series combines Bible study guides with companion videos on such subjects as last day events, the coming of Christ, the mystery of death, heaven and hell, the Antichrist, the mark of the beast, and many more prophecy related topics.
+[00:39:10] This series is ideal for more advanced users or just those who want to understand prophecy better.
+[00:39:16] Okay?
+[00:39:17] And a lot of people will say, yes, I know Jesus and I know the Bible, but I don't know much about Bible.
+[00:39:22] Okay.
+[00:39:22] This is great for you.
+[00:39:24] Okay.
+[00:39:25] Now the topical studies, that's what we're calling it is written study guides, but you know what's going to happen In both of these series, they're gonna learn about the state of the dead and the second coming, and they're gonna touch on prophecy.
+[00:39:39] This one's just literally labeled prophecy, and it has the perspective of starting from that viewpoint of prophecy, where this 1 is more generic in that sense.
+[00:39:47] So it's not like, oh, which one's the good 1?
+[00:39:50] They're both good, it's just responding what people are interested in, right?
+[00:39:54] So our topical series consists of beautifully illustrated study guides that focus on the most important topics for your life, future and salvation.
+[00:40:00] While it includes some prophecy, this series is especially helpful for beginners who have a very basic understanding of the Christian religion.
+[00:40:06] Alright, if you're just for Christianity 101, maybe this is the better thing to start with.
+[00:40:10] That's fine.
+[00:40:11] And of course, children.
+[00:40:12] Our children's studies are fun and easy for young Bible students to fill out.
+[00:40:15] Designed for ages 7 through 12, these lessons beautifully feature high, these lessons feature high quality illustrations, Bible-based questions with an answer key in each lesson.
+[00:40:24] By the way, that's the handy thing about the kids' lessons is they have the answer keys inside the lessons, and I think the adults' ones have that too, but anyway.
+[00:40:31] Yeah.
+[00:40:32] Maybe, it is written does, I'm not sure that Landmarks does, I don't remember off the top of my head, but the kids wouldn't do.
+[00:40:38] By the way, the children's studies are really great.
+[00:40:40] They're really, they are beautifully illustrated and they're simple if you have someone who's not very a great reader or maybe they're you know for instance the adult Sabbaths Quarterly publishes an easy reader version that's more simplified language, you know, simpler content.
+[00:40:56] This is a good 1.
+[00:40:57] It may be those, maybe adults with maybe a slower, you know, mental capacity or something.
+[00:41:03] Okay, there's still studies for them too.
+[00:41:05] You can work with anybody.
+[00:41:06] So hopefully we're getting everybody here.
+[00:41:08] Now the difference is when we get here, this says here, these says, this 1, when you sign up, well, let's just see what it looks like.
+[00:41:17] When you click on Prophecy Studies, oh I forgot to tell you this too, shoot.
+[00:41:23] As you scroll down, there's this promo video which is still the old 1, we haven't made a new 1 yet, keep us in prayer.
+[00:41:31] Then there's the Frequently Asked Questions, it's a much more prominent place on the website.
+[00:41:35] You don't have to click and find it.
+[00:41:37] It's just right there.
+[00:41:38] Which study should I choose?
+[00:41:40] And our topical studies are great for this and that.
+[00:41:43] What's the catch?
+[00:41:43] What's the hidden cost?
+[00:41:45] No catch.
+[00:41:46] What you see is what you get with BibleStudyOffer.com.
+[00:41:48] There are absolutely no hidden costs or catches.
+[00:41:49] We offer these materials freely because of our firm conviction that the Bible needs to be available to everyone.
+[00:41:54] If at any time you are not completely satisfied with the studies you receive, you may change to a different series or cancel altogether.
+[00:42:01] No obligation.
+[00:42:01] You're fine.
+[00:42:02] Can I request more than 1 study?
+[00:42:05] You can, but we suggest that you start with 1 and go through it, and then if you want more you go through another 1.
+[00:42:10] That you're not taking them both at the same time because your head won't be screwed on straight exactly.
+[00:42:15] You'll lose your train of thought there.
+[00:42:17] Can I get more lessons to share?
+[00:42:19] I want a whole stack of these.
+[00:42:21] Well, that'd be great, but we want everyone to sign up individually so that we, you know, obviously we can keep track of them and help them as you've been helped here.
+[00:42:30] How long does it take to get my study guides?
+[00:42:31] Let's talk about this.
+[00:42:33] In most cases, you receive your study guides, study resources in 5 to 7 days.
+[00:42:41] The current 1, if I'm not mistaken, Let's just double check.
+[00:42:47] I believe it's 2 weeks.
+[00:42:52] I'll tell you that I was 1 of the voices urging us to tighten that up.
+[00:42:57] Now, you're saying amen now in theory.
+[00:42:59] Whenever you're 8 days late and you realize you're in trouble that's gonna be another thing but the I mean especially with the recent COVID stuff like the at home delivery stuff whether it's Amazon or Grubhub or whatever your food you know exactly what I'm talking about now that there's just more you mentioned that right exactly like literally John Deere will send you a tractor yeah as long as it's and the good thing is we're doing okay on supply chain with this right now.
+[00:43:34] But do keep that in prayer too because paper is hard to come by right now.
+[00:43:37] So we're, you know, we want to keep all the suppliers and vendors in prayer too that they can have the resources when people ask for them, we can deliver them, right?
+[00:43:43] But I would hate for the bottleneck of BSO to be the people who are tasked with giving the Bible studies, just aren't going and doing it.
+[00:43:55] All right, now we're not going to shame anybody or anything like that, but just The reality is that when you look on what we can see from the conference side, the coordinator panel of our view of it, you can see here's all the new interests that have come in in the last day, week, month, or whatever.
+[00:44:11] We can see all the churches they're assigned to, and we can see their status of whether active or inactive, or haven't even been activated at all.
+[00:44:23] And it's amazing how many Bible studies come in and just, now I don't know if they're being followed up with and just it's not being reported.
+[00:44:35] I'm praying that that's the issue.
+[00:44:39] But that's why we wanted to upgrade the tracking part of this process so that it's simpler and easier and we get more accurate information downstream of those interests that come in.
+[00:44:51] Because if they're not going to, again if Amazon, we talked about this yesterday, had a beautiful website and had all the options and a nice click-click-click process and they had all the vans sitting out there but they didn't have the people actually bring your stuff to the door, Amazon would fold.
+[00:45:04] You'd be done.
+[00:45:06] The power of BibleStudyOffer.com is not in the merchandise and it's not in the website, it's in the Bible study ministry in that local church.
+[00:45:14] That's where the key is going to happen.
+[00:45:15] That's going to make or break BibleStudyOffer.com.
+[00:45:18] And so from our side of it we wanted to make sure that there was quality control or at least assessment, oversight, accountability for our local study leaders and study coordinators that if a study interest come in For the love of mercy, give them what they're asking for.
+[00:45:34] And if Amazon Prime can deliver me ramen noodles in 2 days or less, how can we not deliver the bread of life?
+[00:45:46] Come on.
+[00:45:48] So 5 to 7, that was a negotiated point.
+[00:45:51] We could have made it 6 to 8 or 4 to 5, whatever, you know what I'm saying is.
+[00:45:56] I'd love to say within the week you'll get it.
+[00:45:58] I'd love to say within the day you'll get it, but we'll start with a week, okay?
+[00:46:02] On that part about like when should they get their studies, Sister White writes, there is danger in what?
+[00:46:10] Delay.
+[00:46:11] That soul whom you might have found, that soul to whom you might have opened the Scriptures passes beyond your reach.
+[00:46:20] Have you ever gone up to someone who requested their Bible studies and by the time we get there they don't want them anymore?
+[00:46:30] That happens.
+[00:46:32] You know there's an urgency all through the Scripture about making decisions and following up on them in the moment?
+[00:46:39] Remember your Creator in the days of your youth before the silver quarters, before you don't want them anymore, right?
+[00:46:45] Choose you this day.
+[00:46:46] Why always this day?
+[00:46:47] Why now?
+[00:46:49] Because as soon as you make a decision for Christ, Satan's going to start meddling with their head, right?
+[00:46:54] And they're like, oh, I didn't want to, I forgot about that.
+[00:46:55] It was just a late night thing.
+[00:46:56] I didn't know what I was...
+[00:46:58] Strike while the iron's hot, Right?
+[00:47:01] Passes beyond your reach.
+[00:47:02] Satan has prepared some net for his feet.
+[00:47:05] By the way, Satan is a diligent soul winner.
+[00:47:10] Is he not?
+[00:47:11] He prowls around like a rodent, and he doesn't like, oh, they made a decision, I'll honor it, I'll back, please.
+[00:47:17] There's no honor.
+[00:47:21] Satan has prepared some net for his feet and tomorrow he may be working out the plans of the arch enemy of God.
+[00:47:26] Why delay 1 day?
+[00:47:29] Why not go to work at once?
+[00:47:31] Amen.
+[00:47:31] I want that to be the mindset of our Bible study leaders and our local coordinators that, hey, a new 1 has come in.
+[00:47:37] Let's get on it.
+[00:47:41] So anyway, go back to our website here.
+[00:47:43] Oh, we're already over time.
+[00:47:45] We're gonna have to pick up some of this stuff tomorrow and that's not a problem at all but because we're going to walk through what it looks like here on BibleStudyOffer.com what they're gonna go through and then by the way here's how you as a coordinator will log in.
+[00:48:02] It's way down here at the bottom.
+[00:48:04] Coordinator login.
+[00:48:06] It's hidden.
+[00:48:07] I don't want the people to be looking and say, what is login?
+[00:48:10] What does that mean?
+[00:48:10] Do I have to get a login?
+[00:48:11] How do I start?
+[00:48:12] It's not for you.
+[00:48:13] And we don't want to say, hey, it's not for you.
+[00:48:14] This is hidden.
+[00:48:16] So we just put it, yep, it's down here and coordinator log in and what you'll end up seeing is basically a dashboard similar to the other 1.
+[00:48:25] It's gonna have different colors and different kind of layouts but the same material is there.
+[00:48:28] In fact, there's gonna be more functionality and I wish it was live right now I could walk you through it in real time but it's still literally being built but it's gonna be a we're gonna have an email that comes out to all of our Bible study coordinators and pastors to re-sign up now I don't know if all of you are in here but this but because of the technical aspects moving from the Drupal 7 to Drupal 9 and some of the things there, every church that's already on the BSO platform will have to basically re-register, but that does not mean you're gonna have to start with scratch with an empty canvas.
+[00:49:02] All the materials from before, all your names, everything gonna be imported in there.
+[00:49:06] But it is a nice opportunity to remind you and your study leaders, your board, because by the way, your whole church is now part of this team.
+[00:49:17] So I do not want 1 zealous saint signing their whole church up and now you put that church and BibleStudyOffer.com's reputation on the back of a church who wasn't on board.
+[00:49:31] I'd rather you choose you this day, count the cost, and go into it with a commitment.
+[00:49:36] I'd rather have, you know, a hundred well-functioning BibleStudyOffer.com local churches than a thousand and they're completely sporadic.
+[00:49:47] See what I'm saying?
+[00:49:48] Let's do a few things well instead of all kinds of things all over the place.
+[00:49:53] Anyway, we're going to pick up a lot of this tomorrow.
+[00:49:55] We need to close the prayer day.
+[00:49:57] I also want to let you know that in the back, there are t-shirts.
+[00:49:59] If you didn't get 1, and you're going to wear 1, and you're going to win souls with it, we have sizes from extra small all the way up to 3X and I'm sure they're all still available in those.
+[00:50:10] So please make sure you pick up 1 of those for yourself.
+[00:50:12] Now, please also don't try to take 12 for your church family.
+[00:50:16] We don't have that kind of numbers right now but for those who came to the seminar we wanted to give you the front end of the advertising materials and resources.
+[00:50:23] So we're gonna be back here tomorrow 930 from Click to Christ but for right now let's pray.
+[00:50:29] Heavenly Father I want to thank you so much for the, for the responsibility and privilege you've given each 1 of us to be co-laborers with you.
+[00:50:40] Help us, Lord, to work under the direction of the Holy Spirit.
+[00:50:45] Even if there wasn't a church family or a Bible study offer or anything like that, that we want to be soul winners.
+[00:50:51] And we want to have the tools to do it well.
+[00:50:53] Lord, please be with every aspect of this, whether it's the technical side of it, the individual members, the church families that are going to be involved.
+[00:51:00] But especially those people who you're moving on their hearts even now to click on this or to want spiritual things.
+[00:51:07] Lord help us to be the missionaries you call us to be.
+[00:51:10] We pray it in Jesus name, Amen.
+[00:51:17] To listen to more of these presentations, you may visit the audio archives at misda.org slash audio 22 or search for Michigan Conference Camp Meeting wherever You You

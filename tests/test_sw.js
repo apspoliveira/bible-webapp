@@ -58,7 +58,7 @@ test('ordinary static resources still use the cache', async function () {
 
 test('YouTube loading removes an old cached catalogue before fetching', async function () {
   const source = fs.readFileSync(require.resolve('../src/js/study-library.js'), 'utf8');
-  const start = source.indexOf('  var catalogEndpoint = magazine ?');
+  const start = source.indexOf('  var catalogEndpoint = ');
   const end = source.indexOf('  }).then(function (response) {', start);
   assert.ok(start !== -1 && end !== -1);
   let stale = true;
@@ -77,7 +77,7 @@ test('YouTube loading removes an old cached catalogue before fetching', async fu
     }
   };
   const result = await vm.runInNewContext(source.slice(start, end) + '  });', {
-    magazine: false, dissertation: false, youtube: true, poetry: false,
+    sabbath: false, magazine: false, dissertation: false, literature: false, youtube: true, poetry: false,
     window: { caches }, caches, Promise,
     fetch: function (url, options) {
       assert.equal(url, 'youtube');

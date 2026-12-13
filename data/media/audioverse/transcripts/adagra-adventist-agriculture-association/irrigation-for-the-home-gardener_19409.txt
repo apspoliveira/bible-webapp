@@ -1,0 +1,352 @@
+[00:00:01] But anyway, as we're waiting to get in the building here, I had somebody come up to me and they asked, what's your opinion of using gray water for irrigation?
+[00:00:13] And my thoughts there are, do you like to use sewage and somebody else's medicines for irrigating your garden?
+[00:00:29] And he says, what do you mean?
+[00:00:32] OK, I work in Canby in an irrigation outfit.
+[00:00:36] I talk to the guys that work at the city utilities I asked them about water quality in the city of Canby.
+[00:00:45] Since the city of Canby pulls out of the Molalla River, do you detect anything in that water that comes from the sources upstream, which is the city of Molalla?
+[00:00:57] And they said, yes, we can detect prescription drugs in the water.
+[00:01:03] I says, how do you filter it out?
+[00:01:05] We don't know.
+[00:01:07] They have wells they could use, but they choose to use the river because it's easier.
+[00:01:12] City of Canby dumps theirs out, City of Wilsonville sucks it back up again.
+[00:01:17] And it goes on down the chain.
+[00:01:18] So when people think that their water's safe, it may meet state standards, but it may not be what I would consider.
+[00:01:28] In case you're not wondering, My name is Vic Schneider.
+[00:01:31] I do irrigation design work for Fisheries Supply in Canby, Oregon, mainly dealing with agriculture customers, not home gardeners.
+[00:01:41] So anyway, my background's mainly in irrigation.
+[00:01:44] I've been in the industry since about 92.
+[00:01:49] The biggest thing with home gardeners and I call even some of the community gardens are what I'd consider more home gardeners.
+[00:01:58] A lot of the people are looking at rain barrels and stuff like that.
+[00:02:05] So if they get the first slide up, we'll see that occur.
+[00:02:08] I'll just give you a little background.
+[00:02:10] A lot of people think, okay, I've got a 55-gallon rain barrel.
+[00:02:15] I'm going to irrigate my garden with it.
+[00:02:17] I said, okay, great.
+[00:02:21] So how high do you have it up off the ground?
+[00:02:24] What do you mean?
+[00:02:25] I says, well, is it sitting on the ground or is it elevated?
+[00:02:28] And The more you elevate, the more pressure you're going to have.
+[00:02:33] And so they think that they can buy an emitter or something, irrigation valves, because they want it all automatic.
+[00:02:42] And I heard somebody say, I want mine automatic.
+[00:02:45] The regular irrigation valve is designed to open at 5 psi.
+[00:02:50] And so a rain barrel at 2 feet off the ground has 1 pound of pressure, so you aren't gonna get it to open or close.
+[00:02:57] And so then you say, okay, what's the next step?
+[00:03:00] We need to look at something that has a motorized ball valve in it so that when it activates it will rotate and give you a straight path through without having to go through a diaphragm to work and the best thing there is most of your Battery operated hose end timers have a ball valve that operates.
+[00:03:20] The batteries are good for about a season.
+[00:03:24] That's when people want to start putting the emitters in that if you look for an emitter you want to look for 1 that is non-pressure compensating if you're going to be using a rain barrel.
+[00:03:37] Because that way it doesn't require the 5 psi to open and close.
+[00:03:42] And it's nice to use a take-apart emitter because that way you can take it apart and clean it because if you're collecting rainwater, whatever lands on your roof ends up in the barrel.
+[00:03:55] And try to get away from dark, or I mean white plastic pipe because light will transmit through the pipe, you'll grow algae and other things, especially from rainwater.
+[00:04:09] So the darker you can keep your rain barrel, if you can seal that rain barrel up and it's a dark rain barrel, it's gonna work very well.
+[00:04:17] But if light can get in there, algae will grow.
+[00:04:20] You will have plugged emitters.
+[00:04:21] You'll have plugged drip tape.
+[00:04:24] So the more you can work at doing that.
+[00:04:29] There's your rain barrels.
+[00:04:30] The higher you can get the rain barrel off the ground, the more pressure you're gonna have.
+[00:04:34] So roughly, it's .433 pounds per foot.
+[00:04:39] So 1 pound for 2 feet is what I usually do as a rough calculation.
+[00:04:43] So if you need any pressure at all, then we'll have some slides that show you some other things there.
+[00:04:52] What's your water source?
+[00:04:55] And depending on where you live, some people's water quality is such that they go, sprinkler irrigation, that's what I recommend.
+[00:05:04] Because if you do a small water test, you know, like say, take a water sample into somebody and say, okay, Is this water good for my house use?
+[00:05:17] And they'll do a free analysis.
+[00:05:20] A lot of your Home Depots and stuff will do that, trying to sell you a water softener, but you don't need to tell them what you're really trying to do.
+[00:05:27] But they'll give you the total dissolved solids, which tells you how much mineral's in it.
+[00:05:32] I was talking to a guy this past week, his TDS was 3, 000.
+[00:05:39] And what was happening is they had a slight spill that the water conditioning equipment dumped the back water down the well, which was all the salt brine.
+[00:05:53] And so it raised that TDS up.
+[00:05:56] So the TDS is total dissolved solids.
+[00:06:01] Bacteria we don't need to worry about too much but if your bacteria is high and you're sprinkling it on your crop chances are you may be in the news saying oh hey we have a bacterial outbreak because we didn't have good water and if you're washing your produce with something that has bacteria and the biggest thing it to look at is if you're on a well it's not usually it's bad but I know of a case where there was a home site that had an abandoned well and a guy had an RV parked there.
+[00:06:37] Guess where he was dumping his sewage?
+[00:06:40] Down the well.
+[00:06:42] No 1 knew about it.
+[00:06:43] Everybody in the area was treating with chlorine to try to get rid of the bacteria.
+[00:06:48] The place got sold.
+[00:06:50] They were hired to pump the company to come in and test pump the hole to see what it had.
+[00:06:55] And they called the home base and says, hey, I think we got a problem here.
+[00:07:01] We got toilet paper hanging up on our pump.
+[00:07:05] And so it's nice to know what your water quality is.
+[00:07:11] If you're working with wells, normally that's not the case.
+[00:07:16] If you're working with a spring, probably 98% of the spring water that people use has bacteria in it.
+[00:07:25] And so, just because you think it's good, it may be sort of good.
+[00:07:31] And I just worked with somebody that had just drilled a new well, hooked up to the new well, thought things were going good.
+[00:07:40] People weren't feeling well in the house.
+[00:07:42] They did a bacteria test.
+[00:07:43] It was high.
+[00:07:44] It says when you hooked the new well up, did you chlorinate your pipeline to kill all the bacteria from the spring that you were using?
+[00:07:52] They had not.
+[00:07:53] And so they went through the process of rechlorinating everything to get everything back to snuff.
+[00:08:00] So quality is a big difference.
+[00:08:01] Then once you figure out your water quality, if it's really bad with iron, iron plugs small emission devices.
+[00:08:08] So then it's either hand watering or sprinkler or flood or something like that is your best options, unless you want to spend a lot of money for treatment equipment to pull it out.
+[00:08:20] So flood irrigation, basically, a lot of people will plant their plants in a trench, and then by walking along with a hose, they can fill that trench with water, it soaks in, so it's sort of similar to flood irrigation.
+[00:08:34] My brother-in-law does it at his place because he lacks the water resources to irrigate with sprinkler, and the water has high iron content.
+[00:08:44] So he finds it by going every other day and filling that trench with water, it does a good job for them.
+[00:08:51] Drip is to where your water should be fairly clean.
+[00:08:58] Then how clean is your garden spot?
+[00:09:01] Do you have a lot of weeds?
+[00:09:03] If you have weeds, the less water you put on over a wide area, the better off you're gonna be because it's gonna save you time.
+[00:09:11] And sprinklers aren't as efficient.
+[00:09:13] Drip can be real efficient.
+[00:09:17] And so, how are you gonna lay out your garden?
+[00:09:22] So, a lot of people will go with raised beds because they're nice, neat, and easy.
+[00:09:28] When you start laying out an irrigation system, Try to figure out, okay, if I'm going to be rotating crops and I want a permanent system for each of the rows there, what's going to be the easiest way to do it if I'm rotating different crops?
+[00:09:46] So you say, okay, if I space the row 6 foot apart and have a 2 or 3 foot bed width, that may work the best, because that way you can rotate crops and try to do your companion planting and all that, but I'm not 1 of the...
+[00:10:04] I attempt to do it, and a lot of times it don't work.
+[00:10:07] A lot of people look at a slide like this, and they say, okay, that sounds good.
+[00:10:12] I've pulled this up on the internet.
+[00:10:14] They said, okay, Take PVC pipe, drill holes in it, 16 inch hole.
+[00:10:19] There's a problem with that.
+[00:10:23] White PVC will let algae grow because the sunlight will pass through it.
+[00:10:27] So if you take a piece of pipe and look down it with the end plugged, you will see white, or light inside of that pipe.
+[00:10:34] And so that means that light is getting through it.
+[00:10:37] If you're gonna use pipe, we usually use electrical conduit, unless you're inspected, then you have to go schedule 80 or poly tubing.
+[00:10:48] A lot of the smaller organic farmers are leaning toward polyethylene pipe, the black plastic pipe, because they say that it doesn't emit the harmful chemicals out of the pipe that PVC might.
+[00:11:07] And so there's 2 thoughts there.
+[00:11:10] I'm not a chemist, so I don't get involved.
+[00:11:13] And so anyway, Once you get your gardening setup laid up, you look at this picture and you say, what's wrong with it?
+[00:11:22] Okay, it's all white PVC.
+[00:11:23] If you look at it, there's no trees in the background, it's a sunny day.
+[00:11:28] You look at it and you say, Whoever designed that's not good.
+[00:11:33] And then with the holes drilled, you have to put leveling stakes in to keep everything level so that you attempt to get water out.
+[00:11:39] We ran into this with some new crops a couple years ago.
+[00:11:44] People were buying what they called water rings, which is nothing more than a piece of poly tubing with holes drilled in it, and no particular size.
+[00:11:53] And most of the hole sizes were 532nd, which if you have pressure, puts out about 5 to 7 gallons a minute.
+[00:12:02] And you had several of these holes on each 1, and they said we can only water the first 2 plants.
+[00:12:07] Well, yeah, because your main line's not big enough for, so you got to look at some pressure compensating or something.
+[00:12:14] This, on our website, we have some tools for people that are new to it.
+[00:12:22] Hose connection, filter, pressure regulator, connections for your poly hose and then drip tape coming off of it.
+[00:12:30] Nice thing about something like that is it's fairly inexpensive to set up.
+[00:12:35] You can buy a lot of the drip tape and 1, 000-foot rolls, which for the average gardener, it'll last maybe 5 years.
+[00:12:42] It don't go bad if you keep the shed.
+[00:12:43] Question?
+[00:12:44] How much is the website?
+[00:12:46] Fishersupply.com.
+[00:12:50] And so it's a case where we have a lot of interesting facts on there, stuff about nitrates, arsenic, bacteria, as well as how to chlorinate a well.
+[00:13:03] And depending on the chlorination method you use, a lot of times you'll have to put a little vinegar in to lower the pH Because chlorine bleach will raise the pH and don't think you can dump a whole gallon down a well because you'll taste it for a long time.
+[00:13:21] So basically, the best thing to do is you draw out your garden, figure out how far apart you want your rows, and what you're going to plant.
+[00:13:31] Do you want double line, single line, a lot depends on your crop.
+[00:13:35] You figure drip tape usually will travel 6 inches to a foot each side of it.
+[00:13:41] So if you got a 3 foot wide bed, usually 2 strings of tape down it will take care of it.
+[00:13:46] If you got a narrower bed, maybe 1 string would do the job.
+[00:13:49] Tape.
+[00:13:51] I'll pass it around.
+[00:13:53] That way you can see if you look closely.
+[00:13:56] Yeah, they come...
+[00:13:58] And the paper clip on there is for the guys that get inventive.
+[00:14:04] Okay, my garden spot is level ground.
+[00:14:06] You go out to the site, you know, on large agriculture, like I'm working on a project right now, the guy wants irrigate tape, 500-foot row, 30-foot elevation.
+[00:14:17] 30-foot elevation is about 16 PSI that it gains going down the hill.
+[00:14:22] So the tape will blow out.
+[00:14:24] So the paper clip on there is a cheater in the fact that you can clip it on the tape to shut off part of the flow to back it up, because what happens on a steep slope, all your water runs past the middle.
+[00:14:37] You get a little in the beginning, a lot at the end, nothing in the middle.
+[00:14:41] By putting the paper clips on, about every 5 foot of elevation drop, you're backing enough up that you can actually spread it, make it work without having to, a lot of the commercial farmers will cut the tape and put in a piece of smaller tubing to neck it down.
+[00:15:00] By doing a paper clip it's a lot cheaper, faster, and easier.
+[00:15:04] It's up to you.
+[00:15:05] There's so many manufacturers of tape out there.
+[00:15:08] T-Tape is a brand.
+[00:15:11] We end up using Air-Tac that's made down in Southern California because it's about half the price of T-tape.
+[00:15:20] And you know, I noticed in 1 of the flyers, there's a company that I just cringe every time I see because they compete with us in this area, and that's Robert Marvel.
+[00:15:30] And usually what happens is you pay for your tape up front, like in December, and then about in March, they'll ship it to you in truckload lots.
+[00:15:38] They'll load up a truck from the East Coast, come dropping stuff out in a certain area.
+[00:15:44] And So it's a case where it's okay, but they don't give you the technical support if you buy from a local distributor.
+[00:15:55] Drip tape, depending on water quality, will last about a season because it's only an 8 mil product, which is fairly thin.
+[00:16:04] Your soaker hoses depend on the pressure you're putting through it because if you look at most soaker hoses, porous hoses, which are like recycled rubber, They tend to harden in the sun.
+[00:16:19] Most people tend to run more pressure through them than what they should.
+[00:16:23] The other thing you start looking at is, you know, I showed you a picture of a pressure regulator.
+[00:16:29] Pressure regulators have a flow rate to them.
+[00:16:32] And so you almost have to be a mathematician to start figuring this out, because most of the small regulators are good from about .43 gallons per minute to about 8 gallons a minute.
+[00:16:46] And if you're only running 1 line in your garden chances are you're down to 0.1 gallons a minute so the pressure could start to even out and you'll be above pressure we have some Hmong people that have community gardens and You you ask him about pressure regulation.
+[00:17:07] Oh, we don't use any I said, but you're putting a lot of stress on that hose Oh, yeah, it gets big and tight and it's good and I'm thinking 1 of these days you're gonna blow something out And they seem to get by with what they're doing.
+[00:17:25] The biggest thing you gotta watch for is if you're using a rain barrel, is your temperature, if that rain barrel's black.
+[00:17:33] I've seen it.
+[00:17:34] 2 years ago, we were having an issue in a field.
+[00:17:37] The guy wanted to run tape a certain way, and we told him it wouldn't work.
+[00:17:41] He did it anyway, and then he calls up and says, my tape's blowing out.
+[00:17:45] So we checked the temperature of the water in the tank, and it was about 110 degrees.
+[00:17:50] Out in the field, we're 120 degrees where the line was blown, because all the black laying on top of the ground.
+[00:17:57] And so the problem was, he was having issues.
+[00:18:01] And then another guy, he was using tubing on top and the heat would generate during the day.
+[00:18:10] And so he found that he could only irrigate at nights because the temperature was too warm in the pipe during the day to irrigate because it would build up heat in the pipe.
+[00:18:20] So that's just tidbits of information.
+[00:18:26] So yeah, what happens is when you're using drip, you look at your Puddling And you say okay, we got a leak.
+[00:18:37] What's causing the leak?
+[00:18:39] Is it a rodent is it an insect and?
+[00:18:43] We've had nurseries that have fumigated the ground and planted their crop in the fall and in March when they go to turn it on they have leaks.
+[00:18:53] So you inspect the tape under a microscope and you see these holes drilled in the tape.
+[00:18:59] The guy said well It must be when we installed it, we tore it.
+[00:19:02] Now you look at it and you can see that it was eroded away from an insect chewing and digging on it.
+[00:19:11] And so he says, you mean to say I wasted my money on this fumigation?
+[00:19:15] I said, I didn't say that.
+[00:19:16] I says, it's just a matter, you gotta find out what's eating on it, because it could have moved in from another part of the field.
+[00:19:23] Toro is a brand that we handle.
+[00:19:26] Then you have your porous hose, where it will weep out all the way along.
+[00:19:30] The biggest thing you watch on the porous hose, if your pressure's too high, it will be shooting little streams and stuff, and that's usually a sign your pressure's too high.
+[00:19:38] And so it should be weeping like that hose shows there.
+[00:19:41] The other emitter will have a little emission hole.
+[00:19:44] Depending on the style of emitter, it's either gonna be a boat-style emitter that's bonded to 1 side with a hole, or the 1 like here, I can see the round cylindrical piece in the hose there, so I know that it's got 2 emission holes.
+[00:19:59] And so, The old school was that, the new school is the manufacturers come up with the idea if we have a boat style emitter, it's going to allow us to use that same emission device for all sizes of tubing we make.
+[00:20:16] And that's the thing you gotta watch.
+[00:20:19] In our business, people come in and say, okay, I bought some stuff at Home Depot.
+[00:20:23] What size is it?
+[00:20:24] Well, I don't know, it's the small stuff.
+[00:20:26] They're all the same.
+[00:20:28] And they're not because You start out at about 15 millimeter all the way up to 22 millimeter.
+[00:20:36] And so the fittings will interchange to a little bit of degree, but not enough to make it work.
+[00:20:45] And So anyway, when I talk about it, that says a non-PC emitter for gravity flow, even though that says PC there, ignore that.
+[00:20:53] But I like an emitter that you can take apart to clean if you need to, especially in the home garden area, because that way you can tell what's going on.
+[00:21:04] Jane happens to make that 1.
+[00:21:05] A lot of them are a little flag emitter.
+[00:21:08] It's more popular with most manufacturers.
+[00:21:11] If you see your wetted pattern, with that being tubing, those are probably 12 inch spacing.
+[00:21:17] The new trend is a lot of people are deciding to irrigate their lawns that way.
+[00:21:22] And so by putting the tubing about every foot, it's going to slowly soak in the ground and not waste a lot of water.
+[00:21:32] Drip tape.
+[00:21:32] Do they sell 1 that can't be eaten by insects?
+[00:21:36] Sort of.
+[00:21:38] And the reason I say that, it's all in mill thickness and the useful life.
+[00:21:43] 8 mil seems to be the most common in the industry for agriculture use, and the reason is it's less expensive.
+[00:21:50] You can go up to 15 mil.
+[00:21:53] That's a lot thicker.
+[00:21:56] You still have a small torturous path that could plug, so if you spend the money for that expensive tape, If you're doing SSI, which is subsoil irrigation, I may look at a tougher tape if I know it's gonna be in there a long time.
+[00:22:13] If you're burying tape or that, I'd probably look at maybe a thicker variety.
+[00:22:18] The thing you gotta remember whenever you go to drip is roots seek water.
+[00:22:25] And if roots seek water and you aren't timely on your irrigation, because I know somebody told me, well, I go on vacation now and then.
+[00:22:33] Okay, so you didn't water for that week and you turn the water back on, go on another week's vacation, same thing.
+[00:22:39] Those roots start figuring out where that water comes from.
+[00:22:41] They'll start to try to grow into the emission device.
+[00:22:45] We had a lot of nurseries last summer that were finding that the case.
+[00:22:49] Lowe's and Home Depot, the question was, where would you get Lowe's and Home Depot?
+[00:22:55] Being from the ag background, the thing I hate about Lowe's and Home Depot is you don't have the knowledge staff there that knows what they're talking about.
+[00:23:05] They sell you the product.
+[00:23:06] Most of the time it's gonna be the brown and most of the time it's gonna be a 15 or 16 millimeter diameter, which is what we call a 500 series.
+[00:23:16] Then you gotta watch your length of run.
+[00:23:20] Another good source for, you know, if you like getting technical, if you go to Toro's website, they have a calculator for figuring out length of run and also slopes.
+[00:23:34] So if you...
+[00:23:37] Sometimes when I use my AirCAD program, I say, this isn't gonna work.
+[00:23:42] And so to double check it, I'll go to the Toro's flow calculator page, and it will allow me to put in my elevation and distance of run on both mainline and lateral lines and then it's going to give me a wetted pattern and the 1 I worked on the other day they give you about 8 different colors.
+[00:24:04] And on the little square grid, there was 7 colors showing.
+[00:24:09] And part of it was at the top, because it was going downhill, was dry, and at the bottom, it was very wet.
+[00:24:16] And so it told me, okay, if I cut that in half, what will happen?
+[00:24:20] Not much, because the slope's too much.
+[00:24:23] So if I run across the slope and zone it that way, then it'll work fine.
+[00:24:29] And so that's where the calculator, and it, you know, don't matter what variety of tape, if you know the flow rate, you can choose, they got all the different flow rates for the tape, as well as tubing on there that you can choose and find out whether it will work for what you're trying to do.
+[00:24:49] Okay, the question, if you use T-tape or a tape, 5 pounds, 10 pounds, what length of run can you run?
+[00:25:00] Normally, when we design, we design for a 10 PSI regulator.
+[00:25:05] And length of run, a lot depends on if there's any elevation.
+[00:25:09] Because if you're pushing uphill, you're limited.
+[00:25:11] If you're going downhill, sometimes you can go a little further.
+[00:25:15] If you're too far downhill, then you're going to get too much pressure.
+[00:25:19] That's why the calculator may be something, if you say, okay, I got a long run, what am I going to do?
+[00:25:29] A lot Depends on what size you're starting off with, how long the run is.
+[00:25:33] Usually if I'm doing a 75 foot run, I can get by with a quarter inch barbed adapter to plug into the mainline hose like that.
+[00:25:42] It'll work just fine.
+[00:25:43] If I'm starting to push further than that, then I better go to a 400 series barb.
+[00:25:50] Basically battery operated timer, a backflow device if required so you don't suck your ground water back into your system if it happens to be higher than you want to be.
+[00:26:09] Filter, pressure regulator, hose adapter to connect to your underground.
+[00:26:17] So pretty simple setups.
+[00:26:22] Different styles of filter.
+[00:26:24] If I'm just doing a small home garden, this is a fairly cheap 1.
+[00:26:28] It's got a little filter inside, Hose thread, hose thread.
+[00:26:32] So basically if you're coming in the end, you can go out the other side.
+[00:26:35] This is a straight through Y filter.
+[00:26:38] Does the same type of stuff.
+[00:26:39] Bigger filter so you can do more area.
+[00:26:43] The bigger the filter, the better.
+[00:26:45] Just got to watch.
+[00:26:47] Basically, your anti-siphon devices, most cities require them.
+[00:26:52] Most people that are on wells probably should have them if there's a possibility that stuff might siphon backwards.
+[00:27:01] And pressure regulators, they can be either a small 1 and for homeowners the small cheap ones work just fine.
+[00:27:09] Okay so what I'm talking about most of your fittings nowadays are spin lock fittings.
+[00:27:17] Anybody know the difference of the 2 fittings here?
+[00:27:19] 1 has a valve, good.
+[00:27:21] Okay, what other thing might you notice?
+[00:27:26] That 1 says 600, this 1 says nothing.
+[00:27:30] This happens to be a tape fitting.
+[00:27:32] It's got a double barb where the 1 up here will have just a single barb.
+[00:27:36] And so the 1 at the top is designed for drip tube.
+[00:27:39] The 1 at the bottom is for tape.
+[00:27:42] Not that you'll remember that, but It's easy when people bring stuff up the counter.
+[00:27:47] They'll bring a roll of drip tube and they'll bring a bottom fitting up.
+[00:27:50] I said, what exactly are you trying to do?
+[00:27:53] And he said, well, I'm gonna lay this out.
+[00:27:54] I says, not with those fittings.
+[00:27:57] I says, because you got 2 different things and you explained the difference.
+[00:28:00] Tape being a thin fitting, if you try to shove tube on here, it'll fit on the barb, but when you go to lock the nut down, it'll push the tube back off.
+[00:28:08] On the top 1, you can slide the tape on, you lock it down, when you start it up, there's not enough compression there, it'll blow the tape back off.
+[00:28:17] And so knowing your fittings helps.
+[00:28:24] Some people say, I want to inject fertilizer.
+[00:28:28] For the home gardener, There's 2 styles I would look at.
+[00:28:34] The cheap 1 we don't sell.
+[00:28:36] It's designed to go on hose.
+[00:28:37] It's a Venturi.
+[00:28:39] It has a little hose.
+[00:28:41] You mix up a solution in a bucket.
+[00:28:43] You drop the hose in and it will siphon in.
+[00:28:45] On something like this, it's an easy flow.
+[00:28:48] You basically fill your material in there.
+[00:28:51] It colors the water.
+[00:28:53] As the fertilizer's going out, that will eventually change back clear to let you know that all of the fertilizer's out.
+[00:29:01] So in other words, if you're using Miracle-Gro, that'll turn green.
+[00:29:04] Once that Miracle-Gro is out, the tanks clear again.
+[00:29:08] And so it may be 234 irrigations before it gets cleared out, but it's a nice, useful tool.
+[00:29:15] 1 of the hose end timers we sell is this 1 here for dummies.
+[00:29:21] It's the kind I got at home.
+[00:29:23] It gives me, depending on what number I put it on, it might be 10 minutes once a day, 10 minutes twice a day.
+[00:29:34] I don't need to learn how to program it, because when I put the battery in and turn it to that notch, that's the time of day that that thing starts.
+[00:29:43] And if it's twice a day, it's going to be that time, and then 12 hours later.
+[00:29:47] Works fairly good, ball valve style, so if you're using a tank, it works good.
+[00:29:55] Your rain barrels, you can do anything you want for a rain barrel.
+[00:29:58] The biggest thing is you want to try to make sure that you keep that top sealed somehow so light don't get in.
+[00:30:07] When you think of rain barrels collecting rough water, birds tend to fly over, so you'll get some nutrients.
+[00:30:16] Okay, she says, I'm from Texas, rain barrels.
+[00:30:20] Well, Texas tends to have more rain in the summer than we do here.
+[00:30:24] But you also consume more water because it depends on the soil type you have in Texas.
+[00:30:30] It might depend on the area of Texas.
+[00:30:32] Some parts of Texas are real heavy clay, other parts are sand.
+[00:30:35] And so that's the thing of watering is you gotta learn your soil type and know how much water you really need to save and how far is it between showers.
+[00:30:48] It used to be here we would get showers at least about every 3 weeks and now we're going from May till October with no rain and so all of a sudden the idea of storing the water in a rain barrel you've got to get a large capacity unless you have a real small garden.
+[00:31:09] Okay, the question was tubing on top of the ground versus tubing slightly under the ground.
+[00:31:15] White PVC I would never use because it grows algae if I'm using tape or tube If it's on top of the ground, it's more susceptible to rabbits mice If you're in the agriculture area coyotes Squirrels anything anything that wants to play with it or chew on it to get water, they're gonna find it.
+[00:31:38] So if you bury it a little bit, it makes it a little less attractive.
+[00:31:43] Farmers that have tried using plastic mulch and running the tubing underneath on top.
+[00:31:49] I've been out there and you listen to the hissing going on, you say, okay, there's a leak in that row, there's a leak over there.
+[00:31:54] You can hear all these leaks and so you say, okay, is that the right route to go?
+[00:32:01] If you use plastic mulch, yes, it helps keep the weeds down, but you got to put up with it.
+[00:32:06] Then you got to slowly figure out where it's at, cut it open, make a splice, and fix it.
+[00:32:15] Different types of tape, are there different ones that are capable of doing different things like compensating for elevation, compensating for dirty water?
+[00:32:28] The answer to that question is sort of.
+[00:32:34] I haven't found a real true PC tape until you go to at least a 15 mil, then they get more of a pressure compensating emitter in them.
+[00:32:44] That allows you to do some hills.
+[00:32:47] It helps, but it's not gonna cure the problem because when you shut it off, if you're running downhill, that water's gotta go somewhere until the pressure gets down to where that emitter will close.
+[00:32:59] As far as dirty water, the tortuous path most all tape makes, on tape you want the emitter facing up.
+[00:33:10] That way all the dirt's on the bottom, so it takes more to get it plugged.
+[00:33:18] Trying to think, emitter styles, most all of them, even your boat style, some of them use the old bonded tut.
+[00:33:27] They have a little pre-screen that will keep bigger chunks from getting in, but some of your smaller chunks and if you have minerals will slowly get in.
+[00:33:36] The question was irrigating in the wintertime.
+[00:33:41] And that's a hard 1 because in this area we don't irrigate much in the wintertime other than maybe a high tunnel or something like that.
+[00:33:49] Frost normally will not affect tubing.
+[00:33:52] I don't know how it performs on tape because I don't know if too many people are using tape in the wintertime for irrigating.
+[00:33:58] The boat-style emitter, and I didn't get a picture of 1.
+[00:34:02] Basically, it is about an inch and a half long, about a quarter inch wide.
+[00:34:09] It has a tortuous path in it, and they bond it to the inside of a piece of tubing.
+[00:34:16] If I was a new farmer, I like the old inline emitters on drip tube that are round cylindrical because they do have a double emission path on them.
+[00:34:27] And I think they tend to hold up maybe longer than some of the others.
+[00:34:34] But the industry is going away from those because it's too costly for them to have all these totes of different sizes of emission devices.
+[00:34:43] So when they get ready to change production runs, they've got to move that toad out, move the next toad in, where if they go with the boat style emitter, they can use that same 1 for all different sizes of tubing.
+[00:34:55] How much pressure do you need?
+[00:34:56] The question was, how do you get the water from a rain barrel up enough pressure to irrigate something?
+[00:35:05] I think my wife's saying 2 days ago they had a class telling you about water temperature.
+[00:35:11] You should have warmer water to irrigate your plants with because it helps prevent some diseases.
+[00:35:18] When I was doing my first greenhouse, the guy told me that, so I had this barrel, similar to a rain barrel.
+[00:35:25] How do you irrigate with it?
+[00:35:26] I had a sump pump in there.
+[00:35:29] And so when I wanted to water, I'd flip the sump pump on, I had a hose connection, and I'd water my plants, and then I'd top the barrel off so that the next time I went to use it, the water would be warmer again.
+[00:35:43] If you got an oily sump pump, either it's oil getting into where the pump's pumping it out or you've got a bad seal in the sump pump.
+[00:35:51] Because normally the only oil in a sump pump is the dielectric oil.
+[00:35:56] And the dielectric oil should stay contained in that pump and never affect the water because it's usually an epoxy-based paint that's on it.
+[00:36:05] What you got to look at if you're going to try to use a sump pump is to make sure you have 1 that is as high ahead as possible because most sump pumps won't lift over about 20 feet.
+[00:36:15] So that gives you about 10 psi of pressure so that's going to be your limiting factor.
+[00:36:21] This media was brought to you by Audioverse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:36:30] If you would like to know more about Audioverse, or if you

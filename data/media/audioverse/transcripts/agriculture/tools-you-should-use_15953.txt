@@ -1,0 +1,813 @@
+[00:00:00] Let's move on, we're gonna be looking at a website here in just a minute.
+[00:00:04] Okay.
+[00:00:06] Again, before you build the site, here's another thing that you need to do.
+[00:00:11] You need to choose a domain name.
+[00:00:14] And that is the thing that people are gonna type in to find your website, if they wanna go straight to your website.
+[00:00:24] So an example would be like goodnewsadvocates.com, bountifulblessingsfarm.com.
+[00:00:30] Farm dot com.
+[00:00:35] Yes, so you need to choose and the choosing can be very difficult now because There are so many websites out there.
+[00:00:49] So, you need to choose and register a domain name.
+[00:00:54] And I would highly recommend that you get the .com, .org, and .net.
+[00:00:59] Don't worry about any of the others.
+[00:01:02] The I have yet to see a .info or .biz or .anything else rank well in search engine results.
+[00:01:17] In theory it could happen, but I haven't seen it personally yet.
+[00:01:23] So, get.com.org and .net and that way if you have debonair.com, guess what?
+[00:01:32] If I really don't like you and you haven't registered.org or .net, I can go register them and I can...
+[00:01:38] I didn't know that you could go to Oregon.net.
+[00:01:40] I only have .com.
+[00:01:42] See, now I can go register.org and .net and I can put all kinds of nasty stuff up and say...
+[00:01:51] You're going to find nasty stuff about the world.
+[00:01:53] Yeah, but I can do it and really make it life difficult for you.
+[00:01:58] Or a competitor for your woodworking business can take the name that you're using, if you don't control those 3 domains, they can come in and actually steal some of your business.
+[00:02:10] When you say we need to register 3 names...
+[00:02:13] 1 name.
+[00:02:15] 1 name and 3 extensions.
+[00:02:17] 3 extensions, yes.
+[00:02:18] So for example, I have davidlsharp.com and if you go look at it, all it's gonna say is content market or limited availability with a contact form on there because I just don't take clients.
+[00:02:31] But I have davidlsharp.com, davidlsharp.net, and davidlsharp.org.
+[00:02:38] But we have to pay separate for each 1.
+[00:02:41] There's a separate fee for each 1 and it's It's going to run about $10 a year for each name.
+[00:02:51] I'm from Dixburg, we have a farm, Castle Valley Farms, plural.
+[00:02:57] I have no idea what they named it.
+[00:03:06] I'd get Castle Valley Farm and lock that up too.
+[00:03:15] And now here, this brings… Well now here's, and here's the thing to be aware of, I've got 2 points, I'm glad you brought this up.
+[00:03:30] Well, you can get castlevalleyfarm.com, .net and .org.
+[00:03:35] You can redirect those so that it goes to castlevalleyfarms.com.
+[00:03:42] You can redirect any domain name to go to another 1.
+[00:03:45] That way you can say go to CastleValleyFarm.com.
+[00:03:49] You don't have to make any big changes in the way things are already, or all the things that it's printed on.
+[00:03:54] It's printed on business cards and everything else.
+[00:03:56] You don't have to go change that.
+[00:03:58] You can just redirect them and it stays in place.
+[00:04:02] This is an important thing though.
+[00:04:05] Make sure that when you choose the name, try telling it to a couple of people first.
+[00:04:10] Yeah, here's a challenge I've got.
+[00:04:14] I just told you my personal domain.
+[00:04:18] We're talking on the phone.
+[00:04:19] Hi Dave, how do I find your website?
+[00:04:22] I'm interested in hiring you to do some writing or building a website for me.
+[00:04:28] How can I see what you've done?
+[00:04:29] Okay, I've got a portfolio page on my website, davidlsharp.com.
+[00:04:33] Oh, by the way, sharp has an E on the end of it.
+[00:04:37] All right, how well does that flow?
+[00:04:39] The very first domain I ever bought was sharpideas.com.
+[00:04:44] What's your website, Dave?
+[00:04:45] Sharpideas.com, S-H-A-R-P-E hyphen, I-D-E-A-S.com.
+[00:04:50] All right, Avoid the hyphens as much as you can.
+[00:04:54] Sometimes you need them.
+[00:04:56] But for most of you, I would say avoid them.
+[00:05:00] Make sure that it's something that rolls off the tongue easily and isn't confused.
+[00:05:07] Because if now if I had castlevalleyfarm.com and I'm in Florida here and you're telling somebody, yeah, our website's castlevalleyfarms.com and you can find, you can find out more about what we're growing and see when it's ready and so on.
+[00:05:27] And they don't write it down or they don't take action right away.
+[00:05:31] And later on they're saying, oh man, that Sean guy, where was, I went with Castle Valley, CastleValleyFarm.com I think it was.
+[00:05:41] And so now they say, wait a minute, he wasn't in Florida, was he?
+[00:05:45] And they don't, you know, try to avoid anything that could be confused easily with your competitors, even if they're on the other side of the country or on the other side of the world.
+[00:06:00] And .net and .org, all of them?
+[00:06:03] All 3 of them.
+[00:06:04] And that's more for having somebody with this sort of venue to do it?
+[00:06:09] So they can't do a .org and the same name as .org?
+[00:06:14] Right.
+[00:06:14] Nobody else can do davidlsharp.com right now because I control that or .org or .net.
+[00:06:22] Now they could probably do something else and call me all kinds of names but I'm not, everybody calls me names anyway.
+[00:06:29] Yes, Somebody would look at davidlsharp.info and they're not going to take it as seriously as .com.
+[00:06:36] Now, would you, you wouldn't go so far as to say, if I have such-and-suchfarm.com or net, I'd say, oh, such-and-suchfarms.org or .net?
+[00:06:49] I don't think I would, because the default in people's mind is to go singular, I think.
+[00:06:56] I think they're more likely to go to the singular version than to the plural version.
+[00:07:01] Unless it's a word that is commonly pluralized, and I'm sure that there are some out there.
+[00:07:06] Nothing comes to mind at the moment, but I'm sure there are some.
+[00:07:25] Okay, sure.
+[00:07:28] This domain thing is 1 of, I keep saying this is 1 of the more important things, but it really is, because this is how people know you.
+[00:07:41] Look at how it's written.
+[00:07:43] I'm not going to give you examples, but write it out, look at it, does it depend on commas, I mean on apostrophes, or does it depend on capitalization?
+[00:07:56] What happens when you squish all the words together with no spaces?
+[00:08:00] Some that, there are some that, like I said, I'm not going to tell you what they are but you can use your imagination and see that if you put 3 or 4 words together you can end up with the last letter of 1 word and the first 3 or 4 letters of the next word and you've got something that you don't want associated with you at all.
+[00:08:22] Look at those.
+[00:08:24] Before you spend the money, before you commit to it, look at it.
+[00:08:27] Is there any way this can be misunderstood?
+[00:08:30] Is it going to make somebody snicker when they see it squished into like a domain?
+[00:08:35] It's really hard to read.
+[00:08:36] Is it really hard to read?
+[00:08:38] Sometimes, for example, 1 of our clients is Grants Pass School.
+[00:08:46] P-A-S-S-S-C-H.
+[00:08:49] So you've got 3 S's in a row right there.
+[00:08:52] It's a little awkward to try to tell somebody or to type it in even.
+[00:08:57] I have a friend that's a lawyer, his name is Charles, I can't think of his last name at the moment, but his listing, this isn't a website issue, but his listing is last name Charles F.
+[00:09:08] A-T-T-Y for attorney.
+[00:09:12] You have to watch those kinds of things And you don't even think about it until you see it happen to somebody else and then you snicker and move on.
+[00:09:21] Don't let it happen to you.
+[00:09:24] Okay, considerations.
+[00:09:25] How to register.
+[00:09:26] I use Namecheap.com.
+[00:09:32] Other folks swear by using GoDaddy.
+[00:09:36] There are a number of other domain registrars.
+[00:09:38] I've always been happy with Namecheap.
+[00:09:41] They give me reasonable rates and good service whenever I've had any trouble.
+[00:09:47] But find a good, reputable domain registrar.
+[00:09:54] Don't get just on price.
+[00:09:56] If you're shopping just on price, you may be giving up some rights that you didn't intend to give up and they can shut your website off pretty easily.
+[00:10:06] So you're paid every year?
+[00:10:09] Every year.
+[00:10:10] How much do you get paid?
+[00:10:11] $10 to $12 a year.
+[00:10:13] It depends on what services you're getting with it.
+[00:10:16] I have, I've got mine where my identity is blocked.
+[00:10:22] You have to give a personal address, a street address and a telephone and an email address for every domain that you register.
+[00:10:29] I'm paying extra so that that information is blocked so that spammers can't find it.
+[00:10:35] It's filtered through a proxy system so that I can get the information, but I don't have people calling my home phone number all hours trying to sell me something.
+[00:10:45] So that costs me another $3 a year.
+[00:10:48] If I don't pay, you lose your domain?
+[00:10:54] You typically get 30 days grace.
+[00:10:57] So if it ends on January 25 and you didn't pay it, typically they will not resell it until an additional 30 days has passed and you can reclaim it.
+[00:11:11] There's a grace period.
+[00:11:14] And you get email notices.
+[00:11:19] No, but I can tell you that there are people who make their living and make a lot of money by as soon as a domain comes off of the as soon as it hits that expiration and passes the grace period they'll snap it up and then they'll turn around and you say, but I wanted it, and they say, well, yeah, $5, 000 please.
+[00:11:40] So it's very much worth your while to pay attention to your email, And you can register for 2 years in advance.
+[00:11:54] And different registrars will let you do it for different periods.
+[00:11:58] It's a matter of how you want to do it.
+[00:12:01] But this is 1 area, this and your hosting, which we'll cover in a minute, you wanna make sure that you don't let that stuff slide because this is how you lose your website, or it goes down, and It's an avoidable error.
+[00:12:18] Okay, choose your platform.
+[00:12:20] How are you going to build your website?
+[00:12:22] What are you going to use?
+[00:12:24] There are many, many options.
+[00:12:29] Please use WordPress.
+[00:12:34] And I suppose that I should say Simple Updates does a pretty good job too because he's 1 of the board members here for the Ag Association and Simple Updates platform is used for the North American churches and schools.
+[00:12:50] It's a reliable platform.
+[00:12:54] Having said that, I prefer building websites in WordPress.
+[00:12:59] It is the most used platform in the world.
+[00:13:04] It has the most extensive support available, the most extensive customization, things that you can add to it, functions and so on.
+[00:13:15] Please use that.
+[00:13:16] There's HTML where you're just creating a page using hypertext markup language, which is what HTML stands for.
+[00:13:23] It's coding.
+[00:13:25] It's simple coding, but it's still coding and formatting.
+[00:13:30] I would not recommend this as a general rule because if you build your website in HTML and now you move on, you move on, he comes in and takes your place.
+[00:13:41] He doesn't know HTML.
+[00:13:43] WordPress allows you to work with a visual editor.
+[00:13:47] What you see is what you get, and you can type in.
+[00:13:51] It's just like typing and dragging and dropping and moving things around.
+[00:13:57] Anybody can learn it.
+[00:13:58] HTML takes a little more skill level, and the average person would rather be out there working with the tomatoes than monkeying around with HTML code.
+[00:14:10] I'm going to argue that it's kind of 1 of those things where in general WordPress is better but there are certain things you can do with HTML that you can't do with WordPress?
+[00:14:19] No, I'm gonna say that almost, I'm gonna say that I don't know of anything that you can't do in WordPress that you can do in HTML because WordPress has a little window that lets you open an HTML editor and you can work right there on that.
+[00:14:37] So if you do know it, WordPress still gives you the flexibility beyond what you would get from a straight HTML site.
+[00:14:48] There are multi-site platforms, Wix, Weebly, Squarespace, there's a couple of others, and there's 1 that skips my mind.
+[00:15:01] If you're serious about marketing your business online, please stay away from these.
+[00:15:08] They do not rank as well.
+[00:15:11] Offhand, I can't say this is a little bit like the domain issue, I have never seen these sites ranking, But that's my experience, what I've seen, not what is.
+[00:15:34] I also know that a year and a half ago, I think it was, Google went and delisted, I mean, not just demoted, but delisted all the Wix sites, just disappeared, Gone.
+[00:15:51] And my understanding is that when they came back, they didn't go back to the same spot where they were.
+[00:15:55] They kind of had to build up again.
+[00:15:58] Multi-site platforms tend to be cheap.
+[00:16:02] They tend to be very restricted in functionality.
+[00:16:06] You cannot optimize, I don't care what they say in the sales material, you cannot do the search engine optimization and the user experience optimization, you do not have the same control over these multi-site platforms.
+[00:16:29] Wix, Weebly have free options, I think maybe even Squarespace has a free option.
+[00:16:39] Wordpress is free also, but you have to have a hosting account, which we're going to get to next.
+[00:16:57] Yes, if we all had Wix websites they would all be on the Wix platform and the domain would be something like davesite.wix.com.
+[00:17:13] Except for this 1?
+[00:17:16] Yes.
+[00:17:17] So to reiterate, the multi-site platform is everybody's website is on a core Domain actually is what it's more like if you look at the church the North American division church websites there up until just this this month the domains for a church have been something like It's it's high it was like high Springs 22 Adventist Church connect org So it's this really long hairy thing.
+[00:17:55] Now you can create a domain and redirect it to that, but you've still got that hairy looking thing in there and there's other issues, but typically it's a reduced functionality in these multi-site platforms.
+[00:18:16] WordPress you can.
+[00:18:24] Well, maybe I should, that brings up a point that I need to clarify.
+[00:18:31] WordPress, there are 2 options.
+[00:18:35] There's wordpress.com and wordpress.org.
+[00:18:40] You can get a website on WordPress's platform.
+[00:18:44] It's a free website and you can build it on there.
+[00:18:47] Please don't do that.
+[00:18:48] What I'm talking about is where you take a copy of WordPress, you install it, and this is going to sound real scary, don't blank out on me because we're going to get to how this works in a moment.
+[00:19:01] You install it on another web server and you have a freestanding website.
+[00:19:07] That's it.
+[00:19:08] You don't have anybody else's website using that installation.
+[00:19:12] It's yours.
+[00:19:13] You can customize it, You can delete, you can add, you can do whatever you want.
+[00:19:17] Don't use the free option.
+[00:19:20] Use a hosted option.
+[00:19:24] Free option.
+[00:19:26] You end up with hard layering in your.
+[00:19:29] Yes.
+[00:19:30] Now you can redirect again, I believe, with that, but you still, once somebody gets into the site, they're gonna see dave site.wordpress.org.
+[00:19:45] So what you want is the hosted version.
+[00:19:49] And so what you do is you go to a company like SiteGround, HostGator, SiteFive.
+[00:19:57] These are hosting companies.
+[00:19:59] I use SiteGround now for everything.
+[00:20:01] I have used SiteFive and HostGator both and they do a good job.
+[00:20:09] This gives you your own account and without getting too technical, you can push a button, it installs WordPress on your account, you tell the domain, which domain you're going to use, and it's yours.
+[00:20:31] What I'm doing on my site doesn't interfere with your site at all.
+[00:20:36] So it's a hosting account.
+[00:20:40] Typically you don't need a very expensive 1.
+[00:20:43] If you are getting a lot of traffic, you need 1 with more resources, but typically your entry level site hosting account is sufficient.
+[00:20:57] They can run anywhere from $9 to hundreds of dollars a month, but somewhere between $9 and $20 is probably what you should expect.
+[00:21:08] So what order do you do this in?
+[00:21:10] You get your domain and then you get your code?
+[00:21:16] You get your domain.
+[00:21:19] First you make all those decisions.
+[00:21:22] Then you get your domain.
+[00:21:24] Then you get your hosting account.
+[00:21:27] Then you install WordPress on the hosting account.
+[00:21:30] Then you redirect the domain to the WordPress, and then you can start making the site look like what you want it to and start adding content.
+[00:21:40] I have a WordPress site on HostGator, and I just got my bill to re-author the domain name.
+[00:21:47] When you were talking about the .NET, I forgot that.
+[00:21:49] Well, we can go do that.
+[00:21:51] I thought, where did I go?
+[00:21:52] I don't even know.
+[00:21:52] I don't know where I went.
+[00:21:54] So I got my bill from Hostgator for the next 3 years and that's the domain name.
+[00:22:00] Is it through them that I'm going to get that going now?
+[00:22:03] Hostgator is also a domain registrar.
+[00:22:06] I thought I was just looking at it.
+[00:22:07] She said she thinks my registrar and my domain are the same thing.
+[00:22:10] Yes.
+[00:22:10] So I'll write to them or call them or something.
+[00:22:12] Yes.
+[00:22:12] OK, I'll forward it to you.
+[00:22:13] If you got the bill from them, and it's actually a legitimate bill, and it's actually HostGator that sent it to you, then yes, they are the ones that you registered the domain through.
+[00:22:23] And you can get, even if you didn't, even if you didn't, you can still use them for that.
+[00:22:30] You don't have to always use the same domain name registrar You know most of these companies are pretty pretty careful Yeah, I don't think I've ever gotten a spam email from claiming to be from HostGator.
+[00:22:52] I haven't.
+[00:22:52] And it's been a pretty long time since I got that sort of thing.
+[00:22:56] I used to get them like their PayPal and stuff.
+[00:22:58] If you have any computer smarts, I don't know, maybe we don't all.
+[00:23:03] You go, that doesn't look real to me.
+[00:23:06] When I get an email that says, hey, we need your blah, blah, blah from this site, click here.
+[00:23:12] I don't click here.
+[00:23:13] Even if it's my own bank, I don't click there.
+[00:23:15] I go to mybank.org and look and see, hey are they really billing me for this?
+[00:23:21] And if they're not, I say to my bank, hey I got this email and here's what it looks like.
+[00:23:25] And that happens with PayPal.
+[00:23:27] I'll get an email once in a while, PayPal will be sending me a bill.
+[00:23:30] I don't click on the link in there.
+[00:23:32] I go to my PayPal account the long way around.
+[00:23:37] And yes, and PayPal definitely wants to know and the bigger institutions want to know because they go after it aggressively because that's their brand.
+[00:23:45] And so they're very particular about that.
+[00:23:49] It's not as common as it used to be.
+[00:23:51] You know, 4 or 5 years ago it was quite common and I don't know, the last thing I got was maybe 4 months ago and it was kind of an odd thing to see at that point.
+[00:24:02] So it's not gonna happen a lot, but just be careful, don't just indiscriminately click on links.
+[00:24:10] All right, we jumped ahead a little bit and already got this 1.
+[00:24:13] When you set up the hosting account, install the CMS, the content management system.
+[00:24:19] In this case, we're talking about WordPress.
+[00:24:22] There are other names that you might hear like Drupal or Joomla.
+[00:24:27] Stay away from those.
+[00:24:29] Those are geek things that take lots and lots of work.
+[00:24:34] You make nice looking sites out of them, but they have a really steep learning curve.
+[00:24:39] Stick with WordPress.
+[00:24:42] Use the hosting company's tutorials.
+[00:24:45] I don't care whether it's HostGator, SiteGround, SiteFive, Bluehost, any of these companies have good tutorials.
+[00:24:53] That means you can sit there and watch their little video and follow right along and do the thing right there.
+[00:24:59] They have set these up so that you can do it yourself.
+[00:25:02] If you know how to point and click, you can do it.
+[00:25:05] It's super intimidating the first time you do it.
+[00:25:10] But these tutorials, you know why they put the tutorials there?
+[00:25:14] Because they don't want you calling them and saying, hey, I've goobered up my site, I don't know what to do.
+[00:25:20] They make these tutorials easy to follow, simple, short.
+[00:25:26] It's only scary until you've done it.
+[00:25:30] Once you've done it, you look back at it and say, I'm smarter, and it wasn't nearly as hard as I thought it was going to be.
+[00:25:39] All right, 1 final issue here in building the site that I want you to be aware of, security.
+[00:25:50] If you skip this, you die.
+[00:25:53] Your site does anyway.
+[00:25:57] There was, and I don't even remember the number now, In November, there were well over a million what they call brute force attacks on websites in a day.
+[00:26:14] I had to try to remember the number.
+[00:26:16] Anyway, there are server farms set up in the Ukraine, Russia, a few other places, and all they do is they send out requests to log in to your website.
+[00:26:28] And you can get hammered with several hundred of these in a day.
+[00:26:32] They're guessing, what's your website password?
+[00:26:35] Is it admin?
+[00:26:36] It better not be.
+[00:26:37] It needs to be something other than admin, and please don't use password as your password, because they're gonna get in, and when they get in, you've lost control of your site.
+[00:26:47] They'll change your password, they'll change your username, they will inject code into your website that spreads viruses to people who are using.
+[00:26:55] Now your name is synonymous with malware and viruses.
+[00:27:02] So there are a few steps that you can take.
+[00:27:07] Again, it's not, it's scary as all get out until you do it.
+[00:27:12] There's a couple of plugins, a couple of things.
+[00:27:16] Let's first use a premium theme.
+[00:27:18] Don't just use a free theme.
+[00:27:21] WordPress is a system, is a bundle of code.
+[00:27:23] Think of it as an engine and the running gear for a vehicle.
+[00:27:30] To build the site you need what's known as a theme.
+[00:27:33] Think of that as the body of the car.
+[00:27:35] What it looks like, what it feels like, how you navigate through the site and so on.
+[00:27:40] Please use a premium theme.
+[00:27:42] I use 1 called DIVI, D-I-V-I, because it is the most customizable theme I've ever seen in my life and I won't build a website now without using that as the theme.
+[00:27:53] Premium themes, they have a vested interest in making sure that they're secure.
+[00:27:58] If I'm just building themes and giving them away from free, I don't care whether you get hacked or not.
+[00:28:04] In fact, my free theme might have something in the code that you don't want on your website.
+[00:28:12] Put out a few dollars, buy the premium theme, it's worth it.
+[00:28:16] Usually it's a one-time fee and that entitles you to updates.
+[00:28:22] There's a movement towards subscription models where you pay a certain fee every year or you pay a bit more for lifetime access to get all the updates from now till eternity.
+[00:28:38] Whatever you choose, use a premium theme.
+[00:28:41] And then use a good security plugin.
+[00:28:43] Plugins for WordPress are bits of code like little applications, pieces of software.
+[00:28:49] They're very easy to download and install on your website.
+[00:28:54] Again, there's tutorials on how to do this.
+[00:29:00] Seriously, it's as simple as click, click, click, and it's done.
+[00:29:06] IThemes security is 1 of the 2 that I recommend and WordFence is the other.
+[00:29:15] Both of these are easy to set up.
+[00:29:19] They are set up so that when you tell it to go in and set up on the site, it will walk you through.
+[00:29:28] This is what we recommend.
+[00:29:30] Here's why you should do it.
+[00:29:32] You can choose whether you want to follow their suggestion or not.
+[00:29:37] And it will score and tell you your site is at risk because you're using admin as your login for your administrator.
+[00:29:46] So change it.
+[00:29:49] It's very simple.
+[00:29:50] Within half an hour, you can, probably the first time going through, it would take you half an hour to set up 1 of these plugins.
+[00:30:00] This is a new 1.
+[00:30:02] It used to be that this SSL, the secure socket layer, was something that we only recommended for people who were doing e-commerce.
+[00:30:10] Buy my widget, I'll take your money, transact it through the website.
+[00:30:16] This is a security function, it's a certificate type of thing that just validates, verifies that you are who you say you are so that the buyer actually can feel comfortable that you're not stealing their credit card information and they'll have a vacation in Tahiti.
+[00:30:35] You'll see the sites up in the address bar up at the top.
+[00:30:38] It says HTTPS, and often we'll have a little lock there beside it.
+[00:30:46] Sometimes the HTTPS will be in green with a little bar beside it that says secure.
+[00:30:52] There's different ways that the different certificates display.
+[00:30:57] This is now necessary for any website that you want to rank well, Google is just about to make this not mandatory, but if you don't have it, you're not going to rank as well.
+[00:31:14] Your positioning in the search engine results is not going to be very good.
+[00:31:18] I just got an email like a week ago saying that I need an SSL or Google will save my site if I'm saved.
+[00:31:24] Yes.
+[00:31:24] I went to WordPress to check it out.
+[00:31:26] It said, you need SSL.
+[00:31:27] You're taking money on your site, which I'm not.
+[00:31:29] I sent it to Amazon Total Refund.
+[00:31:32] And so, and that's what it actually said on the site.
+[00:31:35] This is only needed, so I thought, okay, I don't need it.
+[00:31:37] So, this is like as of 2 days ago, my daughter's sort of a web-nest history.
+[00:31:42] By the way, if you're really scared, you can hire somebody who says, I can't teach you how to do it.
+[00:31:49] And she said no, but you're saying.
+[00:31:51] I'm saying yes, it's official.
+[00:31:54] It's official from Google in the last 2 weeks.
+[00:32:00] And it will be primarily, to start with, it'll be Chrome browsers.
+[00:32:04] So if somebody's using Internet Explorer or Foxfire, this may not show up, but in a Chrome browser, if you do not have this SSL certificate, when somebody lands to your site or goes to your site, in fact, even when it shows up in the search results.
+[00:32:19] This site is not safe.
+[00:32:22] Is this what they're taking money on the site?
+[00:32:25] Is that part of the built for?
+[00:32:27] This is what it originally was for, but now it's for any website.
+[00:32:31] Money involved or not.
+[00:32:32] And this is probably something you have to go buy, right?
+[00:32:36] Not necessarily.
+[00:32:38] Up until recently, yes.
+[00:32:40] However, if you use SiteGround, now I don't know about the others, They may be, the other hosting services may be adding this, but I know SiteGround because that's who we're using right now.
+[00:32:55] You go to SiteGround, you get your account, you go into the control panel and there's a little icon there, you click that icon and it sets up a free SSL certificate.
+[00:33:06] Takes moments to do.
+[00:33:13] Google sees it as a safe site then.
+[00:33:16] So there is a free option.
+[00:33:18] I know if you use, now I should say the free option is probably available for all websites.
+[00:33:24] SiteGround has a button set up so that all I have to do is click and it's set up.
+[00:33:28] Others you may have to manually install it or manual, you know, what passes for manual on a computer nowadays.
+[00:33:37] So, are there benefits to what, like SiteGround or other things, or the kind of the open SiteGround?
+[00:33:43] 1 of the things that I like about SiteGround is that they have built into their process, or into their package, a distributed network called CloudFlare.
+[00:33:56] So, it speeds up the delivery of the pages.
+[00:34:02] So this page load time is a factor in getting, well you've got seconds before somebody leaves your website anyway, but Google also tracks how long it takes that page to load as part of how they position you in search results.
+[00:34:20] So that and a couple of other things like this free, easy setup SSL certificate.
+[00:34:31] This was 1 of these things that came to me by word of mouth.
+[00:34:34] Somebody that I respect told me about it.
+[00:34:36] I'd never heard about them before, and he had started using them, and so we checked it out, and sure enough, it was better than what we were getting.
+[00:34:45] And so we made the switch over, and I've been happy very happy with it Cloud flare All right where the president's having to purchase a SSL certificate.
+[00:35:04] So I found it was a 1 year period that they wrote a big plan.
+[00:35:08] That's what it said.
+[00:35:12] There's a lot of things that are changing with this SSL thing in the last, like I said, the last 2 weeks because Google made this announcement.
+[00:35:20] If your hosting provider does not offer a free SSL certificate, you can ask them if they sell third party.
+[00:35:27] Yes.
+[00:35:28] Most of them sell third party.
+[00:35:32] WordPress certainly will, but it is a page.
+[00:35:36] Alright, design considerations.
+[00:35:38] This is where we're going to start getting into some really important concepts.
+[00:35:43] I keep saying that, don't I?
+[00:35:45] It's all important.
+[00:35:47] Alright, we're getting into more user experience kinds of things now.
+[00:35:55] Take a look at what is happening with other websites.
+[00:36:00] 1 suggestion, I believe the website is crayon.ca.
+[00:36:08] I think that's the site.
+[00:36:11] It has a repository of thousands of websites and you can see where they're redesigning.
+[00:36:19] They were this, now they're this.
+[00:36:21] Gives you an idea of what is happening currently in web design.
+[00:36:27] It used to be that we had dense, packed pages with sidebars and lots of stuff.
+[00:36:37] We packed it all in there.
+[00:36:39] Nowadays you're going to see more open, full-width sites, and I'm going to show you 1 here in a minute that I consider to be a really good example of contemporary web design that people are starting to expect to see.
+[00:36:53] So be current.
+[00:36:54] Don't look like there's a client that we're working with that When we saw their website, the first thing we thought of was, this is so 1980s.
+[00:37:04] Well, obviously the web wasn't around in 1980s, but it gives you an idea of how far back we were thinking when we saw the site.
+[00:37:12] So, stay current because people will make a judgment, a value judgment, based on how well your design fits into current contemporary design.
+[00:37:22] Being mobile friendly and mobile responsive is no longer an option.
+[00:37:27] Google ranks your site, where you are positioned in search results has a lot to do with whether your site is mobile responsive.
+[00:37:37] And do you know what mobile responsive means?
+[00:37:41] You load that website on a phone or a tablet.
+[00:37:45] Do I have to scroll sideways to see that page?
+[00:37:49] Or does it all resize down to where the information is stacked on top of each other?
+[00:37:56] That's critical because mobile users don't want to sit there and do this sideways.
+[00:38:05] It's just not, we've gotten used to everything being stacked up nicely.
+[00:38:11] And Google actually is using this as a ranking factor.
+[00:38:15] And on top of that, as you see here, 75% plus of all internet traffic now is done on something about this size or an iPad or tablet.
+[00:38:28] You know, It's gone crazy in the last 2 years.
+[00:38:33] We used to, a couple of years ago, we made this big deal about mobile devices had finally crossed 50%.
+[00:38:40] Well, it's, you know, they're better than 3 4ths now of traffic is on a mobile device.
+[00:38:48] So it has to be mobile friendly.
+[00:38:51] Otherwise, you're going to lose your visitors.
+[00:38:56] The mobile responsive theme automatically takes care of resizing and squishing and repositioning things.
+[00:39:03] 1 of the things that I like about the Divi theme is that if there's an element that I want to include for desktop users, but it would be a problem for a mobile user, I can exclude it.
+[00:39:17] All I have to do is open up a little window and say, disable for mobile devices.
+[00:39:23] And then they don't see it.
+[00:39:24] I gotta make sure that they get the information some other way, but it's a very handy way of maintaining that mobile friendliness.
+[00:39:34] Page load speed is pretty important, especially on a mobile device that's got a cell connection.
+[00:39:38] You don't always have 4G.
+[00:39:44] My boss was over in Rwanda.
+[00:39:46] He had better internet connection over there than I had in Tennessee.
+[00:39:55] Some places you don't have 4G, some places you don't even get 3G.
+[00:40:00] My house, I don't even get a signal, so I'm kinda out of luck, but that page load speed is a critical ranking factor.
+[00:40:09] A click to call button is, It's a nice thing to have.
+[00:40:16] It tells a mobile user that you're paying attention to the fact that people are using these things on phones.
+[00:40:22] And I'll show you 1 here in a minute.
+[00:40:24] Basically, it's a spot where you can tap on it and your phone automatically calls the number.
+[00:40:29] So I don't have to stop, write down the number, and then close the website, and now open up my phone and dial it in.
+[00:40:36] I can just tap the number and it dials automatically.
+[00:40:43] Okay, Things to avoid, and maybe some of you, some of you aren't even old enough to have ever seen any of this stuff, but maybe you've seen it, maybe you haven't.
+[00:40:54] Flash, intro, or splash pages.
+[00:40:57] Did any of you guys ever see flash pages back?
+[00:41:01] I've had little torches or logs like that.
+[00:41:04] Yes.
+[00:41:05] We used to have splash pages where somebody would land on the website and before we take them to the home page, we show them this really cool animated flash thingy that was kind of a, it's not, wasn't really a movie.
+[00:41:19] It was, yeah.
+[00:41:23] There's an art program out there, John came for me and he makes a comment, the thing you don't have in the art department is time.
+[00:41:30] And that's kind of annoying to me.
+[00:41:32] It takes my time when I see a gift and something is done.
+[00:41:36] Yeah, and.
+[00:41:36] If I click on a web page and I have to click somewhere else to actually enter, it says click to enter the site or click to continue, I go left?
+[00:41:42] Well see, here was the thing with these, with these flash things, you know, here's this little bar, you get the little spinny wheel.
+[00:41:49] Load it.
+[00:41:50] Load it.
+[00:41:51] Click here to skip.
+[00:41:53] Load it.
+[00:41:55] Yeah, it takes forever.
+[00:41:56] We've got no time for that.
+[00:41:59] Let's Just move on.
+[00:42:01] Now, that was something that was really common in the late 90s, early 2000s, but you know what?
+[00:42:13] I'm working on a, I won't name them, but I'm working on a website right now for a client that has a flash movie that takes up everything above the fold.
+[00:42:32] So the first screen, here's this flash thing.
+[00:42:37] That was the first thing we said, get rid of that.
+[00:42:40] Don't do it.
+[00:42:43] Do not have anything that auto starts, auto plays of any kind.
+[00:42:48] Your little music back there with the little exploding fireworks over the American flag is really cool, but it's also 1997, and it irritates people.
+[00:43:00] Do not have a movie, this is my pet peeve, do not have a movie, a video that automatically starts.
+[00:43:08] Let me choose.
+[00:43:09] I hate video, by the way.
+[00:43:11] I don't.
+[00:43:12] I just don't absorb information through video.
+[00:43:15] I read.
+[00:43:17] It has something to do with being a writer, I guess.
+[00:43:19] But I read, and I can't stand you using my bandwidth.
+[00:43:23] I'm on a satellite connection.
+[00:43:24] You know, I said I don't have a cell connection.
+[00:43:27] I don't even get hardwired internet.
+[00:43:29] I have to have a satellite connection, and I have to pay for my bandwidth.
+[00:43:33] It's not unlimited.
+[00:43:35] And you have this auto-play stuff in there and you're just chewing up my bandwidth and I didn't ask for it.
+[00:43:41] So, don't do it.
+[00:43:45] Cluttered pages, and I'll show you, I'm not gonna show you an example of cluttered page, but I'm gonna show you an example here in a minute of clean, what I consider clean design, and you can kind of extrapolate what I'd be talking.
+[00:43:59] When I come to a page, make it very clear what I'm looking at.
+[00:44:02] What am I there for?
+[00:44:05] If I'm not on the right page, show me how to get to the correct page.
+[00:44:08] Do not tell me 14 dozen little things all on 1 page because my attention span isn't going to be able to, you know, I'm going to see that clutter and I'm out of there.
+[00:44:23] And I'm not, I'm a little abnormal for my age, but for the younger generation their focus is not any better than mine as a general rule and you've got seconds before they're gone and off to something else.
+[00:44:39] Don't do dense text pages.
+[00:44:42] Now here's an example I'll show you 1 in a minute.
+[00:44:46] I told you I was going to have to tell a couple of stories on myself.
+[00:44:48] How many of you saw the conferences page on the Adventist Ag website?
+[00:44:56] You guys all saw that?
+[00:44:59] That's an example of don't do.
+[00:45:02] And I'll show it to you in a minute for those of you that didn't see it.
+[00:45:06] It's the only page on the website that I had control over this year.
+[00:45:14] And it was on a new platform, Simple Updates did a major revision, major update this, I think it was September.
+[00:45:24] I didn't have time to, I tried to put in some pictures to break it up, tried to put in some other stuff and it wasn't coming easily.
+[00:45:31] I had a major project trying to go on in Rwanda at the same time and because this was a volunteer project I just didn't have time to get in there and figure it out.
+[00:45:43] So you ended up with a block of dense text and like she said she didn't read it.
+[00:45:47] Well it was all the information in there about the conference and what, you know, the courses that were available and so on, but it was, it's just, it's a bad example.
+[00:45:58] I am, point out, I am also a reader.
+[00:46:00] I'm a writer, I like words, and I read parts of it and I scan them and look at headlines and so on, and even I do.
+[00:46:06] So if I want, nobody's looking at it.
+[00:46:10] And what I finally ended up doing was saying, I'm gonna try to chunk it so that it can be scanned, sorta, And marginal success even there.
+[00:46:20] But there's another thing to, another lesson to pull from that, learn your platform.
+[00:46:28] Take the time to learn it and figure out how to do what you want to do.
+[00:46:33] I didn't understand the platform very well at that point, and I just didn't have the time to take and sit and figure it out.
+[00:46:39] So I ended up with a substandard page.
+[00:46:42] And we'll look at it in a minute, and you can see what I'm talking about not doing.
+[00:46:47] All right, I'm going to...
+[00:46:52] All right.
+[00:46:54] This is modern contemporary site design.
+[00:46:58] This is where site design is going.
+[00:47:00] Like it or not, this is the type of thing that we're seeing take over design now.
+[00:47:09] Remember I was telling you about the click to call button?
+[00:47:14] Right there.
+[00:47:15] You see that phone number?
+[00:47:17] You tap on it, it's a hotlink.
+[00:47:18] It opens up your phone, starts dialing.
+[00:47:23] Right up there are social media icons.
+[00:47:26] Facebook, Twitter, Google Plus, and the RSS feed.
+[00:47:31] Most of you probably don't ever do anything with RSS feeds, but it's still, there's a lot of people that are using it, so we try to include it.
+[00:47:42] When I come to this web page, There's the logo right there.
+[00:47:49] Here's the main navigation bar.
+[00:47:50] Notice that it doesn't have every single page on the website.
+[00:47:54] It has just the main pieces that we want.
+[00:47:57] I would change this 1 here to a different headline, and you'll see why in a minute.
+[00:48:05] But when somebody comes to this site, you can see that there are 4 things Right here that they're trying to catch your attention on at the area that we call above the fold, hangover from the old newspaper days.
+[00:48:24] Above the fold, it's that first screen.
+[00:48:28] So Remember I was saying that from a farm you've got multiple target markets and this design Reflects that here you have this is this 1 says you can't see it right now, but it says the farm Right here's just a real brief information about the farmers market that this farm is going to and the times and the location.
+[00:48:55] They have a CSA and so there's very brief blurb about it there and a link that you can click on.
+[00:49:03] Restaurants.
+[00:49:04] This farm is set up to sell to restaurants.
+[00:49:07] Okay, we love our local restaurants.
+[00:49:10] And more information about how, if you're a buyer for the restaurant, you can get more information.
+[00:49:17] What if I don't want a CSA but I just want to go buy some blueberries?
+[00:49:21] Well, I can click here and see when they're in seasoning and get their fresh sheet for what's being harvested right now.
+[00:49:31] I'm going to scroll down and this is a demo site so obviously this is, you know, nonsense text.
+[00:49:44] This is where I would put, like a mission statement.
+[00:49:49] Not the whole story, maybe a brief something about it.
+[00:49:54] Now, this is something that you should know, notice.
+[00:50:08] Where does this start?
+[00:50:09] Somebody lands on the page.
+[00:50:11] What's the first thing they see here?
+[00:50:14] They see Pictures.
+[00:50:17] Do they see something that says, welcome to Dave's Farm.
+[00:50:22] I've been farming since 1982 and I'm growing things that you can't even imagine and I'm living health, I'm so great, I don't use GMO, I use only organic.
+[00:50:37] You see anything in there about me the farmer?
+[00:50:41] It's about the customer, it's about the visitor.
+[00:50:44] How can we serve you?
+[00:50:47] Here's our farmers market information, here's our CSA information, and we'll click through in a minute so you can see where those go.
+[00:50:55] Here's the things that we think you can benefit from us.
+[00:51:02] And then, when they go down here, now here's Dave's farm.
+[00:51:08] I'm serious about this.
+[00:51:10] I'm serious about organic and sustainability and so on.
+[00:51:16] But we're not gonna spend a whole lot of time on that because that's not what's important.
+[00:51:20] What's important is how can my farm help you?
+[00:51:23] So here's a little bit more about CSA and why you should be involved with it.
+[00:51:29] And then down here is the recipes and news.
+[00:51:32] You notice that there's a little bit of information, the CSA and the recipes and news right down here on the on the home page.
+[00:51:44] There's a little bit more information.
+[00:51:46] It's not just a link.
+[00:51:47] There's a little bit of information there to pull you in.
+[00:51:51] I don't really want pumpkin soup, but I might be interested in 101 things I can do with the arugula, or however that's pronounced.
+[00:52:01] I can't even eat this stuff.
+[00:52:05] But there's a little more information there on the homepage.
+[00:52:08] It's not just a link.
+[00:52:10] Now you can see the pictures of some of our recipes.
+[00:52:15] And then you get down here, there's contact information.
+[00:52:21] There's, this is called a footer menu.
+[00:52:27] You might think of these, in this particular site, Design recipes and news, most of us would think of this as a blog section because this is where you're going to put blog information.
+[00:52:39] There's some important links there, there's the social media links again, but right there is 1 of the most important things, capturing the email.
+[00:52:50] Just because the designer put it there.
+[00:52:52] I would put it up at the top.
+[00:52:55] I would put it personally, I would put it horizontally between this section and this section right here and just have it go all the way across because my focus is collecting emails.
+[00:53:14] That's what I want because if I can collect your email, I don't care if you join my CSA this year, but if I can get your email address, I can probably get you to subscribe next year.
+[00:53:25] What about for text message marketing?
+[00:53:28] We're setting up a stand on Moonstage this week.
+[00:53:31] Is there a public in collecting text numbers?
+[00:53:38] If they will volunteer to give it to you, there's some resistance to it.
+[00:53:42] On Moonstage this week, here's what we'll have.
+[00:53:43] Is there other people collecting text numbers?
+[00:53:44] Or is that just kind of a thing at this point?
+[00:53:45] It depends on your market.
+[00:53:47] If you're working with millennials, probably, I mean if that's your market, probably they're gonna be just fine with it.
+[00:53:55] If you're dealing with the old fuddy-duddies like me, get off my phone, quit sending me messages and using up my bandwidth.
+[00:54:02] Send me an email.
+[00:54:04] Don't call me, don't text me, just send me an email.
+[00:54:08] And this goes back to you have to know your market.
+[00:54:16] You look like you're trying to model and people, you pull a PSA number because they've got a big section on that.
+[00:54:23] It might be the main emphasis, but the… Right.
+[00:54:30] Usually you put the main, like you say, the main focus of what you're trying to do, you put a little additional information on there, so that's a good observation there that that's probably what they're after.
+[00:54:46] All right.
+[00:54:47] So this is a WordPress layout?
+[00:54:49] This is a WordPress site built with the Divi theme that I was telling you about.
+[00:54:58] Now let's take a look at some of the links.
+[00:55:00] You notice you can click here or you can click down here, it's both going to go to the same place.
+[00:55:07] Alright, now I can tell my story.
+[00:55:09] Now I can tell you how long I've been in business, how long I've been farming, how I learned how to farm, when my dad made me go out and pull weeds when I was 2 years old.
+[00:55:19] Now I can do that.
+[00:55:23] But notice, see these links in here?
+[00:55:29] This link goes to the contact form.
+[00:55:34] This link goes to the CSA.
+[00:55:36] This 1 goes to the fresh sheet.
+[00:55:39] There's a picture of the farm.
+[00:55:46] Some more pictures.
+[00:55:48] Do you notice how there's not big dense chunks of text?
+[00:55:53] It might even in here somewhere.
+[00:56:09] Take a look at their CSA page.
+[00:56:13] Here's, Instead of having a frequently asked questions page, the designers put the frequently asked questions right here on the CSA page.
+[00:56:23] So when you click on that, this is called an accordion module, and so these open up for more information.
+[00:56:36] Notice over here, this isn't just an average contact us form.
+[00:56:42] Notice right here you can choose which share you want.
+[00:56:46] You want a full share or half share?
+[00:56:48] It's got the price right there.
+[00:56:49] I would also make this link to a shopping cart where they can actually make the payment right there.
+[00:56:56] Maybe they choose to, maybe they don't.
+[00:56:58] But you can do that, you don't have to have a credit card processor, you can use PayPal or Stripe for that.
+[00:57:04] It's easy to set up and people are, you know, 5 years ago it was not such a, you know, if you had PayPal it was kind of a sign that you weren't all that serious, but now it's, everybody's got PayPal on their websites.
+[00:57:52] Yes, it's very simple, you just create different buttons.
+[00:57:56] You go into PayPal and create a button for each book.
+[00:58:01] It's not difficult.
+[00:58:04] Well, I'll say it's not difficult the second time you do it.
+[00:58:11] Notice here, this is what crops they're expecting to have in the spring.
+[00:58:19] There's what they're expecting to have in the summer, and this is what they're expecting to have in the fall.
+[00:58:26] So lots of information that serves the site visitor.
+[00:58:31] Serves the site visitor.
+[00:58:37] This is the 1 that I would redo a little bit just because it's not as well, It's not as clear in my mind that farm to table actually means restaurants, but there's a little bit of information there.
+[00:58:54] And then a contact form for the restaurant owners and chefs.
+[00:58:59] This is not just the general contact us form, this is a special 1.
+[00:59:04] So when I get that in my email box, the subject line tells me, or something in how I've set that up tells me that this is from a restaurant connection, not a CSA connection and not somebody who just wants to know if they can apprentice on my farm.
+[00:59:26] And again, same footer menu.
+[00:59:35] So here's their blog section.
+[00:59:41] Notice the picture and a brief pullout about the, you know, sometimes this is a summary, sometimes this is done as the first 2 sentences or so of the actual post, the article.
+[01:00:01] So I want to read more and I've got to click here to keep reading.
+[01:00:05] And then I end up with what most of us would be more familiar with a blog, looking at a blog because over here you've got the recent posts and the categories and archives and so on.
+[01:00:26] What was I going to say about that?
+[01:00:33] Oh, notice that this one's got recipes and story.
+[01:00:41] Why would it be important to put recipes in for CSA?
+[01:01:00] I think the main thing is that they set up a cooking class.
+[01:01:05] People don't know how to cook.
+[01:01:08] They like all this local stuff, but it's kind of like, what?
+[01:01:12] Do I have to cut the head off?
+[01:01:14] Exactly.
+[01:01:16] And the more, the funny thing is, is probably the more upscale of a clientele you have, the worse it is.
+[01:01:26] But the more they'll buy.
+[01:01:28] And the more important it is to them because… Yeah, and in the local, I don't know, this is stereotyping, but this is what we do as marketers your upscale clientele it's very important for them to buy locally There's a lot of virtue signaling that's going on.
+[01:01:50] That's that emotional hook.
+[01:01:51] The virtue signaling, we buy local.
+[01:01:55] We support our local CSA.
+[01:01:56] We're special.
+[01:01:57] I've often said, I'm going to change my lifestyle.
+[01:02:00] If I have a lot of money, everything in my house will be made by a local person.
+[01:02:04] I'm going to live my nick in that thing.
+[01:02:06] I'm going to purchase my dishes, my furniture.
+[01:02:08] That's what I would do if I had a lot of money, everything in my house would be made by a local person.
+[01:02:08] I'd be able to live my neck in that thing.
+[01:02:09] My curtains, my dishes, my furniture, that's what I would do if I had a lot of money.
+[01:02:10] But it sounds like you've had some connection with that, with your husband's artisan work.
+[01:02:15] Well, we made everything ourselves.
+[01:02:16] So my husband and I would say, you drop this in the mountain with a knife and a piece of string, and we could live.
+[01:02:21] And actually the string is optimal because I'm a spinner, and the knife is optimal because we make time.
+[01:02:26] We just don't.
+[01:02:27] Yes, yes.
+[01:02:27] The forging of the metal and all that stuff.
+[01:02:29] But we just did everything in my house.
+[01:02:33] But there's, but that you, if you are knowing your market, and we're going to go into more in depth in the content marketing section about how to know your market.
+[01:02:45] If you know it, then you know that this is important.
+[01:02:49] You could splash buying local content all over this site.
+[01:02:53] If you know that you have an upscale clientele, that virtue signaling is really important, that they're getting local produce and that it's a high value to them, man, use it on your site.
+[01:03:09] You had your hand up.
+[01:03:14] Yeah, just following up.
+[01:03:17] We were following up on scale and just a niche group that we've kind of developed over time.
+[01:03:21] I don't know why, they just know what we're doing, I guess, and they're interested in it.
+[01:03:23] But what we did is just dropped a little hard copy of some recipes for the vegetables that some of them, 50% of them, they don't even know how to use right now.
+[01:03:31] And they just overjoyed with tasting something different, something new.
+[01:03:38] And we provided 4 recipes, several tasty recipes, and they really appreciated it.
+[01:03:43] It was very successful.
+[01:03:45] I've heard of CSAs that do that with every delivery that they've got some new recipes or cooking suggestions or something of that nature in there.
+[01:04:14] And you're giving them an experience, you know, you're not just selling food, now you're selling an experience.
+[01:04:22] The experience should really be administered.
+[01:04:25] I mean, people are like so primed for this right now.
+[01:04:28] Like ministries, sea salt, and the whole world of food, and drugs.
+[01:04:33] Right.
+[01:04:35] It's such an opening that we should be taking advantage of, very definitely.
+[01:04:45] This looks really like a really nice website.
+[01:04:47] How long can a person expect who isn't like you, but maybe half a dozen or something, or 1 of the websites you've ever done, to put this together?
+[01:04:59] Is this a day or a week?
+[01:05:02] Is it a few months?
+[01:05:04] It almost looks like another career.
+[01:05:07] It is.
+[01:05:08] It's a constant upkeep.
+[01:05:10] It's like you have to hire another person to do this.
+[01:05:13] Because for us to make furniture for something, and do this, I don't know if we can.
+[01:05:21] You can't.
+[01:05:23] It seems like a big advantage to me to do that.
+[01:05:27] You can start out with a half a million dollars.
+[01:05:29] You can start out, there are themes, there are templates that you can use to kind of give you a jumpstart on it, but you still have to write your content.
+[01:05:42] You have to know your market, you have to write content in here, you have to figure out which recipes they're going, you know, rhubarb may not do any good out in Utah.
+[01:05:51] On the other hand, the recipes in the news and what's up right now are the only things that are changing all the time.
+[01:05:58] The story of the home-made is the same, the barn story is saying the same usually, but So there's 2 or 3 things.
+[01:06:04] You're talking about which finds you're making right now.
+[01:06:07] Or 1 of the things, if you make something, maybe you would like to do it once or a couple times a year, is put up by picture, picture by picture, the story of the making of this 1 little thing.
+[01:06:18] And then you don't do it all the time, but everything, I mean...
+[01:06:21] It looks like you're talking about emails, writing you for questions and the business, and I think you probably might read that email.
+[01:06:29] They're on a website.
+[01:06:33] It almost looks like a… It is.
+[01:06:36] I'm just thinking, trying to figure it out.
+[01:06:39] And it is.
+[01:06:40] And here's the, I'll go into a little more detail a bit later on this, but it is a huge issue for businesses of any kind, because you're good at your business, you're good at making wood stuff, you're good at growing sweet potatoes, you're good at, man if I were trying to do a CSA, I'd probably starve to death and have to return all the money because I'm not sure I could be sure that I'd have the crops ready for everybody on time and in the quantities that I had sold and so on.
+[01:07:24] We all have specialties, things that we can do.
+[01:07:27] The challenge with online has always been that it's very low barriers to entry.
+[01:07:38] Has been, conventionally or historically.
+[01:07:41] It's been low barriers to entry.
+[01:07:43] It's knowledge, primarily, that you have to have.
+[01:07:46] It doesn't cost a lot.
+[01:07:47] I can set up a marketing campaign online for a tiny fraction of what the similar reach would have cost before the internet, you know, with print and advertising and all that.
+[01:08:01] So it's considered cheap and easy.
+[01:08:05] But it's not.
+[01:08:07] If you want to get your traffic to your website through search, you know, you want people who are searching on Google for stuff to find your stuff.
+[01:08:20] You're looking at 2 years and probably a lot of money or a lot of time that it's going to take you to be able to compete because all marketing has become digital.
+[01:08:33] It's all digital now.
+[01:08:35] And so you've got big players in there.
+[01:08:38] Which is not such a big deal for local farms, but if you're trying to sell woodcrafts globally, now you're competing with China, and you're competing with Indonesia.
+[01:08:50] And you can't do that because they have positioned themselves as the cheapest.
+[01:08:58] So now You've got to find a way to position where you can beat them or you can find the niche that's looking for what you have.
+[01:09:08] But like you say, you probably don't have time or the inclination.
+[01:09:27] It has become that, you know, when I started doing these training sessions, it used to be, yeah, you can go do it yourself.
+[01:09:41] But now it's, well, like I said at the beginning, at worst, I'm hoping that you will have a clear enough picture of what's involved in all this.
+[01:09:52] So that you can, if you can't do it yourself, you can find somebody that can do it for you and you can say, look, I don't like that design because it's too cluttered and I know that I'm not supposed to have cluttered design.
+[01:10:05] If you can have that big picture awareness of what good online marketing is like, then in some cases that's the best you can do.
+[01:10:16] You didn't answer the original question of how long to set up the original site.
+[01:10:20] How long to set up the original site?
+[01:10:24] If it depends, and I hate that answer personally, but it depends.
+[01:10:30] Do you want something off the shelf?
+[01:10:31] Are you okay with something off the shelf?
+[01:10:34] Or are you, do you want something, you know, say you wanted to take this.
+[01:10:44] If there were no customizations, I could take that and set that site up and probably 20 hours or so have all the content that you needed and everything set up and ready to go.
+[01:11:02] But that would mean pretty much no major changes to the order of things, maybe a color, maybe we could go to brown instead of green, but you know, no major design changes.
+[01:11:19] Content and all that, probably 20 hours for me.
+[01:11:22] Now for you, 40.
+[01:11:27] You know, and it's not a reflection on your intelligence or anything, it's just that I do this all the time.
+[01:11:42] So if you were going to build a rocking chair, how long would it take you to build 1?
+[01:11:49] It'd take me a month and I'd probably have to do it over 3 times.
+[01:11:55] Right, everybody has a specialty in, it's...
+[01:12:21] The challenge that you have to watch for, the 1 thing you've got to watch for with the college students, they're good designers, but they don't have enough life experience yet to be good marketers yet, as a general rule.
+[01:12:36] So if you know what you're after for design, that's a good option.
+[01:12:42] I've hired 3 times, I've hired somebody to do it, so I thought, OK, they kind of get started, and they kind of go on, and for whatever reason, they move, and something happens, and it doesn't finish.
+[01:12:54] Yeah.
+[01:12:55] So here's a question.
+[01:12:57] Is it better to have gone through a process of ignorance and turned something, and tried to use these principles, and have something that's not as good maybe as it would be, or is it better not to have anything until you can have it free and with a good life?
+[01:13:16] It depends.
+[01:13:20] Because in some cases, maybe a billboard site, you know, something that's static that doesn't change a lot, maybe that's good enough.
+[01:13:31] But if you've got competition, a lot of this has to do with what is your competition doing?
+[01:13:42] And again, this is something we'll look at in the content marketing section.
+[01:13:46] If they're not doing much, it doesn't take a whole lot for you to stand up.
+[01:13:50] You know, the one-eyed man is king in the land of the blind.
+[01:13:54] Now, if you hire somebody to do it, how much does it take to update the system?
+[01:14:02] Is that pretty easy?
+[01:14:04] There's 2 levels of updating and keeping it.
+[01:14:08] 1 is at the technical level and that's the backing up the information so that if the site crashes that you can recover the information.
+[01:14:16] That's very, very critical and I didn't cover that, but we had a client, we just finished building a website for him and about 2 weeks later, something happened to his website that we didn't do, but it crashed, it evaporated.
+[01:14:33] Well, fortunately, we had a backup system that had been put in place and so it was able to be recovered that that and security Handling the little problems.
+[01:14:44] That's 1 layer of maintenance You can set up stuff to automate it and let you know when there's a problem.
+[01:14:54] That can be done, but it takes a little bit of time for you to do it yourself.
+[01:15:03] If you want to put in a new...
+[01:15:04] Change prices, all that kind of stuff.
+[01:15:07] You can do that yourself.
+[01:15:08] Yeah, that's what I was wondering.
+[01:15:10] That's 1 of the beauties of WordPress is it's, once you know how to move around within WordPress, a couple of hours of practice.
+[01:15:19] You should be able to go change prices, add a new recipe, change a headline.
+[01:15:28] Yeah.
+[01:15:29] It's, that's not too hard.
+[01:15:35] It's Where you run into the time is the strategy, building your strategy, building the site and getting it, in some ways this looks kind of simple.
+[01:15:46] I've simplified it a little bit.
+[01:15:49] There is a lot to getting a site off the ground.
+[01:15:52] I've done websites in 3 weeks and I've had another project that took a year and a half.
+[01:16:00] So it just depends on the complexity and what you're trying to accomplish.
+[01:16:10] And then here's the contact form.
+[01:16:13] Notice that again they're hitting several different elements.
+[01:16:22] This isn't just a contact form, it's come see us at our farm, join the CSA, restaurants, remember we have better sweet potatoes.
+[01:16:33] So there's this information and then there's a map and the contact form.
+[01:16:41] And notice that here again in each 1 of these little blurbs the number is hot-linked there so that all you have to do is tap it and it starts ringing.
+[01:16:52] That's if you're on your phone.
+[01:16:53] Please don't do it if you're not answering your phone.
+[01:16:56] What if you're on a laptop?
+[01:16:59] Oh, true.
+[01:17:01] Right.
+[01:17:02] True.
+[01:17:03] Right.
+[01:17:09] See it has the telephone.
+[01:17:22] It should be, but I think they didn't do it because right here's the.
+[01:17:27] Well, then I would send us a message below because I'm here and they're not staying in school down at the school.
+[01:17:32] Right.
+[01:17:36] So.
+[01:17:36] And you may not want to have people visit you when you're far away, you don't get anything done.
+[01:17:41] Yeah, right So Yeah, you you might say you might say call us for directions or When you subscribe we will send you directions to our farm.
+[01:17:59] So, yes, there are a lot of little picky details in here, but it gives you a sense of big picture, what does clean design look like, what can be done, and how you ought to go about tackling it.
+[01:18:20] Okay.
+[01:18:24] Alright, here's the infamous page.
+[01:18:30] Since registration's closed, a couple of the links have been removed.
+[01:18:34] I had interspersed links through the whole thing so it would be very easy to find.
+[01:18:39] But notice, words, words, words, words, and more words.
+[01:18:47] In a story that I put up last week, week before last on evidence today about this, about Anegra, I mentioned that at the conference, I said that the website was user-friendly and easy to navigate because let me tell you, it often is not.
+[01:19:02] So this is a crypto.
+[01:19:05] So how would you break that up to make it more neat or thin than you're gonna get?
+[01:19:12] Pictures is 1 of the first things I would do.
+[01:19:15] Because you can break these blocks up with pictures, graphs, any kind of graphic element.
+[01:19:21] It doesn't have to be a picture, it could be, I don't know, just a little icon, and break it up more so that it's, Now let me see.
+[01:19:35] See right, they were, of course we needed to have a little bit of beginning information and then the conference details.
+[01:19:44] This was Actually the most important part here was the details of what was available on Wednesday.
+[01:19:59] Or even just some little graphic, whether it was a vector image, you know, like a cartoon image or an actual photograph that's relevant to beekeeping.
+[01:20:11] I don't know, a bee, a little graphic of a bee would have done well there.
+[01:20:17] And then here's the second section, and these tracks could have been illustrated by a picture or something.
+[01:20:30] I was at conference 12345I just told you that I found it.
+[01:20:34] Oh, there's this 1.
+[01:20:36] It's the 1 I came, and I've got 6 pieces to go through.
+[01:20:39] Why not 3 pieces?
+[01:20:40] Yes.
+[01:20:41] So even those of us who do this all day long still can run into challenges with it.
+[01:20:53] And I have to say that in part, the challenge with this 1 was because I was doing it as a volunteer and I didn't have the access to the services of my editor.
+[01:21:01] I've got 1 of my team members is a trained editor and she keeps me on track for this kind of stuff and so trying to work too fast and not having my editor I got a little sloppy.
+[01:21:17] But this is not how you want to do your page.
+[01:21:24] Well, she helps me with the flow of things too.
+[01:21:28] Because I tend to just Knock out, you know, it doesn't take a whole lot to knock out a thousand words, a copy for a webpage.
+[01:21:42] But you don't want to do that, you want to break it up.
+[01:21:46] So You're saying basically a picture, maybe with a link, a separate page for each 1 of those things, categories, what you're saying?
+[01:21:55] I'm not sure if I would go with a separate page because you want to minimize how many clicks.
+[01:22:01] A rule of thumb that we use in designing a website is that any page should be no more than 2 clicks away from any other page, especially the home page.
+[01:22:13] It's not always possible, But if you can do it, then you don't have somebody that, you know, a visitor gets lost in a rabbit hole trying to find the information that they want, and now they can't figure out how to, you wouldn't believe how many websites you'll see that don't give you a way to get back to the home page.
+[01:22:33] Every single page.
+[01:22:37] Every single page.
+[01:22:39] Every single page needs to have that and now this 1 doesn't have the footer menu, but we put it on the top and bottom.
+[01:22:50] So, and that's being considered best practices now to have the footer menu is kind of like what we used to have a site map where you had all the links that were possible.
+[01:23:01] Now we put them in the footer so that you can see it all at a glance.
+[01:23:15] If you would like to know more about Audioverse, or if you

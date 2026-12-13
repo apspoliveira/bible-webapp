@@ -119,6 +119,27 @@ window.BibleAutocomplete = (function () {
     return null;
   }
 
+  // Caret offset at the end of the first line after `lineIndex` that starts
+  // with a Bible reference whose verse is not written in full yet; -1 if none.
+  // Used to move on by itself once a verse is finished (free practice).
+  function nextOpenLineOffset(fullText, lineIndex, dataset, lenient) {
+    var lines = fullText.split('\n');
+    var offset = 0;
+    for (var i = 0; i < lines.length; i++) {
+      var end = offset + lines[i].length;
+      if (i > lineIndex) {
+        var ref = parseReference(lines[i]);
+        var verse = ref && getVerseWords(dataset, ref.book, ref.chapter, ref.verse);
+        if (verse) {
+          var result = computeSuggestion(fullText, end, { words: verse.words, anchorOffset: offset + ref.matchEnd }, lenient, 1);
+          if (!result || !result.complete) return end;
+        }
+      }
+      offset = end + 1;
+    }
+    return -1;
+  }
+
   // ---------- contenteditable caret/ghost helpers ----------
 
   function getCaretOffset(root) {
@@ -481,6 +502,7 @@ window.BibleAutocomplete = (function () {
     resolveBookIndex: resolveBookIndex,
     getVerseWords: getVerseWords,
     findReferenceContext: findReferenceContext,
+    nextOpenLineOffset: nextOpenLineOffset,
     getCaretOffset: getCaretOffset,
     getRangeAtOffset: getRangeAtOffset,
     setCaretOffset: setCaretOffset,

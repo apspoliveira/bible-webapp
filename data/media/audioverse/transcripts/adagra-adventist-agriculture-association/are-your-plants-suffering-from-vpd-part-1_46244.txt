@@ -1,0 +1,715 @@
+[00:00:00] So let's start with a word of prayer.
+[00:00:02] Dear Father in heaven, Lord, we thank you for this day.
+[00:00:04] We thank you for the opportunity to look at your created work and how, as many Christian scientists said, think your thoughts after you.
+[00:00:15] And we, Lord, pray that this would be an important, enlightening class and bring us much benefit to understand how to grow things better.
+[00:00:25] And ultimately, Lord, to bring honor and glory to your name.
+[00:00:27] In your name we ask, amen.
+[00:00:30] OK, so my name is Alan Seiler.
+[00:00:34] I work with my family on our farm in south central Oklahoma.
+[00:00:40] And we've been growing there for the last, well I've been growing there for the last 17 years.
+[00:00:44] We've been on our current farm location for the last 8 years now.
+[00:00:50] And probably the last 6 years, we have been exploring how to modify our growing environment, especially over the summertime, to be able to grow things more successfully through that period.
+[00:01:07] And I, for the longest time, spent a lot of time on like trying to figure out the ideal soil chemistry or to fix my water problems or a lot of these different things.
+[00:01:17] Like if we can just make the soil perfect, then the plants will be super plants, and they'll be able to do anything we want them to, only to find out that environment plays a huge role.
+[00:01:28] It's probably the most significant single factor out there.
+[00:01:32] You can have a lot of unidealness in other areas and if this, that you can still kind of make it through, but if this is out of whack during your main growing area period, it's pretty much toast for you.
+[00:01:48] Some of you are going to be coming from locations that this is not going to be as big of an issue or it's at least easier to fix.
+[00:01:55] And some of you are going to be in locations like we are where we kind of have the worst of both worlds.
+[00:02:00] And we're going to kind of talk about that.
+[00:02:03] But just for a show of hands, I just want to kind of get a feel for the room.
+[00:02:08] If you could just tell me the state or part of the world that you're from.
+[00:02:12] And let's just start in the back here and we'll just work forward.
+[00:02:14] So sir, you in the back, What state are you from?
+[00:02:17] Maryland.
+[00:02:18] Sir?
+[00:02:19] Tennessee.
+[00:02:21] Kansas.
+[00:02:23] Colorado.
+[00:02:25] Toronto.
+[00:02:26] Southwestern Missouri.
+[00:02:27] Oh, sorry.
+[00:02:28] Southwestern Missouri.
+[00:02:29] Okay, very good.
+[00:02:31] Tennessee.
+[00:02:32] California.
+[00:02:33] Yeah, I know.
+[00:02:34] You're from California.
+[00:02:35] Where are you from?
+[00:02:36] East Texas.
+[00:02:36] East Texas.
+[00:02:37] Okay.
+[00:02:38] You guys are from where we're from, Oklahoma.
+[00:02:41] Republic of Texas.
+[00:02:42] Republic of Texas.
+[00:02:43] Okay.
+[00:02:43] Tennessee.
+[00:02:44] Tennessee.
+[00:02:45] Oklahoma.
+[00:02:46] Oklahoma.
+[00:02:47] British Columbia.
+[00:02:48] British Columbia.
+[00:02:49] Texas, about 30 minutes.
+[00:02:52] Okay.
+[00:02:54] In Texas.
+[00:02:55] So, good contingency.
+[00:02:57] Some from the northeast.
+[00:03:00] Obviously, people from Texas here.
+[00:03:02] And then we got some Canadians here.
+[00:03:05] Some Cano...well, anyways, I'm not going to try this.
+[00:03:08] So, thank you.
+[00:03:08] Welcome.
+[00:03:09] So, The reason I wanted to do that is just to kind of get a feel from where everyone's out and as we go through certain parts, I'll probably say, hey, this is something that you might wanna think about for your area.
+[00:03:20] This is gonna be a problem for you, this might not be a problem for you.
+[00:03:23] So, let's get started here.
+[00:03:27] So, I wanna start off with this slide here.
+[00:03:30] I call these the 5 pillars of growing plants, okay?
+[00:03:36] These are all kind of linchpin parts that if they're going really far south for you, it's gonna be a big problem.
+[00:03:45] So Soil fertility, making sure that you actually have the elements in the ground so that they're even there for the plant to uptake.
+[00:03:50] If they're not there, you're not going to make them out of thin air.
+[00:03:54] Soil biology, the life in the soil, if it's not working in your favor, and this is something that we've had a major problem over the last 3 years in Oklahoma that we're trying to get a grip on, can make serious problems for you.
+[00:04:07] Environmental factors, which we're going to talk about today.
+[00:04:12] Water quality.
+[00:04:13] This is something that a lot of people don't think about, but it can be a big issue.
+[00:04:19] So for instance, here in Texas, if you go farther east in the state, like towards Tyler, Texas, they have a big problem where they have a decent amount of rainfall, it's a wetter part of the state, but if you get into a dry spell out in Tyler, Texas, and you have to pump water out of a well, a lot of times it's a very high sodium water, okay?
+[00:04:46] And that can just kill you and knock you out.
+[00:04:49] And so you have to deal with that.
+[00:04:51] There are methods to deal with that, but it can be costly and can be a big problem.
+[00:04:57] So if you haven't bought land yet, or It's really great to test your water, especially if you know that you're gonna have dry spells, because it can really be a problem.
+[00:05:08] And then plant physiology.
+[00:05:09] And this is a really important thing, because a lot of times we try to grow plants that are not matched to our environment or not matched to the particular time of year that we're trying to grow them.
+[00:05:22] There are physiological limits to what plants can actually do.
+[00:05:26] For instance, you're not going to find saguaro cactus growing in Washington State.
+[00:05:32] Because that is a particular plant that has a particular niche that physiologically is dialed in for hot, very low humidity, kind of starvation types diet.
+[00:05:44] You see it, like it has hardly any surface area.
+[00:05:46] When you think of a leaf, it's very thin, very broad.
+[00:05:49] A saguaro cactus is like just a stock leaf, right?
+[00:05:52] Very little surface area, very waxy cuticles, very few pores in that plant because it's trying to conserve water.
+[00:06:01] But it's not going to work in a wet, it's just going to die in a wet environment with a lot of humidity.
+[00:06:07] So we're going to be painting to a degree with a broad brush here because there are plants that we want to grow, for instance, or maybe you don't want to grow this plant, okra, that they're kind of 1 end of the spectrum as far as they can take environments that are really hot and relatively dry, and then you have plants on the other end of the spectrum like spinach that can hardly tolerate anything, and then you have plants kind of in the middle.
+[00:06:32] But for a lot of the plants that we're interested in growing in, they will fall within a general environmental spectrum.
+[00:06:40] And the closer that we can get to growing in that zone, and we're going to get into that, is really what we're after.
+[00:06:46] So I bring this up because I want you to know that this is not a silver bullet.
+[00:06:51] These all have to be working with you, but we're gonna be focusing in on this factor today, which is significant.
+[00:07:00] So when we look at environmental factors, we think of things like sunlight and day length, wind and wind speed, especially if you live in Oklahoma.
+[00:07:09] This is why we grow a lot in hoop houses, not just to keep things warm, but to prevent them from being torn up by the wind.
+[00:07:17] Rain and the amount of rain, temperature high and low, because for instance, if you're in a tropical climate, you just can grow things that have, that you're just not gonna grow in climates that have freezing temperatures.
+[00:07:30] That's fairly well understood by most people.
+[00:07:33] And then this other factor, which is VPD, which stands for vapor pressure deficit, and it's a combination between temperature, it's a calculation using temperature and the relative humidity, I think I have a clicker and I don't, of the air.
+[00:07:52] So what is it?
+[00:07:53] What's a good definition?
+[00:07:55] It measures the amount of drying power the air has upon the plant.
+[00:07:59] Basically it's how much moisture is being sucked out of the plant by the atmosphere.
+[00:08:04] Now, if your temperature is low and your humidity is high, there's not a lot of space in that air for the plant to lose water to.
+[00:08:19] If your temperature is high and humidity is low, there's a lot of space in that air and it just sucks the water out of that plant.
+[00:08:25] So those are kind of the 2 extremes.
+[00:08:27] A low VPD would be where, Well, I guess I'm gonna get into that.
+[00:08:31] But anyways, if you're outside of this zone, kind of between those 2 extremes, this is what can happen.
+[00:08:38] And it's almost the exact same thing, whether you're too low or whether you're too high.
+[00:08:43] Stomata closes on the underside of the leaf, which is the little holes that have the gas exchange when photosynthesis happens so that the plant can breathe.
+[00:08:52] When that happens, photosynthesis stops, which means that the plant stops creating sugars and starches and it starts to go into starvation mode because basically it can't produce any energy.
+[00:09:03] You can have all this sun, but if your VPD is too high or it's too low, the plant stops photosynthesis.
+[00:09:10] So it's very important that we stay within the range, because we want this to keep happening and the plant not to starve.
+[00:09:16] But when the plant closes the stomata, it reduces transpiration, which is the rate at which the plant actually loses water, which, because it's closed, right?
+[00:09:28] So it can't bring up.
+[00:09:30] Anyways, it then causes nutrients deficiency, which then causes slowing of growth, which can then increase the disease.
+[00:09:37] And then this can also cause backup water issues in the plant and can cause rotting of the roots and stuff like that on either end of the spectrum.
+[00:09:45] So whether you're too high or too low, it can hit you both ways.
+[00:09:48] So, for instance, for the person that's like in British Columbia or in Ontario, you're probably dealing with more of a low-end problem than a high-end problem for most of the time.
+[00:09:59] And so, Well, we're gonna get into that, but I just want you to know that.
+[00:10:03] Okay, so I'm just gonna give you a little graph here of kind of what I'm talking about.
+[00:10:07] So here's a plant.
+[00:10:08] Plants have to lose water in order to gain nutrition.
+[00:10:12] So basically, the red, it's not apples.
+[00:10:15] My son, when I was building them, he's like, apple tree, apple tree.
+[00:10:18] Anyways, so the red dots is nutrient flow.
+[00:10:23] As water flows up into the plant, nutrient travels on that water.
+[00:10:28] 100% of plant nutrition travels into the plant via the water.
+[00:10:33] That's how it, it's the blood, the lifeblood of the plant.
+[00:10:35] That's how it transport.
+[00:10:38] And so you have to have adequate water flow through the plant in order to maintain nutritional fill into the plant.
+[00:10:47] Then the plant loses the water and leaves the nutrition behind that it sucked up.
+[00:10:55] If the VPD is too low, it means that there's moisture outside pushing back on the leaves that are trying to lose the water, thereby stalling the nutrition in the ground because there's no room for it to move out.
+[00:11:08] And so instead of moving up and out, it just stops.
+[00:11:12] And the interesting thing is that if you look at a plant, if you were to, let's say, cut a tomato plant and look at the stem that you cut, you'll notice that there is an outer band and an inner band.
+[00:11:23] The inner band circle is called the phloem, which is like a network of tubes.
+[00:11:30] And the outer band is called the xylem.
+[00:11:32] The phloem on the inner band is basically where this water comes up from the roots and goes up into the plant.
+[00:11:39] The xylem on the outer band is the circulatory system in the plant.
+[00:11:42] That's the network that the plant uses to move nutrition from the leaves to different parts into the fruit.
+[00:11:48] So the phloem though is this thing that moves up.
+[00:11:53] Now, if your plant, if your plant's VPD is too low, okay, or it's too high, let me go to this example.
+[00:12:04] Too low meaning it's too wet.
+[00:12:06] Too low meaning it's too wet, meaning that the saturation of the air moisture is more equivalent Equal to the saturation of the leaf, which means there's not a differential There's no gradient to have the moisture to jump from the leaf to the air.
+[00:12:21] Too high means it's moving too fast, which means that the plant cannot move water up into itself fast enough in order to compensate for what's being lost.
+[00:12:32] That's why it closes the stomata on the underside of the leaf in order to conserve water.
+[00:12:37] And if you've ever seen, it's called physiological leaf roll but everyone probably has grown tomato plants.
+[00:12:42] You'll see the plant actually roll its leaves like this.
+[00:12:45] Basically what the plant is doing is it's closed the stomata on the underside and it's physiologically rolling the leaf.
+[00:12:52] The reason that it's doing that is it's trying to reduce the surface area exposed to the sun to reduce evaporative stress.
+[00:13:00] Isn't that fascinating?
+[00:13:01] It's a coping mechanism that the plant is giving.
+[00:13:04] So if you see physiological leaf roll on your plant, your already VPD has been too high and it's probably been too high for a while.
+[00:13:11] And when it does that, photosynthesis has stopped and your plant starts to go into starvation.
+[00:13:15] It eats through its fat reserves, then it goes into what's called proteolysis, which means that it starts breaking down its protein reserves.
+[00:13:23] That's usually when you start getting things like spider mites in the summertime, because when proteolysis happens, ammonia gas is given off as a byproduct of that protein breakdown and that signals the spider mites to move in on the plant.
+[00:13:39] You're basically in a concentration camp mode at that point.
+[00:13:44] We're trying to keep the plant in the zone.
+[00:13:47] Now, different plants have different zones.
+[00:13:51] For instance, if you look at a Well, we'll get to that.
+[00:13:54] We'll get to that.
+[00:13:55] Dad's looking at it.
+[00:14:00] What will happen is that if it's too high or too low, this will shut off.
+[00:14:03] Now, there are 2 different types of elements that plants take up.
+[00:14:07] There's what are called mobile elements.
+[00:14:09] Think of it as the furniture in this room, mobile elements.
+[00:14:12] Then we have stationary elements that can't easily be moved, which would be like the sheet rock and walls and the stuff that makes up the outer side of this room, okay?
+[00:14:21] So a mobile element would be something like potassium or magnesium or nitrogen.
+[00:14:26] If you run into a deficiency in a plant due to this VPD situation being out of control, what you're gonna start seeing is that the bottom leaves are gonna start turning yellow or brown or whatever because the plant is moving those elements out of those lower leaves to the growing tip of the plant because it would rather have more fruit development happen than to keep these lower leaves in service.
+[00:14:51] Because God says, be fruitful and multiply, the plant is always going to prioritize reproduction over leaf mass.
+[00:14:57] So it's going to move those elements up into the top growing lead of the plant.
+[00:15:01] Now there's stationary elements.
+[00:15:03] Those would be elements like calcium.
+[00:15:05] Calcium is involved in what's called calcium pectate, which is the glue that holds the cell walls of the plant together.
+[00:15:13] Which means it's like the sheet rock in this room.
+[00:15:16] It can't readily be pulled apart because then the plant structure is going to break down.
+[00:15:20] It's like the rebar in the concrete.
+[00:15:22] It's not like these rooms where we can stack up these chairs and take them to another room.
+[00:15:25] Literally, you'd have to tear down the wall and the plants don't have the capacity.
+[00:15:29] Once calcium is built into a cell, it's locked in and it can't be moved.
+[00:15:34] You're going to start seeing that in the top growing lead of your plant if it's a calcium deficiency in a VPD.
+[00:15:42] Here's the thing, blossom end rot.
+[00:15:44] Who's ever seen blossom end rot?
+[00:15:46] There's 2 causes for blossom end rot.
+[00:15:48] 1 is that you just don't have enough calcium in your soil, which is rarely the case.
+[00:15:52] The other is an environmentally induced calcium deficiency, okay?
+[00:15:57] Whether the VPD is too low or too high, it regulates that, and the thing is that it starts at the bottom of that tomato, which is the newest cells of that tomato plant.
+[00:16:07] They haven't gotten enough calcium pectate to hold the cell walls together, therefore it's vulnerable to infection and that's why it rots on the end of the plant.
+[00:16:15] You might be having blossom and rot and it could be that you don't have enough calcium in your soil, but if it's happening during the time of the year where the VPD gets out of range, it's most likely in virally induced deficiency.
+[00:16:27] That's why you can say you can have the perfect soil, perfect biology, perfect water, but if you don't have the perfect environment, physiologically that plant cannot move that nutrition up into itself and it runs into deficiency, whether it's on the low side or whether it's on the high side.
+[00:16:41] So if you're in British Columbia and the weather's too cold or just too humid, not too humid, temperature's too low, humidity too high, By adding heat to your house, you heat up that air, increasing the volume, that moisture that that air can hold, which means the relative humidity drops.
+[00:16:58] So your humidity drops, your temperature rises, and you can bring it back into a better VPD and have better nutrient flow up.
+[00:17:05] That's why places that grow tomatoes up in the north usually have to grow them in greenhouses because they're having to make sure that the VPD is in a range so that nutrient flow can happen into that plant.
+[00:17:15] Does this make sense so far?
+[00:17:17] Okay, good.
+[00:17:20] So, if it's too high, it just cuts off.
+[00:17:22] We've kind of gone over that.
+[00:17:23] Now, I just want to show this.
+[00:17:25] These are like cool-loving crops.
+[00:17:27] These are crops that can withstand lower VPD ranges.
+[00:17:31] Not too low, but they can do better in cooler, wetter climates, right?
+[00:17:35] Warm-loving plants like bell peppers, eggplant, corn, tomatoes, cucumbers, they like it between these ranges, but they're going to be more in the VPD chart that I'm going to show you after this.
+[00:17:44] They're kind of middle range.
+[00:17:46] And then these guys are going to tend to be on the hotter side.
+[00:17:49] This is why okra, squash, sweet potatoes, green beans might actually be over here, but like black-eyed peas, that's why in Texas and Oklahoma, these are the only things that you find in August at a farmer's market, because they're the only things that can withstand, and even they, okra is just an amazing plant in this regard, but these guys will even do better probably here, more productive, but they can withstand the higher edge, the higher, drier air on them.
+[00:18:16] Okay.
+[00:18:18] So this looks complicated, but I want to just make a few points from this.
+[00:18:22] This is a VPD chart that is calculated based on fruit set time of the plant.
+[00:18:30] So for instance, if you are growing, putting a seedling into the ground, okay, and it doesn't really have a developed root system, it means that it's not going to be able to move water up into itself rapidly enough if the air is dry.
+[00:18:44] So Usually you want those plants to be running...
+[00:18:48] Let me back up here just for a 2nd.
+[00:18:50] This stands for temperature.
+[00:18:52] We have temperatures from 50 degrees to 113 degrees here on the chart.
+[00:18:56] Then this is relative humidity from 100% saturation all the way down to 4%.
+[00:19:02] So that's kind of your xy-axis there.
+[00:19:05] Then this constellation of numbers here, it stands for kilopascals, which is a measurement of air pressure.
+[00:19:16] And it's basically a measurement of basically how much room is in the air and or how little room is in the air based on the temperature and because so these numbers will change depending on Where on this temperature axis or where on this humidity axis you are So if your plant small and it doesn't have well-developed roots, you wanna be more in this like .5 range here.
+[00:19:38] So your green zone is probably gonna be more here.
+[00:19:46] If you are in what's called the vegetative stage, so if you're growing things like lettuce and kale and things like that, you're going to want to be more in this 0.7, 0.8 range.
+[00:19:57] But once you get into fruit production like on tomatoes, you want to be pushing between 0.9 and 1.2, kind of in this range here.
+[00:20:07] Why is that the case?
+[00:20:08] Because you want that, when a plant gets fully developed and it's doing fruit set, that speed at which the nutrients moves into the plant needs to be faster because you have more to supply.
+[00:20:21] And so you want to be running a little dry and a little hotter versus here when the plant hasn't even got formed root systems.
+[00:20:28] So this is why like on our farm when we put in plants that are just being developed, we might put a micro sprinkler system in or some misters or something like that for the 1st week and 0.5 of that plant being in the ground because we're wanting to keep that VPD a little bit lower, right?
+[00:20:45] So it's not losing inordinate amounts of water, but as that plant matures and especially as it gets into fruit production, we're going to be wanting to be more in this range.
+[00:20:54] But the thing is that if we get outside of this boundary here where we get to 0.4 and below, basically there's very little water movement up into that plant because the air is too saturated.
+[00:21:05] And we don't want to be over here because at this point, see, if you're gonna be on 1 end of the other, here a plant can survive.
+[00:21:12] Here, a plant might die, like right away.
+[00:21:15] You might be able to go for a few weeks, only a day or so.
+[00:21:18] If the plant's losing this much water with dehydration, you're gonna kill the plant.
+[00:21:22] Does that make sense?
+[00:21:23] It's like, you can probably survive in a cold climate longer than if you don't have water in a desert type of thing.
+[00:21:29] That's kind of the extremes here.
+[00:21:32] Okay, I have simplified this chart down so that we can walk through a few examples and I've picked locations all over the country so that we can see how to use this chart.
+[00:21:45] Okay, so start in the lovely city of Dallas, Texas.
+[00:21:49] Since we're here in Texas, I thought it'd be appropriate that we start here.
+[00:21:53] Here is our temperature ranges, and here is, this is the, these percentages of relative humidity are taken basically using, like for instance, you see here, 60% humidity to 56% humidity at a corresponding 73 degrees.
+[00:22:12] So I'm using this center band here.
+[00:22:15] You might be okay with this outer band, but just for ease of...
+[00:22:19] I did it 1 way, and then my dad said I should have done it the other way.
+[00:22:21] Anyways, we're just going to keep it the way it is, just for example's sake.
+[00:22:25] So that's what I've done.
+[00:22:26] That's what these numbers are here.
+[00:22:28] As you can see, without looking at this 1st, at, let's say, 95 degree temperature in Texas, which is not uncommon during the summertime here, you want to be pushing somewhere between 74 and 78 percent humidity, okay, at 95 degrees.
+[00:22:44] Well, let's see here.
+[00:22:45] The high in Texas on an average day in Dallas, Texas is 95 to 97 degrees with a corresponding temperature of 53 to 58 percent.
+[00:22:57] Sorry, humidity, thank you, of 53 to 58 percent.
+[00:23:02] What does this tell you?
+[00:23:04] Too low humidity.
+[00:23:06] But the VPD is?
+[00:23:08] Too high.
+[00:23:08] It's too high, significantly too high.
+[00:23:11] If we go back here, 97 degrees at 56% humidity, we're outside this range.
+[00:23:22] We're in the orange zone, which we wanna stay out of, which means that we're gonna have, if this is a tomato plant, we're gonna have physiological leaf roll.
+[00:23:30] We're going to have significant yield loss unless we turn this around.
+[00:23:34] And that plant is, especially, it's just July, August through mid-September, we have several months of just brutal weather for that particular plant.
+[00:23:44] But Look at this.
+[00:23:47] 75 degrees in the morning to 77 degrees and humidity around 80%.
+[00:23:53] So if it's 75 degrees, what does this mean?
+[00:23:58] 75 degrees, Our ideal VPD to stay in that green range is 50 to 58 percent.
+[00:24:04] What are we here?
+[00:24:07] It's too high.
+[00:24:08] So we start seeing a cycling going out here.
+[00:24:11] As the temperature drops at night, the humidity spikes.
+[00:24:15] As we come into the day, we're going to have a range here sometime between here and here where we have this crossover, where basically our VPD goes from too low to too high.
+[00:24:26] So there's a window in the morning, and there's going to be a window in the evening, there's gonna be a transition where basically our VPD is where it needs to be.
+[00:24:40] A very short window, do you see that?
+[00:24:43] In the couple hours.
+[00:24:45] So basically what this means is that you think that you're getting, what is it, 10, 12 hours of sunlight in Texas during the day for your plants to go, but in reality, you might only have 3 to 4 hours that that plant is actually making food, which means that it's starving.
+[00:25:04] No nutrient flow.
+[00:25:05] Photosynthesis, folks, I mean, you got to have it.
+[00:25:10] I asked these questions last year.
+[00:25:13] Yeah.
+[00:25:14] I asked these questions, put a net over the tomato plants, but I just seen the leaves and I just seen it.
+[00:25:20] Right.
+[00:25:20] Keep going, I'm getting it.
+[00:25:22] Okay, everyone following?
+[00:25:23] Okay, let's look through a few more examples.
+[00:25:26] Nashville, Tennessee, for you folks in Tennessee, okay?
+[00:25:29] What do we see here?
+[00:25:31] Sunrise, an average day in Nashville, Tennessee, 71 degrees.
+[00:25:35] This is the daily low.
+[00:25:37] What do we see here?
+[00:25:38] Female Student 3.
+[00:25:39] High.
+[00:25:39] Dr.
+[00:25:39] Nick Delgado High.
+[00:25:40] So this is going to be high humidity, but means that the VPD is low, which means that the saturation percentage, the differential between the leaf is almost the same.
+[00:25:50] At 80 to 90% humidity, that's very high.
+[00:25:57] Yeah, so, 85, 71 degrees right in here, we wanna be between 40 to 54% humidity, We're 85 to 90.
+[00:26:06] What does this mean?
+[00:26:08] No nutrition is moving up into the plant at nighttime because the air is too saturated, therefore nothing can move in.
+[00:26:15] So the only time, now, 9 a.m., 79 degrees, 75% humidity.
+[00:26:21] 79 degrees, we're getting closer.
+[00:26:24] It's not as far off, you see, because 60 is our high range, 54 is our low.
+[00:26:29] We're only a few percentage points off.
+[00:26:31] So, we're gonna be getting.
+[00:26:32] It's starting to wake up.
+[00:26:33] Yeah, we're gonna start getting movement into this plant, right?
+[00:26:36] But by 12 noon, 87 degrees right in here, we wanna be between 66 and 74% humidity.
+[00:26:46] We're at 55, it's shut off, Okay?
+[00:26:49] And then at 4 p.m., look, 90 degrees, it's even worse, 45 to 50%, we're shut off.
+[00:26:57] 82 degrees at 65%, At 8 p.m., 82 degrees.
+[00:27:03] We're in again.
+[00:27:04] You see how this works.
+[00:27:06] So you're out, you're in, you're out, you're in, you're out.
+[00:27:13] Okay, let's keep going.
+[00:27:14] Denver, Colorado.
+[00:27:16] Okay, Look at this.
+[00:27:18] 60 degrees, 65 to 75% in the morning.
+[00:27:21] This is the daily high, which makes sense.
+[00:27:24] Right before sunrise is your coolest time of the day.
+[00:27:26] The cooler the air, if the humidity stays the same, it's going to be at its highest concentration because cold air can hold less moisture.
+[00:27:33] Therefore, your relative humidity is going to be the highest right before sunrise.
+[00:27:38] But look how this burns off.
+[00:27:40] By 9 a.m., 72 degrees, 45%.
+[00:27:43] 72, This actually isn't too bad.
+[00:27:46] By 9 a.m., we're kind of within that range here.
+[00:27:52] But by noon, 82 percent, 62 to 68, look at that differential, 30 percent humidity.
+[00:28:01] And then it's shut down again here.
+[00:28:04] 80, it's still shut down by 8, but look at this.
+[00:28:07] By 12 a.m.
+[00:28:08] In the morning or midnight, it's 68 degrees at 45.
+[00:28:12] 68 degrees, sorry, 68 degrees, we're in the range.
+[00:28:17] So in higher, drier climates, okay, they might not be able to move nutrition in during the day, but they can move it in at night, okay?
+[00:28:28] So they get this reprieve at night and they can move that nutrition in because what moves nutrition is just the differential in the humidity and the temperature.
+[00:28:37] So photosynthesis might be stopped, but that nutrition is still moving into the plant, charging the plant so that it's ready to go the next day.
+[00:28:45] This is why arid climates can sometimes get by with not having a lot of success during the day, because they're able to recharge at night.
+[00:28:54] But if you live in a place like Tennessee or Dallas, Texas, there's no recharge at night.
+[00:28:58] Your humidity is too high.
+[00:29:00] OK.
+[00:29:02] Phoenix, Arizona.
+[00:29:05] OK.
+[00:29:06] Now, I'm not even going to go into this.
+[00:29:08] The temperatures are so high all the time that they're always outside.
+[00:29:13] But this is in July.
+[00:29:15] This is a big reason why people grow in Arizona mostly in the wintertime.
+[00:29:21] Does anyone know where the majority of the lettuce is grown in the United States in the wintertime?
+[00:29:27] Yuma, Arizona.
+[00:29:30] Yuma, Arizona.
+[00:29:31] Why?
+[00:29:32] Because during this time of the year, they're so far out of range, they can't grow hardly anything except saguaro cactus.
+[00:29:39] But in the wintertime, it flips and they can almost grow anything they want to because they have the sun, they have the temperature because they don't freeze, and that's where all the lettuce production goes.
+[00:29:51] Where does lettuce production happen?
+[00:29:52] Well, we'll just get there.
+[00:29:55] San Francisco, California.
+[00:29:58] What's the saying?
+[00:29:59] The coldest winter I ever spent was summer in San Francisco.
+[00:30:03] Okay, why?
+[00:30:05] 54 degrees, high humidity.
+[00:30:09] 58 degrees, 75, we're still pretty high.
+[00:30:12] 65 is the high, 65, 60 right in here.
+[00:30:17] So it's a little bit better.
+[00:30:19] This is why this part, for those plants that are kind of on the lower end of the VPD spectrum, like your lettuces and strawberries and spinach and lettuce mix or lettuce heads, I've already said that, or broccoli or these types of things, that's why they're grown in this environment in the summertime in California, because they have the Pacific effect, as long as you grow on the coast, okay?
+[00:30:46] That's why it all comes from there, because they have these consistent temperatures almost all through the summer period.
+[00:30:52] But they don't grow the lettuce in the winter, because it's way too far out of whack for them.
+[00:30:58] That's why all the lettuce production moves to Yuma, Arizona.
+[00:31:04] Now Fresno, California.
+[00:31:10] This is Central Valley, so they don't have that coastal effect as much.
+[00:31:16] This is why a lot of production doesn't happen there except for like, you know, almond production and pistachio production and these types of things during this time of the year.
+[00:31:25] But they're kind of more like us to a degree in the summertime there where they do get lower because they're a desert at nighttime, because we'll stay fairly high at nighttime in the summertime here.
+[00:31:37] But you can see that they really burn off almost like Arizona.
+[00:31:42] Phoenix has higher nighttime temperatures probably because of their concrete situation.
+[00:31:47] But you can see that these drop out.
+[00:31:49] But the thing is that this temperature dropout is still accompanied by pretty high humidity during that time of the year.
+[00:31:57] But the thing is that it never freezes in Fresno, California.
+[00:32:00] That's why they grow things like oranges and stuff there.
+[00:32:05] A majority of their production, high-value production time, happens in the winter, the spring, and the fall, and doesn't happen during this period unless you're in the pistachio and nut production.
+[00:32:21] I can't wait to hear how you overcome.
+[00:32:23] Okay.
+[00:32:24] Atlanta, Georgia, I don't want to leave anyone out.
+[00:32:26] But this is kind of interesting.
+[00:32:28] Look at this.
+[00:32:30] 71 degrees, so they're pretty high in the morning, but look at this.
+[00:32:34] Their daytime is 80-84 degrees high in July, 65-70 percent humidity.
+[00:32:41] 80 degrees, 62-68.
+[00:32:48] We're almost right on.
+[00:32:50] You see?
+[00:32:52] So, the reason for this is that they get more consistent rainfall in Georgia, which means that they're adding humidity into the environment, which acts as a jacket, a humidity jacket on their crop.
+[00:33:05] This is why Georgia has a much more robust vegetable production than, let's say, Texas or Oklahoma.
+[00:33:13] This humidity jacket protects them.
+[00:33:16] And they're far enough north that they don't get the extreme heats like you do in Florida, or the extreme humidities.
+[00:33:22] But they're kind of in this ideal range of being south to get the sunlight, but they get enough rainfall to cause a humidity jacket around their production, which is why they have the Georgia peach, these types of things, and they don't get as much freezing.
+[00:33:35] But this is why Georgia is, in some ways, a much better growing environment than even Nashville, Tennessee, and definitely Texas and Oklahoma.
+[00:33:44] Obviously, there's gonna be fluctuations in dryness and stuff like that, but on average, they're within, even though they're getting up to these higher temperatures, they have the rainfall to create the humidity jacket for them.
+[00:33:56] Does that make sense?
+[00:33:57] Yeah.
+[00:33:59] Okay.
+[00:34:00] Lansing, Michigan.
+[00:34:02] Okay.
+[00:34:03] So for those of you that, and I would say that this is, this might be Georgia, Lansing, Michigan.
+[00:34:10] Do we have someone from New Jersey?
+[00:34:12] Or we had someone from the East Coast here.
+[00:34:15] Maryland.
+[00:34:15] Maryland.
+[00:34:16] Okay.
+[00:34:17] Isn't Maryland like the Garden State?
+[00:34:19] That's New Jersey.
+[00:34:20] Or is that New Jersey?
+[00:34:21] OK.
+[00:34:22] Well, you're close together, I guess.
+[00:34:25] So I didn't have Maryland here, but you Guys, the farther north you go, you're not hitting the super high temperatures like we do in the south here.
+[00:34:37] And you also have the rainfall to moderate the jacket, the humidity jacket.
+[00:34:43] So afternoon in Lansing, Michigan, 82 degrees to 83 degrees at 60 to 71%.
+[00:34:50] It's almost perfect during that time of the year, right?
+[00:34:55] But, is that my, okay.
+[00:34:59] And I think this is my, yeah, this is my last 1 on this 1.
+[00:35:03] Orlando, Florida, look at this.
+[00:35:05] Humidity, almost 100%, drops a little bit, but still 92 to 90, 90 to 92.
+[00:35:15] Yeah, it's pretty good there, actually, for that time of the year.
+[00:35:18] But before, basically, they're being locked out during this time of the year We actually met some people in Florida that were we stopped by or you'd stop by and saw them And they basically said that they take off the summer and they grow in the winter because they don't have the freeze.
+[00:35:32] So basically, you have 2 options, folks.
+[00:35:35] Either just give up and despair and not grow anything, only grow during the times of the year that you can actually grow the crops that are within that range, Or do some heroics to make it happen for yourself.
+[00:35:47] And we're going to talk about heroics, because we've done a lot of heroics.
+[00:35:51] OK.
+[00:35:52] But as you can see, every place has its challenges.
+[00:35:56] Some of those challenges are different.
+[00:35:57] Yes, sir?
+[00:35:58] Just 1 quick question.
+[00:35:59] Which environment would you say is closest to like northern Arkansas?
+[00:36:03] Which environment is closest to northern Arkansas?
+[00:36:06] I'd say you'd be close to Dallas and Tennessee.
+[00:36:09] Yeah, which unfortunately is kind of the worst of both worlds, but we're going to go through some solutions, okay?
+[00:36:17] So you basically have 3 options when you come to environments.
+[00:36:23] Okay?
+[00:36:24] So, here's time, a.m., 1 to 2 in the morning.
+[00:36:27] This is p.m., 1 to 2, right?
+[00:36:30] And for you guys in Canada, you're going to be more like Michigan.
+[00:36:36] So this would be like Oklahoma and Texas.
+[00:36:39] And this is just a day, right?
+[00:36:41] You start out with your humidity too high because you're in a semi-arid climate.
+[00:36:45] You're not as wet as like Michigan or Georgia, so you don't have that humidity jacket to protect yourself, but you have enough humidity in the air that you spike out at 80% at night.
+[00:36:55] Then you come up and you kind of have this crossover period between probably about 08:00 in the morning and to about 10.30 in the morning.
+[00:37:02] It's usually within that range.
+[00:37:04] So just a few hour period, then you cross over, your humidity gets too low, your temperature gets too high, you start getting into high VPD.
+[00:37:10] You peak, you peak out, this is not exactly, Your peak is actually probably a little bit more here.
+[00:37:17] But anyways, you understand.
+[00:37:18] You peak out at the center of the day, and then you come down, have a small crossover between 530 and 8 o'clock, crossover, and then you're back into that elevated or too high VPD, and you don't get anything at night.
+[00:37:33] This is a July experience.
+[00:37:36] Okay, now, well, we're gonna show that.
+[00:37:40] We're gonna show that.
+[00:37:41] So this is just a day in July.
+[00:37:43] Yes, July experience, yeah, That's good to, yeah, good note.
+[00:37:46] So this would be July in a high desert experience, kind of like Colorado, where you don't get below, so you're actually moving nutrients up into the plant at night, right?
+[00:37:57] You come up, and you pretty rapidly peak into High VPD.
+[00:38:00] You stay in high VPD for most of the day, you have a transition, but you have a recharge at night.
+[00:38:06] Okay?
+[00:38:06] This is the easiest environment to deal with.
+[00:38:09] Because you have low humidity, you have a lot more options to work with here.
+[00:38:15] This is, I mean, unless you have a very perfect environment during the summertime like Michigan or Georgia, this is probably the 2nd easiest environment to deal with.
+[00:38:23] And we're going to get into solutions for that.
+[00:38:26] Your northern climate option, which would be things like Ontario, Canada, or British Columbia, or I guess depending on what side of the mountain you are on, Ontario, Maryland.
+[00:38:42] This is more of what you guys are going to see.
+[00:38:45] Lansing, Michigan.
+[00:38:45] Lansing, Michigan.
+[00:38:46] Is that you're going to start out at high BPD.
+[00:38:49] You're going to peak out, but your entire daytime is almost gonna be right on top, right on spot, and then you're gonna dip back down in and not get anything at night.
+[00:38:58] So all your nutrition and all your photosynthesis is gonna happen during the day.
+[00:39:03] This is why you can grow things like tomatoes and stuff without any type of heat protection in those environments, for the most part.
+[00:39:13] And this is in July.
+[00:39:15] Because your VPD is right within that range.
+[00:39:19] Now, we're going to look at this at a year view for all of these different climates.
+[00:39:25] Northern climate growing season, as far as just outdoor with no modification.
+[00:39:31] You're pretty much locked out of the market because of freezing temperatures during this time of the year.
+[00:39:38] This is a general swath.
+[00:39:39] I'm sure there's some modifications between these.
+[00:39:41] And of course, in mountainous regions, you're gonna have microclimates and stuff like that.
+[00:39:46] There's no way I can address all the variations.
+[00:39:49] But this is roughly what it's gonna look like.
+[00:39:51] Then you're gonna have this really ideal period between this, but notice, your ideal period is all together.
+[00:39:57] Okay, this is your growing season.
+[00:40:00] In contrast, this is what we have to deal with in Texas, Oklahoma, Arkansas, and Tennessee.
+[00:40:08] For the most part.
+[00:40:09] Basically, it's too low here.
+[00:40:12] We have this ideal small period between April and the end of June, where we're within that range.
+[00:40:18] Then we're knocked out by high VPD.
+[00:40:21] Then we slip back in, but there's not enough season left here to have really enough growing season.
+[00:40:26] And then it gets too low, we knock out.
+[00:40:28] I call this the shoulder season.
+[00:40:30] Basically, you have 2 shoulders and you're knocked out in the middle.
+[00:40:33] Or like I say, imagine yourself running a marathon and you start out and you run the 1st few miles pretty well and then someone just comes and just beats you up through the middle of the marathon and you're basically just kind of limping along.
+[00:40:45] Then you start getting your breath back a little bit towards the end, and before you get to the finish line, someone comes and mercifully shoots you in the head.
+[00:40:52] That's what it's like growing in these climates, and that's why we don't have a lot of native agricultural aspects.
+[00:40:59] This is why This is cattle country, folks, because of this.
+[00:41:04] You don't have the environment.
+[00:41:08] You're going to get maybe a month and 0.5 of tomato production here, but then you get killed out.
+[00:41:13] If you happen to make it to here, you don't have time to get the fruit set to come and actually set up before you get killed.
+[00:41:20] In contrast, you have 1234 and 0.5 months of solid production.
+[00:41:27] So we have 1, if we're lucky, 1 month of good production.
+[00:41:31] You have 4.5 months.
+[00:41:33] You can't compete economically with places that have this much of a continuous growing season because you don't have any disruption, or very little, if any.
+[00:41:42] You might have a week where your VPD is a little out of range, but a plant can handle a week.
+[00:41:47] We have like 2.5 months of just brutal weather.
+[00:41:52] So like that.
+[00:41:55] And then you have your California coastal climate, where you have some really low VPD sections.
+[00:42:04] But starting in March till basically November starts, you're within a fairly ideal range on the coast of California.
+[00:42:13] Now, I'm sure that there's variations of California people on the coast.
+[00:42:16] There's huge amounts of microclimates.
+[00:42:18] This is a broad brush, OK?
+[00:42:20] And then you have the Central Valley in California, where you have a few months of where you're outside of that range, but then you don't have any freeze.
+[00:42:28] You're in a Mediterranean climate, which means that you have all this time of year to basically have production.
+[00:42:34] And this is why the Central Valley in California is 1 of the biggest food production areas in the world is exactly because of their environment.
+[00:42:43] Their soils aren't better than ours.
+[00:42:46] They get clean water off of the Sierras through irrigation dishes if they get enough snow pack, so they don't have to worry about poor quality water.
+[00:42:54] They're relatively dry and arid, which means they have less disease issues.
+[00:42:58] But this aspect of not having that freezing basically opens up.
+[00:43:03] See, this is why no 1 can compete with them.
+[00:43:06] Because they have so much time to actually do this, this is why when you go to the store you have California lettuce.
+[00:43:14] Because everyone else is chopped up.
+[00:43:18] Or it's only during a very small period of the year.
+[00:43:21] So when you have your good season, they have their bad season, and when you have your bad season, which is the rest of the year, they have their good season.
+[00:43:32] You know, Broad brushes, but this is how powerful environment is in determining where successful production is done and where it's not.
+[00:43:43] Okay, so 1 thing, a note on nighttime temperatures.
+[00:43:50] So certain plants, especially plants that are more tropical-like plants, these would be plants like hot peppers, cucumbers, squash, okra, definitely, for sure, These are plants that have the capacity to have fruit set when temperatures at nighttime, oops, exceed 72 degrees.
+[00:44:21] So if you are growing in Oklahoma or in Texas or in Tennessee and your nighttime temperatures during the summertime start exceeding 72 degrees, you're gonna have reduced or no fruit set, okay?
+[00:44:36] Now, plants that are of the okra variety and stuff, they can set fruit above 72 degrees, but there are certain plants that just can't.
+[00:44:44] There's a physiological limit to when they can actually set fruit.
+[00:44:49] Now, I'm putting this out there, and this is an advanced, this is targeted as an advanced class, but I think everyone is able to grasp, I mean, these are simple concepts once you start looking at them, right?
+[00:45:02] But here's something that is going to be a bit of a homework, and I'm putting this out there just to stir your minds, thoughts to try to how to come up with a solution for this.
+[00:45:12] Because in Oklahoma, Texas, Tennessee, I believe, Arkansas, because we have enough humidity in our environment, because our daytime temperatures go up, the humidity will reduce the ability for that temperature to drop out at night.
+[00:45:26] So if you're in a desert climate and you don't have a lot of humidity, your humidity burn off happens rapidly.
+[00:45:33] You saw how in Colorado it went from 68% to 30%, like between sunrise and 09:00.
+[00:45:40] Just this, because there wasn't a lot of moisture there to begin with.
+[00:45:44] But environments like ours that are semi-arid to more rainfall the farther you go east.
+[00:45:50] Like for instance, in Oklahoma here, we in Texas, we get around 36 inches of rain a year.
+[00:45:56] 36 to 38 inches.
+[00:45:59] This part of Texas.
+[00:46:00] I mean, you go farther south, I mean, this part of Texas is Dallas, okay?
+[00:46:04] You go to Tennessee, you're going to get an average of probably 48 to 56 inches a year, depending on the time.
+[00:46:12] You go to Georgia, you're going to even get a little bit more, and that's why they got that humidity jacket, plus they're closer to the coast.
+[00:46:18] Anyways, there's other things going on there too.
+[00:46:20] But when you have humidity at such high levels, it acts as a buffer in both directions.
+[00:46:27] We don't get these huge high 113 degree temperatures, but neither does it allow us to bottom out like in the desert climates.
+[00:46:35] And so we have a tendency for our temperatures to start bumping up to like 80, 82 degrees at nighttime, which means that we're not going to have fruit set.
+[00:46:43] So 1 of the things that we are thinking about experimenting this coming year, in addition to the things that I'm going to show you, is basically doing spot air conditioning in our greenhouses.
+[00:46:55] I'm not exactly sure what the methodology is going to be, whether it's we're going to put a cable and string plastic over the row of tomato plants, and then run a tube from either the top or the bottom of air conditioning, because here's the thing, we just have to get below 72 degrees, okay?
+[00:47:13] I don't know how long we have to be under 72 degrees.
+[00:47:16] This is going to be an area for experimentation.
+[00:47:18] Does it only require an hour a night?
+[00:47:21] Does it require 2 hours?
+[00:47:22] Does it require all night?
+[00:47:23] I have no idea, but we have to get below 72 degrees.
+[00:47:27] If we air condition, it's going to do 2 things for us.
+[00:47:30] 1 is that air condition dries the air, which means that our humidity is going to go down and also our temperature is going to go down, which might mean that we can get nutrient uptake at least for that period of time of air conditioning that night so that when our VPD is out of whack, and this has to happen in a hoop house.
+[00:47:48] You're not going to be able to control any of these factors unless you have a covered setup.
+[00:47:52] But spot, I believe that spot cooling in our climates where we get above 72 degrees at nighttime is going to be critical for us to being able to grow successfully tomatoes over this high VPD zone within our climate.
+[00:48:09] You feel like you set the month and 0.5.
+[00:48:11] Yeah, because the thing is that if we can set fruit in July and August, that fruit will have enough time before our freeze hits to actually give us a harvest in September and October.
+[00:48:22] But if we set fruit when the VPD, which gets into this below 70 degrees, for us here it happens about mid-September.
+[00:48:30] We set in mid-September, it's too close to the kill zone for us to get anything.
+[00:48:34] So if we can do this with some spot cooling just at night, maybe it only takes an hour.
+[00:48:40] I don't know what it takes, but if you want to grow tomatoes in this climate, You have to consider spot cooling at nighttime, which is the most efficient time of the day, in order to keep that production going.
+[00:48:52] So just, I don't have the solution for you there, but I'm saying that if you want this to happen, you have to consider how you're going to accomplish this.
+[00:49:00] So, and That's separate from BPD.
+[00:49:02] That's just physiological limitations, let's say, for tomatoes.
+[00:49:06] But I can't imagine that this would be a bad thing for any other crop as well.
+[00:49:10] It's going to have a benefit all the way around because you're going to get, at least during that time, you're going to get nutrient flow.
+[00:49:15] Maybe you cool it and who knows, maybe that low humidity might last several hours after, which means that there's gonna be space for those plants to take up more nutrition at night.
+[00:49:24] Yes, yes.
+[00:49:26] No, no, no, because swamp coolers are gonna add humidity.
+[00:49:29] We have to have a non-adding temperature reduction setup.
+[00:49:34] And the thing is that at nighttime, your humidity's so high that you're not gonna really have any effect from swamp cooling anyways.
+[00:49:40] So it's completely out of the question.
+[00:49:42] But if it only takes an hour, But you get heavy fruit production through those periods where instead of a month and 0.5 you can now have 6 months of tomato production Yeah, we don't know I don't know yet, but I'm saying if you want this this is what you're gonna have to do I Don't think there's probably much hope like the differential at nighttime temperatures between daytime temperatures like sorry nighttime temperatures is like 82 degrees.
+[00:50:21] It's gonna have to be a major physiological change genetically in the plant to get it to set at higher temperatures, and I just don't.
+[00:50:29] No, what I mean is, What I mean is, if you get the plant used to air conditioning and that, and it starts realizing that cool is coming and it starts setting during that little hour period, and it gets acclimated to that, it will start expanding on that.
+[00:50:47] You understand what I'm saying?
+[00:50:48] The plant will start to grow again?
+[00:50:49] It will, yeah, it will start doing that transition in that cooling time for instead of that hour, an hour and 0.5, or 2 hours, or whatever, it will wait on that cooling and know it's coming, and it will capitalize earlier and later.
+[00:51:02] You follow what I'm saying?
+[00:51:03] It's very possible.
+[00:51:04] Your guess is as good as mine.
+[00:51:07] At this point, experimentation, I think, is warranted.
+[00:51:11] So anyways, we're going to stop there, because the next class is practical implications of like how do we actually do this?
+[00:51:20] How do we actually control it?
+[00:51:21] What do we have to think about to be able to do that in our climate, in our areas?
+[00:51:26] So we have 5 minutes.
+[00:51:28] Are there any specific questions that I can answer at this point in time?
+[00:51:31] Any clarifications or just whatever, whatever you want to ask.
+[00:51:35] Yes.
+[00:51:36] What does VPD stand for?
+[00:51:38] What does VPD stand for?
+[00:51:40] VPD stands for vapor pressure deficit.
+[00:51:43] And it's basically the drying.
+[00:51:45] It's a measurement of using kilopascals of based on temperature and humidity, calculating the drying capacity or lack thereof of the air.
+[00:51:54] Okay, yes sir.
+[00:51:56] Are there any changes in like different varieties within the crop groups?
+[00:52:05] So the question is, I'm just repeating it for the recording, are there any changes that can happen based on the variety?
+[00:52:10] Like for instance, if I have tomato, could I select a tomato with a higher tolerance versus a lower, or something like that?
+[00:52:18] Yes, there are tomatoes.
+[00:52:19] Like for instance, cherry tomatoes are probably going to be more resilient, and you've probably observed this yourself, than other crops.
+[00:52:27] So you can either grow crops that are more tolerant, or be happy with only a month of production or not grow them at all.
+[00:52:37] But yes, there are ranges within these crops, but even cherry tomato plants are gonna have an upper limit.
+[00:52:44] I mean, I don't know if you, but I've noticed cherry tomato production definitely drop once we start hitting these ranges.
+[00:52:50] Is there a source of information based on that DPD?
+[00:52:54] That you can read more on?
+[00:52:55] Yeah, as in variations between the crops.
+[00:53:00] The crops.
+[00:53:01] The specific crops.
+[00:53:02] There very well might be.
+[00:53:03] I don't have that resource on hand.
+[00:53:05] But if you were to look online, well, it's like everything I know I learned from a marijuana grower.
+[00:53:14] No, Marijuana growers are great resources in this particular department because they've had to hide their production for so long in basements and garages and stuff like that.
+[00:53:28] They're used to basically pushing, just screeching the edges of capacity on things like this where they're controlling light, CO2 levels, definitely dialing in the VPD.
+[00:53:41] They're a great resource for completely understanding how to basically trick out these types of things and there's lots of information on that that can be applied over to like tomatoes or whatever else that you're wanting to use.
+[00:53:52] So yes.
+[00:53:56] Here.
+[00:53:58] I just want to bring it closer so people can look.
+[00:54:00] This may not actually kill your plant.
+[00:54:03] You just may, instead of setting like 6 tomatoes in a cluster, you set 1.
+[00:54:08] That's disappointing.
+[00:54:09] You see, you know that feeling, right?
+[00:54:10] Thrive, what was the thing?
+[00:54:12] Thrive versus?
+[00:54:13] Yeah, it's thrive, Survive versus thrive.
+[00:54:15] We're trying to help you get to the point where the plant thrives, not just survives.
+[00:54:21] We don't really lose that many tomato plants as far as dead.
+[00:54:24] They just die.
+[00:54:25] But they go from 5 or 6 sets, those beautiful sets for a month, and then you start seeing it set 2, and then maybe 1, and then there's a month where it's like nothing's setting, and then comes middle of September, and all of a sudden, guess what?
+[00:54:41] The flip.
+[00:54:41] It just flips back on.
+[00:54:43] And all of a sudden, you get starting setting 4 and 5, but then forever.
+[00:54:46] It's too late.
+[00:54:47] We get that 1st freeze by late October, 1st November.
+[00:54:51] Well, none of those tomatoes.
+[00:54:52] So you're picking a bunch of green tomatoes.
+[00:54:55] This is the difference between having a viable business and having no business.
+[00:54:59] Because this is a marijuana analogy, and I don't grow marijuana.
+[00:55:05] But just from listening, a point, let me see if I can get back there.
+[00:55:11] They claim, and now, remember, these guys are tricking out their lights.
+[00:55:15] They're tricking out their CO2 levels, right?
+[00:55:18] So they're pushing things way, way to the edge.
+[00:55:21] But let me just go back here for a 2nd, just so that you can get an idea here.
+[00:55:27] They claim that in their controlled environment, a 0.4 difference, So this is between 0.9 and 1.1, which is considered this ideal range.
+[00:55:39] So from, let's say 1.1 is in the ideal range to right here, 1.5, a 0.4 difference can cause as much as a 20% yield loss.
+[00:55:51] Okay, now, remember, this is a tricked out environment where they're running their lights almost all day and maybe, so for them, if they just change that VPD with all other things being equal, which never happens in nature.
+[00:56:05] Everything's in flux with each other.
+[00:56:06] But in a controlled environment, just having a 0.4 difference in VPD can cause them a 20% yield loss.
+[00:56:14] The other idea is that maybe you're going to be oftentimes in the yellow.
+[00:56:19] Yeah.
+[00:56:19] You just want to try to stay out of the orange.
+[00:56:21] But the idea, grow in the zone.
+[00:56:23] Spend as much time in the zone as possible.
+[00:56:26] That's kind of the message.
+[00:56:27] Yes?
+[00:56:28] Does it target you?
+[00:56:29] You're really targeting the nighttime temperature for this?
+[00:56:33] Or is that down to like, should you try that air conditioning or greenhouse during the day?
+[00:56:38] So.
+[00:56:39] Repeat the question.
+[00:56:40] So the question is, is that would I just use the cooling as far as air conditioning at nighttime or would I like to use it during the day?
+[00:56:47] So here's the thing, is that cooling anything using air conditioning is incredibly expensive.
+[00:56:55] And so what we want to do is we want to use it when it's going to give us the best bang for our buck at the best time of day, which is at nighttime because we're not competing with the sun.
+[00:57:04] But the thing is that when the temperatures go up, right, our humidity drops, which means there's room in that air now, which is why using swamp cooling or evaporative cooling is the better option for 2 things.
+[00:57:16] 1, it's cheaper to run and secondly, we need that extra humidity in the air in order to balance our VPD back out because if it's too high we need to push that humidity up but when we push the humidity up we're also correspondingly pulling that temperature down because as evaporation happens it works like this.
+[00:57:33] It comes together.
+[00:57:34] Okay?
+[00:57:35] So, yes.
+[00:57:38] Yes, evaporative cooling is better for the day.
+[00:57:40] Which you've been to our farm, I think you've seen our big panels.
+[00:57:42] That's why we have them.
+[00:57:45] So, yes sir.
+[00:57:45] Yes, sir?
+[00:57:46] Man 2 I'd like to get into the next class of how does being in a windier environment affect transpiration?
+[00:57:56] Because what you're trying to do is get the humidity off the plant.
+[00:57:59] How does that affect nutrients?
+[00:58:01] That might be the next 1.
+[00:58:02] Yeah, that will be the next 1.
+[00:58:04] Actually, I'm going to talk a little bit about this now because I did not add this to my presentation.
+[00:58:09] This is going to be especially a good thing for the people that are up north, that are growing in greenhouses like in Ontario and British Columbia and places like that.
+[00:58:24] Although British Columbia, man, it depends on what sides of the mountain you're on there.
+[00:58:27] But anyways, you have to just Take this and then try to see how it fits in your location.
+[00:58:32] I can't go over every single micro situation.
+[00:58:37] But wind speed, just like a hair dryer or when you're outside in the summertime, if you have wind on you, you can feel it helping cool you down because you have more air and it's pulling you off of you.
+[00:58:48] The wind speed is that nice balance between enough wind to try to get evaporation and not so much wind that you tear the plant up.
+[00:58:56] The rule of thumb in greenhouse growing, and this is just an observation, is that you want your leaves to be shimmering.
+[00:59:03] You don't want them, you know, you just, you kind of want this type of movement going because more than that, if you're gonna start beating up the plant.
+[00:59:12] But the thing is that you don't want more than this if your VPD is too high because then it's gonna cause it to dry out.
+[00:59:19] So you have to work the airflow in combination.
+[00:59:22] That's why in greenhouses, you have evaporative cooling walls and fans, and it pulls the air through, but then you also have circulatory fans.
+[00:59:38] They have meters that you can get that calculate air flow.
+[00:59:46] I think it's like 1.5 or 2 miles per hour as far as wind velocity.
+[00:59:52] So it's, you're, it's that, but like I said, the rule of thumb is to have the leaves kind of like this.
+[01:00:00] That's what you want to see in your greenhouse.
+[01:00:02] You don't want stagnant air.
+[01:00:04] So, but let me just, greenhouse companies are great at calculating airflow.
+[01:00:10] So if you're going to do this, and even if you build your own thing, call up a reputable greenhouse company and say, hey, I mean, I think Deerfield Supply have a company that they work with, it's called Scenic Acres.
+[01:00:23] You can call them up and say, hey, I want to have adequate air flow, and they can help calculate what you need in order to have that.
+[01:00:30] But that's great in higher humidity environments to keep that airflow going because it's going to, it's not going to change the humidity, but it is going to help the evaporation rate.
+[01:00:41] And that's another factor in this.
+[01:00:43] Yeah.
+[01:00:44] So a chart like this, a chart like this that you have, is this available for everyone?
+[01:00:49] Yes.
+[01:00:50] Per location and per plant type?
+[01:00:53] So there are companies that can help you dial in custom VPD charts for the plant that you want to grow.
+[01:01:03] They're all over online, especially within the marijuana sphere.
+[01:01:08] But they're happy to work with production growers.
+[01:01:11] But here's the thing, is that if you're growing 1 type of crop, that would be great.
+[01:01:15] You wanna dial it in as closely as you can.
+[01:01:17] If you're growing a variety of crop, you kind of have to just shoot for the middle of the road.
+[01:01:21] But getting anywhere near the middle of the road is going to be better than not even being close to it at all.
+[01:01:27] Yeah, because I was kind of getting at how is this applicable to the home grower who's got 25 different plants.
+[01:01:36] If this was this chart, I would probably shoot on the high side of this arch, somewhere within this range.
+[01:01:43] Because it's a nice combination between vegetative and reproductive, or fruit growth.
+[01:01:51] And if you have seedlings that you're putting in, just put those micro-misters on them specifically, and then you got this 1 taken care of as well.
+[01:01:58] But you can't be trying to, like as you can imagine, if you're growing 1 crop in 1 greenhouse, then you can dial it in.
+[01:02:04] But if you're growing a variety of crops, you kind of just have to shoot for them.
+[01:02:07] But the thing is that anything is better than being here, right?
+[01:02:11] So more time in the zone.
+[01:02:13] Yeah, you told me a couple of years ago when I watched your video on it, how you have a shamed out paw.
+[01:02:18] Yeah, we're going to get into that.
+[01:02:20] Yep, yep.
+[01:02:21] OK, we're going to just stop there.
+[01:02:23] And 9 minutes, go bathroom break, or whatever you want to do.
+[01:02:28] And we'll be back.
+[01:02:30] This media was brought to you by Audioverse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[01:02:42] If you would like to know more about Audioverse, or if you

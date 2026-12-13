@@ -1,0 +1,653 @@
+[00:00:00] And like I said, my name is Franklin Kobos.
+[00:00:01] We're going to be talking about heating with wood today.
+[00:00:04] For those of you who are just coming in, I called it 2.0 because I did have a presentation for this topic last year and I've updated it and tried to make it different enough that it warrants the version 2.0.
+[00:00:17] For those of you who didn't, maybe this is your first Ad Agra or you didn't know, you can get all the Ad Agra, most all of the Ad Agra seminars are available on AudioVerse, including the 1 I gave last year.
+[00:00:29] I would encourage you to go look at that and listen.
+[00:00:31] You can get the slides from last year.
+[00:00:33] You can have the slides from this year too in a few weeks once this is posted on AudioVerse.
+[00:00:39] And that typically takes 3 or 4 weeks.
+[00:00:41] I'm going to give you an overview of what we're going to talk about today as we launch into this and give you an opportunity to decide if this is the seminar you want to stay in.
+[00:00:50] We'll talk about, this is largely what I adapted to because I'm interested in figuring out how much do I actually need.
+[00:00:58] Because that impacts a lot of other decisions I make with my life, particularly as a single homesteader.
+[00:01:03] How much wood is it really going to take to keep my place warm for 1 season?
+[00:01:11] So we're going to talk a lot about how I went into figuring that out for myself, and hopefully I will leave you with those thoughts and tools that you can do that for yourself in your own situation which will be perhaps very different than mine.
+[00:01:27] We'll talk about how I decided and some of the options I had for sourcing the wood and getting it to where I needed to work with it and burn it.
+[00:01:38] And the pros and cons of getting it on your own property or from somewhere else and from someone else.
+[00:01:46] And then what are you gonna do with it?
+[00:01:48] I'm gonna leave out this year is a lot of the chainsaw and felling discussions that we covered last year.
+[00:01:55] Give us more time to talk about other things.
+[00:01:57] And I might just mention some things in passing that I hope I made clear last year, but I can't remember.
+[00:02:02] And I didn't even go back to listen to my own presentation.
+[00:02:05] So we'll focus on kind of why I think it's important to consider how and where you split and dry and stack and store your wood.
+[00:02:15] And then I'm gonna talk about the different options you have for burning it once you actually have it prepped to burn.
+[00:02:23] I used to, I don't recommend it, but I used to just go down and cut a tree and chop it up and like try to burn it.
+[00:02:29] And you can do that, but when it's green, a little bit moist, it's winter time, you can do that and my stove ate that wood okay but there are consequences for doing that and we'll try to review that some with you.
+[00:02:42] And I'll review the 3 stoves, is it 3?
+[00:02:46] You have 3 different locations and styles and types of stoves that I personally use and we'll give you kind of a list down, a rundown of pros and cons, what I like, what I dislike, how much they cost me and the type of maintenance commitment it takes for each type because it does vary.
+[00:03:02] A lot of people only have like 1 stove and they have it their whole life and they have no idea what the pros and cons are for other types of heating systems.
+[00:03:10] And I didn't buy different ones thinking I would want to discover that.
+[00:03:15] I just wanted something better, something different, and I've just kind of walked through the process of getting these different stoves.
+[00:03:21] And I'll share that with you, so hopefully you can, on the first attempt, get something that's close to ideal, or at least very usable for you, rather than having to change your mind and like redo everything.
+[00:03:34] So question number 1 is how much wood do I need?
+[00:03:38] How do you think about doing that?
+[00:03:39] I didn't really think about it.
+[00:03:40] I just went out and got a bunch of wood and got as much as I could.
+[00:03:44] I was chopping by hand and I just got a bunch.
+[00:03:48] And I had no idea how much it was going to take to stay warm for about 4 or 5 months if I was only going to use wood.
+[00:03:57] And we'll talk about that too.
+[00:04:00] So does anybody here ever...
+[00:04:02] I was a chemist, so I had to do thermodynamics and all kinds of physical chemistry and stuff like that.
+[00:04:06] So, for me, this is kind of easy.
+[00:04:08] And I'm not going to try to bore you or weigh you down with much math or science, but I want to at least whet your appetite for you to understand you need to consider some of these important things that will go into how you decide what you're gonna do.
+[00:04:23] So let's talk about energy contents.
+[00:04:26] Electricity, we all have, I think you all have electricity in your home, anybody here off grid?
+[00:04:30] I think we may have some who are completely off-grid.
+[00:04:33] And so you may be more familiar and handy in your head with thinking about energy, energy content, how much can you make in a day, how do you store it, and what can you do with it before you run out of it.
+[00:04:46] Am I right?
+[00:04:46] Yeah.
+[00:04:47] You live off-grid, you have to know these things.
+[00:04:49] And if you don't, you learn them pretty quick.
+[00:04:52] For a lot of us, I'm not off-grid, but I want to be off-grid.
+[00:04:55] I'm moving towards that.
+[00:04:57] I had to learn that electricity, 1 kilowatt hour, you know what a kilowatt hour is?
+[00:05:02] 1 kilowatt of energy or 1, 000 watts used for 1 hour through time.
+[00:05:08] That is a kilowatt hour.
+[00:05:10] It's not a kilowatt.
+[00:05:11] It's a kilowatt for an hour, a kilowatt hour.
+[00:05:14] And where I am in Tennessee, they charge me 12 cents to purchase that type of energy and that's electricity.
+[00:05:21] And I put a conversion factor, I'm going to give you some other conversion factors.
+[00:05:25] That's the equivalent of 3.4 thousand BTUs.
+[00:05:29] Does everybody know what a BTU is?
+[00:05:30] A BTU is a British Thermal Unit.
+[00:05:32] That's a very common term that you're going to hear people talk about in the heating and cooling industry, a British Thermal Unit.
+[00:05:40] Well, I also have natural gas.
+[00:05:43] Praise God, my property had a natural gas line running into and usable at my cabin.
+[00:05:50] And natural gas has a little bit different measurement and there's only 1, 000, sorry I missed a K there.
+[00:05:59] It should be 1.04, 000 BTUs per cubic foot, sometimes called a CCF.
+[00:06:04] If you have your natural gas bill that comes to you in the mail, if you look on that thing, it's going to have CCFs.
+[00:06:10] That's another abbreviation for cubic feet.
+[00:06:13] And that energy content is 100, 000 BTUs.
+[00:06:19] So have you heard people say that you ought to maybe heat with natural gas instead of electricity?
+[00:06:25] This is why, because the energy content per cost is very different.
+[00:06:31] Now electricity is common, you have it, but natural gas is a much more affordable way of heating because of the energy content within that material.
+[00:06:42] Now, I want to tell you another material or chemical is propane.
+[00:06:45] Did you see the propane tank outside cabin 5 where we are on the ground?
+[00:06:50] Okay, so that is a different way of storing heat energy and it's going to cost you about $3.50 per gallon, at least where I am currently, my tractor supply, that's what they sell it as about right now, last I checked in the fall.
+[00:07:05] That's a 91.5 thousand BTUs in a gallon, and that's what it's going to cost you.
+[00:07:10] That tank right there, I think it's a thousand gallon tank, they're almost empty.
+[00:07:14] If you knock your knuckle on that thing, you pass by, it echoes really loud.
+[00:07:17] I looked at the gauge just as I walked in.
+[00:07:20] They got a like 40 PSI on that tank right now.
+[00:07:23] They're about ready to run out.
+[00:07:24] Propane is 1 other way.
+[00:07:26] Kerosene, I have a kerosene heater.
+[00:07:28] I've never used it because it costs $4.50 a gallon to get that.
+[00:07:31] And it's only, it's 132, 000 BTUs in a gallon.
+[00:07:36] Heating oil, a lot of my friends up north, Maine, Massachusetts, East Coasters, they use heating oil a lot for their boilers and they're getting kind of about the same amount as kerosene as far as heat content.
+[00:07:50] There's what a BTU actually is if you're interested.
+[00:07:52] It's how much energy you need to raise 1 pound of water 1 degree Fahrenheit.
+[00:07:58] That's what the British decided they would do to figure out some standardized quantity of heat.
+[00:08:05] So you can take that home, put it on your fridge, think about it when you have your cereal.
+[00:08:10] A couple other conversion factors for you.
+[00:08:13] My natural gas bill tends to either show 1 or the other, or sometimes both, of the measurements of the cubic feet, the CCFs, and sometimes therms.
+[00:08:23] Therms are smaller numbers.
+[00:08:24] So like customers who don't know anything about heating or cooling, they're a little bit more, They seem to respond better to listing in therms.
+[00:08:34] Well, 1 therm of natural gas is 100, 000 BTUs, and that's the same as about 30 kilowatts of electricity.
+[00:08:43] So you can do your conversion there.
+[00:08:45] 1 kilowatt hour then is about 3, 500 BTUs.
+[00:08:49] Now, this is where we get in.
+[00:08:50] We get into everything with wood, right?
+[00:08:52] So, how much heat is in wood, piece of wood?
+[00:08:56] Well, if it's oak wood and you have 1 cord of that, that's about 25 million BTUs, which would be the same as 250 therms if you want to compare your heating bill.
+[00:09:08] Because that's what I wanted to do.
+[00:09:10] I knew how much money I'd spent to heat my home that first year, but I didn't have the sense to figure out, well, let's see, if I quit using the natural gas and I start using wood, how many therms would that be?
+[00:09:22] 1 quart.
+[00:09:23] Thank you.
+[00:09:23] I have that right next.
+[00:09:25] I appreciate your question.
+[00:09:26] I see you hold the others to the end.
+[00:09:28] Here is a conversion factor for you.
+[00:09:29] 1 quart is 8 feet tall, 8 feet wide, 4 feet deep.
+[00:09:33] You can switch your dimensions if you want a stack that's only 4 feet high, that's fine, just make it 8 feet wide and 8 feet long.
+[00:09:40] But it's 128 cubic feet of stacked dry wood.
+[00:09:48] So let me show you my calculations.
+[00:09:51] So, 1 therm on my gas bill is $1.08 on average.
+[00:09:57] They actually will go up.
+[00:09:58] I don't know if you know that.
+[00:09:59] They will charge you more during the winter compared to summer.
+[00:10:04] But these days they're charging me about $1.10, $1.08 for 1 therm, which is the same as 29.3 kilowatts per hour, which I would have spent $3.49 on the electric bill.
+[00:10:19] So it's a lot cheaper for me to use my natural gas.
+[00:10:23] But what about the wood though?
+[00:10:24] We're talking about wood, aren't we?
+[00:10:26] Let me show you these things here.
+[00:10:31] Not all wood is created equal.
+[00:10:32] Yes, all wood will burn.
+[00:10:35] But, if it's oak or sugar maple, because not all oaks are created equal, and not all maples are created equal, but if it's the high quality oak or sugar maple, you can get about 25 million BTUs in 1 cord of wood.
+[00:10:47] 1 cord.
+[00:10:48] If it's hickory, you can get 27.
+[00:10:52] But if it's poplar or pine and that soft stuff, you're talking like almost half that, 10 to 16 million BTUs.
+[00:11:00] And after you stack it and start drying and you do nothing with it, the heat content actually does deteriorate.
+[00:11:05] Even if it's covered.
+[00:11:06] Now if it's out in the open, there's massive losses of energy.
+[00:11:12] I won't even bother to pick up dead wood, generally.
+[00:11:16] Because it's so much time and energy on my part to pick it up, saw it into pieces, split it, stack it, let it dry before I can actually put a match on it.
+[00:11:28] It's a waste of my time and energy to actually do anything with that wood.
+[00:11:33] It needs to be high quality, fresh cut wood if I'm going to spend my time dealing with it.
+[00:11:40] Now, if I can't buy or sell and I'm unemployed, time I got, right?
+[00:11:44] But today, I want to be able to learn how to live like that, but I might not need to live like that today.
+[00:11:50] And so these are considerations that I think about as I consider how do I want to heat my home.
+[00:11:59] So that went...
+[00:12:01] For a winter, typical in Tennessee, I'm going to spend about $750 for natural gas.
+[00:12:09] And that's equivalent to about, so then I stopped, and I just did wood.
+[00:12:14] And it took me about 3 cords to stay comfortable in my home.
+[00:12:18] And when I say for me to stay comfortable, that might not be the same for you.
+[00:12:21] I have friends at church who've migrated from Florida, and they prefer to have their house 84 degrees in January until they got their electricity bill.
+[00:12:32] And I said, sweetie, we can't spend $900 a month on electricity, which is what it costs them to get their house that warm.
+[00:12:39] So I can spend less than that and heat my whole house for the whole winter if I'm targeting 78, excuse me, targeting 68 to 72.
+[00:12:50] So for me, that's comfortable.
+[00:12:51] And at night, I'll wake up at 64, 65 in my bedroom.
+[00:12:55] I don't care because I'll spend $100 on a down comforter rather than 900 a month for heat.
+[00:13:03] So it's much, much more intelligent, in my opinion, to buy a spouse some thermal underwear and a hat than to let them talk me into it.
+[00:13:14] And maybe that's why I'm not married.
+[00:13:16] Then to turn up the thermostat from 68 to 76.
+[00:13:22] That's how I live and think and work.
+[00:13:25] So you can do it for a lot less if you're willing to just warm your body rather than warm the bedroom, the kitchen, the living room, the bathroom, the garage to 74, it's just really inefficient.
+[00:13:43] So I burn about 3 cords of wood in a winter.
+[00:13:45] 3 cords is going to be 75 million BTUs if I'm burning oak, which I've gotten very picky after 10 years.
+[00:13:51] I used to burn anything I could put my hands on.
+[00:13:53] Now I pretty much will stick with oak because it's just not worth the time and effort to do something else.
+[00:14:01] I won't even let people give me free wood if it's pine.
+[00:14:04] I'd say, oh, Kobosh, you burn wood, don't you?
+[00:14:06] You want some pine?
+[00:14:06] He said, what do you want me to do with it?
+[00:14:08] Oh, don't you heat with wood?
+[00:14:09] Yeah.
+[00:14:10] Well, you can burn pine.
+[00:14:12] I could, but I'm not.
+[00:14:13] Thank you.
+[00:14:14] Thank you.
+[00:14:15] I'll take 4 feet for kindling.
+[00:14:17] That's about it.
+[00:14:18] So how much natural gas would I have to buy to get 75 million BTUs?
+[00:14:25] Because that's how I'm going to decide which way I want to go with this.
+[00:14:29] Well, that's going to be about $937.50 at Natural Gas where I live for 3 cords.
+[00:14:37] The equivalent of 3 cords of oak wood.
+[00:14:40] That would also be the same amount of thermal energy and 550 gallons of kerosene or 820 gallons of LP which is an entire full tank on that because you can't really put a thousand gallons in a thousand gallon tank because it explodes.
+[00:14:55] So it's about 850 gallons you can put in that tank out there but it's a lot more expensive than the natural gas.
+[00:15:03] And any stray shot from your garden hit that propane tank, and it will light you up like Baghdad in 2001.
+[00:15:13] So some people will not use propane.
+[00:15:16] Other people can't get anything but propane.
+[00:15:20] Some people will only use electricity because their friends have blown up their house with an on-demand natural gas water heater.
+[00:15:27] True story.
+[00:15:28] They will never use natural gas again in their life.
+[00:15:30] Some people won't use electricity because it's just downright expensive.
+[00:15:35] So they'll use heating oil.
+[00:15:36] I talked about the East Coasters and I didn't even put the price down on the heating oil.
+[00:15:39] But they love heating oil because it's very safe compared to natural gas, propane, particularly propane, and some other things.
+[00:15:50] I think my great grandparents had like 500 gallons of heating oil in the basement their whole life long.
+[00:15:55] It was just this allegedly flammable stuff, which it is, in the basement.
+[00:16:00] It's much safer than pressurized liquid propane to have around your house.
+[00:16:06] So, there's pros and cons to each of these energy sources.
+[00:16:10] But for me, I thought, okay, let's say I spend $937 on natural gas, How much at $15 an hour would I have to pay someone else, or myself, to generate that much wood?
+[00:16:26] To source it, to split it, and stack it?
+[00:16:29] If I was paying $15 an hour, I would pay for 62 and a half hours of labor, or I could just turn on the natural gas.
+[00:16:37] So you can see where the convenience factor there allows me to do other things in my life, especially, And you want to consider this as we approach a time of trouble such as never was.
+[00:16:49] God needs us to witness to other people and work with them in a personal way.
+[00:16:54] If you're like me, my first year, first couple years, I would spend 6 weeks of my summer sourcing wood.
+[00:17:02] How many Bible studies I could have done with that time?
+[00:17:05] You see what I'm getting at?
+[00:17:06] It is important to understand how to live in the country, but I would encourage you not to be so absorbed in it that you ignore other responsibilities that country living is supposed to foster.
+[00:17:20] Like getting to know your neighbors, helping them learn how to cook or eat better, do a bible study now and again.
+[00:17:26] So for me living alone, I had to figure out what's the best, most efficient use of my time.
+[00:17:32] I'm all for heating with wood.
+[00:17:33] I do heat with wood.
+[00:17:34] I still heat with wood.
+[00:17:35] I will heat with wood.
+[00:17:37] But there are times once I have enough wood that I'm just going to turn on the natural gas for a while and do some other things with my life on that day.
+[00:17:45] And this was 1 way I went through in my head.
+[00:17:47] How do I decide how much wood to get, how much natural gas to burn, how electrical demands, all these kind of things.
+[00:17:53] So these are just some examples.
+[00:17:55] Think if you want to go through that yourself, it could be a useful exercise for you as it was for me.
+[00:18:03] Okay, that's enough kind of the math and science for now.
+[00:18:05] Let's talk about sourcing and hauling it.
+[00:18:07] A lot of people think, well, I'm going to move to country, I'll have my own wood, and that's what I did, and that's what I have.
+[00:18:15] It's been said that 10 acres, some people say even 5, maybe if it's oak, about 10 acres is good for ensuring you have a longer lasting or more sustainable source of wood from then on.
+[00:18:30] Less, and it depends on how much you're going to clear for the garden or out buildings or garage, I don't know.
+[00:18:36] But that's about what you might need.
+[00:18:38] And again, 1 of the reasons why I put that table up there with the heat contents of different species was for you to kind of understand that if you have 10 acres of pine trees versus 10 acres of oak trees, that's a very different piece of property to purchase as far as thinking of the future for heating wood.
+[00:18:59] Now if it's on your property, you're talking about transporting very near you and you can do like smaller loads, maybe in a small, you know, an old Ford Ranger is what I had with like a 5 foot bed.
+[00:19:11] The 4 wheel drive didn't even work, but I did have a hitch so I could fill up the back of the truck with wood and just drive it back over towards the garage or the barn.
+[00:19:21] No big deal.
+[00:19:22] Then I got a little dump trailer, or it was a tilt trailer, actually, with a lower bed.
+[00:19:27] So if you want to trailer it, I'd get a low 1 because your back is going to kill you after a couple of days of lifting these rounds up over the edge of your truck.
+[00:19:35] If you can do something nice and low it's easy.
+[00:19:38] And if it tilts you can roll those rounds.
+[00:19:40] You don't have to pick them up.
+[00:19:42] You can just lumberjack it with your ankle or your foot, just kind of push that stuff up there, particularly if you're alone or smaller.
+[00:19:50] It's a lot less work to have a type of a lower bed or a tilt trailer to help you with that.
+[00:19:56] Move it around, put it where you want it.
+[00:19:59] So if it's on your property, it's a pretty simple thing.
+[00:20:02] Now if you want someone else to get it or bring it from somewhere else, and I've started to do that, it makes more sense to get a bigger truck that can pull more weight and longer, bigger trailers so you make fewer trips.
+[00:20:14] I've spent days going back to the same place again and again and again to try to pick up wood with a smaller truck and a smaller trailer and it just wastes my time.
+[00:20:25] So you should think about having something bigger if you're going to go somewhere else.
+[00:20:32] My number 1 source for wood is tree surgeons.
+[00:20:36] The tree surgeons treat trees as trash.
+[00:20:39] It slows them down from going to their next job.
+[00:20:42] They don't want trees.
+[00:20:44] Their life is to kill trees.
+[00:20:46] They chop them down and get rid of them.
+[00:20:48] So tree surgeons consider firewood waste.
+[00:20:51] Some of them have tried to do fire businesses, but I've got a doctor friend who does a tree service on the side and he just says, this is where my business is, There's a massive pile of logs, take as much as you want, and if you don't take it, I'm going to torch it.
+[00:21:05] I said, I'll torch it first.
+[00:21:08] So I get free firewood now.
+[00:21:10] But I do have to have a large trailer and a truck that can haul a couple tons at a time.
+[00:21:15] Because oak logs are not light, particularly when they're fresh.
+[00:21:20] You may have friends at church who have acreage and they don't like wood or they've aged out and they don't want to split stack and burn it anymore so they're turning on their natural gas.
+[00:21:30] So you can get wood from friends at church or friends at work who have acreage and down trees that come down in the wind and storm or something and they just want it gone.
+[00:21:39] You talk with them.
+[00:21:40] You can have people just roll up in your truck like my aunt and they'll just dump out a bunch of logs on your lawn.
+[00:21:46] You can do that.
+[00:21:47] The worst source in my opinion is used and broken pallets or saw mill scraps.
+[00:21:53] I had a good friend who worked at Lowe's and they have this 3 story stack of used pallets behind Lowe's that they could care less what the public does.
+[00:22:02] And they'll watch you on the security camera all after noon long, come steal their pallets.
+[00:22:06] They don't care because they stack it there in hopes that someone will get rid of it or they're going to just take it to the dump and pay to get rid of it.
+[00:22:16] The problem is those are riddled with staples and nails and stuff.
+[00:22:19] You're going to have to disassemble a pallet before you can burn it.
+[00:22:23] And they're generally made from softer pines and evergreens that are going to be gone in 30 to 45 minutes.
+[00:22:30] And it's going to take you almost half that time to disassemble it for burning.
+[00:22:34] So the good pallets are saved.
+[00:22:37] No one's going to give you those oak pallets.
+[00:22:39] The people at the store keep those.
+[00:22:41] They take them home.
+[00:22:43] And the sawmill scraps are going to be the rounds, the round edges that they cut off these big logs before they make dimensional lumber.
+[00:22:51] That's what they're going to give you for free.
+[00:22:53] And let me just tell you, you can't warm your home efficiently with bark.
+[00:22:57] All right?
+[00:22:58] So that's what they're going to give you, bark, that they've shaved off to make square edges on a tree.
+[00:23:04] I wouldn't bother with it.
+[00:23:05] There was a sawmill near me I started to buy from.
+[00:23:07] It was like $10 for a truckload.
+[00:23:10] They should have paid me $40 to take it away.
+[00:23:14] I don't recommend it because, again, a lot of the sawmills are dealing with pine and they give you pine bark to warm your house for free.
+[00:23:24] You'll be warmer if you just pick it up and down several times.
+[00:23:27] I would not use sawmill scraps anymore.
+[00:23:31] I have done so.
+[00:23:32] I don't recommend it.
+[00:23:33] You're still my friend if you do it.
+[00:23:35] I just might not think it's highly of you.
+[00:23:38] I'm going to skip these kind of handling things.
+[00:23:40] They were in the last lecture I gave last year about using saws.
+[00:23:47] I will pause briefly to caution you.
+[00:23:52] In Cumberland County, I'm friends with both actually, our former and our current physicians who are director of emergency services for the county.
+[00:24:03] On average, 2 men per year die in Cumberland County with chainsaw-related misadventures.
+[00:24:13] In the medical record, we usually say misadventure.
+[00:24:17] You can die, And 1 of my close friends at work, a doctor of mine, we were working together, and he nearly died this past year.
+[00:24:26] He got struck in the chest by the butt log of a tree that I personally cut.
+[00:24:32] We were working together and he had a bruise like this on his chest with a silhouette of his left hand in his skin where it had knocked him unconscious and 8 feet beyond where we were working left his shoes in different directions and a spinal shock.
+[00:24:51] He could not feel the lower part of his body for several minutes.
+[00:24:55] He has fully recovered and we are still very good friends.
+[00:24:59] But he could have easily been killed, and I think we talked this through, I think you can actually estimate the velocity and momentum of a tree based on its height and diameter.
+[00:25:13] We'll talk a little bit more about that later when we talk about splitting.
+[00:25:17] But we both believe it was a miracle of God that he lived through our misadventure.
+[00:25:23] So I'm not going to encourage or talk too much about felling trees.
+[00:25:26] If you grew up doing it and seeing other people do it, you have an intuitive sense of what you should and shouldn't do with large trees and logs.
+[00:25:34] The rest of us don't.
+[00:25:36] So you should probably just hire someone else to do it or spend a lot of time with people like Robbie Phillips here is a tree surgeon he attends.
+[00:25:43] I've considered having him talk about some tree safety other than just the chainsaw safety because getting wood on your property is not as straightforward as you might think if you've never done it.
+[00:25:59] So please be careful.
+[00:26:02] Okay, let's get back to this.
+[00:26:06] I learned the hard way that you should spend a little time reflecting and planning, you know, use some foresight to think about how you're going to set up your property and your homestead so that the workflow is optimized and you don't have to pick up the wood unnecessarily over and over and over again, which I did.
+[00:26:29] Smart doctor, right?
+[00:26:31] So I'd get this wood, I'd drop it by the barn, try to dry it out under cover, then I'd pick it up and take it over to the wood splitter where I'd saw it and split it, and then I'd put it in the back of the truck and drive it over somewhere else to let it season.
+[00:26:48] And then I'd pick it up again and bring it in the house and burn it.
+[00:26:51] That, so you can see why I would spend 6 weeks a year trying to get it.
+[00:26:56] So ideally now, I bring the stuff to 1 place where I can solve a log, split the rounds, stack the splits, burn them there with an outside furnace, and essentially it all happens at the same place.
+[00:27:12] Or I can conveniently locate my splits right next to the entrance of my house 5 feet from the stove on the inside where it's going to get burned.
+[00:27:20] All right, so think about how much time and energy you want to spend after that log is in your physical possession.
+[00:27:26] What are you going to have to do to it before you slide it into the stove and light it up?
+[00:27:34] All right, So when I cut it, I think ahead of time how long a piece of wood will actually fit in my burn chamber.
+[00:27:46] So for me, I think I have a 22 or 23 inch distance from the front glass to the back of my burn chamber.
+[00:27:54] So I cut my pieces around 20 inches in length, 19, 21, somewhere.
+[00:28:00] I try to hit 20.
+[00:28:01] You can get these fancy little things on your chain saw, you should always get the exact same length every single time you cut.
+[00:28:06] But I'm kind of in there.
+[00:28:09] I'm close.
+[00:28:09] Now the reason why I don't let other people cut my firewood anymore is because they want to do 14, 16 inchers.
+[00:28:15] And when I was using 14 to 16 inch splits, I would wake up cold in the morning because there wasn't enough fuel in the burn chamber to get me all the way through the night.
+[00:28:24] If I use a 20 inch piece, that's enough wood so that when I wake up at my usual time, I still have plenty of hot coals ready to go, so I just pitch in more wood and it takes off.
+[00:28:35] Whereas if I'm using 14 to 16 inch lengths of typical average wood, it's gone before I return to consciousness in the morning.
+[00:28:44] I don't like that.
+[00:28:45] You can do it.
+[00:28:46] There's nothing immoral, but that's what I want.
+[00:28:49] That's my preference.
+[00:28:50] And so I had to think, how do I want to cut my lengths to get the results I'm seeking in wintertime?
+[00:28:57] You've really got to use some foresight here.
+[00:29:01] So with the consistency, not only is it convenient when you stack wood, because I also know that I've got 14 inch, 16 inch, 22 inch, 24 inch, 12 inch, these things don't stack well, and your stack will buckle sometimes depending on how high up you get, and the stuff's gonna fall over on you, you're gonna stack that 2 or 3 times.
+[00:29:19] Because you're not using symmetrical pieces like Tetris to get a nice stack of cordwood.
+[00:29:26] Not only that, your measurements actually then are gonna be, you're not gonna actually have a cord.
+[00:29:32] You're gonna have a lot of air in there in your space for storing.
+[00:29:36] You think you have 128 cubic feet of wood, but a lot of that's air because you don't have consistently shaped and spaced pieces of wood.
+[00:29:45] So it's convenience for stacking it and it's going to be much more predictable for your burn times when you throw that stuff into the stove.
+[00:29:53] So consider then after you cut it to certain lengths, like me, 20 inch round, and I get that on my splitter, And then for years I would just cut it twice, you know, like piece of pie.
+[00:30:05] I got 4 quarters, a piece of pie, a quarter.
+[00:30:07] So it's kind of triangular pie shaped wood.
+[00:30:11] And that stack's pretty good.
+[00:30:12] You know, you kind of fit them in there like Tetris and stack's all right.
+[00:30:18] But here's, here's the thing.
+[00:30:20] That's, so that's a traditional pie shaped piece.
+[00:30:22] That's fine.
+[00:30:23] I've moved to rectangular.
+[00:30:25] So that's a picture of my stack of wood right there.
+[00:30:27] You see those are small, about 1 to 1.5 inch thick pieces of wood that I split with my splitter.
+[00:30:36] Why would I do that?
+[00:30:37] Why would Dr.
+[00:30:38] Kobo say, that's weird.
+[00:30:39] Have you ever seen firewood like that?
+[00:30:43] So you can see this 1 right here, this reminds me.
+[00:30:47] So you've got like 6 pieces kind of really tight close together.
+[00:30:50] Why is that?
+[00:30:51] That's because Dr.
+[00:30:52] Kobos split it like that and he actually didn't split it all the way through because I'm impatient.
+[00:30:57] I'm just that impatient.
+[00:30:58] I will not let my splitter actually finish the job.
+[00:31:01] I'll split these larger pieces, then go back twice, flip it 90, 1 more.
+[00:31:07] Because what Kobos wants to do, he wants to pick up 1 piece, not 6.
+[00:31:15] He wants to pick up 1 piece, carry it and burn it.
+[00:31:17] But he needs...
+[00:31:20] He needs audiovisual.
+[00:31:23] Okay, thank you.
+[00:31:25] What he needs is that to dry soon because Dr.
+[00:31:27] Kobos is impatient.
+[00:31:29] And So the quicker the air can reach that wood, the faster it dries.
+[00:31:35] So the rule of thumb I was taught by my sawyer friends, did I put it in here?
+[00:31:41] It's not there.
+[00:31:42] Is about 1 inch per year thickness.
+[00:31:47] It takes about 1 year, 1 season, to dry an inch of wood.
+[00:31:53] So if it's 2 inches thick, 1 season is enough because it's going to dry from both sides.
+[00:31:59] 1 inch from this side, 1 inch from this side.
+[00:32:00] A 2 inch thick piece is usually going to dry out decent below, you know, 15, 20 percent moisture content than it would.
+[00:32:07] It'll drop below that if it's green in about a season.
+[00:32:12] So I cut mine 1 inch, roughly 1, 1 and a half inch thick, and give it a fair amount of splits and knocks so there's plenty of air cracks and crevices in there for it to dry out quicker.
+[00:32:23] And I don't have to wait the proverbial 9 to 12 months for it to actually burn well.
+[00:32:30] Okay, so there are ways around that.
+[00:32:32] I've even cut stuff green, split and stacked it like that, inside the house next to the stove.
+[00:32:41] All right?
+[00:32:41] And I'll still get to burn it because I have a little hygrometer.
+[00:32:44] You can buy these things.
+[00:32:45] It's got 2 little metal pins.
+[00:32:46] Turn it on, you can jam it in the inside to the end, on the side of your split and it will tell you the moisture content.
+[00:32:55] And I can drop the moisture content in those logs really quick if I fill the bottom half of my wood rack with fresh wood, and then I'll fill the top half with seasoned wood, and I burn that top half for several days.
+[00:33:08] And, you know, come Friday night or Sabbath, I've got dried wood, even though I cut it and split it just like weeks ago.
+[00:33:16] It will dry out fast if you've got nothing but hot dry air coming out the side of that stove, because I have a fan, onto my wood pile.
+[00:33:23] So while I stack most of my wood outside under the porch eave, I eventually bring it in just before I burn it.
+[00:33:32] And so I take advantage of that.
+[00:33:33] I'll sometimes bring in some greener wood and it will dry up really quite quick and it burns just as well as the other stuff.
+[00:33:39] So keep that in mind if you're in a pinch, you got, you know, swamped in the garden, you didn't have any time back in March, April, May to split and stack wood for November, December, January, you can try to catch up a little bit by drying your wood with the forced hot air during the winter.
+[00:33:57] So anyway, splitting by hand a couple of woods.
+[00:34:01] Does everybody here have a wood splitter?
+[00:34:03] It took me years to convince my stubborn macho headed man brain, you just need to go buy a wood splitter.
+[00:34:09] So I would split by hand.
+[00:34:10] If you don't have a wood splitter, that's what you're going to be doing.
+[00:34:15] It is possible, you can do it.
+[00:34:19] It's just, you're going to be sore.
+[00:34:23] And the hardwoods, which is what you're going to want to burn, those are even harder to split.
+[00:34:28] And which is probably why I was burning more evergreen back in the day, because it's just easier to split pine and some of the more brittle, what some people call it soft woods.
+[00:34:39] If they were that soft, we couldn't build houses out of them, to be honest.
+[00:34:43] But evergreen split easily by hand.
+[00:34:45] When it's dry, it splits better.
+[00:34:47] If you've got a clean grain it's much better.
+[00:34:51] Once they're fresh or wet or these branch knots and irregularities and splits that makes that's gonna slow you down a lot if you're splitting by hand.
+[00:35:02] And the time of year you split will matter.
+[00:35:04] I learned this from some from some retirees that live near me.
+[00:35:08] They gave me wood because they were tired of splitting.
+[00:35:10] They gave me some wood and I said, Hey, you've split wood your whole life up in Vermont, give me some tips.
+[00:35:15] And He goes, listen, don't split in summertime.
+[00:35:19] Just, you know, sit on the porch, wait till February.
+[00:35:24] And when that stuff is frozen, it'll crack like ice.
+[00:35:28] He was right.
+[00:35:28] So you let that moisture content work in your favor.
+[00:35:31] If you have that type of wood and you're splitting by hand, it is so much easier to go out there on a cold February morning and swing an axe or a maul and that stuff will just...
+[00:35:41] Because it's brittle, it's frozen, And it's not like that in June, July.
+[00:35:48] So frozen wood in winter, cracks like glass, whereas the recently cut or live stuff, it will bounce like rubber.
+[00:35:55] You put a 7 pound mull and it'll just, boink, bounce right off.
+[00:36:00] You need to walk away from that.
+[00:36:01] Or buy a splitter.
+[00:36:03] When I was buying splitters 12 years ago, it was well under $1, 000 for a splitter.
+[00:36:08] I see people spending $1, 800, $2, 200 for a splitter these days.
+[00:36:15] But again, do your math and you'll figure out, is it better for me to get a splitter or not?
+[00:36:22] Oh, there's the rule of thumb.
+[00:36:23] I gave it to you there.
+[00:36:25] So undercover with air drying, no forced circulation, about an inch per year or a total of 2 inch thickness is a rough rule of thumb.
+[00:36:37] 6 months minimum like that to dry out, 9 months is preferred, 12 months is probably the best.
+[00:36:43] And I do measure moisture content, I mentioned that.
+[00:36:46] That'll give you a definitive answer of how well it's gonna burn inside your stove because guess what?
+[00:36:51] Water won't burn So you need to get that out of the wood Before you try to burn it at least best you can so I found I can't tell much difference between like 0 humidity in the wood versus like 8%.
+[00:37:06] So I'll burn anything under 15 probably.
+[00:37:09] Under 10 is best though.
+[00:37:12] And then I mentioned the option of drying it inside the house.
+[00:37:16] Okay, so there are inside furnaces and there are outside furnaces.
+[00:37:20] There's pros and cons for burning inside the house and for burning outside the house.
+[00:37:24] The pros for burning inside is I love to look at it.
+[00:37:26] It's visually pleasing.
+[00:37:27] It's great for socializing.
+[00:37:29] People love to come over for Friday night or Sabbath and have popcorns and there's this fire going and it's just wonderful.
+[00:37:35] And if you have the kind of the freestanding stove that's in the middle of the room, as opposed to my insert, which is tucked into an old fireplace location and I use a fan to force the hot air out into the room.
+[00:37:47] As opposed to that, you can use the freestanding stuff without electricity.
+[00:37:50] Just like radiates heat and it's coming off the pipe that's going up to the chimney or through the ceiling.
+[00:37:56] And it's a lot more convenient to reload your wood in the stove that's inside Because you don't have to go outside when it's snowy and rainy and cold and blowing.
+[00:38:05] It's kind of nice when it's harsh weather outside.
+[00:38:09] On the other hand, it does get dirty.
+[00:38:11] You're going to have ash all over the place and soot.
+[00:38:15] There's wood and bark chips everywhere.
+[00:38:18] And that's why I bought 1 of those little robot vacuum tanks.
+[00:38:22] I just walk away and it sucks up all that stuff when I'm sleeping.
+[00:38:26] And I do have to climb on my roof to clean that chimney or hire someone else to do it.
+[00:38:32] And I have had a church member fall off his roof and fracture his hip without insurance.
+[00:38:38] So was that an effective cost, a cost-effective way of heating your house if you were to fall off your roof and lose 2 months of work and have bills to pay for the rest of your life.
+[00:38:50] So it might be cheaper to pay someone else to clean your chimney.
+[00:38:55] If you burn it outside, there are some pros.
+[00:38:57] If you have a furnace that's outside, it generally is going to be able to handle a lot more wood.
+[00:39:02] It's going to be bigger, generally.
+[00:39:04] And that can translate into a lot less time for cutting, because you're running the saw through the log fewer times.
+[00:39:12] And your pieces that you split are going to be bigger.
+[00:39:15] And you spend less time stacking because you're picking up fewer pieces from the splitter and moving it over into the shed.
+[00:39:20] But they are heavier because you're gonna have to pitch that same volume of wood into the stove over the whole winter.
+[00:39:26] So if you're smaller or weaker that might not be a pro for you.
+[00:39:31] And you also generally have options to generate hot water for your bath and kitchen with an outside furnace.
+[00:39:37] Though the inside, like the princess ovens and things like that, those have nice options for hot water.
+[00:39:42] The cons.
+[00:39:45] To me, they're much, much more expensive.
+[00:39:46] I had to pay a lot more for my stoves that were on the outside than the stoves I had on the inside of the house.
+[00:39:52] You're going to need a pump, which is going to need electricity to transfer the heat from outside to inside.
+[00:39:59] That's a fluid exchange mechanism.
+[00:40:03] But you can put that stuff way away from the house, which I have, I've probably got about a hundred foot run between where my radiator is on the inside with a fan's blow and the place where I actually burn the wood.
+[00:40:18] And there, to me, I've had a lot higher maintenance issues with my outside furnaces compared to the inside furnace, unless it's forced air.
+[00:40:28] My forced air, which was built by some Mennonites, is exceptionally low maintenance.
+[00:40:33] If I had 1 stove, I would probably keep that 1.
+[00:40:35] The outside stove that my Mennonite friends built, it'll burn wet wood, old wood, dead wood, fresh wood.
+[00:40:42] We just cleaned the chimney once a year, and it takes about 300 watts to run the fan to blow the forced air in.
+[00:40:50] And that's it.
+[00:40:50] So it's pretty low intensity for energy consumption.
+[00:40:55] There's also the backup, backup.
+[00:40:58] Also 2 options for types of stove.
+[00:41:08] I have catalytic stoves and I have non-catalytic stoves.
+[00:41:11] Catalytic stoves are becoming popular because they reduce the CO2 input or something.
+[00:41:16] I don't know what it is.
+[00:41:17] But there's requirements in some places that demand a catalytic stove, which helps you burn some of the smoke before it goes out your chimney.
+[00:41:25] They burn a lot more efficiently, and you're going to use perhaps noticeably less wood.
+[00:41:31] Not half as much, but maybe a third or 40, 50.
+[00:41:36] I probably burn about 40 to 50% less wood when I use my catalytic stoves, which means it's less work to source it, stack it.
+[00:41:45] It's just less work.
+[00:41:46] All right.
+[00:41:47] They do burn a lot hotter and they burn a lot longer and they build up less soot in the chimney.
+[00:41:53] So those are advantages.
+[00:41:58] The cons are you really do have to get a lot of the moisture out for them to burn well.
+[00:42:04] Otherwise, a lot of that energy is lost evaporating the water and getting it out the chimney while the rest of the wood is being burnt to produce heat that you actually get.
+[00:42:16] Because the rest of it is lost getting rid of the water.
+[00:42:19] And the more moisture content, then you are going to have expensive and time-consuming maintenance to get rid of all the more gooey, charry soot that is going to be generated by you burning moist wood instead of dry wood.
+[00:42:38] The non-catalytic.
+[00:42:39] They're generally less expensive and absolutely not at all picky about what they burn.
+[00:42:44] They could care less.
+[00:42:45] Some of the catalysts can be damaged by less than pristine wood.
+[00:42:54] My non-catalysts are harder to clean and maintain because they do have more smoke and soot because they're not burning it and getting rid of it through that catalyst reaction.
+[00:43:05] And they're not gonna burn as long with the same amount of wood.
+[00:43:08] And so they may not get you through the colder nights.
+[00:43:12] Let me just summarize as we finish, the 3 stoves that I have.
+[00:43:18] I'm sorry, I didn't take pictures.
+[00:43:19] But I have 1 indoor stove.
+[00:43:21] This was the first 1 I purchased.
+[00:43:23] It was for indoors.
+[00:43:24] It was a fireplace insert.
+[00:43:26] It has a catalyst in it, which I've had to replace once in 10 years because it was damaged by the extreme heat generated in this stove.
+[00:43:37] It took $5, 000 for the installation and the purchase of the stove.
+[00:43:42] That was 13 years ago.
+[00:43:45] I feed it 5 times a day.
+[00:43:49] So it's almost like having pets or children.
+[00:43:53] You can't just leave it and expect it to do well without you, okay?
+[00:43:58] At least 5 loads a day.
+[00:44:01] I've emptied the ashes a little more frequently than once a week.
+[00:44:07] And that catalyst I mentioned has 3, 000 holes in it that I have to clean yearly by hand with a pipe cleaner.
+[00:44:13] I consider that inconvenient.
+[00:44:17] 3 quarts of wood a year is what it takes to make that stove heat my place if it's mostly hardwood.
+[00:44:24] And that calculates out to about 8 feet cube, an 8-foot cube.
+[00:44:33] Actually I think that math is wrong.
+[00:44:35] It should be probably more like 12-foot cube.
+[00:44:39] My log home is about 2, 200 square feet to just give you an idea, and I target around 60 to 70 degrees Fahrenheit through my winter.
+[00:44:46] If you're going to go higher, you're going to need more wood, or I would have needed more wood, and if I lower it down to 64, 66, then I would need less wood to do the same amount of heat in my log home.
+[00:44:57] Now, outside I had a non-catalytic stove.
+[00:45:00] I still own it.
+[00:45:01] I installed it at the house across the street where my mother now lives.
+[00:45:05] It took me a little less than 5, 000 to have it built by hand and installed.
+[00:45:11] And I only do about 2 to 3 loads a day for that 1.
+[00:45:15] It has a forced air fan, costs 300 watts an hour.
+[00:45:19] I empty the ashes maybe every week.
+[00:45:21] I clean the chimney once a year.
+[00:45:24] And it heats about a 2, 000 square foot home to well over 70 degrees all through the winter.
+[00:45:29] So It performs quite well.
+[00:45:32] I also have an outdoor catalytic stove.
+[00:45:34] It's a central boiler.
+[00:45:36] It was $33, 000.
+[00:45:38] I sometimes refer to it as the outhouse or the world's most expensive paperweight.
+[00:45:43] I would never buy this stove again.
+[00:45:45] I feed it at least twice a day.
+[00:45:47] It takes about 6 cords a year, but that heats about 5, 000 square feet, and it does provide me hot water.
+[00:45:53] I spend about half an hour, and now that I'm good at it, I spend about 20 minutes a week maintaining by scraping out all the soot and buildup that happens in the heat exchanger that was nowhere in the promotional material of this company.
+[00:46:07] And the fluid heat transfer mechanism, when you combine those pump, the electrical demand to run the 2 pumps, as well as the fans that blow the air across the radiators and the fans that blow in this burner chamber is about 3 kW a day minimum.
+[00:46:26] So if you're off-grid, do you know how many panels you're going to have to add?
+[00:46:30] I can see him, he's already shaking his head.
+[00:46:32] Someone off-grid does not want to run 1 of these.
+[00:46:36] It doesn't make sense.
+[00:46:38] What makes sense is a freestanding, non-electric wood stove in the middle of your living room.
+[00:46:43] That makes sense, right?
+[00:46:45] It doesn't make sexy flyers or great websites, but it makes sense for you if you want to heat with wood.
+[00:46:52] So that was my journey.
+[00:46:53] This is where I am right now, heating with wood 2.0.
+[00:46:57] I hope some of my life lessons serve your purpose.
+[00:47:01] And I believe we have about 10 minutes for some Q&A and I will repeat the question for the audio verse and let's start with this gentleman and move here to the lady on the front row.
+[00:47:10] Yes sir, go ahead.
+[00:47:11] So this gentleman is just affirming that there are better ways of heating your homestead than the central boiler style.
+[00:47:21] It's true, it's expensive, it does work when it works.
+[00:47:25] Mine happens to have developed a leak recently, and half the fluid is gone.
+[00:47:29] I don't know where it's gone.
+[00:47:31] So I'm not using mine currently, at least not the cinder boiler.
+[00:47:36] I'm staying warm, but I'm not using that particular stove right now.
+[00:47:39] That's a great question.
+[00:47:40] So she asked, why would I have moved to the catalytic outside furnace when I already had the non-catalytic outside furnace?
+[00:47:48] And so number 1, I didn't know all the ramifications that I do now of what's taken place after making the change.
+[00:47:55] Secondly, and more importantly, the non-catalytic was removed, and that whole system was replaced with the new 1 because it was hard for it to heat all 5, 000 square feet.
+[00:48:14] The new 1 actually can and does heat all that area.
+[00:48:18] And I was able to move it and relocate it away from where the old 1 was.
+[00:48:22] Because the old 1, which I still have and still use, and I gave you the stats on it, it was a forced air version.
+[00:48:30] And it had to be right next to the house and it was in a place where I always intended to build a deck.
+[00:48:37] So it was physically in the way and I wanted to reorganize the homestead so I was bringing the wood to 1 place, cutting it there, stacking it there, drying it there, and burning it there, and that wasn't there, it wasn't where I wanted it.
+[00:48:53] So I moved it, I repurposed it when I purchased the house next door, and it went to that location.
+[00:49:00] I got the new deck built, it's lovely, I love it, and then the new catalytic stove was 100 feet away where I could drive my truck and trailer, drop it all off, cut it, split it, stack it, dry it, burn it, and it was a much more useful, excuse me, efficient use of my time.
+[00:49:18] But at the time I didn't know I was going to have all the other problems.
+[00:49:23] So the fluid allowed me to move it away and centralize all my work, but everything has a trade-off.
+[00:49:30] So that was kind of the thing.
+[00:49:32] Does that answer your question?
+[00:49:33] Okay.
+[00:49:34] Yes, you have your hand up.
+[00:49:35] You have natural gas.
+[00:49:37] I do have natural gas.
+[00:49:38] Why do you burn wood?
+[00:49:40] I prefer it.
+[00:49:41] I just prefer wood heat and most people who have heat with wood can tell you there's something, there's just something about it.
+[00:49:47] It's drier.
+[00:49:48] Financially, it's a wash.
+[00:49:51] It's not.
+[00:49:52] It's actually much cheaper for me personally because I'm a physician and the wage I earn in an hour, it is much smarter for me to burn gas.
+[00:50:01] And so I've been burning more over time and saving up quality hardwood for a time when maybe I can't work, am not allowed to work, can't buy or sell, can't get any more wood.
+[00:50:14] So I'm building up my reserves of wood while I'm able to work and earn a living and I'm paying a natural gas company to heat my home currently.
+[00:50:23] So does that answer?
+[00:50:26] Okay.
+[00:50:26] There was a...
+[00:50:27] I see a hand straight back there.
+[00:50:29] It doesn't.
+[00:50:30] So the question relates to how quickly does wood degrade depending on the condition that you would describe it in currently.
+[00:50:38] So the fastest degradation occurs once it touches the ground.
+[00:50:41] If it's dead and on the ground, I don't mess with it.
+[00:50:44] I don't consider it firewood.
+[00:50:45] I consider it mulch.
+[00:50:48] If it's dead and standing, it's hard for me to know until I put a saw through it, drop it to the ground, and look at the butt log, which is the best view you're going to get.
+[00:50:57] If it's questionable and like a third of it is already rotted, it's probably half rotted another 10 feet up the log.
+[00:51:04] So I'm still not going to bother with it because I've lost too much heat content already.
+[00:51:09] So I can't...
+[00:51:12] The easiest way would be to cut it, stack it dry, and compare it to a good normal log and just fill your fireplace and you will see and feel the difference and then decide, okay, from now on, that kind of tree, I don't bother with that.
+[00:51:26] That kind of tree, I'll burn.
+[00:51:28] So a log That was 4 foot wide for me.
+[00:51:32] I also don't consider that a fire.
+[00:51:34] What I call that a health hazard.
+[00:51:38] I don't bother with trees that are beyond 24 inch diameter.
+[00:51:41] I failed to mention, and I should have put this slide in.
+[00:51:44] If you do the math, a log that is about 14 inches in diameter, if you cut that, if that is 128 feet long, that's a cord.
+[00:51:59] And so I can in my head now do the math for how much log do I need to stay warm for a year.
+[00:52:06] And that's helpful.
+[00:52:06] If I go out to the woods, I'll take that 1, that 1, that 1, that'll get me through January, February, March, and April.
+[00:52:11] Chop it down, cut it up, split it, stack it, I'm done.
+[00:52:15] But once you get past about 2 foot diameter, it's too much work.
+[00:52:20] I don't want to cut that 2 foot diameter log at 2 feet, excuse me, 20 inches, pick that up, split it several times, pick all that up, and stack it.
+[00:52:31] It's too much trouble.
+[00:52:32] So I won't even receive free wood.
+[00:52:36] If it's about 2 foot in diameter, it's working, it's a hazard.
+[00:52:40] So I don't even think about stuff that's that size.
+[00:52:43] Go ahead.
+[00:52:44] Yeah, I have an open fireplace.
+[00:52:46] I actually have 2 open fireplaces that I use only for ambiance.
+[00:52:50] I don't consider open fireplaces heat sources in the 21st century.
+[00:52:57] In my area of the country, in Tennessee, in the 1800s, 1900s, open fireplaces were largely all they had.
+[00:53:03] And so that was heat.
+[00:53:04] And that's what they talked about.
+[00:53:06] I don't consider open fireplaces to be a heat source.
+[00:53:09] That's my opinion.
+[00:53:10] We'll take 1 more question and then I'm going to go offline for the recording and we can talk more outside.
+[00:53:15] Is there something that I can change?
+[00:53:30] Chimney for the pipe to go out, but I don't let smoke and heat go out of there quickly because you can slow down the burn rate and get all the heat out as best you can even though the setting, the physical setting is a fireplace, but it doesn't function as a fireplace.
+[00:53:47] You put a stove there with a blower that extracts as much heat before it goes out the chimney.
+[00:53:54] A blower in a fireplace is just like 1900s technology.
+[00:53:59] I don't use it.
+[00:54:00] But if it's pretty and that's what you like, use it.
+[00:54:03] Just don't count on it as like a heat source of significance.
+[00:54:07] Does it give you heat?
+[00:54:08] Yes.
+[00:54:09] Does it get hot?
+[00:54:09] Yes, but it's not going to really heat your home.
+[00:54:11] I think we had 1 question there and we'll close things up.
+[00:54:14] Absolutely.
+[00:54:15] His comment is that you can own and possess propane in a tank.
+[00:54:18] You cannot own and possess natural gas without purchasing it at the time of use.
+[00:54:24] Whereas LP, you can store that up, just like you can store up wood.
+[00:54:28] It's an additional tool that you should use.
+[00:54:31] I'm starting to get small amounts of propane, but I have so much wood that I don't.
+[00:54:37] But the other thing is, and I'll finish with this thought, just because I'm an able-bodied man today does not mean I'll be an able-bodied man tomorrow to split and stack and dry wood.
+[00:54:47] So something that's already ready to go, like a tank of propane, is very reasonable and useful to have on your property, despite my love and the topic that we have now closing, which is heating with wood.
+[00:54:59] Thank you all for coming.
+[00:54:59] I appreciate your comments.
+[00:55:00] Feel free to grab me outside or we'll have lunch together or something.
+[00:55:04] I appreciate you coming.
+[00:55:05] Please fill out your evaluations.
+[00:55:09] Have a great rest of your conference.
+[00:55:11] Bye-bye.
+[00:55:13] This media was brought to you by AudioVerse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:55:15] If you would like to know more about AudioVerse or if you would like to listen to more sermons, you next time.
+[00:55:30] Www.audioverse.org.

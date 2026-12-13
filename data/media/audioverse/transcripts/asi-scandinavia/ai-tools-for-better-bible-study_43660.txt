@@ -1,0 +1,875 @@
+[00:00:00] Yeah, welcome everyone.
+[00:00:03] Glad to see you.
+[00:00:04] I hope that we can have an efficient Bible study.
+[00:00:07] Some things will be a bit spontaneous.
+[00:00:09] You will also give suggestions.
+[00:00:11] We will try to actually study a topic together today.
+[00:00:14] The topic of the time of trouble, a little bit related to the end times, God's deliverance, the battle of Armageddon, by using another tool which we will use, Chachipiti actually today, open AI.
+[00:00:30] And yeah, just to give you a little bit of an overview of what we will do first, before we actually study, before we actually pray, I thought that I will give you a little introduction from the Bible to this topic, and we will get kind of a skeleton and a pattern of this.
+[00:00:51] We'll go through this step by step and then we will start using actually the AI tool for finding references.
+[00:00:57] But before we start let's have a word of prayer and we'll take this slow we are not going quick at all.
+[00:01:04] So let us pray.
+[00:01:07] Father in heaven, I just want to pray that the study that we're going to do now together, that it might be something that actually will be for benefit for us in our daily life but most and foremost for preparation for for your return that we might yeah be even more excited about that you're about to come and also yeah to give the message and the warning that that is needed to to prepare the world for your second coming.
+[00:01:35] So thank you for hearing our prayer, and we pray this in Jesus' name, amen.
+[00:01:42] So I just wanted to say, I know the title says AI tools, we'll actually only use 1 tool, which would be chat GPT.
+[00:01:53] The point is how to use AI to be able to study the Bible.
+[00:01:57] Has anybody ever used Google to study the Bible?
+[00:02:01] Or at least to find out answers to biblical questions.
+[00:02:05] Yeah, I guess sometimes you had a question and you just Googled it, right?
+[00:02:09] So there are different tools to find out answers, at least to Bible topics, and I would say that this is a very efficient 1.
+[00:02:16] Some use concordances in the old times.
+[00:02:19] Somehow I would say this would be a super concordance that we actually could use to find things even more quicker.
+[00:02:27] I have used the writings of the pioneers.
+[00:02:30] Anybody listen to sermons to find out more about the Bible?
+[00:02:34] So in my opinion, when it comes to different tools that we are using, if it's sermons, if it's reading other books about the Bible, if it's reading the writings about the pioneers or the books of Ellen white, everything is just there to help us to understand the Bible better, actually.
+[00:02:50] And that's also where I want to limit this.
+[00:02:53] The only thing I actually use this AI tool for is to find Bible references that can help me to understand the Bible better.
+[00:03:02] Maybe some of you have heard in Isaiah chapter 8, the way we do study the Bible is that here are little, there are little line upon line, precept upon precept.
+[00:03:12] We are comparing scripture with scripture.
+[00:03:15] And that is what we are going to do today.
+[00:03:19] So before we start, do we have any questions, at least related to this workshop?
+[00:03:26] Or, yeah.
+[00:03:27] So the example study today, what we're going to find out, and hopefully, I think actually you might discover things related to this topic that you never found out before and actually the reason why I found some of these things was things were actually thanks to AI a little bit to find certain passages in the Bible that explain other passages.
+[00:03:47] So we are going to study this theme of time of trouble.
+[00:03:53] Anybody ever heard of a certain term in the Bible called the time of trouble?
+[00:03:58] Yeah?
+[00:03:59] Anybody?
+[00:04:01] I don't know.
+[00:04:02] I don't know what thoughts you have about the time of trouble, something exciting to happen, something that you're looking forward to.
+[00:04:07] Do you actually know what it's all about, when it's going to happen, around what time and timeline?
+[00:04:13] I don't know what your thoughts are related to time of trouble.
+[00:04:16] Positive things, positive thoughts, or scared?
+[00:04:21] Or curious, like you want to know more about it?
+[00:04:23] Sorry?
+[00:04:24] That's why we are here.
+[00:04:25] That's why you're here, okay.
+[00:04:27] I actually think it's 1 of the most exciting topics now lately that I have been studying and it has been so fruitful to actually study it and to see it from a biblical perspective how beautiful it actually is how God will deliver his people.
+[00:04:41] But I thought before, and this is important, I don't think we ever should go into AI study with no knowledge at all.
+[00:04:49] We should have some kind of background.
+[00:04:50] We should know what we are looking for and then find the answers.
+[00:04:55] So we'll still get into it.
+[00:04:57] Maybe we'll take 20 minutes preparation just to find out a skeleton from the Bible to understand some concepts of the time of trouble.
+[00:05:05] Then we'll start adding to the prompt these things that we want to study and study in different books.
+[00:05:11] Like maybe we want to find about the theme of time of trouble in the book of Psalms, maybe in the book of Genesis and we will give prompts and it will give us suggestions on passages that we can study to find out more about this topic.
+[00:05:26] So that is what we will do.
+[00:05:28] But first of all I would like to ask you a question, like where in the Bible do we like get the concept of time of trouble, like that there will be something of time of trouble that never was, yes?
+[00:05:40] In Daniel 12.1.
+[00:05:41] Yes, could we go there?
+[00:05:43] Daniel chapter 12 and verse 1.
+[00:05:45] There are many instances in the Bible where it actually mentions the time of trouble, but here we actually get it on a timeline, and I will make a timeline now shortly and quickly for you.
+[00:05:55] So let me just stand up.
+[00:05:57] So let's turn to Daniel chapter 12 and verse 1, and if somebody could read it.
+[00:06:04] No, we can actually stop there.
+[00:06:06] So it's in Daniel chapter 12, I don't think you can see it here on my screen.
+[00:06:10] I will get to it very soon, but in Daniel chapter 12, verse 1, we read for the first time about this time of trouble that will happen.
+[00:06:19] The question is like where on this timeline is this time of trouble and when will it happen?
+[00:06:26] And yeah, that's what we're going to find out.
+[00:06:30] So that's an introduction.
+[00:06:32] Daniel chapter 12 verse 1, that's what we're basically going to study.
+[00:06:37] But I would like to introduce you also, maybe some of, Tom might remember last year, I don't know, when we had the revelation studies that I have a favorite Bible verse in the book of Revelation that will help you understand the end time prophecies like never before.
+[00:06:51] I'm very serious when I'm mentioning this, that this is the thing that has helped me to understand the book of Revelation like no other verse.
+[00:07:00] Could somebody guess which verse?
+[00:07:04] Yes, could somebody turn to Revelation chapter 11 verse 18?
+[00:07:11] Revelation chapter 11 verse 18.
+[00:07:16] Anybody knows the context of Revelation 11, 18?
+[00:07:23] That's Daniel 11, Revelation.
+[00:07:30] Yeah, so that's also what I, it's just in the end of the 7 trumpets.
+[00:07:34] It's after the seventh trumpet has finished and then suddenly in Revelation chapter 11 and verse 18, I would say, yeah?
+[00:07:42] The introduction of the other chapters.
+[00:07:46] Yes, exactly, And this is what I didn't know before.
+[00:07:48] I thought it actually was part of the seventh trumpet, this verse 18.
+[00:07:53] But like you mentioned, it is?
+[00:07:55] It's the introduction on Michael 12 to 21.
+[00:07:58] Yeah, it's actually an introduction verse of the rest of the book of Revelation.
+[00:08:03] It's like introducing what the rest of the book of Revelation will be all about.
+[00:08:07] It's just mentioning all the topics that chapter 12 to 21 will be all about.
+[00:08:13] And that's what we're going to find out now.
+[00:08:16] And also we'll confirm it with a passage from Ellen White as well.
+[00:08:21] But let's see it from the Bible first.
+[00:08:23] Could somebody read verse 18?
+[00:08:26] Loud?
+[00:08:28] Okay.
+[00:08:30] So I just want to mention quickly, you can find out later, I will give you some examples, that this is actually a summary of the rest of the Book of Revelation.
+[00:08:38] There are certain things that will happen in a certain order, actually, I don't need a board here, but the first thing that was mentioned is that nations will be angry, right?
+[00:08:49] What would happen after nations being angry?
+[00:08:52] Well, what would be the next step?
+[00:08:56] According to the verse.
+[00:08:57] You can also check the time.
+[00:08:58] And then wrath has come.
+[00:08:59] And then it's time for wrath.
+[00:09:01] Like whose wrath?
+[00:09:03] God's wrath.
+[00:09:04] And after God's wrath, what would happen?
+[00:09:08] Yeah, the time to judge the dead and also to reward the prophets, the servants, right?
+[00:09:17] And when you actually read the rest of the book of Revelation, chapter 12, do you actually know what chapter 12, 13 and 14 is all about?
+[00:09:30] Let's see some examples.
+[00:09:32] So we will see that the book of Revelation, when we're talking about that nations will be angry, what kind of nations are we talking about and who are they angry with, do you think?
+[00:09:47] Like, nations are always angry, yeah?
+[00:09:50] With God's people, right?
+[00:09:52] And that is what we'll see, that there will come a time, this is a pattern you'll see over and over again in the Old Testament, that there will come a time when God's people are faithful, nations will become angry.
+[00:10:04] What will they do?
+[00:10:05] They will start to persecute God's people, but because actually God's people will be persecuted, God will eventually intervene, and he will show his wrath and then reward his servants or the prophets and then eventually save them out of this trouble, this time of trouble, as we will see.
+[00:10:26] So everything will start with nations being angry.
+[00:10:29] And Did you actually know the whole point of Revelation chapter 12?
+[00:10:33] It's actually to explain why the nations are getting angry.
+[00:10:36] Do we actually see this theme in Revelation chapter 12?
+[00:10:39] We are being introduced, giving a backdrop to the great controversy about who this serpent and Satan and the dragon is, but what's the whole point of Revelation chapter 12?
+[00:10:50] We'll see, let's read verse 12, Revelation chapter 12 verse 12.
+[00:10:56] What theme do we see there?
+[00:10:58] So here we can at least see that the whole point with like giving a backdrop to the great controversy and also why this dragon will persecute a woman is to say that he's now very wrathful with the woman and eventually not only with the woman, in verse 17, who else is he actually angry with or wrathful against?
+[00:11:22] Yeah?
+[00:11:25] The offspring, right?
+[00:11:26] The remnant.
+[00:11:27] Could you read Revelation chapter 12, verse 17?
+[00:11:30] Do you actually see the theme of nations getting angry here?
+[00:11:35] That the wicked nations will persecute the people of God.
+[00:11:40] And Revelation 12 is an introduction to why the nations are being angry.
+[00:11:45] And here we actually got 1 reason because they keep the testimony of Jesus Christ and the commandments of God, right?
+[00:11:53] So there we actually have a reason for them to be angry.
+[00:11:56] And do you know what Revelation chapter 13 is all about?
+[00:11:59] Also explaining it's under the theme nations being angry.
+[00:12:04] Like it gets into detail how this dragon power would eventually give his power to the beast and how they would persecute the people of God, especially in the end time.
+[00:12:17] That is like the culmination of it, through the implementation of the Mark of the Beast again.
+[00:12:22] So like nations getting angry, right?
+[00:12:25] Do you know what Revelation chapter 14 is about?
+[00:12:29] We heard a little bit about it yesterday, right?
+[00:12:35] Yeah, exactly.
+[00:12:36] So actually I would say like Revelation chapter 14, verse 1 to 5, it's actually the conclusion of Revelation chapter 13, because there everybody worships the beast and then suddenly the question comes like did everybody worship the beast?
+[00:12:50] No, we have a victorious people that stand at Mount Zion.
+[00:12:54] This will be very important, again, in our pattern that we'll see that they will stand at Mount Zion.
+[00:13:01] And they will be saved.
+[00:13:02] But then we go back in time and start over again with the theme of nations getting angry.
+[00:13:11] Because the 3 angels' messages, as you mentioned, do you know what it will make with the world, due to the world?
+[00:13:19] Very angry, right?
+[00:13:21] First of all, it's a message that will prepare.
+[00:13:23] What, like Shahnrao said yesterday, that it's really a message that, what do you call it, prepares the people of God for the harvest.
+[00:13:35] So some people it will convert, but some people it will make angry.
+[00:13:39] And is there a message in the 3 angels' messages that you might think might make Babylon angry?
+[00:13:45] Yeah?
+[00:13:45] Yeah, could we actually read Revelation 14 verse 8?
+[00:13:49] Do we have the theme of wrath there again?
+[00:13:52] And nations being angry?
+[00:13:54] Revelation 14 and verse 8, do you actually see that here's an explanation why the nations are getting angry, right?
+[00:14:02] First of all, you have the first angel's message, the truth, and then you have another message claiming that this system, these nations, they are drunken, right?
+[00:14:12] And this drunkenness is actually making the nations angry and mad.
+[00:14:16] This you can read in Jeremiah chapter 50 and 51, that the nations drinking this kind of wine that Babylon has given will make all the nations angry with the people of God.
+[00:14:29] Actually should we double check where that reference is, because it's a good reference.
+[00:14:34] Anybody knows it?
+[00:14:35] Jeremiah chapter 50 or 51?
+[00:14:37] You know it.
+[00:14:39] Let me find it.
+[00:14:42] It's either chapter 50 or 51.
+[00:14:45] Let me see.
+[00:14:51] Actually, we can use AI to find it.
+[00:14:55] That's a little bit my point.
+[00:14:58] The point there is that after the wine is given, that it will make all the nations angry with the people of God.
+[00:15:05] Let's see, it's, what's Jeremiah?
+[00:15:10] Says something about God giving the cup.
+[00:15:20] I think it's 50 actually.
+[00:15:26] We can find it.
+[00:15:28] It's in Jeremiah 51 verse 7.
+[00:15:32] It's probably, Could be that 1.
+[00:15:34] Yeah, could you read it?
+[00:15:38] Yeah, that's the 1.
+[00:15:40] Exactly.
+[00:15:40] Jeremiah chapter 51 verse 7.
+[00:15:42] Babylon was a golden cup in the Lord's hand that made all the earth drunk.
+[00:15:49] Nations are drunk of wine, therefore the nations are deranged.
+[00:15:55] Do you see that this wine that Babylon is given will make all the nations drunk so they can't think straightly and they will be angry with the people of God and persecute them, right?
+[00:16:05] But let us finish there.
+[00:16:07] So then we saw Revelation chapter 12, 13, 14 is all about the nations getting angry with the people of God.
+[00:16:14] But what was the next step?
+[00:16:16] So now all the nations will gather around and try to kill the people of God.
+[00:16:21] They are angry with them.
+[00:16:22] They are wrathful with them.
+[00:16:23] But what will happen?
+[00:16:26] So God is saying, you're trying to persecute my people and kill them unjustly.
+[00:16:31] What will God do instead?
+[00:16:34] It will do the same thing to them.
+[00:16:36] Exactly.
+[00:16:37] It will come back to them whatever they were trying to prepare for the people of God will come back upon them and then it's released the wrath of God, right?
+[00:16:45] And that's in the book of Revelation we can read in chapter 15, 16, 17, 18, and 19 actually.
+[00:16:53] It's the 7 last plagues, and this is what we will study, but particularly the time of trouble.
+[00:16:58] Here I added some verses that really talk about the time of trouble.
+[00:17:01] We read about Daniel chapter 12, verse 1, Revelation chapter 7, verse 1, called the 4 winds.
+[00:17:08] We'll also get to Jeremiah chapter 30, which talks about Jacob's time of trouble.
+[00:17:13] We'll also go into Psalms chapter 91, just to see that the Bible is full of this theme, to prepare the people of God to face this time of trouble, to have beautiful promises, to be able to stand this time.
+[00:17:26] And just to finish last, like just for the finishing sake, though it's not maybe so important, What was the next thing that would happen according to the summary in Revelation 11 verse 18 after the wrath of God has been poured out?
+[00:17:47] Yes deliverance.
+[00:17:48] Do you remember the exact wording that was mentioned there in Revelation 11 verse 18?
+[00:17:55] So first we had the wrath of God, thy wrath has come, and then it's time Right?
+[00:18:08] And so if chapter 15 to 19 was all about the wrath of God, What do you think chapter 20 could be all about?
+[00:18:22] Yeah.
+[00:18:22] Can we actually read it in Revelation 20 and verse 12?
+[00:18:27] So do you see again, the theme now comes up.
+[00:18:29] Now it's time to judge the dead.
+[00:18:31] It's like the exact same chronology.
+[00:18:33] And afterward, in chapter 21, what do we read about there?
+[00:18:37] Anybody know about Revelation chapter 21?
+[00:18:41] It's about the new, It's after the millennium, right?
+[00:18:46] We have the millennium, and then after the millennium, we have the new Jerusalem, right?
+[00:18:51] Where God will dwell with his people, and he will be their God.
+[00:18:56] We'll see this pattern also, like when we will add it into the prompt, that eventually God's people will be safe and dwell in Jerusalem safe forever.
+[00:19:08] So the pattern we are getting from Revelation 11, verse 18, and when we'll study the time of trouble now, we'll see many passages in the Bible, in the book of Zechariah, in the book of Ezekiel, in the book of Zephaniah, that nations are being angry, they are coming up surrounding Jerusalem, try to kill them, but then God, he will intervene and save his people, and eventually they will dwell safely in the land of New Jerusalem.
+[00:19:34] So this pattern we have also in Revelation and it has happened many times throughout history.
+[00:19:38] History is just repeating itself.
+[00:19:41] Do you follow so far?
+[00:19:43] So let us start studying the time of trouble then Because if I would summarize what the time of trouble basically is, is the people of God going through a very difficult time.
+[00:19:53] It seems like they will die, it seems like they will perish, it feels like God has abandoned them, but in the end he will actually intervene and save them.
+[00:20:05] So I would like to give you a suggestion, so you have to help me now.
+[00:20:08] Now we want to study this theme of, so this is a little bit scary because I don't know which book you will mention now.
+[00:20:14] Let's study now the theme of time of trouble in some books in the Old Testament.
+[00:20:21] Do you know of any prophetic book in the Old Testament or any book that you would like to look into this theme?
+[00:20:28] Yeah?
+[00:20:29] Enoch.
+[00:20:29] Which 1?
+[00:20:31] Enoch.
+[00:20:31] Enoch.
+[00:20:32] I don't have that book.
+[00:20:34] No.
+[00:20:35] But maybe, there are, yeah.
+[00:20:37] I mean, Jude mentions Enoch.
+[00:20:39] Another book?
+[00:20:41] That's why it's scary this.
+[00:20:43] Yeah?
+[00:20:44] Joel, awesome.
+[00:20:45] Yeah.
+[00:20:46] Can we actually study the book of Joel a little bit and see the theme of time of trouble?
+[00:20:53] Yeah So let's add in this prompt into into what do you call it?
+[00:21:05] The open AI.
+[00:21:12] Let's see.
+[00:21:13] So let us just write, I'm sorry I have to spell now, I'm not the best person in English.
+[00:21:22] Anybody has a suggestion for a question?
+[00:21:25] Otherwise we just type in like, yeah?
+[00:21:35] I will come to 1 suggestion also when we do study with AI.
+[00:21:40] The only thing we want to do is to find references.
+[00:21:42] We don't want them to actually find answers for us or give interpretations.
+[00:21:46] That's very important That we are doing the interpretations.
+[00:21:50] Never ask Chachipiti about truth or anything because he doesn't know it.
+[00:21:55] The only reason why we're using this AI tool is to find Bible references that will help us to study the Bible better.
+[00:22:04] So let us actually study some parts of the book of Ewell.
+[00:22:10] Now we'll get some passages that might actually help us to understand the time of trouble, but also I would maybe put the question like what Bible verses from Joel can you find in the book of Revelation?
+[00:22:22] What do you think of that question?
+[00:22:25] Let us add that because then we'll actually see some clear references in the book of Joel that we can take into comparison with the book of Revelation.
+[00:22:37] But do you see the theme of...
+[00:22:44] My prompt, I just asked about time of trouble, the theme of time of trouble in the book of Ewell.
+[00:22:49] But also, before I look into this, I would like to also, what Bible references?
+[00:23:11] Let me give you an example.
+[00:23:12] In the end of Revelation chapter 6 verse 17, we find a question that we read about yesterday.
+[00:23:20] Do you remember the question?
+[00:23:22] Revelation chapter 6, verse 17.
+[00:23:26] Who shall be able to stand right?
+[00:23:28] Do you actually know from which book that is taken from?
+[00:23:33] Joel, we'll see.
+[00:23:39] So, we heard about the day of God's wrath, the day of God.
+[00:23:44] This you can read apparently in Joel chapter 2, verse 1 and 2.
+[00:23:47] Let us read it according to this.
+[00:23:54] If I can zoom in so you can read?
+[00:23:57] Like that?
+[00:23:58] That's better, okay.
+[00:24:03] So, what do we read?
+[00:24:05] Blow the trumpet in Zion, sound the alarm on my holy hill.
+[00:24:09] Let all who live in the land tremble for the day of the Lord is coming.
+[00:24:13] Could that be related to deliverance or not?
+[00:24:16] It is close at hand, a day of darkness and gloom, a day of clouds and blackness.
+[00:24:21] Do you even see that it compares this to Revelation 6, 17?
+[00:24:24] For the great day of the wrath has come and who can withstand it?
+[00:24:28] But if you actually read even Joel chapter 2 and verse 12, Can you see the question there?
+[00:24:34] So what question do you have there?
+[00:24:40] Yeah, who can endure it, right?
+[00:24:42] And let me just find the book of Joel here quickly.
+[00:24:47] Do you know what follows afterwards?
+[00:24:52] In Joel, after this question, Joel chapter 2 and verse 11 was the question, right?
+[00:25:02] Do you know what verse 12 to 16 is all about?
+[00:25:10] Right, you start to read something.
+[00:25:12] Okay, so the question comes, like in Revelation, who shall be able to stand, who shall be able to go through this time of travel, right?
+[00:25:20] In Revelation chapter 7 we get the answer, the 144, 000, right?
+[00:25:25] That's the answer to the question, who shall be able to stand?
+[00:25:28] In the book of Joel, we don't read about the 144, 000 as a number, but here we read about something other interesting.
+[00:25:34] Can we read verse 12 to 15?
+[00:25:36] You read something about a gathering, right?
+[00:25:41] Okay, let us just stop there.
+[00:25:43] I have a question for you.
+[00:25:45] Here we read suddenly something about a gathering, God's people being gathered, right?
+[00:25:49] That we also read in Revelation chapter 14, that there will be a gathering, right?
+[00:25:56] That after the 3 angels' messages there will be a gathering of the harvest of the earth and also the grapes which are the wicked.
+[00:26:06] But what feast is here described in...
+[00:26:08] Yeah?
+[00:26:10] Exactly, this is actually what Joel is describing here.
+[00:26:13] He's describing, the question comes who shall be able to stand?
+[00:26:16] The answer is actually those who participate in the day of atonement.
+[00:26:20] Like those who gather themselves, rent their hearts, and give up their sins.
+[00:26:26] And we can see here that there's a revival and reformation.
+[00:26:30] And what eventually happens in the end of the Book of Joel, chapter 2, do you know what happens in the end of the Book of Joel, chapter 2?
+[00:26:37] There's an outpouring of the Holy Spirit.
+[00:26:43] Remember this pattern now.
+[00:26:45] God's people are participating in the Day of Atonement, they are being converted, they receive the Spirit.
+[00:26:52] You know what will happen when they receive the Spirit and give the message?
+[00:26:56] What will happen to the nations, do you think?
+[00:27:01] Nations will become angry, right?
+[00:27:04] That we can read in Joel chapter 3.
+[00:27:08] First of all, here you can see here now a comparison that we got in our prompt here that Joel chapter 3 verse 2 is comparing the gathering in Revelation chapter 16 because there will be a gathering of the wicked people also against the people of God trying to destroy them.
+[00:27:24] So let us read Joel chapter 3 and verse 2.
+[00:27:31] How you will see?
+[00:27:32] Okay, in Joel chapter 2 you can see the day of atonement because it's reading, you can read about an assembly, you can read about fasting and let's see, And the trumpet being blown also.
+[00:27:47] Like these 3 different categories point us towards the Day of Atonement.
+[00:27:52] No other day, no other feast day when they were fasting.
+[00:27:55] And giving up their sins and yeah, returning to God.
+[00:27:58] And also that was 1 of the days when they had to gather themselves.
+[00:28:02] And that's like if you start to think about Revelation chapter 10, the whole gathering there, God gathering his people from the start of the day of atonement for the final battle, that's also like you can start to see these patterns over and over again in the Bible.
+[00:28:16] Any questions?
+[00:28:20] So God's people, they are being gathered, but what will happen with the world around when God's people have gathered?
+[00:28:27] Let us read Joel chapter 3 and verse 2.
+[00:28:30] What will God do?
+[00:28:39] Do you see that now all the nations will be gathered towards the people of God?
+[00:28:48] And we will read later here in verse 9 and onward that they will come up and try to surround the people of God, surround Jerusalem and try to destroy them.
+[00:28:58] But what will God do in the end?
+[00:29:00] Can we read that?
+[00:29:01] Sorry, Joel chapter 3, verse 9 to 12.
+[00:29:08] If we just stop there, we can see that the nations are being gathered.
+[00:29:11] They are surrounding the people of God to destroy them.
+[00:29:15] But God, he will intervene.
+[00:29:17] He will judge.
+[00:29:19] And now verse 13, I hope you recognize this verse, like where it comes from, because apparently also even the AI recognized this connection, right?
+[00:29:28] Can you read verse 13 and think of what connection in the book of Revelation you have with verse 13, Joel chapter 13.
+[00:29:39] So what do you think of in the book of Revelation that talks about a sickle and also wine being pressed down?
+[00:29:46] It's written there.
+[00:29:51] And thanks to Joel, now we can actually know what city.
+[00:29:54] In the book of Revelation it only says that they surrounded the city.
+[00:29:58] It doesn't say which city, but Joel actually gives us the answer.
+[00:30:01] It's Jerusalem that is surrounded.
+[00:30:04] And then suddenly, God, he will, because of their wickedness, now it's time for the wrath of God.
+[00:30:09] Nations have become angry.
+[00:30:11] They're about to kill the people of God.
+[00:30:13] But now it's time for them to feel the wrath of God.
+[00:30:16] Can you read verse 14 and 15?
+[00:30:22] Did you know that this is also like 1 of the signs of the times that Jesus is about to come when the sun and the moon shall be darkened, darkness, the fifth plague also, and stars shall withdraw their shining.
+[00:30:35] And do you know what will happen in the seventh plague?
+[00:30:38] Do you remember how the seventh plague is introduced?
+[00:30:45] Yeah, a loud roar voice and what are the words of God there in Revelation chapter 16?
+[00:30:50] You remember what God says?
+[00:30:57] Yeah, there will be a big earthquake.
+[00:30:59] So first, Yes?
+[00:31:00] It has happened.
+[00:31:01] It has happened, or it is done, right?
+[00:31:03] You will hear the voice of God that it is done, and then you will have a mighty earthquake.
+[00:31:08] And then he will deliver his people, also.
+[00:31:09] Hail will come.
+[00:31:10] What do we read here in Joel?
+[00:31:12] Do we actually see the same pattern?
+[00:31:14] Can you see verse 16?
+[00:31:15] What will God do when his people are in trouble?
+[00:31:20] Yeah, so do you see the same pattern there?
+[00:31:22] God, he will save his people with a roaring, with his voice.
+[00:31:26] And then afterward, there will be a great earthquake that you can also read about in the book of Revelation.
+[00:31:34] And what happens after he has delivered them, verse 17.
+[00:31:38] And now we finish with the book of Joel.
+[00:31:42] It all ends with the people of God being safe in Jerusalem and dwelling there safely for eternity, that no stranger, no heathen will ever come in in the end.
+[00:31:51] These patterns you can see over and over in the Bible in different stories, but here you read it in a prophetic 1.
+[00:31:57] So the time of trouble is when the people of God, it seems like they will be destroyed, but in the end God will intervene and help them.
+[00:32:04] Here in the book of Joel, we actually got an indication of how to prepare for that day.
+[00:32:10] Do you remember?
+[00:32:11] How do we prepare for that day?
+[00:32:14] By participating in the Day of Atonement.
+[00:32:18] Right, yeah.
+[00:32:19] To search our hearts, and it's a day when you were not like looking upon others but you were looking into your own heart, prepare yourself, giving up the sins, yeah, renting your heart.
+[00:32:32] Okay, let's do another book also, But I hope you start to see the pattern, at least.
+[00:32:39] We will see this pattern in a different place.
+[00:32:42] Anybody ever wanted to know about the book of Isaiah more?
+[00:32:46] Isaiah, it's quite a difficult book, right?
+[00:32:48] Do you think that you could find the theme of time of trouble in the book of Isaiah?
+[00:32:54] Yeah?
+[00:32:55] Should we ask?
+[00:32:57] OK.
+[00:32:58] Me, I'm using King James.
+[00:33:01] I keep messing it up.
+[00:33:02] But OK, in the book of Isaiah.
+[00:33:04] Only 1?
+[00:33:06] No, just the Bible passages.
+[00:33:07] So I want to know all the Bible passages, but now we can be more specific.
+[00:33:11] Now we know in the time of trouble, it's a time when the people of God will go through a great time of trouble, right?
+[00:33:18] But they will be delivered.
+[00:33:19] That's also like a very important thing.
+[00:33:22] But God will.
+[00:33:27] Let's see if we get some chapters here at least.
+[00:33:31] And it's never, you should remember that these are never like conclusive, conclusive.
+[00:33:35] Like there are some passages given you can ask them for more and go even through chapter by chapter.
+[00:33:41] And we will see if we can find some of them here.
+[00:33:44] So Let's go through some of them.
+[00:33:47] I will tell you that I have already used these prompts before, and I have received many of these chapters.
+[00:33:54] You have to read through the chapters.
+[00:33:56] Not all of them actually has to do with the time of trouble.
+[00:33:58] You have to check if you see the patterns.
+[00:34:00] But now I will give you a shortcut and we will read for instance Isaiah chapter 25 where we'll see the time of trouble and also Isaiah chapter 26.
+[00:34:12] So I just want you, I will make some shortcuts now but when you study at home you probably have to read through all of these chapters and see, do you see these patterns that we saw related to the time of trouble?
+[00:34:25] Let us go to Isaiah chapter 25, for instance, and see if we can find some of these patterns that we have been talking about.
+[00:34:35] We can actually read through from the beginning of the chapter.
+[00:34:39] Quick question, does anybody know what Isaiah chapter 24 is all about?
+[00:34:47] It's actually talking about the day of God and the millennium as well.
+[00:34:52] Did you actually know that it ends with the millennium?
+[00:34:56] Isaiah chapter 24 talks about when the earth will be deconstructed and will become empty again And then in verse 21, could you actually, let us just for the backdrop of Isaiah 25, read Isaiah chapter 24 and verse 20.
+[00:35:13] And we'll read from 20 to 23.
+[00:35:16] Can we just stop there?
+[00:35:17] It's actually talking about the earthquake here, a great earthquake.
+[00:35:20] The earth will like shake and be like a drunkard.
+[00:35:23] And what will happen in that day, verse 21 and verse 22?
+[00:35:27] Do you know what this is talking about, verse 21 and 22?
+[00:35:31] Any ideas?
+[00:35:33] Who are these host of the high ones?
+[00:35:36] And they will be gathered together as prisoners, gathered into a pit.
+[00:35:39] And then after many days, they will be visited.
+[00:35:42] The thousand years.
+[00:35:43] The thousand years, actually.
+[00:35:46] And so they will be gathered into the pit, they will be there in that darkness, but eventually they will be visited.
+[00:35:52] And what will happen after they have been visited?
+[00:35:54] Verse 23.
+[00:35:56] Do you see this pattern actually in the book of Revelation?
+[00:35:59] That you have the millennium, when all the people are gathered, and what happens after the millennium?
+[00:36:05] And what does Revelation 21 talk about related to the sun and the moon, that it will be no need for sun or moon, right?
+[00:36:15] Because who will be the light?
+[00:36:18] God, right?
+[00:36:19] So similar things here.
+[00:36:20] Here the moon shall be confounded, it will be ashamed, and the sun also, when the Lord of hosts shall reign in Mount Zion.
+[00:36:28] This is also talking about the new creation, the new Jerusalem.
+[00:36:32] So let us read now Isaiah 25 verse 1.
+[00:36:38] By the way we'll take a break in 10 minutes and then we'll continue.
+[00:36:41] Yes?
+[00:36:42] You can actually just read through until I stop you.
+[00:36:46] I don't know anybody was confused about the whole chapter.
+[00:36:49] Could you see some patterns related to God's deliverance there?
+[00:36:54] Like when it's actually talking about the city of heat, it was in the chapter before it was actually talking about the lofty city or the city of Confucian that it would be destroyed.
+[00:37:06] So the enemies of people of God, the heathen nations, it would eventually be saved from it.
+[00:37:12] And it will come a day when he will like wipe away all the tears.
+[00:37:15] You know also that this is also talking about deliverance here as well.
+[00:37:19] And that you know this Bible promise, Lo, this is our God, which we have waited for.
+[00:37:24] In the time of the trouble, God's people, as we will see, they will have to wait for God.
+[00:37:28] It will be a difficult time, but he will show up and come in the end.
+[00:37:34] I just wanted to get into a little bit into Isaiah chapter 26 as well.
+[00:37:39] We won't read the whole chapter, but I will show you some highlight points from Isaiah chapter 26, that we know that this is also talking about God's people being delivered from the time of trouble.
+[00:37:51] Can you just read verse 1 for somebody?
+[00:37:54] Because here we get an introduction.
+[00:37:58] In that day, what is this day?
+[00:38:01] It's the day when the people of God will say this is our God whom we have waited for and he saved them so like the day of second coming his rescue.
+[00:38:10] What will happen in verse 26 verse 1?
+[00:38:15] In that day this song will be sung in the land of Judah.
+[00:38:19] We have a strong city, and God will appoint salvation for walls and for walls.
+[00:38:24] Okay, so there will be a great song sung after the deliverance.
+[00:38:30] In the book of Revelation, is there a song that is sung after the 7 last plagues are poured out?
+[00:38:38] Which song?
+[00:38:40] The Lamb of God.
+[00:38:41] Right.
+[00:38:42] And read verse 2 now.
+[00:38:45] Isaiah 26, verse 2.
+[00:38:47] What is happening now?
+[00:38:48] Can you imagine?
+[00:38:51] Open ye the gates that the righteous nation which keepeth the truth may enter in.
+[00:38:57] Does that remind you of something maybe?
+[00:38:59] Or could you imagine what is happening?
+[00:39:01] Somebody singing a song and then gates are being opened and people are entering in, the righteous people.
+[00:39:09] Could you imagine, this is talking about heaven, like when the gates of heaven will be opened and the righteous people will be let in.
+[00:39:16] And here we also will see what kind of people will be delivered in the day of trouble.
+[00:39:22] Who are the people that actually, what did they do?
+[00:39:25] Verse 3, here we get like a example of the preparation that is needed.
+[00:39:30] A beautiful promise, but it's more beautiful in its context.
+[00:39:33] Could somebody read verse 3?
+[00:39:41] So he can in perfect peace, whose mind is stable because he trusts in God.
+[00:39:47] So who will be kept in perfect peace?
+[00:39:53] His mind is in God.
+[00:39:55] Because he trusted in God.
+[00:39:57] Do you see that you have this, that in the time of trouble, the people of God, they trusted God, they kept their minds on God, this is why they could be kept in perfect peace, they would not doubt or they would not waver.
+[00:40:09] And I think also if we jump down also to verse 9 and we read a little bit of the description of the people that will be delivered from the time of trouble.
+[00:40:18] What is their desire?
+[00:40:20] Verse 9.
+[00:40:27] If my soul had desire, meaning the night, yet by my spirit, if you meet, I will seek you early.
+[00:40:33] For when you are just met upon this earth, in that sense of the world, we were in tribulation.
+[00:40:39] You can read a little bit of the characteristic of the people here.
+[00:40:43] And I find verse 10 so fascinating when you read verse 10.
+[00:40:47] Here it's talking about in God's judgment, in the wrath of God, the judgment that will be poured out, people will see righteousness.
+[00:40:54] But will everybody see righteousness?
+[00:40:57] Why did God have to pour out His wrath?
+[00:41:00] Couldn't he just forgive and save the wicked people?
+[00:41:03] We see in verse 10, what would happen?
+[00:41:06] Let grace be shown to the wicked, yet he will not learn righteousness.
+[00:41:12] In the land of righteousness, he will be unjustly and will not behold the majesty of the Lord.
+[00:41:19] Can we just stop there?
+[00:41:20] Do you understand what that verse is talking about?
+[00:41:23] Sometimes we have the question, like, God, why couldn't you be merciful to the wicked?
+[00:41:27] Why did you have to destroy them?
+[00:41:31] It says, I could not let them into heaven, right?
+[00:41:34] They would keep on dealing wickedly there.
+[00:41:36] So I could not let them in into the land of uprightness.
+[00:41:40] Even if I would show them more favor, even if I would like bring them in and say like, come here, they would not have changed.
+[00:41:50] Let us jump down to, let's see, verse 17 and 18.
+[00:41:56] And here is the description of the difficult time that the people of God would have to go through.
+[00:42:00] And maybe you can imagine that the Bible reference that is related to time of trouble.
+[00:42:06] We can ask the AI also and see if they would see the connection here.
+[00:42:11] Could you read verse 17 to 18?
+[00:42:18] Actually 16 to 18.
+[00:42:23] This is talking about the righteous people just you know in trouble have they, the day there are the righteous just you know.
+[00:42:29] Verse 16.
+[00:42:33] Yeah.
+[00:42:35] Does this ring a bell to you, something like the people of God being in pain like a woman giving birth to a child?
+[00:42:45] And they have been in pain and it's the chastening of God that is upon them.
+[00:42:50] Does this ring a bell?
+[00:42:54] Right.
+[00:42:56] That is Isaiah.
+[00:42:57] When you study it also and ask them to bring out passages from Jeremiah, it will for sure give you the reference, Jeremiah chapter 30.
+[00:43:06] Yes?
+[00:43:07] I have a prompt here, I was wondering if you could try to type this in.
+[00:43:11] Yeah, yeah, sure.
+[00:43:12] It's like, building on what you already wrote.
+[00:43:16] Could you set the...
+[00:43:23] Yeah, we can do that.
+[00:43:25] I will do it during the break and then we'll see what happens, okay?
+[00:43:29] And then I will show the prompt as well.
+[00:43:31] Nice.
+[00:43:33] Let's finish up with Isaiah 26 then.
+[00:43:36] You said this is a description of Jacob's time of travel, right?
+[00:43:42] Being like a woman with deliverance, but we'll see also what will happen during this time.
+[00:43:46] What is God telling them?
+[00:43:48] Read verse 20.
+[00:43:50] I think this is very beautiful.
+[00:43:56] Yeah, you can read verse 21 as well.
+[00:44:00] Do you see any relation here to the time of trouble as well?
+[00:44:04] Like in verse 20, 21, what is God telling his people?
+[00:44:11] Yeah, that they will be hid, they will be protected during this time.
+[00:44:15] And it says like, hide yourself for a little time, a little moment until the indignation be overpassed.
+[00:44:25] That there will be a moment of a little wrath that the people of God will have to experience.
+[00:44:30] But yeah, God, he will protect them during that time.
+[00:44:35] And then later, verse 21, it says, for behold, the Lord cometh out of his place to punish the inhabitants of the earth for their iniquity.
+[00:44:42] So he will save them from the, yeah, wicked persons.
+[00:44:46] The earth shall also disclose her blood and shall no more cover her slain." So it will be over.
+[00:44:54] Quick question, do you know any Bible verse?
+[00:44:56] And we can see if, yeah, he would find out.
+[00:45:01] Like, do you have any Bible reference to a time of God?
+[00:45:06] He says that I have given you a little wrath, like, for a moment, the people of God had to experience a little wrath.
+[00:45:15] Let us see if we can find something here it was Isaiah chapter 26 verse 20 and 21 yeah could you read it Psalm 212 and Isaiah 54a.
+[00:45:34] Yeah.
+[00:45:34] Could you read it?
+[00:45:36] They that are put, they put their trust in him.
+[00:45:40] Yeah.
+[00:45:42] And the other passage?
+[00:45:44] And that was Isaiah 54a, the Lord, the Redeemer.
+[00:45:49] So I would suggest for people to study Isaiah 54.
+[00:45:52] There you also see that there is a little moment of wrath that the people of God will have to experience.
+[00:45:57] God hides his face, but he will deliver in the end.
+[00:46:00] You had a question?
+[00:46:01] Yeah, it's more what advantages is AI compared to concordance?
+[00:46:07] Concordance?
+[00:46:07] It is actually, it goes quicker.
+[00:46:10] You actually, sometimes it doesn't understand, concordance doesn't always understand context.
+[00:46:15] Sometimes it only understands like exact quotations.
+[00:46:20] For instance, here I would give you a lot of verses that you could study later of the time of trouble related to protection.
+[00:46:29] Like suddenly you got Psalms 91, if you know that 1 as well.
+[00:46:35] You could get like, what do you call it?
+[00:46:42] We'll go through it later.
+[00:46:43] I think we need a break, and I will put in your prompt during the time and explain it and we'll continue the study on time of trouble.
+[00:46:51] 1 more passage in Isaiah that was brought up that the AI brought forth for us and then we find another book.
+[00:46:59] So you have a 10 minute break.
+[00:47:03] Okay then, shall we try to finish off then some passages?
+[00:47:07] I will tell you it's almost an exhaustive list but you can find this kind of theme in so many books of the Bible, even in Genesis You can find it in the flood story, you can find it in Jacob's time of trouble, of course.
+[00:47:20] In Sodom and Gomorrah, you could find it in...
+[00:47:23] I don't know.
+[00:47:24] There are just so many stories.
+[00:47:25] You know the Sennacherib's invasion?
+[00:47:28] You heard about it?
+[00:47:29] That is like when...
+[00:47:30] In the book of Isaiah, that's also like a foreshadowing of the time of trouble.
+[00:47:36] The people of God, they are surrounded, but because they are faithful, they will actually be saved and the angel will save them.
+[00:47:43] So many passages, the Bible, It's the same theme over and over again, you know?
+[00:47:47] Like, with the people of God, like, yes, they have fallen, but they repent, then they are gathered, but then also the wicked will be gathered, and eventually, God will save the people from the wicked.
+[00:48:00] Yes?
+[00:48:03] Right, exactly.
+[00:48:05] And something I, when you bring this up, like, I want to just mention what the Bible really emphasizes.
+[00:48:12] It's not the difficult time of trouble, what will happen.
+[00:48:15] It's actually the beautiful deliverance of God.
+[00:48:17] I think that's the beautiful part in each of the stories.
+[00:48:21] When you look in Daniel, you have all these stories, right?
+[00:48:24] You could ask it, but you could find it out yourself, right?
+[00:48:26] That Daniel chapter 3, it's also time of trouble.
+[00:48:29] Like the people of God, there's a law made.
+[00:48:32] The people of God will have to choose to stay faithful or not.
+[00:48:36] And it looks like they will die, but God, he will deliver them in the last time.
+[00:48:40] And yeah, so yeah, let us have a word of prayer and then we finish off.
+[00:48:49] Father in heaven, we just want to thank you again that we can study these passages.
+[00:48:53] I really hope again that they can inspire us to stay faithful and to learn to trust you more and to love you and look forward to the time when we can actually show our faithfulness to you and that we can do the necessary preparation for that day.
+[00:49:09] And this we pray in Jesus name, Amen.
+[00:49:13] Before I put in your prompter that was interesting, I would just like to finish up with 2 passages that I found in Isaiah that are really good and interesting that I think that you can see the same theme again.
+[00:49:26] I would say 1 is actually chapter, when I went through and I saw Isaiah chapter 51.
+[00:49:33] And I remember when I actually read it, you will find out that it's quoted in the book Great Controversy as well.
+[00:49:39] And it's so clear and so beautiful what will happen.
+[00:49:42] So let us go to Isaiah chapter 51, And let's read from verse 11.
+[00:49:48] The whole chapter you can see, the whole chapter you can see, it's really about the time of trouble and the deliverance.
+[00:49:53] But let us just read from verse 11.
+[00:49:58] So the ransom of the Lord shall return.
+[00:50:00] Oh, sorry, actually, no.
+[00:50:02] Let's read from verse 9.
+[00:50:06] I will explain something beautiful and cool here.
+[00:50:14] Quick question, I'll just stop you there.
+[00:50:16] Who is Rahab?
+[00:50:17] Do you know who Rahab is?
+[00:50:19] Anybody know who Rahab is?
+[00:50:20] Who would you say?
+[00:50:23] Right, actually not in this context.
+[00:50:26] Rahab here is actually a sea monster, a sea dragon.
+[00:50:30] That's also a name, so it's just good to know that.
+[00:50:32] So you don't think it's talking about the former, yeah, woman from Jericho.
+[00:50:40] And this sea dragon, you will see, it's represented by the sea, the Red Sea.
+[00:50:45] Like when the people of God were about to be drowned in the Red Sea or be killed there from the Egyptians, God he delivered them by drying up the sea, drying up that dragon.
+[00:50:56] Okay, so continue reading, verse 10.
+[00:51:04] Can I pause you there a little bit?
+[00:51:05] Just to summarize a little bit what we are reading here.
+[00:51:08] Here Isaiah is reminiscing about the deliverance from the Egyptians that in like manner, you remember, What song did they sing after they were delivered from the...
+[00:51:18] So we have a story with plagues, we have a story about a sea drying up, right?
+[00:51:23] And the people of God being delivered in the end.
+[00:51:28] And what we'll see here is, and then they will sing, right?
+[00:51:32] Here they will come with singing.
+[00:51:34] And we will also see here that here are some promises that are very important for us to remember in difficult times.
+[00:51:40] Here God reminds us of why should we be afraid of men, right?
+[00:51:45] Why should we be scared of them?
+[00:51:48] Let's continue reading, but imagine how this will help us in the time of trouble, this passage.
+[00:51:56] I can read this part because this is quite amazing now.
+[00:52:00] This is what we have been talking about, right?
+[00:52:02] That people of God have to go through a time of trouble, but in the end it will be the wicked that will be destroyed.
+[00:52:07] It says here, Awake, awake, stand up, O Jerusalem, which has drunk at the hand of the Lord the cup of his fury.
+[00:52:15] Who is drinking the cup of the fury?
+[00:52:19] Actually, here it is Jerusalem.
+[00:52:22] Actually, the people of God has to drink a little bit of the cup of the wrath of God.
+[00:52:27] For a little moment, we'll see.
+[00:52:30] Oh, Jerusalem, which has drunk at the hand of the Lord the cup of his fury, thou hast drunken the dregs of the cup of trembling, and wrung them out.
+[00:52:38] There is none to guide her among all the sons whom she hath brought forth, neither is there any that taketh her by the hand of all the sons that she hath brought up.
+[00:52:47] These 2 things are come unto thee.
+[00:52:50] Who shall be sorry for thee?
+[00:52:52] Desolation and destruction and the famine and the sword, by whom shall I comfort thee?
+[00:52:57] Thy sons have fainted.
+[00:52:59] They lie at the head of all the streets, as wild bull in a net.
+[00:53:03] They are full of the fury of the Lord, the rebuke of thy God.
+[00:53:07] Therefore, hear now this, thou afflicted and drunken, but not with wine.
+[00:53:12] Thus says thy Lord, the Lord, and thy God, that pleaded the cause of his people.
+[00:53:16] Behold, what will God do with this cup?
+[00:53:19] I have taken out of thine hand the cup of trembling, even the dregs of the cup of my fury.
+[00:53:25] Thou shalt no more drink it again." Like, in similar manner that Jesus went through, you know, the agony in Gethsemane, having to drink the wrath of God.
+[00:53:36] In a similar sense, the experience of the people of God will be as though the wrath of God is upon them.
+[00:53:42] They will feel that, but it's just for a little moment, as you remember.
+[00:53:46] But God, he says, I will take out this cup from your hand.
+[00:53:50] And who shall drink it in the end?
+[00:53:53] It says that thou shall no more drink it, again, verse 22.
+[00:53:56] Verse 23, but I will put it into the hand of them that afflict thee, which have said to thy soul, bow down, that we might go over, and thou hast laid thy body as the ground and as the street to them that went over.
+[00:54:10] Do you see this pattern again?
+[00:54:12] Like the time of trouble, that God, like similar to the deliverance from the Egyptians, again, when the people of God were faithful, they were delivered, and then eventually, yeah, we have these promises, they will have to go through a time of trouble, but God, he will take out the cup from their hand and eventually give it to them who were trying to destroy them.
+[00:54:41] OK, 1 last passage in Isaiah.
+[00:54:45] It was 1 that I found was really good as well.
+[00:54:49] It's Isaiah chapter 33.
+[00:54:53] The whole chapter is really fascinating.
+[00:54:56] It's again about the Assyrians trying to destroy the people of God here, the northern country.
+[00:55:01] And then if we read from verse 14 and onwards we will see that the people of God will go through like a time of trouble.
+[00:55:09] And the question comes again, a very similar question, who shall be able to stand?
+[00:55:14] We see this question in many passages in the Bible.
+[00:55:17] Could you read verse 14?
+[00:55:21] So the question, so do you see that question here?
+[00:55:24] It's very similar to who shall be able to stand, who shall be able to dwell with God, And you know the question here, many times you use this to point out that there are people that will burn forever, right?
+[00:55:39] Does anybody believe that there will be a group of people that will burn forever and ever?
+[00:55:45] Yeah?
+[00:55:45] Yeah.
+[00:55:46] And who will it be?
+[00:55:47] That's the right choice.
+[00:55:49] Right!
+[00:55:50] Verse 15.
+[00:55:50] Who are the ones that will burn forever?
+[00:55:52] Verse 15.
+[00:55:53] Do you see that this is very similar characteristics to the 144, 000 that have no guile in their mouth, they don't speak any lies, no bribes?
+[00:56:03] You can see this over and over again in passages in the Bible when the question comes, who shall be able to stand?
+[00:56:09] That they deal uprightly and there's no, like, Yeah, lies coming out from their mouth.
+[00:56:19] Yeah, you can continue reading.
+[00:56:21] Quick question, do you know how Ellen White uses this promise in the time of trouble?
+[00:56:26] Verse 16.
+[00:56:28] That even during the time of trouble, there will be food for the people of God.
+[00:56:32] I just wanted to mention it.
+[00:56:34] You can continue reading.
+[00:56:36] Then I shall see the King in his...
+[00:56:39] We can just stop there.
+[00:56:41] We start to see some of these patterns over and over again in the Bible that the people of God will go through a difficult time.
+[00:56:47] They ask the questions like who will be able to go through this or who shall be able to stand and God will deliver in the end and then we read about Jerusalem being a safe place in the end to dwell.
+[00:57:01] Any questions so far?
+[00:57:04] We still have 15 more minutes.
+[00:57:09] The what?
+[00:57:10] Solves?
+[00:57:11] No.
+[00:57:12] The prompt.
+[00:57:13] Yes.
+[00:57:15] Let us add in this prompt that Trond gave us.
+[00:57:20] Did you want it to be from a completely continuation of what we have studied of in time of trouble?
+[00:57:28] Okay, let me just see if I can add it here.
+[00:57:32] Then it will be mostly maybe in the book of Isaiah.
+[00:57:35] What Trond wanted me to ask, can you set the various passages of verses from the different books side by side in comparison that connects the different themes that it includes in a chronological sequence along with simplified explanation or summary and output that in a table format.
+[00:57:55] So what you're wishing for is that It will be organized in a way that you could see all the...
+[00:58:04] I wonder if it can handle it.
+[00:58:06] We can see.
+[00:58:07] You can always...
+[00:58:08] I would have probably used a more simple prompt.
+[00:58:11] But you can always...
+[00:58:13] Yeah.
+[00:58:14] But let's see what seems to be there.
+[00:58:15] Judgment on the earth, fear and distress among the wicked, divine wrath and cosmic signs, protection for God's people, the gathering of God's people, joyful restoration and peace, God's final deliverance.
+[00:58:29] Maybe I would have put these in different orders, but all these are definitely themes related to the time of trouble and here you get the passages in like a nice chronological way as a summary and I think most of these I looked up before and they are quite good all of them when it comes to the theme of time of trouble.
+[00:58:51] Is anybody's interest?
+[00:58:52] Yeah?
+[00:58:53] This is only the book of Isaiah.
+[00:58:54] This was only the book of Isaiah.
+[00:58:56] Another book?
+[00:58:57] Any old books?
+[00:59:00] Yeah, I would always limit it to just a certain book because it's too much information to like summarize the whole Bible and it will not be like an exhaustive list.
+[00:59:13] So it will just choose random things.
+[00:59:15] So it's nicer to do this I would imagine with 1 book at a time.
+[00:59:19] I would guess.
+[00:59:22] That would be a tip at least.
+[00:59:23] But thank you for that.
+[00:59:25] Yeah.
+[00:59:26] Prompted.
+[00:59:26] That's very interesting.
+[00:59:29] What about actually reading?
+[00:59:31] Do you have another book?
+[00:59:33] What about the minor prophets?
+[00:59:35] Like, should we just see if the minor prophets might have something to say about this?
+[00:59:39] We read a little bit in Book of Joel, but...
+[00:59:41] What about Exodus?
+[00:59:43] Exodus?
+[00:59:43] Yeah, let's see Exodus.
+[00:59:45] But I think you could imagine, right?
+[00:59:46] Yeah.
+[00:59:49] Honestly, I'm mostly just comfortable with chat GPT, especially the paid version.
+[00:59:54] I think that's the most accurate 1 to analyze and compare.
+[00:59:58] There might be other tools, but I'm more than satisfied with this to find references.
+[01:00:03] Yeah, yeah, yeah, you could do it.
+[01:00:05] I would say graphic, it's too difficult for AI to make, like to actually make it accurate.
+[01:00:11] They make way too much mistakes.
+[01:00:13] I've tried it before and it's unfortunately not.
+[01:00:17] I tried that as well but in the end like really the picture like it doesn't really understand it just gives you a picture and it's nice but it's never like accurate with what you actually want.
+[01:00:28] So far I would say no but let's give me an example what I would write now to, like a picture of, yeah, the table or something, but in a picture or a timeline.
+[01:00:40] Let's ask if it could make a timeline out of this, okay.
+[01:00:45] And I will tell you, like, it will not be able to do it, but just so you can see.
+[01:00:49] Maybe.
+[01:00:50] Some...
+[01:00:51] No, that's enough.
+[01:00:51] We'll see.
+[01:00:52] What happens?
+[01:01:03] It was a really bad prompt, but just to show you that it will be a mess.
+[01:01:11] For instance, when I studied A Time of Trouble with this, it actually took me to 1 passage, I already showed it to Esther.
+[01:01:17] Who here has ever studied a book of Zephaniah?
+[01:01:22] Long time ago.
+[01:01:22] No, I've read it, I just don't really study it.
+[01:01:25] So for instance, let's see how this picture would be.
+[01:01:29] I don't know, Maybe.
+[01:01:39] Yeah, okay.
+[01:01:40] I'm not sure about it, but you can also experiment at home.
+[01:01:43] But remember, My point with this is that it's only like helped as a search tool to find Bible references Sometimes the Bible references don't match so well, but it for sure gives you some really good ideas what chapters you could study So in that sense I would use it more like a better Google in a sense.
+[01:02:05] But I just wanted to show you now the last minutes at least.
+[01:02:09] It took me for instance to Zephaniah.
+[01:02:10] I never studied the book of Zephaniah before and I didn't know that the whole book is about the time of trouble.
+[01:02:15] So I just wanted to show you some verses there to see the same pattern that we have been talking about, right?
+[01:02:21] Let's go to the book of Zephaniah.
+[01:02:24] I mean, you can learn to understand the whole book in 8 minutes, should be something.
+[01:02:34] Does anybody even know where to find Zephaniah?
+[01:02:40] After, yeah, it's after Habakkuk.
+[01:02:48] I will just read some verses from each chapter, but the whole book is actually about the day of the Lord and how he will deliver his people from the heathen nations.
+[01:02:58] In his time, it was the Assyrians and other nations.
+[01:03:01] In Daniel's times it was the Babylonians, in Jesus' times it was the Romans, or the disciples' times, or the destruction of Jerusalem, but it's not always that they were delivered, sometimes they were destroyed when they were not faithful, right?
+[01:03:15] During the, what do you call it, 1260 years it was from the papacy, right?
+[01:03:21] And in the end time, it will be from, again, like the apostate churches and the papacy combined.
+[01:03:29] So History is just repeating itself.
+[01:03:33] Let us read verse 14.
+[01:03:36] Zephaniah chapter 1 and verse 14.
+[01:03:42] Yeah.
+[01:03:43] And verse 15 also.
+[01:03:48] You see that we're talking about a day of trouble, the day of God's wrath, there will be a day of trouble.
+[01:03:54] We'll also see in chapter 2 that there will be a gathering, both a gathering of God's people but also a gathering of the wicked.
+[01:04:02] Could we read verse 1 to 3, chapter 2, verse 1 to 3?
+[01:04:11] You see that promise again?
+[01:04:13] That now is the time we should be so thankful and happy for probationary time that we can seek God right now so that we can be hidden that day.
+[01:04:23] And then verse 4 to, what is it?
+[01:04:29] 15 is talking about the different nations, different heathen nations that God will save Israel from, like Philistia, the Moab, the Ammonites, Ethiopia, Assyria also, which was the greatest nation during that time.
+[01:04:42] And then eventually what will happen to the people of God?
+[01:04:46] That we'll read in chapter 3.
+[01:04:47] That's the last chapter of the book of Zephaniah.
+[01:04:50] Can you see the exact same patterns now as we have discussed before?
+[01:04:55] Verse 8.
+[01:04:59] We have 4 minutes left.
+[01:05:03] I can read.
+[01:05:05] It says here, therefore, wait ye upon me, said the Lord, until the day that I rise up to the prey.
+[01:05:11] Again, do you see there will be a moment of waiting.
+[01:05:14] For My determination is to gather the nations that I might assemble the kingdoms to pour upon them mine indignation.
+[01:05:21] Even all my fierce anger for all the earth shall be devoured with the fire of my jealousy.
+[01:05:27] You see that all the nations will be gathered 1 day and the wrath of God will be poured out upon them.
+[01:05:34] Will anybody be able to stand?
+[01:05:36] For then will I turn to the people of pure language.
+[01:05:39] Quick question isn't that interesting?
+[01:05:43] People of pure language.
+[01:05:45] Do you know how the 144, 000 are described?
+[01:05:49] No guile in the world, yeah.
+[01:05:52] I'm in chapter 3 and verse 9.
+[01:05:56] Zephaniah chapter 3 and verse 9.
+[01:05:58] Who will be saved in that day?
+[01:05:59] For Then will I turn to the people of a pure language, that they might call upon the name of the Lord to serve him with 1 consent.
+[01:06:07] Do you remember what the 144, 000 also are called?
+[01:06:12] The servants of the living God.
+[01:06:14] That's interesting, they will serve him with 1 consent.
+[01:06:17] From beyond the rivers of Ethiopia, my suppliants, even the daughter of my dispersed, shall bring mine offering.
+[01:06:24] In that day shall thou not be ashamed for all thy doings, wherein thou hast transgressed against me.
+[01:06:31] Isn't that amazing that in that day, we don't need to be ashamed of all the sins because God has blotted out our sins?
+[01:06:38] For then will I take away out of the midst of them that rejoice in thy pride, and thou shalt no more be haughty because of my holy mountain.
+[01:06:47] I will also leave in the midst of thee unafflicted and poor people, and they shall trust in the name of the Lord.
+[01:06:53] The remnant of Israel shall not do iniquity, nor speak lies, again, neither shall a deceitful tongue be found in their mouth.
+[01:07:02] For they shall feed and lie down, and none shall make them afraid.
+[01:07:05] Sing, O daughter of Zion.
+[01:07:07] Shout, O Israel.
+[01:07:08] Be glad and rejoice with all thy heart, O daughter of Jerusalem.
+[01:07:12] The Lord hath taken away thy judgment.
+[01:07:15] He hath cast out thine enemy.
+[01:07:18] The king of Israel, even the Lord, is in the midst of thee.
+[01:07:21] Thou shalt not see evil anymore.
+[01:07:23] You see, like the final termination of evil.
+[01:07:27] In that day, it shall be said to Jerusalem, fear thou not, and to Zion, let not thine hands be slack.
+[01:07:34] The Lord thy God in the midst of thee is mighty.
+[01:07:37] He will save.
+[01:07:38] He will rejoice over thee with joy.
+[01:07:40] He will rest in his love.
+[01:07:42] He will joy over thee with singing.
+[01:07:45] Isn't that also beautiful, like Sean said yesterday, that when you see the context, this is when the redeemed people have gone through a time of trouble, they have been saved, they are back in heaven, and God finally sings to them.
+[01:07:57] He's full of joy.
+[01:07:59] I will Gather them that are sorrowful for the solemn assembly.
+[01:08:03] Who are of thee to whom the reproach of it was a burden?
+[01:08:07] Behold, at that time I will undo all that afflict thee.
+[01:08:11] He will save them, right?
+[01:08:13] And I will save her that halted and gather her that was driven out.
+[01:08:17] And I will get them praise and fame in every land where they have been put to shame.
+[01:08:22] At that time, I will bring you again, even in the time that I gather you, for I will make your name and praise among all people of the earth when I turn back your captivity before your eyes, says the Lord.
+[01:08:34] So that's Book of Zephaniah also, time of trouble.
+[01:08:38] Any last quick questions?
+[01:08:40] Because I think the time is...
+[01:08:43] Could you at least see some usefulness to it?
+[01:08:46] Again, the only reason why I use it is to find references, nothing else really.
+[01:08:51] When it comes to the Bible, I believe the Bible can explain itself, but if there are tools that can help me to find good passages that could be connected, that could explain another passage, then I'm all up for it.
+[01:09:03] Even if it's sermons, if it's what it concordances, but also AI tools.
+[01:09:09] Yes?
+[01:09:11] I guess.
+[01:09:11] No, so the point, the longer you talk to it, the more it kind of understands.
+[01:09:15] It's almost like having an assistant in a way that understands what you mean and then helps you to, yeah, I don't know how to explain it.
+[01:09:24] I barely understand how it works, to be honest.
+[01:09:27] Like, how the programming behind it is.
+[01:09:31] But in the end, the main point was to have an example study of time of trouble.
+[01:09:37] It has been 1 of my favorite studies so far to really see in the Bible how God delivers over and over again, and it's a great theme.
+[01:09:45] 1 book, this could be a homework for you.
+[01:09:47] Like start like studying now the book of Psalms.
+[01:09:51] Like ask the Chachapiti, the AI, to find you promises in the book of Psalms that will help you through the time of trouble, something that will give you comfort.
+[01:10:01] And you will find almost, there are so many Psalms really talking about promises of how to go through the time of trouble and how God will deliver.
+[01:10:11] So that is a little bit of a homework for you during this ASI convention or something that you could study the coming weeks and I think it will be a blessed and fruitful study.
+[01:10:21] Shall we end with a prayer?
+[01:10:26] Father in heaven we just want to thank you that we had the opportunity to study your word and go back to all these beautiful promises and even that we can use human devices to help us to find these promises quickly and to both learn them, memorize them, trust them, and to experience them.
+[01:10:50] So I just pray that, most and foremost, that we might be encouraged now to prepare for that day, that it will not be a horrible day for the ones that put their trust in you.
+[01:11:04] It will be a beautiful time when we will experience something that nobody in the universe ever has experienced when it comes to being delivered and saved.
+[01:11:13] What a memory and what a testimony that will be for the ages to come and that you can give each 1 of us a story of how we made it through.
+[01:11:21] So help us from this day and onward to prepare with all our hearts and to search our hearts and to become more like you so that we might be able to stand in the praise of Jesus name.
+[01:11:31] Amen.
+[01:11:32] This media was brought to you by Audioverse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[01:11:41] If you would like to and we pray this in Jesus' name, amen.
+[01:11:44] Or if you

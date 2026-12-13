@@ -1,0 +1,652 @@
+[00:00:00] Okay friends, I think I'm going to get started.
+[00:00:04] I've got a lot of information to cover and I'm actually going to shift some of the information from this presentation, which is a tiny bit more advanced, to the next class.
+[00:00:15] So you'll see me skip over a little bit.
+[00:00:20] Thank you for being here.
+[00:00:24] This is a real blessing to be able to present this information.
+[00:00:29] And let's start with a word of prayer, please.
+[00:00:32] Heavenly and gracious Father, thank you for allowing all of us to be here.
+[00:00:38] Lord, please help me present this information clearly.
+[00:00:42] And we thank you for your love and kindness.
+[00:00:45] In Jesus' name we pray, amen.
+[00:00:49] All right, so I wanted to remind you, I got my notes underneath the computer here.
+[00:00:54] I'll introduce myself in a second.
+[00:00:56] I want to remind you that the QR code is back on the door.
+[00:01:02] So if you could rate the class, right at the end of class, that would be fantastic.
+[00:01:10] 1 mic isn't on, I have 3 mics.
+[00:01:21] You'll have to excuse me, I'm usually a very dynamic speaker and moving around and pointing, but I broke some ribs 2 weeks ago and I threw out my back.
+[00:01:30] And my friend you just saw up here came with some ibuprofen for me and I've got his support belt on right now.
+[00:01:41] So I'm not going to be moving around very much.
+[00:01:43] How did you do that?
+[00:01:44] How did you break your wrist?
+[00:01:45] I hurdled my great Pyrenees.
+[00:01:51] Good luck with that.
+[00:01:51] I hurdled, hurdled my great Pyrenees.
+[00:01:52] Yeah, I was running full speed and he decided to run a little faster and lay right down in front of me.
+[00:02:02] And so I didn't crush him and fall on him.
+[00:02:04] I hurtled him and looked like a pretzel going through the air.
+[00:02:07] Landed on my feet.
+[00:02:09] But at 50 years old, you don't bend the same way you used to.
+[00:02:15] So That's my icebreaker opening story.
+[00:02:21] I'm gonna hold questions for the end.
+[00:02:23] This is a fairly stacked presentation like Dr.
+[00:02:27] Cobo said, it's like drinking from a fire hose.
+[00:02:30] So write down your questions and I'm happy to stay after all these classes and answer them for you.
+[00:02:38] Yeah.
+[00:02:41] Let's get into it.
+[00:02:43] How many of you currently have solar systems running on your property.
+[00:02:49] 123456, about 6.
+[00:02:53] So maybe a fifth of the class.
+[00:02:56] Very cool.
+[00:03:00] You'll have to excuse me here too, this presentation software that I'm using is a little bit different.
+[00:03:10] Okay, solar power systems, where to start?
+[00:03:15] Just a little bit about myself, I'm an architect, I worked in the profession for 17 years.
+[00:03:20] I went to Andrews University for that and left 9 years ago.
+[00:03:26] We used to live in Houston.
+[00:03:28] Left to pursue country living after studying the topic, of course, throughout scripture and country living the book and throughout Sister White's writings.
+[00:03:42] And so when we moved out into the middle of the country, there weren't many jobs for architects, and my wife is a nurse, and so we decided that she would continue working and I would start to build the homestead and homeschool the girls and While doing that I started a YouTube channel And I had been praying since our income got cut by two-thirds doing this.
+[00:04:07] I've been praying for God to provide help, provide financially for us and the YouTube channel is part of that.
+[00:04:15] And it's a I'm so thankful and it's amazing blessing.
+[00:04:19] If you want to go there and check it out, I have almost 60 videos on the solar topics that I'm talking about on the channel, which is called country living experience.
+[00:04:33] So there's a lot more in-depth information there than what I'll be able to get to in these presentations.
+[00:04:43] So I started a little bit about how I got into solar.
+[00:04:46] I just started investigating it because I knew that I needed some alternative sources of energy on the property and I didn't want to rely on the grid all the time.
+[00:04:58] And I saw that during my investigation, the greatest expense was having somebody else install it.
+[00:05:06] That was just a massive amount of money that I certainly did not have.
+[00:05:11] And so I'm a DIY kind of minded person and that's where my mind went.
+[00:05:18] So I started researching how to install it.
+[00:05:21] I talked with friends who have systems.
+[00:05:24] I looked at their systems.
+[00:05:25] I asked questions.
+[00:05:28] Watched YouTube videos, of course.
+[00:05:30] And talked to a local distributor.
+[00:05:33] I have a friend who's an electrician, I talked to him, and I read a lot.
+[00:05:37] And I ended up purchasing and installing my first system on the property for my house in November of 2021.
+[00:05:44] And now I've installed, actually, this hasn't been updated, 5 total systems, not 1 on my friend's property and the 4 other on my property.
+[00:05:55] And I'll tell you why they're separate in a little while.
+[00:05:59] And I haven't updated that bottom 1.
+[00:06:01] There's about 60 videos that we've got on solar.
+[00:06:08] OK, so a little parameters for this presentation.
+[00:06:12] It's assuming that you will DIY your own system.
+[00:06:17] I'm not going to cover small portable generators.
+[00:06:21] That is a kind of a different animal, although this demonstration unit that I built over here is essentially just like 1 of those EcoFlow Deltas or something like that.
+[00:06:33] It is a portable generator.
+[00:06:34] I just bought a hand cart, but we will talk about that in the next class.
+[00:06:40] And I'm not going to be covering in this class solar installation companies.
+[00:06:46] That's a totally different presentation.
+[00:06:48] But what I hope this presentation will do is give you and arm you with the knowledge is that if you're going to hire somebody, you have good questions to ask them because there's a lot of unscrupulous solar installers out there who are not being up to par and not being honest.
+[00:07:13] And if you DIY your own system, you can still get the solar tax credit, the federal tax credit.
+[00:07:22] So don't worry about that.
+[00:07:25] You will be able to get it.
+[00:07:27] And keep in mind, this is important.
+[00:07:30] Solar is not for everyone.
+[00:07:34] It works great in some places and not great in other places.
+[00:07:43] And if you're in a place where it doesn't work great, it's cost prohibitive, but in places like Texas, it's a little, you know, less cost prohibitive to get into it.
+[00:07:53] So it is not for everyone.
+[00:07:56] And I did want to remind you that If this isn't the class for you, go ahead and tell me and walk out the door.
+[00:08:06] It's totally cool.
+[00:08:07] I don't mind.
+[00:08:09] But I'm happy to have you all here.
+[00:08:11] Alright, let's study the basics.
+[00:08:14] But let's start off with some scripture.
+[00:08:19] And that's Genesis 1, 16, 17, 18, and 19.
+[00:08:25] God made the 2 great lights, the greater light to govern the day and the lesser light to govern the night.
+[00:08:30] He made the stars also.
+[00:08:32] God placed them in the expanse of the heavens to give light on the earth and to govern the day and the night and to separate the light from the darkness.
+[00:08:40] And God saw that it was good and there was evening and morning a fourth day." God has given us this beautiful light in the day and he's given us the The brains to come up with this technology, so I say let's let's utilize that and Utilize that blessing in the sky that he's given us So it's also very important to understand what your needs are and your limits are before purchasing your very first panel.
+[00:09:13] Don't grab some stuff at the store because it just might not all work together if you don't understand what you need.
+[00:09:20] And we'll go over that more in depth.
+[00:09:23] Okay, what to study first?
+[00:09:28] This.
+[00:09:30] I know I have an electrician in the room over here.
+[00:09:32] If you are not comfortable with doing your own electrical work, please consult with an electrician.
+[00:09:39] Now, not many electricians understand DC power, direct current.
+[00:09:45] They work on the AC side of things.
+[00:09:50] Some do both, but just keep that in mind if you are going to hire an electrician.
+[00:09:55] So this is a safety thing too, but If I can do it, you can do it.
+[00:10:02] Trust me.
+[00:10:03] You can do it.
+[00:10:04] All right, let's get into our topics.
+[00:10:08] Study and ask first.
+[00:10:11] Now, what to study and ask first?
+[00:10:12] You need to familiarize yourself, if you're going to do it yourself, with basic electrical principles.
+[00:10:20] That's what AC power is versus DC power.
+[00:10:23] What a positive pole is and a negative pole.
+[00:10:27] What split phase is and what single phase is.
+[00:10:31] So all of the the outlets in the room here are running off 120 volts, that's single phase.
+[00:10:39] But if you have an electric stove, that's 2 phase, which is 240 volts.
+[00:10:46] So understand what those those 2 different things, lights, single-phase, and we'll get into the inverters in a little bit a little bit later.
+[00:10:58] Neutral and ground conductors, what those are.
+[00:11:00] Loads, what those are.
+[00:11:02] That's the draw on your house, the electricity that it's using.
+[00:11:06] And what those loads are.
+[00:11:07] Say it's your electric stove.
+[00:11:10] And what are amps, volts, ohms, and watts.
+[00:11:19] Safety, safety, safety.
+[00:11:21] This should probably be number 1.
+[00:11:24] You always want to check connections to see if they're tight.
+[00:11:27] You don't want to bridge or touch both of the positive and negative at the same time.
+[00:11:33] That is no bueno.
+[00:11:38] What short circuits are, when you're working on your equipment, the power is always off, all the time.
+[00:11:46] If you're gonna be putting up panels in your yards, where the utilities are buried so that you don't, you know, slice lines or slice water lines to your house, like me.
+[00:12:01] You want to learn how to work in an electrical panel, but if you're not comfortable with that, hire the electrician to do that.
+[00:12:09] Understanding what over current protection and over voltage protection are.
+[00:12:15] Codes.
+[00:12:16] So you need to check what you can legally DIY at your own property.
+[00:12:21] In Texas it's incredibly lenient, but you need to check with your power company too if you're going to somehow connect to them, and I'll talk about that a little bit later.
+[00:12:33] Insurance companies sometimes don't care for solar systems on your house.
+[00:12:41] I can tell you how mine is connected later.
+[00:12:45] It's more like a generator connection in my house, so it's fine.
+[00:12:48] And if there's any legal issues that may come up with that.
+[00:12:55] The math.
+[00:12:56] Math's important when you're figuring things out, and I'll go over that in the second presentation more in depth as well.
+[00:13:02] And there's a simple formula that's watts equals amps times volts.
+[00:13:07] Or watts divided by volts equals amps, et cetera, and back and forth.
+[00:13:12] And you'll need that to figure out some of the calculations for connecting the panels and the inverters.
+[00:13:21] Where will you physically put your system in your house?
+[00:13:24] Do you have space for the panels?
+[00:13:26] Now, as an architect, I don't recommend you drill 400 holes in your roof.
+[00:13:31] It's much better if you have some space on your property to put a ground mount system in.
+[00:13:38] And you'll see my house in a little while and why that's important also.
+[00:13:44] And do you have space for the batteries?
+[00:13:47] That is just 1 battery and 1 tiny inverter.
+[00:13:50] So you need a good amount of wall space, and I'll get into that a little bit more also.
+[00:13:56] And floor strength to hold those batteries.
+[00:13:59] That 1 battery there weighs 105 pounds.
+[00:14:03] And then how much power do you need?
+[00:14:05] And I'll get into a little bit more in calculations in the next class as well.
+[00:14:10] But how much your house currently uses?
+[00:14:12] What appliances do you have?
+[00:14:14] How much they use?
+[00:14:15] How big is your home?
+[00:14:18] Do you have other structures like a barn or a well house that need power?
+[00:14:22] And do you have other sources of energy on your property like a propane tank that just feeds, say, your stove?
+[00:14:30] That's what we have.
+[00:14:34] Okay, these are some equipment terminology over here.
+[00:14:39] An inverter is a device that converts DC power to AC power so that your house can use it.
+[00:14:47] Our houses don't use DC.
+[00:14:51] The MPPT solar charge controller is the most common.
+[00:14:56] There's another 1 called PWM but nobody really uses it anymore.
+[00:15:00] So the MPPT solar charge controller controls the incoming DC power from the panels to charge the batteries.
+[00:15:11] The solar panels themselves collect energy from the Sun that is absorbed by the PV cells in the panel and it creates electrical charges.
+[00:15:19] And then the battery is a device that stores chemical energy and converts it to DC power.
+[00:15:26] And then your inverter will convert that to AC and power your loads in your house.
+[00:15:35] Okay, here's our little home.
+[00:15:42] The little house, you can see it's tucked in under the trees.
+[00:15:47] So this is about 2 o'clock in the middle of summer.
+[00:15:51] And you can see half my roof is shaded.
+[00:15:54] So this was not the most ideal place to put our solar panels.
+[00:16:00] And I'll go over that a little bit more later.
+[00:16:04] And it's poorly insulated, and I did put it in a wood stove to help with some of the heating loads in the house so that I was able to shrink my solar system a little bit more because I use that wood stove for supplemental heating.
+[00:16:21] So you have to ask yourself, you know, how big is your home?
+[00:16:24] Do you have alternative heating?
+[00:16:25] What appliances?
+[00:16:27] I'm kind of being redundant here, but it's really important to figure these things out before you ever buy a panel.
+[00:16:35] There are 2 devices that are great with figuring out how much your house is using for certain appliances and your house overall.
+[00:16:47] There's something called a kill a watt meter.
+[00:16:51] Kill a watt meter.
+[00:16:52] And you can plug that in to the wall socket and then plug your appliance like your refrigerator into it.
+[00:17:00] And then over a set period of time you can monitor how much energy your refrigerator used and you'll use that in your calculations to try and size your solar system in your house.
+[00:17:14] And then The other 1 is called an Emporia View.
+[00:17:19] And that is a whole home monitoring system that monitors all the circuits in your house.
+[00:17:26] And that goes in your main electrical panel.
+[00:17:28] And so you can see how much everything in your house is using and track it over time and track it over days and years and everything like that.
+[00:17:38] It's a really great tool to start to figure out how much you're actually using.
+[00:17:43] You can also look at your electrical bill, but that's just going to tell you energy usage per month.
+[00:17:48] It's not going to tell you on a day-to-day basis and not going to tell you, you know, if you had 5 cloudy days in a row, how much you used.
+[00:17:58] So it's just going to give you a total.
+[00:18:00] So that's, it's tough to use that to actually size your system, but it can be done.
+[00:18:07] Just to give you an idea of our little 1800 poorly insulated, 1800 square foot poorly insulated house, in 2023 we use 10, 300 kilowatt hours of energy.
+[00:18:20] That's an average of 28.2, which is actually right at the national average, 28.2 kilowatt hours per day.
+[00:18:31] And we have mostly all electrical appliances except for our stove.
+[00:18:37] Alright, so living with solar is not like living on the grid.
+[00:18:42] And I want to make that clear.
+[00:18:46] It is, you have to think about what you're doing in your house.
+[00:18:51] So right now, if I turned on my water heater, if I did the laundry, turn on the water heater and the washing machine and then threw a load in the dryer and flipped on all of the little mini splits we have around the house for also supplemental heating, I'd knock out my inverter.
+[00:19:10] It would overload.
+[00:19:12] So you have to kind of go through for your size of system and think about what you're using in your house.
+[00:19:20] And so we'll talk about that a little bit more also in the next class.
+[00:19:24] We have a medium-sized solar system.
+[00:19:26] It's about 10 kilowatts.
+[00:19:27] I think it's 11 now.
+[00:19:28] I just added some panels.
+[00:19:31] Yeah, you got to understand your house loads and not to run everything simultaneously.
+[00:19:38] And monitoring your system all the time is important.
+[00:19:40] So it's not like the grid where you can just forget it.
+[00:19:43] We understand that all this electricity and stuff is on and we can do whatever we want.
+[00:19:47] When you have a solar system and you're running off grid, it's really, you gotta be mindful of it and pay attention to it.
+[00:19:55] And then, like I said, this is redundant, but you can explore adding alternative sources like a wood stove, so on and so forth.
+[00:20:03] And here's a thought too.
+[00:20:07] We could live primitively now.
+[00:20:09] We can have a small cabin and live very primitively and have a very, very tiny solar system.
+[00:20:15] Most of us already have our homes and if we want to convert them to solar, then that's going to take much more than it would a very small cabin off the grid because of all those modern appliances and loads that we're using.
+[00:20:31] But 1 day we'll have to live primitively anyway, right?
+[00:20:36] So we can take advantage of the solar now.
+[00:20:44] Okay, let's go to system planning.
+[00:20:47] And I'm going to talk about solar system types.
+[00:20:49] This is a picture of the first array that I put up on my property.
+[00:20:54] It's 20 panels and they're 445 watts a piece.
+[00:20:58] And so let's talk about what a grid-tied system is.
+[00:21:03] With grid-tied, you don't have any battery backup at all.
+[00:21:07] And when the grid is down, you don't have any power either because it's directly tied to it.
+[00:21:13] The only thing this gives you the opportunity to do is sell excess electricity back to the grid.
+[00:21:20] And now in many states, they are rescinding old agreements with customers or paying them much less than they originally told them that they would pay them.
+[00:21:34] Because some power companies have an abundance of electricity right now.
+[00:21:39] So they're, it's pennies on the dollar, especially in California.
+[00:21:44] It's almost gone what the, what the electric company will pay you for selling back to them.
+[00:21:50] So I do not recommend doing a grid-type system at all.
+[00:21:54] A hybrid system has battery backup, but it can also sell back to the grid, And it works when the grid is down.
+[00:22:03] So that's really important.
+[00:22:06] It's a good compromise.
+[00:22:08] I personally like and have off-grid systems.
+[00:22:11] And I use them essentially like a generator.
+[00:22:14] I flip.
+[00:22:15] I still have a grid connection at my house and pay the $25 hookup fee every month.
+[00:22:21] But I just flip the breaker in my main panel and flip off the breaker from the grid and run my house like that with a generator interlock kit.
+[00:22:31] If You guys are familiar with those who run your houses on generators.
+[00:22:37] But with an off-grid system, you need to understand how many batteries you need to get yourself through the night with your loads.
+[00:22:47] And you know, I grew up in Michigan.
+[00:22:50] There's a lot of cloudy days up there a lot and you can't sell electricity back to grid but that's no big deal all right panel location and look equipment location in your house.
+[00:23:05] I touched on this earlier.
+[00:23:07] Let's go to panel location first.
+[00:23:09] So this is a great website to go to if you want to start to calculate where to put the panels on your property.
+[00:23:19] This is a SunPath chart.
+[00:23:21] It's located at the web address on the screen.
+[00:23:25] It's called footprinthero.com, Peak sun hours calculator.
+[00:23:32] And that's going to help you.
+[00:23:34] As you can see it is, sorry I'll go like that.
+[00:23:41] This is just for, this is a generic 1 for San Francisco latitude 38.
+[00:23:45] I think I'm at 32.
+[00:23:47] And it tells you throughout the day, throughout the year, you can see in June up at the top, the red line, you're getting a lot more sun than you do down in December when that sun angle is low on your property.
+[00:24:01] So we're going to try to place the panels in the best place possible.
+[00:24:06] We average in my area, which is just about 3 hours drive from here, 5.37.
+[00:24:12] And in December, it's only 3.71, but June is 6.37.
+[00:24:18] So then that helps you also to calculate the size of your system for the wintertime, because that's a big deal.
+[00:24:26] And then I've just pulled up this picture.
+[00:24:28] This person, whoever built this, didn't think about careful placement.
+[00:24:35] So you can only, we only have so much property all of us, but find the absolute, I studied where the Sun went on my property for probably a year before I placed the panels.
+[00:24:46] And kind of like actually I took a fluorescent spray paint and sprayed it out on the ground where it was during the year just so I knew where the sunniest place on my property was.
+[00:25:01] Okay the equipment.
+[00:25:02] The picture on the right is the second system I put up in my house.
+[00:25:08] The picture on the left is a generic, but where are you going to put it in your house?
+[00:25:13] We don't have basements here in Texas.
+[00:25:15] I was used to that in Michigan, which is nice extra space to have.
+[00:25:20] But in a closet, in a garage, a utility room, a basement, if you're going to have batteries, they need to stay above freezing, especially with the lithium iron phosphate type batteries.
+[00:25:32] And the inverters themselves generate a lot of heat.
+[00:25:36] So it needs to be a conditioned space.
+[00:25:40] There's operating temperatures for all of the equipment.
+[00:25:43] When you buy the equipment, they give you a sheet.
+[00:25:46] And you'll see that in the next class too.
+[00:25:47] They'll give you a sheet that tells you the operating temperatures of the equipment that you've purchased.
+[00:25:53] And usually those inverters will run up to about a 120 degrees ambient temperature around it, but it's not gonna be very efficient at all.
+[00:26:02] So you need to keep them out of the Sun Some some are rated for outdoor use but they still need to be shaded.
+[00:26:09] So where are we gonna put these things?
+[00:26:11] This is a little Addition to my house that I built on the back of it.
+[00:26:17] And yes, I still have not finished the siding.
+[00:26:23] But that just kind of goes over what I just was talking about.
+[00:26:28] Needed to have ample space.
+[00:26:30] Most of the equipment needs space between it for cooling as well.
+[00:26:34] You can't like jam them all together.
+[00:26:36] They need to be spaced a little bit further apart for proper cooling.
+[00:26:40] And they need to be mounted on non-flammable surfaces.
+[00:26:45] So that hardy backer board that you can buy at Home Depot for tiles is a cementitious backer board.
+[00:26:52] It's made of concrete and that is what you mount things on.
+[00:26:58] And then having a strong floor in your house if you're not on a slab.
+[00:27:06] I had 10 batteries of those 105 pound batteries in my new solar room.
+[00:27:13] I built that floor to take that load, but I could not put that in my main house because the floor is much weaker.
+[00:27:21] It wasn't constructed as well.
+[00:27:25] So that was in 1 spot it was about a 700 pound point load right down on the ground, or on the floor joists, so it was considerable.
+[00:27:38] All right, budget, budgeting.
+[00:27:42] So that's gonna be dependent, everybody always asks me this question, it's very, very, very difficult to answer.
+[00:27:49] It's going to depend on how much power you need for your home and what your electrical loads are, how big your house is.
+[00:27:57] That's going to make a difference.
+[00:28:00] Will you start small and scale up?
+[00:28:02] Now, this is a huge blessing with modern equipment, and I'll talk about that a little bit more in a minute.
+[00:28:07] You can start small and scale up.
+[00:28:10] And so how much does it cost?
+[00:28:15] 5 grand to 100 grand.
+[00:28:16] It's really, it's all over the place.
+[00:28:21] And I want us to think about the debt and Proverbs 22, 7, please don't incur any debt to buy this equipment.
+[00:28:31] Start small, save and start small.
+[00:28:34] Proverbs 22, 7 says, the rich ruleth over the poor and the borrower is servant to the lender.
+[00:28:41] So I want everybody to think on that and meditate on that.
+[00:28:49] Okay, let's go to system design and purchase.
+[00:28:55] System design.
+[00:28:56] This list is not an exhaustive list of all the parts and pieces that you'll need to build your own system.
+[00:29:05] You can see there are a lot of different tiny things and I was talking to my friend over here the other day, the little electrical parts that you go to Home Depot for, little conduit pieces and all the little connectors and all this stuff, that adds up really fast.
+[00:29:22] So keep that in mind.
+[00:29:24] It can get a little overwhelming.
+[00:29:26] I actually did a video on that because I was so blown away at how much I spent on another load panel and some breakers and the extra wire and it just started adding up like mad.
+[00:29:37] So definitely keep that in mind.
+[00:29:38] But you're gonna need potentially a battery rack, racking system for your panels, batteries if you do the off-grid system, the panels, the inverters, a photovoltaic disconnect switch which I have in that box, the charge controller if you don't have an all-in-one unit like that.
+[00:30:02] Most units nowadays, I'll just add this in here, are all-in-one.
+[00:30:07] They have the inverter and the charge controller in 1 box.
+[00:30:13] Some companies like Victron have them separated, and there's some other companies that have the pieces separated.
+[00:30:20] I do like the all-in-one units.
+[00:30:22] It's just easier to connect.
+[00:30:26] So yes there's this long list here but I'm not going to read all those.
+[00:30:31] Okay, inverter types.
+[00:30:34] You have split-phase inverters or single-phase inverters.
+[00:30:39] Those single-phase inverters will run either just 120 volt loads in your house, or there are actually single-phase 240 volt units that are mostly made for European applications and like African and Asian applications.
+[00:30:59] But you can split that power, But that's not really that popular anymore.
+[00:31:05] My first system was like that.
+[00:31:07] Most units that you're gonna buy nowadays are either single phase 120, like the yellow 1 over here, or they're split phase.
+[00:31:17] They will do 120 or 240 for your home.
+[00:31:21] And those, that's what my new system is and it's fantastic.
+[00:31:25] I'd highly recommend a split phase all-in-one inverter.
+[00:31:34] And then most of them are going to be 48 volts nowadays.
+[00:31:38] Some people still run 12-volt systems.
+[00:31:41] I know my electrician friend over here, Terrence, he runs a 12-volt system.
+[00:31:46] And those are fantastic as well, and they're great for also mobile applications or tiny house applications.
+[00:31:54] You don't need a giant 48-volt system for that.
+[00:31:58] Battery types.
+[00:32:00] You have 3 main battery chemistries out there.
+[00:32:04] Your old lead-acid style batteries.
+[00:32:08] You've got AGM or absorbed glass matte batteries.
+[00:32:12] And you have lithium iron phosphate batteries.
+[00:32:16] There's newer stuff on the market but it's not really for home use yet.
+[00:32:21] There's a big advantage to the lithium iron phosphate batteries.
+[00:32:25] I'm probably going to talk about that a little bit more later.
+[00:32:27] And then you can see it comes in different, those come in different voltages as well.
+[00:32:32] So what you're going to need to do is match up when you buy your inverters, your panels, and your batteries.
+[00:32:39] They're going to need to be all 48 volts or all 12 volt capable.
+[00:32:46] So those over there are all 48 volt.
+[00:32:50] The inverter, the battery, and the panels are all 48 volt.
+[00:32:56] Okay, here's 1 of, this is the newest system.
+[00:33:00] Both of these little inverters are split phase.
+[00:33:04] And here's what I was talking about system scaling.
+[00:33:07] You can start with 1.
+[00:33:10] You don't have to start with 2 or 3 to run your entire house right off the bat.
+[00:33:15] You can start with 1 inverter, which runs your about, these are I think are 1400 bucks.
+[00:33:23] And a few panels and a couple of batteries.
+[00:33:28] And that will get you going.
+[00:33:29] And that's gonna run some smaller loads in your house, and it's gonna be perfect for running a refrigerator and freezers to keep those going.
+[00:33:39] And it's just a blessing that those are made this way nowadays, where you can scale up.
+[00:33:44] So you need a little bit more power, you add 1 on the wall, and then you do what's called paralleling them together.
+[00:33:50] And then these inverters in particular, I think you can parallel 6 of them together.
+[00:33:58] So that's way more than my house needs.
+[00:34:03] And just keep in mind too, these small 120 volt single phase inverters like this 1 over here, you have to buy those in pairs.
+[00:34:14] So You can run 1 by itself or 2 in parallel, but if you want to add more power you have to buy 2 more for 4.
+[00:34:24] If you buy the split phase like on this screen here, you can add them 1, 02:10, whatever you want.
+[00:34:32] Different numbers.
+[00:34:34] So you don't, because they are split-phase, which is very nice, very nice.
+[00:34:40] And batteries, you can add up to about 16 of those per inverter, so you won't run out of battery space.
+[00:34:51] Okay.
+[00:35:00] I talk a lot and give information ahead of time on some of these things.
+[00:35:04] So I think I'm going to skip over sizing considerations.
+[00:35:10] Oh yes, so at the bottom of the screen, your climate will determine Your sun hours, your location will determine your sun hours and panel voltage fluctuations.
+[00:35:22] So we'll get into that a little bit more in the next class on how to size your panels, size your array.
+[00:35:30] And then batteries are determinant on your loads and just inclement weather.
+[00:35:37] So you're not getting any sun on your panels, you're not charging your batteries, and your loads in your house are still using your batteries.
+[00:35:43] So you can charge them with a generator.
+[00:35:47] There's some strategies to do that.
+[00:35:50] And yeah, your electrical loads will determine the number of panels.
+[00:35:55] It'll determine a lot of things, even size of wire in your breakers in your house, or for the system.
+[00:36:03] Okay.
+[00:36:05] Okay, this is what I'm gonna skip over because I'm gonna do this in the next class.
+[00:36:11] So how to purchase.
+[00:36:12] Now When I was researching to start, I was looking at certain brands of equipment that I had heard and read about that were good quality.
+[00:36:26] And then I started searching out reputable suppliers for that specific equipment.
+[00:36:33] Luckily, an hour and 40 minutes from me in Sulphur Springs, Texas, I found that supplier.
+[00:36:40] And they're called Signature Solar.
+[00:36:44] And you wanna do that.
+[00:36:47] And I knew that shipping costs on this heavy equipment was going to be a lot.
+[00:36:55] And so to save myself money at the beginning, too, I used my trailer and my truck and I drove up to Signature Solar from my house and picked up the equipment.
+[00:37:06] It saved me a ton of money.
+[00:37:09] And they were so kind when I walked in the front door.
+[00:37:14] I had already kind of drawn things out And they sat down with me at the table.
+[00:37:20] And I said, is this correct breaker wire size?
+[00:37:23] And they're like, no, you need this wire.
+[00:37:25] You should land it on this breaker size, so on and so forth.
+[00:37:28] And they sat there with me.
+[00:37:29] It was the owner's brother for like an hour.
+[00:37:32] They're very kind, and they've only grown in the past few years.
+[00:37:37] And we actually, I'm a partner with them now on the YouTube channel.
+[00:37:43] So it's important to search out suppliers with all parts and pieces in-house.
+[00:37:49] That makes things a lot easier.
+[00:37:50] It's kind of a one-stop shop.
+[00:37:54] So you're not just going to this person for solar panels or this person for the inverters.
+[00:37:59] You can go to a place and they've got pretty much everything you need.
+[00:38:05] Even some basic electrical equipment that you would get at Home Depot, they've got it all in house.
+[00:38:14] And that's really helpful when you're starting out.
+[00:38:19] Yeah, saving on shipping costs.
+[00:38:22] Search out the best prices for sure.
+[00:38:26] And I do have to say though, There is equipment.
+[00:38:32] You know, I grew up in Detroit, so I liken everything to cars.
+[00:38:36] So you've got your Fords and your Chevys, and then you've got your Hondas and Toyotas that run forever, and then you've got your Lamborghinis, all right?
+[00:38:46] And It's the same thing with solar equipment.
+[00:38:49] The same exact thing.
+[00:38:51] Your Fords and Chevys are probably going to run for a decent amount of years and then they're not going to be that good anymore.
+[00:38:59] Then you've got your Hondas and Toyotas that are good and solid and they'll run forever.
+[00:39:06] And then you've got your Lamborghinis and they've got a lot of bells and whistles on them and they do a lot of different cool things, but you don't really need it.
+[00:39:16] You really don't.
+[00:39:17] So there's good equipment, but you don't really need it.
+[00:39:25] The company that I use has...
+[00:39:31] Oh, let me get through this and I'll tell you more about that in a second.
+[00:39:34] So my recommended steps for installation of your system, plan, plan, plan, and I'll say plan, plan, plan again and again and again.
+[00:39:43] Draw it out.
+[00:39:44] Think it through.
+[00:39:45] Do your calculations for your house.
+[00:39:48] Get all that done first before you ever buy a panel.
+[00:39:53] After that, you need to gain the permits if you need them.
+[00:39:56] Like I said out here in rural Texas, we do not.
+[00:40:00] And then if you want to check with your insurance company, since I set mine up like a generator, I did not have to inform them because my system is off grid, and it doesn't send power back through the grid.
+[00:40:14] So if the grid is down, I'm not going to injure a line worker out there by my system.
+[00:40:20] It's such a low power generation for my house.
+[00:40:24] It probably wouldn't hurt anybody unless they were working right down the road.
+[00:40:29] But Anyway, you want to check with the people you need to check with.
+[00:40:36] Orient your panels in a southerly or southwesterly direction.
+[00:40:41] Southeast doesn't work very well.
+[00:40:43] Southwest you get better gains on it, on the panels.
+[00:40:48] And adjust things for your latitude.
+[00:40:53] So many panels can be adjusted in their angle and since we're at about 32 degrees latitude here you want to set them optimally at 32.
+[00:41:04] Many racking systems will go from like 20 to 30, so mine are actually set at 30, but it's as close as I can I could get it?
+[00:41:13] Consult with an electrician, like I said before, please, if you need it.
+[00:41:17] Then start building your racking and run your conduit.
+[00:41:22] This will help you.
+[00:41:24] Instead of throwing everything up on the wall inside of the house first, get that racking, get those panels set.
+[00:41:30] Run your conduit under your ground, if you're not putting them on your roof, of course.
+[00:41:36] And then when you're buying wire, buy your wire and add 20% to it, because you're gonna need it.
+[00:41:43] Because it never works out.
+[00:41:45] Sometimes, you know, a connection won't work and you have to clip some off or you'll go around a bend and then up and then over and then turn and then all sudden you don't have enough wire and that's not a good situation.
+[00:41:57] So buy 20% extra from what you've calculated out that you need.
+[00:42:03] And then mount the equipment with proper spacing, connect the wires and components, and flip it on.
+[00:42:09] And you're good to go.
+[00:42:14] And like I said, if I can do it, you can do it.
+[00:42:16] Because before 4 years ago, now, I didn't know anything about electricity.
+[00:42:24] I was telling Terrence that my grandfather was an electrician.
+[00:42:34] Okay.
+[00:42:36] Here's time for questions, and I'll just mention too that the solar company gave me a handout for you guys if you want to take it when you go.
+[00:42:46] Yes?
+[00:42:47] Eric, you mentioned the car metaphor.
+[00:42:53] How would you rank Signature?
+[00:42:55] Yes, so comparing, how would I rank Signature Solar's products?
+[00:43:02] Signature Solar has a subsidiary company housed in the same building called EG4.
+[00:43:09] And they make those batteries and many different inverters.
+[00:43:15] They, I would rank them as, right now, probably Honda.
+[00:43:19] They are very good.
+[00:43:22] And other companies are actually trying to catch up to them now, especially with their battery technology.
+[00:43:30] And these are the best batteries on the market in price per watt hour for value.
+[00:43:38] Right?
+[00:43:38] Again, there's Lamborghinis of batteries too and you just don't need them.
+[00:43:42] But they are the best value per watt hour on the market.
+[00:43:47] So I would rank them really highly.
+[00:43:50] Signature solar, yes.
+[00:43:52] So her question is can she just 1 It's kind of a space issue because I don't want to have to build onto my cabin another unit.
+[00:44:06] That's what I'm trying to get away from.
+[00:44:09] Because I have a structure that my cabin is a little bigger than a tiny house.
+[00:44:15] That's 600 square feet, but 586 square feet.
+[00:44:20] So that's good.
+[00:44:20] So you don't have a lot of room, but you don't have a lot of loads.
+[00:44:24] You don't need a lot, a big system.
+[00:44:26] Which is good.
+[00:44:27] So your space that you're going to be using is less.
+[00:44:32] And, oh I wish I had a picture of it.
+[00:44:34] I have some new batteries in my house that take up less space than those because they've been designed a little bit differently.
+[00:44:41] They're also from EG4.
+[00:44:44] Those take up about a 2 foot by 2 foot square on your ground.
+[00:44:50] But the new ones take up 9 inches and they're tall like this.
+[00:44:54] So that helps in saving space.
+[00:45:02] Are they freezing while you're not there?
+[00:45:06] Well, that's the concern.
+[00:45:07] Yeah, so the concern is, the question is, how to keep the batteries from freezing.
+[00:45:13] Well, if you're there and you're utilizing everything, they're not going to, because you're going to be heating the space because you're going to be there.
+[00:45:19] If you're not there, they will store just fine as long as everything is turned off.
+[00:45:26] Yep, they'll store just fine.
+[00:45:27] You don't have to keep them above that freezing mark if they're not in use.
+[00:45:33] So if they're in use and it gets too cold, it'll screw up the computer brain in each battery and it's hard to start them back up again.
+[00:45:42] Yeah, some do have heat and cold sensors, and some are heated, But it's just going to depend on what you find.
+[00:45:57] Let me jump back to this lady back here.
+[00:46:02] The question is did I look at Tesla?
+[00:46:03] Yes, I have friends in Puerto Rico who have the Tesla batteries, and I did look at the comparison of their capacity, their capacity for storing energy per their cost, and they're Lamborghinis, they're Bentleys.
+[00:46:21] Yeah, I wouldn't bother with Tesla at all.
+[00:46:27] Okay, back up here and then to you.
+[00:46:29] Yes, Terrence.
+[00:46:31] So, yes, so the question is, to make it safe and to utilize my system like a generator, what mechanism do I use?
+[00:46:42] And if 1 is better than the other, I use just a mechanical interlock switch, which just, it doesn't allow you to turn the grid on at the same time as your solar breaker is on.
+[00:46:56] They're next to each other.
+[00:46:57] And then when I want to flip 1, I just move the switch, turn the grid back on, and then turn off.
+[00:47:03] You can use an automatic transfer switch, and I didn't understand the AC wiring of that, so I didn't put 1 in.
+[00:47:16] But you can use utilize an automatic transfer switch, absolutely.
+[00:47:19] It's going to cost a little bit more, and if you need to hire an electrician, think about that cost.
+[00:47:25] You hire yourself.
+[00:47:28] Yes, sir?
+[00:47:29] Are you going to cover depreciation of the equipment?
+[00:47:33] Am I going to cover depreciation of the equipment?
+[00:47:38] No.
+[00:47:42] Expected lifespan of solar panels is about 25 years.
+[00:47:48] And the batteries themselves, certain batteries have 10-year warranties on them.
+[00:47:55] And they're rated for 6, 000 cycles.
+[00:47:59] And most inverters have, I've had some that have a five-year warranty on them and some that have 10-year warranties on them, just depending on the model, what I've gotten for the house.
+[00:48:12] Have I had trouble with some inverters before?
+[00:48:15] Absolutely.
+[00:48:17] Have I gotten that resolved instantly from the company?
+[00:48:21] Yep.
+[00:48:21] Just send me a new 1.
+[00:48:23] But most of them now connect to the Internet so that your company can monitor it and make any internal changes that they need to update the firmware, which is a big thing.
+[00:48:37] It bothers me a little bit that the solar systems now are so computerized.
+[00:48:42] However, It's convenient in some regards.
+[00:48:48] But yeah, panel degradation is not a big deal, especially for the home system.
+[00:48:53] It's gonna still generate about 93% after 5 years.
+[00:48:59] And then that curve flattens out for generation on your panel.
+[00:49:04] They're gonna keep producing really well.
+[00:49:07] Gentleman in the back.
+[00:49:08] Can you show me your system?
+[00:49:10] Impressive, yeah, that's pretty cool.
+[00:49:12] Nice to do it, Walt.
+[00:49:13] Yeah, for sure.
+[00:49:14] Gentleman in the white in the back.
+[00:49:16] Yeah, so 2 questions.
+[00:49:18] 1 is connection to the internet.
+[00:49:20] It's got a Wi-Fi little thing hanging off of it.
+[00:49:23] And if I don't want it connected, just pull it out.
+[00:49:27] It's that easy.
+[00:49:28] So that's not a big deal.
+[00:49:30] Second question was EMF admittance from batteries.
+[00:49:34] Lithium iron phosphate chemistry is different than our lithium batteries in our phones, in our computers.
+[00:49:43] The chemistry is different and I've never heard about any...
+[00:49:46] It's even, it's much more safe actually, like for fires and everything like that.
+[00:49:55] It's really safe technology.
+[00:49:57] You'd have to, you know, shoot it with a shotgun to get it to spark off, And this 1, you can just put a knife through it, and it'll start a fire.
+[00:50:06] So good question.
+[00:50:07] Good question to both of them.
+[00:50:10] Our system is paid off.
+[00:50:12] My payback on my original investment, since I built it myself and used blood, sweat, and tears labor, my payoff on that was 4 years.
+[00:50:25] So it's just, yeah, it's done.
+[00:50:30] If I would have had somebody install it, I'd be paying for probably 4 or 5 more years on it, on my original system.
+[00:50:39] Now, I've even added to it in the meantime.
+[00:50:44] And what was your second question?
+[00:50:45] Q Basically, have you calculated the $20, 000?
+[00:50:49] Have I calculated the savings from getting the solar system?
+[00:50:55] I haven't calculated it all out, but I can tell you how much I was paying for electricity costs before I added it.
+[00:51:01] It was about, in the peak of summer cooling here in Texas, I was paying about $325 a month.
+[00:51:09] In the winter, it wasn't much less because heating takes a lot of energy.
+[00:51:18] It was like $2.80.
+[00:51:20] It was a lot for my little house.
+[00:51:23] But again, poorly insulated and all of that.
+[00:51:30] So I haven't really calculated everything fully.
+[00:51:37] Here's a cool thing too, though, is I'll add, is the price of the equipment now is less than it was when I bought it.
+[00:51:44] Prices are coming down.
+[00:51:45] However, you know, each administration gets in, tariffs here, tariffs there, you know, it's kind of all over the place.
+[00:51:52] Panel prices right now are the cheapest they've ever, not ever been, well, maybe ever been.
+[00:51:58] They're incredibly affordable.
+[00:52:00] And that is the least expensive piece you're going to buy for your system are the solar panels.
+[00:52:06] Yeah, yeah.
+[00:52:06] Pallet, 30.
+[00:52:08] 30?
+[00:52:09] 30, 32.
+[00:52:10] 32, yeah.
+[00:52:11] Correct.
+[00:52:12] Depends on the...
+[00:52:13] The batteries and inverter that's...
+[00:52:15] Yeah.
+[00:52:16] Lady behind you.
+[00:52:18] Do you run an AC on your system?
+[00:52:21] Yes, ma'am.
+[00:52:22] Do I run AC on my system?
+[00:52:24] Yes.
+[00:52:24] So I switched my house from a forced air, full house forced air system, to mini splits all around the house.
+[00:52:34] They're way more efficient.
+[00:52:36] They draw way less power.
+[00:52:38] And they do a fantastic job.
+[00:52:39] I actually have a couple of videos where I went outside.
+[00:52:42] We had a storm here in Texas years ago.
+[00:52:45] It was 2 below 0.
+[00:52:47] And they were heating the house with no problem.
+[00:52:50] They kept the house at 70.
+[00:52:53] And then for 2 months straight, usually it's over 100 degrees sometimes here, and it cools the house to, I keep it at 77, 78, and it cools it with no problem.
+[00:53:07] Yeah, they do a fantastic job.
+[00:53:11] Yes ma'am.
+[00:53:12] Oh, that's, yeah.
+[00:53:16] We're talking apples and oranges?
+[00:53:16] We're talking apples and oranges, yeah.
+[00:53:19] Yeah, A mini split system is an air conditioning unit.
+[00:53:24] It's a heat pump air conditioning unit.
+[00:53:27] Yes, sir?
+[00:53:29] Because it's, yeah, how can you determine what you need for a new build in terms of your loads?
+[00:53:34] And that, the reason you don't see any answers is it's extremely hard to calculate.
+[00:53:40] You're gonna need to know the specific brand of electric stove that you buy and then understand how much that uses and how much you cook on it.
+[00:53:51] And then dive deep down in into it like that.
+[00:53:54] Lights are almost negligible in a house if you've got LED lights.
+[00:53:59] The power draw on those are just, you can probably even just throw it out of the calculation because it's hardly any.
+[00:54:06] Even like laptops plugged into the wall, it's not gonna really pull that much.
+[00:54:10] It's basically, and I'll get into this in the next class a little bit more, it's basically heating water, heating air, cooling air, and then big loads like, well, it's heating as well, like if you use a closed dryer instead of a closed line outside.
+[00:54:29] Those are your big loads.
+[00:54:31] Your refrigerators and your freezers actually don't draw that much, except when, say, the compressor kicks on, that may be jump up to 700 watts, depending on the refrigerator or freezer.
+[00:54:46] But then it's so insulated, it's just gonna go back down to probably about 130 watts for the remainder of the day.
+[00:54:55] So even that jumps up and down.
+[00:54:56] So how many times you open the door of the refrigerator, that's hard to determine.
+[00:55:00] It's about a lifestyle too, right?
+[00:55:03] And I've even had to learn about our lifestyle and think about it.
+[00:55:08] And now, like my wife asked me, she goes, can I do the laundry right now?
+[00:55:13] And I'm like, nope.
+[00:55:16] Batteries are at this level and it's nighttime, so I will do it in the middle of the day tomorrow when the sun is full.
+[00:55:24] So it's about shifting lifestyle, but it's extremely hard to determine.
+[00:55:30] That's all I can say, I'm sorry.
+[00:55:31] Yeah, it's difficult.
+[00:55:34] It's difficult.
+[00:55:34] It's just sitting down and thinking about how you live and what appliances you have and how you use them and then Translating that into calculating how big the system is.
+[00:55:47] But then again, you can start small and just run your lights, and then add to it, and add to it, and add to it, and keep building it up.
+[00:55:57] And look, if you, you know, sorry, Sorry.
+[00:56:01] Gentleman right here.
+[00:56:03] Yes, great question.
+[00:56:05] Have I looked into other redundant systems to be able to either charge batteries or run some other loads?
+[00:56:09] Yes.
+[00:56:10] I love redundancy.
+[00:56:12] And so I've added a 5, 000, or 5, 000, 1, 000 gallon propane tank to our property that will, we use for the stove right now, but it's plumbed for the dryer and potentially a water heater.
+[00:56:28] But I have an electric water heater, so.
+[00:56:31] And then I also use another piece of equipment from the same company called a charge verter.
+[00:56:39] Charge verter.
+[00:56:40] And that connects to a gasoline generator outside of the house.
+[00:56:46] So if I have too many days of clouds, and the batteries are low, and I'm not getting any production from my panels, I can turn that on, and it will direct charge my batteries from that.
+[00:57:00] So there are little redundant pieces everywhere and hopefully I'll insulate my attic a little better in the future.
+[00:57:09] Chargeverter.
+[00:57:11] Yeah, it's a specific proprietary piece of equipment from that company.
+[00:57:18] And if you guys are interested, these are coupons that they've given for you.
+[00:57:27] Sorry Terrence, when do I need to start the next class.
+[00:57:32] 11, okay.
+[00:57:34] In a few minutes.
+[00:57:36] And I need to set up, so.
+[00:57:39] All right, thanks everyone.
+[00:57:41] Terrence, come talk to me.
+[00:57:44] This media was brought to you by AudioVerse, a website dedicated to spreading God's word through free sermon audio and much more.
+[00:57:53] If you would like to know more about AudioVerse or if you would like to listen to more sermons, please visit www.audioverse.org

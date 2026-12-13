@@ -1,0 +1,599 @@
+[00:00:00] Good morning.
+[00:00:00] Welcome to the irrigation management class.
+[00:00:03] My name is Sean Spidell.
+[00:00:04] I'm from Daystar Adventist Academy.
+[00:00:07] And my cohort today is Darren Greenfield from Weimar Academy.
+[00:00:11] We're both farm managers in our posts.
+[00:00:15] Why don't we start with a word of prayer.
+[00:00:21] Heavenly Father, we want to thank you for this day.
+[00:00:23] We thank you for all your blessings of just having beautiful scenery around us and Lord just the ability to come together and come apart from the busyness and hecticness of life.
+[00:00:35] Lord, we just pray that your mission will become accomplished in your people.
+[00:00:42] Please bless this class, Lord, and help us to clearly spell out some of the principles that make for easy management.
+[00:00:51] In your name, amen.
+[00:00:54] So, should have practiced this before I did it, but Daystar is located in a really, really dry region.
+[00:01:05] It's in Castle Valley, Utah near Moab.
+[00:01:09] If we don't irrigate, plants die really fast.
+[00:01:12] So we can lose up to .3, well, a third to a half an inch of water a day is how much the plants are actually transpiring.
+[00:01:21] So it's pretty hot and dry in the summertime.
+[00:01:25] Darren is from Weimar and it's also fairly dry as well.
+[00:01:29] A lot of you folks here in the east, you're, you probably don't have to irrigate a lot of the weeks, but we have to irrigate all the time out there.
+[00:01:39] Let's start with a simple model, like the ideal soil.
+[00:01:45] What does an ideal soil look like?
+[00:01:47] And you have, you know, the air, you need 25% air and 25% water in that soil for the optimal plant growth.
+[00:01:57] Now that's kind of subject to some, you know, that can adjust from, you know, 20% air and more water, but the minerals in the organic matter help to set the, how much air and how much water is available to the plant, how quickly that water actually infiltrates.
+[00:02:15] So, a lot of times the focus is on irrigation when really the focus should be a little bit more on the soil fertility side.
+[00:02:23] It's not good to be totally imbalanced on your soil and expect that your irrigation's gonna do what it should do.
+[00:02:33] So, there are some places in the world where irrigation patterns look like this.
+[00:02:38] It can happen due to old nozzles.
+[00:02:43] Oftentimes, especially in landscape situations, it happens because of very poor design or very poor sprinklers, specifically the Orbit brand of sprinklers.
+[00:02:54] I'll just say stay away from those, period.
+[00:02:59] These folks with this large of a field, they obviously have something going wrong.
+[00:03:03] It looks like there's a sprinkler that kind of jets out there and makes a donut.
+[00:03:10] A little bit of mist goes out, but it misses a huge portion.
+[00:03:13] So you don't want your garden, if you're doing a market garden where every square foot counts, you don't want it to look like this.
+[00:03:22] So the things that'll hinder crop growth is if you have not enough water, bad frequency of the water, bad timing in the day.
+[00:03:33] We even at the farm, we irrigate our salad mix beds in the field in the middle of the afternoon because I've got a low application rate and it carries it over about a 2 hour period of cooling, so the plants are under almost no stress during that period.
+[00:03:49] You know, the placement of the water, obviously in this picture, really matters.
+[00:03:52] But I also want to bring to light that the nutrition of the plant matters.
+[00:03:56] If you're lacking potassium or lacking zinc, you're really not going to use water very effectively.
+[00:04:02] So this is also where soil balance comes in.
+[00:04:08] So this is our landscape.
+[00:04:09] That's what it looks like on the natural setting.
+[00:04:11] That's out my back door.
+[00:04:16] This is our farm on our school campus.
+[00:04:19] So you can tell that when you see, we're called to be husbandmen, we're supposed to make the world a better place.
+[00:04:26] It's not to say that the natural world is completely ugly, but I think the Lord calls us to dress things up a bit.
+[00:04:38] Okay.
+[00:04:39] This is our field.
+[00:04:41] So this is irrigated with side rolls, well, with 1 side roll, and this 1 has some significant issues.
+[00:04:48] So this is a Google image from this last summer.
+[00:04:51] I didn't need the image to tell me this, but I knew what was already happening.
+[00:04:54] We didn't get the water on quick enough after an alfalfa cutting.
+[00:04:57] And our pattern for this impact sprinkler is 60 foot by 40 foot.
+[00:05:03] Oops, I better get through some of these things.
+[00:05:06] So 60 foot by 40 foot, that's a long way to try to throw water with a simple rain bird style impact sprinkler.
+[00:05:15] Our uniformity is probably no better than 60, 65% at best.
+[00:05:21] You want to make sure that when you do irrigation, you have the highest uniformity possible.
+[00:05:27] You don't want to be in the 67% range unless that's all the technology that you can put in that field.
+[00:05:33] Yes.
+[00:05:34] How do you measure that?
+[00:05:36] Well, it's basically, it's a measurement of distribution, There's different ways of measuring distribution uniformity.
+[00:05:49] I'll kind of come to that as we go along.
+[00:05:51] But basically, if this field is 60% or 65% and we need 2 inches of water a week to maintain that crop, we really have to put on about 3 inches of water a week in order, so every place gets 2 inches a week.
+[00:06:04] So that's the concept I'm trying to get across.
+[00:06:08] You can put containers and catch them and then you run the calculation based on what you catch.
+[00:06:14] So essentially, this field would require another 29, 000 gallons of water per acre, so it's quite a bit of water.
+[00:06:21] How many acres do you guys have at the base farm?
+[00:06:24] We have about 200, but we don't irrigate all that many.
+[00:06:27] We irrigate about 100 to 150.
+[00:06:31] We just don't have enough water, so we have to...
+[00:06:35] I'm gonna just bring out, there's a really good resource here, it's called Managing Irrigation Water Quality for Crop Production in the Pacific Northwest.
+[00:06:45] This doesn't just stay in the Pacific Northwest, but I think it's a really good article.
+[00:06:49] I was trying to figure out our water quality, how bad it is, how good it is.
+[00:06:53] You know, our water has a lot of good features to it.
+[00:06:55] We don't ever have to lime our fields.
+[00:06:57] It's bringing enough calcium and magnesium where it maintains.
+[00:07:01] You know, there's chloride that comes with it, there's sulfur that comes with it.
+[00:07:06] But the bicarbonates are high, so it causes some surface sealing.
+[00:07:12] All of these slides should be made available, so I'm just going to kind of roll through them pretty quickly.
+[00:07:17] And then, you know, you can always get the PDF and then just click on some of these links and download some of these things.
+[00:07:24] But this is a really good, if you're questioning your water quality or if you're buying a property, get a soil test and get a water test first.
+[00:07:32] It's just not worth having bad water or extremely bad soil.
+[00:07:39] A lot of times it's more costly that way.
+[00:07:42] So, ooh boy.
+[00:07:44] Hold on.
+[00:07:45] How do you, if you're not educated on these...
+[00:07:48] Hold on 1 second.
+[00:07:48] How do you know which ones are good quality?
+[00:07:52] Well...
+[00:07:52] You can tell by the packaging or packaging.
+[00:07:53] Right, right.
+[00:07:55] There's, this little pamphlet does explain a lot of that.
+[00:08:00] We have, let me go to the next slide.
+[00:08:02] I probably should have organized these differently.
+[00:08:03] I didn't have time to reorganize some of these things.
+[00:08:06] These are 2 water samples.
+[00:08:07] You probably can't really see them from up there all that well.
+[00:08:11] Actually, it's pretty, it's not real clear, is it?
+[00:08:22] Anyway.
+[00:08:23] We have our own water plant, so we would have to go and talk to our water guy.
+[00:08:27] We're like, we're sitting here.
+[00:08:29] You're not going to do a lot with a municipal source.
+[00:08:32] There's really no way to desalinate water, I mean, economically, for any kind of serious volume.
+[00:08:38] You know, there's, like in our water, probably the easiest thing we could do is regarding the bicarbonates.
+[00:08:47] Let me just kind of highlight where that is.
+[00:08:49] It doesn't seem to want to do it.
+[00:08:51] Yes, now most of your water is probably not going to be so problematic, you really even have to consider it too much.
+[00:08:57] I'm just saying this for especially those in the western states that have some issues, but if you've got high bicarbonates in the water, that's 1 of your biggest things.
+[00:09:08] So we have 2 water supplies.
+[00:09:11] 1 of the bicarbonate levels is 183 parts per million, and the other 1 is 141 parts per million.
+[00:09:22] Believe it or not, there is a difference.
+[00:09:23] We can kind of tell the difference.
+[00:09:25] Bicarbonates will seal your surface of your soil.
+[00:09:30] I mean, organic matter doesn't totally fix it, but 1 of the ways that you can kind of wipe out that problem is you can either inject sulfuric acid or you can burn elemental sulfur, which then creates sulfurous acid in the water and that wipes out the bicarbonate.
+[00:09:45] And then what you're left with is CO2 that gases off and water, a water molecule.
+[00:09:52] So for our purposes, that's about all we could do.
+[00:09:56] And I was, you know, for instance, our 12-inch main line, we flow about a thousand gallons a minute.
+[00:10:02] It would, it would cost about $35 a year to just in the sulfur that we'd have to buy.
+[00:10:07] $35 per acre per year.
+[00:10:09] So it's really not an exorbitant amount, but it does prevent, it does allow the water to infiltrate.
+[00:10:19] The calculation for the SAR, it's called the sodium adsorption ratio.
+[00:10:25] This is another kind of more or less critical thing to kind of look at.
+[00:10:30] You don't want a high number.
+[00:10:31] Our numbers are pretty good.
+[00:10:33] 1 point something is a pretty good number.
+[00:10:34] When you start getting like 10 point something, then you're in a...
+[00:10:39] You've got some trouble.
+[00:10:41] So those folks typically inject like gypsum.
+[00:10:45] Now, how many of you are actually from Western states?
+[00:10:49] I got 1, I got 2, 3.
+[00:10:51] Do you have to inject anything, Timothy, in your water?
+[00:10:54] No, I don't.
+[00:10:55] Should you be?
+[00:10:56] I haven't tested it.
+[00:10:58] Okay.
+[00:10:58] I haven't seen a test.
+[00:10:59] Okay.
+[00:11:00] I am not a water quality expert, but I'm gonna try to lead you to the sources that you can do a little bit more reading on.
+[00:11:09] I know what our water does, and I wish it would do more for us, but it is what we have, and we have to make use of it.
+[00:11:21] So the SAR is sodium adsorption ratio.
+[00:11:24] Let me explain what that is.
+[00:11:28] When you have a high number, you have a high proportion of sodium in relation, sodium is an element that doesn't allow the soil to take on water very well.
+[00:11:40] Calcium does.
+[00:11:42] Magnesium, not really, but it still is a base, it is still a double-charged cation.
+[00:11:48] So, when you have a high number, what typically happens is you start building sodium up in the soil.
+[00:11:55] And what sodium does is it just, you can't get water into it, and then once it's in, you can't get it out of it.
+[00:12:02] So a lot of growers, especially in western states, but there's even pockets here in the east where you'll find high sodium, like in eastern Missouri, there's places in Florida, you know, there's some bad water down in Florida.
+[00:12:16] So a lot of times then, growers with a bad SAR water will inject gypsum, calcium sulfate, into the water in order to drop their sodium absorption ratio down and then it allows it to penetrate a lot better.
+[00:12:32] A lot of you will not have to worry about these things, so I don't want to cause undue alarm, but the SAR figure is worth considering.
+[00:12:40] There are some adjustments on these numbers, there's more calculations, but The document I showed you explains all of those.
+[00:12:48] I'm not gonna go too much more into water quality.
+[00:12:56] So, we all like tools.
+[00:12:59] My son likes a fishing pole.
+[00:13:01] And do you know why he likes a fishing pole?
+[00:13:06] Huh?
+[00:13:08] You can go fishing.
+[00:13:09] You can catch more fish.
+[00:13:11] So as growers, we need to always look at ways to grow better quality and more.
+[00:13:17] So we're of more benefit to those around us.
+[00:13:24] 1 of the tools that we found that's bought us a lot of time is called OpenSprinkler.
+[00:13:28] I'm not a salesman for OpenSprinkler, but I will say that if you're looking into a good sprinkler controller, this is 1 worth considering.
+[00:13:38] I believe something like this could even start eventually controlling some of our field valves remotely.
+[00:13:44] But Right now it's controlling a market garden that we have set up with 11 plots.
+[00:13:49] And next year we'll have it controlling our tomato greenhouse.
+[00:13:53] But I guess I, you know, there's a lot of sprinklers out there where you can't, 1 of the simplest things, you can't run multiple valves at the same time.
+[00:14:01] They're lawn sprinklers.
+[00:14:02] They want to run 1, and then they want to run the other, and then they want to run the other.
+[00:14:06] And by the time you're done with the other, the crop is dead at the first zone.
+[00:14:11] So, you know, when you do set up your watering, set it up so it's automated.
+[00:14:18] This is just a little screenshot of what it looks like.
+[00:14:21] These are some of the, you know, what's nice about it is you can run zones simultaneous or consecutive.
+[00:14:28] So if you, like for instance, we can only run 3 zones at a time due to water pressure.
+[00:14:34] So we do that, we can kind of program that in.
+[00:14:38] It logs the data, how much time, and when it turned on.
+[00:14:44] It's iPad, iPhone, Android controlled.
+[00:14:48] It has open source programming, so if you're really into programming, you can make your own sprinkler package.
+[00:14:53] And I really think there's some potential for somebody in the Adventist world to take that on a little bit for the market garden scene.
+[00:15:01] You can set up a rain delay.
+[00:15:03] You can have it hooked up to weather underground.
+[00:15:07] So if it senses rain, it can delay it, the whole thing.
+[00:15:13] It is a global rain delay, so if you've got inside and outside, they haven't written into the code that there should be not just a global rain delay, it should be based on what zones you wanna, what zones are outside and what are inside.
+[00:15:26] Is that also run under water?
+[00:15:32] This can run anything.
+[00:15:33] It can run anything low voltage at the moment.
+[00:15:36] So you can run lights and you can run irrigation.
+[00:15:38] Anything like 12 volt, yeah.
+[00:15:41] Is it 12 or 24?
+[00:15:43] What's a solenoid?
+[00:15:45] I think it's 12 volt.
+[00:15:46] But you can do a lot of programming with this.
+[00:15:48] A lot of people are doing it even with their lights on their homes just because there's not a lot out there.
+[00:15:53] Soon there's gonna be soil moisture programming.
+[00:15:57] Darren's gonna talk more about soil moisture and some of the sensors out there.
+[00:16:02] But eventually, I'd like to tie sensors into something like this.
+[00:16:08] I will just say it's been a huge time saver.
+[00:16:11] Some of the comments, these are our farmer comments, Full of awesomeness and the best thing since sliced bread.
+[00:16:19] Yeah, it's actually, I didn't actually do the setup.
+[00:16:25] It's a wireless device that we have off of our main office out in our field, This is our field.
+[00:16:32] I didn't actually provide an overhead.
+[00:16:35] All the setup instructions are on their website, but I didn't actually do the setup.
+[00:16:39] I kind of delegated it, and it's been working great.
+[00:16:44] But no, It's essentially, I mean, you can control it from anywhere and you can, if you forget and you're going down the road, you can say, oh, shut it off, there's a rain delay or something.
+[00:16:55] Does it control the pressure?
+[00:16:57] It does not control the pressure.
+[00:16:58] That's where a pressure regulator comes in.
+[00:17:01] Okay, because why?
+[00:17:02] Can you just put a pressure regulator at each line?
+[00:17:07] I think so.
+[00:17:09] I would think so yeah.
+[00:17:11] Pressure regulators are you know that you need to be running in order to have like a 30 pound pressure regulator you have to be running like 35 pounds for a Seninger regulator so you have to keep that in mind.
+[00:17:21] You can't be right borderline and try to make it regulate.
+[00:17:24] It's not going to happen.
+[00:17:27] So this is just a little video.
+[00:17:33] Let's see if it'll go.
+[00:17:35] It may go, it may not.
+[00:17:36] No, I guess not.
+[00:17:39] I'm not sure if it'll stream it fast enough.
+[00:17:41] I really tried to do this all last night, but it, Let me just tell you what it's doing.
+[00:17:47] So this is, I'm gonna turn it on with OpenSprinkler.
+[00:17:52] So I'm gonna show you 2 things.
+[00:17:54] I wanna show you that I've really liked OpenSprinkler, and I wanna show you that I really like these Syninger Excel wobblers.
+[00:18:02] They produce a nice drop effect, and so they don't cause like surface sealing nearly as readily as some other sprinklers will.
+[00:18:10] But when they kick on, they pretty much kick on instantaneously.
+[00:18:13] So if you need something for frost protection, the wobbler's actually a really good option because it's not producing a ton of mist, it's producing drops.
+[00:18:22] And so the mist, you can lose a lot of heat out of the water really quickly, but the drops kind of contain it as it's flying through the air.
+[00:18:31] No, okay, that was in that 1 field.
+[00:18:33] So that's a side roll set up with standard impact sprinklers on a 40 foot by 60 foot spacing.
+[00:18:40] Essentially, you're trying to make a sprinkler do what it's not designed to do because that's the way They set up the side rolls in years gone by.
+[00:18:49] Everybody know what a side roll is?
+[00:18:52] Well, it's like a, they use them in the western states, but it's got this big round wheel and a bunch of round wheels, and then a pipe going through the middle of those round wheels.
+[00:19:00] And so every time you turn it, a full revolution is 20 foot.
+[00:19:04] So for us to get across the field in a week, we need to run 60 foot.
+[00:19:11] So 60 foot between the sets.
+[00:19:14] So you can see in the picture here on these wobblers, I mean this is 1 sprinkler that I would recommend just because it produces nice drops.
+[00:19:23] They tend to like, they tend to water everything fairly uniformly.
+[00:19:28] They need to be done at a 30 by 30 foot spacing and then I think they're about, I think they're about 90% uniformity.
+[00:19:35] So it's pretty high.
+[00:19:37] So this just opens up to a module just wired into your system's own device?
+[00:19:41] Yes.
+[00:19:42] And then you control it by your phone?
+[00:19:45] Yes, yeah, or your computer.
+[00:19:48] I found my iPhone 4, being as loaded up as it probably is, it just is not capable of, like it's so slow.
+[00:19:55] My iPad, no problem, it's instantaneous.
+[00:20:00] And you can do that remotely?
+[00:20:02] You can do it remotely.
+[00:20:03] I don't have mine set up to do remotely yet.
+[00:20:06] There's some extra steps involved.
+[00:20:08] But I think it's worth considering.
+[00:20:13] When you do irrigation, I just want to say 1 thing, just make it simple.
+[00:20:17] Make it manageable and make it simple.
+[00:20:20] Make sure the water is uniform, but make it simple.
+[00:20:23] Even if you have to overuse some water, just make it simple.
+[00:20:26] How do you know where your sprinkler is better than your irrigation tape or?
+[00:20:31] Drip tape.
+[00:20:33] So, 1 thing I think I'll just bring up, every irrigation system has pros, and every system has their cons, everything.
+[00:20:41] Sprinklers have pros and cons, drip tape has some significant cons to it.
+[00:20:49] But everything, like, I like sprinklers in our climate because of the cooling it can provide.
+[00:20:53] So it provides us, you know, we can grow leafy greens middle of the summer, irrigating in the afternoon during the hot period, and it's just gonna be cool, it's gonna be evaporating all that moisture off the leaves the rest of the afternoon.
+[00:21:05] So then it basically means the plant doesn't have to transpire it.
+[00:21:08] It doesn't burn the leaves?
+[00:21:10] Mm-mm.
+[00:21:10] It doesn't?
+[00:21:11] No.
+[00:21:12] Nope.
+[00:21:13] So some water will.
+[00:21:14] If you have high sodium, high chlorides, they sure can.
+[00:21:17] Mm-mm.
+[00:21:18] I'm just gonna ask a question to the mic so that we have it in the moment.
+[00:21:23] She was asking if the water that we have burns the leaves when it's overhead irrigation in the middle of the afternoon and no is my answer.
+[00:21:33] You know, we've turned it on for just 20 seconds, we've turned it on for 2 hours, you know, no, it doesn't.
+[00:21:39] In our orchard it sure can, but we've got some other issues out there.
+[00:21:43] I put some pictures of center pivots, and this is a management...
+[00:21:49] Yes.
+[00:21:50] Good, okay.
+[00:21:52] I put some pictures of center pivots because it's more of a management idea.
+[00:21:56] The reason people put center pivots in is because they're super simple to manage and you do a ton of acres really quickly.
+[00:22:04] They use a lot of water, but I'll tell you what, our gardens per the same square foot, I bet use more water than a well-designed center pivot.
+[00:22:12] So even though there's all this talk of draining aquifers, just choose whatever is easy to manage.
+[00:22:25] Yes, a center pivot is a humongous sprinkler that goes, that goes from a center point in a field and it goes in a big circle.
+[00:22:35] And it just waters everything under that big circle.
+[00:22:39] There's other options you can add to it.
+[00:22:42] There's swing arms, you know, which can kind of get the corners a little bit better, but...
+[00:22:47] Yeah, it's a solenoid valve.
+[00:22:52] So he was asking, what is the other gadget that connects to open sprinkler?
+[00:22:57] How does the water actually turn on?
+[00:23:00] Well, water can turn on in multiple ways.
+[00:23:02] You know, you could turn a valve on manually or you could have an electronic valve.
+[00:23:06] The electronic valves are called solenoids.
+[00:23:09] And so there's a little bit of electric signal that goes to them to open up the valve.
+[00:23:15] I'm not actually sure how a solenoid works.
+[00:23:16] I just know that they typically do.
+[00:23:19] But there's some kind of electrical current that goes and something moves out of the way and the water can then flow.
+[00:23:25] And basically when it's time to shut off, then that thing is reversed and it shuts itself off.
+[00:23:37] I wouldn't recommend at all Orbit.
+[00:23:39] So don't go down to Home Depot and think you're gonna find what you need to find.
+[00:23:42] Go to an actual irrigation company like Ewing irrigation or Sprinkler World or something online, but there's just some homeowner brand stuff that you can get by for a while, but it's sure a pain when it goes wrong, and it tends to go wrong at the worst times.
+[00:24:00] Irritrol makes a valve that I used on irrigation booms in greenhouses, and I like their valve because there's no screws on it.
+[00:24:06] You just unscrew the thing if it plugs up with anything, but Irritrol makes a nice valve.
+[00:24:13] It's a gray little valve.
+[00:24:17] I'm gonna give you another resource.
+[00:24:19] So This is kind of a resource session.
+[00:24:22] This is a book put out by the National Center for Appropriate Technology.
+[00:24:29] It costs like $12.95, and it covers water management.
+[00:24:33] It doesn't do a good job with water quality.
+[00:24:35] That's where the other document comes in.
+[00:24:38] And it talks about equipment maintenance.
+[00:24:40] I wish I would have had this like 10 years ago.
+[00:24:43] So If you're looking into irrigation systems and trying to figure things out, this would be a good resource for you to have.
+[00:24:53] Oh, I'm sorry, I keep forgetting that.
+[00:24:58] I'll get this down 1 of these days.
+[00:25:01] So here's a page, I just, I kind of put this together faster than I should have, but here's a page showing the efficiency percentages of different sprinklers.
+[00:25:11] Now I don't want to go into all the details, this PowerPoint will be available, but you can see that flood irrigation is 1 of the worst irrigation methods, unless somebody's really good with it, and they have a lot of expendable time, and their time's worth nothing.
+[00:25:28] Like, tons of time is worth nothing.
+[00:25:32] You have linears, which is basically a center pivot that goes in a straight line.
+[00:25:36] That's about as uniform as you're gonna get.
+[00:25:38] Drip is just a step above that.
+[00:25:41] But drip doesn't do a good job at leaching salts.
+[00:25:44] So you can accumulate salts in a field with drip tape.
+[00:25:48] It just bands the salts out to the outsides and then they kind of sit there.
+[00:25:52] And if you're in a low rainfall area, then they just sit there.
+[00:25:58] With sprinklers, you're probably gonna see in the neighborhood of 70 to 90%, but there's certain sprinklers that do a much better job, the wobbler being 1 of them, at getting the pattern up, getting the uniformity to 85, 90%.
+[00:26:15] So, the higher percentage you get, the less you'd have to run a pump and the less water you'd actually have to apply.
+[00:26:22] So get that percentage up quite a ways.
+[00:26:28] Different crops need different frequencies.
+[00:26:30] This is just to show that like alfalfa can, you know, it can be depleted quite a bit in the water, in the water in the soil.
+[00:26:40] But if you're growing like salad greens, don't let it get water depleted.
+[00:26:46] Or if you're growing something really, actually salad greens are not that sensitive.
+[00:26:50] I'm finding that they're super tolerant of dry.
+[00:26:53] We don't let them grow dry because then they turn bitter, but they can handle pretty dry.
+[00:27:00] So These are just some things from this very same book, and I would just recommend that you, if you're interested, pick it up.
+[00:27:12] Water infiltration rate lessens for these factors.
+[00:27:16] So you lose infiltration when you have a lot of sodium and a lot of bicarbonates in the water.
+[00:27:24] When your soil's not an ideal chemically, you know, if the chemistry's wrong on the soil, you're gonna have a hard time getting the good percolation.
+[00:27:33] So an ideal soil, at least with the soil test I use, is 68% calcium, 12% magnesium, 7.5% potassium, that's the upper limit, and 1 to 2 percent sodium.
+[00:27:49] That's the ideal.
+[00:27:51] That's for, that's so you set your physical properties of your soil correctly.
+[00:27:59] Yeah, if your infiltration rate lessens due to, I kind of should have worded it better, I guess.
+[00:28:06] So that is the ideal.
+[00:28:07] Yep, that's the ideal.
+[00:28:09] Now, the big reason for good physical structure is because then you have, you can optimize the nutrition that's present and the microbes do so much better.
+[00:28:20] You can actually form humus when your soil is corrected.
+[00:28:24] So then there's what extra water holding capacity.
+[00:28:27] So 1% humus gain is 20, 000 gallons per acre of how much it can store in water.
+[00:28:33] So it's very considerable.
+[00:28:36] So soils low in humus also are problematic.
+[00:28:41] They don't pull in water.
+[00:28:45] This is what I use in order to determine when to water.
+[00:28:49] I like a lot of what Darren said to me last night, so I'm gonna use the combination of the 2 next year.
+[00:28:54] So he'll talk about that, but this is our free, tax paid for weather station.
+[00:29:02] So it tells us evapotranspiration.
+[00:29:05] Evapotranspiration is simply like how much water a certain crop uses under a given set of conditions.
+[00:29:11] So if it's super windy and it's 105 degrees and the humidity's down at 8%, which it can be at our place, you're gonna have a water loss of half an inch a day at our place in the middle of summer.
+[00:29:24] If your duration of your sunlight is 12 hours versus 8 hours, you're obviously gonna have more loss.
+[00:29:31] So it's a calculation, it's not a measurement.
+[00:29:34] It's measuring these parameters, they run it through a series of calculations.
+[00:29:38] There's different calculations, but overall we we compare everything to alfalfa because that's the standard in our region.
+[00:29:46] But maybe the standard in your region, maybe it's oranges, you know, maybe it's...
+[00:29:52] I'm not sure what else other standards would be, honestly.
+[00:29:55] You know, there's probably some other standards to look at.
+[00:30:02] So 55 inches is how much I added up when I was preparing for this talk a couple weeks ago.
+[00:30:10] That's quite a bit of water in a given season.
+[00:30:12] It's quite a bit.
+[00:30:13] Most of that occurs, obviously, in the May to August period.
+[00:30:20] So here's some math, here's how I use it.
+[00:30:22] So if you lose like 2.1 inches in the last week, and you're at 85% distribution uniformity, and 1 hour of watering on that specific sprinkler is a quarter inch per hour, then it takes 9.88 hours to replenish.
+[00:30:40] So you round it up 5% and you call it 10 hours, 10 and a half hours.
+[00:30:45] We don't water for 10 hours straight.
+[00:30:46] I'm just saying this is kind of the math.
+[00:30:49] But a lot of times I'll look at this if we have some really hot days to know how long the duration should be increased.
+[00:30:55] Say bump it up 20%.
+[00:30:58] Tomatoes are a totally different animal.
+[00:31:01] You have to manage their water a lot more tightly.
+[00:31:05] But field vegetables, you almost just run it a little on the wet side where we are.
+[00:31:09] We have great drainage.
+[00:31:10] Our soil is 80% calcium, 10% magnesium, so the drainage is pretty good.
+[00:31:16] This is the second ideal of the Albrecht system, where you have an overabundance of calcium.
+[00:31:22] It causes other problems, but you have this overabundance of calcium which really makes the soil open, and then you drop down the magnesium from 12% to 10%, and then it's nice and open.
+[00:31:36] Yes, yes, so this is my last slide.
+[00:31:39] Here's just some irrigation companies to kind of look into.
+[00:31:44] And If you're in a hot climate, I will say, I don't find anything wrong with afternoon watering, but our climate is so dry that it evaporates off the foliage in a couple hours, whereas here, maybe you would cause some salt burn with the same kind of water.
+[00:32:00] So some of these things are trial and error.
+[00:32:05] What I'm going to share is a lot more simplistic.
+[00:32:08] So how many of you are home gardeners?
+[00:32:11] And can I see your hands?
+[00:32:13] Okay, maybe this will be helpful for you.
+[00:32:16] Probably the majority of you are home growers.
+[00:32:19] And, first of all I just want to share some scripture that has to do with irrigation.
+[00:32:29] The first scripture is in Genesis about when the earth was being formed that a water came up from the ground and a mist came up and watered the earth and that would be an ideal situation.
+[00:32:41] It's what we're looking forward to in the new earth when we don't have to deal with all this technology to try to get water to our plants.
+[00:32:49] In Deuteronomy it says that, should I be speaking into this?
+[00:32:56] It says that the land that you cross over to possess is a land of hills and valleys which drinks water from the rain of heaven, a land for which the Lord your God cares.
+[00:33:07] The eyes of the Lord your God are always on it from the beginning of the year to the very end of the year, and it shall be that if you earnestly obey my commandments which I command you today to love the Lord your God and serve him with all your heart and with all your soul then I will give you the rain for your land in its season the early and latter rain that you may gather in your grain your new wine and your oil now that's the ideal isn't it And we want the Lord to look favorably upon our gardens.
+[00:33:36] The problem is that we're living in a wicked world, and we are suffering the effects of sin and so forth, and so we have droughts and we have all these curses.
+[00:33:51] So we have to manage the irrigation with means, but we always want to seek the Lord.
+[00:33:58] And it's interesting that It says here in 2 Chronicles 7, 12-14, When I shut up heaven, and there is no rain, Or command the locusts to devour the land, Or send pestilence among my people, If my people who are called by my name Will humble themselves, and pray, and seek my face, and turn from their wicked ways, then I will hear from heaven and forgive their sin and heal their land." I believe the first approach to gardening is prayer and to be seeking the Lord and be right with the Lord because we're working in partnership with him.
+[00:34:30] He's the 1 that can bless our crops and can give us success and give us wisdom to know how to manage the conditions.
+[00:34:38] Jesus said in Matthew 5, 45 and 46, But I say to you, love your enemies, bless those who curse you, do good to those who hate you, and pray for those who spitefully use you and persecute you that you may be sons of your Father in heaven.
+[00:34:52] For he makes his sun rise on the evil and on the good and sends rain on the just and on the unjust." So it's the Lord who sends us the rain that we desperately need, especially in California where we have drought.
+[00:35:05] I come from New Zealand where it's beautiful and green and it's almost like that promised land where the Lord sends his rain and this is middle of summer where we, I mean irrigation was not really a consideration.
+[00:35:17] Occasionally a little bit of water, but the rain from heaven would water our gardens and everything would grow and was beautiful.
+[00:35:23] Just an ideal climate for growing.
+[00:35:25] And then I came to California and it was a whole different animal.
+[00:35:31] So growing where there's no water, we have 5 months of no rain in California, and the ground dries out and it dries out very deep down, and so there's a totally different dynamic to growing.
+[00:35:47] But when you manage your water right, you can have beautiful crops and they grow.
+[00:35:51] It's actually nicer to not have to deal with as many weeds in the aisleways because they don't get water and there are a few weeds that grow, but you have to get them out and then for the rest of the season it's not too bad.
+[00:36:10] But we use drip tape for all our watering.
+[00:36:13] We don't use sprinklers except in the orchard.
+[00:36:17] We use micro sprinklers there.
+[00:36:18] We have to be very careful on our water use and drip tape is very economical when it comes to water.
+[00:36:25] You can be very precise, you're just watering the root zone.
+[00:36:29] And Here we have, well this field here is about 2 and a half acres of sweet potato and we just put the drip tape right down the middle of the plants and give them water and...
+[00:36:44] What holds that on the row?
+[00:36:47] Well initially we put it on, we actually form the row to have a little V on the top.
+[00:36:51] You can't see it very well in the picture, but initially it'll sit on there, but the cold of the nights and then the heat of the day, it kind of, you know, expands and walks off the rows.
+[00:37:02] So when the plants are little like this, we have to set them back up, you know, when we initially have planted.
+[00:37:10] But after about 2, 3 weeks, the vines grow and hold it in place.
+[00:37:15] There are systems that if you're in a sandy loam type of a soil where you can actually have a bed shape that you have 1 drip tape between the 2 and then the drip tape doesn't walk and it's a lot easier.
+[00:37:27] But we have such a variation of soil conditions that we have from very rocky weather, the water drains through and then we have fine clay where it's like a sponge and absorbs it.
+[00:37:40] So we have to put the drip right down the middle for all of them to get water that they need.
+[00:37:46] Did I see a hand?
+[00:37:46] Yes.
+[00:37:50] We sure do.
+[00:37:52] We do.
+[00:37:57] Yeah, in fact when we were harvesting sweet potatoes it's quite often we have you know Academy and sometimes college students out there helping us.
+[00:38:05] And we'll be picking up the sweet potato, and I'll hear a scream.
+[00:38:09] And I know that somebody's come across a vole.
+[00:38:14] But yeah, Sometimes they'll chew on the water lines, they'll there and you'll come out, turn the water on and you see these big fountains and you go out there and put a connector in and we go through quite a few connectors.
+[00:38:26] You need for a drip system, you need a good filter And if you have a very small garden, you can buy screen filters, probably the cheapest type of filter.
+[00:38:38] But the best type of filter is going to be what's called a disk filter.
+[00:38:43] And the disk filter has hundreds of these little very thin disks, and these disks have little grooves that go through, and they're sandwiched together, and the water has to pass through them, and it filters out all the very fine debris.
+[00:38:57] And for drip tape and sprinklers, Especially micro sprinklers, you have to have a good filtration system, otherwise they block up and that becomes a very big problem.
+[00:39:08] So when you clean these disc filters out, they are in a cartridge that they're screwed together and then you can loose them off and flush them out.
+[00:39:16] We actually, we use a 3 inch 1, which is quite a large 1 for the field you saw.
+[00:39:20] We actually use a water blaster.
+[00:39:22] We loosen it off and then put it in a tub and then just go over it quickly with a water blaster.
+[00:39:26] It cleans it quickly.
+[00:39:28] And having a very clean filter is good for a big field like that, because if it's slightly blocked, you don't have enough volume of water going out and reaching to the extremities.
+[00:39:37] And having even watering is really, really important to have an even yield of your crop.
+[00:39:45] A pressure regulator, you need that for drip tape.
+[00:39:47] Drip tape is only good up to about, they say 25 pounds, but 20 pounds, you get rupturing, and you have to put connectors in where it ruptures.
+[00:40:00] So I run them at 10 pounds.
+[00:40:02] That's my standard.
+[00:40:03] And so you can get them at different levels.
+[00:40:07] I think 10 might be the smallest.
+[00:40:09] Sean, I'm not sure if you're familiar, but 10 up to 30, 40 pounds.
+[00:40:15] But for drip tape, I recommend 10, no more than 15 pounds rated.
+[00:40:21] So how far do you put your regulator's part in?
+[00:40:25] We use 1.
+[00:40:27] We use 1 regulator.
+[00:40:28] So from our source, we put the regulator there.
+[00:40:31] Now we're on a slope, we don't have any flat land, and so the lower part of the field gets more pressure than the upper part of the field.
+[00:40:42] What we do to compensate for that is that partway up the slope I have a valve, So when we turn the water on, after a couple of hours, 2, 3 hours, we turn that valve off and let the upper half get more water to be more evenly watered.
+[00:41:00] So if you have multiple regulators, there's a lot more to manage there.
+[00:41:05] But if you have a sufficiently large enough supply line, then you don't have to have multiple.
+[00:41:13] If you've got multiple fields, like a big farm like Sean's from, you have to have that.
+[00:41:17] But yes.
+[00:41:21] Uh-huh.
+[00:41:22] Right.
+[00:41:23] I heard you with a question before about you had long 300-foot length rows and that.
+[00:41:30] Yeah.
+[00:41:31] We have 300-foot rows, and some of them are shorter.
+[00:41:37] What you have to do with your drip tape is the spacing of the drippers, the longer it is, the further apart the drippers need to be because there's a rating on them as far as how many gallons per minute, and then you have to know how much comes out of the drip.
+[00:41:52] Yes, you have a question back there?
+[00:41:58] So it's recorded, yes.
+[00:42:00] Okay, thank you.
+[00:42:01] So basically, we use 8-inch spacing, and we can go up to 300 feet, I think even up to 350 feet with the 8-inch spacing.
+[00:42:11] If you're using 4-inch spacing, then it would be about half of that.
+[00:42:15] So look at what the drip tape is rated for and you can choose accordingly.
+[00:42:20] If it's 8 inches apart, you have to water longer obviously to get the right amount of water or if it's 12 inches apart, even longer.
+[00:42:28] So consider that.
+[00:42:30] If it's a small home garden, then 4 inches is good.
+[00:42:33] You can turn it on, you can get your watering done faster and turn it off.
+[00:42:37] So here's a statement from the Spirit of Prophecy.
+[00:42:40] I don't see a clock here, so I'm not sure what the time is.
+[00:42:43] Can somebody kind of monitor for me?
+[00:42:45] I guess I'm going to have to move through this.
+[00:42:46] But anyway, we're told in the Spirit of Prophecy that we should pay special attention to the needs of the plants and with all the different needs and watering is 1 of them.
+[00:42:56] Now the difference with watering, we grow sweet potatoes and other crops, but you can see there, there's a fat sweet potato and a thin sweet potato, and because of the unevenness of our field, if the sweet potato doesn't get enough water, what happens is it has to go deeper to get it.
+[00:43:13] So you end up with longer, thinner sweet potatoes than when they get sufficient, they don't have to go so deep and they will be shorter and fatter.
+[00:43:21] There are other dynamics like feeding them potassium that play into it as well, but watering has a big effect on them.
+[00:43:29] And The plants themselves do not show you when they're water stressed, unless they're completely dried out.
+[00:43:35] But they can look like they're really happy, but really they're not getting sufficient water.
+[00:43:40] Tomatoes, a lot of people grow tomatoes and have cracking problems, and also blossom end rot problems.
+[00:43:47] I learned something in the last couple of years that has completely transformed and eliminated this, and I'm going to share this with you.
+[00:43:55] You will end up with beautiful looking tomatoes and won't have those issues.
+[00:43:58] And for us, By spending about $200, it brought in, from not having the loss from all of that, it brought in another 2 or $3, 000 in revenue, so it's well worth spending the money.
+[00:44:12] The tool is called a tensiometer, And this tensiometer works in a way that it actually, it's a probe that goes into the ground.
+[00:44:21] It kind of simulates a root in a sense.
+[00:44:24] It's got a ceramic tip on it, and the ceramic tip and then a tube filled up with fluid, It's got a dye in it, like a food dye, so that you can see the level of it.
+[00:44:36] And then it has a gauge on it that's a vacuum gauge.
+[00:44:40] And as the plant, as the roots are drawing the water, it actually, as it starts drying out, it starts sucking water through the ceramic tip, and that creates a suction in the tube, and then your needle will start going up and measuring centibars, and you can see what the tension is.
+[00:45:00] So here's a description of the tensiometer.
+[00:45:03] It's the only direct measurement system available, which means that it actually reads the physical forces at work in the soil.
+[00:45:09] Tensiometers act like a dummy root, allowing the soil moisture to interact with the instrument through the ceramic tip.
+[00:45:17] Soil water tension outside of the instrument tries to remove the water from it, which creates a measurable tension inside the column.
+[00:45:24] This tension is read with either a mechanical or a transducer attached to the instrument.
+[00:45:33] So here's a picture of the gauge, and you can see on this slide here that there's different soil types there as far as what rating or what reading you use to know when to irrigate.
+[00:45:46] And this particular 1, we have clay soil, so at 50 is when I turn on the irrigation, and when it drops down to below 10, then I turn it off.
+[00:46:00] But what they recommend, the company that makes it is called Erometer, and they recommend a deep 1 and a shallow 1.
+[00:46:10] And the way this works is, especially with tomatoes, tomatoes, if the soil conditions are right, the roots will go down 8 feet deep.
+[00:46:17] And when we water our gardens, we might think we're giving plenty of water by giving an hour or 2 hours of water a day.
+[00:46:23] And what you're really doing is you're watering about the top 12 inches of water, but because the tomato plants put their roots down really deep, then the blossom end rot that a lot of people experience, it's commonly thought to be a calcium deficiency, and it is.
+[00:46:39] But it's not because the calcium is not there in the soil, it is because the plant is not able to take it up because it gets too dry.
+[00:46:47] So there has to be moisture there for the plant to take up the calcium in order to prevent the blossom end rot.
+[00:46:54] So when the flower is starting to form a little fruit is when, if it's too dry, then it gets affected.
+[00:47:01] And then 6 weeks or so later is when you see the ripe fruit that's got this big, ugly scar or rottenness on the bottom of it.
+[00:47:09] So keeping the right amount of moisture down deep.
+[00:47:13] So What I initially experienced was a lot of this, and it was very disappointing, because in the early season, when we were getting the highest price for them, we were losing quite a bit.
+[00:47:25] When I used these tensiometers and started doing deep waterings, then it completely went away, and we don't have issues with it anymore.
+[00:47:35] So we use 1 that's 18 inches.
+[00:47:37] They recommend 1 that's about 3 feet or so deep.
+[00:47:41] I don't know that it's necessary, But we use an 18 inch 1 and initially I think I had 1 that was down about 10 inches and 18 inches.
+[00:47:53] So what you do is when you turn your water on, when it gets up to the 50 mark on the shallow 1, you turn the water on and usually the deep 1 won't be up at 50, it might be at 20, or something like that.
+[00:48:07] So it's starting to dry, but it's not at the point that you need to turn it on.
+[00:48:11] Then when you turn the water on, the top 1, the shallow 1, is gonna reach down to 10 or 0, but the bottom 1 won't have moved.
+[00:48:20] And so you have to leave your water on longer until you see that 1 drop down and then you turn it off.
+[00:48:25] That's why you have the shallow and the deep 1 to indicate when to turn it on and when to turn it off.
+[00:48:32] And if you were to give it the deep watering, what we found is instead of doing every day 1 or 2 hours of water, we went to every, and on average, every 3 and a half days for about 3 to 4 hours of water, and that would get down deep enough to supply the plant what it needed and even in our hot dry summers they didn't need water in between time so It really revolutionized our tomato crops.
+[00:49:04] Are they split in this with their over water?
+[00:49:08] No, dry and then getting too much water.
+[00:49:10] So if it gets too dry, the skin kind of toughens up, and then they get water, and they get this burst of growth, and the skin can't stretch fast enough, and so you get the cracking.
+[00:49:20] Yes, Jennifer.
+[00:49:21] Can you give me a chance to explain?
+[00:49:23] OK.
+[00:49:23] You need a fertilizer injector, and there's several different kinds.
+[00:49:27] There's a Marzi is the cheapest 1 that you can get.
+[00:49:30] And the Marzi injector is the place that I'd recommend getting it from is Robert Marvell Plastic Mulch, robertmarvell.com.
+[00:49:41] They have both home garden kits that have the full irrigation kit in it with drip tape, regulators, everything you need to just set up.
+[00:49:50] And they also have, they sell for the commercial farmers.
+[00:49:54] So they have all the full range.
+[00:49:57] And their prices are good.
+[00:49:58] They're based in Pennsylvania.
+[00:50:00] And they sell the Marzi kits all set up with the bypass valves, everything ready to just hook up into your line.
+[00:50:07] It has a hose with a filter on it.
+[00:50:09] You can put it into the bucket or drum that you're taking the mixture out of, and it will suck it through and feed it to the plants.
+[00:50:16] There are better ones.
+[00:50:18] We use a Dosatron in our greenhouses, and I like that better than the Marzee.
+[00:50:24] And basically, the water operates a pump that sucks it out of the bucket and then feeds it through the drip.
+[00:50:31] So they're a little bit more expensive, but when you're dealing with crops that are thousands of dollars, it's worth spending the money.
+[00:50:37] Yes.
+[00:50:38] Sorry, can I just repeat that?
+[00:50:40] Robert Marvel.
+[00:50:41] Robert Marvel.
+[00:50:44] Marvel, M-A-R-V-E, I think double L.
+[00:50:48] Robert Marvel, plastic molds.
+[00:50:50] They sell greenhouse plastic, all sorts of other growing supplies.
+[00:50:58] So getting back to the tensiometer, When you first set it up, what we use is a half inch galvanized piece of pipe and a T-post thumper, and we thump that into the ground.
+[00:51:09] It's easier if you've already irrigated and the ground is wet, and thump it into the ground to the depth that you want the aerometer to go down to.
+[00:51:19] They sell a slide hammer with a shaft that you can drive it in and drive it out.
+[00:51:25] It's expensive, so if you're on a tight budget, a piece of half inch pipe, something, you can pull it out.
+[00:51:31] Then the ceramic tip, you make some mud, coat the tip with some mud to kind of seal it off a little bit, and then slide it into the hole.
+[00:51:42] And then you fill it up with the fluid.
+[00:51:44] And then this little pump-looking thing is actually to draw a vacuum on it, and you draw a vacuum until the gauge goes up to about 70 or 80.
+[00:51:55] And what it does is it draws all the bubble, all the air comes out of the gauge and out of the tip.
+[00:52:01] And so you leave it with a vacuum on until the bubbles have stopped coming out.
+[00:52:05] And then you put the cap on.
+[00:52:07] It has this little rubber plunger.
+[00:52:09] When it hits the bottom, then you turn it about a quarter to a half a turn more, and then it's ready to go.
+[00:52:16] And then just keep an eye on your fluid level.
+[00:52:18] And I've never had to top ours up, but if you let it dry out accidentally, there's too much fluid might get sucked out of it, and you'd have to top it up.
+[00:52:28] So there is an electronic version.
+[00:52:31] It costs, I believe, about $260, and it has these probes that mimic the same thing, and you can get an electronic reading.
+[00:52:39] If you have multiple fields that you're doing, this is cheaper than having multiple of the vacuum-type tensiometer, because the little probes cost about $35.
+[00:52:54] And you can take the meter, and you just clip them onto the little ends of the wires, and you can get a reading and just move from 1 to the other.
+[00:53:02] And it'll end up being cheaper if you have to have more than, let me think, about 3 or 4 locations.
+[00:53:10] So I like the probes better, though.
+[00:53:14] I think they're more reliable.
+[00:53:16] But with the probe that you put in the ground, you can get an electronic controlled gauge that can be set up with a controller that controls your solenoid valve so that as soon as the water, when the level gets to the right time, it'll turn on your irrigation no matter whether it's day or night, any time.
+[00:53:35] As soon as you get to the point, it's going to turn on and give you the water and it'll turn off at the right time.
+[00:53:40] So you'll keep your moisture perfectly what the plant needs.
+[00:53:44] And I haven't invested in these yet, but I plan to do that.
+[00:53:46] I think it's going to save a lot of time of monitoring.
+[00:53:51] These are just pictures of solenoid valves.
+[00:53:53] If you don't know what a solenoid valve, Sean mentioned it.
+[00:53:58] And they use a very small amount of electricity.
+[00:54:01] And I won't go into the details of how they work, but they're available.
+[00:54:05] This is the last slide that I have, but there is a resource.
+[00:54:08] If you're not going to use a tensiometer, you can't afford to do that, there are ways of measuring your soil moisture to find out what the ideal is through just getting it in your hand, squeezing it, looking at it, like if you've got a clay soil like we have and you squeeze the wet soil in your hand, when you let it go and it leaves a stain on your skin, it's got too much water in it, it's really soaked, but if it kind of holds together and is still a little bit crumbly, but holds together and it doesn't leave a stain, then it's at that ideal moisture, air moisture ratio that Sean was saying.
+[00:54:48] And this particular document has all the different soil types and pictures, and it basically gives you a really good guide as to ideal moisture content in the soil.
+[00:55:00] So I think our time is up.
+[00:55:03] I may have gone over, I don't know, but are there any other questions that you have?
+[00:55:08] You have to be very careful storing it.
+[00:55:10] Mice chew on it in the wintertime.
+[00:55:12] I don't know why they do, but We've tried storing it.
+[00:55:16] We use about 10 miles of it, and so it's really hard to store that much.
+[00:55:20] It's really a huge quantity.
+[00:55:25] And using a lot of connectors.
+[00:55:28] Yeah.
+[00:55:30] So yeah, we typically don't.
+[00:55:32] It costs about 4 cents a foot, and we just budget it into part of the expense, and we use new.
+[00:55:39] It takes a lot of labor to reuse, and labor costs money.
+[00:55:44] Your most expensive, you know, the greatest expense on a farm is labor, and so if you can minimize that, then it's saving.
+[00:55:53] So let's have a word of prayer as we close.
+[00:55:56] Dear Father in heaven, we eagerly desire for you to bless our gardens, our farms, and we desire to work in harmony with you.
+[00:56:04] We thank you for the tools that have been given us with technology to supply water and manage it.
+[00:56:11] Father, we desire that above all that we as individuals will be receiving the water of the Holy Spirit in our lives to give us wisdom, to enable us to walk with you and that our gardens and our lives will be a testimony of your miraculous power to save us and to produce amazing fruit that glorifies your name.
+[00:56:32] So bless us to this end we pray in Jesus name.
+[00:56:35] Amen.
+[00:56:45] And much more.
+[00:56:46] If you would like to know more about Audioverse or if you

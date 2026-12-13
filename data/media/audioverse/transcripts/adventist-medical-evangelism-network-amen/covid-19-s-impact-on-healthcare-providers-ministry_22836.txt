@@ -1,0 +1,435 @@
+[00:00:01] All right, it is a pleasure to be with you all on this afternoon, navigating strange and exciting times, but mostly strange.
+[00:00:15] I wish that we could be in person for this presentation.
+[00:00:18] I'm privileged to be on the call with my wife, and we normally don't do presentations together, but when we do, it's pretty stress-free.
+[00:00:28] We want to start this presentation with a word of prayer if you would bow your heads with me.
+[00:00:34] Father God, we thank you so much that even in these challenging times, you provide a way for your people to connect and to encourage each other and to share, Lord, what great and wonderful and marvelous things you are doing in our lives.
+[00:00:51] Pray that you would loose our tongues now and that we would, in our presentation, be able to share and encourage our brothers and sisters.
+[00:01:00] As we continue through this pandemic, we pray that your name would be lifted up in this presentation.
+[00:01:07] These things we ask in your son's name.
+[00:01:09] Amen.
+[00:01:11] So all our lives have—I'm going to turn the camera just a little bit—all our lives have been dramatically changed over the last few months.
+[00:01:22] You know, we've lost family, we've lost friends, patients in larger numbers than usual, both directly and indirectly because of this pestilence.
+[00:01:35] I remember a year ago I was at my 30-year high school reunion, and I had the privilege of preaching the Divine Hour Message, and it was a review of the past 30 years.
+[00:01:48] 30 years, can you believe that?
+[00:01:50] So I went over the highs, the lows, the storms, the wars that we had, and then I took some time to focus on the time of trouble that's coming, such as never was before there was a nation.
+[00:02:09] I finish by saying something to the effect that of we have not believed cunningly devised fables and somehow and yet I still never imagined we would bring in 2020 with yet another world-altering watershed moment much like that of 9-11.
+[00:02:32] We just wanted to start by reviewing the objectives for this presentation.
+[00:02:35] Number 1, we want to describe challenges created by COVID, the COVID pandemic on implementing whole person care.
+[00:02:43] Number 2, discuss effective ways to use the internet and technology to engage patients in whole person care.
+[00:02:49] Number 3 and 4 kind of flip-flopped in the presentation, but they're there.
+[00:02:54] Challenging, we want to challenge you, the participant, the viewer, to use tools learned or presented in this presentation to continue to make ministry and whole person care a priority in our daily lives despite the challenges of today's climate and we will also learn how video conferencing can help to nurture and grow one's own spiritual life.
+[00:03:17] So here comes this virus right It's a phenomenon that has affected almost every facet of how we live our lives.
+[00:03:29] My wife and I are faculty here at Loma Linda University and we're still reeling with all the new weekly protocols on how to teach our students, on how to treat our patients, and how to interact with each other.
+[00:03:43] As an institution, we've always been pretty proud of our motto, our mission, and our vision statement, but there is a thread that weaves through each 1 of these that has been eerily missing since COVID-19 broke out.
+[00:04:02] So what is that thread?
+[00:04:06] I don't know if any of you guys remember this 80s cartoon called the Jetsons.
+[00:04:12] The Jetsons were a, it was a cartoon that, that a space age family that somehow predicted much of the way we would be interacting today, interestingly enough.
+[00:04:25] It wasn't all predictive, but someone or someones were definitely paying attention to the script of this cartoon and this cartoon narrative and possibly even followed its blueprint.
+[00:04:43] There was Alice, the housekeeping robot.
+[00:04:47] And of course, we've seen a boom in artificial intelligence in the last 2 decades.
+[00:04:55] We were introduced to the future of what home workouts look like, especially during COVID-19, unless you were willing to stack on the COVID-15 like I was.
+[00:05:10] And then there was this FaceTime, right?
+[00:05:13] FaceTime in the 80s seemed like a far-fetched, ridiculous notion, right?
+[00:05:19] No way that that would ever happen.
+[00:05:24] And then this takes us to telemedicine.
+[00:05:26] Yes, it has existed before COVID-19, of course, but, you know, since COVID-19, this is a direction that most of us have had to go just to survive in our practices or in our professions.
+[00:05:41] As we have navigated the last few months, we found this system of healthcare had some benefits.
+[00:05:47] You know, we experienced some flexibility in our schedules, maybe flexibility in the location from where we practice, and maybe a few other pros, but we cannot deny The dose of its cons.
+[00:06:03] Daphne will flesh these out a little more in her side of this presentation, but we go back to this missing thread that has been brought on by COVID-19.
+[00:06:14] The elimination of probably the most important facet of health care.
+[00:06:22] Human touch.
+[00:06:23] We see in Luke 8.33 where again this is the theme of our conference this year where this woman with the issue of blood reached out to touch the hem of Christ's border, the border of his garment, and immediately the issue of her bleeding was stopped.
+[00:06:42] And we also see when Jesus healed by laying hands on the leprous man when he said, if you will, you can make me clean.
+[00:06:51] And Jesus said, I will.
+[00:06:52] And he was clean.
+[00:06:54] Human touch, physical contact has been sacrificed in this pandemic.
+[00:07:00] If we thought physical contact was important pre-COVID, imagine now—how much more so now, especially for us as providers.
+[00:07:09] Does God leave His children destitute?
+[00:07:13] I remember hearing multiple times Pastor Doug Batchelor would always say, you know, God doesn't save us from the storm, he saves you through the storm.
+[00:07:24] And of course, we have many examples of this in the Bible.
+[00:07:28] So even today, God has provided during this difficult time—yes, in this instance it might not be as ideal as actual human social interaction, but still, he has provided a way to maintain us, to keep us connected, a way to conduct business, a way to feed our families, a way through the storm, and a way of course to be a blessing and receive a blessing through this storm.
+[00:08:00] I'm now going to turn this portion of the presentation over to my lovely wife.
+[00:08:05] She uses this technology a lot more than I do on a day-to-day basis.
+[00:08:09] And that stands to reason because, again, as an oral surgeon, as, you know, as my rudimentary training, which is in dentistry.
+[00:08:19] If we use telemedicine on a daily basis, it would look more like this.
+[00:08:25] It would be like teledentistry, a new way of traumatizing.
+[00:08:29] And I thank God that to this point, we're actually starting to see more and more patients and managing how that looks like in this COVID era.
+[00:08:41] Daphne will be talking about COVID-19 and how it's changed the healthcare landscape and how we've adapted to survive and care more efficiently for our patients with whole person care principles.
+[00:08:56] So Daphne, the time, the next few minutes are yours.
+[00:09:00] Thank you, babe.
+[00:09:01] So good afternoon everyone again and I just want to do a very brief review about the indications, the benefits, and the challenges for telemedicine during this pandemic.
+[00:09:15] As we all know, all the changes that have taken care in the way we care for patients during this time are needed mainly to reduce staff exposure to possible patients with COVID, to preserve also personal protective equipment that might be needed more in the hospital setting, and also minimize impact of surges on different facilities.
+[00:09:47] So the healthcare systems had to adjust to this way of actually triage, evaluating and treating patients using methods that do not relied on a physical or personal encounter.
+[00:10:06] Is telemedicine new?
+[00:10:07] No, it's not.
+[00:10:08] It's not a new concept.
+[00:10:10] But in the past, if we think about telemedicine, it was mostly limited to a phone call or some correspondence between patients and physicians.
+[00:10:21] And even before COVID-19 pandemic, the trend was or shows some increased interest in telehealth, but it wasn't until March 6 when everything changed.
+[00:10:35] So in March 6, the Centers for Medicare and Medicaid Services or CMS stated that there will be a new reimbursement for office and hospital telehealth visits and that video visits would be reimbursed at the value equal to an in-person visit.
+[00:10:58] So as you see here in this graph, right, You see in the beginning of the year, the number of Medicare beneficiaries receiving telemedicine per week was almost inexistent, but soon after March 6, you see this exponential growth.
+[00:11:16] And then you can see that since February and March, a lot of the patients that did not plan to use telemedicine or didn't even know what that was, actually those numbers are coming down.
+[00:11:33] And the number of patients intended to use it or that has already used it has been growing as well.
+[00:11:42] So all this also has improved or has the potential to improve patient health outcome as well.
+[00:11:57] This is not a new article and it's not a study that has been done particularly in COVID.
+[00:12:03] This was done in 2016, and it was published in the applied clinical informatics, but essentially shows that using telehealth, it allows to reduce all costs of 30-day hospital admissions among patients with heart failure.
+[00:12:23] And we are still working on the current data for COVID, and we will see how that looks like.
+[00:12:31] So we have learned the art of telehealth very rapidly and through different platforms.
+[00:12:38] There are more than 20 options out there in the market.
+[00:12:42] And here you see the ones that we use here mostly in our institution and I have no, you know, interest to disclose with any of these but just for you to be aware of what is available.
+[00:12:55] So doxamine is free, it's cheap, it's quite secure.
+[00:13:00] Essentially it's this 1 that you see here in the left upper corner.
+[00:13:08] And essentially, it's wonderful because it doesn't require any downloads.
+[00:13:13] So the patients love it because it's very use-friendly.
+[00:13:17] Then my favorite is the 1 below it, which is Doximity.
+[00:13:21] It's a dialer video that connects you to your patient through a no reply message, the text message.
+[00:13:29] The patient just clicks on the link and voila, you're talking to them.
+[00:13:34] There is a particular platform in Epic called Canto that is linked to the particular chart of the patient so the patient can go in, check in on their own in their own time electronically.
+[00:13:47] And it's very intuitive for young patients.
+[00:13:50] And then the last 1 is Zoom.
+[00:13:52] We're trying to move away from this platform just because of hip reasons.
+[00:13:56] But what I loved about Zoom was that we were able to share our screens like we're doing at this time and being able to show the patients the chest x-rays, CTs and so forth.
+[00:14:09] So it's not that we have a lot of time to take pictures as you can see here, The problem is that, or this pictures come from a project that we have, we're doing a documentary on COVID-19.
+[00:14:24] And as you are gonna see, there is a big difference in the way we use telemedicine in the outpatient setting compared to the inpatient setting.
+[00:14:33] When we work in the clinic, we see patients on our own or we, like you see in the corner here on the left, that we sometimes supervise fellows and residents.
+[00:14:46] And yes, we have time for also for spiritual care in the clinic.
+[00:14:52] Here, this particular picture of me is now that I'm sleeping.
+[00:14:56] I'm just praying with the patient over the phone.
+[00:15:00] But to me, all these pictures show the same reality.
+[00:15:04] That is, this state of solitude and order during this COVID pandemic has forced us to really work in a very different way in the outpatient setting.
+[00:15:16] The clinic is empty, there is no traffic, there is no noise, there is no patient, there is no laugh, but it's also very different to what we see in the inpatient setting.
+[00:15:28] In the inpatient setting, telehealth also has aid not only physicians, but nurses and the entire medical personnel to provide care for COVID and for COVID patients.
+[00:15:43] And either by providing remote surgical advice or remote family interactions like you see in some of these pictures, or even remote ICU care.
+[00:15:54] Some of the rural areas in our country, that was the only option that they had, honestly, for a physician to provide aid remotely.
+[00:16:07] And the last picture here on the bottom left shows a patient that delivered in the hospital.
+[00:16:16] We have 3 pregnant women that came to our ICU that contracted COVID.
+[00:16:22] Actually, all of them were intubated and mechanically ventilated and thank God, you know, they deliver in the ICU or the C-section was done And all of them, thank God, returned safe and sound with their babies.
+[00:16:38] So that's another experience of this particular technology.
+[00:16:45] But to me, telemedicine has done an excellent job, actually, replacing a lot of the pieces in the patient-clinical interaction puzzle.
+[00:16:58] But honestly, it has done a disservice when it comes to the interaction of families and physicians in the hospital, and especially in the ICU.
+[00:17:12] Nowhere in the hospital, believe me, isolation has been so real and so crude for patients as in the ICU.
+[00:17:21] The days where like you see in these pictures, you know, families had the opportunity to have a long discussion, a timely, a thorough discussion with physicians to understand what was going on with their loved ones, what was the prognosis and so forth, those times are gone.
+[00:17:40] And we are left with this very terrible and difficult to approach reality where families are complete, they can't even come and visit their loved ones.
+[00:17:54] Patients are scared, they are lonely, and families are not there for the whole process.
+[00:18:02] The other, another wonderful use of technology during COVID has been the introduction of different platforms that have helped to keep doctors not only connected internationally, but also learning from each other.
+[00:18:20] Even though we can't go to scientific meetings, we can't network as we used to, I feel like at least in my field, We have never been as connected as today through technology and during this pandemic.
+[00:18:37] This is an example of a large Zoom meeting with nationally known specialists in critical care.
+[00:18:45] You can see that all of them are quite beat up.
+[00:18:48] That was early during the epidemic, but there were long nights just getting into the Zoom meetings, trying to understand the trend and the data and the possible treatments that were available.
+[00:19:07] So what are the potential uses of telemedicine or telehealth?
+[00:19:12] Well you can screen patients who may have symptoms of COVID-19 and refer them appropriately, or for those that are non-COVID patients, you will provide this low risk urgent care that they need.
+[00:19:28] Patients have access not only to their primary care physician, but also to specialists.
+[00:19:34] They, through telehealth, you can provide coaching and support for management of chronic diseases.
+[00:19:42] This has been wonderful in our clinic.
+[00:19:45] We have a lot of training and education that we used to do in clinic and now we can't do any longer, like airway clearance education, you know, inhaler technique education or training.
+[00:19:59] All those now are done remotely.
+[00:20:03] We can deliver care, planning, and counseling to patients and family.
+[00:20:08] I think support groups are great.
+[00:20:12] There are some, how would I say, ideas about creating critical groups for or support groups for patients that have suffered from COVID and they have to go back to their lives.
+[00:20:28] It's a very difficult transition.
+[00:20:31] We have support groups for patients with pulmonary hypertension, with interstitial lung disease, and all those support groups have somehow transitioned to a remote form using these platforms.
+[00:20:48] So telehealth also allows to follow up patients after hospitalization very quickly and provide non-emerging care to residents in long-term care facilities.
+[00:20:59] I think this is 1 of the points that I've seen the most benefits from.
+[00:21:04] I mean, patients that were coming from the long-term care facilities or rehab centers before, they needed to arrange for transportation and nurse needed to come with them.
+[00:21:15] So now they stay where they are.
+[00:21:18] They don't need any nursing, you know, supervision.
+[00:21:22] They don't need transportation.
+[00:21:24] They need some help with technological issues that we're gonna talk about, but in some sense it has been also a blessing.
+[00:21:34] And also provide education and training for health providers through peer to peer medical consultations.
+[00:21:41] And this has been great, especially if you're in a rural area and you don't have access to a lot of, you know, specialties, this is a wonderful option.
+[00:21:56] What are the potential limitations of telemedicine?
+[00:21:59] Well, You have to be aware that there are a lot of interstate licensure challenges and also regulatory issues that might arise, so just look into those.
+[00:22:13] There are situations in which in-person visits are more appropriate than a telehealth visit, especially if the patient is dealing with an urgent situation or specific underlying health condition, or if you need to do a very thorough physical exam.
+[00:22:31] And I feel like, you know, our trainees are having a difficult time with all this process because this is the time for them to really learn to have an appropriate physical exam experience.
+[00:22:46] The need to address sensitive topics is another possible limitation.
+[00:22:50] I mean, not only because some patients may feel uncomfortable dealing with some subjects through a camera, but also because of concerns of privacy.
+[00:23:05] Limited access to technological devices.
+[00:23:07] We see this all the time, right?
+[00:23:09] Patients don't have smartphone or tablets or computers and we expect them to seek for our help.
+[00:23:17] We have a homeless population.
+[00:23:20] I don't really know how to reach to that population during this pandemic, honestly, with the resources that we have.
+[00:23:29] And also there are a lot of connectivity issues, you know, during this visit and so forth.
+[00:23:35] And the level of comfort with technology is another point, and not only from the patients, but also from the providers.
+[00:23:44] And certainly, there has been a disruption in whole person care or spiritual care, unfortunately.
+[00:23:53] We're not able to touch patients.
+[00:23:57] We're not able to interpret a lot of body language.
+[00:24:01] We are not able to cry with patients.
+[00:24:03] And so I think that's 1 of the most difficult limitations during this time.
+[00:24:09] But there are a lot of benefits as well.
+[00:24:12] We know that telehealth services can facilitate public health mitigation strategies during this pandemic by increasing social distancing, maintains continuity of care, which is very important.
+[00:24:26] Otherwise, there would have not been any other way to provide care for these patients in this last 8 months.
+[00:24:35] And as a way of continuing care, we can avoid additional negative consequences from delay preventive chronic or routine care, vaccinations, for example.
+[00:24:49] That's a good example of that.
+[00:24:54] Through telemedicine, we can increase participation for vulnerable patients, those in LTAT, those in rehab centers, those in rural areas and so forth, helps to preserve the patient-provider relationship, even if it's through a camera or through a phone, and allows at the same time for continuation of whole care person.
+[00:25:18] So yes, it can be a limitation, but there is a benefit that at least it's not ideal.
+[00:25:24] You're still having a way to, you know, introduce Jesus to your patient.
+[00:25:31] Yes, you should be more intentional probably than in a face-to-face encounter.
+[00:25:38] Yes, you're going to have to be more creative and we're going to talk about some of these ideas, but I feel like positive outcomes are guaranteed when we pray for our patients.
+[00:25:51] So challenges on implementing whole person care during COVID-19.
+[00:25:56] Well, let me tell you, it has not been easy.
+[00:26:00] While video conferencing might be relatively easy for medical personnel to pick up, usually for patients, the curve is much steeper.
+[00:26:12] And many of you have probably done what I have shown in this picture, right, holding up a sign for patients, you know, to understand how to unmute their devices or how to allow their cameras and so forth.
+[00:26:28] There is also a lot of fear among patients when it comes to the usage of technology.
+[00:26:36] And other challenges including it includes maximizing the encounter with patients in the face of time constraints and multiple interactions in the domain of the patient that we have no business or no control over.
+[00:26:54] You know, patients nowadays, yes, are trying to talk to us, but at the same time, they're trying to homeschool their kids.
+[00:27:01] They're continuing with the chores at home and so forth.
+[00:27:04] So in the midst of those, you know, interruptions and time constraints, you have to find a way to transitioning into spiritual scenes, and that can be challenging.
+[00:27:19] But making a spiritual resources available to patients, I feel is 1 of the easiest and hardest way to get our patients engaged.
+[00:27:30] Before it was easy to, you know, as you were exiting the room, just leave a glow truck with a patient or an invitation to a particular event or a Bible group or whatever it was, now requires patients' motivation to really, you know, bridge to some meaningful spiritual care.
+[00:27:57] So what are some of the effective ways to use technology in whole person care?
+[00:28:01] Well, I am, and I'm very curious to hear from you guys also.
+[00:28:05] This is what it has worked for me.
+[00:28:10] Make prayer the natural conclusion of your patient encounter like you you were doing before.
+[00:28:15] You know now through the phone, through cameras, it doesn't matter.
+[00:28:19] Patients are now more receptive to prayer than ever before, so don't miss that opportunity.
+[00:28:26] Share religious materials remotely.
+[00:28:29] The way we do it is through links or through videos that patients can access either prior to the encounter or after the encounter and make these resources available to them, you know, put extra effort to really make them, you know, that the patient might feel the energy and the appealing, you know, force of that message.
+[00:28:54] At Loma Linda, we invite patients for prayer groups, for support groups, that's an option.
+[00:29:02] Involve chaplaincy for follow-up.
+[00:29:04] I love our chaplains and I know they are so committed to really follow up with you know with patients that have a spiritual you know interest.
+[00:29:16] They have programs, they have resources, and they have time that they can devote to all these patients when they have a spiritual interest.
+[00:29:30] And another thing that I have been using in works really, just find 1 quote or 1 verse a day to share with your patients.
+[00:29:41] That will help you with scriptural memorization, but at the same time, it will bless immensely your patience.
+[00:29:49] There is a lot of fear and despair in your patience.
+[00:29:53] Find a promise and repeat it over and over.
+[00:29:58] It doesn't need to be exhaustive for you, but at the same time it will change you and it will change your patients.
+[00:30:04] So 1 verse for 1 day to all patients and you will see how amazing result or what God can do with that.
+[00:30:14] It's his word.
+[00:30:16] So and he has promised that his word will not return to him void.
+[00:30:21] I always tell my COVID patients, I have a post COVID clinic for patients that I have survived in the ICU and I always tell them, God has a purpose for you.
+[00:30:35] The reason why you are today in clinic is because God preserves your life.
+[00:30:41] So now help them discover what that process, that purpose is, which is actually knowing God.
+[00:30:51] I want to briefly share a story with you.
+[00:30:55] And I'm glad that John is in the call because He had an interaction with Michelle.
+[00:31:02] Michelle was referred to me before COVID, actually about a year ago by another pulmonologist.
+[00:31:10] She had been, she came to my clinic with her husband, which is a minister from a non-denominational church and also with her daughter.
+[00:31:21] At the end of the encounter, I just offer a prayer and they gladly accepted.
+[00:31:27] And as soon as I was ready to leave the room, the husband said, doctor, I just want to pray for you.
+[00:31:34] It happens that I was the third pulmonologist trying to understand what was going on with Michelle and he wanted to make sure that there was some divine lead in the way of understanding what was going on and also providing in specific management for her loved 1.
+[00:31:56] So after a lot of tests and observation and a lot of interviewing.
+[00:32:03] We finally came up with a diagnosis and she came back to clinic usually once a month.
+[00:32:14] And during those visits, we would pray, we would talk about faith, about trials, about God's purpose, and so forth.
+[00:32:24] She established also care with rheumatology, she started on new biologicals, and with that she started having all these bouts of pneumonia that kept her in the hospital pretty much every month during the winter time and I also I always wanted to make time for her because she was open to spiritual things and spiritual topics and so forth, and she was seeking.
+[00:32:53] So, you know, just to make a long story short, she transitioned from oxygen to non-invasive positive pressure ventilation.
+[00:33:04] She has been more stable.
+[00:33:06] She has been doing well, but it has been a complete transformation of what her life used to be like.
+[00:33:13] And it has been emotionally tasking for her.
+[00:33:17] So 1 day I texted her and said, hey Michelle, you know there is a this Bible study going on on Tuesday night.
+[00:33:26] It's in Zoom but if you're not doing anything at home and you want to join just you know this is the link she joined and john was given that bible study and you know after that she joined the tuesday after and the 1 after and if I ever forget who is john john shen sorry dr shen dr john shen yes so and if I ever forget to send the link, okay, for the Zoom meeting, she reminds me immediately.
+[00:34:06] And we have been able to connect personally and remotely with patients and God, let me tell you, has no limit in the way he works.
+[00:34:20] If he can create and if he can heal through his word or by his word, he can certainly use his word remotely to heal and save our patients.
+[00:34:33] And actually we have, you know, a biblical account about that, right?
+[00:34:40] The centurion came to Jesus in despair, begging, right?
+[00:34:46] Lord, my servant is lying paralyzed at home, suffering terribly, and Jesus was willing to go.
+[00:34:54] But this man of faith said, no, just speak the word only.
+[00:35:01] And, you know, it's interesting, at the distance, he sent word for the centurion's servant, and that servant was healed.
+[00:35:13] And to me, these are kind of the principles for Tao Medicine, and Jesus can work as powerfully as we have our patients in front of us, as remotely using whatever we have available.
+[00:35:29] So just to finish, I just wanna share some of the few pictures about the wonderful people that have been working in the ICU.
+[00:35:40] Here at the bottom, you see the proning team.
+[00:35:43] They have been proning and supining people, you know, for hours, 3 months, and they are always so cheerful and ready to help patients.
+[00:35:53] So I have honestly been inspired by how people have responded to this pandemic.
+[00:36:01] So now I'm going to hand it back to my husband so he can tell you about how COVID-19 has affected us personally, our ministry, and how we have adapted.
+[00:36:15] Thank you Daphne.
+[00:36:16] That was very informative and very, I know you put a lot of work into it, so thank you for sharing with us.
+[00:36:25] You know, this time has been very, very sad for many of us.
+[00:36:29] I myself lost my grandmother at the beginning of the epidemic.
+[00:36:33] She was in the epicenter, 1 of the epicenters, which was New York City back in March, and we lost her to COVID.
+[00:36:44] Some of you probably lost loved ones as well.
+[00:36:48] And many of you might be maybe on the call, might be frontliners still duking this thing out every day, day in, day out.
+[00:36:56] You know, the grim prognoses, the absent family members at the deathbed, you know, depression.
+[00:37:03] And of course that element that has, you know, at least been a concern in all of our minds to a certain extent, which is this concept of fear, right?
+[00:37:15] Fear of everything, fear of everyone, right?
+[00:37:19] I can't believe that I was wiping down grocery bags when I walked.
+[00:37:24] I mean, doing stuff that in our lives we never thought we would do.
+[00:37:29] So I am so thankful that 1 Timothy 1.7 says, for God has not given us a spirit of fear, but of power and of love and of a sound mind.
+[00:37:40] God has an answer for all of these challenges.
+[00:37:44] And I love this verse.
+[00:37:45] I've always, I've fallen back on it many times throughout my life, and I still find it relevant and helpful today.
+[00:37:53] So being able to, you know, in addition to this, to scripture, being able to tap into Zoom for sermons, for Bible studies, during a time that the church has been shut down, has been life-sustaining for both of us.
+[00:38:09] And consider what it would be like to have these shutdowns and not have, you know, these resources available to us.
+[00:38:18] I mean, that would be very, very discouraging.
+[00:38:21] So is it ideal?
+[00:38:23] Are these platforms ideal?
+[00:38:24] Of course not.
+[00:38:25] Is it the worst possible case scenario?
+[00:38:28] No.
+[00:38:28] The worst possible case scenario is coming.
+[00:38:31] It's described in Daniel 12, verse 1.
+[00:38:34] It's not here yet, but it's coming.
+[00:38:39] So what have we done?
+[00:38:41] Notice you can see in this picture it's full of wonderful, wonderful outdoor scenery.
+[00:38:48] We have had to take time to, my wife, because she's in the COVID unit all the time, myself, I had to reorient my schedule as well.
+[00:38:59] The 1 thing that I realized as a lecturer at the university, I teach the didactic courses for oral and maxillofacial surgery and anesthesia to dental students.
+[00:39:12] And so I had to restructure all of my lectures and put them online and record them and administer all of my quizzes and exams through these platforms.
+[00:39:24] And, you know, I thought to myself, well, you know, is this how is this how can I make this not such an overwhelming because I'm kind of from that generation that doesn't like buttons?
+[00:39:36] I like human interaction.
+[00:39:37] My wife will tell you, very outgoing.
+[00:39:39] I like to connect with people.
+[00:39:42] So, but these are some of the things that we, that I experienced, maybe my wife not so much because she still had to go to the hospital.
+[00:39:49] But, you know, I found myself more at home, more out in nature, longer devotionals every morning.
+[00:39:56] You know, humans in general, we're creatures of habit.
+[00:39:59] We don't like change, And this is nothing but change since March.
+[00:40:05] So, except, you know, change in this context, I was figuring out wasn't so bad.
+[00:40:11] I found myself saving money because I attended, you know, conferences online and virtual setting.
+[00:40:18] So that was cheaper.
+[00:40:19] I was saving food, saving money because I wasn't going out to eat or paying, you know, for food at the hospital.
+[00:40:26] And my stress levels were significantly dropping because I was doing less in-person care.
+[00:40:33] And again, when you do surgery, obviously there's this always this element of anxiety, a little bit of nervousness, a little bit of fear, especially in dentistry.
+[00:40:44] This was like a renaissance for me, quite frankly.
+[00:40:46] I was thinking to myself, and I know some of you guys were thinking the same thing.
+[00:40:49] You were saying, maybe I've been doing this all wrong.
+[00:40:53] Or, you know, do we have to go back to the way things were?
+[00:40:57] Because I find myself, you know, living a little more balanced.
+[00:41:01] So I found that to be such an incredible blessing and thanking the Lord for it, you know?
+[00:41:07] So COVID gave us lemons and we made COVID lemonade, praise God, right?
+[00:41:13] So here's some of the wonderful dishes that I cooked.
+[00:41:16] I got in touch with my roots.
+[00:41:18] So I'm Dominican from Dominican Republic, my parents are.
+[00:41:21] And so I found a Dominican chef on YouTube and started trying out some of their, some of his recipe, her recipes actually.
+[00:41:31] And I did some Asian cooking as well.
+[00:41:33] We started a garden, we started sprouting seeds which are the new toilet paper apparently.
+[00:41:40] And you know I have 3 children in the backyard, not actual children, but 3 avocado trees that have started to yield.
+[00:41:47] And so this is, you know, I'm telling you, I mean, I'm trying to make, you know, a lemonade out of lemons and it's not so bad.
+[00:41:56] It's actually been pretty wonderful.
+[00:41:58] So how has Zoom, how has COVID-19 affected our ministry?
+[00:42:03] My wife and I, we understand that we live, we're in a unique situation where we're here at Loma Linda, a Christian campus, an Adventist campus.
+[00:42:12] We have young people who love the Lord, who seek the Lord, who wanna walk with the Lord.
+[00:42:18] So we want to make sure, you know, because these are marathon professions, right?
+[00:42:23] You go through 4 years, you come with all the verve and all the determination to be a missionary, to reach people for the Lord, and then y'all know what happens as you're coursing through life gets to you, requirements get to you, the rotations, the hours, the study, and all of a sudden we have had so many young people fall away from the faith.
+[00:42:46] And so our ministry, once we purchased finally a home close to the university, was to create environments for these young people to come together, to study God's word, to encourage each other, to pray for each other.
+[00:43:00] And that has been our ministry.
+[00:43:04] And I just wanted to share some of those with you.
+[00:43:07] But, you know, COVID has affected them, of course, but you'll find that Zoom and some of these video conferencing platforms have been able to stabilize them to some extent as we go through this.
+[00:43:20] So this is our medical student Bible study, which has been going on for over, well over 2 years.
+[00:43:27] And so this was, they would meet every Thursday night in our home, Thursday night, Sunday night.
+[00:43:33] We have so many going on, sometimes I get confused.
+[00:43:36] Sunday night they would come together and again we would provide food for them, they would eat, then they would have a study together.
+[00:43:42] They're still going strong even during this time.
+[00:43:46] And then there's the dental student Bible study that come, they come on Thursday evenings.
+[00:43:51] This is a little, a little bit newer, but they've been faithfully getting together on Thursday evenings.
+[00:43:58] And then we have our medical resident Bible study.
+[00:44:01] And again, some of these are internal medicine, surgical residents, pediatrics, I mean the whole gamut.
+[00:44:10] This is our newest study that we started, I don't know, a little over 7 months ago maybe prior to, these are all pre-COVID pictures, but you'll see that obviously we've had to adapt.
+[00:44:24] So the medical students still get together on Sunday evenings.
+[00:44:29] They all follow protocols, they wear their masks, they social distance, except for in this picture because you gotta get into a picture, right?
+[00:44:36] But there are a bunch of young, healthy medical students that love the Lord, still going strong in this COVID time.
+[00:44:44] This is a thinned out dental student Bible study that meets still on Thursday nights.
+[00:44:49] We kind of do a hybrid, some in person, some on Zoom.
+[00:44:54] So we're still going strong.
+[00:44:57] And then of course, medical residents, being the responsible and most mature, they faithfully meet on Zoom on Friday evenings.
+[00:45:06] So you can see that, you know, and it's amazing because even though it's not ideal, we still are blessed by the encouraging words that residents shared.
+[00:45:15] I'm going to pray for you.
+[00:45:17] I'm going to reach out to you midweek.
+[00:45:20] And we go through a Bible study, and we uplift each other.
+[00:45:23] And so that has been an incredible blessing, even during this time.
+[00:45:29] Interestingly enough, I have actually been able to reach out to friends of mine that I don't—we don't live anywhere close.
+[00:45:37] My friends, most of them live in Michigan.
+[00:45:40] But I have, like, swallowed hard during this time, and I said, maybe, Lord, this is the time to reach out.
+[00:45:46] These are guys that I grew up with from kindergarten, you know, and of course some have fallen away from the faith, other struggles, other 1 foot in, 1 foot out, you know.
+[00:45:56] And I said, Lord, is this the time?
+[00:45:57] Is this the time?
+[00:45:58] And so I threw it out there 1 day.
+[00:45:59] I said, Hey, guys, you guys want to get together on Zoom on a weekly basis to study the Bible.
+[00:46:05] And they bit.
+[00:46:06] And we've been meeting since, I think it's been since February, since March, actually, to study the Bible together.
+[00:46:16] And they so look forward to coming together and studying and reading.
+[00:46:20] We've actually gotten through Norman McNulty's book, The Commentary on the Book of Daniel.
+[00:46:26] We went, you know, week by week, we went chapter by chapter, verse by verse, And man, I mean, we decided to take a break now during Doug Batchelor's Revelation Now series, so that we can tune into that.
+[00:46:41] But it was very obvious that they didn't want to stop meeting on a weekly basis, because they were drawing so much from our time together every Sabbath afternoon.
+[00:46:52] So, you know, in addition to this, I feel like, man, when I started fleshing all these things out, the Lord is really using this technology so that we can continue ministering to people.
+[00:47:04] I also have a Bible study with 5 coworkers from 4 different faith backgrounds in the School of Dentistry.
+[00:47:12] And it's been going on for about a year and 10 months.
+[00:47:15] And what was a lunch and learn weekday study is now a Sunday morning Zoom study due to COVID.
+[00:47:23] And they find it so convenient.
+[00:47:26] You know, when we met during the weekdays, it was always a challenge.
+[00:47:29] I can't meet there.
+[00:47:30] I can't do it at lunch.
+[00:47:31] I can't do it at breakfast.
+[00:47:32] And so now everyone's in the comfort of their homes.
+[00:47:35] Some of them are in PJs.
+[00:47:37] Some of them invite their family members and say, hey, listen in, come in, let's have this Bible study.
+[00:47:42] And so it's, you know, it has been the best way, the best way that we know how to adapt right now.
+[00:47:48] Is it the best way though?
+[00:47:50] We know probably not.
+[00:47:51] But man, we have had the best time trying, figuring out this tech and how to use it for God's honor and glory.
+[00:48:00] And so we finally conclude, Daph.
+[00:48:04] I know it feels like we've been talking forever.
+[00:48:07] So how important has media become to you since March?
+[00:48:11] Again, not ideal, not ideal at all.
+[00:48:15] We were created to commune with God, to fellowship with each other.
+[00:48:19] And all of this would keep our minds healthy and stable.
+[00:48:24] And this we can still do, thank God, praise God, we still have those freedoms in this country for now.
+[00:48:30] Our sanity in part depends on human contact.
+[00:48:34] God put that in our hearts to fellowship together and to maintain connected with family and friends and even our church.
+[00:48:42] Our fellowship has mostly depended on media during this whole thing.
+[00:48:46] So while it's available, and while we are able to, why not implement these tools, the tech that God has provided to do the Lord's work?
+[00:48:58] If you're not doing it already, right?
+[00:49:00] I think of a friend of ours, her name is Alexa, she lives in the Philippines, she's an oral and maxillofacial surgery resident.
+[00:49:08] And as soon as this COVID pandemic broke out back in March, she started a ministry called Arise and Learn.
+[00:49:18] And it was a way to buoy her colleagues spirits and on this platform and to learn how to provide the best clinical and whole person care.
+[00:49:28] So she has speakers come on, it's been going on, It's a strong ministry, 7 months deep into this, and she still meets every week.
+[00:49:39] So I know that some of you might be doing this type of work already, but if you're not, If you are not, I want to challenge you to step up your ministry game.
+[00:49:51] Invite old friends.
+[00:49:52] Reach out to them.
+[00:49:54] Family members, friends, members from church that have fallen away.
+[00:49:59] This is an opportunity for you to connect with them.
+[00:50:02] Initially just for the sake of connecting or catching up, but you know that's the time to always praying and seeking for that moment to transition to spiritual things.
+[00:50:12] People are ripe for this right now.
+[00:50:16] I have never found in my lifetime an easier time to talk about God with those who surround me.
+[00:50:25] Videoconferencing provides a safe, convenient way to connect, to talk about life, the world, and what we anticipate will happen in the not so distant future.
+[00:50:36] There is no way, of course, to abound in all the intricacies of what is going on, what we've been through in the last 7 months, in just such a short time, but hopefully through this seminar, you were inspired to use what God has provided to be a blessing to your patience, to each other, and hopefully a little bit of self-growth along the way.
+[00:51:05] Are there any questions?
+[00:51:08] Or if you guys wanna share, we would love for everyone to share how this pandemic has impacted your practice.
+[00:51:18] What are you doing with what you are able to use and so forth?
+[00:51:23] Feel free to share.
+[00:51:24] Daphne, I had a question for you actually.
+[00:51:28] You know, because of COVID, I'm sure you see a lot of patients who have to suffer alone in the ICU and they can't have family members visit them.
+[00:51:37] Have you found that this offers a new ministry opportunity that may not have been there before because they're more vulnerable, isolated?
+[00:51:45] And have you run across situations where people are more open to talking simply because they were just desperate for some kind of compassionate contact?
+[00:51:54] I think they are if they are not heavily sedated, paralyzed and in the vent, which is probably 90% unfortunately of the patients that, you know, that's the inevitable way that COVID patients end up if they're in the ICU.
+[00:52:11] If patients are on high flow or still able to talk, I feel like, you know, sometimes I come into the room and I'm like, what do you need?
+[00:52:22] And 1 patient told me, I just need for people to come in.
+[00:52:26] No 1 wants to come in.
+[00:52:28] I just want to talk.
+[00:52:30] I just want people to see me as a human being and not as a, you know, a COVID patient.
+[00:52:38] And that really struck me, right, that we, yes, we have to protect ourselves, but at the same time it's a prime opportunity, I think.
+[00:52:48] People have no interaction with anything from the outside world.
+[00:52:53] We are it when they're in the hospital.
+[00:52:56] They can, you know, the very limited family interactions they have through Zoom or through phone are not enough.
+[00:53:05] Families can be there next to them.
+[00:53:07] So I think it's a prime time.
+[00:53:09] You're right.
+[00:53:10] I think people are so open to spiritual things and so forth.
+[00:53:16] And I, for those that unfortunately those that have to intubate, I know that it's going to be a long run and the 50% of them won't survive that.
+[00:53:30] So when I do my discussion prior, if there is time prior to the intubation, I just want to provide hope and comfort because that might be the last thing they hear.
+[00:53:44] Amen.
+[00:53:47] Yes.
+[00:53:49] On materials that you find helpful to share over Zoom, spiritual materials.
+[00:53:58] Yeah, So if you, you know, what I'm trying to do is a lot of links.
+[00:54:06] If I find, for example, something in, I don't know, amazing facts or something that you know that I can, you know, if the conversation goes through, you know, a transition to spiritual, you know, care is spiritual topics.
+[00:54:26] It's very easy.
+[00:54:27] I have, you know, some templates and I click and I share it.
+[00:54:32] And, you know, and we are working on probably providing more of videos for patients that are more specific in this time, but this is in the making.
+[00:54:47] But there are a lot of, you know, resources already that are very easy to copy and, you know, paste or, you know, or what I do, we, We mail all our orders to patients.
+[00:55:04] So once the encounter is done, we print out all the orders, we print out all the education material.
+[00:55:13] And on those materials, I just place something that is spiritual.
+[00:55:18] And it's very easy, but I don't do it with everyone with those that I have had a meaningful spiritual conversation during the encounter.
+[00:55:31] Thank you guys for this opportunity to share with you.
+[00:55:36] And if the Lord has not come next year, hopefully we can gather together.
+[00:55:42] We're gonna try and do it again here at Indian Wells in California.
+[00:55:47] And hopefully if it's not there, it'll be at the Wellspring, the Wellspring that springs eternal next to the throne of God.
+[00:55:56] Amen.
+[00:55:58] Yeah let's have a quick word of prayer as we close.
+[00:56:02] Father God we come to you again.
+[00:56:06] Our hearts are full, our hearts are thankful, Lord, that even amid the challenges, the storms of life, you take care of your children, you provide that manna.
+[00:56:15] And you have provided, Lord, for us resources—resources, Lord, that can extend to the uttermost parts of this world.
+[00:56:26] How else, Father, is the gospel going to go to the extent of every inch, every corner of this world.
+[00:56:34] How will that happen?
+[00:56:35] I know that you're using tech in that process as well.
+[00:56:39] It's not the only way, but you're using it now.
+[00:56:41] And we just thank you, Father, for everyone here on the call.
+[00:56:45] I just ask that you would dispatch a special cohort of angels around every single person on this call, in this conference, Father, that you would protect them during this time, not for the sake of protecting us and preserving us, but Lord, preserving us and protecting us so that we might be able to do Your will, do the work that You've asked us to do, and be active laborers in this great co-mission.
+[00:57:12] We pray, Lord, that You would come soon.
+[00:57:14] We pray that You would prepare our hearts and that you would motivate and mobilize your people.
+[00:57:18] These things we ask in Jesus' name, Amen.
+[00:57:30] A website dedicated to spreading God's Word through free sermon audio and much more.
+[00:57:36] If you would like to know more about AudioVerse or if you would like to listen to more sermons, please visit www.audioverse.org

@@ -1,0 +1,851 @@
+[00:00:00] Hi, my name is Steve Allred, and if you're wondering what seminar this is, this is Witnessing in the Workplace, Letting Your Light Shine While Avoiding the Legal and Human Resource Issues that Could be Pitfalls.
+[00:00:14] Let me just talk a little bit about myself really quick here.
+[00:00:16] My name is Steve Allred.
+[00:00:17] As I said, I am a pastor in Northern California at the Yuba City Church.
+[00:00:22] And I'm also an attorney.
+[00:00:24] I work with the Church State Council, which is the religious liberty arm of the Pacific Union Conference.
+[00:00:31] We have a Sacramento office as well as 1 down in Westlake Village.
+[00:00:38] And I'm licensed in a few different jurisdictions.
+[00:00:41] And something I just wanna tell you about really quick here since this is at ASI, I really admire ASI, is a free legal aid outreach that we do at our church twice a year.
+[00:00:52] And it's just a great way to, this is 1 of our posters from our most recent 1, to reach out to the community and basically do something, a service for them that helps them.
+[00:01:05] So we get attorneys together.
+[00:01:06] You could do it at your church.
+[00:01:07] I'd love to see ASI combine this with their medical clinics because it's just something that people can receive services, get advanced directives and powers of attorney for finance, that kind of thing done.
+[00:01:18] I'll tell you a little bit about our seminar today.
+[00:01:20] First of all, I'm just going to go through a couple of things on our commission as Christians, something that we know about probably.
+[00:01:26] We're going to ask the question, should Christians assert their legal rights and defend the rights of others?
+[00:01:31] Then we'll look at an overview of federal and state law regarding religion in the workplace, and we'll talk about religious discrimination of others.
+[00:01:39] Then we'll look at an overview of federal and state law regarding religion in the workplace.
+[00:01:48] And I'll explain these terms here in a little bit.
+[00:01:52] We'll talk about protecting expression of religion in the workplace, talking about your faith, while also as an employer and an employee, avoiding being accused of harassment in the workplace.
+[00:02:06] Enforcement and remedies after that and then we'll take a little time for question and answer at the end.
+[00:02:12] So if you have any questions, you just can't wait, you're free to raise your hand and we can try to answer the question then, but I prefer if you can, if you can wait until the end, then we can just get through this and we'll have time for questions at the end.
+[00:02:27] So a little disclaimer here before we get going.
+[00:02:30] The entirety of the presentation that we're gonna be having right now is for informational purposes only and not for the purpose of providing legal advice.
+[00:02:39] You should contact your attorney to obtain advice with respect to your particular situation or issue or problem.
+[00:02:47] So let's talk about the commission that we have as Christians.
+[00:02:51] In the book of Acts, Jesus told the disciples, when the Holy Spirit comes to you, you will receive power.
+[00:02:58] We need that power, don't we?
+[00:03:00] We don't have power without Jesus, without the Holy Spirit.
+[00:03:03] And he says, then you will be my witnesses in every part of the world.
+[00:03:08] That's what we want, isn't it?
+[00:03:09] Including in the workplace.
+[00:03:10] That's, we want to be witnesses there.
+[00:03:12] And of course, Jesus himself, in the final chapter of Matthew 28, gave us what is known as the Great Commission, go and make disciples, right?
+[00:03:19] And basically, that is our commission as well, to be witnesses.
+[00:03:23] Ellen White, in the book Christ's Object Lessons, a book I just finished listening to on audible.com, great book, 1 of my favorites right now, character is power, she said, The silent witness of a true and selfish godly life carries an almost irresistible influence.
+[00:03:37] So witnessing doesn't always have to be loud.
+[00:03:39] Doesn't always have to be with words.
+[00:03:41] It could just be how we act and live.
+[00:03:43] And I like that.
+[00:03:45] You'll see why I mention this in the context of some of the cases we'll be looking at here of people who were trying to witness in the workplace and it kind of came off wrong.
+[00:03:57] Got some questions for you.
+[00:03:58] Should Christian employers and employees, these are rhetorical questions I hope, be law-abiding citizens and people of integrity.
+[00:04:05] What do you think?
+[00:04:07] I think so, much is possible, right?
+[00:04:08] Now there is the caveat that in Acts 529, the well-known verse, Peter and the other apostles said, we ought to obey God rather than people.
+[00:04:16] So when it comes to a conflict of the laws of the land and principles that God's word tells us to abide by or specifics, then of course we choose God's law over man's law.
+[00:04:27] But Peter also reminds us in 2 Peter 2, 11 through 17, that if we suffer for doing what's wrong, it doesn't glorify God.
+[00:04:36] There's no glory or anything in that.
+[00:04:39] So we should be, as much as possible, law-abiding.
+[00:04:42] Should we be industrious, hardworking?
+[00:04:45] You ever maybe heard somebody complaining about getting bad treatment on the job, but you know they're kind of lazy?
+[00:04:52] That doesn't glorify God either, right?
+[00:04:54] And so of course there are those verses.
+[00:04:56] Don't be slothful in business, Romans 12, 11.
+[00:04:59] What's over your hand, find it to do, do it with your might.
+[00:05:02] Ellen White again, Christ Object Lessons, told you it was a good book.
+[00:05:05] It is the duty of every Christian to acquire habits of order, thoroughness, and dispatch.
+[00:05:11] I want that.
+[00:05:13] There is no excuse for slow bungling work of any character.
+[00:05:17] There you go.
+[00:05:18] Should we be respectful of the rights and freedoms of others?
+[00:05:22] This is a good question, isn't it?
+[00:05:23] And it especially applies in a society as diverse and pluralistic as ours is becoming.
+[00:05:32] How respectful should we be of the rights and the freedoms of even people that we disagree with?
+[00:05:36] Well, Luke 6, 31, a verse I want to share with you in a few minutes in its entirety, it's the golden rule.
+[00:05:41] What is the golden rule?
+[00:05:45] So, think about how you would want to be treated if you were in a situation where you were being, you know, with someone who disagreed with you.
+[00:05:52] All right.
+[00:05:54] What about asserting and defending our legal rights?
+[00:05:56] Now, I remember I had someone ask me 1 time what I did as far as the legal aspect of my work.
+[00:06:03] And I said, well, a lot of what I do is we actually help people who are being discriminated against in the workplace.
+[00:06:10] And let's say it's an issue with Sabbath, and they can't get the Sabbath off or something like that.
+[00:06:16] We'll help them to try to negotiate with the employer, and if necessary, and if they want to, and we feel like the Holy Spirit is leading that way, we will actually even go to court for them, et cetera.
+[00:06:26] And the person said, well, isn't that a bad witness?
+[00:06:30] And I think we're thinking of this verse here.
+[00:06:32] Avenge not yourselves, vengeance is mine, God says I will repay.
+[00:06:36] So it's not my job to take vengeance.
+[00:06:39] And I would say absolutely, amen, I agree.
+[00:06:42] We should never have a vengeful attitude, Would you agree?
+[00:06:46] When it comes to anything, honestly, that's God's job.
+[00:06:50] And I think love for God and our neighbor must motivate all that we do.
+[00:06:53] Sometimes love for God and our neighbor, actually, as we'll see in a minute here, motivates us, I believe, to even maybe taking some legal action.
+[00:07:00] I'm not saying that that's always what you do, but perhaps.
+[00:07:04] You know, instead of passivity, where you don't do anything when your rights are threatened, or aggression, that's where you take vengeance for yourself.
+[00:07:11] I think Jesus gave us this third way to respond to evil.
+[00:07:15] You can read it in Matthew 5, 39 through 42.
+[00:07:17] He talks about loving our enemies and turning to their cheek.
+[00:07:20] And what that looks like, turning to their cheek doesn't necessarily mean passivity.
+[00:07:24] And you can look at some scholarly work out there on what that meant in their culture.
+[00:07:29] It actually means maybe looking the person in the eye and trying to help them realize that you have a shared humanity.
+[00:07:38] And attitude, I think, is really the key with asking the question, should we assert and defend our legal rights as Christians?
+[00:07:46] You know, some verses to look at if you're kind of interested in this, Acts 16, 37, Acts 22, 25-29, and also Acts the 26th chapter, those are stories where Paul actually asserted and defended his legal rights.
+[00:08:01] It's interesting.
+[00:08:02] You remember that perhaps in the Philippi jail, the Philippian jail, he is beaten and all this stuff, and then they take him out, and they say, the magistrates have said to get out of town, just leave, we don't wanna deal with this anymore.
+[00:08:17] He said, no, no, no, we're Roman citizens, have them come escort us out of town, right?
+[00:08:20] So there was something there where he asserted his right as a Roman citizen that said, no, actually it's not right for them to do what they're doing.
+[00:08:27] And he did it, of course, in a loving way, I'm sure, respectful, but yet he did it.
+[00:08:31] And also, of course, in Acts chapter 16, I believe it, no, no, no, 22 actually is where this story is, where he actually asked the Roman centurion who was about to flog him, is it right for you to put a Roman in bonds?
+[00:08:47] And it says the centurion was afraid.
+[00:08:49] Oh no, this guy's a Roman citizen.
+[00:08:51] So Paul did assert his legal rights, and there are other stories as well.
+[00:08:55] And so it's not necessarily the wrong thing to do.
+[00:08:57] I think it depends on the situation and the leading of the Holy Spirit.
+[00:09:00] I have a friend who worked as a pilot for a large airline, and he actually had an opportunity to sue this airline for probably millions of dollars because of what they did to him, discriminatory in regard to his, well not millions, but it would have been a good settlement, let's put it that way.
+[00:09:17] Probably he would have been set for the rest of his life.
+[00:09:19] And he decided not to do it, even though he would have probably been able to win, because he just felt like it wasn't the right thing to do at that time.
+[00:09:28] It wasn't the right witness.
+[00:09:29] So he went to work for another airline, and still flying, And so there's always that question, God, what do you want me to do?
+[00:09:37] But we are told, I like this, look at this, Psalms 82, 3 and 4, defend the poor and fatherless, do justice to the afflicted in need.
+[00:09:44] God does call us, would you agree to stand up for those who are voiceless and oppressed.
+[00:09:49] And I think as Christians, we ought to take that seriously, and especially those who can't afford, you know, maybe a lawyer or something like that.
+[00:09:58] That's why I really appreciate what, I get volunteer attorneys together and they volunteer to help people.
+[00:10:03] It makes me very happy to see that.
+[00:10:05] Okay, let's see.
+[00:10:07] Ellen White chimes in on this.
+[00:10:08] Testimony to the Church, Volume 5, page 714.
+[00:10:11] We are not doing the will of God if we sit in quietude, doing nothing to preserve liberty of conscience, you know.
+[00:10:16] Hold your hands and pray, and that's all we're supposed to do, right?
+[00:10:19] Let there be more earnest prayer, we should pray, and then let us work in harmony with our prayer.
+[00:10:24] She has other quotes as well that talk about this.
+[00:10:26] In fact, in the book The Great Controversy that we're studying through in a prayer meeting at our church, she actually says, there will be at the end of time people in high influential positions in government who will basically keep freedom there for the rest of us.
+[00:10:44] So God does use law.
+[00:10:45] He does use legal protections to help his work go forward.
+[00:10:50] Should we defend freedom of conscience for those with whom we disagree?
+[00:10:53] What do you think?
+[00:10:55] This is a really touchy question nowadays because I actually just helped out a Muslim prisoner recently with a religious liberty issue.
+[00:11:02] The church state council, we were working on a case for this guy, and some people were very offended that I would help a Muslim person out.
+[00:11:10] I don't know what you think about that, but I thought, no, if I were in, if the positions were reversed, I would want his help, so why would I not help him?
+[00:11:20] And I think the verse here in Luke 631 says it all.
+[00:11:23] Treat others the same way you would want them to treat you.
+[00:11:27] You agree with that?
+[00:11:28] So whether you agree or not, let's just kind of go through some of the federal and state statutes here.
+[00:11:32] I'm going to give you just an overview today.
+[00:11:34] Of course, we can't deal with the law particularly from every state, but I'm going to kind of give you a little overview of at least federal law.
+[00:11:41] And so the main law that deals with workplace issues when it comes to religion and discrimination is what's called Title VII of the Civil Rights Act of 1964.
+[00:11:55] Now, and by the way, it's been amended over the years and they've added protections for religion through the decades since 1964, So we're not going to get into all that history.
+[00:12:05] Many states have laws that are modeled after Title VII.
+[00:12:09] A few of those states have laws that are a little bit more protected.
+[00:12:12] For example, California's law, which is the Fair Employment and Housing Act, otherwise known as FEHA, is more protective than Title VII.
+[00:12:21] It's actually a really good law when it comes to defending religious freedom for people in the workplace.
+[00:12:28] And just a little quote here from Teresa Benear and John DePippa, the point of anti-discrimination laws, in case you're wondering, okay, why do we have these?
+[00:12:39] Maybe you've never experienced discrimination in the workplace.
+[00:12:42] It's to open up employment opportunities for individuals in spite of differences.
+[00:12:46] The law, basically, the government's role, they're saying here is basically to try to make it so that everyone can participate in the marketplace to some extent.
+[00:12:54] Obviously, you can't completely always, but at least we can kinda maybe level that ground.
+[00:12:58] Allowing coworkers to stifle the religious beliefs of others, often resulting in the termination or constructive discharge of the religious employee is antithetical to those principles and results in a burden being placed on religious employees because of their religion.
+[00:13:13] So that's why we have those type of laws.
+[00:13:15] Title VII, we're going to refer to that law up there as just Title VII.
+[00:13:19] That's the main law that we're gonna be talking about today but like I said, some of the state laws that you'll see are modeled often very closely after Title VII.
+[00:13:28] So let's talk about Title VII.
+[00:13:30] What is it?
+[00:13:30] Okay, it's a law, we know that.
+[00:13:31] It's a federal law, that means it applies to all of the 50 states.
+[00:13:37] It applies to businesses with, who employ 15 or more employees.
+[00:13:42] Now there's a little nuance there, it has to be for 20 months of the year or whatever or more.
+[00:13:48] But if you have a business with 15 or more employees, then this would apply to you.
+[00:13:53] Now you might say, well, I don't.
+[00:13:54] So you're gonna just, you know, that's it.
+[00:13:56] Well, but I would caution you to be careful because your state likely has an anti-discrimination law for the workplace as well.
+[00:14:03] And some of those state laws actually have a lower threshold for businesses.
+[00:14:08] For example, in California with FIHA, the law I was just telling you about, it applies to businesses with 5 employees or less.
+[00:14:15] And in California, the anti-discrimination laws apply to employees with, or businesses with 5 employees or less, but harassment occurring in any business, even with 1 employee, the law protects that employee.
+[00:14:30] Does that make sense?
+[00:14:31] So Title VII is the federal law, 15 or more employees.
+[00:14:36] I think Washington State, if you're from Washington, has a law, it's called the Washington Law Against Discrimination, if I can get my mouse to work here.
+[00:14:47] It, I believe, applies to businesses with 8 employees, yeah, 8 employees or more.
+[00:14:54] So, okay, your state's and assume, yeah, may apply to business with your employees.
+[00:15:00] Now, here's the thing, Religious organizations are permitted to give employment preference to members of their own religion.
+[00:15:06] In other words, religious organizations in every state that I've been able to find, at least, and under federal law are exempt from Title VII's religious discrimination provisions.
+[00:15:20] That does not mean that religious organizations can discriminate on other bases though.
+[00:15:25] Basically what the law says is if a religious organization has a religious reason for discriminating, then it's okay.
+[00:15:31] Does that make sense?
+[00:15:32] So if you're an Adventist self-supporting ministry and we'll get into the, you know, talking about how do you determine if something is a religious organization or not in a minute, and you want to hire Seventh-day Adventist people, well, you should be permitted to do that.
+[00:15:52] This also, some people have asked, well, what about with the new gay marriage law and how's that going to apply?
+[00:15:58] You might be asking questions about this later.
+[00:15:59] We can talk about that.
+[00:16:01] But it's my understanding in at least California right now and Washington State as well, again if you're a religious organization and you have a religious reason for discriminating, okay, then you're allowed to do that, but you can't do it if you're just like, well I don't like, you know, to hire disabled people or, you know, something like that, Or I don't like this person because of the skin color or their gender.
+[00:16:24] Those things don't fly.
+[00:16:26] So what about religious organizations?
+[00:16:28] What is a religious organization in the eyes of Title VII and under most state laws.
+[00:16:33] And there are some wrinkles when it comes to state anti-discrimination laws.
+[00:16:37] You've got to look at each state individually and it might be different.
+[00:16:40] But under Title VII, generally speaking, and this is from, by the way, the EEOC, which is the Equal Employment Opportunity Commission.
+[00:16:47] That's the federal agency that's charged with making this law work and also fielding complaints that come under this law.
+[00:16:59] They say this, The exception, in other words, who is a religious organization?
+[00:17:03] The exception to Title VII's religious discrimination applies only to those institutions whose purpose and character are primarily religious.
+[00:17:12] Some factors include, so if you're wondering, is my organization, is a self-supporting entity primarily religious?
+[00:17:19] Here's the thing, some factors.
+[00:17:21] Whether its articles and incorporations state a religious purpose, whether its day-to-day operations are religious, in other words, are the services that the entity performs, the product it produces, the educational curriculum it provides directed towards propagation of religion.
+[00:17:37] Whether it is non-profit or for-profit, whether it is affiliated with or supported by a church or other religious organization.
+[00:17:45] Those are some of the factors that courts will use to look at and say, is this a religious organization or not?
+[00:17:49] Does that make sense?
+[00:17:51] And so the answer, is my organization a religious organization, is not always cut and dry.
+[00:17:58] What does Title VII actually say?
+[00:18:01] This is it right here.
+[00:18:02] This is the part of it I should say that applies to religion and religious discrimination.
+[00:18:07] It shall be an unlawful employment practice for an employer, number 1, and this is what these 2 prescriptions here are often referred to as the disparate treatment provision and the disparate impact provision.
+[00:18:23] Number 1, the disparate treatment.
+[00:18:25] Number 2, the disparate impact.
+[00:18:28] Number 1, it's unlawful for an employer to fail or refuse to hire or to discharge, that means to fire, terminate an individual, okay, or otherwise to discriminate against them with respect to his compensation, terms, conditions, or privileges of employment.
+[00:18:46] So in other words, does that make sense to everybody?
+[00:18:49] You can't not hire somebody.
+[00:18:52] You can't fire somebody.
+[00:18:54] You can't discriminate against them and say, I'm going to pay you less because of these factors that we're going to talk about now.
+[00:19:01] Based upon their race, their color, and there it is, religion right there.
+[00:19:06] This is good, right?
+[00:19:07] Their sex, that means their gender, or their national origin, okay?
+[00:19:11] So these factors, or these Different classes, protected classes, race, color, religion, sex, national origin, are things you cannot discriminate against.
+[00:19:24] So if you're not a religious organization, you can't even discriminate on the basis of religion.
+[00:19:30] Number 2, you cannot impact them differently than other people.
+[00:19:34] You can't just actually discriminate against them, but there can't be an impact of your actions that treat them differently either.
+[00:19:43] Number 2, to limit, segregate, or classify their employees or applicants in any way which would deprive or tend to deprive any individual of employment opportunities, et cetera, et cetera, again, based on the religion and these other factors as well.
+[00:19:58] Okay.
+[00:20:00] So the term religion includes all aspects of religious observance.
+[00:20:03] So you might be asking, well, what is someone's religion?
+[00:20:05] Let's say you're an employer.
+[00:20:07] How many of you are employers?
+[00:20:08] Do you have employees?
+[00:20:10] Don't you have to like have a business to be part of ASI or something?
+[00:20:13] I'm not a member, so I'm, so you have employees, I'm assuming.
+[00:20:17] Most of you do, right?
+[00:20:19] Okay.
+[00:20:19] So you might be wondering, well, what if my employee comes to me and says, it's my religious conviction that I should fly in a hot air balloon tomorrow and I need the day off work to go flying in a hot air balloon.
+[00:20:31] And you might be like, what religion is that?
+[00:20:34] And they could give you some crazy religion that they just made up on the spot, right?
+[00:20:38] Is that something you have to, would it be discriminatory to say, no, you can't do that tomorrow, sorry, I'm not gonna accommodate that.
+[00:20:45] What is religion?
+[00:20:46] It includes all aspects of religious observance and practice, so it's everything involved in that person's religion as well as their belief.
+[00:20:53] Now, this is where the accommodation portion that we're gonna talk about comes into play.
+[00:20:59] Unless an employer demonstrates that they are unable to reasonably accommodate to an employee's or prospective employee's religious observance without undue hardship to their business.
+[00:21:11] We're going to define that in just a minute here as well.
+[00:21:16] Okay, so Title VII prohibits employers from discriminating against any individual based upon their bona fide religious belief.
+[00:21:24] That means it's got to be sincerely held, something that they really actually believe.
+[00:21:29] That's rarely contested.
+[00:21:32] There's never really an issue in court about whether someone's religious belief is sincerely held.
+[00:21:36] I mean, there are sometimes, because they'll say, well, they didn't do it this time, but they weren't keeping their Sabbath holy now, but then they were doing it over here, they were doing it differently.
+[00:21:46] But generally speaking, that's not where the catch is usually at.
+[00:21:51] Okay.
+[00:21:52] It must be based on religion and sincerely held.
+[00:21:54] Here's a funny case.
+[00:21:56] Well, not funny.
+[00:21:56] The next one's actually funny.
+[00:21:58] This 1 here is, atheists are protected under Title VII since courts have found that they should have the freedom to believe or not believe.
+[00:22:04] It makes sense, right?
+[00:22:06] Your absence of religion is just as much a belief about religion as your having religion is, right?
+[00:22:11] That's from Young v.
+[00:22:12] Southwestern, a saving loan case, which we will look at in detail a little bit later if we have time.
+[00:22:18] This one's interesting.
+[00:22:19] The plaintiff's personal religious creed concerning cozy kitten cat food.
+[00:22:25] This is a real case.
+[00:22:26] Can you imagine this?
+[00:22:28] This plaintiff, and I don't recall if I've read this whole case or not, but they actually said, well, it's my belief, religious belief, that I have to eat cat food.
+[00:22:38] I guess they brought it to work, and the employer wasn't cool with that.
+[00:22:42] And so, when it was actually litigated, the court said, actually, it's not a religious belief that you have to eat cat food.
+[00:22:50] That's just outlandish, et cetera, et cetera.
+[00:22:53] By the way, veganism, I believe there's a case about that, is not considered a religion either.
+[00:22:57] Now, it's interesting.
+[00:22:58] You could say, well, I have a religious conviction that I don't eat pork or I don't eat meat or whatever, that's probably a little bit different here than this.
+[00:23:06] But this person's religion apparently was based very largely around eating cat food and the courts said, no that's just a mere personal preference, it's beyond the parameters of the concept of religion as protected by the Constitution.
+[00:23:20] Generally, courts don't get into deciding what's a religious belief and what's not.
+[00:23:24] Generally, if you say, hey, this is my religious belief, and if you're part of a church, for example, a denomination, that, you know, it's not an issue, because courts don't want to get into that.
+[00:23:34] They don't want to mess with the free exercise establishment clause stuff.
+[00:23:38] So when it comes to stuff like this that's kind of out there, I'm just kind of giving an idea of what is religion in the eyes of Title VII.
+[00:23:49] Does that make sense?
+[00:23:50] All right.
+[00:23:51] So let's just go through here.
+[00:23:53] Some courts recognize these basic causes of action for religious discrimination in the workplace.
+[00:23:57] We already talked about the disparate treatment clause of Title VII, right, and then the disparate impact.
+[00:24:02] That means discriminatory treatment, discriminatory impact of your actions against your employee or if you're an employee of your employer's actions against you.
+[00:24:11] And then this, failure to accommodate.
+[00:24:14] To accommodate just means to what?
+[00:24:19] Allow something.
+[00:24:20] Failing to allow that, either if you're an employee or an employer.
+[00:24:24] So, let's just say, you're like, dude, I was discriminated against, right?
+[00:24:28] How do you make the case for that?
+[00:24:29] Here you go, right here.
+[00:24:31] Plaintiff, that's the person who's gonna do the suing, you're bringing the lawsuit, okay, shows that he was a member of a protected class.
+[00:24:41] Remember I told you that under Title VII you have, what did you have?
+[00:24:45] Your gender, right?
+[00:24:47] Your color, right?
+[00:24:49] Your ethnicity and your religion.
+[00:24:52] You are 1 of those protected classes based on your religion.
+[00:24:56] You have to show that, hey, this is my religion.
+[00:24:58] I have a religious belief.
+[00:24:59] That's all you're doing.
+[00:25:00] That he experienced an adverse employment action.
+[00:25:02] That could be that you were demoted.
+[00:25:04] That could be that they were terminated.
+[00:25:06] They were not hired.
+[00:25:08] And someone else of a similar standing was, et cetera.
+[00:25:13] That they were qualified for the job, were performing well.
+[00:25:16] Hey, you didn't hire me.
+[00:25:17] I was more qualified than the person you did hire and I think it was because of my religion, and that they were replaced by someone outside of protected class, here we go, or treated differently than similarly situated employees.
+[00:25:30] And a lot of cases talk about this, but I got that from 1 particular law review article there by Jennifer Drobrak and Jill Wesley.
+[00:25:38] Okay, how about the case for failure to accommodate?
+[00:25:40] I'm just gonna go through these really quick.
+[00:25:42] You might be wondering right now, well dude, this is a lot of legalese.
+[00:25:46] Wait till we get to the cases.
+[00:25:47] You will have, I think you'll enjoy these cases.
+[00:25:51] A lot of interesting detail.
+[00:25:53] So how do you make the case for failure to accommodate?
+[00:25:55] An employee shows that she engages in a bona fide religious practice that conflicts with her job requirement.
+[00:26:00] Let's just take Sabbath.
+[00:26:03] You say, I keep the Sabbath and my job requires that I have to work on Sabbath.
+[00:26:09] The employer is aware of the employee's practice in the conflict.
+[00:26:13] You tell your employer, hey, I can't work Sabbath.
+[00:26:15] It conflicts with my religion.
+[00:26:17] And the employee suffers an adverse employment action for practicing her conflicting religious beliefs.
+[00:26:21] They fire you.
+[00:26:23] The burden then shifts to the employer who must show that it offered a reasonable accommodation.
+[00:26:28] So the employer then in court, or before that if you're going to litigate or if you're going to settle this out of court.
+[00:26:34] In court, they've got to show that they offered a reasonable accommodation.
+[00:26:37] They said to you, well, you can work on Sundays.
+[00:26:39] That would be a reasonable accommodation, right?
+[00:26:41] You don't have to work on Saturdays.
+[00:26:42] We'll let you work some other time.
+[00:26:44] Or that an accommodation would cause an undue hardship.
+[00:26:47] This is usually what happens here.
+[00:26:48] A lot of employers, once you get to the level that you're litigating something, they're gonna say, well, it would cause us undue hardship.
+[00:26:57] Now, here's the thing.
+[00:26:58] Under Title VII, Any accommodation that would cost the employer more than a de minimis cost is considered an undue hardship for the employer.
+[00:27:06] De minimis means very, very little, right?
+[00:27:09] And so if an employer could show that, you know, it would cost them an extra $5, or they'd have to hire somebody for an extra couple hours to do your job.
+[00:27:19] Hey, they're off the hook.
+[00:27:20] It's undue hardship.
+[00:27:21] So honestly, for employers to prove undue hardship, it's not that hard.
+[00:27:25] So if you're an employer and you're like, dude, I don't know, do I have to accommodate this person's weird religious belief?
+[00:27:30] Not that hard to really show that, honestly.
+[00:27:32] But we'll talk about best practices for employers in a minute and what I recommend you do to avoid having to deal with this kind of stuff at all so that you're not going to worry about litigation at all.
+[00:27:44] I want to take you through a few cases, is that okay?
+[00:27:46] Just to show you some of these actual court cases that deal with both religious discrimination and specifically I want to focus on failure to accommodate because that's oftentimes when it comes to a lot of religious stuff that I deal with, it's about a failure to accommodate someone's religious practice.
+[00:28:02] Along with that, there's usually a cause of action for discrimination as well.
+[00:28:06] But those are, you know, we just went through the different things that need to be proved for that.
+[00:28:12] So, this case, Transworld Airlines v.
+[00:28:16] Hardison, the TWA v.
+[00:28:18] Hardison case, is a seminal case when it comes to the issue of workplace accommodation, 1 of the first that the Supreme Court dealt with this.
+[00:28:26] And honestly, it was a very bad case for employees And a very good case for employers.
+[00:28:33] So, wherever you stand on that issue.
+[00:28:35] And by the way, as we go through this presentation, know that if you're an employee, you're gonna glean some stuff.
+[00:28:40] If you're an employer, you're gonna glean some things.
+[00:28:42] And at the end, I'm gonna wrap things up for both of you so that you can see in a bullet point manner, what is recommended for both employers and employees.
+[00:28:52] Larry Hardison was a member of the Worldwide Church of God and he kept the Sabbath on Saturday, just like Seventh-day Adventists do.
+[00:29:00] He previously worked as a clerk for a TWA store, and he requested an accommodation to keep Sabbath.
+[00:29:06] He was subject to a seniority system based on this airline union.
+[00:29:10] They had this seniority system, collective bargaining agreement thing, and after unsuccessful attempts to accommodate him, he was fired.
+[00:29:18] So the Supreme Court held that, number 1, the seniority system itself, as set out in collective bargaining agreements, represent a significant accommodation by the employer to the needs, both religious and secular, of all airline employees.
+[00:29:31] Basically, they say, hey, you know, since you guys have a union and you've had this collective bargain agreement agreed upon, the employer's already gone the extra mile just to even have this to begin with.
+[00:29:43] So, you know, this may not apply in your particular situation because most of you, if you have a small business, I'm sure you don't have a union you're having to deal with necessarily.
+[00:29:50] But just to kind of give you a little foundation here, secondly, the court held, and by the way, just a little tidbit of information that's interesting, is The justice that wrote this particular case, Justice Byron White, is actually a cousin of a Seventh-day Adventist pastor, who I worked with for a few years.
+[00:30:11] Interesting.
+[00:30:13] And this case was against the Sabbath keeper, not very friendly toward them.
+[00:30:16] The airline could not be faulted for having failed itself to work out a shift or job shift basically for this guy.
+[00:30:24] Basically, the court here was saying he should have worked something out himself, you know, it's not the employer's fault.
+[00:30:30] And thirdly, you know, basically the seniority system, it would have required that to accommodate this guy, the seniority system would have been violated.
+[00:30:43] He was lower in seniority than the people above him who would have had to change their schedules in order to accommodate him.
+[00:30:50] So basically the court was saying that you don't need to do that.
+[00:30:57] And the seniority system is not an unlawful employment practice, even if it has some discriminatory consequences, and the airline was not permitted to allow him, not required to allow him to work a four-day week.
+[00:31:10] He said, hey, I don't want to work Saturdays.
+[00:31:12] Could you guys accommodate me?
+[00:31:13] No.
+[00:31:14] Can I work less time?
+[00:31:16] No.
+[00:31:16] And the court said that's fine, the employer can say that.
+[00:31:19] So that's kind of that case.
+[00:31:21] All right, this is an interesting case as well.
+[00:31:23] Also involving the Worldwide Church of God member.
+[00:31:25] His name is Joseph Cook.
+[00:31:26] This is out of California, Ninth Circuit case.
+[00:31:30] Employer accommodated his Sabbath observance by having other employees work his Friday night shift, but did not pay them overtime.
+[00:31:37] Okay, so you see what's happening here?
+[00:31:39] This guy works for this company.
+[00:31:41] He says, I can't work Friday nights through Saturday nights.
+[00:31:43] They say, okay, we'll find some other people to work for you.
+[00:31:45] They do.
+[00:31:46] But instead of paying those people overtime as they would have if under normal circumstances, they just said, would you work for this guy at night?
+[00:31:53] And apparently they agreed to do this for a while.
+[00:31:56] After a while, the other employee said, we're not willing to do this anymore without you paying us overtime.
+[00:32:01] And so the employer thought, we want to accommodate our man, Joseph Cook.
+[00:32:07] So they were very proactive and they offered Cook another position.
+[00:32:13] And the court ultimately found After the, this company was a very proactive company, did a very good job.
+[00:32:19] They looked around, they called other plants, hey, can you put them on over there on non-Sabbath hours?
+[00:32:24] Can you do this and that and the other?
+[00:32:25] They were very proactive.
+[00:32:26] And the court actually found the employer had basically bent over backwards to try to reasonably accommodate Cook.
+[00:32:31] Very nice company to do this.
+[00:32:33] And I think the outcome there was correct.
+[00:32:38] This is another case, African American deputy sheriff for the Jefferson County's Sheriff's Office down in Kentucky.
+[00:32:46] He was also a Baptist minister.
+[00:32:48] And Mr.
+[00:32:50] Urban requested transfer to a unit, part of the Sheriff's office, that operated 24-7, but he wanted an accommodation so that he could still function as a minister at his church on Sundays.
+[00:33:02] So, when he was denied accommodation at the new position, he sued for racial and religious discrimination.
+[00:33:07] Now let me just kind of tell you a little more detail about this case.
+[00:33:09] So, he had worked for, I believe it was like a bailiff in the courtroom, okay?
+[00:33:15] And that allowed him to work Monday through Friday, didn't require him to work on the weekends, and he was fine with that.
+[00:33:22] He requested transfer to another department, they gave him that transfer, and then ultimately he requested transfer to this unit that served warrants on people, and it had to be available 24-7 to go out and do that kind of thing, restraining orders and that kind of thing.
+[00:33:38] And they said to him, well, sure, you can have the job, but no, we can't accommodate your need to keep Sunday holy because we actually need you all the time.
+[00:33:47] So he sued them in that situation.
+[00:33:50] They said, but you can go back to your old job.
+[00:33:51] You can still be a bailiff in the courtroom.
+[00:33:53] So what do you think?
+[00:33:54] Let me hear a little feedback.
+[00:33:56] Do you think he should have won this case?
+[00:33:59] Why not?
+[00:34:05] So, I mean, under this situation, it seems like the employer was being pretty fair, right?
+[00:34:10] They're saying, you know what, hey, we got these jobs that actually do accommodate you, no difference in pay, everything's cool, but if you want this particular position within the same company, it just doesn't work for your religious beliefs.
+[00:34:21] So actually you're right, the court found for the sheriff's department, the county I think it was, and first of all they found that Mr.
+[00:34:31] Irvin had not established a prima facie case in that sense.
+[00:34:34] So basically he didn't even establish the fact that they discriminated against him.
+[00:34:37] You have to establish that first of all, right?
+[00:34:39] Like we just went through the elements of that earlier.
+[00:34:42] He didn't establish a failure to accommodate because they actually had said, hey, no, we still want you to work for us, just not right there, we can get you over here.
+[00:34:51] So, yeah, basically it allowed him to go back to his original position, accommodate his religious practices, And the court said, you know, the employer is not required to make special provision to accommodate the deputy in the new position.
+[00:35:07] They were already accommodating him elsewhere.
+[00:35:11] All right, another case where the courts found no failure to accommodate.
+[00:35:15] In other words, these are all cases that are for the employer.
+[00:35:19] So if I ask you what you think the outcomes would be, you can always go up here and cheat and just think, oh, it's for the employer.
+[00:35:26] This gentleman, John Harmon, was a Catholic who worked in General Electric's machine shop.
+[00:35:30] He was also a pacifist, didn't believe in war.
+[00:35:33] He sought accommodation based upon his religious convictions that would not permit him to continue to work in the General Electric machine shop because I guess they were making things that had to do with implements of war perhaps.
+[00:35:45] So GE tried to accommodate him.
+[00:35:47] They continued to pay him for 9 weeks when he was not working, and made an effort to relocate him to another part of their company.
+[00:35:56] The court held that the employer's attempts at accommodation were more than reasonable.
+[00:36:00] Under those circumstances, it seems like they did what they could, right?
+[00:36:06] Couple more here.
+[00:36:07] This is an interesting case.
+[00:36:09] It involved a Native American, Benjamin County v.
+[00:36:12] Hennepin.
+[00:36:14] And Irene Benjamin worked as a clerical assistant in a part of this county.
+[00:36:21] She alleged, among other things, that she was not allowed to smudge.
+[00:36:24] Anybody know what smudging is?
+[00:36:26] I didn't either until I read this case.
+[00:36:27] But apparently it's a religious ritual that They burn some incense or some sage and it purifies the area where they work.
+[00:36:35] And so some of the employees were complaining, hey listen, it's kind of smoky in here, this isn't good for our health, right?
+[00:36:42] And fire hazard, etc., etc.
+[00:36:45] So the employer said, hey listen, you can smudge after 4 p.m.
+[00:36:49] When everyone else has gone home.
+[00:36:51] You can even come into the supervisor's office, you can smudge in there if you want, okay?
+[00:36:55] You just can't do it at your desk during work hours.
+[00:36:58] And Ms.
+[00:37:00] Benjamin did not like that and she said they failed to accommodate her religious practice.
+[00:37:05] And of course, found for the employer, the court found that the employer had accommodated for purpose under Minnesota state law, which is similar to Title VII here in this particular case, the employee's request to smudge.
+[00:37:18] And again, they gave her these different options.
+[00:37:21] So this is, are you getting the picture of what an accommodation looks like?
+[00:37:24] That's what I'm trying to do, help you understand what an accommodation in practical, real life cases looks like.
+[00:37:30] It's usually the employer being reasonable.
+[00:37:35] So, 1 more case I think that goes into this.
+[00:37:38] This is Earl Rice, a Seventh-day Adventist.
+[00:37:41] He was a truck driver for the defendant.
+[00:37:42] This is out in Georgia where this happened.
+[00:37:45] This is a district court case from Georgia.
+[00:37:46] He requested to have Sabbaths off, okay?
+[00:37:50] And he notified his supervisor of his newly found convictions.
+[00:37:53] Now, here we are.
+[00:37:53] Now, we've gone from no failure to accommodate up here to now we're going to failure to accommodate.
+[00:37:59] So, guess who gets to win in this case, okay?
+[00:38:03] He notified his supervisor of his newly found convictions and he was assured that things would be taken care of.
+[00:38:09] So he goes out.
+[00:38:10] It's Friday afternoon, about 03:00, and he goes to pick up a load of freight at this 1 company.
+[00:38:16] He pulls in and the load of freight is not ready.
+[00:38:19] So he radios back to his control manager, hey, I think I could run over and pick up that other load of freight I need to get later tonight, or after this load.
+[00:38:28] I can do it now And then when I come back, the 3 o'clock load will be ready at that time.
+[00:38:34] The manager says, no, no, no, just wait.
+[00:38:36] Stay right there.
+[00:38:37] OK.
+[00:38:38] So he stays.
+[00:38:39] He radios again.
+[00:38:40] Hey, it's still not ready.
+[00:38:41] You want me to just run over real quick?
+[00:38:42] I can grab that, and then I'll come back and get this.
+[00:38:44] No problem.
+[00:38:45] No, stay where you're at.
+[00:38:46] OK.
+[00:38:47] So he stays there.
+[00:38:49] He picks up the load that's late at 03:00, and it's probably about 4 or 05:00 now at this point, I don't know what time of the year this was, I don't recall, but it's getting close to sundown.
+[00:38:59] And so he's heading back to the place where his load is supposed to be delivered and the employer calls up and says, you need to go pick up the load over there that you were supposed to get as well.
+[00:39:11] He said, sorry, I can't because it's going to be after sundown.
+[00:39:16] I would have done earlier but I just can't do it at this point.
+[00:39:18] I'm sorry, I won't be able to do it." The employer says, well, if you don't do it, I'm going to fire you.
+[00:39:23] So, Mr.
+[00:39:25] Rice, by the way, interesting story, he had not been a very, He had not really kept the Sabbath at some point during his career, but then he came to the conviction that he should.
+[00:39:35] And so the employer was kind of learning about this, but he'd given them very good notice.
+[00:39:39] And at this point, he was very convicted that he wanted to keep the Sabbath.
+[00:39:43] And so he decided to go back to the place to drop it off and not pick up the other load.
+[00:39:48] He got back to his workplace and he was terminated.
+[00:39:52] So the court in this case, when he sued for failure to accommodate, the employer moved for summary judgment.
+[00:39:59] That's where basically before it goes to trial, they say, hey, let's just let the judge decide based upon all the evidence that's been put in here now, and they can make a decision based on this without having to go to a jury.
+[00:40:11] And the court found for Mr.
+[00:40:12] Rice, here's what they held.
+[00:40:14] It said the employer made no effort to accommodate him, even though there were accommodations available that would have removed the conflict and caused the employer no undue hardship.
+[00:40:26] The employer could have done something about this.
+[00:40:28] They were just being a jerk, basically, and they didn't want to do anything.
+[00:40:32] A couple of other cases here on failure to accommodate.
+[00:40:34] This is where the court now found for the employee, okay?
+[00:40:37] I want to show you, I'm showing you what it looks like, what it doesn't look like to accommodate.
+[00:40:42] This 1 here is about a Jehovah's Witness.
+[00:40:44] His name was Lester Young, California Fair Employment Housing Commission versus Gemini Aluminum Corp.
+[00:40:50] This is in California, California State Court case.
+[00:40:53] Worked for the defendant for nearly 30 years and had attended a witness convention, something to do with his church, every year, almost all the time.
+[00:41:01] He missed a couple years.
+[00:41:03] Attaining the religious convention was part of his religious faith.
+[00:41:05] It was considered something that his church required or at least strongly encouraged.
+[00:41:12] This particular year, he again requested time off for a Friday and Saturday to attend this and they denied his request.
+[00:41:18] He said, hey listen, it's part of my faith.
+[00:41:20] And by the way, that's really important when we're talking about accommodation here, notifying the employer that it's actually part of one's faith, not just something, you know, that you want the weekend off so you can go play at the beach or something.
+[00:41:35] He went to the convention anyway, and when he returned to work, he was suspended for 10 days.
+[00:41:38] Now he said, listen, this isn't right because other people have missed a day of work, and you've only suspended them for like 3 days, let's say.
+[00:41:45] Why 10 days for me?
+[00:41:47] You guys are discriminating against me.
+[00:41:48] You're treating me different than the person who doesn't ask for religious reasons.
+[00:41:52] He notifies the supervisor he intended to file a complaint, and once he did that, they fired him.
+[00:41:58] These are not very smart employers.
+[00:42:00] Just think about how they're dealing with this, okay?
+[00:42:02] The court held that Jim and I had, that's the employer, failed to initiate reasonable accommodation efforts.
+[00:42:08] I'm gonna give you some tips as employers, I think that are helpful.
+[00:42:11] Having dealt with employees and seeing how employers have treated them and what leads that employee to want to complain and eventually sue the employer.
+[00:42:21] It seems like an employer could do some pretty simple things to really avoid that.
+[00:42:24] In this case, you can kind of see how.
+[00:42:26] They could have just said, hey, let's work with you, man.
+[00:42:28] They retaliated against him and they failed to prevent discrimination the court found.
+[00:42:32] A couple more cases here on where the employer failed to accommodate.
+[00:42:36] Kinney v.
+[00:42:36] Ambitory Center of Miami, Florida.
+[00:42:39] This lady, Margaret Kinney, was a Catholic nurse.
+[00:42:41] She brought an action against her employer, hospital, following her demotion for refusing to assist with abortions.
+[00:42:49] She said, I don't want to participate in abortions.
+[00:42:54] And the hospital said, well, we're going to have to cut your pay then and put you in a different department.
+[00:42:59] So they thought this was necessary for financial reasons, and no one's willing to swap duties with her.
+[00:43:09] And so it went to court, the appellate court, after it hit, I think, I forget who lost at the district level, but on appeal, Margaret Kinney won.
+[00:43:21] An employer, they said, must reasonably accommodate an employee's religious practice unless, again, there's that undue hardship thing, which, by the way, Again, very low bar, very low bar in most places.
+[00:43:32] California is a little bit higher.
+[00:43:35] OK, unless they show they can suffer an undue hardship.
+[00:43:39] The evidence, including the fact that 84% of nursing duties at the hospital did not involve gynecological procedures, demonstrated that additional efforts by the employer to accommodate Miss Kinney's religious belief would not have caused undue hardship." In other words, if 84% of what you're doing doesn't involve this, you could probably find something for this lady to do full-time.
+[00:43:58] It doesn't involve, you know, being involved with abortions.
+[00:44:02] And so they said she was entitled to reinstatement to her former position before she was demoted, unpaid wages, damages, et cetera.
+[00:44:10] Couple more cases, Kentucky Commission on Human Rights.
+[00:44:14] This is another Jehovah Witness, worked for Lesko as a secretary.
+[00:44:18] Now this is kind of interesting.
+[00:44:19] This might apply to some of your smaller, these smaller businesses here, you folks.
+[00:44:22] 1 of her duties is to answer the phone with, Merry Christmas, Lesko.
+[00:44:26] Now if you know anything about Jehovah Witnesses, they don't believe in Christmas, right?
+[00:44:30] Or a lot of holidays, or even birthdays I think, right?
+[00:44:33] And I respect Jehovah's Witnesses, I'm not saying that derogatorily, but they, they, she was not, didn't like this, right?
+[00:44:40] And she objected.
+[00:44:43] And then they fired her.
+[00:44:45] And it was, it's a long story, but you know, they eventually said, nope, you're out the door because you won't say Merry Christmas.
+[00:44:51] So, you might say, well, hey, that's the employer's right.
+[00:44:53] Well, maybe it was, but apparently this had to do with her very, you know, firmly held religious belief.
+[00:44:59] And so, She filed a complaint down there in Kentucky with the state commission that deals with the same things as the federal EEOC does.
+[00:45:07] And she, and they found that she had suffered religious discrimination.
+[00:45:10] And they ordered her, them to pay back pay, the wages she lost since she was fired, and damages basically, that means money for her emotional suffering, et cetera, compensatory damages.
+[00:45:23] She appealed, or I'm sorry, the company appealed and the appellate court, they agreed with the Kentucky Commission on Human Rights and they found that the employer could have accommodated her religious beliefs without undue hardship.
+[00:45:37] You know, I don't know exactly what their reasoning, if they're like, well, you could have had her answer the phone with something else or not answer the phone at all, but basically it wasn't going to cost you guys any money or make you lose business to not have her answer the phone with Merry Christmas.
+[00:45:53] Now, this is a really more recent case.
+[00:45:55] You might have heard about the Abercrombie case at the Supreme Court.
+[00:45:59] Anybody heard about that?
+[00:46:01] And it had to do with a Muslim gal, Samantha Eloff, I guess, I don't know how to say her name exactly, she wanted to wear a headscarf.
+[00:46:08] This was part of her religious conviction.
+[00:46:11] So she goes to an interview at Abercrombie and Fitch.
+[00:46:16] She sits down with the interviewer and they do the interview.
+[00:46:20] Apparently, she did well.
+[00:46:22] They notice though that she has this, you know, religious headdress on.
+[00:46:26] So, the lady who did the interview calls up her, emails her supervisor and says, hey, there's this gal who came in, you know, basically, it's not like they were going to hire her, but she wears this, you know, funny headdress.
+[00:46:40] The supervisor said, nope, can't do it.
+[00:46:42] She doesn't fit our look policy.
+[00:46:46] And now keep in mind that all along the employer, Samantha Ola Olaf, had not said to them, oh by the way, notice my headdress, this is because of my religion.
+[00:46:57] She didn't do that.
+[00:46:59] And So when it eventually went to trial, okay, so they failed to hire her because of her headscarf and it violated their look policy.
+[00:47:08] Now the Supreme Court got to the Supreme Court eventually and they held that Title VII prohibits a prospective employer, that means someone who's not yet hired somebody, those who, you know, in this case it was a failure to hire case, from refusing to hire an applicant in order to avoid accommodating a religious practice that it could accommodate without undue hardship.
+[00:47:28] They said, you know what, You haven't shown that it's going to cause your business even a de minimis amount of financial loss or hardship, basically, to have this lady working in your store.
+[00:47:42] If you can show us, oh man, our business is, sales just tanked after this lady with the headdress came in.
+[00:47:47] Well, they didn't have anything to show that.
+[00:47:49] It was speculative at best.
+[00:47:51] The issue in this case was whether this prohibition applies only where an applicant has informed the employer of his need for an accommodation, that whole notice thing, right?
+[00:48:00] And so this is an interesting case, because it kind of hit on an issue that maybe people were wondering about, needed to be resolved.
+[00:48:06] So the court held that the rule for disparate treatment cases based on a failure to accommodate a religious practice is straightforward.
+[00:48:14] An employer may not make an applicant's religious practice confirmed or otherwise a factor in employment decisions.
+[00:48:22] Notice that it's not something you're ignorant about.
+[00:48:25] Okay?
+[00:48:50] Yeah, so it goes back to the issue before that we talked about, 2 issues.
+[00:48:54] Number 1, Title VII covers employers with 15 or more employees.
+[00:48:59] So if that's a very small practice that's under 15 employees, then it doesn't, Title VII wouldn't apply.
+[00:49:06] Okay, so if, let's say it's 16 employees, Title VII then applies, so then there's an exception for an organization that is a religious organization.
+[00:49:17] So, So those are where the factors come in that we talked about earlier that they'll look at the articles of incorporation, the mission statement, the what does this company do?
+[00:49:28] You know, do they mainly do religious stuff?
+[00:49:30] Are they teaching about religion?
+[00:49:31] Are they affiliated with the church?
+[00:49:32] Are they non-profit or are they for-profit?
+[00:49:35] All those things come into play.
+[00:49:36] I wouldn't, and I have to look at every situation so I'm not going to give you a legal opinion here so much, but a doctor's office probably would not be considered a religious organization, you know, unless maybe there's some, you know, it's a nonprofit, you know, like free medical clinic, you know, that's all they do is religious type, you know, stuff.
+[00:49:59] I don't know, you'd have to look at those factors, But, and your state law might have a lower threshold, you know, again, for the number of employees that need to be there and that kind of thing.
+[00:50:10] So yeah, these are interesting things to think about, right, so, and we'll talk a little bit more here at the end.
+[00:50:16] This, so in this case, notice that the employer suspected that Samantha Oulof had a religious issue with the headdress.
+[00:50:25] They weren't sure.
+[00:50:26] They're like, oh, that's probably religious.
+[00:50:27] I think they kind of, I mean, they knew, right?
+[00:50:30] But they said, oh, we didn't really know.
+[00:50:31] We weren't sure.
+[00:50:32] Well, if you suspect it and you say, I'm going to discriminate against them because I think that's something to do with their religion, let's not hire them or whatever, based upon that, that's where it becomes a problem.
+[00:50:43] Now, if you say, man, I got 5 potential hires here, and this 1 just looks a lot more qualified and it's nothing to do with their religion, that person over there, maybe they say, well, you failed to hire me because of my religion.
+[00:50:54] Well, then, you know, that's where you can show perhaps that There were other reasons.
+[00:51:01] So here's some tips for employers, okay?
+[00:51:04] Explore reasonable ways to eliminate the conflict.
+[00:51:06] That's a key phrase, especially in California, that's a key phrase under the law there.
+[00:51:11] Eliminate the conflict between the employee's religious practice and belief and the job requirements.
+[00:51:17] So if an employee comes to you and says, man, I just need to wear my little crucifix or whatever all the time and maybe it somehow interferes with the uniform that you have or something like that, explore ways that you can accommodate them.
+[00:51:29] Or say, I need to go to this religious event on Friday, and that's a work day.
+[00:51:36] Explore and see if you can work something out, basically.
+[00:51:40] When an employer requests an accommodation, being reasonable and nice, this is just common sense, right, will likely help you to avoid litigation down the road.
+[00:51:47] This is, that's the thing I see the most is employers who are just kind of nasty.
+[00:51:52] You know, supervisors that say nasty things, you're like, why would you even deal with a situation like this?
+[00:51:57] Well, I don't know, people just do that.
+[00:52:01] Yeah, and this is true too, at least from what I've seen.
+[00:52:04] Most religious accommodation discrimination, especially religious workplace accommodation cases settle prior to trial.
+[00:52:10] That doesn't mean that the employer, well, and who knows who wins, but a lot of them don't even get to the trial phase.
+[00:52:19] So basically here's the takeaway, let's see if this works here.
+[00:52:23] Don't be 1 of these.
+[00:52:25] Now I do like donkeys by the way.
+[00:52:26] I had 1 as a child, but you don't want to act like 1.
+[00:52:29] They're very stubborn and not very nice sometimes.
+[00:52:32] So I want to just take you now really quick, and let's see what time we have here.
+[00:52:36] Oh, we're really, we're getting close here.
+[00:52:38] Yes?
+[00:52:39] Well, some countries aren't as friendly to situations like France.
+[00:52:45] Yeah.
+[00:52:45] They've come out and said, you know, the women, the Muslim women who have the full face who are teaching in school, they're saying what's more important than her rights is the children's right to recognize who it is that's teaching them.
+[00:52:59] Right.
+[00:52:59] To have the full face, you know, so.
+[00:53:02] You're right.
+[00:53:03] Who has more rights?
+[00:53:04] This is, you're exactly right.
+[00:53:06] I mean, it's, and we're gonna see this tension actually right now, because it's the same thing, I think, with religious expression in the workplace and the hostile work environment issue.
+[00:53:16] It's this tension of, well, whose rights win?
+[00:53:18] It's the same thing with gay rights and religious rights.
+[00:53:20] I'm retired now, but I did a lot of work for different state agencies in Sacramento.
+[00:53:25] And the last few years, when Christmas time came around, there is no word coming from any of the offices advertising the annual Christmas talk.
+[00:53:33] Now it's the annual holiday season.
+[00:53:36] Right.
+[00:53:36] There's no more Merry Christmas, it's holiday greetings.
+[00:53:39] Right, right.
+[00:53:41] They're commending somebody that doesn't believe in Christmas.
+[00:53:43] I think it's kind of gone too far, that they're trying so hard to be politically correct.
+[00:53:48] So in some ways, this whole legal thing, it kind of goes down into a milder political correctness.
+[00:53:57] It's an interesting issue, yeah, and you know, honestly, yeah.
+[00:54:02] Well, so you'll find this interesting here, I think.
+[00:54:05] I had expression in the workplace, Merry Christmas, let's talk about that.
+[00:54:08] You know, let's say you want to say that.
+[00:54:09] How do we find the balance?
+[00:54:09] And this is really the issue here.
+[00:54:11] Religious accommodation and your First Amendment rights.
+[00:54:14] Now First Amendment, of course, some people say, well, it's my First Amendment right to be able to say whatever I want in the workplace.
+[00:54:19] Well, that depends if it's a First Amendment right.
+[00:54:20] Do you realize the First Amendment only applies to working, or to who?
+[00:54:25] To the government, right?
+[00:54:28] Think of the First Amendment text.
+[00:54:29] Congress shall make no law respecting an establishment of religion or prohibiting the free exercise thereof, blah, blah, blah.
+[00:54:35] Who's not supposed to make a law about it?
+[00:54:38] Congress, government, state, it applies to the states of the 14th Amendment, right?
+[00:54:41] So when it comes to your Private employers, your private employers can tell you, hey, I don't want you to talk, you know, to do this or that or the other.
+[00:54:50] They have the right to do that a lot more than the government does.
+[00:54:53] But we'll talk about, you still have religious expression rights in the workplace, and we'll talk about how Title VII protects that.
+[00:55:00] But First Amendment, just keep in mind that someone said, that's my free speech right.
+[00:55:03] Well, free speech rights with private employers are a little bit different than with the government.
+[00:55:08] And so how do we find the balance between that, accommodating people's religious expression?
+[00:55:12] Let's say you have a Muslim person, okay, so we're Christians here, Or a Hindu person who says, I want to say something on the phone when I answer the phone, or I wanna wear my particular religious garb or have my religious paraphernalia at my desk, and maybe you're uncomfortable with that, or some of your employees are or something.
+[00:55:33] How do you balance that with what is the harassment hostile work environment issue?
+[00:55:41] Someone says, man, I'm feeling harassed by the fact that this person wants to witness to me all the time.
+[00:55:46] We're talking about witnessing in the workplace, right?
+[00:55:48] How does that look?
+[00:55:49] So, here's something for you.
+[00:55:50] The witnessing employer, okay?
+[00:55:52] And some of this stuff here I got from a guy who is, well actually now I'm going to show you 3 cases here and I'll tell you about the guy, okay?
+[00:55:58] So Title VII, listen to this, is violated when an employer or supervisor explicitly or implicitly coerces an employee to abandon, alter, or adopt a religious practice as a condition of receiving a job benefit or avoiding an adverse employment action.
+[00:56:15] Does that make sense to you?
+[00:56:18] So if you're using religion in the workplace and you're not a religious organization to do any of those things, that could be problematic.
+[00:56:27] 3 cases real quick, I'm not even gonna go through all these, we don't have time, but.
+[00:56:32] So let's just talk about the elements to improve in court a case for a hostile work environment.
+[00:56:37] So, an employee, if you're an employee or if you're an employer, here's what they'd have to prove.
+[00:56:42] To establish a case for religious harassment, an employee must show that the harassment was based on her religion, unwelcome, sufficiently severe or pervasive to alter the conditions of employment by creating an intimidating, hostile, or offensive work environment, and there is a basis for employer liability.
+[00:56:59] In other words, what that last 1 means is that you knew about it, or 1 of your supervisors did, or you should have known about it.
+[00:57:05] That's from the EEOC Compliance Manual, by the way, you can get that stuff online if you want to go back and look for this.
+[00:57:11] Couple quick cases, Jennifer Venters worked for the city of Delphi as a 911 radio dispatcher.
+[00:57:17] She was eventually fired by the police chief whose name was Ives.
+[00:57:19] Ives was this born-again Christian guy, Pentecostal, who incessantly lectured Venters about how she needed to give her life to God.
+[00:57:25] Now she was kind of a, you know, quasi-religious person herself, but she was doing some immoral things.
+[00:57:30] She had people over her house and there was rumors they were watching pornography with guys at work and this kind of thing.
+[00:57:36] And so he told her that if she didn't get her life together, he was going to trade her, which she took to mean get rid of her fire.
+[00:57:42] So she was eventually demoted and terminated.
+[00:57:45] Ives and the department claimed her termination was for non-discriminatory reasons.
+[00:57:48] You know, she did a couple things that could have been given that impression.
+[00:57:54] Here's some of the things he told her though.
+[00:57:55] This is an example of probably what you shouldn't do as an employer, okay.
+[00:57:59] Ives was the police chief, Venters the 911 operator.
+[00:58:03] He said to her, hey, to be a good employee, a person needs to be spiritually whole, and to be spiritually whole, a person had to be saved.
+[00:58:08] You know, that's nice if they're willing to hear it, but if they're kind of resistant.
+[00:58:13] He said, hey, you need to pay attention, and when people are ministering to you, because a person has a limited number of chances in their lifetime to accept God and be saved, and you might be running out of chances.
+[00:58:21] Now, again, if someone's willing to hear this, go for it, right?
+[00:58:24] But in her case, she used this against him.
+[00:58:29] Basically, you're positive and negative spirits are doing battle, you need to come to my church, and this is God's house.
+[00:58:36] Again, if you don't play by God's rules in the county police station office, then I'm gonna get rid of you.
+[00:58:42] So, yeah, you just do.
+[00:58:44] So basically the court found that since a jury could reasonably characterize Venter's work environment at the Delphi police station as hostile and abusive, the summary judgment was inappropriate.
+[00:58:56] In other words, they found for Venter's the 911 operator.
+[00:59:00] And this case is also very instructive.
+[00:59:02] Some of you might be interested in this.
+[00:59:04] Yeah.
+[00:59:05] Was that competition all recorded?
+[00:59:08] No, she recalled it and I think he acknowledged that at least most of it was true.
+[00:59:14] Yeah, those were things that she had recalled as I remember.
+[00:59:19] This case is a very interesting 1 and this applies to small businesses and that kind of thing.
+[00:59:24] Jake and Helen Townley, born in Christians, they founded this manufacturing company, closely held, that means small, not publicly traded corporation that manufactures mining equipment.
+[00:59:34] So far, does it sound like it's a religious organization?
+[00:59:37] They manufacture mining equipment, that's what they do.
+[00:59:39] But they are born in Christians, and they made a covenant with God to run their business as a Christian business.
+[00:59:46] It says this organization reflected its founders coming with God in several ways.
+[00:59:49] For example, they enclosed a gospel track with all of their outgoing mail, right?
+[00:59:55] They print Bible verses on all company notices.
+[00:59:57] Hey, put glow tracks in your bills, right?
+[01:00:00] You know, this is good stuff.
+[01:00:03] Purchase orders, et cetera, et cetera, support to various churches and missionaries, and they had a devotional service every week.
+[01:00:11] Mandatory, by the way.
+[01:00:12] Mandatory devotional service.
+[01:00:14] That's the key, by the way, in this case.
+[01:00:16] They had this weekly devotional service in Florida at their plant, about 30 to 45 minutes.
+[01:00:21] They had the prayer Thanksgiving, then they also included some business stuff in it, okay?
+[01:00:25] And it was required and failure to attend was considered the equivalent to not attending work.
+[01:00:30] They hired this guy, Louis Pelvis.
+[01:00:32] He signed a statement, employee handbook, I will abide by everything in the employee handbook.
+[01:00:36] Which by the way, if you get someone to sign that it doesn't mean that if you include things in the employee handbook they're against the law that that gets you off the hook.
+[01:00:45] So, he attended the services without complaint for a while, and then he said, hey, I'm an atheist, can you excuse me?
+[01:00:53] No, you can come, read the newspaper, sit in the back, you don't have to listen.
+[01:00:58] So finally, He filed this charge with the EEOC and then he left the company and basically said he was constructively discharged, which basically means he was kind of pushed out.
+[01:01:08] They didn't fire him, but, you know, made it hard for him to be there and that's called constructive discharge.
+[01:01:15] And they said, no, that wasn't the case.
+[01:01:18] The court in this case said Congress intended for Title VII, that's the law we read earlier, to apply to Townley's mandatory devotional service.
+[01:01:27] By the way, if you read this case in its entirety, It's a very fair case, I think, for both sides.
+[01:01:32] They were very, very much wanting to protect the employer's expression of their religion through the devotional services, but they were also wanting to protect the employee's desire to not have to go to that because of his religious convictions.
+[01:01:48] They also found that the exemption for religious organizations did not apply to this closely held corporation that manufactured mining equipment.
+[01:01:56] It's not a religious corporation.
+[01:01:59] They said, but we do hold that the owners do have certain rights under the free exercise clause that Title VII cannot infringe.
+[01:02:05] In other words, we can't, you know, the government can't impose through Title VII on the employer certain things that, so they held that, number 1, the requirement that employer accommodate employee's religious objections to devotional services by excusing him would cause the employer no undue hardship.
+[01:02:23] The Townley's couldn't show how it would cause their company any hardship to not allow Lewis or to not make Lewis Pelvis attend.
+[01:02:34] Again, the other things I told you, not a religious corporation, and basically they said, don't make it mandatory.
+[01:02:40] Don't make it mandatory to have people come to this devotional.
+[01:02:45] Yeah, employers should not try to suppress all religious expression in the workplace.
+[01:02:48] So if you have someone who's not of your faith and you're like, I don't agree with what you're saying, you're like witnessing to, you know, you're spreading false religion in my workplace.
+[01:02:57] You got to be careful there because there is some proselytization you can say that's allowed within the workplace, absolutely.
+[01:03:08] And in determining whether permitting an employee to pray, proselytize, or engage in other forms of religiously oriented expression in the workplace, Whether it would pose an undue hardship, relevant considerations may include the effect such expression has on coworkers, customers, or business operations.
+[01:03:21] In other words, is it causing harassment to take place?
+[01:03:26] We're not gonna have time to go through this.
+[01:03:28] Very interesting case.
+[01:03:32] This is where she wrote, okay, check this out.
+[01:03:34] This lady, Chalmers v.
+[01:03:36] Tulong Company of Richland, she wrote a letter to her supervisor telling him, you need to be saved basically, okay, and you need to quit being sinful.
+[01:03:45] Well, he gets the letter in the mail, okay, and he's not home.
+[01:03:50] His wife opens it up and she reads this thing about how he needs to repent but doesn't really say of what, and she thinks he's having an affair.
+[01:03:57] So she calls him up in the middle of a business deal, interrupts him, get out of here, are you having an affair on me?
+[01:04:03] And he's like, what?
+[01:04:06] And totally messes this guy's life up, because this Christian wanted to preach to him.
+[01:04:11] And anyway, and then she did it to somebody else, said the same thing.
+[01:04:14] She sent another letter to him, or to this other person, and chastising them for having an affair in that case.
+[01:04:21] So her employer said, man, you're really messing things up.
+[01:04:24] They fired her.
+[01:04:25] And the court actually sided with the employer in that case and said, you know what, you didn't show us that it was part of your religion to write chastising letters to people, first of all.
+[01:04:36] Secondly, even if it was, you're causing a lot of disturbance and that's not a religious belief that we should have to accommodate, you know, the employer should have to accommodate.
+[01:04:46] This is another interesting case, born again Christian.
+[01:04:49] This guy, interesting, worked for the county, had his secretary type up his Bible study notes for him.
+[01:04:55] And so basically he did that.
+[01:04:57] He would also cite Bible passages and affirm his Christianity and offer prayers during departmental meetings.
+[01:05:03] Basically the court held that some of that was okay.
+[01:05:05] It wasn't okay for his secretary to do work for him during work hours, but it was okay for him to pray if people weren't opposed to that as a county employee.
+[01:05:12] It was okay for them to have Bible study groups, but not during work time.
+[01:05:16] And he couldn't use county buildings against county policy for Bible study and things like that.
+[01:05:22] But basically it was a very good balance.
+[01:05:24] They said, you know what, yes, you do have some First Amendment rights here, county government, et cetera.
+[01:05:30] We need to get to our end part here because we've got too much stuff.
+[01:05:33] All right, this is praise the Lord and God bless you.
+[01:05:36] Very interesting case there.
+[01:05:38] And those guys actually won.
+[01:05:40] They were employees who would say praise the Lord, God bless you, to everybody they met, and food service, like a fast food thing.
+[01:05:48] And the employer lost in that case.
+[01:05:50] They know what, they're not disturbing anybody.
+[01:05:54] Again, this 1 is a very interesting case about a lady who wanted to wear a graphic anti-abortion pin and employees were complaining about it.
+[01:06:04] And even employees who agreed with her views on abortion said, you know, it's just not a good way to deal with it, and so she lost that case.
+[01:06:13] All right, best practices for businesses, really quick.
+[01:06:15] This is important.
+[01:06:16] Employers should have a well-publicized, consistently applied anti-harassment policy that covers religious harassment, clearly explains what's prohibited, describes procedures, et cetera.
+[01:06:27] And make sure that you have ways for people, multiple ways for people to file those complaints or talk to people.
+[01:06:33] You should allow religious expression among your employees to the same extent that you allow other kinds of personal expression that are not harassing or disruptive, okay?
+[01:06:41] That's the key here.
+[01:06:42] It's that balance again between expression and harassment.
+[01:06:46] Once an employer is on notice, the employee objects to religious conduct that is directed at them.
+[01:06:51] The employer should take steps to end the conduct because even conduct the employer does not regard as abuse, it can become that way if It continues sometimes.
+[01:07:03] Even your contractors, you gotta be careful there if they're doing stuff, you have to deal with that.
+[01:07:09] Yeah, immediately intervene.
+[01:07:11] Encourage your managers to intervene.
+[01:07:14] And This is from the EEOC compliance manual, also something you can find online if you Google religious harassment, Title VII EEOC.
+[01:07:22] Now let's talk about employers, what you can do.
+[01:07:26] You can witness to your customers however you desire.
+[01:07:28] If you have your small business and you're the owner of it, you can do whatever you want as far as that goes with your customers, okay?
+[01:07:34] How you treat your employees, you got to be careful to some extent as we talked about.
+[01:07:39] You can do it through your company policies and practices provided that you did not give perspective or current employees the perception that employment or advancement requires workers to adopt a certain religious belief.
+[01:07:49] I mean, I know a lot of avidness medical professionals who have offices and they leave literature there and that kind of thing.
+[01:07:55] But if you're trying, you know, you got to be careful you don't pressure your employees who are not into your same beliefs to make them feel like they have to follow your religion, et cetera.
+[01:08:05] This is David Gibbs wrote a great article, The Legal Implications of Witnessing at Work on CBN.com, Christian Broadcasting Network.
+[01:08:11] Great article if you want to read that.
+[01:08:14] Accommodate their objections, don't require them to participate in religious services.
+[01:08:17] That's from the Townley case.
+[01:08:21] 2 legal limitations on employees.
+[01:08:23] What employees can do.
+[01:08:25] Don't allow your religious discussions to interfere with your work.
+[01:08:28] Okay, that makes sense, right?
+[01:08:30] And second thing is, if you're a good employee, by the way, it's a lot easier for lawyers to help you out later on.
+[01:08:37] If you're a lazy employee, then it makes it harder.
+[01:08:40] If a co-worker, this is the second thing, indicates directly or indirectly that she does not wish to discuss matters of religion, the Christian employee should immediately stop and so on and so forth.
+[01:08:49] It doesn't mean that you can't talk about religion at work as an employee, it just means that you have to be careful that you're not perceived as harassing someone.
+[01:08:56] And if you're an employee and can I witness to customers?
+[01:09:00] Well that's kind of something that is what your employer would be able to answer for you if they're going to allow that.
+[01:09:06] Let me finish this real quick and we'll take questions.
+[01:09:08] What are remedies?
+[01:09:10] That means remedies, the solutions to these issues here.
+[01:09:13] First of all, what I say is if there's a problem with any of this stuff we've been talking about, talk with the people nicely and try to work it out.
+[01:09:22] Sit down and have lunch, you know, deal, you know, try to deal with it on that level.
+[01:09:25] If that doesn't work, if you're an employee or an employer, get your, well, an employee in this case mainly, get your pastor, your local religious liberty department involved, and employers, they can help you as well sometimes with the legal aspect of things.
+[01:09:40] If you're an employee, your pastor can write a letter for you to your employer, your religious liberty department can do that, Contact the church state council if you don't have a religious liberty department.
+[01:09:50] You can file a charge with the EEOC.
+[01:09:52] That's free and it's simple to do.
+[01:09:55] And if that course doesn't work, there's always lawsuits and then all sorts of damages, back pay, front pay, compensatory and punitive damages that come along with that.
+[01:10:04] Reinstatement, back into the job, injunctive relief, attorney's fees, oh yeah, they like those, right?
+[01:10:10] And then we won't talk about the Hobby Lobby case, very interesting.
+[01:10:12] If you're interested in that, I can talk to you about it later.
+[01:10:15] Interesting case, It's definitely protecting religious employers in relation to the Affordable Care Act at least, but it's not very broad.
+[01:10:26] We're talking about witnessing in the workplace.
+[01:10:28] How to witness like Jesus.
+[01:10:30] I think I like this quote.
+[01:10:31] You've read this 1.
+[01:10:32] Christ's method alone, right?
+[01:10:35] He mingled as 1 who desired their good.
+[01:10:37] And then after he won their confidence and ministered to them, he said, follow me.
+[01:10:42] So I think, you know, you talk about the lady who wrote the letters, you know, accusing people of being bad.
+[01:10:47] Probably not following Christ's method in the workplace.
+[01:10:50] Who knows, maybe she felt like she was.
+[01:10:54] But great quotes here.
+[01:10:57] I like this, agree with the people on every point where you can consistently do so.
+[01:11:00] Let them see that you love their souls.
+[01:11:03] And this 1 here, the manner in which Bible truth is presented often has much to do with how, with the impressions made upon minds and with the Christian character afterward developed by those who received the truth.
+[01:11:13] Historical sketches, page 121.
+[01:11:15] How do we do it?
+[01:11:16] That's the question.
+[01:11:17] So I think the simple thing is be like Jesus.
+[01:11:30] Would like to learn more about ASI please visit www.asiministries.org or if you would like to listen to more free online sermons please visit www.audioverse.org

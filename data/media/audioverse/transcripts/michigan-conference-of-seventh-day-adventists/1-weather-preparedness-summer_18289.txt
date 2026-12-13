@@ -1,0 +1,910 @@
+[00:00:00] Dear Father in Heaven, we thank You for this opportunity to study Your wonderful creation and the weather that You've given us, whether it be good or bad, and we ask that You would bless this presentation and everyone that has come.
+[00:00:10] In Your name we pray, Amen.
+[00:00:13] Alright, how many of you here know who I am?
+[00:00:18] Well, that's pretty good.
+[00:00:20] How many were here?
+[00:00:23] No I'm not.
+[00:00:24] I'm not in any of these pictures.
+[00:00:25] I did take some of them but my name is on the slide there.
+[00:00:30] For those of you that don't know me and weren't here last year, my name is Jason Whitaker.
+[00:00:35] I'm actually by trade a maintenance manager for a company here in the area and I do weather work on the side.
+[00:00:43] I've storm chased both professionally and personally for about 15 years.
+[00:00:48] I started back in 1999 when I met a guy by the name of Rob Dale.
+[00:00:53] Does anybody recognize that name in here?
+[00:00:56] Rob Dale is kind of an interesting gentleman.
+[00:00:58] He wrote the software that we use to interpret the data from radar to a computer.
+[00:01:04] This guy is very, very brilliant.
+[00:01:06] He's been doing this since he was 14 years old.
+[00:01:09] He's a weather genius.
+[00:01:12] But, ironically, he can actually explain weather to a child and they understand.
+[00:01:17] I've seen him do this.
+[00:01:18] He's a very, very good man.
+[00:01:19] He's a very Christian man also.
+[00:01:21] He taught me a lot of what I know and got me into storm chasing.
+[00:01:24] Funny story.
+[00:01:25] I used to be scared of thunderstorms and severe weather back when I was a kid.
+[00:01:31] I think being scared of it led me to want to actually find out more.
+[00:01:37] When I met Rob, he got me into storm chasing.
+[00:01:39] I later became an amateur radio operator.
+[00:01:40] I've worked here at Camp Me as a storm monitor.
+[00:01:43] I've worked for Gratiot County with the emergency manager on weather issues and I've always worked in the community I live in.
+[00:01:50] I don't go off out west and chase.
+[00:01:52] I'd like to someday but I feel that I should serve the community where I'm at at the moment.
+[00:01:57] Even if I'm at work I would work with Mecosta County which is where I work.
+[00:02:01] Now as we go through this presentation you're gonna if you've been here before you'll see some information you've seen before.
+[00:02:07] This is a very basic course this is not storm chasing.
+[00:02:10] I tried to get the Weather Service to let me teach that they were not real nice about it so I said well I'll just do my own thing.
+[00:02:16] And these presentations were actually originally given to my CERT group in Isabella County about 2 years ago.
+[00:02:23] The conference asked me to do this last year.
+[00:02:26] I did the summer weather safety and they wanted to do more so I'm going to do winter weather safety on Thursday, which I think you'll enjoy.
+[00:02:32] I know it's summertime, we're not wanting to think about winter, but it's a good time to plan ahead and get ready.
+[00:02:39] And this is all about readiness.
+[00:02:40] This is very basic.
+[00:02:41] I don't want to get too deep, but we'll try here.
+[00:02:45] So we're going to talk first about weather terms and you'll see this again Thursday if you come.
+[00:02:52] First we go through we have an advisory.
+[00:02:56] It's usually issued with general information relating to an upcoming weather event.
+[00:03:01] This does not mean that it will necessarily be an event, it's just advising you to pay attention and be thinking about being ready.
+[00:03:11] Now the next thing we have is a watch.
+[00:03:13] Watch means that there are conditions that are favorable for a weather event to happen.
+[00:03:18] You hear a thunderstorm watch, tornado watch, a high wind watch, and there's many others.
+[00:03:25] Now this is going to change eventually.
+[00:03:27] They're going to change these a little bit, but I haven't gotten any information, so I'm not able to present that at this moment.
+[00:03:32] And then of course you have a warning.
+[00:03:34] A warning means a weather event is currently happening or will be in your warned area soon.
+[00:03:40] Now I find a lot of people get watch and warning confused.
+[00:03:45] I sit at work and the tones go off on the radio and they go, oh there's going to be a tornado.
+[00:03:49] No, no, they said watch, not warning.
+[00:03:52] So just pay attention to those words.
+[00:03:54] Easy to get confused, I am sure.
+[00:03:58] Now, we want to talk about some elements of summer storms.
+[00:04:02] There's many elements but these are the basics.
+[00:04:05] First of all, strong winds.
+[00:04:07] A lot of summer thunderstorms and events have strong winds.
+[00:04:11] A lot of damage, power outages and such become of them.
+[00:04:15] Number 2, lightning which is actually, ironically, 1 of the biggest dangers to you and I.
+[00:04:22] Electricity kills.
+[00:04:24] Good news here.
+[00:04:25] Most people do not get struck by lightning.
+[00:04:27] I actually know of a couple different cases where people have been struck by lightning and survived.
+[00:04:34] Heavy rain and flash flooding.
+[00:04:35] Now we were just dealing with heavy rain the other day here.
+[00:04:39] I was telling some people before we started that we had somewhere between 3 and a half and 4 inches in this area between about Friday morning and Sunday morning.
+[00:04:48] Led to a lot of issues.
+[00:04:50] Hail, and then of course the tornadoes that we sometimes see in Michigan.
+[00:04:55] Now, good news here, tornadoes do not happen as much in Michigan as they do out west.
+[00:05:00] But we do have them.
+[00:05:01] Now summer thunderstorms have a lot of different things involved with them.
+[00:05:05] First we have the severity.
+[00:05:07] We kind of classify them different ways.
+[00:05:10] You usually have moderate to heavy rain with a thunderstorm and wind over a few minutes or a few hours.
+[00:05:16] I want to stop here and just give you an idea here.
+[00:05:19] You can have a thunderstorm system that moves very slowly and may dump a lot of rain, have a lot of wind, and be very damaging over maybe 3 to 6 hours or more.
+[00:05:32] A lot of times you'll see 1 that pops up out of nowhere.
+[00:05:35] I call them popcorn storms or instability thunderstorms.
+[00:05:39] They may last less than 20 minutes, but I've seen them actually produce semi-tornadic rotation and other things that are not very savory and can be very dangerous.
+[00:05:51] You got your storm conditions that can range from a mild thunderstorm up to a straight line wind event or even a tornado.
+[00:05:58] Now sometimes, I've seen this a couple times, you will have all of these in 1 storm and in a very small area like maybe a mile wide stretch you'll have some rotation, you'll have straight line wind damage, and you may have even a tornado touchdown.
+[00:06:15] Now summer storms can bring things like heavy rain and flash flooding.
+[00:06:20] Flash flooding is not so much a problem here.
+[00:06:24] We do have some trouble with it.
+[00:06:26] A lot of times roads will flood.
+[00:06:28] Be real careful at night if you're driving.
+[00:06:30] You can run into situations where the roads are flooded you don't know it until you get into it.
+[00:06:36] We'll talk about a little bit more here later on in the presentation.
+[00:06:39] And of course we got strong winds, lightning, hail, and power outages.
+[00:06:43] Now How many people in here think wind is dangerous?
+[00:06:49] I'm going to tell you a story that I just witnessed a few weeks ago.
+[00:06:52] My wife and my daughter and our dog were walking in town where we live and we got out of the door and it started to get a little windy.
+[00:07:00] I get my phone on, I look at radar, and I'm like, oh, the storm's north and south of us, big deal.
+[00:07:04] We keep walking, the wind picks up to about 20 miles an hour, but I'm like, that's not good.
+[00:07:08] We keep walking along, we get around the other side of the block from our house.
+[00:07:12] I all of a sudden hear crack, crack, crack.
+[00:07:14] I'm like, uh-oh, that's not good.
+[00:07:16] I look over to my right and I watch a part of a tree come down and take out power lines.
+[00:07:23] I've not seen this very often, I've seen it a couple times, but you know I was very concerned because my wife was a little bit ahead and my daughter was with me.
+[00:07:29] I'm like, well is there something falling right where we're at?
+[00:07:31] The interesting thing about that, the tree fell the opposite direction of what the wind was blowing.
+[00:07:35] The wind was blowing straight out of the west.
+[00:07:37] It fell, the tree fell straight toward the west.
+[00:07:39] I feel there was probably rotation in up above where it was at and it broke it off.
+[00:07:44] Anyway, It was kind of interesting to see.
+[00:07:46] So if you do get caught in a windstorm, you know, be aware of your surroundings.
+[00:07:51] It can save your life, literally.
+[00:07:55] We have different types of summer storms.
+[00:07:57] We've got, of course, everything from just what I call a general thunderstorm, clear up to severe thunderstorms.
+[00:08:03] Now, there's kind of a line that we draw between severe thunderstorms and a tornado.
+[00:08:09] But it's a very fine line because a severe thunderstorm can become a tornadic storm depending on various, you know, categories and what it runs into.
+[00:08:21] A thunderstorm is usually produced when warm air and cold air meet, like warm front, cold front, or high pressure, low pressure, or a combination of both.
+[00:08:31] And depending on what your temperature variation and differential is and your high pressure low pressure it can be it will determine a lot of times the severity now we have straight line wind events has anybody seen straight line wind damage?
+[00:08:46] Oh I guess you guys have and it's really easy to tell Straight line wind damage, everything is going 1 way.
+[00:08:52] Now if you have rotation, everything will be mixed up, jumbled up.
+[00:08:56] It's a little bit easier, well, sometimes it's kind of hard to determine, but true straight line wind damage is easy to spot.
+[00:09:04] Now you have hail storms.
+[00:09:07] Now there's, hail a lot of times comes with tornadoes and thunderstorms.
+[00:09:11] I've seen 2 events in the last 6 years I've lived up here in this area where we had hail quarter size or larger and no wind and no thunder and lightning.
+[00:09:24] And it just came, it like rained hail.
+[00:09:26] And it made me think of something that is mentioned in the Bible about, It talks about the hail storm that they had in Egypt and there'll be it in the time of the end I'm like wow Think of big chunks of ice raining out of the sky up to a hundred pounds that would hurt It would hurt big time.
+[00:09:45] I don't want to get hit I've gotten hit with pea-sized hail with 50 or 60 mile an hour winds when I was videotaping a couple times and it was not fun.
+[00:09:53] It hurts.
+[00:09:55] There's hail, I don't know if you can see it real well, but there's hail on the road now.
+[00:09:58] Think about a major hail storm you're trying to drive and you hit this, hail is like BBs.
+[00:10:04] You just can't stop.
+[00:10:05] People lose control.
+[00:10:07] There are issues involved with that.
+[00:10:10] I wish I had time to show you videos or videos where storm chasers have gotten hit with golf ball sized hail and larger and just destroys our windshields and our cars.
+[00:10:20] You have microburst events which I was talking about a little bit ago where you have a short duration storm that pops up out of nowhere and usually dies fairly quickly.
+[00:10:30] And like I said, some of those are the most dangerous.
+[00:10:32] I've seen 2 different ones produced.
+[00:10:34] 1 produced an EF2 tornado, the other 1 produced a EF0 event.
+[00:10:39] I'll talk about that a little bit later.
+[00:10:41] I've got some pictures to show you from that.
+[00:10:43] And there's a tornado starting.
+[00:10:45] And of course you have tornadic events.
+[00:10:48] Now most of the tornadoes in Michigan that I know about and have been involved with and have covered or dealt with have come up pretty much out of nowhere.
+[00:11:00] Usually they're issuing the warnings after the tornadoes on the ground, if they issue them at all.
+[00:11:05] Because they're so short-lived.
+[00:11:07] Your radar scan, and Logan correct me if I'm wrong here, is usually about 10 minutes to do a full scan.
+[00:11:13] A lot of these events are so short that it's there for 1 scan and it's gone.
+[00:11:18] We might miss it if we're not looking.
+[00:11:21] So you know it's kind of interesting sometimes you don't know what you're going to face.
+[00:11:28] It may start as an innocent thunderstorm and build very quickly.
+[00:11:32] Now you have lots of risk with summer storms.
+[00:11:34] You have flooding.
+[00:11:35] We talked about that 1.
+[00:11:37] This picture was actually taken down in Detroit a number of years ago.
+[00:11:41] This was a flash flood event.
+[00:11:43] People got stuck in it.
+[00:11:45] I was reading about it on the internet, I was Googling flash flooding.
+[00:11:48] And I got these pictures, I put it in Michigan because I wanted something that was from actually Michigan.
+[00:11:53] This actually shot down the highway for several hours while they pulled the cars out and the water went away.
+[00:11:57] Anybody ever been to Lansing?
+[00:11:59] Do You know where Potter Park is?
+[00:12:02] There on Pennsylvania?
+[00:12:04] You know where there's a train bridge right there, and it's really low in that bridge, underneath the bridge.
+[00:12:09] They've dug it out so you can get out, you know, get under it.
+[00:12:12] That floods very quickly every time we get much rain.
+[00:12:15] I've seen up to over 2 feet of water in there and people trying to drive through it.
+[00:12:19] Don't ever try and drive through water if you know you because you can get your car stuck in it.
+[00:12:25] I've seen some pretty high-sitting vehicles get stranded.
+[00:12:28] They thought they could get through it.
+[00:12:30] Best not to drive through it.
+[00:12:32] Now of course you have other risks, lightning strikes and fires.
+[00:12:36] Not common, but it does happen.
+[00:12:38] I've been to many fires involving a lightning strike that started a house or a barn or a business on fire.
+[00:12:46] And by the way, lightning does strike more than, something more than once sometimes.
+[00:12:50] Not in the same event usually, but some things get struck repeatedly.
+[00:12:54] A lot of things like radio towers, TV towers, cell phone towers, they get struck quite often.
+[00:13:01] And that's a cool picture I like it, striking that building there.
+[00:13:04] A lot of tall buildings have lightning rods to help dissipate the electricity and reduce the fire risk.
+[00:13:11] You've got power outages of course.
+[00:13:13] How many lost your power because of a storm this year so far?
+[00:13:17] That doesn't surprise me.
+[00:13:20] Did anybody get affected by the big windstorm that went through back in, I believe it was March?
+[00:13:25] That was, I'm going to stop just a minute here and talk about that.
+[00:13:28] That was what we call a pure windstorm.
+[00:13:31] Anybody ever heard that term before?
+[00:13:32] Pure windstorm?
+[00:13:34] Do you know why we call it that?
+[00:13:35] It's kind of an interesting little deal.
+[00:13:37] Bill Stephan from TVA was the 1 that kind of coined this phrase.
+[00:13:41] We call it a pure windstorm because there was nothing else involved.
+[00:13:44] It was just wind.
+[00:13:46] There wasn't tornadoes, there wasn't thunderstorms, it was just wind.
+[00:13:50] And it was very destructive.
+[00:13:51] There were people that were actually killed by it from plowing trees and such.
+[00:13:55] It was not a good thing.
+[00:13:56] It covered most of the state and a lot of people lost power for 12 to 48 and more hours.
+[00:14:02] We lost, where I work, we lost power twice in 2 days for most of 2 days and that's not a good thing when you're trying to run a business.
+[00:14:10] You've got down power lines and of course trees and this tree is the 1 that I saw when I was chasing over an alma area.
+[00:14:17] It's a fairly large tree, you can tell.
+[00:14:19] It looks like it was somewhat rotten, but it got blown over.
+[00:14:21] The winds that day were probably 90 to 100 mile an hour at 1 point.
+[00:14:26] Now, of course, you have risk involved with this too.
+[00:14:29] There's that.
+[00:14:31] Injuries from windblown debris or hail.
+[00:14:34] Now there's a picture I'm going to show, and I'm not going to show it right this minute, but it is kind of graphic to show somebody that got hit by some pretty big hail.
+[00:14:41] Now this picture here was the 1 I was talking about, the semi-tornadic event that I saw 1 day.
+[00:14:47] You can see the debris here in the picture.
+[00:14:50] I was actually chasing not too far from where I live in Alma and I was driving along coming home from work and I saw what we call dustnadoes, little swirls of dust in the fields.
+[00:15:01] It was early May.
+[00:15:02] I'm like, oh that's cool.
+[00:15:03] I think I'll go take some pictures.
+[00:15:04] So I get going, stop, get out of my truck, get my camera and I am standing out in the middle of road.
+[00:15:10] I'm probably from here to Logan there and from my vehicle and I'm standing there and it's nice and calm.
+[00:15:16] I mean, perfectly calm, sunny day.
+[00:15:18] I'm like, ooh, this is nice.
+[00:15:19] I get great pictures.
+[00:15:20] I don't want to all of a sudden hear this sound like a freight train behind me.
+[00:15:25] I'm like, this is not good.
+[00:15:27] Now, I have to back up a minute.
+[00:15:30] I always kind of poo-pooed that the whole attorney was sounding like a freight train, because I'd never actually heard 1 coming.
+[00:15:37] I'm like, uh-oh, I'm in trouble because the train tracks are to my east another 2 and a half, 3 miles.
+[00:15:42] Because I was not far from where I lived at that point, so I knew where they were, and I'm like, this is not good.
+[00:15:47] So I carefully, I mentioned carefully, I turn to look.
+[00:15:51] I get hit in the face with field debris and rocks from the road, it was a gravel road.
+[00:15:56] Just pelted me.
+[00:15:57] So I'm like, well, I guess I better get back in my truck.
+[00:16:00] So I'm trying to walk carefully.
+[00:16:02] I'm walking along and imagine wind blowing so hard it just about knocks a 170 pound person to the ground.
+[00:16:10] I almost got face planted by the wind.
+[00:16:12] I finally get to my truck.
+[00:16:13] I try to open the door.
+[00:16:14] Well I had to pry it open.
+[00:16:16] I'm going, man this is not good.
+[00:16:18] So I get in my vehicle so I'm at least somewhat protected.
+[00:16:21] I'm thinking, uh-oh, we're in trouble now.
+[00:16:23] Because, alright, we've got all this wind, my truck starts to pick up and drop, pick up and drop.
+[00:16:29] Did that 3 times.
+[00:16:31] Then it started raining.
+[00:16:31] I don't have pictures of rain.
+[00:16:33] It rained hard for about 10 minutes.
+[00:16:35] And it was all gone and done.
+[00:16:37] You can't see it in this picture, but if you look real closely, there's power lines here.
+[00:16:41] Those power lines were bowing like this in a U.
+[00:16:45] Now they didn't snap as amazing in and of itself.
+[00:16:48] Welcome.
+[00:16:50] I feel very lucky that I did not get hurt.
+[00:16:52] When I got home later that evening, I opened my hood of my truck.
+[00:16:56] I had stones from the road and field debris clear up to the firewall of my vehicle.
+[00:17:02] It had blown up and under and it was lodged up there.
+[00:17:05] That's how strong the winds was.
+[00:17:06] I estimated the winds at 1 point at just about a hundred miles an hour and we had damage further on.
+[00:17:13] There'll be some other pictures I'll show you.
+[00:17:15] The next picture I'm going to show is 1 I told you is very graphic.
+[00:17:17] It's somebody that got hit with hail.
+[00:17:19] This is why you want to be very, very careful.
+[00:17:22] And you'll say, ouch, when you see this.
+[00:17:24] He was out in a hail storm apparently and he got nailed really good.
+[00:17:28] And You know, if you do get caught in the hail, protect your face, because you don't want your face to get damaged or injured.
+[00:17:37] It can be very disastrous.
+[00:17:39] There are people that have actually been severely injured.
+[00:17:43] I had some other pictures, but they were really bad, so I didn't show them.
+[00:17:47] As we continue through with our risk here, we've got house fires and hail damage.
+[00:17:52] Has anybody seen hail damage crops?
+[00:17:55] You ever seen?
+[00:17:56] I have once and it was bad.
+[00:17:58] It was very bad.
+[00:18:00] Where I used to live, we had a big hailstorm.
+[00:18:02] We had dime-sized, quarter-sized hail.
+[00:18:05] It took out the corn, took out the soybeans, took out the wheat that was about ready to be harvested.
+[00:18:10] It actually clipped the leaves off the tree.
+[00:18:12] I'll get to you in a minute.
+[00:18:15] Go ahead for a minute.
+[00:18:16] West Branch had, last year, a hailstorm that ruined every house in West Branch.
+[00:18:26] And it took my motor home, took the roof and put it in the bottom of my motorhome and it ruined my car and it ruined of course our house.
+[00:18:39] We had to put new tile on the floor.
+[00:18:44] And a lot of times it would ruin the tile inside.
+[00:18:46] It was as big as baseball.
+[00:18:48] I heard about that yeah.
+[00:18:50] I kind of heard about that.
+[00:18:51] It said that it was sporting wood, so it was soft, soft-sized hail.
+[00:18:54] Yeah, and a lot of times I know it may seem your car gets damaged by hail and it's like it doesn't look that bad they can't fix it though.
+[00:19:05] The dents are so they're like pockmarks they cannot fix that.
+[00:19:10] They will almost always total a car that is damaged severely by hail.
+[00:19:14] Well we had people come up with the new stuff that they have, and they fixed probably 500 cars.
+[00:19:26] And they wanted to fix mine, but it was $2, 000 to have it fixed.
+[00:19:32] It's a dancer phone.
+[00:19:34] Yeah, well if it doesn't damage the paint, you might as well just leave it.
+[00:19:37] I've got hail dents in my current vehicle.
+[00:19:39] Every vehicle I've owned for the last 10 years has had hail dents in it.
+[00:19:44] Because When you're storm chasing, you sometimes do run into hail.
+[00:19:48] Although the 2 nice hail storms I've seen were when I was at work and my vehicle was sitting in the parking lot.
+[00:19:53] I'm like, oh there goes my light bar.
+[00:19:55] Well, luckily both times I haven't lost it yet.
+[00:19:58] This is a fire that was started by lightning.
+[00:20:01] A lot of times lightning will strike a structure.
+[00:20:04] This is kind of interesting.
+[00:20:05] It'll strike a structure you don't even know something happened until actually it'll smolder for a while and finally catch fire.
+[00:20:13] And a lot of times if it's at night the people don't always know it.
+[00:20:16] Usually it strikes a chimney or something.
+[00:20:17] A friend of mine almost died in a fire that was started by lightning.
+[00:20:22] Luckily, there's a house that got hit by hail.
+[00:20:24] Looks like they had a little bit of wind too.
+[00:20:26] The windows are blown out, and that's vinyl siding that doesn't hold up too well.
+[00:20:31] Aluminum siding doesn't do much better.
+[00:20:35] There's a car that got damaged by hail.
+[00:20:37] That one's bad, but I've seen worse pictures.
+[00:20:42] How would you like to get hit by that?
+[00:20:44] That's softball sized hail roughly, and that would hurt.
+[00:20:48] That could kill you actually if it hits you just right.
+[00:20:52] Hail is kind of an interesting, I'll call it animal, because when the wind is blowing it has even more force than if it's just falling from the sky.
+[00:21:03] The more wind you have, let's say you have 40 mile an hour winds and you've got hail coming down, it hits you, it's double the force.
+[00:21:10] And the bigger it is, the more force it gets.
+[00:21:12] It's just the way gravity works.
+[00:21:15] We continue with our risk here.
+[00:21:18] I know this is kind of interesting to say carbon monoxide poisoning and asphyxiation, which is a sickness or death caused by lack of oxygen.
+[00:21:27] Usually this isn't a problem, but a lot of times summer storms bring power outages and people run their generators in places they shouldn't.
+[00:21:36] They run it in a garage or too close to a window.
+[00:21:38] Although in the summertime, it's a little bit different story, we'll talk about this more in depth in the winter session, but We have had cases where somebody has tried to heat their home because it was in the early spring, which is early storm season.
+[00:21:53] It was cold, they tried to heat their house, they were using a heater or something, and they died because of it.
+[00:21:58] It doesn't happen often, but it does happen.
+[00:22:00] That's why I mentioned it here.
+[00:22:03] If you're going to use a generator, make sure it's far enough away from your house or windows or any inlet to where you have breathing air.
+[00:22:10] Because if you get exhaust, it can be, and you don't always know you're having carbon monoxide poisoning until it's almost too late.
+[00:22:22] And the results are usually, even if you have a minor case, that can cause damage to you that is irreparable.
+[00:22:29] So that's why I mentioned it.
+[00:22:31] Now we're going to talk a little bit about flash flooding.
+[00:22:33] How many have ever seen flash flooding?
+[00:22:36] I have, more than once.
+[00:22:39] I got a graphic here and I'm...
+[00:22:41] Come here, can you help me a minute?
+[00:22:42] Alright, so we're gonna go through this, we got a few minutes.
+[00:22:46] When it's flooded, turn around and you don't always know how deep the water is.
+[00:22:51] It says 6 inches, can you pull that tape measure out to 6 inches and show them?
+[00:22:57] Turn it that way so they can see.
+[00:22:58] 6 inches of water, fast moving water, can knock over and carry away an adult and it's even less for a child.
+[00:23:05] So yes, let's say you have water flowing on this table 6 inches deep, this is our road, you try and walk through it, it can take you on your from off your feet and you can potentially drown.
+[00:23:16] Just think about it, you may have flowing water here, but there may be a ditch on the other side of the road that will cause you, you may, once you're knocked down, you can't get right back up, you can be pulled under water and drown.
+[00:23:27] People, and it has happened.
+[00:23:30] 12 inches, which is a foot of water, can carry away a small car.
+[00:23:35] Now that's kind of scary.
+[00:23:36] 12 inches of fast moving water.
+[00:23:39] That's not a lot, but a foot is, you know, I mean, we could walk through a foot of water if it was not flowing easily.
+[00:23:47] And then if you have 18 to 24 inches of fast-moving water it can carry away most large SUVs, vans, and even semis.
+[00:23:54] We had a case a number of years ago, I think it's about 4 years ago now, over by I believe it was Muskegon, it was on the west side of state.
+[00:24:01] Some people were out delivering papers.
+[00:24:03] In the middle of the night, they're driving along, the road was washed out and full of water.
+[00:24:08] They ended up in that because they couldn't see it until they were on top of it.
+[00:24:12] Their car flipped upside and both of them died as a result of it.
+[00:24:15] They drowned.
+[00:24:17] They were not being foolish.
+[00:24:18] They were not doing anything wrong.
+[00:24:19] They just were in the wrong place at the right time.
+[00:24:22] It was a very sad story and this does happen occasionally.
+[00:24:26] Luckily in Michigan we don't have roads wash out very often but they do sometimes wash out.
+[00:24:31] You may have a situation where okay like the other day when we got all that rain that came down that was like 4 inches or so it rained so much at once it starts to wash gullies in the dirt roads.
+[00:24:42] You may have a spot where it's really deep that normally would be fine to drive through but it's night you don't see it.
+[00:24:47] You may get in it, water's flowing, it can get ugly.
+[00:24:51] I don't want somebody to get, if you see water and you don't know how deep it is or whatever, just turn around and find a different way to go.
+[00:25:01] Now we're going to talk a little bit about preparedness.
+[00:25:04] How do we prepare?
+[00:25:05] We need to understand the risk.
+[00:25:06] Thank you, Logan.
+[00:25:08] And we talked about some of the risk.
+[00:25:12] And the risk becomes even worse if you have health problems or, you know, if you're, you know, people that are elderly, if you have pets, there's lots of things to think about.
+[00:25:24] And of course we want to have a plan of what we're going to do if we have issues also, and we'll talk a little bit about that.
+[00:25:31] Prepare your home.
+[00:25:32] How do you prepare your home?
+[00:25:34] Well, there's lots of things you can do.
+[00:25:38] Have extra water available for flushing toilets, to drink, whatever, at your house.
+[00:25:45] Make sure if you have a generator, I was talking about generators a minute ago, it works.
+[00:25:49] Make sure you have a good place to put it.
+[00:25:53] You have a plan in place, should your house be damaged by a storm.
+[00:25:57] Do we have extra wood or do we have availability of that?
+[00:26:00] Because You may have to board your windows up if you have a hailstorm or tornado comes through and your house actually gets damaged.
+[00:26:05] Tree falls on your house, do you have tarps to cover it so you don't get more water damage, things like that.
+[00:26:10] Now luckily that doesn't happen a lot but if you have trees near your house it can happen.
+[00:26:15] I always put in there service generators and chainsaws.
+[00:26:17] How many in this room have a chainsaw?
+[00:26:20] How many have a chainsaw that actually runs?
+[00:26:24] I have 1, but it doesn't run.
+[00:26:26] Luckily, my father-in-law, who lives 2 miles away from me, has 2 or 3 of them.
+[00:26:30] So I have availability of 1.
+[00:26:33] It's a very small price to pay to get a chainsaw service.
+[00:26:39] Just think about this, to have a tree removed after a storm can cost any, depending on the size of the tree, can cost anywhere from 300 dollars clear up to several thousand by tree service.
+[00:26:51] Your insurance sometimes pays for it, sometimes they do not.
+[00:26:54] Now I recommend, having worked for tree service many years ago and taking a lot of storm damaged trees out, if you can't do it safely it's far cheaper to pay somebody to do it than try and do it yourself and get hurt or worse.
+[00:27:09] But if you have a chainsaw that works, you can at least, you know, let's say a tree falls right in front of your door and you at least cut some of the limbs off to get out, you at least have that much.
+[00:27:18] A lot easier than doing it with an axe or a handsaw.
+[00:27:21] I've known people who do it.
+[00:27:24] We'll do that at the end.
+[00:27:26] Keep your vehicle's gas tank full.
+[00:27:28] Now why would we do that?
+[00:27:29] I'm the worst about this because I run until I have nothing in my tank pretty much.
+[00:27:33] I should be better, I'm trying to be better about it.
+[00:27:36] Welcome.
+[00:27:37] The reason you do that, let's say we have a major power outage because of a storm.
+[00:27:41] You may not be able to get gas for a while and you may need to travel, you may need to leave the area even.
+[00:27:46] You at least have fuel to get hopefully somewhere where there'll be more fuel.
+[00:27:50] And if you have fuel for your generator stuff, you'd like to have some of that on hand also in reserve.
+[00:27:56] You don't want to keep a lot necessarily, but enough to run it for several hours.
+[00:28:02] And this is the big 1.
+[00:28:03] Pay attention to watches and warnings.
+[00:28:05] Watch TV or listen to NOAA Weather Radio or use your cell phone.
+[00:28:09] How many have weather apps on their cell phones?
+[00:28:11] Oh wow.
+[00:28:12] I like this.
+[00:28:13] You guys are all prepared already.
+[00:28:14] Why am I teaching?
+[00:28:15] No, I'm just kidding.
+[00:28:18] And how many people have NOAA weather radios?
+[00:28:22] Do you use them?
+[00:28:23] Yeah.
+[00:28:24] Good, good.
+[00:28:25] I know they're becoming kind of a thing of the past almost.
+[00:28:28] They still sell them.
+[00:28:29] You can buy a simple 1 for about $20 at the store.
+[00:28:32] And you can actually, if you're over 65 or you have other special conditions, you can get them free through your county usually.
+[00:28:41] They'll give you 1.
+[00:28:42] And I'll program everything.
+[00:28:43] Yes, Morgan?
+[00:28:43] Well, I just don't want to go a little off topic.
+[00:28:49] With the radar, like you said, it could take like 10 minutes.
+[00:28:53] We have this thing called sales.
+[00:28:57] I think it was a couple years ago.
+[00:28:59] They had it called sales so they could have it run a couple minutes or a couple plus minutes.
+[00:29:08] So when they have a couple minutes or 4 minutes or 5 minutes, see the new radar data on the storm.
+[00:29:16] So you can fill that out.
+[00:29:18] Yeah, what he's talking about, I'll simplify a little bit.
+[00:29:21] Usually, I mentioned this earlier, your radar loop is about 10 minutes.
+[00:29:26] He's talking about they can run a shorter loop and see more stuff over a shorter duration of time.
+[00:29:32] Because some of these storms we're talking about build and die within less than 10 minutes.
+[00:29:36] The worst of it is over before they can even issue a watch or warning.
+[00:29:41] During a thunderstorm, what do we do during a thunderstorm?
+[00:29:43] I know some of this you've probably heard before.
+[00:29:47] Stay away from windows and doors.
+[00:29:49] Now, you all laugh because as soon as I hear thunderstorm warning, I grab my radio, I get in my car, and I start, I am ready to go out chasing.
+[00:29:59] You should never go chasing if you're not trained.
+[00:30:01] It is very dangerous.
+[00:30:02] Even those of us, as I've told already, who have chased for years and chased with people that are far more expert than us, get into trouble sometimes.
+[00:30:11] We don't always, you know, I mean Michigan is 1 of the worst places on earth to chase because the weather changes so fast, we say, wait 5 minutes and it'll change.
+[00:30:18] It's true, I've seen it change in less than 20 seconds.
+[00:30:22] And you know, you want to stay indoors.
+[00:30:26] The reason to stay away from windows is, okay, you get a wind storm and it starts blowing debris, your window breaks, you can get hurt from the glass or flying debris.
+[00:30:34] Lightning can hit, you can actually get injured by that if you're close to a window or a door.
+[00:30:40] Especially metal door frames are real bad to stand by.
+[00:30:43] Don't do this number.
+[00:30:46] You're standing outside watching the storm.
+[00:30:48] That's a bad idea.
+[00:30:50] I've seen people do it.
+[00:30:51] Honestly, I have.
+[00:30:53] And I have given them the 101 on why not to.
+[00:30:56] Interesting story.
+[00:30:58] I'm going to tell you a story.
+[00:30:59] Sure, go ahead.
+[00:31:00] My husband had been struck by lightning 7 times.
+[00:31:03] Twice there was no thunder storm.
+[00:31:07] He was standing in the doorway going down to the basement and I was standing up on the upper level into my house.
+[00:31:15] The lightning came, hit him, and blew his tennis shoes off.
+[00:31:21] And he has a hole that big in his armpit where the lightning flew out.
+[00:31:29] Tim.
+[00:31:30] Well, there are people who have been struck multiple times.
+[00:31:33] On that subject, and we'll talk about it a little bit in a minute, but if somebody's struck by lightning, as soon as the lightning is gone, they are not charged.
+[00:31:41] It's not like an electrical, you know, normal electrocution.
+[00:31:45] They are not, there's no residual electricity.
+[00:31:48] You can do CPR on them immediately if they're not breathing.
+[00:31:51] You can treat them immediately.
+[00:31:52] Don't worry about it.
+[00:31:53] You won't be hurt.
+[00:31:54] It's not like, I go off to Logan here and he's going to, you know, it's not like he's touching an electrical line and he's going to, you're going to have to shut the power off.
+[00:32:01] It's gone.
+[00:32:03] There's several different strikes.
+[00:32:05] There's direct strikes.
+[00:32:06] There's indirect strikes.
+[00:32:08] Usually if you suffer an indirect strike, you probably will survive unless it goes through your heart and sometimes it will stop your heart.
+[00:32:15] That's usually what happens.
+[00:32:17] Be alert for rapid changes in the weather.
+[00:32:21] Anybody notice last night it started raining just out of the blue?
+[00:32:24] Yeah.
+[00:32:25] Rapid changes in the weather.
+[00:32:26] My wife and daughter and I were standing outside and my wife's talking on the phone to her friend and all of a sudden it starts downpouring.
+[00:32:33] Interesting.
+[00:32:34] I looked at it right now, I'm like, well that's weird, it just, I don't know where.
+[00:32:39] That's Michigan for you.
+[00:32:41] Now, you won't see this as much in other places, you usually get a little bit more warning.
+[00:32:44] Michigan, because of being surrounded by water, it can be quite interesting.
+[00:32:51] Take shelter in a basement or inner room of your house if needed.
+[00:32:54] Now why do I say that?
+[00:32:57] We have done a lot of study over the years, I haven't, but meteorologists and storm chasers and such in general, I've done a lot of study.
+[00:33:04] If you're in an inner room of your house with no windows, you are protected as much as you're going to be or in the basement.
+[00:33:13] Your house is the sturdiest in the center.
+[00:33:16] There's more support for the trusses and such.
+[00:33:19] Even if the house is damaged by a tornado, you usually will have the chance of being able to be rescued and survive.
+[00:33:25] Not always, but you have a better chance.
+[00:33:28] Yes, Logan?
+[00:33:29] And I just want to say 1 thing.
+[00:33:32] I know we don't get 20 hours, but I'm going to say 1 thing.
+[00:33:38] I see somehow when you have things happen like tornadoes or something, There was this 1 guy that was a meteorologist in Oklahoma.
+[00:33:51] I'm not going to mention his name.
+[00:33:53] But somehow the only thing, this was back in May 31, 2013.
+[00:33:58] But somehow with these storms, somehow, there were like tornado warnings and all that stuff and El Reno and all that stuff.
+[00:34:05] But the only thing it is, you don't even want them to say.
+[00:34:10] There was this 1, the meteorologist, somehow he just told people, you know, and there was large tornadoes, he just told the viewers, start getting in your car and get out of its way.
+[00:34:23] But I'm going to tell you, that is very dangerous.
+[00:34:24] That's the worst thing you can do, actually.
+[00:34:26] I've actually, thanks for mentioning that, Logan, because I was storm chasing 1 night, the F2 tornado I saw, the F2 I should say, I actually outran it because, well, I got scared and I ran.
+[00:34:39] I drove faster than I've ever driven in my life.
+[00:34:41] And you know what, Rob Dale told me, he said you did absolutely what you should have done.
+[00:34:45] But do not do that.
+[00:34:46] Do not try this at home, please never Now if you're caught in a thunderstorm Protect yourself from hazards get under don't get under a tree, please That's the worst place you can can go Do not go stand by a door, metal door, hang on to an antenna and go, I'm going to stay right here.
+[00:35:09] There are people that, put your golf club up in the air, I mean there's some people that do some really foolish things.
+[00:35:13] And yes, they didn't live to tell the story necessarily.
+[00:35:17] I will tell a story that happened here at Camp Mead a number of years ago.
+[00:35:20] It happened to somebody I know very well.
+[00:35:23] There's an antenna pole over here on the south side of campus they have for the repeaters here for camp.
+[00:35:30] She was in her camp or getting into her camp room.
+[00:35:33] Lightning struck the antenna.
+[00:35:35] The power went, or the lightning bolt went through the ground, went up through her camper steps.
+[00:35:41] She didn't have her shoes on.
+[00:35:42] It actually shocked her.
+[00:35:45] Not severely, but enough to make her heart go crazy for about an hour.
+[00:35:49] Her son happens to be an EMT, so he helped her out, but it was kind of scary.
+[00:35:54] She won't do that again.
+[00:35:57] And it was 1 of those, she just happened to, And this lady's an adult and very smart.
+[00:36:02] She's not clueless.
+[00:36:04] She just happened to step at the wrong time.
+[00:36:09] We're glad she's still with us.
+[00:36:12] But like I say, cover exposed skin.
+[00:36:14] If you have to, if you get caught in like a thunderstorm or a hailstorm, the lower you get the less you are to be struck by lightning.
+[00:36:20] We'll talk about it in a minute.
+[00:36:21] Go like this so your head's down and your knees so you don't get your face hit.
+[00:36:27] Because your face is some of your more vulnerable skin and facial injuries are not fun.
+[00:36:32] I've been hit in the face a couple times with stuff and it's not a good thing.
+[00:36:37] Yes, go ahead.
+[00:36:39] Well, I can assume what probably happened.
+[00:36:42] When it rains a lot, we'll talk about this for a minute since you mentioned it, You get a lot of rain quickly, the ground gets very saturated with water.
+[00:36:51] The trees when they have leaves catch wind a lot better.
+[00:36:55] If their the roots are real shallow they will fall right over.
+[00:36:59] You can get 40 mile an hour wind or so will take them right down.
+[00:37:02] I've seen it happen more than once.
+[00:37:05] And the stronger wind is, the worse it is.
+[00:37:07] I always look for wind storms when it's, the trees don't have leaves on them because they don't break as easily.
+[00:37:14] Now, thing is, in the summertime, the trees are a little bit more flexible because they're not frozen.
+[00:37:19] But there's a lot of different issues that play into that.
+[00:37:22] So if you have to travel during the summer, if you're traveling, make sure your vehicle is in good working order.
+[00:37:29] I know this sounds silly, but if you have mechanical problems in your vehicle, get them fixed.
+[00:37:35] Who wants to be stuck out in the heat or in a storm or something with a broken vehicle?
+[00:37:40] Not fun.
+[00:37:41] Been there.
+[00:37:43] Keep a charged cell phone and your mobile charger with you at all times.
+[00:37:48] The reason I say this, your vehicle breaks down and you have trouble, you call, they can find you fairly quickly, even if you don't know where you're at.
+[00:37:58] Your cell phone will tell, when you call, it gives them a location.
+[00:38:02] And they'll usually ask you, are you near thus and such?
+[00:38:06] Even if you cannot talk, they can still get help to you.
+[00:38:10] Just think about it.
+[00:38:11] The technology is there.
+[00:38:13] In fact, I brought my mobile charger with me.
+[00:38:15] I keep this in my truck at all times.
+[00:38:17] And I have my cell phone, usually have a couple of them.
+[00:38:23] You can even use an unactivated cell phone if you can't afford to buy a cell phone.
+[00:38:27] You can buy 1 that's not activated, you can still call 911 from it.
+[00:38:30] Any phone will let you call 911.
+[00:38:32] It should be on, right?
+[00:38:33] Yes, it has to be on.
+[00:38:35] Even if it's locked, you can still call 911 from it.
+[00:38:39] It's federal law now.
+[00:38:41] Carry a disaster supply kit and I brought some water with me to demonstrate.
+[00:38:47] Carry water with you.
+[00:38:48] You don't have to carry a lot, but enough to keep you hydrated to you can help you get to you, especially if it's really hot outside.
+[00:38:56] And your disaster supply kit, I usually carry jumper cables, a flashlight, a blanket, and you know, some granola bars or something to eat if I need them.
+[00:39:07] If stranded, stay with your vehicle if you can.
+[00:39:10] Now, if your vehicle's in water, you should get out of it, because if it sinks, you're going to drown.
+[00:39:15] But if you can stay with it, reasonably stay with it.
+[00:39:17] It offers shade and some protection from the elements until you can be rescued.
+[00:39:23] Tornado safety.
+[00:39:26] And this is something I hope none of you ever have to do, but I'm going to tell you anyway.
+[00:39:30] Heed all warnings, as Logan was mentioning here earlier.
+[00:39:34] And I have some pictures of tornadoes here with this.
+[00:39:37] Take cover in a basement or an inner room with no windows.
+[00:39:42] If you're outside, they say you should get in a ditch.
+[00:39:45] I tend to not prefer that, but that's better than getting hit.
+[00:39:48] Trust me.
+[00:39:50] People have been picked up by tornadoes and have survived, but I wouldn't want to be.
+[00:39:54] And be aware of sudden changes in weather.
+[00:39:56] You may think the storm is over, and you may have more coming through.
+[00:40:01] Pay attention.
+[00:40:02] In Michigan this happens occasionally.
+[00:40:05] I've seen it a couple times.
+[00:40:07] Now some may think these people are crazy.
+[00:40:08] That'd be me standing there taking pictures.
+[00:40:11] This is actually a tornado out in an open area it looks like.
+[00:40:15] There's not a lot of danger there, it's just picking up dirt and dust.
+[00:40:18] So you know, yeah if you can reasonably photograph a tornado, do so.
+[00:40:24] If not, I'd take cover immediately.
+[00:40:25] Now we're going to talk a little bit about heat.
+[00:40:27] We kind of are getting short on time here.
+[00:40:30] Heat is another 1 of those killers that we don't always think about and kind of take for granted.
+[00:40:34] Is there anybody in here that runs a business where they have people work outside or they work in a hot environment all day during the summer?
+[00:40:42] Think about it.
+[00:40:44] And I work in a shop that we have an oven and it's hot.
+[00:40:47] It's 120 degrees in there sometimes during the summer.
+[00:40:51] It's far more efficient to give your employees an extra break and give them extra water and stuff during the day and a lot cheaper than sending 1 person to the hospital.
+[00:41:00] It costs a lot of money, doesn't it?
+[00:41:01] If you've ever been there, it costs, especially if you have to go by ambulance, it's very expensive.
+[00:41:06] Of course, you should dress accordingly.
+[00:41:08] And in Michigan, it's sometimes kind of hard because it's cool in the morning and it's hot by afternoon.
+[00:41:12] It can be 80, 90 degrees.
+[00:41:13] And the humidity's terrible.
+[00:41:15] Dress in layers if you can.
+[00:41:17] And if you're prone to heat issues, try and limit your time outside.
+[00:41:22] I do pretty well with heat, some people don't.
+[00:41:24] I know people that it just ruins them.
+[00:41:28] Drink lots of water.
+[00:41:30] Why do I say water?
+[00:41:31] Water is good for you.
+[00:41:33] Don't drink pop.
+[00:41:34] Don't drink coffee or anything else like that.
+[00:41:38] If you're going to drink anything, I usually recommend Gatorade or something like that because it does replenish some of the things you lose when you sweat.
+[00:41:46] But water works real well.
+[00:41:48] Even lukewarm water is better than none.
+[00:41:51] You should drink twice as much as you usually do.
+[00:41:55] Yeah, it keeps you hydrated.
+[00:41:56] Because if you get dehydrated, you're going to be very susceptible to heat issues, even if it's only 80 degrees outside.
+[00:42:03] I always recommend checking on sick or elderly family and neighbors and or pets.
+[00:42:08] How many of you have pets?
+[00:42:10] They are very susceptible to heat.
+[00:42:12] My dog gets overheated really easily, even though he's a little guy.
+[00:42:15] He still gets quite overheated some days.
+[00:42:17] And I have a chart here, and I don't know if you can see this very well.
+[00:42:20] We start out here at the bottom, and it's very warm.
+[00:42:22] We consider that somewhere 80 to 90 degrees.
+[00:42:25] You tend to get more tired over belonging to exposure and physical activity.
+[00:42:32] Hot would be 90 to 105.
+[00:42:35] Sunstroke, heat cramps, heat exhaustion, and so on.
+[00:42:40] Very hot is 105 to 130.
+[00:42:42] I think the highest ever seen here is 106 degrees in Michigan.
+[00:42:47] And with the heat index it was about 110.
+[00:42:50] Now how many people have been to other parts of the country where it gets very very hot like 120, 130.
+[00:42:57] I was in Death Valley a few years ago and there's signs all over please drink water, please drink water, You know they have people die there every year, hence the name Death Valley.
+[00:43:05] They're not very smart.
+[00:43:07] Sunstroke, heat cramps and so on you can and and the higher up we go here 130 degrees or higher and it should say the possibility of fatality goes up the higher the temperature goes.
+[00:43:20] Because if you get dehydrated, you don't have any water, even if you do get found and rescued, the damage can sometimes be permanent and sometimes even fatal.
+[00:43:31] Not in Michigan normally, but if somebody gets, I do search and rescue for the county I work with.
+[00:43:37] If somebody is lost for a number of hours or days in heat like we have sometimes in Michigan, they may not make it just because of the heat, if they don't have water, any source of water.
+[00:43:49] Now we're going to talk a little bit about lightning.
+[00:43:51] I have a graphic here and I hope you can read it.
+[00:43:55] This is how to survive a lightning strike and people questioned this last year so I did a bunch of Google research trying to find out better information.
+[00:44:03] Ironically, this is the best way to survive a lightning strike.
+[00:44:06] I hope you never have to do this, but it says, crouch down low like a baseball catcher, get as low as you can, the nearer you are to the ground, the less likely you are to be struck by lightning.
+[00:44:16] But don't ever lie down.
+[00:44:17] Lightning usually, almost 100% of the time, strikes the highest object near where it's going to strike.
+[00:44:25] Not always, but that's kind of the general rule.
+[00:44:28] Don't touch any possible conductors.
+[00:44:31] You see there's a golf club there or anything metal or tree or something.
+[00:44:35] If your hair begins to stand on end or your skin starts to tingle, a lightning strike is imminent.
+[00:44:40] Not going to necessarily happen but it's quite likely.
+[00:44:44] Immediately get in the crouching position, lightning may strike without warning, however.
+[00:44:48] Now you want to place your hands over your ears to minimize the hearing loss from the loud clap of thunder that will boom very close to you.
+[00:44:57] Think about this, thunder is actually low frequency sound waves.
+[00:45:01] Low frequencies can do a lot of damage to your ears very quickly.
+[00:45:05] And if it strikes, I've had lightning strike very close to me a couple times, it is very loud.
+[00:45:10] Even if you plug your ears, you still you'll feel it more than you hear it.
+[00:45:15] It can be quite scary.
+[00:45:18] And when you're down, make sure the only thing touching the ground is the balls of your feet.
+[00:45:22] The reason we do that is because lightning can hit the ground first and then enter your body.
+[00:45:29] The more you minimize your contact with the ground, the lesser your chance of electricity running through your body.
+[00:45:34] So what they're saying is, the less surface you have touching the ground, the less chance you have of potential voltage entering you.
+[00:45:46] Think about this, a voltage from a lightning strike can be 50, 000 plus volts of electricity.
+[00:45:56] Your normal wiring coming into a building is somewhere between 220 and 480.
+[00:46:02] Your high tension lines going along, and we'll talk about this in a minute, are usually somewhere around a thousand volts.
+[00:46:09] We're talking 49, 000 times more voltage.
+[00:46:14] I'll get to you in a minute, Logan.
+[00:46:16] It says, touch your heels of your feet together.
+[00:46:19] If electricity from the ground, a ground strike, enters through your feet, this increases the chance of the electricity going from 1 foot to the other rather than going through the rest of your body.
+[00:46:28] What you do not want the lightning to do is start from here, go up and around and down.
+[00:46:34] If it goes through your heart, you have a chance of your heart stopping or having serious issues because of it.
+[00:46:41] What were you going to say, Logan?
+[00:46:42] I was going to say, I don't know if I'm saying it right or wrong, but somehow you don't want to crunch down like under a tree.
+[00:46:50] No, no.
+[00:46:52] The reason being is, if let's say you're out in the middle of a field and there's a big tall oak tree, this is just an example.
+[00:46:59] Lightning, if you feel you're gonna be struck, lightning probably is going to strike that tree first because it's the tallest thing near.
+[00:47:07] Now lightning does sometimes just strike the ground.
+[00:47:09] Not very often, but it does.
+[00:47:11] And like I said, you don't want the voltage to go through you.
+[00:47:14] It's the last thing you ever want to have happen.
+[00:47:17] Because even if you survive getting hit, you often have, as Joyce said here, you have tissue damage and such from getting hit.
+[00:47:27] Now we're going to talk a little bit about power line safety.
+[00:47:30] Now, how many here have seen a downed power line?
+[00:47:35] I've seen more than 1 in my life.
+[00:47:38] We always assume that a downed power line is live.
+[00:47:43] Why do we assume that?
+[00:47:45] There's 2 reasons.
+[00:47:46] A, it may be live.
+[00:47:47] B, they may not know it's down and they energize the system again.
+[00:47:51] You have the potential to be shot.
+[00:47:53] Do not go anywhere near it.
+[00:47:55] This is a picture from that same storm I was telling about that was moving my truck around.
+[00:48:00] That's a power line that came down.
+[00:48:01] That's green grass on fire.
+[00:48:06] Yeah, we just had a telephone pole burn in the grass around it.
+[00:48:09] Yep.
+[00:48:10] Right, well, it was there for 4 hours.
+[00:48:13] Yeah, what you can't see in this picture, I actually saw it and witnessed this happen.
+[00:48:16] I took the picture.
+[00:48:17] I'm like, well, I should go up to the house and tell them that there's a power line, because they may be, it was a fairly bad storm, they may not even know yet.
+[00:48:24] Well, what you don't see is over here, there's water and a ditch.
+[00:48:29] Does anybody know what water and electricity are like?
+[00:48:32] They're like, they're best friends.
+[00:48:36] I mean like really best friends.
+[00:48:38] Water electricity, water is 1 of the best conductors of electricity on earth, even better than gold.
+[00:48:43] You want, if you got a live power line in water, you don't want to be anywhere near it.
+[00:48:47] You want to stay at least 25 feet away or more.
+[00:48:53] And the bigger the line, if it's a high tension line, you want to double or triple that.
+[00:48:56] Because here's what happens.
+[00:48:58] Do I have any chalk here?
+[00:48:59] Okay, so here's your power line here.
+[00:49:03] And you have radiating voltage around in circles like this.
+[00:49:11] So the further out you get, the less your voltage is.
+[00:49:14] Here is pretty much your full voltage, smaller, smaller, and smaller until it is totally no voltage.
+[00:49:23] Now, what if a pull, here's a, and I hope this never happens, but if a power line does fall near you and you are standing there, what they tell you to do is put your feet like this and bunny hop until you get far enough away.
+[00:49:40] The reason being you don't want to walk like this because if you get between 2 voltage lines it'll go Same thing as getting struck by lightning.
+[00:49:50] And there are people that have been killed that way.
+[00:49:53] So just think about that.
+[00:49:54] Bunny hop.
+[00:49:55] If you get stuck in a, you know, and if you're in your car and a line falls on it, stay in your car.
+[00:50:01] Because you're protected in your car.
+[00:50:03] You're much more safe in your car than you are trying to get out and wait till the rescue people get there and they advise you what to do because they'll turn the power off and you can get out.
+[00:50:12] And always report down the power lines to local law enforcement and the power company immediately.
+[00:50:17] If you don't know who your power company is, at least report it to law enforcement.
+[00:50:21] And you know if you got a fire you need to call the fire department get them on the way.
+[00:50:26] Another thing you have a lot of times in Michigan here, not as much as you used to, trees fall on power lines, You go to cut the tree and you don't realize there's a power line in it.
+[00:50:35] There are people who have been killed doing that.
+[00:50:37] Make sure you're very aware of your surroundings and check everything out before you start cutting.
+[00:50:42] You know, you go to help your neighbor or a power line on a fence.
+[00:50:45] Think about this, you get a chain-link fence like a lot of us have, I have 1 in my backyard.
+[00:50:50] Power line falls on that, it's still energized, it'll energize that whole fence.
+[00:50:57] Just think about it, not a good thing.
+[00:50:59] I've actually almost stepped on 2 power lines in my lifetime that were possibly energized, not knowing they were there.
+[00:51:04] So you have to be very careful.
+[00:51:07] And can anybody tell me which is the power line and which is the telephone and cable in that picture?
+[00:51:12] I don't know for sure.
+[00:51:13] I think the top ones here are power, but I don't know.
+[00:51:17] Don't assume.
+[00:51:18] Just stay away.
+[00:51:21] We're going to talk a little bit about some apps you can use and some of these you may have on your phone already.
+[00:51:25] I use my radar all the time when I'm chasing.
+[00:51:28] I love it.
+[00:51:29] I've got it up here on my screen on my tablet.
+[00:51:31] No weather free.
+[00:51:33] All these apps are free.
+[00:51:34] You don't have to pay anything for them.
+[00:51:36] They're available on Amazon, not Amazon, the regular Google app store.
+[00:51:41] There's similar apps for, what do you call it, for Apple.
+[00:51:46] I don't have an Apple phone so I'm just going with Android ones.
+[00:51:49] Simple weather alerts work well.
+[00:51:51] It will actually alert your phone 24 hours a day wherever you're at.
+[00:51:57] Weather on your ground is very, very good.
+[00:52:00] They're 1 of the pioneers in internet-based weather.
+[00:52:05] We use them here at Camp Meen a lot and they're very accurate.
+[00:52:09] And then this is the FEMA website.
+[00:52:11] This gives you not only weather alerts, but other safety alerts and safety information.
+[00:52:18] And a lot of cell phones now they're doing push notifications to wherever you're at with weather information you've probably got AMR alerts and such.
+[00:52:28] Those are sent out to you free of charge as a courtesy of the cell phone company.
+[00:52:34] Doppler radar is pretty good too, that 1 over there.
+[00:52:38] Like I said I use these 2 all the time and I use weather on the ground some.
+[00:52:44] There are many others out there, you find the 1 that works the best for you.
+[00:52:48] If you can't find 1 and you really want to know of several, see me during camp meeting, I'll help you find them.
+[00:52:58] I wanted to say in closing here, The reason I do these seminars is I want people to be safe.
+[00:53:03] I've seen too many people be hurt or killed because of not following some of these simple things I've presented today.
+[00:53:11] And this is kind of my way of trying to impart a lot of information.
+[00:53:17] Most of what I've presented today is very basic.
+[00:53:21] There's a lot more in depth.
+[00:53:22] If you want to learn how to be a storm chaser, the Weather Service provides classes every year in the spring.
+[00:53:27] You look on the Weather Service website and they have a whole list of them.
+[00:53:31] A lot of them are on Saturday, but I would say it's not a bad thing to go to on Saturday.
+[00:53:36] If you're interested, it's really good.
+[00:53:38] It's about 2 hours long.
+[00:53:40] I recommend you take the class more than once.
+[00:53:43] It's a lot to absorb if you're not familiar with it.
+[00:53:46] I've been many times and I still learn new stuff every time and they'll tell you all the criteria, how to report.
+[00:53:52] If you do see something unique that you think is worth reporting, you know, you see rotation, you see bad weather coming in, you can always call 911 and alert your central dispatch in your area.
+[00:54:06] They like that because they'll advise people like me, that are spotters and they're police officers and sheriff's officers, to keep their eyes open as they're patrolling.
+[00:54:17] And you get better data that way than, oh, well, after the fact, oh, I saw that but I didn't say anything.
+[00:54:27] Say something.
+[00:54:29] You know, we like having information.
+[00:54:30] We will investigate.
+[00:54:32] I get sent sometimes to investigate reports of stuff, you know, whether events happening in the area I'm working.
+[00:54:39] They'll call me on the radio or call me on my phone and say, can you go to X location and see what's going on or what has happened.
+[00:54:47] So, we appreciate that.
+[00:54:51] I do have on my tablet here if you want to look after I get done here in a couple minutes.
+[00:54:57] I mentioned I have live radar up, you can see what's going to happen here in the next couple hours and I can explain a little bit to you.
+[00:55:04] Now in Michigan if everybody's gamble, funny story I'll tell real quick.
+[00:55:08] When I worked at TV6 I worked with, I was actually a news photographer but I was in the weather department a lot I was assigned to help out with their stuff because I was the only 1 that would go and chase.
+[00:55:17] I was a photographer.
+[00:55:18] 1 day I walk in the weather office and the meteorologists are sitting there flipping a coin.
+[00:55:23] I said, what in the world are you doing?
+[00:55:26] And they're all sitting there going, well we don't exactly know what's going to happen.
+[00:55:30] We're going to flip a coin and We're going to go with what's the most common.
+[00:55:34] And you know what?
+[00:55:35] It's about how bad it is.
+[00:55:36] It really is.
+[00:55:37] Being surrounded on 3 sides by water does not help us.
+[00:55:41] In fact, I've had people tell me that Michigan is the most difficult place to predict the weather on earth.
+[00:55:48] Because you just don't know what's going to happen.
+[00:55:52] You can have stuff come from Wisconsin, it would be severe, it hits the lake, it dies.
+[00:55:56] Or it comes across the lake and it builds, and it gets worse once it gets here.
+[00:56:00] Or it'll die over the lake and it'll hit Grand Rapids and then it gets even worse the further inland it goes.
+[00:56:06] I've seen all of that.
+[00:56:08] And you know, I hope I didn't scare anybody today.
+[00:56:12] That was not my intent.
+[00:56:14] But I wanted you to be informed And I appreciate each of you coming and taking the time to be here for this lecture.
+[00:56:21] I hope you can come back on Thursday and we'll talk about winter weather safety, which is a whole other subject.
+[00:56:28] I'll get to you in just a second, sir.
+[00:56:31] Because winter, I know it's summer right now, but winter is also very dangerous and is equally as dangerous in a lot of ways that summer is.
+[00:56:38] So I'll take a couple of questions and then we'll have prayer to close.
+[00:56:43] You had a question?
+[00:56:45] Well, like I said, you never assume the wire is dead.
+[00:56:49] Now, I have a tester that I carry with me for work because I do maintenance, so I have a lot of equipment to test with.
+[00:56:54] I can test if there's voltage in the vicinity, but don't even trust those.
+[00:57:01] Those are not always accurate.
+[00:57:04] And I'd hate to see somebody...
+[00:57:06] I don't know if you guys have heard the ads that consumers power puts on the radio where you know this guy calls and he says well there's a line in my yard can I move it?
+[00:57:14] Like no no no don't touch it you know don't ever get near it.
+[00:57:18] You see kids playing in water near a line, get them out of it.
+[00:57:22] You don't want to risk it.
+[00:57:24] Like I said, water and electricity love each other.
+[00:57:28] Anybody have any other questions?
+[00:57:30] Yes.
+[00:57:33] It can be very dangerous.
+[00:57:35] I'm not familiar with it, but I've heard of it.
+[00:57:37] It's like an explosion almost of lightning, right?
+[00:57:46] It's probably more of an electrically charged atmosphere and you get the right conditions.
+[00:57:52] It's probably like a foot or 2 in diameter probably, right?
+[00:58:00] Okay, yeah.
+[00:58:01] I've heard of it, but I've never seen it.
+[00:58:04] You got to see something most people never see.
+[00:58:07] So you should count yourself fortunate that you got to see it and it didn't do any serious injury or damage to you.
+[00:58:12] But it's a dangerous after.
+[00:58:14] Absolutely.
+[00:58:15] Anything to do with lightning or electricity is very dangerous.
+[00:58:21] And even if you're not that close, you still, you know, you can get, even when lightning strikes you have the potential for the ground being charged for a few seconds.
+[00:58:30] You know, the story I told a few minutes ago about the lady that got shocked here.
+[00:58:34] She was quite a long way, she was several hundred feet away and got shot.
+[00:58:38] You know, it's not always, you know, cut and dry.
+[00:58:41] Your hair does stand on end sometimes when lightning's about to strike.
+[00:58:44] I've had that happen a couple times, but not always.
+[00:58:47] When I worked at the TV station real quick here I used to run our live trucks for the station they have big mass to go up 40 50 feet in the air and we almost had our trucks get struck a couple different times by lightning And they have had trucks like that and, you know, utility trucks and stuff get hit and it's not a pretty sight.
+[00:59:07] It can be quite deadly.
+[00:59:10] So, you know, I don't want to scare anybody, but I want you to think about it.
+[00:59:14] You know, some people don't get to experience weather in its raw forms.
+[00:59:23] Does the noise have to be arranged?
+[00:59:25] No, and I have a story I'll tell about that.
+[00:59:27] Thanks for mentioning that.
+[00:59:29] I witnessed this happening.
+[00:59:30] This happened back when I was still a teenager.
+[00:59:33] Potterville, Michigan.
+[00:59:35] There's a lake that everybody goes to.
+[00:59:37] It's called Fox Park.
+[00:59:38] The day this happened, it was in July.
+[00:59:41] There was about a hundred and some people in the water and lots of people on the beach.
+[00:59:46] I was working about a mile away from there and I saw lightning come down out of blue sky.
+[00:59:52] Come to find out it hit the water, bounced along the water and hit a lady who was laying on the beach a ways away.
+[00:59:58] Went through her leg, through her heart.
+[01:00:01] She survived with no lasting effects.
+[01:00:07] Thanks in part to some people being there that knew CPR and first aid.
+[01:00:10] The fire department was only about 2 miles away, but they actually stabilized her in my old hometown and flew her to Ann Arbor.
+[01:00:19] And she was in the hospital for about a month and she survived.
+[01:00:22] She's been on lots of different TV shows because she's very, it was not a direct strike.
+[01:00:28] Most people that, and there were about 20 some people in the water that were also shocked as a result of being in the water when lightning actually hit the lake, which is very unusual.
+[01:00:38] Usually it does not hit a lake.
+[01:00:39] Usually it hit a tree.
+[01:00:40] It actually hit the light in the water.
+[01:00:42] A couple of people that were there I know fairly well and they were telling me, I'm like, oh boy.
+[01:00:48] And it made their injuries, it made their legs and hands tingle for sometimes several days, but all of them survived with no serious and lasting injuries.
+[01:00:58] They had to be checked out.
+[01:01:01] But it can happen.
+[01:01:02] Yes, sir Yeah Well Sure good What would you do to protect yourself?
+[01:01:19] Well, I just got this 1 thing.
+[01:01:20] Sure, go ahead.
+[01:01:21] Especially, I'm gonna just say, somehow when there's storms that's in the nighttime hours, somehow, I've seen this at 1 time Somehow Make sure Somebody got a weather radio that have the alarm to wake you up Somehow if that warning goes off it means you have to take cover, go to your shelter.
+[01:01:54] I'm going to just say, I don't want to go off topic for the sake of time.
+[01:01:58] I have a device that is called Tornado Alert.
+[01:02:02] The 1 thing it does, Tornado Alert will scan the sky, either lightning, non-severe, or severe storms, or a tornado, it'll scan like 30 miles.
+[01:02:12] I'm not saying everybody will get it, but I'm just throwing that out there.
+[01:02:16] You know, you're gonna use your phone or?
+[01:02:18] It's a special device he has.
+[01:02:20] It's a special device.
+[01:02:21] The only thing it does, you know, when it tracks something like a tornado or something, if there's a tornado on the ground, like 30 miles, when that thing tracks 30 miles, this strobe light will go off, the strobe light will come on and this 90 dB sound will go off.
+[01:02:41] Another thing you can do is, if there is a tornado warning issue, Usually, I've only seen them issue 1 in my whole entire life that was not necessary.
+[01:02:50] It's usually a good idea to take cover even if you go, yeah.
+[01:02:57] And if you have radar on your phone, you can always look at that.
+[01:03:02] And someone will tell you what you're looking at.
+[01:03:06] Unfortunately, we have to close.
+[01:03:07] I appreciate each 1 being here today.
+[01:03:09] We're going to have prayer and then you guys can come up here and look at stuff.
+[01:03:14] We have another seminar starting in a few minutes.
+[01:03:15] I'm going to have to.
+[01:03:17] Yeah, and everybody that is here can get 1 of the preparedness guides.
+[01:03:21] You come again on Thursday, you will get...
+[01:03:24] I have another guide I'll give you on Thursday also.
+[01:03:26] Those are courtesy of Gratiot County Emergency Management.
+[01:03:29] I happen to know the emergency manager quite well and he was gracious enough to give me something to give out today.
+[01:03:35] So, and next year, just real quick, we're hoping to have a week-long class of some sort about emergency preparedness.
+[01:03:43] We're working on the details of that right now.
+[01:03:45] So, I appreciate you guys' interest in this.
+[01:03:48] Let's pray.
+[01:03:49] Dear Father in heaven, we thank you for the opportunity to study weather and to learn more about your awesome creation.
+[01:03:55] We ask that you bless each 1 here and then keep them safe as they go back to their homes at the end of the week.
+[01:04:01] In your name we pray, Amen.
+[01:04:15] AudioVerse, or if you

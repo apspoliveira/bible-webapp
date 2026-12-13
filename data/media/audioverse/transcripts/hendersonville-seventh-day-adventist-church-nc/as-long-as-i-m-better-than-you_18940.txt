@@ -1,0 +1,381 @@
+[00:00:01] As long as I'm better than you.
+[00:00:06] What do you think of that title?
+[00:00:09] Here we have 2 goldfish wondering which one's better.
+[00:00:12] Well he looks like he's got a bigger bowl.
+[00:00:14] Well he looks like a bigger fish.
+[00:00:15] I don't know.
+[00:00:15] This comparison game.
+[00:00:18] The Mars Climate Orbiter, anybody remember hearing about that?
+[00:00:21] It actually shot off back in 1999.
+[00:00:24] I realize some here weren't even born in 1999, makes me feel old.
+[00:00:29] But this Probe was sent off to go to the planet of Mars and to gather data and all kinds of things But much of that is not even talked about what's talked about is something quite different in terms of this here They are building it it was 327600000.0 for the orbiter and the lander.
+[00:00:49] How do you have student loans you could use a little help with, right?
+[00:00:53] Well, you helped pay for this.
+[00:00:54] Thank you very much.
+[00:00:55] That wasn't all the cost, $193.1 million for the spacecraft development.
+[00:01:01] So that was important.
+[00:01:03] Maybe you're adding some of these numbers up.
+[00:01:05] 91.7 million just for the launch.
+[00:01:07] You didn't know that all this cost so much, did you?
+[00:01:10] Well, you should be aware, because again, you're paying for it.
+[00:01:13] And then 42.8 million just for mission operations.
+[00:01:17] So all of that came, and here they're building this thing that you can see here on the screen.
+[00:01:21] There's an actual picture of it.
+[00:01:25] You can't go visit and see unless it's a replica.
+[00:01:28] And you'll find out in a little bit.
+[00:01:29] But The total cost to put this together was $563.5 million.
+[00:01:36] I hope you are going to benefit from all of this technology.
+[00:01:40] Here is kind of a depiction of what it's supposed to look like as it's hovering around Mars and all the stars behind it.
+[00:01:48] And it was supposed to do, I don't know how familiar you are with space, but they oftentimes have all these little rockets on the sides.
+[00:01:54] Once they get it launched and they get it in outer space, that's the hard part oftentimes, and then they might orbit around the Earth, and then they get up a little bit of speed and fire just a little bit to leave our orbit in the right direction.
+[00:02:06] I mean there's a lot of math involved here, right?
+[00:02:08] Exactly the right direction because if they're off just a hair and they have to make a few course corrections but they want to get as close as they can and they're traveling super fast to get to some of these destinations.
+[00:02:20] And then they try and match the orbit or line up with the orbit of the other, whether it be the moon, whether it be Mars or another planet, they want to get into that orbit.
+[00:02:29] And If they get in there too quickly or too aggressively, they'll go into the atmosphere and burn up.
+[00:02:37] We call those shooting stars, right?
+[00:02:39] This would be a very expensive shooting star.
+[00:02:42] And then if you go in too lightly, you kind of bounce off like a rock skipping off a pond.
+[00:02:47] And so you had to get all this math just right.
+[00:02:50] Well when they were, you know, they had the launch, they were up in space, they left our orbit, they were on their way to Mars, and I believe it was what, 286 day journey to Mars.
+[00:03:01] I didn't calculate the speed they'd have to go to get there, but anyway you can do that this afternoon.
+[00:03:05] So on September 23, 1999 it fired its engines to enter orbit of Mars, but there was a problem.
+[00:03:15] They fired much too long.
+[00:03:19] What's happening?
+[00:03:19] What's going on?
+[00:03:20] How come it's still firing?
+[00:03:22] Are our calculations going to be off?
+[00:03:24] What's going on?
+[00:03:25] And before they could figure it out, this thing was lost.
+[00:03:30] This is the projection, the actual trajectory, and the planned trajectory.
+[00:03:33] It's a little bit off there.
+[00:03:34] You see the difference?
+[00:03:35] And so what happened to this nice $500 and whatever million dollar thing that you paid for?
+[00:03:42] Burned up.
+[00:03:44] Do you want to know why?
+[00:03:46] Well, it all had to do with a tiny little detail.
+[00:03:49] Because Lockheed Martin used a program on their computer that used English units and NASA used the more customary around the world metric units and they didn't realize, is that a big oops?
+[00:04:04] That's a pretty big oops.
+[00:04:05] Do you think that was a little bit embarrassing?
+[00:04:08] Yeah, yeah.
+[00:04:11] And so a waste of $563 million because the wrong Measurement tool was used.
+[00:04:19] Wow.
+[00:04:21] I want to talk this morning a little bit about measurement tools.
+[00:04:25] Maybe some of you work in a workshop, and you have a jig.
+[00:04:28] If you know what a jig is, It's not where I stand up here and do the diddly diddly.
+[00:04:31] That's not what I'm talking about.
+[00:04:33] A jig in a workshop is where you cut something exactly to a certain length or width or whatever.
+[00:04:39] And you, oftentimes I will recommend you write on it, jig or something so it doesn't get confused with all the others.
+[00:04:45] And you use that 1 over and over and over to know exactly the length, let's say.
+[00:04:51] But has anybody ever somehow on the job site, maybe you're not in your workshop or wherever, and you think this is the jig but you're not quite sure and you keep getting it mixed up, Or you somehow grab something that's not the jig at all.
+[00:05:03] And you make all of these slats for a railing, or all this, or all that.
+[00:05:07] And all of a sudden, you find out when you're putting something together, it's 2 inches short.
+[00:05:12] And in fact, you made them all 2 inches short.
+[00:05:16] You used the wrong measurement tool.
+[00:05:19] Has anybody had this experience?
+[00:05:20] You're making chocolate chip cookies and it calls for a teaspoon or maybe 3, I don't know how many, teaspoon of salt, something like that, and you put in a tablespoon of salt.
+[00:05:30] Does that make a difference?
+[00:05:32] I heard a story the other day where someone confused salt and sugar.
+[00:05:36] How that happened, I don't know.
+[00:05:38] But I wouldn't want to taste that, would you?
+[00:05:41] The wrong measurement tool can make all the difference in the outcome.
+[00:05:47] So if you brought your Bibles, I encourage you to look in Luke chapter 18 at a parable that Jesus tells.
+[00:06:02] Looking at this idea of what measurement tool are we to use.
+[00:06:08] So we're in the Gospel of Luke, we're in chapter 18, and we're beginning in verse 9.
+[00:06:19] It says, He also spoke, he being Jesus, this parable to some, " and notice this little detail, "...who trusted in, " who?
+[00:06:30] "...themselves." Good, you found the passage, "...that they were righteous and despised others." Now stop right there.
+[00:06:39] Here you have a group that he's telling this to that trust in themselves.
+[00:06:44] Is that a problem?
+[00:06:45] Who are we supposed to trust in?
+[00:06:47] In God.
+[00:06:48] But they're not trusting in God, they're trusting in themselves, their righteous works.
+[00:06:53] The fact that they know how to follow the rules.
+[00:06:57] I mean after all, I'm a Seventh-day Adventist.
+[00:07:01] I pay my tithe.
+[00:07:02] In fact, I hate to talk about this because I'm so humble, but I pay a double tithe.
+[00:07:07] I have perfect attendance at prayer meeting.
+[00:07:10] In case you don't know what that means, it means I've never missed.
+[00:07:13] The very first 1, I was 2 days old, my mother brought me, I haven't missed 1 since.
+[00:07:20] I'm a vegan, by the way, I never fudge on that.
+[00:07:24] There's no exceptions, even on my birthday.
+[00:07:29] You know, and the list goes on and on.
+[00:07:30] Of all the things that they do that they're so confident in.
+[00:07:34] Now I'm not trying to put down our church or our message or paying tithe or any of these things but if we allow those to become what we put our confidence and trust in, our own righteousness, ourselves, Now that can be a real big problem, right?
+[00:07:52] And notice the other part of this verse, those that trusted in themselves that they were righteous, pious, holier than thou, that means holier than you by the way, and despised others.
+[00:08:09] That's typically the case when you feel like you have it all together, is you start to look down on everybody else.
+[00:08:20] Did you see what they were wearing today?
+[00:08:21] Can you believe it?
+[00:08:24] I wouldn't be caught dead in something like that.
+[00:08:27] Did you hear what they said?
+[00:08:30] I couldn't believe the words that came out of his mouth.
+[00:08:34] I wasn't very impressed with the sermon today.
+[00:08:36] I thought it was kind of shallow.
+[00:08:38] If I was up there, I'd be telling them, I'd be bringing it down.
+[00:08:42] Whatever it is, they despise everybody else.
+[00:08:44] They look down on everybody else.
+[00:08:46] And by the way, it probably has to do a little bit with their own insecurity.
+[00:08:50] Because in order for me to look good, I have to make other people look bad.
+[00:08:57] And so this is a parable that Jesus tells to those who trusted in themselves, that they were righteous.
+[00:09:07] And as a result they despised, looked down on, talked bad about, singled out.
+[00:09:16] Well, I didn't say anything wrong.
+[00:09:19] Yes, but you gave stink eye.
+[00:09:26] They thought they were righteous, but they gave stink eye to everybody else.
+[00:09:31] Verse 10, so 2 men went up to the temple to pray.
+[00:09:36] 1 a Pharisee, this is a very pious individual, right?
+[00:09:41] Follows the law, has huge sections of Scripture memorized, if not all the Old Testament.
+[00:09:49] And the other, a tax collector.
+[00:09:51] Oh my, these poor tax collectors.
+[00:09:57] Shame, shame, shame.
+[00:09:59] It's really sad, isn't it?
+[00:10:01] And we use all these poor words.
+[00:10:02] I mean, there's no way that they're gonna be in the kingdom, these tax collectors.
+[00:10:06] They're just ruthless people and they all cheat.
+[00:10:09] They're all terrible, they're all bad.
+[00:10:11] You know the type.
+[00:10:13] It's just too bad.
+[00:10:14] And We cover it up here in the South.
+[00:10:16] We say something, you know, we say all these nasty and horrible things about somebody, but then we just kind of make it okay by saying, bless her little heart.
+[00:10:26] I mean, poor thing, she's as ugly as sin, bless her heart.
+[00:10:32] So a Pharisee and a tax collector, and the Pharisee stood up and prayed this, verse 11, with himself, God I thank you that I'm not like other men.
+[00:10:44] Now there's a bold legalist who says I'm going to heaven on myself and myself alone.
+[00:10:51] Have you ever met 1 of those?
+[00:10:54] I haven't.
+[00:10:56] So this isn't a bold legalist either.
+[00:10:58] It says, God, I thank you.
+[00:11:02] I thank you, God, that I'm such an amazing person.
+[00:11:08] It's a little trickier, right?
+[00:11:10] It's not the bold legalist.
+[00:11:12] I'm thanking God for the power that He has made available to me that I can be such a wonderful person?
+[00:11:19] God is so good.
+[00:11:20] I mean, just look at me.
+[00:11:23] Wow.
+[00:11:25] God, I thank you that I'm not like those other people in the church.
+[00:11:32] You know, those ones that aren't real committed.
+[00:11:35] The ones that don't follow all the 28 fundamental beliefs.
+[00:11:38] The ones that kind of fudge on the edges.
+[00:11:40] The ones that eat things that they shouldn't eat.
+[00:11:42] The ones that, you know, and we go on and on with our lists.
+[00:11:46] The ones that listen to music they shouldn't listen to.
+[00:11:49] And we go on and on and on.
+[00:11:51] Lord, I thank you that I'm not like those people.
+[00:11:54] I mean, we're in the shaking, they're being shaken out.
+[00:11:57] I'm so thankful that I will never be shaken out, that I'm grounded in you.
+[00:12:01] I'm so good because of you.
+[00:12:02] Lord I thank you that I'm not like those other men and women that are just not quite as committed as I am." We better keep going.
+[00:12:20] Like other men, extortioners, unjust, adulterers, or even, yeah, this poor little tax collector bless his heart.
+[00:12:35] In case you forgot God, maybe I should remind you, I fast.
+[00:12:40] I'm up to twice a week now.
+[00:12:42] Yeah, I went to the Daniel fast.
+[00:12:44] I'm juicing.
+[00:12:45] I feel great.
+[00:12:45] I feel great.
+[00:12:49] I give tithes of all I possess.
+[00:12:56] And then verse 13.
+[00:12:59] I better pause.
+[00:13:00] I think I have another slide here.
+[00:13:04] No, we're not there yet.
+[00:13:05] Okay, I had to cheat a little bit.
+[00:13:08] Verse 13, And the tax collector, standing afar off, would not so much as raise his eyes to to heaven, but beat his breast saying, God have mercy on me a sinner.
+[00:13:33] Have mercy on me a sinner.
+[00:13:36] Now if I were to ask you which 1 you were, what would it be?
+[00:13:42] Don't say it out loud, just think inside your mind.
+[00:13:45] What would it be?
+[00:13:45] Are you the Pharisee or are you the tax collector?
+[00:13:50] It's kind of a trick question because if you say, well, I'm the tax collector, then maybe actually you're the Pharisee.
+[00:14:01] Because you've heard this story before, you know who the good guy is, you know who the bad guy is, and you're telling yourself internally you're the good guy, not the bad guy, which would make you the Pharisee instead of the tax collector.
+[00:14:10] Are you with me?
+[00:14:17] Standing afar off you, not so much as raise his eyes to heaven, but beat his breast, saying, God, be merciful to me, a sinner." And maybe that's all he says because he or she is crying, is upset, feels the weight of their sin, the weight of their guilt.
+[00:14:34] They know they're guilty, they know they're lost in every sense of the word, except God has mercy.
+[00:14:43] It's the only way.
+[00:14:46] And this person isn't there pleading for God for just a little bit of mercy because I have it mostly He's saying God without your mercy without your grace.
+[00:14:55] I am hopelessly and utterly lost And verse 14 I tell you this man went down to his house justified, rather than the other.
+[00:15:10] For everyone who exalts himself will be humbled, And he who humbles himself will be exalted." End of story.
+[00:15:27] 2 worshipers, 2 prayers, 2 measuring rods, 1 acceptance.
+[00:15:38] Right?
+[00:15:40] Measuring rod number 1, beholding self in the light of others.
+[00:15:45] It's a lot easier to compare myself with somebody else because I can just find somebody else that, well, quite honestly, makes me look good.
+[00:15:54] And I can find somebody that makes me look good and allows me to keep the things that I wanna keep and that I wanna cherish.
+[00:16:01] And so we're really good at measuring rod number 1, beholding self in light of others.
+[00:16:05] Well, I can wear this, I saw so and so wearing this.
+[00:16:08] I saw this person going here, I saw this person eating that, and so it must be okay.
+[00:16:13] Friends, I have news for you.
+[00:16:16] That person is not the standard.
+[00:16:19] Well, I've been to churches and I've heard pastors preach and I've heard them say, I'm sorry, but they're not the standard.
+[00:16:25] God's Word is the standard.
+[00:16:26] Jesus Christ is the standard.
+[00:16:29] Right?
+[00:16:31] All this stuff about comparing ourselves within ourselves and to ourselves, it's an exercise in futility.
+[00:16:38] We need to compare ourselves, I don't even know if compare is the right word, but we need to behold Christ.
+[00:16:45] And when we behold Christ, all of a sudden this idea that I'm so great just kind of dissipates as I behold the cross, as I behold what He took in place of me, taking what I deserved and owning that, saying, yeah, I deserve that.
+[00:17:08] Measuring rod 1 is in judging myself in light of others, measuring rod number 2, beholding self in light of Christ.
+[00:17:14] There's a small difference, but it's a huge difference.
+[00:17:18] Like English to metric.
+[00:17:22] Seems like a small deal, but I tell you it's a huge deal.
+[00:17:27] Who do you compare yourself with?
+[00:17:30] Who do you behold?
+[00:17:32] Who do you feel the standard is?
+[00:17:36] Now are you living up to that standard?
+[00:17:38] And when you come before God, is God just really so lucky to have you?
+[00:17:46] Or are you just so overwhelmed with the grace and the mercy that He's shown you?
+[00:17:52] We have Cain and Abel.
+[00:17:55] Cain brought not a sacrifice for his sins, he brought a thank offering.
+[00:18:01] Kind of similar to the first guy in the story.
+[00:18:03] Lord, I thank you that I'm not like them.
+[00:18:08] Abel on the other hand brought a sacrifice.
+[00:18:11] By the shedding of blood there's remission of sins, and he put that on the altar.
+[00:18:16] Again you had 2 worshipers, 2 gifts, 2 measuring rods, 1 acceptance.
+[00:18:28] You have the disciples, they're bickering about who's better than the other, who's going to be in what place, who's going to be in what role.
+[00:18:37] And their focus is on self, isn't it?
+[00:18:41] It's not on Christ.
+[00:18:43] In fact, James and John, their mother even went, can my boys sit at your right hand and at your left?
+[00:18:50] And when Jesus tried to call their attention to this, Peter said, not me Lord, I would die first.
+[00:18:59] They were quite confident in their own self-righteousness.
+[00:19:01] In their own self-righteousness.
+[00:19:07] 1st Corinthians 10 12, let him who thinks he stands take heed lest he would do what?
+[00:19:15] Fall.
+[00:19:18] If you think you stand, take heed lest you fall.
+[00:19:23] Measuring rod number 1, beholding self in light of others.
+[00:19:25] It's I and me in light of them and you.
+[00:19:30] God's not part of the equation.
+[00:19:33] He's not there I Like revelation 317, but it's a little bit scary, too you say I'm rich.
+[00:19:44] I become wealthy.
+[00:19:45] I'm in need of nothing.
+[00:19:48] I have it all.
+[00:19:50] I have 14 Bibles at home and every 1 of them is marked up.
+[00:19:56] I have an understanding of the message.
+[00:19:57] I have 3ABN.
+[00:19:59] I pay my tithe.
+[00:19:59] I do all these wonderful things.
+[00:20:01] I come to prayer meeting.
+[00:20:01] I'm involved.
+[00:20:02] I'm on the church board.
+[00:20:03] I'm this.
+[00:20:04] I'm that.
+[00:20:04] And you think you're wealthy and in need of nothing.
+[00:20:09] And you do not know that you're wretched, miserable, poor, blind, and naked.
+[00:20:18] Don't tell me that, that's offensive.
+[00:20:21] You have no idea the time I put in, the hours that I put in.
+[00:20:25] I'm not in need of those things.
+[00:20:29] Yeah, You do not know.
+[00:20:36] I think of this in Christ's object lessons.
+[00:20:38] We're studying this book, by the way.
+[00:20:41] We've chosen just this week to slow down because there's just so much there that we just can't go that fast.
+[00:20:48] But it says, There is nothing, how much?
+[00:20:52] Nothing, so offensive to God or so dangerous to the human soul as pride and self-sufficiency.
+[00:21:06] Of all sins, it is the most hopeless, the most incurable.
+[00:21:11] Why?
+[00:21:12] Because I don't have a problem, you do.
+[00:21:15] I've got it all figured out.
+[00:21:19] How can you help somebody if they don't know that they even need help?
+[00:21:23] You go to any meeting, whether it be AA or NA or anything else, step number 1, hi, I'm David Wright and I have a No, I don't.
+[00:21:34] Is that what this is?
+[00:21:35] I thought this was someplace else.
+[00:21:37] Bye!
+[00:21:39] Because I'm prideful, I'm self-sufficient, I don't need you, I don't need anybody.
+[00:21:45] I'm just fine." Nothing so offensive to God.
+[00:21:52] Measuring rod number 2, what happens when you and I behold Christ?
+[00:22:01] What happens?
+[00:22:04] It ought to change us.
+[00:22:05] It ought to move us just a little bit, shouldn't it?
+[00:22:10] Maybe more than even just a little bit.
+[00:22:13] It ought to move us a lot.
+[00:22:17] And as I look around this congregation, and I need a mirror too, I don't see 1 of us here that really should approach God and say anything else but, God have mercy on me, a sinner.
+[00:22:30] That's where we are.
+[00:22:33] That's where you are, that's where I am.
+[00:22:37] We need God.
+[00:22:39] Matthew 5 verse 3, some of the first words Jesus says officially, 1 of his first official declarations here, the Sermon on the mount, he says, blessed are the poor in spirit.
+[00:22:48] What?
+[00:22:49] The poor in spirit?
+[00:22:51] No!
+[00:22:53] For theirs is the kingdom of heaven.
+[00:22:57] I think we could read it, blessed are those who recognize and sense that they are spiritually impoverished.
+[00:23:06] There's the kingdom of heaven.
+[00:23:07] I can bless that person.
+[00:23:08] They know they need me.
+[00:23:15] Here's another quote before we separate here.
+[00:23:19] Christ's Object Lessons again, and I love this.
+[00:23:22] She talks about how there's nothing even in ourselves that we can surrender ourselves.
+[00:23:26] We need God in order to surrender ourselves, right?
+[00:23:30] And this is a beautiful prayer we can pray.
+[00:23:33] Christ Object Lessons 159, jot it down.
+[00:23:36] Lord, take my heart, for I cannot give it.
+[00:23:41] Does anybody resonate with those words?
+[00:23:45] I Can't give it.
+[00:23:46] I've tried to give it and it doesn't seem to work like I want it to work Lord.
+[00:23:49] You have to do it Take my heart for I cannot give it it's thy property.
+[00:23:56] It's yours And Laura I need you to keep it pure, for I cannot keep it for thee." It's God's work from the beginning to the end.
+[00:24:09] She continues on, "'Save me in spite of myself, my weak, un-Christlike self.'" That's what we need.
+[00:24:17] That's what we need.
+[00:24:23] Mold me, fashion me, raise me into a pure and holy atmosphere.
+[00:24:31] God, you've got to do this.
+[00:24:34] I need you to mold me.
+[00:24:35] I need you to fashion me.
+[00:24:36] I need you to raise me to a holy atmosphere where the rich current of your love can flow through my soul.
+[00:24:46] That's the prayer that we need to pray.
+[00:24:51] Not this, Lord, thank you so much that I'm not part of this spiritual formation and all this other.
+[00:24:57] Again, don't get me wrong, but when we're praying prayers like that, there's a problem.
+[00:25:02] And I imagine the Lord hears those prayers and He says, yeah, you're right, they have an issue, but you're blind to the fact that you have an issue.
+[00:25:10] You're looking down on everybody else all the time.
+[00:25:12] You're pious, you think you're better than them.
+[00:25:15] You're prideful, you don't see and you have the blinders on.
+[00:25:18] I wish that you would buy from me." And so in a moment we're going to do this, what we call the foot washing, the service of humility.
+[00:25:33] We might have some here that are kind of new to that idea.
+[00:25:36] You think, you know, I understand the bread and the grape juice, the bread symbolizing the pure unleavened bread, by the way, untainted by sin, which is symbolic of yeast in the Bible, representing God's or Jesus' life, his pure life, his works for you and for me.
+[00:25:58] And then the grape juice, sometimes We call it wine, but it's unfermented wine because it's pure.
+[00:26:02] It's the pure blood of Jesus Christ.
+[00:26:04] It's not tainted with fermentation.
+[00:26:08] And so we recognize that and we say, yes, I want Christ's experience, his life in my life.
+[00:26:14] I want his blood to be in my behalf.
+[00:26:17] But this foot washing, what's that all about?
+[00:26:20] Well in John chapter 13, we have 3 times Jesus telling us to do this.
+[00:26:26] Here in John 13 verse 14, He says, if then your Lord and teacher have washed your feet you also ought to wash 1 another's feet first time But in case you missed it verse 15 for I have given you an example that you should do as I have done to you." Second time.
+[00:26:51] Verse 16, continuing on, "'Most assuredly I say to you, a servant is not greater than his master, nor is he who is sent greater than he who sent him.
+[00:27:00] If you know these things, blessed are you if you do them.
+[00:27:05] Third time.
+[00:27:08] There's something in this service, and you used to think that the humiliating part was have to wash somebody else's dirty feet.
+[00:27:15] No, the humiliating part is for you to allow somebody else to wash your feet.
+[00:27:20] That's the humiliating part.
+[00:27:22] I'll wash everybody's feet all day long, but to allow somebody to wash my feet, That's humbling.
+[00:27:33] To allow Jesus' life and His blood to cover my life?
+[00:27:40] Can't I contribute something?
+[00:27:44] You can obey Him out of love, but you can't contribute to your salvation.
+[00:27:49] There's not 1 thread of human devising in that robe of righteousness, and that's humbling to us.
+[00:27:55] We like to think we have something to offer, but they're like filthy rags.
+[00:28:02] And so we're going to divide up at this time.
+[00:28:05] I'm not sure if this text got it right or not.
+[00:28:08] Yeah, it did.
+[00:28:09] So we're going to read it.
+[00:28:10] Philippians 2, 12 to 13 talks about work out your own salvation with fear and trembling.
+[00:28:16] This isn't fear that God's not gonna be able to make good on his promise, or that he's gonna stop making that available to me, or that his sacrifice was not good enough.
+[00:28:25] It's none of those things.
+[00:28:26] It's fear that I know myself.
+[00:28:31] It's fear that I know that my promises are like ropes of sand.
+[00:28:35] It's fear that I know my own humanness.
+[00:28:37] It's fear that I'm going to pull my hand out of the hand of the Savior.
+[00:28:40] That's the fear.
+[00:28:43] He says, work out your salvation with fear and trembling, for it is God who works.
+[00:28:49] Do you see that?
+[00:28:50] God who works in you both to will and to do of his good pleasure.
+[00:28:55] I like to mark up passages.
+[00:28:58] You surrender to God.
+[00:29:00] You give yourself to God with fear and with trembling saying God have mercy on me a sinner and God goes to work for it is God who works in you both to will and to do I mean that's the hardest part oftentimes to change the will, isn't it?
+[00:29:23] But God says, I'll change even your desires, your inclinations, what you want, what you like, your preference.
+[00:29:30] Now there is a work for us to do, but it's all in connection with what God is doing in and through us.
+[00:29:34] It's His power.
+[00:29:36] It's God at work in you.
+[00:29:37] And you just focus on Christ.
+[00:29:40] You behold Him, and you'll be changed.
+[00:29:44] If you're going to put your energy anywhere, focus it on Christ, on Christ, on Christ.
+[00:29:49] Eat up His Word, soak it up, listen to sermons, pray constantly, read more, snack throughout the day on His Word.
+[00:29:57] And let God go to work for you to change your will, your want to, And what you do.
+[00:30:06] And He'll do that.
+[00:30:07] He doesn't want to just give us pardon this morning.
+[00:30:12] And that's a good thing.
+[00:30:14] To walk out of here today saying there's nothing between my soul and my Savior, that's a good thing.
+[00:30:18] He wants to give you that, but he also wants to give you power, his power to live for him, to deliver you out of that pit of sin that you're so tired of.
+[00:30:29] And so claim this verse, for it's God who works in to both will and to do of His good pleasure.
+[00:30:38] And so, it is my hope this morning that we'll have a deep distrust of self today, and that we'll fall and be broken on the rock of Jesus Christ.
+[00:30:49] That we will allow Him to do what He longs to do in us.
+[00:30:52] And He can't do that if we're prideful, if we bar the door, if we think we don't need Him.
+[00:30:57] But if we say just a very simple prayer, it's not long, it doesn't go on and on, God have mercy on me, a sinner.
+[00:31:13] This media was brought to you by AudioVerse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:31:22] If you would like to know more about AudioVerse, or if you would like to listen to more sermons, please visit www.audioverse.org.

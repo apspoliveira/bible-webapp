@@ -1,0 +1,553 @@
+[00:00:00] Okay, so to move on into the meat of this and actually look at the modeling and how it's all set up, we have to define some terms so that you understand what they mean, otherwise everybody's going to get lost with what I'm saying.
+[00:00:18] And this, like I said, this is actually fundamental, but it's just foreign to most people.
+[00:00:23] That's the biggest problem.
+[00:00:24] It's really not that it's complicated material.
+[00:00:27] It's just that it's foreign to what most people are used to hearing.
+[00:00:32] And so, it takes a little bit to kind of surround it all.
+[00:00:38] But believe me, you can go a lot deeper in all of these.
+[00:00:41] You can go a lot deeper biblically.
+[00:00:42] You can go a lot deeper.
+[00:00:43] That's why God put Adam and Eve in the Garden.
+[00:00:48] Because every spiritual truth that you need to know clearly, you can find in the Garden.
+[00:00:57] You can find it there.
+[00:00:58] In real terms.
+[00:00:59] And So I mean, not in Eden terms, but in the real conditions of the world where sin has done its damage, you can still see the truth.
+[00:01:10] Okay.
+[00:01:12] I just tried to pick the terms I thought were the most important.
+[00:01:15] There's other terms that would be, that I might use, and if I use it, and I don't define it or explain it sufficiently, just holler at me and say, hey, what do you mean by that?
+[00:01:30] Okay, the first term is colloid, and we've already, you know, some of these we've already used.
+[00:01:33] A colloid is a very tiny particle that has a charged surface that attracts cations.
+[00:01:39] The reason for that is because colloids have a negative charge to them.
+[00:01:45] And so positively charged cations, which you'll see as the next definition there, are attracted to that negative charge.
+[00:01:55] And we'll get down to another term that relates to it in a second.
+[00:01:58] Cation, the term cation, when I use that term, it's an ion with a positive charge to it, a positive electrical charge to it.
+[00:02:08] And examples of that which we're going to talk about are the major ones are calcium, magnesium, potassium and sodium.
+[00:02:17] Those are the alkaline forming cations.
+[00:02:20] Hydrogen and aluminum are acid forming cations.
+[00:02:25] They have a positive charge, but they're acid forming in the soil, which we'll get into that more too in a minute.
+[00:02:31] And then anion.
+[00:02:33] Anion is an ion with a negative charge and so the elements in the soil that carry a negative charge don't attach to the colloids.
+[00:02:43] They are repelled by it because they have the same charge.
+[00:02:45] Now colloids do actually have some positive exchange sites on them.
+[00:02:51] They're very few and so some anions can't attach to those sites but they're very limited in their scope compared to the negative sites on it.
+[00:03:03] Could you just reiterate the 4 or 5 cations that are prominent?
+[00:03:09] We'll go through them, but the 4 major cations that are alkaline forming are calcium, magnesium, potassium, and sodium.
+[00:03:19] And the 2 major acid-forming cations are hydrogen and aluminum.
+[00:03:26] Illustrations of anions are, well, Nitrogen in the forms that they attach themselves or don't attach are different.
+[00:03:34] In the ammonium form, nitrogen is a cation and it can attach to the colloids in the soil.
+[00:03:40] So if you apply nitrogen to the soil in an ammonium form, it will attach to those colloids and it won't leach out.
+[00:03:49] If you apply it in the anion form, which is nitrate, NO3 minus, it has nowhere to attach.
+[00:03:57] And if water comes through, it could be leached out and lost with the groundwater.
+[00:04:04] OK, CEC, that stands for cation exchange capacity.
+[00:04:10] And it is a measure of the soil's ability to hold nutrients that are cations, whether they're alkaline forming cations or acid forming cations, it's just soils ability to hold that.
+[00:04:21] Another way to look at it is how big of a bucket do you have?
+[00:04:28] Some soils might have a gallon size bucket, as far as capacity goes, how many of those charge sites?
+[00:04:33] It's just like looking at what size bucket do you have.
+[00:04:37] Some soils might have a 5 gallon bucket.
+[00:04:39] You'll see the difference when we start looking at different, we talk about CCs in a minute a little more.
+[00:04:46] But in essence, it's what the nutrient holding capacity of that soil is.
+[00:04:51] And if you don't know how big the bucket is, you don't know how much material to apply.
+[00:04:56] Right?
+[00:04:56] If I, and I have a good illustration of this with a client of mine.
+[00:05:03] He has a CEC, the CECs can range from all the way down to 1 and all the way up to 100, 100 plus.
+[00:05:12] The common range is generally in the 8 to 20, 25 range, but you go up north, there are some soils that have thirties, forties, fifties, even up to a hundred.
+[00:05:27] And then there are soils that are really light.
+[00:05:29] I have a client in North Carolina that grows apples.
+[00:05:34] And prior to me, the reason I was brought in is because of a disaster.
+[00:05:42] They were told, they have a CEC of 3 and a half.
+[00:05:45] That's like having a cup-sized bucket.
+[00:05:50] And they were told to apply 2 1⁄2 tons of high calcium limestone and 4 tons of gypsum.
+[00:05:57] That's enough material.
+[00:05:58] First of all, you should never apply more than 1 ton of gypsum at a time.
+[00:06:01] I don't know how they came up with how much of those materials to apply, but in essence, he put enough material on for about a 100-gallon bucket.
+[00:06:11] And the result was he stripped everything out of that soil, and his trees were dying.
+[00:06:16] Because all the sulfur that came in those 4 tons, which was 1, 200 pounds of sulfur, sulfur can leach out cations.
+[00:06:26] The calcium, the magnesium, the potassium, the sodium.
+[00:06:30] And even though it comes with calcium, this is a little bit beyond the scope of the class, but it'll actually leach calcium anyway.
+[00:06:41] But in essence, if you just remember, it's how big of the bucket do you have to fill.
+[00:06:47] What is the capacity of that soil to hold those fertility elements?
+[00:06:51] So, it's how big of a bucket?
+[00:06:52] Just remember that.
+[00:06:54] Don't get too hung up on the term, which can sound confusing.
+[00:06:58] It's just a measure of ability, a measure of the soil's ability to hold nutrients that are cations.
+[00:07:03] Okay, so we're not talking particularly the anions right now, just the cations.
+[00:07:08] Okay, base saturation percent.
+[00:07:12] All that is, is the percentage of the CEC or the capacity of the cell that's occupied by cations other than hydrogen and aluminum.
+[00:07:23] So if you have a 5 gallon bucket it's just saying what percent of that bucket is filled with calcium, what percent of that bucket is filled with magnesium, what percent of that bucket is filled with potassium and what percent of that bucket is filled with magnesium, what percent of that bucket is filled with potassium, and what percent of that bucket is filled with sodium.
+[00:07:39] And it actually does measure, it's kind of a, they actually do include hydrogen in, or the acid forming cations, if your pH is below 7, it's actually part of that percentage, even though they say it's not.
+[00:07:53] They actually include it.
+[00:07:54] So don't worry.
+[00:07:55] We're going to go over this a little bit more.
+[00:07:57] I'm just trying to define the terms here.
+[00:08:00] So in other words, if you have a 5 gallon bucket, it's just, okay, I have 1 gallon of that is calcium, I shouldn't do it that way, about 3 gallons of that would be calcium and then a gallon potassium and a half a gallon magnesium and maybe a pint of sodium in that.
+[00:08:21] It fill in the bucket and then the rest of it would be filled up with trace metals, which we're going to talk about, and hydrogen depending on where your pH is.
+[00:08:31] Okay.
+[00:08:31] So, am I losing you yet or you kind of, you following me okay with the bucket analogy?
+[00:08:39] The terminology makes it more complicated than it really is.
+[00:08:42] I should have, sometimes when I do this presentation I bring my buckets with me.
+[00:08:46] So you just have the visual of the buckets.
+[00:08:50] But you can see, in that illustration I gave you, if you don't know how big your bucket is, how do you know how much to put on?
+[00:08:57] And in this case, he spent a ton of money on that material, and he's going to spend way more money than that trying to straighten it out just because he didn't know what size, what the capacity of the soil was.
+[00:09:09] He was listening to some expert telling him what would work in generalized terms and they didn't, I just did and I'm not picking on him, I'm just, I'm just, when I do soil tests I'm going to point this out.
+[00:09:23] I just did work for a client that I mentioned earlier and they had soil tests done at the University of Kentucky and I said well, you know, I'm going to point out some of the things you should expect out of a soil test if you do it.
+[00:09:39] But when those soil tests came back, I won't get into everything that was on there, but they said that the magnesium levels were very high and therefore you wouldn't need any, right?
+[00:09:49] If they say it's very high, you would assume I don't need any.
+[00:09:52] They didn't recommend any.
+[00:09:53] They said it was very high.
+[00:09:55] Well, I said I can't help you with that.
+[00:09:57] They don't give you any target numbers.
+[00:09:59] What's your desired value?
+[00:10:00] And you'll see I'll show a soil test here in just a recommendation in just a second.
+[00:10:04] If you don't know what your target number is and the number that you actually have how do you know how much to apply?
+[00:10:09] So when you get these low medium high very low you know generalizations like that I would be very leery of them.
+[00:10:18] They should be able to tell you what your desired value is and what your actual value is and so what your deficit or your surplus is based on those measures.
+[00:10:30] So this, they said that it was very high.
+[00:10:33] I said, well, I can't really help you with that because I don't know what their numbers mean and we're gonna talk about that in a minute because different labs use different analytical and interpretive methodologies and so It actually causes a lot of problems related to the Albrecht CEC system, and I'll explain that too.
+[00:10:52] So he went ahead and did soil tests through Kinsey Ag, and they were sent to me to do the recommendations and everything, and it turns out he was deficient in magnesium, Very deficient in magnesium.
+[00:11:04] Now how could that be?
+[00:11:06] 1 place was saying it was very high and the other lab was saying it was deficient.
+[00:11:10] Well the problem is that the UK lab did not measure the size of the bucket.
+[00:11:16] They only based it on how many pounds were there.
+[00:11:19] So if you have a 5 gallon bucket, is it going to take more pounds to fill it than a 1 gallon bucket?
+[00:11:25] And so it turns out his CEC was high and so the amount of material he needed was way more than what he had there, but they were just looking at the pounds, they weren't looking at the percentages.
+[00:11:37] And you determine the pounds by the percentages based on the CEC.
+[00:11:43] So the bucket, The size of the bucket matters.
+[00:11:46] And so if he would have followed that other advice, and again, I'm not picking on them, you just have to know what they're telling you and whether that's good information or it's not good information.
+[00:11:57] He would have, they were planting fruit trees, apple trees, and they wouldn't have done very well, just wouldn't have done very well at all because they would have been deficient especially because he's the 1 on that appetite rock or body and so he's got excessive calcium which suppresses magnesium even more which we'll talk about too.
+[00:12:17] Okay, pH.
+[00:12:20] PH is the measure of the acidity or alkalinity of a soil based on, this is important, based on hydrogen ion concentration.
+[00:12:30] So the measurement is percent, what the pH stands for is percent hydrogen.
+[00:12:34] And it's got a technical definition.
+[00:12:36] I'm not even going to tell you because if I do, you'll run screaming from the room.
+[00:12:41] So, if anyone wants to look that up, you can.
+[00:12:43] It just, it really, It's the inverse of a logarithm of, you know, get what I mean?
+[00:12:52] I'm not going to even, but basically it's just measuring, it's measuring how many hydrogen ions are in the soil.
+[00:13:01] The cation hydrogen, the hydrogen ion, it's measuring how many of those are in the soil.
+[00:13:05] And when you have a high level of hydrogen ions in the soil, the soil is more acidic.
+[00:13:11] And when you have no hydrogen ions in the soil, then it's alkaline.
+[00:13:17] You wind up having 0.
+[00:13:18] It's a splitting of water molecule.
+[00:13:20] When you split H2O into H plus and 0 minus, the hydroxyl ion produces alkalinity, and the hydrogen ion produces acidity.
+[00:13:31] So if you have, when you get up over pH over 7 in your alkaline, you've got more hydroxyl 0 negative ions and you don't have the hydrogen ions.
+[00:13:41] But that's all it's measuring.
+[00:13:42] Now the reason I'm saying that is because most soil tests and most growers will just focus on adjusting the pH.
+[00:13:53] You know what I mean?
+[00:13:54] They'll apply material because you want a pH about neutral.
+[00:13:58] Actually, you want it slightly acidic.
+[00:14:00] 1 of the interesting things is when you apply the right model, it just naturally lands in the right place.
+[00:14:06] It'll naturally fall right around 6.4 depending on, you know, where you're maintaining potassium.
+[00:14:12] But it'll naturally fall slightly acidic.
+[00:14:15] That's where the biology in the soil thrives in balance.
+[00:14:19] That's where chemistry works the best and is the most available.
+[00:14:22] The mineral nutrients are the most available.
+[00:14:25] But that's where it naturally lands.
+[00:14:27] And it's another indicator that the model is a good model.
+[00:14:30] It lands there.
+[00:14:32] So anyway, it's just measuring how much hydrogen, hydrogen ions are there.
+[00:14:38] Okay, so let's say, sorry go ahead.
+[00:14:41] So let's say you have a pH of 6, your soil is acidic.
+[00:14:45] So you know you have, you have a large amount of hydrogen ion there.
+[00:14:50] And you want to get it back to 7.
+[00:14:52] Or if you're using a good model, you'd get it back to about 6.4.
+[00:14:58] But let's just say, you know, make the analogy easier.
+[00:15:00] You want to get it back to neutral, you're going to apply lime.
+[00:15:03] Has anybody heard of lime, limestone?
+[00:15:06] To bring it back to a neutral setting.
+[00:15:10] Let me ask you a question.
+[00:15:11] First of all, there's 2 different kinds of lime, limestone.
+[00:15:15] There's high calcium limestone and there's dolomitic limestone which is calcium and magnesium carbonate.
+[00:15:21] High calcium carbonate or there's dolomite which is calcium and magnesium carbonate both in the lime.
+[00:15:29] Most growers don't, they're just adjusting the pH and so they're not asking the question, you know, what kind of lime it is.
+[00:15:37] They don't care, they're just adjusting the pH and I'm going to get to the point on this in just a second.
+[00:15:43] I actually had a fellow, Yuchi Pines, he was down there near work and they had a pile of lime there and I've done the recommendations for it and they didn't know what kind of lime it was.
+[00:15:55] And I, so I said well just call the place, do you know where you got it from?
+[00:15:58] They said yeah we know where we got it from.
+[00:16:00] So I said call them up and ask them what type of lime it is.
+[00:16:03] So they did.
+[00:16:05] And the guy on the other side of the line got mad at him.
+[00:16:08] He said, it's lime.
+[00:16:09] What difference does it make?
+[00:16:12] It's just lime.
+[00:16:16] And here's the reality.
+[00:16:17] When you're just adjusting the pH, who cares what kind of lime it is?
+[00:16:22] But let's get back to the bucket again.
+[00:16:25] When you have an increased level of hydrogen ions, what do you have less of?
+[00:16:31] You have less of other cations, right?
+[00:16:34] And it's typically, it's not going to be aluminum because that's a triple plus, a triple negative, which a lot of blueberry growers get themselves into trouble with.
+[00:16:45] But it's going to be calcium, magnesium, potassium, or sodium.
+[00:16:50] The alkaline-forming cations have been replaced by the hydrogen ion.
+[00:16:54] Now, we can't get into that whole process.
+[00:16:55] I could give you the whole process of how that all happens.
+[00:16:59] But when you have acidic soil, there's more hydrogen ions there, there's more hydrogen ions there because the other alkaline cations, calcium, magnesium, potassium and sodium, have been removed.
+[00:17:14] So the goal is, which 1, what's been removed?
+[00:17:19] You've got to put back what's been taken away.
+[00:17:21] You don't just say we want to know what the pH is.
+[00:17:25] It's just telling you I'm missing nutritive cations.
+[00:17:28] I'm missing nutritional cations.
+[00:17:29] Which 1?
+[00:17:31] And how much of each 1?
+[00:17:32] I might be missing all 3 of them or 4 of them.
+[00:17:34] I might not have enough of it.
+[00:17:37] You can have out of Eden Valley, we had pH's of 7.2 and 7.4, between 7.2 and 7.4 alkaline pH's And we were deficient in calcium.
+[00:17:54] We're not going to be liming because we're above 7.
+[00:17:57] So nobody's going to be liming just to adjust the pH.
+[00:18:00] But we were deficient in calcium.
+[00:18:03] And we're going to get to that, why that's a problem.
+[00:18:07] The recommendation was to apply calcium.
+[00:18:12] Colorado State about how to fit.
+[00:18:15] Because why would you put, you're going to drive your pH up, you're going to tie up nutrients, because see different elements are more available or less available depending what the pH is.
+[00:18:26] So they said you're going to tie up your nutrients and everything like that.
+[00:18:28] You know what happened to our pH when we applied the calcium?
+[00:18:32] It went down.
+[00:18:34] Now how could that happen?
+[00:18:36] How could it happen if you're applying an alkaline cation to a pH already over 7 that it goes down?
+[00:18:43] It went down to 7 the first year.
+[00:18:47] Calcium I'll give you the impact that each of these cations has on pH.
+[00:18:53] If calcium is 1, magnesium has 1.6 times the effect on pH.
+[00:19:00] Potassium has 2.4 times the effect on pH and sodium has 4.6 times the effect on pH.
+[00:19:07] You could have high sodium soils that would hardly grow a thing and your pH still look good but you're going to be a mess.
+[00:19:16] So it's really about what's missing out of the bucket.
+[00:19:19] The pH is just telling you what are the cation nutrients that are missing out of that bucket.
+[00:19:25] And you have to measure which ones are missing and put them back.
+[00:19:28] If you keep putting on, Like if you kept putting a dolomite lime on it and bringing your pH back, back up to 70, kept doing that, kept doing that, guess what's going to happen over time?
+[00:19:38] And again I can't explain all the way that it happens, but your magnesium level will go up, your soil is going to get harder, and calcium level will go down.
+[00:19:47] And I can't explain all the phenomena why that does.
+[00:19:49] I mean, I can, but it'll take too much time to do that.
+[00:19:52] Because you're not looking at the individual nutritional elements and determining which ones are actually missing.
+[00:20:00] You don't lime just to adjust pH.
+[00:20:05] If you have a low pH or a high pH, it's because you have not enough of something or too much of something, but you got to know which 1 is it.
+[00:20:14] You don't want to guess at it.
+[00:20:16] This is a phenomenon that's happening all over the place and you got to have bigger and bigger tractors and heavier and heavier equipment because the soil is getting harder because the magnesium levels are going up and we're going to talk about that in a second why that happens.
+[00:20:30] Actually we'll talk about it after lunch.
+[00:20:32] Why that happens, but you need to know what you're actually missing and resupply or replenish what's missing.
+[00:20:39] Just to clarify, does GIFs affect pH as a liming agent?
+[00:20:44] It doesn't affect pH as a liming agent.
+[00:20:48] It's not really a liming agent because of that.
+[00:20:51] Well, the technical, let's just say that because I don't want to make this any, the technical definition of a lime, but no, it will not affect the pH.
+[00:21:01] But depending on how much calcium saturation you already have, you may or may not use gypsum because you can actually lose calcium you have even though you're putting calcium on as gypsum.
+[00:21:16] It comes down to, which I'll visit again, but if you don't have 60% saturation of calcium and you put gypsum on, you'll lose calcium.
+[00:21:26] And there's reasons why that is, but There's a time and a place for the right material needs to be applied based on the conditions that you have.
+[00:21:36] Most people are just not doing this and this is the reason most people are not prospering at what they're doing.
+[00:21:41] We have institutions failing at agriculture and individuals failing at it and it's simply because the information they're working with is just not it's not good it's not reliable and so they're not getting there.
+[00:21:55] I was wondering, in base saturation percent, are you talking base versus acid?
+[00:22:02] Right, yeah I should explain that.
+[00:22:03] That's what the term, yeah, The term base means alkaline.
+[00:22:08] It's the same thing.
+[00:22:09] It means an alkaline saturation percent.
+[00:22:12] They're using the term base as opposed to alkaline.
+[00:22:15] This is where it gets confusing for people and I wish that there was more standardized terminology that wasn't so difficult.
+[00:22:22] But basically just think it's acidic or it's alkaline, alkalinizing and it's opposed to acid saturation percent.
+[00:22:29] It's base or alkaline saturation percent.
+[00:22:32] It's just working with the alkaline cations.
+[00:22:34] I'm sorry, repeat the question again.
+[00:22:47] Yeah.
+[00:22:48] It affects, it'll change the alkaline saturation Okay, using the 4, the cationic, calcium, magnesium, of calcium and sodium, you say each 1 has a different percentage?
+[00:22:59] Yeah.
+[00:22:59] And that is the effect on what?
+[00:23:00] On the pH?
+[00:23:00] It affects, it'll affect the pH, yeah.
+[00:23:02] Like say for example, it doesn't take, it takes one-fourth or almost one-fifth of the amount of sodium to affect the pH as much as calcium, because it's 4.6 times more the impact on calcium.
+[00:23:13] It has to do with their atomic size, their charge, their hydration, jacket, different stuff.
+[00:23:25] We'll just stay away from that right now.
+[00:23:27] But it's basically they have a bigger impact on the pH because of their size and those other factors.
+[00:23:34] So you can have a good pH and have terrible cation balance.
+[00:23:39] And stuff won't grow very well.
+[00:23:40] So forget the idea of just looking at pH.
+[00:23:43] That's what's commonly practiced, but just forget it.
+[00:23:47] If you have a low pH, you're missing cations, you need to find out which ones they are.
+[00:23:51] If you have a high pH, you've got too many of some cations, you've got to figure out what that is.
+[00:23:55] And we'll talk about how to add them, how to get rid of them, too, as we get along here.
+[00:24:01] Okay, the next 1, adsorption.
+[00:24:04] Add, you see that D?
+[00:24:05] You've probably heard the term absorption with a B, like something's absorbed, like water's absorbed into a sponge.
+[00:24:13] Adsorption is the bonding of an ion or compound to a solid surface.
+[00:24:17] In other words, it's attached to the outside of the surface of it, whatever the solid surface is.
+[00:24:24] In this case, the cations are adsorbed to the colloid.
+[00:24:30] In other words, they're just attached to the outside.
+[00:24:32] They're not absorbed into it.
+[00:24:34] They're just attached to the outside.
+[00:24:36] And where that becomes important is because it actually makes it, makes these nutrients insoluble so they're not going to be leached away with water, but they're still available because of the way they're attached.
+[00:24:52] They're attached just to the surface of it, they're not absorbed inside of it, it's just attached to the surface.
+[00:24:59] So it's adsorbed with a D as opposed to absorbed with a B.
+[00:25:06] Okay?
+[00:25:06] Is that clear as mud?
+[00:25:08] Okay.
+[00:25:09] Humus.
+[00:25:11] Humus is the stable residue of organic matter decomposition.
+[00:25:15] In other words, any organic material, plant or animal, when it dies and starts breaking down, when it gets to a stable form, it's called humus.
+[00:25:27] Here's another marker, an indicator of the validity of the model.
+[00:25:31] When you measure, when you do an analysis of stable humus, it matches Albrecht's model.
+[00:25:39] He did his homework.
+[00:25:41] He traveled the world, he checked every factor he could think of to evaluate it.
+[00:25:46] Most of the most fertile soils in the world also come the closest to that model.
+[00:25:54] You have places that are naturally fertile like the bluegrass up in Kentucky, Lancaster Valley in Pennsylvania, it's not the San Marzano Valley but you heard of the San Marzano tomato.
+[00:26:06] It was made famous in the, I can't remember the name of the valley there, but anyway, naturally highly fertile soil and fairly balanced.
+[00:26:16] Not completely balanced, but it was naturally high fertility.
+[00:26:19] And so how many of you have heard of the persharon draft horse, the French persharon?
+[00:26:26] It was a beautiful animal.
+[00:26:29] That part of France was another area that had naturally highly fertile soils, balanced soils.
+[00:26:36] And so it bred that.
+[00:26:37] That's why the racehorse industry is up in the bluegrass because of that natural fertility.
+[00:26:42] They were able to develop that industry.
+[00:26:44] But the Persharon, you know, when the wealthy people discovered them, everybody had to have 1 so they'd buy them and then they'd ship them to wherever in the world.
+[00:26:54] And guess what happened?
+[00:26:56] The animal fell apart because they were no longer on that fertile ground anymore.
+[00:27:01] They weren't feeding on fertile grass and stuff.
+[00:27:05] And so a lot of times the purserons you see are not anything like the original purserons that were bred and raised in that area of France.
+[00:27:15] You take them away from the nourishment and they become a different creature.
+[00:27:19] Remember I said Albrecht was able to take animals and make them fertile and make them infertile?
+[00:27:22] He increased the size of rabbits fourfold in just 3 generations.
+[00:27:28] I mean you see the pictures of these little scrawny rabbits and then the same genetics, the same genetics, the epigenetics were just changed and then the rabbits are this big on it just by changing it.
+[00:27:40] He could just do it like that.
+[00:27:42] He figured out how to and that's how he was just testing to make sure this was right.
+[00:27:48] Okay, the last 1, organic matter.
+[00:27:53] Humus is organic matter, but organic matter is not necessarily humus.
+[00:27:57] So, but it's material of plant or animal origin that decays in the soil to form humus.
+[00:28:03] But it's anything that was once alive, any plant or animal material that was once alive that's breaking down in the soil as organic matter.
+[00:28:11] Humic acid is a part of humus.
+[00:28:15] Humic acid, fulvic acid, humans, you know, honestly, they don't, humus is still to a large extent a mystery to science.
+[00:28:30] It's a complex material, very stable.
+[00:28:36] It's not easily, it can't be used as easily as a food source, or it's not going to be weathered and broken down by rain and temperature and stuff like that.
+[00:28:49] It's really, really stable.
+[00:28:51] And the reason, 1 of the reasons it's really, really stable, and it's 1 of the things you achieve in the soil, which we'll cover this more too, You get tremendous buffering in a balanced system.
+[00:29:03] And so you can't control all the environmental influences, which we're going to talk about.
+[00:29:07] And so I'll save some of that for then.
+[00:29:10] You can't control all the environmental influences around you.
+[00:29:13] You can't stop weed seeds from blowing onto your land.
+[00:29:16] You can't stop insects from flying in.
+[00:29:18] Nobody's built a wall yet that I saw was high enough to exclude all that.
+[00:29:22] The myth of clean soil is just not a myth.
+[00:29:24] There is no such thing as clean soil anymore.
+[00:29:27] There can be healthy soil.
+[00:29:30] And I think I was sharing with somebody, maybe it was between the meetings, when you restore the complete and balanced fertility in the soil, you restore, you rebuild the wall, you regrow the hedge.
+[00:29:45] The internal environment is protected and can selectively determine what comes in and what doesn't come in.
+[00:29:51] And so a plant, as long as it has the aerobic zone restored to balance, it can actually put in, and they've demonstrated this, it can actually put its roots down into toxic soil and selectively pull water or other nutrients and exclude all of those toxic heavy metals or other contaminants in that soil.
+[00:30:13] That's what health and the buffering effect comes from a healthy soil, is the ability to exclude the things you don't want in the internal environment.
+[00:30:23] Exclude things from your mind that you don't want in there.
+[00:30:25] Exclude things from your body.
+[00:30:27] We can't get into that, because this is where I get off on 1 of these things, the whole nutrition thing, and the leafy gut, where in your gut, it plays such a huge role in your health.
+[00:30:38] The lion's share of your immune system's there.
+[00:30:40] You have a second brain there that can actually overrule this brain.
+[00:30:46] You have a large part of your endocrine system is moderated there.
+[00:30:54] It's not there, but it's moderated there.
+[00:30:58] And so If that goes haywire down there, if it's not functioning right, then you get a lot of problems as a result of that.
+[00:31:06] You lose control of the internal environment.
+[00:31:09] And sanitation, hygiene, and nourishment, those 3, and you preserve life and you have life more abundantly.
+[00:31:18] Sanitation hygiene and nourishment.
+[00:31:20] Hygiene is more the internal protection, sanitation is the surroundings and nourishment is just what it is, nourishment.
+[00:31:28] Now you can, well we'll get to that later.
+[00:31:38] No it can be a soil conditioner.
+[00:31:43] You can actually use humates, and we're going to talk about that in carbon fertility, some of the materials and the ways that you can improve your carbon fertility.
+[00:31:52] But it's not the same as actual soil conditioners.
+[00:31:57] Okay, Can I go ahead and change the slide if everybody got whatever they want to get off of there?
+[00:32:03] I'm sorry, sanitation and what?
+[00:32:05] Hygiene and nourishment.
+[00:32:09] Sanitation, hygiene, and nourishment.
+[00:32:13] There's only, to the best of my knowledge, there's only 4 kinds of interventions.
+[00:32:18] The first 1 is the 1 that's predominantly used in our culture, and it's time buying interventions.
+[00:32:24] Our health care system is based on time buying interventions.
+[00:32:28] Our food production system is based on time buying interventions.
+[00:32:32] What I'm saying is that you're using interventions to buy you the time, but they come at a price.
+[00:32:39] There's usually damage done by the intervention itself, which is true either in healthcare or in like food production and the chemicals that are used as interventions, they come at a price, they do damage in the process.
+[00:32:55] Then you have cleansing interventions and nourishing interventions.
+[00:33:00] Cleansing interventions, I'll use an illustration from the Bible.
+[00:33:02] You remember I was sharing with somebody here.
+[00:33:04] You remember the parable in the Bible of the woman who cast the demon out and cleaned the house all up?
+[00:33:11] And then what happened?
+[00:33:12] What did she not do?
+[00:33:16] She didn't fill the house with nourishment.
+[00:33:19] So cleansing interventions are valuable, but they can be a hazard if they're used separate from a nourishing intervention.
+[00:33:28] Nourishing interventions in practical terms is the ultimate intervention.
+[00:33:33] You know, it's what provides the health and the well-being is good nourishment, nutrition.
+[00:33:42] And then the fourth intervention is a divine intervention, which we could all use quite often I think but you know God directly intervening in a person's life for their well-being but the ones we have the you know that we have some control over the cleansing and the nourishing interventions the condition we're in the time buying interventions are pretty critical too at this point, but they're not a solution.
+[00:34:09] The same thing happens with the time buying intervention.
+[00:34:11] If you utilize the time buying interventions, but you never correct the problem, The time buying interventions will eventually do you in.
+[00:34:19] You will be done in by the time buying interventions.
+[00:34:21] So while they do buy you time and there's a value to that, particularly as the health condition of society has gotten so poor, We could all use a little extra time So we can we can get that stuff figured out, but you got to correct the cause if you don't correct the cause This didn't is not very clear.
+[00:34:44] I apologize for that This is a soil recommendation form of 1 of mine.
+[00:34:50] It happens to be my father-in-law's garden.
+[00:34:55] The interesting thing about this is to show you how much variability you can have in a very small area.
+[00:35:02] This, if we look at this, we'll go down to, you'll see this is really good and a couple of years we got his garden really good.
+[00:35:08] But his orchard, we had a really cold winter and some of his fruit trees died in his orchard.
+[00:35:13] It slopes down on the 1 side of the garden and on the back side it slopes down the other way and he's got raspberries back there.
+[00:35:19] And they did really bad too and the violets were taking over back on that back part.
+[00:35:31] And He said, what's going on?
+[00:35:32] How come it?
+[00:35:33] And I said, well, I told you that, I said, whenever you have differences in topography, soil color, environmental influences, which in this case wouldn't be really a factor, you're gonna have different soil chemistry.
+[00:35:48] You're gonna have different soil conditions.
+[00:35:51] And he lost some trees that year.
+[00:35:52] I said, well, the only thing I know to tell you to do is we can just take separate tests.
+[00:35:56] Take 1 there.
+[00:35:57] This is a third of an acre.
+[00:35:59] And So I said, we'll take tests where the fruit trees are in the front slope, and we'll take tests on the raspberries on the back slope.
+[00:36:05] But I said, I guarantee you that calcium and potassium are probably really low on the front end where the trees are, and that's why they're dying, and the calcium's really low on the back end, because the violets grow in there.
+[00:36:14] You can tell.
+[00:36:15] People ask me, well, can you do this without a soil test?
+[00:36:19] Can you know what to need to do?
+[00:36:21] If you can track down the old timers that were good at observation and have the experience and everything, they can tell you an awful lot about what to look for for certain conditions.
+[00:36:31] Now, they're not going to be as precise as the soil test would be, but they could tell you an awful lot.
+[00:36:36] And beyond that, if you want to let me know at the end of your life when you've got about 30 or 40 or 50 years of observation and experience in it, and you might start getting to the place where you can do it.
+[00:36:49] So yeah, there is another way to do it.
+[00:36:52] But we're losing that heritage rapidly and nobody's filling it up.
+[00:36:58] Nobody's gleaning that knowledge from those people and it's dying with them.
+[00:37:01] And 1 of my favorite is, yeah, this is a good field because it walks easy.
+[00:37:10] You ever heard any?
+[00:37:10] You probably guys have never heard anybody say that, probably.
+[00:37:13] This is a good field because it walks easy.
+[00:37:16] It is a true statement.
+[00:37:18] You want to know why they say that?
+[00:37:21] The calcium level is really good in that soil and when a calcium flocculates the soil it gives under your foot.
+[00:37:27] It's because the calcium level is really good in that soil and it flocculates the soil, we're going to get to that, it flocculates the soil and so it gives, it's like a sponge under your feet and it gives.
+[00:37:39] If you were to walk on a high magnesium soil it'd be really hard under your feet, it wouldn't give on your feet so it wouldn't walk easy.
+[00:37:46] But that's the terminology that 1 old farmer put on it.
+[00:37:49] He said, yeah, this field walks easy.
+[00:37:51] It's a good field because it walks easy and it's because of that give, which we're going to get to, hopefully.
+[00:38:00] Okay so I was just going to run down this to show you where these things show up on a soil recommendation.
+[00:38:05] Now, all labs are different.
+[00:38:09] They all run...
+[00:38:10] I want to share this in case I don't share it.
+[00:38:14] And I'm not saying this because labs are incompetent.
+[00:38:16] They're not incompetent.
+[00:38:17] They know what they're doing and they know how they're doing it.
+[00:38:21] But all labs primarily run cation exchange as their basis for analysis.
+[00:38:28] They run the cation exchange model as a basis for their analysis.
+[00:38:33] They all use that.
+[00:38:36] Some of them, now you'll see up here, it says total exchange capacity, TEC, or sometimes it's TCEC, total cation exchange capacity.
+[00:38:45] The reason for that is because some labs will just leave sodium out.
+[00:38:50] And when you do that, it changes your exchange capacity.
+[00:38:53] It changes what you think your bucket size is.
+[00:38:58] And so, if you have a lab and sodium does, if all 4 of those should be measured.
+[00:39:02] If they're not measured the bucket size they're giving you is not right, it's not correct.
+[00:39:06] And so then when you try to go to figure out what you should have there and what you do have there and you try to apply it you're not going to hit it, you're not going to hit the mark because you're basing it on a wrong size bucket, wrong size capacity.
+[00:39:20] But you know like on this is it's just his farm and the field sample and what he's growing and then the total exchange capacity in this case is 14.47 that's pretty in the run-of-the-mill range for soils and I'm not going to get into what that means, just look at it as it's telling you how big your bucket is.
+[00:39:41] If you want to do a more detailed course that we can go into that, what that actually means, but it's just telling you how big your bucket is.
+[00:39:50] So in this case it's 14.47, so if it was relative to a 1 gallon bucket and a 5 gallon bucket you'd be about in a 2.5 gallon bucket spot, somewhere around in there.
+[00:40:06] Then you're told what the pH is.
+[00:40:07] In this case it's 6 and a half.
+[00:40:09] He is almost right on now.
+[00:40:10] After 2 years of putting stuff on there, he wasn't that far off and so after 2 years of putting stuff on there, we've got it almost right on.
+[00:40:18] And so, this pH is 6.5.
+[00:40:21] When you've got it all right on, it'll land right about 6.3, 6.4, depending on what level potassium you're maintaining.
+[00:40:30] And then, the humus content is 2, let's see, is it 2?
+[00:40:36] It's so blurry I can't.
+[00:40:38] And in this analysis, it actually means humus content.
+[00:40:44] The analytic that this lab does is actually measuring humus, it's not measuring organic matter.
+[00:40:50] They use a different analytical method to do it.
+[00:40:54] So sometimes you'll see these, where you're on a soil test, you see organic matter levels that are really high, but they're just measuring the organic matter.
+[00:41:01] So it's a material that's breaking down and it's still not humus yet.
+[00:41:05] That's the stable part of it.
+[00:41:06] What you want to know is what the stable part of it is.
+[00:41:10] And then this next line has what's called the desired calcium magnesium percentage.
+[00:41:16] We're going to get into that.
+[00:41:17] I'm not going to, in this afternoon, in the first class.
+[00:41:24] And here it's 68-12.
+[00:41:25] And what that's saying is you want 68% of your bucket, whatever size it is, you want 68% of that bucket filled with calcium and you want 12% of that bucket filled with magnesium.
+[00:41:38] And the reason for this is because, which we're going to get into too, so I won't go into detail now, Calcium and magnesium determine the structure of the soil.
+[00:41:49] The ratio of calcium to magnesium will determine the structuring of that soil.
+[00:41:53] So whether that soil walks easy or it walks hard.
+[00:41:56] And how easy it is to work, how much air can get into it and exchange out of it will be determined by that ratio.
+[00:42:04] Primarily potassium and sodium, which we'll talk about too, have some role in that.
+[00:42:09] This is a chemical phenomena.
+[00:42:11] It is not a biological 1.
+[00:42:12] This is a big thing with the biology people.
+[00:42:16] They'll say that the biology can help structure the soil.
+[00:42:19] They cannot do this, this is an electrochemical phenomena and we'll look at it when we went into the next class.
+[00:42:28] But it's basically making a sponge out of the soil.
+[00:42:31] We'll look at it, how they actually attach to the colloids is how that happens, why 1 opens the soil up and why 1 tightens it up.
+[00:42:41] And then you just have what actual percentages you have.
+[00:42:44] So, in this case it was 67 point something there.
+[00:42:48] I can't remember.
+[00:42:49] Can't see it real well.
+[00:42:50] I wish that would have come out clearer.
+[00:42:52] We don't want to be at 68.
+[00:42:53] We're at 67 plus.
+[00:42:56] We're almost there.
+[00:42:58] I'll say, when you get that close, When you get that close, you're doing really good.
+[00:43:03] You don't have to hit it right on because it'll bounce a little bit to 1 side and then bounce back to the other side.
+[00:43:10] He was only short just a handful of pounds and so applying it, depending on what your crop you're growing you might apply some and you might not.
+[00:43:19] You might wait till it goes down just a little bit.
+[00:43:21] He's at 12 plus, he's almost at 13 so his magnesium is a little high but it's getting close to right on too.
+[00:43:27] In a soil like this things grow really good, they grow really good depending on what everything else is.
+[00:43:33] His potassium, we wanted him at 7.5%, he's at 7.
+[00:43:38] That's fantastic.
+[00:43:39] If you see the soil tests I see, commercial growers, they're barely pushing 2%.
+[00:43:46] They're just trying to get sufficient.
+[00:43:47] They're just trying to get a sufficient amount there to get a crop.
+[00:43:52] Especially if you have a woody crop.
+[00:43:54] If you're growing trees or you're growing any kind of vining crop, which would be pole beans, Vining tomatoes, actually peppers, eggplant, anything like that, they take a lot of potassium and you want the potassium level on the upper end of optimum.
+[00:44:14] And then you have sodium, We're going to go through the percentages that you need to have, so I'm not going to do that there.
+[00:44:20] But in essence, and then you'll have other bases here, which would be your trace metals, copper, iron, zinc, manganese, and cobalt, which is measured as well, which I recommend be measured and we'll talk about later.
+[00:44:35] That's the other basis.
+[00:44:37] So that percentage of that bucket is filled with those and they're measured out of how much you actually have down lower.
+[00:44:45] And then of course this is what I was talking about.
+[00:44:47] Oh well on here, you know, they'll give you what's called an ENR value.
+[00:44:51] It's just how much nitrogen, it's estimated nitrogen release.
+[00:44:55] It's how much nitrogen you're going to get out of the humus content in the soil.
+[00:45:00] Because they know they can calculate out what percentage of nitrogen is going to be released out of the humus levels in the soil.
+[00:45:06] And so they just estimate it.
+[00:45:08] So you know you're going to get that much through the growing season, and then you can base what you put on depending on what you're going to try to grow.
+[00:45:16] Then you have sulfur.
+[00:45:20] And sulfur is an anion.
+[00:45:21] These are all anions here.
+[00:45:22] You can see all this, and then cations, and then your micros and traces down here.
+[00:45:26] I'll talk to, talk about them as individuals.
+[00:45:28] I just want you to see what, What we do, what I'm able to do with the lab information that I get is I'm able to give you what the desired value is.
+[00:45:37] How many pounds do you actually want to have?
+[00:45:40] Based on what percentages you need.
+[00:45:42] How many pounds do you actually want to have?
+[00:45:45] That's the desired value.
+[00:45:46] And then they'll measure and find out what the value you actually have is.
+[00:45:50] And the difference is, if you have too much surplus, or if not enough, you have a deficit, then you know, OK, I need 400 pounds of calcium.
+[00:45:58] And then you can go, for example, and then you can go and look at the materials that would be appropriate to get that 400 pounds and then figure out how much of that you need and apply it.
+[00:46:08] And so you're shooting for a target that you know.
+[00:46:11] If somebody just tells you, oh, you're low, well, how low?
+[00:46:15] I mean, what does that mean?
+[00:46:17] How much do I put on?
+[00:46:18] If you don't know the bucket size, you don't know how much to put on.
+[00:46:21] And people overshoot it and undershoot it and everything under the book.
+[00:46:25] I see it on soil tests constantly.
+[00:46:27] People just, I mean, they're all over the place.
+[00:46:30] This is through Kinsey Ag Services via Perry Labs.
+[00:46:34] Now, the reason I say through Kinsey Ag Services is because Perry Labs does not run all their analytics this way.
+[00:46:42] They run these analytics for Kinsey Ag Services based on Albrecht's actual analytical protocols and interpretive protocols.
+[00:46:51] They run it that way.
+[00:46:52] Why do I say that?
+[00:46:53] Because 2 3rds of the samples that Periag Labs runs, they run the way everybody else runs it.
+[00:47:00] And I asked Bob Perry, I said, why do you do that?
+[00:47:03] He said, I said, no, first I asked him, I said, are the numbers reliable?
+[00:47:07] And he said, no.
+[00:47:09] Now, here's the president of the lab, the guy that runs the lab.
+[00:47:12] I said, are the numbers reliable?
+[00:47:15] And I think we're about done here.
+[00:47:16] Are they reliable?
+[00:47:17] And he said no.
+[00:47:18] And I said, why do you do it then?
+[00:47:20] He said because that's what they want.
+[00:47:23] Do you think there are people in life that just want to hear what they want to hear?
+[00:47:26] They want you to tell them what they want you to tell them?
+[00:47:31] It doesn't mean that it has any value.
+[00:47:33] In fact, it's dangerous because it isn't accurate.
+[00:47:37] It isn't correct.
+[00:47:38] I'm going to give you some of that information later.
+[00:47:44] But yeah, this is the only lab left in the world that will actually run these protocols.
+[00:47:49] Now remember I said the labs are not incompetent, they're just running different protocols.
+[00:47:54] And they're doing it because it's cheaper, they're doing it because it's faster, and they're doing it the way people want it done.
+[00:48:02] Has nothing to do with its accuracy or any of that.
+[00:48:05] It has to be due with what people are familiar with.
+[00:48:08] Now, you can take some of those labs, like other labs like Logan Labs out of Ohio, they're pretty close to this.
+[00:48:15] But what happens is they run a CEC thing, they're using different analytics, their numbers don't correlate, but then people try to correlate them to the numbers that Dr.
+[00:48:23] Albrecht developed, and they get off because they're not the same numbers, they don't mean the same thing.
+[00:48:28] I'll try to elaborate on that a little bit when we start this afternoon.
+[00:48:33] I need to see.
+[00:48:36] And so this last thing I wanted to just make sure I got out.
+[00:48:40] In this model, you're trying to achieve fertility that is insoluble but available.
+[00:48:49] You're not using solution grade materials just to make sure they're in solution to make them available.
+[00:48:56] You want to make sure you have a place for that stuff to go because if you don't have a place for it to go, guess where it's going to go?
+[00:49:03] With some exceptions, it's going to get leached out and you're going to waste your money.
+[00:49:06] It's going to be lost.
+[00:49:07] And we're going to talk about some of the conditions that that happens in.
+[00:49:11] You want it insoluble but available.
+[00:49:13] And in this model, In the cation model, that's what happens.
+[00:49:17] It's either stored on the colloids or stored in the humus, 1 or the other, or in living organisms in the microbes in the soil, which we'll get to with the biology.
+[00:49:27] This media was brought to you by AudioVerse, A website dedicated to spreading God's Word through free sermon audio and much more.
+[00:49:36] If you would like to know more about AudioVerse or if you would like to listen to more sermons, please visit www.audioverse.org

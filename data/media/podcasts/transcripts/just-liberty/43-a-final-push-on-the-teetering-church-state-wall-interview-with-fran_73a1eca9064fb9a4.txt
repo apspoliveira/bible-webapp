@@ -1,0 +1,575 @@
+[00:00:15] Alan Reinach: Well, welcome back to Just Liberty, my friends,
+[00:00:17] where Justice and Liberty meet.
+[00:00:20] I'm Alan Reinach, president of the Church State Council, and I'm here with
+[00:00:25] my co-host, Bettina Kraus, editor of.
+[00:00:29] A great magazine on religious liberty called Liberty Magazine, and we're
+[00:00:36] here trying to take back religious liberty from the political extremes.
+[00:00:42] Bettina Krause: Talk about political extremes, Alan.
+[00:00:44] Uh, the topic that we're talking about today is a case which really
+[00:00:48] lays out two very starkly different understandings of how far the government
+[00:00:56] should support religious activity.
+[00:00:59] Uh, it's a case out of Oklahoma.
+[00:01:01] And it involves, um, a proposal to fund, um, a Roman Catholic
+[00:01:08] online charter school called St.
+[00:01:11] Isador.
+[00:01:12] Now, Ellen, what for you, stands out about this case?
+[00:01:16] What's interesting to you?
+[00:01:17] Alan Reinach: I don't know where to begin, but, you know, after decades
+[00:01:22] of study of, of church date cases.
+[00:01:26] I mean, the idea even that such a case would get to the Supreme Court, that
+[00:01:31] it would even be, you know, it would pass the laugh test that you could
+[00:01:35] fund an overtly religious school.
+[00:01:39] Um, the fact that a religious school would think it a good idea to have a
+[00:01:43] charter school also makes no sense to me.
+[00:01:45] But that's kind of irrelevant to the legal issues because the whole
+[00:01:49] point of a religious school is.
+[00:01:52] Faith and community are intertwined.
+[00:01:56] That faith and all is built through community and um, really tough to
+[00:02:03] build community online as I think many of us and our churches have
+[00:02:06] found out during the pandemic.
+[00:02:08] I.
+[00:02:08] Bettina Krause: Yeah, well, we're really lucky today to be able to talk
+[00:02:11] to someone who has thought and written about this subject a great deal.
+[00:02:16] Um, professor Frank Vic.
+[00:02:18] Um, he was in Japan.
+[00:02:20] When we first arranged his interview, he had to come home suddenly to the United
+[00:02:25] States for, um, a family, uh, tragedy.
+[00:02:28] So we are delighted that he is still able to join us for this interview.
+[00:02:33] Alan Reinach: We are very happy to welcome back to just
+[00:02:36] Liberty Professor Frank Ravitch.
+[00:02:38] Uh, Frank is an internationally renowned scholar of law and religion, also
+[00:02:43] known for his work on Japanese law.
+[00:02:46] He's the chair, uh, the Walter h Stowers Chair of Law and Religion at Michigan
+[00:02:51] State University College of Law.
+[00:02:53] He directs the
+[00:02:57] gets.
+[00:02:58] Take some students to Japan, but also very staunch advocate for religious freedom.
+[00:03:04] And Frank, we're we're delighted to, to have you for the interview today.
+[00:03:09] Frank Ravitch: Yeah, I'm happy to be here.
+[00:03:11] And I would like to just say, and um, I'm dedicating, uh, my.
+[00:03:15] Participation today.
+[00:03:16] My mother passed away, um, on, uh, early, early on Sunday.
+[00:03:21] And, um, she's the reason I became so interested in religion and
+[00:03:27] religious freedom and ultimately law.
+[00:03:29] And I mean, I led me to law and religion.
+[00:03:32] So I want to dedicate my participation today to Arlene Ravitch, um, the
+[00:03:37] most wonderful mother that anybody could ever, ever hope to have.
+[00:03:41] So,
+[00:03:42] Bettina Krause: and we, uh.
+[00:03:43] Absolutely honored to have that, um, dedication for this episode.
+[00:03:47] So thank you so much, Frank.
+[00:03:49] Frank Ravitch: Thank you.
+[00:03:49] Thank you.
+[00:03:51] Basically the, the stakes here.
+[00:03:53] Look, uh, one of the things we're gonna talk about during the podcast
+[00:03:56] is the fact that the US Supreme Court since 2017, has expanded
+[00:04:05] the concept of, um, free exercise.
+[00:04:10] Into places that, that we never really thought it would necessarily go to the
+[00:04:17] point where really in 2022, the court essentially held that if you have a,
+[00:04:24] um, a funding program, in this case from Maine, because they couldn't have.
+[00:04:29] Public schools in areas that were so remote that didn't have the students.
+[00:04:32] If you have a program that gives funding to, um, to any private
+[00:04:38] schools, to, to allow children who don't have public schools to go, you
+[00:04:43] have to include religious schools.
+[00:04:45] Right.
+[00:04:46] Um, but this case is, is even.
+[00:04:49] A a big step further because here we're dealing with charter schools,
+[00:04:55] which under Oklahoma law, that's the state where this is all happening.
+[00:04:59] Under Oklahoma laws, charter schools are expressly public schools.
+[00:05:04] And in fact, if you look at the history of charter schools in the United States,
+[00:05:08] if you look at the way they are structured in almost every state that has a charter
+[00:05:13] school system, they are public schools.
+[00:05:16] These are not private.
+[00:05:18] Schools, and this was a big focus of the Oklahoma Supreme Court opinion and the
+[00:05:23] Oklahoma Attorney General's argument that you can't have a religious charter school.
+[00:05:29] Um, and so this is the, the question in this case really comes
+[00:05:34] down to, is the court going to expand this doctrine that's been.
+[00:05:40] Been expanded dramatically from 2017 where it was kind of a normal doctrine to 2022,
+[00:05:47] where it's basically mandatory funding.
+[00:05:49] Whether the court acknowledges that or not for religious entities,
+[00:05:53] are they now gonna expand that to.
+[00:05:55] Public schools.
+[00:05:57] I mean, in that case, in that 2022 case called Carson v Macon, the court
+[00:06:03] literally said, well, this, these are not public schools, so you're subject
+[00:06:06] to the same funding requirements.
+[00:06:09] But here we're dealing with essentially what's a public school?
+[00:06:14] St. Isor is arguing.
+[00:06:15] It's really not, this is a contract issue, but.
+[00:06:18] I mean, it's not these, these are public schools.
+[00:06:21] And, um, and so the, the, there's, this is the question, is there
+[00:06:26] anything left of the establishment clause in the funding context?
+[00:06:32] Because the reality is the court, which complained that the
+[00:06:36] establishment clause had supplanted, the free exercise clause, has now
+[00:06:43] supplanted the establishment clause.
+[00:06:45] With its version of the free exercise clause.
+[00:06:49] Um, and it's completely lost touch with the, we'll talk a little bit
+[00:06:54] about this play in the joints that the court had used for 40 or 50 years.
+[00:06:59] Justice O'Connor was so eloquent.
+[00:07:02] I'm writing about this and it's actually something I talk about
+[00:07:04] in a book that I'm writing now.
+[00:07:06] Justice O'Connor really eloquently and her, her really, her last, um,
+[00:07:11] concurring opinion in a religion case and, and, um, the McCreary County case.
+[00:07:18] She pointed out how the establishment clause, the concept of separation and
+[00:07:25] free exercise are part of the same.
+[00:07:29] Idea and that this play, you know, she, she was essentially without using
+[00:07:35] the term play in the joints, referring to what justices from Rehnquist to
+[00:07:40] Ginsburg had talked about as the play in the joints between the establishment
+[00:07:45] and the free exercise clause.
+[00:07:46] The idea that we can protect, we can have a modicum of separation and free exercise.
+[00:07:53] One doesn't have to eat the other, but the current court.
+[00:07:57] Has used the free exercise clause, and if you'll excuse my, my old video
+[00:08:02] game reference as a Pac-Man along with the free speech clause and they have
+[00:08:07] just eaten the establishment clause and there was like a little piece of
+[00:08:12] the establishment clause left in the funding context, which is public schools.
+[00:08:18] You can't require a religious public school.
+[00:08:20] Well, that's really.
+[00:08:23] What this case is about now, it's in the it, it is charter schools, but
+[00:08:28] under Oklahoma law, charter schools are explicitly public schools under
+[00:08:35] the Oklahoma Charter Schools Act.
+[00:08:38] Literally it says these are public schools.
+[00:08:42] So you've got my head.
+[00:08:43] That's been a long intro, but that's what this is.
+[00:08:47] Alan Reinach: You got me spinning with all kinds of thoughts.
+[00:08:49] Uh, first of all, I've always been of the view that the two clauses were intended
+[00:08:55] to compliment each other, not to conflict.
+[00:08:58] And that if you are coming to the conclusion that they're in conflict, your,
+[00:09:03] your analysis is almost certainly flawed.
+[00:09:07] Um, yeah.
+[00:09:07] But I think that's thinking, I think that's true.
+[00:09:10] Thinking about, you know, there's a long, uh, a long line of
+[00:09:16] religion in public school cases.
+[00:09:18] Right?
+[00:09:19] So going back to, uh, well, the 1950s and the early 1960s, that, you know,
+[00:09:26] the understanding that religion.
+[00:09:29] Was not explicitly, uh, something that the government had authority
+[00:09:33] over and therefore of religion and public schools had to be voluntary
+[00:09:38] rather than state sponsored.
+[00:09:40] So the state couldn't, um, you know, read the Bible over the loudspeaker or
+[00:09:46] conduct a prayer over the loudspeaker, but students could pray and students
+[00:09:50] could read the Bible and what have you.
+[00:09:53] Um, it would seem that if we're going to allow funding of.
+[00:09:58] Uh, an overtly religious public school then.
+[00:10:03] You know, by implication we've completely abolished any barriers
+[00:10:09] on religion in public schools.
+[00:10:11] Frank Ravitch: Yeah.
+[00:10:12] And interestingly enough, that is really what the Oklahoma Supreme
+[00:10:15] Court says, um, the, the, and, and, and it's, and, and it's correct.
+[00:10:21] Right.
+[00:10:21] Which is that, um.
+[00:10:24] While Oklahoma charter schools, you know, are allowed to be versatile and
+[00:10:32] adaptive in the way they go about their curricula, they are still public schools.
+[00:10:39] Um, and that under the Oklahoma Constitution, they also point out
+[00:10:44] under the establishment clause.
+[00:10:46] You, you cannot have.
+[00:10:50] A religious public school, that's a step too far.
+[00:10:54] Right?
+[00:10:55] Um, Oklahoma's probably not a state where the Attorney General would
+[00:10:59] argue that vouchers are a problem.
+[00:11:02] May and may not even disagree with Carson v Macon, but they're saying that
+[00:11:07] it violates the Oklahoma constitution.
+[00:11:09] It violates the Charter Schools Act in Oklahoma, and it violates
+[00:11:14] the establishment clause of the United States Constitution to
+[00:11:17] essentially have a religious.
+[00:11:20] Charter school, which is a public school for the very reasons you
+[00:11:23] mentioned, Alan, because the, this, they, they had in the contract.
+[00:11:29] With the St.
+[00:11:31] Isador School, they had to, there's a model contract that was
+[00:11:34] generally used for, this was a vir, it's a virtual charter school.
+[00:11:38] So there's this model contract that Oklahoma generally uses.
+[00:11:42] They actually had to remove multiple clauses from that contract, um, about.
+[00:11:47] Being secular, um, which is required under the Oklahoma Constitution about not having
+[00:11:54] mandatory participation in religion.
+[00:11:57] Um, and all of that had to be removed because this is, I. A religious school.
+[00:12:03] There is no, I mean, St. Isador is, is honest about it.
+[00:12:06] They're not claiming, they're not a religious school.
+[00:12:08] Right.
+[00:12:08] They're, they're not trying, this isn't like a stealth case.
+[00:12:11] This is the, the, this school is being honest.
+[00:12:14] They're saying what they are.
+[00:12:15] Um, but the, but the reality is that they are expressly religious
+[00:12:21] and, and you know, it's one thing if you're talking about a voucher, I, I
+[00:12:26] think there are problems with, with.
+[00:12:28] With government funded vouchers, but that's another podcast.
+[00:12:32] But the, but the reality is this isn't a situation like that.
+[00:12:36] This is part of the public school system.
+[00:12:40] Oklahoma has a constitutional provision that requires free public schools.
+[00:12:48] They have a constitutional provision that, um, does not allow taxpayer.
+[00:12:56] Funding to promote religion.
+[00:12:58] And bear in mind, this is for, for listeners that are familiar
+[00:13:03] with this concept of baby blame amendments, these constitutional state
+[00:13:08] constitutional amendments that were very heavily based in anti Catholicism
+[00:13:13] and for that reason and and others we're, are likely unconstitutional.
+[00:13:17] I think the court has at this point expressly said they're unconstitutional.
+[00:13:21] What this mean, Oklahoma's provision is not a baby blame.
+[00:13:24] Bettina Krause: Okay, so these baby blames, I mean these are
+[00:13:26] from the 18 hundreds, right?
+[00:13:27] Exactly.
+[00:13:28] These are sort of clarity overs from a time in American society when anti
+[00:13:33] Catholicism was rampant and discrimination against Catholics was kind of, um.
+[00:13:39] You know, set in constitutional stone in some states.
+[00:13:43] So you're saying that Oklahoma's provision prohibiting, um, uh, funding state funding
+[00:13:49] of religious enterprises, that's not, it's
+[00:13:52] Frank Ravitch: not a baby blame, in fact.
+[00:13:54] Bettina Krause: Okay.
+[00:13:55] Frank Ravitch: Oh, I'm sorry.
+[00:13:56] Go ahead.
+[00:13:56] No,
+[00:13:56] Bettina Krause: no, no.
+[00:13:57] So how, how do you discern that?
+[00:13:59] Frank Ravitch: So there's a, a few reasons why it's, it's,
+[00:14:02] it's pretty straightforward.
+[00:14:03] Um, one textually, it just doesn't look like a baby.
+[00:14:07] Bla So when you, when you ha, when you look at Baby Blas, right.
+[00:14:12] Um, as you said, most of them were passed in the latter part of the 19th century.
+[00:14:17] They were heavily based in anti Catholicism.
+[00:14:20] I mean, the, the, the, the, the anti Catholicism is one
+[00:14:24] of the original American.
+[00:14:26] Right.
+[00:14:27] Um, and so, um, you know, and so they, they are based in anti Catholicism.
+[00:14:34] Um, and now there were other, there were people who backed them for other reasons.
+[00:14:37] Right.
+[00:14:38] But, um, but they focused on education.
+[00:14:41] They were targeted at Catholic schools funding for education.
+[00:14:45] They were based on the federal blame amendment.
+[00:14:48] Which was proposed by Senator James Blaine, well actually then
+[00:14:52] Congressman James Blaine, but who became Senator James Blaine.
+[00:14:55] But um, but um, but basically it didn't pass the United States Congress, but it
+[00:15:01] was targeting any public funding for.
+[00:15:06] Religious schools, which everybody knew, meant Catholic schools in that context.
+[00:15:10] Um, the, the Oklahoma provision wasn't passed until later.
+[00:15:15] It was, it was many years in early, early 20th century.
+[00:15:20] It was reenacted later after that.
+[00:15:24] Um, there was no evidence.
+[00:15:26] Of anti Catholicism at the time that it was enacted, and the Oklahoma
+[00:15:30] Supreme Court cites four, three or four prior Oklahoma Supreme Court
+[00:15:36] decisions that had considered whether it was a baby Blaine looking at
+[00:15:40] its text, looking at its history.
+[00:15:42] All of which agreed it is not a baby Blaine.
+[00:15:46] And again, the first time I read it's, I think it's um, article two,
+[00:15:50] section five, or Article five, section two of the Oklahoma Constitution.
+[00:15:54] The first time I read it, I'm like, this isn't a baby bla because
+[00:15:56] you know, you, there are certain textual things when you see a baby
+[00:15:59] Blaine that you, you kind of know.
+[00:16:02] Even 'cause some were passed in the early 20th century, but there
+[00:16:06] are certain things they have in common, and this is not limited to
+[00:16:10] education and the way it's worded.
+[00:16:13] They're much more concerned about government.
+[00:16:18] Um.
+[00:16:20] Forcing it's, it's more of a free exercise concern in the Oklahoma
+[00:16:25] provision than an establishment one.
+[00:16:28] The Oklahoma provision is much more concerned with the state promoting
+[00:16:32] religion in a way that might interfere with people's freedom.
+[00:16:35] I. To practice their own religion.
+[00:16:38] And so, um, you know, given recent events in Oklahoma, we might think really
+[00:16:42] like, you know, but, um, but you know, the Oklahoma Attorney General saw, and,
+[00:16:46] and, and, and to his credit, you know, Oklahoma's not a state that's known as
+[00:16:50] a bastion of separation, but I, I think even, you know, he saw this is not.
+[00:16:55] Constitutionally permissible in Oklahoma.
+[00:16:57] And you know, if we open this can of worms, we're gonna have a taxpayer,
+[00:17:03] we're gonna have a lot of concerns.
+[00:17:04] Um, and um, and so it was not a baby blamed textually.
+[00:17:09] And historically,
+[00:17:10] Alan Reinach: just, just to be clear, the Oklahoma Supreme Court ruled against.
+[00:17:16] The Catholic Charter School, right?
+[00:17:18] Frank Ravitch: Yes.
+[00:17:18] And the Oklahoma Attorney General was the one that brought the claim.
+[00:17:24] I mean, this is not something, those of us who do law and religion, um, usually
+[00:17:28] when we're looking at something in Oklahoma, um, it is like what they're.
+[00:17:34] The, the head of their school board did trying to impose school
+[00:17:37] prayer or when they tried to do the 10 Commandments monument and
+[00:17:40] claimed it was a public forum.
+[00:17:42] I mean, Oklahoma is not exactly a bastion of separation is so when
+[00:17:46] the Oklahoma Attorney General and the Oklahoma Supreme Court.
+[00:17:52] So clear and their, their arguments are, are, are really
+[00:17:56] as, are, uh, legally impeccable.
+[00:17:58] Um, but I think from the St Isador perspective, this is a carpe diem moment.
+[00:18:04] You have a court as my, the title of my article for Liberty Magazine
+[00:18:08] says, you have a court that seems to be based more in teleology.
+[00:18:14] Sort of what they wanna do than jurisprudence.
+[00:18:18] And so, you know, if you're going to push it like the, if St. Isador raised
+[00:18:25] this same argument 10 years ago, I, I think everybody would've just laughed.
+[00:18:31] I mean, nobody would've thought this was ever possible even 10 years ago.
+[00:18:35] Even really in 2017 when Trinity Lutheran was deciding, everybody would be like, no,
+[00:18:39] you can't have a religious charter school.
+[00:18:42] This would be a laughable argument, but it's, they, the, the belief now
+[00:18:47] is that there is a, a capture of the court, I believe in the book I'm
+[00:18:53] working on now, that it's actually.
+[00:18:56] A teleological court, which is something we really haven't had before.
+[00:19:00] We've had conservative courts, progressive courts, courts in the middle, but we
+[00:19:04] haven't really had a court that, as happened in Carson v Macon, that just gets
+[00:19:08] rid of its own tests that it just created five years earlier when it's inconvenient.
+[00:19:14] Or that in Kennedy v Bremerton, uh, says, well, history and tradition, but
+[00:19:19] then never applies it because Coach Kennedy probably would've lost under,
+[00:19:23] I've written, I've written about this, probably would've lost under history and
+[00:19:26] tradition throughout most of US history.
+[00:19:28] He would've been viewed as sacrilegious or a buffoon.
+[00:19:31] Um, and so, you know, when we, when we look at these things, um, I think, you
+[00:19:38] know, if I, I, I, I, I don't blame St. ISO's counsel for trying to do this 'cause
+[00:19:43] I. You got a court that might go there.
+[00:19:46] I actually don't necessarily think the court will go there in this case,
+[00:19:50] 'cause this may be a step too far.
+[00:19:52] But, um, but this was a laughable argument 10 years ago.
+[00:19:57] Alan Reinach: So let me, but you know, since you talk about sort of
+[00:20:01] the trajectory of the court, I wanna summarize for our listeners without
+[00:20:07] getting technical, um, for a long time.
+[00:20:11] After the court started to say the First Amendment applies to the states
+[00:20:16] and there's a high and impregnable wall of separation between church and
+[00:20:20] state, there were a series of cases that would challenge the no funding rule.
+[00:20:26] It would carve out exceptions.
+[00:20:28] So, you know, I was at conferences way back in, in the 1980s and
+[00:20:33] Lee Boothby would be criticized for trying to make sense of, of
+[00:20:37] the establishment clause cases.
+[00:20:39] And the scholars were saying, well, there's no sense to be made of them.
+[00:20:43] But I think the sense was, you know, trying to find where there are
+[00:20:46] reasonable exceptions to no government funding of, of religion by 2000, um,
+[00:20:53] things start to turn the other way.
+[00:20:56] And in a series of cases, uh, the court really starts to say, well,
+[00:21:00] funding of religion is okay under some circumstances, but frankly, they went
+[00:21:06] from, the rule is no funding of religion, with some exceptions carved out in the
+[00:21:15] Lutheran church case, they skipped over.
+[00:21:19] The premise that, well, you may fund religion.
+[00:21:23] And they went right to, if you don't fund religion when you're funding a secular
+[00:21:28] equivalent, that's discrimination.
+[00:21:30] You must fund religion.
+[00:21:32] And they doubled down on that in the main case.
+[00:21:35] And Carson, as you said, that if you're going to, um, fund kids to go to private
+[00:21:41] school, high school, when there's no, um, public school available, you have to fund.
+[00:21:48] The religious school, but this case now takes us in a completely, you
+[00:21:53] know, beyond the discrimination model.
+[00:21:57] 'cause this is not, you know, discrimination, this
+[00:21:59] is simply funding religion.
+[00:22:01] You, you can open the floodgates and there are virtually no restrictions.
+[00:22:06] Frank Ravitch: Yeah.
+[00:22:06] And when you, and when you look at if, if you think about what you
+[00:22:09] were just describing as kind of like a, a set of a set of waves.
+[00:22:13] Right.
+[00:22:14] Um, so the first wave was the kind of the no funding, strict separation wave.
+[00:22:19] Um, and then we got into this wave, um, probably the, one of the big cases
+[00:22:24] you mentioned the early two thousands you had a plurality opinion in a case
+[00:22:27] called Mitchell v Helms, followed by this case Zelman v Simmons Harris,
+[00:22:32] that said it's actually okay to have school vouchers, um, as long as there's
+[00:22:38] pri parental choice and, and so forth.
+[00:22:41] Um, and, and so that was now a wave where, okay, it's okay to fund government, but
+[00:22:47] the understanding was you probably don't have to, because shortly after that
+[00:22:51] there was this case called Lock v Davy, which was limited, but said, well, the
+[00:22:56] state of Oregon doesn't have to fund, um, somebody to become a clergy member.
+[00:23:01] So there was, you know, whether that meant you didn't have to, wasn't clear,
+[00:23:05] but it, it suggested that, and then we now got to this wave with the, the.
+[00:23:11] What I call, I always refer to the post 2020 Roberts Court because Trinity
+[00:23:16] Lutheran, that 2017 case opened the door, but it was still very limited.
+[00:23:21] It was this case, Espinoza in 2020, and then Carson b Macon in 2022,
+[00:23:27] where the court now went from.
+[00:23:31] The first wave, you can't really fund religion with a few exceptions to the
+[00:23:35] second wave, which is you government.
+[00:23:37] You can, but you can't do it in a way that favors religion over irreligion.
+[00:23:42] But you can include religion in your, in your menu to the 2022 2020,
+[00:23:51] 2022 cases, which is no, if you have anything else on your menu.
+[00:23:57] Your private funding menu, you must have religion on that menu if
+[00:24:01] someone wants religion on that menu.
+[00:24:03] So your menu, which can have any private course on it at all, even
+[00:24:09] a theoretical private course now has to have religion as part of it.
+[00:24:15] Um, and then, yeah, this would be now breaking down the barrier between public
+[00:24:20] and private because all of those cases.
+[00:24:24] From the first wave to the last wave, never suggested that government would
+[00:24:31] have to fund a religious public school.
+[00:24:35] The debates was, was, was always over funding for government funding for
+[00:24:41] private schools, but never about.
+[00:24:46] Government funded public schools Now, St. Isit or is arguing, this isn't about
+[00:24:52] public or private schools, this is about a contract between us and excluding,
+[00:24:58] excluding us from this contract is discrimination, uh, under Carson b Macon.
+[00:25:04] I mean, I look, I, I, I, I respect.
+[00:25:10] Lawyer lawyers doing a good job of lawyering, and I see where they're
+[00:25:14] coming from, but that's nonsense.
+[00:25:17] I mean, it's, it's just complete nonsense.
+[00:25:20] Um, I don't think the, these lawyers would've made that same argument
+[00:25:26] with the straight face 10 years ago.
+[00:25:29] If, if they didn't have the court they have now, I don't think
+[00:25:33] this argument would be made.
+[00:25:36] Um, and um, and it's not bad lawyering on their part, right?
+[00:25:41] I mean, they've got a court that they think will do potentially what they want.
+[00:25:46] Um, so what was ludicrous a few years ago, we see across a number of areas with
+[00:25:54] the current United States Supreme Court.
+[00:25:56] It was what was unthinkable, right?
+[00:25:58] Let's is now than wrong,
+[00:26:00] Alan Reinach: but let's cut to the chase.
+[00:26:02] 'cause we've, we've had a wonderful discussion about kind of the law and,
+[00:26:05] and where we, how, where we've gotten to talk to our listeners about why is this
+[00:26:12] a bad thing, is, you know, let from a gut level, if you're a parent and you wanna
+[00:26:18] send your kids to a Catholic school.
+[00:26:21] Are, is this a bad thing to have the Catholic school funded by the state?
+[00:26:25] If, if you're not a Catholic and your kids are in public school, you know, is
+[00:26:30] it any skin off your, you know, neck?
+[00:26:32] If, if the state also funds the Catholic school, why from a social
+[00:26:37] standpoint, uh, practical standpoint, is this a bad thing in your view?
+[00:26:42] Bettina Krause: Maybe what are the knock-on effects of a decision to open
+[00:26:47] up floods of funding for, for this?
+[00:26:50] Frank Ravitch: Yeah, and this is, look, this is a hard one because I, I do think
+[00:26:54] that argument is better in the context of say, vouchers or tax breaks, right?
+[00:27:03] That parents who are paying tax dollars to send their children, there's, they still
+[00:27:09] have to pay their taxes for their public schools, but then they have to pay out of
+[00:27:13] their own pockets to send their children.
+[00:27:16] To religious schools.
+[00:27:17] So if there are a voucher that, that argument I think works okay for those.
+[00:27:22] Uh, I think there are other problems.
+[00:27:24] Uh, I think for religious minorities, vouchers, I pay taxes for
+[00:27:27] Alan Reinach: public schools and I don't have kids in school.
+[00:27:29] My kids are long gone.
+[00:27:31] Right.
+[00:27:31] Well, that's so I don't, I don't like that argument very much.
+[00:27:34] Frank Ravitch: Well, no, but that's the argument that's been made for vouchers.
+[00:27:37] Right.
+[00:27:37] And for, I mean, you know, it, um, in a way I'm playing the
+[00:27:39] devil's advocate there, but that is the argument that's been made.
+[00:27:43] I don't think that argument works here.
+[00:27:45] The reason for that is once you start turning public entities as, as opposed
+[00:27:56] to public funding for a variety of private entities in the marketplace
+[00:28:02] of ideas or whatever, but now you're talking about public entities, you are
+[00:28:08] dealing with a battle over the pie.
+[00:28:12] There's a limited amount of money for education.
+[00:28:16] Um, and divisiveness is something that it already exists, right?
+[00:28:24] There are people in Oklahoma who.
+[00:28:27] May have real concerns about, uh, Catholic schools or people who have real
+[00:28:33] concerns about, you know, uh, a left wing school or a right wing school, or,
+[00:28:39] you know, religiously, um, you know, because of all the anti-Muslim laws
+[00:28:44] in Oklahoma, there are gonna be people who are gonna have problems with, you
+[00:28:49] know, a Muslim school, probably with Jewish schools, Buddhist schools.
+[00:28:53] Um, but the reality is that.
+[00:28:58] It.
+[00:28:58] Once you open that pie up, there's gonna be fighting over it, and that fighting
+[00:29:05] is gonna be along religious lines.
+[00:29:08] Something Justice Breyer has warned, warned about for years, and he
+[00:29:12] had taken up the mantle of earlier justices going back to Justice Jackson
+[00:29:16] and, and, and Justice Rutledge.
+[00:29:18] Um, and so, uh, second Justice Rutledge.
+[00:29:21] But, um, but basically, um, you know, he, he.
+[00:29:27] You know, the, the, the concern is once we start fighting over the public
+[00:29:31] pie for public, not, you know, I think this argument quite honestly
+[00:29:36] works very well for vouchers too.
+[00:29:37] It's one of the reasons I, I am not personally a supporter of vouchers,
+[00:29:41] but we end up fighting over the pie.
+[00:29:44] The second factor is religious minorities, right?
+[00:29:49] Most religious minorities do not have enough.
+[00:29:56] Money or capital in many places to have charter schools.
+[00:30:02] Um, the, the reality is in while this case is about a virtual charter school,
+[00:30:10] which theoretically could allow religious minorities to have charter schools
+[00:30:13] from other states maybe available.
+[00:30:16] Most of the charter school systems in the US are primarily brick and mortar.
+[00:30:21] Um, and so if the court goes this way, you're gonna have a system
+[00:30:27] where essentially Christian charter schools are supported.
+[00:30:30] Um, in communities where religious minorities have a large enough population.
+[00:30:35] Maybe in those communities you might get.
+[00:30:38] Charter schools from other religions, but even among Christians, there are
+[00:30:42] gonna be places where denominations don't have enough people, so they don't have
+[00:30:47] a charter school and others do, and then maybe people leave the public schools.
+[00:30:52] For that charter school, or they leave secular charter schools for
+[00:30:55] that charter school and it ends up having a negative impact on the money
+[00:31:00] left for public education in general and non-religious charter schools.
+[00:31:05] Um, but, but these are all policy concerns.
+[00:31:09] I mean, I, I do think that in the end.
+[00:31:13] Almost everything SCOTUS has done since 2020 harms religious minorities.
+[00:31:18] Ironically, even the free exercise cases, because it's expanded free
+[00:31:23] exercise in a way that is likely to be harmful to religious minorities.
+[00:31:27] Vouchers are not good for religious minorities.
+[00:31:30] Um, they, they just aren't.
+[00:31:32] Um, and um, the reality is that vouchers tend to drain money from public schools.
+[00:31:38] Um, they tend to in order the benefit of highly subsidized, um, religious schools,
+[00:31:47] which religious minorities rarely have.
+[00:31:50] Um, and um, and you know, that's one of the reasons I've long opposed
+[00:31:55] vouchers, but this isn't even vouchers.
+[00:31:57] We're not even talking about vouchers here.
+[00:31:59] We're talking about fully state funded religious schools, um, and that that is.
+[00:32:07] You know that that takes the voucher concerns that I have
+[00:32:10] about religious minorities and about the battle over the pie.
+[00:32:14] Justice, justice Ryer, justice Suitor, justice Stevens in the Zelman case
+[00:32:18] and their dissent all pointed this out about the battle over the pie.
+[00:32:22] Um, but the, but the reality is that, um, that you start having religious, you
+[00:32:33] start having religious charter schools.
+[00:32:38] It's the same problem on steroids, you know, so I, I mean, I don't, I don't
+[00:32:44] want to be like the, I, I, I like to be a positive person, you know, but
+[00:32:50] this is, if the court go now, I'm not convinced the court will go that
+[00:32:53] way, but excuse me, if the court does go that way, it will be, it will be.
+[00:33:02] It will be bad for, first of all, I think it will be bad for American education as a
+[00:33:07] whole, not because there's anything wrong with religious schools, um, but because
+[00:33:12] it's gonna break down what's left of, uh, you know, um, secular fund secular
+[00:33:20] funding models where religion doesn't really enter as much into the curriculum.
+[00:33:25] Um, but there may be systems like vouchers and so forth to fund.
+[00:33:30] People who go to go to go to private schools.
+[00:33:33] Um, but it, it's, it's also just gonna be the final, uh, nail
+[00:33:42] in any concept of separation.
+[00:33:45] And also, by the way, federalism, this court, which people call conservative,
+[00:33:50] I don't view this court as conservative.
+[00:33:53] They do not follow, they only follow federalism when it gets
+[00:33:57] them where they want to go.
+[00:33:59] Carson v Macon, they ignored Maine's situation.
+[00:34:04] They ignored Maine.
+[00:34:05] Maine's situation wasn't a baby Blaine either, right?
+[00:34:08] Um, they ignored Maine's claim.
+[00:34:11] Same thing with Montana.
+[00:34:13] Department of Revenue in Espinoza, they ignored Montana's federalism
+[00:34:17] and they claim Montana's.
+[00:34:19] The, some concurring justices claimed Montana's provision was
+[00:34:23] a baby blame, but it wasn't.
+[00:34:24] It had been repas in 1974 for different reasons, and we've seen it repeatedly
+[00:34:31] in, um, these re in religion cases with this court, federalism is gone
+[00:34:37] if they roll against Oklahoma here.
+[00:34:40] Where there are adequate independent state grounds, there was really
+[00:34:43] no reason to even hear this case.
+[00:34:45] Um, and if, if they, if they hold against Oklahoma here, then federal,
+[00:34:52] they, they don't believe in federalism.
+[00:34:55] I mean, I, after Carson v Macon, it's hard to believe.
+[00:34:57] They believe.
+[00:34:57] They believe in.
+[00:34:59] Convenience and teleology.
+[00:35:01] I mean, I'm, I'm sad.
+[00:35:02] I mean, I, I've disagreed Zelman, we've talked about the Zelman decision.
+[00:35:06] I was a horrible critic of the Zelman decision, the voucher decision.
+[00:35:11] I never lost faith in the Rehnquist court.
+[00:35:13] I didn't agree with them on a lot of things, but that's the way it goes.
+[00:35:16] That's just the game of law, right?
+[00:35:19] You can disagree, you can agree.
+[00:35:20] Things change, things move.
+[00:35:22] But with the current court, if they hold an Oklahoma's favor here.
+[00:35:28] It's just pure teleology.
+[00:35:30] There's no basis for it all for those who, I mean, I, I, I, I, I have a little
+[00:35:35] bit of a background in philosophy, but teleology is just you, you, you
+[00:35:39] have a goal and you want to get there.
+[00:35:40] You work your way back, right?
+[00:35:42] Courts do that sometimes anyway, but this is another level of it.
+[00:35:47] I'm not convinced they're gonna do it.
+[00:35:49] I'm one of the few people who still has some hope that maybe what they're gonna
+[00:35:53] do with this case is draw some boundaries.
+[00:35:56] That's a boundary too far.
+[00:35:58] Well,
+[00:35:59] Bettina Krause: and that's public
+[00:35:59] Frank Ravitch: schools are too far.
+[00:36:01] Bettina Krause: And you know this, this is the big takeaway
+[00:36:03] from me, from our conversation.
+[00:36:05] Number one, it is surreal that we are having this conversation.
+[00:36:09] And number two, we're gonna have to have part two of the
+[00:36:12] conversation after the court rules.
+[00:36:15] Frank Ravitch: Yes.
+[00:36:16] Yes.
+[00:36:16] Bettina Krause: So Frank, thank you so much for giving us your insights and
+[00:36:21] I mean, just sharing with us the, the incredible background that has brought
+[00:36:25] us to this point where we're sort of teetering on the edge of a, a new era
+[00:36:31] of establishment cause jurisprudence,
+[00:36:34] Frank Ravitch: it's my pleasure and it's always great to see both of you.
+[00:36:37] Um, you know, uh, I think you do great work and it's important to keep people.
+[00:36:43] Aware of these things.
+[00:36:44] There's so much going on and you know, sometimes we lose track of, of things that
+[00:36:50] will have a great impact on generations and this is one of those things.
+[00:36:55] Bettina Krause: Yeah.
+[00:36:55] Couldn't agree more.
+[00:36:56] Yeah.
+[00:36:57] So Alan, that was, uh, sort of a mind-bending exercise to sort of
+[00:37:04] consider that we have come to this point in establishment clause jurisprudence
+[00:37:10] when we may be on the cusp of the Supreme Court sanctioning a wholly
+[00:37:16] funded state funded religious school.
+[00:37:21] I, I never thought those words would come out of my mouth, but there you are.
+[00:37:25] I guess we really have to just wait and see.
+[00:37:30] Alan Reinach: Well, we don't have long to wait.
+[00:37:33] By the time the show is posted, uh, it should be only a matter of weeks.
+[00:37:37] Bettina Krause: Yeah.
+[00:37:39] Well then until next time, until we have an update on on this case,
+[00:37:44] I'm Bettina Kraus with Alan Renick.
+[00:37:48] And remember, eternal vigilance is a price of liberty.

@@ -1,0 +1,741 @@
+[00:00:00] Jesus, we thank you for the chance to visit together.
+[00:00:04] We want to have the church be successful, and we want to have that success extend into the cyber world as well.
+[00:00:15] So we ask for wisdom, we ask for your Holy Spirit to enlighten us as to what we could do to make our websites meaningful, not only to our church members, but to the general public as well.
+[00:00:30] Ask your spirit to be with us and you'll enliven my mind that I could help each person in a special way.
+[00:00:36] In Jesus' name, Amen.
+[00:00:40] Well, this is a seminar in which you will get to drive some of the discussion and some of the things we cover.
+[00:00:51] I do have an outline and I'll start with that, but at any point, we're a small enough group, at any point during the brief notes that I already have, you have a question, just feel free to interrupt me.
+[00:01:04] This is not going to be a sermon.
+[00:01:07] This will be more of an interactive class.
+[00:01:11] So the first thing I put on is kind of a no-brainer for those of you who are here, and I don't know how to stand so that you could see the screen as well, but I think it's important to think, as we talk about upgrading your website, it's valuable to think about why you should have a website.
+[00:01:34] And you could give me, let's go through these 4 points and you could give me some additional ones from your church perspective.
+[00:01:43] But I believe that the communication about who we as a church are, who your church is, and what you are doing is valuable.
+[00:01:54] Because we would like people from the community to come to the website and say, yeah, I want to be a part of that.
+[00:02:00] I'm interested in learning about who Seventh-day Adventists are in my local community.
+[00:02:07] So we want to present an accurate picture of why someone would be blessed coming to your church.
+[00:02:13] That probably means don't try to be bigger online than you are in real person.
+[00:02:20] Have it match, be authentic, online and offline.
+[00:02:24] Well, your bulletin, we're gonna show how to put the bulletin online.
+[00:02:28] That is a good representation of what you do each week.
+[00:02:31] And if you do nothing else, I would like to see every church in the Michigan Conference put their bulletin online every week.
+[00:02:40] That's kind of, you know, I'm glad you're saying yes, amen, because that's a minimum.
+[00:02:45] And it's not that difficult.
+[00:02:47] I'll show you how to do it in 1 minute.
+[00:02:50] You get the file from whoever makes your bulletin.
+[00:02:54] It's easy to put it online.
+[00:02:58] So there's also value in reach.
+[00:03:00] We've been kind of talking about what the community would like to see.
+[00:03:05] Well, what about communicating to the church members?
+[00:03:08] There's many times I'll go to our local church website in Fairplane, and Friday night I'll scan the bulletin just to make sure my memory didn't fail me and see whether I'm on the platform, you know, whether I'm gonna call for offering or something like that, because they put me in these rotations and sometimes I forget.
+[00:03:29] And I will regularly go and refer to the bulletin that they put up on Thursday, the week before, Thursday before Sabbath, to see if I've forgotten something just to make sure I'm on time and I'm in the place and I'm prepared.
+[00:03:43] So that's an in-reach item.
+[00:03:46] You might have another in-reach item might be communicating about, you know, upcoming social events that people would need to refer to, keeping your calendar up to date.
+[00:04:00] Those are benefits for the actual church members, not just the seeking community.
+[00:04:06] And I would love, this is another passion of mine, is to present media for the members that are away, or for the interested by-passer, the interested public.
+[00:04:20] It's more difficult than running a website.
+[00:04:23] You've got to record the service.
+[00:04:26] But many times, many churches I find, and Mickey, I don't know if you'll agree, but many churches are already recording them, at least in audio.
+[00:04:34] Our church gives out DVDs to people who want them.
+[00:04:39] So if you're already recording the service, I would encourage you to consider putting it online.
+[00:04:46] With the Adventist Church Connect 3.0 system, there is no charge for uploading media.
+[00:04:55] In the 2.0 system, there was a charge.
+[00:04:58] If you went over 10 gigabytes, and I don't mean to be too technical, but that's a size of space online, how much the file takes up.
+[00:05:10] Well, you would be kind of charged a little fee if you went over that threshold.
+[00:05:16] And with the 3.0 system, there's no charge.
+[00:05:23] You can put audio, you can put video and you're not, at least as of right now I don't control what the NAD does but there's no charge Unless you were given advance notice and something changed that I don't understand.
+[00:05:40] I do start charging, is there a way to delete old files?
+[00:05:46] There is, but the web is kind of advancing to a point where we're getting away from worrying about file space and more about file usage.
+[00:06:06] And there's no charge.
+[00:06:09] How long are these video files stored or archived on the site?
+[00:06:16] Well, with the transition from 2.0 to 3.0, we're making everyone's kind of start over.
+[00:06:26] You could move the file from the 2.0 to the 3.0, Or you could just start from now forward with the 3.0, but they're going to be stored indefinitely.
+[00:06:41] With the caveat, all of you should smile when I say indefinitely, How long did our VCRs last?
+[00:06:48] And how long did our 8-tracks last?
+[00:06:50] And now how long does the CD's going to last?
+[00:06:53] Technology keeps advancing.
+[00:06:55] But for the practical purpose, we do not delete the media for you.
+[00:07:02] Who knows what virtual reality will be 10 years from now.
+[00:07:07] Well, something that did, you can figure out yourself, just whatever.
+[00:07:11] Yeah.
+[00:07:12] Okay, so any thoughts that you had about why you want to have a website.
+[00:07:17] Hopefully you agree with these.
+[00:07:19] I think they're useful.
+[00:07:25] So the new platform.
+[00:07:27] I want to speak just a minute about Why any of us who have a 2.0 website have to go through this pain?
+[00:07:35] Because it is a pain to put things over again.
+[00:07:41] I can be brave enough to acknowledge it's painful to start over and to have to face it again.
+[00:07:49] The server technology that was used for the 2.0 system does not easily upgrade to the modern standards.
+[00:08:04] And we made the strategic choice, instead of spending 2 years of work, to just go to the best, and start a brand new system from the ground up.
+[00:08:17] That meant that it's very difficult to transfer the information from the old site to the new site unless you copy and paste it.
+[00:08:26] The technology of the old system, it's a PHP version, that is no longer being supported as of January 1st or December 31st, however you want to look at that, of 2018, the end of this year, they will stop making security updates for that older software.
+[00:08:48] Well, the version 2 system was written in that older software and 4 versions down the road is what we wrote the new software in and we're planning to keep that up to date.
+[00:09:02] We've kept the old system without this kind of hard break for the last 12 years.
+[00:09:09] And now we've made a hard break and said the 3.0 system is needing to just start fresh.
+[00:09:16] An advantage of starting fresh, welcome.
+[00:09:19] You've got air conditioning to share.
+[00:09:21] Come in.
+[00:09:22] An advantage of starting fresh is that you really get to go through the website and clean up some of the old things that really no longer need to be there.
+[00:09:34] And we find that if you just port everything over, it just continues to stay.
+[00:09:39] So this, even though it's painful, might be seen as a house cleaning item that's just beneficial every once in a while.
+[00:09:47] Mickey, when you were doing the conference site, did you find any examples like that where you improved?
+[00:09:52] Yeah, there were files.
+[00:09:55] The files never went away under 2.0.
+[00:09:59] And So we had material clear back to 2010 that were, that were to be put out there right away.
+[00:10:09] And it just piled up and piled up and piled up and we never cleaned those off.
+[00:10:16] And so yes, I only brought over those things which were current and we're doing that and I would like to explain something if I can our we we wrestled with what is our communication that number 1 that you had previously, what is our box?
+[00:10:37] And our box is, number 1, we try to provide information for our church members, and that is our number 1 goal, is our members.
+[00:10:48] Number 2 is our pastors and workers, school teachers and all of that.
+[00:10:53] Those 2 are just almost interchangeably and reaching out to the community we figured was the role of the local church and so the local church is what we expect to reach out to our community so that's number 3 on our list so we we kept that in mind in everything we do We don't want to send anybody away, but we want to make sure our church members can find the information they need and our pastors can find what they need, and then do it in the framework of what would make it acceptable in the community.
+[00:11:32] That's excellent.
+[00:11:33] I'd like to have each of you think about that for your local churches to say, what are we going to do?
+[00:11:38] What is our audience?
+[00:11:40] And how are we going to best serve them?
+[00:11:43] So, it's completely rewritten.
+[00:11:46] That's really, really good for those of you who are starting fresh.
+[00:11:50] And it's not so great for those of you who have used the old system.
+[00:11:54] Isn't that right, Mickey?
+[00:11:56] Unfortunately, and you may cover this, Crystal said, Mickey, forget everything you know about the old system because the new 1 is just new software you have to learn.
+[00:12:08] And that turned the page for us.
+[00:12:12] It's completely different.
+[00:12:15] Yeah, it definitely is.
+[00:12:16] I love it myself.
+[00:12:16] I love it myself.
+[00:12:17] But for those of you, in fact some of you may be actually frustrated.
+[00:12:19] If you were using the old system and you've come today saying, how does this work?
+[00:12:25] Well, we're gonna go through it.
+[00:12:26] I'm gonna give you live demos.
+[00:12:28] We're gonna take your questions and show you.
+[00:12:31] But that perspective is really valuable.
+[00:12:34] It's almost easier, I wrote your words right here in advance, Mickey.
+[00:12:38] It's almost easier to clear your mind of the old system, kind of forget it, and start with a clean slate for the new system.
+[00:12:48] Because it's just, drag and drop is just so different.
+[00:12:52] It's easier, but it's very different from the old system.
+[00:12:57] So what stays the same?
+[00:12:58] Communicating what your church is doing and the ways for the public to interface with the church.
+[00:13:03] I want to still have you be energized and excited about the things that really matter and that's telling the public, telling the church members what's valuable in the church, what you're doing.
+[00:13:16] So let's take a look at the new system.
+[00:13:21] When you, at this point, you can watch the screen, but I need to run the computer.
+[00:13:26] So I'm going to kind of be over here for a little bit.
+[00:13:33] 2, I have 2 windows open.
+[00:13:48] And So I have this window and I have this window.
+[00:13:58] And they're representing the same church, the same site.
+[00:14:04] This window I've logged in, and I'm going to show you all about the back end.
+[00:14:11] And this window is the same church, but from the general public.
+[00:14:15] And I have 2 separate screens to represent that.
+[00:14:20] And you can have many different designs.
+[00:14:22] We'll talk about that in a little bit.
+[00:14:25] And it could be represented in many different ways.
+[00:14:28] But I'd like to start with the idea that you have, once you log in, you have a back end system.
+[00:14:36] And that back end system will let you produce content and schedule things and allow users to log in.
+[00:14:46] You can't do from the front end system.
+[00:14:49] The front end is for the public.
+[00:14:51] The back end is for the administrator.
+[00:14:54] So with that introduction, I'm gonna go to the window that is the back-end system and just kind of talk you through the menu.
+[00:15:04] This is what you're going to see when you log in to any Adventist Church Connect 3.0 system.
+[00:15:11] Some of you may ask, well, how do I know the difference between the 2.0 and the 3.0?
+[00:15:18] And I've got an example here.
+[00:15:20] The 3.0 will have this black menu going vertical.
+[00:15:26] The 2.0, I thought I kept it, but I didn't.
+[00:15:36] The 2.0 will look like this, with a black bar across the top.
+[00:15:44] Some of you who have used the system in the past, you're familiar with these menus across the top.
+[00:15:51] And of course, there's this upgrade notice as a top hat.
+[00:15:57] Now only you as an administrator will see this.
+[00:16:00] The general public does not see this message.
+[00:16:03] Only when you log in do you see that top hat telling you that you need to upgrade.
+[00:16:11] So that's how you can tell which site you're in.
+[00:16:17] And I'm going to actually click through each of these.
+[00:16:22] But let's just kind of talk through it.
+[00:16:25] There'll be a picture of you if you put your picture online and your name.
+[00:16:30] And in there, you can change your password and log out of the system.
+[00:16:36] Maybe I just need to stay by the computer and show you.
+[00:16:39] So I can come up here and click this little down arrow.
+[00:16:42] I can edit my profile, or I can log out.
+[00:16:48] This little water lifesaver is a help link.
+[00:16:56] And if you click that, it'll bring out a little window.
+[00:17:00] And I like to tell people right up front about this little window.
+[00:17:04] The first link on the little window is Support Center.
+[00:17:10] No matter where you are in the site, if you click that Support Center, the little lifesaver, and then Support Center, you will go to a help site page that relates to the page you're at.
+[00:17:23] So if you're on the dashboard and you hit Help Center, it'll give you help about the dashboard.
+[00:17:30] If you're on Forms and you hit the little Lifesaver and Support Center, it'll take you directly to the page about help for Forms.
+[00:17:38] So wherever you are, hitting the Lifesaver and support center takes you to context aware help.
+[00:17:49] Now we may not have thought of your question and we may not have put your question in that page, but it is a page about where you were.
+[00:17:58] You understand what I mean?
+[00:17:59] So That's really useful.
+[00:18:01] There's a link for webinars.
+[00:18:03] And probably there's a webinar that'll do more eloquently what I'm doing today.
+[00:18:08] I've gone into that and that's really what I've done.
+[00:18:11] There's a lot of good webinars.
+[00:18:13] There's what's new.
+[00:18:15] So if you wonder, things look a little different than they looked before.
+[00:18:21] Did something get improved?
+[00:18:23] Does it work better now?
+[00:18:24] You can click the what's new and it'll take you to a list.
+[00:18:28] And about every week or 2 weeks, we'll work on 5 or 6 things and make them better.
+[00:18:33] And we describe that in the What's New page.
+[00:18:38] Server status.
+[00:18:39] Let's say you're having some trouble and you're really wondering, is this my problem?
+[00:18:43] Is my internet provider the problem?
+[00:18:46] Or is there a problem with the server?
+[00:18:48] You can take a look at server status and maybe it'll give you an idea.
+[00:18:53] And the last item is submit a ticket.
+[00:18:56] Let's say you've got a question.
+[00:18:57] You've kind of worked through the help site.
+[00:19:00] You can tell that there's not a problem with your ISP and there's not a problem with the server.
+[00:19:04] Kind of down through the list, you say, well, let's ask for help.
+[00:19:08] And the support ticket will be a way for you to type in your question and the Adventist Church Connect team will get back to you.
+[00:19:17] Either it'll be something we have to fix on our side or instructing you how to do it on your side.
+[00:19:24] So that little lifesaver is really useful to you.
+[00:19:27] I'd encourage you to use that.
+[00:19:31] I've come over to the black bar and you know those 3 little lines there?
+[00:19:36] It's called a hamburger.
+[00:19:37] Have you ever seen that on different sites?
+[00:19:40] You can click it and it expands the menu.
+[00:19:43] You can click it and it contracts the menu.
+[00:19:47] So as you get kind of starting out, you may not remember what the little icon is for forms and it's really easy to expand that and see the full text.
+[00:19:59] But after you've used the system for a while, you'll feel pretty comfortable just having it be in this contracted view.
+[00:20:06] And you can do everything you can do in the expanded view.
+[00:20:11] 1 thing I like to tell people is at the very top, this will be your church name.
+[00:20:18] And that's a really easy way to go to the front end of the site.
+[00:20:24] It's linked up.
+[00:20:27] Remember I talked about there's a public side of your site and there's an administrative back end to your site.
+[00:20:33] Well, wherever you are on the administration, if you click the name there in the top of the blue bar, you'll go to the public side of your site.
+[00:20:41] You'll go to the home page.
+[00:20:44] And that's useful.
+[00:20:47] So I'm going to go through the menu items.
+[00:20:53] I'm going to name it, describe it briefly.
+[00:20:56] This will take about 2 minutes.
+[00:20:57] I'll click down through them, and Then I'll see if anyone has any questions.
+[00:21:02] After that, we'll actually start going through and starting adding some content and seeing what questions you might have there.
+[00:21:09] First is the dashboard.
+[00:21:11] And the dashboard is kind of an overview of your site.
+[00:21:15] And it will, there we go.
+[00:21:29] In contracted view, you can see 1 month, 3 months, or 6 months.
+[00:21:35] So you can change the scale of your website visitors, the number of hits that you have.
+[00:21:43] You have a site score, and this will tell you the updates in the past 30 days.
+[00:21:49] This site is not a real church site.
+[00:21:51] It's a kind of a demo site.
+[00:21:54] A site score of 1 means that it's kind of not doing real well.
+[00:21:59] It's not receiving very many updates.
+[00:22:02] And through the process of doing this demonstration, we're going to be improving the site score by doing several of things.
+[00:22:09] We're going to be adding an article, adding content, putting in a calendar item, uploading a bulletin.
+[00:22:16] And all of those things will help improve your site score.
+[00:22:19] This is a way to just encourage you to keep your website current by adding content to it, and just reminding you the number of things that you've done in the last 30 days.
+[00:22:32] And that's a rolling 30 days.
+[00:22:33] So it's not the first to the 31st.
+[00:22:37] It's just wherever you are in the month from that time to the past 30 days.
+[00:22:41] And it will give you that number.
+[00:22:45] It'll give you some ideas of what to do for setup.
+[00:22:48] And I find this kind of interesting because we use this as a demo site almost entirely.
+[00:22:54] We use it on a PC like we're doing now.
+[00:22:57] But your real sites, you will find that mobile devices take up a bigger chunk.
+[00:23:03] And sometimes over half of your visitors will be mobile devices, people visiting on their cell phones to look at the bulletin, to check the calendar.
+[00:23:15] And the Adventist 3.0 is completely mobile friendly.
+[00:23:21] And that's a big advantage of using the 3.0 system.
+[00:23:26] OK, so next is Pages.
+[00:23:28] We're going to come back to Pages.
+[00:23:30] And I'll be using this and explaining more about how to edit your site from the pages link.
+[00:23:38] Think of it like an outline of all of the pages in your site.
+[00:23:44] You can see the outline and kind of in hierarchical order and you can click edit on any 1 of those or you can drag and drop and rearrange them.
+[00:23:54] If you want to move something to a different place, you can do that here.
+[00:24:01] Blogs, a blog is a piece of information that's tied to a calendar.
+[00:24:08] You may say, well, what's a page different from a blog?
+[00:24:12] They're actually quite similar, except A page is more like here are the departments and then under that are listed hierarchically.
+[00:24:22] We're gonna list the departments and then here is our outreach to the communities.
+[00:24:28] So we're gonna list indented under that, the different ways we reach the community, VBS, and different community service activities.
+[00:24:37] Kind of like an outline.
+[00:24:39] But a blog is that same information, but it's looking at it like a river of flowing information, but it's date ordered.
+[00:24:48] So a blog would be, this is what's happening this week.
+[00:24:52] And then you make a new blog post the next week.
+[00:24:55] Well, this is what's happening this week.
+[00:24:57] And so it's kind of flows so that the older items are just older.
+[00:25:01] And that's all of the hierarchical order you have.
+[00:25:08] And some pastors like that.
+[00:25:10] And they'll make a pastor's blog and just talk about the current sermon or the current topics that the church is facing, and just keep adding those, 1 after, week after week.
+[00:25:23] Events is your calendar, and there's a back end view of the calendar and a front end view.
+[00:25:32] Forms allows you to collect information from the public or your members.
+[00:25:38] You could say who wants to sign up for various things, committees or unlimited.
+[00:25:45] I'll show you forms.
+[00:25:46] It's pretty fun.
+[00:25:49] Galleries are your photo collections, and I'll show you how easy it is to make a gallery, and you can then edit the gallery here, or add a new 1 here too.
+[00:26:04] Media is how we suggest you put your sermons and your weekly media from the church service online.
+[00:26:15] And so there's actually a media collection.
+[00:26:18] We'll look at that.
+[00:26:21] Store, not many sites use the store.
+[00:26:23] A couple do.
+[00:26:25] A couple actually want to sell, say sell the DVDs from the church service.
+[00:26:31] Store can be set up for an electronic download or to be a physical product that's shipped.
+[00:26:40] Not as used in the church setting, but a lot of schools use it and a lot of businesses use it.
+[00:26:49] The last 3, themes is how your website looks.
+[00:26:53] Users is who can log into your, well let me click on themes first.
+[00:26:58] We'll come back and look more at this.
+[00:27:01] The themes, these are different, you might say, layouts or presentation styles that your website could have.
+[00:27:11] You can choose and alternate between these.
+[00:27:15] Users are the people who are set up to be able to administer your site.
+[00:27:20] And you can create a user, let's say you have a Pathfinder club, you can have a Pathfinder part of your website and have the Pathfinder director or his or her assistants have logins so that they can edit that portion of the website but not accidentally mess up something else on the website.
+[00:27:40] So you can limit users to specific areas.
+[00:27:45] And last is settings, where we have general settings, collection settings, and system settings.
+[00:27:53] And these areas are all pretty straightforward.
+[00:27:58] Name, contact information, with a save button at the bottom.
+[00:28:02] So that's pretty straightforward for settings.
+[00:28:07] Okay, at this point, any questions?
+[00:28:11] Yes.
+[00:28:15] Up there.
+[00:28:16] I used my personal email to set up our church and our schools we put on our website.
+[00:28:31] Can the login email that was used be changed?
+[00:28:39] I want to change it from my personal to the church's email so that when I leave, whatever pastor comes in or communications director, you can just take over.
+[00:28:52] Yes.
+[00:28:53] You can easily do that by edit profile.
+[00:28:56] I'll go ahead and do it on mine.
+[00:29:00] The Wi-Fi is a little slow here, so I apologize for that.
+[00:29:03] This comes up and you can, right here on email, you could go ahead and put whatever, just edit that.
+[00:29:16] The other thing you could do is you could leave yourself in whatever email you want, and the next pastor could be added as a new user.
+[00:29:26] And when he's no longer asking you how to do things, then he could delete you or you could delete yourself.
+[00:29:33] And then his record, so you could even both be there.
+[00:29:36] It doesn't hurt.
+[00:29:37] Excellent question.
+[00:29:41] This may not be the time, but the Michigan conference through the man over there, we will buy and pay for your domain name for your local church.
+[00:29:53] Oh, I didn't know that.
+[00:29:55] Yeah, you don't have to buy it.
+[00:29:56] You just use the store name.
+[00:29:59] 1 last thing.
+[00:30:01] Yeah, you need to transfer it to Michigan Public.
+[00:30:04] But you, you know, that cost will remain if you pay, it's over a license term.
+[00:30:10] The license term will remain there, and then the next time you need to renew it, it will be over our time.
+[00:30:15] So we'll be in touch with, I still have another church that I need to do that.
+[00:30:20] There's lots of reasons for that.
+[00:30:22] Alright.
+[00:30:22] You know, I won't go into all of them here.
+[00:30:25] But it's exactly that.
+[00:30:27] We have a pastor who Registered the domain name in his name and he went overseas To work in Lebanon and it has been a real hassle to be able to even renew his thing I don't know if we ever got that to work out or not I'll talk to you later But just to even renew the thing has been a real hassle because he's out of the country.
+[00:30:53] So to own that domain name, they told me of a church in Nevada or out there somewhere where the pastor got cross-wise with the church and just shut their website down completely and Said it's my domain name Wow, and so Adventist Church Connect had to come in help them Reconstruct the website as similar as they could So let us buy it and we'll make sure it doesn't get that we've had churches where the church treasurer gets a notice it says go daddy and they remember the Super Bowl ads and say that's trash and there goes your domain name right after 5 years like it's not connected Yeah, so anyway.
+[00:31:43] We'll take care of that for you know how do you know if it's registered?
+[00:31:50] If it functions, it's registered.
+[00:31:51] And how do you know who it's registered to?
+[00:31:52] Yeah, how do you know who it's registered to?
+[00:31:54] There's a lookup tool you can use, actually, actually It's called whois.
+[00:32:01] Whois.godaddy.com or any number of sites like that.
+[00:32:04] You can put in a domain name.
+[00:32:05] Yeah, give your domain name and let's just look it up real quick.
+[00:32:08] What's the domain name for your website?
+[00:32:11] Well, the new 1 is wriadvinistchurch.org.
+[00:32:19] Yeah, I already know that we own that because the North American division owns Adventist Church.
+[00:32:29] What Mickey was talking about is a customization beyond that, that's the standard that's given.
+[00:32:36] And it's a good name, There's nothing wrong with it.
+[00:32:40] You might be write SDA.org, or what other, You guys might suggest a better pattern, but they're all we've got We got also like Now That 1 is the 1 that the Michigan Conference will pay for.
+[00:33:02] The first 1, no 1 has to pay for it.
+[00:33:05] Okay, what about the right sda.org?
+[00:33:07] That's the Michigan Conference.
+[00:33:08] I don't know.
+[00:33:12] I don't know if you can read that.
+[00:33:13] Did I spell it right?
+[00:33:15] This says that I've misspelled it or it's not actually.
+[00:33:18] Maybe it's not com.
+[00:33:20] So you can buy it.
+[00:33:22] Yeah, that words are hard to buy.
+[00:33:27] The com is thinking harder, so maybe there's something there.
+[00:33:30] Here it comes.
+[00:33:32] Because if the R domains, the virtues are private, so the plugin right there would say we should talk.
+[00:33:39] And it's that dream period, we want private.
+[00:33:41] And we're looking at the amounts.
+[00:33:43] Yeah, we can't see more here.
+[00:33:46] But that's a good question, and I'm glad you mentioned that.
+[00:33:48] This is a perfect time to mention this, Mickey.
+[00:33:52] It's really a safeguard and it saves the church a little money every year.
+[00:33:58] So I think the Michigan conference is so smart.
+[00:34:04] I don't know what the best way to give you praise, but so wise to be doing this, because we hear story after story after story, working with about 4, 000 churches, it's gonna happen.
+[00:34:17] And it's a sad story, we forgot to pay, the person moved and we never got their mail, And the domain name is turned off, and now we've lost it.
+[00:34:26] And someone else registered it, and they want $5, 000 before we can get it back.
+[00:34:32] And just all kinds of crazy stories.
+[00:34:35] And it's just such a blessing to have another entity, another office able to take care of this and guard it for you.
+[00:34:46] And Frankly, the last time I met with the North American Division, there's only 3 or 4 conferences that are doing this, and those conferences are the model for the North American Division.
+[00:34:59] From that meeting, I don't know what'll happen.
+[00:35:02] That's beyond my, I'm not on those committees, but they were going to take that as a recommendation for all conferences across the North American Division, just because it works so well from the conferences that have already taken that initiative.
+[00:35:20] We do not own that 1.
+[00:35:22] So you may want to find out who does within your church.
+[00:35:26] We can transfer, especially since that 1 is registered with GoDaddy, it's very simple, transfer to our GoDaddy, and there are very few steps involved.
+[00:35:36] But we need to know who it is and they need to be able to check the email address that's registered with, because there is some communication that's not right.
+[00:35:43] And I'd highly encourage that that happen.
+[00:35:46] Just because it'll be under your care and the renewal happens and it saves money every year too.
+[00:35:56] Okay that's the kind of give and take I'm really interested in.
+[00:36:01] I'm glad we were able to look that up.
+[00:36:05] Okay, so we're back here.
+[00:36:07] Any other question about these in general?
+[00:36:10] I'm going to spend some time actually doing the edit with you.
+[00:36:15] Ready for that?
+[00:36:17] Okay.
+[00:36:18] And after that, I'm going to have you all stand up and take a deep breath, because I'm at that same point in the afternoon where it's like, ohhhh.
+[00:36:27] Keep awake.
+[00:36:28] So, if you need to stand up to watch this, that's fine too.
+[00:36:39] So here's the outline.
+[00:36:40] I have the homepage, the online media, the ministries, and notice these little dashes.
+[00:36:46] They represent some indentation and kind of hierarchy.
+[00:36:50] So these, you know, under ministries would be children's ministries, ministries calendar, pathfinders, youth ministry, but on the main navigation, you won't see all of those sub ministries.
+[00:37:03] Let me just jump to the public side.
+[00:37:06] Here is the navigation on the public side.
+[00:37:12] Let me get back to it here.
+[00:37:16] And So we've got home, online media, ministries.
+[00:37:22] But notice that little caret and the fly down?
+[00:37:26] So these are sub pages.
+[00:37:28] The children's ministries, the ministry calendar, Pathfinders, Youth Ministries.
+[00:37:32] All you have to do is create a page under Ministries and all of these pieces automatically build for you.
+[00:37:39] You don't have to come to the home page and build that little drop down.
+[00:37:43] It puts it together for you if you just create the page under the ministries section.
+[00:37:49] You're with me?
+[00:37:50] You understand what I mean there?
+[00:37:51] About Us has a news, events, contact us, devotionals.
+[00:37:56] So if we go back to our site list, our admin list, then we see About Us, News and Viewer Access, Events, Contact Us, and then Webinar, intro, edit an image, and devotionals.
+[00:38:19] You may say, well some of those look like main navigation items, but they're not showing up in the main navigation.
+[00:38:28] I'm gonna jump to 1 of the tools in system, or in settings, and that's this navigation tool here.
+[00:38:38] I just clicked it.
+[00:38:40] Here is the main navigation that is showing, and some of those other pages that could have been main navigation have been deleted by the trash can, and you can add new ones.
+[00:38:53] So let's say that your church, and you mentioned that your church has a school, at least 1 of the churches does.
+[00:39:00] So some churches that have affiliated schools like to put the school in the church menu, in the main menu.
+[00:39:11] But the school probably needs its own site, and since it's free, you might as well.
+[00:39:19] Then what you could do is you could add an item in this list and have it go to the school and have it link to a completely different website, but it's still in the navigation.
+[00:39:31] But It's not actually in the site.
+[00:39:35] It's just.
+[00:39:36] But I didn't put it because that's what I'm thinking about doing.
+[00:39:40] And I'll talk to these young men afterwards, you know, about having those domains, you know, by the conference.
+[00:39:49] And if you don't have them yet, it's probably even easiest for them to just register them for you.
+[00:39:55] They'll tell you more about that.
+[00:39:58] So, You see these little funny arrows?
+[00:40:02] Let's say that I made my site, and then I realized that, you know, I think about us should be maybe 1 of the first things we show.
+[00:40:14] You See how easy that was to drag and drop?
+[00:40:17] The other pages kind of just reorder.
+[00:40:21] I'll click save on that.
+[00:40:23] And I'm gonna switch to this other view, which was the public view.
+[00:40:29] And on this public view, I'm gonna click refresh.
+[00:40:32] And notice what happened.
+[00:40:35] Because I drag and dropped About Us from farther in the page to earlier, the navigation has automatically been rebuilt and about us is right up there at the front.
+[00:40:47] So that's kind of the tools that you can use.
+[00:40:51] Now let's go to pages and see what happened in pages.
+[00:40:55] Notice that in pages, we have home and then what?
+[00:41:01] About us, We just drug it earlier in the tree.
+[00:41:04] So everything kind of just reworks itself to the order that you want it to be.
+[00:41:10] Okay, what are some things that you would like to do on a page?
+[00:41:15] How do I add new pages?
+[00:41:17] How do I add a new page?
+[00:41:19] Let's start with new page because that's where we're at, and then let's talk about inside the nitty-gritty.
+[00:41:27] You may stump me on some questions, but that's fine.
+[00:41:30] I'll figure out how to do it and tell you later.
+[00:41:33] So let's go to About Us, and we're going to say, we're going to create a new page under About Us.
+[00:41:43] And we're gonna call that page Michigan Camp Meeting.
+[00:41:47] Technically it wouldn't.
+[00:41:48] Can you add a page that's not under 1 that's over there?
+[00:41:51] Sure.
+[00:41:51] But what it would.
+[00:41:52] Kind of like the school.
+[00:41:54] Yes.
+[00:41:54] Now, the school would be a page that isn't really a page.
+[00:41:58] And we would do that in the navigation link that I showed you earlier.
+[00:42:03] So to do that, we would come to Settings, Navigation, Add Item, and I would choose a page or a custom URL.
+[00:42:15] In this case, I'm going to put a custom URL and put myschool.com or something like that, and click Add.
+[00:42:26] And now my school is here, and I'm going to put, and I can drag and drop that.
+[00:42:34] You see, I can put that anywhere in the menu.
+[00:42:37] Just like I moved About Us around, I can do this Our School and move it around.
+[00:42:46] I want to make a real page, so I'm not going to do that.
+[00:42:50] But that's just to put the menu, something in the menu.
+[00:42:55] But I'm going to go back to pages, and I want to really make an actual page, and We're going to put a gallery in there.
+[00:43:02] We're going to drop some pictures in there.
+[00:43:04] We're going to type some text.
+[00:43:06] So I need it to be under About Us, because that's kind of where I want to put it.
+[00:43:12] Like if it was Ministries, and I want to add a new ministry, I want it under that.
+[00:43:17] So I can click About Us, which takes me to the front part of the website, and I can edit the About Us page, or I can click Create, and Create will make a new child under the page I clicked Create on.
+[00:43:35] Okay, I'm going to go back.
+[00:43:36] There's more than 1 way to do things.
+[00:43:38] I can also click this little page here.
+[00:43:42] I can edit.
+[00:43:45] Oh, I can't create a new page here.
+[00:43:46] I take it back.
+[00:43:47] I can view, go to trash, I can trash that page, I can unpublish it, or I can relocate it with drag and drop.
+[00:43:57] Okay, I thought I could also create a child there.
+[00:44:01] Here we go.
+[00:44:03] So add page and I can add different kinds of pages.
+[00:44:12] I don't want you to be confused by this.
+[00:44:15] I can add a different kind of page.
+[00:44:19] I could be just a page, I can add a page called a page, and that's what we're gonna do.
+[00:44:24] We're gonna make a page and type pictures and drag photos in.
+[00:44:28] But I could also put in a blog or a calendar or a media page or a store item or a forwarder.
+[00:44:35] So a forwarder might be interesting to talk to you about because you can make a page and have when someone visits that page, they automatically go to a different part of your website.
+[00:44:50] And there are cases, I don't want to confuse you, but there are cases where that's really, really useful.
+[00:44:56] This is another way to make a school link, where you could make a page called My School, which is a forwarder that then goes to another place.
+[00:45:06] And this is how you would do it if it wasn't in the main navigation.
+[00:45:11] If you wanted ministries, and you had a special, If you had 1 of your church ministries that had their own entire website, like it was a community services that had their own website, under ministries you could make a forwarder page that could go to that other website and they'd still be listed under ministries in your navigation.
+[00:45:34] Okay, so I'm going to click the page.
+[00:45:37] I get here to choose what kind of layout I'm going to use.
+[00:45:40] And I'll select that 1.
+[00:45:43] Okay.
+[00:45:46] Only 3 layouts in this design.
+[00:45:51] In this theme, there's...
+[00:45:53] Can you edit what the page actually looks like or do you have to go with what's there?
+[00:46:00] Everything's customizable.
+[00:46:02] So let me click cancel and kind of just run through this again because that was a good question.
+[00:46:09] So I'm going to click page.
+[00:46:16] So This has a carousel on it.
+[00:46:19] The white are like pictures and the black are text areas.
+[00:46:27] So this has a sidebar and this doesn't have a sidebar.
+[00:46:32] So you're not really being locked into the way it looks, you're just saying have something with 2 edit areas or only 1.
+[00:46:44] So you've got a large block and a skinny block.
+[00:46:48] You can make those equal blocks if you want.
+[00:46:51] The way I would do that is I would do the large 1 and then put in 2 columns.
+[00:46:55] This is more for a dedicated sidebar.
+[00:46:58] Like on the sidebar, I always want to list the current bulletin or the latest gallery or the latest blog post or something like that, then I would put that in the sidebar.
+[00:47:11] So OK, so I'm going to do that.
+[00:47:12] And I'm going to call this page Camp Meeting.
+[00:47:16] And here I get to choose what parent page it is.
+[00:47:19] And we decided we were going to put that under About Us, right?
+[00:47:23] And so this tells you the URL that's going to be created.
+[00:47:28] And I'll go ahead and click Create.
+[00:47:31] And here it has kind of brought me in to an empty page.
+[00:47:38] It's titled Camp Meeting.
+[00:47:40] And I've got this kind of sidebar area here.
+[00:47:44] I can put like a little quote in here.
+[00:47:46] And here's another kind of text area that I could go down the page.
+[00:47:53] Okay, so you can type and you have a black plus box.
+[00:47:59] We call these blocks.
+[00:48:01] If you click the block, you could put in any of these items.
+[00:48:07] Can you read that?
+[00:48:09] It's kind of small.
+[00:48:10] You can put in an image, a gallery, a media item, a form, a map, a quote, columns.
+[00:48:19] So if you wanted, I'd use that big 1 and do 2 columns if you wanted, you know, kind of equal spacing.
+[00:48:26] A table, lists of different kinds, a text rule, an embed, insert some HTML.
+[00:48:35] This is for those of you who are geeks, wanna deal with HTML.
+[00:48:39] You can put a block of HTML in, social media or a podcast, okay?
+[00:48:44] So All of those are kind of things that you could do by choosing the block.
+[00:48:49] If I choose image, then it's going to say, well, what image do you want?
+[00:48:55] And I get to then choose an image.
+[00:48:59] And maybe I'll choose the hallway, kind of an interesting picture.
+[00:49:04] Could be of your local event or your Pathfinder Club or something like that.
+[00:49:08] I'll click Choose, and it puts that image in.
+[00:49:12] It's actually uploading the image right now.
+[00:49:15] It's kind of a large image, and I have a slow Wi-Fi connection, but when it turns unopaque, you know that that upload has finished.
+[00:49:26] Let me show you, I don't want to confuse you, but is it okay if I show you more than 1 way to do something?
+[00:49:34] This is the fun way, and that's called drag and drop.
+[00:49:37] So I'm going to click the trash can on this image and just delete it.
+[00:49:43] I'm gonna move this aside a little bit so I can see some of my desktop.
+[00:49:50] Or I'm going to look at this finder window.
+[00:49:55] It could be drug from the desktop if I got all the way down that deep.
+[00:50:00] But I'm going to just take this image and notice, you probably can't see it as clearly on the projector, do you see a little cursor following the picture on the sidebar?
+[00:50:15] That's going to be the insertion point when I let go of my mouse, it's gonna plunk it there.
+[00:50:22] If you have visual paragraphs, you can go up and down and put it next to the paragraph you're interested in.
+[00:50:28] I'm just gonna plunk it there by releasing the mouse And this is exactly the same thing as hitting the black plus and going image.
+[00:50:38] And the image is now uploaded.
+[00:50:42] OK.
+[00:50:45] I'm going to expand my screen again.
+[00:50:47] Let's say, that's nice, but what could I do with this image?
+[00:50:52] Maybe we want to edit it.
+[00:50:53] So I'm going to click the Edit button.
+[00:50:56] And here, you'll notice I can take and do some interesting things.
+[00:51:00] I could crop.
+[00:51:00] Do you see how I drug that corner down?
+[00:51:04] And I could grab this bottom and drag up, and this will actually crop it to this new size.
+[00:51:13] And I can put in some alt text, I can show that alt text as a caption, or I could make this image a link.
+[00:51:23] So I could put on my homepage a picture of youngsters running in the marathon, the 5K that we had here on Sunday.
+[00:51:32] So you've got a picture there, and then you can have that picture be a link, sign up for next year's marathon or 5K run.
+[00:51:40] So you can make the picture a link, and this is an easy way to do that.
+[00:51:45] When you crop it like that, is it that you're going to shrink down there on your website?
+[00:51:48] Is it going to stay the same size?
+[00:51:50] It should shrink down some too.
+[00:51:51] So let's go ahead and I click submit.
+[00:51:54] Oh, I just cropped it.
+[00:51:56] It kept it the same size.
+[00:51:57] Made everything else bigger.
+[00:51:59] And what I can do is change that size with this right left arrow and I can go full, which is edge to edge, large, medium, or small.
+[00:52:08] So if I click small, it'll take that down to a smaller size.
+[00:52:15] So, let's say that I want to put this image on the right.
+[00:52:20] See the little right?
+[00:52:22] Can you see that right justify?
+[00:52:24] I click that, and it's over here.
+[00:52:27] And I don't type very well, so I'm going to put some gibberish.
+[00:52:32] Do you get the idea here?
+[00:52:34] Where that text will, that image kind of floats to the right and the text will keep going around it.
+[00:52:42] So we have this up here and we're still saying that image is taking up too much space.
+[00:52:49] Can we in any image manipulation software change the size of that image so it won't pick up that?
+[00:52:56] Let me see.
+[00:53:04] It's set on the smallest and if I edit it, let me see if this will be a test.
+[00:53:15] We'll make it smaller and see if it that's still about the same size isn't it I think if you added it before you drag it, it will do it.
+[00:53:33] That's what I've had to do.
+[00:53:36] I edit the picture to the size.
+[00:53:38] That's what I'm talking about.
+[00:53:39] That's what I do, but I still...
+[00:53:42] It would be nice.
+[00:53:43] Just to be...
+[00:53:43] Grab a corner.
+[00:53:45] Just to make it harder.
+[00:53:47] I tried to make 1 really, really tiny, but it still...
+[00:53:50] It still put it that size?
+[00:53:51] It still put more space on that, on those screws than I would like it to.
+[00:53:56] Mm-hmm.
+[00:53:57] I'll check into that.
+[00:53:59] I'm not sure I know of an easier way other than these presets.
+[00:54:06] Okay, so I'm going to delete this picture and, I wish I had better text, but you get the idea.
+[00:54:15] I'm going to go and find a collection of images.
+[00:54:21] I thought I had a set of flowers.
+[00:54:26] I'm going to look for a set of flowers.
+[00:54:31] Here they are.
+[00:54:32] So I've got a set of flowers here and I've got a lily.
+[00:54:39] So I'm just going to take from my finder a grouping of images.
+[00:54:46] I can do this 1 by 1 by creating a gallery or I can just take this group of images and together drag them onto the page.
+[00:54:55] You see that same cursor floating around?
+[00:54:58] So let's say I'm going to drop them there.
+[00:55:01] Just dragging and dropping a group of pictures will automatically make a photo gallery.
+[00:55:08] And you just put it onto the page, and we can give the title Camp Meeting.
+[00:55:13] And maybe I should say Camp Meeting Flowers, make it make more sense.
+[00:55:18] I can upload a new image.
+[00:55:20] I can say it's going to be a slideshow, and I want it to autoplay, and I want it to show thumbnails.
+[00:55:25] I'll click Save.
+[00:55:27] So this has created a slideshow in your site and given you the ability to have a carousel.
+[00:55:38] So I'm gonna go ahead and publish this page.
+[00:55:43] And here it is.
+[00:55:45] So we've got the different slideshow elements where you can go back and forth with your slideshow.
+[00:56:00] So Going back to the plus, let's say I'd like to put in a map.
+[00:56:11] So I'm going to click map, and it simply asks for location.
+[00:56:17] And I think you were right, SDA.
+[00:56:19] So what happens if I were to type in W-R-I-G-H-T?
+[00:56:27] Does that look about right?
+[00:56:30] So all I had to do is type in the name of the church and it will give me this.
+[00:56:36] I can change my zoom.
+[00:56:46] I can go to satellite view Or not.
+[00:56:49] And I'll click submit.
+[00:56:51] So whatever I typed in as the church name, and I click submit, then it saves that map element right on the page.
+[00:57:02] And the visitor could come and click directions and go right out to Google Maps and get the directions to this site.
+[00:57:13] So again, very simple.
+[00:57:15] And that's kind of how we've built all of the tools to be rather easy to manipulate back and forth.
+[00:57:24] Okay, any questions so far?
+[00:57:31] Let's do a form and then I'll have you be able to stretch.
+[00:57:37] So you can add a new form or use an existing form on this page.
+[00:57:43] Let's add a new form.
+[00:57:45] What would be a form that we could create?
+[00:57:50] Enrollment, maybe Pathfinders or...
+[00:57:54] School could be more complex because it could be a lot of fields.
+[00:57:57] I want a simple form to show you right now.
+[00:57:59] You could do a complex 1, but let's do a simpler 1.
+[00:58:03] Let's do lawn mowing.
+[00:58:05] OK.
+[00:58:07] So I'm going to give the title, Request for Lawn.
+[00:58:15] Maybe your church is going to do a service and offer lawn mowing for either a low cost or free to shut-ins.
+[00:58:25] Yes, or those who are going to mow the church's lawn.
+[00:58:31] Well, the first thing we want to do is add a field.
+[00:58:35] And this is pretty simple with the plus button.
+[00:58:38] And so what field would we want to ask first?
+[00:58:43] Maybe the first thing we would want is on the page above the field to be able to type a little bit about, please fill in the form below if you're willing to mow the church lawn once a week, or once a month, or once a quarter.
+[00:58:58] So we'll go back and add that text.
+[00:59:00] We're kind of doing this on the fly.
+[00:59:02] So what question would we want to collect from the visitor?
+[00:59:07] Okay, so we're going to click name.
+[00:59:10] And it already put it in the first name, last name.
+[00:59:14] So what else would we want to collect?
+[00:59:15] Okay, So let's choose a date.
+[00:59:22] And we'll add date available.
+[00:59:27] Good.
+[00:59:28] And we could include a Time selector if we want, but probably is not that important.
+[00:59:33] And we could say it's required.
+[00:59:35] And we're gonna say, you've gotta tell us the date or else this isn't really all that helpful.
+[00:59:41] And name, yeah, let's require that too because a blank form isn't gonna help us much, right?
+[00:59:47] So we're gonna click the required.
+[00:59:49] Let's say we're gonna get back in touch with them and let's collect their email address and require that.
+[00:59:56] And oh, for fun, their phone number, why not?
+[01:00:01] Now you get the idea how simple this is?
+[01:00:04] It's just that simple to be able to add a new field.
+[01:00:07] If you think of something later, oh, I wish I had asked for their favorite hair color, or you know, whatever.
+[01:00:14] It's not that difficult to go in and edit it.
+[01:00:16] You see that little drag bar?
+[01:00:19] That little drag wheel, this little thing here?
+[01:00:22] I can take and put phone wherever I want in the list.
+[01:00:27] I could put phone up first by drag and drop.
+[01:00:31] But name makes more sense, So let's put name first.
+[01:00:36] You know, just thinking, you know, for that form, it's funny because we are looking for people to put a lot of work in.
+[01:00:43] Can you like put a question in there as well, like can you drive a lawnmower?
+[01:00:49] Sure, let's do it.
+[01:00:51] So we're going to come down here and let's do, do you want short answer or paragraph?
+[01:00:57] Maybe we should do paragraph.
+[01:01:04] So tell us your experience level or however you want it.
+[01:01:08] We're just playing around.
+[01:01:10] But what this is, see this little box here?
+[01:01:13] It'll make a nice little box where they can type in a little paragraph about their experience level.
+[01:01:18] And we probably better require that too, because people don't like to write and they may not put anything there unless we do that.
+[01:01:28] So Now you've gotten the idea of how simple it is to put in a field, how simple it is to drag and drop the fields around.
+[01:01:37] Let's look at your options.
+[01:01:40] Short answer is a single line, paragraph is multiple lines, numbers, it'll force their reply to only be numbers.
+[01:01:52] And in there you can say I want it to be a cost.
+[01:01:55] Like how much are you willing to pay for something?
+[01:02:00] Or some reason you want a cost, you can force it to be numbers, a decimal, and 2 numbers afterward, and it'll be formatted that way.
+[01:02:09] A date, you already saw the example of that.
+[01:02:12] Name, address, email, phone, drop down, where you could make a drop down and put in your own items.
+[01:02:20] Like I like weed whacking, I like push mower, I like 0 turn mower, you know, whatever.
+[01:02:30] And you could build a little drop down list.
+[01:02:33] Maybe if you were going to do a work bee, you could make a drop down list of jobs that need to be done and have someone say, well I really want to work on painting the basement.
+[01:02:44] You could have painting the basement as 1 of those, you could see how many people you needed supplies for that were going to help paint the basement instead of those that were going to work on the driveway or something like that.
+[01:02:56] Radio buttons, same kind of idea, they only get to choose 1 of them in a radio button set, right?
+[01:03:03] Because you select 1 and the other 1 deselects.
+[01:03:07] Checkboxes, they can select them all.
+[01:03:09] Well, we'd love that for the work, right?
+[01:03:11] Choose them all.
+[01:03:13] A yes, no toggle, a linear scale, a section heading.
+[01:03:18] If you have a really long form like we're going to take school input, maybe we'd want to say, tell us about your family, another section about where you'd gone to school in the past, another section.
+[01:03:30] So it lets you put in a divider and some text to separate the sections.
+[01:03:38] When do I get out?
+[01:03:39] I hear people in the hall.
+[01:03:40] Yeah, you get 15 and then we'll come back and...
+[01:03:45] I'm not assuming that you will need to come back, but if you are like here for the day, we can keep going too.
+[01:03:52] But I wanna close off.
+[01:03:54] You can also have a URL.
+[01:03:56] So real quick, in the minute I have left, and I promised you about PDF forms or PDF files.
+[01:04:05] I'm gonna click save on this and look, here below the map is the form.
+[01:04:12] You see that?
+[01:04:13] And we can click up here and we can change this gibberish to be something that makes sense like, Okay, I'm going to click publish on this.
+[01:04:36] Here's the form, a little bit of gibberish, my pictures, my map, and here's the form that someone could actually fill out.
+[01:04:50] It goes to the sidebar item that says forms.
+[01:04:54] That's right.
+[01:04:56] If I tried, like email is starred, I'm going to just copy that and take it out and I hit submit and see how it turns it all red so it won't let them submit something that you required.
+[01:05:09] So I'm going to go ahead and put that back in.
+[01:05:11] How many of you are going to another seminar?
+[01:05:15] Okay, yeah.
+[01:05:16] Let me just quick do this.
+[01:05:19] So I submitted the form and it says, thank you, your response has been recorded, right on the page.
+[01:05:26] And now I'm gonna go to forms, you with me in the sidebar?
+[01:05:30] I'm gonna click that.
+[01:05:32] And I've got request for lawn mowing.
+[01:05:35] A few seconds ago was the latest response.
+[01:05:37] And there's 1 response in here.
+[01:05:39] And I can view responses.
+[01:05:41] I can get a statistical report of the responses.
+[01:05:45] Or I can edit the form.
+[01:05:48] Like say, I forgot to ask something, I want to change the form.
+[01:05:51] So if I view responses, then here's the 1, Darryl Hossford, and all of this.
+[01:05:57] I can export it to an Excel spreadsheet.
+[01:06:02] I can copy to a collection.
+[01:06:05] That's another thing I can tell you more about.
+[01:06:07] I can view it.
+[01:06:09] And here's the info that I put in.
+[01:06:13] So that's real quick.
+[01:06:15] And I'll get to show you in the next section here the example of putting in the PDF.
+[01:06:21] We may have some people join us too.
+[01:06:23] We'll see.
+[01:06:23] I've got a few more questions.
+[01:06:24] I'd like to see inserting a video.
+[01:06:27] Good.
+[01:06:28] Steve, we could use that.
+[01:06:30] Yeah.
+[01:06:31] So with the form, we don't get an email?
+[01:06:34] Yes.
+[01:06:35] If we go in and let me, I didn't show that to you.
+[01:06:43] I kind of glossed over it.
+[01:06:44] I'm going to go back to Edit.
+[01:06:46] And edit will take me right back to where we were.
+[01:06:50] The fields, but there's also settings.
+[01:06:53] In inside settings, email notifications.
+[01:06:56] So any user in the site can be notified.
+[01:07:00] And if I had selected someone, there would have been an email saying someone just filled out the form, da da da da da da.
+[01:07:08] And you can select, these are the users in the system that can be notified.
+[01:07:13] You can also choose whether they get a thank you message or whether they redirect to a completely different page.
+[01:07:20] And if you do that, then you can say, well, where do you want to redirect them?
+[01:07:25] Is there any way for them to know that more than a half a dozen want to do it at the same time?
+[01:07:32] There's not that level of smarts like in actual scheduling to say there's somebody else already mowing that week.
+[01:07:42] That's a little more unique.
+[01:07:44] There's a way to do that but not with forms.
+[01:07:50] Now form charges, this is an interesting thing, and I know you need to go brother, so I'm gonna let you go, but let's say that you've got a Pathfinder registration, and unfortunately you've gotta put gas in the vehicle, and it's gonna cost $10.
+[01:08:06] You could have a form to say how many Pathfinders are going please go to the website and fill out the form.
+[01:08:12] If you've activated a Stripe payment gateway you can attach $10 to this form and when they get to the bottom of it and they hit submit, there's a form, there's a pay page and they put in their credit card number and they pay and that is recorded in the spreadsheet.
+[01:08:30] This media was brought to you by AudioVerse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[01:08:39] If you would like to know more about AudioVerse or if you would like to listen to more sermons, please visit www.audioverse.org.

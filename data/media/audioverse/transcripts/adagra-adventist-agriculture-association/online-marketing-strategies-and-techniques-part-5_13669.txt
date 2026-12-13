@@ -1,0 +1,524 @@
+[00:00:02] Okay, some of these definitions you are going to know just because we've already gone over them but we're now into the optimizing section.
+[00:00:11] This is the part where you tweak and change and add things that most people will never ever see, but they are very important.
+[00:00:23] So some definitions that you need to know.
+[00:00:26] We've talked about rank, ranking, and positions.
+[00:00:31] Refers to where a site shows up in search engine results.
+[00:00:37] I go to Google and I type in Hillside Farms and the very first 3 results that I see are for Hillside Farms sausage.
+[00:00:50] Of course that's not what I'm wanting.
+[00:00:52] Hillside Farms organic fruits and vegetables is number 4 in the search results on page 1, so we say that it ranks number 4 on page 1 or it has a position of number 4 on page 1.
+[00:01:09] So is that clear what I'm talking about?
+[00:01:14] Yeah, except you don't see numbers but we count, We go 12345.
+[00:01:21] So if I say, I got a web page that's number 3 on page 1, that just is the rank or the position.
+[00:01:30] So typically, these words we use like, it ranks well or it ranks poorly, good positioning, bad positioning.
+[00:01:42] So, we tend to not talk about, you know, number 3 on page 1 all that much because what my results, what I see may not be what you see when you do the same search.
+[00:01:52] So we're looking a little more in general terms when these words are used.
+[00:02:01] Ranking factors, ranking elements, ranking signals, these are the things and things is about as good as I can do right now, we will talk about the specifics here shortly.
+[00:02:15] The things that Google looks at to decide where to position your web pages.
+[00:02:23] There have been over 100 ranking signals identified.
+[00:02:29] 1 of the things, 1 of the great frustrations that we face is that Google doesn't tell us a whole lot about what it does, how it does.
+[00:02:37] Because if they did, then every time they tell us what they're doing, a bunch of people get out there and try to figure out how to game the system.
+[00:02:48] And Google doesn't want their system to be game.
+[00:02:52] They don't want somebody to try to figure out how to trick the system.
+[00:02:56] So every once in a while they'll come up with an update to their process and knock out all the people who have been gaming the system and everybody screams and hollers.
+[00:03:10] It's not here in my list, but we talked a little bit about algorithms.
+[00:03:16] Did everybody understand what I'm talking about when I say algorithms?
+[00:03:20] No?
+[00:03:21] Okay.
+[00:03:22] An algorithm, I'm not going to try to give you the mathematical definition, but it is like a complex formula.
+[00:03:31] And Google takes the information that it finds on your website and it runs it through this algorithm and it says as a result of what we see here we think that this site gets this position or this page gets this positioning or we think this page is no good so we're just going to drop it out altogether.
+[00:03:50] The algorithm is the formula that they use to evaluate and analyze the site.
+[00:04:00] Optimization, it's what we do to a page or to an image or a piece of content or the entire site, the things that we do to try to encourage Google because tricking Google is bad news, It doesn't work very well.
+[00:04:20] We want to encourage Google to give your site better positioning in search results, relevant search results.
+[00:04:30] SEO, Search Engine Optimization.
+[00:04:35] There's the technical or on-site search engine optimization.
+[00:04:41] And this is the stuff that goes on behind the scenes.
+[00:04:46] And we'll be taking a look at behind the website walls in just a moment so you can see what we're talking about with the technical or on-site optimization.
+[00:04:58] There's off-site stuff and these are things that you might do on social media.
+[00:05:04] When I say offsite, I don't mean out here in meatspace, out here in the real world.
+[00:05:08] I'm talking about away from your website, out there on the internet, so it'd be social media.
+[00:05:16] It's not on your webpage, it may be, maybe it's a directory.
+[00:05:21] Google Places is an example.
+[00:05:23] It's not your website.
+[00:05:25] It's off on Google's website.
+[00:05:27] But there are things that you can do to optimize that listing.
+[00:05:31] There are probably 12 or so, depending on what kind of business you're in, there's about 12 directories out there that you should be paying attention to because the listings, your business listings in those directories will affect your positioning.
+[00:05:51] How well your site ranks.
+[00:05:53] For example, if Google looks at your website and then It goes and looks at the Google Places listing and it looks at Manta and it looks at Super Yellow Pages or Super Pages and then it looks at Yellow Pages and it looks at Yelp and Foursquare and these other directories of local businesses.
+[00:06:16] It sees that your phone number is either completely different or slightly different on each 1 of them, it says, something's wrong here.
+[00:06:27] Lower the ranking.
+[00:06:30] So that's the off-site stuff.
+[00:06:31] We'd go through and make sure that all your directory listings are precisely correct.
+[00:06:37] That's an example of the offsite, off of your website, on other websites that have an effect.
+[00:06:45] Content optimization.
+[00:06:48] I don't know why I stuck that in there, but we'll talk about that in a minute.
+[00:06:54] Content and SEO, it used to be that the, that this technical or off-site stuff that we do, on-site, sorry, the technical SEO that we do, used to be the primary thing.
+[00:07:08] In recent, last year or so, Google has made content so much more important that now you have to consider the 2 of them together.
+[00:07:18] You cannot work in isolation from each other.
+[00:07:21] They have to be considered together.
+[00:07:25] How do we use content in the context of optimization?
+[00:07:35] I can tell you how we used to do it back in the old days when we discovered that there were such a thing as keywords.
+[00:07:43] We used to build web pages.
+[00:07:45] This was back in the days of the HTML pages where you had to code the page.
+[00:07:52] Meta tags started being used about the same time but this was a different strategy that we were using.
+[00:07:59] You'd have a page and usually you'd have a white background like this.
+[00:08:03] And we'd say, okay, I want this page to show up for organic fruit.
+[00:08:10] And so we might go in and code the page so that organic fruit was repeated about 5, 000 times there in white text.
+[00:08:22] So the person reading the webpage couldn't see it, but Google saw it.
+[00:08:28] It was the very earliest form of keyword stuffing that that was out there.
+[00:08:35] Well, it didn't take long and Google figured that 1 out and and kind of put an end to that.
+[00:08:42] And you know a lot of the things that that we're going to talk about you're going to hear people will have a workaround, a way to trick Google, a way to game the system.
+[00:08:53] And the thing is, is it always works temporarily.
+[00:08:57] Google doesn't like it, so they will come out with a fix, and they will knock you down.
+[00:09:02] So try to avoid the tricks.
+[00:09:06] You can't trick the system for long and get away with it.
+[00:09:11] Another form of keyword stuffing showed up when content started becoming more and more, it became more and more obvious that content was very important.
+[00:09:24] People would create, actually what they were doing is they were going overseas and hiring people for $2 an hour to write articles about whatever the keyword, organic fruits and vegetables.
+[00:09:39] And so you would end up with webpages that had absolutely no resemblance to the English language as we know it.
+[00:09:49] And yet it was gaming the system.
+[00:09:55] Google would see the keywords within the text and so you'd end up with something like, Hillside Farms organic fruits and vegetables are the best organic fruits and vegetables that you can find if you're interested in finding organic fruits and vegetables.
+[00:10:09] You should be eating organic fruits and vegetables because the organic fruits and vegetables are really good for your body and if you don't eat organic fruits and vegetables and on and on and on.
+[00:10:20] Keyword stuffing.
+[00:10:22] So when you create your content, avoid the temptation to work that word in or that phrase in as many times as you can.
+[00:10:32] It has to sound natural.
+[00:10:34] So if you can imagine that you are talking to somebody and reading this to them, and if the person in your imagination is feeling the urge to smack you upside the head because you're talking so strangely.
+[00:10:48] Okay, you know that you need to change what you're writing.
+[00:10:51] Well, that's what I was talking about, what we used to do with the white text on the white background, don't do it.
+[00:10:57] That's keyword stuffing and Google will, Even though nobody can see it, Google can see it, and Google will smack the website down faster.
+[00:11:06] Actually, probably what will happen faster is they'll die laughing that somebody's still trying it.
+[00:11:12] It's just something that, don't do it, because you will...
+[00:11:19] If you violate this stuff too much, you will actually get de-indexed, which means that your site will not show up in Google.
+[00:11:28] And if Google doesn't want to show your website, sorry, Yahoo and Bing are not going to give you very much traffic.
+[00:11:35] There are people that, and the, the, as the robots are crawling through, if they, there are some things that they will bring to the notice of the human team for manual review.
+[00:11:48] And I have heard stories of people who haven't done, they've been right on the fine line of crossing over into where they shouldn't be.
+[00:12:01] And trying to get things resolved is not easy and certainly not worth the time of most of us in this room.
+[00:12:09] So it's just better to focus on providing good content that answers the needs of your visitors.
+[00:12:16] Don't try to game the system.
+[00:12:18] You will pay the price, and it can be a very harsh price.
+[00:12:23] Duplicate content we talked about.
+[00:12:25] It's not really, you will hear some people say there's a duplicate content penalty.
+[00:12:30] There is no duplicate content penalty at this time.
+[00:12:34] However, if a page has a lot of duplicate content on it, Google will just not show it.
+[00:12:41] They don't penalize you for it.
+[00:12:43] They're just not, it's just going to end up down in the bottom here where it says, in order to show you the most relevant results, we omitted some duplicate content.
+[00:12:52] Relevance, I can't hammer this enough.
+[00:12:56] Fresh, unique, relevant.
+[00:12:59] Always have in mind, how did they get to your website?
+[00:13:03] How might they get to this page?
+[00:13:05] Why did they click through?
+[00:13:08] And does the content on this page answer that question?
+[00:13:13] And if you don't have a clear answer to that in your mind, then you need to rethink the page.
+[00:13:21] You need to revisit why are you doing it?
+[00:13:26] What purpose is it serving?
+[00:13:28] So, always have in mind, Somebody that comes to this page from a Google search, how did they get here?
+[00:13:39] How would they get here?
+[00:13:40] What would they have in mind if they were searching for this particular phrase?
+[00:13:45] Are they wanting to buy something?
+[00:13:46] Are they wanting information about how to do something?
+[00:13:50] Do the mind reading thing.
+[00:13:55] Cannibalism is a problem on websites.
+[00:14:00] And Milton, Amy and I have had a big discussion about yours.
+[00:14:05] We're working on a website with Milton here.
+[00:14:08] And we've had a discussion about this because this is a problem with websites that grow over time.
+[00:14:19] You have 15 pages that all discuss the very same keyword or key phrase and have relevant information about it.
+[00:14:31] Google gets confused.
+[00:14:32] They don't know which page to show.
+[00:14:35] And if they can't figure it out, which 1 of these is most important on this website?
+[00:14:39] Which 1 is the most relevant?
+[00:14:41] And if Google can't figure it out, it doesn't get shown.
+[00:14:45] Or it gets shown much lower.
+[00:14:48] So you need to think about how to structure your content so that you have 1 page, 1 key phrase, and answer the burning question.
+[00:15:03] If you have, if you have different key phrases that are very similar, don't try to cram them all onto a single page.
+[00:15:12] Create a separate page for each 1.
+[00:15:16] Instead of talking about organic fruits and vegetables delivery, have a page that's organic fruit delivery.
+[00:15:25] Have 1 that's organic vegetables delivery.
+[00:15:30] You can also have 1 that's organic fruits and vegetables, if your keyword research is showing that people are actually searching for those.
+[00:15:39] So 1 page, 1 key phrase, and try to avoid mixing them up together and trying to do a shotgun approach.
+[00:15:51] The shotgun approach doesn't work very well anymore, so you need to think laser beam.
+[00:15:58] When you're dealing with a site that has existed for a while, it's kind of a challenge because you have to look at those pages now and say, okay, which 1 is most relevant?
+[00:16:09] How do we add the other information in that we need to?
+[00:16:13] And what's going to happen if we alter the page that exists?
+[00:16:17] Are we going to lose traffic because we've changed the page that Google now sees it as being different than what we'd planned?
+[00:16:27] There are some of these factors that you have to look at.
+[00:16:30] But 1 key phrase, 1 page, and keep to that as best you can.
+[00:16:40] Yes.
+[00:16:41] And that's part of what we're trying to end.
+[00:16:43] And not only that, but then If you've got a page that talks about a frequently asked question, and you decide you need to create a page to address it because it's big enough, it needs to come out of your frequently asked questions.
+[00:17:02] Then next year, you have a little more information, and so you write about it again but from a different viewpoint.
+[00:17:08] It feels like it's a different page.
+[00:17:10] Well, you're still answering the same thing.
+[00:17:12] Now you got 2 pages.
+[00:17:13] Google says, which 1 should I show?
+[00:17:16] I don't know.
+[00:17:17] And as Google's trying to figure it out.
+[00:17:19] Here's where it's going in the rankings is going down, down, down.
+[00:17:22] So it's and see, this is a concept that that hasn't hasn't Hasn't been at the high level of attention priority for a lot of people up until recently.
+[00:17:39] So it's something that we're becoming more and more aware of the fact that you've got pages competing with each other and you end up losing some traffic because of it.
+[00:17:52] And it's cannibalism that you're going against your own self.
+[00:17:54] You're going against yourself, yes.
+[00:17:56] And the word silo, I'm not used to that word.
+[00:17:58] Is that an abbreviation or something?
+[00:17:59] No, it's the, you know, how a grain silo, long building silo.
+[00:18:08] Yeah, and isolated, although I don't want to say isolated, strictly isolated as in there's no way to go from this page to this page.
+[00:18:17] It's just that this page is very specific content, this page is very specific content.
+[00:18:22] In fact, there's a theory out there as part of this silo concept that I don't have a slide for, but they say that every page should have, you know, every page you're always going to have the navigation bar up here at the top.
+[00:18:40] But when you get down into the body of the page, You should have links.
+[00:18:47] So if this were a webpage, for example, I should have a link in here, an inline link to a page about cannibalism.
+[00:18:58] And I should have a link to a page about keyword stuffing.
+[00:19:05] But, 1 of my pages, 1 of my pages in my site, this is how I move people within my site.
+[00:19:14] I don't want them to just hit 1 page and then go away.
+[00:19:16] I want them to move around in the site because then Google sees that and says, aha, this site's got lots of relevant content.
+[00:19:23] But when you take this silo concept to its full, not consequences, but if you follow this silo concept, the way it's been presented by the ones I've been reading about, they say you shouldn't have any more than 2 links going off of that page off to another.
+[00:19:47] So, and they should be to relevant, or information that's relevant about this page.
+[00:19:53] In other words, I have a thing on here of keyword stuffing and it's content issues.
+[00:19:57] I really shouldn't have a link that goes off to something like how to create a WordPress site.
+[00:20:06] It could.
+[00:20:08] In order to avoid that, you should probably address each study or each, maybe you could either go from each study, the context of each study, you have a different page for each 1, or a different issue that was studied within that research, a different element.
+[00:20:34] So you're talking about pancreatic cancer and maybe it's the effects of certain medications on it.
+[00:20:41] So the effects of the medication, you shouldn't have a lot of information on other pages, because then you're gonna end up with some cannibalism.
+[00:20:54] It's a, it's gonna be a little tricky to do if you're trying to aggregate information like that from so many different resources and then link back to them and so on.
+[00:21:06] It's going to be a little tricky.
+[00:21:10] And about all you can do in that case, we're gonna talk about tracking and analyzing.
+[00:21:14] What you're going to have to do is you're going to have to track your pages and look and see are they are they competing with each other.
+[00:21:25] What they say they're doing is they're trying to provide the best user experience that they possibly can and that they want to provide fresh, unique, relevant content to users.
+[00:21:41] Google doesn't much care what you think.
+[00:21:45] But they do have some mechanisms for figuring out what visitors, site visitors and users think.
+[00:21:52] They are going to look at things like how often is, if you're doing a blog post, how many times has that been shared on Facebook or Twitter or Instagram.
+[00:22:05] Doesn't matter if you are or not.
+[00:22:09] If I go to your website and I see a blog post that I like and I want to share it on my social media accounts, You don't have to have a social media account.
+[00:22:18] I can share the link to your site.
+[00:22:22] And if I do that, then Google sees that and says, huh, this has been shared.
+[00:22:28] Oh, look, it got shared 10 times yesterday and 15 times the day before.
+[00:22:33] So this is maybe a relevant thing.
+[00:22:37] Let's see what people were searching for when they found it.
+[00:22:40] And so they look at the whole picture and say, This is a more relevant piece of content.
+[00:22:46] So the next time that key phrase gets searched, that particular post is going to show up a little bit higher.
+[00:22:58] Google is the largest search engine.
+[00:23:00] Google has the lion's share of the market.
+[00:23:03] And I don't have the current numbers, but the last I saw it was like all the others had less than 5% market share.
+[00:23:12] So Google being so large, they make the rules.
+[00:23:17] You have to, if you want search traffic, there are very specific, some of the very, very specific search engines can do a better job, But they are very tiny, tiny, tiny vertical markets that, you know, that's just all they do and there they can compete.
+[00:23:40] But when it comes to the broad knowledge base, Google controls it, at least as far as the online world.
+[00:23:50] They do within certain boundaries, they do.
+[00:23:53] And this is why they have the market share they do, because they have figured out how to deliver the experience that the average user is looking for.
+[00:24:02] The answers that they're getting when you go on to Google to search for something, that experience that Google gives you is what the average person is looking for.
+[00:24:14] Now, they're always looking to improve it because the more they improve it the more they get to control things but it's users like what they're getting they like the answers that they're getting so we have to play by the by their rules if we want to get search traffic.
+[00:24:35] All right.
+[00:24:37] Search engine optimization.
+[00:24:41] You guys have seen this book sitting up here, The Art of SEO.
+[00:24:46] You see how thick that book is?
+[00:24:48] It's 996 pages.
+[00:24:51] It was published in September, and there's already at least 1 chapter that's out of date.
+[00:24:56] Search engine optimization is something that's necessary.
+[00:25:01] Unfortunately, it's just never ending, and never stops changing.
+[00:25:13] You need to know the basics, And so we are going to go through, let's see.
+[00:25:25] Do you know what?
+[00:25:27] I don't have time to go through as in depth as I wanted to because we've still got another element to look at.
+[00:25:35] I have a link in my resources that I'm going to give to you that you need to go and look at and it will tell you how to go look at a website.
+[00:25:50] And this is what it's going to look like.
+[00:25:52] It's how to perform an SEO audit.
+[00:25:54] And it includes a template that you can use to fill it out.
+[00:26:00] If you followed everything on this page and ran your own site through it, you would have a report that probably would cost you somewhere between 2 and $3, 000 to have a professional do it.
+[00:26:16] So you can do this yourself.
+[00:26:20] I'm going to run through real quick a couple of things and then we're going to look at a website on the inside.
+[00:26:30] When we do an audit, an SEO audit, we're going through and looking at the insides of your website.
+[00:26:36] We're looking at the code.
+[00:26:37] We're looking at elements that the average person doesn't see.
+[00:26:42] And this is the on-site technical aspects.
+[00:26:49] He's recommending that the first thing you do is run Screaming Frog through your, do a crawl on the website.
+[00:26:56] Screaming Frog is a piece of software, it's a free application that goes through your website and then gives you a pretty detailed report.
+[00:27:06] And all of these things here, these bold things here on the bullet points are the things that it's looking for and these are all issues in technical SEO.
+[00:27:16] Issues in technical SEO.
+[00:27:24] Some of them are going to start getting kind of in the weeds, a little arcane, but There are things that you need to work with.
+[00:27:36] Let me point out some of the most important ones.
+[00:27:39] Page title tags.
+[00:27:43] Page title tag is what returns this text right up here.
+[00:27:49] That's an important thing.
+[00:27:50] It's OK to put keywords there.
+[00:27:53] If you are a local business and you're looking to reach local people, your page title tag should have a geographic tag or a geographic term in it.
+[00:28:08] So to go back to our fictional farm, a page title might be Hillside Farms, Hillside, Oregon, best organic fruits and vegetables.
+[00:28:26] It's not the best key phrase in the world, but it's a place to start.
+[00:28:32] So we'll look at where these things are in the website here in a minute.
+[00:28:41] Meta description tags, these are important because Google looks at that and you know when you get your search results you've got the page title and then there's a few lines of description that show up.
+[00:29:00] That's this meta description tag right here.
+[00:29:08] Meta keywords, we don't bother with that.
+[00:29:11] Google doesn't even look at it anymore.
+[00:29:13] It was something that was used years and years ago and that's where we would stuff that meta tag with all kinds of keywords, and we'd just throw the kitchen sink at it.
+[00:29:25] And it became so misused that Google just said, you know what, we're not going to pay any attention to it.
+[00:29:32] Headings, this h1, h2, h3 thing is from HTML code and I'll show you those in a minute.
+[00:29:41] Every page needs to have an h1 tag because that or an H1 headline and I'll show you what that is because it tells Google looks for those because when it finds that it says this is what the page is about.
+[00:30:04] I think we'll close that before it blows everything down.
+[00:30:15] Let's see, what else?
+[00:30:18] Most of those are starting to get into the weeds.
+[00:30:21] You don't need to fiddle with them too much.
+[00:30:23] Ah, here we go, images.
+[00:30:27] Images have a thing called an alt tag.
+[00:30:31] And originally, it was designed for those of us that hated to just automatically load images in our browsers.
+[00:30:39] This was back in the 90s when we were still on modems.
+[00:30:42] And speeds were so slow that if you waited for a site to load all the pictures that somebody had loaded in there, you were going to use up all of your time and not be able to see very many websites.
+[00:30:58] So this alt text was, if we had turned off the images in our browser, this alt text is what was going to show.
+[00:31:06] This is also a place where you can put in, it's okay to put in keywords now.
+[00:31:12] So on the page, you might have a picture of your organic artichokes that have just come in season.
+[00:31:24] And so your key phrase that you would put in the alt tag would be something like, fresh organic artichokes grown at hillside farms in hillside Oregon.
+[00:31:35] It's okay to do that in this particular spot.
+[00:31:44] Google looks for keywords there.
+[00:31:45] You just don't want to say Buy our fresh organic vegetables, fruits and vegetables, because fruits and organic vegetables are good for you.
+[00:31:53] Don't stuff it.
+[00:31:55] Use them judiciously.
+[00:32:03] We'll talk about those in a minute.
+[00:32:05] Keywords, there's a report here that talks in that Screaming Frog report, there's some information about the keywords that the website seems to be ranking for and what to do about it.
+[00:32:18] You need to read this file because it'll be an education on SEO and how to do a site audit.
+[00:32:26] And it's stuff that you're going to need to be able to read rather than listen to me lecture you about it.
+[00:32:35] The URL's title tags, and we talked about that.
+[00:32:40] And then here's good information.
+[00:32:44] He's got very good descriptions of why these things are important, and so on.
+[00:32:51] Meta descriptions, see if there's else things we need to talk about in here.
+[00:32:58] Internal linking is a big thing, and there's some good information there to tell you how much you should do and so on.
+[00:33:09] Alt text, no follow.
+[00:33:12] This is, backlinks is something, and links is a, 1 of those things that you need to spend a little bit of time learning about because it is 1 of those things that you need to spend a little bit of time learning about because it is 1 of those things that can have a very detrimental effect on your website.
+[00:33:30] 2 years ago, it used to be that we could go buy backlinks.
+[00:33:35] We could pay somebody to go off to all these websites around the world and put in links to our website.
+[00:33:46] Google was looking at the number of backlinks.
+[00:33:49] How many links are there on other websites that point to my website?
+[00:33:54] I could go buy thousands and thousands of backlinks.
+[00:33:58] There were whole businesses set up selling backlinks.
+[00:34:03] It worked for a couple of years.
+[00:34:07] We spent hundreds if not thousands of dollars buying backlinks and having staff go and set these up manually.
+[00:34:15] Then Google got started getting enough complaints is what happened because the sites with the most backlinks were the ones that came to the tops.
+[00:34:24] Well of course the ones who want to game the system typically are the sites that you're not interested in.
+[00:34:31] They want to sell you the drugs from Canada.
+[00:34:33] They want to sell you online gaming.
+[00:34:36] And they would, here you'd have maybe an online casino that's ranking for organic fruits and vegetables because they've gotten so many backlinks, you know, for that that point into that keyword.
+[00:34:47] So there was a period there where Google results were almost unusable.
+[00:34:56] I never, ever, during that time period, Whenever I used Google, I automatically went to page 2 before I'd even start looking at the results because I knew that what was on the first page was all spam and useless.
+[00:35:11] So Google came in and did a house cleaning and killed many businesses and set up a great wailing and gnashing of teeth as everybody tried to figure out what to do next.
+[00:35:24] Nowadays, if your backlinks don't look natural, If it looks like you've put in 50 backlinks today and 120 yesterday and there's a pattern like that, Google says, ah, danger sign, this is not natural, and you will get slapped.
+[00:35:45] If you've ever heard the term of the Google slap, it means you get slapped straight out of the index and they don't show your site anymore.
+[00:35:55] It's important enough that in the Webmaster Tools toolbox that they provide, you can go in and look at your backlinks, at sites that are linking back to you.
+[00:36:06] And you can disavow any link that does not meet the standards, you know, if it's a link farm that, the link farms of these sites that just link to whomever without any regard for relevance or anything.
+[00:36:24] So you can go disavow these spammy links that are hurting your ranking.
+[00:36:31] And many legitimate businesses spent as much money disavowing, going through and disavowing individual links as we spent in getting them in the first place.
+[00:36:41] So we ended up paying twice for them.
+[00:36:46] Backlinking is a very good strategy, getting these backlinks, but you must be careful.
+[00:36:55] Do not buy backlinks under any circumstances, and if somebody comes along and tells you I've got a piece of software that'll get you back links automatically by hundreds of thousands, say no thank you and walk away.
+[00:37:08] Search engine optimization is a long game, not a short 1.
+[00:37:13] So don't try for the shortcuts unless you're willing to pay the price.
+[00:37:18] So all of these things in here, again, if you take the time to read them, this guy's got, this article is much better than anything I could put together.
+[00:37:28] So he's got links and tools and so on that can help you get, here's a thing.
+[00:37:34] See, Google's recommended page load speed is 1.4 seconds or less.
+[00:37:40] That's pretty fast.
+[00:37:43] And so there's ways to test it and figure out what needs to happen if it's not fast enough.
+[00:37:53] There's those inbound links issues, Competitive link analysis.
+[00:38:03] So I highly recommend that you do, when I email you this link with the notes, that you spend some time looking at that.
+[00:38:16] It's a very, there's a lot of information I know there, but really it's a basic look at SEO and the things that you need to know.
+[00:38:30] It's quick sprout is the the home site and Yeah, you can if you're If you're impatient and want to get it before I email it to you, you can Google how to perform an SEO audit.
+[00:38:57] And actually, There's even another way to do that.
+[00:39:02] Let me show you a quick trick that will...
+[00:39:06] All right.
+[00:39:08] This came up number 1 just because, mostly because it knows my search history.
+[00:39:15] You see this little thing that I put in there?
+[00:39:19] Site colon quicksprout.com SEO audit.
+[00:39:26] That's searching only the results within QuickSprout.
+[00:39:31] And so it gave me that first, this how to perform an SEO audit free $5, 000 template is the 1 that you want.
+[00:39:38] So what I searched for was site colon quicksprout.com space SEO space audit.
+[00:39:46] And then this is the link that you want.
+[00:39:50] There's quite a number of things that you can use like this site colon thing to search.
+[00:39:58] You can search for sites that have a specific word within the domain name.
+[00:40:04] You can search only Sites that have a specific word within the domain name.
+[00:40:04] You can search only sites that have a specific word within their domain name.
+[00:40:09] There's all kinds of little things that you can do.
+[00:40:13] Look sometime in the advanced search sections.
+[00:40:16] You can search for things that have been within the last 24 hours.
+[00:40:20] This is a way to keep an eye on your competitors or what's the news in your industry.
+[00:40:25] All right.
+[00:40:33] We're running out of time.
+[00:40:36] I have to talk fast.
+[00:40:39] By the way, there's the Better Life link.
+[00:40:42] You can see what they've got there.
+[00:40:46] Okay, 1 of the tools that you're going to use as you are looking at a page, if you don't want to dig into the code, if you want to, you know, don't want to get logged into your website, you just want to check something real quick.
+[00:41:04] Pardon me.
+[00:41:06] Let's say I want to look and see what this Welcome to Better Health TV.
+[00:41:11] I want to see what that is about.
+[00:41:13] I want to see what the information is behind it.
+[00:41:16] I'm going to right click on it, I'm going to scroll down and inspect element.
+[00:41:22] And see it pops up this little pane down here, window pane, and There it is right there, highlighted.
+[00:41:33] Do you see this right here where it has the little angle brackets and H1 inside?
+[00:41:39] So there's the H1.
+[00:41:40] There's the Welcome to Better Health TV.
+[00:41:45] The strong is just the code for bolding, making it bold text.
+[00:41:50] And then here's the slash H1.
+[00:41:53] That's closing that tag.
+[00:41:56] That tells Google that this page is about better Health TV.
+[00:42:00] Now, they could do a better page title because Welcome to My Website or any variation of that is not the best page title to have.
+[00:42:11] It should have some kind of benefit in there really.
+[00:42:16] Do you have a, does Safari have the inspect element?
+[00:42:31] I haven't ever, I haven't done it either but I know that Firefox and Chrome both have this capacity to inspect a single element.
+[00:42:41] If that doesn't work, I think...
+[00:42:48] Inspect element.
+[00:42:49] If that doesn't work, 1, the other thing that you can do is right click on it and view page source and by the way, this is what the page, this is what Google sees when it sees the page.
+[00:43:03] Isn't that fun?
+[00:43:07] Pardon?
+[00:43:09] That is HTML.
+[00:43:10] That's the HTML code that is there.
+[00:43:13] Are you saying on Better Life TV, when you pull up their site, you can go up and right click it somewhere up there.
+[00:43:20] If you right click the right spot, you'll get this.
+[00:43:25] OK, can you see my mouse?
+[00:43:27] Yeah.
+[00:43:27] OK, I will get this result anywhere on the page.
+[00:43:31] So I'm going to right click and then see right here page source.
+[00:43:39] I see the entire code so I can look up here at the page title.
+[00:43:45] You see right here this there's the page title.
+[00:43:48] You see right here, there's the page title.
+[00:43:56] Here is the meta description tag.
+[00:43:59] Remember I was telling you about the meta description tag, they don't have a description.
+[00:44:03] See there's nothing in between the quote marks right there.
+[00:44:09] So if this were shown in the search results, there would be no description of the page and nobody would know how to get or what it was about other than just the title, Better Health TV.
+[00:44:25] There's the meta keywords tag, nobody pays attention to that anymore for reasons we discussed.
+[00:44:35] Let's see what else.
+[00:44:36] All of this stuff here is JavaScript and other little things that you don't need to know about.
+[00:44:49] Okay.
+[00:44:51] There are some tools that you have to use if you want to see what's going on with it.
+[00:44:59] But To get the, to look at this single element right here, I highlighted it, I right clicked on it, and went to inspect element.
+[00:45:12] We don't even right click the Mac.
+[00:45:15] Do we?
+[00:45:15] I don't know.
+[00:45:15] Okay, because we have a Mac.
+[00:45:18] Do you?
+[00:45:19] It's so slow.
+[00:45:19] It sounds like, I haven't used 1 for this.
+[00:45:30] There's always something isn't there?
+[00:45:37] So then it shows down here and it highlights.
+[00:45:40] And this is useful when you are wanting to do the technical SEO stuff.
+[00:45:46] You need to be able to look at these elements and see how they're displayed.
+[00:45:54] All right.
+[00:45:56] Any questions before I go to the next thing that I wanted to demonstrate to you?
+[00:46:04] No?
+[00:46:06] This SEO technical stuff is just about guaranteed to make your eyes glaze over.
+[00:46:13] All right.
+[00:46:15] We talked about WordPress and moving around within WordPress and so on.
+[00:46:21] I wanted to show you real quick inside the Center for Online Evangelism's website.
+[00:46:30] And let me do this and this and this.
+[00:46:35] And let me pull up the main page.
+[00:46:42] Okay, this is our website.
+[00:46:46] That's what you see when you come to the website and look at it.
+[00:46:50] Now this black bar right up here is showing only because I'm logged into the administrative panel.
+[00:46:57] So you can see how we're using that wide section, screen wide thing and segments, blocks of text, and this site is about to undergo a serious overhaul, so don't critique it too much just now.
+[00:47:17] This is what it looks like when I want to create a page, when I want to alter a page, when I want to add content.
+[00:47:25] I don't have a blog set up so I can't show you that, but I can show you the pages.
+[00:47:35] Assuming that this will load this very slow internet here.
+[00:47:39] Okay, this is a list of my pages that I have here on the website.
+[00:47:48] And I'll use this 1 because it's not going to matter too much if I mess it up.
+[00:48:05] So this is a page that we're required by various states to add to our website because we do fundraising.
+[00:48:16] And You can see here I've just entered text in to this area.
+[00:48:22] Up here is where I put the page title.
+[00:48:25] This is also going to become an H1 tag just by virtue of that's where it's at.
+[00:48:30] So this is a good thing to put in, you know, to put in a description of what your page is about.
+[00:48:43] And then the text just types in and this is what it displays.
+[00:48:54] Now this 1 breaks the rules that I was telling you about dense text.
+[00:48:58] The only reason this one's got dense text is because these are just fulfilling legal requirements.
+[00:49:04] This is not really something that users are going to to have much interaction with.
+[00:49:15] So yes this is where let me let me create a new page really quick just to show you.
+[00:49:23] So I clicked on Add New.
+[00:49:30] We'll wait for the internet to catch up.
+[00:49:33] We are waiting for the internet to catch up.
+[00:49:35] Is it easier to do this on these kind of computers versus Mac?
+[00:49:41] Or can Mac do this?
+[00:49:43] Mac can do this because nothing's happening on my computer.
+[00:49:47] This is all happening on our web hosting account.
+[00:49:53] So, it's anything that will actually do the typing and clicking and so on, it's just, you know, that's, you can do whatever you want on any machine.
+[00:50:05] It'll look pretty much the same.
+[00:50:08] All right.
+[00:50:10] Dave's test page.
+[00:50:12] And I'm going, just so you can see, I'm going to use the Divi builder.
+[00:50:18] And you see all of a sudden it gives me modules here.
+[00:50:24] And I can choose the format, the layout that I want.
+[00:50:28] So I can, this is how the page would be divided up.
+[00:50:31] That would give me 2 columns that I can put.
+[00:50:38] No, this is, Divi is the theme that I'm using.
+[00:50:43] The theme that takes the information from WordPress and WordPress's databases and displays the information.
+[00:50:53] So I can move these modules around, I can add things to them.
+[00:50:59] I want to add, I've got these little short codes here that I can say, I want to drop in a countdown timer, I want to drop in a map, and it makes it very easy.
+[00:51:12] And I'm not going to go into much of that because it'd take up too much time.
+[00:51:18] We're running short today.
+[00:51:21] But I can create the page very quickly and then come up here and publish and then it will show up on the website.
+[00:51:32] That's all there is to creating a web page with WordPress.
+[00:51:43] And if you aren't using that editor, If you want to use the default, let's just use that 1 real quick and say, this is a test page for class.
+[00:52:01] And I'm going to bold it and italicize it and I'm going to publish it.
+[00:52:11] And then this is something that I need to do because of the way I have things set, I need to go and add it to the menu.
+[00:52:31] Dave's test page, add to menu.
+[00:52:36] Okay, now when we go to the website we should see my test page showing up on the navigation bar right after the contact page.
+[00:52:46] So let's see if that happened.
+[00:52:52] Reload.
+[00:52:56] See right there?
+[00:53:02] There it is.
+[00:53:02] Okay, it's test page, okay.
+[00:53:03] There it is.
+[00:53:08] This is easy stuff to do once you get it set up.
+[00:53:13] Once you get started, now I'm gonna remove that so that if my boss happens to be looking at the website, he's not wondering what in the world is Dave doing.
+[00:53:24] So much of the stuff that we've been talking about, it sounds really scary and it is scary the first time you do it.
+[00:53:34] But pretty quickly, you're going to be creating web pages and moving things around like you've been doing it all your life.
+[00:53:41] This interface is really good, really easy to work with once you get past the initial learning curve.
+[00:53:50] Is this program you're using right here a particular program?
+[00:53:53] This is WordPress.
+[00:53:54] This is the interface for WordPress.
+[00:53:56] Mm-hmm.
+[00:53:58] Yeah.
+[00:53:58] And it's, like I said, this is not on my computer.
+[00:54:01] I'm connecting through the internet.
+[00:54:02] That's why there's the delay in loading the pages and getting the pages changes to show up.
+[00:54:09] Now I told you I would show you about the plugins real quick.
+[00:54:15] So you can see over here in the left hand column, there's a thing that says plugins, and I'm going to click there.
+[00:54:22] This, by the way, came with the design of the themes.
+[00:54:25] No, the plugins don't come with the themes.
+[00:54:27] These are additional things that you do yourself, or that you go find yourself.
+[00:54:34] You can see that I'm using iThemes security and WordFence security.
+[00:54:40] I'm using both of those and I'll go in and scroll through real quickly so you can see inside them in a minute.
+[00:54:48] If I wanted to add a new plugin, I would just go up here to add new.
+[00:55:00] And they give me some of the most popular ones here to look at.
+[00:55:06] But let's just say I want another security plugin.
+[00:55:10] So I'm going to type in security and see what I get in results.
+[00:55:18] These are plugins that you can, they're typically free.
+[00:55:23] In fact, all the ones that are on here are going to be free.
+[00:55:26] So you can see the, the ratings.
+[00:55:32] This one's got The ratings, this one's got 2, 441 five-star ratings.
+[00:55:38] These are just software systems that are freely willing to protect your data.
+[00:55:45] There's an exchange, they're collecting information about attacks and security breaches and so on.
+[00:55:51] And they have premium versions, so you can upgrade and pay them for advanced versions.
+[00:55:57] But yes, and it has to be in here, it has to conform to WordPress's terms of service and so on.
+[00:56:08] So pretty much what you find in here, as long as you've got some good security set up, you're probably pretty clear.
+[00:56:17] I would look at the reviews, because if somebody's installed and had a problem with it, you're going to see it in the reviews.
+[00:56:26] And see here, it tells you whether it's compatible with your version of WordPress.
+[00:56:33] Let's see more details and see what that shows us.
+[00:56:42] All right, so there's a description, tells you about installation, there's screenshots, frequently asked questions, and reviews.
+[00:56:50] Reviews are important when you're looking at these plugins because you're going to find out if somebody has discovered a virus or had a real serious problem, it's going to show up in the reviews.
+[00:57:06] The WordPress community is very active.
+[00:57:08] They're very passionate about what they're doing.
+[00:57:13] And oddly enough, software developers are most...
+[00:57:18] A lot of these people, their main interest is in having somebody use their software, solving a problem and having somebody use it.
+[00:57:27] That's why it's open source, it's free software.
+[00:57:32] Alright, let's take a quick look at iThemes security plugin.
+[00:57:41] So there's a dashboard, talks about getting started.
+[00:57:46] This 1 is not performing any scheduled database backups.
+[00:57:50] And there's a reason for that, so I haven't fixed it.
+[00:57:53] So, don't read too much into this.
+[00:57:58] There's some medium priority things that I need to fix.
+[00:58:01] And when we go in and remodel the website, these will all be dealt with.
+[00:58:08] So it gives me a list of things, high priority and low priority stuff that needs to be dealt with.
+[00:58:22] The settings section is where I actually go and change things.
+[00:58:32] There's an advanced section.
+[00:58:34] And some of these things, once you do them, you can cause real problems.
+[00:58:39] And so they're really good about telling you, if you do this, be prepared for the consequences.
+[00:58:47] And then they have help and other features.
+[00:58:54] WordFence is pretty much the same way, they just hit some different aspects of security.
+[00:59:05] And this 1 is showing me that my iTheme security plugin actually needs to upgrade.
+[00:59:14] And I can actually scan.
+[00:59:16] I can click here for it to scan the site.
+[00:59:19] So then it gives me a, you can see here it says paid members only.
+[00:59:24] So they want me to upgrade and pay them a fee for that particular feature of the scan.
+[00:59:30] It'll tell me what needs to be done.
+[00:59:32] See I've got some old files, old themes, plugins that are out of date and so it gives me that notice of problems found and I can fix those.
+[00:59:45] These 2 plugins hit almost everything that you are going to have to worry about.
+[00:59:50] Now if you build a business around it and you rely on an online business, then you might want to consider getting the paid version of it.
+[01:00:03] If it's just something that's a marketing tool, these 2 cover pretty much everything that you're likely to run into.
+[01:00:12] Word fence and I-Themes better security.
+[01:00:16] This media was brought to you by Audioverse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[01:00:25] If you would like to know more about Audioverse, or if you would like to listen to more sermons, please visit www.audioverse.org.

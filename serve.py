@@ -1,9 +1,12 @@
 """Loopback-only dev server for the webapp and local PDF resources."""
 import http.server
 import json
+import os
 import re
 import socketserver
+import subprocess
 import threading
+import unicodedata
 from functools import lru_cache
 from pathlib import Path
 from urllib.parse import urlsplit, parse_qs
@@ -20,8 +23,10 @@ RESOURCE_BOOK_CATALOG = STUDY_BOOK_DIR / "resource-books.json"
 MAGAZINE_CATALOG = STUDY_BOOK_DIR / "magazines.json"
 YOUTUBE_CATALOG = STUDY_BOOK_DIR / "youtube.json"
 POETRY_CATALOG = STUDY_BOOK_DIR / "poetry.json"
+YOUTUBE_LISTINGS_DIR = Path(__file__).resolve().parent / "data" / "youtube" / "listings"
 DISSERTATION_CATALOG = STUDY_BOOK_DIR / "dissertations.json"
 SABBATH_CATALOG = STUDY_BOOK_DIR / "sabbath.json"
+LITERATURE_CATALOG = STUDY_BOOK_DIR / "literature.json"  # scripts/import_literature.py
 COMMENTARY_FILES = {
     "intro": "SdaBc-1 (00) Introduction.pdf",
     "genesis": "SdaBc-1 (01) Genesis.pdf",
@@ -114,6 +119,14 @@ SINGLE_CHAPTER_STARTS = {
     "jude": "1. Jude.",
 }
 
+YOUTUBE_INDEX_LOCK = threading.Lock()
+YOUTUBE_INDEX = {"stamp": None, "videos": [], "refs": {}}
+# references of each imported transcript, by id and file time (see
+# youtube_index); kept on disk next to the catalogue so a restart does not read
+# every transcript again
+YOUTUBE_REFERENCE_CACHE = {"file": None, "items": {}}
+YOUTUBE_REF = re.compile(r"\d{1,2}\.\d{1,3}\.\d{1,3}")
+MAX_NEAR_WINDOW = 6 * 3600  # /youtube-verses?window=: "the whole video"
 TRANSLATION_LOCK = threading.Lock()
 TRANSLATION_CONDITION = threading.Condition(TRANSLATION_LOCK)
 EXCERPT_WAITERS = 0
@@ -151,6 +164,342 @@ def _split_translation_chunks(text, max_chars=1500):
     if current:
         chunks.append("".join(current))
     return chunks
+
+
+PUBLIC_MEDIA_KEYS = ("id", "title", "channel", "language", "videoId", "date", "duration",
+                     "platform", "platformName", "source", "speakers", "url", "media", "mediaType", "license",
+                     "approximateTiming")
+
+
+def valid_media_entry(item):
+    """A catalogue entry: a YouTube video (youtube-…, 11-character videoId) or a
+    transcript from another platform (media-…, with its platform and page URL)."""
+    if not isinstance(item, dict) or not isinstance(item.get("id"), str):
+        return False
+    if not isinstance(item.get("title"), str) or not isinstance(item.get("channel"), str):
+        return False
+    if re.fullmatch(r"youtube-[a-z0-9]+(?:-[a-z0-9]+)*", item["id"]):
+        return bool(re.fullmatch(r"[A-Za-z0-9_-]{11}", str(item.get("videoId"))))
+    return bool(re.fullmatch(r"media-[a-z0-9]+(?:-[a-z0-9]+)*", item["id"]) and
+                isinstance(item.get("platform"), str) and isinstance(item.get("url"), str))
+
+
+def media_starts(data):
+    """Second each transcript line starts at (YouTube or another platform)."""
+    block = data.get("youtube") if isinstance(data.get("youtube"), dict) else data.get("media")
+    return (block or {}).get("starts") or []
+
+
+def youtube_catalog_videos():
+    """Valid entries of data/study-books/youtube.json (empty when it is missing)."""
+    if not YOUTUBE_CATALOG.is_file():
+        return []
+    with YOUTUBE_CATALOG.open(encoding="utf-8") as source:
+        catalog = json.load(source)
+    if not isinstance(catalog, dict) or not isinstance(catalog.get("videos"), list):
+        return []
+    return [item for item in catalog["videos"] if valid_media_entry(item)]
+
+
+def read_youtube_item(item):
+    path = book_path(item["id"], item, STUDY_BOOK_DIR)
+    with path.open(encoding="utf-8") as source:
+        data = json.load(source)
+    if (not isinstance(data, dict) or not isinstance(data.get("lines"), list) or
+            not isinstance(data.get("references"), dict) or
+            not isinstance(data.get("youtube") or data.get("media"), dict)):
+        raise ValueError("Invalid transcript " + item["id"])
+    return data
+
+
+def youtube_index():
+    """{"videos": [catalogue entry], "refs": {"b.c.v": [(video index, line)]}} over every
+    imported transcript; rebuilt when the catalogue changes (the transcripts
+    themselves are read again only for the lines a request needs)."""
+    try:
+        stamp = YOUTUBE_CATALOG.stat().st_mtime_ns if YOUTUBE_CATALOG.is_file() else None
+    except OSError:
+        stamp = None
+    with YOUTUBE_INDEX_LOCK:
+        if YOUTUBE_INDEX["stamp"] == stamp and (stamp is not None or not YOUTUBE_INDEX["videos"]):
+            return YOUTUBE_INDEX
+        # keep each transcript's references by id and file time, so a catalogue
+        # that grew only reads the new items (and a restart, through the file
+        # cache, none of them)
+        cache_file = YOUTUBE_CATALOG.with_name("youtube-references.cache.json")
+        if YOUTUBE_REFERENCE_CACHE["file"] != cache_file:
+            stored = {}
+            try:
+                with cache_file.open(encoding="utf-8") as source:
+                    stored = json.load(source)
+            except (OSError, json.JSONDecodeError):
+                pass
+            YOUTUBE_REFERENCE_CACHE.update(file=cache_file, items={
+                key: value for key, value in (stored.items() if isinstance(stored, dict) else [])
+                if isinstance(value, dict) and isinstance(value.get("references"), dict)})
+        cache = YOUTUBE_REFERENCE_CACHE["items"]
+        videos, refs, new = [], {}, 0
+        for item in youtube_catalog_videos():
+            try:
+                mtime = book_path(item["id"], item, STUDY_BOOK_DIR).stat().st_mtime_ns
+            except OSError:
+                continue
+            cached = cache.get(item["id"])
+            if cached and cached.get("mtime") == mtime:
+                references = cached["references"]
+            else:
+                try:
+                    references = read_youtube_item(item)["references"]
+                except (OSError, json.JSONDecodeError, ValueError):
+                    continue
+                cache[item["id"]] = {"mtime": mtime, "references": references}
+                new += 1
+            index = len(videos)
+            videos.append(item)
+            for ref, lines in references.items():
+                if YOUTUBE_REF.fullmatch(ref) and isinstance(lines, list):
+                    refs.setdefault(ref, []).extend((index, line) for line in lines if isinstance(line, int))
+        if new:
+            try:
+                temporary = cache_file.with_suffix(".tmp")
+                temporary.write_text(json.dumps(cache, separators=(",", ":")), encoding="utf-8")
+                temporary.replace(cache_file)
+            except OSError:
+                pass
+        YOUTUBE_INDEX.update(stamp=stamp, videos=videos, refs=refs)
+        return YOUTUBE_INDEX
+
+
+def youtube_public(item):
+    return {key: item.get(key) for key in PUBLIC_MEDIA_KEYS if item.get(key) not in (None, "", [])}
+
+
+# ---------- the other collections of the study library, by Bible verse ----------
+#
+# /library-verses does for the books of one collection (Ellen G. White, study
+# books, magazines, dissertations, poetry, song lyrics) what /youtube-verses does
+# for the transcripts: the books that cite some verses, with the paragraphs that
+# cite them. Used by the verse tabs of escola-sabatina.html.
+
+STUDY_BOOKS_JS = Path(__file__).resolve().parent / "src" / "js" / "study-books.js"
+MUSIC_CATALOG = STUDY_BOOK_DIR / "music.json"
+# hymnals and songbooks that are grouped as poetry at their source (same list as study-library.js)
+SONG_BOOKS = {
+    "poetry-practicapoetica-sda-church-hymnal",
+    "poetry-practicapoetica-songs-of-hope-and-trust",
+    "poetry-practicapoetica-song-in-the-night",
+    "poetry-practicapoetica-joyful-sound-with-nature",
+    "poetry-practicapoetica-awake-and-sing",
+}
+LIBRARY_COLLECTIONS = ("prophecy", "study", "magazine", "dissertation", "literature", "poetry", "music")
+LIBRARY_INDEX_LOCK = threading.Lock()
+LIBRARY_INDEX = {}  # collection -> {"stamp", "books", "refs"}
+LIBRARY_REFERENCE_CACHE = {"loaded": False, "items": {}}
+LIBRARY_REFERENCE_CACHE_FILE = STUDY_BOOK_DIR / "library-references.cache.json"
+
+
+def _catalog_list(path, key):
+    try:
+        with path.open(encoding="utf-8") as source:
+            catalog = json.load(source)
+    except (OSError, json.JSONDecodeError):
+        return []
+    items = catalog.get(key) if isinstance(catalog, dict) else None
+    return [item for item in items if isinstance(item, dict) and isinstance(item.get("id"), str) and
+            isinstance(item.get("title"), str)] if isinstance(items, list) else []
+
+
+def _study_books_js():
+    """The entries of src/js/study-books.js: [{id, title, collection}]."""
+    try:
+        text = STUDY_BOOKS_JS.read_text(encoding="utf-8")
+    except OSError:
+        return []
+    books = []
+    for match in re.finditer(r"\{\s*id:\s*'([^']+)',\s*title:\s*(?:'((?:[^'\\]|\\.)*)'|\"((?:[^\"\\]|\\.)*)\")"
+                             r"(?:,\s*collection:\s*'([a-z]+)')?", text):
+        title = match.group(2) if match.group(2) is not None else match.group(3)
+        books.append({"id": match.group(1), "title": re.sub(r"\\(.)", r"\1", title), "collection": match.group(4) or ""})
+    return books
+
+
+def library_sources(collection):
+    """The catalogue files a collection is listed in (their times say when to rebuild its index)."""
+    return {"prophecy": [STUDY_BOOKS_JS], "study": [STUDY_BOOKS_JS, RESOURCE_BOOK_CATALOG],
+            "magazine": [MAGAZINE_CATALOG], "dissertation": [DISSERTATION_CATALOG], "literature": [LITERATURE_CATALOG],
+            "poetry": [POETRY_CATALOG, MUSIC_CATALOG], "music": [POETRY_CATALOG, MUSIC_CATALOG]}[collection]
+
+
+def library_catalog(collection):
+    """[{id, title, language?, group?}] of one collection (installed or not)."""
+    if collection in ("prophecy", "study"):
+        books = [dict(item, group="Espírito de Profecia" if collection == "prophecy" else "")
+                 for item in _study_books_js() if (item["collection"] == "prophecy") == (collection == "prophecy")]
+        if collection == "study":
+            books += _catalog_list(RESOURCE_BOOK_CATALOG, "books")
+        return books
+    if collection == "magazine":
+        return [dict(item, group=item.get("magazine") or "") for item in _catalog_list(MAGAZINE_CATALOG, "issues")]
+    if collection == "dissertation":
+        return _catalog_list(DISSERTATION_CATALOG, "dissertations")
+    if collection == "literature":
+        return _catalog_list(LITERATURE_CATALOG, "books")
+    books = _catalog_list(POETRY_CATALOG, "books") + _catalog_list(MUSIC_CATALOG, "books")
+    return [item for item in books
+            if (item["id"].startswith("music-") or item["id"] in SONG_BOOKS) == (collection == "music")]
+
+
+def read_library_book(item):
+    with book_path(item["id"], item, STUDY_BOOK_DIR).open(encoding="utf-8") as source:
+        data = json.load(source)
+    if (not isinstance(data, dict) or not isinstance(data.get("lines"), list) or
+            not isinstance(data.get("references"), dict) or not isinstance(data.get("sections"), list)):
+        raise ValueError("Invalid study book " + item["id"])
+    return data
+
+
+def library_index(collection):
+    """{"books": [catalogue entry], "refs": {"b.c.v": [(book index, line)]}} of the
+    installed books of a collection; rebuilt when its catalogue changes (each
+    book's references are kept by id and file time, also on disk)."""
+    stamp = []
+    for path in library_sources(collection):
+        try:
+            stamp.append(path.stat().st_mtime_ns)
+        except OSError:
+            stamp.append(None)
+    stamp = tuple(stamp)
+    with LIBRARY_INDEX_LOCK:
+        current = LIBRARY_INDEX.get(collection)
+        if current and current["stamp"] == stamp:
+            return current
+        if not LIBRARY_REFERENCE_CACHE["loaded"]:
+            try:
+                with LIBRARY_REFERENCE_CACHE_FILE.open(encoding="utf-8") as source:
+                    stored = json.load(source)
+            except (OSError, json.JSONDecodeError):
+                stored = {}
+            LIBRARY_REFERENCE_CACHE.update(loaded=True, items={
+                key: value for key, value in (stored.items() if isinstance(stored, dict) else [])
+                if isinstance(value, dict) and isinstance(value.get("references"), dict)})
+        cache = LIBRARY_REFERENCE_CACHE["items"]
+        books, refs, new, seen = [], {}, 0, set()
+        for item in library_catalog(collection):
+            if item["id"] in seen:
+                continue
+            seen.add(item["id"])
+            try:
+                mtime = book_path(item["id"], item, STUDY_BOOK_DIR).stat().st_mtime_ns
+            except OSError:
+                continue  # listed, but not installed on this computer
+            cached = cache.get(item["id"])
+            if cached and cached.get("mtime") == mtime:
+                references = cached["references"]
+                language = cached.get("language")
+            else:
+                try:
+                    data = read_library_book(item)
+                except (OSError, json.JSONDecodeError, ValueError):
+                    continue
+                references, language = data["references"], data.get("language")
+                cache[item["id"]] = {"mtime": mtime, "references": references, "language": language}
+                new += 1
+            index = len(books)
+            books.append(dict(item, language=item.get("language") or language or ""))
+            for ref, lines in references.items():
+                if YOUTUBE_REF.fullmatch(ref) and isinstance(lines, list):
+                    refs.setdefault(ref, []).extend((index, line) for line in lines if isinstance(line, int))
+        if new:
+            try:
+                temporary = LIBRARY_REFERENCE_CACHE_FILE.with_suffix(".tmp")
+                temporary.write_text(json.dumps(cache, separators=(",", ":")), encoding="utf-8")
+                temporary.replace(LIBRARY_REFERENCE_CACHE_FILE)
+            except OSError:
+                pass
+        LIBRARY_INDEX[collection] = {"stamp": stamp, "books": books, "refs": refs}
+        return LIBRARY_INDEX[collection]
+
+
+# Extra verse suggestions for paragraphs (meaning + verses cited together in
+# the library): scripts/verse_embeddings.py. The model loads on first use.
+SUGGESTER = None
+SUGGESTER_LOCK = threading.Lock()
+SUGGESTION_CACHE = {}
+SUGGESTION_CACHE_MAX = 5000
+
+
+def verse_suggestions(paragraphs, language):
+    """[{text, cited: [[b, c, v]]}] -> [{semantic, cocited}] (see verse_embeddings.Suggester)."""
+    global SUGGESTER
+    clean = []
+    for p in paragraphs:
+        cited = [[int(n) for n in c][:3] for c in (p.get("cited") or [])[:60]
+                 if isinstance(c, list) and len(c) == 3 and all(isinstance(n, int) for n in c)]
+        book = p.get("book") if isinstance(p.get("book"), str) and len(p.get("book")) <= 200 else ""
+        clean.append({"text": str(p.get("text") or "")[:4000], "cited": cited, "book": book})
+    keys = [json.dumps([language, p["text"], p["cited"], p["book"]], ensure_ascii=False) for p in clean]
+    missing = [i for i, key in enumerate(keys) if key not in SUGGESTION_CACHE]
+    if missing:
+        with SUGGESTER_LOCK:
+            if SUGGESTER is None:
+                from verse_embeddings import Suggester
+                SUGGESTER = Suggester()
+            found = SUGGESTER.suggest([clean[i] for i in missing], language)
+        if len(SUGGESTION_CACHE) > SUGGESTION_CACHE_MAX:
+            SUGGESTION_CACHE.clear()
+        for i, result in zip(missing, found):
+            SUGGESTION_CACHE[keys[i]] = result
+    return [SUGGESTION_CACHE[key] for key in keys]
+
+
+def library_verses(collection, wanted, limit=30, per_book=8):
+    """The books of a collection that cite any of the verses `wanted`, best first
+    (most of the verses, then most paragraphs), each with those paragraphs: its
+    section, the text and every verse the paragraph cites."""
+    index = library_index(collection)
+    found = {}
+    for ref in dict.fromkeys(wanted):
+        for book, line in index["refs"].get(ref, []):
+            entry = found.setdefault(book, {"refs": [], "lines": {}})
+            if ref not in entry["refs"]:
+                entry["refs"].append(ref)
+            entry["lines"].setdefault(line, []).append(ref)
+    ranked = sorted(found.items(), key=lambda kv: (-len(kv[1]["refs"]), -len(kv[1]["lines"]),
+                                                  index["books"][kv[0]]["title"]))
+
+    def clip(text, size=1500):
+        text = str(text)
+        return text if len(text) <= size else text[:size - 3] + "…"
+
+    books = []
+    for number, entry in ranked[:limit]:
+        item = index["books"][number]
+        try:
+            data = read_library_book(item)
+        except (OSError, json.JSONDecodeError, ValueError):
+            continue
+        lines = data["lines"]
+        sections = sorted((s for s in data["sections"] if isinstance(s, dict) and isinstance(s.get("start"), int)),
+                          key=lambda s: s["start"])
+        line_refs = {}
+        for ref, numbers in data["references"].items():
+            if YOUTUBE_REF.fullmatch(ref) and isinstance(numbers, list):
+                for line in numbers:
+                    if isinstance(line, int):
+                        line_refs.setdefault(line, []).append(ref)
+        hits = []
+        for line in sorted(n for n in entry["lines"] if 0 <= n < len(lines))[:per_book]:
+            section = ""
+            for candidate in sections:
+                if candidate["start"] > line:
+                    break
+                section = str(candidate.get("title") or "")
+            hits.append({"line": line, "section": section, "refs": entry["lines"][line],
+                         "allRefs": line_refs.get(line, [])[:300], "text": clip(lines[line])})
+        books.append({"id": item["id"], "title": item["title"], "group": item.get("group") or "",
+                      "language": data.get("language") or item.get("language") or "",
+                      "refs": entry["refs"], "lineCount": len(entry["lines"]), "hits": hits})
+    return {"collection": collection, "books": books, "total": len(found), "imported": len(index["books"])}
 
 
 def translate_local(text):
@@ -319,7 +668,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 
     def do_POST(self):
         request_path = urlsplit(self.path).path
-        if request_path not in ("/translate", "/translate-book", "/musixmatch/search", "/musixmatch/lyrics"):
+        if request_path not in ("/translate", "/translate-book", "/musixmatch/search", "/musixmatch/lyrics",
+                                "/verse-suggestions", "/transcript-save", "/transcript-skip", "/live-start", "/live-stop",
+                                "/live-clock"):
             self.send_error(404)
             return
         host = self.headers.get("Host", "")
@@ -336,7 +687,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             self.translation_response(415, {"error": "O pedido deve conter JSON."})
             return
         length = self.headers.get("Content-Length", "")
-        max_body = 5 * 1024 * 1024 if request_path == "/translate-book" else 32768
+        max_body = 5 * 1024 * 1024 if request_path in ("/translate-book", "/verse-suggestions", "/transcript-save") \
+            else 32768
         if not length.isdigit() or not 1 <= int(length) <= max_body:
             self.translation_response(400, {"error": "Tamanho do pedido inválido."})
             return
@@ -344,6 +696,76 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             request = json.loads(self.rfile.read(int(length)).decode("utf-8"))
         except (UnicodeDecodeError, json.JSONDecodeError):
             self.translation_response(400, {"error": "JSON inválido."})
+            return
+        if request_path in ("/live-start", "/live-stop", "/live-clock"):
+            import live_transcribe
+            import manual_transcripts
+            session = live_transcribe.SESSION
+            if not isinstance(request, dict):
+                self.translation_response(400, {"error": "Pedido inválido."})
+                return
+            try:
+                if request_path == "/live-clock":
+                    session.clock(float(request.get("t") or 0), bool(request.get("playing")))
+                    result = {"ok": True}
+                elif request_path == "/live-start":
+                    video_id = manual_transcripts.video_id_of(str(request.get("videoId") or ""))
+                    if not video_id:
+                        raise ValueError("Vídeo inválido.")
+                    session.start(video_id, str(request.get("language") or ""))
+                    result = {"ok": True}
+                else:
+                    session.stop()
+                    status = session.status()
+                    result = {"saved": None, "count": status["count"]}
+                    if request.get("save") and status["lines"]:
+                        result["saved"] = manual_transcripts.save(
+                            status["videoId"], live_transcribe.as_text(status["lines"]),
+                            str(request.get("title") or ""), str(request.get("channel") or ""))
+            except (ValueError, TypeError) as error:
+                self.translation_response(400, {"error": str(error)})
+                return
+            except (OSError, RuntimeError, subprocess.SubprocessError) as error:
+                self.log_error("Live transcription failed: %s", error)
+                self.translation_response(500, {"error": str(error)})
+                return
+            self.translation_response(200, result)
+            return
+        if request_path in ("/transcript-save", "/transcript-skip"):
+            import manual_transcripts
+            if not isinstance(request, dict):
+                self.translation_response(400, {"error": "Pedido inválido."})
+                return
+            try:
+                if request_path == "/transcript-skip":
+                    manual_transcripts.skip(str(request.get("videoId") or ""))
+                    result = {"ok": True}
+                else:
+                    result = manual_transcripts.save(str(request.get("link") or ""), str(request.get("text") or ""),
+                                                     str(request.get("title") or ""), str(request.get("channel") or ""))
+            except ValueError as error:
+                self.translation_response(400, {"error": str(error)})
+                return
+            except (OSError, RuntimeError, subprocess.SubprocessError) as error:
+                self.log_error("Manual transcript failed: %s", error)
+                self.translation_response(500, {"error": str(error)})
+                return
+            self.translation_response(200, result)
+            return
+        if request_path == "/verse-suggestions":
+            paragraphs = request.get("paragraphs") if isinstance(request, dict) else None
+            language = request.get("language") if isinstance(request, dict) else None
+            if (not isinstance(paragraphs, list) or not 1 <= len(paragraphs) <= 200 or
+                    not all(isinstance(p, dict) for p in paragraphs) or language not in ("por", "eng", "spa")):
+                self.translation_response(400, {"error": "Pedido inválido."})
+                return
+            try:
+                result = verse_suggestions(paragraphs, language)
+            except (OSError, RuntimeError, ValueError, ImportError) as error:
+                self.log_error("Verse suggestions failed: %s", error)
+                self.translation_response(503, {"error": str(error)})
+                return
+            self.translation_response(200, {"results": result})
             return
         if request_path.startswith("/musixmatch/"):
             if not isinstance(request, dict):
@@ -419,6 +841,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         if request.path == "/dissertations":
             self.serve_dissertations()
             return
+        if request.path == "/literature":
+            self.serve_literature()
+            return
         if request.path == "/youtube":
             self.serve_youtube()
             return
@@ -427,6 +852,26 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             return
         if request.path == "/sabbath-lessons":
             self.serve_sabbath()
+            return
+        if request.path == "/youtube-verses":
+            self.serve_youtube_verses(request)
+            return
+        if request.path == "/youtube-item":
+            self.serve_youtube_item(request)
+            return
+        if request.path == "/library-verses":
+            self.serve_library_verses(request)
+            return
+        if request.path == "/youtube-listings":
+            self.serve_youtube_listings(request)
+            return
+        if request.path == "/live-status":
+            import live_transcribe
+            since = parse_qs(request.query).get("since", ["0"])[0]
+            self.translation_response(200, live_transcribe.SESSION.status(int(since) if since.isdigit() else 0))
+            return
+        if request.path in ("/transcript-sources", "/transcript-queue", "/transcript-text"):
+            self.serve_transcript_queue(request)
             return
         if request.path in ("/commentary-index", "/commentary-pdf", "/commentary-verse", "/commentary-page"):
             self.serve_commentary(request)
@@ -554,16 +999,11 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                     raise ValueError("Invalid YouTube catalog")
                 seen = set()
                 for item in catalog["videos"]:
-                    if (not isinstance(item, dict) or not isinstance(item.get("id"), str) or
-                            not re.fullmatch(r"youtube-[a-z0-9]+(?:-[a-z0-9]+)*", item["id"]) or
-                            item["id"] in seen or not isinstance(item.get("title"), str) or
-                            not isinstance(item.get("channel"), str) or
-                            not re.fullmatch(r"[A-Za-z0-9_-]{11}", str(item.get("videoId"))) or
+                    if (not valid_media_entry(item) or item["id"] in seen or
                             item.get("language") not in ("eng", "por", "spa")):
                         raise ValueError("Invalid YouTube catalog entry")
                     seen.add(item["id"])
-                    videos.append({key: item.get(key) for key in
-                                   ("id", "title", "channel", "language", "videoId", "date", "duration")})
+                    videos.append(youtube_public(item))
             except (OSError, json.JSONDecodeError, ValueError) as error:
                 self.log_error("Could not read YouTube catalog: %s", error)
                 self.send_error(500, "Could not read YouTube catalog")
@@ -575,6 +1015,215 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.send_header("Content-Length", str(len(payload)))
         self.end_headers()
         self.wfile.write(payload)
+
+    def serve_transcript_queue(self, request):
+        """transcricoes.html: the sources (listings, the account's playlists) and
+        the next videos of one without a transcript (scripts/manual_transcripts.py)."""
+        import manual_transcripts
+        if urlsplit("http://" + self.headers.get("Host", "")).hostname not in ("127.0.0.1", "localhost"):
+            self.translation_response(403, {"error": "Servidor local não autorizado."})
+            return
+        try:
+            if request.path == "/transcript-sources":
+                result = {"sources": manual_transcripts.sources()}
+            elif request.path == "/transcript-text":
+                result = manual_transcripts.transcript(parse_qs(request.query).get("v", [""])[0]) or {"cues": [], "item": None}
+            else:
+                query = parse_qs(request.query)
+                first = lambda name: query.get(name, [""])[0][:300]  # noqa: E731
+                result = manual_transcripts.queue(first("source"), min_seconds=int(first("min") or 0) if first("min").isdigit() else 0,
+                                                  contains=first("q"), exclude=first("exclude"), order=first("order"),
+                                                  show=first("show"))
+        except ValueError as error:
+            self.translation_response(400, {"error": str(error)})
+            return
+        except RuntimeError as error:
+            self.translation_response(503, {"error": str(error)})
+            return
+        except Exception as error:  # the playlist needs the API: token, network…
+            self.log_error("Transcript queue failed: %s", error)
+            self.translation_response(503, {"error": "Não foi possível ler a playlist: " + str(error)[:200]})
+            return
+        self.translation_response(200, result)
+
+    def serve_youtube_listings(self, request):
+        """Channel video listings (data/youtube/listings/*.json), filtered by title.
+
+        Each `contains` parameter is a lowercase, accent-free fragment; a video is
+        returned when its title contains any of them. Used by escola-sabatina.html
+        to find the videos about a Sabbath School lesson.
+        """
+        terms = [unicodedata.normalize("NFKD", term).encode("ascii", "ignore").decode().lower().strip()
+                 for term in parse_qs(request.query).get("contains", [])][:20]
+        terms = [term for term in terms if len(term) >= 3]
+        videos = []
+        imported = youtube_index()["videos"] if terms else []
+        for item in imported:
+            title = unicodedata.normalize("NFKD", item["title"]).encode("ascii", "ignore").decode().lower()
+            if any(term in title for term in terms):
+                entry = youtube_public(item)
+                entry.pop("id", None)
+                entry.update(duration=item.get("duration") if isinstance(item.get("duration"), (int, float)) else None,
+                             transcript=item["id"])
+                videos.append(entry)
+        seen_ids = {video["videoId"] for video in videos if video.get("videoId")}
+        if terms and YOUTUBE_LISTINGS_DIR.is_dir():
+            for path in sorted(YOUTUBE_LISTINGS_DIR.glob("*.json")):
+                try:
+                    with path.open(encoding="utf-8") as source:
+                        listing = json.load(source)
+                except (OSError, json.JSONDecodeError) as error:
+                    self.log_error("Could not read YouTube listing %s: %s", path.name, error)
+                    continue
+                if not isinstance(listing, dict) or not isinstance(listing.get("videos"), list):
+                    continue
+                channel = str(listing.get("channel") or path.stem)
+                for item in listing["videos"]:
+                    if (not isinstance(item, dict) or not isinstance(item.get("title"), str) or
+                            not re.fullmatch(r"[A-Za-z0-9_-]{11}", str(item.get("videoId")))):
+                        continue
+                    title = unicodedata.normalize("NFKD", item["title"]).encode("ascii", "ignore").decode().lower()
+                    if item["videoId"] not in seen_ids and any(term in title for term in terms):
+                        seen_ids.add(item["videoId"])
+                        duration = item.get("duration")
+                        videos.append({
+                            "channel": channel,
+                            "videoId": item["videoId"],
+                            "title": item["title"],
+                            "duration": duration if isinstance(duration, (int, float)) else None,
+                        })
+        payload = json.dumps(videos, ensure_ascii=False).encode("utf-8")
+        self.send_response(200)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(payload)))
+        self.end_headers()
+        self.wfile.write(payload)
+
+    def json_response(self, data, status=200):
+        payload = json.dumps(data, ensure_ascii=False).encode("utf-8")
+        self.send_response(status)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(payload)))
+        self.end_headers()
+        self.wfile.write(payload)
+
+    def serve_youtube_verses(self, request):
+        """Imported transcripts that cite any of the verses in `refs`
+        ("b.c.v,b.c.v", book index from 0), best first: the videos citing most
+        of the verses, each with the moments (line, second, text) they are cited.
+
+        With `window` (seconds; MAX_NEAR_WINDOW = the whole video) each moment also brings what is said
+        just before and after it and `near`: the other moments within that many
+        seconds that cite Bible verses (the verses discussed together with the
+        requested ones). Videos are then ranked by how many such verses they
+        cite near the requested ones."""
+        query = parse_qs(request.query)
+        wanted = [ref for ref in ",".join(query.get("refs", [])).split(",") if YOUTUBE_REF.fullmatch(ref)][:3000]
+        try:
+            limit = max(1, min(100, int(query.get("limit", ["30"])[0])))
+            per_video = max(1, min(50, int(query.get("hits", ["12"])[0])))
+            window = max(0, min(MAX_NEAR_WINDOW, int(query.get("window", ["0"])[0])))
+        except ValueError:
+            limit, per_video, window = 30, 12, 0
+        index = youtube_index()
+        found = {}
+        for ref in dict.fromkeys(wanted):
+            for video, line in index["refs"].get(ref, []):
+                entry = found.setdefault(video, {"refs": [], "lines": {}})
+                if ref not in entry["refs"]:
+                    entry["refs"].append(ref)
+                entry["lines"].setdefault(line, []).append(ref)
+        ranked = sorted(found.items(), key=lambda kv: (-len(kv[1]["refs"]), -len(kv[1]["lines"]),
+                                                      index["videos"][kv[0]]["title"]))
+
+        def clip(text, size=700):
+            text = str(text)
+            return text if len(text) <= size else text[:size - 3] + "…"
+
+        wanted_set = set(wanted)
+        videos = []
+        # with a window, read more candidates and rank them by the verses cited near
+        for video, entry in ranked[:max(limit, 300) if window else limit]:
+            item = index["videos"][video]
+            try:
+                data = read_youtube_item(item)
+            except (OSError, json.JSONDecodeError, ValueError):
+                continue
+            starts = media_starts(data)
+            lines = data["lines"]
+
+            def start_of(number):
+                return starts[number] if number < len(starts) and isinstance(starts[number], int) else None
+            # every verse cited at each moment, not only the requested ones
+            line_refs = {}
+            for ref, numbers in data["references"].items():
+                if YOUTUBE_REF.fullmatch(ref) and isinstance(numbers, list):
+                    for number in numbers:
+                        if isinstance(number, int):
+                            line_refs.setdefault(number, []).append(ref)
+            hit_lines = sorted(number for number in entry["lines"] if 0 <= number < len(lines))[:per_video]
+            hits, near_refs = [], set()
+            for line in hit_lines:
+                hit = {"line": line, "refs": entry["lines"][line], "allRefs": line_refs.get(line, [])[:40],
+                       "start": start_of(line), "text": clip(lines[line])}
+                near_refs.update(ref for ref in hit["allRefs"] if ref not in wanted_set)
+                if window:
+                    hit["before"] = clip(lines[line - 1], 500) if line > 0 else ""
+                    hit["after"] = clip(lines[line + 1], 500) if line + 1 < len(lines) else ""
+                    here = hit["start"] or 0
+                    near = []
+                    for number in sorted(line_refs, key=lambda n: abs(n - line)):
+                        when = start_of(number)
+                        if number != line and number not in entry["lines"] and \
+                                when is not None and abs(when - here) <= window and 0 <= number < len(lines):
+                            refs = [ref for ref in line_refs[number] if ref not in wanted_set][:60]
+                            if refs:
+                                near.append({"line": number, "start": when, "refs": refs, "text": clip(lines[number])})
+                                near_refs.update(refs)
+                        if len(near) >= 400:
+                            break
+                    hit["near"] = sorted(near, key=lambda n: n["line"])
+                hits.append(hit)
+            videos.append(dict(youtube_public(item), refs=entry["refs"], lineCount=len(entry["lines"]), hits=hits,
+                               nearCount=len(near_refs)))
+        if window:
+            videos.sort(key=lambda v: (-v["nearCount"], -v["lineCount"], v["title"]))
+            videos = videos[:limit]
+        self.json_response({"videos": videos, "total": len(found), "imported": len(index["videos"])})
+
+    def serve_library_verses(self, request):
+        """Books of one study-library collection (`collection`) that cite any of
+        the verses in `refs` ("b.c.v,b.c.v", book index from 0): see library_verses."""
+        query = parse_qs(request.query)
+        collection = query.get("collection", [""])[0]
+        if collection not in LIBRARY_COLLECTIONS:
+            self.send_error(400, "Unknown collection")
+            return
+        wanted = [ref for ref in ",".join(query.get("refs", [])).split(",") if YOUTUBE_REF.fullmatch(ref)][:3000]
+        try:
+            limit = max(1, min(100, int(query.get("limit", ["30"])[0])))
+            per_book = max(1, min(50, int(query.get("hits", ["8"])[0])))
+        except ValueError:
+            limit, per_book = 30, 8
+        self.json_response(library_verses(collection, wanted, limit, per_book))
+
+    def serve_youtube_item(self, request):
+        """One imported transcript (by `id` or `videoId`): lines, start seconds, references."""
+        query = parse_qs(request.query)
+        item_id, video_id = query.get("id", [""])[0], query.get("videoId", [""])[0]
+        item = next((video for video in youtube_index()["videos"]
+                     if (item_id and video["id"] == item_id) or (video_id and video["videoId"] == video_id)), None)
+        if item is None:
+            self.json_response({"error": "Transcrição não importada."}, 404)
+            return
+        try:
+            data = read_youtube_item(item)
+        except (OSError, json.JSONDecodeError, ValueError) as error:
+            self.log_error("Could not read transcript %s: %s", item["id"], error)
+            self.json_response({"error": "Não foi possível ler a transcrição."}, 500)
+            return
+        self.json_response(dict(youtube_public(item), lines=data["lines"], starts=media_starts(data),
+                                sections=data.get("sections") or [], references=data["references"]))
 
     def serve_poetry(self):
         """Catalogue of the poetry collections (import_poetry.py): one study book per hymnal or author."""
@@ -604,6 +1253,15 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.send_header("Content-Length", str(len(payload)))
         self.end_headers()
         self.wfile.write(payload)
+
+    def serve_literature(self):
+        """Catalogue of the Christian literature collection (scripts/import_literature.py)."""
+        books = []
+        for item in _catalog_list(LITERATURE_CATALOG, "books"):
+            if (re.fullmatch(r"literature-[a-z0-9]+(?:-[a-z0-9]+)*", item["id"]) and
+                    item.get("language") in ("eng", "por", "spa") and book_path(item["id"], item, STUDY_BOOK_DIR).is_file()):
+                books.append({key: item.get(key) for key in ("id", "title", "language", "author", "group", "origin", "source")})
+        self.json_response(books)
 
     def serve_dissertations(self):
         dissertations = []
@@ -791,7 +1449,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 
 class ThreadingTCPServer(socketserver.ThreadingMixIn, socketserver.TCPServer):
     daemon_threads = True
-    allow_reuse_address = False
+    # Linux: rebind at once after a restart (connections in TIME_WAIT); it never lets a
+    # second server listen on the port. Windows' SO_REUSEADDR would, so not there.
+    allow_reuse_address = os.name != "nt"
     # The default backlog (5) makes Windows refuse connections when a page
     # (and the React app with an embedded page) requests many files at once.
     request_queue_size = 128

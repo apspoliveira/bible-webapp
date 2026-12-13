@@ -1,0 +1,518 @@
+[00:00:00] Dear Heavenly Father, Lord, thank you for calling us to such an amazing mission, for the opportunity in front of us to reach people, for providing us technology to use as a tool to communicate your message to the masses.
+[00:00:17] Lord, we pray for your wisdom, your insight as we explore these different opportunities and we pray for your encouragement, Lord.
+[00:00:25] Be with us in this time.
+[00:00:27] We thank you.
+[00:00:27] In Jesus' name we pray.
+[00:00:28] Amen.
+[00:00:30] So the past 2 days we've been building the strategy for marketing just in general and then we're transitioning that now into specifically using it for Facebook advertising.
+[00:00:43] So just a brief overview of the strategy that we've talked about would be building a rapport, establishing a relationship with your audience before you start asking them to attend your church events, right?
+[00:00:56] So what we're doing is we're putting out little pieces of content coming in the forms of graphics and videos on Facebook so that our audience gets to see who we are and what we believe are values.
+[00:01:07] Things like that.
+[00:01:07] We're providing them some type of value.
+[00:01:09] These different little nuggets, either they're spiritual nuggets or health nuggets, nuggets on how to have a better relationship with your spouse, how to have a better relationship with your family and your kids.
+[00:01:22] We're putting that content out there so that people can interact with us and we're building this engagement, this relationship with our community.
+[00:01:29] After that, we now transition into this invitation to whether it be a cooking class or a holiday program or a church series for evangelism.
+[00:01:41] So that's a little bit of a brief overview.
+[00:01:43] If you have more questions on the specifics, please feel free to come up to me afterwards.
+[00:01:47] I've also been providing some resource links.
+[00:01:50] Here's the link that went along with yesterday's presentation.
+[00:01:54] I don't think I got to this slide, so you guys may want to take it out, take out your phones and go visit this.
+[00:02:00] So you can get the resource link for yesterday's.
+[00:02:04] What's going to be provided in that link is going to be the customer journey.
+[00:02:07] It's a fillable PDF that will, you can sit down with your church board and you guys can fill that out according to, you know, what types of things your church does, and then also it'll provide you with an audience worksheet.
+[00:02:19] And that audience worksheet will give you a really good outline of figuring out exactly who you're trying to reach in your local community.
+[00:02:29] So I'm gonna be sitting down so I can be on my computer.
+[00:02:33] I hope that's okay with everyone.
+[00:02:36] So if you didn't get this link, we can come back to it after this.
+[00:02:40] Oh, you can't read it?
+[00:02:41] I can't read it.
+[00:02:42] Oh, sorry about that.
+[00:02:43] So it's bit.ly forward slash coeresource1.
+[00:02:50] If you're visiting 1 of these links for the first time, just know it's going to take you to Facebook Messenger.
+[00:02:55] It's going to open up a message with us.
+[00:02:58] You'll click get started.
+[00:03:00] It's going to pull up your email, click on your email, and then it'll send you all the PDFs that I just talked about.
+[00:03:07] Yeah, and the first 1 was bit.ly forward slash WinsoulsOnline.
+[00:03:13] That was the first link.
+[00:03:15] What we're going to do is we're going to set up your Facebook Business Manager account.
+[00:03:21] Now I think I might have asked this yesterday, but we have some new people joining us, so I'll ask it again.
+[00:03:27] How many of you have tried to run either a Facebook ad or a boosted post on Facebook before?
+[00:03:32] Okay, so a few of us.
+[00:03:33] Now what I'm going to show you is the back end of Facebook.
+[00:03:37] Boosting a post does not require you to create this account.
+[00:03:42] You can simply do that from the Facebook interface.
+[00:03:45] If you wanted to run Facebook ads, which I'll explain a little bit more of the different features and things that you get when you run a Facebook ad, but if you wanted to run a Facebook ad, you have to create a business manager account.
+[00:03:58] So I know that you probably won't remember everything that I'm sharing with you today, all the little buttons that you have to press.
+[00:04:05] So what I did is I, in the resource link for today, you'll have a step-by-step with pictures and instructions guide on how to create this account and set it up and everything like that.
+[00:04:16] Now with some of the other things as far as building out an ad, I didn't create a resource for that yet, but I plan to in the next week.
+[00:04:25] So I have your emails.
+[00:04:27] If you don't have your email, you should write it down up here after the class and I'll be sure to send you all the resources and stuff afterward.
+[00:04:34] So what you'll do is you'll start by going to business.facebook.com and if you're doing this for the first time you want to go to business.facebook.com forward slash create.
+[00:04:50] So you can see I already have, you know, different business manager accounts for some of the clients and projects that I work on.
+[00:04:59] And for you, If you're doing it for the first time, you won't have anything.
+[00:05:03] Your screen will look a little bit different.
+[00:05:06] You just need to go to the little blue or green create button up here.
+[00:05:11] It will be very straightforward.
+[00:05:13] It will just simply ask you for the business name.
+[00:05:16] So you'll just put the church name, or the organization.
+[00:05:18] I know some people are here because they're interested in marketing for organizations, and some people are here because they're interested in marketing specifically for their church.
+[00:05:26] So put whatever name of the business or church organization in there that you're trying to create this account for.
+[00:05:34] You know, it's gonna ask for email, phone number, address, that type of stuff.
+[00:05:39] So put that in there.
+[00:05:40] Once you have that, it's gonna take you to a screen that looks something quite like this.
+[00:05:49] And now what we need to do is we need to set up our ad account, we need to connect our Facebook page, and then we also need to put our billing information in, and if you have anybody collaborating with you, running ads, you'll need to add them into your business manager.
+[00:06:04] So I'm going to show you all of that now.
+[00:06:06] What you'll do is you'll first go to...can everybody see the screen okay before I move on?
+[00:06:11] What we're gonna do is we're gonna now set up the the ad account and everything like that.
+[00:06:16] So you'll go to this menu bar up here.
+[00:06:19] I call it the hamburger menu, or 3 little dashes, whatever you wanna call it is fine.
+[00:06:27] Yeah, so you go there, and then you're gonna go to this 1 that says all tools and then from there you're gonna go over to business settings.
+[00:06:35] So let that load.
+[00:06:37] After we go to business settings you're gonna want to go down to where it says add accounts.
+[00:06:45] So you click on that it's gonna pull up a page like this.
+[00:06:50] Select this button right here that says add, and then for you guys you'll be creating a new ad account.
+[00:06:55] So you'll see it's very simple.
+[00:06:57] You literally just put in this information here, the ad account name, make sure all of this is correct, and then you're good to go.
+[00:07:07] So from there you're going to want to now connect your page.
+[00:07:09] So you click on this 1 that says Pages, Next App, Accounts, and again you'll just click this button, and if you are creating a new page, you can do that here.
+[00:07:22] Hopefully, you guys already have a Facebook page for your organization.
+[00:07:25] So if you already have that page, you can just click here and then start typing.
+[00:07:30] You can just start typing and it pulls up the pages here.
+[00:07:35] You can just see I just start typing it pulls up the the pages here.
+[00:07:38] Yeah so yeah yeah so you can create an event within your Facebook page which I'll walk you guys through a little bit if you haven't done that before.
+[00:07:50] So you create an event and then you can pull that event up within Ads Manager and run an ad specifically for that event.
+[00:07:57] You know how, have you guys ever created an event on Facebook before or seen 1, you know how you can select interested or going right on the event and then if you do that it'll give you reminders as the event gets closer and if anybody updates anything in the group.
+[00:08:11] So you can take that and it'll pull it up within here, and then from there you'll run an ad, and you'll be targeting your target demographic, and they have the option now to either put interested or going.
+[00:08:27] So it's good to get those interests and the people who are going, because obviously you wanna build awareness about your event, but they'll get reminders as you update things and all that stuff.
+[00:08:38] So short answer is yes and I'll touch on that to a little bit more in depth for sure.
+[00:08:42] So this, just to give you guys a little bit more of a framework here and context because I realize some of the questions that are coming in.
+[00:08:52] This is a place for you to manage multiple ad accounts, multiple pages, so maybe you have an organization that you're doing ads for, in a church, in a business, or it could be a plethora of different things.
+[00:09:08] This is a place for you to manage those all in 1 place.
+[00:09:11] Select different payment methods that are associated with each 1 of those things.
+[00:09:16] So, you know, getting the billing information and invoicing is a lot easier.
+[00:09:21] I'll also show you guys how you can get the invoices all in 1 PDF form.
+[00:09:27] Facebook likes to send you all these little emails along the way saying oh you spent $25, oh you spent $5 and at the end of the month when you're trying to you know submit those to your your secretary they get a little bit confused because things get lost so it's better to just go in there you select the time period download them all So there's a lot of different features and benefits to using this platform.
+[00:09:52] So yeah, we created an ad account.
+[00:09:55] Now we're adding a page.
+[00:09:58] Done that.
+[00:10:00] Okay, so from there we're gonna go and we're gonna add people.
+[00:10:05] So you can add people just by clicking that button.
+[00:10:11] And when you do it, all right, so you'll just type in their email here.
+[00:10:18] It's not gonna let me do it because I'm already in the business manager.
+[00:10:21] We'll try a different email.
+[00:10:22] All right, that 1 will work.
+[00:10:23] So once you do that, you're going to want to delegate the role as UCFIT.
+[00:10:30] So I would say if you plan on that person managing the ads or making any major changes, you need to give them admin access or they're just not going to be able to do what you want them to do.
+[00:10:42] So give them that access and then it's going to automatically have this pages 1 selected.
+[00:10:49] So from there you want to just give them access to the correct page.
+[00:10:55] Again this is a place where you can have multiple pages so you just want to make sure that you're giving them access to the correct page.
+[00:11:01] You don't have to give them access to everything.
+[00:11:03] So give them access to the correct page.
+[00:11:06] Again, they may need admin access, so you can just click that on right there, and then add accounts.
+[00:11:14] So Go to the ad account that you just set up, select it, and then from there, give them admin access if you plan on them managing ads or anything like that.
+[00:11:23] So invite, I'm not gonna do it because I'd be inviting myself and I don't really need to be in there because I'm already in there.
+[00:11:30] But That is how you do all that.
+[00:11:32] So now we've just completed the first few steps.
+[00:11:36] And then before you're able to run any ads or really set anything up on that end, you'll need to add your payment method.
+[00:11:44] So You can add different payment methods down here.
+[00:11:48] And that's my payment method.
+[00:11:51] So you simply add it in there.
+[00:11:53] It's obviously you saw that there's a blue button and you can go in and add it.
+[00:11:57] Now from there, you need to now get that payment method connected to your ad account.
+[00:12:02] So you'll just go up to the hamburger menu up here, go to billing, and then from billing, and all of this is on that little step-by-step guide that you guys are gonna get afterwards, so just know that.
+[00:12:19] From here, what you can do is payment settings and then add a payment method even though we already added it All you have to do is select a payment method from business manager, and you're good to go Right.
+[00:12:37] So now you're you've got your account set up.
+[00:12:40] You're able to now start creating some ads Do all that fun stuff Okay, so to to create this account it is completely free.
+[00:12:51] Once you start running an ad you get charged based on a plethora of different things but you are in total control of how much you want to spend.
+[00:13:01] Okay, So if you want to spend 5 bucks, you can spend $5.
+[00:13:05] Right.
+[00:13:05] If you want to spend a hundred dollars or a million, you can do it.
+[00:13:08] Facebook will take your money.
+[00:13:09] They like money.
+[00:13:10] So, right.
+[00:13:13] Yeah.
+[00:13:14] And so I'll explain that a little bit now.
+[00:13:16] So the, there's no like set costs where it is.
+[00:13:21] You spend $10.
+[00:13:22] This is exactly what you get.
+[00:13:24] The reason that is is because it's a supply and demand platform.
+[00:13:28] Based on the audience that you are trying to target, your ad cost may vary.
+[00:13:35] Now imagine if you are trying to target this audience, I don't know what to call them, we'll just say Millennials in Michigan.
+[00:13:43] So we're targeting Millennials in Michigan with our ad.
+[00:13:47] Now you have 5 other companies targeting that same exact audience.
+[00:13:53] Now Facebook only has so many places available in the newsfeed on any given time for ads.
+[00:14:00] That placement depends on how many people are logging into Facebook on a daily basis and how much time they're spending on Facebook.
+[00:14:11] If they only log in and they're there for 5 minutes, they're only going to see a certain amount of ads.
+[00:14:17] You'll notice this if you go and scroll through your newsfeed that it's not like ad, ad, ad, ad, ad, post.
+[00:14:24] It's very split up because Facebook cares a lot about their user experience.
+[00:14:29] They want people who are coming on their platform to have a great experience so that they keep coming back over and over again because the more they come back, the more ads they see and the more money Facebook makes.
+[00:14:40] So that's why there's no set pricing for it.
+[00:14:45] There's little ways to test it out.
+[00:14:47] That's why I tell everyone, hey, just take 50 bucks, 100 bucks, and run it to your target audience and just see how much it's going to cost you to target your local community when you're doing this for church marketing.
+[00:15:00] Just get an idea.
+[00:15:01] Sometimes I'll run ads, like for a campaign I'm doing right now.
+[00:15:06] We spent $1, 600 and we've reached a million people.
+[00:15:13] The reason why is because that's a campaign we're doing for the General Conference and we're targeting the entire Adventist population across the world.
+[00:15:22] And so this means that at any given day, there's tons and tons and tons of media buying positions available.
+[00:15:31] Now what I mean by that is there's different placements available within the newsfeed, within the different ad platform.
+[00:15:38] You know there's more than just, you know, you can target people more than just the newsfeed, right?
+[00:15:45] They have different features.
+[00:15:46] I'll go through some of those a little bit more in a minute here, but just know that you can, your ad prices may vary.
+[00:15:55] Does that answer your question?
+[00:15:56] I know it's a little bit relative.
+[00:15:59] Yeah, So for example, if you try to spend $100 in a 24-hour period, you're limiting the amount of possible ad availability within the Facebook ad product.
+[00:16:14] Now if you split that up over a week, there's more availability because there's more people logging on to Facebook, there's more people spending time on Facebook.
+[00:16:23] So I'll give you an average for some of the other campaigns like when we're targeting statewide, we typically, or I'll give you a better 1, when we're targeting local, you're seeing about $10 to $15 per thousand people reached, right?
+[00:16:42] Which is still really good.
+[00:16:44] You know, reaching a thousand people for $10 to $15, that's on average.
+[00:16:48] Like I said, it'll vary.
+[00:16:51] So anybody you set up based on the parameters that you set up within the ads manager and the campaign that you're running.
+[00:16:58] Yeah.
+[00:16:58] So does Facebook then monitor who is local and who is not determined that, for example, a thousand people are local?
+[00:17:08] Again, 1 of the parameters that you can set up is specific zip codes, right?
+[00:17:13] So specific zip codes and then interest.
+[00:17:16] So you can target Christians within these specific zip codes.
+[00:17:21] So you're setting up different parameters to give the ad platform guidelines to operate within.
+[00:17:27] The cost depends on a few different things, but I would say primarily it's how many people are actually logging on Facebook in a given time, you know, if you're running ads for a week.
+[00:17:38] I would say no, there's not right now.
+[00:17:40] We are definitely pioneers.
+[00:17:42] You know, if you're in this room and you're doing this with me, We're all pioneers right now.
+[00:17:46] We're trying to, and I'll get into our vision as Center for Online Evangelism.
+[00:17:52] Hopefully towards the end of this it seems like we're going to have a good amount of questions, so we'll see how much time we have today.
+[00:17:57] But I want to explain to you guys what our goal is to scale this thing, make it more accessible for churches, make it more affordable, all of this stuff.
+[00:18:08] When you're boosting a post, you don't have as many options, as much control over placements and all of these different things, right?
+[00:18:15] So what you're talking about, that side ad, that is a placement.
+[00:18:20] That's 1 place within the Facebook ad platform that you can put an ad.
+[00:18:24] There's a lot of other placements.
+[00:18:26] Facebook owns Instagram so you can also select that you only want your ad to be shown on Instagram.
+[00:18:31] Instagram in itself has different places where ads can be shown.
+[00:18:34] It can be shown within Instagram newsfeed and it can also be shown within the stories, Instagram stories.
+[00:18:40] You can also select on Facebook you know Facebook stories.
+[00:18:44] You can do in-stream video ads like YouTube, you know those mid-roll ads that everybody hates, you know, 543 Twin Skip, you can do those as well on Facebook.
+[00:18:53] They have to be within certain parameters.
+[00:18:55] There are so many different things within this right here.
+[00:18:58] We're opening up a huge can of worms and so I can't explain every little detail, but I'm going to do my best for sure.
+[00:19:03] Anyways, let me get into some of the breakdown just to show you guys what's possible.
+[00:19:07] I think a lot of questions may be answered.
+[00:19:11] Yeah, so we'll go to this little menu up here and just know, there's tons of different tools in here and I can't walk you through every little detail of all of them because we have a very limited amount of time.
+[00:19:25] Like I said, I had 20 hours of presenting back in Pennsylvania.
+[00:19:28] We couldn't even touch on everything there.
+[00:19:31] So if you want to learn about your audience you can simply go here.
+[00:19:36] It'll give you a breakdown of people who are interacting with your page or other pages or people within the parameters that you're setting up.
+[00:19:43] It'll tell you in different pages and things that they're interacting with you know all of that stuff is available here.
+[00:19:49] So this is a really cool tool but what I'm going to spend time with you guys on right now because I'm feeling a little bit more where the interest is, is we're going to go to Ads Manager.
+[00:19:57] So in Ads Manager This is the basic layout of it and it's broken down into, I would say, these 3 different categories right here.
+[00:20:09] At the top level, you have the campaign.
+[00:20:13] The next level under that, you have ad sets and then the level under that is ads.
+[00:20:18] Now I want you to imagine a campaign like a house and the ad sets are like different rooms within that house and then the ads are different pieces of furniture within that room, within that house, right?
+[00:20:35] So from the basic level, for example, we're going to go over here.
+[00:20:40] You see them broken down that way.
+[00:20:41] Campaign, Ad Set, Ad.
+[00:20:45] At the campaign level, see, you get these different options.
+[00:20:48] Now this is getting a little bit more into what's the difference between this and a boost.
+[00:20:52] You just have a little bit more control here.
+[00:20:55] Even at the top level, we haven't even gotten into here yet.
+[00:20:59] So just know that with the campaign, What you're essentially doing is saying all the different ads the ad sets within this campaign This is the top parameter that I'm setting up for it Everything you know, you're telling this Facebook software what you're trying to do within that campaign.
+[00:21:18] So for example, Facebook knows, and you brought up that point, Facebook knows who you are.
+[00:21:24] They know if you're someone who has clicked on an ad before, They know how often you click on ad.
+[00:21:31] They know if you're just a lurker, if you don't like to comment on things on Facebook and you just like to look and you don't really engage.
+[00:21:37] They know if you're someone who spends time watching videos, how long you watch videos for, if you've purchased things from ads.
+[00:21:44] All of this stuff, they know it.
+[00:21:46] And so they know, based on this, for example, if I select video views as my campaign objective, I'm just trying to get people to watch videos, they know who to put that ad in front of based on the other parameters that I'm going to set up because they know exactly who watches videos in my audience, right?
+[00:22:05] So for you guys, bringing it back down to church marketing, because again, there's so many things you can get in here.
+[00:22:11] You know, the marketing style that I use for marketing, and for example, for ASI to sell tickets, may be a little bit different than what we're doing for church marketing and when I'm doing it for a startup business, maybe a little bit different than some other things.
+[00:22:23] So, there are a lot of different options here and if you're super interested, just get in here and play around and spend some time learning about it, you can simply just do this, and it'll show you exactly what it's all about, right?
+[00:22:39] So I'm gonna show you the ones based on what you're gonna be interested in for.
+[00:22:43] So we're talking about this branding, this pre-framing concept where you are taking and building influence over your community before you ask them to come to your event.
+[00:22:55] So what you're going to want to do is create videos.
+[00:22:58] Now videos tend to be a little bit cheaper to run and you get more out of them.
+[00:23:03] With a graphic you only can say so much right with a graphic.
+[00:23:07] With a video it's like the same cost but you get all that video time right.
+[00:23:12] And Facebook wants to become a predominantly video platform because they understand as a social media platform, as a business, that they can keep people on their platform longer through videos because people spend more time watching videos than they do just looking at articles and things like that on social media.
+[00:23:30] So when you create videos, Facebook actually rewards you.
+[00:23:34] You see a little bit lower costs in your ads, things like that.
+[00:23:37] So you're gonna wanna do this campaign objective if you're ever running videos.
+[00:23:42] Now, if you want to do, you brought up that point about doing a church or an actual like Facebook event, if you want to take that event and get some more event responses, people who are interested in going, you can go and click this 1 that says engagement and then event responses.
+[00:24:07] Boom.
+[00:24:08] You can do post engagement if you're just trying to get people to like your post, comment, right.
+[00:24:12] And all this has to do with strategy because 1 of the things that I'm going to show you really quick is this.
+[00:24:19] So the reason why I've outlined the strategy the way that I did yesterday with getting people to watch all these videos and then setting up for the ask is 1, it's better psychologically.
+[00:24:29] You give value.
+[00:24:30] People feel a little bit more indebted to you and when you ask for something they're like, oh yeah sure I'll do it, right?
+[00:24:36] You're building that relationship, you're building trust, all that stuff.
+[00:24:38] But number 2, I can actually target every single person who's interacted with my posts or my videos during the time that I've been running them.
+[00:24:46] So I put out all these posts and stuff, I can take and create a specific audience based on all those people who've been interacting with them and then target them with the ad that's the invite ad.
+[00:24:57] So specifically in the context of church marketing, if the overall objective is to get people to an evangelistic series, I would say how do you determine how your radius, your target radius for location?
+[00:25:11] Well, I want you to think about the average distance people are willing to drive to attend.
+[00:25:16] Now they're always outliers, somebody's gonna drive an hour, 2 hours, 3 hours, you know, but think about the average, right?
+[00:25:22] Really quick, I'm gonna touch on the audience thing just so I don't lose focus because we're jumping around right now.
+[00:25:27] So We went up to the hamburger menu, all tools, now we're in audiences.
+[00:25:35] So in here, let me do a different 1 because I'm not doing a ton with this right now.
+[00:25:45] Right now you're just understanding, hey, what's possible?
+[00:25:48] So now you set up the account, you can come in here and just check out all this stuff.
+[00:25:53] So we went to audiences, and a lot of times people, you know, when you're boosting a post and all that stuff, you're setting up all these things as you go, right?
+[00:26:03] What I do, because I like to be really organized, is I set up all my audiences ahead of time.
+[00:26:08] I create all my graphics ahead of time.
+[00:26:10] I write all the copy, all the videos.
+[00:26:12] So when I'm actually in the building phase of the campaign, it's just copy, paste, plug and play, right?
+[00:26:17] A little bit faster.
+[00:26:19] Yeah, there is, they do have a little bit of a guide It's not going to break Strategy down or anything like that.
+[00:26:25] It's just going to give you general information You can go to Facebook blueprint.
+[00:26:31] And if you go to Facebook Blueprint they're going to do that.
+[00:26:35] I'm going to share this a little bit you know when it gets closer to the end but we are trying to create an online course for everyone to access so that you guys can you know jump in here watch a step-by-step tutorial with me on, you know, a five-minute piece of this, you know, really consumable, walk you through step-by-step of everything.
+[00:26:54] But that's in the works.
+[00:26:55] So we'll get back to that in a little bit.
+[00:26:58] So you go to Audiences, right?
+[00:26:59] We're talking about Audiences.
+[00:27:01] And you have 3 different types of audiences that you can create.
+[00:27:04] You can create a custom audience, which in the custom audience that you can create, you can create audiences of people who've recently visited your website, which for church marketing, I probably wouldn't want to target too many people who've been visiting my website because those are probably church members and I don't really want to spend money targeting church members.
+[00:27:21] For church marketing, it's probably not the best thing, but for example, we're selling tickets for ASI.
+[00:27:26] That's a good strategy for us because all these people are coming to check out our site and stuff.
+[00:27:29] We're just targeting them with ads, getting them to come buy tickets.
+[00:27:34] Another thing is your customer list.
+[00:27:35] I talked a little bit about this yesterday.
+[00:27:37] You can upload all the emails and Facebook will hash those out, match those with Facebook profiles and you can now target those people.
+[00:27:45] These are your warm audiences.
+[00:27:47] If people have connected with your website, they've connected with you somehow to where you got their email, they're a warm audience.
+[00:27:54] There's a little bit of rapport there.
+[00:27:56] So those are 2 options.
+[00:27:58] These, probably not dealing with apps.
+[00:28:01] Offline activity, this might be good for like a barbershop or something like that, but I'm not really talking about that too much.
+[00:28:06] So video.
+[00:28:08] Now this is the 1 I was just talking about.
+[00:28:10] So going back to the strategy, we have all these videos out, people are liking us, you know, engaging, all that fun stuff.
+[00:28:15] Now let's take some video, those same videos, we're gonna create an audience based on people who've been interacting with those videos and we're gonna target them with that follow-up ad that ad that says hey thanks for watching all the videos.
+[00:28:26] Pull up the flyer they see it now there's instant recognition hey you're gonna get this in your mailbox next week and you're inviting them to your event.
+[00:28:37] So here's the different metrics and that's probably hard to see.
+[00:28:40] So let me make that a little bit bigger.
+[00:28:45] Can you guys read it?
+[00:28:47] So you can target people who've watched 3 seconds of your video, 10, 25%, 50%, 75%, 90%.
+[00:28:58] So if someone has watched 25% of my video, they were somewhat interested enough to do that, right?
+[00:29:07] Now if they've watched 50%, they're a lot more interested.
+[00:29:11] And if they watch the whole thing, they're flaming hot interested, right?
+[00:29:15] So just know that those are different options and then we're just going to select 1 for the sake of it.
+[00:29:21] So 25%.
+[00:29:22] You can choose the exact videos that you want.
+[00:29:24] And now I have to zoom out because it's going to get weird.
+[00:29:27] All right.
+[00:29:28] So see here it's showing us, you know, basic breakdown of, you know, 3 second video views from this time frame.
+[00:29:35] So I can just go through and start selecting all of these.
+[00:29:39] And they're not all gonna show up on this first page, so go to the next 1, click on, go to the next 1.
+[00:29:44] Keep going through like that until you hit all the different videos that you're trying to or that you created that's you know pre-framing or branding now you can target the audience based on that.
+[00:29:54] Alright so that's just 1 of the other options with creating a custom audience.
+[00:29:58] Again there are a few others so if your church Facebook page also has an Instagram business profile that's connected to it, you can start targeting people who've been interacting with that page.
+[00:30:13] And then you can also, Here's the events 1.
+[00:30:17] So for example, if we had an event, we've been having all these church events, and people have been putting that they're interested or going to them, I can target those people with an ad specifically.
+[00:30:29] I can build a custom audience based on people who've been interacting with my church's Facebook events or my organization's Facebook events, and I can target those people with a specific ad.
+[00:30:40] That is a warm audience, right?
+[00:30:43] Again, warm audiences always convert higher than cold audiences.
+[00:30:47] I don't always, I don't want to say always, but like 99% of the time, you know, there's probably an outlier in there.
+[00:30:53] In my case, they always convert higher.
+[00:30:55] So what would be the ethics of polling from our pre-existing content on YouTube that's already out there from well-known Adventist speakers, I would say contact them.
+[00:31:07] If they flag you, you will be able to dispute it and you'll be able to have a conversation with them.
+[00:31:14] So you're not gonna be able to let them know ahead of time.
+[00:31:18] And I wouldn't worry about it.
+[00:31:20] Definitely get permission though.
+[00:31:21] I would never feel comfortable sharing someone else's video without permission for sure.
+[00:31:24] So you can share as YouTube.
+[00:31:26] She's talking about taking that video and getting an MP4 and uploading it through your account and turning that into an ad.
+[00:31:35] Yeah it's a little bit.
+[00:31:37] Yeah this is a different thing we're talking about Facebook ad.
+[00:31:40] Yeah.
+[00:31:41] So again back to the custom audience.
+[00:31:44] You know just know this is an option.
+[00:31:46] I'm just showing you guys what's possible.
+[00:31:48] You can nuance it for your campaign.
+[00:31:50] I've laid out a strategy for you guys that you can use as well.
+[00:31:54] And let's go back to these.
+[00:31:57] So lead form.
+[00:31:58] So there's an ad product within Facebook called a Facebook lead ad and what that does is when you watch the video or the graphic and you click on it there's going to be a drop-down form that's free pre-filled with all of your information that you can now just press submit you know go into the back end of Facebook.
+[00:32:18] This is really nice because you no longer have to send people to a website or a simple landing page, you can just do it all natively within Facebook.
+[00:32:26] And Facebook likes to keep people inside of Facebook because when they're in Facebook they make more money and Facebook likes money so it's better to keep people inside of Facebook.
+[00:32:36] Now you can do this similar thing with your actual Facebook page so you can create an audience of people who've been engaging with your page Or you can get really specific and say, I wanna target people who've been engaging with any of the posts that I've been creating or the ads that I've been promoting, right?
+[00:32:53] So again, we're layering.
+[00:32:56] The fundamental issue that we are experiencing in our marketing as Adventists is we're just going after the cold audience, right?
+[00:33:07] We're just going after the cold audience.
+[00:33:08] We're not building any relationship and that's why we have low conversions and the cost per acquisition to get someone to attend our church event is like $500 to a thousand bucks.
+[00:33:19] It's crazy.
+[00:33:20] That's insane.
+[00:33:21] Okay, well because we are getting short on time, we have about 15 minutes left, I will jump into sharing what we're thinking for you guys, but know that we've opened up a can of worms today, guys, and we're just scratching the surface here, so if you wanna come back tomorrow and learn a lot more, you're more than welcome to do that.
+[00:33:42] I'd love to answer questions individually, too, if you guys have those.
+[00:33:45] You guys might get a little bit more out of that too.
+[00:33:50] Center for Online Evangelism is an organization that's been around for the past 10 years.
+[00:33:56] They've been pretty much working only with search engine optimization, which is basically a way of getting the organic search results to show up in the search engine on the first page, or the first search result.
+[00:34:10] So there's a whole strategy behind that.
+[00:34:12] The organization is a self-supporting ministry of the Seventh-day Adventist Church, and they have actually...
+[00:34:22] The person who started the Center for Online Evangelism, his name is Ed Wagner.
+[00:34:26] He owns a large water meter company.
+[00:34:30] And this company has been built off of search engine optimization and obviously a really good product and good business owner and all that stuff too.
+[00:34:39] But search engine optimization has really helped grow that business.
+[00:34:43] And so when he saw that this search engine thing can really help his business.
+[00:34:48] He's like, what can this do for the church?
+[00:34:50] So he started this organization, and he's been funding it, and there's donors and things like that too, but 1 of the ways that we cover the overhead and all of that stuff as a non-profit is we take on client projects.
+[00:35:06] So, we work with different churches and schools and ministries and the general conference and things like that to help share the gospel and things like that.
+[00:35:18] 1 of the projects that they're working on right now is to clear up all the negative stuff in the search engines about Adventism.
+[00:35:25] So they're working with the general comments on that.
+[00:35:27] It's going to take a while, you know, search engine optimization doesn't kick in overnight.
+[00:35:31] It takes a while.
+[00:35:32] So they've been doing that for the past 10 years.
+[00:35:35] I started my company a little bit over a year ago, dealing primarily with the pay-per-click side of things.
+[00:35:41] Before that I was doing freelance stuff.
+[00:35:43] I decided to move to an agency, take on people, because I saw a need within the church, different organizations, and then commercial clients as well.
+[00:35:52] So we got connected at ASI, or at an ASI meeting, and they liked what I'm doing.
+[00:35:58] They're not offering the services, so we said, hey, let's do something together.
+[00:36:02] So they made me a head of a department where we're now offering Facebook marketing services for organizations, churches, and it wouldn't just be for Facebook, it also has to do with Instagram, Google, YouTube, and other social media platforms as well.
+[00:36:19] So what we realize is that everybody is getting excited about this because there's so much you can do to reach people through online.
+[00:36:29] Everybody's spending time there and we have a really good opportunity to win souls.
+[00:36:35] So when people get excited, they usually go and try to learn how to do all this stuff and just like I've opened up a huge can of worms today, people get overwhelmed very quick because there's a lot to this, more than what meets the eye.
+[00:36:47] And so the excitement kind of dies.
+[00:36:50] It kind of fizzles out after a while and we can't get as many people to actually go and implement.
+[00:36:54] We don't just want a bunch of people getting excited, we want them to go and do something, right?
+[00:36:58] So what we're doing is we're offering these services to churches as a way of getting some tests.
+[00:37:06] We're trying to test some stuff out.
+[00:37:08] We want to create graphics and videos and things that actually work so that we can now scale this and offer this to more churches.
+[00:37:15] So if we have 100 different churches that we've worked with and we've been able to now do it really well where people are showing up and they're getting great results and all that stuff, we can now have case studies, we have strategies, all these things that work well.
+[00:37:29] We have video scripts that we've tried and tested and they work, graphics and other copy and all that stuff.
+[00:37:37] So if we can do that, we can now have a media library that people can access with graphics and all this stuff that have already been built out where you can just simply go to it as a local church and download and now you have access to all of these graphics and you don't have to learn how to create them all.
+[00:37:53] It makes the learning curve a little less steep so more people actually do it.
+[00:37:57] And then we also want to create an online course where it can walk you through all the ins and outs of all these different things.
+[00:38:06] So in order to get there, because we're a non-profit, we have to pay for the people's time who are creating that course, me and other people.
+[00:38:16] And our goal is not to make money, it's to break even.
+[00:38:18] So what we're trying to do is figure out a way to balance the 2.
+[00:38:24] Some organizations rely fully on donors, some organizations are self-supporting, right?
+[00:38:28] We're kind of a combination of both.
+[00:38:30] And what we can do is we can help churches at a really low cost.
+[00:38:35] If you're gonna go hire a marketing agency and I can I say this because I own 1 and I know what it's like, you're gonna be spending probably about 2 G's a month right?
+[00:38:43] No church can afford that.
+[00:38:44] Any church in here can afford that?
+[00:38:45] Probably not right?
+[00:38:46] Some of them are really big and have massive budgets maybe for that, but we want to get it down to like really, really low cost so anybody can afford it.
+[00:38:56] And for those really, really, really small churches that can't even afford that, Here's an online course where you can learn all this stuff, right?
+[00:39:03] So that's the overall goal.
+[00:39:05] So what we're doing right now is, like I said, we're offering these services to churches so that we can scale it and help more people over time.
+[00:39:14] For sure, yeah.
+[00:39:15] So with the structure of the course, we don't have a set price yet and all that stuff, but it would involve a fee for a lifetime access to the course, and that would also include all these other different elements.
+[00:39:26] We'd like to add in everything.
+[00:39:28] You could have a course on copywriting, graphic design, video production, Facebook ads, YouTube ads, Google ads, web development, search engine optimization, like the whole thing in a media library.
+[00:39:40] So yeah, we would do it like that.
+[00:39:42] That's the vision.
+[00:39:43] And so I think the question originally was like, what's the timeframe here?
+[00:39:48] So I just started with them 2 months ago.
+[00:39:52] Since then, you know, things have been getting really busy and we're getting more churches on board with this, which is a great thing, praise God.
+[00:39:58] So when we get churches and we get those case studies and we've been in the field testing it, now we can have something that we can publish to the Adventist body.
+[00:40:09] But until then, we can't just create a course full of theories.
+[00:40:15] So timeframe, I would like to think in the next 2 years for sure.
+[00:40:21] Probably before that for a certain itemized course.
+[00:40:26] Yeah, for sure.
+[00:40:27] So the past 2 days I've been touching on strategy.
+[00:40:30] So if you guys understand the general strategy and then you understand a few different things in here, you'll get a lot out of it.
+[00:40:37] And again, I wasn't able to get through all the things I planned on getting through today.
+[00:40:41] So if you do come back tomorrow, I can start showing you how to set up some ads, which when you, you know, you will have to recall some of this information and, you know, it's more about just getting in and doing it.
+[00:40:55] To be honest with you, I've learned probably, you know, 80% of what I know based on just trying it.
+[00:41:00] Just going in there, spending some time, figuring out how to set it up, all that stuff.
+[00:41:04] Just a simple project.
+[00:41:06] Yeah, just try it 1 time and then you'll learn a lot.
+[00:41:09] And the next time it'll be easier and it'll be faster.
+[00:41:12] You guys do that stuff.
+[00:41:13] Yeah, you can always YouTube.
+[00:41:14] So I love YouTube.
+[00:41:15] I've learned a lot from YouTube.
+[00:41:21] I would recommend certain marketing people to you, but a lot of them use a lot of profanity and negative things, so I'm not going to share this as it's being recorded and people are going to listen to it and they're going to go and people aren't going to like me.
+[00:41:35] So YouTube it.
+[00:41:38] All right, so we've got about 8 minutes left.
+[00:41:40] Are there any more questions that are coming to you guys?
+[00:41:43] Yeah, come up to me afterwards.
+[00:41:45] Let's talk.
+[00:41:49] So again, some churches have really big budgets.
+[00:41:52] Some churches have small budgets.
+[00:41:54] Some people want everything.
+[00:41:55] They want us to come in and do the video production, the graphic design, and da, da, da, da, da.
+[00:41:59] That's more money.
+[00:42:00] Some people are like, okay, you know, you write the scripts, we'll do the videos.
+[00:42:04] It's a little bit cheaper, you know, so we'll talk about it.
+[00:42:08] So any other questions?
+[00:42:13] No?
+[00:42:13] Okay.
+[00:42:14] So we've learned a little bit about setting up audiences today.
+[00:42:18] Now here's another 1 for you guys is a look-alike audience.
+[00:42:22] So a look-alike audience is an audience that you're creating that looks like the data source that you're pulling it from.
+[00:42:29] So for example if my data source is an email list, the lookalike audience is an audience that looks just like my email list.
+[00:42:38] Facebook will hash out your email list, match those with the profiles, and they'll look at all the different similarities between those different users, their interests, their behaviors, all that stuff, and then it'll make an audience that looks just like those people.
+[00:42:51] So this audience is not a warm audience, it's still a cold audience because they have not interacted with you before, but they're a data-driven cold audience, which performs a lot better than just assumption-based cold audience.
+[00:43:07] AUDIENCE MEMBER 2 Yeah.
+[00:43:08] Yeah.
+[00:43:08] Yeah.
+[00:43:08] So you can create, for example, data sources.
+[00:43:13] Here's the tracking code that we've put on ASI's website.
+[00:43:19] So you can create your lookalike from that data source, a tracking code, website visitors, or you can do it from, Like I said, email lists or some of these other things I showed you, taking custom audiences and then just converting or pulling a lookalike from them too.
+[00:43:38] So that's an option.
+[00:43:42] And Really quick, I'll touch on this because I know we're just running out of time really quick.
+[00:43:50] So that's what the lookalike audience, so with saved audiences, this is where you guys are more familiar with, like, you know, setting up the location, right?
+[00:44:00] And setting up the different demographic information here, interest-based audiences.
+[00:44:06] So, for example, if I wanna target Adventists, I can come in here and I can type that in and I can go to the suggestions.
+[00:44:15] It's just gonna pull up all these ones and you can notice the difference.
+[00:44:17] These are people who are interested in the Seventh-day Adventist Church and these are people who are employed by the Seventh-day Adventist Church and then these are people who go to Adventist schools, right?
+[00:44:26] You can target people who are associated with Adventist Review or Andrews University, right?
+[00:44:32] So there's a lot of information here that we can use to create this interest-based audience.
+[00:44:38] Now let's say we want to really make sure that these guys are the right fit.
+[00:44:42] So.
+[00:44:43] I did skills here in college and that's just too much.
+[00:44:47] There's some weird stuff here.
+[00:44:48] Like Tony Robbins is there.
+[00:44:51] I don't know, for me, it's probably gonna suggest some of this stuff because, yeah, we're doing this with ASI accounts, so like I did some layering, like interested in Seventh-day Adventist Church, but also interested in like Robert Kiyosaki and different business people.
+[00:45:03] Because again, we're targeting like Adventist business owners and professionals and things like that.
+[00:45:08] So that's probably why it's populating it based on this account.
+[00:45:12] Yeah, yeah.
+[00:45:12] So, Yeah, what you want to do is you want a layer to like Imagine each 1 of these parameters is like a layer like number 1.
+[00:45:22] They have to be in let's just say Michigan We'll just say Detroit, Michigan, okay So that's number 1 And then the next layer, right?
+[00:45:37] We'll keep the age range wide like that, but you guys can test, see what you get.
+[00:45:42] Remember, price is dictated by how many, you know, competitors are going after the same ad and supply and demand and all that stuff, and how many positions are available.
+[00:45:53] So if you shrink your audience down to a really, really, really small size, you're saying only show my ads to people within this audience and the amount of positions available within the audience are significantly lower than if you were just to widen up a little bit.
+[00:46:07] I was running a lead generation campaign for a medical software company last year, and when we first started, I set it all up based on all the little demographic information that they told me and I think we got like 5 leads, 10 bucks a piece, right?
+[00:46:26] We were just still in the testing phase.
+[00:46:27] So did that for 2 days, 5 leads, 10 bucks a piece.
+[00:46:31] I went back, reworked it a little bit, and we started generating leads for a dollar a piece.
+[00:46:37] And all I did was just open up the audience just a little bit more.
+[00:46:40] I didn't shrink it so much where it was like, so tight that Facebook couldn't have the, because the software is smart.
+[00:46:49] Like the software knows, it doesn't need to be so tight on your audience.
+[00:46:55] You can give it some general information and it gets smarter and smarter as it goes because it's an algorithm.
+[00:47:00] So it's learning, it knows like, ooh, this person's likes, interacts with it and this is their profile and this is the algorithm that we have on them and It matches them like this and eventually out over time your campaign is self-optimized right now That isn't like a hundred percent true all the time because you should still manage your campaign.
+[00:47:25] What I mean by that is like, don't just set it up.
+[00:47:28] Here's a 100 grand Facebook, run with it and you're smart, Facebook.
+[00:47:32] You're just going to save me money and love me.
+[00:47:35] They'll spend your money.
+[00:47:36] They'll spend your money.
+[00:47:38] So pay attention to your campaign and adjust things as you go.
+[00:47:43] So those are some layers.
+[00:47:45] Now where you'll really cut the fat in your audience has to do with like narrowing people or excluding and narrow would be they also must do this so these are Seventh-day Adventists who also are interested in I don't know baseball So that will shrink the audience size down a lot more.
+[00:48:09] So it's at 4, 900 there for Detroit.
+[00:48:14] I'm just gonna, yeah.
+[00:48:16] Yeah, so it'll shrink it down quite a bit and you can also exclude people.
+[00:48:25] So it'll tell you like a potential reach and you spend this much per day, you'll reach this many people.
+[00:48:33] But I have never found those numbers to be accurate.
+[00:48:38] It's like how can you project how many people are going to be logging into Facebook tomorrow Facebook?
+[00:48:42] You don't really know.
+[00:48:44] You can have some idea based on previous behavior but that's so hard to know the future, you know?
+[00:48:51] Of course, of course, again, we were just scratching the scratch of the scratch of the scratch of the surface here today.
+[00:48:57] So here's another cool tool with it, which is ads reporting.
+[00:49:01] And this will break down, you know, this information here.
+[00:49:06] Breaking, And you can break this information down very gran, get really granule with it.
+[00:49:15] Yeah, so you have different metrics.
+[00:49:17] You can see like what's the average length that people are watching my videos for and you know, 50%, 25% and breaking down that way and how many likes am I getting for this post and that post and how relevant is this ad to the audience I'm trying to reach.
+[00:49:30] You can set up the tracking code.
+[00:49:32] So if you're doing this for example for e-commerce, like how much of the dollar did this ad generate for my business?
+[00:49:42] Yeah, so there's a lot here.
+[00:49:45] There's a ton here.
+[00:49:47] I'm gonna pray really quick before we end.
+[00:49:51] Dear Lord, God, we're just amazed that you give us a tool like this that we can use in this time.
+[00:50:00] We pray that you'd give us knowledge to know how to use it.
+[00:50:04] You said that knowledge would increase when people would run to and fro in the end times, and I believe that that's the time we're living in now.
+[00:50:12] We know that you do plan to come soon, and we're looking forward to that day.
+[00:50:19] Father, I pray that you would help us to reach as many people as we can to hasten your coming.
+[00:50:24] Thank you, Lord.
+[00:50:25] We love you.
+[00:50:25] Be with us throughout the rest of the day.
+[00:50:27] In Jesus' name we pray.
+[00:50:28] Amen.
+[00:50:30] This video was brought to you by AudioVerse, a website dedicated to spreading God's Word through free sermon audio and much more.
+[00:50:38] If you would like to know more about AudioVerse, or if you would like to listen to more sermons, please visit www.audioverse.org.

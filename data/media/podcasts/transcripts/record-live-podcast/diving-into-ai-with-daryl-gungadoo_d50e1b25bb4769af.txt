@@ -1,0 +1,393 @@
+[00:00:00] 📍 ​
+[00:00:00] And we're back with another episode of Record Live.
+[00:00:04] Unfortunately, Zanita is not feeling 100 percent well today, so she won't be joining us.
+[00:00:11] But I do have my good friend Dr.
+[00:00:13] Daryl Dunn.
+[00:00:14] Daryl, my words are getting tongue tied.
+[00:00:17] That's the jet lag, Daryl.
+[00:00:19] Um, I've just come back from a very long flight back from the UK.
+[00:00:24] I did actually meet Daryl in the UK in his home, I got to visit with you on Sabbath, Daryl, and that was really appreciated.
+[00:00:33] Your wife's beautiful cooking there, and your delicious salad dressing, Daryl, I really enjoyed.
+[00:00:40] But it's really great to have you on today.
+[00:00:43] I know it's early in the UK where you're joining us from, and we really appreciate you joining us.
+[00:00:51] But today we're going to talk a little bit about AI.
+[00:00:55] Artificial intelligence.
+[00:00:56] Before we talk about AI, let's get to know you a little bit.
+[00:01:01] So tell us just in a nutshell, who is Daryl Gungadu?
+[00:01:05] Hi.
+[00:01:05] I am originally from the island of Mauritius.
+[00:01:08] My parents have been missionaries since I was three years old.
+[00:01:13] So I've traveled, quite a bit, from Rodrigues Island to Madagascar to, many countries in East and West Africa.
+[00:01:21] And, at 17, we moved, , to, southwest Michigan in the U.
+[00:01:26] S.
+[00:01:26] as my dad wanted to finish, , his degree in, theology.
+[00:01:30] And, , so he did a, master's in theology, then a PhD in, missiology.
+[00:01:35] Mm-Hmm.
+[00:01:36] And afterwards he went as a missionary to many islands ,, of the South Pacific.
+[00:01:42] .
+[00:01:42] .
+[00:01:42] So he was in New Caledonia, then he moved to Fiji.
+[00:01:46] He was a union president at that time, and then moved back to Melbourne, Australia where?
+[00:01:53] Mm-Hmm.
+[00:01:53] , where they retired.
+[00:01:55] Meanwhile, I was also at Andrews University studying in electrical engineering and went as a student missionary to the island of Guam, same time zone as Sydney and Melbourne, but on the Northern Hemisphere, working for Adventist World Radio there.
+[00:02:13] I came back to Andrews and finished, my degree in electrical engineering and then went on, to work for Adventist World Radio in Italy.
+[00:02:23] Then, then, , moved to the United Kingdom and, as, so worked for AWL for 22 years and, five years ago transitioned to Adventist Review where they created A new department within Adventist review called the media lab, the advanced review media lab.
+[00:02:41] And my task and my job description pretty much is to think about what new technologies might be coming up in, media, in the media world.
+[00:02:52] And to already, , prepare the church for being present on these media platforms.
+[00:02:58] So, as you know, early in the 1920s and 30s, the Adventist church was quite a pioneer on radio broadcast, with HMS Richard, , in the U.
+[00:03:08] S.
+[00:03:08] With television, with Faith for Today and so on, we were one of the few first broadcasters that covered, the whole of the U.
+[00:03:17] S.
+[00:03:18] , but we were not really that, innovative when it came to online and the Internet.
+[00:03:24] , and now there's a lot more new media platforms coming up, that we need to be, , Prepped for like augmented reality and virtual reality, and that tends to be or even gaming for that matter, and that tends to be my portfolio of creating content on being at the forefront of the technology in using this material and also engaging with other media entities throughout the church and getting them ready for these platforms.
+[00:03:55] I think it's great to know that the church is investigating, understanding, trying to grapple with this area, because it's an area that, as you say, we have always embraced the best way to communicate our special message to the world.
+[00:04:12] And there are new and developing technologies.
+[00:04:16] And we can be left behind if we're not careful, if we're not continuing to develop.
+[00:04:22] So that's really cool what you get to do.
+[00:04:25] I think, artificial intelligence is in that realm.
+[00:04:29] And I've seen that you've written, both in the messenger in the UK and also for Adventist review, you've written some stories about some of this.
+[00:04:40] Yes, and the september issue of the ministry magazine has a long article as well, obviously that gets mainly to pastors But I am co authoring a book actually for the bri.
+[00:04:53] That's the bible research institute within the church, on the use of new technologies and specifically The, , the A.
+[00:05:01] I.
+[00:05:01] Aspects down to four pastors for church, uh, workers, and that should be out early 2024.
+[00:05:08] Great.
+[00:05:09] Well, let's let's just give ourselves a baseline of what is artificial intelligence?
+[00:05:15] Because I think that's important when we're talking about things, especially things that people aren't familiar with.
+[00:05:23] What is artificial intelligence?
+[00:05:26] What does it encompass?
+[00:05:28] What is it doing?
+[00:05:29] And let's start the conversation there.
+[00:05:32] Well, the definition actually has is a little bit fluid , it was not the case Back in the 50s when it started.
+[00:05:40] It was defined differently than it is today but the idea is to In a way, mimic this.
+[00:05:46] Obviously, software.
+[00:05:48] It's software that runs on regular computers.
+[00:05:51] , that, gives a sense to the user that it's mimicking a human, , as far as its logic and as far as its thought process.
+[00:06:00] Now, the earliest implementations of what a I might be would not be considered a I today.
+[00:06:07] So think of walking to an automatic door, that opens up.
+[00:06:11] And when a person is present there, we would definitely not consider this.
+[00:06:16] We would not put this in the realm of a I today, but it definitely would have been considered that many, many years ago, back in the seventies.
+[00:06:27] Also, that would be considered AI today.
+[00:06:30] We're like, well, it's just an infrared detector of presence, and then it triggers a button and it opens up a door.
+[00:06:39] So this is in a simplistic way, the robotic definition of what AI is.
+[00:06:44] It is.
+[00:06:44] , something that replaces a human without a human needing to be present for it to operate.
+[00:06:51] Right.
+[00:06:51] So I guess in that example you've given, we would have to open the door ourselves once we invented the door.
+[00:06:59] And then you might have someone pressing a button to open the door if it's automatic.
+[00:07:06] But in the sense of a
+[00:07:07] sensor,
+[00:07:08] we're replacing humans completely.
+[00:07:10] There's no need for someone to do that.
+[00:07:13] The door opens by itself.
+[00:07:15] So that is, the, the simplistic approach of looking at what AI might be.
+[00:07:21] And, there are, if you want, four, ways of looking at that ecosystem , so we talked about the automation or the robotic aspect, right?
+[00:07:31] So that is the doing Aspect of AI., and then we get into, the overall concept of what artificial intelligence is.
+[00:07:39] And we get into machine learning and then deep learning.
+[00:07:44] And these are some of the new terms and new concepts that encompasses what this is all about.
+[00:07:51] And we're moving from a doing.
+[00:07:53] Which is the robotic and the automation to, , thinking, which is where the deep learning aspect of things, reside.
+[00:08:01] And, from,, a usability perspective, you can think of, possibly some of the latest, use, that we've seen in the industry,, like,, chap GPT, for example.
+[00:08:13] So.
+[00:08:13] Chat gpt definitely can scare people because it really feels like oh man It looks like there's a human behind it answering my questions or rephrasing my words or writing a Particular sentence that are written in shakspeare prose kind of thing, but it really is just Code, there's not much More to it than very advanced code that does use however an aspect of machine learning to Gather a whole bunch of information and kind of sort things through so chat gpt while being the most popular thing that has hit the latest in the industry and As it's in a way free, especially the older versions , it feels like it is quotes possessed, right?
+[00:09:01] But it is not and it is not the only tool out there that does things like this there's these are the most popular ones out in the industry right now.
+[00:09:12] Mid journey and DALI are very popular on the photo generation aspects, right?
+[00:09:18] We've used mid
+[00:09:19] journey ourselves at Rekord, , you may have even seen, some people may have even seen some covers that we've put together.
+[00:09:28] If we can't find the right stock image, That's right.
+[00:09:32] mid
+[00:09:32] journey generates
+[00:09:33] Maybe not exactly, but almost exactly what we're looking for that doesn't exist anywhere else.
+[00:09:40] So it's based on just text prompts.
+[00:09:43] You can basically write a string that says, I want an image of, based in the first century of a person fallen down from a horse with a bright light from heaven shining into his eyes kind of thing.
+[00:09:57] And he'll generate you an image that looks like possibly.
+[00:10:02] Paul, on the road to Damascus, and that's very useful.
+[00:10:06] That's one of those examples of being very useful.
+[00:10:10] There's a whole lot of extra tools out there.
+[00:10:13] Runway is one, one application that is pretty cool where you can film something.
+[00:10:19] On your phone and then submit it to runway and it turns that video into a cartoonish version of it that is very much ai generated Synthesia is another application where you can write a script and it will have a person Presenting that script to you.
+[00:10:37] Or you can even engage in a conversation with a little avatar a little character cartoon or Human looking.
+[00:10:45] But what's important to recognize is that these are just scratching the surface on, the A.
+[00:10:52] I.
+[00:10:52] Tools out there.
+[00:10:53] I like to categorize them in those different aspects here.
+[00:10:58] So since this year is very much a video application, Dolly, , And mid journey would be image generators.
+[00:11:05] We talked about chat, GPT, that's more in productivity and it sort of goes on in the line of the writing tools as well.
+[00:11:14] But most people would've known Grammarly.
+[00:11:17] Grammarly is a tool that, auto corrects your grammar.
+[00:11:21] In a very intelligent way it understands the context of how you're writing things and does it that way There's ai tools for sales and marketing one example would be warmer.
+[00:11:34] ai There's another tool for automate automating your social media publications.
+[00:11:40] , add creative dot AI is a good one that does that.
+[00:11:44] A design assistant for designing a car or designing a building.
+[00:11:48] Also, there's a lot of AI involved there.
+[00:11:52] , viscom is a popular one.
+[00:11:54] Content generation and, , search level automatic, Optimization for web design, like copymatic.
+[00:12:01] So there's quite a lot of content Of ai's out there that helps users And just to to show the plethora of applications out there, this shows about a 288 of them.
+[00:12:13] Wow.
+[00:12:13] All right.
+[00:12:14] So,, that can be mind boggling, but it's, pretty much almost on a daily basis, there's some new AI tools that are coming up and, It's up to us to make it useful ,, for our, daily use.
+[00:12:27] Let's talk a little bit about that, Daryl, in terms of the daily use before we, before we decide to use AI or not.
+[00:12:36] I guess that's one question.
+[00:12:38] How do we understand the ethics of AI?
+[00:12:41] Like is this just going to take everyone's jobs or is it?
+[00:12:45] Is it, are there other ethical considerations?
+[00:12:49] Like, is it good?
+[00:12:50] Is it evil?
+[00:12:51] Because as Christians new things come out, new mediums, new entertainment, and we're always having that conversation.
+[00:13:00] Is this good?
+[00:13:01] Is this bad?
+[00:13:02] What's the ramifications of this?
+[00:13:04] One quick analogy that I like to use is, the calculator, the simple calculator., is it good or is it bad?
+[00:13:12] Well, it's neither good nor bad.
+[00:13:15] It is how we use it.
+[00:13:16] The calculator is very accurate,, it will give you exactly what you type, right?
+[00:13:22] , however, Maybe two generations ago at school, they did not have access to calculators.
+[00:13:29] Therefore, they had to do all the mathematics longhand, long divisions and so on.
+[00:13:35] And a lot of effort at schools were in making sure that humans knew how to calculate well longhand.
+[00:13:42] When the calculator came along, that migrated from learning how to calculate to learning how to give the right equation to the calculator to calculate, yeah.
+[00:13:54] So the calculator is neither good nor bad.
+[00:13:57] It is bad if we look at it only purely from the perspective of, does the person know how to do long, longhand equations or not?
+[00:14:06] , or can they resolve this, complex mathematical equation on a piece of paper?
+[00:14:12] In that case, it's bad.
+[00:14:14] But for the purpose, for the larger picture, for the bigger picture of solving something to be able to use the time of the human in a more practical way, it then is good.
+[00:14:27] , right.
+[00:14:27] Then the next analogy that I'd like to suggest is GPSs.
+[00:14:32] your navigational system in your car.
+[00:14:34] You can type a particular address and it'll take you there But if you don't verify if you don't have a clue that this is more or less the kind of direction I want to go to Then it can give you a complete different answer Simply because there's the same street name in sydney and in melbourne and in perth so if you know that you're going 15 minutes down the road and it is Let's say Harbor View Lane or something like that?
+[00:15:06] Well, there's a Harbor View lane in Melbourne and there's probably one, in Perth and so on.
+[00:15:12] So if you type the wrong state, but the right name of the street, you might be in a different state altogether.
+[00:15:21] And, so it's important to know how to use it as a tool and not trust.
+[00:15:26] Your whole life to it.
+[00:15:28] Now sociologically and I do feel that, in many cases when new technologies come up like this, there are some people that are so excited about the technology that they will trust their whole life to it.
+[00:15:43] And that is wrong.
+[00:15:44] , it is important to, pretty much, make a decision as to, all right, this tool, I'm going to use it for this particular purpose.
+[00:15:54] , there is a good way of illustrating this, in that we've got a percentage of the population, about 16%, who are visionaries.
+[00:16:03] They're typically innovators and early adopters.
+[00:16:07] These guys, they will jump to using a technology before it is even mature.
+[00:16:12] And there's a good aspect to this and there's a bad aspect.
+[00:16:16] Then you have on the other extreme of the spectrum there, the skeptics, uh, again, about 16 percent of them or the laggards and they will wait quite a long time.
+[00:16:28] They'll need to be forced in a way to move into using the technology because there's no nothing else available.
+[00:16:37] It's kind of like people who still like phones with buttons on them, you know, uh, cell phones with buttons on them.
+[00:16:45] Um, it needs to basically be.
+[00:16:47] non existent, not, not viable before they will do the migration.
+[00:16:52] You can't have analog television anymore because they don't support it.
+[00:16:57] So with that perspective, , both extremes need some help.
+[00:17:02] Naturally, the early adopters or the innovators are sometimes over glorified.
+[00:17:08] , but they do need to be there because they are the ones that figure out the kinks in the tool, , before it becomes used by the majority.
+[00:17:18] So chat gpt as an example, we had version 4 of chat gpt.
+[00:17:22] There was a lot of versions before that the typical majority did not know that existed.
+[00:17:28] It was Not necessarily a low hanging fruit at that time You needed to be a bit of a hacker a bit of an innovator or early adopter To figure out that chat gpt exists and then you'd want to go and start playing with it And it was very clunky at that time and people were aware that it was buggy but they were Still people needed to use it for the bugs to be debugged out of it
+[00:17:56] .
+[00:17:56] Mm-Hmm.
+[00:17:57] .
+[00:17:57] So, looking at that perspective, we recognize then that, if we use a tool and use it in a way that is outside of the scope of how it was designed, it will be perceived as wrongly used.
+[00:18:10] Jared, you rode in my car, last weekend and, I happen to have,, a self driving Tesla.
+[00:18:17] I've had it for eight years now and, I love it as a car, but the car drives itself.
+[00:18:23] , I do know, however, When not to turn on that feature,, if I'm driving against, with the sun right in my eyes, I recognize that the sun affects also the cameras, the 16 cameras that are on this car and blurs its vision as well.
+[00:18:40] So I know that if the sun is too bright for my eyes, , the cameras are not even as good as my eyes and therefore I ought not to use the.
+[00:18:50] self driving feature.
+[00:18:52] So it is a matter of recognizing when the tool is right for purpose and not Lately in the banking industry and that's been going on for At least 10 years now when you want to get yourself a loan or a mortgage of a house you will invariably speak to a human But they will go click click click click on their keyboard type a lot of information They'll ask you about your salary your age your propensity to dying or your health and so on i'm a bit melodramatic here, but It asks, they ask you all this information to dump it into a computer software and the computer software,, turns and then gives you a yay or nay, right?
+[00:19:37] ,, the human is taken out of the equation of making those, calculations.
+[00:19:43] And it ends up being, well, an AI tool deciding for you.
+[00:19:47] And it feels very inhumane.
+[00:19:49] Sometimes there might be some exceptions to a certain rule,, that, the code, the software has not taken into account.
+[00:19:58] And by doing so, You feel marginalized in a way.
+[00:20:01] And that is my issue with over trusting AI.
+[00:20:05] AI is very useful as long as it's used in its framework.
+[00:20:09] It is,, it can be dangerous or.
+[00:20:11] , sometimes even unethical if it's used outside of its scope .
+[00:20:16] So by extrapolating on this, it is important to recognize then what is being fed to AI for it to learn.
+[00:20:23] We talked about machine learning briefly earlier, but it's obviously learning from a script somewhere.
+[00:20:31] It's learning from It can be supervised or it can be an unsupervised learning.
+[00:20:37] But these are technical jargon as far as what AI or how AI works.
+[00:20:42] But the idea is that if you're feeding AI information that is partial, you're going to get a very similar response, a partial response.
+[00:20:52] One, exercise that I like to do with my students is, to get them to use chat GPT to figure out what day of the week is the right day for us Christians to worship.
+[00:21:04] , so we , as Seventh day Adventists, naturally, we worship on the Sabbath day, based on the Ten Commandments and so on.
+[00:21:13] But if you were to ask chat GPT, what day do Christians worship?
+[00:21:18] It'll invariably respond with...
+[00:21:20] Sunday is a day of worship for Christians.
+[00:21:23] But then if you say, Chad GPT, tell me what is the day, , that Christian worships based on the Bible.
+[00:21:31] And he will still tell you Sunday is a day of worship, but you've got to formulate your question, your query, you know, very, very specific way by saying, by basing.
+[00:21:43] Only on biblical scripture and nothing else What is the day of worship that christians should worship and it will then tell you the sabbath day, which is a saturday so, You've got to know how to query That ai to get the right answer and it is it's a whole art in knowing how to use those text prompt based Ai tools
+[00:22:06] Right.
+[00:22:07] And so then, I guess, extrapolating that further, if society has particular values or things that are not necessarily Christian based, it will feed those back into everything it does, unless it's been given the source material that, you know.
+[00:22:25] Explain.
+[00:22:25] Yeah, it's impartiality is very hard to reach.
+[00:22:29] Basically, so if we were to ask, , Chad GPT or any of these, , general purpose, questions on, , how old is the earth?
+[00:22:38] , so it is partial obviously to an evolutionary, timeline rather than, , yeah, creation that would have happened about six years ago.
+[00:22:48] Yes,
+[00:22:48] because , it's using what it's mostly finding, which is not majority.
+[00:22:53] I guess I'm saying the majority is not always right.
+[00:22:57] We don't
+[00:22:58] know exactly.
+[00:22:59] And just extrapolating it's finding sources and it's just saying, well, this must be the true
+[00:23:06] answer.
+[00:23:06] Let's just remember that AI is usually biased simply based on the person who's programmed it, or the group of people who have programmed it.
+[00:23:17] So that's a good takeaway.
+[00:23:19] Now the fact that it's biased does not mean that we ought not to use it.
+[00:23:24] We just need to use it.
+[00:23:26] Carefully.
+[00:23:27] Every,
+[00:23:27] every source is biased.
+[00:23:29] Every person, every one of us has a bias.
+[00:23:32] Yeah.
+[00:23:33] So, that's important to recognize.
+[00:23:35] Tell me, let's move to ministry a little bit because you're in that area.
+[00:23:41] You're looking at using AI for the purpose of the church.
+[00:23:45] How can we use AI, to further the work of the church, to benefit the world?
+[00:23:51] What are some good positive things that AI can do?
+[00:23:54] Can you share a little bit about.
+[00:23:57] What you're learning, what you're understanding, and maybe even some examples of how AI has been used in a positive way, for the
+[00:24:06] church.
+[00:24:07] Absolutely.
+[00:24:08] So, , there's many, , areas, and I'm going to focus, possibly on the most viewable aspect, which is the image generation aspect.
+[00:24:17] right?
+[00:24:18] So mid journey is one that we talked about a little bit earlier.
+[00:24:23] It would take a lot of effort for us to commission an artist to draw a particular, scenario in,, either in Bible times or whatever we want to illustrate.
+[00:24:34] So, , for example, the,, the ministry magazine of this month of October, , depicts crucified with a Roman soldier looking up at Christ.
+[00:24:44] If the editors of the magazine, just got the idea of doing that, the time to commission an artist to generate an image like this would take a while.
+[00:24:55] And it's just free on, on mid journey, right?
+[00:24:59] So it's a very tempting platform to say, Hey, let's go ahead and use this platform to, to, to generate the image.
+[00:25:07] However, AI is not quite perfect at those drawings.
+[00:25:11] So if you do look at the ministry magazines of this month, you'll notice that Christ has four fingers on one hand and eight fingers on the other hand.
+[00:25:22] AI is still not quite perfect at doing fingers well, among other things.
+[00:25:27] So if you ask it to hold to have a hand holding a fork You'll see the fork completely distorted and the hand also very unnatural.
+[00:25:37] So these Are telltales of ai being used in now does that mean that ai should not be used?
+[00:25:44] Just because it's got those quirkinesses I think not it was a quick way for them to publish something.
+[00:25:51] And same thing with a lot of our magazines but again back to the area of carefulness is that Because ai is so because we as humans are so quick as Using these tools it gets to a realm of trust and this is a sociological dynamic again That is important to understand in that people Have less trust in images nowadays because ai can generate so many things so quickly a lot of you might have a lot of our audience here might have seen a picture of the pope in a puffy white jacket Or a picture of Donald Trump being beaten up by police a few weeks ago.
+[00:26:32] All these images were generated by a I, were are not true and yet are circulating online.
+[00:26:39] , so So some users can become more and more skeptic by saying how can I trust that this image is really true?
+[00:26:47] how can I trust that this because The image the photography looks very realistic And it takes an expert to decipher.
+[00:26:56] That's not a photo.
+[00:26:57] That is an ai generated image so If it is used as a contraband,, to try to suggest that there was this storyline happening when he was not, then for sure it is a wrong use of AI.
+[00:27:10] Our church, however, can definitely use AI for illustrative purposes by.
+[00:27:16] Having a disclaimer that this is an AI generated image.
+[00:27:20] So so having and an image of a selfie of , the children of israel crossing the jordan and them looking like they're doing a selfie.
+[00:27:29] That's definitely We would definitely agree that well, there were no smartphones back then for them to do selfies or photography Equipment for that matter and it's obvious that it is computer generated so as it's important when we use a I for some of those aspects to understand that aspect a I personally helps me tremendously as I am quite dyslexic.
+[00:27:55] So I'm very bad at spelling and I have always been, , and I know my mom's watching here.
+[00:28:02] So tools like Grammarly really help you.
+[00:28:05] In, writing proper text and, writing it, with no spelling mistakes and for it to make sense, right?
+[00:28:12] So that's one tool that I've been using for quite a long time, , to help me with my text.
+[00:28:19] There's another tool that I like to use is called Pie dot A.
+[00:28:23] I.
+[00:28:24] P.
+[00:28:24] I.
+[00:28:24] A.
+[00:28:24] I.
+[00:28:25] Where it does not write the script for you, but it helps you succinctly put together and an idea, right?
+[00:28:32] And, so it, for example, you can say, okay, tomorrow, my next Sabbath, my sermon is going to be about righteousness by faith, and I need to present this to an audience of 12 to 18 years old.
+[00:28:46] And, I need to show, how the interpretation of it changed over the years.
+[00:28:52] And, , so it will give you some suggestions as to, it won't write the script for you, but it will give you some suggestions as to, for that audience, this is the best way of presenting it to them.
+[00:29:06] So I do use that tool quite a bit, for succinctly coming up with ideas.
+[00:29:12] So, is there anything, , the corporate church is working on or Adventist Review is working on that is sort of that you can share that is, exciting for you?
+[00:29:23] Yeah, in the world of AI, it might be a bit premature to announce anything grandiose because obviously there's a lot of tweaks with the software, but we are toying with the idea of, , basically dumping.
+[00:29:38] All of Ellen White's writing into, , an engine that can be queryable, right?
+[00:29:44] But, at the same time, let's remember that, on the, on the Ellen White website, it's already queryable.
+[00:29:52] You can search words, right?, so the concept of searching is not new.
+[00:29:57] We've had this for a while.
+[00:29:59] And it's not AI driven.
+[00:30:01] It is just searching words, like a reference to a dictionary.
+[00:30:05] But the Concept of being able to search for ideologies rather than specific words.
+[00:30:12] That is where I comes in.
+[00:30:14] So, we're working on something around that line, but I can't say much more about it at this time.
+[00:30:21] Very cool.
+[00:30:22] So before we finish,, we like to take away a practical sort of application for ourselves when we have these conversations.
+[00:30:31] A.
+[00:30:31] I.
+[00:30:31] Is something that's gonna, impact more of our lives.
+[00:30:35] What's an attitude that we can take with us from this conversation or something we can learn to look at a I going forward?
+[00:30:44] How can we, interact with a I in a way that's positive that upholds our Christianity, but also is a benefit.
+[00:30:52] To the world into others I guess that's where it would be a good place to leave today's conversation I'm sure there's more we could talk about, but yeah,
+[00:31:03] time.
+[00:31:04] So, so a I for our church is a great tool in accelerating, deployment of content.
+[00:31:10] Okay.
+[00:31:10] As a tool, not as an end in of itself.
+[00:31:13] , So, optimizing your calendar or, , finding a way , that AI can generate a very quick website for your church, those are tools that we can definitely use and, and AI AI.
+[00:31:26] Replace your pastor.
+[00:31:28] , I definitely don't think so.
+[00:31:30] And I don't think that, 10, 15, 100 years from now, if Christ hasn't returned yet, we ought to even go that way.
+[00:31:38] Having, AI as a virtual companion, it's a gray area, right?, the Japanese with the Tamagotchi's, way back 20 some years ago, tried that and it was entertaining for some people, but it does not replace human touch and human connection.
+[00:31:56] And probably my parting words would be as we get into a world where more and more of interaction will be AI based.
+[00:32:04] So you want to go to your bank and do a transfer or transaction or open an account and you'll be speaking to a robot rather than a human.
+[00:32:14] Obviously for them it makes economic, economical sense.
+[00:32:18] to deploy software rather than hiring people with all the human resources Implications let us as our church identify ourselves as with the term organic Non ai modified kind of thing our church is real human connections you If we were to replace, let's say, for example, our deacons or our greeters with a robot at the entrance of a church, and I've seen churches do that, by the way, it might be a novel idea, but our, us as humans are created.
+[00:32:51] By God to have human connections and let us never forget that and let us focus on offering that it will become a premium in the world in the next few decades to offer human touch or human connection.
+[00:33:06] Yes, so let's let us maximize on that would be my suggestion.
+[00:33:11] Yeah.
+[00:33:11] And I guess the, benefit if we can become more productive, more quickly using AI, we have more time to spend with each other.
+[00:33:20] We have more time, although the world keeps getting busier and busier and our lives keep speeding up.
+[00:33:28] So that's something to take away.
+[00:33:30] I think, as you've said, human connection is important.
+[00:33:34] And can we slow down and connect with people in a real world sense?, human connection is still going to be important.
+[00:33:43] I think that's I think that's a great place to leave our conversation today.
+[00:33:49] Thank you for, , introducing us to the world of AI, some of the possibilities that are out there.
+[00:33:56] I'm sure.
+[00:33:57] For those interested in learning a little bit more or diving deeply into the ethics and,,, maybe the sociological dynamics of AI, a book that I'd recommend you or the audience would be,, The Robot Will See You Now.
+[00:34:12] And it is, artificial intelligence and the christian faith.
+[00:34:17] So it's very much a christian perspective of how a I, , can forge forward.
+[00:34:22] , it's a very well written book.
+[00:34:25] And,, very relevant to today's society and how to shape our churches, at the grassroots level.
+[00:34:32] Perfect.
+[00:34:33] And we just had a comment as well.
+[00:34:35] Daryl, AI can be a very useful tool, especially for streamlining tasks that don't necessarily involve creativity in a creative scope.
+[00:34:45] It's good for brainstorming.
+[00:34:47] Doesn't match human creativity when it comes to tasks like writing or designing.
+[00:34:53] We need to learn how to use AI because it's reshaping our work.
+[00:34:58] It's not necessarily coming for our jobs, but definitely for our job descriptions.
+[00:35:04] So that's an interesting.
+[00:35:06] Feedback,
+[00:35:07] so we've got to realize that ai will change how the job market will look like in the next a few years Just like cars changed , you know people who would take care of horses are much less employed now than car mechanics, so yeah Job migration will happen.
+[00:35:26] We need to recognize that we just need to be as humans nimble to be able to adapt to those areas.
+[00:35:33] But possibly from a technological perspective, , we can categorize AI into Capabilities and function and with capabilities, there are three areas.
+[00:35:44] So the artificial narrow intelligence so this is you speaking to siri, or cortana or alexa those kinds of Applications.
+[00:35:53] It does not store any memory it basically Activates based on a lookup table Then there's the artificial general intelligence.
+[00:36:02] This is sort of where we're at.
+[00:36:04] , we're just migrating to that now, so that requires a lot of cpu power a lot of computing power to do that and that will get to a level similar to what?
+[00:36:16] A regular human could interact, all the interaction would seem to be talking to a regular human on the other end.
+[00:36:24] And then we get to artificial super intelligence where, it's an artificial consciousness that the machine would have.
+[00:36:33] I still don't believe that we would even get to a point where, consciousness can be created by human.
+[00:36:40] This is really a realm of, but we can definitely emulate it, right?
+[00:36:45] So that's the, that's where, often AI is portrayed as this solution to everything, but, when we actually , see the rubber on the road, or see its implementation.
+[00:36:58] There's a lot of aspects that it still cannot do as well as humans as the comment that we just saw.
+[00:37:05] Then so that's from a capability perspective, then we can organize it from a functional perspective.
+[00:37:12] So from a functional perspective, we see, reactive AI, which is very simple as to.
+[00:37:19] If this, then it'll do that kind of like opening the door, for an automated door, um, system.
+[00:37:26] Then we see the limited memory, uh, AI aspects.
+[00:37:29] So this is what is running my car.
+[00:37:32] So it will drive on the road, but it's limited as what it can do.
+[00:37:37] It's very specific.
+[00:37:38] It's very good at what it does, and it can do it for years on end, but it's very limited.
+[00:37:45] And then there's, the theory of mind, which,, comes to.
+[00:37:49] The aspect where it almost has a personality and then the self awareness.
+[00:37:54] Those last two aspects, , I believe it will, it depends a lot on how we define what we would take as, yes, it is self aware.
+[00:38:03] In a way, Grammarly is self aware, right?
+[00:38:07] But, , As we use it often enough, we feel, okay, we understand that it's just code that is reading my text.
+[00:38:14] It is not possessed or anything.
+[00:38:17] It is just code.
+[00:38:18] So as we, , as we perceive it that way,, we can use it, as we said earlier.
+[00:38:24] In the framework of what is designed to do humanists who obviously don't believe in the presence of a God or a creator or so, , have this, have this ideology that, , the earth is not sustainable anymore.
+[00:38:39] We need to start looking at other planets and we need to create, we need to create, immortality.
+[00:38:46] In a way, so the concept of immortality that humanists are suggesting is that down the road and this is way outside of the AI scope here Is that we would be able to download our memories into a computer and therefore live?
+[00:39:02] Eternally as software in a computer Well, the bible tells us about a different concept of eternity, right?
+[00:39:10] And, , does promise us eternal life in a very different way without a computer doing that with accepting Christ as our personal savior and,, and living with him in heaven, in a very organic form.
+[00:39:25] What I found is that going through, the story of creation and reading through the Bible, Satan has always presented a counterfeit to a lot of things.
+[00:39:36] , in the garden of Eden, the counterfeits of the eternal life was already presented there., the counterfeit to what the definition of a family, is being prevalent in our society today.
+[00:39:50] The counterfeit of the Sabbath is also being presented, right, and has taken the majority now., so...
+[00:39:57] AI or or computers can be used in a way as a counterfeit to eternal life From a humanist perspective, but it doesn't mean that computers are good or bad Uh how we use it is how um Is the proof of the pudding?
+[00:40:12] Yeah, wow.
+[00:40:13] That's a really interesting, thing that I think we may have to explore another day, Daryl.
+[00:40:20] , the concept that humans are looking to technology for salvation , in some senses, is what you're saying, rather than actually the God that created us and the relationship
+[00:40:33] we can have with him.
+[00:40:34] So, , in the humanist terms, we talk about, the singularity moment, and it's predicted to be around 2045 possibly where we would be able to download our minds into a computer.
+[00:40:47] , yes, , that calls for another conversation altogether on that topic.
+[00:40:53] I am more worried about that than I'm worried about AI.
+[00:40:57] Tell you the truth and educating our members to know how to deal with a singularity moment.
+[00:41:03] Wow.
+[00:41:04] Well, we've given some food for thought today.
+[00:41:07] Daryl, thank you for joining us.
+[00:41:10] Really appreciate you getting up early, and sharing some of your expertise and some of your interest with us.
+[00:41:18] It was a pleasure doing this.
+[00:41:20] The South Pacific Division is my home division, so I'll wake up at any time, to chat with you, Jared, and to the Record family.
+[00:41:30] Oh, thanks a lot, Daryl.
+[00:41:31] All right, everybody, we will see you again next time on Record Live.
+[00:41:37] 📍 Until then, God bless, stay safe, and we'll see you soon.

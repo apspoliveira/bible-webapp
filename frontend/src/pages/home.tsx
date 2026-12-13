@@ -30,9 +30,10 @@ const EXAMPLES = ['João 3:16', 'Salmos 23', 'Romanos 8:28', 'Daniel 8:14'];
 export function HomePage() {
   const palette = usePalette();
   const mastered = useMemo(marathonProgress, []);
-  const tools = NAV_GROUPS.map((g) => ({ ...g, items: g.items.filter((i) => !COLLECTIONS.includes(i)) })).filter(
-    (g) => g.items.length,
-  );
+  const tools = NAV_GROUPS.map((g) => ({
+    ...g,
+    items: g.items.filter((i) => i.to !== '/escola-sabatina' && !COLLECTIONS.includes(i)),
+  })).filter((g) => g.items.length);
 
   return (
     <div className="mx-auto w-full max-w-7xl px-4 pb-16 pt-5 sm:px-6 lg:px-10 lg:pt-10">
@@ -74,6 +75,33 @@ export function HomePage() {
           </div>
         </div>
         <BookOpen className="pointer-events-none absolute -right-4 -top-5 hidden size-56 rotate-12 text-primary/5 md:block lg:size-72" strokeWidth={0.75} aria-hidden />
+      </section>
+
+      <section aria-labelledby="weekly-lesson-title" className="mt-5 sm:mt-6">
+        <Link
+          to="/escola-sabatina"
+          className="group flex items-center gap-4 rounded-2xl border border-border bg-surface p-4 shadow-sm transition-colors hover:border-primary/40 hover:bg-primary-soft sm:p-5"
+        >
+          <span className="grid size-14 shrink-0 place-items-center rounded-xl bg-white p-2 shadow-sm sm:size-16">
+            <img
+              src="https://sabbath-school.adventech.io/assets/logo.png"
+              alt=""
+              width={48}
+              height={48}
+              className="size-full object-contain"
+            />
+          </span>
+          <div className="min-w-0 flex-1">
+            <span className="block text-xs font-semibold uppercase tracking-[0.12em] text-primary">Escola Sabatina</span>
+            <h2 id="weekly-lesson-title" className="mt-1 font-serif text-lg font-semibold sm:text-xl">
+              Lição desta semana
+            </h2>
+            <span className="mt-1 block text-sm leading-relaxed text-muted">
+              Estudo diário com textos bíblicos, notas e progresso.
+            </span>
+          </div>
+          <ArrowRight className="size-5 shrink-0 text-primary transition-transform group-hover:translate-x-1" aria-hidden />
+        </Link>
       </section>
 
       <section aria-labelledby="collections-title" className="mt-10 sm:mt-12">

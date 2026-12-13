@@ -376,8 +376,55 @@ a:focus-visible {
 .app-topbar-brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
+  gap: 0.55rem;
   font-size: 1rem;
+  font-weight: 650;
+}
+
+.app-brand-logo {
+  display: block;
+  width: 1.9rem;
+  height: 1.9rem;
+  flex: none;
+  padding: 0.12rem;
+  border-radius: 0.55rem;
+  background: #fff;
+  object-fit: contain;
+  box-shadow: var(--app-shadow);
+}
+
+.legacy-home-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  color: var(--bs-body-color);
+  text-decoration: none;
+}
+
+.legacy-home-brand:hover {
+  color: var(--app-primary);
+}
+
+.legacy-home-brand .app-brand-logo {
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 0.7rem;
+}
+
+.legacy-home-brand strong,
+.legacy-home-brand small {
+  display: block;
+}
+
+.legacy-home-brand strong {
+  font-size: 1rem;
+  line-height: 1.2;
+}
+
+.legacy-home-brand small {
+  margin-top: 0.2rem;
+  color: var(--bs-secondary-color);
+  font-size: 0.78rem;
 }
 
 .app-brand-mark {

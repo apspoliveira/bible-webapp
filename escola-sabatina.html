@@ -12,16 +12,27 @@
 </head>
 <body>
 <main class="container py-4 ss-page">
-  <header class="ss-header mb-3">
+  <div class="ss-brandbar">
+    <a class="ss-brand" href="index.html" aria-label="Início da app de estudo bíblico">
+      <img src="https://sabbath-school.adventech.io/assets/logo.png" alt="">
+      <span>
+        <strong>Escola Sabatina</strong>
+        <small>Estudo bíblico diário</small>
+      </span>
+    </a>
+    <span class="ss-brand-note"><i class="bi bi-book-half" aria-hidden="true"></i> Estuda. Reflete. Cresce.</span>
+  </div>
+
+  <header class="ss-header ss-hero mb-4">
     <img id="ssCover" class="ss-cover d-none" alt="">
-    <div class="flex-grow-1">
-      <p class="eyebrow mb-1">Escola Sabatina</p>
-      <h1 class="h2 mb-1" id="ssLessonTitle">A carregar a lição…</h1>
-      <p class="text-secondary mb-0" id="ssLessonMeta"></p>
+    <div class="ss-hero-copy">
+      <p class="eyebrow mb-2"><i class="bi bi-sunrise" aria-hidden="true"></i> LIÇÃO EM ESTUDO</p>
+      <h1 class="h2 mb-2" id="ssLessonTitle">A carregar a lição…</h1>
+      <p class="ss-hero-meta mb-0" id="ssLessonMeta"></p>
     </div>
   </header>
 
-  <section class="card shadow-sm mb-3">
+  <section class="card shadow-sm ss-control-card mb-4" aria-label="Escolher lição e acompanhar progresso">
     <div class="card-body">
       <div class="row g-2 align-items-end">
         <div class="col-12 col-md-5">
@@ -32,9 +43,9 @@
           <label class="form-label small mb-1" for="ssLesson">Lição</label>
           <select id="ssLesson" class="form-select form-select-sm" disabled></select>
         </div>
-        <div class="col-12 col-md-3 d-flex flex-wrap gap-2 justify-content-md-end">
+        <div class="col-12 col-md-3 d-flex flex-wrap gap-2 justify-content-md-end ss-actions">
           <a id="ssPdf" class="btn btn-outline-secondary btn-sm d-none" target="_blank" rel="noopener noreferrer"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> PDF</a>
-          <button id="ssExport" type="button" class="btn btn-outline-primary btn-sm" disabled><i class="bi bi-download" aria-hidden="true"></i> Exportar estudo</button>
+          <button id="ssExport" type="button" class="btn btn-primary btn-sm" disabled><i class="bi bi-download" aria-hidden="true"></i> Exportar estudo</button>
         </div>
       </div>
       <div class="ss-progress mt-3" aria-live="polite">

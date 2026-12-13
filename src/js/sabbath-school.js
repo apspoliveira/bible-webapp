@@ -1081,7 +1081,10 @@
       state.quarterly = data;
       var cover = data.quarterly.cover;
       els.cover.classList.toggle('d-none', !(cover && /^https:\/\//.test(cover)));
-      if (cover && /^https:\/\//.test(cover)) els.cover.src = cover;
+      if (cover && /^https:\/\//.test(cover)) {
+        els.cover.src = cover;
+        els.cover.alt = 'Capa do trimestre: ' + data.quarterly.title;
+      }
       var lessons = data.lessons || [];
       var lesson = lessons.filter(function (l) { return l.id === lessonId; })[0] || R.findCurrent(lessons, new Date());
       if (!lesson) throw new Error('Trimestre sem lições.');

@@ -1,7 +1,7 @@
 {
   "name": "Estudo bíblico",
   "short_name": "Estudo bíblico",
-  "description": "Prática de memorização de versículos com dicionário, léxicos hebraico/grego, referências cruzadas e concordância de Strong.",
+  "description": "Estudo bíblico com lições da Escola Sabatina, leitura, comentários, referências cruzadas e ferramentas de memorização.",
   "start_url": "/app/",
   "scope": "./",
   "display": "standalone",

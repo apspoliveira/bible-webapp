@@ -1,5 +1,5 @@
 import { Dialog as D } from 'radix-ui';
-import { BookOpen, House, Library, Menu, Moon, NotebookPen, PanelLeftClose, PanelLeftOpen, Search, Sun, GitFork, X } from 'lucide-react';
+import { House, Library, Menu, Moon, NotebookPen, PanelLeftClose, PanelLeftOpen, Search, Sun, GitFork, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { Link, Outlet, useLocation } from 'react-router';
 import { Toaster } from 'sonner';
@@ -17,9 +17,13 @@ const isMac = typeof navigator !== 'undefined' && /Mac|iPhone|iPad/.test(navigat
 function Brand({ collapsed }: { collapsed?: boolean }) {
   return (
     <Link to="/" className="flex items-center gap-2.5 rounded-lg px-1 py-1 text-foreground" aria-label="Início">
-      <span className="grid size-8 shrink-0 place-items-center rounded-lg bg-primary text-primary-foreground shadow-sm">
-        <BookOpen className="size-4" aria-hidden />
-      </span>
+      <img
+        src="https://sabbath-school.adventech.io/assets/logo.png"
+        alt=""
+        width={32}
+        height={32}
+        className="size-8 shrink-0 rounded-lg bg-white object-contain p-0.5 shadow-sm"
+      />
       {!collapsed && <span className="font-serif text-[17px] font-semibold tracking-tight">Estudo bíblico</span>}
     </Link>
   );
@@ -193,6 +197,7 @@ function MobileTopbar() {
           </D.Content>
         </D.Portal>
       </D.Root>
+      <Brand collapsed />
       <span className="min-w-0 flex-1 truncate font-serif text-[16px] font-semibold">{current?.title ?? 'Estudo bíblico'}</span>
       <Button variant="ghost" size="icon" onClick={() => palette.open()} aria-label="Pesquisar">
         <Search />

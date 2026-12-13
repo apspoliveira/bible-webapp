@@ -275,7 +275,7 @@
     var brand = document.createElement('a');
     brand.className = 'app-topbar-brand';
     brand.href = 'index.html';
-    brand.innerHTML = '<span class="app-brand-mark" aria-hidden="true">✦</span><span>Prática bíblica</span>';
+    brand.innerHTML = '<img class="app-brand-logo" src="https://sabbath-school.adventech.io/assets/logo.png" alt=""><span>Estudo bíblico</span>';
     brand.title = 'Início';
     inner.appendChild(brand);
 

@@ -123,7 +123,14 @@ def write_json(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_suffix(path.suffix + ".tmp")
     temporary.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
-    temporary.replace(path)
+    for attempt in range(50):
+        try:
+            temporary.replace(path)
+            return
+        except PermissionError:  # Windows: another process is reading the file
+            if attempt == 49:
+                raise
+            time.sleep(0.1)
 
 
 def http(url, data=None, timeout=90, attempts=4):

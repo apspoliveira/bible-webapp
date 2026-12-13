@@ -1,0 +1,12 @@
+/* Bíblia (biblia.html): the chapter, each verse opening its study panel */
+.bs-text { font-family: var(--app-reading-font); font-size: 1.15rem; line-height: 1.75; max-width: 46rem; }
+.bs-verse { display: block; padding: 0.15rem 0.5rem; border-radius: 0.4rem; cursor: pointer; scroll-margin: 6rem; }
+.bs-verse:hover { background: rgba(var(--app-primary-rgb), 0.07); }
+.bs-verse:focus-visible { outline: 2px solid var(--app-primary); outline-offset: 1px; }
+.bs-verse.bs-selected { background: var(--app-accent-soft); }
+.bs-verse sup { color: var(--app-accent); font-weight: 700; margin-right: 0.35rem; }
+/* on a wide screen the text stays readable (and clickable) next to the panel */
+@media (min-width: 900px) {
+  #bsPanel { --bs-offcanvas-width: 52vw; }
+  body.bs-open .bs-page { margin-left: 0; margin-right: 0; width: 48vw; max-width: 48vw; }
+}

@@ -6,6 +6,7 @@ import re
 import socketserver
 import subprocess
 import threading
+import time
 import unicodedata
 from functools import lru_cache
 from pathlib import Path
@@ -212,15 +213,19 @@ def read_youtube_item(item):
     return data
 
 
-def youtube_index():
+def youtube_index(max_age=0):
     """{"videos": [catalogue entry], "refs": {"b.c.v": [(video index, line)]}} over every
-    imported transcript; rebuilt when the catalogue changes (the transcripts
+    imported transcript; rebuilt when the catalogue changes, unless it is
+    younger than max_age seconds (while transcripts are being imported it changes
+    all the time and rebuilding takes seconds). (The transcripts
     themselves are read again only for the lines a request needs)."""
     try:
         stamp = YOUTUBE_CATALOG.stat().st_mtime_ns if YOUTUBE_CATALOG.is_file() else None
     except OSError:
         stamp = None
     with YOUTUBE_INDEX_LOCK:
+        if max_age and YOUTUBE_INDEX["videos"] and time.monotonic() - YOUTUBE_INDEX.get("built", -max_age) < max_age:
+            return YOUTUBE_INDEX
         if YOUTUBE_INDEX["stamp"] == stamp and (stamp is not None or not YOUTUBE_INDEX["videos"]):
             return YOUTUBE_INDEX
         # keep each transcript's references by id and file time, so a catalogue
@@ -266,7 +271,7 @@ def youtube_index():
                 temporary.replace(cache_file)
             except OSError:
                 pass
-        YOUTUBE_INDEX.update(stamp=stamp, videos=videos, refs=refs)
+        YOUTUBE_INDEX.update(stamp=stamp, videos=videos, refs=refs, built=time.monotonic())
         return YOUTUBE_INDEX
 
 
@@ -1132,7 +1137,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             window = max(0, min(MAX_NEAR_WINDOW, int(query.get("window", ["0"])[0])))
         except ValueError:
             limit, per_video, window = 30, 12, 0
-        index = youtube_index()
+        index = youtube_index(max_age=300)
         found = {}
         for ref in dict.fromkeys(wanted):
             for video, line in index["refs"].get(ref, []):

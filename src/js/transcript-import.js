@@ -155,7 +155,7 @@
         '<button type="button" class="queue-video" data-index="' + i + '">' +
         '<div>' + escapeHtml(v.title || v.videoId) + '</div>' +
         '<div class="text-secondary">' + escapeHtml(minutes(v.duration)) +
-        (batch && batch.now === v.videoId ? ' · a carregar…' : v.noCaptions ? ' · sem legendas no YouTube' : '') +
+        (batch && batch.active[v.videoId] ? ' · a carregar…' : v.noCaptions ? ' · sem legendas no YouTube' : '') +
         (opened[v.videoId] ? ' · <i class="bi bi-box-arrow-up-right"></i> aberto no YouTube' : '') + '</div></button></div>';
     }).join('') : '<p class="text-secondary mb-0">' + ($('fShow').value === 'done' ? 'Ainda nenhum vídeo desta fonte tem transcrição.' :
       'Todos os vídeos desta fonte já têm transcrição ou foram saltados.') + '</p>';
@@ -226,26 +226,39 @@
   }
 
   // Loads the captions of the ticked videos (the next 10 when none is; the whole queue after
-  // "Selecionar tudo"), one at a time, with the pause chosen in the page: YouTube may refuse
-  // many requests in a row. Stops when it refuses one, or when several fail one after the other.
+  // "Selecionar tudo"): some at the same time ("slots"), each with the chosen pause after a
+  // video. When YouTube refuses requests it waits half an hour and goes on; it stops when
+  // YouTube keeps refusing, or when several videos fail one after the other.
   var VIDEO_SECONDS = 6;  // about what one video takes, without the pause
   var MAX_FAILURES = 5;
-  var batch = null;  // {videos or url + skip, total, count, now, saved, silent, failed, inARow, stopped, timer, release}
+  var REFUSED_WAIT = 30 * 60 * 1000, MAX_REFUSALS = 6;
+  // {videos or url, skip, total, done, active: {videoId: title}, slots, resumeAt: [times], picking,
+  //  saved, silent, failed, inARow, stopped, reason, ticker, release}
+  var batch = null;
+
+  function pauseSeconds() { return +$('batchPause').value; }
+  function parallel() { return +$('batchParallel').value; }
 
   function startBatch() {
     var videos = wholeQueue ? null : pickedVideos();
     if (videos && !videos.length) videos = nextVideos();
     if (batch || (videos ? !videos.length : !activeSource)) return;
-    batch = { videos: videos, url: videos ? null : queueUrl(activeSource), skip: Object.assign({}, excluded),
+    var b = batch = { videos: videos, url: videos ? null : queueUrl(activeSource), skip: Object.assign({}, excluded),
       total: videos ? videos.length : Math.max(0, loadable - Object.keys(excluded).length),
-      count: 0, now: null, saved: 0, silent: 0, failed: 0, inARow: 0, stopped: false, timer: null, release: null };
+      done: 0, active: {}, slots: 0, picking: Promise.resolve(),
+      saved: 0, silent: 0, failed: 0, inARow: 0, refusals: 0, waitUntil: 0, stopped: false, reason: '', release: null };
     if (navigator.locks) {  // a page holding a lock is not put to sleep by the browser in the background
-      var b = batch;
       navigator.locks.request('transcricoes-lote-' + Date.now(), function () {
         return batch === b ? new Promise(function (resolve) { b.release = resolve; }) : null;
       }).catch(function () {});
     }
-    batchStep();
+    b.ticker = setInterval(showBatch, 1000);
+    fillSlots();
+    renderQueue();
+  }
+
+  function fillSlots() {
+    while (batch && !batch.stopped && batch.slots < Math.min(parallel(), batch.total)) { batch.slots++; slotStep(batch); }
   }
 
   function batchCount() {
@@ -253,57 +266,89 @@
       (batch.failed ? ', ' + batch.failed + ' com erro' : '');
   }
 
-  // the next video: of the ticked ones, or the first of the queue that was not tried yet
-  function batchVideo(b) {
-    if (b.videos) return Promise.resolve(b.videos[b.count]);
-    return api(b.url).then(function (data) {
-      return (data.next || []).find(function (v) { return !v.noCaptions && !b.skip[v.videoId]; });
-    });
-  }
-
-  function pauseSeconds() { return +$('batchPause').value; }
-
-  // counts down to the next video; a pause changed meanwhile applies at once
-  function batchWait() {
-    var b = batch, left = Math.ceil(pauseSeconds() - (Date.now() - b.pausedAt) / 1000);
-    if (left <= 0) { batchStep(); return; }
-    $('batchStatus').textContent = b.count + ' de ' + b.total + ' feitos (' + batchCount() + '). O seguinte começa em ' + left + ' s.';
-    b.timer = setTimeout(batchWait, Math.min(1000, left * 1000));
-  }
-
-  function batchStep() {
+  function showBatch() {
     var b = batch;
-    b.timer = null;
-    if (b.stopped) { endBatch('Parado: '); return; }
-    batchVideo(b).then(function (video) {
-      if (b.stopped || !video) { endBatch(b.stopped ? 'Parado: ' : '✓ Terminado: '); return; }
-      b.now = video.videoId;
-      b.skip[b.now] = true;
-      renderQueue();
-      $('batchStatus').textContent = 'A carregar ' + (b.count + 1) + ' de ' + b.total + ': ' + (video.title || video.videoId) +
-        ' (' + batchCount() + '). Deixe esta página aberta.';
-      return fetchVideo(video).then(function () { b.saved++; b.inARow = 0; }, function (e) {
-        if (e.status === 429) { b.refused = e.message; return; }
-        if (e.status === 400) { b.silent++; b.inARow = 0; } else { b.failed++; b.inARow++; }
-      }).then(function () {
-        if (!b.refused) delete picked[b.now];
-        b.now = null;
-        b.count++;
-        loadQueue(null, true);
-        if (b.refused) { endBatch(b.refused + ' '); return; }
-        if (b.inARow >= MAX_FAILURES) { endBatch('Parei: ' + MAX_FAILURES + ' vídeos seguidos com erro. '); return; }
-        if (b.stopped || (b.videos && b.count >= b.videos.length)) { endBatch(b.stopped ? 'Parado: ' : '✓ Terminado: '); return; }
-        b.pausedAt = Date.now();
-        batchWait();
-      });
-    }).catch(function (e) { if (batch === b) endBatch('Parei: ' + e.message + '. '); });
+    if (!b) return;
+    var active = Object.keys(b.active), text = b.done + ' de ' + b.total + ' feitos (' + batchCount() + '). ';
+    if (b.stopped) text += 'A parar…';
+    else if (b.waitUntil > Date.now()) {
+      text += 'O YouTube recusou pedidos por agora: continuo sozinho às ' +
+        new Date(b.waitUntil).toLocaleTimeString('pt-PT', { hour: '2-digit', minute: '2-digit' }) + '. Deixe esta página aberta.';
+    } else if (active.length > 1) text += 'A carregar ' + active.length + ' vídeos ao mesmo tempo. Deixe esta página aberta.';
+    else if (active.length) text += 'A carregar: ' + b.active[active[0]] + '. Deixe esta página aberta.';
+    else text += 'O seguinte começa dentro de segundos.';
+    $('batchStatus').textContent = text;
   }
 
-  function endBatch(text) {
-    $('batchStatus').textContent = text + batchCount() + '.';
-    if (batch.release) batch.release();
+  // the next video: of the ticked ones, or the first of the queue that was not tried yet.
+  // One slot chooses at a time, so that two never take the same video.
+  function batchVideo(b) {
+    var choice = b.picking.then(function () {
+      if (b.stopped) return null;
+      if (b.videos) return b.videos.find(function (v) { return !b.skip[v.videoId]; });
+      return api(b.url).then(function (data) {
+        return (data.next || []).find(function (v) { return !v.noCaptions && !b.skip[v.videoId]; });
+      });
+    }).then(function (video) {
+      if (video) b.skip[video.videoId] = true;
+      return video;
+    });
+    b.picking = choice.catch(function () {});
+    return choice;
+  }
+
+  function slotStep(b) {
+    if (b.stopped || b.slots > parallel()) { slotEnd(b); return; }
+    batchVideo(b).then(function (video) {
+      if (!video || b.stopped) { slotEnd(b); return; }
+      var id = video.videoId;
+      b.active[id] = video.title || id;
+      renderQueue();
+      showBatch();
+      return fetchVideo(video).then(function () { b.saved++; b.inARow = b.refusals = 0; }, function (e) {
+        if (e.status === 429) {
+          delete b.skip[id];  // again after the wait
+          if (b.waitUntil <= Date.now()) {  // not the same refusal, seen by another slot
+            b.refusals++;
+            b.waitUntil = Date.now() + REFUSED_WAIT;
+          }
+          if (b.refusals >= MAX_REFUSALS) stopBatch(b, e.message + ' ');
+          return true;
+        }
+        if (e.status === 400) { b.silent++; b.inARow = b.refusals = 0; } else { b.failed++; b.inARow++; }
+        if (b.inARow >= MAX_FAILURES) stopBatch(b, 'Parei: ' + MAX_FAILURES + ' vídeos seguidos com erro. ');
+      }).then(function (refused) {
+        if (!refused) { b.done++; delete picked[id]; }
+        delete b.active[id];
+        loadQueue(null, true);
+        showBatch();
+        slotPause(b, Date.now());
+      });
+    }).catch(function (e) { stopBatch(b, 'Parei: ' + e.message + '. '); slotEnd(b); });
+  }
+
+  // a pause changed meanwhile, or "Parar", applies at once
+  function slotPause(b, since) {
+    var left = Math.max(since + pauseSeconds() * 1000, b.waitUntil) - Date.now();
+    if (b.stopped || left <= 0) slotStep(b);
+    else setTimeout(function () { slotPause(b, since); }, Math.min(500, left));
+  }
+
+  function slotEnd(b) {
+    b.slots--;
+    if (b.slots > 0 || batch !== b) return;
+    clearInterval(b.ticker);
+    $('batchStatus').textContent = (b.reason || '✓ Terminado: ') + batchCount() + '.';
+    if (b.release) b.release();
     batch = null;
     renderQueue();
+  }
+
+  function stopBatch(b, reason) {
+    if (b.stopped) return;
+    b.stopped = true;
+    b.reason = reason;
+    showBatch();
   }
 
   $('batchFetch').addEventListener('click', startBatch);
@@ -313,11 +358,13 @@
     localStorage.setItem('transcriptBatchPause', this.value);
     if (wholeQueue && !batch) tellWholeQueue();
   });
-  $('batchStop').addEventListener('click', function () {
-    if (!batch) return;
-    batch.stopped = true;
-    if (batch.timer) { clearTimeout(batch.timer); batchStep(); }
-    else $('batchStatus').textContent = 'A parar depois deste vídeo…';
+  $('batchStop').addEventListener('click', function () { if (batch) stopBatch(batch, 'Parado: '); });
+  var savedParallel = localStorage.getItem('transcriptBatchParallel');
+  if (['1', '2', '3', '4', '6'].indexOf(savedParallel) !== -1) $('batchParallel').value = savedParallel;
+  $('batchParallel').addEventListener('change', function () {
+    localStorage.setItem('transcriptBatchParallel', this.value);
+    fillSlots();
+    if (wholeQueue && !batch) tellWholeQueue();
   });
   $('batchAll').addEventListener('click', function () {
     wholeQueue = !wholeQueue;
@@ -328,7 +375,7 @@
   });
   function tellWholeQueue() {
     $('batchStatus').textContent = loadable + ' vídeos selecionados, também os que não aparecem na lista: ' +
-      (loadable > MAX_TABS ? 'cerca de ' + minutes(loadable * (pauseSeconds() + VIDEO_SECONDS)) + ' com esta página aberta. ' : '') +
+      (loadable > MAX_TABS ? 'cerca de ' + minutes(loadable * (pauseSeconds() + VIDEO_SECONDS) / parallel()) + ' com esta página aberta. ' : '') +
       'Pode parar quando quiser e continuar depois.';
   }
   window.addEventListener('beforeunload', function (e) { if (batch) { e.preventDefault(); e.returnValue = ''; } });

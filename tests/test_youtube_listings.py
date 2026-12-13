@@ -27,9 +27,16 @@ class YoutubeListingsTests(unittest.TestCase):
                  )) as fetch, mock.patch.object(listings.time, "sleep"):
                 self.assertEqual(listings.main(), 0)
             self.assertEqual(path.read_text(encoding="utf-8"), original)
-            self.assertEqual(fetch.call_count, 1)
+            self.assertEqual([call.args[0] for call in fetch.call_args_list],
+                             ["https://www.youtube.com/@new/videos", "https://www.youtube.com/@new/streams"])
             new = json.loads((root / "https-www-youtube-com-new.json").read_text(encoding="utf-8"))
-            self.assertEqual(new["videos"][0]["videoId"], "abcdefghijk")
+            self.assertEqual([video["videoId"] for video in new["videos"]], ["abcdefghijk"])
+
+    def test_channel_with_only_live_streams(self):
+        stream = {"videoId": "abcdefghijk", "title": "Culto", "duration": 12}
+        with mock.patch.object(listings, "list_videos", side_effect=[
+                RuntimeError("This channel does not have a videos tab"), ("Igreja", [stream])]):
+            self.assertEqual(listings.list_channel("https://www.youtube.com/@x"), ("Igreja", [stream]))
 
     def test_rate_limit_stops_without_writing_listing(self):
         with tempfile.TemporaryDirectory() as temporary:

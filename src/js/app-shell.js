@@ -113,6 +113,13 @@
       ]
     },
     {
+      label: 'Bíblia',
+      icon: 'bi-book',
+      items: [
+        { href: 'biblia.html', title: 'Estudar versículo a versículo' }
+      ]
+    },
+    {
       label: 'Referências',
       icon: 'bi-diagram-3',
       items: [
@@ -165,6 +172,7 @@
   var STORIES = [
     { href: 'angular-frontend/dist/angular-frontend/browser/index.html?view=inicio', title: 'App Angular', icon: 'bi-window-stack' },
     { href: 'escola-sabatina.html', title: 'Lição ES', icon: 'bi-journal-bookmark' },
+    { href: 'biblia.html', title: 'Bíblia', icon: 'bi-book' },
     { href: 'study-library.html', title: 'Livros', icon: 'bi-bookshelf' },
     { href: 'study-library.html?collection=prophecy', title: 'Ellen White', icon: 'bi-book' },
     { href: 'study-library.html?collection=magazine', title: 'Revistas', icon: 'bi-newspaper' },

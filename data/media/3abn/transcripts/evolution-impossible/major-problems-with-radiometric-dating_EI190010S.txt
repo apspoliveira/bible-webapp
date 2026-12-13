@@ -1,0 +1,553 @@
+[00:00:36] Hello everyone, I'm Dr. Sven string.
+[00:00:38] It has been great going on this Evolution Impossible journey
+[00:00:41] together, where we're leaving no stone unturned
+[00:00:45] to find out whether Darwin's theory of evolution
+[00:00:47] could actually work.
+[00:00:48] I'm delighted to be able to welcome back, Justin Torossian.
+[00:00:51] Good to have you here.
+[00:00:52] And we're very privileged to have Melvin Sandelin,
+[00:00:56] who has a Swedish-Dutch background.
+[00:00:58] Now, Melvin, I reckon if we go back far enough,
+[00:01:00] we could find a Swedish common ancestor.
+[00:01:03] And also we have Jeandré Roux who is a pilot.
+[00:01:06] Glad you could drop by.
+[00:01:08] And always here to give us good answers for our
+[00:01:11] questions is Dr. John Ashton.
+[00:01:12] Thanks for being here.
+[00:01:15] You know, figuring out the age of something in nature
+[00:01:17] is not always an easy task.
+[00:01:19] However, there is one dating method that scientists tell us
+[00:01:23] is really simple and very reliable.
+[00:01:26] And that is radiometric dating.
+[00:01:29] It's like reading the time off clocks in the rocks.
+[00:01:32] But does radiometric dating really tell us
+[00:01:35] the true age of the rocks?
+[00:01:37] That's what we are exploring today.
+[00:01:38] Now, guys, I just want to ask you, how do you
+[00:01:42] understand radiometric dating to actually work?
+[00:01:46] I'll let you guys handle that.
+[00:01:48] You go ahead.
+[00:01:49] Well, I'm a bit, like, scared to say anything,
+[00:01:51] since in your introduction you said scientists
+[00:01:53] say it's really simple.
+[00:01:55] But when I read about it, I'm a bit confused.
+[00:01:58] It has something to do with the decay,
+[00:02:00] measuring certain decay in rocks, and then dating the age.
+[00:02:04] And I would need some more explanation on that actually.
+[00:02:07] ~ Excellent. John, good to have you here.
+[00:02:09] Can you fill in some of the details about how
+[00:02:11] radiometric dating actually works?
+[00:02:14] Yes, well, there are materials that we call, radioactive.
+[00:02:20] And that is, they slowly emit atomic particles of some type.
+[00:02:25] And they actually, some of them, change from one element
+[00:02:28] into another element.
+[00:02:29] So we call that, the mother element changes
+[00:02:31] into the daughter element.
+[00:02:34] ~ Gamma rays and particles? - Yes, that's right.
+[00:02:38] Neutrons; these sort of particles,
+[00:02:40] or maybe a beta particle or electron is emitted.
+[00:02:43] So what we can do is, the method involves very accurate
+[00:02:48] chemical analysis of these isotopes.
+[00:02:51] Now what an isotope is, an element is defined by
+[00:02:55] the number of protons, or positive charges in the nucleus.
+[00:03:00] But it can have different masses which are dependent
+[00:03:04] on the amount of neutrons in the nucleus.
+[00:03:06] And so, an element is defined, as I said, by the number of
+[00:03:09] protons, but when it has different number of neutrons
+[00:03:12] we call that, different isotopes.
+[00:03:14] Now when it has different numbers of neutrons
+[00:03:17] it may alter the stability.
+[00:03:19] And when it's less stable, it emits these particles
+[00:03:22] that we call radioactive.
+[00:03:24] And so, uranium is one of the classic radioactive
+[00:03:27] materials, one of the first discovered
+[00:03:29] that had these properties.
+[00:03:31] And so, what scientists do is, by very accurately using
+[00:03:36] mass spectrometers these days, they measure the amount of
+[00:03:41] one particular isotope in the rock,
+[00:03:45] the parent isotope, and then they measure the amount of
+[00:03:48] the daughter isotope.
+[00:03:50] And in the meantime, they measure the rate at which
+[00:03:53] these elements have changed.
+[00:03:54] So they've studied the radioactive material
+[00:03:57] over a period of time, and they have measured
+[00:03:59] what they call, the half-life, of the material.
+[00:04:03] Now this is a very important factor.
+[00:04:05] This is the mathematical factor that is used to
+[00:04:08] calculate the age.
+[00:04:10] And so, what it essentially is, is the time measured in years,
+[00:04:15] usually, that it takes for half of the mother element
+[00:04:21] to decay to the daughter element.
+[00:04:23] And so, if the half-life, say, was 5000 years,
+[00:04:27] then after 5000 years half of the radioactive material
+[00:04:31] would decay away.
+[00:04:33] After another 5000 years another half of what remains
+[00:04:38] has decayed away.
+[00:04:39] So we now only have a quarter of that material.
+[00:04:41] So again, from chemical analysis and mathematical
+[00:04:44] equations we can calculate on that basis.
+[00:04:47] Assuming that radiometric decay rates haven't changed,
+[00:04:52] assuming that there is no leaching out of
+[00:04:55] or removal of the mother parent element
+[00:04:59] or the daughter element by some other means,
+[00:05:01] it's only radiometric decay, then we can calculate
+[00:05:06] the age of that particular rock that it's found in.
+[00:05:10] So you're counting the parent, the mother isotope,
+[00:05:15] you're counting the daughter,
+[00:05:16] then you're putting it on the curve,
+[00:05:18] and out comes the date for the rock.
+[00:05:19] Yes, that's right.
+[00:05:21] There's a mathematical formula in there, yes.
+[00:05:23] Fantastic.
+[00:05:24] Any questions on that process?
+[00:05:25] Yeah, I was just wondering, like you mentioned,
+[00:05:27] a time of, for example, like 5000 years.
+[00:05:30] In your book, you describe certain other numbers that
+[00:05:32] can span billions of years for half-life reactions.
+[00:05:36] How do they come up with the times?
+[00:05:39] Like, how can you measure that it's
+[00:05:41] 5000 years, yeah, of the half-life?
+[00:05:43] How can you know that?
+[00:05:45] ~ Well, I'm not an expert on atomic clocks,
+[00:05:48] but I understand that with these atomic clocks
+[00:05:51] that they can measure those particular half-lifes.
+[00:05:54] But that's an area I have to actually explore the rate
+[00:05:57] at which they, or the actual laboratory method of
+[00:06:01] measuring those half-lifes.
+[00:06:03] But I have read the papers where they have noted that
+[00:06:07] half-lifes can change, for example.
+[00:06:09] So under very high temperatures
+[00:06:12] they measure different half-lifes.
+[00:06:13] And also they measure different half-lifes
+[00:06:16] that appears in association with different sunspot cycles,
+[00:06:20] and this sort of thing, which is very interesting.
+[00:06:23] And there's also the theory that you can produce
+[00:06:27] accelerated nuclear decay.
+[00:06:30] But anyway, that's a good point.
+[00:06:32] I need to read up on the actual methodology that they use.
+[00:06:37] But we do have very accurate atomic clocks.
+[00:06:39] In the olden day they use to measure radiometric decay
+[00:06:42] rates using Geiger counters,
+[00:06:44] which actually counted the number of particles.
+[00:06:48] And so, I guess by integrating, if we count the number of
+[00:06:52] particles over now very accurately,
+[00:06:55] and there are lots of particles involved,
+[00:06:57] then we could actually calculate billions of years ages.
+[00:07:01] I'm sure it's just a physical calculation problem.
+[00:07:04] But I haven't actually entered into that.
+[00:07:06] ~ So it's fairly accurate, but it's really dependent on
+[00:07:10] what kind of external circumstances could have
+[00:07:12] influenced this half-life reaction over time.
+[00:07:15] ~ Yes, I imagine that the measurements of the
+[00:07:18] rate of decay are actually quite accurate
+[00:07:20] because they're done in a controlled laboratory
+[00:07:21] situation and we've got quite accurate machines now.
+[00:07:24] What we can't control, of course, is the environment
+[00:07:27] that those rocks are in.
+[00:07:28] They're out in nature.
+[00:07:30] And also we can't control and we don't necessarily know
+[00:07:33] what the conditions were in the past.
+[00:07:35] And that's one of the big downfalls of radiometric dating,
+[00:07:40] in that we have to assume that none of the daughter
+[00:07:44] element has leached away, or that more of the daughter
+[00:07:47] element has leached in, for example, also, you know.
+[00:07:50] And the same with the mother.
+[00:07:52] So these are physical processes.
+[00:07:53] You have elements in rocks, you know;
+[00:07:55] there's water and other fluids can be leaking through.
+[00:08:00] So yes, there's a lot of issues.
+[00:08:02] ~ The same thing with what we talked about
+[00:08:03] last time with the sedimentary rates and the erosion rates.
+[00:08:07] We don't know what happened in the past.
+[00:08:09] ~ Yes, yes.
+[00:08:11] But they're still using the same erosion rates
+[00:08:13] that they're calculating or measuring for billions of years.
+[00:08:17] ~ Yes. - Yeah.
+[00:08:18] One of the ways they try to improve the accuracy of
+[00:08:21] radiometric dating is a technique that has been used
+[00:08:25] since the last 1980's.
+[00:08:27] And that's called the isochron dating method.
+[00:08:29] So the methods for that particular form of radiometric
+[00:08:34] dating, we can only date volcanic rocks.
+[00:08:36] And the crystals in the volcanic rock often have
+[00:08:39] or sometimes have radioactive elements in them.
+[00:08:45] And there will be different minerals, crystals in the rock.
+[00:08:48] And so, those different crystals have different chemical
+[00:08:52] compositions, and so they'll be made up,
+[00:08:54] they'll have different radioactive elements in them.
+[00:08:57] So one of the things we can do in the rock is
+[00:08:59] analyze, separate out the different crystals,
+[00:09:02] and then individually analyze or date those different crystals
+[00:09:06] in the one rock, and then plot those together.
+[00:09:09] And if we get a pretty good straight line...
+[00:09:11] In other words, the data from all the different crystals
+[00:09:15] in the rock are matching up,
+[00:09:16] then that gives us fairly high confidence.
+[00:09:18] So that's the most accurate method.
+[00:09:20] That's called the isochron dating method.
+[00:09:22] Are there any assumptions underlying the isochron method
+[00:09:26] that we still need to be aware of?
+[00:09:28] Oh, well, they're the same assumptions as before.
+[00:09:32] And you can get other problems too, in that for example
+[00:09:36] how do we know there aren't mixing of much older rocks
+[00:09:39] with younger rocks during the molten time,
+[00:09:43] and this sort of thing?
+[00:09:44] I mean, it is fraught with a whole lot of assumptions.
+[00:09:47] And this is what people I think just generally don't realize.
+[00:09:51] You know, okay, we've got this result and we've got this
+[00:09:55] measurement; and people automatically assume
+[00:09:58] that it's correct.
+[00:10:00] One of the classic things that I like to point out is that
+[00:10:03] radiometric dating methods have never been validated
+[00:10:09] for pre-historical dates.
+[00:10:12] We haven't actually been able to validate the method,
+[00:10:15] that the method is actually working.
+[00:10:17] And this blows people's minds away.
+[00:10:20] I've actually written and pointed this out to
+[00:10:22] sort of fellow scientists.
+[00:10:24] Because a lot of people think, "Okay, we get this result
+[00:10:27] from a laboratory; it must be true."
+[00:10:31] Well in reality, chemical analysis
+[00:10:33] is very different from that.
+[00:10:35] You know, I can remember seeing the results from
+[00:10:38] government laboratory trials,
+[00:10:41] sorry, government trials of laboratories
+[00:10:44] where we were testing the accuracy of laboratories
+[00:10:47] and where samples had to be analyzed by
+[00:10:51] the leading analytical laboratories.
+[00:10:53] And the results were widely spread.
+[00:10:56] And the sample was actually a known sample.
+[00:10:59] And I think, I can't remember how many labs were involved,
+[00:11:02] but there were dozens of laboratories involved.
+[00:11:05] And I think there were only two or three out of those
+[00:11:07] laboratories that got the actual accurate answer.
+[00:11:10] So this is something we need to measure.
+[00:11:12] There's two things: there's the performance of the laboratory,
+[00:11:15] but there is also the method itself.
+[00:11:19] And one of the things is that the radiometric dating
+[00:11:21] method hasn't been validated.
+[00:11:24] ~ When you say, "pre-historic ages,"
+[00:11:26] so that's going back for millions and billions of years.
+[00:11:29] But what about, I mean, science has been very active
+[00:11:32] over the last 200 years, so what about validating
+[00:11:36] radiometric dating over that period?
+[00:11:39] How has that worked?
+[00:11:40] Oh yes, okay, so this really highlights the problems
+[00:11:44] with radiometric dating.
+[00:11:46] Or one of the issues.
+[00:11:48] And perhaps what I should highlight before
+[00:11:53] I answer that is that typically when we date rocks,
+[00:11:58] there are a number of different radiometric dating
+[00:12:01] methods we use.
+[00:12:02] We might use samarium-neodymium,
+[00:12:05] or potassium-argon, or rubidium-strontium.
+[00:12:10] - We'll have a quiz on those names later.
+[00:12:14] And what often happens is, depending on the method
+[00:12:19] that we use, which are all valid radiometric dating methods,
+[00:12:22] we'll get widely different answers for the same rock.
+[00:12:26] ~ That's very unusual. - That is.
+[00:12:27] So what generally happens is, you have an age for a rock
+[00:12:31] that is based on the fossil record ages
+[00:12:34] that were based on estimates of sedimentation rates
+[00:12:40] and the thicknesses of those layers
+[00:12:43] in which the fossils were at.
+[00:12:44] The physical thicknesses.
+[00:12:46] And so, they estimated the ages.
+[00:12:48] And so, this gives us what was known as
+[00:12:50] the standard fossil age.
+[00:12:53] And that's the age that you'll find in the textbook.
+[00:12:55] Now if you find a rock that is associated with layers
+[00:12:59] above or below the fossils that we're finding,
+[00:13:03] that are listed there in the textbooks,
+[00:13:05] and it might be, say, 200 million years.
+[00:13:09] And then when you start dating it, one method
+[00:13:11] might give you 130 million years,
+[00:13:13] another method might give you 250 million years,
+[00:13:16] another method might give you 700 million years,
+[00:13:18] another method might give you a billion years.
+[00:13:21] ~ It's sort of pick your age.
+[00:13:23] Well, what happens is, when you're writing up your thesis,
+[00:13:26] you say, "Well, I've got all these values there.
+[00:13:29] 250 million years is closest to the fossil age of
+[00:13:33] 200 or 220 million years.
+[00:13:35] I'm going to put that in."
+[00:13:37] So you record that result.
+[00:13:38] And what is happening...
+[00:13:40] But why aren't the other results considered?
+[00:13:42] Why aren't the results that gave you a billion years, you know?
+[00:13:45] Usually uranium-lead values will give you billions of years
+[00:13:50] for most rocks.
+[00:13:52] And this is one of the problems.
+[00:13:54] Now the other thing is, and this has been done
+[00:13:58] a number of times, when we radiometrically date rocks
+[00:14:03] that we know the actual age from:
+[00:14:05] so it's a volcanic eruption that occurred maybe 200 years ago,
+[00:14:08] people have observed it, they go and chip out the lava,
+[00:14:11] and take the sample to the lab,
+[00:14:14] these always come back as being dated
+[00:14:17] hundreds of thousands to millions of years old.
+[00:14:21] Even though we know the rock was 200 years old.
+[00:14:24] And that's the question that I had.
+[00:14:25] When different methods are being used,
+[00:14:29] with all those names that you pronounced that I won't try,
+[00:14:33] but they give these different answers.
+[00:14:36] Like really different answers.
+[00:14:38] But they use the same principle it is dating
+[00:14:40] that half-life time reaction.
+[00:14:42] ~ That's right. - And if that is fairly accurate
+[00:14:45] in itself, but the answers are so, they can differ
+[00:14:49] billions of years, where does that difference come from?
+[00:14:54] ~ Well I'm not sure, but I think one of the things is that
+[00:14:57] when you look at the half-lifes of a lot of those systems
+[00:14:59] that are used, those half-lifes are billions of years.
+[00:15:03] And so, it seems to me very reasonable that you're going to
+[00:15:07] get hundreds of millions of years as your answers.
+[00:15:10] And I think the classic example of this was work
+[00:15:12] that was done here in Australia where samples were taken
+[00:15:18] from the eruptions from Mt. Ngauruhoe in New Zealand,
+[00:15:22] and it erupted in the late 1940's early 1950's.
+[00:15:25] And when those samples were analyzed
+[00:15:28] at one of the geoscience laboratories at
+[00:15:33] the Australian National University
+[00:15:35] here in Australia, the samples gave ages, from memory,
+[00:15:40] ranging from about 130 million years,
+[00:15:43] 300 million years, and I think 350,000 million years
+[00:15:50] for rocks that we knew were 50 years old.
+[00:15:52] Well the analysis were done in the late 1990's to early 2000's.
+[00:15:56] So at that stage the rocks were only 50 years old.
+[00:16:00] And yet, they all gave more than 100 million years
+[00:16:04] via different methods by one of the best
+[00:16:08] radiometric dating laboratories in Australia.
+[00:16:11] ~ What about the idea that the rocks might be 50 years old,
+[00:16:16] but the chemical composition,
+[00:16:18] the material might have been very old?
+[00:16:24] Would that play into this calculation at all?
+[00:16:28] Well it could, but what it means is that it's useless
+[00:16:32] in dating any rock, isn't it.
+[00:16:34] If rocks that are only 50 years old date as
+[00:16:36] millions of years old, and you pick up another rock
+[00:16:39] sample and you get some millions, how old is it?
+[00:16:41] Is it millions of years old or is it 50 years old?
+[00:16:44] And the thing is, that isn't just an isolated example.
+[00:16:47] If you go to the standard, you know, some of the standard
+[00:16:52] radiometric dating textbooks, they site these examples
+[00:16:55] where Hawaiian lava flows were being dated, and so forth.
+[00:16:59] And again, the sad explanation is, "Well, somehow there was
+[00:17:03] some sampling errors, or somehow there was sort of some mixing."
+[00:17:07] You know, the magma or something like that.
+[00:17:11] But what the ratios were that God originally created,
+[00:17:16] you know, we don't know.
+[00:17:18] Really, it doesn't matter.
+[00:17:20] When we compare that with erosion rates
+[00:17:22] and all these other factors we can see, it virtually
+[00:17:25] wipes out radiometric dating.
+[00:17:27] Now one of the things that often happens in, you know,
+[00:17:30] the general popular thinking, if I can put it that way,
+[00:17:33] is that as soon as you hear, radiometric dating,
+[00:17:35] you think, carbon-14 dating.
+[00:17:38] But they're actually, they are the same class of dating
+[00:17:42] method, but they're quite different.
+[00:17:44] And there are some misunderstandings
+[00:17:45] about carbon-14 dating.
+[00:17:47] Can you just enlighten us on that topic?
+[00:17:49] Yes, okay, so carbon-14 dating is another dating method
+[00:17:53] that actually doesn't, it works on a different principle.
+[00:17:58] In other words, in radiometric dating we calculate the age.
+[00:18:02] But carbon-14 dating depends on so many variables
+[00:18:07] that it itself has to be calibrated
+[00:18:09] by some secondary method.
+[00:18:11] So how carbon-14 dating works is this:
+[00:18:14] That in the atmosphere, the upper atmosphere is hit by
+[00:18:18] cosmic rays coming from outer space which are charged
+[00:18:21] high-energy particles.
+[00:18:22] They collide with atoms up in the outer space area
+[00:18:27] and generate high-energy neutrons.
+[00:18:28] Some of those high-energy neutrons
+[00:18:31] then hit a nitrogen nucleus.
+[00:18:33] So nitrogen is one of the gases in the atmosphere there.
+[00:18:36] And it has seven protons and seven neutrons.
+[00:18:40] And what happens is, sometimes those high-energy neutrons
+[00:18:44] knock a proton out of the nucleus, leaving only
+[00:18:48] six protons, which changes that nitrogen to carbon.
+[00:18:53] It very quickly reacts with oxygen before it
+[00:18:55] becomes carbon dioxide.
+[00:18:57] But that is now carbon-14.
+[00:19:00] Normally carbon is 12. Six protons and six neutrons.
+[00:19:04] But now it's carbon-14, and it's unstable.
+[00:19:07] And it has a half-life of 5730 years.
+[00:19:11] And so, after 5000 years we only have half the level.
+[00:19:15] Or five and a half thousand years.
+[00:19:18] After 11,000 and a bit years,
+[00:19:20] we'll have only a quarter of the level.
+[00:19:21] After 15,000 years, we'll only have an eighth of the level.
+[00:19:25] So by measuring the amount of carbon-14
+[00:19:28] that we have, we can back calculate the age of things.
+[00:19:31] Now carbon-14 is very good for dating the actual fossils
+[00:19:35] because they have carbon in them.
+[00:19:37] So we can date the actual fossils that way.
+[00:19:40] But the thing is we measure...
+[00:19:45] Back in 1950 they standardized the level of carbon-14
+[00:19:48] in the atmosphere.
+[00:19:50] Well since then it's been changing.
+[00:19:51] We've had a lot more carbon dioxide come up;
+[00:19:53] by the way, which is diluting it.
+[00:19:55] The other thing is that the earth's magnetic field
+[00:19:59] repels a lot of the cosmic rays.
+[00:20:02] And so, the amount of carbon-14 that is present
+[00:20:06] in the atmosphere depends on that carbon-14 flux anyway.
+[00:20:11] In the past, we know the earth's magnetic field has
+[00:20:13] been decaying; it's decayed about 10% in the last 150 years.
+[00:20:18] 6.5% since 1900, for example.
+[00:20:21] So in the past, a stronger magnetic field would have
+[00:20:26] repelled more cosmic rays, which means lower levels of
+[00:20:29] carbon-14, which gives us artificially longer ages
+[00:20:34] if we base it on the current level, which is what we do.
+[00:20:38] Now how it works is that when a plant is alive
+[00:20:41] it's taking in the carbon dioxide,
+[00:20:43] and there's an equilibrium.
+[00:20:44] The same level of carbon-14 that's in the
+[00:20:46] plants is in the atmosphere.
+[00:20:48] But when it dies or when it's buried,
+[00:20:50] and the same with an animal, there's no more interchange
+[00:20:53] with carbon-14, so what is there begins to decay.
+[00:20:56] And so it will have a lower level over time.
+[00:20:59] So that's how they calculate the age.
+[00:21:02] But it's very interesting, because after about
+[00:21:05] 100,000 years there would be no detectable carbon-14 left.
+[00:21:10] So if we find carbon-14 in something,
+[00:21:13] it means it's got to be quite young.
+[00:21:15] ~ Less than 100,000 years old. Interesting, interesting.
+[00:21:17] ~ And I think you mention in your book that
+[00:21:20] there were some diamonds taken from the De Beers mine
+[00:21:23] in the southern part of Africa, and that these were
+[00:21:26] carbon-14 dated, I think it was.
+[00:21:29] They're estimated to be between 1 and 3 million years old.
+[00:21:32] But like you mentioned, if they have carbon in them,
+[00:21:35] they have to be, what, less than how old was it?
+[00:21:37] - 100,000? ~ 100,000.
+[00:21:38] ~ Yes, well that's right.
+[00:21:40] And that's a very interesting example, because
+[00:21:42] diamonds were meant to have formed when the continents
+[00:21:44] formed under intense heat and pressure.
+[00:21:47] And they're meant to be 1.5 to 3 billion years old.
+[00:21:51] So they should have absolutely none.
+[00:21:54] And of course, they began finding carbon-14 in diamonds.
+[00:21:57] And this was seriously challenged.
+[00:21:59] And so, some every accurate studies were done at the
+[00:22:04] University of California, Los Angeles campus, from memory,
+[00:22:07] using one of the most accurate mass spectrometers in the world.
+[00:22:11] And sure enough, carbon-14 was there in diamonds.
+[00:22:13] And so, that is powerful evidence that the
+[00:22:18] continents can't be that old.
+[00:22:19] And now, of course, they have carbon-14 dated
+[00:22:22] dinosaur remains, and the same thing.
+[00:22:24] And sometimes they come out at around, you know,
+[00:22:28] 20 or 30 thousand years.
+[00:22:29] And people say, "Well, that's still a lot older
+[00:22:32] than the Bible dates."
+[00:22:33] But that is just the straight age date.
+[00:22:36] We haven't corrected for the lower values
+[00:22:40] caused by the lower cosmic rays flux in the past.
+[00:22:47] One of the things, there are Christians in the world today
+[00:22:51] who say, "We want to believe in the Bible
+[00:22:54] because it has changed our lives.
+[00:22:56] It made such a big difference.
+[00:22:57] But also, science has been so transformative
+[00:23:01] in our society as well.
+[00:23:02] And we want to integrate those two."
+[00:23:04] And we head towards something like theistic evolution,
+[00:23:08] where God supervised or guided the process of evolution.
+[00:23:13] What's your thoughts on this concept or proposal
+[00:23:16] of theistic evolution?
+[00:23:19] Well, I guess there's two aspects.
+[00:23:20] You can have the theological aspect, that it certainly
+[00:23:23] doesn't fit with the concept of sin and death
+[00:23:25] that the Bible talks about.
+[00:23:27] But the other problem is, why are they doing that?
+[00:23:30] Why do they believe that the earth is so old?
+[00:23:33] And I think it's because they've been inculcated with
+[00:23:35] this idea from radiometric dating of the long ages.
+[00:23:39] But you're just bowing the knee to a false science then.
+[00:23:44] You know, we have so much evidence now that the earth
+[00:23:47] can't be those hundreds of millions of years ages
+[00:23:52] that the radiometric dating results give us.
+[00:23:55] We know classically from erosion rates.
+[00:23:58] We know from the soft tissue in dinosaurs.
+[00:24:00] There's so many things that are pointing to this young age.
+[00:24:03] It's the fact that we can find carbon-14 in coal, and so forth.
+[00:24:08] So to me, this whole concept of theistic evolution,
+[00:24:12] that God had to bow the knee to evolution
+[00:24:14] and produce it slowly over time, just doesn't
+[00:24:18] fit the scientific data.
+[00:24:20] Plus, why does God need to do that?
+[00:24:22] He said He spoke it into existence.
+[00:24:24] And the other problem too that we often forget
+[00:24:27] is that evolution has major problems in terms of ecology,
+[00:24:32] as we've talked about, in that you need the insects,
+[00:24:35] and the flowering plants need one another.
+[00:24:38] There's a whole lot of ecological balance.
+[00:24:40] The ecosystems, yeah.
+[00:24:41] And it doesn't follow the lines of the evolutionary, you know,
+[00:24:45] phylogenetic trees.
+[00:24:47] So they're caught out.
+[00:24:50] They're caught out with science, and they're caught out,
+[00:24:52] in my view, with theology as well.
+[00:24:53] What the Bible actually says.
+[00:24:55] Do you have any further questions on this topic
+[00:24:57] of radiometric dating and theistic evolution?
+[00:25:00] ~ What you're saying, it's just a mindset of people thinking
+[00:25:04] that it's millions of years.
+[00:25:06] Does that sort of correlate with the biblical account of creation
+[00:25:13] where they say, or the Bible says, "evening and morning
+[00:25:17] was the first day," but they claim that it was
+[00:25:20] millions of thousands of years time period that passed?
+[00:25:25] ~ Well, time is a fascinating thing,
+[00:25:28] as we have talked about just briefly.
+[00:25:31] But no, they are 24 hour earth days.
+[00:25:33] And the whole universe was created in that time.
+[00:25:36] Because if we look at Genesis 2:1,
+[00:25:37] it says, "And God was finished."
+[00:25:39] And you know, the whole host of them had been created then.
+[00:25:43] And we talk about, God spoke things into existence.
+[00:25:47] And to me, that's very reasonable.
+[00:25:51] You know, I think a classic example of this is...
+[00:25:55] Let's do an experiment live on television.
+[00:26:00] Move your little finger.
+[00:26:01] Can you move your little finger? Right, okay.
+[00:26:03] Does your brain have mass?
+[00:26:06] You can weight your brain, can't you?
+[00:26:08] ~ Yes. - Yeah.
+[00:26:10] Can you weigh your thoughts?
+[00:26:11] ~ No.
+[00:26:12] How did you move your little finger?
+[00:26:15] Your thoughts, your thoughts are non-material,
+[00:26:18] but they affected this material world.
+[00:26:21] God is Spirit, He's non-material,
+[00:26:24] why can't He just create matter and affect the universe?
+[00:26:28] If our non-material thoughts, our consciousness,
+[00:26:31] can affect electrical impulses in our brain,
+[00:26:34] and affect nerves and muscles, and through our thoughts
+[00:26:37] we can create things...
+[00:26:39] We can create a poem, we can create a mobile phone.
+[00:26:43] Surely God can create, just like that.
+[00:26:47] Speak it into existence.
+[00:26:48] It makes more scientific sense than all this evolution rubbish.
+[00:26:52] It is amazing, really amazing to think about radiometric dating
+[00:26:55] can be so wildly wrong.
+[00:26:58] And if our planet earth is not billions of years old,
+[00:27:01] but only a few thousand years,
+[00:27:03] that would mean that evolution simply does not
+[00:27:06] have enough time to occur.
+[00:27:08] So that means that evolution is impossible.
+[00:27:11] Now I realize that can be quite a confronting idea to you,
+[00:27:15] and so I encourage you to get a copy of Dr. John Ashton's book.
+[00:27:20] And work through all the lines of evidence
+[00:27:23] that he describes in the book.
+[00:27:25] If evolution really didn't happen,
+[00:27:28] could this mean that there's a God out there
+[00:27:30] who originally created this world and loves you?
+[00:27:34] Hang onto that thought as we journey back in time
+[00:27:36] in our next episode to the Big Bang itself.
+[00:27:40] And if you missed any previous programs,
+[00:27:42] you can watch them on our website.
+[00:27:46] We look forward to seeing you again back at the Big Bang.

@@ -91,13 +91,16 @@ def channel_urls():
     return urls
 
 
-def listing_index():
-    """videoId -> {channel, title, duration, source}."""
+def listing_index(only=None):
+    """videoId -> {channel, title, duration, source}; `only`: just the listings with these videos."""
     urls = channel_urls()
     index = {}
     for path in sorted(LISTINGS_DIR.glob("*.json")):
         try:
-            listing = json.loads(path.read_text(encoding="utf-8"))
+            text = path.read_text(encoding="utf-8")
+            if only and not any(video_id in text for video_id in only):
+                continue  # reading every listing takes seconds
+            listing = json.loads(text)
         except (OSError, json.JSONDecodeError):
             continue
         for video in listing.get("videos") or []:
@@ -125,32 +128,34 @@ def media_item_id(platform, source, media_id, taken):
     return item_id
 
 
-def import_media(node, catalog, taken, dry_run):
+def import_media(node, catalog, taken, dry_run, only=None, limit=0):
     """data/media/<platform>/catalog.json -> library items; returns (added, skipped)."""
     imported = {(video.get("platform"), str(video.get("mediaId"))) for video in catalog if video.get("platform")}
     added = skipped = 0
     try:
-        added, skipped = _import_media(node, catalog, taken, dry_run, imported)
+        added, skipped = _import_media(node, catalog, taken, dry_run, imported, only, limit)
     finally:  # the catalogue is written in batches: keep what was built even if stopped
         if not dry_run:
             yt.write_json(yt.CATALOG_PATH, {"version": 1, "videos": catalog})
     return added, skipped
 
 
-def _import_media(node, catalog, taken, dry_run, imported):
+def _import_media(node, catalog, taken, dry_run, imported, only=None, limit=0):
     added = skipped = 0
     rejected = set(json.loads(REJECTED_PATH.read_text(encoding="utf-8"))) if REJECTED_PATH.exists() else set()
     try:
-        return _import_platforms(node, catalog, taken, dry_run, imported, rejected)
+        return _import_platforms(node, catalog, taken, dry_run, imported, rejected, only, limit)
     finally:
         if not dry_run and rejected:
             yt.write_json(REJECTED_PATH, sorted(rejected))
 
 
-def _import_platforms(node, catalog, taken, dry_run, imported, rejected):
+def _import_platforms(node, catalog, taken, dry_run, imported, rejected, only=None, limit=0):
     added = skipped = 0
     for catalog_path in sorted(MEDIA_DIR.glob("*/catalog.json")):
         platform = catalog_path.parent.name
+        if only and platform != only:
+            continue
         try:
             platform_catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
         except (OSError, json.JSONDecodeError) as error:
@@ -161,6 +166,8 @@ def _import_platforms(node, catalog, taken, dry_run, imported, rejected):
             if (platform, str(media_id)) in imported or not isinstance(meta, dict) or \
                     f"{platform}/{media_id}" in rejected:
                 continue
+            if limit and added + skipped >= limit:
+                return added, skipped
             path = catalog_path.parent / str(meta.get("transcript") or "")
             paragraphs = read_cues(path) if path.is_file() else []
             if not paragraphs:
@@ -188,6 +195,7 @@ def _import_platforms(node, catalog, taken, dry_run, imported, rejected):
             if dry_run:
                 continue
             # a file left by an interrupted run (built, not yet in the catalogue) is rebuilt
+            output_path.unlink(missing_ok=True)
             output_path.parent.mkdir(parents=True, exist_ok=True)
             build_book(node, item_id, title, {
                 "language": language, "paragraphs": paragraphs, "sectionSeconds": yt.SECTION_SECONDS,
@@ -216,19 +224,23 @@ def _import_platforms(node, catalog, taken, dry_run, imported, rejected):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--dry-run", action="store_true", help="só mostrar o que seria importado")
-    parser.add_argument("--video", help="só este vídeo (id), sem as outras plataformas (transcricoes.html)")
+    parser.add_argument("--video", help="só estes vídeos (ids separados por vírgulas), sem as outras plataformas (transcricoes.html)")
+    parser.add_argument("--platform", choices=sorted(PLATFORM_NAMES), help="só esta plataforma, sem os vídeos do YouTube")
+    parser.add_argument("--limit", type=int, default=0, help="parar depois de N transcrições das outras plataformas")
+    parser.add_argument("--wait", type=float, default=0, metavar="SEGUNDOS", help="esperar por outra importação a correr")
     args = parser.parse_args()
+    wanted = set(args.video.split(",")) if args.video else None
     node = shutil.which("node")
     if not node:
         raise SystemExit("Node.js não está disponível no PATH.")
     if not TRANSCRIPTS_DIR.is_dir() and not MEDIA_DIR.is_dir():
         raise SystemExit(f"Não há transcrições em {TRANSCRIPTS_DIR} nem em {MEDIA_DIR}.")
 
-    lock = yt.single_instance()  # noqa: F841  (one catalogue writer at a time)
+    lock = yt.single_instance(wait=max(args.wait, 120 if args.video else 0))  # noqa: F841  (one catalogue writer at a time)
     catalog = yt.read_catalog()
     imported_videos = {video["videoId"] for video in catalog if video.get("videoId")}
     taken = {video["id"] for video in catalog}
-    listings = listing_index()
+    listings = {} if args.platform else listing_index(wanted)
     # a video missing from the listings takes the channel name of the other
     # videos in its folder
     folder_channel = {}
@@ -238,14 +250,14 @@ def main():
         if meta:
             folder_channel.setdefault(path.parent.name, meta["channel"])
     added = skipped = 0
-    for path in sorted(TRANSCRIPTS_DIR.glob("*/*.txt")):
+    for path in [] if args.platform else sorted(TRANSCRIPTS_DIR.glob("*/*.txt")):
         match = FILE_NAME.match(path.stem)
         if not match:
             print(f"ignorado (nome sem id do vídeo): {path.name}")
             skipped += 1
             continue
         video_id = match.group("video")
-        if video_id in imported_videos or (args.video and video_id != args.video):
+        if video_id in imported_videos or (wanted and video_id not in wanted):
             continue
         paragraphs = read_cues(path)
         if not paragraphs:
@@ -261,8 +273,8 @@ def main():
         print(f"{'[simulação] ' if args.dry_run else ''}{channel} · {language} · {title}")
         if args.dry_run:
             continue
-        if output_path.exists():
-            raise FileExistsError(f"{output_path} já existe; não será substituído.")
+        # a file left by an interrupted run (built, not yet in the catalogue) is rebuilt
+        output_path.unlink(missing_ok=True)
         output_path.parent.mkdir(parents=True, exist_ok=True)
         source = {"language": language, "videoId": video_id, "paragraphs": paragraphs,
                   "sectionSeconds": yt.SECTION_SECONDS}
@@ -276,7 +288,7 @@ def main():
         imported_videos.add(video_id)
         yt.write_json(yt.CATALOG_PATH, {"version": 1, "videos": catalog})
         added += 1
-    media_added, media_skipped = (0, 0) if args.video else import_media(node, catalog, taken, args.dry_run)
+    media_added, media_skipped = (0, 0) if args.video else import_media(node, catalog, taken, args.dry_run, args.platform, args.limit)
     print(f"{added} vídeos do YouTube e {media_added} transcrições de outras plataformas acrescentados à biblioteca, "
           f"{skipped + media_skipped} ignorados, {len(catalog)} no catálogo.")
 

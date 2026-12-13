@@ -1,0 +1,25 @@
+{
+ "channel": "Igreja Adventista de Seattle",
+ "videos": [
+  {
+   "videoId": "h0S4hiP9IZo",
+   "title": "Música para Início do Culto",
+   "duration": 68
+  },
+  {
+   "videoId": "RYb0DW01KSY",
+   "title": "Música para encerramento do Culto",
+   "duration": 145
+  },
+  {
+   "videoId": "JeG6stNbFAM",
+   "title": "Homenagem ao Dia dos Pais 2016",
+   "duration": 613
+  },
+  {
+   "videoId": "YFgxggNNnMs",
+   "title": "Homenagem ao Dia das Mães 2016",
+   "duration": 351
+  }
+ ]
+}

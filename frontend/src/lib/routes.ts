@@ -37,6 +37,7 @@ export const LEGACY_TO_ROUTE: Record<string, string> = {
   'commentary-ranking.html': '/comentario/mais-comentados',
   'study-library.html': '/biblioteca',
   'escola-sabatina.html': '/escola-sabatina',
+  'biblia.html': '/biblia',
   'transcricoes.html': '/transcricoes',
   'mark-bible.html': '/marcar',
   'highlight-ranking.html': '/palavras/ranking',
@@ -90,6 +91,18 @@ export const NAV_GROUPS: NavGroup[] = [
         to: '/escola-sabatina',
         icon: CalendarDays,
         keywords: 'licao sabbath school trimestre semana',
+      },
+    ],
+  },
+  {
+    label: 'Bíblia',
+    items: [
+      {
+        title: 'Estudar versículo a versículo',
+        description: 'Versões, original, referências, comentário, vídeos e livros de cada versículo',
+        to: '/biblia',
+        icon: BookOpen,
+        keywords: 'ler capitulo passagem estudo',
       },
     ],
   },

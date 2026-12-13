@@ -8,7 +8,7 @@ const items = navGroups(false).flatMap((group) => group.items);
 describe('Navegação', () => {
   // Every destination in the menu of index.html (GROUPS in src/js/app-shell.js).
   const indexPages = [
-    'index.html', 'escola-sabatina.html', 'crossrefs.html', 'daily-crossrefs.html', 'tcr-chain.html', 'commentary.html',
+    'index.html', 'escola-sabatina.html', 'biblia.html', 'crossrefs.html', 'daily-crossrefs.html', 'tcr-chain.html', 'commentary.html',
     'commentary-ranking.html', 'study-library.html', 'transcricoes.html', 'mark-bible.html', 'highlight-ranking.html',
     ...['sabbath', 'prophecy', 'magazine', 'dissertation', 'literature', 'youtube', 'poetry', 'music']
       .map((name) => 'study-library.html?collection=' + name),

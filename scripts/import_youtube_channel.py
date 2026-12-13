@@ -109,12 +109,24 @@ def read_catalog():
     return catalog["videos"]
 
 
+def replace_file(temporary, path):
+    """os.replace; on Windows it fails while another process is reading the file: try again."""
+    for attempt in range(50):
+        try:
+            os.replace(temporary, path)
+            return
+        except PermissionError:
+            if attempt == 49:
+                raise
+            time.sleep(0.1)
+
+
 def write_json(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_suffix(".json.tmp")
     with temporary.open("w", encoding="utf-8", newline="\n") as output:
         json.dump(data, output, ensure_ascii=False, indent=1)
-    os.replace(temporary, path)
+    replace_file(temporary, path)
 
 
 def paragraphs_from_json3(captions, paragraph_seconds=PARAGRAPH_SECONDS):
@@ -161,7 +173,8 @@ def list_videos(channel_url):
     channel = info.get("channel") or info.get("uploader") or info.get("title") or "YouTube"
     videos = [{"videoId": entry["id"], "title": entry.get("title") or entry["id"],
                "duration": entry.get("duration")}
-              for entry in info.get("entries") or [] if entry and VIDEO_ID.fullmatch(entry.get("id") or "")]
+              for entry in info.get("entries") or [] if entry and VIDEO_ID.fullmatch(entry.get("id") or "")
+              and entry.get("live_status") not in ("is_upcoming", "is_live")]
     return channel, videos
 
 
@@ -375,9 +388,20 @@ def read_channel_list(path):
     return urls
 
 
-def single_instance():
+def single_instance(wait=0):
     """Keeps an exclusive lock on data/youtube/import.lock while the import runs:
-    two imports at once double the requests and overwrite each other's catalogue."""
+    two imports at once double the requests and overwrite each other's catalogue. Waits up to `wait` seconds for the other to end."""
+    until = time.monotonic() + wait
+    while True:
+        try:
+            return lock_import()
+        except OSError:
+            if time.monotonic() >= until:
+                raise SystemExit("Já há uma importação do YouTube a correr (data/youtube/import.lock).")
+            time.sleep(0.5)
+
+
+def lock_import():
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     handle = open(CACHE_DIR / "import.lock", "a+")
     try:
@@ -389,7 +413,8 @@ def single_instance():
             import fcntl
             fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
     except OSError:
-        raise SystemExit("Já há uma importação do YouTube a correr (data/youtube/import.lock).")
+        handle.close()
+        raise
     return handle
 
 

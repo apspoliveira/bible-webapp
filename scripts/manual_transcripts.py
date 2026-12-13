@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Transcripts of YouTube videos for transcricoes.html: copied by hand from
 the "Show transcript" panel, or the captions of a video the person asked for
-(fetch): "Carregar transcrição", or the videos selected in the list, one at a
-time with a pause in between.
+(fetch): "Carregar transcrição", or the videos selected in the list, a
+few at the same time.
 
 The person opens the video, copies the transcript panel and pastes it in the
 page; this module
@@ -45,7 +45,10 @@ NOTE = re.compile(r"^\[[^\]]{1,40}\]$")          # [Música], [Applause]…
 # the screen-reader label YouTube puts next to each time ("1 minuto e 5 segundos", "2 hours, 1 minute, 5 seconds")
 SPOKEN_TIME = re.compile(r"^(?:\d+\s+(?:horas?|hours?|minutos?|minutes?|segundos?|seconds?)\s*(?:,|e|and)?\s*)+", re.I)
 LOCK = threading.Lock()
-FETCH_LOCK = threading.Lock()                     # one request to YouTube at a time
+IMPORT_LOCK = threading.Lock()
+FETCH_SLOTS = threading.Semaphore(6)              # most videos read from YouTube at the same time
+PENDING = []                                      # saved transcripts waiting to enter the library
+IMPORT_ERRORS = {}                                # videoId: why its import failed
 CUE_SECONDS = 5                                   # captions are joined into lines of 5 to 10 s
 
 
@@ -304,7 +307,7 @@ def fetch(link, title="", channel=""):
     import import_youtube_channel as youtube
     options = {"skip_download": True, "quiet": True, "no_warnings": True, "noprogress": True, "socket_timeout": 30,
                "extractor_args": {"youtube": {"player_client": ["android", "web"]}}}
-    with FETCH_LOCK:
+    with FETCH_SLOTS:
         try:
             with yt_dlp.YoutubeDL(options) as ydl:
                 info = ydl.extract_info(f"https://www.youtube.com/watch?v={video_id}", download=False, process=False)
@@ -328,6 +331,27 @@ def fetch(link, title="", channel=""):
     return store(video_id, cues, title or info.get("title") or "", channel or info.get("channel") or "")
 
 
+def import_pending(video_id):
+    """Add the video to the library together with every other one waiting: several saved
+    at the same time share one run of the importer."""
+    with IMPORT_LOCK:
+        with LOCK:
+            videos, PENDING[:] = list(dict.fromkeys(PENDING)), []
+        if video_id in videos:
+            result = subprocess.run([sys.executable, str(SCRIPTS / "import_youtube_transcripts.py"),
+                                     "--video=" + ",".join(videos)],  # "=": an id may start with "-"
+                                    cwd=ROOT, capture_output=True, encoding="utf-8", errors="replace", timeout=600,
+                                    env={**os.environ, "PYTHONUTF8": "1"})
+            if result.returncode:
+                IMPORT_ERRORS.update(dict.fromkeys(videos, (result.stderr or result.stdout).strip()[-400:]))
+        else:  # another thread's run took it
+            with LOCK:
+                PENDING[:0] = videos
+        error = IMPORT_ERRORS.pop(video_id, None)
+    if error is not None:
+        raise RuntimeError("A importação falhou: " + error)
+
+
 def store(video_id, cues, title="", channel=""):
     """Write the [(seconds, text)] to its file and import it into the library."""
     title, channel = video_meta(video_id, {"title": title.strip(), "channel": channel.strip()})
@@ -336,11 +360,8 @@ def store(video_id, cues, title="", channel=""):
         path = existing[0] if existing else TRANSCRIPTS_DIR / folder_name(channel) / f"{file_title(title)}_{video_id}.txt"
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text("\n".join(f"{stamp(s)} {t}" for s, t in cues) + "\n", encoding="utf-8")
-        result = subprocess.run([sys.executable, str(SCRIPTS / "import_youtube_transcripts.py"), "--video", video_id],
-                                cwd=ROOT, capture_output=True, encoding="utf-8", errors="replace", timeout=600,
-                                env={**os.environ, "PYTHONUTF8": "1"})
-    if result.returncode:
-        raise RuntimeError("A importação falhou: " + (result.stderr or result.stdout).strip()[-400:])
+        PENDING.append(video_id)
+    import_pending(video_id)
     item = next((v for v in read_json(CATALOG, {}).get("videos", []) if v.get("videoId") == video_id), None)
     skipped = read_json(SKIPPED, [])
     if video_id in skipped:

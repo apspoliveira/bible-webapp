@@ -1,0 +1,561 @@
+[00:00:10] Hello, and welcome to SumTV's Coronavirus Report.
+[00:00:14] This is our weekly update on the happenings with the coronavirus.
+[00:00:18] With me is Pastor Stephen Bohr.
+[00:00:20] - Pastor, good to have you here. - Good to see you.
+[00:00:22] I'm C. A. Murray.
+[00:00:23] And our resource person happens to be the chairman of our board;
+[00:00:26] that's Dr. Milton Teske.
+[00:00:28] Good doctor, we know you're busy, so we're glad and thankful
+[00:00:32] that you've been able to take out a few minutes of your
+[00:00:35] very busy schedule to be with us.
+[00:00:36] Glad to be here today.
+[00:00:38] He's got so much information, he's got a couple of new things
+[00:00:41] he wants to share with us today.
+[00:00:43] So we're going to just launch out and start him
+[00:00:46] because we've got a lot to talk about
+[00:00:47] and not a lot of time to do it.
+[00:00:48] Pastor, I know you've got a couple of questions,
+[00:00:50] so I'm going to put it in your hands,
+[00:00:52] and then I've got a couple.
+[00:00:53] Then the good doctor has some new information for us
+[00:00:56] that he wants to share.
+[00:00:57] Okay, very good.
+[00:00:59] One thing I've really admired about you, Dr. Teske, is your
+[00:01:03] vast knowledge of physiology.
+[00:01:06] Besides being a medical doctor.
+[00:01:08] And I understand that this virus works differently
+[00:01:13] than other similar viruses.
+[00:01:15] So could you share with the audience, you know,
+[00:01:18] the differences in the way that this virus works
+[00:01:21] versus SARS and some of the others?
+[00:01:23] Yeah, that's really on the front edge of what
+[00:01:26] we're discovering now, because this virus is not just
+[00:01:30] another coronavirus.
+[00:01:32] It's not just a SARS virus with slightly different infectivity.
+[00:01:38] Although, it is more infectious.
+[00:01:40] They found out that a SARS virus, when it replicates
+[00:01:44] and destroys a cell, one virus will make
+[00:01:47] 10, 20, 30 more viruses.
+[00:01:49] With this COVID virus, it's more than 100.
+[00:01:53] So we've got a whole order of magnitude of just
+[00:01:56] more virus particles coming out faster
+[00:01:59] in the infection process.
+[00:02:02] But the really scary stuff we're finding out here
+[00:02:06] is a totally different area of function that this COVID virus
+[00:02:11] has than its closest relative, the SARS virus.
+[00:02:15] You know, there's the SARS and MERS,
+[00:02:17] and all these other different types of coronaviruses,
+[00:02:21] plus, a lot of common coronaviruses that just cause
+[00:02:23] light common cold symptoms.
+[00:02:26] But this one has really been engineered, designed.
+[00:02:31] It's built of what the virology scientists and researchers
+[00:02:36] call, enhancement of function.
+[00:02:39] In other words, it's able to do something different
+[00:02:43] that it couldn't do before.
+[00:02:46] And what we're discovering, one of the big things,
+[00:02:49] is its effect on the body's immune system.
+[00:02:56] You know, when you look at the virus, it's got these
+[00:02:58] little spikes out on the side, and those little spikes
+[00:03:01] is how it infects.
+[00:03:03] And those little spikes, they attach and attack
+[00:03:07] an enzyme, angiotensin-converting enzyme.
+[00:03:11] Or they just often refer to it as ACE2.
+[00:03:14] And this enzyme is on the surface of many cells.
+[00:03:19] It's particularly prominent on the epithelium in the lungs.
+[00:03:22] That's why when it gets down in the lungs it causes
+[00:03:24] these really bad pneumonias and you end up on ventilators
+[00:03:28] or ECMO or something like that trying to keep you alive,
+[00:03:31] because it's doing so much lung damage.
+[00:03:34] But there's also, these ACE enzymes are on the myocardium.
+[00:03:40] And that's why the virus can attack the heart
+[00:03:43] and cause a bad myocarditis, destroy heart function,
+[00:03:47] and people go into cardiogenic shock,
+[00:03:49] and maybe half the people die from heart failure there.
+[00:03:54] But the new thing that we're discovering is its effect on the
+[00:03:59] body's immune system.
+[00:04:01] Now when doctors follow people for infections,
+[00:04:06] one of the most common tests they do is a CBC
+[00:04:09] where you count the blood cells.
+[00:04:11] And you have the different types of white blood cells in there.
+[00:04:16] And there's the neutrophils, and the lymphocytes,
+[00:04:20] and the eosinophils.
+[00:04:21] Well, the lymphocytes is one big component of that.
+[00:04:25] There's you T lymphocytes and your B lymphocytes.
+[00:04:28] But even those are subdivided.
+[00:04:30] It's a very complex military that your body has designed
+[00:04:34] to fight off the enemy.
+[00:04:36] And there's very specialized functions between these
+[00:04:38] different cells and what they do.
+[00:04:41] But interestingly, in these COVID patients
+[00:04:45] not only do we not get a big high elevated white count
+[00:04:48] like we do in a bacterial infection,
+[00:04:50] the white count doesn't seem to elevate,
+[00:04:52] but particularly the lymphocytes get lower.
+[00:04:58] We use the word, lymphopenia, which just means
+[00:05:01] there's too little lymphocytes.
+[00:05:03] And we're finding that particularly in bad cases
+[00:05:06] the lymphocyte count goes way down.
+[00:05:08] And of course, the lower your lymphocyte count gets,
+[00:05:11] the more likely you are to succumb to this disease.
+[00:05:17] If you're somewhat medically minded or just kept up on
+[00:05:22] some things, you probably are aware that we're talking
+[00:05:26] something similar to HIV in a sense.
+[00:05:28] Because what does the HIV virus do?
+[00:05:31] The AIDS virus actually attacks and destroys
+[00:05:35] your body's immune cells.
+[00:05:38] And when it destroys enough of them,
+[00:05:40] there's no way for you to fight off the infection.
+[00:05:44] So one of the really important cells here, the T lymphocytes,
+[00:05:49] some of them are, we use the term, NK's, natural killers.
+[00:05:54] Or sometimes we refer to them as killer T's.
+[00:05:57] These particular cells, they're not the ones
+[00:06:00] that make antibodies.
+[00:06:01] That's the B lymphocytes.
+[00:06:03] But these T lymphocytes, these killer lymphocytes,
+[00:06:06] Their job is to actually kill and destroy cells.
+[00:06:13] Like, for instance, the cancer cell.
+[00:06:15] And a lot of our new cancer things, we're trying to somehow
+[00:06:19] get them to be better at targeting cancer cells.
+[00:06:23] Many people are beginning to realize that cancer is really
+[00:06:28] a failure of your body's immune system to recognize and destroy
+[00:06:32] cancerous cells that are popping up all of the time.
+[00:06:35] Your body recognizes them, destroys them, and you go on
+[00:06:38] and never knew there was anything there.
+[00:06:39] I mean, cancer has got to be billions of cells big before
+[00:06:42] you can, big enough for you to find and realize,
+[00:06:45] "Oh dear, I've got cancer."
+[00:06:46] By then it's so far down the road, things are often
+[00:06:48] much more difficult to fight.
+[00:06:50] But back to our story here.
+[00:06:52] These killer T's, their job is to identify an enemy.
+[00:06:56] But not just cancer cells.
+[00:06:58] When a virus infects a cell, we talked about this in our
+[00:07:02] first episode here, but when the virus infects the cell,
+[00:07:06] it attaches to it and it injects its viral code inside the cell.
+[00:07:11] It just hijacks it, takes it over, and now it is all focused,
+[00:07:16] instead of building the various components that the cell needed
+[00:07:20] for whatever type of cell it was, now it's building
+[00:07:23] viral components.
+[00:07:25] And assembling inside there, actually it's assembling virus
+[00:07:29] particles in there, and we're getting viruses.
+[00:07:31] And like we just mentioned, in this case it will build over
+[00:07:34] a hundred more COVID viruses before the cell is
+[00:07:39] finally so overwhelmed that it breaks down and releases
+[00:07:42] those viruses.
+[00:07:45] Well killer T's can go recognize that this cell is infected.
+[00:07:50] They can tell by the changes in the surface
+[00:07:52] the cell is infected.
+[00:07:53] And what a killer T is, it goes to the surface of one of these
+[00:07:56] infected cells and it actually makes a hole in it.
+[00:08:00] It's like it has the ability to just punch a hole.
+[00:08:05] Now how do you make a hole in a cell membrane?
+[00:08:06] It's actually got special little protein rods,
+[00:08:09] and it just spshh, like a machine gun.
+[00:08:11] It shoots a barrage of these little rods into the side.
+[00:08:14] These little rods, they lock together, each together
+[00:08:17] in a ring making a tube of these little rods.
+[00:08:21] And this tube is now a hole.
+[00:08:24] And so, now you've got a hole.
+[00:08:26] And it's like you took a machine gun and shot the
+[00:08:28] side of this cell full of holes.
+[00:08:30] Well now we've got no integrity between
+[00:08:32] the inside and the outside.
+[00:08:34] But even more than that, the killer T actually injects
+[00:08:37] substances in there like poisons, toxins,
+[00:08:40] that actually destroy the cell.
+[00:08:42] They destroy the viruses in there, they destroy the cell.
+[00:08:45] They wipe it out.
+[00:08:46] I mean, once a cell is infected, it's doomed.
+[00:08:49] There's no way you're going to save that cell's life.
+[00:08:51] But for the sake of the body, we need to get rid of that cell.
+[00:08:55] And killer T's are really good at doing that.
+[00:08:58] And so, you might say killer T's are the number one enemy
+[00:09:03] of the COVID virus and the warfare that's going on there.
+[00:09:08] Well now, here is what we've discovered
+[00:09:12] about the COVID and the killer T's.
+[00:09:17] And that is, a COVID virus has the ability
+[00:09:20] to go to the surface of a T lymphocyte
+[00:09:24] and actually fuse with the surface.
+[00:09:28] And when it fuses with the surface,
+[00:09:30] it actually injects itself in there
+[00:09:32] and it actually can take over the cell and kill it.
+[00:09:37] And interestingly, it's different than the way
+[00:09:42] it attacks the lung epithelium and the myocardium,
+[00:09:45] and all these other parts.
+[00:09:47] Because in most of these cases, like we talked about,
+[00:09:50] it attacks, those little spikes, they attach at that ACE enzyme,
+[00:09:54] angiotensin-converting enzyme.
+[00:09:57] And as they attach there and inject their stuff
+[00:10:01] and take over the cell, that's how it works.
+[00:10:02] But in this case, T lymphocytes have very few of these
+[00:10:08] particular enzymes on their surface.
+[00:10:09] They're not really involved in that function.
+[00:10:12] And what happens is, these spikes have now been modified
+[00:10:16] in such a way that they come up to a T lymphocyte surface,
+[00:10:21] they actually fuse with the surface,
+[00:10:24] just merge right into the surface,
+[00:10:26] and release everything into the surface
+[00:10:28] breaking down the actin fibers, the things that give integrity
+[00:10:34] underneath your cell membrane.
+[00:10:36] Just open it wide open and it releases its material
+[00:10:40] inside the cell, and it actually leads to the death
+[00:10:44] of the T lymphocyte.
+[00:10:46] Although, interestingly it doesn't take over and
+[00:10:49] make more viruses in the T lymphocyte.
+[00:10:52] In other words, it's not using the T lymphocyte
+[00:10:54] as a factory to make more COVIDs,
+[00:10:58] but it destroys the T lymphocyte in this process.
+[00:11:02] I mean, in other words, somehow we've added the function to this
+[00:11:08] to come and fuse with that.
+[00:11:09] And this is a new function.
+[00:11:11] No other coronavirus can do this.
+[00:11:14] The worst one we had before COVID was the SARS.
+[00:11:18] And the SARS virus cannot fuse with the T lymphocyte.
+[00:11:21] And the MERS virus cannot fuse with it.
+[00:11:25] And the other coronaviruses.
+[00:11:26] This is what the researchers, the virologists call,
+[00:11:30] enhancement of function.
+[00:11:32] In other words, we have now altered the surface of this
+[00:11:35] with various sequences in the gene which changes the protein.
+[00:11:40] And now we've added to the function to fuse and destroy
+[00:11:44] T lymphocytes.
+[00:11:46] Now HIV viruses can fuse and destroy T lymphocytes.
+[00:11:52] Ebola viruses can do that.
+[00:11:55] But coronaviruses have never done that
+[00:11:58] before this particular version.
+[00:12:00] So we have now added a whole new dimension to pathology
+[00:12:06] and disease here.
+[00:12:07] You know, we've taken something really evil and bad
+[00:12:12] and we've spread that evil now into this very infective virus.
+[00:12:18] So it's very infective, but it's also becoming
+[00:12:21] more lethal by adding this particular function to it.
+[00:12:25] It's part of the, you might say, the scariness of what's
+[00:12:28] going on with this particular disease.
+[00:12:31] And it matches some of the stuff we see.
+[00:12:33] Not just in the fact that we see lymphocytes going down,
+[00:12:37] but we see people responding, you know, with destruction
+[00:12:40] of their body's immune system, you know.
+[00:12:42] When they do an autopsy, they say it not only just
+[00:12:45] destroys, you know, the lungs or the heart, these others,
+[00:12:48] but we're finding out the body's immune system
+[00:12:50] is really damaged in severe cases of this right here.
+[00:12:54] And we've just made people more susceptible.
+[00:12:58] The strength of this, you know, for those who thought and said
+[00:13:03] that this was pretty much just like a flu or common cold,
+[00:13:07] this is a flu with a machine gun in its hands.
+[00:13:11] Because it has this other wrinkle to do some things
+[00:13:15] that these others don't do, attacking the T cells and
+[00:13:18] tearing down the body's immune system.
+[00:13:20] That's a whole other ball game.
+[00:13:21] Right, that's a whole different level of evil
+[00:13:26] that has come in here, the pathology.
+[00:13:28] It's just really, its ability to do that, how that got designed
+[00:13:35] and built into there is really an awesome and scary thing.
+[00:13:39] But it explains some of the stuff we see.
+[00:13:43] You know, you'll see somebody that very rapidly
+[00:13:46] will go from being a very healthy individual
+[00:13:50] to become very sick and in the hospital in ICU,
+[00:13:55] and they die from it.
+[00:13:57] And while the majority of those we see that go in there
+[00:14:04] are older people with more compromised, you know,
+[00:14:07] other things already wrong with them.
+[00:14:09] They may have a bad heart or lungs, or something there.
+[00:14:12] Not all of them.
+[00:14:14] There are also young healthy people with apparently
+[00:14:17] nothing wrong with them that would make them
+[00:14:21] more susceptible to this.
+[00:14:23] That's what I see that is a little frightening;
+[00:14:25] this idea that young healthy people are going from
+[00:14:28] relatively good health to at death's door
+[00:14:32] very rapidly once they've been diagnosed.
+[00:14:36] So it seems as though this virus has the ability
+[00:14:40] to seek out whatever ails you and magnifies that
+[00:14:44] and complicates that, and makes this bee line
+[00:14:48] to, you know, morbidity.
+[00:14:51] Because whatever you have, it will find it
+[00:14:53] and it will work on that.
+[00:14:55] Yeah, any part of our system that's broken down is going to
+[00:14:59] make us more susceptible to this particular virus.
+[00:15:03] But in these cases where we get what appears to be a
+[00:15:05] young healthy individual, the vulnerability
+[00:15:09] probably is genetic.
+[00:15:11] There is probably some genetic variation
+[00:15:14] and some gene coding for some protein
+[00:15:18] on some cell that is now very susceptible
+[00:15:23] to this virus, and suddenly this person is actually
+[00:15:26] very susceptible to this particular virus.
+[00:15:30] Otherwise, in life they would have no problem
+[00:15:32] because that particular, you know, genetic change
+[00:15:36] probably is no big deal because everything else works fine.
+[00:15:41] But now in the presence of this virus, suddenly
+[00:15:44] it takes advantage of that one small weakness
+[00:15:47] and we now have a person that was totally healthy
+[00:15:52] and now very rapidly the disease progresses
+[00:15:56] and they die for it.
+[00:15:57] We don't know what particular one it is,
+[00:16:00] and maybe there's several different genetic errors
+[00:16:05] or changes in there that can make one more susceptible.
+[00:16:08] You know, this virus is so new the scientists are rushing
+[00:16:11] to try to discover this cell stuff.
+[00:16:14] Every day we're getting new...
+[00:16:16] The stuff I'm just sharing with you just came out this week.
+[00:16:19] We couldn't have had this lecture last week because
+[00:16:22] that wasn't even known then.
+[00:16:24] And so who knows what we'll find by next week that comes out.
+[00:16:29] But scientists are rapidly working on this
+[00:16:31] all over the world and new little facts and details
+[00:16:35] and nuances are coming out.
+[00:16:36] And, you know, it's really a very developing thing
+[00:16:41] right here that we're on the front lines of
+[00:16:43] to figure out what this is, what it can do,
+[00:16:45] and of course most importantly, what can we do about it?
+[00:16:50] I have a couple of questions.
+[00:16:52] You hear a lot about plasma therapy.
+[00:16:55] So is that kind of like calling in the reinforcements?
+[00:16:57] Using the plasma of somebody that was infected and overcame
+[00:17:00] the disease, and now they inject those into another person's
+[00:17:04] immune system to kind of bring in the reinforcements?
+[00:17:07] Yeah, yeah, when you take somebody's plasma,
+[00:17:10] you go to the blood bank, they draw off your blood.
+[00:17:13] They separate out the red blood cells and you get the
+[00:17:16] serum, the clear yellow part of the blood,
+[00:17:18] the plasma that's left here.
+[00:17:20] Well, in there is antibodies.
+[00:17:23] Antibodies are special proteins made by
+[00:17:26] your body's immune system.
+[00:17:28] It's a complex thing of how they know what to make,
+[00:17:30] and how to make it, and who to make it,
+[00:17:32] and to make it.
+[00:17:33] But the B lymphocytes are the ones that automatically
+[00:17:36] ultimately turn into the factories
+[00:17:39] to manufacture antibodies.
+[00:17:43] Antibodies are actually shaped like the letter "Y".
+[00:17:46] There's a central part, and then these two arms.
+[00:17:49] And both of the two arms are identical, and they've got sites
+[00:17:52] that specifically can identify a particular virus or bacteria.
+[00:17:57] In this case, the COVID virus.
+[00:17:59] And they can lock onto it.
+[00:18:01] But because there's two arms, it can lock onto two of them.
+[00:18:04] And another one can lock onto two.
+[00:18:06] And you start getting all of these viruses
+[00:18:09] stuck together in a big clump.
+[00:18:12] Well, now that they're stuck together in a big clump,
+[00:18:15] they can't actually just go out and start infecting other cells.
+[00:18:19] Now they're all kind of, sort of locked up in this.
+[00:18:21] It's like, take a bunch of criminals,
+[00:18:23] put handcuffs on them, and you handcuff them all together.
+[00:18:26] And now they're all handcuffed together,
+[00:18:29] and you've got 30, well how much crime can you do
+[00:18:32] when you're handcuffed to 30 other criminals
+[00:18:33] and you can't move your arms.
+[00:18:36] But that's just the beginning of it.
+[00:18:39] This big, the other, the tail of the "Y"
+[00:18:42] that doesn't lock on, well it's got all types of
+[00:18:45] other things that are locked onto
+[00:18:49] or that are sensed by other cells.
+[00:18:50] Now one of the important cells in your body's immune system
+[00:18:54] is the macrophage, the big eaters.
+[00:18:56] These are the ones that come out with a
+[00:18:58] process we call, phagocytosis.
+[00:19:00] They just swallow up and go at this.
+[00:19:02] Well these little antibody tails sticking out there,
+[00:19:06] it's sort of like sugar coating.
+[00:19:08] And when a macrophage finds some of these sugar coated
+[00:19:13] viruses all stuck together, you know, caramel peanut clusters,
+[00:19:18] let's go for this.
+[00:19:19] And it just moves around it, pulls it in.
+[00:19:23] And once it gets inside, then he's got...
+[00:19:26] It's inside of a little cage in there.
+[00:19:28] It's not just loose inside, it is in this little cage in there.
+[00:19:32] He brings another little cage over, a container, that's full
+[00:19:36] of powerful proteolytic enzymes and peroxidases,
+[00:19:39] and it totally oxidizes and rips the viruses and everything
+[00:19:43] in there to shreds, totally destroying it.
+[00:19:47] And so, these antibodies are important.
+[00:19:50] And if you have had the infection and your immune system
+[00:19:53] has worked properly, and your immune system has
+[00:19:56] made lots of antibodies and won this battle,
+[00:20:00] now we can take your blood that's full of these antibodies.
+[00:20:03] And now I can infuse that into you that just got infected
+[00:20:07] and really wanted to win this battle, but was having a trouble
+[00:20:11] right now, and those antibodies start locking up
+[00:20:15] all of these guys, and we can really get ahead.
+[00:20:17] So it's a really important tool where we are
+[00:20:21] working with the body's immune system,
+[00:20:23] and it's a way that you can help him fight and win this battle.
+[00:20:28] You've been victorious over it here with your antibodies,
+[00:20:31] and now you can share your antibodies with him
+[00:20:33] and help him win that battle.
+[00:20:36] So yeah, that's what plasma therapy is.
+[00:20:38] I understand it a lot better now.
+[00:20:41] I'm glad.
+[00:20:42] The other thing I want to ask is, there's a lot of discussion
+[00:20:47] these days about hydro...
+[00:20:51] ~ Hydroxychloroquine.
+[00:20:53] Yeah, that's a mouthful. Hydroxychloroquine.
+[00:20:55] ~ Yeah, hydroxychloroquine.
+[00:20:57] And it seems to be more of a political thing
+[00:21:00] than anything else.
+[00:21:01] So what is the truth about hydroxychloroquine?
+[00:21:04] Okay, hydroxychloroquine is a drug that's been around
+[00:21:07] for a long time.
+[00:21:08] We've used it for treating malaria.
+[00:21:12] For decades we've been using it.
+[00:21:14] It works much better than quinine,
+[00:21:16] which use to be the only thing we had to treat malaria with.
+[00:21:19] That really caused a lot of side effects.
+[00:21:20] Yeah, well this is much better at fighting it.
+[00:21:23] Chloroquine, and now the hydroxychloroquine.
+[00:21:26] I spent some time in Zambia, and I took it
+[00:21:30] so that I wouldn't get malaria.
+[00:21:32] Because I was in a bad area and there were mosquitoes
+[00:21:34] where there was malaria.
+[00:21:35] And I didn't want to get malaria, so I took this
+[00:21:37] and I never got malaria.
+[00:21:39] But if I had gotten bit by a mosquito,
+[00:21:41] which I got hundreds of mosquito bites
+[00:21:44] while I was there, if some of those had malaria in them,
+[00:21:47] well the hydroxychloroquine killed the malaria,
+[00:21:49] and so I never had a problem with it.
+[00:21:52] They found that it seems to work in fighting
+[00:21:55] this particular virus.
+[00:21:57] And I can't tell you the mechanism; I'm not sure
+[00:21:59] if anybody knows the mechanism by which it works.
+[00:22:02] But they have tried it.
+[00:22:03] It has worked sometimes in the past on other viruses,
+[00:22:06] so they thought, "Well, let's try it."
+[00:22:07] And it seems to work pretty good.
+[00:22:09] They were doing that in China for a while.
+[00:22:11] The nice thing about this is, it is not a new experimental drug.
+[00:22:14] This is a drug that has been around for decades,
+[00:22:17] we know its side effect profile, and it's extremely minimal.
+[00:22:20] You know, most people take it and there's no side effects
+[00:22:22] or problems at all.
+[00:22:24] And it seems to work really well.
+[00:22:27] And it's never been, quote, "officially approved" by the FDA
+[00:22:33] for fighting COVID because we never had COVID to fight
+[00:22:37] before the last couple of months.
+[00:22:38] So, has there been long-term studies, double blinded studies
+[00:22:43] with placebos and everything to prove that it works?
+[00:22:46] Well, no, there hasn't been.
+[00:22:49] And so, politically there's, you know, a battle between
+[00:22:53] those who are saying, "No, no, it's experimental.
+[00:22:55] We need to hold it.
+[00:22:56] Well, last ditch effort you can give it to people in the ICU
+[00:22:59] that are really sick, but you can't give it to everybody."
+[00:23:02] And others of us are saying, "Wait a minute.
+[00:23:04] Why don't you give this to people that are just coming down
+[00:23:07] with minor symptoms, get rid of it, get rid of the infection,
+[00:23:12] and actually save them from ending up...
+[00:23:14] Why do they have to get sick and almost die in the ICU
+[00:23:17] before we can give them this medication
+[00:23:19] that seems to work quite well?"
+[00:23:21] It certainly should be an option that's out there
+[00:23:24] for everyone, in my opinion.
+[00:23:26] Everyone can make their own decision whether they
+[00:23:28] want to take the drug or not.
+[00:23:30] But I really think that to tie it up, lock it up,
+[00:23:35] you know, is probably not appropriate.
+[00:23:38] But there's two political sides, and each have their
+[00:23:42] underlying political motivation.
+[00:23:44] And I guess that's not for us to solve today.
+[00:23:46] I want to go on record on television that if I
+[00:23:49] get seriously ill, I want it used on me.
+[00:23:52] At least pass on the word.
+[00:23:54] The problem is, you're in California.
+[00:23:58] I'm moving elsewhere.
+[00:24:00] There are other states that would be better to be in
+[00:24:02] if you would like some hydroxychloroquine
+[00:24:04] than California.
+[00:24:06] Take me elsewhere.
+[00:24:08] Is it available? Is there a...
+[00:24:10] I know it's been around for a long time, but
+[00:24:12] are there large amounts of it around?
+[00:24:14] Is it being used actively now for something else
+[00:24:16] that would pull away from that if we began to use it for this?
+[00:24:20] There are a couple of diseases that it works quite well for.
+[00:24:24] And so they're saying, well, don't everybody take it
+[00:24:26] because now these people won't have anything
+[00:24:28] for their particular condition.
+[00:24:31] But on the other hand, there are still millions of doses
+[00:24:34] stacked up on a federal level and the federal stockpile,
+[00:24:37] which they are putting out to the states.
+[00:24:40] But the states have the authority to decide
+[00:24:43] how that's used in their state.
+[00:24:45] - Or if it's used. - Or if it's used.
+[00:24:47] And how restrictive they want it to be.
+[00:24:49] And you know, I'm not going to try to solve that problem today.
+[00:24:53] But yeah, so it's the distribution of the large,
+[00:24:58] what we call, the strategic stockpile.
+[00:25:01] We have a strategic stockpile not only of this drug,
+[00:25:05] but of many different antibiotics and essential drugs
+[00:25:08] that could be used in pandemic type situations.
+[00:25:11] Stored and maintained by the federal government.
+[00:25:14] They're actually stored in Atlanta.
+[00:25:16] Some of them are stored actually in places otherwise,
+[00:25:19] in warehouses.
+[00:25:20] And they can ship out at a moment's notice
+[00:25:22] these large amounts of these medications.
+[00:25:24] And we do have those and we can ship them out,
+[00:25:27] and they are shipping them out.
+[00:25:28] But whether you'll be able to get a prescription
+[00:25:32] when you need one, I can't predict.
+[00:25:34] We'll go across the border.
+[00:25:37] And hopefully they'll have some too.
+[00:25:39] How are we doing, Dr. Teske, with personal protective
+[00:25:45] equipment, as far as that getting out,
+[00:25:47] as far as people getting sufficient numbers?
+[00:25:49] There was a lady on the other day who had been at
+[00:25:51] the Ebola breakout in Africa.
+[00:25:55] And she was saying the difference between
+[00:25:57] that and this, one of the differences is that
+[00:25:59] they had sufficient supplies of equipment.
+[00:26:02] And they were still a little short.
+[00:26:04] She was a nurse.
+[00:26:05] In fact, she was in charge of a team of nurses.
+[00:26:07] She's still running out of supplies.
+[00:26:09] How are we doing with that?
+[00:26:10] Of course, the difference between this and Ebola,
+[00:26:12] we had several small countries in Africa that needed it
+[00:26:16] for their clinics there.
+[00:26:18] Here, we've got a large nation, actually an entire world
+[00:26:22] that is suffering under this pandemic.
+[00:26:25] And every hospital in this world wants enough to protect
+[00:26:28] their healthcare workers.
+[00:26:30] And this rate of usage of protective equipment
+[00:26:34] has never been used on a worldwide scale before.
+[00:26:37] So there isn't enough.
+[00:26:39] And they're gearing up the factories,
+[00:26:41] we're putting out, you know, how many millions of masks
+[00:26:44] per day, but it's still going to be a while until they catch up
+[00:26:48] to the need.
+[00:26:50] In hospitals there are strategies for reusing
+[00:26:53] a lot of this equipment.
+[00:26:54] They're to be cleaned and sterilized and reused.
+[00:26:57] And they're doing that to try to extend its life.
+[00:26:59] In terms of what common people are going to be thinking about,
+[00:27:04] though, is you can get reasonable protection
+[00:27:07] with a paper mask or one of these cloth sewn masks.
+[00:27:10] You can wear those.
+[00:27:11] If everybody in our country started wearing these cloth ones
+[00:27:14] that you sewed made out of old t-shirts and handkerchiefs
+[00:27:18] we could stop this virus in its tracks.
+[00:27:20] Because that's enough to stop the virus spreading from you.
+[00:27:23] And if everybody put one on, well who could spread it?
+[00:27:26] It's the ones that aren't wearing that is the problem.
+[00:27:29] Good point.
+[00:27:30] ~ I wear one. ~ Alright.
+[00:27:33] So do I.
+[00:27:34] Pastor, we're just under 30 seconds.
+[00:27:38] Give us some words to give us some encouragement
+[00:27:40] for this week.
+[00:27:43] Well, this too will pass.
+[00:27:45] Lord willing.
+[00:27:47] And you know, the main thing that I found
+[00:27:50] is there's a lot of complaints about people being lonely.
+[00:27:53] But don't be lonely.
+[00:27:55] Because the Lord Jesus is near.
+[00:27:58] ~ And He's our best Friend. ~ Amen, amen.
+[00:28:00] That's a good word.
+[00:28:02] He'll never leave you, nor forsake you.
+[00:28:03] We'll see you again next week on Coronavirus Report.

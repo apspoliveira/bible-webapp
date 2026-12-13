@@ -2,6 +2,8 @@ import io
 import json
 import sys
 import tempfile
+import threading
+import time
 import types
 import unittest
 from pathlib import Path
@@ -67,6 +69,26 @@ class FetchTest(unittest.TestCase):
     def test_youtube_refuses(self):
         with self.assertRaisesRegex(manual.RateLimited, "recusar pedidos"):
             self.fetch(info={}, error="HTTP Error 429: Too Many Requests")
+
+    def test_transcripts_saved_together_share_one_import(self):
+        runs, first = [], threading.Event()
+
+        def run(command, **kwargs):
+            runs.append(command[-1])
+            first.set()
+            time.sleep(0.3)
+            return types.SimpleNamespace(returncode=0, stdout="", stderr="")
+        with mock.patch.object(manual.subprocess, "run", side_effect=run):
+            threads = []
+            for video in ("-aaaaaaaaaa", "bbbbbbbbbbb", "ccccccccccc"):
+                manual.PENDING.append(video)
+                threads.append(threading.Thread(target=manual.import_pending, args=(video,)))
+                threads[-1].start()
+                first.wait(2)
+            for thread in threads:
+                thread.join(5)
+        self.assertEqual(runs, ["--video=-aaaaaaaaaa", "--video=bbbbbbbbbbb,ccccccccccc"])
+        self.assertEqual(manual.PENDING, [])
 
     def test_invalid_video(self):
         with self.assertRaises(ValueError):

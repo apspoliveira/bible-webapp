@@ -19,7 +19,7 @@ export interface NavGroup {
 
 /** Existing pages shown whole inside the shell: `?abrir=<name>` opens `<name>.html`. */
 const TOOL_PAGES = new Set([
-  'index', 'crossrefs', 'tcr-chain', 'study-library', 'escola-sabatina', 'transcricoes',
+  'index', 'crossrefs', 'tcr-chain', 'study-library', 'escola-sabatina', 'biblia', 'transcricoes',
   'mark-bible', 'daily-crossrefs', 'commentary-ranking', 'highlight-ranking',
 ]);
 
@@ -38,6 +38,9 @@ const library = (collection: string): string => '?abrir=study-library&collection
 const groups: NavGroup[] = [
   { title: 'Escola Sabatina', items: [
     { title: 'Lição desta semana', description: 'Estudo diário da lição, com textos bíblicos e notas', href: '?abrir=escola-sabatina', icon: 'calendar-days', keywords: 'sabbath school trimestre' },
+  ] },
+  { title: 'Bíblia', items: [
+    { title: 'Estudar versículo a versículo', description: 'Versões, original, referências, comentário, vídeos e livros de cada versículo', href: '?abrir=biblia', icon: 'book-open', keywords: 'ler capítulo passagem estudo' },
   ] },
   { title: 'Transcrições', items: [
     { title: 'Importar transcrições', description: 'Transcrições de vídeos do YouTube', href: '?abrir=transcricoes', icon: 'captions', keywords: 'youtube legendas', serverOnly: true },

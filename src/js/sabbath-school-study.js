@@ -1125,6 +1125,89 @@ window.SabbathStudy = (function () {
     return a;
   }
 
+  // "30 s antes e depois": plays, right under the moment, from 30 s before it until 30 s
+  // after. A moment is a paragraph of the transcript (about half a minute) and the verse
+  // may come at its end, so the time it takes to say the paragraph is added.
+  var CLIP_MARGIN = 30;
+  var openClip = null;  // one at a time: {button, box}
+
+  function closeClip() {
+    if (!openClip) return;
+    var media = openClip.box.querySelector('audio, video');
+    if (media) media.pause();
+    openClip.box.remove();
+    openClip.button.setAttribute('aria-expanded', 'false');
+    openClip = null;
+  }
+
+  function clipRange(start, text) {
+    var words = String(text || '').split(/\s+/).filter(Boolean).length;
+    start = Math.floor(start || 0);
+    return { from: Math.max(0, start - CLIP_MARGIN), to: start + Math.min(90, Math.round(words / 2.3)) + CLIP_MARGIN };
+  }
+
+  function clipPlayer(video, range, title) {
+    var box = el('div', 'ss-clip');
+    if (video.videoId) {
+      var frame = el('iframe');
+      frame.src = 'https://www.youtube.com/embed/' + encodeURIComponent(video.videoId) + '?autoplay=1&rel=0&playsinline=1&start=' +
+        range.from + '&end=' + range.to;
+      frame.title = title;
+      frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      box.appendChild(frame);
+      return box;
+    }
+    var media = el(video.mediaType === 'video' ? 'video' : 'audio');
+    media.controls = true;
+    media.autoplay = true;
+    media.preload = 'metadata';
+    media.setAttribute('playsinline', '');
+    media.setAttribute('aria-label', title);
+    media.addEventListener('loadedmetadata', function () { if (Math.abs(media.currentTime - range.from) > 1) media.currentTime = range.from; });
+    var stopped = false;  // only once: the person may go on listening after the excerpt
+    media.addEventListener('timeupdate', function () {
+      if (!stopped && media.currentTime >= range.to) { stopped = true; media.pause(); }
+    });
+    function unavailable() {
+      if (media.readyState > 0) return;
+      var text = note('O ficheiro já não está disponível na origem. ', 'warning');
+      if (video.url) {
+        var page = el('a', '', 'Abrir a página original');
+        page.href = video.url;
+        page.target = '_blank';
+        page.rel = 'noopener noreferrer';
+        text.appendChild(page);
+      }
+      box.replaceChildren(text);
+    }
+    media.addEventListener('error', unavailable);
+    setTimeout(unavailable, 15000);  // a server that no longer answers
+    media.src = video.media + '#t=' + range.from;
+    box.appendChild(media);
+    return box;
+  }
+
+  // null when there is nothing to play (3ABN publishes only the transcript)
+  function clipButton(video, start, text, after) {
+    if (!video.videoId && !video.media) return null;
+    var range = clipRange(start, text);
+    var watch = video.videoId || video.mediaType === 'video';
+    var b = btn((watch ? 'Ver' : 'Ouvir') + ' 30 s antes e depois', watch ? 'bi-play-btn' : 'bi-headphones', 'btn btn-outline-primary btn-sm ss-clip-btn');
+    b.title = 'De ' + clock(range.from) + ' a ' + clock(range.to) + (video.approximateTiming ? ' (tempos aproximados)' : '');
+    b.setAttribute('aria-expanded', 'false');
+    b.addEventListener('click', function () {
+      var same = openClip && openClip.button === b;
+      closeClip();
+      if (same) return;
+      var box = clipPlayer(video, range, b.title);
+      after.after(box);
+      openClip = { button: b, box: box };
+      b.setAttribute('aria-expanded', 'true');
+    });
+    return b;
+  }
+
   function transcriptHref(id) {
     return 'study-library.html?collection=youtube&studyBook=' + encodeURIComponent(id);
   }
@@ -1144,6 +1227,8 @@ window.SabbathStudy = (function () {
     var li = el('li', 'ss-yt-line');
     var head = el('div', 'd-flex flex-wrap align-items-center gap-1');
     head.appendChild(momentLink(video, line.start));
+    var clip = clipButton(video, line.start, line.text, head);
+    if (clip) head.appendChild(clip);
     (refs || []).forEach(function (r) {
       var c = refChip(r, lessonKeys && lessonKeys[r]);
       if (c) head.appendChild(c);
@@ -1167,6 +1252,8 @@ window.SabbathStudy = (function () {
     var li = el('li', 'ss-yt-line');
     var head = el('div', 'd-flex flex-wrap align-items-center gap-1');
     head.appendChild(momentLink(video, start));
+    var clip = clipButton(video, start, text, head);
+    if (clip) head.appendChild(clip);
     if (opts.note) head.appendChild(el('span', 'small text-secondary', opts.note));
     li.appendChild(head);
     var shown = 0;
@@ -1345,7 +1432,7 @@ window.SabbathStudy = (function () {
   }
 
   function buildYoutubeTab(pane, p) {
-    pane.appendChild(el('p', 'small text-secondary', 'Vídeos e pregações importados para a biblioteca (transcrições do YouTube, do AudioVerse, da 3ABN, da Amara, de podcasts e do Internet Archive) que citam este texto, com o momento exato (▶ abre o vídeo ou o áudio nesse segundo). Por baixo de cada momento estão os outros versículos que o vídeo cita perto dele, antes e depois, com a distância a que são citados. As transcrições em inglês são traduzidas automaticamente.'));
+    pane.appendChild(el('p', 'small text-secondary', 'Vídeos e pregações importados para a biblioteca (transcrições do YouTube, do AudioVerse, da 3ABN, da Amara, de podcasts e do Internet Archive) que citam este texto, com o momento exato (▶ abre o vídeo ou o áudio nesse segundo; «30 s antes e depois» mostra ou toca aqui mesmo esse excerto). Por baixo de cada momento estão os outros versículos que o vídeo cita perto dele, antes e depois, com a distância a que são citados. As transcrições em inglês são traduzidas automaticamente.'));
     var minutes = nearMinutes();
     var controls = el('div', 'd-flex flex-wrap align-items-center gap-2 mb-2 ss-near-filter');
     controls.appendChild(el('span', 'small text-secondary', 'Versículos citados até'));

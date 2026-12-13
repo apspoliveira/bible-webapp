@@ -2,6 +2,7 @@
 """Fill missing YouTube channel listings without downloading transcripts."""
 
 import json
+import re
 from pathlib import Path
 import sys
 import time
@@ -13,7 +14,25 @@ from import_youtube_channel import RATE_LIMIT, list_videos, slugify, write_json
 ROOT = Path(__file__).resolve().parent.parent
 CHANNELS_FILE = ROOT / "data" / "youtube" / "channels.txt"
 LISTINGS_DIR = ROOT / "data" / "youtube" / "listings"
-PAUSE_SECONDS = 2
+PAUSE_SECONDS = 4
+NO_TAB = re.compile(r"does not have a \w+ tab|This channel has no", re.I)
+
+
+def list_channel(url):
+    """(channel, videos) of the "videos" and "streams" tabs: many churches only
+    have their services as recorded live streams. A channel may lack either tab."""
+    channel, videos, seen = None, [], set()
+    for tab in ("videos", "streams"):
+        try:
+            name, found = list_videos(f"{url.rstrip('/')}/{tab}")
+        except Exception as error:
+            if NO_TAB.search(str(error)):
+                continue
+            raise
+        channel = channel or name
+        videos += [video for video in found if video["videoId"] not in seen]
+        seen.update(video["videoId"] for video in found)
+    return channel, videos
 
 
 def main():
@@ -43,8 +62,8 @@ def main():
 
         print(f"[{index}/{len(channels)}] Listing: {name}", flush=True)
         try:
-            channel, videos = list_videos(url)
-            write_json(path, {"channel": channel, "videos": videos})
+            channel, videos = list_channel(url)
+            write_json(path, {"channel": channel or name, "videos": videos})
             print(f"  Saved {len(videos)} videos to {path}", flush=True)
         except Exception as error:
             print(f"  Failed {url}: {error}", file=sys.stderr, flush=True)

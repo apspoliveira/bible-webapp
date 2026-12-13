@@ -21,6 +21,7 @@ MAGAZINE_CATALOG = STUDY_BOOK_DIR / "magazines.json"
 YOUTUBE_CATALOG = STUDY_BOOK_DIR / "youtube.json"
 POETRY_CATALOG = STUDY_BOOK_DIR / "poetry.json"
 DISSERTATION_CATALOG = STUDY_BOOK_DIR / "dissertations.json"
+SABBATH_CATALOG = STUDY_BOOK_DIR / "sabbath.json"
 COMMENTARY_FILES = {
     "intro": "SdaBc-1 (00) Introduction.pdf",
     "genesis": "SdaBc-1 (01) Genesis.pdf",
@@ -388,13 +389,27 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def do_GET(self):
         request = urlsplit(self.path)
         if request.path == "/app-health":
-            payload = json.dumps({"service": "biblia-webapp", "version": 9}).encode("utf-8")
+            payload = json.dumps({"service": "biblia-webapp", "version": 10}).encode("utf-8")
             self.send_response(200)
             self.send_header("Content-Type", "application/json; charset=utf-8")
             self.send_header("Content-Length", str(len(payload)))
             self.end_headers()
             self.wfile.write(payload)
             return
+        # The React app (built from frontend/ into app/) is the default entry.
+        if request.path == "/":
+            self.send_response(302)
+            self.send_header("Location", "/app/")
+            self.send_header("Content-Length", "0")
+            self.end_headers()
+            return
+        # Client-side routes such as /app/maratona-tsk all load app/index.html;
+        # real files (assets with an extension) are served as usual.
+        if request.path == "/app" or (
+            request.path.startswith("/app/") and "." not in request.path.rsplit("/", 1)[-1]
+        ):
+            self.path = "/app/index.html"
+            return super().do_GET()
         if request.path == "/resource-books":
             self.serve_resource_books()
             return
@@ -409,6 +424,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             return
         if request.path == "/poetry":
             self.serve_poetry()
+            return
+        if request.path == "/sabbath-lessons":
+            self.serve_sabbath()
             return
         if request.path in ("/commentary-index", "/commentary-pdf", "/commentary-verse", "/commentary-page"):
             self.serve_commentary(request)
@@ -624,6 +642,43 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(payload)
 
+    def serve_sabbath(self):
+        lessons = []
+        if SABBATH_CATALOG.is_file():
+            try:
+                with SABBATH_CATALOG.open(encoding="utf-8") as source:
+                    catalog = json.load(source)
+                if not isinstance(catalog, dict) or catalog.get("version") != 1 or not isinstance(catalog.get("books"), list):
+                    raise ValueError("Invalid sabbath catalog")
+                seen = set()
+                for item in catalog["books"]:
+                    if not isinstance(item, dict):
+                        raise ValueError("Invalid sabbath catalog entry")
+                    book_id = item.get("id")
+                    if (not isinstance(book_id, str) or
+                            not re.fullmatch(r"sabbath-[a-z0-9]+(?:-[a-z0-9]+)*", book_id) or
+                            book_id in seen or not isinstance(item.get("title"), str) or
+                            item.get("language") not in ("eng", "por", "spa") or
+                            not book_path(book_id, item, STUDY_BOOK_DIR).is_file()):
+                        raise ValueError("Invalid or missing sabbath lesson data")
+                    seen.add(book_id)
+                    lessons.append({
+                        "id": book_id,
+                        "title": item["title"],
+                        "language": item["language"],
+                    })
+            except (OSError, json.JSONDecodeError, ValueError) as error:
+                self.log_error("Could not read sabbath catalog: %s", error)
+                self.send_error(500, "Could not read sabbath catalog")
+                return
+
+        payload = json.dumps(lessons, ensure_ascii=False).encode("utf-8")
+        self.send_response(200)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(payload)))
+        self.end_headers()
+        self.wfile.write(payload)
+
     def serve_commentary(self, request):
         book = parse_qs(request.query).get("book", [""])[0]
         filename = COMMENTARY_FILES.get(book)
@@ -737,6 +792,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 class ThreadingTCPServer(socketserver.ThreadingMixIn, socketserver.TCPServer):
     daemon_threads = True
     allow_reuse_address = False
+    # The default backlog (5) makes Windows refuse connections when a page
+    # (and the React app with an embedded page) requests many files at once.
+    request_queue_size = 128
 
 
 if __name__ == "__main__":

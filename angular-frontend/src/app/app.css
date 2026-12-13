@@ -1,0 +1,48 @@
+.topbar { background: #fff; border-bottom: 1px solid #e0e3eb; }
+.topbar-inner { max-width: 1440px; min-height: 64px; margin: auto; padding: 12px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+.brand { color: #2b4ba8; text-decoration: none; font-weight: 700; }
+.preview { color: #5d6680; font-size: .82rem; }
+.back-link { margin-left: auto; color: #2b4ba8; font-size: .9rem; }
+.layout { max-width: 1440px; margin: 0 auto; padding: 36px 24px 80px; }
+.intro { max-width: 850px; margin-bottom: 28px; }
+.eyebrow { color: #91680f; font-size: .76rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+h1, h2 { font-family: Georgia, serif; line-height: 1.18; }
+h1 { margin: 8px 0; font-size: clamp(2rem, 4vw, 3rem); }
+.intro > p:not(.eyebrow) { color: #5d6680; line-height: 1.55; }
+.notice { background: #f6eedc; color: #5a481f !important; border-radius: 12px; padding: 12px 16px; font-size: .9rem; line-height: 1.5; }
+.reader { display: grid; grid-template-columns: minmax(240px, 320px) minmax(0, 1fr); align-items: start; gap: 24px; }
+.navigation, .reading { background: #fff; border: 1px solid #e0e3eb; border-radius: 18px; padding: 22px; box-shadow: 0 8px 28px rgb(24 33 58 / .04); }
+label { display: block; font-size: .86rem; font-weight: 700; margin: 14px 0 7px; }
+label:first-child { margin-top: 0; }
+input, select { width: 100%; min-width: 0; padding: 10px 12px; border: 1px solid #b9c1d0; border-radius: 9px; background: #fff; color: #18213a; }
+.hint, .reading-position { color: #5d6680; font-size: .82rem; line-height: 1.5; }
+.section-list { max-height: 450px; overflow-y: auto; margin-top: 12px; }
+.section-button { display: block; width: 100%; border: 0; border-radius: 8px; padding: 10px; text-align: left; background: transparent; color: #18213a; cursor: pointer; }
+.section-button:hover, .section-button.active { background: #e8ecf8; color: #223c8a; }
+.section-button.active { font-weight: 700; }
+.book-title { color: #91680f; font-size: .85rem; font-weight: 700; }
+h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); margin: 8px 0; }
+.book-text { font-family: Georgia, serif; font-size: 1.1rem; line-height: 1.8; max-width: 75ch; white-space: pre-wrap; overflow-wrap: anywhere; }
+.page-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; border-top: 1px solid #e0e3eb; padding-top: 20px; }
+.page-controls button { border: 1px solid #b9c1d0; border-radius: 8px; background: transparent; color: inherit; padding: 9px 12px; cursor: pointer; }
+.page-controls button:disabled { opacity: .48; cursor: not-allowed; }
+.page-controls span { font-size: .85rem; color: #5d6680; }
+.full-reader { display: inline-block; margin-top: 24px; color: #2b4ba8; font-weight: 600; }
+.error { background: #fbe9e9; color: #982c30; padding: 14px; border-radius: 10px; margin-bottom: 20px; }
+@media (max-width: 760px) {
+  .reader { grid-template-columns: 1fr; }
+  .layout { padding: 24px 16px 70px; }
+  .topbar-inner { padding: 12px 16px; }
+  .section-list { max-height: 240px; }
+}
+:host-context(html[data-theme="dark"]) { color: #e6e9f2; }
+:host-context(html[data-theme="dark"]) .topbar, :host-context(html[data-theme="dark"]) .navigation, :host-context(html[data-theme="dark"]) .reading { background: #151d33; border-color: #263150; }
+:host-context(html[data-theme="dark"]) .brand, :host-context(html[data-theme="dark"]) .back-link, :host-context(html[data-theme="dark"]) .full-reader { color: #aebff5; }
+:host-context(html[data-theme="dark"]) .preview, :host-context(html[data-theme="dark"]) .hint, :host-context(html[data-theme="dark"]) .reading-position, :host-context(html[data-theme="dark"]) .intro > p:not(.eyebrow) { color: #bbc4db; }
+:host-context(html[data-theme="dark"]) .eyebrow, :host-context(html[data-theme="dark"]) .book-title { color: #e0b45c; }
+:host-context(html[data-theme="dark"]) .notice { background: #322c21; color: #f6e5bb !important; }
+:host-context(html[data-theme="dark"]) input, :host-context(html[data-theme="dark"]) select { background: #1b2540; border-color: #607092; color: #e6e9f2; }
+:host-context(html[data-theme="dark"]) .section-button { color: #e6e9f2; }
+:host-context(html[data-theme="dark"]) .section-button:hover, :host-context(html[data-theme="dark"]) .section-button.active { background: #25365e; color: #dce5ff; }
+:host-context(html[data-theme="dark"]) .page-controls { border-color: #263150; }
+:host-context(html[data-theme="dark"]) .error { background: #3a1d26; color: #ffd5d5; }

@@ -1,0 +1,114 @@
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="?view=inicio">✦ Estudo bíblico</a>
+    <span>Pré-visualização Angular</span>
+    <app-theme-toggle />
+    <a href="?view=inicio">Início</a>
+    <a href="?view=comentarios">Versículos mais comentados</a>
+    <a [href]="bridgeUrl()">Comentário completo</a>
+  </div>
+</header>
+<main class="layout">
+  <header class="intro">
+    <p class="eyebrow">Comentários · Estudo bíblico</p>
+    <h1>{{ source() === 'andrews' ? 'Andrews Bible Commentary' : 'Comentário bíblico adventista' }}</h1>
+    <p>Leitura Angular. Para marcações, use o comentário completo.</p>
+  </header>
+  @if (error()) { <p class="error" role="alert">{{ error() }}</p><button type="button" (click)="retry()">Tentar novamente</button> }
+  @if (bible().length) {
+    <section class="panel">
+      <div class="reader-filters">
+        <div>
+          <label for="commentarySource">Comentário</label>
+          <select id="commentarySource" [value]="source()" (change)="changeSource($event)">
+            <option value="sda" [selected]="source() === 'sda'">Comentário Bíblico Adventista (SDA)</option>
+            <option value="andrews" [selected]="source() === 'andrews'">Andrews Bible Commentary</option>
+          </select>
+        </div>
+        <div>
+          <label for="commentaryDocument">Documento</label>
+          <select id="commentaryDocument" [value]="selected()" (change)="changeBook($event)">
+            <optgroup label="Introduções">
+              @for (intro of introductions; track intro[0]) { <option [value]="intro[0]" [selected]="intro[0] === selected()">{{ intro[1] }}</option> }
+            </optgroup>
+            <optgroup label="Livros bíblicos">
+              @for (id of ids(); track id; let index = $index) { <option [value]="id" [selected]="id === selected()">{{ bible()[index].name }}</option> }
+            </optgroup>
+          </select>
+        </div>
+        <div>
+          <label for="commentaryChapterNative">Capítulo</label>
+          <select id="commentaryChapterNative" [value]="chapter()" (change)="changeChapter($event)" [disabled]="bookIndex() < 0 || loading()">
+            @for (chapterItem of chapters(); track $index) { <option [value]="$index + 1" [selected]="$index + 1 === chapter()">{{ $index + 1 }}</option> }
+          </select>
+        </div>
+        <div>
+          <label for="commentaryVerseNative">Versículo</label>
+          <select id="commentaryVerseNative" [value]="verse()" (change)="changeVerse($event)" [disabled]="bookIndex() < 0 || loading()">
+            @for (verseItem of verses(); track $index) { <option [value]="$index + 1" [selected]="$index + 1 === verse()">{{ $index + 1 }}</option> }
+          </select>
+        </div>
+      </div>
+    </section>
+  }
+  @if (loading()) {
+    <p role="status">A carregar o comentário…</p>
+  } @else if (document(); as data) {
+    @if (bookIndex() >= 0) {
+      <section class="panel">
+        <h2>{{ bible()[bookIndex()].name }} {{ chapter() }}:{{ verse() }} (ACF)</h2>
+        <p>{{ verseText() }}</p>
+      </section>
+      <section class="panel">
+        <h2>Comentário do versículo · inglês</h2>
+        @if (entries().length) {
+          <button type="button" (click)="translateComments()" [disabled]="translating()">Traduzir comentários localmente</button>
+          @if (translating()) {
+            <p role="status">A traduzir: {{ translatedCount() }} parágrafos. O servidor pode continuar a processar após o cancelamento.</p>
+            <button type="button" (click)="cancelTranslation()">Cancelar tradução</button>
+          }
+          @if (translationError()) { <p class="error" role="alert">{{ translationError() }}</p> }
+          @if (translations().length) { <p>Tradução automática: confirme o sentido no original.</p> }
+        }
+        @if (!entries().length && !error()) {
+          <p>{{ source() === 'andrews' ? 'Ainda não há comentário revisto disponível para este versículo.' : 'Não foi encontrado um comentário numerado para este versículo. Consulte a página original do capítulo.' }}</p>
+        }
+        @for (entry of entries(); track $index; let entryIndex = $index) {
+          <button type="button" (click)="setPage(entry.page); sourceOpen.set(true)">Ver texto da página {{ entry.page }}</button>
+          @if (entry.source_note) { <p>{{ entry.source_note }}</p> }
+          @for (paragraph of entry.paragraphs; track $index; let paragraphIndex = $index) {
+            <p>{{ paragraph }}</p>
+            @if (translations()[entryIndex]?.[paragraphIndex]; as translation) {
+              <p class="translated">{{ translation }}</p>
+            }
+          }
+        }
+      </section>
+      @if (citations().length) {
+        <section class="panel">
+          <h2>Versículos citados reconhecidos · ACF</h2>
+          @for (citation of citations(); track $index) {
+            <article>
+              <strong>{{ bible()[citation.book].name }} {{ citation.chapter }}:{{ citation.verse }}</strong>
+              <p>{{ bible()[citation.book].chapters[citation.chapter - 1][citation.verse - 1] }}</p>
+              <a [href]="citationUrl(citation)">Ver comentário</a>
+            </article>
+          }
+          <p>A identificação automática pode não reconhecer todas as abreviaturas ou referências implícitas. Consulte o original em caso de dúvida.</p>
+        </section>
+      }
+    }
+    <details class="panel" [open]="bookIndex() < 0 || sourceOpen()" (toggle)="toggleSource($event)">
+      <summary>{{ bookIndex() < 0 ? 'Introdução · inglês' : 'Consultar texto das páginas originais' }}</summary>
+      <div class="page-controls">
+        <label for="commentaryPageNative">Página original</label>
+        <select id="commentaryPageNative" [value]="page()" (change)="changePage($event)">
+          @for (number of pageNumbers(); track number) { <option [value]="number" [selected]="number === page()">{{ number }}</option> }
+        </select>
+        <button type="button" (click)="setPage(page() - 1)" [disabled]="page() <= 1">Página anterior</button>
+        <button type="button" (click)="setPage(page() + 1)" [disabled]="page() >= data.pages.length">Página seguinte</button>
+      </div>
+      <p class="source-text">{{ pageText() }}</p>
+    </details>
+  }
+</main>

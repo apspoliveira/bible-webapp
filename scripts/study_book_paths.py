@@ -29,6 +29,8 @@ def folder(book_id, item=None):
         return "poesia"
     if book_id.startswith("music-"):
         return "musica"
+    if book_id.startswith("sabbath-"):
+        return "escola-sabatina"
     if book_id.startswith(("resource-book-", "fm-planbook-")):
         return "familia"
     if book_id.startswith("magazine-"):

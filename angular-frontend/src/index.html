@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <title>Espírito de Profecia · Pré-visualização Angular</title>
+  <base href="./">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('biblePracticeTheme'); } catch (e) {}
+      if (t !== 'dark' && t !== 'light') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+      document.documentElement.style.colorScheme = t;
+    })();
+  </script>
+  <script src="../../../../src/js/study-books.js"></script>
+  <script src="../../../../src/js/study-book-paths.js"></script>
+  <script defer src="../../../../src/js/study-assistant.js"></script>
+</head>
+<body>
+  <app-root></app-root>
+</body>
+</html>

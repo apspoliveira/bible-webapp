@@ -1,0 +1,117 @@
+@if (showingRanking) {
+  <app-commentary-ranking />
+} @else if (showingHighlights) {
+  <app-highlight-ranking />
+} @else if (showingTsk) {
+  <app-tsk-marathon />
+} @else if (showingHome) {
+  <app-home />
+} @else if (showingCommentary) {
+  <app-commentary-bridge />
+} @else if (showingCommentaryReader) {
+  <app-commentary-reader />
+} @else {
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../../../../app/">✦ <span>Prática bíblica</span></a>
+    <span class="preview">Pré-visualização Angular</span>
+    <a href="?view=inicio">Início</a>
+    <a class="back-link" href="?view=comentarios">Versículos mais comentados</a>
+    <a href="?view=palavras">Palavras destacadas</a>
+    <a href="?view=maratona">Maratona TSK</a>
+    <app-theme-toggle />
+    <a class="back-link" href="../../../../app/">Voltar à aplicação</a>
+  </div>
+</header>
+<main class="layout">
+  <div class="intro">
+    <p class="eyebrow">Biblioteca</p>
+    <h1>{{ collectionName }}</h1>
+    <p>Encontre um livro, escolha um capítulo e leia ao seu ritmo.</p>
+    <p class="notice">O progresso, o diário e os tesouros são partilhados com a versão completa. Para marcações e outras ferramentas ainda não migradas, abra a versão completa.</p>
+  </div>
+
+  @if (error()) {
+    <div class="error" role="alert">{{ error() }}</div>
+  }
+  @if (progressError()) {
+    <div class="error" role="alert">{{ progressError() }}</div>
+  }
+
+  <div class="reader">
+    <aside class="navigation" aria-label="Escolher livro e capítulo">
+      @if (collection === 'youtube') {
+        <label for="channel">Canal</label>
+        <select id="channel" [value]="channel()" (change)="changeChannel($event)">
+          @for (name of channels(); track name) {
+            <option [value]="name" [selected]="name === channel()">{{ name }}</option>
+          }
+        </select>
+      }
+      <label for="bookSearch">Encontrar um livro</label>
+      <input id="bookSearch" type="search" placeholder="Pesquisar título…" [value]="bookQuery()" (input)="updateBookQuery($event)">
+      <label for="book">Livro</label>
+      <select id="book" [value]="selectedId()" (change)="changeBook($event)">
+        @for (item of filteredBooks(); track item.id) {
+          <option [value]="item.id" [selected]="item.id === selectedId()">{{ item.title }}</option>
+        }
+      </select>
+      <p class="hint">{{ filteredBooks().length }} de {{ catalogue().length }} livros visíveis</p>
+
+      <label for="sectionSearch">Encontrar capítulo ou secção</label>
+      <input id="sectionSearch" type="search" placeholder="Título ou número…" [value]="sectionQuery()" (input)="updateSectionQuery($event)" [disabled]="!book()">
+      <div class="section-list" aria-label="Capítulos e secções">
+        @for (section of visibleSections(); track section.index) {
+          <button type="button" class="section-button" [class.active]="section.index === sectionIndex()"
+            [attr.aria-current]="section.index === sectionIndex() ? 'true' : null" (click)="selectSection(section.index)">
+            {{ section.title }}
+          </button>
+        }
+      </div>
+      @if (book()) {
+        <p class="hint">{{ visibleSections().length }} de {{ book()!.sections.length }} secções visíveis; a secção atual permanece na lista.</p>
+      }
+    </aside>
+
+    <section class="reading" aria-labelledby="readingTitle">
+      @if (loading()) {
+        <p role="status">A carregar o livro…</p>
+      } @else if (book(); as currentBook) {
+        <p class="book-title">{{ currentBook.title }}</p>
+        <h2 id="readingTitle">{{ currentSection()?.title }}</h2>
+        @if (currentBook.pdf?.emptyPages?.length) {
+          <p class="notice">Este PDF tem páginas sem texto extraível: {{ currentBook.pdf!.emptyPages.join(', ') }}. Imagens e formatação não são incluídas.</p>
+        }
+        <p class="reading-position">Secção {{ sectionIndex() + 1 }} de {{ currentBook.sections.length }} · Parte {{ pageIndex() + 1 }} de {{ pageCount() }}</p>
+        <div class="book-text">
+          @for (line of pageLines(); track $index) {
+            <p>{{ line }}</p>
+          }
+        </div>
+        <nav class="page-controls" aria-label="Navegação da leitura">
+          <button type="button" (click)="selectSection(sectionIndex() - 1)" [disabled]="sectionIndex() === 0">Capítulo anterior</button>
+          <button type="button" (click)="movePage(-1)" [disabled]="pageIndex() === 0">Parte anterior</button>
+          <span>Parte {{ pageIndex() + 1 }} / {{ pageCount() }}</span>
+          <button type="button" (click)="movePage(1)" [disabled]="pageIndex() + 1 >= pageCount()">Parte seguinte</button>
+          <button type="button" (click)="selectSection(sectionIndex() + 1)" [disabled]="sectionIndex() + 1 >= currentBook.sections.length">Capítulo seguinte</button>
+          <app-reading-audio [lines]="pageLines()" [language]="currentBook.language" />
+        </nav>
+        <app-book-translation [book]="currentBook" />
+        <app-study-references [book]="currentBook" [collectionEnabled]="collection === 'prophecy'" (openLine)="openReferenceLine($event)" />
+        @if (collection === 'poetry' || collection === 'music') {
+          <p class="hint">As sugestões automáticas de referências são baseadas em palavras e podem não ter relação temática.</p>
+        }
+        @if (collection !== 'prophecy') {
+          <p class="hint">A pesquisa de referências em toda esta coleção continua disponível na versão completa.</p>
+        }
+        <app-study-text-search [book]="currentBook" [catalogue]="catalogue()" (openLine)="openReferenceLine($event)" />
+        <app-devotional-notes [book]="currentBook" [sectionIndex]="sectionIndex()" (openLine)="openReferenceLine($event)" />
+        <a class="full-reader" [href]="legacyUrl()">Abrir esta passagem na versão completa →</a>
+      } @else {
+        <h2 id="readingTitle">Leitura</h2>
+        <p>Escolha um livro para começar.</p>
+      }
+    </section>
+  </div>
+</main>
+}

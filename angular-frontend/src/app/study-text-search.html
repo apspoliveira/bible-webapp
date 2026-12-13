@@ -1,0 +1,57 @@
+<section class="reference-search" aria-labelledby="textSearchTitle">
+  <div class="heading">
+    <h3 id="textSearchTitle">Pesquisar no texto</h3>
+    @if (expanded()) {
+      <button type="button" (click)="expanded.set(false)">Fechar pesquisa</button>
+    } @else {
+      <button type="button" (click)="expanded.set(true)">Pesquisar palavras</button>
+    }
+  </div>
+  @if (expanded()) {
+    <p>A pesquisa ignora maiúsculas e acentos. Em toda a coleção, cada livro é transferido para pesquisa.</p>
+    <form (submit)="$event.preventDefault(); search()">
+      <div class="filters">
+        <div>
+          <label for="textSearchScope">Pesquisar em</label>
+          <select id="textSearchScope" [value]="scope()" (change)="changeScope($event)" [disabled]="loading()">
+            <option value="book">Livro atual</option>
+            <option value="collection">Toda a coleção</option>
+          </select>
+        </div>
+        <div>
+          <label for="textSearchQuery">Palavra ou expressão</label>
+          <input id="textSearchQuery" type="search" [value]="query()" (input)="changeQuery($event)" [disabled]="loading()">
+        </div>
+      </div>
+      <button type="submit" [disabled]="loading()">Pesquisar</button>
+    </form>
+    @if (loading()) {
+      <p role="status">A pesquisar: {{ scanned() }} de {{ total() }} livros.</p>
+      <button type="button" (click)="cancel()">Cancelar pesquisa</button>
+    }
+    @if (error()) { <p class="error" role="alert">{{ error() }}</p> }
+    @if (notice()) { <p role="status">{{ notice() }}</p> }
+    @if (!loading() && activeQuery()) {
+      @if (!matches().length) {
+        <p>Não foram encontradas ocorrências para «{{ activeQuery() }}».</p>
+      } @else if (contextLoading()) {
+        <p role="status">A carregar a ocorrência…</p>
+      } @else if (contextError()) {
+        <p class="error" role="alert">{{ contextError() }}</p>
+        <button type="button" (click)="refreshContext()">Tentar novamente</button>
+      } @else if (context(); as result) {
+        <article aria-live="polite">
+          <p class="position">Ocorrência {{ occurrence() + 1 }} de {{ matches().length }} · {{ result.title }} · {{ result.section }}</p>
+          @for (line of result.lines; track line.index) {
+            <p [class.matched]="line.index === currentMatch()!.line">{{ line.text }}</p>
+          }
+        </article>
+        <nav class="controls" aria-label="Ocorrências da pesquisa de texto">
+          <button type="button" (click)="move(-1)" [disabled]="occurrence() === 0">Anterior</button>
+          <button type="button" (click)="move(1)" [disabled]="occurrence() + 1 >= matches().length">Seguinte</button>
+          <button type="button" (click)="openLine.emit(currentMatch()!)">Ler no capítulo</button>
+        </nav>
+      }
+    }
+  }
+</section>

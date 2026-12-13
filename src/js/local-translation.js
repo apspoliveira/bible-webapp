@@ -48,7 +48,7 @@
   // and without a daily limit. The Portuguese model (~30 MB) is downloaded once.
   var mlKitModelReady = null;
   function mlKitPlugin() {
-    var cap = root.Capacitor;
+    var cap = root.Capacitor || (root.parent && root.parent !== root ? root.parent.Capacitor : null);
     if (!cap || typeof cap.isNativePlatform !== 'function' || !cap.isNativePlatform()) return null;
     if (typeof cap.isPluginAvailable === 'function' && !cap.isPluginAvailable('Translation')) return null;
     return cap.Plugins && cap.Plugins.Translation ? cap.Plugins.Translation : null;

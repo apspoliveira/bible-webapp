@@ -21,6 +21,7 @@
     <div class="d-flex flex-wrap gap-2">
       <a class="btn btn-outline-secondary btn-sm" href="commentary.html">Comentário adventista</a>
       <a id="otherStudyCollection" class="btn btn-outline-secondary btn-sm" href="study-library.html?collection=prophecy">Espírito de Profecia</a>
+      <a id="sabbathCollection" class="btn btn-outline-secondary btn-sm" href="study-library.html?collection=sabbath">Escola Sabatina</a>
       <a id="magazineCollection" class="btn btn-outline-secondary btn-sm" href="study-library.html?collection=magazine">Revistas</a>
       <a id="dissertationCollection" class="btn btn-outline-secondary btn-sm" href="study-library.html?collection=dissertation">Dissertações</a>
       <a id="youtubeCollection" class="btn btn-outline-secondary btn-sm" href="study-library.html?collection=youtube">YouTube</a>
@@ -196,6 +197,16 @@
       </div>
     </div>
     <p id="referenceHelp" class="form-text mb-0 mt-2">Os seletores incluem apenas referências reconhecidas nos livros escolhidos. Podem faltar referências implícitas ou outros formatos. Uma menção não é necessariamente um comentário ao versículo.</p>
+    <hr>
+    <h3 class="h6">Exportar referências de todas as coleções</h3>
+    <p class="form-text">Pesquisa livros de estudo, Espírito de Profecia, dissertações, revistas e Escola Sabatina. Selecione um versículo ou «Todo o capítulo». Inclui apenas referências explícitas reconhecidas, com contexto e origem; menções apenas ao capítulo não são indexadas.</p>
+    <div class="row g-2">
+      <div class="col-md-6"><label class="form-label" for="exportBibleBook">Livro bíblico</label><select id="exportBibleBook" class="form-select"></select></div>
+      <div class="col-6 col-md-3"><label class="form-label" for="exportBibleChapter">Capítulo</label><select id="exportBibleChapter" class="form-select"></select></div>
+      <div class="col-6 col-md-3"><label class="form-label" for="exportBibleVerse">Versículo</label><select id="exportBibleVerse" class="form-select"></select></div>
+    </div>
+    <button id="exportVerseReferences" class="btn btn-outline-primary mt-3" type="button">Exportar referências em TXT</button>
+    <p id="exportVerseStatus" class="form-text mb-0" role="status" aria-live="polite"></p>
   </div></section>
   <section class="card shadow-sm mb-3"><div class="card-body py-2">
     <div class="form-check mb-0">
@@ -266,10 +277,11 @@
 <script src="src/js/study-book-paths.js"></script>
 <script src="src/js/study-books.js"></script>
 <script src="src/js/study-reference-options.js"></script>
+<script src="src/js/study-verse-export.js"></script>
 <script src="data/highlight_words.js"></script>
 <script src="src/js/highlight.js"></script>
 <script src="src/js/local-translation.js"></script>
-<script src="src/js/study-library.js?v=4"></script>
+<script src="src/js/study-library.js?v=5"></script>
 <script src="src/js/music-licensed.js"></script>
 </body>
 </html>

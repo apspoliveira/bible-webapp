@@ -1,0 +1,137 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/literata";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+  Paleta «manuscrito iluminado» (igual a src/css/design-system.css das páginas antigas):
+    lapis  #2B4BA8  ação principal
+    gold   #A8791C  destaque discreto (marcas, progresso concluído)
+    ink    #18213A  texto
+    slate  #5D6680  texto secundário
+    paper  #F6F6F3  fundo; superfícies em branco
+    night  #0F1628  fundo do modo escuro (azul profundo, não preto)
+*/
+:root {
+  --background: #f6f6f3;
+  --surface: #ffffff;
+  --surface-2: #efefeb;
+  --foreground: #18213a;
+  --muted: #5d6680;
+  --border: #e2e3e8;
+  --primary: #2b4ba8;
+  --primary-hover: #223c8a;
+  --primary-foreground: #ffffff;
+  --primary-soft: #e8ecf8;
+  --accent: #a8791c;
+  --accent-soft: #f6eedc;
+  --success: #2f7a4f;
+  --success-soft: #e4f2ea;
+  --danger: #b3363a;
+  --danger-soft: #fbe9e9;
+  --ring: rgb(43 75 168 / 0.35);
+}
+
+.dark {
+  --background: #0f1628;
+  --surface: #151d33;
+  --surface-2: #1b2540;
+  --foreground: #e6e9f2;
+  --muted: #9aa3bc;
+  --border: #263150;
+  --primary: #8fa6f0;
+  --primary-hover: #aebff5;
+  --primary-foreground: #0f1628;
+  --primary-soft: #1d2a52;
+  --accent: #e0b45c;
+  --accent-soft: #2f2a1f;
+  --success: #6cc493;
+  --success-soft: #16302a;
+  --danger: #f08a8d;
+  --danger-soft: #3a1d26;
+  --ring: rgb(143 166 240 / 0.45);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-ring: var(--ring);
+  --font-sans: "Inter Variable", "Segoe UI Variable", system-ui, sans-serif;
+  --font-serif: "Literata Variable", "Iowan Old Style", Georgia, serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+  ::selection {
+    background: color-mix(in oklab, var(--primary) 25%, transparent);
+  }
+  :focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+  }
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+}
+
+@layer utilities {
+  .home-hero {
+    background:
+      radial-gradient(ellipse at 92% 10%, var(--accent-soft), transparent 42%),
+      linear-gradient(125deg, var(--surface), var(--primary-soft));
+  }
+  .scripture {
+    font-family: var(--font-serif);
+    line-height: 1.65;
+    text-wrap: pretty;
+  }
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes pop-in {
+  from { opacity: 0; transform: translate(-50%, 6px) scale(0.98); }
+  to { opacity: 1; transform: translate(-50%, 0) scale(1); }
+}
+@keyframes slide-in {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+@keyframes loading-bar {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(300%); }
+}

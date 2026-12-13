@@ -65,10 +65,26 @@ class CommentaryServerTests(unittest.TestCase):
         connection.close()
         return result
 
+    def test_react_app_entry_and_client_routes(self):
+        status, headers, _ = self.request("/")
+        self.assertEqual(status, 302)
+        self.assertEqual(headers["Location"], "/app/")
+        app_index = (Path(serve.__file__).resolve().parent / "app" / "index.html").read_bytes()
+        for route in ("/app", "/app/", "/app/maratona-tsk", "/app/comentario/mais-comentados?book=daniel"):
+            with self.subTest(route=route):
+                status, headers, body = self.request(route)
+                self.assertEqual(status, 200)
+                content_type = {k.lower(): v for k, v in headers.items()}["content-type"]
+                self.assertTrue(content_type.startswith("text/html"))
+                self.assertEqual(body, app_index)
+        # Files with an extension are never answered with the app page.
+        self.assertEqual(self.request("/app/assets/missing.js")[0], 404)
+        self.assertEqual(self.request("/index.html")[0], 200)
+
     def test_index_and_unknown_or_missing_files(self):
         status, _, body = self.request("/app-health")
         self.assertEqual(status, 200)
-        self.assertEqual(json.loads(body), {"service": "biblia-webapp", "version": 9})
+        self.assertEqual(json.loads(body), {"service": "biblia-webapp", "version": 10})
         with patch.object(serve, "RESOURCE_BOOK_CATALOG", self.directory / "missing-resource-books.json"):
             self.assertEqual(self.request("/resource-books")[0], 200)
             self.assertEqual(json.loads(self.request("/resource-books")[2]), [])

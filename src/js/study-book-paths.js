@@ -21,6 +21,7 @@
     if (/^lib-/.test(id)) return 'biblioteca';
     if (/^poetry-/.test(id)) return 'poesia';
     if (/^music-/.test(id)) return 'musica';
+    if (/^sabbath-/.test(id)) return 'escola-sabatina';
     if (/^(resource-book|fm-planbook)-/.test(id)) return 'familia';
     var magazine = /^magazine-(.+)$/.exec(id);
     if (magazine) {

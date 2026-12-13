@@ -1,0 +1,49 @@
+<a class="skip-link" href="?view=inicio#ferramentas">Saltar para as ferramentas</a>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="?view=inicio">✦ Estudo bíblico</a>
+    <span>Pré-visualização Angular</span>
+    <app-theme-toggle />
+    <a href="../../../../app/">Abrir aplicação atual</a>
+  </div>
+</header>
+<main class="layout">
+  <header class="intro">
+    <p class="eyebrow">Um espaço para estudar</p>
+    <h1>O que vai estudar hoje?</h1>
+    <p>Encontre as suas ferramentas de leitura, memorização e estudo bíblico num só lugar.</p>
+  </header>
+  <aside class="migration-note" aria-label="Estado da migração">
+    <strong>Migração em curso</strong>
+    <p>«Versão atual» usa a implementação existente; «Leitura Angular parcial» disponibiliza apenas parte da experiência. «Pré-visualização Angular» não significa paridade completa: a leitura do Espírito de Profecia ainda não inclui todas as ferramentas da biblioteca.</p>
+  </aside>
+  <nav class="category-nav" aria-label="Ir para uma categoria">
+    <span>Explorar por tema</span>
+    <ul>
+      @for (group of groups; track group.title) {
+        <li><a [href]="'?view=inicio#group-' + $index">{{ group.title }}</a></li>
+      }
+    </ul>
+  </nav>
+  <nav id="ferramentas" aria-label="Ferramentas de estudo" class="groups" tabindex="-1">
+    @for (group of groups; track group.title) {
+      <section class="group" [attr.aria-labelledby]="'group-' + $index">
+        <div class="group-heading">
+          <h2 [id]="'group-' + $index">{{ group.title }}</h2>
+          <span aria-hidden="true">{{ group.links.length }} {{ group.links.length === 1 ? 'ferramenta' : 'ferramentas' }}</span>
+        </div>
+        <ul class="links">
+          @for (item of group.links; track item.title) {
+            <li>
+              <a [href]="item.href">
+                <span class="card-title">{{ item.title }} <span class="card-arrow" aria-hidden="true">→</span></span>
+                <span class="card-description">{{ item.description }}</span>
+                <small [class.partial]="item.partial" [class.preview-status]="item.migrated">{{ item.migrated ? 'Pré-visualização Angular' : item.partial ? 'Leitura Angular parcial' : 'Versão atual' }}</small>
+              </a>
+            </li>
+          }
+        </ul>
+      </section>
+    }
+  </nav>
+</main>

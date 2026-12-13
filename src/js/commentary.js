@@ -3,6 +3,7 @@
 
   var ids = window.COMMENTARY_BOOK_IDS;
   var books = window.BIBLE_PT;
+  var sourceSelect = document.getElementById('commentarySource');
   var book = document.getElementById('commentaryBook');
   var chapter = document.getElementById('commentaryChapter');
   var verse = document.getElementById('commentaryVerse');
@@ -41,6 +42,13 @@
     document.getElementById('autoTranslate'), document.getElementById('translationStatus'), loadVerse
   );
 
+  if (sourceSelect && params.get('source') === 'andrews') {
+    sourceSelect.value = 'andrews';
+  }
+  function activeSource() {
+    return sourceSelect && sourceSelect.value === 'andrews' ? 'andrews' : 'sda';
+  }
+
   if (Array.prototype.some.call(book.options, function (option) { return option.value === params.get('book'); })) {
     book.value = params.get('book');
   }
@@ -57,11 +65,18 @@
   }
 
   function fetchDocument(id) {
-    if (cachedBook !== id || !cachedRequest) {
-      cachedBook = id;
-      var request = fetch('data/commentary/' + encodeURIComponent(id) + '.json', { cache: 'no-cache' })
+    var cacheKey = activeSource() + ':' + id;
+    if (cachedBook !== cacheKey || !cachedRequest) {
+      cachedBook = cacheKey;
+      var folder = activeSource() === 'andrews' ? 'data/commentary-andrews/' : 'data/commentary/';
+      var request = fetch(folder + encodeURIComponent(id) + '.json', { cache: 'no-cache' })
         .then(function (response) {
-          if (!response.ok) throw new Error('Não foi possível carregar os dados de ' + id + ' (HTTP ' + response.status + '). Consulte o README.');
+          if (!response.ok) {
+            if (activeSource() === 'andrews' && response.status === 404) {
+              throw new Error('O livro "' + id + '" ainda não foi importado para o Comentário Andrews (apenas Antigo Testamento disponível).');
+            }
+            throw new Error('Não foi possível carregar os dados de ' + id + ' (HTTP ' + response.status + '). Consulte o README.');
+          }
           return response.json();
         }).then(function (data) {
           if (data.version !== 1 || !data.index || !data.index.chapters ||
@@ -85,7 +100,9 @@
     if (!documentData || documentBook !== book.value) return;
     sourcePage.value = String(page);
     var text = documentData.pages[page - 1];
-    sourceText.textContent = text || 'Esta página não contém texto extraível; imagens não foram incluídas.';
+    sourceText.textContent = text || (activeSource() === 'andrews'
+      ? 'O texto desta página ainda não foi revisto e não está disponível.'
+      : 'Esta página não contém texto extraível; imagens não foram incluídas.');
     sourcePrevious.disabled = page <= 1;
     sourceNext.disabled = page >= documentData.pages.length;
   }
@@ -136,7 +153,8 @@
             var link = document.createElement('a');
             link.className = 'small';
             link.href = parts[0] < ids.length
-              ? 'commentary.html?book=' + ids[parts[0]] + '&chapter=' + parts[1] + '&verse=' + n
+              ? 'commentary.html?book=' + ids[parts[0]] + '&chapter=' + parts[1] + '&verse=' + n +
+                (activeSource() === 'andrews' ? '&source=andrews' : '')
               : 'index.html?book=' + parts[0] + '&chapter=' + parts[1] + '&verse=' + n;
             link.textContent = parts[0] < ids.length ? 'Ver comentário' : 'Praticar versículo';
             item.appendChild(title);
@@ -207,20 +225,25 @@
     status.textContent = 'A carregar o comentário…';
     fetchDocument(currentBook).then(function (data) {
       if (currentRequest !== requestNumber) return;
-      if (!data.index.chapters[c] || !data.entries[c]) {
+      var chapterEntries = data.entries[c];
+      var chapterPage = data.index.chapters[c];
+      if ((!chapterPage || !chapterEntries) &&
+          !(activeSource() === 'andrews' && !chapterPage && !chapterEntries)) {
         throw new Error('Capítulo não encontrado nos dados do comentário.');
       }
       documentData = data;
       documentBook = currentBook;
-      var entries = data.entries[c][v] || [];
-      populate(sourcePage, data.index.pages, entries.length ? entries[0].page : data.index.chapters[c]);
+      var entries = chapterEntries ? chapterEntries[v] || [] : [];
+      populate(sourcePage, data.index.pages, entries.length ? entries[0].page : chapterPage || 1);
       showSourcePage(Number(sourcePage.value));
       renderEntries(entries, bookIdx, c);
       if (entries.length) {
         status.classList.add('d-none');
       } else {
         status.className = 'alert alert-warning';
-        status.textContent = 'Não foi encontrado um comentário numerado para este versículo. Consulte o texto da página do capítulo.';
+        status.textContent = activeSource() === 'andrews'
+          ? 'Ainda não há comentário revisto disponível para este versículo.'
+          : 'Não foi encontrado um comentário numerado para este versículo. Consulte o texto da página do capítulo.';
       }
     }).catch(function (error) {
       if (currentRequest !== requestNumber) return;
@@ -235,7 +258,9 @@
     introPrevious.disabled = page <= 1;
     introNext.disabled = page >= introPage.options.length;
     var text = documentData.pages[page - 1];
-    introText.textContent = text || 'Esta página não contém texto extraível; imagens não foram incluídas.';
+    introText.textContent = text || (activeSource() === 'andrews'
+      ? 'O texto desta página ainda não foi revisto e não está disponível.'
+      : 'Esta página não contém texto extraível; imagens não foram incluídas.');
     if (text) wordMarks.commentary(introText, book.value + '.' + page);
     status.classList.add('d-none');
   }
@@ -254,6 +279,11 @@
     loadChapter(requestedVerse);
   }
 
+  if (sourceSelect) sourceSelect.addEventListener('change', function () {
+    cachedBook = '';
+    cachedRequest = null;
+    loadBook();
+  });
   book.addEventListener('change', function () { loadBook(); });
   chapter.addEventListener('change', function () { loadChapter(); });
   verse.addEventListener('change', loadVerse);

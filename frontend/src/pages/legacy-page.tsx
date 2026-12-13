@@ -1,0 +1,86 @@
+import { useEffect, useRef, useState } from 'react';
+import { useLocation, useNavigate } from 'react-router';
+import { LEGACY_TO_ROUTE, NATIVE_ROUTES, routeForLegacyHref } from '@/lib/routes';
+
+window.__BIBLIA_SHELL__ = true;
+
+/** Legacy pages that still render inside the shell: route -> HTML file. */
+export const LEGACY_PAGES: Record<string, string> = Object.fromEntries(
+  Object.entries(LEGACY_TO_ROUTE)
+    .filter(([, route]) => !NATIVE_ROUTES.has(route))
+    .map(([file, route]) => [route, file]),
+);
+
+/**
+ * Shows a page that is still implemented in the legacy HTML. The page runs
+ * in a same-origin iframe; src/js/app-shell.js detects it, hides its own
+ * navigation and posts `biblia:location` whenever its URL changes, so the
+ * app URL, title and back button stay in step with what is on screen.
+ * One iframe serves every legacy route (it is the parent route's element),
+ * so a link followed inside the frame is never loaded a second time.
+ */
+export function LegacyPage() {
+  const location = useLocation();
+  const file = LEGACY_PAGES[location.pathname] ?? 'index.html';
+  const navigate = useNavigate();
+  const frameRef = useRef<HTMLIFrameElement>(null);
+  const [loading, setLoading] = useState(true);
+  const wanted = `/${file}${location.search}${location.hash}`;
+  // The first page is the iframe's src. Later app navigation replaces the
+  // frame's location (no extra history entry: the router already pushed one);
+  // when the change came from inside the frame, the frame is already there.
+  const [initialSrc] = useState(wanted);
+  const lastFromFrame = useRef<string | null>(initialSrc);
+
+  useEffect(() => {
+    if (lastFromFrame.current === wanted) return;
+    lastFromFrame.current = wanted;
+    setLoading(true);
+    const frame = frameRef.current?.contentWindow;
+    if (frame) frame.location.replace(wanted);
+  }, [wanted]);
+
+  useEffect(() => {
+    const onMessage = (event: MessageEvent) => {
+      if (event.origin !== window.location.origin) return;
+      if (event.source !== frameRef.current?.contentWindow) return;
+      const data = event.data as { type?: string; href?: string; title?: string };
+      if (data?.type === 'biblia:navigate' && data.href) {
+        // A link clicked inside the page: the router adds the history entry.
+        const target = routeForLegacyHref(data.href);
+        if (target) navigate(target);
+        else frameRef.current?.contentWindow?.location.assign(data.href);
+        return;
+      }
+      if (data?.type !== 'biblia:location' || !data.href) return;
+      setLoading(false);
+      const route = routeForLegacyHref(data.href);
+      if (!route) return;
+      const url = new URL(data.href);
+      lastFromFrame.current = `${url.pathname}${url.search}${url.hash}`;
+      if (data.title) document.title = `${data.title} · Estudo bíblico`;
+      const current = `${location.pathname}${location.search}${location.hash}`;
+      // replace: the iframe's own navigation already added a history entry.
+      if (route !== current) navigate(route, { replace: true });
+    };
+    window.addEventListener('message', onMessage);
+    return () => window.removeEventListener('message', onMessage);
+  }, [location.pathname, location.search, location.hash, navigate]);
+
+  return (
+    <div className="absolute inset-0">
+      {loading && (
+        <div className="absolute inset-x-0 top-0 z-10 h-0.5 overflow-hidden bg-primary-soft" role="progressbar" aria-label="A carregar a página">
+          <div className="h-full w-1/3 animate-[loading-bar_1.1s_ease-in-out_infinite] bg-primary" />
+        </div>
+      )}
+      <iframe
+        ref={frameRef}
+        src={initialSrc}
+        title={document.title}
+        onLoad={() => setLoading(false)}
+        className="block size-full border-0 bg-background"
+      />
+    </div>
+  );
+}

@@ -3,6 +3,72 @@
 
   var THEME_KEY = 'biblePracticeTheme';
 
+  // Inside the React app (frontend/), legacy pages run in an iframe. The
+  // React shell owns navigation, theme toggle and collections, so this page
+  // hides its own and reports where it is, keeping the app URL in sync.
+  var EMBEDDED = (function () {
+    try { return window.self !== window.top && !!window.parent.__BIBLIA_SHELL__; } catch (e) { return false; }
+  })();
+  if (EMBEDDED) document.documentElement.classList.add('is-embedded');
+
+  if (window.self === window.top) {
+    var assistant = document.createElement('script');
+    assistant.src = new URL('study-assistant.js', document.currentScript.src).href;
+    document.head.appendChild(assistant);
+  }
+
+  (function addDesignSystem() {
+    var link = document.createElement('link');
+    link.rel = 'stylesheet';
+    link.href = 'src/css/design-system.css';
+    document.head.appendChild(link);
+  })();
+
+  function reportLocation() {
+    if (!EMBEDDED) return;
+    try {
+      window.parent.postMessage({
+        type: 'biblia:location',
+        href: location.href,
+        title: document.title
+      }, location.origin);
+    } catch (e) { /* ignore */ }
+  }
+
+  if (EMBEDDED) {
+    ['pushState', 'replaceState'].forEach(function (name) {
+      var original = history[name];
+      history[name] = function () {
+        var result = original.apply(this, arguments);
+        reportLocation();
+        return result;
+      };
+    });
+    window.addEventListener('popstate', reportLocation);
+    window.addEventListener('hashchange', reportLocation);
+    // Links to other app pages are followed by the React app (one history
+    // entry, and pages already rewritten in React open natively).
+    document.addEventListener('click', function (event) {
+      if (event.defaultPrevented || event.button !== 0 ||
+          event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      var link = event.target && event.target.closest && event.target.closest('a[href]');
+      if (!link || (link.target && link.target !== '_self') || link.hasAttribute('download')) return;
+      var url;
+      try { url = new URL(link.getAttribute('href'), location.href); } catch (e) { return; }
+      if (url.origin !== location.origin || !/\/[^\/]*\.html$/.test(url.pathname)) return;
+      if (url.pathname === location.pathname && url.search === location.search && url.hash) return;
+      event.preventDefault();
+      window.parent.postMessage({ type: 'biblia:navigate', href: url.href }, location.origin);
+    });
+    // Ctrl+K / Cmd+K opens the app's search, even while this page has focus.
+    document.addEventListener('keydown', function (event) {
+      if ((event.key === 'k' || event.key === 'K') && (event.ctrlKey || event.metaKey)) {
+        event.preventDefault();
+        window.parent.postMessage({ type: 'biblia:palette' }, location.origin);
+      }
+    });
+  }
+
   function getSavedTheme() {
     try {
       var saved = localStorage.getItem(THEME_KEY);
@@ -61,6 +127,7 @@
       icon: 'bi-bookshelf',
       items: [
         { href: 'study-library.html', title: 'Livros de estudo' },
+        { href: 'study-library.html?collection=sabbath', title: 'Escola Sabatina' },
         { href: 'study-library.html?collection=prophecy', title: 'Espírito de Profecia' },
         { href: 'study-library.html?collection=magazine', title: 'Revistas' },
         { href: 'study-library.html?collection=dissertation', title: 'Dissertações' },
@@ -81,6 +148,7 @@
 
   // Collections shown as round "stories" (home page, Discover page).
   var STORIES = [
+    { href: 'angular-frontend/dist/angular-frontend/browser/index.html?view=inicio', title: 'App Angular', icon: 'bi-window-stack' },
     { href: 'study-library.html', title: 'Livros', icon: 'bi-bookshelf' },
     { href: 'study-library.html?collection=prophecy', title: 'Ellen White', icon: 'bi-book' },
     { href: 'study-library.html?collection=magazine', title: 'Revistas', icon: 'bi-newspaper' },
@@ -157,6 +225,11 @@
   function buildTopbar() {
     var page = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
     ensureIcons();
+    if (EMBEDDED) {
+      applyTheme(getSavedTheme(), false);
+      reportLocation();
+      return;
+    }
     buildTabbar();
     renderStories(document.getElementById('appStories'));
     if (page === 'index.html' || page === '') {

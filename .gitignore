@@ -8,3 +8,6 @@ data/*.pdf
 data/commentary/
 data/study-books/
 data/magazines/
+
+# React frontend (source in frontend/, build committed in app/)
+frontend/node_modules/

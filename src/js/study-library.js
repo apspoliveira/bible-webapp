@@ -9,6 +9,11 @@
   var bibleBook = document.getElementById('bibleBook');
   var bibleChapter = document.getElementById('bibleChapter');
   var bibleVerse = document.getElementById('bibleVerse');
+  var exportBibleBook = document.getElementById('exportBibleBook');
+  var exportBibleChapter = document.getElementById('exportBibleChapter');
+  var exportBibleVerse = document.getElementById('exportBibleVerse');
+  var exportButton = document.getElementById('exportVerseReferences');
+  var exportStatus = document.getElementById('exportVerseStatus');
   var readerMode = document.getElementById('readerMode');
   var referenceMode = document.getElementById('referenceMode');
   var searchMode = document.getElementById('searchMode');
@@ -130,18 +135,22 @@
   var params = new URLSearchParams(location.search);
   var navigation = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
   var historyView = navigation && navigation.type === 'back_forward' && history.state && history.state.studyLibraryView;
-  var collection = ['prophecy', 'magazine', 'dissertation', 'youtube', 'poetry', 'music'].indexOf(params.get('collection')) !== -1 ? params.get('collection') : '';
+  var collection = ['prophecy', 'sabbath', 'magazine', 'dissertation', 'youtube', 'poetry', 'music'].indexOf(params.get('collection')) !== -1 ? params.get('collection') : '';
   var prophecy = collection === 'prophecy';
+  var sabbath = collection === 'sabbath';
   var magazine = collection === 'magazine';
   var dissertation = collection === 'dissertation';
   var youtube = collection === 'youtube';
   var poetry = collection === 'poetry';
   var music = collection === 'music';
-  var localOnly = magazine || dissertation || youtube || poetry || music;
+  var localOnly = magazine || dissertation || youtube || poetry || music || sabbath;
   if (prophecy) {
     document.getElementById('bookFilterField').classList.remove('d-none');
     document.getElementById('studyBookLabel').textContent = 'Livro do Espírito de Profecia';
     focusModeCheck.checked = true;
+  } else if (sabbath) {
+    document.getElementById('bookFilterField').classList.remove('d-none');
+    document.getElementById('studyBookLabel').textContent = 'Trimestre / Lição';
   }
   // These existing books are explicitly grouped as hymnals or songs at their source.
   var songBooks = [
@@ -164,6 +173,7 @@
   if (collection) {
     var collectionLabels = {
       prophecy: { title: 'Espírito de Profecia', all: 'Todos os livros do Espírito de Profecia' },
+      sabbath: { title: 'Escola Sabatina', all: 'Todas as lições da Escola Sabatina' },
       magazine: { title: 'Revistas', all: 'Todos os números das revistas' },
       dissertation: { title: 'Dissertações', all: 'Todas as dissertações' },
       youtube: { title: 'YouTube', all: 'Todos os vídeos deste canal' },
@@ -176,7 +186,15 @@
     document.getElementById('allSearchBooks').textContent = collectionLabels.all;
     document.getElementById('otherStudyCollection').textContent = 'Livros de estudo';
     document.getElementById('otherStudyCollection').href = 'study-library.html';
-    if (magazine) {
+    if (sabbath) {
+      document.getElementById('studyPageIntro').textContent =
+        'Leia as lições da Escola Sabatina (1980–2026), pesquise no texto ou encontre passagens que citam um versículo bíblico.';
+      var sabbathColBtn = document.getElementById('sabbathCollection');
+      if (sabbathColBtn) {
+        sabbathColBtn.textContent = 'Espírito de Profecia';
+        sabbathColBtn.href = 'study-library.html?collection=prophecy';
+      }
+    } else if (magazine) {
       document.getElementById('studyPageIntro').textContent =
         'Leia os artigos das revistas importadas ou encontre os que citam uma passagem bíblica.';
       document.getElementById('magazineCollection').textContent = 'Espírito de Profecia';
@@ -262,6 +280,38 @@
        (chapter !== null && chapter !== '' && bibleChapter.value !== String(chapter)) ||
        (verse !== null && verse !== '' && bibleVerse.value !== String(verse)));
   }
+
+  function populateExportVerses(value) {
+    var verses = window.BIBLE_PT[Number(exportBibleBook.value)].chapters[Number(exportBibleChapter.value) - 1];
+    var values = verses.map(function (_, i) { return i + 1; });
+    values.push('chapter');
+    populateOptions(exportBibleVerse, values, value, false, function (item) {
+      return item === 'chapter' ? 'Todo o capítulo' : String(item);
+    });
+  }
+
+  function populateExportChapters(chapter, verse) {
+    var chapters = window.BIBLE_PT[Number(exportBibleBook.value)].chapters;
+    populateOptions(exportBibleChapter, chapters.map(function (_, i) { return i + 1; }), chapter, false);
+    populateExportVerses(verse);
+  }
+
+  function syncExportReference() {
+    if (exportButton.disabled || !bibleBook.value || !bibleChapter.value || !bibleVerse.value) return;
+    var verse = exportBibleVerse.value === 'chapter' ? 'chapter' : bibleVerse.value;
+    exportBibleBook.value = bibleBook.value;
+    populateExportChapters(bibleChapter.value, verse);
+  }
+
+  populateOptions(exportBibleBook, window.BIBLE_PT.map(function (_, i) { return i; }),
+    params.get('bibleBook') || 0, false, function (index) { return window.BIBLE_PT[index].name; });
+  populateExportChapters(params.get('chapter'), params.get('verse'));
+  exportBibleBook.addEventListener('change', function () {
+    populateExportChapters(null, exportBibleVerse.value === 'chapter' ? 'chapter' : null);
+  });
+  exportBibleChapter.addEventListener('change', function () {
+    populateExportVerses(exportBibleVerse.value === 'chapter' ? 'chapter' : null);
+  });
 
   function sectionForLine(source, line) {
     for (var i = source.sections.length - 1; i >= 0; i--) {
@@ -815,7 +865,7 @@
   }
 
   function selectBook(id) {
-    if (prophecy) {
+    if (prophecy || sabbath) {
       bookFilter.value = '';
       filterBooks();
     }
@@ -1169,7 +1219,7 @@
     var legacy = 'data/study-books/' + encodeURIComponent(item.id) + '.json';
     var url = window.StudyBookPaths ? window.StudyBookPaths.path(item.id, item) : legacy;
     return fetch(url, { cache: 'no-cache' }).then(function (response) {
-      if (!response.ok && url !== legacy) return fetch(legacy, { cache: 'no-cache' });
+      if (response.status === 404 && url !== legacy) return fetch(legacy, { cache: 'no-cache' });
       return response;
     }).then(function (response) {
       if (!response.ok) throw new Error('HTTP ' + response.status);
@@ -1177,22 +1227,126 @@
     });
   }
 
+  function validateStudyBook(loaded, item) {
+    if (loaded.version !== 1 || loaded.id !== item.id || !Array.isArray(loaded.lines) ||
+        !Array.isArray(loaded.sections) || !loaded.sections.length || !loaded.references ||
+        (loaded.ocr && !Array.isArray(loaded.ocr.emptyPages)) ||
+        (loaded.pdf && !Array.isArray(loaded.pdf.emptyPages))) {
+      throw new Error('dados inválidos');
+    }
+    window.StudyReferenceOptions.build(loaded.references, window.BIBLE_PT, loaded.lines.length);
+    return loaded;
+  }
+
   function fetchBook(item) {
     if (loadedBooks[item.id]) return Promise.resolve(loadedBooks[item.id]);
     return fetchStudyJson(item).then(function (loaded) {
-        if (loaded.version !== 1 || loaded.id !== item.id || !Array.isArray(loaded.lines) ||
-            !Array.isArray(loaded.sections) || !loaded.sections.length || !loaded.references ||
-            (loaded.ocr && !Array.isArray(loaded.ocr.emptyPages)) ||
-            (loaded.pdf && !Array.isArray(loaded.pdf.emptyPages))) {
-          throw new Error('dados inválidos');
-        }
-        window.StudyReferenceOptions.build(loaded.references, window.BIBLE_PT, loaded.lines.length);
-        loadedBooks[item.id] = loaded;
-        return loaded;
+        loadedBooks[item.id] = validateStudyBook(loaded, item);
+        return loadedBooks[item.id];
       }).catch(function (error) {
         throw new Error('Não foi possível carregar «' + item.title + '»: ' + error.message + '. Consulte o README.');
       });
   }
+
+  async function exportCatalog(endpoint, fallback) {
+    var response = await fetch(endpoint, { cache: 'no-store' });
+    if (response.status === 404 && fallback) {
+      response = await fetch(fallback, { cache: 'no-store' });
+      if (!response.ok) throw new Error('Catálogo ' + endpoint + ': HTTP ' + response.status);
+      var payload = await response.json();
+      if (!payload || payload.version !== 1 || !Array.isArray(payload.books)) {
+        throw new Error('Catálogo ' + endpoint + ' inválido.');
+      }
+      return payload.books;
+    }
+    if (!response.ok) throw new Error('Catálogo ' + endpoint + ': HTTP ' + response.status);
+    var items = await response.json();
+    if (!Array.isArray(items)) throw new Error('Catálogo ' + endpoint + ' inválido.');
+    return items;
+  }
+
+  async function exportVerse() {
+    var bookIndex = Number(exportBibleBook.value);
+    var chapter = Number(exportBibleChapter.value);
+    var chapterMode = exportBibleVerse.value === 'chapter';
+    var verseNumber = chapterMode ? null : Number(exportBibleVerse.value);
+    var reference = window.BIBLE_PT[bookIndex].name + ' ' + chapter + (chapterMode ? '' : ':' + verseNumber);
+    var referenceKey = chapterMode
+      ? window.BIBLE_PT[bookIndex].chapters[chapter - 1].map(function (_, index) {
+        return [bookIndex, chapter, index + 1].join('.');
+      })
+      : [bookIndex, chapter, verseNumber].join('.');
+    var controls = [exportButton, exportBibleBook, exportBibleChapter, exportBibleVerse];
+    controls.forEach(function (control) { control.disabled = true; });
+    exportStatus.className = 'form-text mb-0';
+    exportStatus.textContent = 'A carregar os catálogos…';
+    try {
+      var catalogs = await Promise.all([
+        exportCatalog('resource-books'),
+        exportCatalog('dissertations'),
+        exportCatalog('magazines'),
+        exportCatalog('sabbath-lessons', 'data/study-books/sabbath.json')
+      ]);
+      var sources = [];
+      var seen = Object.create(null);
+      function add(item, label, collectionParam, pattern) {
+        if (!item || typeof item.id !== 'string' || !pattern.test(item.id) ||
+            typeof item.title !== 'string' || seen[item.id]) {
+          throw new Error('Entrada inválida ou duplicada no catálogo: ' + (item && item.id));
+        }
+        seen[item.id] = true;
+        sources.push(Object.assign({}, item, {
+          exportCollection: label, exportCollectionParam: collectionParam
+        }));
+      }
+      window.STUDY_BOOKS.forEach(function (item) {
+        var isProphecy = item.collection === 'prophecy';
+        add(item, isProphecy ? 'Espírito de Profecia' : 'Livros de estudo',
+          isProphecy ? 'prophecy' : '', /^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+      });
+      [
+        ['Livros de estudo', '', /^resource-book-202[1-7]$/],
+        ['Dissertações', 'dissertation', /^dissertation-[a-z0-9]+(?:-[a-z0-9]+)*$/],
+        ['Revistas', 'magazine', /^magazine-[a-z0-9]+(?:-[a-z0-9]+)*$/],
+        ['Escola Sabatina', 'sabbath', /^sabbath-[a-z0-9]+(?:-[a-z0-9]+)*$/]
+      ].forEach(function (group, index) {
+        catalogs[index].forEach(function (item) { add(item, group[0], group[1], group[2]); });
+      });
+      var results = await window.StudyVerseExport.collect(sources, referenceKey, async function (item) {
+        var source = loadedBooks[item.id] || validateStudyBook(await fetchStudyJson(item), item);
+        if (typeof source.title !== 'string' || !source.lines.every(function (line) { return typeof line === 'string'; }) ||
+            source.sections.some(function (part, index) {
+              return !part || typeof part.title !== 'string' || !Number.isInteger(part.start) ||
+                part.start < 0 || part.start >= source.lines.length ||
+                (index > 0 && part.start < source.sections[index - 1].start);
+            })) {
+          throw new Error('linhas ou secções inválidas');
+        }
+        return source;
+      }, function (source, line) {
+        var context = excerptContext(source, line, 0, 0);
+        return { section: sectionForLine(source, line), lines: context.lines };
+      }, function (completed, total) {
+        exportStatus.textContent = 'A pesquisar ' + completed + ' de ' + total + ' fontes…';
+      });
+      var text = window.StudyVerseExport.format(reference, results, location.href, chapterMode);
+      var blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+      var url = URL.createObjectURL(blob);
+      var link = document.createElement('a');
+      link.href = url;
+      link.download = 'referencias-' + bookIndex + '-' + chapter + (chapterMode ? '' : '-' + verseNumber) + '.txt';
+      link.click();
+      setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+      exportStatus.textContent = 'Exportação concluída: ' + results.length + ' ocorrências em ' + sources.length + ' fontes.';
+    } catch (error) {
+      exportStatus.className = 'text-danger mb-0';
+      exportStatus.textContent = 'A exportação não foi concluída: ' + error.message;
+    } finally {
+      controls.forEach(function (control) { control.disabled = false; });
+    }
+  }
+
+  exportButton.addEventListener('click', exportVerse);
 
   function loadBook() {
     var current = ++requestNumber;
@@ -1239,6 +1393,7 @@
         bookTranslationVisible = !!data.translatedText;
         referenceTree = window.StudyReferenceOptions.buildMany(searchBooks, window.BIBLE_PT);
         populateReferences(previous.book, previous.chapter, previous.verse, requireMatch);
+        syncExportReference();
         populateSections();
         readerPage = 0;
         if (restoring && historyView) {
@@ -1349,9 +1504,9 @@
     }
   });
   section.addEventListener('change', function () { readerPage = 0; render(); });
-  bibleBook.addEventListener('change', function () { missingRequestedReference = false; populateChapters(); resultPage = 0; focusIndex = 0; contextExpansion = Object.create(null); render(); });
-  bibleChapter.addEventListener('change', function () { missingRequestedReference = false; populateVerses(); resultPage = 0; focusIndex = 0; contextExpansion = Object.create(null); render(); });
-  bibleVerse.addEventListener('change', function () { missingRequestedReference = false; resultPage = 0; focusIndex = 0; contextExpansion = Object.create(null); render(); });
+  bibleBook.addEventListener('change', function () { missingRequestedReference = false; populateChapters(); syncExportReference(); resultPage = 0; focusIndex = 0; contextExpansion = Object.create(null); render(); });
+  bibleChapter.addEventListener('change', function () { missingRequestedReference = false; populateVerses(); syncExportReference(); resultPage = 0; focusIndex = 0; contextExpansion = Object.create(null); render(); });
+  bibleVerse.addEventListener('change', function () { missingRequestedReference = false; syncExportReference(); resultPage = 0; focusIndex = 0; contextExpansion = Object.create(null); render(); });
   document.getElementById('readerPrevious').addEventListener('click', function () {
     if (readerPage > 0) {
       readerPage--;
@@ -1475,7 +1630,7 @@
     if (el) el.addEventListener('input', saveJournalEntry);
   });
   renderTreasures();
-  var catalogEndpoint = magazine ? 'magazines' : dissertation ? 'dissertations' : youtube ? 'youtube' : (poetry || music) ? 'poetry' : 'resource-books';
+  var catalogEndpoint = sabbath ? 'sabbath-lessons' : magazine ? 'magazines' : dissertation ? 'dissertations' : youtube ? 'youtube' : (poetry || music) ? 'poetry' : 'resource-books';
   // Older service workers cached this dynamic endpoint despite no-store.
   var clearOldYoutubeCache = youtube && window.caches ? caches.keys().then(function (names) {
     return Promise.all(names.filter(function (name) { return name.indexOf('biblia-app-') === 0; }).map(function (name) {
@@ -1485,6 +1640,14 @@
   clearOldYoutubeCache.then(function () {
     return fetch(catalogEndpoint, { cache: 'no-store' });
   }).then(function (response) {
+    if (sabbath && response.status === 404) {
+      return fetch('data/study-books/sabbath.json', { cache: 'no-store' }).then(function (fallback) {
+        if (!fallback.ok) throw new Error('HTTP ' + fallback.status);
+        return fallback.json().then(function (payload) {
+          return payload && Array.isArray(payload.books) ? payload.books : [];
+        });
+      });
+    }
     if (!response.ok) throw new Error('HTTP ' + response.status);
     return response.json();
   }).then(function (localBooks) {
@@ -1500,7 +1663,7 @@
       return localBooks.concat(musicCatalog.books);
     });
   }).then(function (localBooks) {
-    var idPattern = youtube ? /^youtube-[a-z0-9]+(?:-[a-z0-9]+)*$/ : (poetry || music) ? /^(?:poetry|music)-[a-z0-9]+(?:-[a-z0-9]+)*$/ : magazine ? /^magazine-[a-z0-9]+(?:-[a-z0-9]+)*$/ :
+    var idPattern = sabbath ? /^sabbath-[a-z0-9]+(?:-[a-z0-9]+)*$/ : youtube ? /^youtube-[a-z0-9]+(?:-[a-z0-9]+)*$/ : (poetry || music) ? /^(?:poetry|music)-[a-z0-9]+(?:-[a-z0-9]+)*$/ : magazine ? /^magazine-[a-z0-9]+(?:-[a-z0-9]+)*$/ :
       dissertation ? /^dissertation-[a-z0-9]+(?:-[a-z0-9]+)*$/ : /^resource-book-202[1-7]$/;
     localBooks.forEach(function (item) {
       if (!item || !idPattern.test(item.id) ||
@@ -1523,6 +1686,8 @@
       status.className = 'alert alert-info';
       status.textContent = magazine
         ? 'Ainda não há revistas importadas. Descarregue os PDFs para uma pasta e execute: python import_magazine_pdfs.py <pasta> --magazine "Elders\' Digest" --language eng'
+        : sabbath
+          ? 'Ainda não há lições da Escola Sabatina importadas.'
         : youtube
           ? 'Ainda não há vídeos importados. Execute: python import_youtube_channel.py --channels data\\youtube\\channels.txt'
           : music
@@ -1575,10 +1740,20 @@
         var vy = /^(\d{4})/.exec(item.date || '');
         return vy ? vy[1] : 'Sem data';
       }
+      if (sabbath) {
+        var sym = /^(19\d\d|20\d\d)\b/.exec(item.title || '');
+        var sy = sym ? Number(sym[1]) : 0;
+        if (sy >= 2020) return '2020–2026';
+        if (sy >= 2010) return '2010–2019';
+        if (sy >= 2000) return '2000–2009';
+        if (sy >= 1990) return '1990–1999';
+        return '1980–1989';
+      }
       if (magazine) {
         var ym = /\b(19\d\d|20\d\d)\b/.exec(item.title);
         var year = ym ? Number(ym[1]) : 0;
         var mag = item.magazine || 'Revistas';
+        if (mag === 'Geoscience Research Institute') return 'Geoscience Research Institute';
         if (mag === 'Adventist Review') {
           return year >= 2024 ? 'Adventist Review (2024–2026)' : 'Adventist Review (2019–2023)';
         }
@@ -1653,7 +1828,7 @@
           var ib = preferred.indexOf(b);
           return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
         });
-      } else if (youtube) {
+      } else if (youtube || sabbath) {
         groupOrder.sort(function (a, b) { return b.localeCompare(a); });
       } else if (poetry || music) {
         groupOrder.sort(function (a, b) { return a.localeCompare(b, 'pt'); });
@@ -1678,7 +1853,7 @@
           list.sort(function (a, b) { return jtlSortKey(a.id) - jtlSortKey(b.id); });
         } else if (youtube) {
           list.sort(function (a, b) { return (b.date || '').localeCompare(a.date || ''); });
-        } else if (magazine) {
+        } else if (magazine || sabbath) {
           list.sort(function (a, b) { return b.title.localeCompare(a.title, 'en'); });
         } else {
           list.sort(function (a, b) { return a.title.localeCompare(b.title, 'pt'); });
@@ -1704,7 +1879,7 @@
     } else if (catalogue.some(function (item) { return item.id === params.get('studyBook'); })) {
       book.value = params.get('studyBook');
     }
-    if (prophecy) filterBooks();
+    if (prophecy || sabbath) filterBooks();
     initProphecyHub();
     loadBook();
   }).catch(function (error) {

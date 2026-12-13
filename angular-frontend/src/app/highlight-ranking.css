@@ -1,0 +1,7 @@
+.summary { grid-template-columns: repeat(4, 1fr); }
+th:nth-child(3), th:nth-child(4), td:nth-child(3), td:nth-child(4) { text-align: left; }
+.tokens { min-width: 180px; }
+.tokens span { display: inline-block; border-radius: 4px; padding: 2px 5px; margin: 2px; }
+@media (max-width: 760px) {
+  .summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

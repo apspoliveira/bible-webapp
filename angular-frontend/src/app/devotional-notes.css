@@ -1,0 +1,13 @@
+.notes { margin-top: 24px; padding-top: 20px; border-top: 1px solid #e0e3eb; }
+details { margin-top: 18px; }
+summary { cursor: pointer; font-family: Georgia, serif; font-weight: 700; }
+label { display: block; font-size: .86rem; font-weight: 700; margin: 14px 0 7px; }
+textarea { display: block; box-sizing: border-box; width: 100%; padding: 10px; font: inherit; border: 1px solid #b9c1d0; border-radius: 8px; background: #fff; color: #18213a; }
+button { font: inherit; border: 1px solid #b9c1d0; border-radius: 8px; padding: 9px 10px; background: #fff; color: #18213a; cursor: pointer; }
+button + button, a + button { margin-left: 8px; }
+article { border-top: 1px solid #e0e3eb; padding: 12px 0; overflow-wrap: anywhere; }
+article p { line-height: 1.5; }
+.error { color: #982c30; }
+:host-context(html[data-theme="dark"]) .notes, :host-context(html[data-theme="dark"]) article { border-color: #263150; }
+:host-context(html[data-theme="dark"]) textarea, :host-context(html[data-theme="dark"]) button { background: #1b2540; border-color: #607092; color: #e6e9f2; }
+:host-context(html[data-theme="dark"]) .error { color: #ffd5d5; }

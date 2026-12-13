@@ -22,6 +22,7 @@
     lastSavedText: null,
     savePromise: null,
     switching: false,
+    caretOffset: 0,
     downloadReference: null
   };
 
@@ -37,6 +38,48 @@
   // reappearing further down. The editor therefore only ever holds "\n".
   function normalizeNewlines(text) {
     return text.replace(/\r\n?/g, '\n');
+  }
+
+  function normalizeEditorBlocks(root) {
+    if (!root.querySelector('div, p, br')) return;
+    var selection = window.getSelection();
+    var range = selection && selection.rangeCount ? selection.getRangeAt(0) : null;
+    var caretNode = range && root.contains(range.endContainer) ? range.endContainer : null;
+    var caretPosition = caretNode ? range.endOffset : 0;
+    var caretOffset = null;
+    var text = '';
+
+    function walk(node) {
+      if (node.nodeType === 3) {
+        if (node === caretNode) caretOffset = AC.stripCaretAnchors(text + node.nodeValue.slice(0, caretPosition)).length;
+        text += node.nodeValue;
+        return;
+      }
+      if (node.nodeType !== 1) return;
+      if (node.tagName === 'BR') {
+        text += '\n';
+        return;
+      }
+      var children = node.childNodes;
+      var placeholder = children.length === 1 &&
+        children[0].nodeType === 1 && children[0].tagName === 'BR';
+      var previousBlock = false;
+      for (var i = 0; i < children.length; i++) {
+        var child = children[i];
+        var block = child.nodeType === 1 && /^(DIV|P)$/.test(child.tagName);
+        if (i > 0 && (block || previousBlock)) text += '\n';
+        if (node === caretNode && caretPosition === i) caretOffset = AC.stripCaretAnchors(text).length;
+        if (!placeholder) walk(child);
+        previousBlock = block;
+      }
+      if (node === caretNode && caretPosition === children.length) caretOffset = AC.stripCaretAnchors(text).length;
+    }
+
+    walk(root);
+    text = AC.stripCaretAnchors(text);
+    root.textContent = text;
+    state.caretOffset = caretOffset === null ? Math.min(state.caretOffset, text.length) : caretOffset;
+    AC.setCaretOffset(root, state.caretOffset);
   }
 
   function cacheEls() {
@@ -250,7 +293,8 @@
 
       AC.removeGhost(els.fileEditor);
       els.fileEditor.textContent = text;
-      AC.setCaretOffset(els.fileEditor, AC.endOfContentOffset(text));
+      state.caretOffset = AC.endOfContentOffset(text);
+      AC.setCaretOffset(els.fileEditor, state.caretOffset);
 
       renderFileList(els.fileFilter.value);
       renderFreePracticeTabs();
@@ -525,12 +569,18 @@
   function updateFileAutocomplete() {
     AC.removeGhost(els.fileEditor);
     els.fileCompleteBtn.disabled = true;
-    var offset = AC.getCaretOffset(els.fileEditor);
+    normalizeEditorBlocks(els.fileEditor);
+    var selection = window.getSelection();
+    if (selection && selection.rangeCount && els.fileEditor.contains(selection.getRangeAt(0).endContainer)) {
+      state.caretOffset = AC.getCaretOffset(els.fileEditor);
+    }
+    var offset = state.caretOffset;
     var fullText = AC.stripCaretAnchors(els.fileEditor.textContent);
     if (fullText.indexOf('\r') !== -1) {
       // A "\r" got in some other way (drag-and-drop, etc.) — normalize the
       // whole editor before the windowed rebuild can turn it into a blank line.
       offset -= (fullText.slice(0, offset).match(/\r(?=\n)/g) || []).length;
+      state.caretOffset = offset;
       fullText = normalizeNewlines(fullText);
       els.fileEditor.textContent = fullText;
     }
@@ -561,6 +611,12 @@
       verse: refCtx.verse
     };
     var anchorOffset = lineInfo.offsets[lineIndex] + refCtx.matchEnd;
+    if (offset < anchorOffset) {
+      els.detectedReference.textContent = verseInfo.bookName + ' ' + refCtx.chapter + ':' + refCtx.verse;
+      renderKeywordPreview(verseInfo.words, 0);
+      renderEastonPanel(verseInfo, refCtx.chapter, refCtx.verse);
+      return;
+    }
     var context = { words: verseInfo.words, anchorOffset: anchorOffset };
     var result = AC.computeSuggestion(fullText, offset, context, state.lenient, state.wordCount);
 
@@ -710,12 +766,7 @@
       if (!text) return;
       e.preventDefault();
       AC.removeGhost(els.fileEditor);
-      // Pasted blocks (cross-reference lists copied from other tools, etc.) often
-      // carry blank-line spacing between entries; this editor's one-line-per-verse
-      // convention has no use for it. Collapse runs of blank lines down to a single
-      // newline rather than dropping them outright, so a paste landing mid-line
-      // never fuses unrelated content together for lack of any separator at all.
-      var cleaned = normalizeNewlines(text).replace(/\n{2,}/g, '\n');
+      var cleaned = normalizeNewlines(text);
       AC.insertPlainText(cleaned);
       updateFileAutocomplete();
       scheduleSave();

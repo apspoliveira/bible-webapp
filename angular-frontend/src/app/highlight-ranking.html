@@ -1,0 +1,98 @@
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../../../../app/">✦ Prática bíblica</a>
+    <span>Pré-visualização Angular</span>
+    <app-theme-toggle />
+    <a href="?view=inicio">Início</a>
+    <a href="index.html">Espírito de Profecia</a>
+    <a href="?view=comentarios">Versículos mais comentados</a>
+    <a href="?view=maratona">Maratona TSK</a>
+    <a href="../../../../app/">Voltar à aplicação</a>
+  </div>
+</header>
+
+<main class="layout">
+  <header class="intro">
+    <p class="eyebrow">Prática de memorização</p>
+    <h1>Ranking de palavras destacadas</h1>
+    <p>Versículos da Bíblia ACF ordenados pelas palavras coloridas e termos relacionados com Deus.</p>
+    <a href="../../../../index.html">Abrir prática bíblica →</a>
+  </header>
+
+  @if (loading()) {
+    <p role="status">A analisar as palavras coloridas da Bíblia ACF…</p>
+  } @else if (error()) {
+    <p class="error" role="alert">{{ error() }}</p>
+  } @else if (result(); as totals) {
+    <section class="summary" aria-label="Resumo do índice">
+      <div><strong>{{ coloredVerses().toLocaleString('pt') }}</strong><span>de {{ totals.records.length.toLocaleString('pt') }} versículos com cor</span></div>
+      <div><strong>{{ totals.totalColoredWords.toLocaleString('pt') }}</strong><span>palavras coloridas</span></div>
+      <div><strong>{{ totals.totalDivineOccurrences.toLocaleString('pt') }}</strong><span>ocorrências dos termos de Deus</span></div>
+      <div><strong>{{ totals.totalScore.toLocaleString('pt') }}</strong><span>pontos ponderados</span></div>
+      <p>Cada palavra colorida vale 1 ponto. Cada ocorrência de Jesus, Espírito (com E maiúsculo), Cristo, Senhor ou Deus acrescenta 1 ponto, mesmo sem cor; quando também está colorida, vale 2.</p>
+    </section>
+
+    <section class="filters" aria-label="Filtros do ranking">
+      <div>
+        <label for="highlightBook">Livro</label>
+        <select id="highlightBook" [value]="book()" (change)="changeBook($event)">
+          <option value="all">Todos os livros</option>
+          @for (item of books(); track $index) {
+            <option [value]="$index" [selected]="$index.toString() === book()">{{ item.name }}</option>
+          }
+        </select>
+      </div>
+      <div>
+        <label for="highlightChapter">Capítulo</label>
+        <select id="highlightChapter" [value]="chapter()" (change)="changeChapter($event)" [disabled]="book() === 'all'">
+          <option value="all">Todos os capítulos</option>
+          @for (item of chapters(); track item) {
+            <option [value]="item" [selected]="item.toString() === chapter()">{{ item }}</option>
+          }
+        </select>
+      </div>
+      <div>
+        <label for="highlightSearch">Pesquisar referência</label>
+        <input id="highlightSearch" type="search" placeholder="João 3:16" [value]="query()" (input)="changeQuery($event)">
+      </div>
+      <button type="button" (click)="download()">Descarregar ranking CSV</button>
+    </section>
+
+    <section class="results" aria-labelledby="resultsTitle">
+      <div class="results-header">
+        <h2 id="resultsTitle">Ranking</h2>
+        <span>{{ filtered().length.toLocaleString('pt') }} versículos</span>
+      </div>
+      @if (filtered().length) {
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">Posição</th><th scope="col">Versículo</th><th scope="col">Palavras destacadas</th><th scope="col">Termos de Deus</th><th scope="col">Destaques</th><th scope="col">Pontos</th></tr></thead>
+            <tbody>
+              @for (record of visible(); track record.bookIdx + '.' + record.chapter + '.' + record.verse) {
+                <tr>
+                  <td>{{ record.rank.toLocaleString('pt') }}</td>
+                  <td><a [href]="recordUrl(record)">{{ record.reference }}</a></td>
+                  <td class="tokens">
+                    @for (token of record.tokens; track token.index) {
+                      <span [style.color]="token.style.color" [style.background-color]="token.style.backgroundColor">{{ token.word }}</span>
+                    } @empty { — }
+                  </td>
+                  <td>{{ record.divineTerms.length ? record.divineTerms.join(', ') : '—' }}</td>
+                  <td>{{ record.coloredWords.toLocaleString('pt') }}</td>
+                  <td>{{ record.score.toLocaleString('pt') }}</td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+        <nav class="pagination" aria-label="Páginas do ranking">
+          <button type="button" (click)="movePage(-1)" [disabled]="page() === 0">Anterior</button>
+          <span>Página {{ page() + 1 }} de {{ pageCount() }}</span>
+          <button type="button" (click)="movePage(1)" [disabled]="page() + 1 >= pageCount()">Seguinte</button>
+        </nav>
+      } @else {
+        <p>Nenhum versículo corresponde a este filtro.</p>
+      }
+    </section>
+  }
+</main>

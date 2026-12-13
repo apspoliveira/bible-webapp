@@ -12,9 +12,78 @@ estudo e exploração de referências cruzadas.
 <http://localhost:8791/daily-crossrefs.html> e a cadeia Thompson em
    <http://localhost:8791/tcr-chain.html>.
 
+### Interface (React)
+
+A migração Angular está a ser preparada separadamente, sem substituir esta
+interface. A pré-visualização inclui leitura, rankings e maratona TSK;
+instruções e limitações encontram-se em [angular-frontend/README.md](angular-frontend/README.md).
+
+A aplicação abre em <http://localhost:8791/app/>; o endereço `/` também redireciona para lá.
+A interface é feita em React 19 + TypeScript, com Tailwind CSS 4, componentes
+acessíveis Radix, pesquisa global (Ctrl+K) e modo claro/escuro. O código está em
+`frontend/` e o resultado compilado em `app/`, que é servido pelo `serve.py`.
+Para usar a aplicação não é preciso Node.js, porque `app/` já vem compilado.
+
+- Páginas já reescritas em React: Início, Maratona TSK, Ranking de palavras a cores
+  e Versículos mais comentados. Usam os mesmos módulos e dados de `src/js/` e
+  `data/`, e o progresso guardado no navegador é o mesmo.
+- As restantes páginas (prática, explorador de referências, cadeia Thompson,
+  comentário, biblioteca, marcar palavras, Gemini) continuam a ser as páginas HTML
+  existentes, abertas dentro da nova interface. `src/js/app-shell.js` deteta isso,
+  esconde a navegação antiga e mantém o endereço, o título, o tema e o botão
+  «Voltar» sincronizados. `src/css/design-system.css` aplica-lhes a mesma paleta e
+  tipografia. Cada página pode ser migrada para React individualmente: basta
+  acrescentá-la a `NATIVE_ROUTES` em `frontend/src/lib/routes.ts` e ao router em
+  `frontend/src/main.tsx`.
+- A pesquisa (Ctrl+K) encontra ferramentas e abre passagens, por exemplo
+  «João 3:16» ou «sl 23», na prática de memorização ou no comentário.
+
+Para alterar a interface (requer Node.js 20 ou superior):
+
+```
+cd frontend
+npm install
+npm run dev     # http://localhost:5173/app/ (com o serve.py a correr na porta 8791)
+npm run build   # verifica os tipos e atualiza app/
+```
+
 Após atualizar o servidor, feche a instância antiga antes de executar
 `start_server.bat` novamente. Se a porta 8791 estiver ocupada por uma versão
 antiga, o arranque informa que é necessário fechá-la.
+
+### Assistente de estudo com IA local
+
+O botão «Assistente IA» está disponível na aplicação, na pré-visualização
+Angular e nas páginas anteriores. Por predefinição, a primeira pergunta descarrega
+automaticamente o modelo gratuito Qwen2.5 0.5B (mais de 500 MB) e executa-o
+no próprio dispositivo, sem conta nem servidor de IA. As perguntas não são
+enviadas ao fornecedor do modelo. O navegador pode eliminar a sua cache; nesse
+caso o modelo precisa de ser descarregado novamente. Este modelo pequeno é
+limitado, pode ser lento e exige memória e um navegador compatível com WebAssembly.
+O Android requer uma nova compilação do APK e ainda não foi testado num aparelho.
+
+Como alternativa avançada, pode escolher Ollama para usar um modelo maior:
+
+1. Instale o [Ollama](https://ollama.com/download) e inicie-o em
+   `127.0.0.1:11434`. Desative as funções cloud, seguindo a
+   [documentação oficial](https://docs.ollama.com/faq#how-do-i-disable-ollamas-cloud-features),
+   e reinicie o Ollama. A app não consegue verificar a configuração do serviço.
+2. Num computador com cerca de 16 GB de RAM, experimente
+   `ollama pull qwen3.5:9b` (cerca de 7 GB de descarga, mais memória durante a
+   execução). É uma sugestão, não uma garantia de velocidade ou qualidade.
+   Pode instalar e escolher outros modelos locais compatíveis.
+3. Abra o assistente, atualize a lista de modelos e confirme o modo local.
+   A pergunta e o contexto opcional seguem para o Ollama; o texto selecionado só
+   é recolhido ao clicar em «Usar texto selecionado». A conversa e o contexto
+   anterior são reenviados durante a conversa, ficam apenas na memória da
+   página e podem ser limpos com «Nova conversa». Consulte as fontes bíblicas:
+   o modelo pode inventar referências ou errar.
+
+No modo Ollama, não é instalado nem descarregado um modelo automaticamente. Para evitar serviços
+externos, não use modelos cloud e desative a cloud no Ollama; a confirmação
+depende da configuração feita pelo utilizador, não de uma verificação da app.
+No Android, `127.0.0.1` refere-se ao próprio dispositivo: o serviço no computador
+não é automaticamente acessível, e esta integração não foi validada no APK.
 
 ### Gemini Notebook (pré-visualização)
 
@@ -294,6 +363,18 @@ O versículo selecionado pode ser guardado na lista de memorização, praticado
 ou aberto nas referências cruzadas e no comentário adventista. Nestas páginas,
 «Voltar aos livros de estudo» retoma a seleção e a página de resultados.
 
+Em «Procurar por versículo», «Exportar referências em TXT» pesquisa todas as
+coleções locais de livros de estudo, Espírito de Profecia, dissertações,
+revistas e Escola Sabatina, independentemente da coleção aberta. O ficheiro
+inclui cada ocorrência reconhecida, parágrafos de contexto e a respetiva
+origem. Selecione «Todo o capítulo» no campo de versículo para reunir os
+versículos indexados desse capítulo, sem repetir a mesma linha de origem.
+Menções apenas ao capítulo não são indexadas. A operação pode demorar,
+pois consulta todos os documentos. Se algum
+catálogo ou documento não puder ser lido, a exportação é interrompida com erro.
+Só são incluídas referências explícitas indexadas; o OCR e a indexação podem
+conter falhas e as menções encontradas não são necessariamente comentários.
+
 A indexação reconhece nomes e abreviaturas inglesas suportadas pela aplicação
 seguidos de capítulo e versículo, incluindo intervalos reconhecidos. Nos livros
 OCR portugueses, também reconhece os nomes bíblicos portugueses completos e
@@ -328,7 +409,43 @@ aparecem na lista de estudo após atualizar a página. O conteúdo e o catálogo
 gerados estão excluídos do Git; não são enviados a serviços externos. Confirme
 os direitos antes de redistribuir os JSON ou o texto extraído.
 
+### Escola Sabatina
+
+Em «Biblioteca → Escola Sabatina», consulte o arquivo de lições da
+Sabbath School Net por período ou abra as lições recentes no site original,
+na janela atual; use o botão de voltar do navegador para regressar à aplicação.
+Os conteúdos são externos, em inglês, e exigem internet; não são importados
+nem pesquisáveis offline na aplicação.
+
 ### Revistas (ex.: Elders' Digest)
+
+A coleção «GRI — Artigos» reúne os ficheiros Markdown locais do
+[Geoscience Research Institute](https://www.grisda.org/articles), com cada
+artigo como secção e referências bíblicas reconhecidas na pesquisa. Os
+ficheiros que indicam não ter o texto integral estão identificados como
+«apenas resumo»; não são obtidos conteúdos adicionais da Internet. A fonte e
+os metadados originais são preservados. Confirme os direitos de utilização
+antes de redistribuir os textos ou o JSON.
+
+Para importar uma pasta local numa instalação sem esta coleção, execute:
+
+```
+node scripts\import_grisda_articles.js "C:\caminho\artigos"
+```
+
+O importador não substitui uma coleção existente.
+
+Para importar o ficheiro local `bri_pt_texto.json`, execute:
+
+```
+node scripts\import_bri_articles.js "C:\caminho\bri_pt_texto.json"
+```
+
+A coleção «BRI — Artigos» preserva texto e metadados originais, incluindo
+notas, e permite pesquisar títulos, texto e referências bíblicas reconhecidas.
+Imagens e anexos indicados no ficheiro não são descarregados; o ficheiro de
+origem pode conter artigos noutras línguas. O importador não substitui uma
+coleção já existente. Confirme os direitos antes de redistribuir os textos.
 
 A coleção «Revistas» (`study-library.html?collection=magazine`, também na
 secção Biblioteca da página inicial) mostra números de revistas importados a

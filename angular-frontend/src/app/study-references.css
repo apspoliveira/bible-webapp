@@ -1,0 +1,22 @@
+.reference-search { margin-top: 24px; padding-top: 20px; border-top: 1px solid #e0e3eb; }
+.heading, .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.heading { justify-content: space-between; }
+h3 { margin: 0; font-family: Georgia, serif; font-size: 1.2rem; }
+p { line-height: 1.55; }
+.filters { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 10px; }
+label { display: block; font-size: .85rem; font-weight: 700; margin-bottom: 6px; }
+select, input, button { font: inherit; border: 1px solid #b9c1d0; border-radius: 8px; padding: 9px 10px; background: #fff; color: #18213a; }
+select, input { box-sizing: border-box; width: 100%; min-width: 0; }
+button { cursor: pointer; }
+button:disabled { opacity: .48; cursor: not-allowed; }
+article { margin: 18px 0; border-radius: 12px; background: #f6f7fb; padding: 14px; white-space: pre-wrap; overflow-wrap: anywhere; }
+article p { margin: 8px 0; }
+.position { color: #5d6680; font: .85rem "Segoe UI", sans-serif; }
+.matched { border-left: 3px solid #91680f; padding-left: 10px; }
+.error { color: #982c30; }
+@media (max-width: 500px) { .filters { grid-template-columns: 1fr 1fr; } .filters > :first-child { grid-column: 1 / -1; } }
+:host-context(html[data-theme="dark"]) .reference-search { border-color: #263150; }
+:host-context(html[data-theme="dark"]) article { background: #1b2540; }
+:host-context(html[data-theme="dark"]) select, :host-context(html[data-theme="dark"]) input, :host-context(html[data-theme="dark"]) button { background: #1b2540; border-color: #607092; color: #e6e9f2; }
+:host-context(html[data-theme="dark"]) .position { color: #bbc4db; }
+:host-context(html[data-theme="dark"]) .error { color: #ffd5d5; }

@@ -28,6 +28,8 @@ class Element {
     return [this.button];
   }
   focus() {}
+  querySelector() { return null; }
+  contains() { return true; }
 }
 
 function setup(entry) {
@@ -68,6 +70,7 @@ function setup(entry) {
     },
     addEventListener() {}
   };
+  window.getSelection = () => ({ rangeCount: 1, getRangeAt: () => ({ endContainer: {} }) });
   vm.runInNewContext(fs.readFileSync(require.resolve('../src/js/fileapp.js'), 'utf8'), {
     window, document, location: { protocol: 'http:' }, console, setTimeout, clearTimeout
   });
@@ -302,6 +305,7 @@ function setupWithDom() {
     },
     addEventListener() {}
   };
+  window.getSelection = () => ({ rangeCount: 1, getRangeAt: () => ({ endContainer: {} }) });
   vm.runInNewContext(fs.readFileSync(require.resolve('../src/js/fileapp.js'), 'utf8'), {
     window, document, location: { protocol: 'http:' }, console, setTimeout, clearTimeout
   });

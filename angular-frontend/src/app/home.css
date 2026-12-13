@@ -1,0 +1,47 @@
+:host { display: block; }
+.skip-link { position: absolute; top: 8px; left: 8px; z-index: 10; padding: 10px 14px; background: #fff; border: 1px solid #2b4ba8; border-radius: 8px; transform: translateY(-160%); }
+.skip-link:focus { transform: none; }
+.topbar-inner { gap: 12px 20px; }
+.topbar-inner > a:last-child { padding: 8px 12px; border: 1px solid #c5cde0; border-radius: 9px; font-weight: 600; text-decoration: none; }
+.topbar-inner > a:last-child:hover { background: #eef2fc; }
+.intro { max-width: 760px; margin-bottom: 24px; }
+.intro > p:last-child { max-width: 58ch; color: #4b5872; font-size: 1.05rem; }
+.migration-note { display: grid; gap: 5px; background: #f6eedc; color: #5a481f; border: 1px solid #e8d8ae; border-radius: 14px; padding: 16px 20px; margin-bottom: 28px; line-height: 1.5; font-size: .9rem; }
+.migration-note strong { font-size: .95rem; }
+.migration-note p { margin: 0; }
+.category-nav { margin-bottom: 34px; }
+.category-nav > span { display: block; margin-bottom: 10px; font-size: .82rem; font-weight: 700; color: #526078; }
+.category-nav ul { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.category-nav a { display: block; padding: 8px 13px; border: 1px solid #cdd5e5; border-radius: 999px; background: #fff; text-decoration: none; font-size: .9rem; font-weight: 600; }
+.category-nav a:hover { background: #eef2fc; border-color: #7998ef; }
+.groups { display: grid; gap: 34px; }
+.group-heading { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 14px; margin-bottom: 12px; }
+.group-heading h2 { scroll-margin-top: 16px; }
+.group-heading > span { color: #5d6680; font-size: .85rem; }
+.links { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px; }
+.links li { min-width: 0; }
+.links a { height: 100%; min-height: 140px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; background: #fff; border: 1px solid #dce2ed; border-radius: 14px; padding: 18px; text-decoration: none; color: inherit; box-shadow: 0 4px 16px rgb(24 33 58 / .04); }
+.links a:hover { border-color: #7998ef; box-shadow: 0 8px 22px rgb(43 75 168 / .12); }
+.card-title { width: 100%; display: flex; justify-content: space-between; gap: 10px; color: #2b4ba8; font-weight: 700; line-height: 1.35; }
+.card-arrow { flex: none; font-weight: 400; }
+.card-description { color: #526078; font-size: .9rem; line-height: 1.45; }
+.links small { margin-top: auto; padding: 3px 8px; background: #f6eedc; border-radius: 6px; color: #684c0f; font-size: .75rem; font-weight: 600; line-height: 1.4; }
+.links small.preview-status { background: #eaf0ff; color: #284993; }
+.links small.partial { background: #e9f2ee; color: #245c46; }
+:host-context(html[data-theme="dark"]) .skip-link { background: #151d33; border-color: #aebff5; }
+:host-context(html[data-theme="dark"]) .topbar-inner > a:last-child { border-color: #607092; }
+:host-context(html[data-theme="dark"]) .topbar-inner > a:last-child:hover, :host-context(html[data-theme="dark"]) .category-nav a:hover { background: #263656; }
+:host-context(html[data-theme="dark"]) .intro > p:last-child, :host-context(html[data-theme="dark"]) .category-nav > span, :host-context(html[data-theme="dark"]) .group-heading > span, :host-context(html[data-theme="dark"]) .card-description { color: #bbc4db; }
+:host-context(html[data-theme="dark"]) .migration-note { background: #322c21; border-color: #5a4b30; color: #f6e5bb; }
+:host-context(html[data-theme="dark"]) .category-nav a, :host-context(html[data-theme="dark"]) .links a { background: #151d33; border-color: #34425f; }
+:host-context(html[data-theme="dark"]) .links a:hover, :host-context(html[data-theme="dark"]) .category-nav a:hover { border-color: #7998ef; }
+:host-context(html[data-theme="dark"]) .card-title { color: #c4d2ff; }
+:host-context(html[data-theme="dark"]) .links small { background: #44351e; color: #f6d893; }
+:host-context(html[data-theme="dark"]) .links small.preview-status { background: #25375c; color: #d3ddff; }
+:host-context(html[data-theme="dark"]) .links small.partial { background: #203d34; color: #b7e5cd; }
+@media (max-width: 520px) {
+  .topbar-inner > span { flex-basis: 100%; order: 2; }
+  .intro > p:last-child { font-size: 1rem; }
+  .links { grid-template-columns: 1fr; }
+  .links a { min-height: 0; }
+}

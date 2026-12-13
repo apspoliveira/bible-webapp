@@ -192,6 +192,31 @@ body {
   pointer-events: none;
 }
 
+#completeBtn:not(:disabled),
+#fileCompleteBtn:not(:disabled) {
+  position: sticky;
+  bottom: 0.5rem;
+  z-index: 20;
+  background-color: var(--bs-body-bg);
+}
+
+@media (max-width: 1023px) {
+  .tab-pane.active #completeBtn:not(:disabled),
+  .tab-pane.active #fileCompleteBtn:not(:disabled) {
+    position: fixed;
+    right: max(16px, env(safe-area-inset-right));
+    bottom: calc(70px + env(safe-area-inset-bottom));
+    z-index: 1000;
+    border-radius: 999px;
+    padding: 11px 16px;
+    font-weight: 700;
+    background-color: #29499f;
+    border-color: #29499f;
+    color: #fff;
+    box-shadow: 0 8px 26px rgb(15 22 40 / 0.24);
+  }
+}
+
 .ac-ghost {
   color: var(--word-hint-fg);
   cursor: pointer;

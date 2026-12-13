@@ -2,7 +2,7 @@
 // whenever any listed file's content changes (including the data/*.js
 // bundles after re-running their build scripts) so clients pick up the new
 // version instead of serving stale cached assets forever.
-var CACHE_NAME = 'biblia-app-v119';
+var CACHE_NAME = 'biblia-app-v140';
 
 var ASSETS = [
   './',
@@ -14,6 +14,7 @@ var ASSETS = [
   'tcr-chain.html',
   'commentary.html',
   'study-library.html',
+  'escola-sabatina.html',
   'mark-bible.html',
   'crossrefs.css',
   'crossrefs-utils.js',
@@ -33,10 +34,13 @@ var ASSETS = [
   'commentary.js',
   'commentary-books.js',
   'study-library.js',
+  'study-assistant.js',
+  'study-assistant.css',
   'music-licensed.js',
   'study-books.js',
   'study-book-paths.js',
   'study-reference-options.js',
+  'study-verse-export.js',
   'study-return.js',
   'local-translation.js',
   'mark-bible.css',
@@ -98,7 +102,11 @@ ASSETS = ASSETS.map(function (asset) {
   if (/^[^/]+\.css$/.test(asset)) return 'src/css/' + asset;
   return asset;
 });
-ASSETS.push('src/js/app-shell.js', 'src/css/app-shell.css');
+ASSETS.push('src/js/app-shell.js', 'src/css/app-shell.css', 'src/css/design-system.css',
+  'src/fonts/inter-latin-wght-normal.woff2', 'src/fonts/inter-latin-ext-wght-normal.woff2',
+  'src/fonts/literata-latin-wght-normal.woff2', 'src/fonts/literata-latin-ext-wght-normal.woff2',
+  // React app shell (frontend/ build). Its hashed assets are cached on first use.
+  'app/index.html');
 
 self.addEventListener('install', function (event) {
   event.waitUntil(
@@ -112,7 +120,7 @@ self.addEventListener('activate', function (event) {
   event.waitUntil(
     caches.keys().then(function (names) {
       return Promise.all(
-        names.filter(function (n) { return n !== CACHE_NAME; }).map(function (n) { return caches.delete(n); })
+        names.filter(function (n) { return n.indexOf('biblia-app-') === 0 && n !== CACHE_NAME; }).map(function (n) { return caches.delete(n); })
       );
     }).then(function () { return self.clients.claim(); })
   );
@@ -122,9 +130,13 @@ self.addEventListener('fetch', function (event) {
   if (event.request.method !== 'GET') return;
 
   var url = new URL(event.request.url);
+  if (url.origin === 'http://127.0.0.1:11434') return;
   if (url.hostname === 'notebook.googleapis.com' || url.hostname === 'accounts.google.com') return;
   if (url.origin === self.location.origin &&
-      (url.pathname.indexOf('/data/commentary/') !== -1 || url.pathname.indexOf('/data/study-books/') !== -1 ||
+      (url.pathname.indexOf('/data/commentary/') !== -1 ||
+       url.pathname.indexOf('/data/commentary-andrews/') !== -1 ||
+       url.pathname.indexOf('/data/study-books/') !== -1 ||
+       url.pathname === '/data/grisda-articles.json' ||
        url.pathname === '/app-health' || url.pathname === '/commentary-index' || url.pathname === '/commentary-pdf' ||
        url.pathname === '/commentary-verse' || url.pathname === '/commentary-page' ||
        url.pathname === '/resource-books' || url.pathname === '/magazines' ||
@@ -138,7 +150,10 @@ self.addEventListener('fetch', function (event) {
     event.respondWith(
       fetch(event.request).catch(function () {
         return caches.match(event.request, { ignoreSearch: true }).then(function (cached) {
-          return cached || caches.match('index.html');
+          if (cached) return cached;
+          // Offline: every /app/ route is served by the React app's index.html.
+          if (url.pathname.indexOf('/app') === 0) return caches.match('app/index.html');
+          return caches.match('index.html');
         });
       })
     );
@@ -147,7 +162,7 @@ self.addEventListener('fetch', function (event) {
 
   // App code (small same-origin js/css): network first so edits show up on
   // the next reload, falling back to the cache when offline.
-  if (url.origin === self.location.origin && /\.(js|css)$/.test(url.pathname) && url.pathname.indexOf('/data/') === -1) {
+  if (url.origin === self.location.origin && /\.(js|mjs|css)$/.test(url.pathname) && url.pathname.indexOf('/data/') === -1) {
     event.respondWith(
       fetch(event.request, { cache: 'no-cache' }).then(function (response) {
         if (response.ok) {

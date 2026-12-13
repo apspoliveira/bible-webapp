@@ -1,0 +1,41 @@
+<section class="notes">
+  <button type="button" (click)="toggleChapter()" [attr.aria-pressed]="chapterSaved()">
+    {{ chapterSaved() ? '★ Tesouro guardado' : 'Guardar capítulo nos Tesouros' }}
+  </button>
+  @if (treasuresError()) { <p class="error" role="alert">{{ treasuresError() }}</p> }
+
+  <details>
+    <summary>Diário espiritual e oração · capítulo atual</summary>
+    <label for="journalGod">Que atributo de Deus vejo aqui?</label>
+    <textarea id="journalGod" rows="2" [value]="entry().god" [disabled]="!journalReady()" (input)="saveField('god', $event)"></textarea>
+    <label for="journalPromise">Que promessa ou chamado há para a minha vida hoje?</label>
+    <textarea id="journalPromise" rows="2" [value]="entry().promise" [disabled]="!journalReady()" (input)="saveField('promise', $event)"></textarea>
+    <label for="journalPrayer">Oração / Compromisso</label>
+    <textarea id="journalPrayer" rows="2" [value]="entry().prayer" [disabled]="!journalReady()" (input)="saveField('prayer', $event)"></textarea>
+    @if (journalError()) {
+      <p class="error" role="alert">{{ journalError() }}</p>
+      @if (!journalReady()) { <button type="button" (click)="loadJournal()">Tentar novamente</button> }
+    } @else {
+      <p role="status">{{ journalStatus() }}</p>
+    }
+  </details>
+
+  <details>
+    <summary>Tesouros e promessas guardados ({{ treasures().length }})</summary>
+    @if (!treasures().length && !treasuresError()) {
+      <p>Ainda não guardou nenhuma passagem nos Tesouros.</p>
+    }
+    @for (item of treasures(); track $index) {
+      <article>
+        <strong>{{ item.bookTitle }} — {{ item.sectionTitle }}</strong>
+        <p>{{ item.excerpt }}</p>
+        @if (isProphecy(item)) {
+          <button type="button" (click)="openLine.emit({ bookId: item.bookId, line: item.line })">Abrir</button>
+        } @else {
+          <a [href]="legacyUrl(item)">Abrir na versão completa</a>
+        }
+        <button type="button" (click)="remove(item)">Remover</button>
+      </article>
+    }
+  </details>
+</section>

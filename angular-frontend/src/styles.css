@@ -1,0 +1,14 @@
+:root {
+  color-scheme: light dark;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #f6f6f3;
+  color: #18213a;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+button, input, select { font: inherit; }
+:focus-visible { outline: 3px solid #7998ef; outline-offset: 2px; }
+:root[data-theme="dark"] { background: #0f1628; color: #e6e9f2; }

@@ -1,0 +1,180 @@
+/* ===================================================================
+   Sistema visual partilhado com a nova app React (frontend/).
+   Carregado por app-shell.js depois de todas as outras folhas, para que
+   as páginas antigas usem a mesma paleta e tipografia da nova interface.
+
+   Paleta «manuscrito iluminado»:
+     Lápis-lazúli #2B4BA8  ação principal (o azul dos manuscritos)
+     Folha de ouro #A8791C  destaque discreto, nunca para texto longo
+     Tinta        #18213A  texto
+     Ardósia      #5D6680  texto secundário
+     Papel        #F6F6F3  fundo; superfícies em branco puro
+     Noite        #0F1628  fundo do modo escuro (azul, não preto)
+   =================================================================== */
+
+@font-face {
+  font-family: "Inter Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("../fonts/inter-latin-ext-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Inter Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("../fonts/inter-latin-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Literata Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 900;
+  src: url("../fonts/literata-latin-ext-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Literata Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 900;
+  src: url("../fonts/literata-latin-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root,
+[data-bs-theme="light"] {
+  --app-primary: #2b4ba8;
+  --app-primary-rgb: 43, 75, 168;
+  --app-primary-hover: #223c8a;
+  --app-accent: #a8791c;
+  --app-accent-soft: rgba(168, 121, 28, 0.12);
+  --app-surface: #ffffff;
+  --app-radius: 0.875rem;
+  --app-gradient: linear-gradient(135deg, #2b4ba8 0%, #3a5fc4 60%, #a8791c 140%);
+  --app-shadow: 0 1px 2px rgba(24, 33, 58, 0.05), 0 2px 8px rgba(24, 33, 58, 0.04);
+  --app-reading-font: "Literata Variable", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --bs-body-font-family: "Inter Variable", "Segoe UI Variable", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --bs-body-color: #18213a;
+  --bs-body-color-rgb: 24, 33, 58;
+  --bs-emphasis-color: #0e1528;
+  --bs-secondary-color: #5d6680;
+  --bs-body-bg: #f6f6f3;
+  --bs-body-bg-rgb: 246, 246, 243;
+  --bs-tertiary-bg: #efefeb;
+  --bs-tertiary-bg-rgb: 239, 239, 235;
+  --bs-border-color: #e2e3e8;
+  --bs-primary: var(--app-primary);
+  --bs-primary-rgb: var(--app-primary-rgb);
+  --bs-link-color: var(--app-primary);
+  --bs-link-color-rgb: var(--app-primary-rgb);
+  --bs-link-hover-color: var(--app-primary-hover);
+  --bs-focus-ring-color: rgba(var(--app-primary-rgb), 0.28);
+}
+
+[data-bs-theme="dark"] {
+  --app-primary: #8fa6f0;
+  --app-primary-rgb: 143, 166, 240;
+  --app-primary-hover: #aebff5;
+  --app-accent: #e0b45c;
+  --app-accent-soft: rgba(224, 180, 92, 0.14);
+  --app-surface: #172036;
+  --app-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --bs-body-color: #e6e9f2;
+  --bs-body-color-rgb: 230, 233, 242;
+  --bs-emphasis-color: #ffffff;
+  --bs-secondary-color: #9aa3bc;
+  --bs-body-bg: #0f1628;
+  --bs-body-bg-rgb: 15, 22, 40;
+  --bs-tertiary-bg: #172036;
+  --bs-tertiary-bg-rgb: 23, 32, 54;
+  --bs-border-color: #263150;
+}
+
+body {
+  font-family: var(--bs-body-font-family);
+  font-feature-settings: "cv11", "ss01";
+}
+
+h1, .h1, h2, .h2, h3, .h3 {
+  font-family: var(--app-reading-font);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+/* Etiquetas por cima dos títulos: sem maiúsculas espaçadas. */
+.eyebrow {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.btn {
+  border-radius: 0.625rem;
+  font-weight: 500;
+}
+
+[data-bs-theme="dark"] .btn-primary,
+[data-bs-theme="dark"] .btn-outline-primary {
+  --bs-btn-color: var(--app-primary);
+  --bs-btn-hover-color: #0f1628;
+  --bs-btn-active-color: #0f1628;
+}
+
+[data-bs-theme="dark"] .btn-primary {
+  --bs-btn-color: #0f1628;
+}
+
+.form-select,
+.form-control {
+  border-radius: 0.625rem;
+}
+
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+  border-color: rgba(var(--app-primary-rgb), 0.6);
+  box-shadow: 0 0 0 0.2rem rgba(var(--app-primary-rgb), 0.18);
+}
+
+.form-check-input:checked {
+  background-color: var(--app-primary);
+  border-color: var(--app-primary);
+}
+
+.card {
+  border-radius: var(--app-radius);
+}
+
+:focus-visible {
+  outline: 2px solid var(--app-primary);
+  outline-offset: 2px;
+}
+
+/* -------------------------------------------------------------------
+   Página dentro da nova app (iframe): a navegação, o tema e as coleções
+   são dados pela app React, por isso escondem-se os equivalentes antigos.
+   ------------------------------------------------------------------- */
+html.is-embedded .app-topbar,
+html.is-embedded .app-tabbar,
+html.is-embedded #appStories,
+html.is-embedded .study-tools-drawer,
+html.is-embedded #themeToggle,
+html.is-embedded #globalThemeToggle {
+  display: none !important;
+}
+
+html.is-embedded body.has-tabbar {
+  padding-bottom: 0 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

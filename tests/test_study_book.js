@@ -6,6 +6,60 @@ const fs = require('node:fs');
 const vm = require('node:vm');
 const { findReferences, buildBook, buildOcrBook, buildPdfBook } = require('../scripts/build_study_book.js');
 const { build: buildOptions, buildMany } = require('../src/js/study-reference-options.js');
+const { parseArticle, buildCollection } = require('../scripts/import_grisda_articles.js');
+const bri = require('../scripts/import_bri_articles.js');
+
+test('imports BRI paragraphs, notes and tables while indexing biblical references', function () {
+  const input = {
+    collectedAt: '2026-12-06', pdfs: {},
+    articles: [{
+      title: 'Artigo BRI', url: 'https://adventistbiblicalresearch.org/pt/articles/example',
+      status: 200, authors: [{ name: 'Autor' }], publishedAt: '2020', abstract: null, files: [{ name: 'PDF' }],
+      body: { type: 'doc', content: [
+        { type: 'paragraph', content: [
+          { type: 'text', text: 'João 3:16' },
+          { type: 'footnoteReference', content: [{ type: 'text', text: '1' }] },
+        ] },
+        { type: 'footnote', attrs: { id: 'fn:1' }, content: [
+          { type: 'paragraph', content: [{ type: 'text', text: 'Nota importante' }] },
+        ] },
+        { type: 'table', content: [{ type: 'tableRow', content: [
+          { type: 'tableCell', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'Primeiro' }] }] },
+          { type: 'tableCell', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'Segundo' }] }] },
+          { type: 'tableCell', content: [{ type: 'bulletList', content: [
+            { type: 'listItem', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'Terceiro' }] }] },
+          ] }] },
+        ] }] },
+        { type: 'image', attrs: { alt: 'Diagrama' } },
+      ] },
+    }],
+  };
+  const result = bri.buildCollection(input);
+  assert.equal(result.sections.length, 1);
+  assert.ok(result.lines.includes('João 3:16[1]'));
+  assert.ok(result.lines.includes('[1] Nota importante'));
+  assert.ok(result.lines.includes('Primeiro | Segundo | - Terceiro'));
+  assert.ok(result.lines.includes('[Imagem não incluída: Diagrama]'));
+  assert.ok(result.lines.some((line) => /Anexos.*não incluídos/.test(line)));
+  assert.deepEqual(result.references['42.3.16'], [result.lines.indexOf('João 3:16[1]')]);
+  assert.deepEqual(result.bri.sources, input.articles);
+  assert.throws(() => bri.buildCollection({ ...input, articles: [input.articles[0], input.articles[0]] }), /duplicado/);
+  assert.throws(() => bri.renderBody({ type: 'doc', content: [{ type: 'unexpected' }] }), /não suportado/);
+});
+
+test('imports GRI articles with source metadata, missing-text warnings and references', function () {
+  const input = (title, url, body) => `---\ntitulo: "${title}"\nautor: "Autor"\ndata: "2020"\nfonte: "${url}"\ntipo_na_listagem: "Read More"\n---\n${body}`;
+  const first = parseArticle('001.md', input('Primeiro', 'https://www.grisda.org/one', 'Texto John 3:16.\n'));
+  const second = parseArticle('002.md', input('Segundo', 'https://www.grisda.org/two', '_Não foi possível obter o conteúdo integral deste artigo._\n'));
+  const collection = buildCollection([first, second]);
+  assert.equal(collection.sections[1].title, '002.md — Segundo [apenas resumo]');
+  assert.equal(collection.gri.sources[0].url, 'https://www.grisda.org/one');
+  assert.equal(collection.gri.sources[1].incomplete, true);
+  assert.equal(collection.lines.slice(0, collection.sections[1].start).join('\n'), first.body);
+  assert.deepEqual(collection.references['42.3.16'], [0]);
+  assert.throws(() => buildCollection([first, first]), /Ficheiro duplicado/);
+  assert.throws(() => parseArticle('bad.md', input('A', 'https://example.com/a', 'Text')), /Fonte inválida/);
+});
 
 test('indexes explicit verses and same- or cross-chapter ranges', function () {
   assert.deepEqual(findReferences('Rev 1:1, and John 3:16–17.'), [
@@ -166,4 +220,31 @@ test('return link preserves study state and cannot navigate to another site', fu
   assert.equal(prophecyLink.href, 'study-library.html?' + state.toString());
   assert.equal(prophecyLink.textContent, 'Voltar ao Espírito de Profecia');
   assert.match(run('?' + new URLSearchParams({ studyReturn: 'https://evil.example/' })).href, /^study-library\.html\?/);
+});
+
+test('imports Sabbath School quarters, strips NBSP, and indexes English references', function () {
+  const sabbath = require('../scripts/import_sabbath_lessons.js');
+  const bookPaths = require('../src/js/study-book-paths.js');
+  const sample = [
+    '<<<SSNET-QUARTER 26d>>>',
+    '<<<SSNET-LESSON less01.html|The Creator Speaks>>>',
+    'The Gift of Prophecy',
+    'God spoke to us (Heb. 1:1-2\u00a0and John 3:16).',
+    '<<<SSNET-QUARTER 96a>>>',
+    '<<<SSNET-LESSON 96a01.html|How to Study>>>',
+    'Sabbath School Lessons',
+    'Read Gen. 1:1 today.',
+  ].join('\n');
+  const quarters = sabbath.parseLessonsFile(sample);
+  assert.equal(quarters.length, 2);
+  const first = sabbath.buildQuarterBook(quarters[0]);
+  assert.equal(first.id, 'sabbath-26d');
+  assert.equal(first.title, '2026 T4 — The Gift of Prophecy');
+  assert.equal(first.sections.length, 1);
+  assert.deepEqual(first.references['57.1.1'], [2]);
+  assert.deepEqual(first.references['57.1.2'], [2]);
+  assert.deepEqual(first.references['42.3.16'], [2]);
+  assert.equal(bookPaths.path('sabbath-26d'), 'data/study-books/escola-sabatina/sabbath-26d.json');
+  const old = sabbath.buildQuarterBook(quarters[1]);
+  assert.equal(old.title, '1996 T1 — Lições da Escola Sabatina');
 });

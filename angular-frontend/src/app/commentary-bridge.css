@@ -1,2 +1,2 @@
-.legacy-frame { display: block; width: 100%; height: 75vh; min-height: 500px; border: 1px solid #e0e3eb; border-radius: 14px; background: #fff; }
-:host-context(html[data-theme="dark"]) .legacy-frame { background: #151d33; border-color: #263150; }
+:host { display: block; height: var(--view-height, 100dvh); }
+.legacy-frame { display: block; width: 100%; height: 100%; border: 0; }

@@ -1,6 +1,6 @@
 .notes { margin-top: 24px; padding-top: 20px; border-top: 1px solid #e0e3eb; }
 details { margin-top: 18px; }
-summary { cursor: pointer; font-family: Georgia, serif; font-weight: 700; }
+summary { cursor: pointer; font-family: var(--serif); font-weight: 700; }
 label { display: block; font-size: .86rem; font-weight: 700; margin: 14px 0 7px; }
 textarea { display: block; box-sizing: border-box; width: 100%; padding: 10px; font: inherit; border: 1px solid #b9c1d0; border-radius: 8px; background: #fff; color: #18213a; }
 button { font: inherit; border: 1px solid #b9c1d0; border-radius: 8px; padding: 9px 10px; background: #fff; color: #18213a; cursor: pointer; }

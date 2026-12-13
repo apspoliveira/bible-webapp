@@ -1,0 +1,76 @@
+<a class="skip-link" href="#conteudo" (click)="skip($event)">Saltar para o conteúdo</a>
+
+<ng-template #brand>
+  <a class="brand" href="?view=inicio" aria-label="Estudo bíblico, início">
+    <span class="logo"><app-icon name="book-open" /></span><span class="label">Estudo bíblico</span>
+  </a>
+</ng-template>
+
+<ng-template #link let-item>
+  <a class="nav-link" [href]="item.href" [class.active]="active(item)" [attr.aria-current]="active(item) ? 'page' : null" [attr.title]="collapsed() ? item.title : null">
+    <app-icon [name]="item.icon" /><span class="label">{{ item.title }}</span>
+  </a>
+</ng-template>
+
+<ng-template #links>
+  <nav aria-label="Navegação principal">
+    <ng-container [ngTemplateOutlet]="link" [ngTemplateOutletContext]="{ $implicit: home }" />
+    @for (group of groups; track group.title) {
+      <div class="group">
+        <h2><span class="label">{{ group.title }}</span></h2>
+        @for (item of group.items; track item.href) {
+          <ng-container [ngTemplateOutlet]="link" [ngTemplateOutletContext]="{ $implicit: item }" />
+        }
+      </div>
+    }
+  </nav>
+</ng-template>
+
+<aside class="sidebar" [class.collapsed]="collapsed()">
+  <div class="top">
+    <ng-container [ngTemplateOutlet]="brand" />
+    <button type="button" class="icon-button" (click)="toggleSidebar()" [attr.aria-label]="collapsed() ? 'Expandir menu' : 'Recolher menu'">
+      <app-icon [name]="collapsed() ? 'panel-left-open' : 'panel-left-close'" />
+    </button>
+  </div>
+  <button type="button" class="search" (click)="palette.open()" aria-label="Pesquisar">
+    <app-icon name="search" /><span class="label">Pesquisar…</span><span class="label keys"><kbd>Ctrl</kbd><kbd>K</kbd></span>
+  </button>
+  <div class="scroller" #scroller><ng-container [ngTemplateOutlet]="links" /></div>
+  <div class="bottom"><app-theme-toggle /></div>
+</aside>
+
+<div class="column">
+  <header class="mobile-top">
+    <button type="button" class="icon-button" (click)="openMenu()" aria-label="Abrir menu"><app-icon name="menu" /></button>
+    <span>{{ currentTitle() }}</span>
+    <button type="button" class="icon-button" (click)="palette.open()" aria-label="Pesquisar"><app-icon name="search" /></button>
+  </header>
+  <main id="conteudo" #main tabindex="-1">
+    @if (showingTool) {
+      <app-tool-frame (moved)="moved()" />
+    } @else if (showingHome) {
+      <app-home />
+    } @else {
+      <app-view />
+    }
+  </main>
+  <nav class="tabbar" aria-label="Navegação rápida">
+    @for (tab of tabs; track tab.href) {
+      <a [href]="tab.href" [class.active]="active(tab)" [attr.aria-current]="active(tab) ? 'page' : null"><app-icon [name]="tab.icon" />{{ tab.title }}</a>
+    }
+  </nav>
+</div>
+
+<dialog #menu class="drawer" aria-label="Menu" (click)="closeMenu($event)">
+  <div class="drawer-content">
+    <div class="top">
+      <ng-container [ngTemplateOutlet]="brand" />
+      <button type="button" class="icon-button" (click)="closeMenu()" aria-label="Fechar menu"><app-icon name="x" /></button>
+    </div>
+    <ng-container [ngTemplateOutlet]="links" />
+    <div class="bottom"><app-theme-toggle /></div>
+  </div>
+</dialog>
+
+<app-palette />

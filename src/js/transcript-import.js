@@ -1,6 +1,6 @@
-// transcricoes.html: transcripts copied by hand from YouTube's transcript panel.
-// The server (scripts/manual_transcripts.py) saves them and adds them to the library;
-// this page never contacts YouTube, it only opens the video for the person.
+// transcricoes.html: transcripts copied by hand from YouTube's transcript panel, or the
+// captions of the chosen video ("Carregar transcrição": the server reads them).
+// The server (scripts/manual_transcripts.py) saves them and adds them to the library.
 (function () {
   'use strict';
 
@@ -39,7 +39,11 @@
     var options = body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : {};
     return fetch(path, options).then(function (r) {
       return r.json().catch(function () { return {}; }).then(function (data) {
-        if (!r.ok) throw new Error(data.error || ('Erro ' + r.status));
+        if (!r.ok) {
+          var error = new Error(data.error || ('Erro ' + r.status));
+          error.status = r.status;
+          throw error;
+        }
         return data;
       });
     });
@@ -101,6 +105,7 @@
     if (found.length === 1) { loadQueue(found[0]); return; }
     queue = [];
     current = null;
+    updateBatch();
     $('sourceProgress').classList.add('d-none');
     $('sourceStatus').textContent = found.length ? found.length + ' canais ou playlists com esse nome: escolha um.' :
       'Nenhum canal ou playlist com esse nome.';
@@ -111,17 +116,22 @@
   }
 
   var activeSource = null;
+  function queueUrl(source) {
+    var f = filters();
+    return '/transcript-queue?source=' + encodeURIComponent(source.id) + '&min=' + encodeURIComponent(f.min) +
+      '&q=' + encodeURIComponent(f.q) + '&exclude=' + encodeURIComponent(f.exclude) + '&order=' + encodeURIComponent(f.order) +
+      '&show=' + encodeURIComponent($('fShow').value);
+  }
   function loadQueue(source, keepCurrent) {
     source = source || activeSource || selectedSource();
     activeSource = source || activeSource;
     if (!source) return;
     localStorage.setItem(SOURCE_KEY, source.id);
     $('sourceStatus').textContent = 'A carregar…';
-    var f = filters();
-    api('/transcript-queue?source=' + encodeURIComponent(source.id) + '&min=' + encodeURIComponent(f.min) +
-      '&q=' + encodeURIComponent(f.q) + '&exclude=' + encodeURIComponent(f.exclude) + '&order=' + encodeURIComponent(f.order) +
-      '&show=' + encodeURIComponent($('fShow').value)).then(function (data) {
+    if (!keepCurrent) { wholeQueue = false; excluded = {}; }  // another channel or other filters
+    api(queueUrl(source)).then(function (data) {
       queue = data.next || [];
+      loadable = data.waiting - (data.noCaptions || 0);
       var pct = data.total ? Math.round(100 * data.done / data.total) : 0;
       $('sourceProgress').classList.remove('d-none');
       $('sourceProgress').firstElementChild.style.width = pct + '%';
@@ -138,13 +148,226 @@
 
   function renderQueue() {
     $('queueList').innerHTML = queue.length ? queue.map(function (v, i) {
-      return '<button type="button" class="list-group-item list-group-item-action' +
-        (current && current.videoId === v.videoId ? ' active' : '') + '" data-index="' + i + '">' +
+      return '<div class="list-group-item list-group-item-action d-flex gap-2' +
+        (current && current.videoId === v.videoId ? ' active' : '') + '">' +
+        '<input type="checkbox" class="form-check-input flex-shrink-0" data-pick="' + escapeHtml(v.videoId) + '"' +
+        (isPicked(v) ? ' checked' : '') + ' aria-label="Selecionar ' + escapeHtml(v.title || v.videoId) + '">' +
+        '<button type="button" class="queue-video" data-index="' + i + '">' +
         '<div>' + escapeHtml(v.title || v.videoId) + '</div>' +
-        '<div class="text-secondary">' + escapeHtml(minutes(v.duration)) + '</div></button>';
+        '<div class="text-secondary">' + escapeHtml(minutes(v.duration)) +
+        (batch && batch.now === v.videoId ? ' · a carregar…' : v.noCaptions ? ' · sem legendas no YouTube' : '') +
+        (opened[v.videoId] ? ' · <i class="bi bi-box-arrow-up-right"></i> aberto no YouTube' : '') + '</div></button></div>';
     }).join('') : '<p class="text-secondary mb-0">' + ($('fShow').value === 'done' ? 'Ainda nenhum vídeo desta fonte tem transcrição.' :
       'Todos os vídeos desta fonte já têm transcrição ou foram saltados.') + '</p>';
+    updateBatch();
   }
+
+  // ------------------------------------------------------------ several videos at once
+
+  var MAX_TABS = 10;
+  var picked = {};   // videoId: ticked in the queue
+  var opened = {};   // videoId: opened in a YouTube tab by openPicked, not saved yet
+  var savedCount = 0;
+  var wholeQueue = false;  // "Selecionar tudo": every video of the queue, also those not shown…
+  var excluded = {};       // …but the ones unticked afterwards
+  var loadable = 0;        // videos of the queue that may have captions
+
+  function isPicked(v) {
+    return wholeQueue ? !excluded[v.videoId] && !v.noCaptions : !!picked[v.videoId];
+  }
+
+  function pickedVideos() {
+    return queue.filter(function (v) { return picked[v.videoId]; });
+  }
+
+  function updateBatch() {
+    var n = pickedVideos().length, done = $('fShow').value === 'done';
+    var fetchable = wholeQueue ? Math.max(0, loadable - Object.keys(excluded).length) : n || nextVideos().length;
+    $('batchBar').classList.toggle('d-none', !queue.length && !batch);
+    $('batchFetch').classList.toggle('d-none', !!batch || done);
+    $('batchFetch').disabled = !fetchable;
+    $('batchFetch').textContent = fetchable === 1 ? 'Carregar 1 transcrição' : 'Carregar ' + (fetchable || '') + ' transcrições';
+    $('batchStop').classList.toggle('d-none', !batch);
+    $('batchPick').disabled = !!batch;
+    $('batchAll').classList.toggle('d-none', done);
+    $('batchAll').disabled = !!batch;
+    $('batchAll').textContent = wholeQueue ? 'Desmarcar tudo' : 'Selecionar tudo';
+    $('batchOpen').disabled = !n || !!batch || wholeQueue;
+    $('batchOpen').textContent = n && !wholeQueue ? 'Abrir ' + Math.min(n, MAX_TABS) + ' no YouTube' : 'Abrir selecionados';
+  }
+
+  function batchProgress() {
+    var waiting = Object.keys(opened).length;
+    $('batchStatus').textContent = waiting ? savedCount + ' concluídos, ' + waiting +
+      ' por guardar: carregue no favorito em cada separador do YouTube.' : savedCount + ' concluídos.';
+  }
+
+  // One tab per video; the person clicks the bookmark in each one. Browsers allow one
+  // new tab per click unless pop-ups are allowed for this address.
+  function openPicked() {
+    var videos = pickedVideos().slice(0, MAX_TABS), blocked = 0;
+    if (!Object.keys(opened).length) savedCount = 0;
+    if (player && player.pauseVideo) player.pauseVideo();
+    videos.forEach(function (v) {
+      if (!window.open('https://www.youtube.com/watch?v=' + v.videoId, '_blank')) { blocked++; return; }
+      opened[v.videoId] = true;
+      delete picked[v.videoId];
+    });
+    renderQueue();
+    if (blocked) {
+      $('batchStatus').textContent = 'O navegador bloqueou ' + blocked + ' separadores. Permita pop-ups para ' + location.origin +
+        ' (ícone na barra de endereço) e carregue outra vez.';
+    } else batchProgress();
+  }
+
+  // the next videos of the list that may have captions
+  function nextVideos() {
+    return queue.filter(function (v) { return !opened[v.videoId] && !v.noCaptions; }).slice(0, MAX_TABS);
+  }
+
+  // Loads the captions of the ticked videos (the next 10 when none is; the whole queue after
+  // "Selecionar tudo"), one at a time, with the pause chosen in the page: YouTube may refuse
+  // many requests in a row. Stops when it refuses one, or when several fail one after the other.
+  var VIDEO_SECONDS = 6;  // about what one video takes, without the pause
+  var MAX_FAILURES = 5;
+  var batch = null;  // {videos or url + skip, total, count, now, saved, silent, failed, inARow, stopped, timer, release}
+
+  function startBatch() {
+    var videos = wholeQueue ? null : pickedVideos();
+    if (videos && !videos.length) videos = nextVideos();
+    if (batch || (videos ? !videos.length : !activeSource)) return;
+    batch = { videos: videos, url: videos ? null : queueUrl(activeSource), skip: Object.assign({}, excluded),
+      total: videos ? videos.length : Math.max(0, loadable - Object.keys(excluded).length),
+      count: 0, now: null, saved: 0, silent: 0, failed: 0, inARow: 0, stopped: false, timer: null, release: null };
+    if (navigator.locks) {  // a page holding a lock is not put to sleep by the browser in the background
+      var b = batch;
+      navigator.locks.request('transcricoes-lote-' + Date.now(), function () {
+        return batch === b ? new Promise(function (resolve) { b.release = resolve; }) : null;
+      }).catch(function () {});
+    }
+    batchStep();
+  }
+
+  function batchCount() {
+    return batch.saved + (batch.saved === 1 ? ' guardada' : ' guardadas') + (batch.silent ? ', ' + batch.silent + ' sem legendas' : '') +
+      (batch.failed ? ', ' + batch.failed + ' com erro' : '');
+  }
+
+  // the next video: of the ticked ones, or the first of the queue that was not tried yet
+  function batchVideo(b) {
+    if (b.videos) return Promise.resolve(b.videos[b.count]);
+    return api(b.url).then(function (data) {
+      return (data.next || []).find(function (v) { return !v.noCaptions && !b.skip[v.videoId]; });
+    });
+  }
+
+  function pauseSeconds() { return +$('batchPause').value; }
+
+  // counts down to the next video; a pause changed meanwhile applies at once
+  function batchWait() {
+    var b = batch, left = Math.ceil(pauseSeconds() - (Date.now() - b.pausedAt) / 1000);
+    if (left <= 0) { batchStep(); return; }
+    $('batchStatus').textContent = b.count + ' de ' + b.total + ' feitos (' + batchCount() + '). O seguinte começa em ' + left + ' s.';
+    b.timer = setTimeout(batchWait, Math.min(1000, left * 1000));
+  }
+
+  function batchStep() {
+    var b = batch;
+    b.timer = null;
+    if (b.stopped) { endBatch('Parado: '); return; }
+    batchVideo(b).then(function (video) {
+      if (b.stopped || !video) { endBatch(b.stopped ? 'Parado: ' : '✓ Terminado: '); return; }
+      b.now = video.videoId;
+      b.skip[b.now] = true;
+      renderQueue();
+      $('batchStatus').textContent = 'A carregar ' + (b.count + 1) + ' de ' + b.total + ': ' + (video.title || video.videoId) +
+        ' (' + batchCount() + '). Deixe esta página aberta.';
+      return fetchVideo(video).then(function () { b.saved++; b.inARow = 0; }, function (e) {
+        if (e.status === 429) { b.refused = e.message; return; }
+        if (e.status === 400) { b.silent++; b.inARow = 0; } else { b.failed++; b.inARow++; }
+      }).then(function () {
+        if (!b.refused) delete picked[b.now];
+        b.now = null;
+        b.count++;
+        loadQueue(null, true);
+        if (b.refused) { endBatch(b.refused + ' '); return; }
+        if (b.inARow >= MAX_FAILURES) { endBatch('Parei: ' + MAX_FAILURES + ' vídeos seguidos com erro. '); return; }
+        if (b.stopped || (b.videos && b.count >= b.videos.length)) { endBatch(b.stopped ? 'Parado: ' : '✓ Terminado: '); return; }
+        b.pausedAt = Date.now();
+        batchWait();
+      });
+    }).catch(function (e) { if (batch === b) endBatch('Parei: ' + e.message + '. '); });
+  }
+
+  function endBatch(text) {
+    $('batchStatus').textContent = text + batchCount() + '.';
+    if (batch.release) batch.release();
+    batch = null;
+    renderQueue();
+  }
+
+  $('batchFetch').addEventListener('click', startBatch);
+  var savedPause = localStorage.getItem('transcriptBatchPause');
+  if (['0', '5', '10', '20'].indexOf(savedPause) !== -1) $('batchPause').value = savedPause;
+  $('batchPause').addEventListener('change', function () {
+    localStorage.setItem('transcriptBatchPause', this.value);
+    if (wholeQueue && !batch) tellWholeQueue();
+  });
+  $('batchStop').addEventListener('click', function () {
+    if (!batch) return;
+    batch.stopped = true;
+    if (batch.timer) { clearTimeout(batch.timer); batchStep(); }
+    else $('batchStatus').textContent = 'A parar depois deste vídeo…';
+  });
+  $('batchAll').addEventListener('click', function () {
+    wholeQueue = !wholeQueue;
+    picked = {};
+    excluded = {};
+    renderQueue();
+    if (wholeQueue) tellWholeQueue(); else $('batchStatus').textContent = '';
+  });
+  function tellWholeQueue() {
+    $('batchStatus').textContent = loadable + ' vídeos selecionados, também os que não aparecem na lista: ' +
+      (loadable > MAX_TABS ? 'cerca de ' + minutes(loadable * (pauseSeconds() + VIDEO_SECONDS)) + ' com esta página aberta. ' : '') +
+      'Pode parar quando quiser e continuar depois.';
+  }
+  window.addEventListener('beforeunload', function (e) { if (batch) { e.preventDefault(); e.returnValue = ''; } });
+
+  function videoDone(id) {
+    delete picked[id];
+    if (opened[id]) { delete opened[id]; savedCount++; batchProgress(); }
+    if (current && current.videoId === id) loadCues(id);
+    loadQueue(null, true);
+  }
+
+  // transcricao-captura.html saved (or skipped) a video
+  if (window.BroadcastChannel) {
+    new BroadcastChannel('transcricoes').onmessage = function (e) { if (e.data && e.data.done) videoDone(e.data.done); };
+  }
+  // …or its window has another address than this page (localhost / 127.0.0.1): ask the server
+  setInterval(function () {
+    Object.keys(opened).forEach(function (id) {
+      api('/transcript-text?v=' + encodeURIComponent(id)).then(function (r) {
+        if (opened[id] && r.cues && r.cues.length) videoDone(id);
+      }).catch(function () {});
+    });
+  }, 6000);
+
+  $('queueList').addEventListener('change', function (e) {
+    var id = e.target.dataset.pick;
+    if (!id) return;
+    if (wholeQueue) { if (e.target.checked) delete excluded[id]; else excluded[id] = true; }
+    else if (e.target.checked) picked[id] = true; else delete picked[id];
+    updateBatch();
+  });
+  $('batchPick').addEventListener('click', function () {
+    picked = {};
+    wholeQueue = false;
+    excluded = {};
+    nextVideos().forEach(function (v) { picked[v.videoId] = true; });
+    renderQueue();
+  });
+  $('batchOpen').addEventListener('click', openPicked);
 
   function choose(video) {
     current = video || null;
@@ -168,13 +391,13 @@
   }
 
   window.onYouTubeIframeAPIReady = function () {
+    if (player || !wantedVideo) return;  // without a video the API throws "Invalid video id": showVideo creates it
     player = new YT.Player('player', {
-      width: '100%', height: '100%', videoId: wantedVideo || undefined,
+      width: '100%', height: '100%', videoId: wantedVideo,
       playerVars: { rel: 0, modestbranding: 1, origin: location.origin },
-      events: { onReady: function () { playerReady = true; if (wantedVideo) player.cueVideoById(wantedVideo); } }
+      events: { onReady: function () { playerReady = true; player.cueVideoById(wantedVideo); } }
     });
   };
-  if (window.YT && window.YT.Player) window.onYouTubeIframeAPIReady();
 
   function showVideo(video) {
     var id = video && video.videoId;
@@ -184,6 +407,9 @@
     if (id && id !== wantedVideo) {
       wantedVideo = id;
       if (playerReady) player.cueVideoById(id);
+      else if (!player && VIDEO_ID.test(id) && window.YT && window.YT.Player) {
+        try { window.onYouTubeIframeAPIReady(); } catch (e) { player = null; }  // the rest of the page works without it
+      }
     }
     loadCues(id);
   }
@@ -191,7 +417,7 @@
   function loadCues(id) {
     clearTimeout(poll);
     if (live) return;
-    if (id !== cueVideo) { cues = []; nowIndex = -1; renderCues(); }
+    if (id !== cueVideo) { $('fetchBtn').classList.add('d-none'); cues = []; nowIndex = -1; renderCues(); }
     cueVideo = id || null;
     if (!id) { $('cueStatus').textContent = ''; $('libraryLink').classList.add('d-none'); return; }
     api('/transcript-text?v=' + encodeURIComponent(id)).then(function (r) {
@@ -200,13 +426,40 @@
       cues = r.cues || [];
       if (cues.length !== had) renderCues();
       $('cueStatus').textContent = cues.length ? cues.length + ' frases · clique numa para ir a esse momento' :
-        'ainda sem transcrição: use o favorito na página do vídeo no YouTube (ou cole-a à mão, em baixo)';
+        fetching[id] ? 'A carregar a transcrição do YouTube…' : fetchErrors[id] ||
+        'ainda sem transcrição: carregue em «Carregar transcrição»';
+      $('fetchBtn').classList.toggle('d-none', !!cues.length);
+      $('fetchBtn').disabled = !!fetching[id];
       $('libraryLink').classList.toggle('d-none', !r.item);
       if (r.item) $('libraryLink').href = 'study-library.html?collection=youtube&studyBook=' + encodeURIComponent(r.item);
       if (!cues.length) poll = setTimeout(function () { loadCues(id); }, 4000);  // captured in the other tab
       else if (had === 0 && youtubeVideo === id) capturedInTab(id);
     }).catch(function () { $('cueStatus').textContent = ''; });
   }
+
+  // the captions of a video, read by the server
+  var fetching = {}, fetchErrors = {};  // by videoId
+  function fetchVideo(video) {
+    var id = video.videoId;
+    fetching[id] = true;
+    delete fetchErrors[id];
+    if (cueVideo === id) {
+      $('fetchBtn').disabled = true;
+      $('cueStatus').textContent = 'A carregar a transcrição do YouTube…';
+    }
+    function done() { delete fetching[id]; if (cueVideo === id) loadCues(id); }
+    return api('/transcript-fetch', { videoId: id, title: video.title || '', channel: video.channel || '' }).then(done, function (e) {
+      fetchErrors[id] = e.message;
+      done();
+      throw e;
+    });
+  }
+  function fetchCues() {
+    var id = cueVideo;
+    if (!id || fetching[id]) return;
+    fetchVideo(current && current.videoId === id ? current : { videoId: id }).catch(function () {}).then(function () { loadQueue(null, true); });
+  }
+  $('fetchBtn').addEventListener('click', fetchCues);
 
   // the bookmark saved the transcript in the YouTube tab: close it, come back here
   function capturedInTab(id) {
@@ -262,6 +515,7 @@
     $('liveStart').classList.toggle('d-none', on);
     $('liveStop').classList.toggle('d-none', !on);
     $('liveCancel').classList.toggle('d-none', !on);
+    $('fetchBtn').disabled = on;
   }
 
   function liveTick() {
@@ -394,13 +648,13 @@
   // Runs on the YouTube video page when the person clicks the bookmark: opens the
   // transcript panel (the description's "Show transcript" button), reads its text and
   // hands it to transcricao-captura.html in that window's address (#…), which saves it
-  // and sends this YouTube tab to the next video of the queue. No messages between
+  // and closes this YouTube tab. No messages between
   // the windows: some browsers isolate YouTube's from other sites' windows.
   function bookmarkletSource(app) {
     return '(function(){var A=' + JSON.stringify(app) + ';' +
       'var v=new URLSearchParams(location.search).get("v");' +
       'if(location.hostname.indexOf("youtube.com")<0||!v){alert("Abra primeiro um vídeo do YouTube (endereço com watch?v=).");return;}' +
-      'var w=window.open("about:blank","transcricao-captura","width=480,height=300");' +
+      'var w=window.open("about:blank","transcricao-captura-"+v,"width=480,height=300");' +
       'if(!w){alert("O navegador bloqueou a janela da app. Permita pop-ups de youtube.com e carregue outra vez.");return;}' +
       'var box=document.createElement("div");box.style.cssText="position:fixed;z-index:99999;top:70px;right:20px;background:#ffc107;color:#000;padding:10px 14px;border-radius:8px;font:14px sans-serif;box-shadow:0 2px 8px #0005";' +
       'box.textContent="📝 A ler a transcrição…";document.body.appendChild(box);' +
@@ -432,7 +686,23 @@
   $('bookmarklet').href = 'javascript:' + encodeURIComponent(bookmarkletSource(location.origin));
   $('bookmarklet').addEventListener('click', function (e) {
     e.preventDefault();
-    alert('Arraste este botão para a barra de favoritos e use-o nas páginas de vídeo do YouTube.');
+    alert('Arraste este botão para a barra de favoritos e use-o nas páginas de vídeo do YouTube. Se não conseguir arrastar, use «Crie o favorito à mão», logo abaixo.');
+    $('bookmarkletManual').open = true;
+  });
+  // Without dragging: the same address, to paste in a bookmark made by hand.
+  $('bookmarkletCode').value = $('bookmarklet').href;
+  $('bookmarkletCode').addEventListener('focus', function () { this.select(); });
+  $('bookmarkletCopy').addEventListener('click', function () {
+    var status = $('bookmarkletCopyStatus');
+    function failed() {
+      $('bookmarkletCode').focus();
+      $('bookmarkletCode').select();
+      status.textContent = 'Código selecionado: carregue em Ctrl+C.';
+    }
+    if (!navigator.clipboard) { failed(); return; }
+    navigator.clipboard.writeText($('bookmarkletCode').value).then(function () {
+      status.textContent = 'Copiado.';
+    }, failed);
   });
 
   // ------------------------------------------------------------ events

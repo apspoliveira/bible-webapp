@@ -8,13 +8,14 @@
 <body class="p-3 small">
 <!-- Opened by the "Guardar transcrição" bookmark on a YouTube video page (see
      transcricoes.html): receives the transcript panel's text from that page,
-     saves it, answers with the next video of the queue and closes. -->
+     saves it, closes the YouTube tab (or sends it to the next video of the
+     queue, when the browser does not let it be closed) and closes. -->
 <h1 class="h6 mb-2">Guardar transcrição</h1>
 <div id="msg" class="text-secondary">À espera do texto do YouTube…</div>
 <div id="actions" class="mt-2 d-none">
   <button id="skip" class="btn btn-sm btn-outline-secondary">Saltar este vídeo</button>
   <button id="close" class="btn btn-sm btn-link">Fechar</button>
 </div>
-<script src="src/js/transcript-capture.js?v=5"></script>
+<script src="src/js/transcript-capture.js?v=6"></script>
 </body>
 </html>

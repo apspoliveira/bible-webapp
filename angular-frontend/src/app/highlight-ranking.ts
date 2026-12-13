@@ -1,6 +1,5 @@
 import { Component, computed, OnDestroy, signal } from '@angular/core';
 import { BibleBook, csvField, downloadCsv, loadScript, rootUrl } from './shared-data';
-import { ThemeToggle } from './theme-toggle';
 
 interface HighlightStyle {
   color: string;
@@ -48,7 +47,6 @@ declare global {
 
 @Component({
   selector: 'app-highlight-ranking',
-  imports: [ThemeToggle],
   templateUrl: './highlight-ranking.html',
   styleUrls: ['./commentary-ranking.css', './highlight-ranking.css'],
 })
@@ -88,7 +86,7 @@ export class HighlightRanking implements OnDestroy {
   };
 
   constructor() {
-    document.title = 'Ranking de palavras destacadas · Pré-visualização Angular';
+    document.title = 'Ranking de palavras destacadas · Estudo bíblico';
     window.addEventListener('pagehide', this.saveHistory);
     void this.load();
   }

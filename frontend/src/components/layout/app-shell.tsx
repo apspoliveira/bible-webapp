@@ -34,7 +34,7 @@ function NavLink({ item, collapsed, onNavigate }: { item: NavItem; collapsed?: b
       onClick={onNavigate}
       aria-current={active ? 'page' : undefined}
       className={cn(
-        'group flex min-h-10 items-center gap-3 rounded-lg px-2.5 py-2 text-[14px] leading-snug transition-colors',
+        'group flex min-h-10 items-center gap-3 rounded-lg px-2.5 py-1 text-[14px] leading-snug transition-colors lg:min-h-[34px]',
         active ? 'bg-primary-soft font-medium text-primary' : 'text-foreground/80 hover:bg-surface-2 hover:text-foreground',
         collapsed && 'justify-center px-0',
       )}
@@ -87,16 +87,16 @@ function ThemeButton({ collapsed, tooltip = true }: { collapsed?: boolean; toolt
 
 function SidebarNav({ collapsed, onNavigate }: { collapsed?: boolean; onNavigate?: () => void }) {
   return (
-    <nav aria-label="Navegação principal" className="flex flex-col gap-5">
+    <nav aria-label="Navegação principal" className="flex flex-col gap-5 lg:gap-3">
       <div>
         <NavLink item={HOME} collapsed={collapsed} onNavigate={onNavigate} />
       </div>
       {NAV_GROUPS.map((group) => (
-        <div key={group.label} className="flex flex-col gap-0.5">
+        <div key={group.label} className="flex flex-col gap-0.5 lg:gap-0">
           {collapsed ? (
             <div className="mx-auto mb-1 h-px w-6 bg-border" aria-hidden />
           ) : (
-            <h2 className="mb-1 px-2.5 text-xs font-medium text-muted">{group.label}</h2>
+            <h2 className="mb-1 px-2.5 lg:mb-0.5 text-xs font-medium text-muted">{group.label}</h2>
           )}
           {group.items.map((item) => (
             <NavLink key={item.to} item={item} collapsed={collapsed} onNavigate={onNavigate} />

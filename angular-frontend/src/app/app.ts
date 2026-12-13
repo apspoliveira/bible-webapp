@@ -2,9 +2,7 @@ import { Component, computed, OnDestroy, signal } from '@angular/core';
 import { CommentaryRanking } from './commentary-ranking';
 import { HighlightRanking } from './highlight-ranking';
 import { TskMarathon } from './tsk-marathon';
-import { Home } from './home';
 import { CommentaryBridge } from './commentary-bridge';
-import { ThemeToggle } from './theme-toggle';
 import { StudyReferences } from './study-references';
 import { StudyTextSearch } from './study-text-search';
 import { DevotionalNotes } from './devotional-notes';
@@ -52,8 +50,8 @@ function progressFor(saved: Record<string, unknown>, id: string): ReadingProgres
 }
 
 @Component({
-  selector: 'app-root',
-  imports: [CommentaryRanking, HighlightRanking, TskMarathon, Home, CommentaryBridge, CommentaryReader, ThemeToggle, StudyReferences, StudyTextSearch, DevotionalNotes, ReadingAudio, BookTranslation],
+  selector: 'app-view',
+  imports: [CommentaryRanking, HighlightRanking, TskMarathon, CommentaryBridge, CommentaryReader, StudyReferences, StudyTextSearch, DevotionalNotes, ReadingAudio, BookTranslation],
   templateUrl: './app.html',
   styleUrl: './app.css',
 })
@@ -61,7 +59,6 @@ export class App implements OnDestroy {
   protected readonly showingRanking = new URLSearchParams(location.search).get('view') === 'comentarios';
   protected readonly showingHighlights = new URLSearchParams(location.search).get('view') === 'palavras';
   protected readonly showingTsk = new URLSearchParams(location.search).get('view') === 'maratona';
-  protected readonly showingHome = new URLSearchParams(location.search).get('view') === 'inicio';
   protected readonly showingCommentary = new URLSearchParams(location.search).get('view') === 'comentario';
   protected readonly showingCommentaryReader = new URLSearchParams(location.search).get('view') === 'comentario-angular';
   protected readonly collection = parseCollection(new URLSearchParams(location.search).get('collection'));
@@ -134,8 +131,8 @@ export class App implements OnDestroy {
   };
 
   constructor() {
-    if (this.showingRanking || this.showingHighlights || this.showingTsk || this.showingHome || this.showingCommentary || this.showingCommentaryReader) return;
-    document.title = this.collectionName + ' · Pré-visualização Angular';
+    if (this.showingRanking || this.showingHighlights || this.showingTsk || this.showingCommentary || this.showingCommentaryReader) return;
+    document.title = this.collectionName + ' · Estudo bíblico';
     window.addEventListener('pagehide', this.saveHistory);
     if (!window.STUDY_BOOKS || !window.StudyBookPaths) {
       this.error.set('Não foi possível carregar o catálogo dos livros. Abra esta página pelo servidor da aplicação.');

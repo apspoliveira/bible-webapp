@@ -1,6 +1,5 @@
 import { Component, computed, OnDestroy, signal } from '@angular/core';
 import { BibleBook, loadScript, rootUrl } from './shared-data';
-import { ThemeToggle } from './theme-toggle';
 import { translateLocal } from './local-translation';
 
 interface CommentaryEntry { page: number; paragraphs: string[]; source_note?: string }
@@ -50,7 +49,6 @@ function validateDocument(value: unknown): CommentaryDocument {
 
 @Component({
   selector: 'app-commentary-reader',
-  imports: [ThemeToggle],
   templateUrl: './commentary-reader.html',
   styleUrls: ['./commentary-ranking.css', './commentary-reader.css'],
 })

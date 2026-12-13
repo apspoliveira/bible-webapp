@@ -4,7 +4,7 @@
 .mode-switch [aria-pressed="true"] { background: #2b4ba8; border-color: #2b4ba8; color: #fff; }
 .catalog-list { list-style: none; padding: 0; }
 .catalog-list li { border-top: 1px solid #e0e3eb; padding: 20px 0; }
-.catalog-list h3, .card h3 { font-family: Georgia, serif; margin: 0; }
+.catalog-list h3, .card h3 { font-family: var(--serif); margin: 0; }
 .catalog-list p, .card p { line-height: 1.5; }
 .targets { color: #2b4ba8; overflow-wrap: anywhere; }
 .card article { margin-top: 24px; }

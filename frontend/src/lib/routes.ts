@@ -3,6 +3,8 @@ import {
   BookMarked,
   BookOpen,
   BookOpenText,
+  CalendarDays,
+  Captions,
   Feather,
   GitFork,
   GraduationCap,
@@ -16,7 +18,7 @@ import {
   NotebookPen,
   Palette,
   PlaySquare,
-  Sparkles,
+  ScrollText,
   TrendingUp,
   Zap,
 } from 'lucide-react';
@@ -35,9 +37,9 @@ export const LEGACY_TO_ROUTE: Record<string, string> = {
   'commentary-ranking.html': '/comentario/mais-comentados',
   'study-library.html': '/biblioteca',
   'escola-sabatina.html': '/escola-sabatina',
+  'transcricoes.html': '/transcricoes',
   'mark-bible.html': '/marcar',
   'highlight-ranking.html': '/palavras/ranking',
-  'gemini-notebook.html': '/gemini',
 };
 
 /** Routes whose page is now native React. */
@@ -79,6 +81,30 @@ export const HOME: NavItem = {
 };
 
 export const NAV_GROUPS: NavGroup[] = [
+  {
+    label: 'Escola Sabatina',
+    items: [
+      {
+        title: 'Lição desta semana',
+        description: 'Estudo diário da lição, com textos bíblicos e notas',
+        to: '/escola-sabatina',
+        icon: CalendarDays,
+        keywords: 'licao sabbath school trimestre semana',
+      },
+    ],
+  },
+  {
+    label: 'Transcrições',
+    items: [
+      {
+        title: 'Importar transcrições',
+        description: 'Transcrições de vídeos do YouTube',
+        to: '/transcricoes',
+        icon: Captions,
+        keywords: 'youtube legendas',
+      },
+    ],
+  },
   {
     label: 'Memorizar',
     items: [
@@ -162,16 +188,15 @@ export const NAV_GROUPS: NavGroup[] = [
         to: '/biblioteca?collection=dissertation',
         icon: GraduationCap,
       },
-      { title: 'YouTube', description: 'Vídeos e transcrições', to: '/biblioteca?collection=youtube', icon: PlaySquare },
+      {
+        title: 'Literatura cristã',
+        description: 'Obras de literatura cristã',
+        to: '/biblioteca?collection=literature',
+        icon: ScrollText,
+      },
+      { title: 'Vídeos e áudios', description: 'Sermões, podcasts e transcrições', to: '/biblioteca?collection=youtube', icon: PlaySquare },
       { title: 'Poesia', description: 'Poemas e hinos', to: '/biblioteca?collection=poetry', icon: Feather },
       { title: 'Letras de músicas', description: 'Letras e referências', to: '/biblioteca?collection=music', icon: Music },
-      {
-        title: 'Gemini Notebook',
-        description: 'Cadernos com fontes públicas',
-        to: '/gemini',
-        icon: Sparkles,
-        keywords: 'google notebook',
-      },
     ],
   },
   {

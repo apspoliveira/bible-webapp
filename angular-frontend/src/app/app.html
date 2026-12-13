@@ -4,25 +4,11 @@
   <app-highlight-ranking />
 } @else if (showingTsk) {
   <app-tsk-marathon />
-} @else if (showingHome) {
-  <app-home />
 } @else if (showingCommentary) {
   <app-commentary-bridge />
 } @else if (showingCommentaryReader) {
   <app-commentary-reader />
 } @else {
-<header class="topbar">
-  <div class="topbar-inner">
-    <a class="brand" href="../../../../app/">✦ <span>Prática bíblica</span></a>
-    <span class="preview">Pré-visualização Angular</span>
-    <a href="?view=inicio">Início</a>
-    <a class="back-link" href="?view=comentarios">Versículos mais comentados</a>
-    <a href="?view=palavras">Palavras destacadas</a>
-    <a href="?view=maratona">Maratona TSK</a>
-    <app-theme-toggle />
-    <a class="back-link" href="../../../../app/">Voltar à aplicação</a>
-  </div>
-</header>
 <main class="layout">
   <div class="intro">
     <p class="eyebrow">Biblioteca</p>

@@ -1,21 +1,27 @@
 import { Component, OnDestroy, signal } from '@angular/core';
+import { Icon } from './icon';
 
 type Theme = 'light' | 'dark';
 const themeKey = 'biblePracticeTheme';
 
 @Component({
   selector: 'app-theme-toggle',
+  imports: [Icon],
   template: `
     <button type="button" (click)="toggle()" [attr.aria-label]="theme() === 'dark' ? 'Mudar para modo claro' : 'Mudar para modo escuro'">
-      {{ theme() === 'dark' ? 'Modo claro' : 'Modo escuro' }}
+      <app-icon [name]="theme() === 'dark' ? 'sun' : 'moon'" /><span>{{ theme() === 'dark' ? 'Modo claro' : 'Modo escuro' }}</span>
     </button>
-    @if (error()) { <span role="alert">{{ error() }}</span> }
+    @if (error()) { <span class="error" role="alert">{{ error() }}</span> }
   `,
   styles: [`
     :host { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
-    button { font: inherit; border: 1px solid #b9c1d0; border-radius: 8px; padding: 7px 10px; background: transparent; color: inherit; cursor: pointer; }
-    span { color: #a32a30; font-size: .8rem; }
-    :host-context(html[data-theme="dark"]) span { color: #ffd5d5; }
+    button { display: flex; align-items: center; gap: 8px; min-height: 32px; padding: 6px 10px; border: 0; border-radius: 8px; background: transparent; color: inherit; font: inherit; font-size: 13px; font-weight: 500; cursor: pointer; }
+    button:hover { background: var(--surface-2); }
+    app-icon { width: 16px; height: 16px; }
+    :host-context(.collapsed) { justify-content: center; }
+    :host-context(.collapsed) button span { display: none; }
+    .error { color: #a32a30; font-size: .8rem; }
+    :host-context(html[data-theme="dark"]) .error { color: #ffd5d5; }
   `],
 })
 export class ThemeToggle implements OnDestroy {

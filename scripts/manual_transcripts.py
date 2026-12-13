@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
-"""Transcripts copied by hand from YouTube's "Show transcript" panel
-(transcricoes.html): no automated access to YouTube.
+"""Transcripts of YouTube videos for transcricoes.html: copied by hand from
+the "Show transcript" panel, or the captions of a video the person asked for
+(fetch): "Carregar transcrição", or the videos selected in the list, one at a
+time with a pause in between.
 
 The person opens the video, copies the transcript panel and pastes it in the
 page; this module
@@ -14,6 +16,7 @@ page; this module
     (YouTube Data API, 1 unit of quota per 50 videos, cached).
 """
 import json
+import os
 import re
 import subprocess
 import sys
@@ -22,12 +25,17 @@ import time
 from pathlib import Path
 
 SCRIPTS = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPTS))
+
+from study_book_paths import book_path  # noqa: E402
+
 ROOT = SCRIPTS.parent
 YOUTUBE_DIR = ROOT / "data" / "youtube"
 LISTINGS_DIR = YOUTUBE_DIR / "listings"
 TRANSCRIPTS_DIR = YOUTUBE_DIR / "transcripts"
 CATALOG = ROOT / "data" / "study-books" / "youtube.json"
 SKIPPED = YOUTUBE_DIR / "manual-skipped.json"
+NO_CAPTIONS = YOUTUBE_DIR / "manual-no-captions.json"   # videos fetch() found without captions
 PLAYLIST_CACHE = YOUTUBE_DIR / "playlist-cache"
 PLAYLISTS_STATE = YOUTUBE_DIR / "playlists-state.json"
 VIDEO_ID = re.compile(r"^[A-Za-z0-9_-]{11}$")
@@ -37,6 +45,12 @@ NOTE = re.compile(r"^\[[^\]]{1,40}\]$")          # [Música], [Applause]…
 # the screen-reader label YouTube puts next to each time ("1 minuto e 5 segundos", "2 hours, 1 minute, 5 seconds")
 SPOKEN_TIME = re.compile(r"^(?:\d+\s+(?:horas?|hours?|minutos?|minutes?|segundos?|seconds?)\s*(?:,|e|and)?\s*)+", re.I)
 LOCK = threading.Lock()
+FETCH_LOCK = threading.Lock()                     # one request to YouTube at a time
+CUE_SECONDS = 5                                   # captions are joined into lines of 5 to 10 s
+
+
+class RateLimited(RuntimeError):
+    """YouTube refuses requests from this computer for now."""
 
 
 def video_id_of(text):
@@ -202,8 +216,12 @@ def queue(source, limit=30, min_seconds=0, contains="", exclude="", order="", sh
         waiting = [v for v in videos if v["videoId"] not in done and v["videoId"] not in skipped and keep(v)]
     if order != "channel":  # longest first, unless the channel's own order is asked for
         waiting.sort(key=lambda v: -(v.get("duration") or 0))
+    silent = set(read_json(NO_CAPTIONS, []))  # last: there is nothing to load for them
+    waiting = sorted(({**v, "noCaptions": True} if v["videoId"] in silent else v for v in waiting),
+                     key=lambda v: v["videoId"] in silent)
     return {"total": len(videos), "done": sum(v["videoId"] in done for v in videos),
             "skipped": sum(v["videoId"] in skipped for v in videos), "waiting": len(waiting),
+            "noCaptions": sum(bool(v.get("noCaptions")) for v in waiting),
             "next": waiting[:limit]}
 
 
@@ -211,9 +229,12 @@ CUE_LINE = re.compile(r"^\[(?:(\d+):)?(\d+):(\d+)\]\s*(.*)$")
 
 
 def transcript(video_id):
-    """[[seconds, text]] of a saved transcript (data/youtube/transcripts/), or None."""
-    if not VIDEO_ID.match(video_id or "") or not TRANSCRIPTS_DIR.is_dir():
+    """[[seconds, text]] of a video's transcript, or None: the saved file
+    (data/youtube/transcripts/), else the library's paragraphs (videos that
+    import_youtube_channel.py added have no such file)."""
+    if not VIDEO_ID.match(video_id or ""):
         raise ValueError("Vídeo inválido.")
+    item = next((v for v in read_json(CATALOG, {}).get("videos", []) if v.get("videoId") == video_id), None)
     for path in TRANSCRIPTS_DIR.glob(f"*/*_{video_id}.txt"):
         cues = []
         for line in path.read_text(encoding="utf-8").splitlines():
@@ -221,8 +242,13 @@ def transcript(video_id):
             if match and match.group(4).strip():
                 cues.append([int(match.group(1) or 0) * 3600 + int(match.group(2)) * 60 + int(match.group(3)),
                              match.group(4).strip()])
-        item = next((v for v in read_json(CATALOG, {}).get("videos", []) if v.get("videoId") == video_id), None)
-        return {"cues": cues, "item": item["id"] if item else None}
+        if cues:
+            return {"cues": cues, "item": item["id"] if item else None}
+    if item:
+        book = read_json(book_path(item["id"], item, CATALOG.parent), {})
+        starts = (book.get("youtube") or {}).get("starts") or []
+        return {"cues": [[start, text] for start, text in zip(starts, book.get("lines") or []) if text.strip()],
+                "item": item["id"]}
     return None
 
 
@@ -262,6 +288,48 @@ def save(link, text, title="", channel=""):
     if backwards > max(2, len(cues) // 10):
         raise ValueError("O texto não parece uma transcrição: os tempos não vão sempre a subir (terá copiado a página "
                          "inteira, com a lista de vídeos recomendados?). Copie só o painel «Transcrição».")
+    return store(video_id, cues, title, channel)
+
+
+def fetch(link, title="", channel=""):
+    """Read the YouTube captions (the channel's, else the automatic ones) of one
+    video and add them to the library, like save(). ValueError when it has none."""
+    video_id = video_id_of(link)
+    if not video_id:
+        raise ValueError("Não reconheço o vídeo: cole o link do YouTube ou o identificador.")
+    try:
+        import yt_dlp
+    except ImportError:
+        raise RuntimeError("Falta o yt-dlp neste computador (py -m pip install yt-dlp).") from None
+    import import_youtube_channel as youtube
+    options = {"skip_download": True, "quiet": True, "no_warnings": True, "noprogress": True, "socket_timeout": 30,
+               "extractor_args": {"youtube": {"player_client": ["android", "web"]}}}
+    with FETCH_LOCK:
+        try:
+            with yt_dlp.YoutubeDL(options) as ydl:
+                info = ydl.extract_info(f"https://www.youtube.com/watch?v={video_id}", download=False, process=False)
+                track = youtube.caption_track(info, "auto")
+                captions = None
+                if track:
+                    with ydl.urlopen(track[1]) as response:
+                        captions = json.loads(response.read().decode("utf-8"))
+        except Exception as error:  # yt-dlp raises its own network errors too
+            if youtube.RATE_LIMIT.search(str(error)):
+                raise RateLimited("O YouTube está a recusar pedidos deste computador. Tente mais tarde, "
+                                  "ou use o favorito na página do vídeo.") from error
+            raise RuntimeError("Não foi possível ler o vídeo no YouTube: " + str(error)[:200]) from error
+    cues = [(p["start"], p["text"]) for p in youtube.paragraphs_from_json3(captions, CUE_SECONDS)] if captions else []
+    with LOCK:
+        silent = read_json(NO_CAPTIONS, [])
+        if (video_id in silent) != (len(cues) < 3):
+            write_json(NO_CAPTIONS, [v for v in silent if v != video_id] + ([video_id] if len(cues) < 3 else []))
+    if len(cues) < 3:
+        raise ValueError("Este vídeo não tem legendas no YouTube em português, inglês ou espanhol.")
+    return store(video_id, cues, title or info.get("title") or "", channel or info.get("channel") or "")
+
+
+def store(video_id, cues, title="", channel=""):
+    """Write the [(seconds, text)] to its file and import it into the library."""
     title, channel = video_meta(video_id, {"title": title.strip(), "channel": channel.strip()})
     with LOCK:
         existing = list(TRANSCRIPTS_DIR.glob(f"*/*_{video_id}.txt")) if TRANSCRIPTS_DIR.is_dir() else []
@@ -269,7 +337,8 @@ def save(link, text, title="", channel=""):
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text("\n".join(f"{stamp(s)} {t}" for s, t in cues) + "\n", encoding="utf-8")
         result = subprocess.run([sys.executable, str(SCRIPTS / "import_youtube_transcripts.py"), "--video", video_id],
-                                cwd=ROOT, capture_output=True, text=True, timeout=600)
+                                cwd=ROOT, capture_output=True, encoding="utf-8", errors="replace", timeout=600,
+                                env={**os.environ, "PYTHONUTF8": "1"})
     if result.returncode:
         raise RuntimeError("A importação falhou: " + (result.stderr or result.stdout).strip()[-400:])
     item = next((v for v in read_json(CATALOG, {}).get("videos", []) if v.get("videoId") == video_id), None)

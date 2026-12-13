@@ -1,6 +1,5 @@
 import { Component, computed, OnDestroy, signal } from '@angular/core';
 import { BibleBook, downloadText, loadScript, rootUrl } from './shared-data';
-import { ThemeToggle } from './theme-toggle';
 
 type TskTarget = [number, number, number, number];
 
@@ -39,7 +38,6 @@ const storageKey = 'bibleCrossrefsMarathon.v1';
 
 @Component({
   selector: 'app-tsk-marathon',
-  imports: [ThemeToggle],
   templateUrl: './tsk-marathon.html',
   styleUrls: ['./commentary-ranking.css', './tsk-marathon.css'],
 })
@@ -100,7 +98,7 @@ export class TskMarathon implements OnDestroy {
   };
 
   constructor() {
-    document.title = 'Maratona TSK · Pré-visualização Angular';
+    document.title = 'Maratona TSK · Estudo bíblico';
     window.addEventListener('pagehide', this.saveHistory);
     window.addEventListener('keydown', this.onKeyDown);
     void this.load();

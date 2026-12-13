@@ -33,19 +33,28 @@
       '&q=' + encodeURIComponent(f.q || '') + '&exclude=' + encodeURIComponent(f.exclude || '') + '&order=' + encodeURIComponent(f.order || '');
   }
 
-  // Saved: close the YouTube tab that transcricoes.html opened (back to that page, which
-  // shows the transcript and selects the next video), then this window. A YouTube tab
-  // the person opened by hand cannot be closed by a page: then it goes to the next video.
+  // transcricoes.html (same origin) updates its list as soon as a video is done
+  function announce(videoId) {
+    if (!window.BroadcastChannel) return;
+    var channel = new BroadcastChannel('transcricoes');
+    channel.postMessage({ done: videoId });
+    channel.close();
+  }
+
+  // Saved: close the YouTube tab, then this window. YouTube's pages lose the link to the
+  // page that opened them (COOP), so there is no telling who opened the tab: just try.
+  // The browser refuses when the person opened it by hand: then it goes to the next video.
   function next(doneId, note) {
-    var openedByApp = false;
-    try { openedByApp = !!(opener && opener.opener); } catch (e) { openedByApp = false; }
-    if (openedByApp) {
-      show(note + ' A fechar o separador do YouTube…', 'text-success');
-      try { opener.opener.focus(); } catch (e) { /* the page may be gone */ }
-      try { opener.close(); } catch (e) { /* not allowed: leave it */ }
-      setTimeout(function () { window.close(); }, 800);
-      return;
-    }
+    announce(doneId);
+    show(note + ' A fechar o separador do YouTube…', 'text-success');
+    try { if (opener) opener.close(); } catch (e) { /* not allowed: see below */ }
+    setTimeout(function () {
+      if (opener && opener.closed) window.close();
+      else nextInSameTab(doneId, note);
+    }, 800);
+  }
+
+  function nextInSameTab(doneId, note) {
     var url = queueUrl();
     if (!url) { finish(note); return; }
     api(url).then(function (q) {

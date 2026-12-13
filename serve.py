@@ -669,7 +669,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def do_POST(self):
         request_path = urlsplit(self.path).path
         if request_path not in ("/translate", "/translate-book", "/musixmatch/search", "/musixmatch/lyrics",
-                                "/verse-suggestions", "/transcript-save", "/transcript-skip", "/live-start", "/live-stop",
+                                "/verse-suggestions", "/transcript-save", "/transcript-skip", "/transcript-fetch",
+                                "/live-start", "/live-stop",
                                 "/live-clock"):
             self.send_error(404)
             return
@@ -731,7 +732,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 return
             self.translation_response(200, result)
             return
-        if request_path in ("/transcript-save", "/transcript-skip"):
+        if request_path in ("/transcript-save", "/transcript-skip", "/transcript-fetch"):
             import manual_transcripts
             if not isinstance(request, dict):
                 self.translation_response(400, {"error": "Pedido inválido."})
@@ -740,11 +741,17 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 if request_path == "/transcript-skip":
                     manual_transcripts.skip(str(request.get("videoId") or ""))
                     result = {"ok": True}
+                elif request_path == "/transcript-fetch":
+                    result = manual_transcripts.fetch(str(request.get("videoId") or ""), str(request.get("title") or ""),
+                                                      str(request.get("channel") or ""))
                 else:
                     result = manual_transcripts.save(str(request.get("link") or ""), str(request.get("text") or ""),
                                                      str(request.get("title") or ""), str(request.get("channel") or ""))
             except ValueError as error:
                 self.translation_response(400, {"error": str(error)})
+                return
+            except manual_transcripts.RateLimited as error:
+                self.translation_response(429, {"error": str(error)})
                 return
             except (OSError, RuntimeError, subprocess.SubprocessError) as error:
                 self.log_error("Manual transcript failed: %s", error)

@@ -10,6 +10,7 @@
 <script src="src/js/app-shell.js"></script>
 <style>
   #queueList .list-group-item { cursor: pointer; }
+  #queueList .queue-video { flex: 1; min-width: 0; padding: 0; border: 0; background: none; color: inherit; text-align: start; }
   #queueList .list-group-item.active .text-secondary { color: inherit !important; }
   #pasteBox { font-family: var(--bs-font-monospace); font-size: .85rem; min-height: 16rem; }
   .step-number { display: inline-flex; width: 1.6rem; height: 1.6rem; border-radius: 50%; align-items: center;
@@ -66,6 +67,22 @@
         <div class="progress mb-3 d-none" id="sourceProgress" role="progressbar" aria-label="Progresso">
           <div class="progress-bar" style="width:0%"></div>
         </div>
+        <div id="batchBar" class="d-none mb-2">
+          <div class="d-flex flex-wrap gap-2">
+            <button id="batchFetch" class="btn btn-sm btn-primary" type="button">Carregar 10 transcrições</button>
+            <button id="batchStop" class="btn btn-sm btn-outline-danger d-none" type="button">Parar</button>
+            <button id="batchPick" class="btn btn-sm btn-outline-secondary" type="button">Selecionar 10</button>
+            <button id="batchAll" class="btn btn-sm btn-outline-secondary" type="button">Selecionar tudo</button>
+            <button id="batchOpen" class="btn btn-sm btn-outline-secondary" type="button" disabled>Abrir selecionados</button>
+          </div>
+          <div class="d-flex align-items-center gap-2 mt-2">
+            <label class="small text-secondary" for="batchPause">Pausa entre vídeos</label>
+            <select id="batchPause" class="form-select form-select-sm w-auto">
+              <option value="0">sem pausa</option><option value="5" selected>5 s</option><option value="10">10 s</option><option value="20">20 s</option>
+            </select>
+          </div>
+          <p id="batchStatus" class="form-text mb-0" role="status">Carrega as transcrições dos próximos 10 vídeos da lista, ou as dos que selecionar.</p>
+        </div>
         <div id="queueList" class="list-group list-group-flush small"></div>
       </div></div>
     </aside>
@@ -81,6 +98,7 @@
         </div>
         <div id="playerBox" class="mb-2"><div id="player"></div></div>
         <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+          <button id="fetchBtn" class="btn btn-sm btn-primary d-none" type="button"><i class="bi bi-cloud-download"></i> Carregar transcrição</button>
           <button id="liveStart" class="btn btn-sm btn-danger" type="button"><i class="bi bi-mic"></i> Transcrever enquanto ouço</button>
           <button id="liveStop" class="btn btn-sm btn-success d-none" type="button"><i class="bi bi-check2"></i> Parar e guardar</button>
           <button id="liveCancel" class="btn btn-sm btn-outline-secondary d-none" type="button">Cancelar</button>
@@ -99,10 +117,21 @@
         <h2 class="h6"><i class="bi bi-lightning-charge"></i> Captura num clique</h2>
         <p class="small mb-2">Arraste este botão para a barra de favoritos do navegador (Ctrl+Shift+B mostra a barra):
           <a id="bookmarklet" class="btn btn-sm btn-warning ms-1" href="#" title="Arraste para a barra de favoritos">📝 Guardar transcrição</a></p>
+        <details class="small mb-2" id="bookmarkletManual">
+          <summary>Não consegue arrastar (por exemplo, no Edge)? Crie o favorito à mão</summary>
+          <ol class="mt-2 mb-2">
+            <li><button id="bookmarkletCopy" class="btn btn-sm btn-outline-primary" type="button"><i class="bi bi-clipboard"></i> Copiar código</button>
+              <span id="bookmarkletCopyStatus" class="ms-1" role="status"></span></li>
+            <li>Carregue em <b>Ctrl+D</b> para guardar esta página e escolha a pasta <b>Barra de favoritos</b>.</li>
+            <li>Na barra de favoritos, clique com o botão direito no favorito novo e escolha <b>Editar</b>.</li>
+            <li>Mude o nome para <b>📝 Guardar transcrição</b>, apague o <b>URL</b>, cole o código (<b>Ctrl+V</b>) e guarde. O URL tem de começar por <code>javascript:</code>.</li>
+          </ol>
+          <textarea id="bookmarkletCode" class="form-control form-control-sm font-monospace" rows="3" readonly aria-label="Código do favorito"></textarea>
+        </details>
         <ol class="small text-secondary mb-0">
           <li>Escolha à esquerda o canal ou playlist (e os filtros) e carregue em <b>Abrir no YouTube</b> (abre noutro separador).</li>
-          <li>Na página do vídeo, carregue no favorito <b>📝 Guardar transcrição</b>: ele abre o painel da transcrição, envia o texto para esta app, guarda-o e abre o vídeo seguinte da fila.</li>
-          <li>Repita o clique em cada vídeo. Se o vídeo não tiver transcrição, a janelinha deixa saltá-lo.</li>
+          <li>Na página do vídeo, carregue no favorito <b>📝 Guardar transcrição</b>: ele abre o painel da transcrição, envia o texto para esta app, guarda-o e fecha o separador do YouTube. Se abriu o separador à mão e o navegador não o deixar fechar, passa ao vídeo seguinte da fila.</li>
+          <li>Para vários vídeos de uma vez, marque-os na lista e carregue em <b>Abrir … no YouTube</b>; depois carregue no favorito em cada separador, sem esperar pelos outros. Se o vídeo não tiver transcrição, a janelinha deixa saltá-lo.</li>
           <li>Aqui, a transcrição do vídeo escolhido aparece por baixo do leitor: clique numa frase para ir a esse momento.</li>
         </ol>
         <p class="form-text mb-0">Se o navegador bloquear a janelinha, permita pop-ups de youtube.com. A app só recebe o texto que o YouTube lhe mostra quando carrega no botão; não percorre vídeos sozinha.</p>
@@ -132,11 +161,11 @@
         </div>
         <div id="result" class="mt-3"></div>
       </div></details>
-      <p class="form-text mt-2">A app não acede ao YouTube de forma automática: só guarda o que copiar. As transcrições ficam em <code>data/youtube/transcripts/</code> e entram na biblioteca <a href="study-library.html?collection=youtube">Vídeos e áudios</a>.</p>
+      <p class="form-text mt-2">A app só vai buscar ao YouTube as legendas dos vídeos que selecionar, um de cada vez. As transcrições ficam em <code>data/youtube/transcripts/</code> e entram na biblioteca <a href="study-library.html?collection=youtube">Vídeos e áudios</a>.</p>
     </section>
   </div>
 </main>
 <script src="https://www.youtube.com/iframe_api"></script>
-<script src="src/js/transcript-import.js?v=14"></script>
+<script src="src/js/transcript-import.js?v=22"></script>
 </body>
 </html>

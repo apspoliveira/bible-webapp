@@ -1,7 +1,7 @@
 .reference-search { margin-top: 24px; padding-top: 20px; border-top: 1px solid #e0e3eb; }
 .heading, .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 .heading { justify-content: space-between; }
-h3 { margin: 0; font-family: Georgia, serif; font-size: 1.2rem; }
+h3 { margin: 0; font-family: var(--serif); font-size: 1.2rem; }
 p { line-height: 1.55; }
 .filters { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 10px; }
 label { display: block; font-size: .85rem; font-weight: 700; margin-bottom: 6px; }

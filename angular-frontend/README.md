@@ -1,12 +1,29 @@
-# Pré-visualização Angular
+# Aplicação Angular
 
-Pré-visualização independente da migração: leitura de livros do Espírito de
+Reúne todas as ferramentas do `index.html`, com o mesmo menu lateral, pesquisa
+(Ctrl+K) e aspeto da aplicação React (`/app/`).
+
+- **Moldura** (`shell.*`, `palette.ts`, `navigation.ts`): menu, tema, pesquisa e
+  versão para telemóvel. Uma ferramenta nova acrescenta-se em `navigation.ts`.
+- **Páginas existentes** (`tool-frame.ts`): `?abrir=<página>` mostra
+  `<página>.html` completa dentro da moldura, com os mesmos parâmetros, por
+  exemplo `?abrir=study-library&collection=prophecy`.
+- **Páginas em Angular**: `?view=maratona`, `?view=comentarios`,
+  `?view=palavras`. O comentário (`?view=comentario`) usa a página existente.
+
+Sem parâmetros, abre a página inicial. O leitor Angular simplificado descrito a
+seguir não está no menu, que abre a biblioteca completa; continua disponível em
+`?collection=prophecy`, `?collection=magazine`, etc.
+
+## Leitor simplificado e páginas Angular
+
+Inclui a leitura de livros do Espírito de
 Profecia, com pesquisa de livros e capítulos, navegação por partes e pesquisa
 de referências e de texto no livro aberto ou em toda a coleção, leitura parcial
 das outras coleções, e rankings
 de comentários e palavras destacadas com filtros, paginação e exportação CSV,
 e maratona TSK com catálogo, cartões e progresso partilhado. A aplicação
-atual mantém-se em `/app/`. A ligação «versão completa» abre a secção e parte
+React mantém-se em `/app/`. A ligação «versão completa» abre a secção e parte
 atuais no leitor existente, onde continuam disponíveis marcações e outras
 ferramentas ainda não migradas.
 A pesquisa de referências de toda a coleção do Espírito de Profecia utiliza um
@@ -23,11 +40,10 @@ A pesquisa de texto na coleção lê os livros sequencialmente, pode demorar e
 transferir muitos dados, e pode ser cancelada; não apresenta resultados parciais
 como se fossem completos quando algum livro falha.
 
-O comentário bíblico pode ser aberto dentro da pré-visualização, mas continua
+O comentário bíblico abre dentro da aplicação, mas continua
 a usar a página existente integrada numa moldura; ainda não foi reescrito em
 Angular. O endereço acompanha o documento e versículo selecionados; ao voltar,
 a posição e a página original são restauradas quando estiverem disponíveis.
-As ligações a outras ferramentas abrem a versão atual fora da moldura.
 Existe também uma leitura Angular experimental com textos, páginas originais
 e versículos citados. A tradução do comentário usa apenas o serviço local;
 as marcações continuam na versão integrada.
@@ -41,7 +57,7 @@ aplicação, se o modelo de tradução estiver instalado. Esta opção não reco
 a serviços externos; o limite é de um milhão de caracteres por livro.
 O cancelamento interrompe a espera no navegador, mas o servidor poderá
 continuar a processar a tradução já iniciada.
-A pré-visualização está integrada no APK Android (`biblia-android/prepare-www.js` copia o build de `angular-frontend/dist/angular-frontend/browser` e a tradução usa o ML Kit no dispositivo quando disponível).
+A aplicação está integrada no APK Android (`biblia-android/prepare-www.js` copia o build de `angular-frontend/dist/angular-frontend/browser` e a tradução usa o ML Kit no dispositivo quando disponível).
 O modo claro ou escuro utiliza a mesma preferência guardada pela aplicação atual.
 Requer os dados e o servidor local da aplicação; não funciona como aplicação
 isolada nem deve ser servida com `ng serve`.
@@ -68,6 +84,5 @@ O ranking de palavras destacadas está disponível em
 A maratona está disponível em
 `http://localhost:8791/angular-frontend/dist/angular-frontend/browser/?view=maratona`.
 
-A página inicial de transição reúne os atalhos Angular e as ferramentas que
-continuam na versão atual:
+A página inicial reúne todas as ferramentas:
 `http://localhost:8791/angular-frontend/dist/angular-frontend/browser/?view=inicio`.

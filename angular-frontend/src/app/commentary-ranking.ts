@@ -1,6 +1,5 @@
 import { Component, computed, OnDestroy, signal } from '@angular/core';
 import { BibleBook, csvField, downloadCsv, loadScript, rootUrl } from './shared-data';
-import { ThemeToggle } from './theme-toggle';
 
 interface RankingRecord {
   bookId: string;
@@ -32,7 +31,6 @@ declare global {
 
 @Component({
   selector: 'app-commentary-ranking',
-  imports: [ThemeToggle],
   templateUrl: './commentary-ranking.html',
   styleUrl: './commentary-ranking.css',
 })
@@ -68,7 +66,7 @@ export class CommentaryRanking implements OnDestroy {
   };
 
   constructor() {
-    document.title = 'Versículos mais comentados · Pré-visualização Angular';
+    document.title = 'Versículos mais comentados · Estudo bíblico';
     window.addEventListener('pagehide', this.saveHistory);
     void this.load();
   }

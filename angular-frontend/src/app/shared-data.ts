@@ -18,15 +18,23 @@ export function loadScript(path: string): Promise<void> {
   const cached = scripts.get(path);
   if (cached) return cached;
   const pending = new Promise<void>((resolve, reject) => {
-    const script = document.createElement('script');
-    script.src = new URL(path, rootUrl).href;
-    script.onload = () => resolve();
-    script.onerror = () => {
-      scripts.delete(path);
-      script.remove();
-      reject(new Error('Não foi possível carregar ' + path + '.'));
+    const load = (retry: boolean): void => {
+      const script = document.createElement('script');
+      script.src = new URL(path, rootUrl).href;
+      script.onload = () => resolve();
+      script.onerror = () => {
+        script.remove();
+        // A request can be lost while the service worker is being replaced.
+        if (retry) {
+          load(false);
+          return;
+        }
+        scripts.delete(path);
+        reject(new Error('Não foi possível carregar ' + path + '.'));
+      };
+      document.head.appendChild(script);
     };
-    document.head.appendChild(script);
+    load(true);
   });
   scripts.set(path, pending);
   return pending;

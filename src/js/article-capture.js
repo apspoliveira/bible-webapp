@@ -23,6 +23,7 @@
         if (!r.ok) {
           var error = new Error(data.error || 'Erro HTTP ' + r.status);
           error.blocked = !!data.blocked;
+          error.noVerses = !!data.noVerses;
           throw error;
         }
         return data;
@@ -138,8 +139,8 @@
         $('openQueue').classList.remove('d-none');
         $('done').classList.remove('d-none');
       }).catch(function (error) {
-        $('msg').className = 'text-danger';
-        $('msg').textContent = error.message;
+        $('msg').className = error.noVerses ? 'text-secondary' : 'text-danger';
+        $('msg').textContent = error.noVerses ? 'ℹ️ ' + error.message : error.message;
         $('openBook').classList.add('d-none');
         $('done').classList.remove('d-none');
       });
@@ -171,7 +172,7 @@
   function pickedItems() { return items.filter(isPicked); }
   function nextItems() { return items.filter(eligible).slice(0, 10); }
   function queryString() {
-    return 'article-queue?site=' + encodeURIComponent($('siteSel').value) + '&show=' + encodeURIComponent($('fShow').value) +
+    return 'article-queue?site=' + encodeURIComponent($('siteSel').value) + '&show=' + encodeURIComponent($('fShow').value) + '&lang=' + encodeURIComponent($('fLang').value) +
       '&q=' + encodeURIComponent($('fQ').value.trim());
   }
 
@@ -195,10 +196,15 @@
   function renderSites() {
     var selected = $('siteSel').value || localStorage.getItem(SITE_KEY) || '';
     var total = sites.reduce(function (n, s) { return n + s.total; }, 0);
-    $('siteSel').innerHTML = '<option value="">Todos os sites (' + total + ')</option>' + sites.map(function (s) {
-      return '<option value="' + escapeHtml(s.id) + '">' + escapeHtml(s.name) + ' · ' + s.saved + '/' + s.total + ' guardados</option>';
-    }).join('');
+    function option(s) {
+      return '<option value="' + escapeHtml(s.id) + '">' + escapeHtml(s.name) + ' · ' + (s.total ? s.saved + '/' + s.total + ' guardados' : 'por procurar') + '</option>';
+    }
+    var withItems = sites.filter(function (s) { return s.total; }), empty = sites.filter(function (s) { return !s.total; });
+    $('siteSel').innerHTML = '<option value="">Todos os sites (' + total + ')</option>' +
+      (withItems.length ? '<optgroup label="Com artigos na fila (' + withItems.length + ')">' + withItems.map(option).join('') + '</optgroup>' : '') +
+      (empty.length ? '<optgroup label="Sites por procurar (' + empty.length + ')">' + empty.map(option).join('') + '</optgroup>' : '');
     $('siteSel').value = sites.some(function (s) { return s.id === selected; }) ? selected : '';
+    showSiteFind();
   }
 
   function renderStatus() {
@@ -220,7 +226,8 @@
         ' aria-label="Selecionar ' + escapeHtml(item.title) + '">' +
         '<button type="button" class="item-title" data-index="' + i + '"><div>' + escapeHtml(item.title || item.url) + '</div>' +
         '<div class="text-secondary">' + escapeHtml(item.siteName || item.site) + (item.date ? ' · ' + escapeHtml(item.date) : '') +
-        ' · <span class="badge text-bg-' + badge[0] + ' fw-normal">' + badge[1] + '</span>' +
+        ' · <span class="badge text-bg-' + badge[0] + ' fw-normal"' + (item.error ? ' title="' + escapeHtml(item.error) + '"' : '') + '>' +
+        (item.status === 'skipped' && /vers[ií]culos/.test(item.error || '') ? 'sem versículos' : badge[1]) + '</span>' +
         (batch && batch.active === item.url ? ' · a descarregar…' : '') +
         (opened[item.url] ? ' · <i class="bi bi-box-arrow-up-right"></i> aberto' : '') + '</div></button></div>';
     }).join('') : '<p class="text-secondary mb-0">' + ($('fShow').value === '' ? 'Não há artigos por descarregar nesta lista.' : 'Nada nesta lista.') + '</p>';
@@ -274,7 +281,7 @@
       $('artStatus').textContent = '✓ Guardado (' + r.paragraphs + ' parágrafos) em ' + r.issue;
       return loadQueue(true).then(function () { choose(items.find(function (i) { return i.url === item.url; }) || items[0] || null); });
     }).catch(function (error) {
-      $('artStatus').textContent = error.message;
+      $('artStatus').textContent = error.noVerses ? 'ℹ️ Sem versículos: ' + error.message : error.message;
       if (error.blocked) setButtons(item, 'blocked');
       loadQueue(true);
     }).then(function () { $('artSave').disabled = false; });
@@ -290,7 +297,7 @@
 
   function updateBatch() {
     var n = pickedItems().length;
-    var fetchable = wholeQueue ? Math.max(0, (counts.new || 0) + (counts.failed || 0) - Object.keys(excluded).length) : n || nextItems().length;
+    var fetchable = wholeQueue ? Math.max(0, shown - Object.keys(excluded).length) : n || nextItems().length;
     $('batchBar').classList.toggle('d-none', !items.length && !batch);
     $('batchFetch').classList.toggle('d-none', !!batch);
     $('batchFetch').disabled = !fetchable;
@@ -303,7 +310,7 @@
     $('batchOpen').textContent = n && !wholeQueue ? 'Abrir ' + Math.min(n, MAX_TABS) + ' no site' : 'Abrir selecionados';
   }
 
-  function batchText(b) { return b.saved + (b.saved === 1 ? ' guardado' : ' guardados') + (b.blocked ? ', ' + b.blocked + ' bloqueados' : '') +
+  function batchText(b) { return b.saved + (b.saved === 1 ? ' guardado' : ' guardados') + (b.blocked ? ', ' + b.blocked + ' bloqueados' : '') + (b.noVerses ? ', ' + b.noVerses + ' sem versículos' : '') +
     (b.failed ? ', ' + b.failed + ' com erro' : ''); }
 
   function startBatch() {
@@ -311,8 +318,8 @@
     var list = wholeQueue ? items.filter(function (i) { return isPicked(i) && eligible(i); })
       : (pickedItems().length ? pickedItems() : nextItems());
     if (!list.length) return;
-    var total = wholeQueue ? Math.max(0, (counts.new || 0) + (counts.failed || 0) - Object.keys(excluded).length) : list.length;
-    batch = { queue: list.slice(), saved: 0, failed: 0, blocked: 0, done: 0, total: total, stopped: false, active: null, blockedRun: {} };
+    var total = wholeQueue ? Math.max(0, shown - Object.keys(excluded).length) : list.length;
+    batch = { queue: list.slice(), saved: 0, failed: 0, blocked: 0, noVerses: 0, done: 0, total: total, stopped: false, active: null, blockedRun: {} };
     picked = {};
     updateBatch();
     stepBatch(batch);
@@ -354,9 +361,13 @@
           b.stopped = true;
           b.reason = 'O site «' + (item.siteName || item.site) + '» recusa descargas automáticas; use o favorito «Guardar artigo». ';
         }
+      } else if (error.noVerses) {
+        b.noVerses++;  // not an error: the article cites no verse, so it is not kept
+        item.status = 'skipped';
       } else {
         b.failed++;
         item.status = 'failed';
+        item.error = error.message;
       }
     }).then(function () {
       b.done++;
@@ -407,6 +418,19 @@
     }).catch(function () {});
   }, 5000);
 
+  // the offline script (and other tabs) keep filling the queue: keep the counters current
+  setInterval(function () {
+    if (batch || discovering || document.hidden) return;
+    api(queryString()).then(function (data) {
+      counts = data.counts || counts;
+      sites = data.sites || sites;
+      shown = data.shown || 0;
+      renderSites();
+      renderStatus();
+      updateBatch();
+    }).catch(function () {});
+  }, 10000);
+
   $('queueList').addEventListener('click', function (e) {
     var box = e.target.closest('input[data-pick]');
     if (box) {
@@ -422,11 +446,15 @@
 
   $('siteSel').addEventListener('change', function () {
     localStorage.setItem(SITE_KEY, this.value);
+    $('siteFindStatus').textContent = '';
     wholeQueue = false; excluded = {}; picked = {}; tried = {};
     current = null;
     loadQueue();
   });
-  ['fShow', 'fQ'].forEach(function (id) {
+  var savedLang = localStorage.getItem('articleLang');
+  if (savedLang !== null && ['three', 'eng', 'por', 'spa', 'oth', ''].indexOf(savedLang) !== -1) $('fLang').value = savedLang;
+  $('fLang').addEventListener('change', function () { localStorage.setItem('articleLang', this.value); });
+  ['fShow', 'fLang', 'fQ'].forEach(function (id) {
     $(id).addEventListener('change', function () { wholeQueue = false; excluded = {}; picked = {}; current = null; loadQueue(); });
   });
   var savedPause = localStorage.getItem(PAUSE_KEY);
@@ -438,6 +466,8 @@
   var discovering = false;
   function showDiscoverInputs() {
     var source = $('dSource').value;
+    var preset = source.indexOf('|');  // ready-made site: "kind|address"
+    if (preset > 0) { $('dBase').value = source.slice(preset + 1); source = source.slice(0, preset); }
     $('dBase').classList.toggle('d-none', source !== 'wordpress' && source !== 'sitemap');
     $('dLinks').classList.toggle('d-none', source !== 'links');
   }
@@ -445,7 +475,7 @@
   showDiscoverInputs();
 
   $('dGo').addEventListener('click', function () {
-    var status = $('dStatus'), source = $('dSource').value;
+    var status = $('dStatus'), source = $('dSource').value.split('|')[0];
     if (discovering) { discovering = false; return; }
     if (source === 'links') {
       var links = $('dLinks').value.split(/\n+/).map(function (l) { return l.trim(); }).filter(Boolean);
@@ -459,26 +489,42 @@
     }
     var base = $('dBase').value.trim();
     if ((source === 'wordpress' || source === 'sitemap') && !/^https?:\/\//i.test(base)) { status.textContent = 'Escreva o endereço do site (https://…).'; return; }
+    runDiscover(source, base, status, $('dGo'), 'Procurar');
+  });
+
+  // the site chosen in the "Site" list: find its articles (the ready-made sites come with the queue listing)
+  function chosenSite() { return sites.find(function (s) { return s.id === $('siteSel').value; }); }
+  function showSiteFind() {
+    var site = chosenSite();
+    $('siteFind').classList.toggle('d-none', !(site && site.preset));
+  }
+  $('siteFind').addEventListener('click', function () {
+    var site = chosenSite();
+    if (discovering) { discovering = false; return; }
+    if (site && site.preset) runDiscover(site.preset.kind, site.preset.base, $('siteFindStatus'), $('siteFind'), 'Procurar artigos deste site');
+  });
+
+  function runDiscover(source, base, status, button, label) {
     discovering = true;
-    $('dGo').textContent = 'Parar';
-    var added = 0;
+    button.textContent = 'Parar';
+    var added = 0, known = 0;
     (function step(cursor) {
-      status.textContent = 'A procurar… ' + added + ' artigos novos.';
+      status.textContent = 'A procurar… ' + added + ' artigos novos, ' + known + ' já conhecidos.';
       api('article-discover', { source: source, base: base, cursor: cursor }).then(function (r) {
-        added += r.added;
+        added += r.added; known += r.known || 0;
         if (r.next && discovering) return step(r.next);
-        status.textContent = (discovering ? '✓ ' : 'Parado: ') + added + ' artigos novos na fila.';
+        status.textContent = (discovering ? '✓ ' : 'Parado: ') + added + ' artigos novos na fila (' + known + ' já conhecidos).';
       }).catch(function (error) {
         status.textContent = error.blocked ? 'Este site não deixa listar artigos automaticamente: use o favorito «Recolher ligações». (' + error.message + ')' : error.message;
       }).then(function () {
         if (!discovering || !status.textContent.startsWith('A procurar')) {
           discovering = false;
-          $('dGo').textContent = 'Procurar';
+          button.textContent = label;
           loadQueue();
         }
       });
     })(0);
-  });
+  }
 
   // ------------------------------------------------------------ bookmarks and manual paste
 
@@ -510,8 +556,8 @@
       $('mText').value = '';
       loadQueue(true);
     }).catch(function (error) {
-      msg.className = 'small text-danger';
-      msg.textContent = error.message;
+      msg.className = error.noVerses ? 'small text-secondary' : 'small text-danger';
+      msg.textContent = error.noVerses ? 'ℹ️ ' + error.message : error.message;
     });
   });
 

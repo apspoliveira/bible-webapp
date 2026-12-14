@@ -15,6 +15,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 import import_article_sites as sites
+import verse_filter
 
 # host (without www.) -> (site id, name in the library, language when the page does not say)
 KNOWN_SITES = {
@@ -35,6 +36,7 @@ KNOWN_SITES = {
     "whiteestate.org": ("white-estate", "Ellen G. White Estate", "eng"),
     "egwwritings.org": ("egw-writings", "Ellen G. White Writings", "eng"),
 }
+SUBDOMAINS = {"adventistarchives.org", "hopechannel.com"}  # sites whose subdomains belong to the same site
 LANGUAGES = {"pt": "por", "es": "spa", "en": "eng", "fr": "fra", "de": "deu", "it": "ita", "ro": "ron", "ru": "rus"}
 MAX_PARAGRAPHS, MAX_PARAGRAPH_CHARS, MIN_CHARS = 4000, 6000, 200
 
@@ -52,7 +54,7 @@ def site_of(url):
     host = parts.hostname.lower()
     host = host[4:] if host.startswith("www.") else host
     for known, value in KNOWN_SITES.items():
-        if host == known or host.endswith("." + known):
+        if host == known or (known in SUBDOMAINS and host.endswith("." + known)):
             return value
     return slug(host) or "outros", host, "eng"
 
@@ -70,7 +72,7 @@ def save(data):
     """Keep one captured article and add it to the library; returns what was stored."""
     if not isinstance(data, dict):
         raise ValueError("Pedido inválido.")
-    url = str(data.get("url") or "").strip()
+    url = re.sub(r"^http://", "https://", str(data.get("url") or "").strip())  # the library links https pages only
     site, name, default_language = site_of(url)
     paragraphs, seen = [], set()
     for paragraph in data.get("paragraphs") or []:
@@ -82,6 +84,7 @@ def save(data):
     if sum(len(p) for p in paragraphs) < MIN_CHARS:
         raise ValueError("Não encontrei texto no artigo. Selecione o texto na página (ou abra a versão para imprimir) "
                          "e carregue outra vez no favorito.")
+    verse_filter.require("\n".join(paragraphs), "artigo")
     title = re.sub(r"\s+", " ", str(data.get("title") or "")).strip()[:300] or "(sem título)"
     language = language_of(data.get("language"), default_language)
     date = date_of(data.get("date")) or time.strftime("%Y-%m-%d")

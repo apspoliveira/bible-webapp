@@ -122,6 +122,7 @@ def http(url, timeout=60, attempts=4):
 def clean(fragment):
     text = re.sub(r"<br\s*/?>", " ", fragment, flags=re.I)
     text = html.unescape(re.sub(r"<[^>]+>", "", text))
+    text = re.sub(r"[\ufeff\u200b\u200c\u200d\u2060]", "", text)  # zero-width marks: a paragraph of only those is empty
     return re.sub(r"\s+", " ", text.replace("\xa0", " ")).strip()
 
 
@@ -608,6 +609,7 @@ def novo_tempo(args, site_dir):
     short description, so they are left out."""
     def group(post, cats):
         year, month = post["date"][:4], post["date"][5:7]
+        post["link"] = re.sub(r"^http://", "https://", post.get("link") or "")  # the book builder takes https only
         blog = re.search(r"/blogs/([^/]+)/", post.get("link") or "")
         if post.get("_type") == "blog-post" and blog:
             return (f"blog-{blog.group(1)}-{year}", f"Blog {blog.group(1).replace('-', ' ')}, {year}",

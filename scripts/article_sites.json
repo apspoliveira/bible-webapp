@@ -1,0 +1,1417 @@
+[
+ {
+  "kind": "wordpress",
+  "base": "https://hopemedia.it",
+  "name": "HopeMedia Italia"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://esd.adventist.org",
+  "name": "Divisão Euro-Ásia (esd)"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://amazingfacts.org",
+  "name": "Amazing Facts"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://spectrummagazine.org",
+  "name": "Spectrum"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://atoday.org",
+  "name": "Adventist Today"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://ssnet.org",
+  "name": "Sabbath School Net"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adventistworld.org",
+  "name": "Adventist World"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://interamerica.org",
+  "name": "Divisão Interamericana"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://outlookmag.org",
+  "name": "Outlook Mid-America Union"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://record.adventistchurch.com",
+  "name": "Adventist Record Pacífico Sul"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adventist.ua",
+  "name": "Igreja Adventista Ucrânia"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://revistaadventista.com.br",
+  "name": "Revista Adventista Brasil"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adwent.pl",
+  "name": "Kościół Adwentystów Dnia Siódmego w Polsce"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://rmcsda.org",
+  "name": "Rocky Mountain Conference"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adventist.ru",
+  "name": "Igreja Adventista Rússia"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://avondale.edu.au",
+  "name": "Avondale University"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://cdhp.org",
+  "name": "Center for Dietary and Health Principles"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adventisti.hr",
+  "name": "Igreja Adventista Croácia"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://nsdadventist.org",
+  "name": "Northern Asia-Pacific Division of Seventh-day Adventists"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://ellenwhiteaudio.org",
+  "name": "Ellen White Audio"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://poznan.adwentysci.org",
+  "name": "Seventh-day Adventist church in Poznań"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adventist.jp",
+  "name": "Igreja Adventista Japão"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adventist.ro",
+  "name": "Igreja Adventista Roménia"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://sus.org",
+  "name": "Services for the UnderServed"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://uap.edu.ar",
+  "name": "Universidad Adventista del Plata"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://revistaadventista.pt",
+  "name": "Revista Adventista Portugal"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adra.org",
+  "name": "ADRA International"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adventist.nl",
+  "name": "Igreja Adventista Países Baixos"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://pmchurch.org",
+  "name": "Pioneer Memorial Church"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://thh-friedensau.de",
+  "name": "Friedensau Adventist University"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adra.org.br",
+  "name": "ADRA Brasil"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://scc.adventist.org",
+  "name": "Southern California Conference"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://aiias.edu",
+  "name": "AIIAS (Ásia)"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://washingtonconference.org",
+  "name": "Washington Conference"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://sidadventist.org",
+  "name": "Southern Africa-Indian Ocean Division of Seventh-day Adventists"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adranorge.no",
+  "name": "Adra Norge - Adventist Development And Relief Agency Norway"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://lifestyle.org",
+  "name": "Lifestyle Ministries"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://newbold.ac.uk",
+  "name": "Newbold College"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://atlantic-union.org",
+  "name": "Atlantic Union"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://sau.edu.in",
+  "name": "Spicer Adventist University"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://shepherds-rod-message.org",
+  "name": "Shepherd's Rod"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://awr.org",
+  "name": "Adventist World Radio"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://nuevotiempo.org",
+  "name": "Nuevo Tiempo"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adventistchurch.com",
+  "name": "Adventist Church Austrália/NZ"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adventistchaplains.org",
+  "name": "Adventist Chaplaincy"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://sabus.dk",
+  "name": "SABUS"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adventist.asia",
+  "name": "Igreja Adventista Ásia"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://villaaurora.it",
+  "name": "Adventist Institute of Biblical Culture Villa Aurora"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://hope.qld.edu.au",
+  "name": "Hope Adventist School"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://reform-adventisten.net",
+  "name": "International Missionary Society"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adventist.no",
+  "name": "Igreja Adventista da Noruega"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adventgemeinde-grindelberg.de",
+  "name": "Adventhaus Grindelberg"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://gc.adventist.org",
+  "name": "Conferência Geral"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://uaa.edu",
+  "name": "Adventist University of the Antilles"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://faithfortoday.tv",
+  "name": "Faith for Today"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://unad.edu.do",
+  "name": "Dominican Adventist University"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adventist.org.au",
+  "name": "Igreja Adventista da Austrália"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://centrowhite.org.br",
+  "name": "Centro White (Brasil)"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://sacaa.org",
+  "name": "Sacramento Adventist Academy"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adventisten.ch",
+  "name": "Adventisten Suíça"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://uati.adventist.ua",
+  "name": "Ukrainian Adventist Theological Institute"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adra.org.uk",
+  "name": "ADRA Reino Unido"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://ted.adventist.org",
+  "name": "Trans-European Division of Seventh-day Adventists"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adventist.dk",
+  "name": "Igreja Adventista Dinamarca"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://escritoesta.org",
+  "name": "It Is Written"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://ru.edu.zm",
+  "name": "Rusangu University"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://texasadventist.org",
+  "name": "texasadventist.org"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://noosacc.qld.edu.au",
+  "name": "Noosa Christian College"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://aua.ac.ke",
+  "name": "Adventist University of Africa"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adventkerk.nl",
+  "name": "Adventkerk Países Baixos"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://mvac.nsw.edu.au",
+  "name": "Mountain View Adventist College"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://neauniversity.in",
+  "name": "Northeast Adventist College"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://pineforgeacademy.org",
+  "name": "Pine Forge Academy"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://ocskelowna.com",
+  "name": "Okanagan Adventist Academy"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://1888message.org",
+  "name": "1888message.org"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://3abn.org",
+  "name": "3ABN"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://unnuevotiempo.org",
+  "name": "A New Era"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adra.pt",
+  "name": "ADRA Portugal"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://acgc.us",
+  "name": "Advent Christian Church"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adu.edu",
+  "name": "AdventHealth University"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventistaccreditingassociation.org",
+  "name": "Adventist Accrediting Association"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://sdacoe.edu.gh",
+  "name": "Adventist College of Education"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventisthealth.org",
+  "name": "Adventist Health"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://ahbakersfield.org",
+  "name": "Adventist Health Bakersfield"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventisthealthcastle.org",
+  "name": "Adventist Health Castle"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://mcmc.net",
+  "name": "Adventist Health Columbia Gorge"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventisthealthcare.org.au",
+  "name": "Adventist HealthCare"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventistheart.org",
+  "name": "Adventist Heart & Vascular Institute"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventistheritage.org",
+  "name": "Adventist Heritage Ministry"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://aims.ac.th",
+  "name": "Adventist International Mission School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://amitahealth.org",
+  "name": "Adventist La Grange Memorial Hospital"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://amc.gr.jp",
+  "name": "Adventist Medical Center"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://campusadventiste.edu",
+  "name": "Adventist University of France – Collonges"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://uago.ac.cd",
+  "name": "Adventist University of Goma"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventistuniversities.com",
+  "name": "Adventist University of Lukanga"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventist.ca",
+  "name": "adventist.ca"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventist.fi",
+  "name": "adventist.fi"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventist.gr",
+  "name": "adventist.gr"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventist.in",
+  "name": "adventist.in"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventist.org.bd",
+  "name": "adventist.org.bd"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventist.org.fj",
+  "name": "adventist.org.fj"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventist.org.in",
+  "name": "adventist.org.in"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventist.org.nz",
+  "name": "adventist.org.nz"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventist.org.sb",
+  "name": "adventist.org.sb"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventist.org.sg",
+  "name": "adventist.org.sg"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventist.press",
+  "name": "adventist.press"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventistas.org.pt",
+  "name": "adventistas.org.pt"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventistas.org.py",
+  "name": "adventistas.org.py"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventistbible.org",
+  "name": "adventistbible.org"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventistbiblecommentary.com",
+  "name": "adventistbiblecommentary.com"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventistes.fr",
+  "name": "Adventistes, França"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventistfaith.org",
+  "name": "adventistfaith.org"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventisti.sk",
+  "name": "adventisti.sk"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventistrecord.com",
+  "name": "adventistrecord.com"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://alaskaconference.org",
+  "name": "alaskaconference.org"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://andrews.edu",
+  "name": "Andrews University"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://argylecourthouse.com",
+  "name": "Argyle Township Court House Archives"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://atu.edu",
+  "name": "atu.edu"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://asdah.school.nz",
+  "name": "Auckland Seventh-day Adventist High School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://aus.edu",
+  "name": "aus.edu"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://balmoralsda.school.nz",
+  "name": "Balmoral Seventh-day Adventist School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://banadirhospital.com",
+  "name": "Bangkok Adventist Hospital"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://www.uab.edu.bo",
+  "name": "Bolivia Adventist University"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://bac.qld.edu.au",
+  "name": "Brisbane Adventist College"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://brownwoodtx.adventistchurch.org",
+  "name": "Brownwood Seventh-day Adventist Church"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://cas.qld.edu.au",
+  "name": "Cairns Adventist College"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://calexicomissionschool.com",
+  "name": "Calexico Mission School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://carolinasda.org",
+  "name": "carolinasda.org"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://cpb.com.br",
+  "name": "Casa Publicadora Brasileira"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://ccas.nsw.edu.au",
+  "name": "Central Coast Adventist School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://cpac.edu.ph",
+  "name": "Central Philippine Adventist College"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://christianrecord.org",
+  "name": "Christian Record Services"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://columbiaunion.org",
+  "name": "Columbia Union Conference"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://columbusallnationsoh.adventistchurch.org",
+  "name": "Columbus All Nations SDA Church"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://conroesda.net",
+  "name": "Conroe Seventh-day Adventist Church"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://crawford22.adventistschoolconnect.org",
+  "name": "Crawford Adventist Academy"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://dakotaadventist.org",
+  "name": "dakotaadventist.org"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://davidjeremiah.org",
+  "name": "David Jeremiah"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://desbravai.com.br",
+  "name": "Desbravai"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://eldorado23.adventistschoolconnect.org",
+  "name": "El Dorado Adventist School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://whiteestate.org",
+  "name": "Ellen G. White Estate"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://ellenwhite.org",
+  "name": "Ellen White (ellenwhite.org)"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://absg.adventist.org",
+  "name": "Escola Sabatina, Adult Bible Study Guide"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://faysda.org",
+  "name": "Fayetteville Seventh-day Adventist Church"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://flaiz.org",
+  "name": "Flaiz Adventist College, West Godavari"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://fvaa.net",
+  "name": "Fraser Valley Adventist Academy"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://fulcrum7.com",
+  "name": "Fulcrum7"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://fulton.ac.fj",
+  "name": "Fulton College"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://gemstate.org",
+  "name": "Gem State Adventist Academy"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://gimbie.wordpress.com",
+  "name": "Gimbie Adventist Hospital"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://gleaner.org",
+  "name": "Gleaner (União do Atlântico)"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://glaa.net",
+  "name": "Great Lakes Adventist Academy"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://www.handsworthsda.org",
+  "name": "Handsworth Seventh-Day Adventist Church"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://highlandadventistschool.org",
+  "name": "Highland Adventist School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://hills.adventist.edu.au",
+  "name": "Hills Adventist College"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://hkaa.edu.hk",
+  "name": "Hong Kong Adventist Academy"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://hkac.edu",
+  "name": "Hong Kong Adventist College"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://hkah.org.hk",
+  "name": "Hong Kong Adventist Hospital – Stubbs Road"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://www.twah.org.hk",
+  "name": "Hong Kong Adventist Hospital – Tsuen Wan"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://hopeforpaws.org",
+  "name": "Hope for Paws"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://hopechannel.com",
+  "name": "hopechannel.com"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://hurstville.adventist.edu.au",
+  "name": "Hurstville Adventist School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventistas.pt",
+  "name": "Igreja Adventista em Portugal"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://insightmagazine.org",
+  "name": "Insight"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://ias.qld.edu.au",
+  "name": "Ipswich Adventist School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://itiswritten.com",
+  "name": "itiswritten.com"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://palackpostam.hu",
+  "name": "Jenő Szigeti"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://kas.nsw.edu.au",
+  "name": "Kempsey Adventist School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://joy92.net",
+  "name": "KSDA-FM"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://mygoodnewstv.com",
+  "name": "KTVP-LD"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://lakeunionherald.org",
+  "name": "lakeunionherald.org"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://libertymagazine.org",
+  "name": "Liberty"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://lightbearers.org",
+  "name": "lightbearers.org"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://laaonline.org",
+  "name": "Livingstone Adventist Academy"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://llu.edu",
+  "name": "llu.edu"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://lluh.org",
+  "name": "lluh.org"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://llbn.tv",
+  "name": "Loma Linda Broadcasting Network"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://lac.school.nz",
+  "name": "Longburn Adventist College"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://macarthur.adventist.edu.au",
+  "name": "Macarthur Adventist College"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://mau.ac.mw",
+  "name": "Malawi Adventist University"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://mac.ac.ls",
+  "name": "Maluti Adventist College"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://mamarapha.adventist.edu.au",
+  "name": "Mamarapha College"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://amcmanila.org",
+  "name": "Manila Adventist Medical Center"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://maranatha.org",
+  "name": "maranatha.org"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://mauc.org",
+  "name": "mauc.org"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://midlandacademy.org",
+  "name": "Midland Adventist Academy"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://ministrymagazine.org",
+  "name": "Ministry Magazine"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://mvac.adventist.edu.au",
+  "name": "Mountain View Adventist College"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://naples22.adventistschoolconnect.org",
+  "name": "Naples Adventist Christian School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://nccsda.com",
+  "name": "nccsda.com"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://newlynnsamoan.adventist.org.nz",
+  "name": "New Lynn Samoan Seventh-day Adventist Church"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://oakwood.edu",
+  "name": "oakwood.edu"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://ohioadventist.org",
+  "name": "ohioadventist.org"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://pau.ac.pg",
+  "name": "Pacific Adventist University"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://pnacs.school.nz",
+  "name": "Palmerston North Adventist Christian School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://parksideadventistchristian.co.nz",
+  "name": "Parkside Adventist Christian School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://pah.com.my",
+  "name": "Penang Adventist Hospital"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://perspectivedigest.org",
+  "name": "perspectivedigest.org"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://placervillesda.co",
+  "name": "Placerville Seventh-day Adventist Church"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://myphaa.com",
+  "name": "Pleasant Hill Adventist Academy"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://pcadventistschool.com",
+  "name": "Port Charlotte Adventist School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://pmas.info",
+  "name": "Port Macquarie Adventist School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://paasda.org",
+  "name": "Portland Adventist Academy"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://publishingministries.org",
+  "name": "publishingministries.org"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://psaa.org",
+  "name": "Puget Sound Adventist Academy"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://quiethour.org",
+  "name": "quiethour.org"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://radio74.net",
+  "name": "Radio 74"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://www.redlandsacademy.org",
+  "name": "Redlands Adventist Academy"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://reviewandherald.com",
+  "name": "reviewandherald.com"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://frhg.org",
+  "name": "Rideout Memorial Hospital"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://riversideadventist.qld.edu.au",
+  "name": "Riverside Adventist School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://rvaa.us",
+  "name": "Rogue Valley Adventist School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://sdarac.com",
+  "name": "Roorkee Adventist College"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://rotoruasda.weebly.com",
+  "name": "Rotorua Seventh-day Adventist School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://sda.rotorua.school.nz",
+  "name": "Rotorua Seventh-day Adventist School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://sabbathschoolpersonalministries.org",
+  "name": "Sabbath School Personal Ministries"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://sahmyook.co.kr",
+  "name": "Sahmyook Foods"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://santamariasda.com",
+  "name": "Santa Maria Seventh-day Adventist Church"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://sdabible.org",
+  "name": "SDA Bible"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://sdadata.org",
+  "name": "SDA Data (estatísticas)"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://secretsunsealed.org",
+  "name": "Secrets Unsealed"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://sdahospitalife.org",
+  "name": "Seventh Day Adventist Hospital ile ife"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://sdakinship.org",
+  "name": "Seventh-day Adventist Kinship International"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://sonoma.ac.pg",
+  "name": "Sonoma Adventist College"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://sasda.school.nz",
+  "name": "South Auckland Seventh-day Adventist School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://advent-ug.org",
+  "name": "Southern Ukrainian Conference of Seventh-day Adventists"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://southern.edu",
+  "name": "southern.edu"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://southernunion.com",
+  "name": "southernunion.com"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://sacs.school.nz",
+  "name": "Southland Adventist Christian School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://spencervilleacademy.org",
+  "name": "Spencerville Adventist Academy"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://sutterhill22.adventistchurchconnect.org",
+  "name": "Sutter Hill Seventh-day Adventist Church"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://sah.org.au",
+  "name": "Sydney Adventist Hospital"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://auburn.adventist.edu.au",
+  "name": "Sydney Adventist School Auburn"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://thetpchurch.org",
+  "name": "Takoma Park Seventh Day Adventist Church"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://taurangasda.school.nz",
+  "name": "Tauranga Adventist School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://thunderbirdacademy.org",
+  "name": "Thunderbird Adventist Academy"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://toronto.adventist.edu.au",
+  "name": "Toronto Adventist Primary School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://unasp.edu.br",
+  "name": "unasp.edu.br"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://unai.edu",
+  "name": "Universitas Advent Indonesia"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://unasp.br",
+  "name": "University Adventist Center of São Paulo"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://www.um.edu.mx",
+  "name": "University of Montemorelos"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://uacosendai-edu.net",
+  "name": "Université Adventiste Cosendai"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://unah.edu.ht",
+  "name": "Université Adventiste d'Haïti"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://upperco.org",
+  "name": "upperco.org"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://uu.edu",
+  "name": "uu.edu"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://villa.marcelline.qc.ca",
+  "name": "Villa Sainte-Marcelline"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://visaliaadventist.org",
+  "name": "Visalia Seventh-day Adventist Church"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://voiceofprophecy.com",
+  "name": "Voice of Prophecy"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://wad.adventist.org",
+  "name": "wad.adventist.org"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://wahroonga.adventist.edu.au",
+  "name": "Wahroonga Adventist School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://waldorf.edu",
+  "name": "waldorf.edu"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://wallawalla.edu",
+  "name": "wallawalla.edu"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://warnersbay.adventist.org.au",
+  "name": "Warners Bay Seventh Day Adventist Church"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://wcsda.org",
+  "name": "wcsda.org"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://wellingtonsda.school.nz",
+  "name": "Wellington Seventh-day Adventist School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://wacs.school.nz",
+  "name": "Whangarei Adventist Christian School"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://www.adventist.org.pg",
+  "name": "www.adventist.org.pg"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://www.pacificpress.com",
+  "name": "www.pacificpress.com"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://www.swuc.net",
+  "name": "www.swuc.net"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://www.uniandes.edu.co",
+  "name": "www.uniandes.edu.co"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://zau.ru",
+  "name": "Zaoksky Adventist University"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://www.novotempo.com",
+  "name": "Novo Tempo (artigos e blogs)"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adventistas.com",
+  "name": "Adventistas.com"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventistas.do",
+  "name": "adventistas.do"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventistas.ec",
+  "name": "adventistas.ec"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adventistas.hn",
+  "name": "adventistas.hn"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventistas.pa",
+  "name": "adventistas.pa"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://adventistcommunity.org",
+  "name": "Adventist Learning Community"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adventist.kr",
+  "name": "Igreja Adventista, Coreia"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://adventistmedia.org.au",
+  "name": "Adventist Media (Austrália)"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://biblia.com.br",
+  "name": "biblia.com.br"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://escolasabatina.com.br",
+  "name": "Portal Escola Sabatina Online"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://hopechannel.com.au",
+  "name": "hopechannel.com.au"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://iasd.com.br",
+  "name": "iasd.com.br"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://iasd.pt",
+  "name": "IASD (iasd.pt)"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://iglesiaadventista.com",
+  "name": "iglesiaadventista.com"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://kettering.edu",
+  "name": "kettering.edu"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://ketteringhealth.org",
+  "name": "ketteringhealth.org"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://lomalindahealth.org",
+  "name": "lomalindahealth.org"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://radioadventista.org",
+  "name": "Rádio Adventista"
+ },
+ {
+  "kind": "wordpress",
+  "base": "https://signsofthetimes.org.au",
+  "name": "Signs of the Times (Austrália)"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://uneb.org.br",
+  "name": "uneb.org.br"
+ },
+ {
+  "kind": "sitemap",
+  "base": "https://usb.org.br",
+  "name": "usb.org.br"
+ }
+]

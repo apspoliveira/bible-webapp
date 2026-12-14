@@ -26,11 +26,30 @@ from pathlib import Path
 
 import article_capture as capture
 import import_article_sites as sites
+import verse_filter
 
 QUEUE_FILE = sites.ARTICLES_DIR / "queue.json"
 USER_AGENT = "Mozilla/5.0 (compatible; bible-webapp-articles/1.0; personal Bible study)"
-LOCK = threading.Lock()
-HOST_GATE = threading.Lock()
+class _Lock:
+    """Thread lock plus a file lock, so the server and the offline script can share the queue."""
+    def __init__(self):
+        self.thread = threading.Lock()
+        self.file = None
+
+    def __enter__(self):
+        import fcntl
+        self.thread.acquire()
+        self.file = open(str(QUEUE_FILE) + ".lock", "w")
+        fcntl.flock(self.file, fcntl.LOCK_EX)
+
+    def __exit__(self, *exc):
+        self.file.close()
+        self.thread.release()
+
+
+LOCK = _Lock()
+HOST_GATE = threading.Lock()  # guards HOST_LOCKS; each site has its own lock, so sites go in parallel
+HOST_LOCKS = {}
 LAST_REQUEST = {}
 ROBOTS = {}
 MAX_PAGE_BYTES = 6 * 1024 * 1024
@@ -62,6 +81,74 @@ def clean_url(url):
     return urllib.parse.urlunsplit((parts.scheme, parts.netloc.lower(), path, parts.query, ""))
 
 
+STOP = {
+    "por": "de a o que para com uma os não em do da no na é um as dos das por mais como se ao seu sua pelo pela são foi está também"
+           " entre sobre nos nas ou mas já só ser quando".split(),
+    "spa": "de la el que en los las para con una del por es se un al su sus más como pero también entre sobre este esta ese"
+           " cómo qué nuestra nuestro desde hasta ser fue son".split(),
+    "eng": "the of and to in is for that with on are by as be this from you your how why what who we our it at an or not"
+           " about have has will can".split(),
+    "oth": "der die und das ist nicht mit ein den von für auf im zu le la les des est une pour que dans et du en un il"
+           " sono che della per una di il lo gli le del een het van de en voor niet och att som det en".split(),
+}
+OTHER_TLDS = set("de at fr ru ua ro hr jp nl no dk se fi pl cz sk hu gr tr kr cn tw hk it rs bg lt lv ee si by kz id vn th my ph"
+                 " lk in pk bd mm".split())
+POR_TLDS, SPA_TLDS = {"br", "pt", "ao", "mz", "cv"}, set("es ar mx cl co pe uy py bo ec ve gt hn cu do sv ni cr pa".split())
+OTHER_CODES = set("de fr ru uk ro hr ja jp nl no da dk sv fi pl cs sk hu el gr tr ko zh it sr bg lt lv et sl be kk id vi th ms"
+                  " hi ta te ml bn my tl fil sw am ar he fa".split())
+PATH_CODES = {"pt": "por", "pt-br": "por", "pt-pt": "por", "por": "por", "es": "spa", "es-es": "spa", "es-mx": "spa",
+              "spa": "spa", "en": "eng", "en-us": "eng", "en-gb": "eng", "eng": "eng"}
+
+
+def guess_language(url, title="", default="eng"):
+    """eng / por / spa, or "oth" for any other language: from the address, the title, the site's country."""
+    parts = urllib.parse.urlsplit(url)
+    host = (parts.hostname or "").lower()
+    segments = [x for x in parts.path.lower().split("/") if x][:2] + host.split(".")[:1]
+    for segment in segments:
+        if segment in PATH_CODES:
+            return PATH_CODES[segment]
+        if segment in OTHER_CODES and len(segment) <= 3:
+            return "oth"
+    text = title or urllib.parse.unquote(parts.path.rsplit("/", 1)[-1]).replace("-", " ")
+    if re.search(r"[\u0400-\u04ff\u0590-\u06ff\u0900-\u0dff\u0e00-\u0e7f\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]", text):
+        return "oth"
+    words = re.findall(r"[a-zà-ÿ]+", text.lower())
+    scores = {k: sum(w in v for w in words) for k, v in STOP.items()}
+    if len(words) >= 3:
+        best = max(scores, key=scores.get)
+        if scores[best] >= 2 and sorted(scores.values())[-2] < scores[best]:
+            return best
+    tld = host.rsplit(".", 1)[-1]
+    if tld in POR_TLDS:
+        return "por"
+    if tld in SPA_TLDS:
+        return "spa"
+    if tld in OTHER_TLDS:
+        return "oth"
+    return default if default in ("eng", "por", "spa") else "eng"
+
+
+NOISE_SEGMENTS = set("""contact contact-us contactus about about-us aboutus donate donation donations give giving privacy privacy-policy
+terms terms-of-use terms-and-conditions cookie cookies cookie-policy login log-in register signup sign-up account my-account cart
+checkout basket search tag tags category categories author authors page feed comments wp-content wp-admin wp-json wp-login.php
+sitemap faq faqs careers jobs staff team our-team directory locations location find-a-church events event calendar subscribe
+newsletter unsubscribe thank-you thanks 404 attachment attachments product product-category product-tag shop store""".split())
+NOISE_SUBSITEMAPS = ("page-sitemap", "pages-sitemap", "product", "category", "categories", "tag", "tags", "author", "user",
+                     "attachment", "elementor", "wp_template", "nav_menu", "location", "event", "staff", "team", "taxonomy")
+
+
+def is_noise(url):
+    """True for addresses that are not articles: the home page, contact/donate/about pages, tag and category lists…"""
+    parts = urllib.parse.urlsplit(url)
+    segments = [x.lower() for x in parts.path.split("/") if x]
+    if not segments or re.search(r"(^|&)(s|replytocom|share|print)=", parts.query):
+        return True
+    if any(x in NOISE_SEGMENTS for x in segments[:2]) or (segments and segments[-1] in NOISE_SEGMENTS):
+        return True
+    return bool(re.fullmatch(r"page|\d{1,3}", segments[-1]) and len(segments) > 1 and segments[-2] == "page")
+
+
 def add(links, source=""):
     """Add [{url, title}] (or plain addresses) to the queue; returns {"added": n, "known": n}."""
     added = known = 0
@@ -75,10 +162,11 @@ def add(links, source=""):
                 known += 1
                 continue
             title = re.sub(r"\s+", " ", str(link.get("title") or "")).strip()[:300] if isinstance(link, dict) else ""
-            site_id, name, _ = capture.site_of(url)
+            site_id, name, default_language = capture.site_of(url)
             title = title or urllib.parse.unquote(urllib.parse.urlsplit(url).path.strip("/").rsplit("/", 1)[-1]).replace("-", " ") or url
             data["items"][url] = {"url": url, "title": title,
                                   "site": site_id, "siteName": name, "status": "new",
+                                  "lang": guess_language(url, title, default_language),
                                   "date": (link.get("date") or "")[:10] if isinstance(link, dict) else ""}
             added += 1
         store(data)
@@ -98,27 +186,40 @@ def mark(url, status, **extra):
         store(data)
 
 
-def listing(site="", show="", query="", limit=300):
+def presets():
+    """The ready-made sites (scripts/article_sites.json): [{kind: wordpress|sitemap, base, name}]."""
+    return json.loads((Path(__file__).with_name("article_sites.json")).read_text(encoding="utf-8"))
+
+
+def listing(site="", show="", query="", limit=300, lang=""):
     """The items to show: those of one site, in one state ("" = still to download), with a title filter."""
     data = load()
     items = list(data["items"].values())
     counts, per_site = {s: 0 for s in STATUSES}, {}
     for item in items:
-        counts[item["status"]] = counts.get(item["status"], 0) + 1
+        if not site or item["site"] == site:
+            counts[item["status"]] = counts.get(item["status"], 0) + 1
         entry = per_site.setdefault(item["site"], {"id": item["site"], "name": item.get("siteName") or item["site"],
                                                   "total": 0, "saved": 0})
         entry["total"] += 1
         entry["saved"] += item["status"] == "saved"
+    for preset in presets():  # the ready-made sites show up even before their first article
+        site_id, name, _ = capture.site_of(preset["base"])
+        entry = per_site.setdefault(site_id, {"id": site_id, "name": name, "total": 0, "saved": 0})
+        entry["name"], entry["preset"] = preset["name"], {"kind": preset["kind"], "base": preset["base"]}
     if site:
         items = [i for i in items if i["site"] == site]
+    if lang:
+        wanted_langs = {"three": ("eng", "por", "spa")}.get(lang, (lang,))
+        items = [i for i in items if i.get("lang", "eng") in wanted_langs]
     wanted = {"": ("new", "failed", "blocked"), "all": STATUSES}.get(show, (show,))
     items = [i for i in items if i["status"] in wanted]
     words = [w for w in re.split(r"\s+", query.lower().strip()) if w]
     if words:
         items = [i for i in items if all(w in (i.get("title") or i["url"]).lower() for w in words)]
-    items.sort(key=lambda i: (i.get("date") or "", i["url"]), reverse=True)
+    items.sort(key=lambda i: (i["status"] == "new", i.get("date") or "", i["url"]), reverse=True)  # untried first
     return {"items": items[:limit], "shown": len(items), "counts": counts,
-            "sites": sorted(per_site.values(), key=lambda s: -s["total"])}
+            "sites": sorted(per_site.values(), key=lambda s: (-s["total"], s["name"].lower()))}
 
 
 # ------------------------------------------------------------------ polite fetching
@@ -148,6 +249,8 @@ def get(url, accept="text/html,application/xhtml+xml"):
         raise Blocked("O robots.txt do site não permite a descarga automática.")
     host = urllib.parse.urlsplit(url).netloc
     with HOST_GATE:
+        host_lock = HOST_LOCKS.setdefault(host, threading.Lock())
+    with host_lock:
         wait = max(1.0, min(float(delay), 15.0)) - (time.time() - LAST_REQUEST.get(host, 0))
         if wait > 0:
             time.sleep(wait)
@@ -227,10 +330,20 @@ def fetch(url):
     except Blocked as error:
         mark(url, "blocked", error=str(error))
         raise
+    except verse_filter.NoVerses as error:
+        mark(url, "skipped", error=str(error))
+        raise
     except ValueError as error:
         mark(url, "failed", error=str(error))
         raise
     mark(url, "saved", title=result["title"], book=result["id"])
+    return result
+
+
+def fetch_saved(url, page):
+    """Save a page already downloaded (see fetch); NoVerses / ValueError leave the queue untouched, the caller marks it."""
+    result = capture.save(page)
+    mark(clean_url(url), "saved", title=result["title"], book=result["id"])
     return result
 
 
@@ -298,8 +411,9 @@ def discover_sitemap(base, cursor=0, limit=3000):
             if tag == "loc" and node.text:
                 loc = node.text.strip()
                 if loc.endswith(".xml") or ".xml?" in loc or "sitemap" in loc.rsplit("/", 1)[-1]:
-                    todo.append(loc)
-                elif not re.search(r"\.(jpe?g|png|gif|webp|pdf|mp3|mp4|zip)(\?|$)", loc, re.I):
+                    if not any(word in loc.rsplit("/", 1)[-1].lower() for word in NOISE_SUBSITEMAPS):
+                        todo.append(loc)  # skips the sitemaps of pages, products, tags, authors…
+                elif not re.search(r"\.(jpe?g|png|gif|webp|pdf|mp3|mp4|zip)(\?|$)", loc, re.I) and not is_noise(loc):
                     urls.append(loc)
     return dict(add([{"url": u} for u in urls[:limit]]), next=None)
 
@@ -312,3 +426,29 @@ def discover(source, base="", cursor=0):
     if source == "sitemap":
         return discover_sitemap(base, cursor)
     raise ValueError("Fonte desconhecida.")
+
+
+def relabel():
+    """Give every queued item the site its address belongs to (after the site list changed)."""
+    changed = 0
+    with LOCK:
+        data = load()
+        for item in data["items"].values():
+            site_id, name, default_language = capture.site_of(item["url"])
+            language = guess_language(item["url"], item.get("title") or "", default_language)
+            if (item.get("site"), item.get("siteName"), item.get("lang")) != (site_id, name, language):
+                item["site"], item["siteName"], item["lang"] = site_id, name, language
+                changed += 1
+        store(data)
+    return changed
+
+
+def purge_noise():
+    """Drop the not yet downloaded items whose address is no article; returns how many."""
+    with LOCK:
+        data = load()
+        drop = [u for u, i in data["items"].items() if i["status"] in ("new", "failed", "skipped") and is_noise(u)]
+        for u in drop:
+            del data["items"][u]
+        store(data)
+    return len(drop)

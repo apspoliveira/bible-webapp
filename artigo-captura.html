@@ -49,13 +49,14 @@
     <aside class="col-lg-5">
       <div class="card shadow-sm mb-3"><div class="card-body">
         <label class="form-label mb-1" for="siteSel">Site</label>
-        <select id="siteSel" class="form-select form-select-sm mb-2"><option value="">Todos os sites</option></select>
+        <select id="siteSel" class="form-select form-select-sm mb-1"><option value="">Todos os sites</option></select>
+        <div class="mb-2"><button id="siteFind" class="btn btn-sm btn-outline-primary d-none" type="button">Procurar artigos deste site</button>
+          <span id="siteFindStatus" class="ms-1 small text-secondary" role="status"></span></div>
 
         <details id="discover" class="small mb-2">
-          <summary>Procurar artigos de um site</summary>
+          <summary>Procurar artigos de outro site ou de ligações</summary>
           <div class="mt-2">
             <select id="dSource" class="form-select form-select-sm mb-1">
-              <option value="novotempo">Novo Tempo (artigos e blogs)</option>
               <option value="wordpress">Site WordPress (endereço do site)</option>
               <option value="sitemap">Sitemap de um site (endereço do site)</option>
               <option value="links">Colar ligações (uma por linha)</option>
@@ -76,6 +77,11 @@
                 <option value="">por descarregar</option><option value="saved">já guardados</option>
                 <option value="blocked">bloqueados (só com o favorito)</option><option value="failed">com erro</option>
                 <option value="skipped">saltados</option><option value="all">todos</option></select></div>
+            <div class="col-12"><label class="form-label mb-0" for="fLang">Idioma</label>
+              <select id="fLang" class="form-select form-select-sm">
+                <option value="three">inglês, português e espanhol</option><option value="eng">só inglês</option>
+                <option value="por">só português</option><option value="spa">só espanhol</option>
+                <option value="oth">outros idiomas</option><option value="">todos</option></select></div>
             <div class="col-12"><label class="form-label mb-0" for="fQ">Título contém</label>
               <input id="fQ" class="form-control form-control-sm" placeholder="ex.: daniel, sabbath"></div>
           </div>
@@ -159,6 +165,6 @@
   </div>
   </div>
 </main>
-<script src="src/js/article-capture.js?v=2"></script>
+<script src="src/js/article-capture.js?v=8"></script>
 </body>
 </html>

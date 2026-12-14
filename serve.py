@@ -512,6 +512,9 @@ def translate_local(text):
         import argostranslate.translate as argos
         import argostranslate.settings as argos_settings
     except ImportError as error:
+        import local_translate  # the Argos model run directly, without argostranslate (scripts/local_translate.py)
+        if local_translate.available():
+            return local_translate.translate(text)
         raise RuntimeError("O tradutor local Argos Translate não está instalado.") from error
     if argos_settings.model_provider != argos_settings.ModelProvider.OPENNMT:
         raise RuntimeError("O Argos Translate não está configurado para usar um modelo local.")
@@ -761,6 +764,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                     result = article_queue.fetch(str(request.get("url") or ""))
             except article_queue.Blocked as error:
                 self.translation_response(409, {"error": str(error), "blocked": True})
+                return
+            except article_queue.verse_filter.NoVerses as error:
+                self.translation_response(422, {"error": str(error), "noVerses": True})
                 return
             except ValueError as error:
                 self.translation_response(400, {"error": str(error)})
@@ -1269,7 +1275,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             except ValueError as error:
                 self.json_response({"error": str(error)}, 400)
             return
-        self.json_response(article_queue.listing(first("site"), first("show"), first("q")))
+        self.json_response(article_queue.listing(first("site"), first("show"), first("q"), lang=first("lang")))
 
     def serve_youtube_item(self, request):
         """One imported transcript (by `id` or `videoId`): lines, start seconds, references."""

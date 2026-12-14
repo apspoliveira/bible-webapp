@@ -32,3 +32,25 @@ class ArticleCaptureTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class VerseFilterTests(unittest.TestCase):
+    def test_counts_references_in_three_languages(self):
+        import verse_filter
+        self.assertEqual(verse_filter.counts(["Read John 3:16.", "Veja João 3:16 e Romanos 8:28.", "Lea Juan 3:16.",
+                                              "Nada aqui."]), [1, 2, 1, 0])
+
+    def test_text_without_verses_is_refused(self):
+        import verse_filter
+        with self.assertRaises(verse_filter.NoVerses):
+            verse_filter.require("Um artigo sem nenhuma citação.")
+
+
+class NoisePagesTests(unittest.TestCase):
+    def test_pages_that_are_no_articles_are_recognised(self):
+        import article_queue as queue
+        for url in ("https://x.org/", "https://x.org/contact/", "https://x.org/category/news/", "https://x.org/blog/tag/faith/",
+                    "https://x.org/blog/page/2/", "https://x.org/a/?s=bible"):
+            self.assertTrue(queue.is_noise(url), url)
+        for url in ("https://x.org/news/my-article/", "https://x.org/2024/05/story/"):
+            self.assertFalse(queue.is_noise(url), url)

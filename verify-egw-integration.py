@@ -96,10 +96,10 @@ def main():
     # 5. Check documentation
     print(f"\n{BLUE}5. Checking documentation...{RESET}")
     docs = {
-        'QUICKSTART.md': 'Quick start guide',
-        'INTEGRATION_SUMMARY.md': 'Integration summary',
-        'EGW_INTEGRATION_README.md': 'Complete documentation',
-        'GIT_WORKFLOW_TRANSCRIPTS.md': 'Git workflow guide',
+        'docs/egw/QUICKSTART.md': 'Quick start guide',
+        'docs/egw/INTEGRATION_SUMMARY.md': 'Integration summary',
+        'docs/egw/EGW_INTEGRATION_README.md': 'Complete documentation',
+        'docs/egw/GIT_WORKFLOW_TRANSCRIPTS.md': 'Git workflow guide',
         'data/youtube/README.md': 'Transcripts directory guide',
     }
     
@@ -163,7 +163,7 @@ def main():
         print(f"   {YELLOW}pip install -r requirements-egw.txt{RESET}")
         print(f"\n2. Test download (5 videos):")
         print(f"   {YELLOW}python3 scripts/download_youtube_transcripts.py --limit 5{RESET}")
-        print(f"\n3. See QUICKSTART.md for more options")
+        print(f"\n3. See docs/egw/QUICKSTART.md for more options")
         print()
         
         return 0

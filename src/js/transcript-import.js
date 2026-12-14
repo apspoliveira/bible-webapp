@@ -63,12 +63,31 @@
 
   // ------------------------------------------------------------ sources and queue
 
+  var SOURCE_ORDER_KEY = 'transcriptSourceOrder';
+  // the biggest first by the chosen measure; the account's playlists (no count) and unknowns go last
+  function sortSources() {
+    var order = $('sourceOrder').value;
+    sources.sort(function (x, y) {
+      if (order === 'name') return String(x.name).localeCompare(String(y.name));
+      return (y[order] || 0) - (x[order] || 0) || (y.count || 0) - (x.count || 0) || String(x.name).localeCompare(String(y.name));
+    });
+    $('sourceOptions').innerHTML = sources.map(function (s) {
+      var extra = s.subscribers ? ' · ' + s.subscribers.toLocaleString('pt-PT') + ' subscritores' : '';
+      return '<option value="' + escapeHtml(s.name) + '">' + (s.count ? s.count + ' vídeos' + extra : 'playlist da conta') + '</option>';
+    }).join('');
+  }
+  $('sourceOrder').value = localStorage.getItem(SOURCE_ORDER_KEY) || 'count';
+  if (!$('sourceOrder').value) $('sourceOrder').value = 'count';
+  $('sourceOrder').addEventListener('change', function () {
+    localStorage.setItem(SOURCE_ORDER_KEY, this.value);
+    sortSources();
+    if (matchingSources().length > 1) offerSources();  // a list of several: show it in the new order
+  });
+
   function loadSources() {
     api('/transcript-sources').then(function (data) {
       sources = data.sources || [];
-      $('sourceOptions').innerHTML = sources.map(function (s) {
-        return '<option value="' + escapeHtml(s.name) + '">' + (s.count ? s.count + ' vídeos' : 'playlist da conta') + '</option>';
-      }).join('');
+      sortSources();
       var saved = localStorage.getItem(SOURCE_KEY);
       var found = sources.find(function (s) { return s.id === saved; });
       if (found) { $('sourceInput').value = found.name; loadQueue(found); }
@@ -125,11 +144,11 @@
   function loadQueue(source, keepCurrent) {
     source = source || activeSource || selectedSource();
     activeSource = source || activeSource;
-    if (!source) return;
+    if (!source) return Promise.resolve();
     localStorage.setItem(SOURCE_KEY, source.id);
     $('sourceStatus').textContent = 'A carregar…';
     if (!keepCurrent) { wholeQueue = false; excluded = {}; }  // another channel or other filters
-    api(queueUrl(source)).then(function (data) {
+    return api(queueUrl(source)).then(function (data) {
       queue = data.next || [];
       loadable = data.waiting - (data.noCaptions || 0);
       var pct = data.total ? Math.round(100 * data.done / data.total) : 0;
@@ -515,8 +534,11 @@
     youtubeTab = null;
     window.focus();
     $('result').innerHTML = '';
-    $('cueStatus').textContent = '✓ transcrição guardada · ' + cues.length + ' frases';
-    loadQueue(null, true);
+    var done = current && current.title ? current.title : id;
+    loadQueue(null, true).then(function () {  // keeps the batch selection; rewrites the status
+      if (current && current.videoId === id) choose(queue.find(function (v) { return v.videoId !== id; }));
+      $('sourceStatus').insertAdjacentHTML('afterbegin', '<span class="text-success">✓ ' + escapeHtml(done) + ' guardado. </span>');
+    });
   }
 
   function renderCues() {
@@ -673,12 +695,13 @@
 
   var FILTERS_KEY = 'transcriptImportFilters';
   function filters() {
-    return { min: $('fMin').value, q: $('fQ').value.trim(), exclude: $('fExclude').value.trim(), order: $('fOrder').value };
+    var minutes = parseFloat($('fMin').value);  // typed in minutes, the server wants seconds
+    return { min: minutes > 0 ? String(Math.round(minutes * 60)) : '', q: $('fQ').value.trim(), exclude: $('fExclude').value.trim(), order: $('fOrder').value };
   }
   (function restoreFilters() {
     var f = {};
     try { f = JSON.parse(localStorage.getItem(FILTERS_KEY) || '{}'); } catch (e) { f = {}; }
-    $('fMin').value = f.min || '';
+    $('fMin').value = f.min ? String(Math.round(f.min / 60 * 10) / 10) : '';
     $('fQ').value = f.q || '';
     $('fExclude').value = f.exclude || '';
     $('fOrder').value = f.order || '';

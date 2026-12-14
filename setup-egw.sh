@@ -111,4 +111,4 @@ else
 fi
 
 echo
-echo "For more details, see: EGW_INTEGRATION_README.md"
+echo "For more details, see: docs/egw/EGW_INTEGRATION_README.md"

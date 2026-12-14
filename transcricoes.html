@@ -44,13 +44,21 @@
         <label class="form-label fw-semibold" for="sourceInput">Canal ou playlist</label>
         <input id="sourceInput" class="form-control" list="sourceOptions" placeholder="Escreva para procurar…" autocomplete="off">
         <datalist id="sourceOptions"></datalist>
+        <div class="d-flex align-items-center gap-2 mt-1 small">
+          <label class="mb-0 text-secondary" for="sourceOrder">Ordenar por</label>
+          <select id="sourceOrder" class="form-select form-select-sm w-auto">
+            <option value="count">mais vídeos</option>
+            <option value="subscribers">mais subscritores (relevância)</option>
+            <option value="hours">mais horas de conteúdo</option>
+            <option value="name">nome A–Z</option>
+          </select>
+        </div>
         <details id="filters" class="mt-2 small">
           <summary>Filtros da fila</summary>
           <div class="row g-2 mt-1">
-            <div class="col-6"><label class="form-label mb-0" for="fMin">Duração mínima</label>
-              <select id="fMin" class="form-select form-select-sm">
-                <option value="">qualquer</option><option value="180">3 min</option><option value="600">10 min</option>
-                <option value="1200">20 min</option><option value="1800">30 min</option></select></div>
+            <div class="col-6"><label class="form-label mb-0" for="fMin">Só vídeos com mais de (minutos)</label>
+              <input id="fMin" type="number" min="0" step="1" inputmode="numeric" list="fMinOptions" class="form-control form-control-sm" placeholder="qualquer (minutos)">
+              <datalist id="fMinOptions"><option value="3"><option value="10"><option value="20"><option value="30"><option value="45"><option value="60"></datalist></div>
             <div class="col-6"><label class="form-label mb-0" for="fOrder">Ordem</label>
               <select id="fOrder" class="form-select form-select-sm">
                 <option value="">mais longos primeiro</option><option value="channel">a do canal</option></select></div>
@@ -172,6 +180,6 @@
   </div>
 </main>
 <script src="https://www.youtube.com/iframe_api"></script>
-<script src="src/js/transcript-import.js?v=24"></script>
+<script src="src/js/transcript-import.js?v=28"></script>
 </body>
 </html>

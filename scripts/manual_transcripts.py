@@ -38,6 +38,7 @@ SKIPPED = YOUTUBE_DIR / "manual-skipped.json"
 NO_CAPTIONS = YOUTUBE_DIR / "manual-no-captions.json"   # videos fetch() found without captions
 PLAYLIST_CACHE = YOUTUBE_DIR / "playlist-cache"
 PLAYLISTS_STATE = YOUTUBE_DIR / "playlists-state.json"
+CHANNEL_STATS = YOUTUBE_DIR / "channel-stats.json"  # {channel name in lower case: subscribers}
 VIDEO_ID = re.compile(r"^[A-Za-z0-9_-]{11}$")
 TIME = re.compile(r"^(?:(\d{1,2}):)?(\d{1,2}):(\d{2})$")
 INLINE = re.compile(r"^\[?(?:(\d{1,2}):)?(\d{1,2}):(\d{2})\]?\s+(.+)$")
@@ -134,10 +135,16 @@ def done_ids():
 def sources():
     """The channel listings and the playlists that youtube_playlists.py made."""
     out = []
+    stats = read_json(CHANNEL_STATS, {})
     for path in sorted(LISTINGS_DIR.glob("*.json")):
         listing = read_json(path, {})
-        out.append({"id": "listing:" + path.stem, "name": listing.get("channel") or path.stem,
-                    "count": len(listing.get("videos") or []), "kind": "listing"})
+        name = listing.get("channel") or path.stem
+        videos = listing.get("videos") or []
+        entry = {"id": "listing:" + path.stem, "name": name, "count": len(videos), "kind": "listing",
+                 "hours": round(sum(v.get("duration") or 0 for v in videos) / 3600)}
+        if stats.get(name.lower()):
+            entry["subscribers"] = stats[name.lower()]
+        out.append(entry)
     for key, entry in sorted(read_json(PLAYLISTS_STATE, {}).items()):
         if entry.get("playlistId"):
             out.append({"id": "playlist:" + entry["playlistId"], "name": "Playlist · " + entry.get("title", key),

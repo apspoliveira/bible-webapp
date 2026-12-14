@@ -3,6 +3,8 @@
 Aplicação web estática para prática de memorização, consulta de recursos de
 estudo e exploração de referências cruzadas.
 
+**Perdido na estrutura? Veja o [mapa do projeto](docs/MAPA.md).**
+
 ## Executar localmente
 
 1. Instale Python 3 e PyMuPDF (`python -m pip install pymupdf`).

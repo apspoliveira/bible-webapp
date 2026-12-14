@@ -47,11 +47,11 @@ def prune_transcripts(apply):
     if not apply:
         return
     catalog = read(CATALOG, {"version": 1, "videos": []})
-    drop_ids, rejected, skipped = set(), set(read(REJECTED, [])), set(read(SKIPPED, []))
+    drop, rejected, skipped = {}, set(read(REJECTED, [])), set(read(SKIPPED, []))
     for f in youtube:
         video_id = Path(f).stem[-11:]
         skipped.add(video_id)
-        drop_ids.update(v["id"] for v in catalog["videos"] if v.get("videoId") == video_id)
+        drop.update({v["id"]: v for v in catalog["videos"] if v.get("videoId") == video_id})
     by_platform = {}
     for f in media:
         path = Path(f)
@@ -66,22 +66,22 @@ def prune_transcripts(apply):
         gone = [k for k, v in cat["items"].items() if v.get("transcript") in relatives]
         for key in gone:
             rejected.add(f"{platform}/{key}")
-            drop_ids.update(v["id"] for v in catalog["videos"] if v.get("platform") == platform and str(v.get("mediaId")) == str(key))
+            drop.update({v["id"]: v for v in catalog["videos"] if v.get("platform") == platform and str(v.get("mediaId")) == str(key)})
             del cat["items"][key]
         cat.setdefault("noVerses", [])
         cat["noVerses"] = sorted(set(cat["noVerses"]) | set(gone))
         cat_path.write_text(json.dumps(cat, ensure_ascii=False, indent=1), encoding="utf-8")
-    for book_id in drop_ids:
-        p = book_path(book_id)
+    for book_id, item in drop.items():
+        p = book_path(book_id, item)  # the folder depends on the item (channel, platform, source)
         if p.exists():
             p.unlink()
-    catalog["videos"] = [v for v in catalog["videos"] if v["id"] not in drop_ids]
+    catalog["videos"] = [v for v in catalog["videos"] if v["id"] not in drop]
     yt.write_json(CATALOG, catalog)  # keeps the catalogue's compact format
     yt.write_json(REJECTED, sorted(rejected))
     yt.write_json(SKIPPED, sorted(skipped))
     for f in youtube + media:
         Path(f).unlink(missing_ok=True)
-    print(f"apagados {len(youtube) + len(media)} ficheiros e {len(drop_ids)} livros de estudo", flush=True)
+    print(f"apagados {len(youtube) + len(media)} ficheiros e {len(drop)} livros de estudo", flush=True)
 
 
 def prune_articles(apply):

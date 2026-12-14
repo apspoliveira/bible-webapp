@@ -53,6 +53,7 @@ from pathlib import Path
 import re
 import sys
 import time
+import verse_filter
 import unicodedata
 import urllib.error
 import urllib.parse
@@ -95,6 +96,11 @@ ARCHIVE_LICENCES = {
     "by-nc": "Creative Commons BY-NC", "by-nd": "Creative Commons BY-ND", "by-sa": "Creative Commons BY-SA",
     "by": "Creative Commons BY",
 }
+
+
+def no_verses(cues):
+    """True when the transcript cites no Bible verse (such transcripts are not kept)."""
+    return verse_filter.count("\n".join(text for _, text in cues)) < 1
 
 
 def slugify(text, limit=80):
@@ -194,6 +200,8 @@ def audioverse(args):
                 source = (node.get("sponsor") or {}).get("title") or (speakers[0] if speakers else "AudioVerse")
                 audio = sorted(node.get("audioFiles") or [], key=lambda f: -(f.get("bitrate") or 0))
                 cues = [(cue.get("start") or 0, cue.get("text") or "") for cue in node["transcript"]]
+                if no_verses(cues):
+                    continue
                 path = save_transcript(platform_dir, source, node["title"], node["id"], cues)
                 catalog["items"][str(node["id"])] = {
                     "title": node["title"], "speakers": speakers, "source": source,
@@ -304,7 +312,7 @@ def internet_archive(args):
         if subtitles:
             raw = http(f"https://archive.org/download/{urllib.parse.quote(identifier)}/{urllib.parse.quote(subtitles[0])}")
             cues = parse_subtitles(raw.decode("utf-8", "replace"))
-            if cues:
+            if cues and not no_verses(cues):
                 info = meta.get("metadata") or {}
                 title = first_text(info.get("title")) or identifier
                 source = first_text(info.get("creator")) or first_text(info.get("collection")) or "Internet Archive"
@@ -342,7 +350,11 @@ def internet_archive(args):
 
 PODCAST_SEARCH_TERMS = ("adventist", "adventista", "adventiste", "seventh-day adventist", "sabbath school",
                         "escola sabatina", "escuela sabatica", "3ABN", "hope channel", "novo tempo",
-                        "nuevo tiempo", "ellen white", "amazing facts", "adventist world radio")
+                        "nuevo tiempo", "ellen white", "amazing facts", "adventist world radio",
+                        "adventist sermons", "adventist church podcast", "adventist bible study", "sabbath sermon",
+                        "sermões adventistas", "pregação adventista", "igreja adventista", "iasd", "estudo bíblico adventista",
+                        "sermones adventistas", "iglesia adventista", "predicaciones adventistas", "estudio bíblico adventista",
+                        "profecias bíblicas adventista", "daniel e apocalipse", "pastor adventista")
 # a feed is kept only when its title, author or description says it is Adventist
 PODCAST_KEYWORDS = re.compile(r"adventis|sabbath school|sabatina|sab[aá]tica|seventh[- ]day|\bSDA\b|3ABN|"
                               r"ellen (?:g\. )?white|hope channel|novo tempo|nuevo tiempo|amazing facts", re.I)
@@ -495,7 +507,7 @@ def podcasts(args):
             except Exception as error:  # noqa: BLE001
                 log(f"WARN: {transcripts[kind]}: {error}")
                 continue
-            if not cues:
+            if not cues or no_verses(cues):
                 continue
             title = text_of(item, "title") or podcast
             enclosure = item.find("enclosure")
@@ -611,7 +623,7 @@ def three_abn(args):
                 log(f"WARN: {url}: {error}")
                 continue
             time.sleep(args.pause)
-            if not cues:
+            if not cues or no_verses(cues):
                 continue
             title = tabn_title(program["title"], name, program["code"])
             catalog["items"][program["code"]] = {
@@ -691,7 +703,7 @@ def amara(args):
                 log(f"WARN: Amara {video['id']}: {error}")
                 continue
             cues = parse_subtitles(raw.decode("utf-8", "replace"))
-            if not cues:
+            if not cues or no_verses(cues):
                 continue
             urls = video.get("all_urls") or []
             mp4 = next((u for u in urls if re.search(r"\.mp4(?:$|\?)", u)), "")

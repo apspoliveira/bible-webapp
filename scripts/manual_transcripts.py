@@ -28,6 +28,7 @@ SCRIPTS = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPTS))
 
 from study_book_paths import book_path  # noqa: E402
+import verse_filter  # noqa: E402
 
 ROOT = SCRIPTS.parent
 YOUTUBE_DIR = ROOT / "data" / "youtube"
@@ -361,6 +362,7 @@ def import_pending(video_id):
 
 def store(video_id, cues, title="", channel=""):
     """Write the [(seconds, text)] to its file and import it into the library."""
+    verse_filter.require("\n".join(text for _, text in cues), "vídeo")
     title, channel = video_meta(video_id, {"title": title.strip(), "channel": channel.strip()})
     with LOCK:
         existing = list(TRANSCRIPTS_DIR.glob(f"*/*_{video_id}.txt")) if TRANSCRIPTS_DIR.is_dir() else []

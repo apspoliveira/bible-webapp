@@ -42,6 +42,7 @@ from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 from datetime import datetime
 import hashlib
+import verse_filter
 
 # Optional imports
 try:
@@ -296,6 +297,10 @@ class TranscriptDownloader:
                 seconds = int(start % 60)
                 timestamp = f"[{minutes:02d}:{seconds:02d}]"
                 full_transcript += f"{timestamp} {segment['text']}\n"
+
+            if verse_filter.count(full_transcript) < 1:
+                self.logger.info("    - sem versículos, não guardado")
+                return None
 
             # Save to file
             transcript_path.parent.mkdir(parents=True, exist_ok=True)

@@ -57,14 +57,14 @@ class YoutubeTranscriptTests(unittest.TestCase):
              mock.patch.object(youtube, "YouTubeTranscriptApi") as api, \
              mock.patch.object(youtube.time, "sleep"):
             track = mock.Mock(language_code="fr")
-            track.fetch.return_value.to_raw_data.return_value = [{"start": 2, "text": "Bonjour"}]
+            track.fetch.return_value.to_raw_data.return_value = [{"start": 2, "text": "Bonjour, John 3:16"}]
             tracks = mock.MagicMock()
             tracks.find_transcript.side_effect = youtube.NoTranscriptFound("abcdefghijk", ["en"], tracks)
             tracks.__iter__.return_value = iter([track])
             api.return_value.list.return_value = tracks
             downloader = youtube.TranscriptDownloader(mock.Mock(), Path(temporary))
             result = downloader.download_transcript("abcdefghijk", "title")
-            self.assertEqual(result["text"], "[00:02] Bonjour\n")
+            self.assertEqual(result["text"], "[00:02] Bonjour, John 3:16\n")
 
     def test_blocked_request_waits_and_retries_same_video(self):
         downloader = mock.Mock()

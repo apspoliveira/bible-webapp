@@ -981,12 +981,36 @@ window.SabbathStudy = (function () {
       var all = [];
       data.books.forEach(function (b) { b.hits.forEach(function (h) { all = all.concat(h.allRefs || []); }); });
       appendPractice(body, refRanges(all), 'Prática livre com todos os textos citados nesta aba', 'btn btn-outline-success btn-sm ss-practice-btn mb-2');
-      data.books.forEach(function (b) { body.appendChild(collectionBook(spec, b, own)); });
+      paginate(body, data.books, function (b) { return collectionBook(spec, b, own); }, 10);
       footer();
     }).catch(function () {
       body.replaceChildren(note('Não foi possível procurar nesta coleção (o servidor local serve.py está a correr?).', 'warning'));
       footer();
     });
+  }
+
+  // Long result lists: 10 at a time, with previous/next buttons (the page is kept while the tab stays open).
+  function paginate(container, items, render, size) {
+    size = size || 10;
+    var list = el('div'), bar = el('div', 'd-flex align-items-center justify-content-between gap-2 my-2');
+    var page = 0, pages = Math.max(1, Math.ceil(items.length / size));
+    var prev = el('button', 'btn btn-outline-secondary btn-sm', '← Anterior'), next = el('button', 'btn btn-outline-secondary btn-sm', 'Seguinte →');
+    prev.type = next.type = 'button';
+    var label = el('span', 'small text-secondary');
+    bar.append(prev, label, next);
+    function draw() {
+      list.replaceChildren();
+      items.slice(page * size, page * size + size).forEach(function (item) { var node = render(item); if (node) list.appendChild(node); });
+      label.textContent = 'Página ' + (page + 1) + ' de ' + pages + ' · ' + (page * size + 1) + '–' + Math.min(items.length, page * size + size) + ' de ' + items.length;
+      prev.disabled = page === 0;
+      next.disabled = page >= pages - 1;
+      
+    }
+    prev.addEventListener('click', function () { page--; draw(); list.scrollIntoView({ block: 'start' }); });
+    next.addEventListener('click', function () { page++; draw(); list.scrollIntoView({ block: 'start' }); });
+    if (pages > 1) container.appendChild(bar);
+    container.appendChild(list);
+    draw();
   }
 
   // One book of a collection: title, where it comes from, and its paragraphs that cite the verse.
@@ -1096,7 +1120,10 @@ window.SabbathStudy = (function () {
   function pageHref(v) {
     return v.videoId ? 'https://www.youtube.com/watch?v=' + encodeURIComponent(v.videoId) : (v.url || v.media || '#');
   }
+  // Amara's video files (Hope Channel) are gone from their servers: only the page and the transcript remain
+  function noFile(v) { return v.platform === 'amara'; }
   function mediaHref(v, start) {
+    if (noFile(v)) return pageHref(v);
     if (v.videoId) return pageHref(v) + (start ? '&t=' + start + 's' : '');
     return v.media ? v.media + (start ? '#t=' + start : '') : pageHref(v);
   }
@@ -1119,7 +1146,7 @@ window.SabbathStudy = (function () {
     a.href = mediaHref(video, start);
     a.target = '_blank';
     a.rel = 'noopener noreferrer';
-    a.title = (video.videoId ? 'Abrir o vídeo neste momento' : video.media ? 'Ouvir a partir deste momento' :
+    a.title = (video.videoId ? 'Abrir o vídeo neste momento' : video.media && !noFile(video) ? 'Ouvir a partir deste momento' :
       'Abrir a transcrição na página original (sem vídeo para reproduzir aqui)') +
       (video.approximateTiming ? ' (momento aproximado: a transcrição não tem tempos)' : '');
     return a;
@@ -1190,7 +1217,7 @@ window.SabbathStudy = (function () {
 
   // null when there is nothing to play (3ABN publishes only the transcript)
   function clipButton(video, start, text, after) {
-    if (!video.videoId && !video.media) return null;
+    if (!video.videoId && (!video.media || noFile(video))) return null;
     var range = clipRange(start, text);
     var watch = video.videoId || video.mediaType === 'video';
     var b = btn((watch ? 'Ver' : 'Ouvir') + ' 30 s antes e depois', watch ? 'bi-play-btn' : 'bi-headphones', 'btn btn-outline-primary btn-sm ss-clip-btn');
@@ -1427,7 +1454,7 @@ window.SabbathStudy = (function () {
       return;
     }
     if (data.total > data.videos.length) container.appendChild(el('p', 'small text-secondary', 'Os ' + data.videos.length + ' vídeos que citam mais textos, de ' + data.total + '.'));
-    data.videos.forEach(function (v) {
+    paginate(container, data.videos, function (v) {
       var box = el('section', 'ss-yt');
       var title = el('div', 'fw-semibold', v.title);
       box.appendChild(title);
@@ -1447,8 +1474,8 @@ window.SabbathStudy = (function () {
       var pb = practiceBtn(v.refs.map(passageFromRef).filter(Boolean), 'Prática livre com os textos citados');
       if (pb) row.appendChild(pb);
       box.appendChild(row);
-      container.appendChild(box);
-    });
+      return box;
+    }, 10);
   }
 
   // Verses related to one lesson day: its own texts, the texts found for its
@@ -1669,7 +1696,7 @@ window.SabbathStudy = (function () {
           });
         });
         appendPractice(body, refRanges(allCited), 'Prática livre com todos os textos citados nesta aba', 'btn btn-outline-success btn-sm ss-practice-btn mb-2');
-        data.videos.forEach(function (v) {
+        paginate(body, data.videos, function (v) {
           var local = Object.create(null), when = Object.create(null);
           Object.keys(own).forEach(function (k) { local[k] = { kind: 'cited', label: 'este texto' }; });
           function noteNear(ref, delta) {
@@ -1739,8 +1766,8 @@ window.SabbathStudy = (function () {
           var pb = practiceBtn(cited.concat(associated).map(passageFromRef).filter(Boolean), 'Prática livre com os versículos citados');
           if (pb) row.appendChild(pb);
           box.appendChild(row);
-          body.appendChild(box);
-        });
+          return box;
+        }, 10);
       }).catch(function () {
         if (current === run) body.replaceChildren(note('Não foi possível consultar as transcrições (o servidor local está ativo?).', 'warning'));
       });

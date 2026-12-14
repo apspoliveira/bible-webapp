@@ -49,3 +49,8 @@ https://feeds.castos.com/655v  # Let God Speak — 3ABN Australia Radio (1 trans
 https://feeds.castos.com/j3gg0  # Miracles in the 21st Century — 3ABN Australia Radio (1 transcrições)
 https://feeds.castos.com/onm5  # Sermon Audio: Go Teach All Nations — 3ABN Australia Radio (1 transcrições)
 https://feeds.transistor.fm/ministry-podcast  # Ministry Magazine Podcast (só alguns episódios com transcrição)
+https://anchor.fm/s/1bd1e960/podcast/rss  # Primum Deus — Marcos Bomfim (492 transcrições)
+https://rss.buzzsprout.com/656656.rss  # Former Adventist — Colleen Tinker and Nikki Stevenson (116 transcrições)
+https://api.substack.com/feed/podcast/3144281.rss  # Maayong Balita para sa mga Adventista — Juan Cruz (36 transcrições)
+https://www.spreaker.com/show/5956968/episodes/feed  # Ecos da Eternidade — Alberto Junior (36 transcrições)
+https://feeds.transistor.fm/bereket-dagi-ndan-dusunceler  # Bereket Dağı’ndan Düşünceler — Ellen G. White (6 transcrições)

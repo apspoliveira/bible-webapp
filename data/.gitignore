@@ -1,0 +1,9 @@
+
+# local state and big local files
+models/
+articles/queue.json
+articles/queue.json.lock
+articles/queue.stop
+magazines/auss/Vol_57_No_1_2019.pdf
+magazines/auss/Vol_57_No_2_2019.pdf
+magazines/auss/Vol_58_No_1_2020.pdf

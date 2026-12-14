@@ -30,7 +30,8 @@
     var f = {};
     try { f = JSON.parse(localStorage.getItem('transcriptImportFilters') || '{}'); } catch (e) { f = {}; }
     return '/transcript-queue?source=' + encodeURIComponent(source) + '&min=' + encodeURIComponent(f.min || '') +
-      '&q=' + encodeURIComponent(f.q || '') + '&exclude=' + encodeURIComponent(f.exclude || '') + '&order=' + encodeURIComponent(f.order || '');
+      '&q=' + encodeURIComponent(f.q || '') + '&exclude=' + encodeURIComponent(f.exclude || '') + '&order=' + encodeURIComponent(f.order || '') +
+      '&lang=' + encodeURIComponent(localStorage.getItem('transcriptLang') || 'three');
   }
 
   // transcricoes.html (same origin) updates its list as soon as a video is done

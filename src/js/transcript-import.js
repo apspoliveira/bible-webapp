@@ -139,7 +139,7 @@
     var f = filters();
     return '/transcript-queue?source=' + encodeURIComponent(source.id) + '&min=' + encodeURIComponent(f.min) +
       '&q=' + encodeURIComponent(f.q) + '&exclude=' + encodeURIComponent(f.exclude) + '&order=' + encodeURIComponent(f.order) +
-      '&show=' + encodeURIComponent($('fShow').value);
+      '&show=' + encodeURIComponent($('fShow').value) + '&lang=' + encodeURIComponent($('fLang').value);
   }
   function loadQueue(source, keepCurrent) {
     source = source || activeSource || selectedSource();
@@ -707,8 +707,10 @@
     $('fOrder').value = f.order || '';
     if (f.min || f.q || f.exclude || f.order) $('filters').open = true;
   })();
+  $('fLang').value = localStorage.getItem('transcriptLang') === 'all' ? 'all' : 'three';
+  $('fLang').addEventListener('change', function () { localStorage.setItem('transcriptLang', this.value); });
   $('fShow').addEventListener('change', function () { loadQueue(); });
-  ['fMin', 'fQ', 'fExclude', 'fOrder'].forEach(function (id) {
+  ['fMin', 'fQ', 'fExclude', 'fOrder', 'fLang'].forEach(function (id) {
     $(id).addEventListener('change', function () {
       localStorage.setItem(FILTERS_KEY, JSON.stringify(filters()));
       loadQueue();

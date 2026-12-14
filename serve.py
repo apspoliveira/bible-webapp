@@ -496,6 +496,27 @@ def assistant_tools():
         text = " ".join(re.sub(r"\{[^}]*\}", "", v).strip() for v in verses)
         return {"referencia": f"{bible[book]['name']} {chapter}:{first}" + (f"-{last}" if last > first else ""), "texto": text}, None
 
+    def navigate(args):
+        pages = {"inicio": "index.html", "biblia": "biblia.html", "licao": "escola-sabatina.html",
+                 "referencias": "crossrefs.html", "maratona": "daily-crossrefs.html", "cadeia": "tcr-chain.html",
+                 "comentario": "commentary.html", "comentarios_ranking": "commentary-ranking.html",
+                 "livros": "study-library.html", "escola_sabatina": "study-library.html?collection=sabbath",
+                 "espirito_profecia": "study-library.html?collection=prophecy",
+                 "revistas": "study-library.html?collection=magazine",
+                 "dissertacoes": "study-library.html?collection=dissertation",
+                 "literatura": "study-library.html?collection=literature",
+                 "videos": "study-library.html?collection=youtube", "poesia": "study-library.html?collection=poetry",
+                 "musicas": "study-library.html?collection=music", "marcar": "mark-bible.html",
+                 "palavras_ranking": "highlight-ranking.html", "importar_videos": "transcricoes.html",
+                 "importar_artigos": "artigo-captura.html"}
+        target = pages.get(args.get("page"))
+        if not target:
+            raise ValueError("página desconhecida")
+        if args.get("reference") and target in ("biblia.html", "crossrefs.html"):
+            book, chapter, first, _ = parse_reference(args["reference"])
+            target += f"?book={book}&chapter={chapter}&verse={first}"
+        return {"aberto": args.get("page")}, {"type": "navigate", "url": "/" + target}
+
     def free_practice(args):
         refs = [r for r in (args.get("references") or []) if isinstance(r, str)][:60]
         bible = json.loads((ROOT / "data" / "bible_pt.json").read_text(encoding="utf-8-sig"))
@@ -534,7 +555,7 @@ def assistant_tools():
         return {"resultado": "frase mostrada ao utilizador"}, {"type": "phrase", "phrase": phrase, "title": item["title"],
                                                               "start": start if isinstance(start, int) else None}
 
-    return {"verse_text": verse_text, "free_practice": free_practice, "library_phrase": library_phrase}
+    return {"navigate": navigate, "verse_text": verse_text, "free_practice": free_practice, "library_phrase": library_phrase}
 
 
 def phrase_similarity(verse, sentences):
@@ -1221,7 +1242,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 first = lambda name: query.get(name, [""])[0][:300]  # noqa: E731
                 result = manual_transcripts.queue(first("source"), min_seconds=int(first("min") or 0) if first("min").isdigit() else 0,
                                                   contains=first("q"), exclude=first("exclude"), order=first("order"),
-                                                  show=first("show"))
+                                                  show=first("show"), lang=first("lang") or "three")
         except ValueError as error:
             self.translation_response(400, {"error": str(error)})
             return

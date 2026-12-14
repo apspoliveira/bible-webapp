@@ -44,9 +44,11 @@ window.FreePracticeLink = (function () {
       window.alert('Não foi possível passar os versículos para a prática livre: ' + e.message);
       return false;
     }
-    var win = window.open('index.html?freePractice=import', WINDOW_NAME);
+    // from /app/ (or any subfolder) the practice page is still the one at the site root
+    var url = (/^https?:/.test(location.protocol) ? '/' : '') + 'index.html?freePractice=import';
+    var win = window.open(url, WINDOW_NAME);
     if (win) win.focus();
-    else location.href = 'index.html?freePractice=import';
+    else location.href = url;
     return true;
   }
 

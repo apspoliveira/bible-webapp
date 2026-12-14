@@ -95,6 +95,9 @@
           loadPractice().then(function () {
             if (window.FreePracticeLink && !window.FreePracticeLink.open(action.lines)) addMessage('assistant', 'Não consegui abrir a prática livre.');
           });
+        } else if (action.type === 'navigate' && typeof action.url === 'string' && /^\/[a-z-]+\.html(\?[\w=&.-]*)?$/.test(action.url)) {
+          saveChat();
+          setTimeout(function () { location.href = action.url; }, 900);  // time to read the sentence first
         } else if (action.type === 'phrase') {
           var m = Math.floor((action.start || 0) / 60), sec = String((action.start || 0) % 60).padStart(2, '0');
           addMessage('assistant', '“' + action.phrase + '” — ' + action.title + (action.start != null ? ' (' + m + ':' + sec + ')' : ''));
@@ -200,7 +203,12 @@
       }
     }
 
-    function addMessage(role, text) {
+    var shown = [];
+    function saveChat() {
+      try { sessionStorage.setItem('assistantChat', JSON.stringify({ history: history, shown: shown.slice(-30), engine: engine.value })); } catch (e) { /* private mode */ }
+    }
+    function addMessage(role, text, restoring) {
+      if (!restoring) shown.push({ role: role, text: text });
       var block = document.createElement('div');
       block.className = 'sa-message ' + (role === 'user' ? 'sa-user' : 'sa-reply');
       var label = document.createElement('strong');
@@ -273,6 +281,18 @@
       if (!ollama.hidden) void listModels();
       else showStatus('O modelo integrado é preparado automaticamente na primeira pergunta.');
     });
+    // after the assistant took the user to another page: same conversation, panel open
+    (function restoreChat() {
+      var saved;
+      try { saved = JSON.parse(sessionStorage.getItem('assistantChat') || 'null'); } catch (e) { saved = null; }
+      if (!saved || !Array.isArray(saved.shown) || !saved.shown.length) return;
+      history = Array.isArray(saved.history) ? saved.history : [];
+      saved.shown.forEach(function (m) { shown.push(m); addMessage(m.role, String(m.text), true); });
+      if (saved.engine === 'gemini') { engine.value = 'gemini'; gok.checked = true; engine.dispatchEvent(new Event('change')); }
+      panel.hidden = false;
+      launch.setAttribute('aria-expanded', 'true');
+      syncEditingState();
+    })();
     root.querySelector('.sa-select').addEventListener('click', function () {
       try {
         context.value = selectedText();
@@ -283,6 +303,8 @@
     });
     clear.addEventListener('click', function () {
       history = [];
+      shown = [];
+      try { sessionStorage.removeItem('assistantChat'); } catch (e) { /* ignore */ }
       messages.replaceChildren();
       context.value = '';
       question.value = '';
@@ -350,6 +372,7 @@
         addMessage('assistant', answer);
         runActions(geminiActions);
         history = history.concat([{ role: 'user', content: prompt }, { role: 'assistant', content: answer }]).slice(-10);
+        saveChat();
         if (question.value === questionValue) question.value = '';
         if (context.value === contextValue) context.value = '';
         showStatus('Resposta gerada. Confirme as referências nas fontes.' +

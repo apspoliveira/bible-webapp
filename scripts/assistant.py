@@ -6,6 +6,7 @@ a verse's text, a short phrase from the library); the library's own text is show
 """
 import json
 import os
+import re
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -19,11 +20,33 @@ MAX_STEPS = 5
 
 SYSTEM = ("És o assistente de uma aplicação de estudo bíblico orientada para a prática livre de versículos. "
           "Responde em português europeu, com frases curtas, simples e suaves (no máximo 4 frases). "
-          "Para praticar versículos usa a ferramenta free_practice; para ler um versículo usa verse_text; "
+          "Conheces a app e levas o utilizador aonde ele quer com a ferramenta navigate (nunca escrevas endereços: "
+          "usa só navigate). Páginas (parâmetro page): "
+          "inicio = prática livre de versículos (escrever/memorizar versículos de cor); "
+          "biblia = estudar a Bíblia versículo a versículo (aceita reference, ex. 'João 3:16'); "
+          "licao = lição da Escola Sabatina desta semana; "
+          "referencias = referências cruzadas de um versículo (aceita reference); "
+          "maratona = maratona de referências TSK; cadeia = cadeia Thompson; "
+          "comentario = comentário adventista; comentarios_ranking = versículos mais comentados; "
+          "livros = livros de estudo; escola_sabatina = biblioteca de lições da Escola Sabatina; "
+          "espirito_profecia = Ellen G. White; revistas; dissertacoes; literatura = literatura cristã; "
+          "videos = vídeos e áudios (transcrições que citam versículos, em inglês, português e espanhol); "
+          "poesia; musicas = letras de músicas; marcar = marcar palavras na Bíblia; palavras_ranking = ranking de "
+          "palavras a cores; importar_videos = importar transcrições do YouTube; importar_artigos = importar "
+          "artigos de sites. Para praticar versículos usa free_practice; para ler um versículo usa verse_text; "
           "para uma frase curta sobre um versículo vinda da biblioteca da app usa library_phrase (é mostrada "
-          "ao utilizador, não a vês). Não inventes citações; se não souberes, diz que não sabes.")
+          "ao utilizador, não a vês). Quando o utilizador pedir para ir a algum sítio ou ver algo da app, "
+          "chama SEMPRE navigate (nunca digas que o levas sem chamar a ferramenta) e diz numa frase para onde o levas. Não inventes citações; se não souberes, diz que não sabes.")
+
+PAGES = ["inicio", "biblia", "licao", "referencias", "maratona", "cadeia", "comentario", "comentarios_ranking", "livros",
+         "escola_sabatina", "espirito_profecia", "revistas", "dissertacoes", "literatura", "videos", "poesia", "musicas",
+         "marcar", "palavras_ranking", "importar_videos", "importar_artigos"]
 
 TOOLS = [{"functionDeclarations": [
+    {"name": "navigate", "description": "Leva o utilizador a uma página da app. Para 'biblia' e 'referencias' pode "
+     "indicar um versículo em reference (ex. 'Salmos 23:1').",
+     "parameters": {"type": "OBJECT", "properties": {"page": {"type": "STRING", "enum": PAGES},
+                                                     "reference": {"type": "STRING"}}, "required": ["page"]}},
     {"name": "free_practice", "description": "Abre a prática livre com estes versículos (uma referência por item, "
      "por exemplo 'João 3:16' ou 'Salmos 23:1-6').",
      "parameters": {"type": "OBJECT", "properties": {"references": {"type": "ARRAY", "items": {"type": "STRING"}}},
@@ -57,11 +80,12 @@ def forget_key():
     KEY_FILE.unlink(missing_ok=True)
 
 
-def _call(contents):
+def _call(contents, force=None):
     if not configured():
         raise AssistantError("Falta a chave do Gemini.")
     model = MODEL_FILE.read_text(encoding="utf-8").strip() if MODEL_FILE.is_file() else DEFAULT_MODEL
     body = json.dumps({"systemInstruction": {"parts": [{"text": SYSTEM}]}, "contents": contents, "tools": TOOLS,
+                       **({"toolConfig": {"functionCallingConfig": {"mode": "ANY", "allowedFunctionNames": [force]}}} if force else {}),
                        "generationConfig": {"temperature": 0.4, "maxOutputTokens": 600}}).encode("utf-8")
     request = urllib.request.Request(f"{API}/models/{model}:generateContent", data=body, method="POST", headers={
         "Content-Type": "application/json", "x-goog-api-key": KEY_FILE.read_text(encoding="utf-8").strip()})
@@ -83,6 +107,7 @@ def chat(messages, tools):
     f(args) -> (result for the model, action for the browser or None)."""
     contents = [{"role": "user" if m["role"] == "user" else "model", "parts": [{"text": m["text"]}]} for m in messages]
     actions = []
+    forced = False
     for _ in range(MAX_STEPS):
         data = _call(contents)
         try:
@@ -90,6 +115,19 @@ def chat(messages, tools):
         except (KeyError, IndexError, TypeError):
             raise AssistantError("O Gemini não devolveu resposta.") from None
         calls = [p["functionCall"] for p in parts if "functionCall" in p]
+        said = "".join(p.get("text", "") for p in parts)
+        if not calls and not actions and re.search(r"\bvou (te |o |a )?(levar|levá|abrir|mostrar|encaminhar|ir)", said, re.I) \
+                and not forced:
+            forced = True  # it announced a trip without making it: ask again, this time it must call navigate
+            data = _call(contents + [{"role": "model", "parts": [{"text": said}]},
+                                     {"role": "user", "parts": [{"text": "Faz isso agora com a ferramenta navigate."}]}], "navigate")
+            try:
+                parts = data["candidates"][0]["content"]["parts"]
+            except (KeyError, IndexError, TypeError):
+                parts = [{"text": said}]
+            calls = [p["functionCall"] for p in parts if "functionCall" in p]
+            if not calls:
+                parts = [{"text": said}]
         if not calls:
             answer = "".join(p.get("text", "") for p in parts).strip()
             return {"answer": answer or "(sem resposta)", "actions": actions}

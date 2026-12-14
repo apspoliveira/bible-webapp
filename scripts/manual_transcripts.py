@@ -206,7 +206,50 @@ def plain(text):
     return unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode().lower()
 
 
-def queue(source, limit=30, min_seconds=0, contains="", exclude="", order="", show=""):
+# Titles carry no language tag: guess from the script and from common words. A title
+# is dropped only when it is clearly another language; one with no clue is kept.
+_STOP = {
+    "eng": set("the and of to in is you your what why how with for from this that are was be not god jesus".split()),
+    "por": set("o os as um uma de do da dos das em no na para com por que não você nós é está como mais sobre deus".split()),
+    "spa": set("el los las un una de del en para con por que no usted nosotros es está como más sobre dios y".split()),
+}
+_OTHER = {
+    "fra": set("le les des du une et est pour dans que qui avec sur pas vous nous dieu".split()),
+    "deu": set("der die das und ist nicht ein eine mit für auf von zu den dem gott wir sie".split()),
+    "ita": set("il lo gli di che per con non una sono della dio nel nella più".split()),
+    "ron": set("și este un o în din pentru cu nu mai care dumnezeu".split()),
+    "ind": set("yang dan di ke dari untuk dengan ini itu tuhan yesus adalah".split()),
+}
+
+
+def title_language(title):
+    """"eng", "por", "spa" or "oth" (another language/script); "" when unsure."""
+    letters = [c for c in (title or "") if c.isalpha()]
+    if letters and sum(ord(c) > 0x24F for c in letters) > len(letters) / 3:
+        return "oth"  # Cyrillic, Greek, Arabic, CJK, Hindi…
+    words = re.findall(r"[^\W\d_]+", (title or "").lower())
+    scores = {k: sum(w in v for w in words) for k, v in {**_STOP, **_OTHER}.items()}
+    if scores["spa"] and scores["spa"] == scores["por"]:
+        pt = sum(w in ("não", "você", "é", "uma", "nós") for w in words)
+        es = sum(w in ("y", "el", "usted", "es", "más") for w in words)
+        scores["spa" if es > pt else "por"] += 1
+    best = max(scores, key=scores.get)
+    if not scores[best]:
+        return ""
+    return best if best in _STOP else "oth"
+
+
+def language_ok(title, lang):
+    """lang: "three" (eng, por, spa; the default), "all", or one code."""
+    if lang == "all":
+        return True
+    guess = title_language(title)
+    if lang in ("", "three"):
+        return guess != "oth"
+    return guess in (lang, "")
+
+
+def queue(source, limit=30, min_seconds=0, contains="", exclude="", order="", show="", lang="three"):
     """The source's videos without a transcript, and how many are done.
     Filters: at least min_seconds long (when the duration is known), the title
     containing `contains`, none of the comma-separated `exclude` words; order
@@ -219,7 +262,8 @@ def queue(source, limit=30, min_seconds=0, contains="", exclude="", order="", sh
     def keep(v):
         title = plain(v.get("title"))
         return ((not min_seconds or not v.get("duration") or v["duration"] >= min_seconds)
-                and (not wanted or wanted in title) and not any(w in title for w in words))
+                and (not wanted or wanted in title) and not any(w in title for w in words)
+                and language_ok(v.get("title"), lang))
     if show == "done":  # the ones already transcribed, to read them next to the player
         waiting = [v for v in videos if v["videoId"] in done and keep(v)]
         limit = max(limit, 200)

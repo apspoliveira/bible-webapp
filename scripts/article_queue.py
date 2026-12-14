@@ -186,6 +186,20 @@ def mark(url, status, **extra):
         store(data)
 
 
+def reconcile(urls_kept):
+    """Items marked saved whose article is no longer in any issue file become skipped (one pass over the queue)."""
+    changed = 0
+    with LOCK:
+        data = load()
+        for url, item in data["items"].items():
+            if item["status"] == "saved" and url not in urls_kept:
+                item["status"] = "skipped"
+                item["error"] = "O artigo não cita versículos da Bíblia, por isso foi removido."
+                changed += 1
+        store(data)
+    return changed
+
+
 def presets():
     """The ready-made sites (scripts/article_sites.json): [{kind: wordpress|sitemap, base, name}]."""
     return json.loads((Path(__file__).with_name("article_sites.json")).read_text(encoding="utf-8"))

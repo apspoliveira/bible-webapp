@@ -98,6 +98,11 @@ ARCHIVE_LICENCES = {
 }
 
 
+def known(catalog, item_id):
+    """Already downloaded, or left out earlier because the transcript cites no verse."""
+    return str(item_id) in catalog["items"] or str(item_id) in catalog.get("noVerses", [])
+
+
 def no_verses(cues):
     """True when the transcript cites no Bible verse (such transcripts are not kept)."""
     return verse_filter.count("\n".join(text for _, text in cues)) < 1
@@ -194,7 +199,7 @@ def audioverse(args):
             page = reply["data"]["recordings"]
             for node in page["nodes"]:
                 seen += 1
-                if not node.get("transcript") or str(node["id"]) in catalog["items"]:
+                if not node.get("transcript") or known(catalog, node["id"]):
                     continue
                 speakers = [person["name"] for person in node.get("persons") or [] if person.get("name")]
                 source = (node.get("sponsor") or {}).get("title") or (speakers[0] if speakers else "AudioVerse")
@@ -298,7 +303,7 @@ def internet_archive(args):
     log(f"Internet Archive: {len(identifiers)} itens adventistas, {len(checked)} já verificados")
     saved = 0
     for identifier in identifiers:
-        if identifier in checked or identifier in catalog["items"]:
+        if identifier in checked or known(catalog, identifier):
             continue
         try:
             meta = json.loads(http(f"https://archive.org/metadata/{urllib.parse.quote(identifier)}"))
@@ -496,7 +501,7 @@ def podcasts(args):
                 continue
             guid = text_of(item, "guid") or text_of(item, "link") or text_of(item, "title")
             item_id = hashlib.sha1(f"{feed_url}|{guid}".encode("utf-8")).hexdigest()[:16]
-            if item_id in catalog["items"]:
+            if known(catalog, item_id):
                 continue
             try:
                 raw = http(transcripts[kind], attempts=2).decode("utf-8", "replace")
@@ -614,7 +619,7 @@ def three_abn(args):
         time.sleep(args.pause)
         new = 0
         for program in programs:
-            if program["code"] in catalog["items"]:
+            if known(catalog, program["code"]):
                 continue
             url = f"{TABN}{code}/{program['code']}.html"
             try:
@@ -695,7 +700,7 @@ def amara(args):
                 continue
             code = amara_language(video)
             item_id = f"{video['id']}-{code}" if code else ""
-            if not code or item_id in catalog["items"]:
+            if not code or known(catalog, item_id):
                 continue
             try:
                 raw = http(f"{AMARA_API}{video['id']}/languages/{code}/subtitles/?format=srt", timeout=180, attempts=4)

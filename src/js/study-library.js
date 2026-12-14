@@ -1944,30 +1944,49 @@
       return;
     }
     if (youtube) {
-      var counts = Object.create(null);
-      youtubeVideos.forEach(function (item) { counts[item.channel] = (counts[item.channel] || 0) + 1; });
-      var channels = Object.keys(counts).sort(function (a, b) { return a.localeCompare(b, 'pt'); });
-      // one group per platform; other platforms' channels read "<Platform> · <organisation>"
-      var platformOf = Object.create(null);
-      youtubeVideos.forEach(function (item) { platformOf[item.channel] = item.platformName || 'YouTube'; });
-      var platforms = channels.map(function (name) { return platformOf[name]; })
-        .filter(function (name, i, all) { return all.indexOf(name) === i; })
-        .sort(function (a, b) { return (a === 'YouTube' ? 0 : 1) - (b === 'YouTube' ? 0 : 1) || a.localeCompare(b, 'pt'); });
-      platforms.forEach(function (platform) {
-        var group = document.createElement('optgroup');
-        var names = channels.filter(function (name) { return platformOf[name] === platform; });
-        group.label = platform + ' (' + names.length + (names.length === 1 ? ' origem)' : ' origens)');
-        names.forEach(function (name) {
-          var label = platform !== 'YouTube' && name.indexOf(platform + ' · ') === 0 ? name.slice(platform.length + 3) : name;
-          option(group, name, label + ' (' + counts[name] + (platform === 'YouTube' ? ' vídeos)' : ' transcrições)'));
+      var typeSelect = document.getElementById('youtubeType');
+      var allVideos = youtubeVideos;
+      var counts, wantedType = ['audio', 'video'].indexOf(localStorage.getItem('youtubeType')) !== -1 ? localStorage.getItem('youtubeType') : '';
+      typeSelect.value = wantedType;
+      // YouTube entries carry no mediaType: they are videos
+      function ofType(item) { return !wantedType || (item.mediaType || 'video') === wantedType; }
+      function buildChannels(preferred) {
+        youtubeVideos = allVideos.filter(ofType);
+        counts = Object.create(null);
+        youtubeVideos.forEach(function (item) { counts[item.channel] = (counts[item.channel] || 0) + 1; });
+        var channels = Object.keys(counts).sort(function (a, b) { return a.localeCompare(b, 'pt'); });
+        youtubeChannel.replaceChildren();
+        // one group per platform; other platforms' channels read "<Platform> · <organisation>"
+        var platformOf = Object.create(null);
+        youtubeVideos.forEach(function (item) { platformOf[item.channel] = item.platformName || 'YouTube'; });
+        var platforms = channels.map(function (name) { return platformOf[name]; })
+          .filter(function (name, i, all) { return all.indexOf(name) === i; })
+          .sort(function (a, b) { return (a === 'YouTube' ? 0 : 1) - (b === 'YouTube' ? 0 : 1) || a.localeCompare(b, 'pt'); });
+        platforms.forEach(function (platform) {
+          var group = document.createElement('optgroup');
+          var names = channels.filter(function (name) { return platformOf[name] === platform; });
+          group.label = platform + ' (' + names.length + (names.length === 1 ? ' origem)' : ' origens)');
+          names.forEach(function (name) {
+            var label = platform !== 'YouTube' && name.indexOf(platform + ' · ') === 0 ? name.slice(platform.length + 3) : name;
+            option(group, name, label + ' (' + counts[name] + (platform === 'YouTube' ? ' vídeos)' : ' transcrições)'));
+          });
+          youtubeChannel.appendChild(group);
         });
-        youtubeChannel.appendChild(group);
-      });
-      var wanted = youtubeVideos.find(function (item) { return item.id === params.get('studyBook'); });
-      youtubeChannel.value = wanted ? wanted.channel : (params.get('channel') && counts[params.get('channel')] ? params.get('channel') : channels[0]);
-      catalogue = youtubeVideos.filter(function (item) { return item.channel === youtubeChannel.value; });
+        youtubeChannel.value = preferred && counts[preferred] ? preferred : channels[0];
+        catalogue = youtubeVideos.filter(function (item) { return item.channel === youtubeChannel.value; });
+      }
+      var wanted = allVideos.find(function (item) { return item.id === params.get('studyBook'); });
+      if (wanted && !ofType(wanted)) { wantedType = ''; typeSelect.value = ''; }  // a link to one item always opens it
+      buildChannels(wanted ? wanted.channel : params.get('channel'));
       youtubeChannel.addEventListener('change', function () {
         catalogue = youtubeVideos.filter(function (item) { return item.channel === youtubeChannel.value; });
+        populateBookCatalogue(catalogue);
+        loadBook();
+      });
+      typeSelect.addEventListener('change', function () {
+        wantedType = typeSelect.value;
+        localStorage.setItem('youtubeType', wantedType);
+        buildChannels(youtubeChannel.value);
         populateBookCatalogue(catalogue);
         loadBook();
       });

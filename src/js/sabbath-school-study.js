@@ -1083,9 +1083,9 @@ window.SabbathStudy = (function () {
     });
   }
 
-  function youtubeVerses(keys, limit, hits, windowSeconds) {
+  function youtubeVerses(keys, limit, hits, windowSeconds, type) {
     return fetchJsonLocal('youtube-verses?refs=' + keys.slice(0, 3000).join(',') + '&limit=' + (limit || 30) + '&hits=' + (hits || 12) +
-      (windowSeconds ? '&window=' + windowSeconds : ''));
+      (windowSeconds ? '&window=' + windowSeconds : '') + (type ? '&type=' + type : ''));
   }
 
   // Where an imported transcript comes from: YouTube (videoId) or another
@@ -1598,6 +1598,29 @@ window.SabbathStudy = (function () {
     whole.type = 'button';
     controls.appendChild(whole);
     pane.appendChild(controls);
+    // only videos, only audios, or both (kept for the next time)
+    var kindBar = el('div', 'btn-group btn-group-sm mb-2');
+    kindBar.setAttribute('role', 'group');
+    kindBar.setAttribute('aria-label', 'Tipo de conteúdo');
+    var kind = '';
+    try { kind = ['audio', 'video'].indexOf(localStorage.getItem('ssMediaKind')) !== -1 ? localStorage.getItem('ssMediaKind') : ''; } catch (e) { /* none */ }
+    var kindButtons = [['', 'Vídeo e áudio'], ['video', 'Só vídeo'], ['audio', 'Só áudio']].map(function (o) {
+      var b = el('button', 'btn btn-outline-secondary', o[1]);
+      b.type = 'button';
+      b.addEventListener('click', function () {
+        kind = o[0];
+        try { localStorage.setItem('ssMediaKind', kind); } catch (e) { /* ignore */ }
+        markKind();
+        show();
+      });
+      kindBar.appendChild(b);
+      return [o[0], b];
+    });
+    function markKind() {
+      kindButtons.forEach(function (x) { x[1].classList.toggle('active', x[0] === kind); x[1].setAttribute('aria-pressed', String(x[0] === kind)); });
+    }
+    markKind();
+    pane.appendChild(kindBar);
     var body = el('div');
     pane.appendChild(body);
     var own = Object.create(null);
@@ -1617,7 +1640,7 @@ window.SabbathStudy = (function () {
         after: minutes.after === null ? WHOLE_VIDEO : Math.round(minutes.after * 60) };
       function inside(delta) { return delta < 0 ? -delta <= limits.before : delta <= limits.after; }
       body.replaceChildren(loading('A procurar nas transcrições…'));
-      youtubeVerses(Object.keys(own), 50, 50, Math.max(limits.before, limits.after, 1)).then(function (data) {
+      youtubeVerses(Object.keys(own), 50, 50, Math.max(limits.before, limits.after, 1), kind).then(function (data) {
         if (current !== run) return;
         body.replaceChildren();
         data.videos.forEach(function (v) {

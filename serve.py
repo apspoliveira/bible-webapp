@@ -1342,6 +1342,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 if ref not in entry["refs"]:
                     entry["refs"].append(ref)
                 entry["lines"].setdefault(line, []).append(ref)
+        kind = query.get("type", [""])[0]  # "audio" / "video" (YouTube entries have no mediaType: video)
+        if kind in ("audio", "video"):
+            found = {k: v for k, v in found.items() if (index["videos"][k].get("mediaType") or "video") == kind}
         ranked = sorted(found.items(), key=lambda kv: (-len(kv[1]["refs"]), -len(kv[1]["lines"]),
                                                       index["videos"][kv[0]]["title"]))
 

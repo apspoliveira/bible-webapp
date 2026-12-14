@@ -39,6 +39,7 @@ export const LEGACY_TO_ROUTE: Record<string, string> = {
   'escola-sabatina.html': '/escola-sabatina',
   'biblia.html': '/biblia',
   'transcricoes.html': '/transcricoes',
+  'artigo-captura.html': '/artigos',
   'mark-bible.html': '/marcar',
   'highlight-ranking.html': '/palavras/ranking',
 };
@@ -115,6 +116,13 @@ export const NAV_GROUPS: NavGroup[] = [
         to: '/transcricoes',
         icon: Captions,
         keywords: 'youtube legendas',
+      },
+      {
+        title: 'Importar artigos',
+        description: 'Artigos de sites adventistas, um a um ou em lote',
+        to: '/artigos',
+        icon: Newspaper,
+        keywords: 'artigos sites revista adventist review hope channel novo tempo captura',
       },
     ],
   },

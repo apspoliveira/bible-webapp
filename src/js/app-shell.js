@@ -155,7 +155,8 @@
       label: 'Transcrições',
       icon: 'bi-badge-cc',
       items: [
-        { href: 'transcricoes.html', title: 'Importar transcrições do YouTube' }
+        { href: 'transcricoes.html', title: 'Importar transcrições do YouTube' },
+        { href: 'artigo-captura.html', title: 'Importar artigos de sites' }
       ]
     },
     {

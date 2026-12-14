@@ -19,6 +19,7 @@ PDF_PATH = Path.home() / "Downloads" / "en_DA.pdf"
 PDF_DOCUMENT = None
 COMMENTARY_DIR = Path.home() / "Downloads" / "SdaBibleCommentary1980"
 STUDY_BOOK_DIR = Path(__file__).resolve().parent / "data" / "study-books"
+ROOT = Path(__file__).resolve().parent
 from study_book_paths import book_path  # noqa: E402  (one folder per collection)
 RESOURCE_BOOK_CATALOG = STUDY_BOOK_DIR / "resource-books.json"
 MAGAZINE_CATALOG = STUDY_BOOK_DIR / "magazines.json"
@@ -457,6 +458,96 @@ def verse_suggestions(paragraphs, language):
     return [SUGGESTION_CACHE[key] for key in keys]
 
 
+PHRASE_EMBEDDER = None
+BIBLE_PT_NAMES = None
+
+
+def _plain(text):
+    import unicodedata
+    return re.sub(r"[^a-z0-9]+", "", unicodedata.normalize("NFKD", str(text)).encode("ascii", "ignore").decode().lower())
+
+
+def parse_reference(text):
+    """'João 3:16-18' / '1 Coríntios 13' -> (book index from 0, chapter, first verse, last verse)."""
+    global BIBLE_PT_NAMES
+    bible = json.loads((ROOT / "data" / "bible_pt.json").read_text(encoding="utf-8-sig"))
+    if BIBLE_PT_NAMES is None:
+        BIBLE_PT_NAMES = {_plain(b["name"]): i for i, b in enumerate(bible)}
+        BIBLE_PT_NAMES.update({_plain(b.get("abbrev", "")): i for i, b in enumerate(bible) if b.get("abbrev")})
+    found = re.match(r"^\s*(.+?)\s+(\d{1,3})(?:\s*[:.,]\s*(\d{1,3})(?:\s*[-–]\s*(\d{1,3}))?)?\s*$", str(text))
+    book = BIBLE_PT_NAMES.get(_plain(found.group(1))) if found else None
+    if book is None:
+        raise ValueError("Referência não reconhecida: " + str(text)[:60])
+    chapter = int(found.group(2))
+    chapters = bible[book]["chapters"]
+    if not 1 <= chapter <= len(chapters):
+        raise ValueError("Capítulo inexistente.")
+    first = int(found.group(3) or 1)
+    last = int(found.group(4) or (found.group(3) or len(chapters[chapter - 1])))
+    last = min(max(last, first), len(chapters[chapter - 1]), first + 11)
+    return book, chapter, first, last
+
+
+def assistant_tools():
+    def verse_text(args):
+        book, chapter, first, last = parse_reference(args.get("reference"))
+        bible = json.loads((ROOT / "data" / "bible_pt.json").read_text(encoding="utf-8-sig"))
+        verses = bible[book]["chapters"][chapter - 1][first - 1:last]
+        text = " ".join(re.sub(r"\{[^}]*\}", "", v).strip() for v in verses)
+        return {"referencia": f"{bible[book]['name']} {chapter}:{first}" + (f"-{last}" if last > first else ""), "texto": text}, None
+
+    def free_practice(args):
+        refs = [r for r in (args.get("references") or []) if isinstance(r, str)][:60]
+        bible = json.loads((ROOT / "data" / "bible_pt.json").read_text(encoding="utf-8-sig"))
+        lines = []
+        for ref in refs:
+            book, chapter, first, last = parse_reference(ref)
+            lines += [f"{bible[book]['name']} {chapter}:{v}" for v in range(first, last + 1)]
+        if not lines:
+            raise ValueError("Sem versículos válidos.")
+        return {"aberto": len(lines)}, {"type": "practice", "lines": list(dict.fromkeys(lines))[:300]}
+
+    def library_phrase(args):
+        book, chapter, first, _ = parse_reference(args.get("reference"))
+        key = f"{book}.{chapter}.{first}"
+        index = youtube_index(max_age=300)
+        best = None
+        for video, line in index["refs"].get(key, [])[:12]:
+            item = index["videos"][video]
+            try:
+                data = read_youtube_item(item)
+            except (OSError, json.JSONDecodeError, ValueError):
+                continue
+            lines = data["lines"]
+            sentences = [x for text in lines[max(0, line - 1):line + 2]
+                         for x in re.split(r"(?<=[.!?…])\s+", re.sub(r"\s+", " ", str(text))) if len(x.split()) >= 6]
+            if sentences:
+                starts = media_starts(data)
+                best = best or (item, sentences, starts[line] if line < len(starts) else None)
+        if not best:
+            return {"resultado": "sem frases na biblioteca para este versículo"}, None
+        item, sentences, start = best
+        bible = json.loads((ROOT / "data" / "bible_pt.json").read_text(encoding="utf-8-sig"))
+        verse = re.sub(r"\{[^}]*\}", "", bible[book]["chapters"][chapter - 1][first - 1])
+        scores = phrase_similarity(verse, sentences[:30])
+        phrase = sentences[max(range(len(scores)), key=scores.__getitem__)][:240]
+        return {"resultado": "frase mostrada ao utilizador"}, {"type": "phrase", "phrase": phrase, "title": item["title"],
+                                                              "start": start if isinstance(start, int) else None}
+
+    return {"verse_text": verse_text, "free_practice": free_practice, "library_phrase": library_phrase}
+
+
+def phrase_similarity(verse, sentences):
+    """How close in meaning each sentence is to the verse (local multilingual-e5, no network)."""
+    global PHRASE_EMBEDDER
+    with SUGGESTER_LOCK:
+        if PHRASE_EMBEDDER is None:
+            from verse_embeddings import Embedder
+            PHRASE_EMBEDDER = Embedder()
+        vectors = PHRASE_EMBEDDER.encode([verse] + sentences, "query")
+    return [round(float(x), 4) for x in vectors[1:] @ vectors[0]]
+
+
 def library_verses(collection, wanted, limit=30, per_book=8):
     """The books of a collection that cite any of the verses `wanted`, best first
     (most of the verses, then most paragraphs), each with those paragraphs: its
@@ -677,7 +768,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def do_POST(self):
         request_path = urlsplit(self.path).path
         if request_path not in ("/translate", "/translate-book", "/musixmatch/search", "/musixmatch/lyrics",
-                                "/verse-suggestions", "/transcript-save", "/transcript-skip", "/transcript-fetch",
+                                "/verse-suggestions", "/phrase-similarity", "/assistant", "/assistant-key", "/transcript-save", "/transcript-skip", "/transcript-fetch",
                                 "/live-start", "/live-stop",
                                 "/live-clock", "/article-save", "/article-queue-add", "/article-discover",
                                 "/article-fetch", "/article-skip"):
@@ -804,6 +895,44 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 return
             self.translation_response(200, result)
             return
+        if request_path in ("/assistant", "/assistant-key"):
+            import assistant
+            if not isinstance(request, dict):
+                self.translation_response(400, {"error": "Pedido inválido."})
+                return
+            try:
+                if request_path == "/assistant-key":
+                    if request.get("forget"):
+                        assistant.forget_key()
+                    else:
+                        assistant.save_key(request.get("key"))
+                    self.translation_response(200, {"configured": assistant.configured()})
+                    return
+                messages = [{"role": "user" if m.get("role") == "user" else "assistant", "text": str(m.get("text") or "")[:4000]}
+                            for m in (request.get("messages") or [])[-12:] if isinstance(m, dict)]
+                if not messages or messages[-1]["role"] != "user":
+                    raise ValueError("Falta a pergunta.")
+                self.translation_response(200, assistant.chat(messages, assistant_tools()))
+            except ValueError as error:
+                self.translation_response(400, {"error": str(error)})
+            except assistant.AssistantError as error:
+                self.translation_response(502, {"error": str(error)})
+            return
+        if request_path == "/phrase-similarity":
+            verse = request.get("verse") if isinstance(request, dict) else None
+            sentences = request.get("sentences") if isinstance(request, dict) else None
+            if (not isinstance(verse, str) or not isinstance(sentences, list) or not 1 <= len(sentences) <= 40 or
+                    not all(isinstance(x, str) for x in sentences)):
+                self.translation_response(400, {"error": "Pedido inválido."})
+                return
+            try:
+                scores = phrase_similarity(verse[:1000], [x[:600] for x in sentences])
+            except (OSError, RuntimeError, ValueError, ImportError) as error:
+                self.log_error("Phrase similarity failed: %s", error)
+                self.translation_response(503, {"error": str(error)})
+                return
+            self.translation_response(200, {"scores": scores})
+            return
         if request_path == "/verse-suggestions":
             paragraphs = request.get("paragraphs") if isinstance(request, dict) else None
             language = request.get("language") if isinstance(request, dict) else None
@@ -904,6 +1033,10 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             return
         if request.path == "/sabbath-lessons":
             self.serve_sabbath()
+            return
+        if request.path == "/assistant-status":
+            import assistant
+            self.json_response({"configured": assistant.configured(), "free": True})
             return
         if request.path in ("/article-queue", "/article-text"):
             self.serve_article_queue(request)

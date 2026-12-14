@@ -1247,6 +1247,53 @@ window.SabbathStudy = (function () {
   // is only then translated).
   // opts: note (shown after the time, e.g. "1:10 depois"), before / after
   // (what is said just before and after, shown with the moment's text).
+  // The most important short sentence around a moment: among the sentences of the paragraph and its neighbours,
+  // the one that says most (reasonable length, varied words, theological key words, naming the verse's book),
+  // not greetings, "let's open our Bibles" or the bare citation. At most ~220 characters.
+  var KEY_WORDS = /\b(deus|jesus|cristo|senhor|salva[cç][aã]o|gra[cç]a|f[eé]|amor|perd[aã]o|perdoa|vida|verdade|esp[ií]rito|pecado|cruz|sangue|promessa|aliança|arrependimento|santu[aá]rio|sábado|god|lord|christ|salvation|grace|faith|love|forgive|forgiveness|life|truth|spirit|sin|cross|blood|promise|covenant|repent|sanctuary|sabbath|dios|se[ñn]or|salvaci[oó]n|gracia|fe|amor|perd[oó]n|vida|verdad|esp[ií]ritu|pecado|cruz|sangre|promesa)\b/gi;
+  var FILLER = /^(am[eé]m|amen|bom dia|boa tarde|boa noite|buenos d[ií]as|good (morning|evening)|vamos|vamos a|let'?s|ok|okay|well|so|ent[aã]o|bem|pues|bueno|abra|abram|abre|open|turn to|ou[cç]a|ouçam|olhem|look at)\b/i;
+  function rankPhrases(pieces, p) {
+    var name = BIBLE[p.bookIdx] ? BIBLE[p.bookIdx].name.toLowerCase().replace(/^[1-3]\s*/, '') : '';
+    var ranked = [];
+    pieces.forEach(function (piece, pieceIndex) {
+      String(piece || '').replace(/\s+/g, ' ').split(/(?<=[.!?…])\s+/).forEach(function (sentence) {
+        var words = sentence.toLowerCase().match(/[a-zà-ÿ]{3,}/g) || [];
+        if (words.length < 5) return;
+        var distinct = new Set(words).size / words.length;
+        var score = Math.min(words.length, 24) / 3 + distinct * 4 + Math.min((sentence.match(KEY_WORDS) || []).length, 3) * 1.5;
+        if (name && sentence.toLowerCase().indexOf(name) !== -1) score += 2;
+        if (/\d{1,3}\s*[:.,]\s*\d{1,3}/.test(sentence) && words.length < 9) score -= 5;  // just the citation
+        if (FILLER.test(sentence)) score -= 4;
+        if (words.length > 40) score -= (words.length - 40) / 4;
+        if (pieceIndex === 1) score += 1;  // the paragraph of the moment itself, over its neighbours
+        ranked.push({ sentence: sentence, score: score });
+      });
+    });
+    return ranked.sort(function (a, b) { return b.score - a.score; });
+  }
+  function clipPhrase(best) {
+    return best.length > 220 ? best.slice(0, 217).replace(/\s+\S*$/, '') + '…' : best;
+  }
+  // Rules alone, or (free, on this computer) rules plus closeness in meaning to the verse, via the local server.
+  var phraseMeaningOff = false;
+  function importantPhrase(pieces, p) {
+    var ranked = rankPhrases(pieces, p);
+    var fallback = clipPhrase(ranked.length ? ranked[0].sentence : String(pieces.filter(Boolean)[0] || '').replace(/\s+/g, ' '));
+    if (ranked.length < 2 || phraseMeaningOff) return Promise.resolve(fallback);
+    var top = ranked.slice(0, 8);
+    return fetch('/phrase-similarity', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ verse: verseText('BIBLE_PT', p.bookIdx, p.chapter, p.verseStart), sentences: top.map(function (x) { return x.sentence; }) })
+    }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(function (data) {
+      var sims = data.scores, lo = Math.min.apply(null, sims), hi = Math.max.apply(null, sims), best = null, bestScore = -1e9;
+      top.forEach(function (x, i) {
+        var score = x.score + (hi > lo ? (sims[i] - lo) / (hi - lo) * 6 : 0);
+        if (score > bestScore) { bestScore = score; best = x.sentence; }
+      });
+      return clipPhrase(best);
+    }).catch(function () { phraseMeaningOff = true; return fallback; });
+  }
+
   function momentItem(video, start, text, refs, rel, opts) {
     opts = opts || {};
     var li = el('li', 'ss-yt-line');
@@ -1263,9 +1310,37 @@ window.SabbathStudy = (function () {
       shown++;
       var v = el('div', 'ss-yt-verse');
       v.appendChild(refLink(p));
+      var phraseBox = null;
+      if (text) {  // one click: the short sentence that speaks of this verse, right here
+        phraseBox = el('div', 'ss-yt-phrase small d-none');
+        var toggle = el('button', 'btn btn-link btn-sm p-0 ms-2 align-baseline', '💬 frase');
+        toggle.type = 'button';
+        toggle.title = 'Ver a frase deste momento que fala deste versículo';
+        toggle.addEventListener('click', function () {
+          if (!phraseBox.textContent) {
+            phraseBox.textContent = '…';
+            var show = function (pieces) {
+              importantPhrase(pieces, p).then(function (phrase) {
+                phraseBox.textContent = '“' + phrase + '”';
+                if (video.language === 'eng') autoTranslate(phraseBox);
+              });
+            };
+            var near = [opts.before, text, opts.after];
+            var tid2 = video.transcript || video.id;
+            (opts.t ? Promise.resolve(opts.t) : tid2 ? loadTranscript(tid2) : Promise.reject()).then(function (t) {
+              var l = lineOfMoment(t, start);
+              if (l < 0) return show(near);
+              show([t.lines[l - 1], t.lines[l], t.lines[l + 1], t.lines[l + 2]]);
+            }).catch(function () { show(near); });
+          }
+          phraseBox.classList.toggle('d-none');
+        });
+        v.appendChild(toggle);
+      }
       if (rel && rel[r]) v.appendChild(el('span', 'badge fw-normal ms-1 ' + (REL_CLASS[rel[r].kind] || 'text-bg-light'), rel[r].label));
       v.appendChild(el('span', 'ss-ref-text', ' — ' + verseText('BIBLE_PT', p.bookIdx, p.chapter, p.verseStart)));
       li.appendChild(v);
+      if (phraseBox) li.appendChild(phraseBox);
     });
     if (!shown) return null;
     var said = el('details', 'ss-yt-said');

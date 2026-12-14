@@ -673,3 +673,4 @@ a.ss-chip.ref {
 .ss-clip iframe, .ss-clip video { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: .5rem; background: #000; }
 .ss-clip audio { display: block; width: 100%; }
 .ss-clip-btn { --bs-btn-padding-y: .05rem; --bs-btn-padding-x: .45rem; --bs-btn-font-size: .78rem; }
+.ss-yt-phrase { margin: .15rem 0 .35rem 1rem; padding-left: .5rem; border-left: 2px solid var(--bs-primary); font-style: italic; }

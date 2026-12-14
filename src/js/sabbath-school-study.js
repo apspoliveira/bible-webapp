@@ -1271,14 +1271,78 @@ window.SabbathStudy = (function () {
     var said = el('details', 'ss-yt-said');
     said.appendChild(el('summary', 'small', 'O que é dito neste momento' + (opts.before || opts.after ? ', com o que vem antes e depois' : '') +
       (video.language === 'eng' ? ' (traduzido)' : '')));
+    var fixed = el('div', 'ss-yt-fixed');  // what the search gave: replaced by the expandable context when it loads
     [[opts.before, 'ss-yt-text text-secondary'], [text, 'ss-yt-text'], [opts.after, 'ss-yt-text text-secondary']].forEach(function (part) {
       if (!part[0]) return;
       var t = el('div', part[1], part[0]);
-      said.appendChild(t);
+      fixed.appendChild(t);
       if (video.language === 'eng') autoTranslate(t);
     });
+    said.appendChild(fixed);
+    var tid = video.transcript || video.id;
+    if (opts.t || tid) {
+      said.addEventListener('toggle', function () {
+        if (!said.open || said.dataset.ready) return;
+        said.dataset.ready = '1';
+        (opts.t ? Promise.resolve(opts.t) : loadTranscript(tid)).then(function (t) {
+          var index = lineOfMoment(t, start);
+          if (index < 0) return;
+          fixed.replaceWith(expandableContext(video, t, index));
+        }).catch(function () { /* keeps the text the search gave */ });
+      });
+    }
     li.appendChild(said);
     return li;
+  }
+
+  // The transcript of a video, fetched once (the lines of its paragraphs and their times).
+  var transcriptCache = Object.create(null);
+  function loadTranscript(id) {
+    if (!transcriptCache[id]) {
+      transcriptCache[id] = fetchJsonLocal('youtube-item?id=' + encodeURIComponent(id)).catch(function (error) {
+        delete transcriptCache[id];
+        throw error;
+      });
+    }
+    return transcriptCache[id];
+  }
+
+  // The paragraph of the transcript that starts at (or just before) this second.
+  function lineOfMoment(t, start) {
+    var starts = t.starts || [], found = -1;
+    for (var l = 0; l < starts.length; l++) {
+      if (starts[l] <= (start || 0) + 0.5) found = l; else break;
+    }
+    return found;
+  }
+
+  // The moment's paragraph with the one before and the one after, and buttons
+  // for more of either side, like "+ Parágrafo anterior / seguinte" in the books.
+  function expandableContext(video, t, index) {
+    var box = el('div', 'ss-yt-context');
+    var before = 1, after = 1;
+    function more(label, onClick) {
+      var b = el('button', 'btn btn-link btn-sm p-0 text-secondary d-block', label);
+      b.type = 'button';
+      b.addEventListener('click', onClick);
+      return b;
+    }
+    function render() {
+      box.replaceChildren();
+      var first = Math.max(0, index - before), last = Math.min(t.lines.length - 1, index + after);
+      if (first > 0) box.appendChild(more('+ Parágrafo anterior', function () { before += 2; render(); }));
+      for (var l = first; l <= last; l++) {
+        var row = el('div', 'ss-yt-ctxline' + (l === index ? ' ss-yt-ctxnow' : ''));
+        row.appendChild(momentLink(video, t.starts[l]));
+        var text = el('div', 'ss-yt-text' + (l === index ? '' : ' text-secondary'), t.lines[l]);
+        row.appendChild(text);
+        if (video.language === 'eng') autoTranslate(text);
+        box.appendChild(row);
+      }
+      if (last < t.lines.length - 1) box.appendChild(more('+ Parágrafo seguinte', function () { after += 2; render(); }));
+    }
+    render();
+    return box;
   }
 
   // Videos from /youtube-verses, each with its moments.
@@ -1621,7 +1685,7 @@ window.SabbathStudy = (function () {
         refs.forEach(function (r) { var c = refChip(r, lessonKeys[r]); if (c) chipsBox.appendChild(c); });
         body.appendChild(chipsBox);
         appendPractice(body, refs.map(passageFromRef), 'Prática livre com os textos do vídeo', 'btn btn-outline-success btn-sm ss-practice-btn mb-2');
-        var video2 = { videoId: t.videoId || video.videoId, media: t.media, url: t.url, mediaType: t.mediaType, platform: t.platform,
+        var video2 = { videoId: t.videoId || video.videoId, transcript: video.transcript, media: t.media, url: t.url, mediaType: t.mediaType, platform: t.platform,
           approximateTiming: t.approximateTiming,
           platformName: t.platformName, language: t.language };
         var lessonLines = Object.keys(byLine).map(Number).filter(function (l) { return byLine[l].some(function (r) { return lessonKeys[r]; }); })
@@ -1632,7 +1696,7 @@ window.SabbathStudy = (function () {
           var rel = Object.create(null);
           Object.keys(lessonKeys).forEach(function (k) { rel[k] = { kind: 'cited', label: 'texto de ' + lessonKeys[k] }; });
           lessonLines.forEach(function (l) {
-            var li = momentItem(video2, t.starts[l], t.lines[l], byLine[l], rel);
+            var li = momentItem(video2, t.starts[l], t.lines[l], byLine[l], rel, { t: t });
             if (li) ul.appendChild(li);
           });
           body.appendChild(ul);

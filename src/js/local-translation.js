@@ -13,9 +13,41 @@
     try { return JSON.parse(localStorage.getItem(cacheKey) || '{}') || {}; } catch (e) { return {}; }
   }
   function cached(text) {
-    var entry = readCache()[text];
-    return entry ? entry.t : null;
+    var entry = Object.prototype.hasOwnProperty.call(readCache(), text) ? readCache()[text] : null;
+    return entry && plausible(text, entry.t) ? entry.t : null;
   }
+
+  // A translation that cannot be right: empty, or far shorter or longer than the text it
+  // translates. The online service sometimes answers a short title with a whole paragraph from its
+  // translation memory ("21. God On Trial" → a commentary paragraph), and a broken on-device
+  // translator answered "Crucificado e Ressuscitado" to everything.
+  function plausible(source, translated) {
+    var s = String(source || '').trim(), t = String(translated || '').trim();
+    if (!t) return false;
+    if (t.length > s.length * 3 + 15) return false;
+    if (s.length >= 25 && t.length < s.length * 0.35) return false;
+    return true;
+  }
+
+  // What each translation was an answer to: the same long answer to a different text is wrong.
+  var answeredTo = Object.create(null);
+
+  // Once per page: drop the cached translations that are implausible, or that one same text gives to
+  // three or more different texts.
+  (function cleanCache() {
+    try {
+      var cache = readCache(), keys = Object.keys(cache), seen = {}, changed = false;
+      keys.forEach(function (key) { var t = cache[key] && cache[key].t; seen[t] = (seen[t] || 0) + 1; });
+      keys.forEach(function (key) {
+        var t = cache[key] && cache[key].t;
+        if (!t || !plausible(key, t) || (seen[t] >= 3 && String(key).trim().toLowerCase() !== String(t).trim().toLowerCase())) {
+          delete cache[key];
+          changed = true;
+        }
+      });
+      if (changed) localStorage.setItem(cacheKey, JSON.stringify(cache));
+    } catch (e) { /* no storage: nothing to clean */ }
+  })();
   function remember(text, translated) {
     try {
       var cache = readCache();
@@ -76,18 +108,24 @@
   // On-device translator of recent Chromium browsers: offline and without limits.
   async function translateOnDevice(text) {
     var Translator = root.Translator;
-    if (!Translator || typeof Translator.create !== 'function') return null;
+    if (onDeviceBroken || !Translator || typeof Translator.create !== 'function') return null;
     try {
       if (typeof Translator.availability === 'function') {
         var state = await Translator.availability({ sourceLanguage: 'en', targetLanguage: 'pt' });
         if (state === 'unavailable') return null;
       }
       var translator = await Translator.create({ sourceLanguage: 'en', targetLanguage: 'pt' });
-      return await translator.translate(text);
+      var out = await translator.translate(text);
+      if (!plausible(text, out)) return null;
+      // the same answer to two different texts: the translator is broken, use the online service
+      if (onDeviceAnswers[out] && onDeviceAnswers[out] !== text) { onDeviceBroken = true; return null; }
+      onDeviceAnswers[out] = text;
+      return out;
     } catch (e) {
       return null;
     }
   }
+  var onDeviceAnswers = Object.create(null), onDeviceBroken = false;
 
   function splitChunks(text, limit) {
     var chunks = [];
@@ -144,6 +182,9 @@
     var known = cached(text);
     if (known) return known;
     var translated = await translateUncached(text, signal);
+    var repeated = translated && translated.length >= 30 && answeredTo[translated] !== undefined && answeredTo[translated] !== text;
+    if (!plausible(text, translated) || repeated) return text;  // better the original than another text's translation
+    answeredTo[translated] = text;
     remember(text, translated);
     return translated;
   }

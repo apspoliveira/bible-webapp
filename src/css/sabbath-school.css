@@ -660,6 +660,10 @@ a.ss-chip.ref {
 .ss-yt-transcript summary, .ss-yt-full summary { cursor: pointer; }
 
 .ss-yt-verse { font-size: .9rem; margin: .15rem 0 0 .2rem; }
+.ss-yt-ctxline { margin: .25rem 0 0 .2rem; padding-left: .5rem; border-left: 2px solid var(--bs-border-color); }
+.ss-yt-ctxline .ss-yt-time { font-size: .75rem; }
+.ss-yt-ctxline.ss-yt-ctxnow { border-left-color: var(--bs-warning); }
+.ss-yt-ctxline .ss-yt-text { margin-left: 0; padding-left: 0; border-left: 0; }
 .ss-yt-said summary { font-size: .8rem; color: var(--bs-secondary-color); cursor: pointer; margin-left: .2rem; }
 .ss-yt-said .ss-yt-text { margin: .25rem 0 0 .2rem; padding-left: .5rem; border-left: 2px solid var(--bs-border-color); }
 .ss-day-videos { border-top: 1px solid var(--bs-border-color); padding-top: 1rem; }

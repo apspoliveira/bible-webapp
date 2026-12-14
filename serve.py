@@ -676,7 +676,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         if request_path not in ("/translate", "/translate-book", "/musixmatch/search", "/musixmatch/lyrics",
                                 "/verse-suggestions", "/transcript-save", "/transcript-skip", "/transcript-fetch",
                                 "/live-start", "/live-stop",
-                                "/live-clock"):
+                                "/live-clock", "/article-save", "/article-queue-add", "/article-discover",
+                                "/article-fetch", "/article-skip"):
             self.send_error(404)
             return
         host = self.headers.get("Host", "")
@@ -693,7 +694,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             self.translation_response(415, {"error": "O pedido deve conter JSON."})
             return
         length = self.headers.get("Content-Length", "")
-        max_body = 5 * 1024 * 1024 if request_path in ("/translate-book", "/verse-suggestions", "/transcript-save") \
+        max_body = 5 * 1024 * 1024 if request_path in ("/translate-book", "/verse-suggestions", "/transcript-save", "/article-save", "/article-queue-add") \
             else 32768
         if not length.isdigit() or not 1 <= int(length) <= max_body:
             self.translation_response(400, {"error": "Tamanho do pedido inválido."})
@@ -733,6 +734,39 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 return
             except (OSError, RuntimeError, subprocess.SubprocessError) as error:
                 self.log_error("Live transcription failed: %s", error)
+                self.translation_response(500, {"error": str(error)})
+                return
+            self.translation_response(200, result)
+            return
+        if request_path in ("/article-save", "/article-queue-add", "/article-discover", "/article-fetch", "/article-skip"):
+            import article_capture
+            import article_queue
+            if not isinstance(request, dict):
+                self.translation_response(400, {"error": "Pedido inválido."})
+                return
+            try:
+                if request_path == "/article-save":  # from the bookmark: also settles the queued item
+                    result = article_capture.save(request)
+                    article_queue.add([{"url": request.get("url"), "title": result["title"]}])
+                    article_queue.mark(request.get("url"), "saved", title=result["title"], book=result["id"])
+                elif request_path == "/article-queue-add":
+                    result = article_queue.add(request.get("links") if isinstance(request.get("links"), list) else [])
+                elif request_path == "/article-discover":
+                    result = article_queue.discover(str(request.get("source") or ""), str(request.get("base") or ""),
+                                                    request.get("cursor") or 0)
+                elif request_path == "/article-skip":
+                    article_queue.mark(str(request.get("url") or ""), "skipped")
+                    result = {"ok": True}
+                else:
+                    result = article_queue.fetch(str(request.get("url") or ""))
+            except article_queue.Blocked as error:
+                self.translation_response(409, {"error": str(error), "blocked": True})
+                return
+            except ValueError as error:
+                self.translation_response(400, {"error": str(error)})
+                return
+            except (OSError, RuntimeError, subprocess.SubprocessError) as error:
+                self.log_error("Article capture failed: %s", error)
                 self.translation_response(500, {"error": str(error)})
                 return
             self.translation_response(200, result)
@@ -864,6 +898,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             return
         if request.path == "/sabbath-lessons":
             self.serve_sabbath()
+            return
+        if request.path in ("/article-queue", "/article-text"):
+            self.serve_article_queue(request)
             return
         if request.path == "/youtube-verses":
             self.serve_youtube_verses(request)
@@ -1219,12 +1256,27 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             limit, per_book = 30, 8
         self.json_response(library_verses(collection, wanted, limit, per_book))
 
+    def serve_article_queue(self, request):
+        """The queue of articles (article_queue.py) or the text of one, to read before downloading."""
+        import article_queue
+        query = parse_qs(request.query)
+        first = lambda name: query.get(name, [""])[0]
+        if request.path == "/article-text":
+            try:
+                self.json_response(article_queue.text_of(first("url")))
+            except article_queue.Blocked as error:
+                self.json_response({"error": str(error), "blocked": True}, 409)
+            except ValueError as error:
+                self.json_response({"error": str(error)}, 400)
+            return
+        self.json_response(article_queue.listing(first("site"), first("show"), first("q")))
+
     def serve_youtube_item(self, request):
         """One imported transcript (by `id` or `videoId`): lines, start seconds, references."""
         query = parse_qs(request.query)
         item_id, video_id = query.get("id", [""])[0], query.get("videoId", [""])[0]
         item = next((video for video in youtube_index()["videos"]
-                     if (item_id and video["id"] == item_id) or (video_id and video["videoId"] == video_id)), None)
+                     if (item_id and video["id"] == item_id) or (video_id and video.get("videoId") == video_id)), None)
         if item is None:
             self.json_response({"error": "Transcrição não importada."}, 404)
             return

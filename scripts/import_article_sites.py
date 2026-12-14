@@ -8,6 +8,8 @@ each issue becomes a magazine "issue" in the study library
 data/study-books/magazines.json, shown in study-library.html?collection=magazine),
 one section per article, with a link back to the article's page.
 
+    novotempo           Novo Tempo (https://www.novotempo.com, WordPress API): articles, news and
+                        the blogs (health, family, Bible study); the audio pages have no text.
     ministry            Ministry, International Journal for Pastors (General
                         Conference Ministerial Association), 1928 to today:
                         https://www.ministrymagazine.org/archive/ (one issue per
@@ -78,7 +80,7 @@ MAGAZINE_CATALOG = STUDY_BOOK_DIR / "magazines.json"
 BUILDER = Path(__file__).resolve().parent / "build_study_book.js"
 USER_AGENT = "Mozilla/5.0 (compatible; bible-webapp-articles/1.0; personal Bible study)"
 SITES = ("ministry", "ssnet", "ssnet-paginas", "ssnet-licoes", "inlightofthecross", "myplacewithjesus", "kidsbibleinfo", "itiswritten", "revista-adventista", "licoes", "amazing-facts",
-         "internet-archive")
+         "internet-archive", "novotempo")
 MONTHS_PT = ("janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto",
              "setembro", "outubro", "novembro", "dezembro")
 
@@ -273,8 +275,13 @@ def wordpress_posts(base, pause, fields="id,date,link,title,content,categories,a
 def wordpress_categories(base, pause):
     names, page = {}, 1
     while True:
-        text, headers = http(f"{base}/wp-json/wp/v2/categories?" + urllib.parse.urlencode(
-            {"per_page": 100, "page": page, "_fields": "id,name"}))
+        try:
+            text, headers = http(f"{base}/wp-json/wp/v2/categories?" + urllib.parse.urlencode(
+                {"per_page": 100, "page": page, "_fields": "id,name"}))
+        except urllib.error.HTTPError as error:
+            if error.code == 404:  # some sites (Novo Tempo) have no categories route
+                return names
+            raise
         for item in json.loads(text):
             names[item["id"]] = html.unescape(item["name"])
         if page >= int(headers.get("X-WP-TotalPages") or 1):
@@ -592,6 +599,24 @@ def revista_adventista(args, site_dir):
                           args.pause, group, keep=lambda cats: bool(RA_KEEP.intersection(cats)), embed=True)
 
 
+# ----------------------------------------------------------------- Novo Tempo
+
+def novo_tempo(args, site_dir):
+    """Novo Tempo (https://www.novotempo.com, WordPress API): the articles and news ("posts", one
+    issue per month) and the blogs' posts ("blog-post", one issue per blog and year: health,
+    family, Bible study…). The 27 000 audio pages carry no text and the programme pages only a
+    short description, so they are left out."""
+    def group(post, cats):
+        year, month = post["date"][:4], post["date"][5:7]
+        blog = re.search(r"/blogs/([^/]+)/", post.get("link") or "")
+        if post.get("_type") == "blog-post" and blog:
+            return (f"blog-{blog.group(1)}-{year}", f"Blog {blog.group(1).replace('-', ' ')}, {year}",
+                    f"Novo Tempo — Blog {blog.group(1).replace('-', ' ')}")
+        return f"{year}-{month}", month_title(year, month)
+    return wordpress_site(site_dir, "novotempo", "Novo Tempo", "https://www.novotempo.com", "por", args.pause, group,
+                          types=("posts", "blog-post"))
+
+
 # ----------------------------------------------------- Sabbath School lessons
 
 ADVENTECH = "https://sabbath-school.adventech.io/api/v2"
@@ -786,7 +811,8 @@ MAGAZINE_NAMES = {"ministry": "Ministry", "ssnet": "Sabbath School Net", "ssnet-
                   "inlightofthecross": "In Light of the Cross (William Earnhardt)", "myplacewithjesus": "My Place With Jesus", "kidsbibleinfo": "KidsBibleInfo", "itiswritten": "It Is Written — Guias de estudo bíblico",
                   "revista-adventista": "Revista Adventista",
                   "licoes": "Lição da Escola Sabatina", "amazing-facts": "Amazing Facts",
-                  "internet-archive": "Livros adventistas (Internet Archive)"}
+                  "internet-archive": "Livros adventistas (Internet Archive)",
+                  "novotempo": "Novo Tempo"}
 
 
 @contextlib.contextmanager
@@ -866,7 +892,8 @@ def main():
             keys = {"ministry": ministry, "ssnet": ssnet, "ssnet-paginas": ssnet_pages, "ssnet-licoes": ssnet_lessons,
                     "inlightofthecross": in_light_of_the_cross, "myplacewithjesus": my_place_with_jesus, "kidsbibleinfo": kids_bible_info, "itiswritten": it_is_written,
                     "revista-adventista": revista_adventista, "licoes": licoes,
-                    "amazing-facts": amazing_facts, "internet-archive": internet_archive_books}[site](args, site_dir)
+                    "amazing-facts": amazing_facts, "internet-archive": internet_archive_books,
+                    "novotempo": novo_tempo}[site](args, site_dir)
         count = build_books(site, keys)
         log(f"{site}: {count} números construídos na biblioteca")
 

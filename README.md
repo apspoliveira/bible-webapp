@@ -16,10 +16,6 @@ estudo e exploração de referências cruzadas.
 
 ### Interface (React)
 
-A migração Angular está a ser preparada separadamente, sem substituir esta
-interface. A pré-visualização inclui leitura, rankings e maratona TSK;
-instruções e limitações encontram-se em [angular-frontend/README.md](angular-frontend/README.md).
-
 A aplicação abre em <http://localhost:8791/app/>; o endereço `/` também redireciona para lá.
 A interface é feita em React 19 + TypeScript, com Tailwind CSS 4, componentes
 acessíveis Radix, pesquisa global (Ctrl+K) e modo claro/escuro. O código está em
@@ -55,8 +51,7 @@ antiga, o arranque informa que é necessário fechá-la.
 
 ### Assistente de estudo com IA local
 
-O botão «Assistente IA» está disponível na aplicação, na pré-visualização
-Angular e nas páginas anteriores. Por predefinição, a primeira pergunta descarrega
+O botão «Assistente IA» está disponível na aplicação, nas páginas anteriores. Por predefinição, a primeira pergunta descarrega
 automaticamente o modelo gratuito Qwen2.5 0.5B (mais de 500 MB) e executa-o
 no próprio dispositivo, sem conta nem servidor de IA. As perguntas não são
 enviadas ao fornecedor do modelo. O navegador pode eliminar a sua cache; nesse

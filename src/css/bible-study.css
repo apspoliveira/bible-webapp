@@ -4,7 +4,7 @@
 .bs-verse:hover { background: rgba(var(--app-primary-rgb), 0.07); }
 .bs-verse:focus-visible { outline: 2px solid var(--app-primary); outline-offset: 1px; }
 .bs-verse.bs-selected { background: var(--app-accent-soft); }
-.bs-verse sup { color: var(--app-accent); font-weight: 700; margin-right: 0.35rem; }
+.bs-verse sup { color: var(--app-accent-text, var(--app-accent)); font-weight: 700; margin-right: 0.35rem; }
 /* on a wide screen the text stays readable (and clickable) next to the panel */
 @media (min-width: 900px) {
   #bsPanel { --bs-offcanvas-width: 52vw; }

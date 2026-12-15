@@ -17,7 +17,6 @@ Como as peças se encaixam, do ficheiro até ao ecrã.
 | `serve.py`, `start.sh`, `start_server.bat` | Servidor local (`PYTHONPATH=scripts .venv/bin/python serve.py`) → http://localhost:8791/ | só ao mudar o servidor |
 | `app/` | Interface React **já compilada**; é o que se abre em `/app/` | não: gerada por `npm run build` em `frontend/` |
 | `frontend/` | Código-fonte da interface React | sim, para mudar a interface |
-| `angular-frontend/` | Pré-visualização Angular (experimental) | raramente |
 | `*.html` na raiz | Páginas clássicas (prática, comentário, biblioteca, transcrições…), abertas dentro de `/app/` | sim |
 | `src/js/` | Lógica de cada página (um `.js` por página/funcionalidade) | sim |
 | `src/css/`, `src/fonts/` | Estilos e tipos de letra | sim |

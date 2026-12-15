@@ -15,7 +15,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 PORT = int(os.environ.get("IMPORTER_PORT", "8792"))
-POSTS = ("/transcript-save", "/transcript-skip", "/transcript-fetch", "/live-start", "/live-stop", "/live-clock",
+POSTS = ("/transcript-save", "/transcript-skip", "/transcript-fetch", "/transcript-list", "/live-start", "/live-stop", "/live-clock",
          "/article-save", "/article-queue-add", "/article-discover", "/article-fetch", "/article-skip",
          "/instagram-save", "/instagram-transcribe", "/whatsapp-save")
 BIG_POSTS = ("/transcript-save", "/article-save", "/article-queue-add", "/instagram-save", "/whatsapp-save")
@@ -185,6 +185,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             if path == "/transcript-skip":
                 manual_transcripts.skip(str(request.get("videoId") or ""))
                 result = {"ok": True}
+            elif path == "/transcript-list":
+                result = manual_transcripts.list_channel(str(request.get("id") or ""))
             elif path == "/transcript-fetch":
                 result = manual_transcripts.fetch(str(request.get("videoId") or ""), str(request.get("title") or ""),
                                                   str(request.get("channel") or ""))
@@ -211,6 +213,10 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             import live_transcribe
             since = parse_qs(request.query).get("since", ["0"])[0]
             self.json_response(live_transcribe.SESSION.status(int(since) if since.isdigit() else 0))
+        elif request.path == "/article-progress":
+            import article_queue
+            lang = parse_qs(request.query).get("lang", ["three"])[0]
+            self.json_response({"sites": article_queue.site_progress(lang)})
         elif request.path in ("/article-queue", "/article-text"):
             self.article_queue(request)
         elif request.path == "/transcript-progress":

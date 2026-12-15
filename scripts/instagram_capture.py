@@ -158,9 +158,25 @@ def save(request):
     cues = media.untimed_cues(caption, request.get("duration") or 0)
     language = read_language(caption, str(request.get("language") or ""))
     title = re.sub(r"\s+", " ", caption).strip()[:80] or shortcode
-    item = add_item(kind, shortcode, address, account, title, cues, language,
-                    str(request.get("date") or "")[:10], 0, True)
+    try:
+        item = add_item(kind, shortcode, address, account, title, cues, language,
+                        str(request.get("date") or "")[:10], 0, True)
+    except verse_filter.NoVerses:
+        remember_rejected(shortcode, account, address, caption)
+        raise
     return {"shortcode": shortcode, "account": account, "title": title, "cues": len(cues), "item": item, "kind": kind}
+
+
+REJECTED = media.MEDIA_DIR / "instagram" / "no-verses.json"
+
+
+def remember_rejected(shortcode, account, address, caption):
+    """Posts that cite no verse are not kept, but the start of their caption is noted here so that a wrong
+    refusal can be seen (and the references the filter does not understand can be taught to it)."""
+    with LOCK:
+        known = media.read_json(REJECTED, {})
+        known[shortcode] = {"account": account, "url": address, "caption": caption[:300]}
+        media.write_json(REJECTED, known)
 
 
 def whisper_model():

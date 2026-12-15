@@ -106,34 +106,23 @@
 
   var GROUPS = [
     {
-      label: 'Escola Sabatina',
-      icon: 'bi-journal-bookmark',
-      items: [
-        { href: 'escola-sabatina.html', title: 'Lição desta semana' }
-      ]
-    },
-    {
-      label: 'Bíblia',
+      label: 'Estudar',
       icon: 'bi-book',
       items: [
-        { href: 'biblia.html', title: 'Estudar versículo a versículo' }
-      ]
-    },
-    {
-      label: 'Referências',
-      icon: 'bi-diagram-3',
-      items: [
+        { href: 'biblia.html', title: 'Estudar versículo a versículo' },
+        { href: 'escola-sabatina.html', title: 'Lição desta semana' },
         { href: 'crossrefs.html', title: 'Explorar referências' },
-        { href: 'daily-crossrefs.html', title: 'Maratona TSK' },
-        { href: 'tcr-chain.html', title: 'Cadeia Thompson' }
-      ]
-    },
-    {
-      label: 'Comentários',
-      icon: 'bi-chat-square-text',
-      items: [
+        { href: 'tcr-chain.html', title: 'Cadeia Thompson' },
         { href: 'commentary.html', title: 'Comentário adventista' },
         { href: 'commentary-ranking.html', title: 'Versículos mais comentados' }
+      ]
+    },
+    {
+      label: 'Memorizar',
+      icon: 'bi-lightning',
+      items: [
+        { href: 'index.html', title: 'Prática de memorização' },
+        { href: 'daily-crossrefs.html', title: 'Maratona TSK' }
       ]
     },
     {
@@ -164,7 +153,6 @@
 
   // Collections shown as round "stories" (home page, Discover page).
   var STORIES = [
-    { href: 'angular-frontend/dist/angular-frontend/browser/index.html?view=inicio', title: 'App Angular', icon: 'bi-window-stack' },
     { href: 'escola-sabatina.html', title: 'Lição ES', icon: 'bi-journal-bookmark' },
     { href: 'biblia.html', title: 'Bíblia', icon: 'bi-book' },
     { href: 'study-library.html', title: 'Livros', icon: 'bi-bookshelf' },

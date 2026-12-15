@@ -20,6 +20,7 @@ export function PageHeader({
   return (
     <header className="mb-8 flex flex-wrap items-end justify-between gap-4">
       <div className="max-w-2xl">
+        <span className="mb-3 block h-1 w-10 rounded-full bg-gradient-to-r from-primary to-accent" aria-hidden />
         <h1 className="font-serif text-3xl font-semibold tracking-tight sm:text-[2.1rem]">{title}</h1>
         {description && <p className="mt-2 text-[15px] leading-relaxed text-muted">{description}</p>}
       </div>
@@ -54,9 +55,16 @@ export function Notice({ tone = 'info', children }: { tone?: 'info' | 'error'; c
 
 export function Loading({ children }: { children: ReactNode }) {
   return (
-    <div role="status" className="flex flex-col items-center justify-center gap-3 py-24 text-sm text-muted">
-      <LoaderCircle className="size-6 animate-spin text-primary" aria-hidden />
-      {children}
+    <div role="status" className="py-10">
+      <div className="mb-6 flex items-center justify-center gap-2 text-sm text-muted">
+        <LoaderCircle className="size-4 animate-spin text-primary" aria-hidden />
+        {children}
+      </div>
+      <div className="grid gap-3" aria-hidden>
+        {[0, 1, 2, 3].map((i) => (
+          <div key={i} className="skeleton h-16 rounded-2xl" style={{ animationDelay: `${i * 120}ms`, opacity: 1 - i * 0.18 }} />
+        ))}
+      </div>
     </div>
   );
 }

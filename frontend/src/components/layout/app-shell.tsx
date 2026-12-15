@@ -1,12 +1,12 @@
 import { Dialog as D } from 'radix-ui';
-import { House, Library, Menu, Moon, NotebookPen, PanelLeftClose, PanelLeftOpen, Search, Sun, GitFork, X } from 'lucide-react';
+import { ChevronDown, House, Menu, Moon, PanelLeftClose, PanelLeftOpen, Search, Sun, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { Link, Outlet, useLocation } from 'react-router';
 import { Toaster } from 'sonner';
 import { Button } from '@/components/ui/button';
 import { Kbd } from '@/components/ui/kbd';
 import { Tooltip } from '@/components/ui/tooltip';
-import { ALL_ITEMS, HOME, NAV_GROUPS, isActive, type NavItem } from '@/lib/routes';
+import { ALL_ITEMS, HOME, NAV_GROUPS, groupOf, isActive, type NavItem } from '@/lib/routes';
 import { useTheme } from '@/lib/theme';
 import { cn } from '@/lib/utils';
 import { usePalette } from './command-palette';
@@ -29,9 +29,21 @@ function Brand({ collapsed }: { collapsed?: boolean }) {
   );
 }
 
-function NavLink({ item, collapsed, onNavigate }: { item: NavItem; collapsed?: boolean; onNavigate?: () => void }) {
+function NavLink({
+  item,
+  collapsed,
+  onNavigate,
+  nested,
+  forceActive,
+}: {
+  item: NavItem;
+  collapsed?: boolean;
+  onNavigate?: () => void;
+  nested?: boolean;
+  forceActive?: boolean;
+}) {
   const { pathname, search } = useLocation();
-  const active = isActive(item, pathname, search);
+  const active = forceActive ?? isActive(item, pathname, search);
   const link = (
     <Link
       to={item.to}
@@ -39,11 +51,12 @@ function NavLink({ item, collapsed, onNavigate }: { item: NavItem; collapsed?: b
       aria-current={active ? 'page' : undefined}
       className={cn(
         'group flex min-h-10 items-center gap-3 rounded-lg px-2.5 py-1 text-[14px] leading-snug transition-colors lg:min-h-[34px]',
+        nested && 'min-h-9 gap-2.5 py-1 text-[13.5px] lg:min-h-8',
         active ? 'bg-primary-soft font-medium text-primary' : 'text-foreground/80 hover:bg-surface-2 hover:text-foreground',
         collapsed && 'justify-center px-0',
       )}
     >
-      <item.icon className={cn('size-[18px] shrink-0', active ? 'text-primary' : 'text-muted group-hover:text-foreground')} aria-hidden />
+      <item.icon className={cn(nested ? 'size-4 shrink-0' : 'size-[18px] shrink-0', active ? 'text-primary' : 'text-muted group-hover:text-foreground')} aria-hidden />
       {collapsed ? <span className="sr-only">{item.title}</span> : <span>{item.title}</span>}
     </Link>
   );
@@ -89,24 +102,98 @@ function ThemeButton({ collapsed, tooltip = true }: { collapsed?: boolean; toolt
   return collapsed && tooltip ? <Tooltip content={label}>{button}</Tooltip> : button;
 }
 
+const OPEN_KEY = 'bibliaMenuOpen';
+
+function readOpen(): string[] | null {
+  try {
+    const value = JSON.parse(localStorage.getItem(OPEN_KEY) || 'null');
+    return Array.isArray(value) ? value.filter((v) => typeof v === 'string') : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Four sections (Estudar, Memorizar, Biblioteca, Palavras); the one of the current page is open, the others fold. */
 function SidebarNav({ collapsed, onNavigate }: { collapsed?: boolean; onNavigate?: () => void }) {
+  const { pathname, search } = useLocation();
+  const current = groupOf(pathname, search)?.label;
+  const [open, setOpen] = useState<string[]>(() => readOpen() ?? (current ? [current] : []));
+
+  // arriving at a page opens its section, without closing the ones the person opened
+  useEffect(() => {
+    if (current) setOpen((list) => (list.includes(current) ? list : [...list, current]));
+  }, [current]);
+
+  const toggle = (label: string) =>
+    setOpen((list) => {
+      const next = list.includes(label) ? list.filter((l) => l !== label) : [...list, label];
+      try {
+        localStorage.setItem(OPEN_KEY, JSON.stringify(next));
+      } catch {
+        /* ignore */
+      }
+      return next;
+    });
+
+  if (collapsed) {
+    return (
+      <nav aria-label="Navegação principal" className="flex flex-col items-center gap-1">
+        <NavLink item={HOME} collapsed onNavigate={onNavigate} />
+        {NAV_GROUPS.map((group) => (
+          <NavLink
+            key={group.label}
+            collapsed
+            onNavigate={onNavigate}
+            item={{ title: group.label, description: group.summary, to: group.to, icon: group.icon }}
+            forceActive={group.label === current}
+          />
+        ))}
+      </nav>
+    );
+  }
+
   return (
-    <nav aria-label="Navegação principal" className="flex flex-col gap-5 lg:gap-3">
-      <div>
-        <NavLink item={HOME} collapsed={collapsed} onNavigate={onNavigate} />
-      </div>
-      {NAV_GROUPS.map((group) => (
-        <div key={group.label} className="flex flex-col gap-0.5 lg:gap-0">
-          {collapsed ? (
-            <div className="mx-auto mb-1 h-px w-6 bg-border" aria-hidden />
-          ) : (
-            <h2 className="mb-1 px-2.5 lg:mb-0.5 text-xs font-medium text-muted">{group.label}</h2>
-          )}
-          {group.items.map((item) => (
-            <NavLink key={item.to} item={item} collapsed={collapsed} onNavigate={onNavigate} />
-          ))}
-        </div>
-      ))}
+    <nav aria-label="Navegação principal" className="flex flex-col gap-1">
+      <NavLink item={HOME} onNavigate={onNavigate} />
+      <div className="my-1.5 h-px bg-border" aria-hidden />
+      {NAV_GROUPS.map((group) => {
+        const isOpen = open.includes(group.label);
+        const panelId = 'menu-' + group.label;
+        return (
+          <div key={group.label}>
+            <button
+              type="button"
+              onClick={() => toggle(group.label)}
+              aria-expanded={isOpen}
+              aria-controls={panelId}
+              className={cn(
+                'group flex min-h-10 w-full items-center gap-3 rounded-lg px-2.5 text-left text-[14px] font-semibold transition-colors lg:min-h-9',
+                group.label === current ? 'text-primary' : 'text-foreground hover:bg-surface-2',
+              )}
+            >
+              <span
+                className={cn(
+                  'grid size-7 shrink-0 place-items-center rounded-lg transition-colors',
+                  group.label === current ? 'bg-primary text-primary-foreground' : 'bg-surface-2 text-muted group-hover:text-foreground',
+                )}
+              >
+                <group.icon className="size-4" aria-hidden />
+              </span>
+              <span className="flex-1">{group.label}</span>
+              <ChevronDown className={cn('size-4 text-muted transition-transform', isOpen && 'rotate-180')} aria-hidden />
+            </button>
+            {isOpen && (
+              <ul id={panelId} className="ml-[1.1rem] mt-0.5 mb-1.5 flex flex-col gap-0.5 border-l border-border pl-2">
+                {group.items.map((item) => (
+                  <li key={item.to}>
+                    <NavLink item={item} onNavigate={onNavigate} nested />
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        );
+      })}
     </nav>
   );
 }
@@ -208,20 +295,19 @@ function MobileTopbar() {
 
 const TABS: NavItem[] = [
   HOME,
-  { title: 'Prática', description: '', to: '/pratica', icon: NotebookPen },
-  { title: 'Biblioteca', description: '', to: '/biblioteca', icon: Library },
-  { title: 'Referências', description: '', to: '/referencias', icon: GitFork },
+  ...NAV_GROUPS.map((g) => ({ title: g.label, description: g.summary, to: g.to, icon: g.icon })),
 ];
 
 function MobileTabbar() {
-  const { pathname } = useLocation();
+  const { pathname, search } = useLocation();
+  const current = groupOf(pathname, search)?.label;
   return (
     <nav
       aria-label="Navegação rápida"
-      className="grid shrink-0 grid-cols-4 border-t border-border bg-background/95 pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden"
+      className="grid shrink-0 grid-cols-5 border-t border-border bg-background/95 pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden"
     >
       {TABS.map((tab) => {
-        const active = tab.to === '/' ? pathname === '/' : pathname.startsWith(tab.to);
+        const active = tab.to === '/' ? pathname === '/' : tab.title === current;
         const Icon = tab.to === '/' ? House : tab.icon;
         return (
           <Link

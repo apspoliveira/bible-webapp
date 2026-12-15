@@ -339,6 +339,15 @@
   white-space: nowrap;
 }
 
+/* the sections inside a group scroll with it; only the group bar sticks */
+.ss-subtabs.ss-nested {
+  position: static;
+}
+
+.ss-blocktabs {
+  border-bottom: 0;
+}
+
 .ss-entry {
   border-bottom: 1px solid var(--bs-border-color-translucent);
   padding: 0.35rem 0;
@@ -674,3 +683,132 @@ a.ss-chip.ref {
 .ss-clip audio { display: block; width: 100%; }
 .ss-clip-btn { --bs-btn-padding-y: .05rem; --bs-btn-padding-x: .45rem; --bs-btn-font-size: .78rem; }
 .ss-yt-phrase { margin: .15rem 0 .35rem 1rem; padding-left: .5rem; border-left: 2px solid var(--bs-primary); font-style: italic; }
+
+/* ---------------------------------------------------------------------------
+   Videos, audios and social posts for a verse (study panel).
+   Plan: the quote is the hero (set in the reading serif, a gold rule on its left, the time as one clear
+   action); the source is a citation line under it; everything else is quiet and folds away.
+   One bordered list with hairlines between rows, not a pile of separate cards.
+   --------------------------------------------------------------------------- */
+.ss-feed-title { font: 600 1.05rem/1.3 var(--app-reading-font); margin: 0 0 .6rem; text-wrap: balance; }
+.ss-feedbar { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: .4rem; }
+.ss-seg { display: inline-flex; padding: 2px; border-radius: .6rem; background: var(--bs-tertiary-bg); border: 1px solid var(--bs-border-color); }
+.ss-seg-btn { border: 0; background: transparent; color: var(--bs-secondary-color); font-size: .8125rem; font-weight: 500; padding: .25rem .7rem;
+  border-radius: .45rem; cursor: pointer; touch-action: manipulation; transition: background-color .15s, color .15s; }
+.ss-seg-btn:hover { color: var(--bs-body-color); }
+.ss-seg-btn.is-on { background: var(--bs-body-bg); color: var(--app-primary); box-shadow: 0 1px 2px rgba(24, 33, 58, .12); font-weight: 600; }
+.ss-seg-btn:focus-visible, .ss-field:focus-visible, .ss-more:focus-visible, .ss-link-btn:focus-visible { outline: 2px solid var(--app-primary); outline-offset: 2px; }
+.ss-field { height: 2.1rem; padding: 0 .65rem; font-size: .8125rem; color: var(--bs-body-color); background: var(--bs-body-bg);
+  border: 1px solid var(--bs-border-color); border-radius: .6rem; min-width: 0; }
+.ss-field:hover { border-color: var(--bs-secondary-color); }
+.ss-filter { flex: 1 1 100%; order: 3; }
+.ss-sort { flex: 1 1 auto; margin-left: auto; min-width: 0; max-width: 100%; }
+.ss-seg { flex: 0 0 auto; }
+.ss-minutes { width: 5.5rem; }
+.ss-opts { margin: 0 0 .9rem; font-size: .8125rem; color: var(--bs-secondary-color); }
+.ss-opts > summary { cursor: pointer; width: fit-content; padding: .15rem 0; touch-action: manipulation; }
+.ss-opts > summary:hover { color: var(--bs-body-color); }
+.ss-opts-body { margin-top: .4rem; padding: .7rem .8rem; border-radius: .6rem; background: var(--bs-tertiary-bg); line-height: 1.5; }
+.ss-near-filter { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
+.ss-link-btn { border: 0; background: none; padding: 0; color: var(--app-primary); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; font-size: inherit; }
+
+.ss-feed { border: 1px solid var(--bs-border-color); border-radius: .8rem; background: var(--bs-body-bg); overflow: hidden;
+  container-type: inline-size; }
+.ss-feed > .ss-row { border: 0; border-top: 1px solid var(--bs-border-color); border-radius: 0; margin: 0; padding: 0; box-shadow: none; background: transparent; }
+.ss-feed > .ss-row:first-child { border-top: 0; }
+.ss-row[open] { background: color-mix(in oklab, var(--app-accent, #a8791c) 7%, var(--bs-body-bg)); }
+.ss-row > :not(summary) { padding: 0 .9rem; }
+.ss-row > :last-child { padding-bottom: .9rem; }
+.ss-row-head { display: flex; gap: .6rem; align-items: flex-start; padding: .8rem .9rem; cursor: pointer; list-style: none; touch-action: manipulation; }
+.ss-row-head::-webkit-details-marker { display: none; }
+.ss-row-head:hover { background: var(--bs-tertiary-bg); }
+.ss-row-head:focus-visible { outline: 2px solid var(--app-primary); outline-offset: -2px; }
+.ss-row-main { min-width: 0; flex: 1 1 auto; }
+.ss-row-side { display: flex; flex-direction: column; align-items: flex-end; gap: .3rem; flex: 0 0 auto; }
+.ss-row-side::after { content: "\F282"; font-family: bootstrap-icons; font-size: .7rem; color: var(--bs-secondary-color); transition: transform .15s; }
+.ss-row[open] > .ss-row-head > .ss-row-side::after { transform: rotate(180deg); }
+
+.ss-quote { margin: 0; padding-left: .75rem; border-left: 3px solid var(--app-accent, #a8791c); font-family: var(--app-reading-font);
+  font-size: .95rem; line-height: 1.5; text-wrap: pretty; color: var(--bs-emphasis-color); }
+.ss-row[open] .ss-quote-text { display: none; }
+.ss-quote-text { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; margin-top: .1rem; }
+.ss-time-pill.ss-yt-time { display: inline-flex; align-items: center; gap: .25rem; margin: 0 0 .2rem; padding: .1rem .55rem; border-radius: 999px;
+  background: var(--app-primary); color: var(--bs-body-bg) !important; font: 600 .75rem/1.5 var(--bs-body-font-family); text-decoration: none;
+  font-variant-numeric: tabular-nums; transition: background-color .15s; }
+.ss-time-pill.ss-yt-time:hover { background: var(--app-primary-hover); }
+.ss-time-pill.ss-yt-time:focus-visible { outline: 2px solid var(--app-primary); outline-offset: 2px; }
+.ss-row[open] .ss-quote { border-left-color: transparent; padding-left: 0; }
+
+.ss-cite { display: flex; align-items: baseline; gap: .45rem; margin-top: .45rem; font-size: .8125rem; color: var(--bs-secondary-color); min-width: 0; }
+.ss-cite > i { flex: 0 0 auto; font-size: .85rem; transform: translateY(.1rem); }
+.ss-cite-text { min-width: 0; overflow-wrap: anywhere; line-height: 1.4; }
+.ss-cite-title { font-weight: 600; color: var(--bs-body-color); }
+.ss-cite-from { white-space: nowrap; }
+.ss-count { font-size: .72rem; font-weight: 600; color: var(--bs-secondary-color); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ss-tag { font-size: .65rem; font-weight: 700; letter-spacing: .02em; padding: 0 .3rem; border-radius: .3rem; color: var(--bs-secondary-color);
+  border: 1px solid var(--bs-border-color); line-height: 1.2rem; }
+.ss-moments { list-style: none; margin: .1rem 0 .3rem; padding-left: 0; }
+.ss-card-near, .ss-card-more { margin-top: .4rem; font-size: .8125rem; }
+.ss-card-near > summary, .ss-card-more > summary { cursor: pointer; color: var(--bs-secondary-color); touch-action: manipulation; }
+.ss-card-near > summary:hover, .ss-card-more > summary:hover { color: var(--bs-body-color); }
+.ss-chips { display: flex; flex-wrap: wrap; gap: .3rem; margin-top: .4rem; }
+.ss-empty { padding: 1.1rem 1rem; border: 1px dashed var(--bs-border-color); border-radius: .8rem; color: var(--bs-secondary-color); font-size: .875rem; margin: 0; }
+.ss-more { display: block; width: 100%; margin-top: .6rem; padding: .55rem; border: 1px solid var(--bs-border-color); border-radius: .6rem; background: var(--bs-body-bg);
+  color: var(--app-primary); font-size: .8125rem; font-weight: 600; cursor: pointer; touch-action: manipulation; }
+.ss-more:hover { background: var(--bs-tertiary-bg); }
+.ss-more[hidden] { display: none; }
+@media (prefers-reduced-motion: reduce) { .ss-seg-btn, .ss-row-side::after, .ss-time-pill.ss-yt-time { transition: none; } }
+
+/* a book of a collection: same list language as the videos */
+.ss-feed > .ss-book { padding: .9rem; border-top: 1px solid var(--bs-border-color); margin: 0; }
+.ss-feed > .ss-book:first-child { border-top: 0; }
+.ss-book-title { font: 600 .95rem/1.35 var(--bs-body-font-family); margin: 0; overflow-wrap: anywhere; }
+.ss-book-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .1rem .6rem; margin: .2rem 0 .6rem; font-size: .78rem; color: var(--bs-secondary-color); }
+.ss-quote-full .ss-quote-text, blockquote.ss-quote-full { display: block; -webkit-line-clamp: unset; }
+blockquote.ss-quote-full { margin: .35rem 0; font-size: .92rem; }
+.ss-book .ss-yt-line { margin: .7rem 0 0; }
+.ss-book .ss-yt-line > .d-flex { margin-bottom: .1rem; }
+
+/* loading rows, same shape as the results */
+.ss-skel-list { border: 1px solid var(--bs-border-color); border-radius: .8rem; overflow: hidden; }
+.ss-skel-row { padding: .9rem; border-top: 1px solid var(--bs-border-color); display: grid; gap: .5rem; }
+.ss-skel-row:first-child { border-top: 0; }
+.ss-skel { display: block; height: .8rem; border-radius: .4rem;
+  background: linear-gradient(100deg, var(--bs-tertiary-bg) 30%, var(--bs-body-bg) 50%, var(--bs-tertiary-bg) 70%); background-size: 220% 100%;
+  animation: ss-shimmer 1.4s ease-in-out infinite; }
+.ss-skel-pill { width: 4rem; height: 1.2rem; border-radius: 999px; }
+.ss-skel-short { width: 60%; }
+@keyframes ss-shimmer { from { background-position: 120% 0; } to { background-position: -120% 0; } }
+@media (prefers-reduced-motion: reduce) { .ss-skel { animation: none; } }
+
+/* secondary actions: soft fill instead of an outline (less busy), tied to the text colour */
+.ss-practice-btn.btn-outline-success { --bs-btn-color: var(--bs-success-text-emphasis); --bs-btn-border-color: transparent; --bs-btn-bg: var(--bs-success-bg-subtle);
+  --bs-btn-hover-bg: var(--bs-success-border-subtle); --bs-btn-hover-color: var(--bs-success-text-emphasis); --bs-btn-hover-border-color: transparent;
+  --bs-btn-active-bg: var(--bs-success-border-subtle); --bs-btn-active-color: var(--bs-success-text-emphasis); font-weight: 600; }
+
+/* two-part elevation (a tight ambient shadow plus a soft direct one), for things that rise above the page */
+:root { --app-elev-1: 0 1px 2px rgba(24, 33, 58, .08), 0 2px 6px -1px rgba(24, 33, 58, .06);
+  --app-elev-2: 0 2px 4px rgba(24, 33, 58, .07), 0 10px 22px -8px rgba(24, 33, 58, .18); }
+[data-bs-theme="dark"] { --app-elev-1: 0 1px 2px rgba(0, 0, 0, .4), 0 2px 6px -1px rgba(0, 0, 0, .3);
+  --app-elev-2: 0 2px 4px rgba(0, 0, 0, .4), 0 10px 22px -8px rgba(0, 0, 0, .55); }
+.ss-seg-btn.is-on { box-shadow: var(--app-elev-1); }
+.ss-row[open] { box-shadow: inset 3px 0 0 var(--app-accent, #a8791c); }
+
+/* touch: bigger targets (Fitts) where the pointer is a finger */
+@media (pointer: coarse) {
+  .ss-seg-btn { min-height: 2.75rem; padding-inline: .9rem; }
+  .ss-field { height: 2.75rem; font-size: 1rem; }
+  .ss-row-head { padding-block: 1rem; }
+  .ss-more, .ss-opts > summary, .ss-card-near > summary, .ss-card-more > summary { min-height: 2.75rem; display: flex; align-items: center; }
+  .ss-time-pill.ss-yt-time { padding: .35rem .8rem; font-size: .8125rem; }
+}
+.ss-subtabs .nav-link:focus-visible { outline: 2px solid var(--app-primary); outline-offset: -2px; }
+
+/* quiet secondary buttons: soft fill, no outline (Refactoring UI: fewer borders, secondary = less weight) */
+.ss-soft { --bs-btn-color: var(--bs-body-color); --bs-btn-bg: var(--bs-tertiary-bg); --bs-btn-border-color: transparent; --bs-btn-hover-bg: var(--bs-border-color);
+  --bs-btn-hover-color: var(--bs-emphasis-color); --bs-btn-hover-border-color: transparent; --bs-btn-active-bg: var(--bs-border-color); --bs-btn-active-color: var(--bs-emphasis-color);
+  font-weight: 500; }
+.ss-soft-on { --bs-btn-bg: var(--app-accent-soft); --bs-btn-color: var(--app-accent-text); --bs-btn-hover-bg: var(--app-accent-soft); --bs-btn-hover-color: var(--app-accent-text); font-weight: 600; }
+.ss-soft i { opacity: .75; }
+.ss-help { margin-bottom: .6rem; }
+.ss-subtabs.ss-nested + div .ss-feed-title:first-child { margin-top: .2rem; }

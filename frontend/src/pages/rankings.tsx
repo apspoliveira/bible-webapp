@@ -31,7 +31,7 @@ function Rank({ value }: { value: number }) {
     <span
       className={cn(
         'tabular inline-flex min-w-9 justify-center rounded-md px-1.5 py-0.5 text-[13px] font-semibold',
-        value <= 10 ? 'bg-accent-soft text-accent' : 'text-muted',
+        value <= 10 ? 'bg-accent-soft text-accent-text' : 'text-muted',
       )}
     >
       {formatNumber(value)}

@@ -61,7 +61,7 @@
   }
 
   function button(label, iconName, className) {
-    var b = el('button', className || 'btn btn-outline-secondary btn-sm');
+    var b = el('button', className || 'btn btn-sm ss-soft');
     b.type = 'button';
     if (iconName) { b.appendChild(icon(iconName)); b.appendChild(document.createTextNode(' ')); }
     b.appendChild(document.createTextNode(label));
@@ -69,7 +69,7 @@
   }
 
   function link(label, href, iconName, className) {
-    var a = el('a', className || 'btn btn-outline-secondary btn-sm');
+    var a = el('a', className || 'btn btn-sm ss-soft');
     a.href = href;
     if (iconName) { a.appendChild(icon(iconName)); a.appendChild(document.createTextNode(' ')); }
     a.appendChild(document.createTextNode(label));
@@ -276,7 +276,7 @@
     var b = button('', null, 'btn btn-sm');
     function refresh() {
       var saved = api.has(key);
-      b.className = 'btn btn-sm ' + (saved ? 'btn-warning' : 'btn-outline-warning');
+      b.className = 'btn btn-sm ss-soft' + (saved ? ' ss-soft-on' : '');
       b.replaceChildren(icon(saved ? 'bi-star-fill' : 'bi-star'), document.createTextNode(saved ? ' Na lista de memorização' : ' Memorizar'));
       b.setAttribute('aria-pressed', String(saved));
     }

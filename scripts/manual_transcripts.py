@@ -158,6 +158,53 @@ def sources():
 LISTING_CACHE = {}  # listing file -> (mtime, {lang: [ids that pass the language filter]}, name, count)
 
 
+PORTUGAL_WORDS = ("portugal", "lisboa", "porto", "braga", "coimbra", "viseu", "faro", "setubal", "setúbal", "algarve",
+                  "açores", "acores", "madeira", "leiria", "aveiro", "santarem", "santarém", "évora", "evora", "funchal",
+                  "guimarães", "guimaraes", "amadora", "sintra", "cascais", "oeiras", "almada", "seixal", "loures",
+                  "odivelas", "barreiro", "matosinhos", "gaia", "ucp", "uportugal", "lx")
+BRAZIL_STATES = {"ac", "al", "ap", "am", "ba", "ce", "df", "es", "go", "ma", "mt", "ms", "mg", "pa", "pb", "pr", "pe",
+                 "pi", "rj", "rn", "rs", "ro", "rr", "sc", "sp", "se", "to"}
+# places with a Portuguese name in Brazil, that must not count as Portugal
+NOT_PORTUGAL = re.compile(r"moçambique|mocambique|angola|nacala|cabinda|ney braga|delmário|ulisses|granja lisboa|porto (de|do|da|dos|das) ")
+BRAZIL_PLACES = re.compile(r"porto (união|uniao|velho|alegre|seguro|nacional|feliz|ferreira|real|de galinhas|franco)|"
+                           r"bragança paulista|braganca paulista|santar[eé]m do|évora do|brasil|brazil|\b(?:%s)\b *$" %
+                           "|".join(BRAZIL_STATES))
+
+
+def region_of(name, titles=()):
+    """Where a channel is from, by guess: "pt" (Portugal), "br" (Brazil), "en" (English), "es" (Spanish) or "".
+    The language comes from the titles of the videos when they are known, else from the channel name."""
+    votes = {}
+    for guess in [title_language(t) for t in list(titles)[:60]]:
+        if guess:
+            votes[guess] = votes.get(guess, 0) + 1
+    low = " " + (name or "").lower() + " "
+    if not votes:
+        guess = title_language(name)
+        if guess in ("eng", "por", "spa"):
+            votes[guess] = 1
+        elif re.search(r"\b(iasd|igreja|adventistas?)\b", low) and not re.search(r"\b(iglesia|church)\b", low):
+            votes["por"] = 1
+        elif re.search(r"\b(iglesia|adventistas?)\b", low):
+            votes["spa"] = 1
+        elif re.search(r"\b(church|sda|seventh)\b", low):
+            votes["eng"] = 1
+    best = max(votes, key=votes.get) if votes else ""
+    if best == "por":
+        cities = "|".join(PORTUGAL_WORDS)
+        if re.search(r"\bportugal\b", low) and not BRAZIL_PLACES.search(low):
+            return "pt"
+        # a city counts when it ends the name («IASD Braga», «Igreja Adventista - Leiria», «Adventistas | Barreiro»)
+        # or starts it («Barreiro IASD»); not when it is part of a person or a place («Ney Braga», «Porto do Rosa»)
+        end = re.search(r"(?:iasd|adventistas?|adventista|igreja|dia|setor|central|de|em|do|[-|–])\s*(" + cities +
+                        r")(?:\s+(?:central|oficial|arquivo|[0-9]))?\s*$", low)
+        start = re.match(r"\s*(" + cities + r")\s+(?:iasd|adventistas?)\b", low)
+        if (end or start) and not BRAZIL_PLACES.search(low) and not NOT_PORTUGAL.search(low):
+            return "pt"
+        return "br"
+    return {"eng": "en", "spa": "es"}.get(best, "")
+
+
 def progress(lang="three"):
     """For each channel listing: how many of its videos are finished. Finished = transcribed (in the library or
     saved), without captions on YouTube, citing no verse, or skipped: none of them will be tried again."""
@@ -190,8 +237,57 @@ def progress(lang="three"):
             elif vid in skipped:
                 counted["skipped"] += 1
         finished = sum(counted.values())
-        out.append({"id": "listing:" + path.stem, "name": cached[2], "total": len(ids), "finished": finished, **counted})
+        if len(cached) < 5:
+            cached = LISTING_CACHE[path] = cached + (region_of(cached[2], [t for _, t in cached[3]]),)
+        out.append({"id": "listing:" + path.stem, "name": cached[2], "total": len(ids), "finished": finished,
+                    "region": cached[4], **counted})
+    out.extend(unlisted_channels({c["id"] for c in out}))
     return out
+
+
+def channel_entries():
+    """(name, url) of each line of channels.txt."""
+    entries = []
+    try:
+        lines = (YOUTUBE_DIR / "channels.txt").read_text(encoding="utf-8").splitlines()
+    except OSError:
+        return entries
+    for line in lines:
+        line = line.strip()
+        if line and not line.startswith("#") and " - http" in line:
+            name, url = line.rsplit(" - ", 1)
+            entries.append((name.strip(), url.strip()))
+    return entries
+
+
+def unlisted_channels(listed):
+    """Channels of channels.txt whose videos were not listed yet: they appear with 0 videos until "list" runs."""
+    import import_youtube_channel as youtube
+    out = []
+    for name, url in channel_entries():
+        slug = youtube.slugify(url)
+        if "listing:" + slug not in listed:
+            out.append({"id": "listing:" + slug, "name": name, "total": 0, "finished": 0, "transcribed": 0,
+                        "noCaptions": 0, "noVerses": 0, "skipped": 0, "unlisted": True, "url": url,
+                        "region": region_of(name)})
+    return out
+
+
+def list_channel(listing_id):
+    """List the videos of a channel of channels.txt (no transcription) and keep the listing."""
+    import import_youtube_channel as youtube
+    for name, url in channel_entries():
+        slug = youtube.slugify(url)
+        if "listing:" + slug == listing_id:
+            try:
+                channel, videos = youtube.list_videos(url)
+            except Exception as error:
+                if youtube.RATE_LIMIT.search(str(error)):
+                    raise RateLimited("O YouTube está a recusar pedidos. Tente mais tarde.") from error
+                raise RuntimeError("Não foi possível listar o canal: " + str(error)[:200]) from error
+            write_json(LISTINGS_DIR / (slug + ".json"), {"channel": channel or name, "videos": videos})
+            return {"name": channel or name, "videos": len(videos)}
+    raise ValueError("Canal desconhecido.")
 
 
 def playlist_videos(playlist_id, refresh=False):
@@ -425,6 +521,13 @@ def fetch(link, title="", channel=""):
             if youtube.RATE_LIMIT.search(str(error)):
                 raise RateLimited("O YouTube está a recusar pedidos deste computador. Tente mais tarde, "
                                   "ou use o favorito na página do vídeo.") from error
+            if "DRM protected" in str(error) or "Private video" in str(error) or "members-only" in str(error):
+                # permanent: the video cannot be read by any client, so it counts as done (like one without captions)
+                with LOCK:
+                    silent = read_json(NO_CAPTIONS, [])
+                    if video_id not in silent:
+                        write_json(NO_CAPTIONS, silent + [video_id])
+                raise ValueError("Este vídeo está protegido (DRM, privado ou só para membros) e não pode ser lido.") from error
             raise RuntimeError("Não foi possível ler o vídeo no YouTube: " + str(error)[:200]) from error
     cues = [(p["start"], p["text"]) for p in youtube.paragraphs_from_json3(captions, CUE_SECONDS)] if captions else []
     with LOCK:

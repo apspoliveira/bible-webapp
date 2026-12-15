@@ -77,6 +77,31 @@ export function HomePage() {
         <BookOpen className="pointer-events-none absolute -right-4 -top-5 hidden size-56 rotate-12 text-primary/5 md:block lg:size-72" strokeWidth={0.75} aria-hidden />
       </section>
 
+      <section aria-label="Áreas da aplicação" className="mt-5 sm:mt-6">
+        <ul className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+          {NAV_GROUPS.map((group, index) => (
+            <li key={group.label}>
+              <Link
+                to={group.to}
+                className="hub-tile group flex h-full flex-col gap-3 rounded-2xl border border-border bg-surface p-4 shadow-sm sm:p-5"
+                data-tone={index}
+              >
+                <span className="hub-icon grid size-11 place-items-center rounded-xl text-white shadow-sm">
+                  <group.icon className="size-5" aria-hidden />
+                </span>
+                <span className="min-w-0">
+                  <span className="flex items-center gap-1 font-serif text-lg font-semibold group-hover:text-primary">
+                    {group.label}
+                    <ArrowRight className="size-4 -translate-x-1 opacity-0 transition-all group-hover:translate-x-0 group-hover:opacity-100" aria-hidden />
+                  </span>
+                  <span className="mt-1 block text-[13px] leading-snug text-muted">{group.summary}</span>
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+
       <section aria-labelledby="weekly-lesson-title" className="mt-5 sm:mt-6">
         <Link
           to="/escola-sabatina"

@@ -236,6 +236,30 @@ def listing(site="", show="", query="", limit=300, lang=""):
             "sites": sorted(per_site.values(), key=lambda s: (-s["total"], s["name"].lower()))}
 
 
+def site_progress(lang="three"):
+    """For each site: how many of its queued articles are done. Done = saved, cited no verse (skipped); the others
+    (new, failed, blocked) are still to do. The ready-made sites with nothing queued yet are listed too."""
+    wanted_langs = {"three": ("eng", "por", "spa"), "all": None}.get(lang, (lang,))
+    per_site = {}
+    for item in load()["items"].values():
+        if wanted_langs and item.get("lang", "eng") not in wanted_langs:
+            continue
+        entry = per_site.setdefault(item["site"], {"id": item["site"], "name": item.get("siteName") or item["site"],
+                                                  "total": 0, "saved": 0, "skipped": 0, "blocked": 0, "failed": 0, "new": 0})
+        entry["total"] += 1
+        entry[item["status"]] = entry.get(item["status"], 0) + 1
+    for preset in presets():
+        site_id, name, _ = capture.site_of(preset["base"])
+        entry = per_site.setdefault(site_id, {"id": site_id, "name": name, "total": 0, "saved": 0, "skipped": 0,
+                                              "blocked": 0, "failed": 0, "new": 0})
+        entry["name"], entry["preset"] = preset["name"], {"kind": preset["kind"], "base": preset["base"]}
+    out = []
+    for entry in per_site.values():
+        entry["finished"] = entry["saved"] + entry["skipped"]
+        out.append(entry)
+    return sorted(out, key=lambda e: (-e["total"], e["name"].lower()))
+
+
 # ------------------------------------------------------------------ polite fetching
 
 def robots_allows(url):

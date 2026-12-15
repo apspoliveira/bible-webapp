@@ -22,12 +22,15 @@
   function saveSelection() { try { localStorage.setItem(SELECTION_KEY, JSON.stringify(selected)); } catch (e) { /* none */ } }
 
   function left(c) { return Math.max(0, c.total - c.finished); }
-  function percent(c) { return c.total ? c.finished / c.total : 1; }
+  function unlisted(c) { return !!c.unlisted; }
+  function percent(c) { return c.total ? c.finished / c.total : (c.unlisted ? 0 : 1); }
 
   function shown() {
     var q = $('cFilter').value.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
     var list = channels.filter(function (c) {
-      if ($('cHideDone').checked && !left(c) && !(run && run.channels[c.id])) return false;
+      var region = $('cRegion').value;
+      if (region && (region === '?' ? c.region : c.region !== region)) return false;
+      if (!left(c) && !c.unlisted && !(run && run.channels[c.id])) return false;
       return !q || (c.name || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().indexOf(q) !== -1;
     });
     var order = $('cOrder').value;
@@ -41,7 +44,7 @@
   }
 
   function rowHtml(c) {
-    var pct = Math.round(percent(c) * 100);
+    var pct = Math.floor(percent(c) * 100);  // 100% only when nothing is left
     var parts = [];
     if (c.noCaptions) parts.push(c.noCaptions + ' sem legendas');
     if (c.noVerses) parts.push(c.noVerses + ' sem versículos');
@@ -50,11 +53,12 @@
     return '<label class="channel-row' + (!left(c) ? ' complete' : '') + (running ? ' running' : '') + '" data-id="' + escapeHtml(c.id) + '">' +
       '<input type="checkbox" class="form-check-input flex-shrink-0" data-pick="' + escapeHtml(c.id) + '"' + (selected[c.id] ? ' checked' : '') + '>' +
       '<span class="name"><strong>' + escapeHtml(c.name) + '</strong>' + (running ? ' <span class="badge text-bg-warning">a carregar</span>' : '') +
-      '<br><span class="small text-secondary">' + (parts.length ? parts.join(' · ') : 'nada tratado ainda') + '</span></span>' +
-      '<span class="numbers"><span class="small"><strong>' + c.finished.toLocaleString('pt-PT') + '</strong> de ' + c.total.toLocaleString('pt-PT') +
+      '<br><span class="small text-secondary">' + (c.unlisted ? 'vídeos ainda por listar' : parts.length ? parts.join(' · ') : 'nada tratado ainda') + '</span></span>' +
+      (c.unlisted ? '<span class="numbers"><span class="small text-secondary">por listar</span></span></label>' : '') +
+      (c.unlisted ? '' : '<span class="numbers"><span class="small"><strong>' + c.finished.toLocaleString('pt-PT') + '</strong> de ' + c.total.toLocaleString('pt-PT') +
       ' (' + pct + '%) · faltam ' + left(c).toLocaleString('pt-PT') + '</span>' +
       '<div class="progress mt-1" role="progressbar" aria-label="Progresso de ' + escapeHtml(c.name) + '"><div class="progress-bar' + (!left(c) ? ' bg-success' : '') + '" style="width:' + pct + '%"></div></div></span>' +
-      '</label>';
+      '</label>');
   }
 
   function render() {
@@ -64,13 +68,15 @@
   }
 
   function summary() {
-    var total = 0, finished = 0, picked = 0, pickedLeft = 0;
+    var total = 0, finished = 0, picked = 0, pickedLeft = 0, toList = 0, unlistedAll = 0;
     channels.forEach(function (c) {
-      total += c.total; finished += c.finished;
-      if (selected[c.id]) { picked++; pickedLeft += left(c); }
+      total += c.total; finished += c.finished; if (c.unlisted) unlistedAll++;
+      if (selected[c.id]) { picked++; pickedLeft += left(c); if (c.unlisted) toList++; }
     });
     $('cSummary').textContent = channels.length + ' canais · ' + finished.toLocaleString('pt-PT') + ' de ' + total.toLocaleString('pt-PT') +
-      ' vídeos tratados · ' + picked + ' selecionados, com ' + pickedLeft.toLocaleString('pt-PT') + ' por tratar.';
+      ' vídeos tratados · ' + picked + ' selecionados, com ' + pickedLeft.toLocaleString('pt-PT') + ' por tratar.' + (unlistedAll ? ' ' + unlistedAll.toLocaleString('pt-PT') + ' canais ainda sem lista de vídeos.' : '');
+    $('cList').disabled = !!listing || !toList;
+    $('cList').textContent = 'Listar vídeos dos selecionados (' + toList + ')';
     $('cStart').disabled = !!run || !pickedLeft;
   }
 
@@ -89,12 +95,12 @@
     saveSelection();
     summary();
   });
-  ['cFilter', 'cOrder', 'cHideDone'].forEach(function (id) { $(id).addEventListener('input', render); });
+  ['cFilter', 'cOrder', 'cRegion'].forEach(function (id) { $(id).addEventListener('input', render); });
   $('cLang').addEventListener('change', load);
   $('cRefresh').addEventListener('click', load);
   $('cClear').addEventListener('click', function () { selected = {}; saveSelection(); render(); });
   $('cSelectShown').addEventListener('click', function () {
-    shown().forEach(function (c) { if (left(c)) selected[c.id] = 1; });
+    shown().forEach(function (c) { if (left(c) || c.unlisted) selected[c.id] = 1; });
     saveSelection();
     render();
   });
@@ -103,6 +109,31 @@
   function parallel() { var n = Math.floor(+$('cParallel').value); return n >= 1 ? Math.min(n, 1000) : 1; }
   $('cParallel').addEventListener('change', function () { localStorage.setItem('multiParallel', String(parallel())); if (run) fill(); });
   $('cPause').addEventListener('change', function () { localStorage.setItem('multiPause', this.value); });
+
+  // list the videos of the selected channels that have no list yet, one at a time (the YouTube refuses fast requests)
+  var listing = false;
+  function listSelected() {
+    var todo = channels.filter(function (c) { return selected[c.id] && c.unlisted; });
+    if (!todo.length || listing) return;
+    listing = true;
+    var n = 0, bad = 0;
+    (function next() {
+      var c = todo.shift();
+      if (!c || !listing) {
+        listing = false;
+        $('cStatus').textContent = 'Listagem terminada: ' + n + ' canais listados' + (bad ? ', ' + bad + ' com erro' : '') + '.';
+        load();
+        return;
+      }
+      $('cStatus').textContent = 'A listar ' + c.name + '… (' + todo.length + ' à espera)';
+      api('/transcript-list', { id: c.id }).then(function () { n++; }, function (e) {
+        bad++;
+        $('cStatus').textContent = 'Erro em ' + c.name + ': ' + e.message;
+      }).then(function () { setTimeout(next, 1500); });
+    })();
+    summary();
+  }
+  $('cList').addEventListener('click', listSelected);
 
   // ---- the run: every slot takes the next video of the next channel (round robin), so all the
   // selected channels advance together

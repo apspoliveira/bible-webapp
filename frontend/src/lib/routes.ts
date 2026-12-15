@@ -70,6 +70,11 @@ export interface NavItem {
 
 export interface NavGroup {
   label: string;
+  /** What the group is for, in one line (home page tiles). */
+  summary: string;
+  icon: LucideIcon;
+  /** Where the group's own icon leads (collapsed menu, phone tab bar). */
+  to: string;
   items: NavItem[];
 }
 
@@ -82,19 +87,10 @@ export const HOME: NavItem = {
 
 export const NAV_GROUPS: NavGroup[] = [
   {
-    label: 'Escola Sabatina',
-    items: [
-      {
-        title: 'Lição desta semana',
-        description: 'Estudo diário da lição, com textos bíblicos e notas',
-        to: '/escola-sabatina',
-        icon: CalendarDays,
-        keywords: 'licao sabbath school trimestre semana',
-      },
-    ],
-  },
-  {
-    label: 'Bíblia',
+    label: 'Estudar',
+    summary: 'Versículo a versículo, lição da semana, referências e comentários',
+    icon: BookOpen,
+    to: '/biblia',
     items: [
       {
         title: 'Estudar versículo a versículo',
@@ -103,30 +99,15 @@ export const NAV_GROUPS: NavGroup[] = [
         icon: BookOpen,
         keywords: 'ler capitulo passagem estudo',
       },
-    ],
-  },
-  {
-    label: 'Memorizar',
-    items: [
+    
       {
-        title: 'Prática de memorização',
-        description: 'Versículos, ficheiros .md e prática livre',
-        to: '/pratica',
-        icon: NotebookPen,
-        keywords: 'decorar praticar versiculo md',
+        title: 'Lição desta semana',
+        description: 'Estudo diário da lição, com textos bíblicos e notas',
+        to: '/escola-sabatina',
+        icon: CalendarDays,
+        keywords: 'licao sabbath school trimestre semana',
       },
-      {
-        title: 'Maratona TSK',
-        description: 'Catálogo e cartões de referências cruzadas',
-        to: '/maratona-tsk',
-        icon: Zap,
-        keywords: 'cartoes flashcards treasury',
-      },
-    ],
-  },
-  {
-    label: 'Referências',
-    items: [
+    
       {
         title: 'Explorar referências',
         description: 'Rede de referências cruzadas a partir de um versículo',
@@ -141,11 +122,7 @@ export const NAV_GROUPS: NavGroup[] = [
         icon: Link2,
         keywords: 'tcr topicos chain',
       },
-    ],
-  },
-  {
-    label: 'Comentários',
-    items: [
+    
       {
         title: 'Comentário adventista',
         description: 'Comentário bíblico por versículo',
@@ -170,7 +147,32 @@ export const NAV_GROUPS: NavGroup[] = [
     ],
   },
   {
+    label: 'Memorizar',
+    summary: 'Prática livre, listas de versículos e a maratona TSK',
+    icon: NotebookPen,
+    to: '/pratica',
+    items: [
+      {
+        title: 'Prática de memorização',
+        description: 'Versículos, ficheiros .md e prática livre',
+        to: '/pratica',
+        icon: NotebookPen,
+        keywords: 'decorar praticar versiculo md',
+      },
+      {
+        title: 'Maratona TSK',
+        description: 'Catálogo e cartões de referências cruzadas',
+        to: '/maratona-tsk',
+        icon: Zap,
+        keywords: 'cartoes flashcards treasury',
+      },
+    ],
+  },
+  {
     label: 'Biblioteca',
+    summary: 'Livros, revistas, vídeos, áudios e redes sociais que citam a Bíblia',
+    icon: Library,
+    to: '/biblioteca',
     items: [
       { title: 'Livros de estudo', description: 'Livros e guias de estudo', to: '/biblioteca', icon: Library },
       { title: 'Escola Sabatina', description: 'Lições da Escola Sabatina (1996–2026)', to: '/biblioteca?collection=sabbath', icon: BookOpen, keywords: 'lições sabbath school trimestres' },
@@ -202,6 +204,9 @@ export const NAV_GROUPS: NavGroup[] = [
   },
   {
     label: 'Palavras',
+    summary: 'Marcar palavras por cor e ver os versículos mais destacados',
+    icon: Highlighter,
+    to: '/marcar',
     items: [
       {
         title: 'Marcar palavras',
@@ -240,3 +245,9 @@ export function isActive(item: NavItem, pathname: string, search: string): boole
 
 export const BIBLE_ICON = BookOpen;
 export const BOOKMARK_ICON = BookMarked;
+
+/** The menu group the current page belongs to. */
+export function groupOf(pathname: string, search: string): NavGroup | undefined {
+  return NAV_GROUPS.find((g) => g.items.some((item) => isActive(item, pathname, search))) ??
+    NAV_GROUPS.find((g) => g.items.some((item) => item.to.split('?')[0] === pathname));
+}

@@ -261,7 +261,7 @@ function Catalog({
                   <div className="flex items-center gap-2">
                     <h3 className="font-serif text-[17px] font-semibold">{record.reference}</h3>
                     {done && (
-                      <span className="inline-flex items-center gap-1 rounded-full bg-accent-soft px-2 py-0.5 text-xs font-medium text-accent">
+                      <span className="inline-flex items-center gap-1 rounded-full bg-accent-soft px-2 py-0.5 text-xs font-medium text-accent-text">
                         <Check className="size-3" aria-hidden /> Memorizada
                       </span>
                     )}

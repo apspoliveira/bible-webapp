@@ -190,7 +190,7 @@
   }
 
   function link(label, href, iconName, className) {
-    var a = iconed(el('a', className || 'btn btn-outline-secondary btn-sm'), iconName, label);
+    var a = iconed(el('a', className || 'btn btn-sm ss-soft'), iconName, label);
     a.href = href;
     return a;
   }
@@ -202,7 +202,7 @@
     b.type = 'button';
     function refresh() {
       var saved = api.has(key);
-      b.className = 'btn btn-sm ' + (saved ? 'btn-warning' : 'btn-outline-warning');
+      b.className = 'btn btn-sm ss-soft' + (saved ? ' ss-soft-on' : '');
       iconed(b, saved ? 'bi-star-fill' : 'bi-star', saved ? 'Na lista de memorização' : 'Memorizar');
       b.setAttribute('aria-pressed', String(saved));
     }

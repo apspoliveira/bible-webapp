@@ -2,6 +2,15 @@
   'use strict';
 
   var THEME_KEY = 'biblePracticeTheme';
+  var LOOK_KEY = 'biblePracticeLook';
+
+  // "Aspeto" (look and feel): chosen in the React shell, shared through localStorage.
+  function applyLook(value) {
+    var ok = ['classico', 'pergaminho', 'moderno', 'legivel', 'contraste'].indexOf(value) >= 0;
+    document.documentElement.setAttribute('data-look', ok ? value : 'classico');
+  }
+  try { applyLook(localStorage.getItem(LOOK_KEY)); } catch (e) { applyLook('classico'); }
+  window.addEventListener('storage', function (event) { if (event.key === LOOK_KEY) applyLook(event.newValue); });
 
   // Inside the React app (frontend/), legacy pages run in an iframe. The
   // React shell owns navigation, theme toggle and collections, so this page
@@ -186,6 +195,7 @@
   }
 
   // Instagram-like tab bar at the bottom of the screen on phones.
+  var FILLED = { 'bi-house': 1, 'bi-play-btn': 1, 'bi-share': 1, 'bi-diagram-3': 1 };  // icons that have a -fill version
   function buildTabbar() {
     if (document.getElementById('appTabbar')) return;
     var page = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
@@ -207,7 +217,7 @@
       link.href = tab.href;
       link.className = 'app-tab' + (tab.active ? ' is-active' : '');
       if (tab.active) link.setAttribute('aria-current', 'page');
-      link.innerHTML = '<i class="bi ' + tab.icon + (tab.active ? '-fill' : '') + '" aria-hidden="true"></i><span></span>';
+      link.innerHTML = '<i class="bi ' + tab.icon + (tab.active && FILLED[tab.icon] ? '-fill' : '') + '" aria-hidden="true"></i><span></span>';
       link.querySelector('span').textContent = tab.title;
       bar.appendChild(link);
     });

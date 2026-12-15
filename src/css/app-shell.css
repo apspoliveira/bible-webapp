@@ -764,8 +764,19 @@ a:focus-visible {
   }
 
   .app-tab.is-active {
-    color: var(--bs-body-color);
-    font-weight: 600;
+    color: var(--app-accent-text, var(--bs-body-color));
+    background: color-mix(in srgb, var(--app-primary, #29499f) 12%, transparent);
+    font-weight: 700;
+  }
+
+  .app-tab:focus-visible {
+    outline: 2px solid var(--app-primary, #29499f);
+    outline-offset: 1px;
+  }
+
+  /* the floating assistant must not sit on top of the tab bar */
+  body.has-tabbar #study-assistant {
+    bottom: calc(4.6rem + env(safe-area-inset-bottom));
   }
 
   body.has-tabbar {
@@ -793,7 +804,8 @@ a:focus-visible {
 #studyContent.study-reader {
   font-size: 1.12rem;
   line-height: 1.7;
-  max-width: none;
+  max-width: 72ch;  /* 60-70 characters a line reads best; the reader no longer stretches over the whole card */
+  margin-inline: auto;
 }
 
 #studyContent.study-reader .study-block > p {

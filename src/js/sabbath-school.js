@@ -508,6 +508,7 @@
     var t = el('textarea', 'form-control ss-answer');
     t.rows = rows || 3;
     t.placeholder = placeholder;
+    t.setAttribute('aria-label', 'A sua resposta: ' + String(placeholder || '').replace(/…$/, ''));
     t.value = value || '';
     t.addEventListener('input', function () { onInput(t.value); });
     return t;

@@ -157,7 +157,7 @@ export function HomePage() {
 
       <div className="mt-10 grid gap-10 sm:mt-12 lg:grid-cols-[minmax(0,1fr)_300px]">
         <section aria-labelledby="tools-title">
-          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-primary">Descobrir e aprofundar</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-primary">Referências, dicionários e comentários</p>
           <h2 id="tools-title" className="mt-1 font-serif text-2xl font-semibold">
             Ferramentas de estudo
           </h2>
@@ -197,10 +197,13 @@ export function HomePage() {
               <Zap className="size-4 text-accent" aria-hidden /> Maratona TSK
             </div>
             {mastered > 0 ? (
-              <p className="mt-2 text-[15px]">
-                <span className="tabular font-serif text-2xl font-semibold">{formatNumber(mastered)}</span>{' '}
-                <span className="text-muted">passagens já memorizadas.</span>
-              </p>
+              <div className="stats mt-2 w-full bg-transparent">
+                <div className="stat px-0 py-1">
+                  <div className="stat-title text-muted">Passagens memorizadas</div>
+                  <div className="stat-value tabular font-serif text-3xl">{formatNumber(mastered)}</div>
+                  <div className="stat-desc text-muted">guardadas neste navegador</div>
+                </div>
+              </div>
             ) : (
               <p className="mt-2 text-sm leading-relaxed text-muted">
                 Memorize as referências cruzadas de cada versículo com cartões, ao seu ritmo.

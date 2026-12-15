@@ -15,10 +15,10 @@ ROOT = HERE.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 PORT = int(os.environ.get("IMPORTER_PORT", "8792"))
-POSTS = ("/transcript-save", "/transcript-skip", "/transcript-fetch", "/transcript-list", "/live-start", "/live-stop", "/live-clock",
-         "/article-save", "/article-queue-add", "/article-discover", "/article-fetch", "/article-skip",
+POSTS = ("/transcript-save", "/transcript-skip", "/transcript-fetch", "/transcript-list", "/transcript-run", "/transcript-run-stop", "/live-start", "/live-stop", "/live-clock",
+         "/article-save", "/article-queue-add", "/article-discover", "/article-fetch", "/article-skip", "/article-run", "/article-run-stop",
          "/instagram-save", "/instagram-transcribe", "/whatsapp-save")
-BIG_POSTS = ("/transcript-save", "/article-save", "/article-queue-add", "/instagram-save", "/whatsapp-save")
+BIG_POSTS = ("/transcript-save", "/transcript-run", "/article-run", "/article-save", "/article-queue-add", "/instagram-save", "/whatsapp-save")
 
 
 def verse_filter_NoVerses():
@@ -159,6 +159,14 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             elif path == "/article-discover":
                 result = article_queue.discover(str(request.get("source") or ""), str(request.get("base") or ""),
                                                 request.get("cursor") or 0)
+            elif path == "/article-run":
+                import article_runner
+                ids = request.get("ids") if isinstance(request.get("ids"), list) else []
+                result = article_runner.RUNNER.start(ids, request.get("slots") or 1, request.get("pause") or 0,
+                                                     str(request.get("lang") or "three"))
+            elif path == "/article-run-stop":
+                import article_runner
+                result = article_runner.RUNNER.stop()
             elif path == "/article-skip":
                 article_queue.mark(str(request.get("url") or ""), "skipped")
                 result = {"ok": True}
@@ -185,6 +193,14 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             if path == "/transcript-skip":
                 manual_transcripts.skip(str(request.get("videoId") or ""))
                 result = {"ok": True}
+            elif path == "/transcript-run":
+                import transcript_runner
+                ids = request.get("ids") if isinstance(request.get("ids"), list) else []
+                result = transcript_runner.RUNNER.start(ids, request.get("slots") or 1, request.get("pause") or 0,
+                                                        str(request.get("lang") or "three"))
+            elif path == "/transcript-run-stop":
+                import transcript_runner
+                result = transcript_runner.RUNNER.stop()
             elif path == "/transcript-list":
                 result = manual_transcripts.list_channel(str(request.get("id") or ""))
             elif path == "/transcript-fetch":
@@ -213,6 +229,12 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             import live_transcribe
             since = parse_qs(request.query).get("since", ["0"])[0]
             self.json_response(live_transcribe.SESSION.status(int(since) if since.isdigit() else 0))
+        elif request.path == "/transcript-run-status":
+            import transcript_runner
+            self.json_response(transcript_runner.RUNNER.status())
+        elif request.path == "/article-run-status":
+            import article_runner
+            self.json_response(article_runner.RUNNER.status())
         elif request.path == "/article-progress":
             import article_queue
             lang = parse_qs(request.query).get("lang", ["three"])[0]

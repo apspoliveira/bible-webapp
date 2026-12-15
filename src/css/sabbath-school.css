@@ -812,3 +812,79 @@ blockquote.ss-quote-full { margin: .35rem 0; font-size: .92rem; }
 .ss-soft i { opacity: .75; }
 .ss-help { margin-bottom: .6rem; }
 .ss-subtabs.ss-nested + div .ss-feed-title:first-child { margin-top: .2rem; }
+
+/* narrow panel (container width, not the screen's): the four groups share one row (icon over a short label) instead of hiding the last one */
+@container (max-width: 560px) {
+  .ss-blocktabs {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    overflow: visible;
+  }
+  .ss-blocktabs .nav-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.1rem;
+    padding: 0.4rem 0.15rem !important;
+    font-size: 0.72rem;
+    line-height: 1.15;
+    text-align: center;
+    white-space: normal;
+  }
+  .ss-blocktabs .nav-link .bi { font-size: 1.15rem; margin: 0 !important; }
+}
+
+/* narrow panel: the sections inside a group wrap onto a second line instead of scrolling sideways */
+@media (max-width: 575.98px) {
+  .ss-subtabs.ss-nested {
+    flex-wrap: wrap !important;
+    row-gap: 0;
+  }
+  .ss-subtabs.ss-nested .nav-link { padding: 0.45rem 0.5rem !important; }
+}
+
+/* the nested sections wrap in a narrow panel (container width) as well */
+@container (max-width: 560px) {
+  .ss-subtabs.ss-nested { flex-wrap: wrap !important; row-gap: 0; }
+  .ss-subtabs.ss-nested .nav-link { padding: 0.45rem 0.5rem !important; }
+}
+
+[data-bs-theme="dark"] .ss-book .text-secondary,
+[data-bs-theme="dark"] .ss-feed .text-secondary,
+[data-bs-theme="dark"] .ss-book-meta { color: #b4bdd6 !important; }
+
+/* "Prática primeiro": the practice button leads each book; the reading is a folded detail */
+.ss-switch { display: inline-flex; align-items: center; gap: .5rem; margin: .1rem 0 .5rem; font-size: .85rem; color: var(--bs-secondary-color); cursor: pointer; }
+.ss-practice-main { display: inline-flex; align-items: center; gap: .4rem; margin: .45rem 0 .2rem; font-weight: 600; }
+.ss-read { margin-top: .35rem; }
+.ss-read > summary { cursor: pointer; font-size: .85rem; color: var(--app-primary); padding: .25rem 0; }
+.ss-read > summary:focus-visible { outline: 2px solid var(--app-primary); outline-offset: 2px; border-radius: .25rem; }
+[data-bs-theme="dark"] .ss-practice-main { --bs-btn-bg: #2e7d55; --bs-btn-border-color: #2e7d55; --bs-btn-hover-bg: #378f62; --bs-btn-color: #fff; }
+/* inline practice: "Completar" and the box were dark-on-dark in dark mode */
+[data-bs-theme="dark"] .ss-ipractice .btn-outline-primary,
+[data-bs-theme="dark"] .ss-ipractice .btn-outline-secondary { --bs-btn-color: #b9c8f7; --bs-btn-border-color: #5568a8; }
+
+/* Micro-animation: what opens (a row, the folded reading, the inline practice) eases in instead of popping.
+   Short, only opacity and a few pixels, and off for people who ask for reduced motion. */
+@keyframes ss-ease-in { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+details.ss-row[open] > :not(summary),
+details.ss-read[open] > :not(summary),
+.ss-ipractice { animation: ss-ease-in .18s ease-out; }
+@media (prefers-reduced-motion: reduce) {
+  details.ss-row[open] > :not(summary),
+  details.ss-read[open] > :not(summary),
+  .ss-ipractice { animation: none; }
+}
+
+/* Hover and press layer (taste-skill rule 5, in the quiet version that suits a reading app): an openable row lifts 1-2 px,
+   buttons step on hover and press on click. Only for mouse users (hover: hover) and off with reduced motion. */
+@media (hover: hover) {
+  details.ss-row { transition: transform 150ms cubic-bezier(.2,.8,.2,1), box-shadow 150ms cubic-bezier(.2,.8,.2,1); }
+  details.ss-row:not([open]):hover { transform: translateY(-1px); box-shadow: var(--app-elev-2, 0 4px 14px rgb(24 33 58 / .10)); }
+  .ss-soft, .ss-practice-main, .ss-seg button { transition: background-color 150ms cubic-bezier(.2,.8,.2,1), transform 90ms cubic-bezier(.2,.8,.2,1); }
+}
+.ss-soft:active, .ss-practice-main:active, .ss-seg button:active { transform: scale(.98); }
+@media (prefers-reduced-motion: reduce) {
+  details.ss-row, .ss-soft, .ss-practice-main, .ss-seg button { transition: none; }
+  details.ss-row:not([open]):hover, .ss-soft:active, .ss-practice-main:active, .ss-seg button:active { transform: none; }
+}

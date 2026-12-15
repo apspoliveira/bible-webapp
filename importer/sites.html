@@ -51,7 +51,8 @@
     <div class="d-flex flex-wrap align-items-center gap-3">
       <button id="sStart" class="btn btn-primary btn-sm" type="button" disabled>Descarregar dos sites selecionados</button>
       <button id="sStop" class="btn btn-outline-danger btn-sm d-none" type="button">Parar</button>
-      <label class="small text-secondary mb-0" for="sParallel">Sites ao mesmo tempo</label>
+      <div class="form-check mb-0"><input id="sAll" class="form-check-input" type="checkbox"><label class="form-check-label small" for="sAll">Todos os sites ao mesmo tempo</label></div>
+      <label class="small text-secondary mb-0" for="sParallel">ou sites ao mesmo tempo</label>
       <input id="sParallel" type="number" class="form-control form-control-sm" style="width:6rem" min="1" max="100" value="4">
       <label class="small text-secondary mb-0" for="sPause">Pausa por site (s)</label>
       <select id="sPause" class="form-select form-select-sm w-auto"><option value="2">2</option><option value="5">5</option><option value="10" selected>10</option><option value="20">20</option></select>
@@ -61,6 +62,6 @@
 
   <div id="siteList" class="card shadow-sm"></div>
 </main>
-<script src="js/multi-articles.js?v=1"></script>
+<script src="js/multi-articles.js?v=2"></script>
 </body>
 </html>

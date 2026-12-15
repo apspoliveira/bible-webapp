@@ -56,8 +56,12 @@
     <div class="d-flex flex-wrap align-items-center gap-3">
       <button id="cStart" class="btn btn-primary btn-sm" type="button" disabled>Carregar dos canais selecionados</button>
       <button id="cStop" class="btn btn-outline-danger btn-sm d-none" type="button">Parar</button>
-      <label class="small text-secondary mb-0" for="cParallel">Vídeos ao mesmo tempo</label>
-      <input id="cParallel" type="number" class="form-control form-control-sm" style="width:6rem" min="1" max="1000" value="3">
+      <div class="form-check mb-0">
+        <input id="cAll" class="form-check-input" type="checkbox">
+        <label class="form-check-label small" for="cAll">Muitos canais ao mesmo tempo (até 48 vídeos, de canais diferentes)</label>
+      </div>
+      <label class="small text-secondary mb-0" for="cParallel">ou vídeos ao mesmo tempo</label>
+      <input id="cParallel" type="number" class="form-control form-control-sm" style="width:6rem" min="1" max="48" value="3">
       <label class="small text-secondary mb-0" for="cPause">Pausa (s)</label>
       <select id="cPause" class="form-select form-select-sm w-auto"><option value="0">sem pausa</option><option value="5">5</option><option value="10" selected>10</option><option value="20">20</option></select>
     </div>
@@ -66,6 +70,6 @@
 
   <div id="channelList" class="card shadow-sm"></div>
 </main>
-<script src="js/multi-transcripts.js?v=5"></script>
+<script src="js/multi-transcripts.js?v=7"></script>
 </body>
 </html>

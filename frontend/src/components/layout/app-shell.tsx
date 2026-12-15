@@ -1,5 +1,5 @@
 import { Dialog as D } from 'radix-ui';
-import { ChevronDown, House, Menu, Moon, PanelLeftClose, PanelLeftOpen, Search, Sun, X } from 'lucide-react';
+import { ChevronDown, House, Menu, Moon, Palette, PanelLeftClose, PanelLeftOpen, Search, Sun, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { Link, Outlet, useLocation } from 'react-router';
 import { Toaster } from 'sonner';
@@ -7,7 +7,7 @@ import { Button } from '@/components/ui/button';
 import { Kbd } from '@/components/ui/kbd';
 import { Tooltip } from '@/components/ui/tooltip';
 import { ALL_ITEMS, HOME, NAV_GROUPS, groupOf, isActive, type NavItem } from '@/lib/routes';
-import { useTheme } from '@/lib/theme';
+import { LOOKS, useTheme, type Look } from '@/lib/theme';
 import { cn } from '@/lib/utils';
 import { usePalette } from './command-palette';
 
@@ -52,11 +52,11 @@ function NavLink({
       className={cn(
         'group flex min-h-10 items-center gap-3 rounded-lg px-2.5 py-1 text-[14px] leading-snug transition-colors lg:min-h-[34px]',
         nested && 'min-h-9 gap-2.5 py-1 text-[13.5px] lg:min-h-8',
-        active ? 'bg-primary-soft font-medium text-primary' : 'text-foreground/80 hover:bg-surface-2 hover:text-foreground',
+        active ? 'bg-[var(--area-soft)] font-medium text-[var(--area-text)]' : 'text-foreground/80 hover:bg-surface-2 hover:text-foreground',
         collapsed && 'justify-center px-0',
       )}
     >
-      <item.icon className={cn(nested ? 'size-4 shrink-0' : 'size-[18px] shrink-0', active ? 'text-primary' : 'text-muted group-hover:text-foreground')} aria-hidden />
+      <item.icon className={cn(nested ? 'size-4 shrink-0' : 'size-[18px] shrink-0', active ? 'text-[var(--area-text)]' : 'text-muted group-hover:text-foreground')} aria-hidden />
       {collapsed ? <span className="sr-only">{item.title}</span> : <span>{item.title}</span>}
     </Link>
   );
@@ -87,6 +87,27 @@ function SearchButton({ collapsed }: { collapsed?: boolean }) {
         <Kbd>K</Kbd>
       </span>
     </button>
+  );
+}
+
+function LookSelect({ collapsed }: { collapsed?: boolean }) {
+  const { look, setLook } = useTheme();
+  if (collapsed) return null;
+  return (
+    <label className="flex items-center gap-2 px-2.5 py-1 text-sm text-muted">
+      <Palette className="size-4 shrink-0" aria-hidden />
+      <span className="sr-only">Aspeto</span>
+      <select
+        value={look}
+        onChange={(e) => setLook(e.target.value as Look)}
+        className="min-w-0 flex-1 rounded-md border border-border bg-surface px-2 py-1 text-sm text-foreground"
+        title={LOOKS.find((l) => l.id === look)?.hint}
+      >
+        {LOOKS.map((l) => (
+          <option key={l.id} value={l.id}>{l.label}</option>
+        ))}
+      </select>
+    </label>
   );
 }
 
@@ -174,7 +195,7 @@ function SidebarNav({ collapsed, onNavigate }: { collapsed?: boolean; onNavigate
               <span
                 className={cn(
                   'grid size-7 shrink-0 place-items-center rounded-lg transition-colors',
-                  group.label === current ? 'bg-primary text-primary-foreground' : 'bg-surface-2 text-muted group-hover:text-foreground',
+                  group.label === current ? 'bg-[var(--area)] text-[var(--area-on,var(--primary-foreground))]' : 'bg-surface-2 text-muted group-hover:text-foreground',
                 )}
               >
                 <group.icon className="size-4" aria-hidden />
@@ -245,6 +266,7 @@ function Sidebar() {
       </div>
       <div className={cn('border-t border-border p-3', collapsed && 'flex justify-center p-2')}>
         <ThemeButton collapsed={collapsed} />
+        <LookSelect collapsed={collapsed} />
       </div>
     </aside>
   );
@@ -328,6 +350,9 @@ function MobileTabbar() {
   );
 }
 
+// each area of the app has its own tone (src/index.css, [data-area]); the home page has none
+const AREA_KEY: Record<string, string> = { Estudar: 'estudar', Memorizar: 'memorizar', Biblioteca: 'biblioteca', Palavras: 'palavras' };
+
 export function AppShell() {
   const { pathname, search } = useLocation();
   const { theme } = useTheme();
@@ -338,7 +363,7 @@ export function AppShell() {
   }, [pathname, search]);
 
   return (
-    <div className="flex h-dvh overflow-hidden">
+    <div className="flex h-dvh overflow-hidden" data-area={AREA_KEY[groupOf(pathname, search)?.label ?? ''] ?? 'inicio'}>
       <a
         href="#conteudo"
         className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[60] focus:rounded-lg focus:bg-primary focus:px-4 focus:py-2 focus:text-primary-foreground"

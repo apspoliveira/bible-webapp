@@ -23,6 +23,7 @@
 <body>
 <div class="container-fluid py-4 px-3 px-md-4 page-layout">
 
+  <h1 class="visually-hidden">Memorizar: prática de versículos</h1>
   <header class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
     <a class="legacy-home-brand" href="index.html" aria-label="Início da app de estudo bíblico">
       <img class="app-brand-logo" src="https://sabbath-school.adventech.io/assets/logo.png" alt="">
@@ -200,7 +201,7 @@
           <div id="verseDisplay" class="verse-display mb-3" aria-live="polite"></div>
 
           <div class="progress mb-3" style="height: 8px;">
-            <div id="progressBar" class="progress-bar" role="progressbar" style="width:0%"></div>
+            <div id="progressBar" class="progress-bar" role="progressbar" aria-label="Progresso da prática" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" style="width:0%"></div>
           </div>
 
           <div id="typingArea" class="form-control editable-area edit-screen mb-2" contenteditable="true"
@@ -215,7 +216,7 @@
       <div class="card mb-3 flex-shrink-0">
         <div class="card-body">
           <div class="row g-3 align-items-center">
-            <div class="col-12 col-md-4">
+            <div class="col-12 col-md-5">
               <label for="lookaheadRange" class="form-label small mb-1">
                 Dica: mostrar <span id="lookaheadValue">5</span> palavra(s) seguinte(s) no painel acima
               </label>
@@ -225,15 +226,15 @@
               <label for="wordCountInput" class="form-label small mb-1">Palavras por Tab</label>
               <input type="number" class="form-control form-control-sm" id="wordCountInput" min="1" max="10" value="1">
             </div>
-            <div class="col-6 col-md-3">
-              <div class="form-check mt-4">
+            <div class="col-6 col-md-4">
+              <div class="form-check mt-md-4">
                 <input class="form-check-input" type="checkbox" id="lenientCheck" checked>
                 <label class="form-check-label small" for="lenientCheck">
                   Modo simplificado (ignora maiúsculas, acentos e pontuação)
                 </label>
               </div>
             </div>
-            <div class="col-12 col-md-2 d-flex gap-2 justify-content-md-end">
+            <div class="col-12 d-flex flex-wrap gap-2 justify-content-end">
               <button id="revealBtn" class="btn btn-outline-secondary btn-sm" type="button">Mostrar resposta</button>
               <button id="resetBtn" class="btn btn-outline-secondary btn-sm" type="button">Reiniciar</button>
             </div>
@@ -379,7 +380,7 @@
 </div>
 
 <aside id="eastonPopup" class="study-panel d-none" role="complementary" aria-label="Painel de estudo: dicionários, léxicos e referências">
-  <div id="panelResizer" class="panel-resizer" role="separator" aria-orientation="vertical" aria-label="Redimensionar painel" tabindex="0" title="Arraste para redimensionar (setas do teclado também)"></div>
+  <div id="panelResizer" class="panel-resizer" role="separator" aria-orientation="vertical" aria-valuemin="280" aria-valuemax="900" aria-valuenow="420" aria-label="Redimensionar painel" tabindex="0" title="Arraste para redimensionar (setas do teclado também)"></div>
   <div class="easton-popup-header">
     <span><i class="bi bi-book" aria-hidden="true"></i> Estudo</span>
     <button id="eastonPopupClose" type="button" class="btn-close" aria-label="Fechar painel"></button>

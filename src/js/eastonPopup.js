@@ -26,6 +26,7 @@ window.EastonPopup = (function () {
   // <dialog>/Offcanvas) on purpose: the user keeps typing in the editor while
   // it is open, so it must not trap focus or block the page.
   var MOBILE = window.matchMedia('(max-width: 991.98px)');
+  var phoneOpened = false;
   var SIZE_KEY = { w: 'studyPanelWidth', h: 'studyPanelHeight' };
 
   function setOpen(open) {
@@ -112,6 +113,7 @@ window.EastonPopup = (function () {
           setOpen(false);
         } else if (els.body.innerHTML) {
           dismissedKey = null;
+          phoneOpened = true;
           setOpen(true);
         }
       });
@@ -348,7 +350,9 @@ window.EastonPopup = (function () {
 
     els.body.innerHTML = '<div class="easton-tabs">' + tabsHtml + '</div>' +
       '<div class="easton-tab-panels">' + panelsHtml + '</div>';
-    setOpen(true);
+    // On a phone the sheet covers half of the typing area, so it starts closed (the "Estudo" button opens it);
+    // once the person opens it, it follows them from verse to verse.
+    setOpen(!MOBILE.matches || phoneOpened);
     activate(sectionsById[activeTabId]);
 
     // Entries that render already-open (openByDefault) and are translatable

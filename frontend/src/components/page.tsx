@@ -18,9 +18,9 @@ export function PageHeader({
   actions?: ReactNode;
 }) {
   return (
-    <header className="mb-8 flex flex-wrap items-end justify-between gap-4">
+    <header className="area-wash -mx-4 mb-8 flex flex-wrap items-end justify-between gap-4 rounded-2xl px-4 py-5">
       <div className="max-w-2xl">
-        <span className="mb-3 block h-1 w-10 rounded-full bg-gradient-to-r from-primary to-accent" aria-hidden />
+        <span className="mb-3 block h-1 w-10 rounded-full bg-gradient-to-r from-[var(--area,var(--primary))] to-accent" aria-hidden />
         <h1 className="font-serif text-3xl font-semibold tracking-tight sm:text-[2.1rem]">{title}</h1>
         {description && <p className="mt-2 text-[15px] leading-relaxed text-muted">{description}</p>}
       </div>

@@ -34,7 +34,7 @@ window.SabbathStudy = (function () {
   }
 
   function btn(label, iconName, className) {
-    var b = el('button', className || 'btn btn-outline-secondary btn-sm');
+    var b = el('button', className || 'btn btn-sm ss-soft');
     b.type = 'button';
     if (iconName) { b.appendChild(icon(iconName)); if (label) b.appendChild(document.createTextNode(' ')); }
     if (label) b.appendChild(document.createTextNode(label));
@@ -452,6 +452,7 @@ window.SabbathStudy = (function () {
   // level 'block': the few big groups (pills); level 'nested': the sections inside a group
   var tabSeq = 0;
   function tabs(container, specs, level) {
+    if (level === 'block') container.style.containerType = 'inline-size';
     var nav = el('div', level === 'block' ? 'ss-subtabs ss-blocktabs nav nav-pills flex-nowrap gap-1 mb-3' :
       level === 'nested' ? 'ss-subtabs ss-nested nav nav-underline flex-nowrap mb-3' : 'ss-subtabs nav nav-underline flex-nowrap mb-3');
     nav.setAttribute('role', 'tablist');
@@ -595,7 +596,7 @@ window.SabbathStudy = (function () {
       load(wanted).then(function () { wait.remove(); render(); });
     }
 
-    var chapterBtn = btn('Ler o capítulo ' + p.chapter + ' completo', 'bi-book', 'btn btn-outline-primary btn-sm mt-2');
+    var chapterBtn = btn('Ler o capítulo ' + p.chapter + ' completo', 'bi-book', 'btn btn-sm ss-soft mt-2');
     chapterBtn.addEventListener('click', function () {
       chapterBtn.remove();
       var box = el('div', 'ss-chapter mt-3');
@@ -878,15 +879,15 @@ window.SabbathStudy = (function () {
       }
       if (dict.auto || sizeOf(dict.groups) === 0) run();
       else {
-        var b = btn('Consultar (≈' + sizeOf(dict.groups) + ' MB)', 'bi-download', 'btn btn-outline-secondary btn-sm');
+        var b = btn('Consultar (≈' + sizeOf(dict.groups) + ' MB)', 'bi-download', 'btn btn-sm ss-soft ss-dict-load');
         b.addEventListener('click', function () { b.remove(); run(); });
         head.appendChild(b);
       }
     });
-    var all = btn('Consultar todos os dicionários', 'bi-collection', 'btn btn-outline-primary btn-sm');
+    var all = btn('Consultar todos os dicionários', 'bi-collection', 'btn btn-sm ss-soft');
     all.addEventListener('click', function () {
       all.remove();
-      Array.prototype.forEach.call(pane.querySelectorAll('.ss-dict .btn-outline-secondary'), function (b) { b.click(); });
+      Array.prototype.forEach.call(pane.querySelectorAll('.ss-dict .ss-dict-load'), function (b) { b.click(); });
     });
     pane.appendChild(all);
   }
@@ -998,12 +999,31 @@ window.SabbathStudy = (function () {
       'studyBook=' + encodeURIComponent(id) + '&sourceLine=' + line;
   }
 
+  // "Prática primeiro": the reading is folded and the practice button comes first (the person goes straight to practising)
+  function practiceFirst() { try { return localStorage.getItem('ssPracticeFirst') !== '0'; } catch (e) { return true; } }
+  function practiceSwitch(pane) {
+    var label = el('label', 'ss-switch');
+    var input = el('input', 'form-check-input');
+    input.type = 'checkbox';
+    input.checked = practiceFirst();
+    label.appendChild(input);
+    label.appendChild(el('span', '', 'Prática primeiro (esconde a leitura)'));
+    input.addEventListener('change', function () {
+      try { localStorage.setItem('ssPracticeFirst', input.checked ? '1' : '0'); } catch (e) { /* none */ }
+      Array.prototype.forEach.call(pane.querySelectorAll('details.ss-read'), function (d) { d.open = !input.checked; });
+      pane.classList.toggle('ss-practice-first', input.checked);
+    });
+    pane.classList.toggle('ss-practice-first', input.checked);
+    return label;
+  }
+
   function buildCollectionTab(pane, p, spec) {
     var shown = R.formatPassage({ bookIdx: p.bookIdx, chapter: p.chapter, verseStart: p.verseStart, chapterEnd: p.chapter, verseEnd: p.verseStart }, names());
     var head = el('h3', 'ss-feed-title');
     head.setAttribute('aria-live', 'polite');
     head.textContent = 'A procurar em ' + spec.what + '…';
     pane.appendChild(head);
+    pane.appendChild(practiceSwitch(pane));
     var opts = el('details', 'ss-opts');
     opts.appendChild(el('summary', '', 'Opções e ajuda'));
     var optsBody = el('div', 'ss-opts-body');
@@ -1016,7 +1036,7 @@ window.SabbathStudy = (function () {
     pane.appendChild(body);
     var full = libraryLinks(p).filter(function (x) { return x.collection === spec.collection; })[0];
     function footer() {
-      if (full) pane.appendChild(toolLink('Procurar ' + shown + ' na biblioteca completa', full.href, spec.icon, 'btn btn-outline-secondary btn-sm mt-2'));
+      if (full) pane.appendChild(toolLink('Procurar ' + shown + ' na biblioteca completa', full.href, spec.icon, 'btn btn-sm ss-soft mt-2'));
     }
     var own = Object.create(null);
     var keys = verseKeys([p]);
@@ -1082,6 +1102,8 @@ window.SabbathStudy = (function () {
     box.appendChild(meta);
     var cited = [];
     b.hits.forEach(function (h) { cited = cited.concat(h.allRefs || []); });
+    var firstPractice = appendPractice(box, refRanges(cited), 'Praticar de memória os textos ' + spec.self,
+      'btn btn-success btn-sm ss-practice-main');
     var ul = el('ul', 'ss-moments');
     b.hits.forEach(function (h) {
       var li = el('li', 'ss-yt-line');
@@ -1105,9 +1127,11 @@ window.SabbathStudy = (function () {
       li.appendChild(open);
       ul.appendChild(li);
     });
-    box.appendChild(ul);
-    appendPractice(box, refRanges(cited), 'Prática livre com os textos ' + spec.self,
-      'btn btn-outline-success btn-sm ss-practice-btn');
+    var read = el('details', 'ss-read');
+    read.open = !practiceFirst();
+    read.appendChild(el('summary', '', 'Ler ' + plural(b.hits.length, 'parágrafo', 'parágrafos')));
+    read.appendChild(ul);
+    box.appendChild(read);
     return box;
   }
 
@@ -1276,7 +1300,7 @@ window.SabbathStudy = (function () {
     if (!video.videoId && (!video.media || noFile(video))) return null;
     var range = clipRange(start, text);
     var watch = video.videoId || video.mediaType === 'video';
-    var b = btn((watch ? 'Ver' : 'Ouvir') + ' 30 s antes e depois', watch ? 'bi-play-btn' : 'bi-headphones', 'btn btn-outline-primary btn-sm ss-clip-btn');
+    var b = btn((watch ? 'Ver' : 'Ouvir') + ' 30 s antes e depois', watch ? 'bi-play-btn' : 'bi-headphones', 'btn btn-sm ss-soft ss-clip-btn');
     b.title = 'De ' + clock(range.from) + ' a ' + clock(range.to) + (video.approximateTiming ? ' (tempos aproximados)' : '');
     b.setAttribute('aria-expanded', 'false');
     b.addEventListener('click', function () {
@@ -2022,7 +2046,7 @@ window.SabbathStudy = (function () {
           all.appendChild(list);
         });
         body.appendChild(all);
-        body.appendChild(toolLink('Abrir na biblioteca (marcações, pesquisa)', transcriptHref(video.transcript), 'bi-file-text', 'btn btn-outline-secondary btn-sm mt-2'));
+        body.appendChild(toolLink('Abrir na biblioteca (marcações, pesquisa)', transcriptHref(video.transcript), 'bi-file-text', 'btn btn-sm ss-soft mt-2'));
       }).catch(function () {
         body.replaceChildren(note('Não foi possível carregar a transcrição.', 'warning'));
       });
@@ -2422,7 +2446,7 @@ window.SabbathStudy = (function () {
       if (onChange) onChange();
     }
     Object.keys(inputs).forEach(function (k) { inputs[k].addEventListener('change', save); });
-    var reset = btn('Repor (3 · 1 · 4 · 5 · 1)', null, 'btn btn-outline-secondary btn-sm');
+    var reset = btn('Repor (3 · 1 · 4 · 5 · 1)', null, 'btn btn-sm ss-soft');
     reset.addEventListener('click', function () {
       Object.keys(DEFAULT_WEIGHTS).forEach(function (k) { inputs[k].value = DEFAULT_WEIGHTS[k]; });
       save();
@@ -2431,7 +2455,7 @@ window.SabbathStudy = (function () {
     var fromCrossrefs = null;
     try { fromCrossrefs = JSON.parse(localStorage.getItem('crossrefsWeights.v1') || 'null'); } catch (e) { /* none */ }
     if (fromCrossrefs) {
-      var copy = btn('Usar os das referências cruzadas', null, 'btn btn-outline-secondary btn-sm');
+      var copy = btn('Usar os das referências cruzadas', null, 'btn btn-sm ss-soft');
       copy.addEventListener('click', function () {
         var cw = window.CrossrefsUtils.normalizeWeights(fromCrossrefs);
         Object.keys(inputs).forEach(function (k) { inputs[k].value = cw[k]; });
@@ -2673,7 +2697,7 @@ window.SabbathStudy = (function () {
     area.setAttribute('aria-label', 'Versículos para a prática livre, um por linha');
     var actions = el('div', 'd-flex flex-wrap gap-2 mt-2');
     var openBtn = btn('Praticar estes versículos', 'bi-pencil-square', 'btn btn-success btn-sm');
-    var copyBtn = btn('Copiar lista', 'bi-clipboard', 'btn btn-outline-secondary btn-sm');
+    var copyBtn = btn('Copiar lista', 'bi-clipboard', 'btn btn-sm ss-soft');
     actions.appendChild(openBtn);
     actions.appendChild(copyBtn);
     [checks, pending, count, area, actions].forEach(function (x) { sec.body.appendChild(x); });

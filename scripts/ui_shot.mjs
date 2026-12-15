@@ -18,7 +18,7 @@ if (dark) await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers
 if (dark) { await send('Page.addScriptToEvaluateOnNewDocument', { source: "try{localStorage.setItem('biblePracticeTheme','dark')}catch(e){}" }); }
 await send('Page.navigate', { url });
 await sleep(+waitMs);
-if (js) { const r = await send('Runtime.evaluate', { expression: js, awaitPromise: true, returnByValue: true }); if (r.result?.exceptionDetails) console.log('JS error', JSON.stringify(r.result.exceptionDetails).slice(0, 400)); else if (r.result?.result?.value !== undefined) console.log('JS ->', JSON.stringify(r.result.result.value).slice(0, 600)); await sleep(+waitMs); }
+if (js) { const r = await send('Runtime.evaluate', { expression: js, awaitPromise: true, returnByValue: true }); if (r.result?.exceptionDetails) console.log('JS error', JSON.stringify(r.result.exceptionDetails).slice(0, 400)); else if (r.result?.result?.value !== undefined) console.log('JS ->', JSON.stringify(r.result.result.value).slice(0, 4000)); await sleep(+waitMs); }
 const shot = await send('Page.captureScreenshot', { format: 'png' });
 (await import('node:fs')).writeFileSync(out, Buffer.from(shot.result.data, 'base64'));
 ws.close(); chrome.kill();

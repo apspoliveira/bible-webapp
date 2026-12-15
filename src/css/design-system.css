@@ -45,6 +45,23 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
+@font-face {
+  font-family: "Atkinson Hyperlegible Next Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url("../fonts/atkinson-hyperlegible-next-latin-ext-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible Next Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url("../fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root,
 [data-bs-theme="light"] {
   --app-primary: #2b4ba8;
@@ -63,6 +80,8 @@
   --bs-body-color-rgb: 24, 33, 58;
   --bs-emphasis-color: #0e1528;
   --bs-secondary-color: #5d6680;
+  --bs-secondary: #5d6680; /* Bootstrap #6c757d = 4.33:1 on the paper (Axe); this one is 5.3:1 */
+  --bs-secondary-rgb: 93, 102, 128;
   --bs-body-bg: #f6f6f3;
   --bs-body-bg-rgb: 246, 246, 243;
   --bs-tertiary-bg: #efefeb;
@@ -181,3 +200,152 @@ html.is-embedded body.has-tabbar {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Dark mode: fields and progress tracks use the blue-tinted night palette instead of Bootstrap's neutral black/grey,
+   so they sit on the cards instead of looking like holes in them. */
+[data-bs-theme="dark"] {
+  --bs-form-control-bg: #0f1628;
+  --bs-secondary-bg: #1d2845;
+}
+[data-bs-theme="dark"] .form-control,
+[data-bs-theme="dark"] .form-select {
+  background-color: #0f1628;
+  border-color: #2c3a5e;
+  color: var(--bs-body-color);
+}
+[data-bs-theme="dark"] .form-control::placeholder { color: #8d97b3; }
+[data-bs-theme="dark"] .form-control:disabled,
+[data-bs-theme="dark"] .form-select:disabled { background-color: #131c33; color: #8d97b3; }
+[data-bs-theme="dark"] .progress { background-color: #1d2845; }
+[data-bs-theme="dark"] select[multiple],
+[data-bs-theme="dark"] select[size] { background-color: #0f1628; }
+[data-bs-theme="dark"] select option:checked { background: #2b4ba8 linear-gradient(0deg, #2b4ba8, #2b4ba8); color: #fff; }
+[data-bs-theme="dark"] .btn-outline-secondary { --bs-btn-border-color: #3a4a74; --bs-btn-color: #b4bdd6; }
+
+/* "Marcar palavras" keeps its own reading themes (day, sepia, night) through --page-fg; when the whole app is dark
+   and no reading theme is chosen, text follows the app palette (it was dark grey on navy before). */
+[data-bs-theme="dark"] body:not(.theme-sepia):not(.theme-night) {
+  --page-bg: var(--bs-body-bg);
+  --page-fg: var(--bs-body-color);
+  --card-bg: var(--app-surface);
+  background: var(--bs-body-bg);
+}
+[data-bs-theme="dark"] .eyebrow { color: var(--app-accent-text); }
+
+/* Dark mode: Bootstrap's "light" buttons and badges stay white; make them quiet night-blue surfaces */
+[data-bs-theme="dark"] .btn-light,
+[data-bs-theme="dark"] .text-bg-light {
+  --bs-btn-bg: #1d2845;
+  --bs-btn-border-color: #2c3a5e;
+  --bs-btn-color: #dbe2f5;
+  --bs-btn-hover-bg: #26345a;
+  --bs-btn-hover-border-color: #3a4a74;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-active-bg: #2b3b66;
+  --bs-btn-active-color: #fff;
+  background-color: #1d2845 !important;
+  border-color: #2c3a5e !important;
+  color: #dbe2f5 !important;
+}
+[data-bs-theme="dark"] .btn-light:hover { background-color: #26345a !important; color: #fff !important; }
+
+/* Mark Bible: section headings of the chapter (dark brown on navy before) */
+[data-bs-theme="dark"] body:not(.theme-sepia):not(.theme-night) .pericope-heading { color: #ecd9a8; }
+[data-bs-theme="dark"] body:not(.theme-sepia):not(.theme-night) .pericope-range,
+[data-bs-theme="dark"] body:not(.theme-sepia):not(.theme-night) .pericope-source { color: #a9b2c9; }
+[data-bs-theme="dark"] body:not(.theme-sepia):not(.theme-night) .pericope-continuation { color: #e3d3a6; }
+
+/* Touch screens: every control is at least 44 px tall (Material says 48 dp, Apple 44 pt; WCAG 2.2 AA asks for 24 px).
+   The visible icon or label can stay small, only the hit area grows. Mouse users keep the compact sizes. */
+@media (pointer: coarse) {
+  .btn, .form-select, .form-control, .easton-tab, summary, .color-swatch, .app-tab {
+    min-height: 44px;
+  }
+  .btn-sm { padding-block: 0.55rem; }
+  .color-swatch { min-width: 44px; }
+  .btn-close { width: 44px; height: 44px; padding: 0; background-size: 0.9em; }
+  .easton-tab { padding-block: 0.6rem; }
+  summary { display: flex; align-items: center; }
+}
+
+/* Phone browsers: 100vh is taller than what is really visible (the address bar), so bottom bars slid under it.
+   dvh follows the visible height; the 100vh rules above stay as the fallback. */
+@supports (height: 100dvh) {
+  .study-panel { height: 100dvh; }
+  @media (max-width: 767.98px) {
+    body.has-tabbar .page-layout { height: calc(100dvh - 4.2rem); }
+  }
+}
+/* Sticky bars must not hide the control that has keyboard focus or the target of a link (WCAG 2.2 "Focus Not Obscured") */
+html { scroll-padding-top: 4.5rem; scroll-padding-bottom: 5rem; }
+/* Long unbroken strings (URLs, titles, references) wrap instead of forcing sideways scroll */
+.ss-quote, .ss-cite-text, .easton-tab-panel, .ss-row summary { overflow-wrap: anywhere; }
+
+/* Field borders need 3:1 against what is around them to be seen as a field (WCAG 1.4.11; Primer asks the same).
+   Measured: Bootstrap's light border #dee2e6 on white is 1.3:1 and the dark one was 1.45:1.
+   Now #7b8498 on white 3.75:1, #5a6fa8 on the dark card 3.3:1. */
+:root, [data-bs-theme="light"] { --app-field-border: #7b8498; }
+[data-bs-theme="dark"] { --app-field-border: #5a6fa8; }
+.form-control, .form-select, .form-check-input:not(:checked), textarea.form-control { border-color: var(--app-field-border); }
+[data-bs-theme="dark"] .form-control, [data-bs-theme="dark"] .form-select { border-color: var(--app-field-border); }
+
+/* ===================================================================
+   Aspetos (look and feel): as mesmas quatro opções da app React
+   (frontend/src/index.css). Escolhe-se na barra lateral da app e guarda-se em
+   localStorage "biblePracticeLook". Pares de texto verificados para AA (4.5:1).
+   =================================================================== */
+html[data-look="pergaminho"] {
+  --app-primary: #7a3b1f; --app-primary-rgb: 122, 59, 31; --app-primary-hover: #5f2d17;
+  --app-accent: #8e6618; --app-accent-text: #7a5510; --app-accent-soft: rgba(142, 102, 24, 0.14);
+  --app-surface: #fbf5e6;
+  --bs-body-font-family: "Literata Variable", "Iowan Old Style", Georgia, serif;
+  --bs-body-color: #2e2418; --bs-body-color-rgb: 46, 36, 24; --bs-emphasis-color: #1a130a;
+  --bs-secondary-color: #65543c; --bs-body-bg: #f3ead8; --bs-body-bg-rgb: 243, 234, 216;
+  --bs-tertiary-bg: #ebe0c8; --bs-tertiary-bg-rgb: 235, 224, 200; --bs-border-color: #d3c19b;
+}
+html[data-look="pergaminho"][data-bs-theme="dark"] {
+  --app-primary: #e0a070; --app-primary-rgb: 224, 160, 112; --app-primary-hover: #ebb68d;
+  --app-surface: #251d15;
+  --bs-body-color: #efe6d4; --bs-body-color-rgb: 239, 230, 212; --bs-emphasis-color: #ffffff;
+  --bs-secondary-color: #b8a98f; --bs-body-bg: #1c1610; --bs-body-bg-rgb: 28, 22, 16;
+  --bs-tertiary-bg: #2e251b; --bs-tertiary-bg-rgb: 46, 37, 27; --bs-border-color: #43362a;
+}
+html[data-look="moderno"] {
+  --app-primary: #5b3fd1; --app-primary-rgb: 91, 63, 209; --app-primary-hover: #4a31b0;
+  --app-accent: #0e7c86; --app-accent-text: #0b6a73; --app-accent-soft: rgba(14, 124, 134, 0.12);
+  --bs-body-color: #0f172a; --bs-body-color-rgb: 15, 23, 42; --bs-emphasis-color: #020617;
+  --bs-secondary-color: #55607a; --bs-body-bg: #f8fafc; --bs-body-bg-rgb: 248, 250, 252;
+  --bs-tertiary-bg: #eef2f7; --bs-tertiary-bg-rgb: 238, 242, 247; --bs-border-color: #dbe2ec;
+}
+html[data-look="moderno"][data-bs-theme="dark"] {
+  --app-primary: #a99bff; --app-primary-rgb: 169, 155, 255; --app-primary-hover: #c0b5ff;
+  --app-accent: #5fd0d8; --app-accent-text: #5fd0d8; --app-accent-soft: rgba(95, 208, 216, 0.14);
+  --app-surface: #12151f;
+  --bs-body-color: #eef0f7; --bs-body-color-rgb: 238, 240, 247; --bs-emphasis-color: #ffffff;
+  --bs-secondary-color: #a0a8c0; --bs-body-bg: #0b0d14; --bs-body-bg-rgb: 11, 13, 20;
+  --bs-tertiary-bg: #1a1e2c; --bs-tertiary-bg-rgb: 26, 30, 44; --bs-border-color: #262b3e;
+}
+html[data-look="contraste"] {
+  --app-primary: #0030a0; --app-primary-rgb: 0, 48, 160; --app-primary-hover: #00227a;
+  --app-accent: #6b4700; --app-accent-text: #5c3c00; --app-accent-soft: rgba(107, 71, 0, 0.14);
+  --app-surface: #ffffff;
+  --bs-body-color: #000000; --bs-body-color-rgb: 0, 0, 0; --bs-emphasis-color: #000000;
+  --bs-secondary-color: #333333; --bs-body-bg: #ffffff; --bs-body-bg-rgb: 255, 255, 255;
+  --bs-tertiary-bg: #f0f0f0; --bs-tertiary-bg-rgb: 240, 240, 240; --bs-border-color: #4d4d4d;
+}
+html[data-look="contraste"][data-bs-theme="dark"] {
+  --app-primary: #8ab8ff; --app-primary-rgb: 138, 184, 255; --app-primary-hover: #b3d1ff;
+  --app-accent: #ffd36b; --app-accent-text: #ffd36b; --app-accent-soft: rgba(255, 211, 107, 0.16);
+  --app-surface: #0a0a0a;
+  --bs-body-color: #ffffff; --bs-body-color-rgb: 255, 255, 255; --bs-emphasis-color: #ffffff;
+  --bs-secondary-color: #d6d6d6; --bs-body-bg: #000000; --bs-body-bg-rgb: 0, 0, 0;
+  --bs-tertiary-bg: #1a1a1a; --bs-tertiary-bg-rgb: 26, 26, 26; --bs-border-color: #9a9a9a;
+}
+html[data-look="legivel"] {
+  --app-reading-font: "Atkinson Hyperlegible Next Variable", "Segoe UI", system-ui, sans-serif;
+  --bs-body-font-family: "Atkinson Hyperlegible Next Variable", "Segoe UI", system-ui, sans-serif;
+}
+
+/* Axe: Bootstrap grey outline buttons and .text-secondary on the paper background. */
+.btn-outline-secondary { --bs-btn-color: #5d6680; --bs-btn-border-color: #5d6680; --bs-btn-hover-bg: #5d6680; --bs-btn-active-bg: #5d6680; --bs-btn-active-border-color: #5d6680; --bs-btn-hover-border-color: #5d6680; }
+.ss-para-bible > summary { color: var(--app-accent-text); }

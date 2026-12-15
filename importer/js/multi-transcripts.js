@@ -1,8 +1,8 @@
-// canais.html: transcripts of several channels at the same time (the same server calls as transcricoes.html).
+// canais.html: transcripts of several channels at the same time (the run itself is on the server).
 (function () {
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
-  var SELECTION_KEY = 'multiChannels', REFUSED_WAIT = 30 * 60 * 1000, MAX_REFUSALS = 6, MAX_FAILURES = 8;
+  var SELECTION_KEY = 'multiChannels';
 
   function escapeHtml(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; });
@@ -106,8 +106,8 @@
   });
   $('cParallel').value = localStorage.getItem('multiParallel') || '3';
   $('cPause').value = localStorage.getItem('multiPause') || '10';
-  function parallel() { var n = Math.floor(+$('cParallel').value); return n >= 1 ? Math.min(n, 1000) : 1; }
-  $('cParallel').addEventListener('change', function () { localStorage.setItem('multiParallel', String(parallel())); if (run) fill(); });
+  function parallel() { var n = Math.floor(+$('cParallel').value); return n >= 1 ? Math.min(n, 48) : 1; }
+  $('cParallel').addEventListener('change', function () { localStorage.setItem('multiParallel', String(parallel())); });
   $('cPause').addEventListener('change', function () { localStorage.setItem('multiPause', this.value); });
 
   // list the videos of the selected channels that have no list yet, one at a time (the YouTube refuses fast requests)
@@ -135,125 +135,54 @@
   }
   $('cList').addEventListener('click', listSelected);
 
-  // ---- the run: every slot takes the next video of the next channel (round robin), so all the
-  // selected channels advance together
+  // ---- the run happens on the server (scripts/transcript_runner.py): a thread per video in parallel, so it
+  // is not limited by the browser's six connections, and it goes on if this page is closed.
+  var poller = null, lastLoad = 0;
+
+  function applyStatus(st) {
+    run = st.running ? st : null;
+    var text = st.saved + ' guardadas, ' + st.silent + ' sem legendas ou versículos' + (st.failed ? ', ' + st.failed + ' com erro' : '') +
+      ' · ' + st.channelsLeft + ' de ' + st.channelsTotal + ' canais ainda com vídeos. ';
+    if (st.running) {
+      if (st.stopping) text += 'A parar: os ' + st.activeNow + ' vídeos em curso acabam primeiro…';
+      else if (st.waitSeconds > 0) text += (st.waitReason || 'A esperar…') + ' (' + st.waitSeconds + ' s)';
+      else text += 'A carregar ' + st.activeNow + (st.activeNow === 1 ? ' vídeo' : ' vídeos') + ' ao mesmo tempo, com ' + st.slots + ' em paralelo. Pode fechar esta página: continua no servidor.';
+    } else {
+      text = (st.message || 'Terminado.') + ' ' + text;
+    }
+    $('cStatus').textContent = text;
+    $('cStart').classList.toggle('d-none', !!st.running);
+    $('cStop').classList.toggle('d-none', !st.running);
+    if (Date.now() - lastLoad > 8000 || !st.running) { lastLoad = Date.now(); load(); } else render();
+  }
+
+  function poll() {
+    if (poller) return;
+    poller = setInterval(function () {
+      api('/transcript-run-status').then(function (st) {
+        applyStatus(st);
+        if (!st.running) { clearInterval(poller); poller = null; }
+      }).catch(function () {});
+    }, 2000);
+  }
+
   function start() {
     var ids = channels.filter(function (c) { return selected[c.id] && left(c); }).map(function (c) { return c.id; });
     if (!ids.length || run) return;
-    run = { channels: {}, order: ids.slice(), turn: 0, tried: {}, slots: 0, picking: Promise.resolve(), saved: 0, silent: 0, failed: 0,
-      inARow: 0, refusals: 0, waitUntil: 0, stopped: false, reason: '', active: {}, ticker: null, release: null };
-    ids.forEach(function (id) { run.channels[id] = { over: false }; });
-    if (navigator.locks) {
-      var r = run;
-      navigator.locks.request('transcricoes-canais-' + Date.now(), function () { return run === r ? new Promise(function (res) { r.release = res; }) : null; }).catch(function () {});
-    }
-    run.ticker = setInterval(status, 1000);
-    $('cStart').classList.add('d-none');
-    $('cStop').classList.remove('d-none');
-    fill();
-    render();
+    var slots = $('cAll').checked ? Math.min(ids.length, 48) : parallel();
+    $('cStart').disabled = true;
+    api('/transcript-run', { ids: ids, slots: slots, pause: +$('cPause').value, lang: $('cLang').value }).then(function (st) {
+      applyStatus(st);
+      poll();
+    }, function (e) { $('cStatus').textContent = 'Não foi possível começar: ' + e.message; }).then(function () { $('cStart').disabled = false; });
   }
 
-  function fill() {
-    while (run && !run.stopped && run.slots < parallel() && run.order.length) { run.slots++; step(run); }
-  }
-
-  function channel(id) { for (var i = 0; i < channels.length; i++) if (channels[i].id === id) return channels[i]; return null; }
-
-  function pick(r) {
-    var choice = r.picking.then(function () {
-      function tryNext(attempts) {
-        if (r.stopped || !r.order.length || attempts > r.order.length) return null;
-        var id = r.order[r.turn % r.order.length];
-        r.turn++;
-        return api('/transcript-queue?source=' + encodeURIComponent(id) + '&lang=' + encodeURIComponent($('cLang').value) + '&order=').then(function (data) {
-          var video = (data.next || []).find(function (v) { return !v.noCaptions && !r.tried[v.videoId]; });
-          if (video) { r.tried[video.videoId] = 1; return { id: id, video: video }; }
-          r.channels[id].over = true;  // nothing left to try in this channel
-          r.order = r.order.filter(function (x) { return x !== id; });
-          render();
-          return tryNext(attempts + 1);
-        }, function (e) {
-          if (e.status === 503) { r.channels[id].over = true; r.order = r.order.filter(function (x) { return x !== id; }); return tryNext(attempts + 1); }
-          throw e;
-        });
-      }
-      return tryNext(0);
-    });
-    r.picking = choice.catch(function () {});
-    return choice;
-  }
-
-  function count(id, key) {
-    var c = channel(id);
-    if (!c) return;
-    if (key === 'saved') c.transcribed++; else if (key === 'silent') c.noVerses++;
-    c.finished = c.transcribed + c.noCaptions + c.noVerses + c.skipped;
-    var row = document.querySelector('.channel-row[data-id="' + (window.CSS && CSS.escape ? CSS.escape(id) : id) + '"]');
-    if (row) row.outerHTML = rowHtml(c);
-  }
-
-  function step(r) {
-    if (r.stopped) { end(r); return; }
-    pick(r).then(function (choice) {
-      if (!choice || r.stopped) { end(r); return; }
-      var v = choice.video;
-      r.active[v.videoId] = (channel(choice.id) || {}).name + ': ' + (v.title || v.videoId);
-      return api('/transcript-fetch', { videoId: v.videoId, title: v.title || '', channel: v.channel || '' }).then(function () {
-        r.saved++; r.inARow = r.refusals = 0; r.slowed = false; count(choice.id, 'saved');
-      }, function (e) {
-        if (e.status === 429) {
-          delete r.tried[v.videoId];
-          if (r.waitUntil <= Date.now()) { r.refusals++; r.waitUntil = Date.now() + REFUSED_WAIT; }
-          if (r.refusals >= MAX_REFUSALS) stop(r, e.message + ' ');
-          return;
-        }
-        if (e.status === 400) { r.silent++; r.inARow = r.refusals = 0; r.slowed = false; count(choice.id, 'silent'); }
-        else { r.failed++; r.inARow++; }
-        if (r.inARow >= 3) {  // errors in a row: slow down (up to 5 minutes), never stop
-          r.waitUntil = Math.max(r.waitUntil, Date.now() + Math.min(5 * 60 * 1000, 5000 * Math.pow(2, r.inARow - 3)));
-          r.slowed = true;
-        }
-      }).then(function () {
-        delete r.active[v.videoId];
-        pause(r, Date.now());
-      });
-    }).catch(function (e) { stop(r, 'Parei: ' + e.message + '. '); end(r); });
-  }
-
-  function pause(r, since) {
-    var wait = Math.max(since + (+$('cPause').value) * 1000, r.waitUntil) - Date.now();
-    if (r.stopped || wait <= 0) { if (r.slots > parallel()) { end(r); } else step(r); }
-    else setTimeout(function () { pause(r, since); }, Math.min(500, wait));
-  }
-
-  function end(r) {
-    r.slots--;
-    if (r.slots > 0 || run !== r) return;
-    clearInterval(r.ticker);
-    $('cStatus').textContent = (r.reason || '✓ Terminado: ') + r.saved + ' guardadas, ' + r.silent + ' sem legendas ou versículos' + (r.failed ? ', ' + r.failed + ' com erro' : '') + '.';
-    if (r.release) r.release();
-    run = null;
-    $('cStart').classList.remove('d-none');
-    $('cStop').classList.add('d-none');
-    load();
-  }
-
-  function stop(r, reason) { if (!r.stopped) { r.stopped = true; r.reason = reason; status(); } }
-
-  function status() {
-    var r = run;
-    if (!r) return;
-    var active = Object.keys(r.active), text = r.saved + ' guardadas, ' + r.silent + ' sem legendas ou versículos' + (r.failed ? ', ' + r.failed + ' com erro' : '') +
-      ' · ' + r.order.length + ' canais ainda com vídeos. ';
-    if (r.stopped) text += 'A parar…';
-    else if (r.waitUntil > Date.now() && r.slowed && !r.refusals) text += 'O YouTube está a dar erros: abrandei e continuo sozinho às ' + new Date(r.waitUntil).toLocaleTimeString('pt-PT', { hour: '2-digit', minute: '2-digit', second: '2-digit' }) + '. Deixe esta página aberta.';
-    else if (r.waitUntil > Date.now()) text += 'O YouTube recusou pedidos por agora: continuo sozinho às ' + new Date(r.waitUntil).toLocaleTimeString('pt-PT', { hour: '2-digit', minute: '2-digit' }) + '. Deixe esta página aberta.';
-    else if (active.length) text += 'A carregar ' + active.length + (active.length === 1 ? ' vídeo' : ' vídeos') + ' ao mesmo tempo. Deixe esta página aberta.';
-    $('cStatus').textContent = text;
-  }
-
+  $('cAll').checked = localStorage.getItem('multiAll') === '1';
+  function syncAll() { $('cParallel').disabled = $('cAll').checked; }
+  $('cAll').addEventListener('change', function () { localStorage.setItem('multiAll', this.checked ? '1' : '0'); syncAll(); });
+  syncAll();
   $('cStart').addEventListener('click', start);
-  $('cStop').addEventListener('click', function () { if (run) stop(run, 'Parado: '); });
-  load();
+  $('cStop').addEventListener('click', function () { api('/transcript-run-stop', {}).then(applyStatus); });
+  // a run already going (the page was closed or reloaded): pick it up
+  load().then(function () { return api('/transcript-run-status'); }).then(function (st) { if (st.running) { applyStatus(st); poll(); } }).catch(function () {});
 }());

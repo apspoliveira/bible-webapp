@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
-  var SELECTION_KEY = 'multiSites', STOP_AFTER_BLOCKED = 3;
+  var SELECTION_KEY = 'multiSites';
 
   function escapeHtml(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; });
@@ -103,7 +103,7 @@
   $('sParallel').value = localStorage.getItem('multiSitesParallel') || '4';
   $('sPause').value = localStorage.getItem('multiSitesPause') || '10';
   function parallel() { var n = Math.floor(+$('sParallel').value); return n >= 1 ? Math.min(n, 100) : 1; }
-  $('sParallel').addEventListener('change', function () { localStorage.setItem('multiSitesParallel', String(parallel())); if (run) fill(); });
+  $('sParallel').addEventListener('change', function () { localStorage.setItem('multiSitesParallel', String(parallel())); });
   $('sPause').addEventListener('change', function () { localStorage.setItem('multiSitesPause', this.value); });
 
   // ---- find the articles of the selected ready-made sites that have none queued yet (one site after the other)
@@ -133,106 +133,47 @@
     })();
   });
 
-  // ---- the run
+  // ---- the run happens on the server (scripts/article_runner.py): every site in its own thread, one request at a
+  // time per site, and it goes on if this page is closed.
+  var poller = null, lastLoad = 0;
+
+  function applyStatus(st) {
+    run = st.running ? st : null;
+    var text = st.saved + ' guardados, ' + st.silent + ' sem versículos, ' + st.blocked + ' bloqueados, ' + st.failed + ' com erro · ' +
+      st.sitesLeft + ' de ' + st.sitesTotal + ' sites ainda com artigos. ';
+    if (st.running) text = (st.stopping ? 'A parar… ' : st.activeNow + ' sites a descarregar ao mesmo tempo (' + st.slots + ' em paralelo). Pode fechar esta página. ') + text;
+    else text = (st.message || 'Terminado.') + ' ' + text;
+    $('sStatus').textContent = text;
+    $('sStart').classList.toggle('d-none', !!st.running);
+    $('sStop').classList.toggle('d-none', !st.running);
+    if (Date.now() - lastLoad > 8000 || !st.running) { lastLoad = Date.now(); load(); } else render();
+  }
+
+  function poll() {
+    if (poller) return;
+    poller = setInterval(function () {
+      api('/article-run-status').then(function (st) {
+        applyStatus(st);
+        if (!st.running) { clearInterval(poller); poller = null; }
+      }).catch(function () {});
+    }, 2000);
+  }
+
   function start() {
     var ids = sites.filter(function (s) { return selected[s.id] && left(s); }).map(function (s) { return s.id; });
     if (!ids.length || run) return;
-    run = { sites: {}, order: ids.slice(), busy: {}, slots: 0, saved: 0, noVerses: 0, failed: 0, blocked: 0, stopped: false, ticker: null, release: null };
-    ids.forEach(function (id) { run.sites[id] = { over: false, buffer: null, tried: {}, blockedRun: 0, next: 0, note: '' }; });
-    if (navigator.locks) {
-      var r = run;
-      navigator.locks.request('artigos-sites-' + Date.now(), function () { return run === r ? new Promise(function (res) { r.release = res; }) : null; }).catch(function () {});
-    }
-    $('sStart').classList.add('d-none');
-    $('sStop').classList.remove('d-none');
-    run.ticker = setInterval(status, 1000);
-    fill();
-    render();
+    var slots = $('sAll').checked ? ids.length : parallel();
+    $('sStart').disabled = true;
+    api('/article-run', { ids: ids, slots: slots, pause: +$('sPause').value, lang: $('sLang').value }).then(function (st) {
+      applyStatus(st); poll();
+    }, function (e) { $('sStatus').textContent = 'Não foi possível começar: ' + e.message; }).then(function () { $('sStart').disabled = false; });
   }
 
-  function status() {
-    if (!run) return;
-    var active = Object.keys(run.busy).length;
-    $('sStatus').textContent = (run.stopped ? 'A parar… ' : '') + active + ' sites a descarregar · ' + run.saved + ' guardados, ' + run.noVerses +
-      ' sem versículos, ' + run.blocked + ' bloqueados, ' + run.failed + ' com erro.';
-  }
-
-  function finish(reason) {
-    if (!run) return;
-    clearInterval(run.ticker);
-    if (run.release) run.release();
-    var r = run;
-    run = null;
-    $('sStart').classList.remove('d-none');
-    $('sStop').classList.add('d-none');
-    $('sStatus').textContent = (reason || '✓ Terminado: ') + r.saved + ' guardados, ' + r.noVerses + ' sem versículos, ' + r.blocked + ' bloqueados, ' + r.failed + ' com erro.';
-    load();
-  }
-
-  function fill() {
-    // one slot = one site at a time; free slots take the sites that are not busy yet
-    if (!run) return;
-    Object.keys(run.sites).forEach(function (id) {
-      var st = run.sites[id];
-      if (run.stopped || st.over || run.busy[id] || st.waiting) return;
-      if (Object.keys(run.busy).length >= parallel()) return;
-      step(run, id);
-    });
-    if (!Object.keys(run.busy).length && !Object.keys(run.sites).some(function (id) { return run.sites[id].waiting; })) {
-      finish(run.stopped ? 'Parado: ' : undefined);
-    }
-  }
-
-  function nextItem(r, id) {
-    var st = r.sites[id];
-    function take() {
-      var list = st.buffer || [];
-      var item = list.find(function (i) { return i.status === 'new' && !st.tried[i.url]; }) ||
-                 list.find(function (i) { return i.status === 'failed' && !st.tried[i.url]; });
-      return item || null;
-    }
-    var item = take();
-    if (item) return Promise.resolve(item);
-    if (st.buffer && st.refilled) return Promise.resolve(null);
-    return api('article-queue?site=' + encodeURIComponent(id) + '&show=&lang=' + encodeURIComponent($('sLang').value)).then(function (data) {
-      st.buffer = data.items || [];
-      st.refilled = true;
-      var found = take();
-      if (!found) return null;
-      st.refilled = false;
-      return found;
-    });
-  }
-
-  function step(r, id) {
-    var st = r.sites[id];
-    r.busy[id] = true;
-    nextItem(r, id).then(function (item) {
-      if (!item) { st.over = true; st.note = '✓ nada mais por descarregar'; return; }
-      st.tried[item.url] = true;
-      st.note = 'a descarregar «' + (item.title || item.url).slice(0, 50) + '»';
-      return api('article-fetch', { url: item.url }).then(function () {
-        r.saved++; st.blockedRun = 0; item.status = 'saved';
-      }, function (error) {
-        if (error.blocked) {
-          r.blocked++; st.blockedRun++; item.status = 'blocked';
-          if (st.blockedRun >= STOP_AFTER_BLOCKED) { st.over = true; st.stopped = true; st.note = 'recusa descargas automáticas: use o favorito «Guardar artigo»'; }
-        } else if (error.noVerses) { r.noVerses++; item.status = 'skipped'; }
-        else { r.failed++; item.status = 'failed'; st.note = error.message; }
-      });
-    }).catch(function (e) { st.note = e.message; st.over = true; }).then(function () {
-      delete r.busy[id];
-      if (run !== r) return;
-      if (!st.over && !r.stopped) {
-        st.waiting = true;  // pause between two requests to the same site
-        setTimeout(function () { st.waiting = false; if (run === r) fill(); }, +$('sPause').value * 1000);
-      }
-      render();
-      fill();
-    });
-  }
-
+  $('sAll').checked = localStorage.getItem('multiSitesAll') === '1';
+  function syncAll() { $('sParallel').disabled = $('sAll').checked; }
+  $('sAll').addEventListener('change', function () { localStorage.setItem('multiSitesAll', this.checked ? '1' : '0'); syncAll(); });
+  syncAll();
   $('sStart').addEventListener('click', start);
-  $('sStop').addEventListener('click', function () { if (run) { run.stopped = true; status(); fill(); } });
-  load();
+  $('sStop').addEventListener('click', function () { api('/article-run-stop', {}).then(applyStatus); });
+  load().then(function () { return api('/article-run-status'); }).then(function (st) { if (st.running) { applyStatus(st); poll(); } }).catch(function () {});
 })();

@@ -63,6 +63,7 @@ const groups: NavGroup[] = [
     { title: 'Dissertações', description: 'Teses e trabalhos académicos', href: library('dissertation'), icon: 'graduation-cap' },
     { title: 'Literatura cristã', description: 'Obras de literatura cristã', href: library('literature'), icon: 'scroll-text' },
     { title: 'Vídeos e áudios', description: 'Sermões, podcasts e transcrições', href: library('youtube'), icon: 'play', keywords: 'youtube' },
+    { title: 'Redes sociais', description: 'Posts e reels que citam a Bíblia', href: library('social'), icon: 'play', keywords: 'instagram' },
     { title: 'Poesia', description: 'Poemas e hinos', href: library('poetry'), icon: 'feather' },
     { title: 'Letras de músicas', description: 'Letras e referências', href: library('music'), icon: 'music' },
   ] },

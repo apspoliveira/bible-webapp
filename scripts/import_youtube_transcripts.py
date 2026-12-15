@@ -45,7 +45,7 @@ MEDIA_DIR = yt.ROOT / "data" / "media"
 MIN_VERSES = {"3abn": 5, "amara": 5}
 REJECTED_PATH = MEDIA_DIR / "rejected.json"  # what was left out, so it is not rebuilt each time
 PLATFORM_NAMES = {"audioverse": "AudioVerse", "internet-archive": "Internet Archive", "podcasts": "Podcasts",
-                  "3abn": "3ABN", "amara": "Amara"}
+                  "3abn": "3ABN", "amara": "Amara", "instagram": "Instagram", "whatsapp": "WhatsApp"}
 CUE = re.compile(r"^\[(?:(\d+):)?(\d+):(\d+)\]\s*(.*)$")
 FILE_NAME = re.compile(r"^(?P<slug>.*)_(?P<video>[A-Za-z0-9_-]{11})$")
 

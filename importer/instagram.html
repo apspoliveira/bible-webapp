@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Importar do Instagram</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+</head>
+<body>
+<!-- Opened by the "Guardar do Instagram" bookmark on a post (the address carries what it read after #),
+     or by hand. The server side is scripts/instagram_capture.py. -->
+<main class="container py-4" style="max-width: 52rem">
+  <header class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+    <div>
+      <h1 class="h3 mb-1">Importar do Instagram</h1>
+      <p class="text-secondary mb-0">Guarda posts e reels que citam versículos (por exemplo de <strong>europe4jesus</strong>). Só ficam os que citam a Bíblia.</p>
+    </div>
+    <div class="d-flex gap-2">
+      <a class="btn btn-outline-secondary btn-sm" href="index.html">Importador</a>
+      <a class="btn btn-outline-secondary btn-sm" href="http://localhost:8791/study-library.html?collection=youtube">Vídeos e áudios</a>
+    </div>
+  </header>
+
+  <section id="capturing" class="alert alert-info d-none" role="status"></section>
+
+  <section class="card shadow-sm mb-3"><div class="card-body">
+    <h2 class="h5">1. Favorito para guardar a legenda</h2>
+    <p class="small text-secondary">Arraste este botão para a barra de favoritos. Depois abra um post ou reel no Instagram (com a sua sessão) e clique no favorito: a legenda é enviada para aqui. Permita pop-ups de instagram.com.</p>
+    <a id="bookmarklet" class="btn btn-warning btn-sm" href="#">Guardar do Instagram</a>
+  </div></section>
+
+  <section class="card shadow-sm mb-3"><div class="card-body">
+    <h2 class="h5">1b. Favorito para guardar todos os posts de uma conta</h2>
+    <p class="small text-secondary">Arraste este botão para a barra de favoritos. Abra o <strong>perfil</strong> (por exemplo instagram.com/europe4jesus/) com a sua sessão e clique: o favorito percorre o perfil, lê a legenda de cada post (com uma pausa entre cada um, para o Instagram não estranhar) e envia tudo para aqui. Só ficam os posts que citam versículos. Os reels guardados ficam prontos para transcrever o áudio. Para contas grandes, comece por poucos posts.</p>
+    <a id="profileBookmarklet" class="btn btn-warning btn-sm" href="#">Guardar a conta do Instagram</a>
+  </div></section>
+
+  <section class="card shadow-sm mb-3"><div class="card-body">
+    <h2 class="h5">2. Guardar um post ou reel pelo endereço</h2>
+    <label class="form-label" for="igUrl">Endereço do post ou reel</label>
+    <input id="igUrl" class="form-control mb-2" type="url" placeholder="https://www.instagram.com/reel/…">
+    <label class="form-label" for="igCaption">Legenda (opcional: cole-a para guardar só a legenda)</label>
+    <textarea id="igCaption" class="form-control mb-2" rows="3"></textarea>
+    <div class="row g-2 align-items-center mb-2">
+      <div class="col-auto"><label class="small text-secondary" for="igLanguage">Língua do áudio</label></div>
+      <div class="col-auto"><select id="igLanguage" class="form-select form-select-sm">
+        <option value="">detetar</option><option value="por">português</option><option value="eng">inglês</option><option value="spa">espanhol</option></select></div>
+    </div>
+    <div class="form-check mb-2">
+      <input id="igCookies" class="form-check-input" type="checkbox">
+      <label class="form-check-label small" for="igCookies">Usar a sessão do Firefox para descarregar o áudio (o Instagram costuma exigir login; o Firefox tem de ter o Instagram aberto e iniciado)</label>
+    </div>
+    <div class="d-flex flex-wrap gap-2">
+      <button id="igSave" class="btn btn-primary btn-sm" type="button">Guardar legenda</button>
+      <button id="igTranscribe" class="btn btn-outline-primary btn-sm" type="button">Transcrever o áudio (e juntar a legenda)</button>
+    </div>
+    <p class="form-text mb-0">Transcrever usa o Whisper deste computador: um reel demora de segundos a poucos minutos. O áudio não fica guardado.</p>
+  </div></section>
+
+  <section class="card shadow-sm mb-3"><div class="card-body">
+    <h2 class="h5">3. Vários reels de uma vez</h2>
+    <label class="form-label" for="igBatch">Um endereço por linha</label>
+    <textarea id="igBatch" class="form-control mb-2" rows="4"></textarea>
+    <button id="igBatchGo" class="btn btn-outline-primary btn-sm" type="button">Transcrever o áudio de todos, um a um</button>
+    <button id="igBatchStop" class="btn btn-outline-secondary btn-sm d-none" type="button">Parar</button>
+  </div></section>
+
+  <section>
+    <h2 class="h6">Resultado</h2>
+    <ul id="igLog" class="list-group small"></ul>
+  </section>
+</main>
+<script src="js/instagram-capture.js?v=4"></script>
+</body>
+</html>

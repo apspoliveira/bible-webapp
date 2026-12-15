@@ -135,13 +135,15 @@
   var params = new URLSearchParams(location.search);
   var navigation = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
   var historyView = navigation && navigation.type === 'back_forward' && history.state && history.state.studyLibraryView;
-  var collection = ['prophecy', 'sabbath', 'magazine', 'dissertation', 'literature', 'youtube', 'poetry', 'music'].indexOf(params.get('collection')) !== -1 ? params.get('collection') : '';
+  var collection = ['prophecy', 'sabbath', 'magazine', 'dissertation', 'literature', 'youtube', 'social', 'poetry', 'music'].indexOf(params.get('collection')) !== -1 ? params.get('collection') : '';
   var prophecy = collection === 'prophecy';
   var sabbath = collection === 'sabbath';
   var magazine = collection === 'magazine';
   var dissertation = collection === 'dissertation';
   var literature = collection === 'literature';
-  var youtube = collection === 'youtube';
+  var social = collection === 'social';  // posts of social networks: the videos' catalogue, only those
+  var youtube = collection === 'youtube' || social;
+  function isSocialItem(item) { return item.platform === 'instagram' || item.platform === 'whatsapp'; }
   var poetry = collection === 'poetry';
   var music = collection === 'music';
   var localOnly = magazine || dissertation || literature || youtube || poetry || music || sabbath;
@@ -149,6 +151,8 @@
     document.getElementById('bookFilterField').classList.remove('d-none');
     document.getElementById('studyBookLabel').textContent = 'Livro do Espírito de Profecia';
     focusModeCheck.checked = true;
+  } else if (youtube) {
+    document.getElementById('bookFilterField').classList.remove('d-none');
   } else if (sabbath) {
     document.getElementById('bookFilterField').classList.remove('d-none');
     document.getElementById('studyBookLabel').textContent = 'Trimestre / Lição';
@@ -179,6 +183,7 @@
       dissertation: { title: 'Dissertações', all: 'Todas as dissertações' },
       literature: { title: 'Literatura cristã', all: 'Todos os livros de literatura cristã' },
       youtube: { title: 'Vídeos e áudios', all: 'Todos os itens desta origem' },
+      social: { title: 'Redes sociais', all: 'Todos os itens desta origem' },
       poetry: { title: 'Poesia', all: 'Todos os livros de poesia' },
       music: { title: 'Letras de músicas', all: 'Todos os hinários' }
     }[collection];
@@ -202,12 +207,17 @@
       document.getElementById('magazineCollection').textContent = 'Espírito de Profecia';
       document.getElementById('magazineCollection').href = 'study-library.html?collection=prophecy';
     } else if (youtube) {
-      document.getElementById('studyPageIntro').textContent =
+      if (social) document.getElementById('studyPageIntro').textContent = 'Leia os posts e reels das redes sociais importados (Instagram) que citam a Bíblia, encontre os que citam uma passagem e abra o post.';
+      else document.getElementById('studyPageIntro').textContent =
         'Leia as transcrições dos vídeos e pregações importados (YouTube, AudioVerse, 3ABN, Amara, podcasts, Internet Archive), encontre os que citam uma passagem bíblica e abra o vídeo ou o áudio no momento exato.';
       document.getElementById('youtubeCollection').textContent = 'Espírito de Profecia';
       document.getElementById('youtubeCollection').href = 'study-library.html?collection=prophecy';
       document.getElementById('youtubeChannelField').classList.remove('d-none');
-      document.getElementById('studyBookLabel').textContent = 'Vídeo ou pregação';
+      document.getElementById('studyBookLabel').textContent = social ? 'Post ou reel' : 'Vídeo ou pregação';
+      if (social) {  // video or audio makes no sense for posts
+        document.getElementById('youtubeType').classList.add('d-none');
+        document.querySelector('label[for="youtubeType"]').classList.add('d-none');
+      }
       document.getElementById('readerMode').textContent = 'Ler a transcrição';
     } else if (poetry) {
       document.getElementById('studyPageIntro').textContent =
@@ -437,6 +447,12 @@
           : timed.media ? timed.media + '#t=' + seconds : timed.url;
         stamp.target = '_blank';
         stamp.rel = 'noopener';
+        // library-media.js plays it in a small player of this page (ctrl/shift-click: the link)
+        stamp.dataset.seconds = String(seconds);
+        stamp.dataset.title = source.title || '';
+        if (source.youtube) stamp.dataset.videoId = source.youtube.videoId;
+        else if (timed.media) { stamp.dataset.media = timed.media; stamp.dataset.mediaType = timed.mediaType || ''; }
+        else if (timed.url) stamp.dataset.url = timed.url;
         stamp.title = source.youtube ? 'Abrir o vídeo neste momento' : !timed.media ? 'Abrir a página original' : 'Ouvir a partir deste momento' +
           (timed.approximate ? ' (momento aproximado: a transcrição não tem tempos)' : '');
         stamp.textContent = '▶ ' + (timed.approximate ? '≈ ' : '') + formatClock(seconds);
@@ -1224,6 +1240,173 @@
     });
   }
 
+  // Videos and audios: "this channel" / "every channel" ask the server (library-media.js)
+  // and the Bible selectors offer every verse, not only those cited by the selected video
+  function mediaScope() { return youtube && (scope.value === 'all' || scope.value === 'everything') ? scope.value : ''; }
+  // only the verses the videos / posts of the scope cite (/youtube-refs)
+  function fetchMediaRefs() {
+    var query = 'group=' + (social ? 'social' : '') + '&type=' + encodeURIComponent(document.getElementById('youtubeType').value);
+    if (mediaScope() === 'all' && youtubeChannel.value !== window.MEDIA_ALL_ORIGINS) query += '&channel=' + encodeURIComponent(youtubeChannel.value);
+    return fetch('youtube-refs?' + query, { cache: 'no-cache' }).then(function (response) {
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      return response.json();
+    }).then(function (result) { return treeFromKeys(result.refs || []); });
+  }
+  function treeFromKeys(keys) {
+    var tree = Object.create(null);
+    keys.forEach(function (key) {
+      var m = /^(\d+)\.(\d+)\.(\d+)$/.exec(key);
+      var bible = m && window.BIBLE_PT[Number(m[1])];
+      var chapter = bible && bible.chapters[Number(m[2]) - 1];
+      if (!chapter || Number(m[3]) < 1 || Number(m[3]) > chapter.length) return;
+      if (!tree[m[1]]) tree[m[1]] = Object.create(null);
+      if (!tree[m[1]][m[2]]) tree[m[1]][m[2]] = [];
+      tree[m[1]][m[2]].push(Number(m[3]));
+    });
+    Object.keys(tree).forEach(function (b) {
+      Object.keys(tree[b]).forEach(function (c) { tree[b][c].sort(function (x, y) { return x - y; }); });
+    });
+    return tree;
+  }
+  // "Estudar o versículo ao lado": the study of the verse (text, original, references, themes, dictionaries,
+  // commentary, videos, social networks, the library collections) in a side panel, as in biblia.html,
+  // for every collection. It follows the verse selected here; references opened inside it stack ("Voltar").
+  var studyVerseHere = document.getElementById('studyVerseHere');
+  var studyPanelElement = document.getElementById('libStudyPanel');
+  var studyPanel = null, studyStack = [], studyFollow = '';
+  function versesOf(bi, c) { return window.BIBLE_PT[bi].chapters[c - 1]; }
+  function studyLinks(p) {
+    var at = 'book=' + p.bookIdx + '&chapter=' + p.chapter + '&verse=' + p.verseStart;
+    var ids = window.COMMENTARY_BOOK_IDS || {};
+    return {
+      explorer: 'crossrefs.html?' + at + '&toChapter=' + p.chapterEnd + '&toVerse=' + p.verseEnd + '&sources=all',
+      commentary: ids[p.bookIdx] ? 'commentary.html?book=' + ids[p.bookIdx] + '&chapter=' + p.chapter + '&verse=' + p.verseStart : '',
+      practice: window.BibleMemoList ? window.BibleMemoList.practiceUrl(p.bookIdx, p.chapter, p.verseStart) : 'index.html?' + at
+    };
+  }
+  // "Prática livre" buttons of the study tabs: written here, in the panel; the link inside opens the full page
+  if (window.SabbathStudy && window.SabbathStudy.setPractice) {
+    window.SabbathStudy.setPractice(function (passages, button) {
+      var openFull = function () { return window.FreePracticeLink.openPassages(passages, 'Biblioteca'); };
+      if (button && window.InlinePractice) {
+        return window.InlinePractice.toggle(button, window.FreePracticeLink.verseLines(passages), { openFull: openFull });
+      }
+      return openFull();
+    });
+  }
+  // the buttons above the tabs, as in biblia.html: explorer, free practice written here, practice page, memorize
+  function studyQuickTools(p) {
+    var links = studyLinks(p), tools = document.createElement('div');
+    tools.className = 'd-flex flex-wrap gap-1 mb-3';
+    function iconed(node, icon, label) {
+      var i = document.createElement('i');
+      i.className = 'bi ' + icon;
+      i.setAttribute('aria-hidden', 'true');
+      node.replaceChildren(i, document.createTextNode(' ' + label));
+      return node;
+    }
+    function anchor(label, href, icon, cls) {
+      var a = document.createElement('a');
+      a.className = cls || 'btn btn-outline-secondary btn-sm';
+      a.href = href;
+      return iconed(a, icon, label);
+    }
+    var free = iconed(document.createElement('button'), 'bi-pencil-square', 'Prática livre');
+    free.className = 'btn btn-outline-success btn-sm';
+    free.type = 'button';
+    free.setAttribute('aria-expanded', 'false');
+    free.addEventListener('click', function () {
+      var lines = window.FreePracticeLink.verseLines([p]);
+      var openFull = function () { return window.FreePracticeLink.openPassages([p], 'Biblioteca'); };
+      if (window.InlinePractice) window.InlinePractice.toggle(free, lines, { openFull: openFull }); else openFull();
+    });
+    var memo = document.createElement('button');
+    memo.type = 'button';
+    var last = p.verseEnd, key = window.BibleMemoList.makeKey(p.bookIdx, p.chapter, p.verseStart, last);
+    function refreshMemo() {
+      var saved = window.BibleMemoList.has(key);
+      memo.className = 'btn btn-sm ' + (saved ? 'btn-warning' : 'btn-outline-warning');
+      iconed(memo, saved ? 'bi-star-fill' : 'bi-star', saved ? 'Na lista de memorização' : 'Memorizar');
+      memo.setAttribute('aria-pressed', String(saved));
+    }
+    memo.addEventListener('click', function () {
+      window.BibleMemoList.toggle({ bookIdx: p.bookIdx, chapter: p.chapter, verseStart: p.verseStart, verseEnd: last,
+        reference: window.BIBLE_PT[p.bookIdx].name + ' ' + p.chapter + ':' + p.verseStart + (last !== p.verseStart ? '-' + last : ''),
+        source: 'study-books', context: 'Biblioteca' });
+      refreshMemo();
+    });
+    refreshMemo();
+    tools.append(anchor('Explorador (todas as fontes)', links.explorer, 'bi-diagram-3-fill', 'btn btn-primary btn-sm'), free,
+      anchor('Praticar', links.practice, 'bi-pencil'), memo);
+    return tools;
+  }
+  function renderStudyPanel() {
+    var p = studyStack[studyStack.length - 1];
+    var name = window.BIBLE_PT[p.bookIdx].name + ' ' + p.chapter + ':' + p.verseStart + (p.verseEnd !== p.verseStart ? '-' + p.verseEnd : '');
+    document.getElementById('libStudyTitle').textContent = name;
+    document.getElementById('libStudyBack').classList.toggle('d-none', studyStack.length < 2);
+    document.getElementById('libStudyNav').classList.toggle('d-none', studyStack.length > 1 || p.verseStart !== p.verseEnd);
+    document.getElementById('libStudyPrev').disabled = p.verseStart <= 1;
+    document.getElementById('libStudyNext').disabled = p.verseEnd >= versesOf(p.bookIdx, p.chapter).length;
+    var body = document.getElementById('libStudyBody');
+    body.replaceChildren();
+    var deep = document.createElement('div');
+    deep.className = 'ss-deep';
+    body.append(studyQuickTools(p), deep);
+    window.SabbathStudy.renderPassage(deep, p, { links: studyLinks(p) });
+    body.scrollTop = 0;
+  }
+  function openStudyPanel(p, nested) {
+    if (!window.SabbathStudy || !window.bootstrap) return;
+    if (!nested) studyStack = [];
+    studyStack.push(p);
+    renderStudyPanel();
+    if (!studyPanel) studyPanel = window.bootstrap.Offcanvas.getOrCreateInstance(studyPanelElement);
+    studyPanel.show();
+  }
+  function updateInlineStudy(bi, c, v) {
+    studyVerseHere.classList.toggle('d-none', !window.SabbathStudy || !window.bootstrap);
+    var key = [bi, c, v].join('.');
+    var open = studyPanelElement.classList.contains('show');
+    studyVerseHere.setAttribute('aria-expanded', String(open));
+    // the panel follows the verse chosen on the page (unless a reference was opened inside it)
+    if (open && studyStack.length < 2 && key !== studyFollow) {
+      studyStack = [{ bookIdx: bi, chapter: c, verseStart: v, chapterEnd: c, verseEnd: v }];
+      renderStudyPanel();
+    }
+    studyFollow = key;
+  }
+  studyVerseHere.addEventListener('click', function () {
+    if (!bibleBook.value || !bibleChapter.value || !bibleVerse.value) return;
+    var bi = Number(bibleBook.value), c = Number(bibleChapter.value), v = Number(bibleVerse.value);
+    if (studyPanelElement.classList.contains('show') && studyStack.length === 1 &&
+        studyStack[0].bookIdx === bi && studyStack[0].chapter === c && studyStack[0].verseStart === v) { studyPanel.hide(); return; }
+    studyFollow = [bi, c, v].join('.');
+    openStudyPanel({ bookIdx: bi, chapter: c, verseStart: v, chapterEnd: c, verseEnd: v }, false);
+  });
+  document.getElementById('libStudyBack').addEventListener('click', function () {
+    if (studyStack.length > 1) { studyStack.pop(); renderStudyPanel(); }
+  });
+  function turnStudyVerse(step) {
+    var p = studyStack[0], last = versesOf(p.bookIdx, p.chapter).length, v = Math.max(1, Math.min(last, p.verseStart + step));
+    studyStack = [{ bookIdx: p.bookIdx, chapter: p.chapter, verseStart: v, chapterEnd: p.chapter, verseEnd: v }];
+    renderStudyPanel();
+  }
+  document.getElementById('libStudyPrev').addEventListener('click', function () { turnStudyVerse(-1); });
+  document.getElementById('libStudyNext').addEventListener('click', function () { turnStudyVerse(1); });
+  studyPanelElement.addEventListener('show.bs.offcanvas', function () { studyVerseHere.setAttribute('aria-expanded', 'true'); document.body.classList.add('lib-study-open'); });
+  studyPanelElement.addEventListener('hidden.bs.offcanvas', function () { studyVerseHere.setAttribute('aria-expanded', 'false'); document.body.classList.remove('lib-study-open'); });
+  // a reference clicked inside the panel opens on top of it
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest && event.target.closest('a[data-passage], a[data-ref]');
+    if (!link || !studyPanelElement.contains(link) || !window.SabbathStudy) return;
+    var p = window.SabbathStudy.passageFromKey(link.dataset.passage) || window.SabbathStudy.passageFromRef(link.dataset.ref);
+    if (!p) return;
+    event.preventDefault();
+    event.stopPropagation();
+    openStudyPanel(p, true);
+  }, true);
+
   function render() {
     if (!data) return;
     paraRun++;
@@ -1362,6 +1545,16 @@
     if (window.COMMENTARY_BOOK_IDS[bi]) {
       commentaryLink.dataset.destination = 'commentary.html?book=' + window.COMMENTARY_BOOK_IDS[bi] + '&chapter=' + c + '&verse=' + v;
       setReturnLink(commentaryLink, commentaryLink.dataset.destination);
+    }
+    updateInlineStudy(bi, c, v);
+    if (mediaScope()) {
+      heading.textContent = 'Vídeos e áudios que citam ' + window.BIBLE_PT[bi].name + ' ' + c + ':' + v;
+      pager.classList.add('d-none');
+      window.LibraryMedia.showVerse([bi, c, v].join('.'), {
+        channel: mediaScope() === 'all' ? youtubeChannel.value : '', allOrigins: youtubeChannel.value === window.MEDIA_ALL_ORIGINS,
+        type: document.getElementById('youtubeType').value
+      }, content, status);
+      return;
     }
     var key = [bi, c, v].join('.');
     var allMatches = [];
@@ -1626,15 +1819,24 @@
     status.textContent = 'A carregar os livros…';
     var selectedId = book.value;
     var activeScope = mode === 'search' ? textSearchScope.value : scope.value;
+    // never read thousands of transcripts at once; the verse scopes of the videos are answered by the server
+    if (youtube && (mode !== 'search' || catalogue.length > 60)) activeScope = 'book';
     var requested = catalogue.filter(function (item) {
       return activeScope === 'all' || item.id === selectedId;
     });
-    Promise.all(requested.map(fetchBook)).then(function (loaded) {
+    if (!requested.length) {
+      status.className = 'alert alert-info';
+      status.textContent = youtube ? 'Não há nada nesta origem com o tipo escolhido: mude o tipo ou a origem.' : 'Não há livros nesta coleção.';
+      return;
+    }
+    var mediaRefs = mediaScope() ? fetchMediaRefs() : Promise.resolve(null);
+    Promise.all([Promise.all(requested.map(fetchBook)), mediaRefs]).then(function (both) {
+        var loaded = both[0];
         if (current !== requestNumber) return;
         searchBooks = loaded;
         data = loadedBooks[selectedId];
         bookTranslationVisible = !!data.translatedText;
-        referenceTree = window.StudyReferenceOptions.buildMany(searchBooks, window.BIBLE_PT);
+        referenceTree = both[1] || window.StudyReferenceOptions.buildMany(searchBooks, window.BIBLE_PT);
         populateReferences(previous.book, previous.chapter, previous.verse, requireMatch);
         syncExportReference();
         populateSections();
@@ -1895,6 +2097,7 @@
     return response.json();
   }).then(function (localBooks) {
     if (!Array.isArray(localBooks)) throw new Error('Catálogo inválido.');
+    if (youtube) localBooks = localBooks.filter(function (item) { return isSocialItem(item) === social; });
     if (!music) return localBooks;
     return fetch('data/study-books/music.json', { cache: 'no-store' }).then(function (response) {
       if (!response.ok) throw new Error('Catálogo de músicas: HTTP ' + response.status);
@@ -1946,10 +2149,28 @@
     if (youtube) {
       var typeSelect = document.getElementById('youtubeType');
       var allVideos = youtubeVideos;
-      var counts, wantedType = ['audio', 'video'].indexOf(localStorage.getItem('youtubeType')) !== -1 ? localStorage.getItem('youtubeType') : '';
+      var counts, wantedType = !social && ['audio', 'video'].indexOf(localStorage.getItem('youtubeType')) !== -1 ? localStorage.getItem('youtubeType') : '';
       typeSelect.value = wantedType;
       // YouTube entries carry no mediaType: they are videos
       function ofType(item) { return !wantedType || (item.mediaType || 'video') === wantedType; }
+      var ALL_ORIGINS = window.MEDIA_ALL_ORIGINS = '__all__';
+      function inOrigin(item) { return youtubeChannel.value === ALL_ORIGINS || item.channel === youtubeChannel.value; }
+      // "all the books of the origin" reads every transcript: only for a few
+      function limitScope() {
+        var many = catalogue.length > 60;
+        var all = document.getElementById('allSearchBooks');
+        all.disabled = many;
+        if (many && textSearchScope.value === 'all') textSearchScope.value = 'book';
+        all.textContent = many ? 'Todos os itens (só com até 60 itens: escolha um canal)' : 'Todos os livros';
+        document.getElementById('allStudyBooks').textContent = 'Este canal / origem';
+        if (!document.getElementById('everyChannel')) {
+          var every = document.createElement('option');
+          every.id = 'everyChannel';
+          every.value = 'everything';
+          every.textContent = 'Todos os canais';
+          scope.appendChild(every);
+        }
+      }
       function buildChannels(preferred) {
         youtubeVideos = allVideos.filter(ofType);
         counts = Object.create(null);
@@ -1972,20 +2193,27 @@
           });
           youtubeChannel.appendChild(group);
         });
-        youtubeChannel.value = preferred && counts[preferred] ? preferred : channels[0];
-        catalogue = youtubeVideos.filter(function (item) { return item.channel === youtubeChannel.value; });
+        var everything = document.createElement('option');
+        everything.value = ALL_ORIGINS;
+        everything.textContent = 'Todas as origens (' + youtubeVideos.length + ')';
+        youtubeChannel.insertBefore(everything, youtubeChannel.firstChild);
+        youtubeChannel.value = preferred === ALL_ORIGINS ? ALL_ORIGINS : preferred && counts[preferred] ? preferred : channels[0];
+        catalogue = youtubeVideos.filter(inOrigin);
+        limitScope();
       }
       var wanted = allVideos.find(function (item) { return item.id === params.get('studyBook'); });
       if (wanted && !ofType(wanted)) { wantedType = ''; typeSelect.value = ''; }  // a link to one item always opens it
       buildChannels(wanted ? wanted.channel : params.get('channel'));
       youtubeChannel.addEventListener('change', function () {
-        catalogue = youtubeVideos.filter(function (item) { return item.channel === youtubeChannel.value; });
+        catalogue = youtubeVideos.filter(inOrigin);
+        limitScope();
         populateBookCatalogue(catalogue);
+        bookFilter.value = '';
         loadBook();
       });
       typeSelect.addEventListener('change', function () {
         wantedType = typeSelect.value;
-        localStorage.setItem('youtubeType', wantedType);
+        if (!social) localStorage.setItem('youtubeType', wantedType);
         buildChannels(youtubeChannel.value);
         populateBookCatalogue(catalogue);
         loadBook();
@@ -2144,7 +2372,8 @@
         }
         var optgroup = document.createElement('optgroup');
         optgroup.label = label + ' (' + list.length + ')';
-        list.forEach(function (item) { option(optgroup, item.id, item.title); });
+        var withOrigin = youtube && youtubeChannel.value === window.MEDIA_ALL_ORIGINS;
+        list.forEach(function (item) { option(optgroup, item.id, withOrigin ? item.title + ' · ' + item.channel : item.title); });
         book.appendChild(optgroup);
       });
     }
@@ -2163,7 +2392,7 @@
     } else if (catalogue.some(function (item) { return item.id === params.get('studyBook'); })) {
       book.value = params.get('studyBook');
     }
-    if (prophecy || sabbath) filterBooks();
+    if (prophecy || sabbath || youtube) filterBooks();
     initProphecyHub();
     loadBook();
   }).catch(function (error) {

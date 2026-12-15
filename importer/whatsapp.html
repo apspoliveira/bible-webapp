@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Importar do WhatsApp</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+</head>
+<body>
+<main class="container py-4" style="max-width: 52rem">
+  <header class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+    <div>
+      <h1 class="h3 mb-1">Importar do WhatsApp</h1>
+      <p class="text-secondary mb-0">Guarda as mensagens de uma conversa (a sua conta, só leitura) que citam versículos. Não envia nem responde a nada.</p>
+    </div>
+    <div class="d-flex gap-2">
+      <a class="btn btn-outline-secondary btn-sm" href="index.html">Importador</a>
+      <a class="btn btn-outline-secondary btn-sm" href="http://localhost:8791/study-library.html?collection=social">Redes sociais</a>
+    </div>
+  </header>
+
+  <section id="capturing" class="alert alert-info d-none" role="status"></section>
+
+  <section class="card shadow-sm mb-3"><div class="card-body">
+    <h2 class="h5">Opções (valem para as duas vias)</h2>
+    <label class="form-label" for="waChat">Nome da conversa</label>
+    <input id="waChat" class="form-control mb-2" maxlength="60" placeholder="Ex.: Grupo de estudo">
+    <div class="form-check">
+      <input id="waNames" class="form-check-input" type="checkbox">
+      <label class="form-check-label small" for="waNames">Guardar também os nomes de quem escreveu (por omissão só fica o texto das mensagens que citam versículos)</label>
+    </div>
+  </div></section>
+
+  <section class="card shadow-sm mb-3"><div class="card-body">
+    <h2 class="h5">1. Conversa exportada do telemóvel (recomendado)</h2>
+    <p class="small text-secondary">No WhatsApp: abrir a conversa → ⋮ → Mais → Exportar conversa → Sem multimédia. Abra aqui o ficheiro .txt (ou cole o texto).</p>
+    <input id="waFile" class="form-control mb-2" type="file" accept=".txt,text/plain">
+    <textarea id="waExport" class="form-control mb-2" rows="4" placeholder="…ou cole aqui o texto exportado"></textarea>
+    <button id="waSave" class="btn btn-primary btn-sm" type="button">Guardar as mensagens com versículos</button>
+  </div></section>
+
+  <section class="card shadow-sm mb-3"><div class="card-body">
+    <h2 class="h5">2. Favorito no WhatsApp Web</h2>
+    <p class="small text-secondary">Arraste este botão para a barra de favoritos. Com o WhatsApp Web aberto (web.whatsapp.com) numa conversa, clique no favorito: lê as mensagens que estão no ecrã (e, se quiser, desce a conversa para carregar as antigas) e envia-as para aqui. Só lê; não escreve nem envia nada. Permita pop-ups de web.whatsapp.com.</p>
+    <a id="bookmarklet" class="btn btn-warning btn-sm" href="#">Guardar do WhatsApp</a>
+  </div></section>
+
+  <section>
+    <h2 class="h6">Resultado</h2>
+    <ul id="waLog" class="list-group small"></ul>
+  </section>
+</main>
+<script src="js/whatsapp-capture.js?v=1"></script>
+</body>
+</html>

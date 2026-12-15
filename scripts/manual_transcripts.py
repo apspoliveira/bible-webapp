@@ -17,6 +17,7 @@ page; this module
 """
 import json
 import os
+import random
 import re
 import subprocess
 import sys
@@ -37,6 +38,7 @@ TRANSCRIPTS_DIR = YOUTUBE_DIR / "transcripts"
 CATALOG = ROOT / "data" / "study-books" / "youtube.json"
 SKIPPED = YOUTUBE_DIR / "manual-skipped.json"
 NO_CAPTIONS = YOUTUBE_DIR / "manual-no-captions.json"   # videos fetch() found without captions
+NO_VERSES = YOUTUBE_DIR / "manual-no-verses.json"       # videos fetch() read that cite no verse: not tried again
 PLAYLIST_CACHE = YOUTUBE_DIR / "playlist-cache"
 PLAYLISTS_STATE = YOUTUBE_DIR / "playlists-state.json"
 CHANNEL_STATS = YOUTUBE_DIR / "channel-stats.json"  # {channel name in lower case: subscribers}
@@ -48,7 +50,7 @@ NOTE = re.compile(r"^\[[^\]]{1,40}\]$")          # [Música], [Applause]…
 SPOKEN_TIME = re.compile(r"^(?:\d+\s+(?:horas?|hours?|minutos?|minutes?|segundos?|seconds?)\s*(?:,|e|and)?\s*)+", re.I)
 LOCK = threading.Lock()
 IMPORT_LOCK = threading.Lock()
-FETCH_SLOTS = threading.Semaphore(6)              # most videos read from YouTube at the same time
+FETCH_SLOTS = threading.Semaphore(64)             # most videos read from YouTube at the same time (the browser sends at most 6 requests at once)
 PENDING = []                                      # saved transcripts waiting to enter the library
 IMPORT_ERRORS = {}                                # videoId: why its import failed
 CUE_SECONDS = 5                                   # captions are joined into lines of 5 to 10 s
@@ -128,7 +130,7 @@ def done_ids():
     done = {v.get("videoId") for v in read_json(CATALOG, {}).get("videos", []) if isinstance(v, dict)}
     if TRANSCRIPTS_DIR.is_dir():
         done |= {path.stem[-11:] for path in TRANSCRIPTS_DIR.glob("*/*.txt")}
-    return done, set(read_json(SKIPPED, []))
+    return done, set(read_json(SKIPPED, [])) | set(read_json(NO_VERSES, []))
 
 
 # ------------------------------------------------------------------ sources
@@ -150,6 +152,45 @@ def sources():
         if entry.get("playlistId"):
             out.append({"id": "playlist:" + entry["playlistId"], "name": "Playlist · " + entry.get("title", key),
                         "kind": "playlist"})
+    return out
+
+
+LISTING_CACHE = {}  # listing file -> (mtime, {lang: [ids that pass the language filter]}, name, count)
+
+
+def progress(lang="three"):
+    """For each channel listing: how many of its videos are finished. Finished = transcribed (in the library or
+    saved), without captions on YouTube, citing no verse, or skipped: none of them will be tried again."""
+    done, skipped = done_ids()
+    silent = set(read_json(NO_CAPTIONS, []))
+    no_verses = set(read_json(NO_VERSES, []))
+    out = []
+    for path in sorted(LISTINGS_DIR.glob("*.json")):
+        try:
+            mtime = path.stat().st_mtime_ns
+        except OSError:
+            continue
+        cached = LISTING_CACHE.get(path)
+        if not cached or cached[0] != mtime:
+            listing = read_json(path, {})
+            cached = LISTING_CACHE[path] = (mtime, {}, listing.get("channel") or path.stem,
+                                            [(v.get("videoId"), v.get("title")) for v in listing.get("videos") or []
+                                             if isinstance(v, dict) and VIDEO_ID.match(str(v.get("videoId")))])
+        if lang not in cached[1]:
+            cached[1][lang] = [vid for vid, title in cached[3] if language_ok(title, lang)]
+        ids = cached[1][lang]
+        counted = {"transcribed": 0, "noCaptions": 0, "noVerses": 0, "skipped": 0}
+        for vid in ids:
+            if vid in done:
+                counted["transcribed"] += 1
+            elif vid in silent:
+                counted["noCaptions"] += 1
+            elif vid in no_verses:
+                counted["noVerses"] += 1
+            elif vid in skipped:
+                counted["skipped"] += 1
+        finished = sum(counted.values())
+        out.append({"id": "listing:" + path.stem, "name": cached[2], "total": len(ids), "finished": finished, **counted})
     return out
 
 
@@ -359,15 +400,27 @@ def fetch(link, title="", channel=""):
     import import_youtube_channel as youtube
     options = {"skip_download": True, "quiet": True, "no_warnings": True, "noprogress": True, "socket_timeout": 30,
                "extractor_args": {"youtube": {"player_client": ["android", "web"]}}}
+    def read_captions(opts):
+        with yt_dlp.YoutubeDL(opts) as ydl:
+            found = ydl.extract_info(f"https://www.youtube.com/watch?v={video_id}", download=False, process=False)
+            track = youtube.caption_track(found, "auto")
+            captions = None
+            if track:
+                with ydl.urlopen(track[1]) as response:
+                    captions = json.loads(response.read().decode("utf-8"))
+            return found, captions
+
     with FETCH_SLOTS:
         try:
-            with yt_dlp.YoutubeDL(options) as ydl:
-                info = ydl.extract_info(f"https://www.youtube.com/watch?v={video_id}", download=False, process=False)
-                track = youtube.caption_track(info, "auto")
-                captions = None
-                if track:
-                    with ydl.urlopen(track[1]) as response:
-                        captions = json.loads(response.read().decode("utf-8"))
+            try:
+                info, captions = read_captions(options)
+            except Exception as first:
+                if "needs to be reloaded" not in str(first):
+                    raise
+                # a passing YouTube refusal (many requests at once): once more, a moment later, with other clients
+                time.sleep(2 + random.random() * 3)
+                retry = {**options, "extractor_args": {"youtube": {"player_client": ["web", "mweb", "tv"]}}}
+                info, captions = read_captions(retry)
         except Exception as error:  # yt-dlp raises its own network errors too
             if youtube.RATE_LIMIT.search(str(error)):
                 raise RateLimited("O YouTube está a recusar pedidos deste computador. Tente mais tarde, "
@@ -380,7 +433,14 @@ def fetch(link, title="", channel=""):
             write_json(NO_CAPTIONS, [v for v in silent if v != video_id] + ([video_id] if len(cues) < 3 else []))
     if len(cues) < 3:
         raise ValueError("Este vídeo não tem legendas no YouTube em português, inglês ou espanhol.")
-    return store(video_id, cues, title or info.get("title") or "", channel or info.get("channel") or "")
+    try:
+        return store(video_id, cues, title or info.get("title") or "", channel or info.get("channel") or "")
+    except verse_filter.NoVerses:
+        with LOCK:  # without this the queue's first videos stay the same ones and a batch ends after a few
+            known = read_json(NO_VERSES, [])
+            if video_id not in known:
+                write_json(NO_VERSES, known + [video_id])
+        raise
 
 
 def import_pending(video_id):

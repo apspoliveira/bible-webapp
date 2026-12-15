@@ -290,7 +290,10 @@
     if (!b) return;
     var active = Object.keys(b.active), text = b.done + ' de ' + b.total + ' feitos (' + batchCount() + '). ';
     if (b.stopped) text += 'A parar…';
-    else if (b.waitUntil > Date.now()) {
+    else if (b.waitUntil > Date.now() && b.slowed && !b.refusals) {
+      text += 'O YouTube está a dar erros: abrandei e continuo sozinho às ' +
+        new Date(b.waitUntil).toLocaleTimeString('pt-PT', { hour: '2-digit', minute: '2-digit', second: '2-digit' }) + '. Deixe esta página aberta.';
+    } else if (b.waitUntil > Date.now()) {
       text += 'O YouTube recusou pedidos por agora: continuo sozinho às ' +
         new Date(b.waitUntil).toLocaleTimeString('pt-PT', { hour: '2-digit', minute: '2-digit' }) + '. Deixe esta página aberta.';
     } else if (active.length > 1) text += 'A carregar ' + active.length + ' vídeos ao mesmo tempo. Deixe esta página aberta.';
@@ -324,7 +327,7 @@
       b.active[id] = video.title || id;
       renderQueue();
       showBatch();
-      return fetchVideo(video).then(function () { b.saved++; b.inARow = b.refusals = 0; }, function (e) {
+      return fetchVideo(video).then(function () { b.saved++; b.inARow = b.refusals = 0; b.slowed = false; }, function (e) {
         if (e.status === 429) {
           delete b.skip[id];  // again after the wait
           if (b.waitUntil <= Date.now()) {  // not the same refusal, seen by another slot
@@ -334,8 +337,11 @@
           if (b.refusals >= MAX_REFUSALS) stopBatch(b, e.message + ' ');
           return true;
         }
-        if (e.status === 400) { b.silent++; b.inARow = b.refusals = 0; } else { b.failed++; b.inARow++; }
-        if (b.inARow >= MAX_FAILURES) stopBatch(b, 'Parei: ' + MAX_FAILURES + ' vídeos seguidos com erro. ');
+        if (e.status === 400) { b.silent++; b.inARow = b.refusals = 0; b.slowed = false; } else { b.failed++; b.inARow++; }
+        if (b.inARow >= 3) {  // errors in a row: slow down (up to 5 minutes), never stop
+          b.waitUntil = Math.max(b.waitUntil, Date.now() + Math.min(5 * 60 * 1000, 5000 * Math.pow(2, b.inARow - 3)));
+          b.slowed = true;
+        }
       }).then(function (refused) {
         if (!refused) { b.done++; delete picked[id]; }
         delete b.active[id];

@@ -128,6 +128,7 @@ YOUTUBE_INDEX = {"stamp": None, "videos": [], "refs": {}}
 # every transcript again
 YOUTUBE_REFERENCE_CACHE = {"file": None, "items": {}}
 YOUTUBE_REF = re.compile(r"\d{1,2}\.\d{1,3}\.\d{1,3}")
+SOCIAL_PLATFORMS = frozenset({"instagram", "whatsapp"})  # shown in their own tab, not among videos and audios
 MAX_NEAR_WINDOW = 6 * 3600  # /youtube-verses?window=: "the whole video"
 TRANSLATION_LOCK = threading.Lock()
 TRANSLATION_CONDITION = threading.Condition(TRANSLATION_LOCK)
@@ -958,6 +959,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             import assistant
             self.json_response({"configured": assistant.configured(), "free": True})
             return
+        if request.path == "/youtube-refs":
+            self.serve_youtube_refs(request)
+            return
         if request.path == "/youtube-verses":
             self.serve_youtube_verses(request)
             return
@@ -1174,6 +1178,21 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(payload)
 
+    def serve_youtube_refs(self, request):
+        """Every verse ("b.c.v") cited in the videos of a scope: `channel` (one origin), `type` (audio/video),
+        `group=social` (posts of social networks; otherwise they are left out). Feeds the verse selectors."""
+        query = parse_qs(request.query)
+        channel, kind = query.get("channel", [""])[0], query.get("type", [""])[0]
+        want_social = query.get("group", [""])[0] == "social"
+        index = youtube_index(max_age=300)
+        passes = []
+        for item in index["videos"]:
+            passes.append((item.get("platform") in SOCIAL_PLATFORMS) == want_social and
+                          (not channel or item.get("channel") == channel) and
+                          (kind not in ("audio", "video") or (item.get("mediaType") or "video") == kind))
+        refs = [ref for ref, hits in index["refs"].items() if any(passes[video] for video, _ in hits)]
+        self.json_response({"refs": refs})
+
     def serve_youtube_verses(self, request):
         """Imported transcripts that cite any of the verses in `refs`
         ("b.c.v,b.c.v", book index from 0), best first: the videos citing most
@@ -1203,6 +1222,12 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         kind = query.get("type", [""])[0]  # "audio" / "video" (YouTube entries have no mediaType: video)
         if kind in ("audio", "video"):
             found = {k: v for k, v in found.items() if (index["videos"][k].get("mediaType") or "video") == kind}
+        # social networks (Instagram…) are their own tab: "group=social" asks for them, otherwise they are left out
+        want_social = query.get("group", [""])[0] == "social"
+        found = {k: v for k, v in found.items() if (index["videos"][k].get("platform") in SOCIAL_PLATFORMS) == want_social}
+        channel = query.get("channel", [""])[0]  # only the videos of this channel / origin
+        if channel:
+            found = {k: v for k, v in found.items() if index["videos"][k].get("channel") == channel}
         ranked = sorted(found.items(), key=lambda kv: (-len(kv[1]["refs"]), -len(kv[1]["lines"]),
                                                       index["videos"][kv[0]]["title"]))
 

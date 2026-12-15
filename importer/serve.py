@@ -14,10 +14,16 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
-PORT = 8792
+PORT = int(os.environ.get("IMPORTER_PORT", "8792"))
 POSTS = ("/transcript-save", "/transcript-skip", "/transcript-fetch", "/live-start", "/live-stop", "/live-clock",
-         "/article-save", "/article-queue-add", "/article-discover", "/article-fetch", "/article-skip")
-BIG_POSTS = ("/transcript-save", "/article-save", "/article-queue-add")
+         "/article-save", "/article-queue-add", "/article-discover", "/article-fetch", "/article-skip",
+         "/instagram-save", "/instagram-transcribe", "/whatsapp-save")
+BIG_POSTS = ("/transcript-save", "/article-save", "/article-queue-add", "/instagram-save", "/whatsapp-save")
+
+
+def verse_filter_NoVerses():
+    import verse_filter
+    return verse_filter.NoVerses
 
 
 class Handler(http.server.SimpleHTTPRequestHandler):
@@ -57,7 +63,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             self.json_response({"error": "O pedido deve conter JSON."}, 415)
             return
         length = self.headers.get("Content-Length", "")
-        max_body = 5 * 1024 * 1024 if path in BIG_POSTS else 32768
+        max_body = (20 if path == "/whatsapp-save" else 5) * 1024 * 1024 if path in BIG_POSTS else 32768
         if not length.isdigit() or not 1 <= int(length) <= max_body:
             self.json_response({"error": "Tamanho do pedido inválido."}, 400)
             return
@@ -73,6 +79,10 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             self.live(path, request)
         elif path.startswith("/article-"):
             self.article(path, request)
+        elif path.startswith("/instagram-"):
+            self.instagram(path, request)
+        elif path == "/whatsapp-save":
+            self.whatsapp(request)
         else:
             self.transcript(path, request)
 
@@ -103,6 +113,35 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             return
         except (OSError, RuntimeError, subprocess.SubprocessError) as error:
             self.log_error("Live transcription failed: %s", error)
+            self.json_response({"error": str(error)}, 500)
+            return
+        self.json_response(result)
+
+    def instagram(self, path, request):
+        import instagram_capture
+        try:
+            result = (instagram_capture.save if path == "/instagram-save" else instagram_capture.transcribe)(request)
+        except verse_filter_NoVerses() as error:
+            self.json_response({"error": str(error), "noVerses": True}, 422)
+            return
+        except ValueError as error:
+            self.json_response({"error": str(error)}, 400)
+            return
+        except (OSError, RuntimeError, subprocess.SubprocessError) as error:
+            self.log_error("Instagram capture failed: %s", error)
+            self.json_response({"error": str(error)}, 500)
+            return
+        self.json_response(result)
+
+    def whatsapp(self, request):
+        import whatsapp_capture
+        try:
+            result = whatsapp_capture.save(request)
+        except ValueError as error:
+            self.json_response({"error": str(error)}, 400)
+            return
+        except (OSError, RuntimeError, subprocess.SubprocessError) as error:
+            self.log_error("WhatsApp capture failed: %s", error)
             self.json_response({"error": str(error)}, 500)
             return
         self.json_response(result)
@@ -174,6 +213,10 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             self.json_response(live_transcribe.SESSION.status(int(since) if since.isdigit() else 0))
         elif request.path in ("/article-queue", "/article-text"):
             self.article_queue(request)
+        elif request.path == "/transcript-progress":
+            import manual_transcripts
+            lang = parse_qs(request.query).get("lang", ["three"])[0]
+            self.json_response({"channels": manual_transcripts.progress(lang if lang in ("three", "all") else "three")})
         elif request.path in ("/transcript-sources", "/transcript-queue", "/transcript-text"):
             self.transcript_queue(request)
         else:

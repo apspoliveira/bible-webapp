@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gerador de Listas de Versículos</title>
+<meta name="theme-color" content="#0d6efd">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<style>
+  body { background: var(--bs-light); }
+  .verse-input-group { gap: 0.5rem; }
+  .output-box { 
+    font-family: var(--bs-font-monospace); 
+    font-size: 0.9rem;
+    max-height: 400px;
+    overflow-y: auto;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    background: var(--bs-body-bg);
+    border: 1px solid var(--bs-border-color);
+    border-radius: 0.375rem;
+    padding: 1rem;
+  }
+  .example-badge { font-size: 0.8rem; }
+  .input-info { font-size: 0.85rem; }
+  .success-box { background: var(--bs-success-bg-subtle); border: 1px solid var(--bs-success-border-subtle); }
+</style>
+<script src="data/bible_pt.js"></script>
+<script src="src/js/dataloader.js"></script>
+<script src="src/js/refs.js"></script>
+<script src="src/js/commentary-references.js"></script>
+</head>
+<body>
+<main class="container py-4">
+  <header class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+    <div>
+      <p class="eyebrow mb-1">Ferramentas de estudo</p>
+      <h1 class="h2 mb-1">Gerador de listas de versículos</h1>
+      <p class="text-secondary mb-0">Crie listas de referências bíblicas (uma por linha) a partir de capítulos ou intervalos de versículos.</p>
+    </div>
+    <div class="d-flex flex-wrap gap-2">
+      <a class="btn btn-outline-secondary btn-sm" href="crossrefs.html"><i class="bi bi-diagram-3" aria-hidden="true"></i> Referências cruzadas</a>
+      <a class="btn btn-outline-secondary btn-sm" href="index.html"><i class="bi bi-arrow-left" aria-hidden="true"></i> Voltar</a>
+    </div>
+  </header>
+
+  <section class="card shadow-sm mb-4">
+    <div class="card-body">
+      <h2 class="h5 mb-3">Entrada de referência</h2>
+      <p class="input-info mb-3">
+        Insira uma referência bíblica no formato: <code>Livro Capítulo:Versículo</code> ou 
+        <code>Livro Capítulo:Versículo-Versículo</code> ou <code>Livro Capítulo-Capítulo</code>
+      </p>
+      
+      <div class="row g-3 mb-3">
+        <div class="col-12">
+          <label class="form-label" for="quickRefInput">Referência rápida ou múltiplos intervalos</label>
+          <div class="input-group">
+            <input class="form-control" id="quickRefInput" type="text" placeholder="Ex.: João 3:16-18; Romanos 8:28-30; Salmos 23 ou Génesis 1:1-3" autocomplete="off">
+            <button class="btn btn-primary" id="generateButton" type="button">
+              <i class="bi bi-lightning" aria-hidden="true"></i> Gerar
+            </button>
+          </div>
+          <div class="form-text">
+            Separe múltiplos intervalos com ponto-e-vírgula (;). Um capítulo inteiro gera um versículo por linha.
+          </div>
+        </div>
+
+        <div class="col-12 col-md-3">
+          <label class="form-label" for="bookSelect">Livro</label>
+          <select class="form-select" id="bookSelect" required></select>
+        </div>
+        <div class="col-6 col-md-2">
+          <label class="form-label" for="chapterSelect">Capítulo inicial</label>
+          <select class="form-select" id="chapterSelect" required></select>
+        </div>
+        <div class="col-6 col-md-2">
+          <label class="form-label" for="verseSelect">Versículo inicial</label>
+          <select class="form-select" id="verseSelect" required></select>
+        </div>
+        <div class="col-6 col-md-2">
+          <label class="form-label" for="endChapterSelect">Capítulo final</label>
+          <select class="form-select" id="endChapterSelect" required></select>
+        </div>
+        <div class="col-6 col-md-2">
+          <label class="form-label" for="endVerseSelect">Versículo final</label>
+          <select class="form-select" id="endVerseSelect" required></select>
+        </div>
+
+        <div class="col-12 d-flex flex-wrap gap-2 align-items-center">
+          <div class="form-check mb-0">
+            <input class="form-check-input" id="wholeChapterCheck" type="checkbox">
+            <label class="form-check-label" for="wholeChapterCheck">Capítulo inteiro</label>
+          </div>
+          <button class="btn btn-outline-primary btn-sm" id="addRangeButton" type="button">
+            <i class="bi bi-plus-lg" aria-hidden="true"></i> Adicionar à lista
+          </button>
+          <button class="btn btn-outline-secondary btn-sm d-none" id="clearRangesButton" type="button">Limpar lista</button>
+        </div>
+
+        <div class="col-12" id="rangesContainer" style="display: none;">
+          <div id="rangesList" class="d-flex flex-wrap gap-2 align-items-center"></div>
+        </div>
+      </div>
+
+      <div class="row g-3">
+        <div class="col-12">
+          <label class="form-label" for="expandChaptersCheck">
+            <input class="form-check-input" id="expandChaptersCheck" type="checkbox" checked>
+            Expandir capítulos inteiros (cada versículo numa linha)
+          </label>
+          <div class="form-text">
+            Quando marcado, "João 3" gera três linhas: João 3:1, João 3:2, João 3:3... 
+            Quando desmarcado, gera apenas "João 3".
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card shadow-sm mb-4" id="resultsSection" style="display: none;">
+    <div class="card-body">
+      <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-3">
+        <div>
+          <h2 class="h5 mb-0">Resultado</h2>
+          <p class="text-secondary small mb-0" id="resultSummary"></p>
+        </div>
+        <div class="d-flex flex-wrap gap-2">
+          <button class="btn btn-outline-secondary btn-sm" id="copyButton" type="button">
+            <i class="bi bi-clipboard" aria-hidden="true"></i> Copiar
+          </button>
+          <button class="btn btn-outline-secondary btn-sm" id="downloadButton" type="button">
+            <i class="bi bi-download" aria-hidden="true"></i> Descarregar
+          </button>
+        </div>
+      </div>
+      <div class="output-box" id="outputBox"></div>
+      <div id="statusMessage" class="alert alert-info mt-2 small mb-0" style="display: none;"></div>
+    </div>
+  </section>
+
+  <section class="card shadow-sm">
+    <div class="card-body">
+      <h2 class="h5 mb-3">Exemplos de utilização</h2>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="card border">
+            <div class="card-body">
+              <h3 class="h6 mb-2">Um versículo</h3>
+              <code class="d-block mb-2 text-muted small">João 3:16</code>
+              <p class="mb-0 small">Gera: <code>João 3:16</code></p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card border">
+            <div class="card-body">
+              <h3 class="h6 mb-2">Intervalo de versículos</h3>
+              <code class="d-block mb-2 text-muted small">João 3:16-18</code>
+              <p class="mb-0 small">Gera: João 3:16, João 3:17, João 3:18</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card border">
+            <div class="card-body">
+              <h3 class="h6 mb-2">Capítulo inteiro</h3>
+              <code class="d-block mb-2 text-muted small">Salmos 23</code>
+              <p class="mb-0 small">Gera: Salmos 23:1, Salmos 23:2, ... até ao final do capítulo</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card border">
+            <div class="card-body">
+              <h3 class="h6 mb-2">Múltiplos intervalos</h3>
+              <code class="d-block mb-2 text-muted small">João 3:16; Romanos 8:28-30</code>
+              <p class="mb-0 small">Gera uma lista combinada de ambos</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card border">
+            <div class="card-body">
+              <h3 class="h6 mb-2">Intervalos de capítulos</h3>
+              <code class="d-block mb-2 text-muted small">Génesis 1-3</code>
+              <p class="mb-0 small">Gera todos os versículos de Génesis 1, 2 e 3</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card border">
+            <div class="card-body">
+              <h3 class="h6 mb-2">Capítulo específico (seletor)</h3>
+              <p class="mb-0 small">Use os seletores acima para escolher livro, capítulo e versículos, depois clique em "Adicionar à lista"</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+(function () {
+  'use strict';
+
+  var books = window.BIBLE_PT || [];
+  var selectedRanges = [];
+  var currentOutput = '';
+
+  var els = {
+    quickRef: document.getElementById('quickRefInput'),
+    book: document.getElementById('bookSelect'),
+    chapter: document.getElementById('chapterSelect'),
+    verse: document.getElementById('verseSelect'),
+    endChapter: document.getElementById('endChapterSelect'),
+    endVerse: document.getElementById('endVerseSelect'),
+    wholeChapter: document.getElementById('wholeChapterCheck'),
+    generateButton: document.getElementById('generateButton'),
+    addRangeButton: document.getElementById('addRangeButton'),
+    clearRangesButton: document.getElementById('clearRangesButton'),
+    rangesContainer: document.getElementById('rangesContainer'),
+    rangesList: document.getElementById('rangesList'),
+    expandChapters: document.getElementById('expandChaptersCheck'),
+    resultsSection: document.getElementById('resultsSection'),
+    outputBox: document.getElementById('outputBox'),
+    resultSummary: document.getElementById('resultSummary'),
+    statusMessage: document.getElementById('statusMessage'),
+    copyButton: document.getElementById('copyButton'),
+    downloadButton: document.getElementById('downloadButton')
+  };
+
+  // Populate book selector
+  function populateBooks() {
+    books.forEach(function (book, index) {
+      var option = document.createElement('option');
+      option.value = index;
+      option.textContent = book.name;
+      els.book.appendChild(option);
+    });
+    updateChapters();
+  }
+
+  function updateChapters() {
+    els.chapter.innerHTML = '';
+    els.endChapter.innerHTML = '';
+    var book = books[Number(els.book.value)];
+    if (!book) return;
+    book.chapters.forEach(function (_, index) {
+      var option = document.createElement('option');
+      option.value = index;
+      option.textContent = (index + 1).toString();
+      els.chapter.appendChild(option);
+      els.endChapter.appendChild(option.cloneNode(true));
+    });
+    updateVerses();
+  }
+
+  function updateVerses() {
+    els.verse.innerHTML = '';
+    els.endVerse.innerHTML = '';
+    var book = books[Number(els.book.value)];
+    var chapter = book.chapters[Number(els.chapter.value)];
+    if (!chapter) return;
+    chapter.forEach(function (_, index) {
+      var option = document.createElement('option');
+      option.value = index;
+      option.textContent = (index + 1).toString();
+      els.verse.appendChild(option);
+    });
+    updateEndVerses();
+  }
+
+  function updateEndVerses() {
+    els.endVerse.innerHTML = '';
+    var book = books[Number(els.book.value)];
+    var chapter = book.chapters[Number(els.endChapter.value)];
+    if (!chapter) return;
+    chapter.forEach(function (_, index) {
+      var option = document.createElement('option');
+      option.value = index;
+      option.textContent = (index + 1).toString();
+      els.endVerse.appendChild(option);
+    });
+  }
+
+  function formatReference(bookIdx, chapterNum, verseStart, verseEnd) {
+    var book = books[bookIdx];
+    if (!book) return '';
+    if (verseStart === verseEnd) {
+      return book.name + ' ' + (chapterNum + 1) + ':' + (verseStart + 1);
+    }
+    return book.name + ' ' + (chapterNum + 1) + ':' + (verseStart + 1) + '–' + (verseEnd + 1);
+  }
+
+  function getReferenceFromForm() {
+    var bookIdx = Number(els.book.value);
+    var chapter = Number(els.chapter.value);
+    var verse = Number(els.verse.value);
+    var endChapter = Number(els.endChapter.value);
+    var endVerse = Number(els.endVerse.value);
+
+    if (els.wholeChapter.checked) {
+      return formatReference(bookIdx, chapter, 0, books[bookIdx].chapters[chapter].length - 1);
+    }
+    return formatReference(bookIdx, chapter, verse, endChapter === chapter ? endVerse : books[bookIdx].chapters[endChapter].length - 1);
+  }
+
+  function addRange() {
+    var ref = getReferenceFromForm();
+    if (ref && selectedRanges.indexOf(ref) === -1) {
+      selectedRanges.push(ref);
+      renderRanges();
+    }
+  }
+
+  function renderRanges() {
+    if (selectedRanges.length === 0) {
+      els.rangesContainer.style.display = 'none';
+      els.clearRangesButton.classList.add('d-none');
+      return;
+    }
+    els.rangesContainer.style.display = 'block';
+    els.clearRangesButton.classList.remove('d-none');
+    els.rangesList.innerHTML = '';
+    selectedRanges.forEach(function (ref, idx) {
+      var badge = document.createElement('span');
+      badge.className = 'badge bg-primary';
+      badge.style.cursor = 'pointer';
+      badge.innerHTML = ref + ' <i class="bi bi-x ms-1"></i>';
+      badge.onclick = function () {
+        selectedRanges.splice(idx, 1);
+        renderRanges();
+      };
+      els.rangesList.appendChild(badge);
+    });
+  }
+
+  // Parse and generate from quick reference
+  function parseAndGenerate() {
+    var input = (els.quickRef.value || '').trim();
+    if (!input) {
+      showStatus('Por favor, insira uma referência.', 'warning');
+      return;
+    }
+
+    selectedRanges = [];
+    var parts = input.split(/\s*;\s*/);
+    
+    parts.forEach(function (part) {
+      part = part.trim();
+      if (part) selectedRanges.push(part);
+    });
+
+    generate();
+  }
+
+  function generate() {
+    if (selectedRanges.length === 0) {
+      showStatus('Nenhuma referência para gerar.', 'warning');
+      return;
+    }
+
+    // Format as reference objects for exportReferences
+    var references = [];
+    selectedRanges.forEach(function (ref) {
+      references.push({ reference: ref });
+    });
+
+    try {
+      var output = '';
+      if (els.expandChapters.checked && window.CommentaryReferences && window.CommentaryReferences.exportReferences) {
+        output = window.CommentaryReferences.exportReferences(references, [], false);
+      } else {
+        // Just list the references as-is
+        output = selectedRanges.join('\n');
+      }
+      
+      currentOutput = output;
+      displayResults(output, selectedRanges.length);
+    } catch (error) {
+      showStatus('Erro ao gerar a lista: ' + error.message, 'danger');
+      console.error(error);
+    }
+  }
+
+  function displayResults(output, rangeCount) {
+    els.outputBox.textContent = output;
+    var lineCount = output.split('\n').length;
+    els.resultSummary.textContent = rangeCount + ' intervalo(s) → ' + lineCount + ' versículos';
+    els.resultsSection.style.display = 'block';
+    showStatus('Lista gerada com sucesso!', 'success');
+  }
+
+  function copyToClipboard() {
+    if (!currentOutput) return;
+    if (!navigator.clipboard || !navigator.clipboard.writeText) {
+      showStatus('A cópia automática não está disponível. Descarregue o ficheiro .txt.', 'warning');
+      return;
+    }
+    navigator.clipboard.writeText(currentOutput).then(function () {
+      showStatus('Lista copiada para a área de transferência!', 'success');
+    }, function () {
+      showStatus('Não foi possível copiar. Descarregue o ficheiro .txt.', 'danger');
+    });
+  }
+
+  function downloadFile() {
+    if (!currentOutput) return;
+    var blob = new Blob([currentOutput], { type: 'text/plain;charset=utf-8' });
+    var url = URL.createObjectURL(blob);
+    var link = document.createElement('a');
+    link.href = url;
+    link.download = 'versiculos.txt';
+    link.click();
+    URL.revokeObjectURL(url);
+  }
+
+  function showStatus(message, type) {
+    els.statusMessage.textContent = message;
+    els.statusMessage.className = 'alert alert-' + type + ' mt-2 small mb-0';
+    els.statusMessage.style.display = 'block';
+  }
+
+  // Event listeners
+  els.book.addEventListener('change', updateChapters);
+  els.chapter.addEventListener('change', updateVerses);
+  els.endChapter.addEventListener('change', updateEndVerses);
+  els.generateButton.addEventListener('click', parseAndGenerate);
+  els.addRangeButton.addEventListener('click', addRange);
+  els.clearRangesButton.addEventListener('click', function () {
+    selectedRanges = [];
+    renderRanges();
+  });
+  els.copyButton.addEventListener('click', copyToClipboard);
+  els.downloadButton.addEventListener('click', downloadFile);
+
+  els.quickRef.addEventListener('keypress', function (e) {
+    if (e.key === 'Enter') parseAndGenerate();
+  });
+
+  // Initialize
+  populateBooks();
+})();
+</script>
+</body>
+</html>

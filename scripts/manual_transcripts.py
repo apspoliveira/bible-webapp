@@ -169,16 +169,48 @@ NOT_PORTUGAL = re.compile(r"moçambique|mocambique|angola|nacala|cabinda|ney bra
 BRAZIL_PLACES = re.compile(r"porto (união|uniao|velho|alegre|seguro|nacional|feliz|ferreira|real|de galinhas|franco)|"
                            r"bragança paulista|braganca paulista|santar[eé]m do|évora do|brasil|brazil|\b(?:%s)\b *$" %
                            "|".join(BRAZIL_STATES))
+# USA states and territories
+USA_WORDS = ("united states", "usa", "florida", "california", "texas", "new york", "georgia", "alabama", "ohio", 
+             "pennsylvania", "michigan", "north carolina", "south carolina", "virginia", "west virginia",
+             "new jersey", "connecticut", "massachusetts", "vermont", "new hampshire", "maine", "rhode island",
+             "new mexico", "arizona", "colorado", "utah", "wyoming", "montana", "idaho", "nevada",
+             "washington", "oregon", "minnesota", "wisconsin", "illinois", "indiana", "iowa", "missouri", "kansas",
+             "nebraska", "south dakota", "north dakota", "oklahoma", "arkansas", "louisiana", "mississippi", "tennessee",
+             "kentucky", "maryland", "delaware", "puerto rico", "virgin islands", "district of columbia", "dc",
+             "san diego", "san francisco", "san antonio", "new orleans", "las vegas", "los angeles", "chicago",
+             "miami", "dallas", "houston", "phoenix", "philadelphia", "boston", "denver", "portland", "seattle",
+             "atlanta", "detroit", "minneapolis", "orlando", "tampa", "nashville", "memphis")
+# European countries and regions
+EUROPE_WORDS = ("united kingdom", "scotland", "wales", "england", "ireland", "france", "germany", "italy", "spain",
+                "netherlands", "belgium", "switzerland", "austria", "poland", "czech", "slovakia", "hungary", "romania",
+                "bulgaria", "greece", "sweden", "norway", "denmark", "finland", "russia", "ukraine", "belarus",
+                "lithuania", "latvia", "estonia", "croatia", "slovenia", "bosnia", "serbia", "montenegro", "albania",
+                "macedon", "european union", "eu", "europe", "london", "edinburgh", "dublin", "paris", "berlin",
+                "amsterdam", "brussels", "vienna", "prague", "budapest", "athens", "copenhagen", "oslo", "stockholm")
+# Other English-speaking regions (Australia, New Zealand, Canada, etc.)
+ENGLISH_OTHER_WORDS = ("australia", "new zealand", "aotearoa", "canada")
 
 
 def region_of(name, titles=()):
-    """Where a channel is from, by guess: "pt" (Portugal), "br" (Brazil), "en" (English), "es" (Spanish) or "".
+    """Where a channel is from, by guess: "pt" (Portugal), "br" (Brazil), "us" (USA), "eu" (Europe),
+    "en" (English-speaking other), "es" (Spanish) or "".
     The language comes from the titles of the videos when they are known, else from the channel name."""
     votes = {}
     for guess in [title_language(t) for t in list(titles)[:60]]:
         if guess:
             votes[guess] = votes.get(guess, 0) + 1
     low = " " + (name or "").lower() + " "
+    
+    # Check explicit geographic markers first (before language voting)
+    if any(word in low for word in USA_WORDS):
+        return "us"
+    if any(word in low for word in ENGLISH_OTHER_WORDS):
+        return "en"
+    if " uk " in low or " united kingdom " in low or " scotland " in low or " wales " in low or " england " in low:
+        return "en"
+    if any(word in low for word in EUROPE_WORDS) and "portugal" not in low:
+        return "eu"
+    
     if not votes:
         guess = title_language(name)
         if guess in ("eng", "por", "spa"):
@@ -202,7 +234,25 @@ def region_of(name, titles=()):
         if (end or start) and not BRAZIL_PLACES.search(low) and not NOT_PORTUGAL.search(low):
             return "pt"
         return "br"
-    return {"eng": "en", "spa": "es"}.get(best, "")
+    
+    # For English and Spanish, check geographic location again
+    if best == "eng":
+        # Try to distinguish between USA, Europe and other English-speaking regions
+        if any(word in low for word in USA_WORDS):
+            return "us"
+        if any(word in low for word in ENGLISH_OTHER_WORDS):
+            return "en"
+        if any(word in low for word in EUROPE_WORDS) and "portugal" not in low:
+            return "eu"
+        # Default English-speaking channels (UK, Australia, etc.)
+        return "en"
+    if best == "spa":
+        # Spanish - but could be from other European locations
+        if any(word in low for word in EUROPE_WORDS) and "portugal" not in low:
+            return "eu"
+        return "es"
+    
+    return ""
 
 
 def progress(lang="three"):

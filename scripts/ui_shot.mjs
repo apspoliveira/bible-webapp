@@ -3,7 +3,7 @@ import { spawn } from 'node:child_process';
 const [out, w, h, url, js = '', waitMs = '4000', dark = ''] = process.argv.slice(2);
 const port = 9400 + Math.floor(Math.random() * 400);
 const chrome = spawn('google-chrome', ['--headless=new', '--disable-gpu', '--no-sandbox', `--remote-debugging-port=${port}`,
-  `--window-size=${w},${h}`, '--hide-scrollbars', `--user-data-dir=/tmp/claude-1000/s/413156087872/scratchpad/cdp/prof${port}`, 'about:blank'], { stdio: 'ignore' });
+  `--window-size=${w},${h}`, '--hide-scrollbars', `--user-data-dir=/tmp/claude-1000/s/848859490884/scratchpad/cdp/prof${port}`, 'about:blank'], { stdio: 'ignore' });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let targets;
 for (let i = 0; i < 50; i++) { try { targets = await (await fetch(`http://localhost:${port}/json`)).json(); if (targets.length) break; } catch {} await sleep(200); }

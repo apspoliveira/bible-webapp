@@ -32,7 +32,7 @@ export function HomePage() {
   const mastered = useMemo(marathonProgress, []);
   const tools = NAV_GROUPS.map((g) => ({
     ...g,
-    items: g.items.filter((i) => i.to !== '/escola-sabatina' && !COLLECTIONS.includes(i)),
+    items: g.items.filter((i) => i.to !== '/escola-sabatina' && i.to !== '/maratona-tsk' && !COLLECTIONS.includes(i)),
   })).filter((g) => g.items.length);
 
   return (
@@ -67,7 +67,7 @@ export function HomePage() {
                 key={ex}
                 type="button"
                 onClick={() => palette.open(ex)}
-                className="rounded-full border border-border bg-surface/70 px-3 py-1.5 font-medium text-foreground transition-colors hover:border-primary/40 hover:text-primary"
+                className="min-h-11 rounded-full border border-border bg-surface/70 px-4 py-1.5 font-medium sm:min-h-9 text-foreground transition-colors hover:border-primary/40 hover:text-primary"
               >
                 {ex}
               </button>
@@ -138,7 +138,7 @@ export function HomePage() {
           <p className="text-sm text-muted">Escolha uma coleção para começar a ler.</p>
         </div>
         <ul className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-3 xl:grid-cols-4">
-          {COLLECTIONS.map((c) => (
+          {COLLECTIONS.filter((c) => c.to !== '/escola-sabatina' && !c.to.endsWith('collection=sabbath')).map((c) => (
             <li key={c.to}>
               <Link
                 to={c.to}
@@ -156,11 +156,18 @@ export function HomePage() {
       </section>
 
       <div className="mt-10 grid gap-10 sm:mt-12 lg:grid-cols-[minmax(0,1fr)_300px]">
-        <section aria-labelledby="tools-title">
+        <section aria-labelledby="tools-title" className="order-2 lg:order-1">
+          <details className="group/tools">
+            <summary className="flex min-h-11 cursor-pointer list-none items-end justify-between gap-3 [&::-webkit-details-marker]:hidden">
+              <div>
           <p className="text-xs font-semibold uppercase tracking-[0.14em] text-primary">Referências, dicionários e comentários</p>
           <h2 id="tools-title" className="mt-1 font-serif text-2xl font-semibold">
             Ferramentas de estudo
           </h2>
+              </div>
+              <span className="text-sm font-medium text-primary group-open/tools:hidden">Mostrar</span>
+              <span className="hidden text-sm font-medium text-primary group-open/tools:inline">Esconder</span>
+            </summary>
           <div className="mt-5 grid gap-3 sm:grid-cols-2">
             {tools.map((group) => (
               <div key={group.label} className="rounded-2xl border border-border bg-surface p-4">
@@ -186,9 +193,10 @@ export function HomePage() {
               </div>
             ))}
           </div>
+          </details>
         </section>
 
-        <aside aria-labelledby="continue-title" className="flex flex-col gap-4">
+        <aside aria-labelledby="continue-title" className="order-1 flex flex-col gap-4 lg:order-2">
           <h2 id="continue-title" className="font-serif text-2xl font-semibold">
             Continuar
           </h2>

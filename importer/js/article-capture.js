@@ -241,7 +241,7 @@
     $('artSave').classList.toggle('d-none', !item || item.status === 'saved' || state === 'blocked');
     $('artSkip').classList.toggle('d-none', !item || item.status === 'saved' || item.status === 'skipped');
     $('artLibrary').classList.toggle('d-none', !(item && item.status === 'saved' && item.book));
-    if (item && item.book) $('artLibrary').href = 'study-library.html?collection=magazine&studyBook=' + encodeURIComponent(item.book);
+    if (item && item.book) $('artLibrary').href = 'http://localhost:8791/study-library.html?collection=magazine&studyBook=' + encodeURIComponent(item.book);
   }
 
   function choose(item) {

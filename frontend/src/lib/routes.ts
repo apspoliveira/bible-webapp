@@ -4,7 +4,6 @@ import {
   BookOpen,
   BookOpenText,
   CalendarDays,
-  Captions,
   Feather,
   GitFork,
   GraduationCap,
@@ -38,8 +37,6 @@ export const LEGACY_TO_ROUTE: Record<string, string> = {
   'study-library.html': '/biblioteca',
   'escola-sabatina.html': '/escola-sabatina',
   'biblia.html': '/biblia',
-  'transcricoes.html': '/transcricoes',
-  'artigo-captura.html': '/artigos',
   'mark-bible.html': '/marcar',
   'highlight-ranking.html': '/palavras/ranking',
 };
@@ -104,25 +101,6 @@ export const NAV_GROUPS: NavGroup[] = [
         to: '/biblia',
         icon: BookOpen,
         keywords: 'ler capitulo passagem estudo',
-      },
-    ],
-  },
-  {
-    label: 'Transcrições',
-    items: [
-      {
-        title: 'Importar transcrições',
-        description: 'Transcrições de vídeos do YouTube',
-        to: '/transcricoes',
-        icon: Captions,
-        keywords: 'youtube legendas',
-      },
-      {
-        title: 'Importar artigos',
-        description: 'Artigos de sites adventistas, um a um ou em lote',
-        to: '/artigos',
-        icon: Newspaper,
-        keywords: 'artigos sites revista adventist review hope channel novo tempo captura',
       },
     ],
   },

@@ -256,7 +256,7 @@
   var batch = null;
 
   function pauseSeconds() { return +$('batchPause').value; }
-  function parallel() { return +$('batchParallel').value; }
+  function parallel() { var n = Math.floor(+$('batchParallel').value); return n >= 1 ? Math.min(n, 1000) : 1; }
 
   function startBatch() {
     var videos = wholeQueue ? null : pickedVideos();
@@ -379,9 +379,9 @@
   });
   $('batchStop').addEventListener('click', function () { if (batch) stopBatch(batch, 'Parado: '); });
   var savedParallel = localStorage.getItem('transcriptBatchParallel');
-  if (['1', '2', '3', '4', '6'].indexOf(savedParallel) !== -1) $('batchParallel').value = savedParallel;
+  if (/^\d{1,4}$/.test(savedParallel || '') && +savedParallel >= 1) $('batchParallel').value = Math.min(+savedParallel, 1000);
   $('batchParallel').addEventListener('change', function () {
-    localStorage.setItem('transcriptBatchParallel', this.value);
+    localStorage.setItem('transcriptBatchParallel', String(parallel()));
     fillSlots();
     if (wholeQueue && !batch) tellWholeQueue();
   });
@@ -497,7 +497,7 @@
       $('fetchBtn').classList.toggle('d-none', !!cues.length);
       $('fetchBtn').disabled = !!fetching[id];
       $('libraryLink').classList.toggle('d-none', !r.item);
-      if (r.item) $('libraryLink').href = 'study-library.html?collection=youtube&studyBook=' + encodeURIComponent(r.item);
+      if (r.item) $('libraryLink').href = 'http://localhost:8791/study-library.html?collection=youtube&studyBook=' + encodeURIComponent(r.item);
       if (!cues.length) poll = setTimeout(function () { loadCues(id); }, 4000);  // captured in the other tab
       else if (had === 0 && youtubeVideo === id) capturedInTab(id);
     }).catch(function () { $('cueStatus').textContent = ''; });
@@ -662,7 +662,7 @@
       link: $('linkInput').value, text: $('pasteBox').value,
       title: current ? current.title : '', channel: current ? current.channel : ''
     }).then(function (r) {
-      var link = r.item ? ' <a href="study-library.html?collection=youtube&studyBook=' + encodeURIComponent(r.item) +
+      var link = r.item ? ' <a href="http://localhost:8791/study-library.html?collection=youtube&studyBook=' + encodeURIComponent(r.item) +
         '" target="_blank" rel="noopener">Abrir na biblioteca</a>' : '';
       $('result').innerHTML = '<div class="alert alert-success py-2 small mb-0"><i class="bi bi-check-circle"></i> ' +
         escapeHtml(r.title) + ' — ' + r.cues + ' linhas, ' + r.minutes + ' min' +

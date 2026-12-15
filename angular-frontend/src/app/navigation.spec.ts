@@ -41,12 +41,6 @@ describe('Navegação', () => {
     expect(shellHref(page('app/index.html'))).toBeNull();
   });
 
-  it('leaves out of Android what needs the local server', () => {
-    const titles = navGroups(true).flatMap((group) => group.items.map((item) => item.title));
-    expect(titles).not.toContain('Importar transcrições');
-    expect(titles).toHaveLength(items.length - 1);
-  });
-
   it('reads passages', () => {
     const verses = Array.from({ length: 3 }, () => Array.from({ length: 20 }, () => 'texto'));
     const books = [{ name: 'Jó', abbrev: 'jó', chapters: verses }, { name: 'João', abbrev: 'jo', chapters: verses }];

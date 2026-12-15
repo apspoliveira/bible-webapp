@@ -42,9 +42,6 @@ const groups: NavGroup[] = [
   { title: 'Bíblia', items: [
     { title: 'Estudar versículo a versículo', description: 'Versões, original, referências, comentário, vídeos e livros de cada versículo', href: '?abrir=biblia', icon: 'book-open', keywords: 'ler capítulo passagem estudo' },
   ] },
-  { title: 'Transcrições', items: [
-    { title: 'Importar transcrições', description: 'Transcrições de vídeos do YouTube', href: '?abrir=transcricoes', icon: 'captions', keywords: 'youtube legendas', serverOnly: true },
-  ] },
   { title: 'Memorizar', items: [
     { title: 'Prática de memorização', description: 'Versículos, ficheiros .md e prática livre', href: '?abrir=index', icon: 'notebook-pen', keywords: 'decorar praticar' },
     { title: 'Maratona TSK', description: 'Catálogo e cartões de referências cruzadas', href: '?view=maratona', icon: 'zap', keywords: 'cartões flashcards treasury' },

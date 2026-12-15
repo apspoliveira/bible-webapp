@@ -507,8 +507,7 @@ def assistant_tools():
                  "literatura": "study-library.html?collection=literature",
                  "videos": "study-library.html?collection=youtube", "poesia": "study-library.html?collection=poetry",
                  "musicas": "study-library.html?collection=music", "marcar": "mark-bible.html",
-                 "palavras_ranking": "highlight-ranking.html", "importar_videos": "transcricoes.html",
-                 "importar_artigos": "artigo-captura.html"}
+                 "palavras_ranking": "highlight-ranking.html"}
         target = pages.get(args.get("page"))
         if not target:
             raise ValueError("página desconhecida")
@@ -789,10 +788,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def do_POST(self):
         request_path = urlsplit(self.path).path
         if request_path not in ("/translate", "/translate-book", "/musixmatch/search", "/musixmatch/lyrics",
-                                "/verse-suggestions", "/phrase-similarity", "/assistant", "/assistant-key", "/transcript-save", "/transcript-skip", "/transcript-fetch",
-                                "/live-start", "/live-stop",
-                                "/live-clock", "/article-save", "/article-queue-add", "/article-discover",
-                                "/article-fetch", "/article-skip"):
+                                "/verse-suggestions", "/phrase-similarity", "/assistant", "/assistant-key"):
             self.send_error(404)
             return
         host = self.headers.get("Host", "")
@@ -809,7 +805,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             self.translation_response(415, {"error": "O pedido deve conter JSON."})
             return
         length = self.headers.get("Content-Length", "")
-        max_body = 5 * 1024 * 1024 if request_path in ("/translate-book", "/verse-suggestions", "/transcript-save", "/article-save", "/article-queue-add") \
+        max_body = 5 * 1024 * 1024 if request_path in ("/translate-book", "/verse-suggestions") \
             else 32768
         if not length.isdigit() or not 1 <= int(length) <= max_body:
             self.translation_response(400, {"error": "Tamanho do pedido inválido."})
@@ -818,103 +814,6 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             request = json.loads(self.rfile.read(int(length)).decode("utf-8"))
         except (UnicodeDecodeError, json.JSONDecodeError):
             self.translation_response(400, {"error": "JSON inválido."})
-            return
-        if request_path in ("/live-start", "/live-stop", "/live-clock"):
-            import live_transcribe
-            import manual_transcripts
-            session = live_transcribe.SESSION
-            if not isinstance(request, dict):
-                self.translation_response(400, {"error": "Pedido inválido."})
-                return
-            try:
-                if request_path == "/live-clock":
-                    session.clock(float(request.get("t") or 0), bool(request.get("playing")))
-                    result = {"ok": True}
-                elif request_path == "/live-start":
-                    video_id = manual_transcripts.video_id_of(str(request.get("videoId") or ""))
-                    if not video_id:
-                        raise ValueError("Vídeo inválido.")
-                    session.start(video_id, str(request.get("language") or ""))
-                    result = {"ok": True}
-                else:
-                    session.stop()
-                    status = session.status()
-                    result = {"saved": None, "count": status["count"]}
-                    if request.get("save") and status["lines"]:
-                        result["saved"] = manual_transcripts.save(
-                            status["videoId"], live_transcribe.as_text(status["lines"]),
-                            str(request.get("title") or ""), str(request.get("channel") or ""))
-            except (ValueError, TypeError) as error:
-                self.translation_response(400, {"error": str(error)})
-                return
-            except (OSError, RuntimeError, subprocess.SubprocessError) as error:
-                self.log_error("Live transcription failed: %s", error)
-                self.translation_response(500, {"error": str(error)})
-                return
-            self.translation_response(200, result)
-            return
-        if request_path in ("/article-save", "/article-queue-add", "/article-discover", "/article-fetch", "/article-skip"):
-            import article_capture
-            import article_queue
-            if not isinstance(request, dict):
-                self.translation_response(400, {"error": "Pedido inválido."})
-                return
-            try:
-                if request_path == "/article-save":  # from the bookmark: also settles the queued item
-                    result = article_capture.save(request)
-                    article_queue.add([{"url": request.get("url"), "title": result["title"]}])
-                    article_queue.mark(request.get("url"), "saved", title=result["title"], book=result["id"])
-                elif request_path == "/article-queue-add":
-                    result = article_queue.add(request.get("links") if isinstance(request.get("links"), list) else [])
-                elif request_path == "/article-discover":
-                    result = article_queue.discover(str(request.get("source") or ""), str(request.get("base") or ""),
-                                                    request.get("cursor") or 0)
-                elif request_path == "/article-skip":
-                    article_queue.mark(str(request.get("url") or ""), "skipped")
-                    result = {"ok": True}
-                else:
-                    result = article_queue.fetch(str(request.get("url") or ""))
-            except article_queue.Blocked as error:
-                self.translation_response(409, {"error": str(error), "blocked": True})
-                return
-            except article_queue.verse_filter.NoVerses as error:
-                self.translation_response(422, {"error": str(error), "noVerses": True})
-                return
-            except ValueError as error:
-                self.translation_response(400, {"error": str(error)})
-                return
-            except (OSError, RuntimeError, subprocess.SubprocessError) as error:
-                self.log_error("Article capture failed: %s", error)
-                self.translation_response(500, {"error": str(error)})
-                return
-            self.translation_response(200, result)
-            return
-        if request_path in ("/transcript-save", "/transcript-skip", "/transcript-fetch"):
-            import manual_transcripts
-            if not isinstance(request, dict):
-                self.translation_response(400, {"error": "Pedido inválido."})
-                return
-            try:
-                if request_path == "/transcript-skip":
-                    manual_transcripts.skip(str(request.get("videoId") or ""))
-                    result = {"ok": True}
-                elif request_path == "/transcript-fetch":
-                    result = manual_transcripts.fetch(str(request.get("videoId") or ""), str(request.get("title") or ""),
-                                                      str(request.get("channel") or ""))
-                else:
-                    result = manual_transcripts.save(str(request.get("link") or ""), str(request.get("text") or ""),
-                                                     str(request.get("title") or ""), str(request.get("channel") or ""))
-            except ValueError as error:
-                self.translation_response(400, {"error": str(error)})
-                return
-            except manual_transcripts.RateLimited as error:
-                self.translation_response(429, {"error": str(error)})
-                return
-            except (OSError, RuntimeError, subprocess.SubprocessError) as error:
-                self.log_error("Manual transcript failed: %s", error)
-                self.translation_response(500, {"error": str(error)})
-                return
-            self.translation_response(200, result)
             return
         if request_path in ("/assistant", "/assistant-key"):
             import assistant
@@ -1059,9 +958,6 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             import assistant
             self.json_response({"configured": assistant.configured(), "free": True})
             return
-        if request.path in ("/article-queue", "/article-text"):
-            self.serve_article_queue(request)
-            return
         if request.path == "/youtube-verses":
             self.serve_youtube_verses(request)
             return
@@ -1073,14 +969,6 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             return
         if request.path == "/youtube-listings":
             self.serve_youtube_listings(request)
-            return
-        if request.path == "/live-status":
-            import live_transcribe
-            since = parse_qs(request.query).get("since", ["0"])[0]
-            self.translation_response(200, live_transcribe.SESSION.status(int(since) if since.isdigit() else 0))
-            return
-        if request.path in ("/transcript-sources", "/transcript-queue", "/transcript-text"):
-            self.serve_transcript_queue(request)
             return
         if request.path in ("/commentary-index", "/commentary-pdf", "/commentary-verse", "/commentary-page"):
             self.serve_commentary(request)
@@ -1224,36 +1112,6 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.send_header("Content-Length", str(len(payload)))
         self.end_headers()
         self.wfile.write(payload)
-
-    def serve_transcript_queue(self, request):
-        """transcricoes.html: the sources (listings, the account's playlists) and
-        the next videos of one without a transcript (scripts/manual_transcripts.py)."""
-        import manual_transcripts
-        if urlsplit("http://" + self.headers.get("Host", "")).hostname not in ("127.0.0.1", "localhost"):
-            self.translation_response(403, {"error": "Servidor local não autorizado."})
-            return
-        try:
-            if request.path == "/transcript-sources":
-                result = {"sources": manual_transcripts.sources()}
-            elif request.path == "/transcript-text":
-                result = manual_transcripts.transcript(parse_qs(request.query).get("v", [""])[0]) or {"cues": [], "item": None}
-            else:
-                query = parse_qs(request.query)
-                first = lambda name: query.get(name, [""])[0][:300]  # noqa: E731
-                result = manual_transcripts.queue(first("source"), min_seconds=int(first("min") or 0) if first("min").isdigit() else 0,
-                                                  contains=first("q"), exclude=first("exclude"), order=first("order"),
-                                                  show=first("show"), lang=first("lang") or "three")
-        except ValueError as error:
-            self.translation_response(400, {"error": str(error)})
-            return
-        except RuntimeError as error:
-            self.translation_response(503, {"error": str(error)})
-            return
-        except Exception as error:  # the playlist needs the API: token, network…
-            self.log_error("Transcript queue failed: %s", error)
-            self.translation_response(503, {"error": "Não foi possível ler a playlist: " + str(error)[:200]})
-            return
-        self.translation_response(200, result)
 
     def serve_youtube_listings(self, request):
         """Channel video listings (data/youtube/listings/*.json), filtered by title.
@@ -1418,21 +1276,6 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         except ValueError:
             limit, per_book = 30, 8
         self.json_response(library_verses(collection, wanted, limit, per_book))
-
-    def serve_article_queue(self, request):
-        """The queue of articles (article_queue.py) or the text of one, to read before downloading."""
-        import article_queue
-        query = parse_qs(request.query)
-        first = lambda name: query.get(name, [""])[0]
-        if request.path == "/article-text":
-            try:
-                self.json_response(article_queue.text_of(first("url")))
-            except article_queue.Blocked as error:
-                self.json_response({"error": str(error), "blocked": True}, 409)
-            except ValueError as error:
-                self.json_response({"error": str(error)}, 400)
-            return
-        self.json_response(article_queue.listing(first("site"), first("show"), first("q"), lang=first("lang")))
 
     def serve_youtube_item(self, request):
         """One imported transcript (by `id` or `videoId`): lines, start seconds, references."""

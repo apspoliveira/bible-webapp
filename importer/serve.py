@@ -1,0 +1,237 @@
+"""Loopback-only server of the importer: a separate app that only fills data/
+(transcripts of videos and audios, articles of sites). The Bible app (../serve.py)
+reads what is saved here. Port 8792."""
+import http.server
+import json
+import os
+import socketserver
+import subprocess
+import sys
+from pathlib import Path
+from urllib.parse import urlsplit, parse_qs
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+
+PORT = 8792
+POSTS = ("/transcript-save", "/transcript-skip", "/transcript-fetch", "/live-start", "/live-stop", "/live-clock",
+         "/article-save", "/article-queue-add", "/article-discover", "/article-fetch", "/article-skip")
+BIG_POSTS = ("/transcript-save", "/article-save", "/article-queue-add")
+
+
+class Handler(http.server.SimpleHTTPRequestHandler):
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, directory=str(HERE), **kwargs)
+
+    def json_response(self, data, status=200):
+        payload = json.dumps(data, ensure_ascii=False).encode("utf-8")
+        self.send_response(status)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Cache-Control", "no-store")
+        self.send_header("Content-Length", str(len(payload)))
+        self.end_headers()
+        self.wfile.write(payload)
+
+    translation_response = json_response
+
+    def local_host(self):
+        return urlsplit("http://" + self.headers.get("Host", "")).hostname in ("127.0.0.1", "localhost")
+
+    def do_POST(self):
+        path = urlsplit(self.path).path
+        if path not in POSTS:
+            self.send_error(404)
+            return
+        host = self.headers.get("Host", "")
+        if not self.local_host():
+            self.json_response({"error": "Servidor local não autorizado."}, 403)
+            return
+        origin = self.headers.get("Origin")
+        if origin:
+            parsed = urlsplit(origin)
+            if parsed.scheme != "http" or parsed.netloc != host:
+                self.json_response({"error": "Origem não autorizada."}, 403)
+                return
+        if self.headers.get_content_type() != "application/json":
+            self.json_response({"error": "O pedido deve conter JSON."}, 415)
+            return
+        length = self.headers.get("Content-Length", "")
+        max_body = 5 * 1024 * 1024 if path in BIG_POSTS else 32768
+        if not length.isdigit() or not 1 <= int(length) <= max_body:
+            self.json_response({"error": "Tamanho do pedido inválido."}, 400)
+            return
+        try:
+            request = json.loads(self.rfile.read(int(length)).decode("utf-8"))
+        except (UnicodeDecodeError, json.JSONDecodeError):
+            self.json_response({"error": "JSON inválido."}, 400)
+            return
+        if not isinstance(request, dict):
+            self.json_response({"error": "Pedido inválido."}, 400)
+            return
+        if path.startswith("/live-"):
+            self.live(path, request)
+        elif path.startswith("/article-"):
+            self.article(path, request)
+        else:
+            self.transcript(path, request)
+
+    def live(self, path, request):
+        import live_transcribe
+        import manual_transcripts
+        session = live_transcribe.SESSION
+        try:
+            if path == "/live-clock":
+                session.clock(float(request.get("t") or 0), bool(request.get("playing")))
+                result = {"ok": True}
+            elif path == "/live-start":
+                video_id = manual_transcripts.video_id_of(str(request.get("videoId") or ""))
+                if not video_id:
+                    raise ValueError("Vídeo inválido.")
+                session.start(video_id, str(request.get("language") or ""))
+                result = {"ok": True}
+            else:
+                session.stop()
+                status = session.status()
+                result = {"saved": None, "count": status["count"]}
+                if request.get("save") and status["lines"]:
+                    result["saved"] = manual_transcripts.save(
+                        status["videoId"], live_transcribe.as_text(status["lines"]),
+                        str(request.get("title") or ""), str(request.get("channel") or ""))
+        except (ValueError, TypeError) as error:
+            self.json_response({"error": str(error)}, 400)
+            return
+        except (OSError, RuntimeError, subprocess.SubprocessError) as error:
+            self.log_error("Live transcription failed: %s", error)
+            self.json_response({"error": str(error)}, 500)
+            return
+        self.json_response(result)
+
+    def article(self, path, request):
+        import article_capture
+        import article_queue
+        try:
+            if path == "/article-save":  # from the bookmark: also settles the queued item
+                result = article_capture.save(request)
+                article_queue.add([{"url": request.get("url"), "title": result["title"]}])
+                article_queue.mark(request.get("url"), "saved", title=result["title"], book=result["id"])
+            elif path == "/article-queue-add":
+                result = article_queue.add(request.get("links") if isinstance(request.get("links"), list) else [])
+            elif path == "/article-discover":
+                result = article_queue.discover(str(request.get("source") or ""), str(request.get("base") or ""),
+                                                request.get("cursor") or 0)
+            elif path == "/article-skip":
+                article_queue.mark(str(request.get("url") or ""), "skipped")
+                result = {"ok": True}
+            else:
+                result = article_queue.fetch(str(request.get("url") or ""))
+        except article_queue.Blocked as error:
+            self.json_response({"error": str(error), "blocked": True}, 409)
+            return
+        except article_queue.verse_filter.NoVerses as error:
+            self.json_response({"error": str(error), "noVerses": True}, 422)
+            return
+        except ValueError as error:
+            self.json_response({"error": str(error)}, 400)
+            return
+        except (OSError, RuntimeError, subprocess.SubprocessError) as error:
+            self.log_error("Article capture failed: %s", error)
+            self.json_response({"error": str(error)}, 500)
+            return
+        self.json_response(result)
+
+    def transcript(self, path, request):
+        import manual_transcripts
+        try:
+            if path == "/transcript-skip":
+                manual_transcripts.skip(str(request.get("videoId") or ""))
+                result = {"ok": True}
+            elif path == "/transcript-fetch":
+                result = manual_transcripts.fetch(str(request.get("videoId") or ""), str(request.get("title") or ""),
+                                                  str(request.get("channel") or ""))
+            else:
+                result = manual_transcripts.save(str(request.get("link") or ""), str(request.get("text") or ""),
+                                                 str(request.get("title") or ""), str(request.get("channel") or ""))
+        except ValueError as error:
+            self.json_response({"error": str(error)}, 400)
+            return
+        except manual_transcripts.RateLimited as error:
+            self.json_response({"error": str(error)}, 429)
+            return
+        except (OSError, RuntimeError, subprocess.SubprocessError) as error:
+            self.log_error("Manual transcript failed: %s", error)
+            self.json_response({"error": str(error)}, 500)
+            return
+        self.json_response(result)
+
+    def do_GET(self):
+        request = urlsplit(self.path)
+        if request.path == "/app-health":
+            self.json_response({"service": "biblia-importer", "version": 1})
+        elif request.path == "/live-status":
+            import live_transcribe
+            since = parse_qs(request.query).get("since", ["0"])[0]
+            self.json_response(live_transcribe.SESSION.status(int(since) if since.isdigit() else 0))
+        elif request.path in ("/article-queue", "/article-text"):
+            self.article_queue(request)
+        elif request.path in ("/transcript-sources", "/transcript-queue", "/transcript-text"):
+            self.transcript_queue(request)
+        else:
+            super().do_GET()
+
+    def article_queue(self, request):
+        import article_queue
+        query = parse_qs(request.query)
+        first = lambda name: query.get(name, [""])[0]  # noqa: E731
+        if request.path == "/article-text":
+            try:
+                self.json_response(article_queue.text_of(first("url")))
+            except article_queue.Blocked as error:
+                self.json_response({"error": str(error), "blocked": True}, 409)
+            except ValueError as error:
+                self.json_response({"error": str(error)}, 400)
+            return
+        self.json_response(article_queue.listing(first("site"), first("show"), first("q"), lang=first("lang")))
+
+    def transcript_queue(self, request):
+        import manual_transcripts
+        if not self.local_host():
+            self.json_response({"error": "Servidor local não autorizado."}, 403)
+            return
+        try:
+            if request.path == "/transcript-sources":
+                result = {"sources": manual_transcripts.sources()}
+            elif request.path == "/transcript-text":
+                result = manual_transcripts.transcript(parse_qs(request.query).get("v", [""])[0]) or {"cues": [], "item": None}
+            else:
+                query = parse_qs(request.query)
+                first = lambda name: query.get(name, [""])[0][:300]  # noqa: E731
+                result = manual_transcripts.queue(first("source"), min_seconds=int(first("min") or 0) if first("min").isdigit() else 0,
+                                                  contains=first("q"), exclude=first("exclude"), order=first("order"),
+                                                  show=first("show"), lang=first("lang") or "three")
+        except ValueError as error:
+            self.json_response({"error": str(error)}, 400)
+            return
+        except RuntimeError as error:
+            self.json_response({"error": str(error)}, 503)
+            return
+        except Exception as error:  # the playlist needs the API: token, network…
+            self.log_error("Transcript queue failed: %s", error)
+            self.json_response({"error": "Não foi possível ler a playlist: " + str(error)[:200]}, 503)
+            return
+        self.json_response(result)
+
+    def end_headers(self):
+        self.send_header("Cache-Control", "no-store")
+        super().end_headers()
+
+
+class ThreadingTCPServer(socketserver.ThreadingMixIn, socketserver.TCPServer):
+    daemon_threads = True
+    allow_reuse_address = os.name != "nt"
+    request_queue_size = 128
+
+
+if __name__ == "__main__":
+    with ThreadingTCPServer(("127.0.0.1", PORT), Handler) as httpd:
+        httpd.serve_forever()

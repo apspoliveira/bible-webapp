@@ -32,15 +32,14 @@ SYSTEM = ("És o assistente de uma aplicação de estudo bíblico orientada para
           "espirito_profecia = Ellen G. White; revistas; dissertacoes; literatura = literatura cristã; "
           "videos = vídeos e áudios (transcrições que citam versículos, em inglês, português e espanhol); "
           "poesia; musicas = letras de músicas; marcar = marcar palavras na Bíblia; palavras_ranking = ranking de "
-          "palavras a cores; importar_videos = importar transcrições do YouTube; importar_artigos = importar "
-          "artigos de sites. Para praticar versículos usa free_practice; para ler um versículo usa verse_text; "
+          "palavras a cores. Para praticar versículos usa free_practice; para ler um versículo usa verse_text; "
           "para uma frase curta sobre um versículo vinda da biblioteca da app usa library_phrase (é mostrada "
           "ao utilizador, não a vês). Quando o utilizador pedir para ir a algum sítio ou ver algo da app, "
           "chama SEMPRE navigate (nunca digas que o levas sem chamar a ferramenta) e diz numa frase para onde o levas. Não inventes citações; se não souberes, diz que não sabes.")
 
 PAGES = ["inicio", "biblia", "licao", "referencias", "maratona", "cadeia", "comentario", "comentarios_ranking", "livros",
          "escola_sabatina", "espirito_profecia", "revistas", "dissertacoes", "literatura", "videos", "poesia", "musicas",
-         "marcar", "palavras_ranking", "importar_videos", "importar_artigos"]
+         "marcar", "palavras_ranking"]
 
 TOOLS = [{"functionDeclarations": [
     {"name": "navigate", "description": "Leva o utilizador a uma página da app. Para 'biblia' e 'referencias' pode "

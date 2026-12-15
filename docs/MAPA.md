@@ -29,7 +29,7 @@ Como as peças se encaixam, do ficheiro até ao ecrã.
 
 ## Fluxos principais
 
-- **Transcrições de vídeo:** `transcricoes.html` + `src/js/transcript-import.js` → `serve.py` → `scripts/manual_transcripts.py` → `data/youtube/transcripts/<canal>/` → aparece na biblioteca (`study-library.html`).
+- **Transcrições de vídeo:** `importer/transcricoes.html` + `importer/js/transcript-import.js` → `importer/serve.py` → `scripts/manual_transcripts.py` → `data/youtube/transcripts/<canal>/` → aparece na biblioteca (`study-library.html`).
 - **Biblioteca de estudo:** `scripts/import_*` → `data/study-books/` e `data/magazines/` (locais, fora do git) → `study-library.html`.
 - **Versículos sugeridos:** `scripts/verse_embeddings.py` e `build_cocitation.py` → `data/models/` → `src/js/verse-suggestions.js`.
 - **Referências cruzadas:** `data/tsk_refs.js` & co. → `crossrefs.html`, `daily-crossrefs.html`, `tcr-chain.html`.

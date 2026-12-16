@@ -232,36 +232,6 @@
     }
   }
   }
-  // whole accounts, run by the server
-  var accTimer = null;
-  function accRender(st) {
-    var ul = $('accStatus');
-    ul.textContent = '';
-    Object.keys(st.accounts || {}).forEach(function (name) {
-      var a = st.accounts[name], li = document.createElement('li');
-      li.className = 'list-group-item';
-      li.textContent = name + ': guardados ' + a.saved + ', sem versículos ' + a.silent + ', já tinha ' + a.skipped +
-        ', com erro ' + a.failed + ' — ' + a.note;
-      ul.appendChild(li);
-    });
-    if (st.message) { var m = document.createElement('li'); m.className = 'list-group-item list-group-item-success'; m.textContent = st.message; ul.appendChild(m); }
-    $('accStart').disabled = st.running;
-    $('accStop').classList.toggle('d-none', !st.running);
-    if (st.running && !accTimer) accTimer = setInterval(accPoll, 2000);
-    if (!st.running && accTimer) { clearInterval(accTimer); accTimer = null; window.SocialList.refresh(); }
-  }
-  function accPoll() { api('/instagram-account-status', {}).then(accRender, function () {}); }
-  $('accStart').addEventListener('click', function () {
-    window.SocialList.collect().then(function (accounts) {
-      return api('/instagram-account-run', { accounts: accounts, limit: parseInt($('accLimit').value, 10) || 0,
-        pause: $('accNoPause').checked ? 0 : (parseFloat($('accPause').value) || 4), parallel: parseInt($('accParallel').value, 10) || 1, ocr: $('accOcr').checked });
-    }).then(accRender, function (e) { log('danger', e.message); });
-  });
-  $('accNoPause').addEventListener('change', function () { $('accPause').disabled = this.checked; });
-  $('accStop').addEventListener('click', function () { api('/instagram-account-stop', {}).then(accRender); });
-  window.SocialList.init('instagram');
-  accPoll();
-
   fromAddress();
   window.addEventListener('hashchange', fromAddress);
 }());

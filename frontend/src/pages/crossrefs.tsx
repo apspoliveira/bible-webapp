@@ -1,4 +1,5 @@
 import { BookmarkCheck, BookmarkPlus, ClipboardCopy, Download, Network, Plus } from 'lucide-react';
+import { VerseLinks } from '@/components/verse-links';
 import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import { toast } from 'sonner';
@@ -538,6 +539,7 @@ function Explorer({ books }: { books: BibleBook[] }) {
                   actions={
                     <>
                       <Cluster label="Ler mais">
+                        <VerseLinks book={r.bookIdx} chapter={r.chapter} verse={r.verseStart} />
                         {commentary && (
                           <Button size="sm" asChild>
                             <Link to={routeForLegacyHref(`commentary.html?book=${commentary}&chapter=${r.chapter}&verse=${r.verseStart}`) ?? '/'}>Comentário</Link>

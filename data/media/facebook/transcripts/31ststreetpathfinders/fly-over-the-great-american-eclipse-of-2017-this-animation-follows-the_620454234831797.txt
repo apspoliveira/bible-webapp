@@ -1,0 +1,90 @@
+[00:00:00] Fly over the Great American Eclipse of 2017!
+[00:00:03] This animation follows the Moon's shadow as it races from Oregon to South Carolina.
+[00:00:09] The shapes of the Moon's shadow are from NASA's Scientific Visualization Studio.
+[00:00:14] High-res video at https://vimeo.com/197718426
+[00:00:17] Learn more at www.GreatAmericanEclipse.com Ver menos
+[00:00:21] To continue, please confirm that you're a human (and not a spambot).
+[00:00:26] Checking if the site connection is secure
+[00:00:28] vimeo.com needs to review the security of your connection before
+[00:00:33] Total Solar Eclipse of April 8, 2024
+[00:00:35] Total solar eclipse of April 8th, 2024
+[00:00:38] Total solar eclipse of April 8, 2024
+[00:00:41] The next solar eclipses visit the United States on October 14, 2023 and April 8, 2024.
+[00:00:46] Learn where the paths of the eclipses are, how to view them safely, and all about annular and total solar eclipses.
+[00:00:54] Fly over the 2024 total solar eclipse
+[00:00:57] This animation of the Moon’s shadow across North America simulates the view from a spacecraft 125 miles high chasing the shadow!
+[00:01:06] On April 8, 2024, everyone inside the shadow will experience the breathtaking sight of the Sun’s corona during the total solar eclipse.
+[00:01:15] Totality races from Mazatlan to Newfoundland.
+[00:01:18] These videos were created by Michael Zeiler.
+[00:01:21] The 6500 frames for 2024 and 3000 frames for 2023 were composed in ArcGIS Pro and Adobe Illustrator with additional specialized Python and Javascript code.
+[00:01:32] Eclipse predictions by Fred Espenak, and eclipse computations by Xavier Jubier.
+[00:01:37] The Moon's shadow reflects the true shape of the Moon as influenced by the many craters and mountains on the lunar limb.
+[00:01:45] Also, the shadow is shown correctly draped on Earth's topography which you can see in mountainous areas.
+[00:01:52] We used detailed terrain data from the NASA Lunar Reconnaissance Orbiter to make these calculations.
+[00:01:59] Because of the increasing angle as the shadow moves across North America, the speed of the Moon's shadow increases significantly, from about 1560 mph to nearly 5000 mph at Newfoundland.
+[00:02:12] YOUR VACATION PLANNER FOR THE NEXT 20 YEARS!
+[00:02:15] The dark oval represents where totality will be seen at that moment.
+[00:02:20] The time of eclipse is given in the local time zone.
+[00:02:23] The duration is the maximum at the center of the Moon's shadow.
+[00:02:27] Places near the centerline receive the longest duration.
+[00:02:31] The sun will be near its 11-year cycle maximum so we can expect activity like these prominences and other dynamic coronal features.
+[00:02:40] The path narrows throughout North America because after the Moon's shadow meets the point of greatest eclipse near Nazas, Mexico, the distance from the Moon to the Earth becomes slightly longer.
+[00:02:54] While the path is narrowing, the shadow is also intercepting the Earth's surface at an increasingly oblique angle.
+[00:03:01] This oblique angle lengthens the shadow along the direction of the path.
+[00:03:06] So this results in the shadow becoming narrower as the eclipse moves from Texas to Newfoundland while also elongating the shape of the shadow.
+[00:03:16] To see the full glory of a total solar eclipse, when daylight suddenly darkens and the beautiful corona of the Sun becomes visible, people must be inside the inner shadow of the Moon (called the umbra).
+[00:03:30] Even if people are in the zone of 99% partial solar eclipse, they will experience 0% total solar eclipse.
+[00:03:37] Being inside the path is essential to view totality.
+[00:03:40] Experience nature’s greatest sight — a total eclipse of the Sun!
+[00:03:45] On April 8, 2024, the shadow of the Moon will cross Mexico, the United States, and Canada.
+[00:03:51] This spectacular total solar eclipse will amaze many millions of people.
+[00:03:56] This is sure to be a record-setting astronomical event.
+[00:04:00] Before that, the US is lucky to have a celestial warm-up act - an annular solar eclipse from Oregon to Texas on October 14, 2023.
+[00:04:09] Before that, the US is lucky to have a celestial warm-up act - an annular solar eclipse from Oregon to Texas on October 14, 2023.
+[00:04:17] The next two solar eclipses in North America will be the Annular Solar Eclipse on October 14, 2023 and the Total Solar Eclipse on April 8, 2024!
+[00:04:27] The Annular Solar Eclipse of 2023 will cross the US from Oregon to Texas and then will proceed to Central America and South America.
+[00:04:36] The Total Solar Eclipse of 2024 will sweep across North America from Mazatlán to Newfoundland.
+[00:04:43] A Total Solar Eclipse is truly spectacular; you will have the unique opportunity to stand in the shadow of the moon and witness the sun’s exquisite corona.
+[00:04:53] Solar eclipses are alignments of the Sun, the Moon, and You.
+[00:04:57] You are an active participant in finding your best locations for the two eclipses.
+[00:05:03] We provide the best eclipse maps and Field Guide to help you plan your adventure.
+[00:05:09] Our maps are especially handy in the field if the weather forces you to relocate.
+[00:05:14] You can find certified safe eclipse viewing glasses here.
+[00:05:18] The two types of central solar eclipses — annular and total — occur within 6 months of each other in North America!
+[00:05:26] The 2023 annular eclipse will enhance public anticipation of the 2024 total solar eclipse.
+[00:05:32] Both solar eclipses are worth making every effort to see; both are other-worldly and truly beautiful.
+[00:05:39] Seeing the sun’s corona during the total eclipse is considered more dramatic than seeing the golden ring of the sun during the annular eclipse.
+[00:05:49] The passage of the total solar eclipse
+[00:05:51] Below, see the timing of the total solar eclipse, and how the duration of totality peaks in Mexico.
+[00:05:58] The speed of the Moon’s shadow increases as totality reaches the Atlantic Ocean.
+[00:06:04] The passage of the shadow is shown at 10-minute intervals in the slides below.
+[00:06:09] The total solar eclipse crosses five North American time zones from Mountain to Newfoundland time.
+[00:06:16] The umbral shadow is on the North American continent, from first landfall at Mazatlán to last exit at Newfoundland, for one hour and 43 minutes.
+[00:06:26] The passage of the annular solar eclipse
+[00:06:28] Below see the timing of the annular solar eclipse, and how the duration of annularity peaks near the coast of Texas.
+[00:06:36] The antumbral shadow reaches Oregon at 9:13 in the morning, Pacific time on October 14, 2023.
+[00:06:43] The passage of the shadow is shown at 5 minute intervals on each slide below.
+[00:06:48] The path of the annular solar eclipse goes through an amazing constellation of national parks, especially in the Four Corners region.
+[00:06:57] Maps of the 2024 total solar eclipse
+[00:07:00] These maps show the durations of totality for cities inside the path of totality.
+[00:07:05] The ovals depict the Moon’s shadow as it moves every 5 minutes.
+[00:07:10] The width of the path of totality reaches 124 miles.
+[00:07:13] More detailed eclipse maps and information can be found on our 2024 eclipse webpage.
+[00:07:19] The impact of the 2 eclipses
+[00:07:21] 31 million people in the US live inside the 2024 Path of Totality.
+[00:07:25] That’s 2.5x as many as the 12 million people who lived inside the path of the 2017 total solar eclipse.
+[00:07:32] In 2024, millions more will travel to visit the Path of Totality.
+[00:07:37] These maps measure population impacts and estimate how many people might travel for the annular and total solar eclipses.
+[00:07:45] A remarkable fact is that over half the US population lives within 250 miles of the path of totality for the April 8, 2024 eclipse!
+[00:07:54] The first question after every eclipse is — when is the next one?
+[00:07:59] These are the total and annular solar eclipses in the current decade.
+[00:08:03] Noteworthy total eclipses are Spain in 2026, north Africa in 2027, Australia and New Zealand in 2028, and Africa and Australia in 2030.
+[00:08:13] Our atlas of solar eclipses and solar eclipse globe cover all 21st-century eclipses.
+[00:08:18] You can find certified safe eclipse glasses here.
+[00:08:22] On April 8, 2024, nature's grandest spectacle -- a total eclipse of the sun -- will cross over Mexico, the United States, and Canada.
+[00:08:31] This is your guide to understand, plan for, and view this amazing sight!
+[00:08:36] maps and analysis on this website are developed with arcgis mapping technology by esri.com.
+[00:08:42] Maps, videos, and text throughout GreatAmericanEclipse.com are copyright © Michael Zeiler 2014 - 2023 unless otherwise credited.
+[00:08:51] If you wish to use any content on our website, please read our Guidelines for Use.
+[00:08:56] Please respect all copyrights.
+[00:08:58] The phrase "Great American Eclipse" is a registered word mark and the Great American Eclipse logo is a registered trademark with the United States Patent and Trademark Office.

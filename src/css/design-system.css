@@ -350,3 +350,27 @@ html[data-look="legivel"] {
 /* Axe: Bootstrap grey outline buttons and .text-secondary on the paper background. */
 .btn-outline-secondary { --bs-btn-color: #5d6680; --bs-btn-border-color: #5d6680; --bs-btn-hover-bg: #5d6680; --bs-btn-active-bg: #5d6680; --bs-btn-active-border-color: #5d6680; --bs-btn-hover-border-color: #5d6680; }
 .ss-para-bible > summary { color: var(--app-accent-text); }
+
+/* Lição dentro da app: o cabeçalho das outras páginas, em vez de marca e azul próprios. */
+html.is-embedded .ss-brandbar { display: none; }
+html.is-embedded .ss-hero {
+  min-height: 0;
+  padding: 1.25rem;
+  color: var(--bs-body-color);
+  background: linear-gradient(115deg, color-mix(in srgb, var(--app-primary) 12%, var(--bs-body-bg)), var(--bs-body-bg) 75%);
+  border: 1px solid var(--bs-border-color);
+  box-shadow: none;
+}
+html.is-embedded .ss-hero h1 { color: var(--bs-body-color); }
+html.is-embedded .ss-hero .eyebrow { color: var(--app-accent-text); text-transform: none; letter-spacing: 0; }
+html.is-embedded .ss-hero-meta { color: var(--bs-secondary-color); }
+html.is-embedded .ss-cover { width: 96px; height: 126px; box-shadow: none; }
+
+/* «Aa»: the reading text, the same on every page that has it. «normal» keeps each page's own values. */
+:root[data-read-size="small"] :is(.bs-text, #studyContent.study-reader, .ss-content, .reading-text) { font-size: 1rem !important; }
+:root[data-read-size="large"] :is(.bs-text, #studyContent.study-reader, .ss-content, .reading-text) { font-size: 1.32rem !important; }
+:root[data-read-size="huge"] :is(.bs-text, #studyContent.study-reader, .ss-content, .reading-text) { font-size: 1.55rem !important; }
+:root[data-read-leading="tight"] :is(.bs-text, #studyContent.study-reader, .ss-content, .reading-text) { line-height: 1.45 !important; }
+:root[data-read-leading="loose"] :is(.bs-text, #studyContent.study-reader, .ss-content, .reading-text) { line-height: 2.05 !important; }
+:root[data-read-width="narrow"] :is(.bs-text, #studyContent.study-reader, .ss-content, .reading-text) { max-width: 34rem !important; }
+:root[data-read-width="wide"] :is(.bs-text, #studyContent.study-reader, .ss-content, .reading-text) { max-width: none !important; }

@@ -1,1 +1,0 @@
-import{a as e,t}from"./theme-browser-bvVpoMtK.js";import{Ot as n}from"./index-WPqPcfMl.js";var r=n();function i(){return(0,r.jsx)(t,{title:`Temas da biblioteca`,description:`Temas-chave extraídos do texto de cada parte da biblioteca. Escolha temas e veja os versículos citados junto às passagens que falam deles.`,sources:e})}export{i as ThemesLibraryPage};

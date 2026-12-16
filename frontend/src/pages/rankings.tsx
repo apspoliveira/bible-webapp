@@ -90,7 +90,7 @@ export function HighlightRankingPage() {
     <Page>
       <PageHeader
         title="Ranking de palavras a cores"
-        parent={{ label: 'Palavras', to: '/marcar' }}
+        parent={{ label: 'Marcar palavras', to: '/marcar' }}
         description="Versículos da Bíblia ACF ordenados pelas palavras destacadas com as mesmas cores da prática de memorização."
       />
       {state.status === 'loading' && <Loading>A analisar as palavras coloridas de toda a Bíblia…</Loading>}
@@ -240,7 +240,7 @@ export function CommentaryRankingPage() {
     <Page>
       <PageHeader
         title="Versículos mais comentados"
-        parent={{ label: 'Estudar', to: '/comentario' }}
+        parent={{ label: 'Comentário', to: '/comentario' }}
         description="Versículos ordenados pelo volume de texto do comentário bíblico adventista. Mede a quantidade de comentário, não a importância do versículo."
         actions={
           <Button asChild variant="secondary" size="sm">

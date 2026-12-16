@@ -1,16 +1,17 @@
 """Closes the headless Chromes of the Facebook readers that were left behind (their reader is gone).
 
-Only processes of this user whose profile folder is one the readers create (/tmp/fb-scrape-…, /tmp/fb-search-…)
+Only processes of this user whose profile folder is one the readers create (~/.cache/bible-webapp/chrome/fb-scrape-…, fb-search-…)
 and whose parent is not one of the reader scripts are touched, so a reading in progress is never closed."""
 import os
 import re
 import shutil
 import signal
 import subprocess
-import tempfile
+import time
 from pathlib import Path
 
-PROFILE = re.compile(r"--user-data-dir=(%s/fb-(?:scrape|search)-[A-Za-z0-9]+)(?=\s|$)" % re.escape(tempfile.gettempdir()))
+PROFILES = Path.home() / ".cache" / "bible-webapp" / "chrome"  # on disk: /tmp is held in memory
+PROFILE = re.compile(r"--user-data-dir=(%s/fb-(?:scrape|search)-[A-Za-z0-9_]+)(?=\s|$)" % re.escape(str(PROFILES)))
 READERS = ("facebook_scrape.mjs", "facebook_search.mjs")
 MEMORY, CPU = "5G", "400%"  # 400% = four processors
 
@@ -69,7 +70,19 @@ def sweep():
             continue
         closed += 1
         shutil.rmtree(found.group(1), ignore_errors=True)
+    remove_abandoned()
     return closed
+
+
+def remove_abandoned(older=120):
+    """Removes the profile folders no process uses (a reader that was killed could not remove its own)."""
+    used = " ".join(_command(e.name) for e in Path("/proc").glob("[0-9]*"))
+    for folder in PROFILES.glob("fb-*"):
+        try:
+            if folder.name not in used and time.time() - folder.stat().st_mtime > older:
+                shutil.rmtree(folder, ignore_errors=True)
+        except OSError:
+            pass
 
 
 def reading():

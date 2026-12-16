@@ -308,11 +308,7 @@ html[data-look="contraste"].dark {
   /* inside an area, the eyebrow, links in cards and soft panels take the area's tone */
   .area-text { color: var(--area-text); }
   .area-soft { background: var(--area-soft); }
-  .hub-icon { background: linear-gradient(135deg, #2b4ba8, #4a6bd0); }
-  .hub-tile[data-tone="1"] .hub-icon { background: linear-gradient(135deg, #a8791c, #cf9a2e); }
-  .hub-tile[data-tone="2"] .hub-icon { background: linear-gradient(135deg, #2f7a4f, #4a9d6f); }
-  .hub-tile[data-tone="3"] .hub-icon { background: linear-gradient(135deg, #7a4bb0, #9a6bd0); }
-  .dark .hub-icon { filter: saturate(0.9) brightness(0.95); }
+  .hub-icon { background: var(--area, var(--primary)); color: var(--area-on, var(--primary-foreground)); }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -369,3 +365,17 @@ html[data-look="contraste"].dark {
   }
 }
 
+
+/* In the app the assistant is opened from the menu (app-shell.tsx), not from a button over the text. */
+#study-assistant .sa-launch {
+  display: none;
+}
+
+/* «Aa»: the reading text, the same on every page that has it. «normal» keeps each page's own values. */
+:root[data-read-size="small"] :is(.bs-text, #studyContent.study-reader, .ss-content, .reading-text) { font-size: 1rem !important; }
+:root[data-read-size="large"] :is(.bs-text, #studyContent.study-reader, .ss-content, .reading-text) { font-size: 1.32rem !important; }
+:root[data-read-size="huge"] :is(.bs-text, #studyContent.study-reader, .ss-content, .reading-text) { font-size: 1.55rem !important; }
+:root[data-read-leading="tight"] :is(.bs-text, #studyContent.study-reader, .ss-content, .reading-text) { line-height: 1.45 !important; }
+:root[data-read-leading="loose"] :is(.bs-text, #studyContent.study-reader, .ss-content, .reading-text) { line-height: 2.05 !important; }
+:root[data-read-width="narrow"] :is(.bs-text, #studyContent.study-reader, .ss-content, .reading-text) { max-width: 34rem !important; }
+:root[data-read-width="wide"] :is(.bs-text, #studyContent.study-reader, .ss-content, .reading-text) { max-width: none !important; }

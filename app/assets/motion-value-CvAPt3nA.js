@@ -1,0 +1,1 @@
+import{q as e}from"./proxy-e8Qp460V.js";var t=(t,n,r,i={},a,o)=>s=>{let c={},l=e(c,t,n,r,i,a,!1,o)(s);return c.animation?.start(),l};export{t};

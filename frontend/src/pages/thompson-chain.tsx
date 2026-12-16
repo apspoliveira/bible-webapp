@@ -1,4 +1,5 @@
 import { BookmarkCheck, BookmarkPlus, ChevronDown, ChevronRight, Download, Network, Pencil } from 'lucide-react';
+import { VerseLinks } from '@/components/verse-links';
 import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import { toast } from 'sonner';
@@ -474,6 +475,7 @@ function Chain({ books }: { books: BibleBook[] }) {
                   actions={
                     <>
                       <Cluster label="Ler mais">
+                        <VerseLinks book={item.bookIdx} chapter={item.chapter} verse={item.verse} themes={false} />
                         {commentary && (
                           <Button size="sm" asChild>
                             <Link to={legacyLink(`commentary.html?book=${commentary}&chapter=${item.chapter}&verse=${item.verse}`)}>Comentário</Link>

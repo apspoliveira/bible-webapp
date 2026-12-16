@@ -1,0 +1,1 @@
+import{B as e,bt as t}from"./index-DYsCGC6k.js";var n=t();function r({className:t,...r}){return(0,n.jsx)(`span`,{className:e(`inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-medium`,t),...r})}export{r as t};

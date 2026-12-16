@@ -77,7 +77,7 @@
       ' vídeos tratados · ' + picked + ' selecionados, com ' + pickedLeft.toLocaleString('pt-PT') + ' por tratar.' + (unlistedAll ? ' ' + unlistedAll.toLocaleString('pt-PT') + ' canais ainda sem lista de vídeos.' : '');
     $('cList').disabled = !!listing || !toList;
     $('cList').textContent = 'Listar vídeos dos selecionados (' + toList + ')';
-    $('cStart').disabled = !!run || !pickedLeft;
+    $('cStart').disabled = !pickedLeft; // starting during a run replaces it
   }
 
   function load() {
@@ -151,7 +151,6 @@
       text = (st.message || 'Terminado.') + ' ' + text;
     }
     $('cStatus').textContent = text;
-    $('cStart').classList.toggle('d-none', !!st.running);
     $('cStop').classList.toggle('d-none', !st.running);
     if (Date.now() - lastLoad > 8000 || !st.running) { lastLoad = Date.now(); load(); } else render();
   }
@@ -168,7 +167,8 @@
 
   function start() {
     var ids = channels.filter(function (c) { return selected[c.id] && left(c); }).map(function (c) { return c.id; });
-    if (!ids.length || run) return;
+    if (!ids.length) return;
+    if (run) $('cStatus').textContent = 'A parar a transcrição em curso antes de começar…';
     var slots = $('cAll').checked ? Math.min(ids.length, 48) : parallel();
     $('cStart').disabled = true;
     api('/transcript-run', { ids: ids, slots: slots, pause: +$('cPause').value, lang: $('cLang').value }).then(function (st) {

@@ -39,7 +39,7 @@ export function PageHeader({
           </nav>
         )}
         <span className="mb-3 block h-1 w-10 rounded-full bg-gradient-to-r from-[var(--area,var(--primary))] to-accent" aria-hidden />
-        <h1 className="font-serif text-2xl font-semibold tracking-tight sm:text-3xl">{title}</h1>
+        <h1 className="font-serif text-2xl font-semibold tracking-tight">{title}</h1>
         {description && <p className="mt-2 text-base leading-relaxed text-muted">{description}</p>}
       </div>
       {actions && <div className="flex flex-wrap gap-2">{actions}</div>}

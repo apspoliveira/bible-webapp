@@ -306,6 +306,10 @@ export function loadThompsonPt(): Promise<void> {
     .catch(() => {});
   return ptLoading;
 }
+/** The English → Portuguese pairs (topic names and headings), used to search in both languages. */
+export function thompsonPtPairs(): [string, string][] {
+  return [...Object.entries(pt.names), ...Object.entries(pt.subs)];
+}
 /** Translates "Topic › Section › Sub" part by part. */
 export function trTopic(path: string): string {
   return path

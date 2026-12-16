@@ -10,6 +10,11 @@
   var BIBLE = window.BIBLE_PT || [];
   var NAMES = BIBLE.map(function (b) { return b.name; });
   var LAST_KEY = 'bibleStudy.last.v1';
+  // ?pagina=1 (the app's /passagem): the study of the passage is the page itself, not a side panel
+  // ?painel=1: only the study, inside the side panel of the practice pages (studypanel.js)
+  var PANEL = new URLSearchParams(location.search).has('painel');
+  var FULL = PANEL || new URLSearchParams(location.search).has('pagina');
+  var chosen = { group: 'g-bible', subs: { 'g-bible': 'dicts' } };  // tabs kept from verse to verse in the panel
   var $ = function (id) { return document.getElementById(id); };
 
   var book = 0, chapter = 1;
@@ -105,10 +110,11 @@
   function address() {
     var query = '?book=' + book + '&chapter=' + chapter;
     if (selected) query += '&verse=' + selected.from + (selected.to > selected.from ? '&toVerse=' + selected.to : '');
-    return query;
+    return query + (PANEL ? '&painel=1' : FULL ? '&pagina=1' : '');
   }
 
   function remember(push) {
+    if (PANEL) return;   // a verse being practised is not where the Bible reading stopped
     try { localStorage.setItem(LAST_KEY, JSON.stringify({ book: book, chapter: chapter })); } catch (e) { /* private mode */ }
     document.title = NAMES[book] + ' ' + chapter + (selected ? ':' + selected.from + (selected.to > selected.from ? '-' + selected.to : '') : '') + ' — Bíblia';
     if (address() !== location.search) history[push ? 'pushState' : 'replaceState'](null, '', address());
@@ -220,6 +226,10 @@
     free.addEventListener('click', function () { practise([p], free); });
     tools.append(link('Explorador (todas as fontes)', links.explorer, 'bi-diagram-3-fill', 'btn btn-primary btn-sm'),
       free, link('Praticar', links.practice, 'bi-pencil'), memoButton(p));
+    if (!FULL || PANEL) {
+      tools.appendChild(link('Página da passagem', 'biblia.html?book=' + p.bookIdx + '&chapter=' + p.chapter + '&verse=' + p.verseStart +
+        (p.verseEnd > p.verseStart && p.chapterEnd === p.chapter ? '&toVerse=' + p.verseEnd : '') + '&pagina=1', 'bi-arrows-fullscreen'));
+    }
     return tools;
   }
 
@@ -234,6 +244,25 @@
     $('bsPanelBody').replaceChildren(quickTools(p), deep);
     $('bsPanelBody').scrollTop = 0;
     Study.renderPassage(deep, p, { links: toolLinks(p), memoButton: memoButton });
+    // not on the text: it would show the verse being memorised
+    if (PANEL && stack.length === 1) restoreTabs(deep);
+  }
+
+  function tabId(button) { return button.id.replace(/^sst\d+-tab-/, ''); }
+
+  function restoreTabs(deep) {
+    var group = chosen.group, sub = chosen.subs[group];
+    [group, sub].forEach(function (id) {
+      var button = id && deep.querySelector('[role="tab"][id$="-tab-' + id + '"]');
+      if (button) button.click();
+    });
+  }
+
+  function rememberTab(ev) {
+    var button = ev.target.closest && ev.target.closest('[role="tab"]');
+    if (!button) return;
+    if (button.parentNode.classList.contains('ss-blocktabs')) chosen.group = tabId(button);
+    else if (button.parentNode.classList.contains('ss-nested') && tabId(button) !== 'text') chosen.subs[chosen.group] = tabId(button);
   }
 
   // nested: opened from a reference inside the panel ("Voltar" returns to the previous one)
@@ -241,6 +270,7 @@
     if (!nested) stack = [];
     stack.push(p);
     renderPanel();
+    if (FULL) return;
     if (!panel && window.bootstrap) panel = window.bootstrap.Offcanvas.getOrCreateInstance($('bsPanel'));
     if (panel) panel.show();
   }
@@ -281,6 +311,19 @@
       return;
     }
     Study.setPractice(practise);
+    document.body.classList.toggle('bs-full', FULL);
+    document.body.classList.toggle('bs-painel', PANEL);
+    if (PANEL) {
+      document.documentElement.classList.add('is-embedded');   // no navigation of its own
+      $('bsPanelBody').addEventListener('click', rememberTab);
+      // outside the app, links leave the panel (inside it, the app follows them)
+      if (!window.parent.__BIBLIA_SHELL__) {
+        $('bsPanelBody').addEventListener('click', function (ev) {
+          var a = ev.target.closest && ev.target.closest('a[href]:not(.ref)');
+          if (a && !a.target) a.target = '_top';
+        }, true);
+      }
+    }
     $('bsBook').replaceChildren.apply($('bsBook'), NAMES.map(function (name, i) {
       var option = el('option', '', name);
       option.value = i;
@@ -325,6 +368,12 @@
     fromAddress();
   }
 
-  window.BibleStudy = { parse: parse };
+  window.BibleStudy = {
+    parse: parse,
+    show: function (b, c, verse) {
+      if (b === book && c === chapter && selected && selected.from === verse && stack.length === 1) return;
+      open(b, c, verse, verse, false);
+    }
+  };
   init();
 })();

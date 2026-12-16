@@ -1,3 +1,4 @@
+import { VerseLinks } from '@/components/verse-links';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import { Loading, Notice, Page, PageHeader, Section } from '@/components/page';
@@ -252,7 +253,7 @@ function Reader({ books, ids }: { books: BibleBook[]; ids: string[] }) {
             {COMMENTARY_DOCS.find(([v]) => v === bookId)?.[1]} <span className="text-sm font-normal text-muted">(inglês)</span>
           </h2>
           {pageSelect(page, setPage, 'c-intro-page')}
-          <div className="mt-4 whitespace-pre-wrap text-base leading-relaxed">{doc.pages[page - 1] || NO_TEXT(source === 'andrews')}</div>
+          <div className="reading-text mt-4 whitespace-pre-wrap text-base leading-relaxed">{doc.pages[page - 1] || NO_TEXT(source === 'andrews')}</div>
         </Section>
       )}
 
@@ -261,7 +262,7 @@ function Reader({ books, ids }: { books: BibleBook[]; ids: string[] }) {
           <h2 className="font-serif text-lg font-semibold">
             {books[bookIdx].name} {chapter}:{verse} (ACF)
           </h2>
-          <p className="mt-2 text-base leading-relaxed">{books[bookIdx].chapters[chapter - 1][verse - 1]}</p>
+          <p className="reading-text mt-2 text-base leading-relaxed">{books[bookIdx].chapters[chapter - 1][verse - 1]}</p>
           <Link className="mt-2 inline-block text-sm text-primary underline" to={routeForLegacyHref(`study-library.html?bibleBook=${bookIdx}&chapter=${chapter}&verse=${verse}`) ?? '/biblioteca'}>
             Procurar este versículo nos livros de estudo
           </Link>
@@ -288,7 +289,7 @@ function Reader({ books, ids }: { books: BibleBook[]; ids: string[] }) {
               </button>
               {entry.source_note && <p className="mt-1 text-sm text-muted">{entry.source_note}</p>}
               {rendered.blocks[i].map((html, j) => (
-                <p key={j} className="mt-3 text-base leading-relaxed [&_a]:text-primary [&_a]:underline" dangerouslySetInnerHTML={{ __html: html }} />
+                <p key={j} className="reading-text mt-3 text-base leading-relaxed [&_a]:text-primary [&_a]:underline" dangerouslySetInnerHTML={{ __html: html }} />
               ))}
             </div>
           ))}
@@ -307,6 +308,9 @@ function Reader({ books, ids }: { books: BibleBook[]; ids: string[] }) {
                   {books[c.bookIdx].name} {c.chapter}:{c.verse}
                 </strong>
                 <p className="text-base leading-relaxed">{books[c.bookIdx].chapters[c.chapter - 1][c.verse - 1]}</p>
+                <div className="my-2 flex flex-wrap gap-2">
+                  <VerseLinks book={c.bookIdx} chapter={c.chapter} verse={c.verse} />
+                </div>
                 {c.bookIdx < ids.length ? (
                   <Link className="text-sm text-primary underline" to={`/comentario?book=${ids[c.bookIdx]}&chapter=${c.chapter}&verse=${c.verse}${source === 'andrews' ? '&source=andrews' : ''}`}>
                     Ver comentário

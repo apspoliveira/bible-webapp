@@ -1,5 +1,11 @@
-(function () {
+// Marking engine of "Marcar palavras". mount() wires it to the elements on screen and returns a
+// function that lets go of them: the legacy page mounts once; the React page on every visit.
+window.MarkBible = (function () {
   'use strict';
+
+  function mount(root) {
+  // where the reading theme and the immersive mode are switched on
+  root = root || document.body;
 
   var books = window.BIBLE_PT || [];
   var storageKey = 'bibleWordMarksACF.v1';
@@ -170,7 +176,7 @@
   }
 
   function loadPericopes() {
-    return fetch('data/pericopes_pt_BSB.tsv').then(function (response) {
+    return fetch((window.__DATA_BASE__ || '') + 'data/pericopes_pt_BSB.tsv').then(function (response) {
       if (!response.ok) throw new Error('HTTP ' + response.status);
       return response.text();
     }).then(parsePericopes);
@@ -344,17 +350,17 @@
   }
 
   function applyPreferences() {
-    document.body.classList.remove('theme-paper', 'theme-sepia', 'theme-night');
-    document.body.classList.add('theme-' + preferences.theme);
-    document.body.style.setProperty('--reader-size', preferences.size + 'px');
-    document.body.style.setProperty('--reader-spacing', String(preferences.spacing));
+    root.classList.remove('theme-paper', 'theme-sepia', 'theme-night');
+    root.classList.add('theme-' + preferences.theme);
+    root.style.setProperty('--reader-size', preferences.size + 'px');
+    root.style.setProperty('--reader-spacing', String(preferences.spacing));
     var fontFamilies = {
       georgia: 'Georgia, "Times New Roman", serif',
-      literata: '"Literata", Georgia, serif',
+      literata: '"Literata Variable", "Literata", Georgia, serif',
       system: 'system-ui, -apple-system, "Segoe UI", sans-serif',
       mono: 'Consolas, "Courier New", monospace'
     };
-    document.body.style.setProperty('--reader-font', fontFamilies[preferences.font]);
+    root.style.setProperty('--reader-font', fontFamilies[preferences.font]);
     els.verses.classList.remove('layout-verses', 'layout-continuous', 'layout-columns');
     els.verses.classList.add('layout-' + preferences.layout);
     els.printContent.style.setProperty('--print-font', fontFamilies[preferences.font]);
@@ -962,7 +968,7 @@
   }
 
   function setImmersiveMode(enabled) {
-    document.body.classList.toggle('immersive-reading', enabled);
+    root.classList.toggle('immersive-reading', enabled);
     els.immersive.setAttribute('aria-pressed', String(enabled));
     els.immersive.textContent = enabled ? 'Sair da leitura imersiva' : 'Leitura imersiva';
     els.immersiveHelp.hidden = !enabled;
@@ -1368,14 +1374,14 @@
     var word = event.target.closest('.word');
     if (!word) return;
     if ((event.key === 'PageUp' || event.key === 'PageDown') &&
-        document.body.classList.contains('immersive-reading') &&
+        root.classList.contains('immersive-reading') &&
         !event.altKey && !event.ctrlKey && !event.metaKey) {
       event.preventDefault();
       var verseWord = adjacentVerseWord(word, event.key === 'PageDown' ? 1 : -1);
       if (verseWord) focusKeyboardWord(verseWord);
       return;
     }
-    if (event.key === 'Tab' && document.body.classList.contains('immersive-reading') &&
+    if (event.key === 'Tab' && root.classList.contains('immersive-reading') &&
         !event.altKey && !event.ctrlKey && !event.metaKey) {
       event.preventDefault();
       var tabNext = nextNavigableWord(els.verses, word, event.shiftKey ? -1 : 1);
@@ -1407,10 +1413,10 @@
     focusKeyboardWord(firstWord);
   });
   els.immersive.addEventListener('click', function () {
-    setImmersiveMode(!document.body.classList.contains('immersive-reading'));
+    setImmersiveMode(!root.classList.contains('immersive-reading'));
   });
   els.immersive.addEventListener('keydown', function (event) {
-    if (event.key !== 'Tab' || !document.body.classList.contains('immersive-reading') ||
+    if (event.key !== 'Tab' || !root.classList.contains('immersive-reading') ||
         !event.shiftKey || event.altKey || event.ctrlKey || event.metaKey) return;
     event.preventDefault();
     var word = lastNavigableWord(els.verses);
@@ -1425,18 +1431,20 @@
     if (word) focusKeyboardWord(word);
   });
   els.immersiveNote.addEventListener('input', saveImmersiveNote);
-  document.addEventListener('keydown', function (event) {
-    if (event.key === 'Escape' && document.body.classList.contains('immersive-reading')) {
+  function onEscape(event) {
+    if (event.key === 'Escape' && root.classList.contains('immersive-reading')) {
       setImmersiveMode(false);
     }
-  });
+  }
+  document.addEventListener('keydown', onEscape);
   els.verses.addEventListener('mouseup', captureSelection);
   els.verses.addEventListener('keyup', captureSelection);
-  document.addEventListener('selectionchange', function () {
+  function onSelectionChange() {
     if (window.getSelection() && els.verses.contains(window.getSelection().anchorNode)) {
       captureSelection();
     }
-  });
+  }
+  document.addEventListener('selectionchange', onSelectionChange);
   els.applySelection.addEventListener('mousedown', function (event) { event.preventDefault(); });
   els.applySelection.addEventListener('click', function () {
     applyMarks(selectedWordKeys.slice(), false);
@@ -1460,10 +1468,11 @@
   els.clearChapter.addEventListener('click', clearChapterMarks);
   els.archiveChapter.addEventListener('click', archiveCurrentChapter);
   els.downloadArchive.addEventListener('click', downloadMarkArchive);
-  window.addEventListener('afterprint', function () {
+  function onAfterPrint() {
     els.printContent.replaceChildren();
-  });
-  window.addEventListener('storage', function (event) {
+  }
+  window.addEventListener('afterprint', onAfterPrint);
+  function onStorage(event) {
     if (event.key !== storageKey) return;
     try {
       var savedMarks = event.newValue ? JSON.parse(event.newValue) : {};
@@ -1484,12 +1493,13 @@
     } catch (error) {
       showStatus('Não foi possível ler as marcações guardadas: ' + error.message, 'warning');
     }
-  });
+  }
+  window.addEventListener('storage', onStorage);
 
   if (!books.length) {
     showStatus('Não foi possível carregar o texto ACF. Recarregue a página e tente novamente.', 'danger');
     els.printButton.disabled = true;
-    return;
+    return destroy;
   }
   readMarks();
   readImmersiveNotes();
@@ -1509,4 +1519,17 @@
     showStatus('Não foi possível carregar as perícopes BSB: ' + error.message, 'warning');
     els.printButton.disabled = false;
   });
+  return destroy;
+
+  function destroy() {
+    document.removeEventListener('keydown', onEscape);
+    document.removeEventListener('selectionchange', onSelectionChange);
+    window.removeEventListener('afterprint', onAfterPrint);
+    window.removeEventListener('storage', onStorage);
+  }
+  }
+
+  // the legacy page has its elements in place when this script runs
+  if (document.getElementById('verseList')) mount();
+  return { mount: mount };
 })();

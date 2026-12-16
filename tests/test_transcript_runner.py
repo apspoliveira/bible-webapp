@@ -80,12 +80,13 @@ class RunnerTest(unittest.TestCase):
         self.wait(runner)
         self.assertEqual(calls, ["a0"])
 
-    def test_cannot_start_twice(self):
+    def test_starting_again_replaces_the_current_run(self):
         videos = {"a": [{"videoId": f"a{i}", "title": "t"} for i in range(50)]}
         runner = tr.Runner(fetch=lambda *a, **k: time.sleep(0.05), queue=fake_queue(videos))
         runner.start(["a"], slots=1, pause=0)
-        with self.assertRaises(ValueError):
-            runner.start(["a"], slots=1)
+        first = list(runner.threads)
+        self.assertTrue(runner.start(["a"], slots=1, pause=0)["running"])
+        self.assertFalse(any(thread.is_alive() for thread in first))
         runner.stop()
         self.wait(runner)
 

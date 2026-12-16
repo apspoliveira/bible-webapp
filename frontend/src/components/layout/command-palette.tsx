@@ -1,9 +1,10 @@
 import { Command } from 'cmdk';
 import { Dialog as D } from 'radix-ui';
-import { BookOpen, MessageSquareQuote, Moon, NotebookPen, Search, Sun, X } from 'lucide-react';
+import { BookOpen, Library, MessageSquareQuote, Moon, NotebookPen, Search, Sun, X } from 'lucide-react';
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { useNavigate } from 'react-router';
 import { loadGroups, type BibleBook } from '@/lib/legacy';
+import { searchTitles, type TitleHit } from '@/lib/library';
 import { HOME, NAV_GROUPS } from '@/lib/routes';
 import { useTheme } from '@/lib/theme';
 import { normalize } from '@/lib/utils';
@@ -88,6 +89,22 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
     return () => { active = false; };
   }, [open, books, retry]);
 
+  const [titles, setTitles] = useState<TitleHit[]>([]);
+  useEffect(() => {
+    let active = true;
+    if (!open || search.trim().length < 3) {
+      setTitles([]);
+      return;
+    }
+    const timer = setTimeout(() => {
+      searchTitles(search).then((found) => active && setTitles(found));
+    }, 250);
+    return () => {
+      active = false;
+      clearTimeout(timer);
+    };
+  }, [open, search]);
+
   const passage = useMemo(() => (books ? parsePassage(search, books) : null), [search, books]);
 
   const go = useCallback(
@@ -133,7 +150,7 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
                 <Command.Input
                   value={search}
                   onValueChange={setSearch}
-                  placeholder="Ferramenta ou passagem, por exemplo João 3:16"
+                  placeholder="Passagem, ferramenta ou título da biblioteca"
                   className="h-14 w-full bg-transparent text-base outline-2 outline-transparent placeholder:text-muted/80 sm:text-base"
                 />
                 <D.Close className="flex size-11 shrink-0 items-center justify-center rounded-lg text-muted hover:bg-surface-2" aria-label="Fechar pesquisa">
@@ -168,6 +185,14 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
                     >
                       <BookOpen />
                       Estudar {passageLabel}
+                    </Command.Item>
+                    <Command.Item
+                      value={`${search} tudo sobre pagina passagem`}
+                      onSelect={() => go(`/passagem?book=${passage.bookIdx}&chapter=${passage.chapter}&verse=${passage.verse ?? 1}&pagina=1`)}
+                      className={item}
+                    >
+                      <Library />
+                      Tudo sobre {passage.book.name} {passage.chapter}:{passage.verse ?? 1} (comentário, livros, vídeos, redes)
                     </Command.Item>
                     <Command.Item
                       value={`${search} praticar passagem`}
@@ -215,6 +240,19 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
                     ))}
                   </Command.Group>
                 ))}
+
+                {titles.length > 0 && (
+                  <Command.Group heading="Na biblioteca" className={group}>
+                    {titles.map((t) => (
+                      // the query is part of the value so that cmdk's own filter keeps these rows
+                      <Command.Item key={t.id} value={`${search} ${t.id}`} onSelect={() => go(t.to)} className={item}>
+                        <Library />
+                        <span className="flex-1 truncate">{t.title}</span>
+                        <span className="hidden max-w-48 truncate text-sm text-muted sm:block">{t.detail}</span>
+                      </Command.Item>
+                    ))}
+                  </Command.Group>
+                )}
 
                 <Command.Group heading="Aparência" className={group}>
                   <Command.Item

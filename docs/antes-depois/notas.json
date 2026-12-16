@@ -14,5 +14,9 @@
  "cadeia-thompson-temas": "Cadeia Thompson, separador «Por tema Thompson» com nomes em português.",
  "temas-biblioteca-ellen-white": "Temas-chave extraídos do texto de Ellen G. White (antes mostrava títulos de obras).",
  "temas-biblioteca-facebook": "Facebook agora aparece na biblioteca, com temas-chave das publicações.",
- "temas-biblioteca-resultados": "Tema escolhido em Ellen White, com subtemas por obra e versículos citados junto às passagens do tema."
+ "temas-biblioteca-resultados": "Tema escolhido em Ellen White, com subtemas por obra e versículos citados junto às passagens do tema.",
+ "menu-inicio": "Menu reorganizado (Ler e estudar, Temas, Praticar, Biblioteca, Ferramentas) e Início com «Continuar onde ficou» e «Para rever hoje». Os dados do «Depois» são de exemplo.",
+ "temas-unificado": "PÁGINA NOVA: uma só pesquisa de temas, em vez de Nave/Torrey, Dicionários e Biblioteca separados.",
+ "temas-unificado-pesquisa": "Resultados de «fé» agrupados por fonte.",
+ "temas-unificado-versiculos": "Versículos dos temas marcados."
 }

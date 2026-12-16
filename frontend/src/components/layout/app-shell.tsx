@@ -1,12 +1,13 @@
+import { ReadingButton } from '@/components/layout/reading-button';
 import { Dialog as D } from 'radix-ui';
-import { ChevronDown, House, Menu, Moon, Palette, PanelLeftClose, PanelLeftOpen, Search, Sun, X } from 'lucide-react';
+import { ChevronDown, House, Menu, Moon, Palette, PanelLeftClose, PanelLeftOpen, Search, Sparkles, Sun, X } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { Link, Outlet, useLocation } from 'react-router';
 import { Toaster } from 'sonner';
 import { Button } from '@/components/ui/button';
 import { Kbd } from '@/components/ui/kbd';
 import { Tooltip } from '@/components/ui/tooltip';
-import { ALL_ITEMS, HOME, NAV_GROUPS, groupOf, isActive, type NavItem } from '@/lib/routes';
+import { AREA_KEY, ALL_ITEMS, HOME, NAV_GROUPS, groupOf, isActive, type NavItem } from '@/lib/routes';
 import { LOOKS, useTheme, type Look } from '@/lib/theme';
 import { cn } from '@/lib/utils';
 import { usePalette } from './command-palette';
@@ -111,6 +112,20 @@ function LookSelect({ collapsed }: { collapsed?: boolean }) {
   );
 }
 
+/** The assistant (src/js/study-assistant.js) is opened from the shell: its floating button covered the text. */
+function openAssistant() {
+  document.querySelector<HTMLButtonElement>('#study-assistant .sa-launch')?.click();
+}
+
+function AssistantButton({ collapsed }: { collapsed?: boolean }) {
+  return (
+    <Button variant="ghost" size={collapsed ? 'icon' : 'sm'} onClick={openAssistant} aria-label="Assistente IA" title="Assistente IA" className={collapsed ? undefined : 'w-full justify-start'}>
+      <Sparkles />
+      {!collapsed && 'Assistente IA'}
+    </Button>
+  );
+}
+
 function ThemeButton({ collapsed, tooltip = true }: { collapsed?: boolean; tooltip?: boolean }) {
   const { theme, toggle } = useTheme();
   const label = theme === 'dark' ? 'Modo claro' : 'Modo escuro';
@@ -134,11 +149,11 @@ function readOpen(): string[] | null {
   }
 }
 
-/** Four sections (Estudar, Memorizar, Biblioteca, Palavras); the one of the current page is open, the others fold. */
+/** Sections by what one wants to do (read and study, themes, practise, library) and then the occasional tools; the one of the current page is open, the others fold. */
 function SidebarNav({ collapsed, onNavigate }: { collapsed?: boolean; onNavigate?: () => void }) {
   const { pathname, search } = useLocation();
   const current = groupOf(pathname, search)?.label;
-  const [open, setOpen] = useState<string[]>(() => readOpen() ?? [current ?? 'Estudar']);
+  const [open, setOpen] = useState<string[]>(() => readOpen() ?? [current ?? 'Ler e estudar']);
 
   // arriving at a page opens its section, without closing the ones the person opened
   useEffect(() => {
@@ -179,9 +194,10 @@ function SidebarNav({ collapsed, onNavigate }: { collapsed?: boolean; onNavigate
       <div className="my-1.5 h-px bg-border" aria-hidden />
       {NAV_GROUPS.map((group) => {
         const isOpen = open.includes(group.label);
-        const panelId = 'menu-' + group.label;
+        const panelId = 'menu-' + group.label.replace(/\s+/g, '-');
         return (
           <div key={group.label}>
+            {group.secondary && <div className="my-1.5 h-px bg-border" aria-hidden />}
             <button
               type="button"
               onClick={() => toggle(group.label)}
@@ -205,8 +221,11 @@ function SidebarNav({ collapsed, onNavigate }: { collapsed?: boolean; onNavigate
             </button>
             {isOpen && (
               <ul id={panelId} className="ml-[1.1rem] mt-0.5 mb-1.5 flex flex-col gap-0.5 border-l border-border pl-2">
-                {group.items.map((item) => (
+                {group.items.map((item, i) => (
                   <li key={item.to}>
+                    {item.section && item.section !== group.items[i - 1]?.section && (
+                      <span className="block px-2.5 pb-0.5 pt-2 text-xs font-medium text-muted">{item.section}</span>
+                    )}
                     <NavLink item={item} onNavigate={onNavigate} nested />
                   </li>
                 ))}
@@ -265,6 +284,8 @@ function Sidebar() {
         <SidebarNav collapsed={collapsed} />
       </div>
       <div className={cn('border-t border-border p-3', collapsed && 'flex justify-center p-2')}>
+        <ReadingButton collapsed={collapsed} />
+        <AssistantButton collapsed={collapsed} />
         <ThemeButton collapsed={collapsed} />
         <LookSelect collapsed={collapsed} />
       </div>
@@ -308,6 +329,10 @@ function MobileTopbar() {
       </D.Root>
       <Brand collapsed />
       <span className="min-w-0 flex-1 truncate font-serif text-base font-semibold">{current?.title ?? 'Estudo bíblico'}</span>
+      <ReadingButton collapsed />
+      <Button variant="ghost" size="icon" onClick={openAssistant} aria-label="Assistente IA">
+        <Sparkles />
+      </Button>
       <Button variant="ghost" size="icon" onClick={() => palette.open()} aria-label="Pesquisar">
         <Search />
       </Button>
@@ -317,7 +342,7 @@ function MobileTopbar() {
 
 const TABS: NavItem[] = [
   HOME,
-  ...NAV_GROUPS.map((g) => ({ title: g.label, description: g.summary, to: g.to, icon: g.icon })),
+  ...NAV_GROUPS.filter((g) => !g.secondary).map((g) => ({ title: g.label, description: g.summary, to: g.to, icon: g.icon })),
 ];
 
 function MobileTabbar() {
@@ -342,7 +367,7 @@ function MobileTabbar() {
             )}
           >
             <Icon className="size-5" strokeWidth={active ? 2.25 : 1.75} aria-hidden />
-            {tab.title}
+            {NAV_GROUPS.find((g) => g.label === tab.title)?.short ?? tab.title}
           </Link>
         );
       })}
@@ -351,7 +376,6 @@ function MobileTabbar() {
 }
 
 // each area of the app has its own tone (src/index.css, [data-area]); the home page has none
-const AREA_KEY: Record<string, string> = { Estudar: 'estudar', Memorizar: 'memorizar', Biblioteca: 'biblioteca', Palavras: 'palavras' };
 
 export function AppShell() {
   const { pathname, search } = useLocation();

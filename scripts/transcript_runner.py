@@ -56,9 +56,10 @@ class Runner:
         ids = [i for i in dict.fromkeys(str(x) for x in ids) if i]
         if not ids:
             raise ValueError("Escolha pelo menos um canal.")
+        self._end_current()
         with self.lock:
-            if self.running:
-                raise ValueError("Já há uma transcrição em curso: pare-a primeiro.")
+            if self.running:  # another start got in meanwhile
+                raise ValueError("Outra transcrição acabou de começar: tente de novo.")
             self._reset()
             self.running = True
             self.slots = max(1, min(int(slots or 1), MAX_SLOTS, max(1, len(ids)) * 50))
@@ -73,6 +74,19 @@ class Runner:
             for thread in self.threads:
                 thread.start()
         return self.status()
+
+    def _end_current(self, timeout=120):
+        """A new run replaces the current one: stop it and wait for the videos being read to finish."""
+        with self.lock:
+            if not self.running:
+                return
+            self.stop_asked = True
+            threads = list(self.threads)
+        deadline = time.time() + timeout
+        for thread in threads:
+            thread.join(max(0.0, deadline - time.time()))
+        if any(thread.is_alive() for thread in threads):
+            raise ValueError("A transcrição anterior ainda está a parar: tente de novo dentro de um minuto.")
 
     def stop(self):
         with self.lock:

@@ -20,6 +20,17 @@
   })();
   if (EMBEDDED) document.documentElement.classList.add('is-embedded');
 
+  // «Aa» (frontend/src/lib/reading.ts): size, line height and width of the reading text
+  function applyReading(value) {
+    var prefs = {};
+    try { prefs = JSON.parse(value || '{}') || {}; } catch (e) { /* keep the defaults */ }
+    ['size', 'leading', 'width'].forEach(function (key) {
+      document.documentElement.setAttribute('data-read-' + key, prefs[key] || 'normal');
+    });
+  }
+  try { applyReading(localStorage.getItem('readingPrefs.v1')); } catch (e) { /* ignore */ }
+  window.addEventListener('storage', function (event) { if (event.key === 'readingPrefs.v1') applyReading(event.newValue); });
+
   if (window.self === window.top) {
     var assistant = document.createElement('script');
     assistant.src = new URL('study-assistant.js', document.currentScript.src).href;

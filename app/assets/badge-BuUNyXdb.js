@@ -1,1 +1,0 @@
-import{A as e,Ot as t}from"./index-WPqPcfMl.js";var n=t();function r({className:t,...r}){return(0,n.jsx)(`span`,{className:e(`inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-medium`,t),...r})}export{r as t};

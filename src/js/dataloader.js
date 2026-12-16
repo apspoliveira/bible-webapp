@@ -47,7 +47,8 @@ window.DataLoader = (function () {
     if (!scripts[src]) {
       scripts[src] = new Promise(function (resolve) {
         var s = document.createElement('script');
-        s.src = src;
+        // inside /app/ the data folder is at the site root (the React page sets this)
+        s.src = (window.__DATA_BASE__ || '') + src;
         s.async = true;
         s.onload = function () { resolve(true); };
         s.onerror = function () { delete scripts[src]; resolve(false); };

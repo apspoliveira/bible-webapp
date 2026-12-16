@@ -121,5 +121,5 @@
     render(dataset);
   }
 
-  window.VerseSuggestions = { init: init, record: record, render: render };
+  window.VerseSuggestions = { init: init, record: record, render: render, topics: topics };
 })();

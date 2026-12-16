@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="src/css/crossrefs.css?v=3">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 <link rel="stylesheet" href="src/css/app-shell.css?v=6">
-<link rel="stylesheet" href="src/css/sabbath-school.css?v=22">
+<link rel="stylesheet" href="src/css/sabbath-school.css?v=23">
 <script src="src/js/app-shell.js"></script>
 <style>
   /* on a wide screen the page stays readable (and clickable) next to the study panel */
@@ -16,6 +16,36 @@
     #libStudyPanel { --bs-offcanvas-width: 52vw; }
     body.lib-study-open main.container { margin-left: 0; margin-right: 0; width: 48vw; max-width: 48vw; }
   }
+  /* reading comes first: contents in a column beside the text */
+  @media (min-width: 900px) {
+    main.container { max-width: 1200px; }
+    #readerLayout { display: grid; grid-template-columns: 19rem minmax(0, 1fr); gap: 1rem; align-items: start; }
+    #readerSide { position: sticky; top: .5rem; }
+    #readerSide #studySection { height: calc(100vh - 17rem); min-height: 12rem; }
+    #readerLayout:has(#readerControls.d-none), body.lib-study-open #readerLayout { display: block; }
+    body.lib-study-open #readerSide { position: static; }
+  }
+  body.meditation-mode #readerLayout { display: block; }
+  body.meditation-mode #readerSide { display: none; }
+  body.lib-reading main.container { padding-top: .75rem !important; }
+  body.lib-reading header { margin-bottom: .5rem !important; }
+  body.lib-reading :is(header .eyebrow, #studyPageIntro, #bookFilterField, #studyBookLabel) { display: none !important; }
+  body.lib-reading #bookPicker { margin-bottom: .5rem !important; }
+  @media (min-width: 900px) {
+    /* the book and the three ways of using it on one line */
+    body.lib-reading .card-body:has(> #modeButtons) { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
+    body.lib-reading #youtubeChannelField { flex-basis: 100%; }
+    body.lib-reading #bookPicker { flex: 1 1 16rem; margin-bottom: 0 !important; }
+    body.lib-reading #mediaOrigin { order: 1; flex-basis: 100%; margin-bottom: 0 !important; }
+  }
+  @media (max-width: 899px) {
+    #readerToolbar { gap: .35rem !important; }
+    #readerToolbar .btn { font-size: .8rem; padding: .3rem .55rem; }
+    #readerToolbar .ms-auto { margin-left: 0 !important; }
+    #readerToolbar #readerPosition { font-size: .85rem; }
+  }
+  /* searching has no contents column and no chapter buttons */
+  #readerLayout:has(#readerControls.d-none) :is(#readerSide, .reader-only) { display: none !important; }
 </style>
 </head>
 <body>
@@ -116,15 +146,19 @@
       <label class="form-label" for="youtubeChannel">Origem (plataforma e canal)</label>
       <select id="youtubeChannel" class="form-select mb-3"></select>
     </div>
-    <div id="bookFilterField" class="d-none mb-2">
-      <label class="form-label" for="bookFilter">Encontrar um livro</label>
-      <input id="bookFilter" class="form-control" type="search" placeholder="Pesquisar pelo título…">
-      <div id="bookFilterStatus" class="form-text" role="status" aria-live="polite"></div>
+    <div id="bookPicker" class="row g-2 mb-3">
+      <div id="bookFilterField" class="col-md-5 d-none">
+        <label class="form-label" for="bookFilter">Encontrar um livro</label>
+        <input id="bookFilter" class="form-control" type="search" placeholder="Pesquisar pelo título…">
+        <div id="bookFilterStatus" class="form-text" role="status" aria-live="polite"></div>
+      </div>
+      <div class="col-md">
+        <label id="studyBookLabel" class="form-label" for="studyBook">Livro de estudo</label>
+        <select id="studyBook" class="form-select"></select>
+      </div>
     </div>
-    <label id="studyBookLabel" class="form-label" for="studyBook">Livro de estudo</label>
-    <select id="studyBook" class="form-select mb-3"></select>
     <div id="mediaOrigin" class="small text-secondary mb-3 d-none"></div>
-    <div class="d-flex flex-wrap gap-2">
+    <div id="modeButtons" class="d-flex flex-wrap gap-2">
       <button id="readerMode" class="btn btn-primary" type="button" aria-pressed="true">Ler o livro</button>
       <button id="referenceMode" class="btn btn-outline-primary" type="button" aria-pressed="false">Procurar por versículo</button>
       <button id="searchMode" class="btn btn-outline-primary" type="button" aria-pressed="false">Pesquisar no texto</button>
@@ -134,34 +168,6 @@
   <div id="studyOcrWarning" class="alert alert-warning d-none" role="status"></div>
   <div id="memoStatus" class="alert d-none" role="status" aria-live="polite"></div>
   <div id="markStatus" class="alert d-none" role="status" aria-live="polite"></div>
-  <div id="wordMarkTools"></div>
-  <section id="readerControls" class="card shadow-sm mb-3"><div class="card-body">
-    <label class="form-label" for="tocFilter">Encontrar capítulo ou secção</label>
-    <input id="tocFilter" class="form-control mb-2" type="search" placeholder="Filtrar pelo título ou número…">
-    <label class="form-label" for="studySection">Capítulos e secções do livro</label>
-    <select id="studySection" class="form-select" size="7" aria-describedby="tocStatus"></select>
-    <p id="tocStatus" class="form-text mb-3" role="status" aria-live="polite"></p>
-    <div class="d-flex flex-wrap align-items-center gap-2">
-      <button id="chapterPrevious" class="btn btn-outline-secondary btn-sm" type="button">Capítulo anterior</button>
-      <button id="readerPrevious" class="btn btn-outline-secondary" type="button">Parte anterior</button>
-      <span id="readerPosition"></span>
-      <button id="readerNext" class="btn btn-outline-secondary" type="button">Parte seguinte</button>
-      <button id="chapterNext" class="btn btn-outline-secondary btn-sm" type="button">Capítulo seguinte</button>
-      <button id="audioReadBtn" class="btn btn-outline-primary btn-sm ms-auto" type="button" aria-pressed="false">Ouvir leitura</button>
-      <button id="saveChapterTreasureBtn" class="btn btn-outline-warning btn-sm" type="button">Guardar nos Tesouros</button>
-    </div>
-    <div id="bookTranslationControls" class="mt-3">
-      <button id="translateWholeBook" class="btn btn-outline-primary btn-sm" type="button">Traduzir o livro completo para português (localmente)</button>
-      <div id="bookTranslationStatus" class="alert d-none mt-2 mb-0" role="status" aria-live="polite"></div>
-    </div>
-  </div></section>
-  <section id="bookTranslationPanel" class="card shadow-sm mb-3 d-none"><div class="card-body">
-    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
-      <h2 class="h5 mb-0">Tradução integral automática (português)</h2>
-      <button id="hideBookTranslation" class="btn btn-outline-secondary btn-sm" type="button">Ocultar tradução</button>
-    </div>
-    <pre id="bookTranslationText" class="mb-0 text-wrap" style="max-height: 70vh; overflow: auto; white-space: pre-wrap;"></pre>
-  </div></section>
   <section id="searchControls" class="card shadow-sm mb-3 d-none"><div class="card-body">
     <div class="row g-2 align-items-end">
       <div class="col-12 col-md-4">
@@ -226,18 +232,57 @@
     <button id="exportVerseReferences" class="btn btn-outline-primary mt-3" type="button">Exportar referências em TXT</button>
     <p id="exportVerseStatus" class="form-text mb-0" role="status" aria-live="polite"></p>
   </div></section>
-  <section class="card shadow-sm mb-3"><div class="card-body py-2">
+  <div id="readerLayout">
+  <aside id="readerSide">
+  <section id="readerControls" class="card shadow-sm mb-3"><div class="card-body">
+    <details id="tocPanel" open>
+      <summary class="fw-semibold mb-2" style="cursor: pointer;">Índice do livro</summary>
+    <label class="form-label" for="tocFilter">Encontrar capítulo ou secção</label>
+    <input id="tocFilter" class="form-control mb-2" type="search" placeholder="Filtrar pelo título ou número…">
+    <label class="form-label" for="studySection">Capítulos e secções do livro</label>
+    <select id="studySection" class="form-select" size="7" aria-describedby="tocStatus"></select>
+    <p id="tocStatus" class="form-text mb-0" role="status" aria-live="polite"></p>
+    </details>
+  </div></section>
+  </aside>
+  <div id="readerMain">
+    <div id="readerToolbar" class="reader-only d-flex flex-wrap align-items-center gap-2 mb-3">
+      <button id="chapterPrevious" class="btn btn-outline-secondary btn-sm" type="button">Capítulo anterior</button>
+      <button id="readerPrevious" class="btn btn-outline-secondary" type="button">Parte anterior</button>
+      <span id="readerPosition"></span>
+      <button id="readerNext" class="btn btn-outline-secondary" type="button">Parte seguinte</button>
+      <button id="chapterNext" class="btn btn-outline-secondary btn-sm" type="button">Capítulo seguinte</button>
+      <button id="audioReadBtn" class="btn btn-outline-primary btn-sm ms-auto" type="button" aria-pressed="false">Ouvir leitura</button>
+      <button id="saveChapterTreasureBtn" class="btn btn-outline-warning btn-sm" type="button">Guardar nos Tesouros</button>
+    </div>
+  <details id="readerTools" class="card shadow-sm mb-3">
+    <summary class="card-body py-2 fw-semibold" style="cursor: pointer;">Marcar palavras e traduzir</summary>
+    <div class="card-body pt-0">
+  <div id="wordMarkTools"></div>
     <div class="form-check mb-0">
       <input id="autoTranslate" class="form-check-input" type="checkbox">
       <label class="form-check-label" for="autoTranslate">Traduzir automaticamente o texto inglês para português (localmente)</label>
     </div>
-  </div></section>
+    <div id="bookTranslationControls" class="mt-3">
+      <button id="translateWholeBook" class="btn btn-outline-primary btn-sm" type="button">Traduzir o livro completo para português (localmente)</button>
+      <div id="bookTranslationStatus" class="alert d-none mt-2 mb-0" role="status" aria-live="polite"></div>
+    </div>
+    </div>
+  </details>
   <div id="translationStatus" class="alert d-none" role="status" aria-live="polite"></div>
+  <section id="bookTranslationPanel" class="card shadow-sm mb-3 d-none"><div class="card-body">
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+      <h2 class="h5 mb-0">Tradução integral automática (português)</h2>
+      <button id="hideBookTranslation" class="btn btn-outline-secondary btn-sm" type="button">Ocultar tradução</button>
+    </div>
+    <pre id="bookTranslationText" class="mb-0 text-wrap" style="max-height: 70vh; overflow: auto; white-space: pre-wrap;"></pre>
+  </div></section>
   <section id="selectedVerse" class="card shadow-sm mb-3 study-verse-sticky d-none"><div class="card-body">
     <h2 id="selectedVerseTitle" class="h5"></h2><p id="selectedVerseText" class="mb-0"></p>
     <div class="d-flex flex-wrap gap-2 mt-3">
       <button id="saveStudyVerse" class="btn btn-outline-primary btn-sm" type="button" aria-pressed="false">Memorizar</button>
       <a id="practiceStudyVerse" class="btn btn-outline-secondary btn-sm">Praticar</a>
+      <a id="themesStudyVerse" class="btn btn-outline-secondary btn-sm">Temas</a>
       <a id="crossrefsStudyVerse" class="btn btn-outline-secondary btn-sm">Referências cruzadas</a>
       <a id="commentaryStudyVerse" class="btn btn-outline-secondary btn-sm">Comentário do versículo</a>
       <a class="btn btn-outline-secondary btn-sm" href="index.html?tab=memo">Lista de memorização</a>
@@ -265,6 +310,8 @@
       <button id="resultNext" class="btn btn-outline-secondary" type="button">Resultados seguintes</button>
     </div>
   </div></section>
+  </div>
+  </div>
   <section class="card shadow-sm mb-3"><div class="card-body">
     <details id="devotionalJournalPanel">
       <summary class="fw-semibold" style="cursor: pointer;">Diário Espiritual e Oração (capítulo/passagem atual)</summary>
@@ -344,8 +391,17 @@
     window.SabbathStudy.setPractice(function (passages) { window.FreePracticeLink.openPassages(passages, 'Biblioteca'); });
   }
 </script>
-<script src="src/js/study-library.js?v=22"></script>
-<script src="src/js/library-media.js?v=5"></script>
+<script src="src/js/library-groups.js"></script>
+<script src="src/js/study-library.js?v=27"></script>
+<script src="src/js/library-media.js?v=6"></script>
 <script src="src/js/music-licensed.js"></script>
+<script>
+  // on a narrow screen the contents start closed, and close again once a chapter is chosen
+  (function () {
+    var narrow = window.matchMedia('(max-width: 899px)'), panel = document.getElementById('tocPanel');
+    if (narrow.matches) panel.open = false;
+    document.getElementById('studySection').addEventListener('change', function () { if (narrow.matches) panel.open = false; });
+  }());
+</script>
 </body>
 </html>

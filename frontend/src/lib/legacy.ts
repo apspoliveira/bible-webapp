@@ -72,6 +72,10 @@ declare global {
     BibleRefs?: { linkify(text: string): string };
     CommentaryReferences?: { linkifyContext(text: string, bookIdx: number, chapter: number): string };
     BibleMemoList?: {
+      getAll(): unknown[];
+      toggleMastered(key: string): void;
+      updateNote(key: string, note: string): void;
+      recordReviewForVerse(bookIdx: number, chapter: number, verse: number): number;
       count(): number;
       has(key: string): boolean;
       remove(key: string): void;
@@ -80,6 +84,42 @@ declare global {
       addMany(items: Record<string, unknown>[]): { addedCount: number; total: number };
       practiceUrl(bookIdx: number, chapter: number, verseStart?: number): string;
     };
+    __DATA_BASE__?: string;
+    BIBLE_KJV?: BibleBook[];
+    BIBLE_PT_MS?: BibleBook[];
+    BibleNav?: { goTo(bookIdx: number, chapter: number, verse: number): void };
+    BibleAutocomplete?: {
+      splitWords(text: string): string[];
+      normalizeWordForCompare(word: string): string;
+      removeGhost(el: HTMLElement): void;
+      getCaretOffset(el: HTMLElement): number;
+      stripCaretAnchors(text: string): string;
+      rebuildHighlightedContent(el: HTMLElement, text: string, offset: number): void;
+      computeSuggestion(
+        text: string,
+        offset: number,
+        context: { words: string[]; anchorOffset: number },
+        lenient: boolean,
+        wordCount: number,
+      ): { suggestion: string } | null;
+      insertGhost(el: HTMLElement, offset: number, suggestion: string): void;
+      acceptGhost(el: HTMLElement): boolean;
+      insertPlainText(text: string): void;
+    };
+    DataLoader?: { load(id: string): Promise<boolean> };
+    StudyPanel?: {
+      show(ctx: { bookIdx: number; chapter: number; verse: number; words: string[]; isPt: boolean }, key: string): void;
+      hide(): void;
+    };
+    EastonPopup?: { init(): void; hide(): void };
+    VerseSuggestions?: { topics: { id: string; name: string; verses: [number, number, number][] }[] };
+    STUDY_BOOKS?: { id: string; title: string; collection?: string }[];
+    LibraryGroups?: {
+      group<T>(collection: string, items: T[]): { label: string; items: T[] }[];
+      songBooks: string[];
+    };
+    MarkBible?: { mount(root: HTMLElement): () => void };
+    FileApp?: { init(): void; destroy(): void };
     BibleHighlight?: { computeSpans(words: string[]): (HighlightStyle | null)[] };
     DailyCrossrefsData?: {
       buildRecords(books: BibleBook[], refs: TskTarget[][][][]): { records: TskRecord[]; totalLinks: number };
@@ -123,6 +163,22 @@ const GROUPS = {
   dailyCrossrefsData: { src: ['/src/js/daily-crossrefs-data.js'], global: 'DailyCrossrefsData' },
   highlightRankingData: { src: ['/src/js/highlight-ranking-data.js'], global: 'HighlightRankingData' },
   commentaryRankingData: { src: ['/src/js/commentary-ranking-data.js'], global: 'CommentaryRankingData' },
+  // practice page (pages/practice.tsx)
+  kjv: { src: ['/data/bible_kjv.js'], global: 'BIBLE_KJV' },
+  autocomplete: { src: ['/src/js/autocomplete.js?v=2'], global: 'BibleAutocomplete' },
+  dataLoader: { src: ['/src/js/dataloader.js'], global: 'DataLoader' },
+  studyPanel: {
+    src: ['easton', 'dicts', 'bdb', 'thayer', 'tsk', 'topics', 'refs', 'concordance', 'bdbTranslate', 'eastonPopup', 'studypanel'].map(
+      (name) => `/src/js/${name}.js`,
+    ),
+    global: 'StudyPanel',
+  },
+  studyBooks: { src: ['/src/js/study-books.js'], global: 'STUDY_BOOKS' },
+  libraryGroups: { src: ['/src/js/library-groups.js'], global: 'LibraryGroups' },
+  markArchive: { src: ['/src/js/mark-archive.js'], global: 'BibleMarkArchive' },
+  markBible: { src: ['/src/js/mark-bible.js'], global: 'MarkBible' },
+  verseSuggestions: { src: ['/src/js/verse-suggestions.js'], global: 'VerseSuggestions' },
+  fileApp: { src: ['/src/js/fileStorage.js', '/src/js/free-practice-link.js', '/src/js/fileapp.js'], global: 'FileApp' },
 } as const;
 
 export type ScriptGroup = keyof typeof GROUPS;

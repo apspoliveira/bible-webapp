@@ -1,1 +1,0 @@
-import{Ft as e,Rt as t}from"./index-WPqPcfMl.js";var n=t(e(),1);function r(e){let[t,r]=(0,n.useState)({status:`loading`});return(0,n.useEffect)(()=>{let t=!0;return e().then(e=>t&&r({status:`ready`,data:e}),e=>t&&r({status:`error`,error:e instanceof Error?e.message:String(e)})),()=>{t=!1}},[]),t}export{r as t};

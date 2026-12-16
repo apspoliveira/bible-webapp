@@ -42,6 +42,28 @@
   }
   close.addEventListener('click', stop);
 
+  // The post of a social network, shown by the network's own embed (text, picture or video); null when there is none.
+  // Only public posts can be embedded.
+  function embed(item) {
+    var url = item.url || '', frame = document.createElement('iframe');
+    if (/^https:\/\/(www\.)?facebook\.com\//.test(url)) {
+      var video = /\/(reel|reels|videos|watch)\b/.test(url);
+      frame.src = 'https://www.facebook.com/plugins/' + (video ? 'video' : 'post') + '.php?href=' + encodeURIComponent(url) +
+        '&show_text=true&width=500';
+      frame.style.cssText = 'width:100%;max-width:500px;height:' + (/\/(reel|reels)\//.test(url) ? '46rem' : '40rem') + ';border:0;display:block;background:#fff';
+    } else if (/^https:\/\/www\.instagram\.com\/(p|reel|tv)\/[A-Za-z0-9_-]+\/?$/.test(url)) {
+      frame.src = url.replace(/\/?$/, '/') + 'embed';
+      frame.style.cssText = 'width:100%;max-width:500px;height:36rem;border:0;display:block;background:#fff';
+    } else {
+      return null;
+    }
+    frame.title = item.title || 'Publicação';
+    frame.loading = 'lazy';
+    frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    frame.allowFullscreen = true;
+    return frame;
+  }
+
   // item: {videoId | media (file address) | url, mediaType, title}; seconds: where to start
   function play(item, seconds) {
     seconds = Math.max(0, Math.floor(Number(seconds) || 0));
@@ -70,12 +92,8 @@
       stage.appendChild(player);
       player.play().catch(function () {});
       external.href = item.media + '#t=' + seconds;
-    } else if (item.url && /^https:\/\/www\.instagram\.com\/(p|reel|tv)\/[A-Za-z0-9_-]+\/?$/.test(item.url)) {
-      var post = document.createElement('iframe');
-      post.src = item.url.replace(/\/?$/, '/') + 'embed';
-      post.title = item.title || 'Instagram';
-      post.style.cssText = 'width:100%;height:30rem;border:0;display:block;background:#fff';
-      stage.appendChild(post);
+    } else if (item.url && embed(item)) {
+      stage.appendChild(embed(item));
       external.href = item.url;
     } else if (item.url && /^https?:\/\//.test(item.url)) {
       window.open(item.url, '_blank', 'noopener');
@@ -86,7 +104,7 @@
     box.classList.remove('d-none');
     return true;
   }
-  window.LibraryMediaPlayer = { play: play, stop: stop };
+  window.LibraryMediaPlayer = { play: play, stop: stop, embed: embed };
 
   // the timestamps of the transcript (study-library.js marks them with data-*) play here
   document.addEventListener('click', function (event) {

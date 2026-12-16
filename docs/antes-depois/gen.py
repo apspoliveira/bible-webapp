@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Gera index.html com pares antes/depois (png em docs/antes-depois)."""
 import glob,os,json,collections
+os.chdir(os.path.dirname(os.path.abspath(__file__)))  # sempre na pasta da galeria, nunca onde for corrido
 notes=json.load(open('notas.json')) if os.path.exists('notas.json') else {}
 slugs=collections.OrderedDict()
 for f in sorted(glob.glob('*-antes.png')+glob.glob('*-depois.png')):

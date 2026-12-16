@@ -1,1 +1,0 @@
-import{c as e,o as t,t as n}from"./theme-browser-bvVpoMtK.js";import{Ot as r}from"./index-WPqPcfMl.js";var i=r();function a(){return(0,i.jsx)(n,{title:`Temas Nave e Torrey`,description:`Escolha temas e subtemas de dois dos grandes índices temáticos da Bíblia e veja os versículos de cada um.`,sources:[t,e]})}export{a as ThemesNaveTorreyPage};

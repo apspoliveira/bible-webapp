@@ -45,7 +45,10 @@ window.FreePracticeLink = (function () {
       return false;
     }
     // from /app/ (or any subfolder) the practice page is still the one at the site root
-    var url = (/^https?:/.test(location.protocol) ? '/' : '') + 'index.html?freePractice=import';
+    var web = /^https?:/.test(location.protocol);
+    var inApp = false;
+    try { inApp = web && !!(window.__BIBLIA_SHELL__ || (window.top && window.top.__BIBLIA_SHELL__)); } catch (e) { /* other origin */ }
+    var url = inApp ? '/app/pratica?freePractice=import' : (web ? '/' : '') + 'index.html?freePractice=import';
     var win = window.open(url, WINDOW_NAME);
     if (win) win.focus();
     else location.href = url;

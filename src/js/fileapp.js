@@ -732,7 +732,7 @@
       'use o botão "Descarregar ficheiro" para as exportar.';
     els.folderStatus.textContent = 'A carregar cópia local...';
 
-    var seedPromise = window.MD_FILES_SEED ? Promise.resolve() : loadScript('data/md_files.js');
+    var seedPromise = window.MD_FILES_SEED ? Promise.resolve() : loadScript((window.__DATA_BASE__ || '') + 'data/md_files.js');
     seedPromise
       .then(function () { return window.FileStorage.ensureSeeded(); })
       .then(function () { return window.FileStorage.listIndexedDbEntries(); })
@@ -842,9 +842,21 @@
       });
     }
 
-    window.addEventListener('beforeunload', function () {
-      if (state.saveTimer) saveNow();
-    });
+    window.addEventListener('beforeunload', flushPendingSave);
+  }
+
+  function flushPendingSave() {
+    if (!state.saveTimer) return;
+    clearTimeout(state.saveTimer);
+    state.saveTimer = null;
+    saveNow();
+  }
+
+  // Called when the React page leaves: write what is pending, forget the old editor.
+  function destroy() {
+    flushPendingSave();
+    window.removeEventListener('beforeunload', flushPendingSave);
+    document.title = DEFAULT_TITLE;
   }
 
   // ---------- References sent by other pages (FreePracticeLink) ----------
@@ -854,7 +866,7 @@
     if (params.get('freePractice') !== 'import' || !window.FreePracticeLink) return;
     params.delete('freePractice');
     var query = params.toString();
-    history.replaceState(null, '', location.pathname + (query ? '?' + query : '') + location.hash);
+    history.replaceState(history.state, '', location.pathname + (query ? '?' + query : '') + location.hash);
     var tabBtn = $('tab-file-btn');
     if (tabBtn && window.bootstrap) window.bootstrap.Tab.getOrCreateInstance(tabBtn).show();
     var data = window.FreePracticeLink.take();
@@ -903,6 +915,12 @@
   }
 
   function init() {
+    // a new editor on screen (React page mounted again) starts with nothing open
+    state.rootHandle = null;
+    state.files = [];
+    state.currentFile = null;
+    state.switching = false;
+    DEFAULT_TITLE = document.title;
     cacheEls();
     bindEvents();
     importFromLink().catch(function (e) { setSaveStatus('Erro ao receber os versículos: ' + e.message, true); });
@@ -918,4 +936,5 @@
   }
 
   document.addEventListener('DOMContentLoaded', init);
+  window.FileApp = { init: init, destroy: destroy };
 })();

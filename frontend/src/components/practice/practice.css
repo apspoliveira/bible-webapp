@@ -1,0 +1,292 @@
+/* Practice page. The classes below are also written by the legacy modules that the page reuses
+   (autocomplete.js, fileapp.js, eastonPopup.js, refs.js), so they are styled here by name. */
+
+.practice {
+  --word-hidden: #d8dee6;
+  --word-hint: #697380;
+  --panel-w: 420px;
+  --sheet-h: 45vh;
+}
+.dark .practice {
+  --word-hidden: #3a3f45;
+  --word-hint: #aab4bf;
+}
+.practice .d-none,
+.ref-card.d-none {
+  display: none !important;
+}
+
+/* ---- verse shown word by word ---- */
+.verse-display {
+  font-family: var(--editor-font-family);
+  font-size: 1.35rem;
+  line-height: 2.1;
+  word-spacing: 0.25em;
+}
+.verse-display .word {
+  border-radius: 4px;
+  padding: 0 2px;
+  transition: color 0.1s ease, background-color 0.1s ease;
+}
+.verse-display .word-correct {
+  color: var(--success);
+  text-decoration: underline 2px var(--success);
+}
+.verse-display .word-wrong {
+  color: var(--danger);
+  text-decoration: underline wavy var(--danger);
+}
+.practice .word-keyword {
+  padding: 0 4px;
+  border-radius: 3px;
+  box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.18);
+}
+.verse-display .word-hint {
+  color: var(--word-hint);
+}
+.verse-display .word-hidden {
+  color: var(--word-hidden);
+  background-color: var(--word-hidden);
+}
+.verse-display.reveal-all .word-hidden,
+.verse-display.reveal-all .word-hint {
+  color: inherit;
+  background-color: transparent;
+}
+
+/* ---- editors ---- */
+.editable-area {
+  min-height: 8rem;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow-y: auto;
+  font-family: var(--editor-font-family);
+  font-size: var(--editor-font-size);
+  line-height: var(--editor-line-height);
+  border: 1px solid var(--control-border);
+  border-radius: 0.75rem;
+  background: var(--surface);
+  padding: 0.75rem 1rem;
+}
+.editable-area:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+.editable-area.no-wrap {
+  white-space: pre;
+  overflow-x: auto;
+}
+.editable-area:empty::before {
+  content: attr(data-placeholder);
+  color: var(--word-hint);
+  pointer-events: none;
+}
+.ac-ghost {
+  color: var(--word-hint);
+  cursor: pointer;
+}
+#fileEditor {
+  min-height: 18rem;
+  max-height: 60vh;
+}
+
+/* ---- lists written by fileapp.js ---- */
+#fileList {
+  max-height: 320px;
+  overflow-y: auto;
+}
+#fileList button {
+  display: block;
+  width: 100%;
+  cursor: pointer;
+  border-bottom: 1px solid var(--border);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.8rem;
+}
+#fileList button:hover {
+  background: var(--surface-2);
+}
+#fileList button.active {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+#freePracticeTabsList .btn {
+  cursor: pointer;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.85rem;
+}
+#freePracticeTabsList .btn-primary {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+#fileProtocolWarning {
+  display: none;
+}
+
+/* ---- study panel: column (wide) / bottom sheet (narrow) ---- */
+.study-panel {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  min-height: 0;
+}
+@media (min-width: 992px) {
+  .study-panel {
+    position: relative;
+    flex: 0 0 var(--panel-w);
+    width: var(--panel-w);
+    border-left: 1px solid var(--border);
+  }
+  .panel-resizer {
+    position: absolute;
+    inset: 0 auto 0 -4px;
+    width: 9px;
+    z-index: 2;
+    cursor: col-resize;
+    touch-action: none;
+  }
+}
+@media (max-width: 991.98px) {
+  .study-panel {
+    position: fixed;
+    inset: auto 0 0 0;
+    height: var(--sheet-h);
+    border-top: 1px solid var(--border);
+    border-radius: 14px 14px 0 0;
+    box-shadow: 0 -6px 20px rgb(0 0 0 / 0.2);
+    z-index: 60;
+  }
+  body.panel-open .practice-main {
+    padding-bottom: var(--sheet-h);
+  }
+  .panel-resizer {
+    display: flex;
+    flex: 0 0 18px;
+    align-items: center;
+    justify-content: center;
+    cursor: row-resize;
+    touch-action: none;
+  }
+  .panel-resizer::after {
+    content: '';
+    width: 40px;
+    height: 4px;
+    border-radius: 2px;
+    background: var(--border);
+  }
+}
+.panel-resizer:hover,
+.panel-resizer:focus-visible,
+body.panel-resizing .panel-resizer {
+  background: var(--primary-soft);
+  outline: none;
+}
+body.panel-resizing {
+  user-select: none;
+}
+.easton-popup-body {
+  display: flex;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+.study-frame {
+  flex: 1 1 auto;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+body.panel-resizing .study-frame {
+  pointer-events: none;   /* so that the drag is not lost over the frame */
+}
+.easton-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin-bottom: 0.75rem;
+}
+.easton-tab {
+  cursor: pointer;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.3rem 0.7rem;
+  font-size: 0.78rem;
+}
+.easton-tab.active {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-weight: 600;
+}
+.easton-count {
+  color: var(--muted);
+}
+.easton-entry {
+  border-bottom: 1px solid var(--border);
+  padding: 0.45rem 0;
+}
+.easton-term {
+  cursor: pointer;
+  font-weight: 600;
+}
+.easton-text,
+.conc-line {
+  font-family: var(--editor-font-family);
+  line-height: 1.6;
+  white-space: pre-line;
+}
+.easton-size,
+.easton-pending,
+.easton-translating,
+.concordance-meaning {
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 400;
+}
+.easton-translate-error {
+  color: var(--danger);
+  font-size: 0.82rem;
+}
+
+/* ---- references inside the panel, and their preview card (refs.js) ---- */
+a.ref {
+  color: var(--primary);
+  text-decoration: underline dotted;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+.ref-card {
+  position: fixed;
+  z-index: 2000;
+  width: 340px;
+  max-width: calc(100vw - 16px);
+  max-height: 50vh;
+  overflow-y: auto;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--foreground);
+  padding: 0.6rem 0.75rem;
+  font-size: 0.88rem;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.3);
+}
+.ref-card-title {
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 0.3rem;
+}
+.ref-card-actions {
+  display: flex;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+}
+.ref-card button {
+  cursor: pointer;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.35rem 0.7rem;
+}

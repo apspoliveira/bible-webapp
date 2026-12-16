@@ -72,7 +72,11 @@ def write_state(state):
 def known_channels():
     """(ids, normalised names) of the channels already in channels.txt."""
     ids, names = set(), set()
-    for line in CHANNELS.read_text(encoding="utf-8").splitlines():
+    lines = CHANNELS.read_text(encoding="utf-8").splitlines()
+    excluded = CHANNELS.with_name("excluded.txt")  # removed on purpose: never add them again
+    if excluded.exists():
+        lines += excluded.read_text(encoding="utf-8").splitlines()
+    for line in lines:
         if line.startswith("#") or " - http" not in line:
             continue
         name, url = line.rsplit(" - http", 1)

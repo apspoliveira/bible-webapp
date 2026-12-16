@@ -1,0 +1,509 @@
+/* "Marcar palavras". Class names are the ones src/js/mark-bible.js writes. */
+
+.mark-page {
+  --reader-font: Georgia, "Times New Roman", serif;
+  --reader-size: 18px;
+  --reader-spacing: 2;
+}
+.mark-reading {
+  background: var(--surface);
+  color: var(--foreground);
+}
+.mark-page.theme-sepia .mark-reading {
+  background: #fbf3e5;
+  color: #443829;
+}
+.mark-page.theme-night .mark-reading {
+  background: #2b333c;
+  color: #e7e2d9;
+}
+.mark-page .d-none,
+#printContent {
+  display: none;
+}
+
+.verse-list {
+  font-family: var(--reader-font);
+  font-size: var(--reader-size);
+  line-height: var(--reader-spacing);
+}
+
+.pericope-source {
+  color: #707780;
+  font-size: .84rem;
+  margin-bottom: 1rem;
+}
+
+.pericope-heading {
+  border-left: 4px solid #c59b43;
+  color: #4c412d;
+  font-family: system-ui, sans-serif;
+  font-size: 1rem;
+  font-weight: 650;
+  margin: 1.35rem 0 .45rem;
+  padding: .35rem .7rem;
+  scroll-margin-top: 1rem;
+}
+
+.pericope-range {
+  color: #78818a;
+  font-size: .78em;
+  font-weight: 400;
+}
+
+.pericope-continuation {
+  background: rgba(197, 155, 67, .1);
+  border-radius: .35rem;
+  color: #635434;
+  font-family: system-ui, sans-serif;
+  font-size: .85rem;
+  margin: .2rem 0 .75rem;
+  padding: .45rem .7rem;
+}
+
+.mark-page.theme-night .pericope-source {
+  color: #b7c0c9;
+}
+
+.mark-page.theme-night .pericope-heading,
+.mark-page.theme-night .pericope-continuation {
+  color: #f0dfb6;
+}
+
+.mark-page.theme-night .pericope-range {
+  color: #bdc5cc;
+}
+
+.verse {
+  margin-bottom: .65rem;
+}
+
+.verse-list.layout-continuous .verse {
+  display: inline;
+  margin: 0;
+}
+
+.verse-list.layout-continuous .verse::after {
+  content: " ";
+}
+
+.verse-list.layout-columns {
+  column-count: 2;
+  column-gap: 2.2rem;
+}
+
+.verse-list.layout-columns .verse {
+  break-inside: avoid;
+}
+
+.verse-number {
+  color: #6c757d;
+  font-family: system-ui, sans-serif;
+  font-size: .72em;
+  margin-right: .4em;
+  vertical-align: super;
+}
+
+.immersive-controls {
+  display: none;
+}
+
+.immersive-reading .immersive-controls {
+  background: var(--surface);
+  border: 1px solid rgba(108, 117, 125, .3);
+  border-radius: .6rem;
+  display: grid;
+  gap: .75rem;
+  margin: 0 auto 1.5rem;
+  max-width: 60rem;
+  padding: .8rem;
+  position: sticky;
+  top: .5rem;
+  z-index: 20;
+}
+
+.immersive-reading .pericope-source {
+  display: none;
+}
+
+.immersive-navigation {
+  align-items: center;
+  display: flex;
+  gap: .75rem;
+  justify-content: space-between;
+}
+
+.immersive-progress {
+  flex: 1 1 10rem;
+  min-width: 7rem;
+  text-align: center;
+}
+
+.immersive-progress output {
+  display: block;
+  font-size: .85rem;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: .2rem;
+}
+
+.immersive-progress progress {
+  display: block;
+  height: .55rem;
+  width: 100%;
+}
+
+.immersive-panels {
+  display: grid;
+  gap: .75rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+}
+
+.immersive-panel {
+  border: 1px solid rgba(108, 117, 125, .3);
+  border-radius: .45rem;
+  padding: .6rem .75rem;
+}
+
+.immersive-panel summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.immersive-context-verse {
+  border-left: 3px solid #adb5bd;
+  font-size: .95rem;
+  margin: 0 0 .65rem;
+  padding-left: .65rem;
+}
+
+.immersive-context-verse:last-child {
+  margin-bottom: 0;
+}
+
+.immersive-reading .verse:not(.immersive-current-verse) {
+  opacity: .3;
+  transition: opacity .2s ease;
+}
+
+.immersive-reading .verse.immersive-current-verse {
+  background: rgba(13, 110, 253, .08);
+  border-radius: .4rem;
+  box-shadow: inset 4px 0 #0d6efd;
+  opacity: 1;
+  padding: .2rem .6rem;
+  scroll-margin-top: 8rem;
+}
+
+.immersive-reading .word:focus-visible {
+  background-color: rgba(255, 215, 100, .35);
+  outline: 3px solid #b02a37;
+  outline-offset: 4px;
+}
+
+.word {
+  cursor: pointer;
+  border-radius: .2em;
+  padding: 0 .08em;
+  transition: background-color .12s ease, box-shadow .12s ease;
+}
+
+.word:hover {
+  background: #fff3cd;
+}
+
+.word.mark-underline,
+.print-word.mark-underline,
+.word.mark-wavy,
+.print-word.mark-wavy {
+  text-decoration-line: underline;
+  text-decoration-color: var(--mark-color, #b02a37);
+  text-decoration-thickness: 2px;
+  text-underline-offset: .12em;
+}
+
+.word.mark-wavy,
+.print-word.mark-wavy {
+  text-decoration-style: wavy;
+}
+
+.word.mark-highlight,
+.print-word.mark-highlight {
+  background-color: var(--mark-bg, #fff1a8);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  border-radius: .16em;
+}
+
+.word.mark-circle,
+.print-word.mark-circle {
+  box-shadow: inset 0 0 0 1.5px var(--mark-color, #b02a37);
+  border-radius: 50%;
+  padding: 0 .2em;
+}
+
+.word.mark-bold,
+.print-word.mark-bold {
+  font-weight: 700;
+}
+
+.word.mark-italic,
+.print-word.mark-italic {
+  font-style: italic;
+}
+
+.print-word.mark-underline.mark-circle {
+  text-decoration: underline;
+  text-decoration-color: var(--mark-color, #b02a37);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: .1em;
+}
+
+.color-palette {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem;
+}
+
+.color-swatch {
+  align-items: center;
+  background: var(--swatch-color);
+  border: 2px solid rgba(0, 0, 0, .14);
+  border-radius: 50%;
+  display: inline-flex;
+  height: 2.15rem;
+  justify-content: center;
+  padding: 0;
+  transition: transform .12s ease, box-shadow .12s ease;
+  width: 2.15rem;
+}
+
+.color-swatch:hover {
+  transform: scale(1.1);
+}
+
+.color-swatch.active {
+  box-shadow: 0 0 0 3px #fff, 0 0 0 5px #344054;
+}
+
+.color-swatch span {
+  color: #27303a;
+  font-size: .8rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.mark-style.active {
+  background: #273f54;
+  border-color: #273f54;
+  color: #fff;
+}
+
+.mark-style.active::before {
+  content: "✓ ";
+}
+
+.mark-style:focus-visible,
+.color-swatch:focus-visible,
+.word:focus-visible {
+  outline: 3px solid #0d6efd;
+  outline-offset: 3px;
+}
+
+.verse.search-match {
+  background: rgba(13, 110, 253, .055);
+  border-radius: .5rem;
+  box-shadow: inset 3px 0 #0d6efd;
+  padding: .2rem .55rem;
+}
+
+.word.search-hit {
+  background: #d7ecff;
+  box-shadow: 0 0 0 1px #0d6efd;
+}
+
+.selection-active {
+  color: #0d6efd !important;
+}
+
+
+/* marked words keep dark ink on their light colour, whatever the theme */
+.word.mark-highlight,
+.word.search-hit,
+.word:hover {
+  color: #20252b;
+}
+
+.color-palette .color-swatch {
+  cursor: pointer;
+}
+.mark-style.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--primary-foreground);
+}
+.mark-style.active::before {
+  content: "✓ ";
+}
+.mark-style:focus-visible,
+.color-swatch:focus-visible,
+.word:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 3px;
+}
+.color-swatch.active {
+  box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--foreground);
+}
+#statusMessage {
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  background: var(--primary-soft);
+  padding: 0.6rem 1rem;
+  font-size: 0.9rem;
+}
+#statusMessage.alert-danger,
+#statusMessage.alert-warning {
+  color: var(--danger);
+}
+#markArchiveList li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+#markArchiveList button {
+  cursor: pointer;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  padding: 0.35rem 0.75rem;
+}
+
+/* immersive reading: only the text and its guide */
+.immersive-reading [data-mark-chrome] {
+  display: none !important;
+}
+.immersive-reading .mark-reading {
+  border: 0;
+  background: transparent;
+}
+
+@page {
+  size: A4;
+  margin: 1.7cm 1.6cm;
+}
+
+@media print {
+  body.marking > :not(#printContent) {
+    display: none !important;
+  }
+  html,
+  body.marking {
+    background: #fff !important;
+    color: #111;
+    height: auto;
+    overflow: visible;
+  }
+
+  #printContent {
+    display: block !important;
+    font-family: var(--print-font, Georgia, "Times New Roman", serif);
+    font-size: var(--print-size, 10pt);
+    line-height: var(--print-spacing, 1.45);
+  }
+
+  .print-title {
+    font-size: 18pt;
+    margin: 0 0 .2em;
+    text-align: center;
+  }
+
+  .print-edition {
+    color: #444;
+    font-family: Arial, sans-serif;
+    font-size: 9pt;
+    margin: 0 0 1.5em;
+    text-align: center;
+  }
+
+  .print-book-title {
+    border-bottom: 1px solid #888;
+    font-size: 16pt;
+    margin: 1.2em 0 .6em;
+    padding-bottom: .2em;
+    break-after: avoid;
+  }
+
+  .print-book-title:not(.first-book-title) {
+    break-before: page;
+  }
+
+  .print-chapter-title {
+    font-size: 12pt;
+    margin: 1em 0 .4em;
+    break-after: avoid;
+  }
+
+  .pericope-source {
+    color: #444;
+    font-family: Arial, sans-serif;
+    font-size: 8pt;
+    margin-bottom: 1em;
+  }
+
+  .pericope-heading {
+    border-left: 2px solid #777;
+    color: #222;
+    font-family: var(--print-font, Georgia, "Times New Roman", serif);
+    font-size: 1.08em;
+    margin: .85em 0 .35em;
+    padding: .15em .5em;
+    break-after: avoid;
+  }
+
+  .pericope-continuation {
+    background: transparent;
+    border: 0;
+    color: #444;
+    font-family: var(--print-font, Georgia, "Times New Roman", serif);
+    font-size: .9em;
+    padding: 0;
+  }
+
+  .print-verse {
+    margin: 0 0 .35em;
+    orphans: 2;
+    widows: 2;
+  }
+
+  .print-layout-continuous .print-verse {
+    display: inline;
+    margin: 0;
+  }
+
+  .print-layout-continuous .print-verse::after {
+    content: " ";
+  }
+
+  .print-layout-columns section {
+    column-count: 2;
+    column-gap: 1.5rem;
+  }
+
+  .print-layout-columns .print-chapter-title {
+    column-span: all;
+  }
+
+  .print-verse-number {
+    color: #555;
+    font-family: Arial, sans-serif;
+    font-size: 8pt;
+    margin-right: .3em;
+    vertical-align: super;
+  }
+
+  .print-word.mark-highlight {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

@@ -10,3 +10,16 @@
   #bsPanel { --bs-offcanvas-width: 52vw; }
   body.bs-open .bs-page { margin-left: 0; margin-right: 0; width: 48vw; max-width: 48vw; }
 }
+
+/* the page of one passage: its study instead of the chapter */
+body.bs-full .bs-page > :not(#bsPanel) { display: none; }
+body.bs-full #bsPanel { position: static; visibility: visible; transform: none; width: auto; border: 0; background: transparent; }
+body.bs-full #bsPanel .btn-close { display: none; }
+body.bs-full #bsPanel .offcanvas-body { overflow: visible; }
+
+/* the same study inside the side panel of the practice pages */
+body.bs-painel .bs-page { padding: 0 !important; max-width: none; }
+body.bs-painel #bsVerseNav { display: none; }
+body.bs-painel .offcanvas-header { padding: 0.5rem 0.75rem; }
+body.bs-painel .offcanvas-body { padding: 0.5rem 0.75rem; }
+body.bs-painel .eyebrow { display: none; }

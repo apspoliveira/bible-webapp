@@ -2,8 +2,8 @@
 // Usage: node facebook_search.mjs "<query>" [max scrolls]   stdin: JSON {cookies: {...}}
 // stdout: one JSON per line {"page": {slug, name}} / {"error": ...} / {"done": N}
 import { spawn } from 'node:child_process';
-import { mkdtempSync, rmSync } from 'node:fs';
-import { tmpdir } from 'node:os';
+import { mkdirSync, mkdtempSync, rmSync } from 'node:fs';
+import { homedir } from 'node:os';
 import { join } from 'node:path';
 const [query, scrollsArg] = process.argv.slice(2);
 const scrolls = Number(scrollsArg) || 8;
@@ -13,7 +13,10 @@ let stdin = '';
 for await (const c of process.stdin) stdin += c;
 const cookies = (stdin ? JSON.parse(stdin) : {}).cookies || {};
 const port = 9400 + Math.floor(Math.random() * 20000);
-const profile = mkdtempSync(join(tmpdir(), 'fb-search-'));
+// on disk: /tmp is held in memory
+const PROFILES = join(homedir(), '.cache', 'bible-webapp', 'chrome');
+mkdirSync(PROFILES, { recursive: true });
+const profile = mkdtempSync(join(PROFILES, 'fb-search-'));
 const chrome = spawn('google-chrome', ['--headless=new', '--no-sandbox', '--disable-gpu', '--blink-settings=imagesEnabled=false', '--mute-audio', '--disable-extensions', '--disable-background-networking', '--autoplay-policy=user-gesture-required', '--renderer-process-limit=1', '--window-size=1280,1800', '--lang=pt-PT',
   '--remote-debugging-port=' + port, '--user-data-dir=' + profile, 'about:blank'], { stdio: 'ignore', env: { ...process.env, DBUS_SESSION_BUS_ADDRESS: 'disabled:' } });
 const cleanup = () => { try { chrome.kill(); } catch {} try { rmSync(profile, { recursive: true, force: true }); } catch {} };

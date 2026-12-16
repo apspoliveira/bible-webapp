@@ -1,1 +1,0 @@
-import{i as e,n as t,r as n,s as r,t as i}from"./theme-browser-bvVpoMtK.js";import{Ot as a}from"./index-WPqPcfMl.js";var o=a();function s(){return(0,o.jsx)(i,{title:`Temas dos dicionários`,description:`Cada entrada de um dicionário bíblico é um tema: escolha entradas e veja os versículos que o texto cita.`,sources:[n,t,r,e]})}export{s as ThemesDictionariesPage};

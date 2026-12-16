@@ -19,7 +19,8 @@ KINDS = {"facebook": [("facebook_account", "RUNNER")], "instagram": [("instagram
 
 _lock = threading.Lock()
 _pages = {}  # page id -> (kind, moment it stops counting)
-_busy_since = {}  # kind -> when its job was first seen with no page (a job started without one gets SILENCE)
+_busy_since = {}  # kind -> when its job was first seen with no page
+_watched = set()  # kinds whose running job has had a page: only those can be abandoned
 
 
 def seen(page, kind, closing=False):
@@ -92,7 +93,13 @@ def check():
     kinds, anyone = _open_kinds()
     abandoned = []
     for kind in KINDS:
-        if kind in kinds or not any(_running(job) for job in _jobs(kind)):
+        running = any(_running(job) for job in _jobs(kind))
+        if not running:
+            _watched.discard(kind)
+        elif kind in kinds:
+            _watched.add(kind)
+        # a job whose page never announced itself (opened before this importer, or started by hand) is left alone
+        if kind in kinds or not running or kind not in _watched:
             _busy_since.pop(kind, None)
             continue
         since = _busy_since.setdefault(kind, time.time())

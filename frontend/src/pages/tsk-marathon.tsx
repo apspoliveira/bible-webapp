@@ -114,7 +114,7 @@ function Marathon({ records, totalLinks, books }: { records: TskRecord[]; totalL
           <Stat value={formatNumber(Math.ceil(records.length / 24))} label="passagens por hora para terminar em 24 h" />
         </div>
         <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-border pt-4">
-          <p className="max-w-2xl text-[13px] leading-relaxed text-muted">
+          <p className="max-w-2xl text-sm leading-relaxed text-muted">
             O índice é o TSK local desta aplicação, não uma lista de todas as ligações possíveis. O progresso fica guardado neste navegador.
           </p>
           <div className="flex gap-2">
@@ -140,7 +140,7 @@ function Marathon({ records, totalLinks, books }: { records: TskRecord[]; totalL
         />
         <div className="flex flex-wrap items-center justify-between gap-3">
           <ModeSwitch mode={mode} onChange={setMode} />
-          <span className="tabular text-[13px] text-muted">
+          <span className="tabular text-sm text-muted">
             {formatNumber(filtered.length)} passagens e {formatNumber(filteredLinks)} ligações neste filtro
           </span>
         </div>
@@ -161,16 +161,15 @@ function ModeSwitch({ mode, onChange }: { mode: 'catalog' | 'cards'; onChange: (
     { id: 'cards' as const, label: 'Cartões', icon: Layers },
   ];
   return (
-    <div role="radiogroup" aria-label="Modo de estudo" className="inline-flex rounded-xl bg-surface-2 p-1">
+    <div role="group" aria-label="Modo de estudo" className="inline-flex rounded-xl bg-surface-2 p-1">
       {options.map((o) => (
         <button
           key={o.id}
           type="button"
-          role="radio"
-          aria-checked={mode === o.id}
+          aria-pressed={mode === o.id}
           onClick={() => onChange(o.id)}
           className={cn(
-            'flex h-8 items-center gap-2 rounded-lg px-3.5 text-sm font-medium transition-colors',
+            'flex h-11 items-center gap-2 rounded-lg px-3.5 text-sm font-medium transition-colors sm:h-8',
             mode === o.id ? 'bg-surface text-foreground shadow-sm' : 'text-muted hover:text-foreground',
           )}
         >
@@ -201,7 +200,7 @@ function ResetDialog({ disabled, onConfirm }: { disabled: boolean; onConfirm: ()
           <DialogClose asChild>
             <Button
               variant="primary"
-              className="bg-danger hover:bg-danger/90 dark:text-background"
+              className="bg-danger hover:brightness-90 dark:text-background"
               onClick={() => {
                 onConfirm();
                 toast.success('Progresso apagado.');
@@ -220,7 +219,7 @@ function Targets({ targets }: { targets: string[] }) {
   return (
     <ul className="flex flex-wrap gap-1.5" aria-label="Referências cruzadas">
       {targets.map((t, i) => (
-        <li key={i} className="tabular rounded-md bg-surface-2 px-2 py-0.5 text-[13px] text-foreground/85">
+        <li key={i} className="tabular rounded-md bg-surface-2 px-2 py-0.5 text-sm text-foreground/85">
           {t}
         </li>
       ))}
@@ -259,14 +258,14 @@ function Catalog({
               <li key={record.key} className="grid gap-3 p-5 sm:grid-cols-[1fr_auto] sm:gap-6">
                 <div className="min-w-0">
                   <div className="flex items-center gap-2">
-                    <h3 className="font-serif text-[17px] font-semibold">{record.reference}</h3>
+                    <h3 className="font-serif text-lg font-semibold">{record.reference}</h3>
                     {done && (
-                      <span className="inline-flex items-center gap-1 rounded-full bg-accent-soft px-2 py-0.5 text-xs font-medium text-accent-text">
+                      <span className="inline-flex items-center gap-1 rounded-full bg-accent-soft px-2 py-0.5 text-sm font-medium text-accent-text">
                         <Check className="size-3" aria-hidden /> Memorizada
                       </span>
                     )}
                   </div>
-                  {record.text && <p className="scripture mt-1.5 max-w-[70ch] text-[15px] text-foreground/80">{record.text}</p>}
+                  {record.text && <p className="scripture mt-1.5 max-w-[70ch] text-base text-foreground/80">{record.text}</p>}
                   <div className="mt-3">
                     <Targets targets={record.targets} />
                   </div>
@@ -363,7 +362,7 @@ function Flashcards({
 
   return (
     <div className="mx-auto w-full max-w-2xl">
-      <p className="tabular mb-3 text-center text-[13px] text-muted">{formatNumber(unknown.length)} por memorizar neste filtro</p>
+      <p className="tabular mb-3 text-center text-sm text-muted">{formatNumber(unknown.length)} por memorizar neste filtro</p>
       <AnimatePresence mode="wait" initial={false}>
         <motion.article
           key={current.key}
@@ -375,8 +374,8 @@ function Flashcards({
           className="relative overflow-hidden rounded-3xl border border-border bg-surface p-7 shadow-[0_1px_0_var(--border),0_18px_40px_-24px_rgb(24_33_58/0.35)] sm:p-10"
         >
           <span className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-primary via-primary to-accent" aria-hidden />
-          <h2 className="font-serif text-2xl font-semibold tracking-tight sm:text-[28px]">{current.reference}</h2>
-          {current.text && <p className="scripture mt-4 text-[17px] text-foreground/85">{current.text}</p>}
+          <h2 className="font-serif text-2xl font-semibold tracking-tight sm:text-3xl">{current.reference}</h2>
+          {current.text && <p className="scripture mt-4 text-lg text-foreground/85">{current.text}</p>}
 
           <AnimatePresence initial={false}>
             {revealed && (
@@ -387,7 +386,7 @@ function Flashcards({
                 className="overflow-hidden"
               >
                 <div className="mt-6 border-t border-border pt-5">
-                  <h3 className="mb-3 text-[13px] font-medium text-muted">
+                  <h3 className="mb-3 text-sm font-medium text-muted">
                     {current.targets.length === 1 ? '1 referência cruzada' : `${current.targets.length} referências cruzadas`}
                   </h3>
                   <Targets targets={current.targets} />

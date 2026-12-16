@@ -1,6 +1,6 @@
 import { Dialog as D } from 'radix-ui';
 import { ChevronDown, House, Menu, Moon, Palette, PanelLeftClose, PanelLeftOpen, Search, Sun, X } from 'lucide-react';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link, Outlet, useLocation } from 'react-router';
 import { Toaster } from 'sonner';
 import { Button } from '@/components/ui/button';
@@ -16,7 +16,7 @@ const isMac = typeof navigator !== 'undefined' && /Mac|iPhone|iPad/.test(navigat
 
 function Brand({ collapsed }: { collapsed?: boolean }) {
   return (
-    <Link to="/" className="flex items-center gap-2.5 rounded-lg px-1 py-1 text-foreground" aria-label="Início">
+    <Link to="/" className="flex min-h-11 min-w-11 items-center gap-2.5 rounded-lg px-1 py-1 text-foreground" aria-label="Início">
       <img
         src="https://sabbath-school.adventech.io/assets/logo.png"
         alt=""
@@ -24,7 +24,7 @@ function Brand({ collapsed }: { collapsed?: boolean }) {
         height={32}
         className="size-8 shrink-0 rounded-lg bg-white object-contain p-0.5 shadow-sm"
       />
-      {!collapsed && <span className="font-serif text-[17px] font-semibold tracking-tight">Estudo bíblico</span>}
+      {!collapsed && <span className="font-serif text-lg font-semibold tracking-tight">Estudo bíblico</span>}
     </Link>
   );
 }
@@ -50,8 +50,8 @@ function NavLink({
       onClick={onNavigate}
       aria-current={active ? 'page' : undefined}
       className={cn(
-        'group flex min-h-10 items-center gap-3 rounded-lg px-2.5 py-1 text-[14px] leading-snug transition-colors lg:min-h-[34px]',
-        nested && 'min-h-9 gap-2.5 py-1 text-[13.5px] lg:min-h-8',
+        'group flex min-h-10 items-center gap-3 rounded-lg px-2.5 py-1 text-sm leading-snug transition-colors lg:min-h-[2.125rem]',
+        nested && 'min-h-11 gap-2.5 py-1 text-sm lg:min-h-9',
         active ? 'bg-[var(--area-soft)] font-medium text-[var(--area-text)]' : 'text-foreground/80 hover:bg-surface-2 hover:text-foreground',
         collapsed && 'justify-center px-0',
       )}
@@ -138,7 +138,7 @@ function readOpen(): string[] | null {
 function SidebarNav({ collapsed, onNavigate }: { collapsed?: boolean; onNavigate?: () => void }) {
   const { pathname, search } = useLocation();
   const current = groupOf(pathname, search)?.label;
-  const [open, setOpen] = useState<string[]>(() => readOpen() ?? (current ? [current] : []));
+  const [open, setOpen] = useState<string[]>(() => readOpen() ?? [current ?? 'Estudar']);
 
   // arriving at a page opens its section, without closing the ones the person opened
   useEffect(() => {
@@ -188,7 +188,7 @@ function SidebarNav({ collapsed, onNavigate }: { collapsed?: boolean; onNavigate
               aria-expanded={isOpen}
               aria-controls={panelId}
               className={cn(
-                'group flex min-h-10 w-full items-center gap-3 rounded-lg px-2.5 text-left text-[14px] font-semibold transition-colors lg:min-h-9',
+                'group flex min-h-10 w-full items-center gap-3 rounded-lg px-2.5 text-left text-sm font-semibold transition-colors lg:min-h-9',
                 group.label === current ? 'text-primary' : 'text-foreground hover:bg-surface-2',
               )}
             >
@@ -241,7 +241,7 @@ function Sidebar() {
     <aside
       className={cn(
         'hidden shrink-0 flex-col border-r border-border bg-background transition-[width] duration-200 lg:flex',
-        collapsed ? 'w-[68px]' : 'w-64',
+        collapsed ? 'w-[4.25rem]' : 'w-64',
       )}
     >
       <div className={cn('flex items-center gap-2 px-4 pb-3 pt-4', collapsed && 'flex-col px-2')}>
@@ -279,7 +279,7 @@ function MobileTopbar() {
   const current = ALL_ITEMS.find((item) => isActive(item, pathname, search));
 
   return (
-    <header className="flex h-14 shrink-0 items-center gap-2 border-b border-border bg-background/90 px-3 backdrop-blur lg:hidden">
+    <header className="flex h-14 shrink-0 items-center gap-2 border-b border-border bg-background px-3 lg:hidden">
       <D.Root open={open} onOpenChange={setOpen}>
         <D.Trigger asChild>
           <Button variant="ghost" size="icon" aria-label="Abrir menu">
@@ -288,7 +288,7 @@ function MobileTopbar() {
         </D.Trigger>
         <D.Portal>
           <D.Overlay className="fixed inset-0 z-50 bg-[#0b1020]/40 data-[state=open]:animate-[fade-in_150ms_ease-out]" />
-          <D.Content className="fixed inset-y-0 left-0 z-50 flex w-[min(86vw,300px)] flex-col bg-background shadow-2xl focus:outline-none data-[state=open]:animate-[slide-in_200ms_ease-out]">
+          <D.Content className="fixed inset-y-0 left-0 z-50 flex w-[min(86vw,300px)] flex-col bg-background shadow-2xl focus:outline-2 focus:outline-transparent data-[state=open]:animate-[slide-in_200ms_ease-out]">
             <D.Title className="sr-only">Menu</D.Title>
             <D.Description className="sr-only">Todas as ferramentas de estudo</D.Description>
             <div className="flex items-center justify-between gap-2 p-4">
@@ -307,7 +307,7 @@ function MobileTopbar() {
         </D.Portal>
       </D.Root>
       <Brand collapsed />
-      <span className="min-w-0 flex-1 truncate font-serif text-[16px] font-semibold">{current?.title ?? 'Estudo bíblico'}</span>
+      <span className="min-w-0 flex-1 truncate font-serif text-base font-semibold">{current?.title ?? 'Estudo bíblico'}</span>
       <Button variant="ghost" size="icon" onClick={() => palette.open()} aria-label="Pesquisar">
         <Search />
       </Button>
@@ -326,7 +326,7 @@ function MobileTabbar() {
   return (
     <nav
       aria-label="Navegação rápida"
-      className="grid shrink-0 grid-cols-5 border-t border-border bg-background/95 pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden"
+      className="grid shrink-0 grid-cols-5 border-t border-border bg-background pb-[env(safe-area-inset-bottom)] lg:hidden"
     >
       {TABS.map((tab) => {
         const active = tab.to === '/' ? pathname === '/' : tab.title === current;
@@ -337,7 +337,7 @@ function MobileTabbar() {
             to={tab.to}
             aria-current={active ? 'page' : undefined}
             className={cn(
-              'flex flex-col items-center gap-1 py-2 text-[11px] font-medium',
+              'flex min-h-12 flex-col items-center justify-center gap-1 py-2 text-xs font-medium',
               active ? 'text-primary' : 'text-muted',
             )}
           >
@@ -356,24 +356,31 @@ const AREA_KEY: Record<string, string> = { Estudar: 'estudar', Memorizar: 'memor
 export function AppShell() {
   const { pathname, search } = useLocation();
   const { theme } = useTheme();
+  const mainRef = useRef<HTMLElement>(null);
+  const firstRoute = useRef(true);
 
   useEffect(() => {
     const item = ALL_ITEMS.find((it) => isActive(it, pathname, search));
     if (item) document.title = item === HOME ? 'Estudo bíblico' : `${item.title} · Estudo bíblico`;
+    if (firstRoute.current) {
+      firstRoute.current = false;
+      return;
+    }
+    mainRef.current?.focus({ preventScroll: true });
   }, [pathname, search]);
 
   return (
     <div className="flex h-dvh overflow-hidden" data-area={AREA_KEY[groupOf(pathname, search)?.label ?? ''] ?? 'inicio'}>
       <a
         href="#conteudo"
-        className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[60] focus:rounded-lg focus:bg-primary focus:px-4 focus:py-2 focus:text-primary-foreground"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[60] focus:flex focus:min-h-11 focus:items-center focus:rounded-lg focus:bg-primary focus:px-4 focus:py-2 focus:text-primary-foreground"
       >
         Saltar para o conteúdo
       </a>
       <Sidebar />
       <div className="flex min-w-0 flex-1 flex-col">
         <MobileTopbar />
-        <main id="conteudo" className="relative min-h-0 flex-1 overflow-y-auto">
+        <main ref={mainRef} tabIndex={-1} id="conteudo" className="relative min-h-0 flex-1 overflow-y-auto pb-[3.625rem] lg:pb-0">
           <Outlet />
         </main>
         <MobileTabbar />

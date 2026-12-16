@@ -143,7 +143,7 @@
   var literature = collection === 'literature';
   var social = collection === 'social';  // posts of social networks: the videos' catalogue, only those
   var youtube = collection === 'youtube' || social;
-  function isSocialItem(item) { return item.platform === 'instagram' || item.platform === 'whatsapp'; }
+  function isSocialItem(item) { return item.platform === 'instagram' || item.platform === 'whatsapp' || item.platform === 'facebook'; }
   var poetry = collection === 'poetry';
   var music = collection === 'music';
   var localOnly = magazine || dissertation || literature || youtube || poetry || music || sabbath;
@@ -1244,8 +1244,14 @@
   // and the Bible selectors offer every verse, not only those cited by the selected video
   function mediaScope() { return youtube && (scope.value === 'all' || scope.value === 'everything') ? scope.value : ''; }
   // only the verses the videos / posts of the scope cite (/youtube-refs)
+  // "só vídeo" + "só os vídeos do YouTube" ticked: leave out the other platforms' videos
+  function onlyYoutubeOn() {
+    var box = document.getElementById('youtubeOnly');
+    return !social && document.getElementById('youtubeType').value === 'video' && !!box && box.checked;
+  }
   function fetchMediaRefs() {
-    var query = 'group=' + (social ? 'social' : '') + '&type=' + encodeURIComponent(document.getElementById('youtubeType').value);
+    var query = 'group=' + (social ? 'social' : '') + '&type=' + encodeURIComponent(document.getElementById('youtubeType').value) +
+      (onlyYoutubeOn() ? '&platform=youtube' : '');
     if (mediaScope() === 'all' && youtubeChannel.value !== window.MEDIA_ALL_ORIGINS) query += '&channel=' + encodeURIComponent(youtubeChannel.value);
     return fetch('youtube-refs?' + query, { cache: 'no-cache' }).then(function (response) {
       if (!response.ok) throw new Error('HTTP ' + response.status);
@@ -1552,7 +1558,7 @@
       pager.classList.add('d-none');
       window.LibraryMedia.showVerse([bi, c, v].join('.'), {
         channel: mediaScope() === 'all' ? youtubeChannel.value : '', allOrigins: youtubeChannel.value === window.MEDIA_ALL_ORIGINS,
-        type: document.getElementById('youtubeType').value
+        type: document.getElementById('youtubeType').value, youtubeOnly: onlyYoutubeOn()
       }, content, status);
       return;
     }
@@ -2151,8 +2157,16 @@
       var allVideos = youtubeVideos;
       var counts, wantedType = !social && ['audio', 'video'].indexOf(localStorage.getItem('youtubeType')) !== -1 ? localStorage.getItem('youtubeType') : '';
       typeSelect.value = wantedType;
-      // YouTube entries carry no mediaType: they are videos
-      function ofType(item) { return !wantedType || (item.mediaType || 'video') === wantedType; }
+      var onlyBox = document.getElementById('youtubeOnly'), onlyField = document.getElementById('youtubeOnlyField');
+      var wantedOnly = !social && localStorage.getItem('youtubeOnly') === '1';
+      onlyBox.checked = wantedOnly;
+      // the option shows only with "só vídeo"
+      function syncOnlyField() { onlyField.classList.toggle('d-none', social || wantedType !== 'video'); }
+      syncOnlyField();
+      // YouTube entries carry no mediaType: they are videos (and have no platform: the other platforms name theirs)
+      function ofType(item) {
+        return (!wantedType || (item.mediaType || 'video') === wantedType) && !(wantedType === 'video' && wantedOnly && item.platform);
+      }
       var ALL_ORIGINS = window.MEDIA_ALL_ORIGINS = '__all__';
       function inOrigin(item) { return youtubeChannel.value === ALL_ORIGINS || item.channel === youtubeChannel.value; }
       // "all the books of the origin" reads every transcript: only for a few
@@ -2202,7 +2216,7 @@
         limitScope();
       }
       var wanted = allVideos.find(function (item) { return item.id === params.get('studyBook'); });
-      if (wanted && !ofType(wanted)) { wantedType = ''; typeSelect.value = ''; }  // a link to one item always opens it
+      if (wanted && !ofType(wanted)) { wantedType = ''; typeSelect.value = ''; syncOnlyField(); }  // a link to one item always opens it
       buildChannels(wanted ? wanted.channel : params.get('channel'));
       youtubeChannel.addEventListener('change', function () {
         catalogue = youtubeVideos.filter(inOrigin);
@@ -2214,6 +2228,14 @@
       typeSelect.addEventListener('change', function () {
         wantedType = typeSelect.value;
         if (!social) localStorage.setItem('youtubeType', wantedType);
+        syncOnlyField();
+        buildChannels(youtubeChannel.value);
+        populateBookCatalogue(catalogue);
+        loadBook();
+      });
+      onlyBox.addEventListener('change', function () {
+        wantedOnly = onlyBox.checked;
+        localStorage.setItem('youtubeOnly', wantedOnly ? '1' : '0');
         buildChannels(youtubeChannel.value);
         populateBookCatalogue(catalogue);
         loadBook();

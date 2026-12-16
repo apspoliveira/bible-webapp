@@ -15,3 +15,6 @@ frontend/node_modules/
 # Local model and vectors for the verse suggestions (scripts/verse_embeddings.py, build_cocitation.py)
 data/models/
 data/youtube/playlists-state.json
+
+# Tesseract language data for reading text in post images (scripts/image_text.py)
+data/tessdata/

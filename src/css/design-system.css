@@ -305,6 +305,7 @@ html[data-look="pergaminho"] {
 }
 html[data-look="pergaminho"][data-bs-theme="dark"] {
   --app-primary: #e0a070; --app-primary-rgb: 224, 160, 112; --app-primary-hover: #ebb68d;
+  --app-accent: #d9a94a; --app-accent-text: #e0b45c; --app-accent-soft: rgba(224, 180, 92, 0.14); /* the light look's gold would win here (higher specificity): 2.7:1 on the dark paper */
   --app-surface: #251d15;
   --bs-body-color: #efe6d4; --bs-body-color-rgb: 239, 230, 212; --bs-emphasis-color: #ffffff;
   --bs-secondary-color: #b8a98f; --bs-body-bg: #1c1610; --bs-body-bg-rgb: 28, 22, 16;

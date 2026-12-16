@@ -1,0 +1,18 @@
+{
+ "home": "Alvos de toque ≥ 44px no telemóvel, escala tipográfica modular, superfícies opacas.",
+ "cadeia-thompson": "Antes: página antiga (iframe). Depois: React nativo com 'Por passagem / Por tema Thompson', temas em português, seletor de temas com subtemas.",
+ "ranking-palavras": "Migalhas de pão (← Palavras), escala tipográfica, sem scroll interno.",
+ "mais-comentados": "Migalhas de pão (← Estudar), densidade da lista, alvos de toque.",
+ "temas-nave-torrey": "PÁGINA NOVA. Temas e subtemas do Nave (5 322) e do Torrey (628), com versículos e botões de memorizar.",
+ "temas-dicionarios": "PÁGINA NOVA. Entradas do Easton (português e inglês), Smith e ISBE como temas.",
+ "temas-biblioteca": "PÁGINA NOVA. Livros, revistas, dissertações, vídeos e áudios da biblioteca como temas.",
+ "maratona-tsk": "Escala tipográfica, alvos de toque, cores de estado.",
+ "cadeia-thompson-resultados": "Resultados da Cadeia Thompson para João 3:16: painel de temas em português, densidade da lista, ações de memorizar.",
+ "temas-nave-torrey-lista": "Lista de temas Nave/Torrey com pesquisa e subtemas (▸).",
+ "temas-dicionarios-lista": "Entradas dos dicionários, com abas por dicionário (select no telemóvel).",
+ "temas-biblioteca-lista": "Fontes da biblioteca como temas: livros, revistas, dissertações, vídeos, áudios.",
+ "cadeia-thompson-temas": "Cadeia Thompson, separador «Por tema Thompson» com nomes em português.",
+ "temas-biblioteca-ellen-white": "Temas-chave extraídos do texto de Ellen G. White (antes mostrava títulos de obras).",
+ "temas-biblioteca-facebook": "Facebook agora aparece na biblioteca, com temas-chave das publicações.",
+ "temas-biblioteca-resultados": "Tema escolhido em Ellen White, com subtemas por obra e versículos citados junto às passagens do tema."
+}

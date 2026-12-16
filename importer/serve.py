@@ -4,6 +4,7 @@ reads what is saved here. Port 8792."""
 import http.server
 import json
 import os
+import signal
 import socketserver
 import subprocess
 import sys
@@ -13,12 +14,13 @@ from urllib.parse import urlsplit, parse_qs
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(ROOT / "scripts"))
+import presence  # noqa: E402
 
 PORT = int(os.environ.get("IMPORTER_PORT", "8792"))
-POSTS = ("/transcript-save", "/transcript-skip", "/transcript-fetch", "/transcript-list", "/transcript-run", "/transcript-run-stop", "/live-start", "/live-stop", "/live-clock",
+POSTS = ("/presence", "/transcript-save", "/transcript-skip", "/transcript-fetch", "/transcript-list", "/transcript-run", "/transcript-run-stop", "/live-start", "/live-stop", "/live-clock",
          "/article-save", "/article-queue-add", "/article-discover", "/article-fetch", "/article-skip", "/article-run", "/article-run-stop",
-         "/instagram-save", "/instagram-transcribe", "/whatsapp-save")
-BIG_POSTS = ("/transcript-save", "/transcript-run", "/article-run", "/article-save", "/article-queue-add", "/instagram-save", "/whatsapp-save")
+         "/instagram-save", "/instagram-transcribe", "/instagram-account-run", "/instagram-account-stop", "/instagram-account-status", "/whatsapp-save", "/facebook-save", "/facebook-account-run", "/facebook-account-stop", "/facebook-account-status", "/social-list")
+BIG_POSTS = ("/transcript-save", "/transcript-run", "/article-run", "/article-save", "/article-queue-add", "/instagram-save", "/whatsapp-save", "/facebook-save")
 
 
 def verse_filter_NoVerses():
@@ -75,12 +77,19 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         if not isinstance(request, dict):
             self.json_response({"error": "Pedido inválido."}, 400)
             return
-        if path.startswith("/live-"):
+        if path == "/presence":
+            presence.seen(request.get("page"), request.get("kind"), request.get("closing") is True)
+            self.json_response({"ok": True})
+        elif path.startswith("/live-"):
             self.live(path, request)
         elif path.startswith("/article-"):
             self.article(path, request)
         elif path.startswith("/instagram-"):
             self.instagram(path, request)
+        elif path == "/social-list":
+            self.social_list(request)
+        elif path.startswith("/facebook-"):
+            self.facebook(request)
         elif path == "/whatsapp-save":
             self.whatsapp(request)
         else:
@@ -118,6 +127,21 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.json_response(result)
 
     def instagram(self, path, request):
+        if path.startswith("/instagram-account-"):
+            import instagram_account
+            runner = instagram_account.RUNNER
+            try:
+                if path.endswith("-run"):
+                    accounts = request.get("accounts") if isinstance(request.get("accounts"), list) else []
+                    result = runner.start(accounts, request.get("limit") or 0, request.get("pause"), request.get("parallel") or 1,
+                                          request.get("ocr") is not False)
+                else:
+                    result = runner.stop() if path.endswith("-stop") else runner.status()
+            except (ValueError, TypeError) as error:
+                self.json_response({"error": str(error)}, 400)
+                return
+            self.json_response(result)
+            return
         import instagram_capture
         try:
             result = (instagram_capture.save if path == "/instagram-save" else instagram_capture.transcribe)(request)
@@ -129,6 +153,48 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             return
         except (OSError, RuntimeError, subprocess.SubprocessError) as error:
             self.log_error("Instagram capture failed: %s", error)
+            self.json_response({"error": str(error)}, 500)
+            return
+        self.json_response(result)
+
+    def social_list(self, request):
+        """The list of Instagram accounts / Facebook pages (data/instagram/accounts.txt, data/facebook/pages.txt),
+        with what is saved of each; `add` (a list of names or addresses) appends the new ones first."""
+        import social_lists
+        platform = str(request.get("platform") or "")
+        if platform not in social_lists.FILES:
+            self.json_response({"error": "Plataforma inválida."}, 400)
+            return
+        added = social_lists.add(platform, [str(x) for x in request.get("add")[:500]]) if isinstance(request.get("add"), list) else []
+        self.json_response({"entries": social_lists.listing(platform), "added": len(added)})
+
+    def facebook(self, request):
+        if self.path.split("?")[0].startswith("/facebook-account-"):
+            import facebook_account
+            path, runner = self.path.split("?")[0], facebook_account.RUNNER
+            try:
+                if path.endswith("-run"):
+                    pages = request.get("accounts") if isinstance(request.get("accounts"), list) else []
+                    result = runner.start(pages, request.get("limit") or 0, request.get("pause"), request.get("parallel") or 1,
+                                          request.get("ocr") is not False)
+                else:
+                    result = runner.stop() if path.endswith("-stop") else runner.status()
+            except (ValueError, TypeError) as error:
+                self.json_response({"error": str(error)}, 400)
+                return
+            self.json_response(result)
+            return
+        import facebook_capture
+        try:
+            result = facebook_capture.save(request)
+        except verse_filter_NoVerses() as error:
+            self.json_response({"error": str(error), "noVerses": True}, 422)
+            return
+        except ValueError as error:
+            self.json_response({"error": str(error)}, 400)
+            return
+        except (OSError, RuntimeError, subprocess.SubprocessError) as error:
+            self.log_error("Facebook capture failed: %s", error)
             self.json_response({"error": str(error)}, 500)
             return
         self.json_response(result)
@@ -304,5 +370,17 @@ class ThreadingTCPServer(socketserver.ThreadingMixIn, socketserver.TCPServer):
 
 
 if __name__ == "__main__":
+    sys.path.insert(0, str(HERE.parent / "scripts"))
+    import chrome_guard
+    chrome_guard.sweep()  # browsers left behind by an earlier run
+    presence.watch()  # stops what no open page is watching
+
+    def leave(*_):
+        presence.stop_jobs()
+        presence.stop_children()
+        sys.exit(0)
+
+    for number in (signal.SIGTERM, signal.SIGINT):
+        signal.signal(number, leave)
     with ThreadingTCPServer(("127.0.0.1", PORT), Handler) as httpd:
         httpd.serve_forever()

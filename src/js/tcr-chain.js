@@ -22,12 +22,15 @@
     results: document.getElementById('resultsSection'),
     summary: document.getElementById('resultsSummary'),
     topics: document.getElementById('startTopics'),
+    themes: document.getElementById('themePanel'),
     list: document.getElementById('referenceList'),
     download: document.getElementById('downloadButton'),
     saveAllMemo: document.getElementById('saveAllMemoButton')
   };
   var currentDownload = null;
   var currentChainVerses = [];
+  var chainContext = null; // what render() was given, so the themes can filter it again
+  var themeOff = Object.create(null); // themes (full names) the person unticked
   var wordMarks = window.BibleWordMarks.create({
     root: els.list,
     toolbar: document.getElementById('wordMarkTools'),
@@ -563,16 +566,137 @@
       : 'Todos os versículos desta cadeia já estavam na lista de memorização.', 'success');
   }
 
-  function render(start, result, depthLimit, verseLimit, options) {
-    var startRef = start.reference;
-    currentChainVerses = result.verses.slice();
-    els.topics.innerHTML = result.topics.length
-      ? '<strong>Tópicos ligados ao versículo inicial:</strong> ' +
-        result.topics.map(escapeHtml).join('; ')
-      : '<span class="text-secondary">Não há tópicos Thompson indexados para o versículo inicial.</span>';
+  // ---- themes: every distinct "topic › section › subsection" of the chain (the finest level the
+  // Thompson index has) can be ticked or unticked; the list, "Guardar todos" and the download follow
+  function themeTree(verses) {
+    var topics = Object.create(null);
+    verses.forEach(function (item) {
+      var parts = item.topic.split(' › ');
+      var head = parts.shift();
+      var topic = topics[head] || (topics[head] = { name: head, themes: Object.create(null), count: 0 });
+      var theme = topic.themes[item.topic] || (topic.themes[item.topic] = {
+        full: item.topic, label: parts.join(' › ') || 'Referências gerais do tópico', count: 0, depth: item.depth });
+      theme.count++;
+      theme.depth = Math.min(theme.depth, item.depth);
+      topic.count++;
+    });
+    return Object.keys(topics).sort(function (a, b) { return a.localeCompare(b, 'pt-PT'); }).map(function (name) {
+      var topic = topics[name];
+      topic.list = Object.keys(topic.themes).map(function (key) { return topic.themes[key]; })
+        .sort(function (a, b) { return a.depth - b.depth || a.label.localeCompare(b.label, 'pt-PT'); });
+      return topic;
+    });
+  }
+
+  function buildThemePanel(verses) {
+    var tree = themeTree(verses);
+    var total = tree.reduce(function (sum, topic) { return sum + topic.list.length; }, 0);
+    if (!total) { els.themes.innerHTML = ''; return; }
+    var html = '<details class="scope-options" id="themeDetails"><summary id="themeSummary">Escolher temas da cadeia</summary><div class="pt-3">' +
+      '<div class="d-flex flex-wrap gap-2 mb-2">' +
+      '<input class="form-control form-control-sm scope-search" id="themeSearch" type="search" placeholder="Filtrar temas…" aria-label="Filtrar temas">' +
+      '<button class="btn btn-outline-secondary btn-sm" id="themesAll" type="button">Todos</button>' +
+      '<button class="btn btn-outline-secondary btn-sm" id="themesNone" type="button">Nenhum</button></div>' +
+      '<p class="form-text mb-2">Cada caixa é um tema no nível mais fino do índice Thompson (tópico › secção › subsecção). Marque a caixa do tópico para marcar todos os seus temas.</p>' +
+      '<div id="themeList" class="scope-options-list">';
+    tree.forEach(function (topic, topicIndex) {
+      html += '<div class="theme-topic mb-2" data-topic="' + topicIndex + '"><label class="fw-semibold">' +
+        '<input class="form-check-input me-1 theme-topic-box" type="checkbox" checked> ' + escapeHtml(topic.name) +
+        ' <span class="text-secondary fw-normal small">(' + topic.count + ')</span></label><div class="ms-4">';
+      topic.list.forEach(function (theme) {
+        html += '<label class="d-block small theme-choice" data-search="' + escapeHtml((topic.name + ' ' + theme.label).toLocaleLowerCase('pt-PT')) + '">' +
+          '<input class="form-check-input me-1 theme-box" type="checkbox" checked data-theme="' + escapeHtml(theme.full) + '"> ' +
+          escapeHtml(theme.label) + ' <span class="text-secondary">· ' + theme.count + (theme.count === 1 ? ' versículo' : ' versículos') +
+          ' · nível ' + theme.depth + '</span></label>';
+      });
+      html += '</div></div>';
+    });
+    els.themes.innerHTML = html + '</div></div></details>';
+    els.themes.dataset.total = String(total);
+  }
+
+  function syncTopicBoxes() {
+    els.themes.querySelectorAll('.theme-topic').forEach(function (group) {
+      var boxes = group.querySelectorAll('.theme-box');
+      var on = group.querySelectorAll('.theme-box:checked').length;
+      var topicBox = group.querySelector('.theme-topic-box');
+      topicBox.checked = on === boxes.length;
+      topicBox.indeterminate = on > 0 && on < boxes.length;
+    });
+  }
+
+  function applyThemes() {
+    if (!chainContext) return;
+    var all = chainContext.result.verses;
+    var shown = all.filter(function (item) { return !themeOff[item.topic]; });
+    renderList(shown);
+    currentChainVerses = shown.slice();
+    var off = Object.keys(themeOff).length;
+    var summary = chainContext.baseSummary.replace('%COUNT%', String(shown.length));
+    if (off) summary += ' · ' + shown.length + ' de ' + all.length + ' versículos (temas escolhidos)';
+    els.summary.textContent = summary;
+    var themeSummary = document.getElementById('themeSummary');
+    if (themeSummary) {
+      var total = Number(els.themes.dataset.total || 0);
+      themeSummary.textContent = off ? 'Temas da cadeia: ' + (total - off) + ' de ' + total + ' escolhidos' : 'Escolher temas da cadeia';
+    }
+    var shownResult = { topics: chainContext.result.topics, verses: shown, truncated: chainContext.result.truncated };
+    currentDownload = {
+      text: buildDownload(chainContext.start, shownResult, summary, chainContext.verseLimit),
+      filename: chainContext.start.reference.toLocaleLowerCase('pt-PT')
+        .replace(/[<>:"/\\|?*\u0000-\u001f]/g, '-')
+        .replace(/[. ]+$/g, '') + ' - cadeia thompson.txt',
+      verseLimit: chainContext.verseLimit
+    };
+  }
+
+  function setAllThemes(on) {
+    els.themes.querySelectorAll('.theme-choice').forEach(function (choice) {
+      if (choice.hidden) return;
+      var box = choice.querySelector('.theme-box');
+      box.checked = on;
+      if (on) delete themeOff[box.dataset.theme]; else themeOff[box.dataset.theme] = true;
+    });
+    syncTopicBoxes();
+    applyThemes();
+  }
+
+  els.themes.addEventListener('change', function (event) {
+    var box = event.target;
+    if (box.classList.contains('theme-topic-box')) {
+      box.closest('.theme-topic').querySelectorAll('.theme-box').forEach(function (child) {
+        child.checked = box.checked;
+        if (box.checked) delete themeOff[child.dataset.theme]; else themeOff[child.dataset.theme] = true;
+      });
+    } else if (box.classList.contains('theme-box')) {
+      if (box.checked) delete themeOff[box.dataset.theme]; else themeOff[box.dataset.theme] = true;
+    } else {
+      return;
+    }
+    syncTopicBoxes();
+    applyThemes();
+  });
+  els.themes.addEventListener('click', function (event) {
+    if (event.target.id === 'themesAll') setAllThemes(true);
+    if (event.target.id === 'themesNone') setAllThemes(false);
+  });
+  els.themes.addEventListener('input', function (event) {
+    if (event.target.id !== 'themeSearch') return;
+    var text = event.target.value.trim().toLocaleLowerCase('pt-PT');
+    els.themes.querySelectorAll('.theme-choice').forEach(function (choice) {
+      choice.hidden = !!text && choice.dataset.search.indexOf(text) < 0;
+    });
+    els.themes.querySelectorAll('.theme-topic').forEach(function (group) {
+      group.hidden = !group.querySelector('.theme-choice:not([hidden])');
+    });
+  });
+
+  function result_all_empty() { return !chainContext || !chainContext.result.verses.length; }
+
+  function renderList(verses) {
     els.list.innerHTML = '';
     wordMarks.reset();
-    result.verses.forEach(function (item) {
+    verses.forEach(function (item) {
       var li = document.createElement('li');
       var headerRow = document.createElement('div');
       headerRow.className = 'd-flex flex-wrap align-items-baseline justify-content-between gap-2';
@@ -637,12 +761,24 @@
       li.appendChild(text);
       els.list.appendChild(li);
     });
-    if (!result.verses.length) {
+    if (!verses.length) {
       var empty = document.createElement('li');
-      empty.textContent = 'Não foram encontradas outras passagens nos tópicos deste versículo.';
+      empty.textContent = result_all_empty() ? 'Não foram encontradas outras passagens nos tópicos deste versículo.' : 'Nenhum tema selecionado: marque pelo menos um tema acima.';
       els.list.appendChild(empty);
     }
-    els.summary.textContent = startRef + ' · ' + result.verses.length +
+  }
+
+  function render(start, result, depthLimit, verseLimit, options) {
+    var startRef = start.reference;
+    currentChainVerses = result.verses.slice();
+    els.topics.innerHTML = result.topics.length
+      ? '<strong>Tópicos ligados ao versículo inicial:</strong> ' +
+        result.topics.map(escapeHtml).join('; ')
+      : '<span class="text-secondary">Não há tópicos Thompson indexados para o versículo inicial.</span>';
+    chainContext = { start: start, result: result, depthLimit: depthLimit, verseLimit: verseLimit, options: options, baseSummary: '' };
+    themeOff = Object.create(null);
+    buildThemePanel(result.verses);
+    chainContext.baseSummary = startRef + ' · ' + '%COUNT%' +
       ' versículos únicos na cadeia · profundidade máxima: ' + depthLimit +
       ' · ' + (options.testament === 'old' ? 'Antigo Testamento'
         : options.testament === 'new' ? 'Novo Testamento'
@@ -653,13 +789,7 @@
           : options.priority === 'topics' ? 'número de tópicos associados'
             : 'ordem bíblica') +
       (result.truncated ? ' · resultados limitados a ' + verseLimit : '');
-    currentDownload = {
-      text: buildDownload(start, result, els.summary.textContent, verseLimit),
-      filename: start.reference.toLocaleLowerCase('pt-PT')
-        .replace(/[<>:"/\\|?*\u0000-\u001f]/g, '-')
-        .replace(/[. ]+$/g, '') + ' - cadeia thompson.txt',
-      verseLimit: verseLimit
-    };
+    applyThemes();
     els.results.classList.remove('d-none');
     showStatus(result.truncated
       ? 'A pesquisa atingiu o limite de versículos. Reduza a profundidade ou aumente o limite para continuar.'

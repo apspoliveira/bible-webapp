@@ -1,0 +1,1220 @@
+# Páginas e grupos do Facebook a importar (importer/facebook.html). Uma por linha: «Nome - endereço», só o endereço ou só o nome da página.
+# Linhas com # são comentários. Acrescente à mão ou na página do importador.
+It Is Written - https://www.facebook.com/itiswritten
+gycweb - https://www.facebook.com/gycweb
+GYCEurope - https://www.facebook.com/GYCEurope
+davidasscherick - https://www.facebook.com/davidasscherick
+ASIministries - https://www.facebook.com/ASIministries
+revivalandreformation - https://www.facebook.com/revivalandreformation
+3abn.org - https://www.facebook.com/3abn.org
+AFCOE - https://www.facebook.com/AFCOE
+ASIeurope - https://www.facebook.com/ASIeurope
+Sabbath School (Adventech) - https://www.facebook.com/shabbatschool
+SDA Sabbath School - https://www.facebook.com/SeventhDayAdventistSabbathSchool
+Escola Sabatina Adventista - https://www.facebook.com/EscolaSabatinaAdventista
+Seventh-day Adventist Church - https://www.facebook.com/TheAdventistChurch
+Igreja Adventista do Sétimo Dia (mundial) - https://www.facebook.com/igrejaadventistamundo
+Amazing Facts - https://www.facebook.com/AmazingFacts
+Voice of Prophecy - https://www.facebook.com/vopministry
+Hope Channel - https://www.facebook.com/HopeChannelOfficial
+Doug Batchelor - https://www.facebook.com/dougbatchelor
+Adventistas Brasil - https://www.facebook.com/adventistasbrasiloficial
+Adventistas Sudamérica - https://www.facebook.com/IglesiaAdventistadelSeptimoDia
+IASD Lisboa Central - https://www.facebook.com/IASDLisboaCentral
+
+# Encontradas por discover_facebook_search.py (16-12-2026)
+Igreja Adventista do Sétimo Dia em Coimbra - https://www.facebook.com/iasdcoimbra
+Igreja Adventista do Sétimo Dia - Portugal - https://www.facebook.com/igrejaadventistapt
+Igreja Adventista do Sétimo Dia de Aveiro - https://www.facebook.com/igrejaadventistaaveiro
+Igreja Adventista do Sétimo Dia de Leiria - https://www.facebook.com/iasdleiria
+Igreja Adventista do Sétimo Dia de Santa Maria da Feira - https://www.facebook.com/iasdsantamariadafeira
+Igreja Adventista do Sétimo Dia - Canelas - https://www.facebook.com/iasd7canelas
+Igreja Adventista do Sétimo Dia - Porto - Portugal - https://www.facebook.com/IgrejaAdventistaDoPorto.Portugal
+Igreja Adventista do Sétimo Dia de Cascais - https://www.facebook.com/iasdcascais
+Igreja Adventista do Sétimo Dia em Espinho - https://www.facebook.com/iasdespinho
+Igreja Adventista do Sétimo Dia de Albufeira - https://www.facebook.com/iasd.albufeira
+Igreja Adventista do Sétimo Dia - https://www.facebook.com/amigosadventistasmundial
+Igreja Adventista do Sétimo Dia - Valença do Minho - PT - https://www.facebook.com/IASkmDVALENCA
+Igreja Adventista do Sétimo Dia de Vila Jataí / São Paulo-SP - https://www.facebook.com/vilajataisaopaulo
+Igreja Adventista do Sétimo Dia de São Brás - https://www.facebook.com/igrejaadventistadesaobras
+Igreja Adventista do Sétimo Dia de Itaipu - https://www.facebook.com/iasddeitaipu
+Igreja Adventista do Sétimo Dia - https://www.facebook.com/iasdvilasantoantonio
+Igreja Adventista do Sétimo Dia - Odivelas - https://www.facebook.com/adventistasodivelas
+Igreja Adventista do Sétimo Dia Filadélfia-Sul Lubango - https://www.facebook.com/Filadelfiasullubango
+Igreja Adventista do Sétimo Dia Central - Lubango - https://www.facebook.com/iasdcentraldolubango
+Igreja Adventista Do Sétimo Dia - https://www.facebook.com/grupodoengenhonovo
+Igreja Adventista do Sétimo Dia - Marco - https://www.facebook.com/iasdmarco
+Igreja Adventista do Sétimo Dia - Jardim Roma - https://www.facebook.com/jardimromaoficial
+Igreja Adventista do Sétimo dia Funchal - https://www.facebook.com/IgrejaAdventistaFunchal
+Igreja Adventista do Sétimo Dia · Itaituba · Distrito I - https://www.facebook.com/iasditaituba
+Igreja Adventista do Sétimo Dia - Altos do Calhau - https://www.facebook.com/iasdacalhau
+Igreja Adventista do Sétimo Dia da Figueira da Foz - https://www.facebook.com/IASDFigueiradaFoz
+Igreja Adventista do Sétimo Dia Matosinhos - https://www.facebook.com/IASDMatosinhos
+Igreja Adventista do Sétimo Dia do Caniço - https://www.facebook.com/IASDCanico
+Igreja Adventista do Sétimo Dia de Ermesinde - https://www.facebook.com/IASDErmesinde
+Igreja Adventista do Sétimo dia do Barreiro - https://www.facebook.com/Ia7dbarreiro
+Igreja Adventista do Sétimo Dia na Cidade Nova em Aracaju-Se - https://www.facebook.com/Cidadenovaiasd
+Igreja Adventista do Sétimo Dia das Mahotas Mãe - https://www.facebook.com/IASD.mahotasmae
+Igreja Adventista do Sétimo Dia Central de Aracaju - https://www.facebook.com/AdventistasAracaju
+Igreja Adventista do Sétimo Dia de Gaspar - https://www.facebook.com/iasdgaspar
+Igreja Adventista do Sétimo Dia MATÃO SP - https://www.facebook.com/Igrejaadventistado7diamatao
+Igreja Adventista do Sétimo Dia - Crominia - https://www.facebook.com/igrejaadventistacrominia
+Igreja Adventista do Sétimo Dia Jardim Bela Vista - https://www.facebook.com/IASDJBV
+Igreja Adventista Do Sétimo Dia, Brockton MA - https://www.facebook.com/IASDBROCKTON
+Igreja Adventista do Sétimo Dia - Central de Bento Gonçalves - https://www.facebook.com/centralbg
+Igreja Adventista do Sétimo Dia de Boavista - https://www.facebook.com/adventistasdeboavista
+Igreja Adventista do Sétimo Dia Central Areal - https://www.facebook.com/iasdcentralareal
+Igreja Adventista do Sétimo Dia - Orlando Brazilian Central - https://www.facebook.com/iasd.orlando
+Igreja Adventista do Sétimo Dia Central Novo Cacoal - https://www.facebook.com/IgrejaNovoCacoal
+Igreja Adventista do Sétimo Dia Vila Aparecida - https://www.facebook.com/IASDVilaAparecida
+Igreja Adventista do Sétimo Dia. Canápolis-Ba. - https://www.facebook.com/iasdcanapolis
+Igreja Adventista do Sétimo Dia do Pilarzinho - https://www.facebook.com/iasdpilarzinho
+Igreja Adventista do Sétimo Dia-Damião - https://www.facebook.com/iasddistritocuite
+Igreja Adventista do Sétimo dia do Pênfigo - https://www.facebook.com/iasdpenfigoOficial
+Igreja Adventista do Sétimo Dia de Teresópolis - https://www.facebook.com/iasdteresopolis
+Igreja Adventista do Sétimo Dia - https://www.facebook.com/NOVAMORADARECIFEPE
+Igreja Adventista do Sétimo Dia de Roçadas - https://www.facebook.com/igrejaderocadas.iasd
+Igreja Adventista do Sétimo Dia de Língua Portuguesa de Milão - https://www.facebook.com/IgrejaAdventistado7DiadeLinguaPortuguesadeMilao
+Igreja Adventista do Sétimo Dia - Honga - https://www.facebook.com/IASDHONGA
+Igreja Adventista do Sétimo Dia - https://www.facebook.com/jniasd7
+Igreja Adventista do Sétimo Dia Central do Huambo - https://www.facebook.com/CentralHuambo
+Igreja Adventista do Sétimo Dia - Piracicaba Central - https://www.facebook.com/iasdpiracicabacentral
+Igreja Adventista do Sétimo Dia Esplanada - https://www.facebook.com/iasdesplanadaRS
+Igreja Adventista do Sétimo Dia de Boa Vista do Guilherme - https://www.facebook.com/IgrejaAdventistaDoSetimoDiaBoaVistaDoGuilherme
+Igreja Adventista do Sétimo Dia - Tiradentes - https://www.facebook.com/iasdtiradentes.ita
+Igreja Adventista do Sétimo Dia - Central - Pimenta Bueno - https://www.facebook.com/iasdcentralpb
+Igreja Adventista do Sétimo Dia Central de Taquaralto - https://www.facebook.com/iasdtaquaralto
+Igreja Adventista do Sétimo Dia do Bungo - https://www.facebook.com/iasdbungo.oficial
+Igreja Adventista do Sétimo Dia - Bairro do Sumaré, Sobral, Ce. - https://www.facebook.com/iasdsumaresobralce
+Igreja Adventista do Sétimo Dia de Viseu - https://www.facebook.com/adventistasviseu
+Igreja Adventista do Sétimo Dia do Rangel - https://www.facebook.com/IasdRangel23
+Igreja Adventista do Sétimo Dia Central do Sequele - https://www.facebook.com/iasdsequele
+Igreja Adventista do Sétimo dia - Guaraqueçaba - https://www.facebook.com/iasd.guara7
+Igreja Adventista do Sétimo Dia Monte das Oliveiras- Moçâmedes - https://www.facebook.com/adventistasdosul
+Igreja Adventista do Sétimo Dia Jd. Maracanã - https://www.facebook.com/IASDJDMaracana
+Igreja Adventista do sétimo dia Bairro Bela Vista Colniza-MT - https://www.facebook.com/iasdblcolniza
+Igreja Adventista do 7º Dia em Avintes - https://www.facebook.com/IASDAVINTES
+Igreja Adventista Sétimo Dia - Touregas - https://www.facebook.com/iasdtouregas
+Igreja Adventista do 7º Dia - São Jorge - https://www.facebook.com/iasd7saojorge
+Igreja Adventista do 7º Dia de Sangalhos - https://www.facebook.com/iasdsangalhos
+Igreja Adventista do Sétimo Dia de Língua Portuguesa de Paris - Charen - https://www.facebook.com/IasdParisCharenton
+Igreja Adventista do Sétimo Dia - https://www.facebook.com/IASDitamogi
+Igreja Adventista do Sétimo dia - https://www.facebook.com/ADVIBT
+Igreja Adventista Do Sétimo Dia Do Pilar - https://www.facebook.com/adventistadosetimodiadopilar
+Igreja Adventista do Sétimo Dia de Renovo - https://www.facebook.com/iasdrenovo
+Igreja Adventista do Sétimo dia do Boa Vista - https://www.facebook.com/adventistasboavistacwb
+Igreja Adventista do Sétimo Dia Luso-Brasileira de Montréal - https://www.facebook.com/iasdmontreal
+Igreja Adventista do Sétimo Dia Shopping Park - https://www.facebook.com/iasdshoppingpark
+Igreja Adventista do Sétimo Dia - Cidade Jardim - https://www.facebook.com/IasdCidadeJardim.GO
+Igreja Adventista do Sétimo Dia do Largo da Batalha - https://www.facebook.com/IASDLargodaBatalha
+Igreja Adventista do Sétimo Dia Central De Porto Velho - https://www.facebook.com/iasdpvh
+Igreja Adventista do Sétimo Dia Caximba - https://www.facebook.com/caximbaiasd
+Igreja Adventista do Sétimo Dia - Soturno - https://www.facebook.com/iasdsoturno
+Igreja Adventista do Sétimo Dia Taboão - https://www.facebook.com/igrejaadventistataboao
+Igreja Adventista do Sétimo Dia - Vila Menuzo - https://www.facebook.com/iasdvilamenuzzo
+Igreja Adventista do Sétimo dia - Rio da Várzea - https://www.facebook.com/iasdriodavarzea
+Igreja Adventista do Sétimo Dia de Língua Portuguesa de Barcelona - https://www.facebook.com/adventista.barcelona
+Igreja Adventista do Sétimo Dia de Ariquemes - Setor 3 - https://www.facebook.com/iasdsetor3
+Igreja Adventista do Sétimo Dia Benfica - Fortaleza-Ce - https://www.facebook.com/adventistasbenficafortaleza
+Igreja Adventista do Sétimo dia -Jd. Brasil- Guarulhos - https://www.facebook.com/jdbrasilguarulhos
+Igreja Adventista do Sétimo Dia Jardim Florence - https://www.facebook.com/comunicaflorence
+Igreja Adventista do Sétimo Dia Jardim Varam - https://www.facebook.com/igrejaadventistajardimvaram
+Igreja Adventista do Sétimo Dia da Expansão do Setor O - https://www.facebook.com/comunicacaoiasdexpsto
+Igreja Adventista do Sétimo Dia - Caleme - RJ - https://www.facebook.com/iasdcalemerj
+Igreja Adventista do Sétimo Dia - Ponte Alta Norte - https://www.facebook.com/iasdpontealta
+Igreja Adventista do Sétimo Dia do Vila Nova - https://www.facebook.com/iasdvilanova611
+Igreja Adventista do Sétimo Dia Nova Brasília Ji-Paraná RO - https://www.facebook.com/iasdnb
+Igreja Adventista do Sétimo Dia - Central Campo Belo - https://www.facebook.com/iasdcentralcampobelo
+Igreja Adventista do Sétimo Dia de Capolo - https://www.facebook.com/iasdcapolo
+Igreja Adventista do Sétimo Dia de Vila Dias - https://www.facebook.com/IgrejaAdventistaVilaDias
+Igreja Adventista do Sétimo Dia Central de Rio do Sul - SC - https://www.facebook.com/iasdcentralrsl
+Igreja Adventista do Sétimo Dia - São Roque - SP - https://www.facebook.com/iasdsaoroque
+Igreja Adventista do Sétimo Dia do Sudoeste - https://www.facebook.com/iasdsudoeste
+Igreja Adventista do Sétimo Dia Toyohashi - https://www.facebook.com/Adventistatoyohashi
+Igreja Adventista do Sétimo dia Chapecó SC - Bela Vista - https://www.facebook.com/IASD.BelaVista.chapeco
+Igreja Adventista do Sétimo Dia - Pantanal - https://www.facebook.com/IASDPANTANAL
+Igreja Adventista do Sétimo Dia-Campina do Simão - https://www.facebook.com/iasdcampinadosimao
+Seventh-Day Adventist Church Mandara - https://www.facebook.com/MandaraSDChurch75p
+St. Louis Central Seventh-day Adventist Church - https://www.facebook.com/stlouiscentral
+Seventh Day Adventist Church - https://www.facebook.com/EllsworthSDA
+Seventh-day Adventist Church - Manila Center, Quezon Avenue - https://www.facebook.com/manilacenter
+Seventh-Day Adventist Church - https://www.facebook.com/SeventhdayAdventistChurchLocalConference
+AIIAS Seventh-day Adventist Church - https://www.facebook.com/aiiasadventistchurch
+Springfield Seventh-day Adventist Church - https://www.facebook.com/sgfadventist
+Seventh-day Adventist Church in Australia - https://www.facebook.com/AdventistsAustralia
+Southern Asian Seventh-day Adventist Church - https://www.facebook.com/SASDAC.Church
+HOPE Seventh-day Adventist Church - https://www.facebook.com/HOPESDACT
+Ipswich Seventh-day Adventist Church - https://www.facebook.com/isqsda
+Toronto Pilipino Seventh-day Adventist Church - https://www.facebook.com/TorontoPilipinoSDAC
+Frisco Seventh-Day Adventist Church - https://www.facebook.com/AdventistangBatangFrisco
+Philadelphia Seventh-day Adventist Church - https://www.facebook.com/philadelphiasdatoronto
+Valencia Central Seventh-Day Adventist Church - https://www.facebook.com/ValenciaCentralSDAChurch
+Seventh-Day Adventist Church MALTA - https://www.facebook.com/SDA.Malta
+Fresno Central Seventh-day Adventist Church - https://www.facebook.com/fresnocentralsda
+Seventh-day Adventist Church El Nido SDA - https://www.facebook.com/EL.NIDO.SDA
+Dubai Creekside Seventh-day Adventist Church - https://www.facebook.com/dubaicreeksidesdafellowship
+Seventh-day Adventist Church, Maryland, Lagos - https://www.facebook.com/sdacmarylandlagos
+Sampaloc Seventh-day Adventist Church (Official) - https://www.facebook.com/SampalocSDAchurch
+Geneva International Seventh-day Adventist Church - https://www.facebook.com/GenevaInternationalSDAChurch
+Filinvest Seventh-day Adventist Church - https://www.facebook.com/filinvest.adventist.church
+Seventh-day Adventist Church in Scotland - https://www.facebook.com/SeventhDayAdventistChurchInScotland
+Old Harbour Seventh-day Adventist Church - https://www.facebook.com/ohsda
+Agat-Santa Rita Seventh-day Adventist Church - https://www.facebook.com/agatsda
+Arlington Seventh-day Adventist Church - https://www.facebook.com/ArlingtonSDA
+Seventh-day Adventist Church Seychelles - https://www.facebook.com/sdaseychelles
+Dothan Seventh-day Adventist Church - https://www.facebook.com/dothanfirstsdachurch
+Grand Prairie Seventh-day Adventist Church - https://www.facebook.com/GPSDAGAZETTE
+Vernon Seventh-day Adventist Church - https://www.facebook.com/VernonSDAChurch
+Tierrasanta Seventh-day Adventist Church - https://www.facebook.com/TierrasantaSDAChurch
+Jasper Seventh-day Adventist Church - https://www.facebook.com/JasperINsda
+Bellville Seventh-day Adventist Church - https://www.facebook.com/BellvilleAdventist
+College Heights Seventh-day Adventist Church - https://www.facebook.com/chsda.ca
+Toowoomba Central Seventh-day Adventist Church - https://www.facebook.com/ToowoombaCentralSdaChurch
+Champaca Seventh-day Adventist Church - https://www.facebook.com/ChampacaSDAChurch
+Sunnyside Seventh-day Adventist Church - https://www.facebook.com/sunnysidechurch
+Whitehorse Seventh-day Adventist Church - https://www.facebook.com/whitehorsesda
+Sacramento Central Seventh-day Adventist Church - https://www.facebook.com/SacramentoCentral
+Manhattan Seventh-day Adventist Church - https://www.facebook.com/ManhattanSDAChurch
+Glenvale Seventh-day Adventist Church - https://www.facebook.com/GlenvaleSDAChurch
+Ponsonby Seventh-day Adventist Church - https://www.facebook.com/PonsonbySDA
+Filipino-International Seventh-day Adventist Church in Korea - https://www.facebook.com/filsdakchurchseoul
+Seventh-Day Adventist Church, Bohyen - https://www.facebook.com/BohyenSDAChurch
+Dauphin Seventh-day Adventist Church - https://www.facebook.com/DauphinAdventist
+Seventh-day Adventist Church Montego Bay - https://www.facebook.com/sdachurchmontegobay
+Seventh-day Adventist Church in Manila - Masinop Church - https://www.facebook.com/SeventhDayAdventistChurchInManila
+Ypao Seventh-Day Adventist Church - https://www.facebook.com/ypaosdachurch
+Riverside Seventh-day Adventist Church - https://www.facebook.com/RiversideAdventistChurch
+Visalia Seventh-day Adventist Church - https://www.facebook.com/VisaliaAdventist
+Kent Seventh-day Adventist Church - https://www.facebook.com/kentsda
+Edenville Seventh-Day Adventist Church - https://www.facebook.com/Edenvillesda
+Terrace Seventh-day Adventist Church - https://www.facebook.com/terraceadventist
+Morata 1 Seventh-Day Adventist Church - https://www.facebook.com/Morata1.SDAChurch
+Seventh Day Adventist Church - Adenta - https://www.facebook.com/adentasda
+All Nations Seventh-day Adventist Church - https://www.facebook.com/allnationsadventistchurch
+San Jose del Monte Seventh-day Adventist Church - https://www.facebook.com/sjdmsdachurch
+Farmville Seventh Day Adventist Church - https://www.facebook.com/FarmvilleSDAchurch
+Decatur Seventh-Day Adventist Church - https://www.facebook.com/DecaturSDA
+Malabon Seventh-day Adventist Church - https://www.facebook.com/malabonsda.church
+Seventh-day Adventist Church Bermuda Conference - https://www.facebook.com/sdabdaconference
+Alvarado Seventh-day Adventist Church - https://www.facebook.com/alvaradosda
+Labone Seventh-day Adventist Church - https://www.facebook.com/labonesda
+Warrnambool Seventh-day Adventist Church - https://www.facebook.com/warrnamboolsdachurch
+Dunedin Seventh-day Adventist Church - https://www.facebook.com/dunedinadventist
+Edinburgh Seventh-day Adventist Church - https://www.facebook.com/edinburghadventistchurch
+Minuyan Seventh Day Adventist Church - https://www.facebook.com/pallorinaseventhdayadventistchurch
+Warwick Seventh-day Adventist Church Bermuda - https://www.facebook.com/warwicksdachurchbda
+Hillview Seventh-day Adventist Church - https://www.facebook.com/hillviewsdabah
+Filipino Seventh-day Adventist Church Singapore - https://www.facebook.com/fsdac
+Seventh-Day Adventist Church - Laoag - https://www.facebook.com/SDAChurchLaoag
+Jurong Seventh-day Adventist Church - https://www.facebook.com/jurongsda
+Novaliches Seventh-Day Adventist Church - https://www.facebook.com/NovalichesSeventhDayAdventistChurch
+Seventh Day Adventist Church - Amman International - https://www.facebook.com/sdaintl
+Seventh-Day Adventist Church Camarin - https://www.facebook.com/camarinchurchsda
+Seventh-Day Adventist Church-Dalaguete CEBU - https://www.facebook.com/dalaguetesdachurch
+Campo Seventh-day Adventist Church - https://www.facebook.com/CampoSeventhdayAdventist
+North Okkalapa Seventh-day Adventist Church - https://www.facebook.com/sdanorthokkalapachurch
+Seventh day Adventist Church Mutare Central - https://www.facebook.com/SDAMutareCentral
+Das-agan Seventh-day Adventist Church SCM - https://www.facebook.com/DasaganAdventist.SCM
+Creek B Seventh-day Adventist Church - SCM - https://www.facebook.com/CreekB.AdventistSCM
+Philippine International Church of the Seventh-day Adventists - https://www.facebook.com/AUPPIC
+International Missionary Society Seventh-Day Adventist Church Reform M - https://www.facebook.com/IMScanada
+Adventist Review - https://www.facebook.com/AdventistReview
+Adventist Mission - https://www.facebook.com/AdventistMission
+Adventist News Network - https://www.facebook.com/AdventistNews
+Southern Adventist University - https://www.facebook.com/SouthernAdventistUniversity
+Paradise Valley Seventh-day Adventist Church - https://www.facebook.com/paradisevalleyadventist
+Liong Seventh-day Adventist Church - https://www.facebook.com/LiongAdventistChurch
+Selah Seventh-day Adventist Church - https://www.facebook.com/selahsdachurch
+Seventh-day Adventist Church, The Gambia - https://www.facebook.com/sdagambia
+Newcastle Seventh-Day Adventist Church UK - https://www.facebook.com/SDANewcastleUK
+Milan Filipino Seventh-day Adventist Church - https://www.facebook.com/mfsdachurch
+Seventh-day Adventist Church of Adairsville - https://www.facebook.com/AdairsvilleSDA
+Rochester Seventh-day Adventist Church - https://www.facebook.com/rochestersdachurch
+Wetherill Park Spanish Seventh-day Adventist Church - https://www.facebook.com/wetherillparkchurch
+New Hope Seventh-day Adventist Church - Quakers Hill - https://www.facebook.com/newhopeadventistchurch
+New Birth Seventh-Day Adventist Church - https://www.facebook.com/newbirthsda
+Nawamin Seventh-Day Adventist Church - https://www.facebook.com/nawaminsdac
+Seventh-day Adventist Church - Nepal Section - https://www.facebook.com/adventistnepal
+The Scarborough Filipino Seventh-Day Adventist Church - https://www.facebook.com/sfsdachurch
+Ooltewah Seventh-day Adventist Church - https://www.facebook.com/OoltewahSDA
+Seventh day Adventist Church Oman - https://www.facebook.com/SDAchurchOM
+St Joseph Seventh-day Adventist Church - https://www.facebook.com/stjoesda
+San Ramon Valley Seventh-day Adventist Church - https://www.facebook.com/sanramonvalleyseventhdayadventistchurch
+Seventh-day Adventist Church KAH - https://www.facebook.com/SDACKAH
+Vienna Seventh-day Adventist Church - https://www.facebook.com/viennavasdachurch
+College Park Seventh-day Adventist Church, Oshawa - https://www.facebook.com/collegeparkOshawa
+Aguardiente Seventh-day Adventist Church - https://www.facebook.com/aguarsda
+Hamilton Seventh-day Adventist Church - https://www.facebook.com/hamiltonsdachurchnsw
+Seventh-Day Adventist Church-Calitlitan - https://www.facebook.com/calitlitansdayouth
+Belleville Seventh-day Adventist Church - https://www.facebook.com/bellevillesda
+Rockhampton Seventh-day Adventist Church - https://www.facebook.com/RockySDAChurch
+Penang English Seventh-day Adventist Church - https://www.facebook.com/penangsda
+Gentry Seventh-day Adventist Church - https://www.facebook.com/gentryadventist
+Sylva Seventh-day Adventist Church - https://www.facebook.com/sylvaadventist
+Foxboro Seventh-day Adventist Church - https://www.facebook.com/foxboroSDAchurch
+Seventh-day Adventist Church, South West Ghana Union Conference - https://www.facebook.com/swgucadventist
+Taoyuan International Fellowship Seventh-day Adventist Church - https://www.facebook.com/TaoyuanInternationalFellowship
+Caboolture Seventh-day Adventist Church - https://www.facebook.com/cabooltureadventist
+Seventh day Adventist church patna - https://www.facebook.com/seventhdayadventistchurchpatna
+ROXAS Seventh-day Adventist Church - https://www.facebook.com/roxas.seventh.day.adventist.church.2026
+Purcell Seventh-Day Adventist Church - https://www.facebook.com/Purcellsda
+Naga City Seventh-day Adventist Church - https://www.facebook.com/NagaCitySDAChurch2020
+Orewa Seventh-day Adventist Church - https://www.facebook.com/OrewaSDA
+Cornwall Seventh-day Adventist Church - https://www.facebook.com/cornwallsdachurch
+Athens, GA Seventh-Day Adventist Church - https://www.facebook.com/AthensSDA
+Adventist Health - https://www.facebook.com/AdventistHealth
+Spectrum Magazine & Adventist Forum - https://www.facebook.com/spectrum.magazine
+Adventist Pioneer Library - https://www.facebook.com/adventistpioneerlibrari
+Adventist Frontier Missions Europe - https://www.facebook.com/AdventistFrontierMissionsEurope
+Association of Adventist Women - https://www.facebook.com/AssociationOfAdventistWomen
+Adventist Digital Library - https://www.facebook.com/adventistdigitallibrary
+Adventist Today - https://www.facebook.com/AToday.org
+Adventist Agriculture Association - https://www.facebook.com/AdventistAg
+Adventist Frontier Missions - https://www.facebook.com/AdventistFrontierMissions
+Adventist Fellowship - https://www.facebook.com/AdventistFellowship
+Adventist Parenting - https://www.facebook.com/AdventistParenting
+Adventist Young Professionals - https://www.facebook.com/yp.sda
+Adventist Education - https://www.facebook.com/AdventistEducation
+Adventist Publishing Ministries - https://www.facebook.com/adventistpublishing
+Adventist Book Center - https://www.facebook.com/AdventistBookCenter
+Adventist Archives - https://www.facebook.com/GC.SDA.Archives
+Adventist Health Ministries - https://www.facebook.com/AdventistHealthMinistries
+Adventist Record - https://www.facebook.com/AdventistRecord
+Adventist Mission Quarterlies - https://www.facebook.com/missionquarterlies
+Adventist World Radio - https://www.facebook.com/AWR360
+Adventist History Project - https://www.facebook.com/adventisthistorypodcast
+ADVENTIST WORLD - https://www.facebook.com/AdvWorld7
+Center for Adventist Research - https://www.facebook.com/AdventistHistory
+Adventist Health Ministries, Trans-European Division - TED - https://www.facebook.com/TEDHealth
+Adventist World News - https://www.facebook.com/adventistworldnews.iasd
+Adventist Songs Covers - https://www.facebook.com/adv7songcovers
+Adventist HealthCare - https://www.facebook.com/AdventistHealthCare
+Adventist-ebooks.com - https://www.facebook.com/adventistebooks
+European Adventist Youth Congress - https://www.facebook.com/ayceurope
+Adventist Songs - https://www.facebook.com/AdventistSongs
+Adventist Women Leaders - https://www.facebook.com/adventistwomenleaders
+GAiN - Global Adventist Internet Network - https://www.facebook.com/gaincon
+Adventist Three Angels Herald Bible & Medical Missionary - https://www.facebook.com/Threeangelsbiblemissionary
+Adventist Sermons, Devotions, BIBLE Study, Prayers &Songs - https://www.facebook.com/BlessedFmly
+Adventist Bible Study Lessons - https://www.facebook.com/adventistbiblestudylessons
+Adventist Heritage Library - https://www.facebook.com/AdventistHeritageLibrary
+Society of Adventist Communicators - https://www.facebook.com/adventistcommunicators
+Adventist Christian Fellowship - North America - https://www.facebook.com/ACFNAD
+Historical Adventist Sermons - https://www.facebook.com/historicaladventistsermons
+Adventist Book Centre - UK - https://www.facebook.com/adventistbookcentreuk
+Gracepoint Adventist Church - https://www.facebook.com/graceisthepoint
+Adventist Medical Evangelism Network - AMEN - https://www.facebook.com/amensda
+Adventist Heritage, Southern Asia Division - https://www.facebook.com/SUDHeritage
+Connected Adventist Podcast - https://www.facebook.com/connectedpod
+Adventist Bible Study - https://www.facebook.com/AdventistBibleStudy2021
+Seventh Day Adventist LastDays - https://www.facebook.com/seventhdayadventistlastdays
+Adventist Heritage Ministries - https://www.facebook.com/adventistheritage
+Atlantic Union Adventist Youth Ministries - https://www.facebook.com/AtlanticUnionYouth
+Hope Adventist Fellowship - https://www.facebook.com/hopeadventistfellowship
+Adventist Book Center Deutsch - https://www.facebook.com/ABCmedien.eu
+Adventist Message - https://www.facebook.com/Tiyoyll
+Adventist University of the Philippines - https://www.facebook.com/AUPShineOn
+Adventist World Radio Manila - https://www.facebook.com/AWRManila89.1
+Adventist Dating App - https://www.facebook.com/HelpingAdventistsMarryAdventists
+Adventist Hope Radio PNG 107.5 - https://www.facebook.com/adventisthoperadiopng
+Adventist Central Mindanao Mission - https://www.facebook.com/CentralMindanaoMission
+Adventist College Palawan - https://www.facebook.com/AdventistCollegePalawan
+Adventist Malaysia - https://www.facebook.com/adventistmy
+Adventist Dating - https://www.facebook.com/adventistdating
+Adventist World Aviation - https://www.facebook.com/flyawa.org
+Adventist Youth Are We - https://www.facebook.com/ReynoldJayLC
+Adventist Academy Cebu - https://www.facebook.com/adventistacademycebu
+Adventist Risk Management, Inc. - https://www.facebook.com/adventistrisk
+Adventist Academy Bacolod - https://www.facebook.com/formerlyNegrosMissionAcademy
+Adventist Education Forum - https://www.facebook.com/edforum
+Seventh Day Adventist Reform Movement - https://www.facebook.com/sdarmchurch
+Adventist Youth Empowerment Programme - https://www.facebook.com/AfrikAspiration
+Adventist Connection Study - https://www.facebook.com/adventistconnectionstudy
+Adventist Youth Disciples Ministry - https://www.facebook.com/AdventistYouthDisciplesMissionaries
+Adventist Medical Center Manila - https://www.facebook.com/AMCManila
+Waldwick Seventh-day Adventist School - https://www.facebook.com/waldwickadventistschool
+Setapak Adventist Fellowship - https://www.facebook.com/setapakadventist
+Adventist Possibility Ministries - https://www.facebook.com/adventistpossibilityministries
+Adventist Hospital Santiago City - https://www.facebook.com/ahsciisabela
+SSD Adventist Volunteer Service - https://www.facebook.com/ssdvolunteers
+Adventist Worship Music - https://www.facebook.com/adventistworshipmusic
+Pamas Mission (Philippine Adventist Medical Aviation Services) - https://www.facebook.com/pamasmission
+NorthEast Luzon Mission Adventist - NELM - https://www.facebook.com/NELM.SDA
+Adventist International School of Geneva - https://www.facebook.com/Adventist.International.School.of.Geneva
+Adventist World Music - https://www.facebook.com/SDAGOSPEL
+Adventist Motorcycle Ministry - Pastor Tom Hughes - https://www.facebook.com/AMMPTH
+Adventist Leadership - https://www.facebook.com/AdventistLeadership
+Adventist Family Ministries - https://www.facebook.com/AdventistFamilyMinistries
+Adventist Union School - https://www.facebook.com/AdventistUnion
+Adventist Deaf Ministries International - https://www.facebook.com/adventistdeaf
+Adventist Photography Club (APC) - https://www.facebook.com/AdventistPhotographyClub
+Adventist Health Portland - https://www.facebook.com/AdventistHealthNW
+Bacolod Adventist Church - https://www.facebook.com/bacolodadventistchurch
+Adventist Health Brasil - https://www.facebook.com/adventisthealth.bra
+Adventist Theological Society - https://www.facebook.com/adventisttheologicalsociety7
+Adventist Church Ireland - https://www.facebook.com/AdventistChurchIreland
+Adventist Recovery Ministries - https://www.facebook.com/AdventistRecoveryMinistries
+Adventist Maranatha - https://www.facebook.com/adventistmaranatha
+Adventist Youth Geneva - https://www.facebook.com/adventistyouthge
+Adventist Medical Students Network - Philippines - https://www.facebook.com/amsnph.official
+Digos Central Adventist Academy Incorporated - https://www.facebook.com/dcaai
+Adventist Angels Watchman RADIO - https://www.facebook.com/AdventismAngelsWatchman
+BUC Adventist Youth UK Ireland - https://www.facebook.com/adventistyouthukandireland
+Adventist Motorcicly Ministry - CURUÇÁ-Pa - https://www.facebook.com/ammcuruca.pa
+Arbaminch Area Adventist Church - https://www.facebook.com/arbamicharea.sdadventist
+Miami Temple Seventh-day Adventist - https://www.facebook.com/miamitemple
+SSD Adventist Youth & Young Adult Ministries - https://www.facebook.com/ssdyouthdept
+Bucharest International Adventist Church - https://www.facebook.com/BIAChurch
+West Coast Adventist DL School - https://www.facebook.com/wcasdl
+Pakistan Adventist Seminary and College PASC - https://www.facebook.com/pascinfo1920
+CELP. Adventistas na Europa - https://www.facebook.com/celp.oficial
+Singles Adventistas España - https://www.facebook.com/singlesadventistasesp
+Aiale (Asociación de Iglesias Adventistas Latinoamericanas en Europa) - https://www.facebook.com/aialeoficial
+Adventistas do Sétimo Dia de Mogi Guaçu - https://www.facebook.com/advmguacu
+Adventistas Sureste Mx - https://www.facebook.com/AdventistasSuresteMx
+Adventistas de Chiapas - https://www.facebook.com/iasdchiapas
+Adventistas del Séptimo Día - UPN - https://www.facebook.com/adventistas.upn
+Adventistas SP - https://www.facebook.com/AdventistasSP
+Adventistas Cabo Verde - https://www.facebook.com/adventistascaboverde
+Adventistas Ceará - https://www.facebook.com/adventistasceara
+Adventistas Central do Rio Grande do Sul - https://www.facebook.com/adventistasacrs
+Adventistas Rio Sul - https://www.facebook.com/AdventistasRioSul
+Adventistas Soconusco - https://www.facebook.com/asociacionsoconuscochiapas
+Adventistas Helena Maria - https://www.facebook.com/iasdhelenamaria
+Adventistas Nich'en Chamula - https://www.facebook.com/adventista001
+Adventistas Creel - https://www.facebook.com/AdventistasCreel
+Adventistas de Altos de Chiapas - https://www.facebook.com/AsociacionAltosDeChiapas
+Adventistas Grijalva - https://www.facebook.com/AdventistasGrijalva
+Adventistas do Sétimo Dia - https://www.facebook.com/desbravamundo98
+Adventistas Boulevard - https://www.facebook.com/IASDBoulevard
+Adventistas na Holanda - https://www.facebook.com/adventistasnaholanda
+Adventistas Central de Ipatinga - https://www.facebook.com/adventistascentraldeipatinga
+Adventistas Jardim Maguari - https://www.facebook.com/iasdmaguari
+Adventistas de Vale Verde - https://www.facebook.com/IgrejaAdventistaDeValeVerde
+Adventistas Tizimin IASD - https://www.facebook.com/DistritoTizimin
+Adventistas de Ávila, Biblia y Tiempos Finales - https://www.facebook.com/ADVENTISTAS.DE.AVILA.POR.EL.MUNDO
+Adventistas Universitarios IUNIS - https://www.facebook.com/IglesiaAdventistaUniversitariaIUNIS
+Adventistas Bahia Extremo Sul - https://www.facebook.com/AdventistasBahiaExtremoSul
+Adventistas Central São José 2 - https://www.facebook.com/AdvCentralSaoJose2
+Adventistas Paulista Norte - https://www.facebook.com/adventistaspaulistanorte
+Adventistas Lagomar - https://www.facebook.com/adventistaslagomar
+Adventistas Maniçoba Central - https://www.facebook.com/adventistasmanicoba
+Adventistas Quixadá II - https://www.facebook.com/distritoquixada2
+Jovens Adventistas - Itapuranga - https://www.facebook.com/jovenadvsita
+Fotos Adventistas - https://www.facebook.com/fotosadventistas
+Adventistas da ibiapaba - https://www.facebook.com/AdventistasDaIbiapaba
+Adventistas Lírio do Vale Central - https://www.facebook.com/ADVENTISTASLIRIODOVALECENTRAL
+Adventistas Barra dos Coqueiros - MSe - https://www.facebook.com/adventistasbarradoscoqueiros
+Adventistas Marajoara - https://www.facebook.com/iasdmarajoara
+Adventistas Vila Esperança - https://www.facebook.com/adventistasvilaesperanca
+Grupo de Adventistas Mensageiros da Esperança - GAME Juscimeira/MT - https://www.facebook.com/gamejus
+Adventistas Miguel Badra - https://www.facebook.com/IgrejaAdventistaBadra
+Adventistas Dr. Laurindo - Tatuí - https://www.facebook.com/distritodrlaurindo
+Adventistas de Teixeirópolis - https://www.facebook.com/AdventistasdeTeixeiropolis
+Podcasts Adventistas - https://www.facebook.com/podcastsadventistas
+Adventistas Vila Mariana - https://www.facebook.com/adventistasvilamarianassp
+Adventistas Flexeiras - https://www.facebook.com/adventistasflexeiras
+Jovenes Adventistas Santa Rosa - Toay - https://www.facebook.com/jovenesadventistas2014
+Mural de Profissionais Adventistas - https://www.facebook.com/mpamural
+Adventistas en el mundo - https://www.facebook.com/wilianAdriel55
+Jovens Adventistas de Toronto - https://www.facebook.com/JovensAdventistasDeToronto
+Comunidad de Colombianos Adventistas en Chile - https://www.facebook.com/ComunidadDeColombianosAdventistasEnChile
+Adventistas Bairro Bela Vista - https://www.facebook.com/igrejaadventistadobelavista
+Adventistas Irpavi - https://www.facebook.com/AdventistasIrpavi
+Jovens Adventistas - Distrito de São Leopoldo - https://www.facebook.com/desljovens
+Jovenes adventistas de Palmarejo - https://www.facebook.com/JAPalmarejo
+MJA - Memes Jovens Adventistas - https://www.facebook.com/Mjadventistas
+Jovenes Adventistas Elegidos - https://www.facebook.com/jovenesadventistaselegidos
+Jovens Adventistas de Jaboticabal - https://www.facebook.com/jovensadv7ministerio
+Jóvenes Adventistas de Barrio América - https://www.facebook.com/jovenesadvbarrioamerica
+Solteiros Adventistas - https://www.facebook.com/solteirosIASD
+Adventistas Amiel - https://www.facebook.com/Adventistas.Amiel
+Amigos Adventistas Por Todo o Mundo. - https://www.facebook.com/amigosadventistasportodomundo
+Adventistas Villa Guadalupe Victoria - https://www.facebook.com/adventistasvillaguadalupevictoria
+Somos jóvenes Adventistas - https://www.facebook.com/ministeriojatres
+Adventistas Nueva Helvecia - https://www.facebook.com/adventistasnuevahelvecia
+Adventistas Rio - https://www.facebook.com/associacao.rio
+Adventistas Três Rios - https://www.facebook.com/AdventistasTresRios
+Adventistas Occidente Norte - https://www.facebook.com/adventistas.mbon
+Adventistas APC - https://www.facebook.com/apcadventistas
+Adventistas Bahia Central - https://www.facebook.com/AdventistasBahiaCentral
+Adventistas MOP - https://www.facebook.com/adventistasmop
+Adventistas RPE - https://www.facebook.com/adventistasrpeva
+Adventistas Batistão - https://www.facebook.com/adventistasbatistao
+Adventistas Sur de Chiapas - https://www.facebook.com/iadsurdechiapas
+Adventistas MSOP - https://www.facebook.com/adventistasmsopcus
+Adventistas Pará Amapá - https://www.facebook.com/AdvParaAmapa
+Adventistas Millahuin - https://www.facebook.com/AdventistasMillahuin
+IASD Cascais - https://www.facebook.com/iasdcascaispt
+IASD Braga - https://www.facebook.com/IASDBRAGA
+Lições da Escola Sabatina IASD - https://www.facebook.com/LES2016IASD
+Ministério de Saúde IASD Satélite - https://www.facebook.com/saudeiasdsatelite
+IASD Canguçu - https://www.facebook.com/IASDCangucu
+Libras IASD Central de Santos - https://www.facebook.com/librasiasdcentralsantos
+Iasd Porto Seguro - https://www.facebook.com/adventistadeportoseguro
+IASD Barra de São João - https://www.facebook.com/iasdbarradesaojoao
+Iasd Central Tremembé Colégio - https://www.facebook.com/iasdtremembe
+IASD BOM JESUSll - https://www.facebook.com/iasdbomjesus2
+IASD Lagoinha - https://www.facebook.com/iasdlagoinhavn
+IASD Vila Regina - https://www.facebook.com/IasdVilaRegina
+IASD ESTÂNCIA 1 - https://www.facebook.com/IasdEstancia1
+IASD - https://www.facebook.com/IgrejaadventistaVilaRosaGoiania
+IASD Píres de Ávila - https://www.facebook.com/iasdpiresdeavila
+IASD de bom jardim "Sector 9" - https://www.facebook.com/shekinahaltopraxe
+IASD Jd. Ipê - J. Eagles - https://www.facebook.com/jovensdojdipe
+Iasd Mata Grande-Al - https://www.facebook.com/evanice.iasd.7
+IASD Taquaritinga do Norte-PE - https://www.facebook.com/iasdtaquaritingadonorte
+IASD do Bairro Maria Tereza - https://www.facebook.com/iasdbetelpanelas
+IASD Faz. Bela Vista - https://www.facebook.com/iasdfazendabelavista
+IASD - Pedro Canário - https://www.facebook.com/iasdcentralPC
+IASD Saquassú - https://www.facebook.com/IasdSaquassu
+IASD Caop-Viana - https://www.facebook.com/FragosoAlfredo
+IASD Central - Sarandi - https://www.facebook.com/iasdcentralsarandi
+50 Anos de Adoração - IASD Jardim Santa Margarida - https://www.facebook.com/50anosdeadoracao
+IASD Lagoa Dos Santos - https://www.facebook.com/iasdlagoadossantos
+Iasd Marco III - https://www.facebook.com/MONTEZUMASTORY
+IASD Viriato - https://www.facebook.com/iasdviriato
+IASD São Sebastião - https://www.facebook.com/karine.123.Adv
+Pequeno Grupo Parúsia - IASD Boa Vista - https://www.facebook.com/PGParusia
+IASD Santa Margarida - https://www.facebook.com/IasdSantaMargarida
+Ministério De Louvor E Adoração Ágape -IASD Alfenas Mg - https://www.facebook.com/MinisterioDeLouvorEAdoracaoAgapeAlfenasMg
+Ministérios da Mulher da IASD Vila Cisper - https://www.facebook.com/ministeriodamulhervilacisper
+Clube de Jovens Pioneiros da Fé - IASD Totó - https://www.facebook.com/www.geracao148Toto.com.br
+Solista IASD - https://www.facebook.com/SUZANAKUNATEQUELUISDRIZANDRAYOFATA
+IASD Vila Nova - https://www.facebook.com/NicoleGon17
+Iasd.cocisa - https://www.facebook.com/IasdCocisa
+IASD Jardim Cruzeiro - https://www.facebook.com/IASDJdCruzeiro
+Saúde e Temperança - IASD Cascais - https://www.facebook.com/stcascais
+Iasd Distrito Buritis - https://www.facebook.com/iasdDistritodeBuritis
+IASD Parque Iguaçu - https://www.facebook.com/IASDVilaIguacu
+IASD Urbis 3 - https://www.facebook.com/IgrejaAdventistaU3
+Iasd Jardim São Domingos - https://www.facebook.com/iasdjardimsaodomingos
+IASD Engenho Novo - https://www.facebook.com/IasdEngenhoNovo
+IASD Fátima - Itabuna/BA - https://www.facebook.com/igrejadofatima.itabuna
+IASD Usina - https://www.facebook.com/iasdusina
+IASD Setor Aeroporto - https://www.facebook.com/iasdSetorAeroporto
+Coral Jovem - IASD Quixadá - https://www.facebook.com/ministeriodelouvorquixada
+IASD Palmeiras - https://www.facebook.com/IasdPalmeiras
+IASD nova Marília - https://www.facebook.com/ezequiel1971
+Iasd Parque Primavera - https://www.facebook.com/iasdparqueprimavera
+Coral de mafambisse iasd - https://www.facebook.com/Coraldemafambisseiasd
+IASD de Tupaciguara - https://www.facebook.com/adventistodeCristo
+IASD do Jd São Salvador - https://www.facebook.com/jdsaosalvador
+Escola de Música - Amador José da Silva - IASD Setor Pedro - https://www.facebook.com/splescolademusica
+Ministério Infantil IASD Central de Cotia - https://www.facebook.com/ministerioinfantilcotia
+Jovem iasd itaborai - https://www.facebook.com/jovemiasditaborai
+Espaço Novo Tempo - Iasd Set Sul - https://www.facebook.com/setsulhomechurch3lagoas
+Ministério de Comunicação da IASD Sarapuí - https://www.facebook.com/comunicacao.sarapui
+Adoradores Iasd Bairro Camaquã - https://www.facebook.com/musicaiasdbairrocamaqua
+Coral Jovem Canção De Vitoria IASD Hoji-YA-Henda - https://www.facebook.com/estrelahojiyahenda
+IASD Central BC - https://www.facebook.com/adventistascentralbc
+Ministério da Família - IASD Bela Vista - https://www.facebook.com/ministeriodafamiliabv
+IASD Arraial do Cabo - https://www.facebook.com/VGASIASDAC
+IASD Central-Rio - https://www.facebook.com/iasdcentralrio
+IASD loteamento conceição1 - https://www.facebook.com/IASDLOTEAMENTO1
+Iasd Oeiras-Pi - https://www.facebook.com/KellySimone07
+Guardiãs do Lar - IASD Bela Vista - https://www.facebook.com/guardiasdolarbv
+Anjos da Rua IASD Cidade Tiradentes - https://www.facebook.com/Anjosdaruaiasd
+Comunicação IASD São Marcos - https://www.facebook.com/cmciasdsaomarcos
+Mulher Adventista - IASD Cambuci - https://www.facebook.com/MulherAdventistaIASDC
+Casais IASD - https://www.facebook.com/CasaisIASD
+IASD Bairro Novo A - https://www.facebook.com/iasdbairronovoa
+Ministério da Mulher IASD Penha - https://www.facebook.com/Ministeriodamulheriasdpenha
+IASD - Central Carapicuíba - https://www.facebook.com/IasdCentralCarapicuiba
+IASD Fotos by Jason Silva - https://www.facebook.com/IASDfotosJason
+LUCAS Apologista IASD - https://www.facebook.com/lucasapologista.iasd
+IASD Nilo Coelho - https://www.facebook.com/IgrejaAdventistadeNiloCoelho
+Escola Sabatina - https://www.facebook.com/escolasabatina.pt
+Escola Sabatina - https://www.facebook.com/escolasabatina.es
+Escola sabatina - https://www.facebook.com/Escolasabatina.chimoio
+Escola Sabatina - https://www.facebook.com/escolasabatinanatal
+Help Escola Sabatina - https://www.facebook.com/helpescolasabatina
+Clube de Desbravadores de São Jorge - https://www.facebook.com/DesbravadoresSaoJorge
+Desbravadores Rumo para o Céu - https://www.facebook.com/desbravadoresrumoparaoceu
+Desbravadores de Setúbal - https://www.facebook.com/DesbravadoresSetubal
+Desbravadores Amizade - https://www.facebook.com/DesbravadoresAmizade
+Desbravadores ARF - https://www.facebook.com/DBVARF
+Desbravadores Área I ASP - https://www.facebook.com/desbravadoresarea1asp
+Desbravadores M.C. - https://www.facebook.com/desbravadores4.13
+Desbravadores Colunas da Fé - https://www.facebook.com/desbravadorescolunasdafe
+Desbravadores Gavião Real - https://www.facebook.com/gaviaorealdbv
+Desbravadores Brilho Celeste - https://www.facebook.com/desbravadoresbrilhocelestebh
+Desbravadores do RN - https://www.facebook.com/desbravadoresdorn
+Desbravadores e Aventureiros - AML - https://www.facebook.com/mdaaml
+Desbravadores Guardiões da Aliança - https://www.facebook.com/guardioesdaalianca
+Desbravadores - https://www.facebook.com/desbravadoresss
+Desbravadores AAmaR - https://www.facebook.com/DesbravadoresAamaR
+Desbravadores - Unidade Leão - Clube Central Rj - https://www.facebook.com/desbravadoresunidadeleao
+Desbravadores Atlântico Norte - https://www.facebook.com/dbvatlanticonorte
+Desbravadores Benjamim - https://www.facebook.com/ClubeBenjamim
+Desbravadores Águias Da Paz - https://www.facebook.com/ADP1416
+Desbravadores Águias do Vale - https://www.facebook.com/aguiasdovaleclube
+Desbravadores Rígel - https://www.facebook.com/desbravadoresrigelcaxias
+Desbravadores Amigos da Fauna/RO - https://www.facebook.com/amigosdafauna.dbv
+Desbravadores Falcões do Rei - https://www.facebook.com/DesbravadoresFalcoesDoRei
+Desbravadores Missão Mineira Norte - https://www.facebook.com/DBVMMN
+Desbravadores Everest Master - https://www.facebook.com/everestmasteer
+Desbravadores Filhos do Rei - https://www.facebook.com/dbvfiiilhosdorei
+Desbravadores Guilherme Belz - https://www.facebook.com/clubeguilhermebelz
+Desbravadores 6ª Região - APS - https://www.facebook.com/6regiao.aps
+Desbravadores do Cacau Jeep Clube Itabuna - BA - https://www.facebook.com/desbravadoresdocacau
+Desbravadores da AB - https://www.facebook.com/DesbravadoresdaAb
+Desbravadores Uma Só Paixão - https://www.facebook.com/DesbravadoresUmaSoPaixao
+Desbravadores Súditos do Rei - https://www.facebook.com/clubesuditosdorei
+Desbravadores Mensageiros do Rei - APO - https://www.facebook.com/mensageirosdoreiapo
+Desbravadores Sword Play - https://www.facebook.com/DesbravadoresswordPlay
+Desbravadores Filhos de Israel - https://www.facebook.com/desbravadoresfilhosdeisrael
+Desbravadores do Acre - ANRA - https://www.facebook.com/acdesbravadoresac
+Desbravadores MTO - https://www.facebook.com/camporimto
+Desbravadores Guardiões do Rei - APL - https://www.facebook.com/GuardioesdoReiAPL
+Desbravadores Canaã - https://www.facebook.com/DebravadoresCanaa
+Desbravadores Aguia do Norte - https://www.facebook.com/DesbravadoresAguiaDoNorte
+Desbravadores NOVO TEMPO - https://www.facebook.com/Jonathandinizdesbravador
+Desbravadores da 1ª Região Paulistana - UCB - https://www.facebook.com/Regiao1AP
+Desbravadores Heróis da Fé - APe - https://www.facebook.com/DesbravadoresHF
+Desbravadores Amazonas - https://www.facebook.com/DesbravadoresAmazonas
+Desbravadores Castelo Forte - https://www.facebook.com/dbvcastelo
+Ecos Da Natureza (Clube de Desbravadores) - https://www.facebook.com/ecosdanaturezaoficial
+Desbravadores Lobos do Cerrado - https://www.facebook.com/DesbravadoresLobosDoCerrado
+Desbravadores-Baraúna/Rn - https://www.facebook.com/DesbravadoresBarauna
+Desbravadores - https://www.facebook.com/gideoesdafronteira
+Desbravadores Leão de Judá - https://www.facebook.com/dbvsleaodejuda
+Desbravadores Esplendor - https://www.facebook.com/desbravadoresesplendor
+Desbravadores 7 Região APaC - https://www.facebook.com/DbvApac.regiao7
+Desbravadores Soldados de Jesus - https://www.facebook.com/iasddapraiaazul
+Desbravadores - V Área ASP - https://www.facebook.com/desbravadores5area
+Clube de Desbravadores Azimulte - https://www.facebook.com/ClubeDeDesbravadoresAzimulte
+Desbravadores - https://www.facebook.com/vaidesbravadores
+Clube de DESBRAVADORES de Albufeira - https://www.facebook.com/desbravadores.albufeira
+Desbravadores - https://www.facebook.com/desbravadoresacaminhodiceu
+Unidade Tsunami - Clube de Desbravadores Shekinah - https://www.facebook.com/unidademaisbonitadobrasil
+Desbravadores - https://www.facebook.com/desbravadores7me
+Desbravadores 5º Região - https://www.facebook.com/desbravadores5regiao
+Clube de Desbravadores Jóias de Cristo - https://www.facebook.com/clubejoiasdecristo
+Clube de Desbravadores Fauna Marinha - https://www.facebook.com/clubefaunamarinha
+Desbravadores da Natureza - https://www.facebook.com/VERDEDEAMO
+Desbravadores - https://www.facebook.com/DesbravadorPedraBranca
+Clube de Desbravadores Estrelas do Sul - https://www.facebook.com/estrelassdosul
+Desbravadores - https://www.facebook.com/OsDesbravadores2017
+Desbravadores conquistadores - https://www.facebook.com/conquistadoresMS
+Desbravadores Gideões - https://www.facebook.com/desbravadoresgideoes
+Desbravadores Motoclube Subsede Caraguatatuba - https://www.facebook.com/desbravadoresmotoclubecaraguatatuba
+Desbravadores Falcons - https://www.facebook.com/ClubeFalcons
+Clube de Desbravadores Pantanal - https://www.facebook.com/desbravadorespantanal
+Núcleo de DESBRAVADORES de Leiria - https://www.facebook.com/desbravasleiria
+Os Desbravadores - https://www.facebook.com/ossdesbravadores
+Desbravadores Delta - https://www.facebook.com/clubedesbravadoresdelta
+Clube de Desbravadores Saron - https://www.facebook.com/desbravadoressaron
+Desbravadores Alfa - https://www.facebook.com/DBV.Alfa
+Desbravadores Sentinela do Forte - https://www.facebook.com/sentinelasdoforteramiz
+Clube de Desbravadores Pioneiros do Jordão - https://www.facebook.com/pioneirosdojordao
+Clube de Desbravadores Castelo Forte 1ª Região - https://www.facebook.com/casteloforte2regiao
+Desbravadores Maracajá - https://www.facebook.com/MaracajaDBV
+Desbravadores da área 6 -ACP - https://www.facebook.com/dbvarea6
+Desbravadores - https://www.facebook.com/CDEN5ESTRELA
+Clube de Desbravadores Novo Tempo - https://www.facebook.com/clubededesbravadoresnovotempo
+Clube de Desbravadores Rosa de Saron - https://www.facebook.com/desbravadoresrosadesaron
+Desbravadores Soldados de Cristo - https://www.facebook.com/soldadosdecristodesbravaapv
+Desbravadores do Porto - https://www.facebook.com/desbravadoresdoporto
+Desbravadores Excelência da Criação - https://www.facebook.com/Excelenciao
+Desbravadores e Aventureiros AMC - https://www.facebook.com/mdaAMC
+Desbravadores Órion PVH - https://www.facebook.com/dbvorionpvh
+Desbravadores Colosso de Rodes - https://www.facebook.com/colossoderodesdesbravadores
+Desbravadores Cruzeiro do Sul - Cuiabá-MT - https://www.facebook.com/desbravadorescds
+Desbravadores Garras da Savana - https://www.facebook.com/DesbravadoresGarrasDaSavana
+Desbravadores da natureza - https://www.facebook.com/explorandoanatureza
+Desbravadores Condor - AML - https://www.facebook.com/DesbravadoresCondorAml
+Desbravadores Órion - https://www.facebook.com/eternamente.orion
+Desbravadores 5a. Região - ARJ - DSA - https://www.facebook.com/desbravadores5aregiaoarjdsa
+Desbravadores Rj - https://www.facebook.com/DesbravadoresBeer
+Desbravadores Aléf - https://www.facebook.com/desbravadorescongonhinhas
+Desbravadores MOPr - Região Umuarama - https://www.facebook.com/regiaoumuarama
+Desbravadores 9ª Região - APaC - https://www.facebook.com/Dbv9RegiaoAPaC
+desbravadores luzeiros da colina - https://www.facebook.com/desbravadoresluzeirosdacolina
+Desbravadores, Uma Eterna Aventura - https://www.facebook.com/dbvs.uma.eterna.aventura
+Desbravadores Alfa Daddy - https://www.facebook.com/AlfaDaddy
+Desbravadores - https://www.facebook.com/desbravadorjua
+Desbravadores UAI - https://www.facebook.com/DBVUAI
+Desbravadores Pedra Angular - https://www.facebook.com/desbravadorespedraangular2013
+Desbravadores.adm.br - https://www.facebook.com/desbravadores.adm
+Desbravadores - Clube Pedras Preciosas - https://www.facebook.com/PedrasPreciosasRJ
+Desbravadores MAGMA - https://www.facebook.com/dbvmagma
+Desbravadores - Região Norte - https://www.facebook.com/desbravadoresregiaonortearf
+Desbravadores UAI - https://www.facebook.com/desbravadoresuai
+Desbravadores Exército de Miguel - https://www.facebook.com/exercitodeMiguel
+Desbravadores Guerreiros DA FÉ- Apucarana - https://www.facebook.com/guerreirosdafeapucaranapr
+Desbravadores - Distrito de Milagres-CE - https://www.facebook.com/distritodemilagresdbvs
+Desbravadores Clube Órion Praia Central - https://www.facebook.com/DBV.Orion.CV
+Desbravadores Turismo - https://www.facebook.com/desbravadorestur
+Desbravadores MN - https://www.facebook.com/desbravadoresMN
+Desbravadores raizes - https://www.facebook.com/desbravadoorraiz
+Desbravadores Latitude Zero - https://www.facebook.com/Desbravadoreslatitudezero
+Desbravadores Everest - https://www.facebook.com/DesbravadoresEverestApso
+Desbravadores Universo Sideral - https://www.facebook.com/universosideralcdbv
+Desbravadores de Trilhas - https://www.facebook.com/desbravadoresdetrilhas
+Desbravadores Nova Aliança - https://www.facebook.com/novaalianca2020
+Desbravadores Universo - https://www.facebook.com/clubeuniversoo
+Clube de Desbravadores Amazonas - https://www.facebook.com/clubeamazonasrj
+Aventureiros - https://www.facebook.com/aventureirosnomundo
+Adventourista - https://www.facebook.com/adventouristaofficial
+Clube de Aventureiros Pioneirinhos do Advento. - https://www.facebook.com/Pioneirinhosdoadvento.adventistas
+Clube de Aventureiros Mãozinhas Ajudadoras - https://www.facebook.com/clubedeaventureirosmaozinhasajudadoras
+Igreja adventista do 7 Dia - https://www.facebook.com/Clubesrecentes2018APso
+Clube de Aventureiros Pequeninos do Senhor - Adventistas Centenario -  - https://www.facebook.com/ClubePequeninosdoSenhor
+Jovens Adventistas - Jardim Irene - https://www.facebook.com/IASDJI
+Jovens Adventistas de Diadema - https://www.facebook.com/jovensadventistasdiadema
+Jovens Adventistas - https://www.facebook.com/jovensadventistasbrasil
+Jovens adventistas - https://www.facebook.com/jovensadventistaslrv
+Jovens Adventistas Central do Lubango - https://www.facebook.com/jovensadventistascentraldolubango
+Jovens Adventistas - https://www.facebook.com/momentoteen
+Jovens Adventistas. - https://www.facebook.com/JimyEdy
+Jovens Adventistas - https://www.facebook.com/jovensadventistasppta
+Jovens Adventistas de Jardim Anhangá - https://www.facebook.com/geracao148jardimanhanga
+Jovens Adventistas - 6ª Região - https://www.facebook.com/JovensCorreios
+Jovens Adventistas do Jardim Imperial. Cuiabá - MT - https://www.facebook.com/Jovensadventistasdoimperial
+Jovens Adventistas - Área 4 APSo - https://www.facebook.com/JovensArea4
+Jovens Adventistas - IASD Central de Cacoal - https://www.facebook.com/DirecaoJovemDaIasdCentralDeCacoal
+Jovens Adventistas Asur - https://www.facebook.com/sociedadejarondonia
+Jovens Adventistas - https://www.facebook.com/jovensadvsp
+Jovens adventistas, IASD central três lagoas MS - https://www.facebook.com/g148iasdcentral
+Jovens Adventistas IASD Central Blumenau - https://www.facebook.com/p1blumenau
+Jovens Adventistas - Central de José e Maria - https://www.facebook.com/jajoseemaria
+Jovens Adventistas Monçãocentral - https://www.facebook.com/JovensAdventistasMoncaocentral
+Jovens Adventistas IASD Santa Quitéria - https://www.facebook.com/jovensiasdsq
+Jovens Adventistas IASD São João - https://www.facebook.com/licaoadosadolescentes
+Jovens Adventistas - Central União da Vitória - https://www.facebook.com/jauniaodavitoria
+Jovens Adventistas - Benedito Novo - https://www.facebook.com/JovensAdventistasBeneditoNovo
+Jovens Adventistas de Alegrete - https://www.facebook.com/G148Alegrete
+Jovens Adventistas da Asa Norte - https://www.facebook.com/jovensasanorte
+Jovens Adventistas Solteiros Boa Vista-RR - https://www.facebook.com/JovensAdventistasEmpleos
+Jovens Adventistas NH - https://www.facebook.com/iasdjanh
+Jovens Adventistas do Vera Cruz 2 - https://www.facebook.com/jovenadventistasdoveracruz2
+Ministério Jovem Adventista - Região centro de Manica - https://www.facebook.com/MJAREGIAODECHIMOIO
+Ministério Jovem Adventista IASD VG - https://www.facebook.com/ministeriojovemvg
+Ministério Jovem Adventista Parnamirim - https://www.facebook.com/MJIASDParnamirim
+Ministério Jovem Adventista Canaense - https://www.facebook.com/RodrigoMJAC
+Ministério Jovem Adventista - Distrito Ceará Mirim RN - https://www.facebook.com/ministeriojovemcm
+Igreja Adventista do Sétimo Dia Campo D’Ourique - Ministério Jovem - https://www.facebook.com/IASDcampodourique
+Ministério da Mulher Adventista - https://www.facebook.com/MulheresIASD
+Ministério da Mulher Adventista - https://www.facebook.com/mmlaranjeiras
+Ministério da Mulher Adventista - https://www.facebook.com/mulheradventistaiasd13demaio
+Ministério da Mulher Adventista Mogi Mirim - https://www.facebook.com/mulheresiasdcmm
+Ministério da Mulher Adventista - São João - https://www.facebook.com/mmsaojoao
+Ministério da Mulher Adventista de Frutal - https://www.facebook.com/www.ministeriodamulherfrutal.com.br
+Ministério da Mulher Adventista de Maranhãozinho - https://www.facebook.com/ministeriodamulhermsma
+Ministério da Mulher Adventista Igreja Jatobá - https://www.facebook.com/mulheradventistaigrejajatoba
+Ministério Da Mulher Adventista Jd. Inamar. - https://www.facebook.com/MMiasdinamar
+Ministério da Mulher da Igreja Adventista Central de Naviraí-MS - https://www.facebook.com/mulheresadventistasigrejacentralnavirai
+Ministerio Adventista. - https://www.facebook.com/ministerioadventisa.ve
+Ministerio de Fútbol Adventista - https://www.facebook.com/ministeriodefutboladventista
+Ministerio de Sordos Adventistas de Caborca - https://www.facebook.com/MinisteriodeSordosAdventistasdeCaborca
+Ministerio Adventistas de los Sordos - Posadas, Misiones - https://www.facebook.com/ministeriodesordosadventistas
+Ministerio Adventista de Posibilidades UD - https://www.facebook.com/MAPUDOM
+MAP - Ministério Adventista das Possibilidades USB - https://www.facebook.com/MinisterioDasPossibilidadesUSB
+Ministerio Infantil Adventista del séptimo Día - https://www.facebook.com/ministerio.infantil.adventista.del.septimo.dia
+Ministerio Infantil Iglesia Adventista del Septimo Dia Hispana Central - https://www.facebook.com/MINISTERIOINFANTILIASDCENTRALCHICAGO
+Ministério da Família - Adventistas Cidade Oeste - https://www.facebook.com/familiacidadeoeste
+Hope Channel South Philippines - https://www.facebook.com/HopeChannelSouthPH
+Hope Channel Northern Davao - https://www.facebook.com/HCNorthernDavao
+Hope Channel Indonesia - https://www.facebook.com/HopeChannelIdTv
+Hope Channel Baraton - https://www.facebook.com/baratontv
+Hope Channel of Southern Mindanao - https://www.facebook.com/hopechannelsouthernmindanaomission
+Hope Channel Central Philippines - https://www.facebook.com/hopechannelcentralph
+Hope Channel Fiji - https://www.facebook.com/hopechannelfiji
+Hope Channel North-Central Mindanao - https://www.facebook.com/hopechannel.ncmc
+Hope Channel Solomon Islands - https://www.facebook.com/hopechannelsolomonislands
+Hope Channel Caraga - https://www.facebook.com/hopechannelcaraga
+Hope Channel Tamil - https://www.facebook.com/hopechanneltamil
+Hope Channel Zambia - https://www.facebook.com/hopetvzambia
+Hope Channel Zamboanga Peninsula - https://www.facebook.com/HopeChannelZamPen
+Hope Channel Cebu - https://www.facebook.com/hopechannelcebu
+Hope Channel North Philippines - https://www.facebook.com/hopechannelluzon
+Hope Channel Bacolod - https://www.facebook.com/hopechannelbacolod
+Hope Channel SG - https://www.facebook.com/HopeChannelSG
+Hope Channel Bukidnon - https://www.facebook.com/HopeChannelBukidnon
+Hope Channel Ethiopia - https://www.facebook.com/hopechannelethiopia
+Hope Channel NZ - https://www.facebook.com/hopechannelnewzealand
+Hope Channel Norge - https://www.facebook.com/hopechannel.no
+Hope Channel Inter-America - https://www.facebook.com/hopechannelinteramerica
+Hope Channel Vanuatu - https://www.facebook.com/HopeChannelVanuatu
+Hope Channel Australia - https://www.facebook.com/HopeChannelAustralia
+Hope Channel Uganda - https://www.facebook.com/HopeChannelUg
+Hope Channel Western Mindanao - https://www.facebook.com/HopeChannelWMC
+Hope Channel Singapore - https://www.facebook.com/HopeChannelSingapore
+Hope Channel - Negros Oriental & Siquijor - https://www.facebook.com/HopeChannelNOSM
+Hope Channel Myanmar - https://www.facebook.com/HopeChannelMyanmar2025
+Hope Channel Timor-Leste - https://www.facebook.com/HC923
+Hope Channel Eastern Nigeria - https://www.facebook.com/hopetveasternnigeria
+Hope Channel Streaming - https://www.facebook.com/hopechannellivevideos
+Hope Channel Ísland - https://www.facebook.com/HopeChannelis
+Hope Channel Malaysia - https://www.facebook.com/hopetv.my
+Hope Channel International - https://www.facebook.com/HopeChannelInternational
+Hope Channel Cavite - https://www.facebook.com/hopechannelcavite2025
+Hope Channel Philippines - https://www.facebook.com/HopeChannelPhilippines1
+Hope Channel Teenager - https://www.facebook.com/HopeChannelTeenager
+Hope Channel Gabon - https://www.facebook.com/directcocotiers
+Hope Channel Seychelles - https://www.facebook.com/hopechannelseychelles
+Adventist Youth for Christ (AYC) - https://www.facebook.com/adventistyouthforchrist
+Adventist Youth NNZ - https://www.facebook.com/AdventistYouthNNZ
+Adventist Youth Ministries Sabah SDA Mission - https://www.facebook.com/SABYouthDept
+Adventist Youth GMACC - https://www.facebook.com/gmaccyouthministries
+Adventist Youth Ministries - PIC - https://www.facebook.com/aympic
+Adventist Youth Ministries of Southern Mindanao Mission - Sector 1 - https://www.facebook.com/SMMSector1
+Adventist Youth.gh - https://www.facebook.com/AdventistYouthgh
+Adventist Youth of San Jose - https://www.facebook.com/adventistyouthofsanjose
+Adventist Youth Ministries-Polillo - https://www.facebook.com/AYMPolillo
+Adventist Youth - Northern Australia - https://www.facebook.com/nacsdayouth
+Adventist Youth SiddiqAbad - https://www.facebook.com/AYSIDDIQABAD
+Adventist Youth Ministries - NDM - https://www.facebook.com/adventistyouthministriesndm
+Adventist youth for Christ - https://www.facebook.com/AYC07066095543
+Adventist Youth - https://www.facebook.com/AYmission
+Adventist Youth Herald - https://www.facebook.com/DavaoCentralChurchAYM
+Adventist Youth Ministry Offinso - https://www.facebook.com/aymoffinso
+Adventist Youth Ministry Minna - https://www.facebook.com/adventistyouthministryminna
+Adventist Youth of Santa Monica Seventh Day-Adventist Church - https://www.facebook.com/SMCSDAAYL
+Adventist YOUTH Ministries, PHC. - https://www.facebook.com/aymphc2020
+Adventist Youth Morningside Church - https://www.facebook.com/youthmorningside
+Adventist youth ministry, Anguldi - https://www.facebook.com/adventistyouthanguldi
+Adventist Youth Tz - https://www.facebook.com/sdayouthtz
+Adventist Youth Ministries, Labone - https://www.facebook.com/aymlabone
+Adventist Youth Iloc Church - https://www.facebook.com/IlocYouth
+MERU WEST Adventist YOUTH - https://www.facebook.com/MeruWestAdventistYouth
+Cambodia Adventist Pathfinders - https://www.facebook.com/cambodiaadventistpathfinders
+Waiyavi Adventist Pathfinders - https://www.facebook.com/whspathfinders2017
+RONGO Seventh-Day Adventist Pathfinders. - https://www.facebook.com/rongoadventistchuchpathfinders
+The Adventist's Pathfinders Club Alumni - https://www.facebook.com/PathfindersStrong
+Chansa fair haven - SDA pathfinders&adventist - https://www.facebook.com/www.adventistmission.org
+PathFinders Dovya Adventist Church - https://www.facebook.com/pfdovyasda
+Netsebraq Pathfinders (Adventist Junior Youth Club) - https://www.facebook.com/Netsebraq.Hawassa
+Central Islip Seventh-Day Adventist Church - https://www.facebook.com/CentralIslipSdaChurchYouthMinistries
+Little Rock Shiloh Seventh-day Adventist Church - https://www.facebook.com/ShilohSDALR
+East End Seventh-day Adventist Church - https://www.facebook.com/EastEndSDAChurch
+31st Street SDA Church Pathfinders - https://www.facebook.com/31stStreetPathfinders
+Moto Clube Adventista Pathfinders - Jardim Novo - RJ - https://www.facebook.com/motoclubejnrj
+Calvary Cardinals Pathfinders & Adventurers - https://www.facebook.com/CalvaryCardinals
+Douglasville Seventh Day Adventist Church - https://www.facebook.com/douglasvillesdachurch
+North England Conference of Seventh-day Adventists Pathfinders - https://www.facebook.com/NECpathfinders
+North Star Pathfinders Club - New Life SDA Church - https://www.facebook.com/northstarpathfinders
+Kanudi Seventh Day Adventist Pathfinder Club - https://www.facebook.com/kpathfinders
+South Queensland Adventist Childrens Ministry Team - https://www.facebook.com/sqchildren
+Pakistan Union Adventist Youth - https://www.facebook.com/pakyouthdirector
+Madison Mission Adventurers and Pathfinders - https://www.facebook.com/mmAdventurersPathfinders
+Boardwalk Seahawks Pathfinder/Adventurer Club and Drum Corps - https://www.facebook.com/BoardwalkSeahawksAC
+Tindall Temple Seventh-Day Adventist - https://www.facebook.com/Tindallsda
+Aquarius Pathfinder's and Adventurer's Club - https://www.facebook.com/apaclub
+LEGIT Pathfinders & Adventurers - https://www.facebook.com/legitpathfinders
+Middletown NY SDA Church - https://www.facebook.com/middletownnysdachurch
+Bladensburg SDA Blue Jay Battalion - https://www.facebook.com/bladensburgpathfinders
+Adventist Youth Club For Pathfinders And Snrs - https://www.facebook.com/Www.Advyouths.Org
+TED Pathfinders & Adventurers - https://www.facebook.com/TEDpathfinder
+Adventurers & Pathfinders North New Zealand - https://www.facebook.com/adventistpathfindersnnz
+Adventist - https://www.facebook.com/adan061979
+Pastor Adventista - https://www.facebook.com/pastorpelabiblia
+Adventist Pastors Network - https://www.facebook.com/adventistpastorsnetwork
+Adventists Antipolo City - https://www.facebook.com/AntipoloCitySDAChurch
+Central Filipino Seventh-day Adventist Church - https://www.facebook.com/centralfilipino
+Living Faith Seventh-day Adventist Church Bahamas - https://www.facebook.com/livingfaithnassau
+Bermuda Conference of Seventh-day Adventists - https://www.facebook.com/bermudaconference
+Loud Cry Ministries of the Seventh-day Adventist - https://www.facebook.com/LCMphil
+Bath Seventh-day Adventist Church. - https://www.facebook.com/889.HighStreet
+Pastor Edwin Huanca - Ministerio Adventista - https://www.facebook.com/PrEdwinHuanca
+Oregon Adventist Pastors - https://www.facebook.com/OregonAdventistPastors
+Living Hope Adventist Church - https://www.facebook.com/Crotonfallsadventist
+North Hill Adventist Fellowship - https://www.facebook.com/nhafchurch
+Living Waters Worship Center of Seventh-Day Adventist - https://www.facebook.com/lwwcdallas
+Seventh-day Adventist Marriage & Family Solutions - https://www.facebook.com/FixingMarriagesCom
+Searsmont Seventh-day Adventist Church - https://www.facebook.com/SearsmontSDAChurch
+Phoenixville Seventh-Day Adventist Mission Church - https://www.facebook.com/PhoenixvilleSeventhDayAdventistMissionChurch
+Niugini Frontier Adventist Laity Association Inc - https://www.facebook.com/pngsdalaymen
+Rock of Ages Seventh Day Adventist Church - https://www.facebook.com/roasdac
+Associação de Filhos de Pastores Adventistas - AFIPA - https://www.facebook.com/afipaangola
+Iglesia Adventista El Buen Pastor Tacna - https://www.facebook.com/IglesiaAdventistaBuenPastorTacna
+Pastoral Escolar - Colégio Adventista de Codó - https://www.facebook.com/PastoralCACO
+Iglesia Central Adventista Del Septimo Dia Worcester MA - https://www.facebook.com/IglesiaCentralWorcester
+New England South Adventist Churches - https://www.facebook.com/NewEnglandSouthAdventistChurches
+Support for Abused SDA Workers - https://www.facebook.com/supportforabusedsdaworkers
+Iglesia: Adventista del séptimo día JA Buen Pastor Sor Ana de los Ánge - https://www.facebook.com/www.adventistaorg.com.pe
+R.T. Hudson SDA Elementary School - https://www.facebook.com/RTHudsonSDA90
+Pastor Adventista - https://www.facebook.com/pastoradventista
+Adventists for Jesus - Pastor Brad Rea - https://www.facebook.com/SDAfansofJesus
+Petersburg Seventh-Day Adventist Church - https://www.facebook.com/PetersburgSDA
+The Haven Adventist Church - https://www.facebook.com/thehavenchurch
+Bethlehem Seventh-day Adventist Church Bethlehem, PA - https://www.facebook.com/bethlehemsda.org
+Edmond Seventh-day Adventist Church - https://www.facebook.com/edmondadventist
+Iglesia Adventista del Séptimo Día en España - https://www.facebook.com/adventista.es
+Iglesia Adventista Cajamarca "A" - https://www.facebook.com/IASDCajamarcaA
+Iglesia Adventista del Séptimo Día - https://www.facebook.com/IglesiaAdventistaMundial
+Iglesia Adventista Renacer - https://www.facebook.com/IASDGaithersburg
+Iglesia Adventista del Septimo dia Maranatha - https://www.facebook.com/maranathalvsda
+Iglesia Adventista del Séptimo Día en Argentina - https://www.facebook.com/AdventistasAr
+Iglesia Adventista Miramonte - https://www.facebook.com/iglesiaadventista.miramonte
+Iglesia adventista del 7 dia de jovenes velazco - https://www.facebook.com/iglesiaadventistadelsetimodiadejovenes
+Iglesia Adventista Del Séptimo Día El Salvador - https://www.facebook.com/adventistas7SV
+Iglesia Adventista de Santiago de las Vegas - https://www.facebook.com/iglesiadesantiagodelasvegas
+Iglesia Adventista del Séptimo Día Refugio de Paz - https://www.facebook.com/iglesiarefugiodepaz20
+Iglesia Adventista Esmeralda - https://www.facebook.com/IglesiaAdventistaEsmeralda
+Iglesia Adventista del Séptimo Día en Villa del Mar - https://www.facebook.com/iasdvilladelmar
+Iglesia Adventista Hispana de Montgomery - https://www.facebook.com/IasdMont
+Iglesia Adventista San Pedro 1 - https://www.facebook.com/Adventistasanpedro1
+Iglesia Adventista De Sevilla - https://www.facebook.com/IglesiaAdventistaDeSevilla
+Iglesia Adventista Norte Bucaramanga - https://www.facebook.com/IglesiaAdventistaNorteBucaramanga
+Juventude Adventista de Braga - https://www.facebook.com/desbravadoresbraga
+Juventude Adventista Matosinhos - https://www.facebook.com/juventudeadventistamatosinhos
+Juventude Adventista - Portugal - https://www.facebook.com/juventudeadventista.pt
+Comissão Regional Centro - Juventude Adventista - https://www.facebook.com/comissaoregionalcentro
+Juventude Adventista de Sangalhos - https://www.facebook.com/jasangalhos
+Camporee Nacional - Juventude Adventista - https://www.facebook.com/CamporeeNacional
+Juventud Adventista - https://www.facebook.com/JuventudAdventistaVillasdelQuetzal
+Juventud Adventista Mahanaim - Yaguapita - https://www.facebook.com/JuventudAdventistaDeYaguapitaMahanaim
+Juventud Adventista de Huitán, Quetzaltenango - https://www.facebook.com/juventudadventistadeHuitan
+JAE - Juventud Adventista de España - https://www.facebook.com/jaeonline.es
+Juventude Adventista Amadora - https://www.facebook.com/jaamadora
+Juventude Adventista do Porto - https://www.facebook.com/juventudeadventistadoporto
+Juventud Adventista NorteYaritagua - https://www.facebook.com/JuventudAdventistaNorte
+Juventude Adventista - https://www.facebook.com/juventudeadventista7
+Delegação Regional Madeira - Juventude Adventista - https://www.facebook.com/Delegacaoregionaljuventudeadventistamadeira
+Juventud Adventista Cristo viene - https://www.facebook.com/Joven777
+Juventud Adventista de Pica y Matilla - https://www.facebook.com/japicamatilla
+Colégio Adventista Oliveira Douro - https://www.facebook.com/colegio.douro
+Colégio Adventista - https://www.facebook.com/colegioadventistaaltoboqueirao
+Colégio Adventista de Rondônia - IAAmO - https://www.facebook.com/iaamooficial
+Colégio Adventista Colombo - https://www.facebook.com/colegioadventistacolombo
+IACS Colégio Adventista - https://www.facebook.com/iacscolegioadventista
+Colégio Adventista do Campo Limpo 2 - https://www.facebook.com/colegioadventista.campolimpo2
+Colégio Adventista De Mogi Guaçu - https://www.facebook.com/ColegioAdventistaMogiGuacu
+Colégio Adventista de Gopoúva - Guarulhos - https://www.facebook.com/ColegioAdventistaDeGopouvaGuarulhos
+Colegio Adventista Jara - https://www.facebook.com/UEAJara
+Colégio Adventista Palhoça - https://www.facebook.com/colegioadventistapalhoca
+Colégio Adventista de Itapagipe - https://www.facebook.com/educacaocadi
+Colégio Adventista do Taquaral - https://www.facebook.com/ColegioAdventistaTaquaral
+Colégio Adventista de Natal - https://www.facebook.com/escolaadventistadonatal
+Fã Clube - Colégio Adventista de Ipatinga - https://www.facebook.com/FaClubeCADI
+Colegio Adventista Mariscal de Ayacucho - https://www.facebook.com/colegioadventistamariscaldeayacucho
+Colégio Adventista De Emanuel - https://www.facebook.com/ColegioAdventistaDeEmanuel
+Colegio Adventista PROF. Milagros Ferreira - https://www.facebook.com/ColegioAdventistaProfMilagrosFerreira
+Colégio Adventista de Juiz de Fora - https://www.facebook.com/ColegioAdventistaDeJuizDeFora
+Colegio Adventista Santiago Sur - https://www.facebook.com/cass.fgcr
+Colegio Adventista Buena Esperanza - https://www.facebook.com/buenaesperanzaca
+Colegio Adventista Florida - https://www.facebook.com/colegioflorida
+Colégio Adventista de Aracaju - https://www.facebook.com/caaju.eadventista
+UAM - Universidade Adventista de Moçambique - https://www.facebook.com/uam.mzb
+Universidad Adventista de Bolivia - https://www.facebook.com/SoyUAB
+Universitatea Adventus - https://www.facebook.com/universitateaadventus
+Universidad Adventista del Plata (oficial) - https://www.facebook.com/uapargentina
+Universo Adventista - https://www.facebook.com/iasdreforma1
+Universidad Adventista Dominicana, UNAD - https://www.facebook.com/unadoficial
+Universidad Adventista de Nicaragua - https://www.facebook.com/unadenicpostgrados
+Universitarios Adventistas Gye - https://www.facebook.com/mua.gye
+Iglesia Adventista de Ciudad Universitaria - https://www.facebook.com/CUADVENTISTA
+Universitarios Adventistas UCV - https://www.facebook.com/uaucv.anop
+ADRA Portugal - https://www.facebook.com/adraportugal
+ADRA Connections - https://www.facebook.com/adraconnections
+ADRA Europe - https://www.facebook.com/ADRAEurope
+ADRA International - https://www.facebook.com/joinADRA
+AdRA - Águas da Região de Aveiro - https://www.facebook.com/AguasdaRegiaodeAveiro
+ADRA Portimão - https://www.facebook.com/adra.portimao
+ADRA Amadora - https://www.facebook.com/adra.amadora
+ADRA - https://www.facebook.com/arcas.adra
+ADRA Canada - https://www.facebook.com/adracanada
+ADRA Albania - https://www.facebook.com/adraalbania
+ADRA El Salvador - https://www.facebook.com/adra.elsalvador
+Adra - https://www.facebook.com/adrahome
+ADRA Philippines - https://www.facebook.com/ADRAPhilippines
+ADRA Cabo Verde - https://www.facebook.com/adracaboverdeCV
+Adra Ciudad Milenaria - https://www.facebook.com/Adraciudadmilenaria
+ADRA in Victoria - https://www.facebook.com/ADRAinVictoria
+ADRA - https://www.facebook.com/adravilhena
+ADRA Fiji - https://www.facebook.com/AdventistDevelopmentReliefAgencyFIJI
+ADRA Secondhand - https://www.facebook.com/ADRAsecondhand
+ADRA Vanuatu - https://www.facebook.com/adra.vanuatu
+ADRA Lisboa Central - https://www.facebook.com/adralisboacentral
+ADRA Camp de Morvedre - https://www.facebook.com/ADRACampdeMorvedreOficial
+ADRA HUNGARY - https://www.facebook.com/adra.alapitvany
+ADRA Deutschland e.V. - https://www.facebook.com/ADRADeutschland
+Adra Adra - https://www.facebook.com/ieadra
+ADRA DONER KEBAB - https://www.facebook.com/qalei98.es
+ADRA - Acção Para o Desenvolvimento Rural e Ambiente - https://www.facebook.com/adrangola
+ADRA - Lagos - https://www.facebook.com/adralagos
+ADRA Brasil - https://www.facebook.com/ADRABrasilOficial
+Adra Baila - https://www.facebook.com/a.c.adrabaila
+ADRA Uganda - https://www.facebook.com/ADRA.Uganda
+ADRA Hellas - https://www.facebook.com/AdraGreece
+ADRA Brasil - Núcleo - https://www.facebook.com/adrabrasilnucleo
+ADRA Luxembourg - https://www.facebook.com/ADRALuxembourg
+ADRA ingeniería y gestión del medio, slp - https://www.facebook.com/adraingenieria
+ADRA-Haiti - https://www.facebook.com/adrahaiti
+Adra Decoración - https://www.facebook.com/AdraDecoracion
+ADRA PERÚ - https://www.facebook.com/adraperu
+Adra’s NAILS - https://www.facebook.com/anamariadra001
+ADRA Tour - Cycle4Education - https://www.facebook.com/ADRAtour
+Nutripro store ADRA - https://www.facebook.com/nutriproadra
+Mas Ocio Adra - https://www.facebook.com/MasOcioAdra
+Casanostra Beach Adra - https://www.facebook.com/casanostrabeachadra
+MRW ADRA - https://www.facebook.com/mrwadra
+Compañia Adra Danza - Marta Ruiz - https://www.facebook.com/adracuerpoenmvomiento
+Centro de Atención Sociolaboral ADRA Vitoria-Gasteiz - https://www.facebook.com/adracentrovitoriagz
+Hispano Adra - https://www.facebook.com/hispanoAdra
+Jornadas Culturales Mayo. cnt-ait Almería / Adra - https://www.facebook.com/Jornadascntalmeria
+Medialia Group Adra - https://www.facebook.com/MedialiaGroupAdra
+Red de facilitadoras y facilitadores de ADRA Honduras - https://www.facebook.com/redfacilitadorasadra
+Comerciantes Adra San Martin Caballero - https://www.facebook.com/sanmartin.caballero.562
+Adra La Marinera - https://www.facebook.com/adra.lamarinera
+ADRA Coimbra - https://www.facebook.com/adracoimbra
+ADRA Yemen - https://www.facebook.com/ADRA.Yemen
+Adra's Cafe - https://www.facebook.com/adrascafe
+ADRA Sudan - https://www.facebook.com/ADRASUDAN
+ADRA Slovenija - https://www.facebook.com/AdraSlovenija
+ADRA Bangladesh - https://www.facebook.com/adrabangladesh
+Adra - https://www.facebook.com/ThisIsAdra
+ADRA Panamá - https://www.facebook.com/adrapanama
+ADRA New Zealand - https://www.facebook.com/adra.newzealand
+ADRA Belém - Página - https://www.facebook.com/adrabl
+Adventist Review - https://www.facebook.com/araudionow
+Adventist Review Swahili - https://www.facebook.com/AdventistReviewSwahili
+KidsView: Adventist Review's magazine for kids - https://www.facebook.com/kidsviewmagazine
+Adventist Book Reviews - https://www.facebook.com/AdventistBookReviews
+Great Lakes Adventist Academy Memories - https://www.facebook.com/glaamemorydvdsforsale
+AdventHealth Parker - https://www.facebook.com/AdventHealthParker
+Morton Grove Fil-Am Seventh-day Adventist Church - https://www.facebook.com/MortonGroveFilAm
+AdventHealth Castle Rock - https://www.facebook.com/AdventHealthCastleRock
+AdventHealth Avista - https://www.facebook.com/AdventHealthAvista
+AdventHealth Centra Care KC - https://www.facebook.com/CentraCareKC
+Adventist News Agency - https://www.facebook.com/AdventistNewsAgency
+Adventist News Southeastern Philippines - https://www.facebook.com/ANNSoutheasternPhilippines
+Adventist News Weekend - https://www.facebook.com/HCDAdventistNewsWeekend
+Adventist News - https://www.facebook.com/lilisabatini.s
+Intercer Adventist News - https://www.facebook.com/intercernews
+The Adventist News Matero Main S.D.A - https://www.facebook.com/2580g19j87p
+Trans-European Division of Seventh-day Adventists - https://www.facebook.com/adventistsTED
+Alamosa Seventh-day Adventist Church - https://www.facebook.com/alamosasda
+Elkton Seventh-Day Adventist - https://www.facebook.com/ElktonSDA
+Waukesha Community Seventh-day Adventist Church - https://www.facebook.com/waukeshachurch
+New Moriah District of Seventh-Day Adventist - SCM - https://www.facebook.com/passitonnn
+Simi Valley Seventh-day Adventist Church - https://www.facebook.com/SimiValleyAdventistChurch
+Hattiesburg Seventh-day Adventist Church - https://www.facebook.com/HattiesburgSDA
+Seventh-Day Adventist Sharing - https://www.facebook.com/SDAsharing
+Stawell Seventh-day Adventist Church - https://www.facebook.com/Stawellsda
+New Beria Seventh-day Adventist Church - SCM - https://www.facebook.com/NewBeriaSDAChurchSCM
+New Sibonga Seventh Day Adventist Church of Nabunturan - https://www.facebook.com/NewSibongaSeventhDayAdventistChurch
+Northwest Adventists - https://www.facebook.com/NWAdventists
+Advent Messenger - https://www.facebook.com/adventmessengers
+Adventist Medical Center - Valencia - https://www.facebook.com/amcvalencia7
+Chestertown Seventh Day Adventist Church - https://www.facebook.com/ChestertownSDA
+Adventists Mandaon - https://www.facebook.com/radiance101720
+The Robert Tall Masterpiece Organ-Glendale SDA Church - https://www.facebook.com/gsda.organ
+Red Plains Adventists - https://www.facebook.com/redplainsadventists
+Adventists Online - https://www.facebook.com/AdventistsOnline
+Seven Day AdventistChurch Valley view - https://www.facebook.com/adventistmission.org
+Adventist Digital Evangelism - https://www.facebook.com/adventistdigitalevangelism
+Evangelismo Adventistas del Noreste Mx - https://www.facebook.com/evangelismoadventistasnemx
+Adventist Medical Evangelism n Health Network - https://www.facebook.com/AMENhealthnetwork
+Naga Central Church Adventist Youth Evangelism - https://www.facebook.com/nccay
+Mega Evangelismo Adventista C.R. - https://www.facebook.com/megaevang
+FMAM-Follow Me Adventist Movement - https://www.facebook.com/followmesda
+City Evangelism of the Seventh-day Adventists in Fiji - https://www.facebook.com/Mission2Cities
+Evangelismo Digital - Igreja Adventista - https://www.facebook.com/evangelismodigitaladventista
+Auburn Seventh-day Adventist Church and Community Center - https://www.facebook.com/auburnsdachurchGA
+Adventist Christian Fellowship, Georgia-Cumberland Conference - https://www.facebook.com/ACF.GCC
+Ohio Conference of Seventh-day Adventists Evangelism Department - https://www.facebook.com/ohioevangelism
+Universal Adventist Ministries - https://www.facebook.com/universaladventistministries
+Happy Valley Seventh-day Adventist Youth. - https://www.facebook.com/happyvalleysdayouth
+Eagle Freight Adventist Premiere League-APL - https://www.facebook.com/adventistpremiereleague
+Houston SDA Evangelism network - https://www.facebook.com/houstonsdaevangelism
+Evangelism l Atlantic Union Conference of Seventh-day Adventists - https://www.facebook.com/aucevangelism
+Central Tshwane District of Seventh-day Adventists - https://www.facebook.com/sda.centraltshwanedistrict
+APEEC: Adventist Philanthropic, Evangelistic, Educational & Health Cen - https://www.facebook.com/APEEC
+Adventist Women's Ministries Southern Asia-Pacific - https://www.facebook.com/ssdadventistwomens
+Kelvin-on-Atholl Adventist Women's Ministries - https://www.facebook.com/KelvinonAthollWomensMinistries
+Adventist Women's Ministries-West Africa Union Mission - https://www.facebook.com/WAUMWM
+Adventist Women's Ministries Belize Union Mission - https://www.facebook.com/beluwomensministries
+Adventist Women's Ministries Northern Sabah Mission - https://www.facebook.com/nsmwomen
+Adventist Women's Ministries, ASC. - https://www.facebook.com/AdventistWomensMinistriesASC
+TOC Adventist Women's Ministries - https://www.facebook.com/tocadventistwomensministries
+Central Uganda Conference of Seventh-day Adventist Women's Ministries - https://www.facebook.com/CUCWomenministries
+Adventist Men's Ministries - https://www.facebook.com/AMMWesternRegion
+Women's Ministries of The New Macedonia Seventh-day Adventist Church - https://www.facebook.com/NewMacedoniaWomen
+NAD Myanmar Adventist Ministries - https://www.facebook.com/nadmyanmaradventists
+Adventist Health Ministries - Peninsular Malaysia - https://www.facebook.com/pemadventisthealthministries
+Adventist Chaplaincy Ministries Malaysia - https://www.facebook.com/MAUMChaplaincy
+Adventist Children's Ministries Pasay Central Church - https://www.facebook.com/acmpcc
+Women's Ministries - Montana Seventh-day Adventist Conference - https://www.facebook.com/womensministrymtconfsda
+Women's Ministries Minnesota Conference of Seventh-day Adventists - https://www.facebook.com/SDA.Women.Of.Minnesota
+Adventist Children's and Adolescent's Ministries Belize Union Mission - https://www.facebook.com/beluchildrenandadolesentministries
+Dasmariñas-G Adventist Youth Ministries - https://www.facebook.com/aym.dasmag
+General Conference of Seventh-day Adventists Women’s Ministries - https://www.facebook.com/gcadventistwomensministries
+Loud Cry Ministries Adventist Youth Organization - https://www.facebook.com/lcmayo.clashofchristians.ph
+CUC-Adventist Health Ministries - https://www.facebook.com/cuchealthministries
+Salem-Adventist-Youth Ministries - https://www.facebook.com/Salemadventistyouthministries
+Adventist Possibility Ministries : Inter-European Division - https://www.facebook.com/EUDpossibilityministries
+Bayanihan Seventh-day Adventist Church Singles Ministries - https://www.facebook.com/bayanihan7singlesministries
+Adventist Health Ministries - Northern Sabah - https://www.facebook.com/ahmnorthernsabah
+Adventist Youth Ministries Kaduna West Nigeria Conference - https://www.facebook.com/adventist.youth.ministries.kaduna.west.n
+Women's Ministries Midsayap District 2 of the Seventh - Day Adventists - https://www.facebook.com/womensministriesmidsayap
+Children's Ministries Department of Paradahan Seventh-Day Adventist Ch - https://www.facebook.com/psdacchildrensministries
+Mt. Zion Miracle Station Seventh-Day Adventist Church Women's Ministry - https://www.facebook.com/MZMSWomen
+Músicas Adventista - https://www.facebook.com/musicasadventista
+Adventist Music - https://www.facebook.com/AdventistMusicPodcast
+Adventist Music - https://www.facebook.com/adventistmusic21
+Adventist MUSIC Videos TV - https://www.facebook.com/advtvnetwk
+Malawi Seventh-day Adventist Music - https://www.facebook.com/malawisdamusic
+Adventist Music Festival - Sounds of Hope - https://www.facebook.com/amfsoundsofhope
+Adventist Music - https://www.facebook.com/adventistmusic7
+Adventist Music TV - https://www.facebook.com/adventistmusictv
+Adventist Music Studio - https://www.facebook.com/AdventistMusicStudio
+Adventist Sheet Music - https://www.facebook.com/adventistsheetmusic
+Adventist World of Music - https://www.facebook.com/Adventistworldofmusic
+Adventist music - https://www.facebook.com/abelpolanco07
+Adventist Music Ministry - https://www.facebook.com/Wagwufaith2000
+Adventist Music Plus - https://www.facebook.com/adventistmusicplus
+Celestial Adventist Music Promoters - https://www.facebook.com/camp201
+Jóvenes Adventistas de Madrid - https://www.facebook.com/jaezonacentro
+Adventistas - https://www.facebook.com/adventistas7d
+Comunidade Adventista Brasileira - Madrid - https://www.facebook.com/adventistas.br.madrid
+Amigos do Adventista - https://www.facebook.com/amigosdoadventista
+Gideões do Vale/Desbravadores - https://www.facebook.com/gideoesdovale.IASD
+Adolescentes IASD central de Valença - https://www.facebook.com/Adollecentral
+Clube de Jovens Vale da Esperança - Iasd, Cabrobó - https://www.facebook.com/clubedejovensvaledaesperanca
+Adventistas Central de Macapá - https://www.facebook.com/adventistascentraldemacapa
+Adventistas Buritizal Macapá - https://www.facebook.com/adventistasburitizalmacapa
+IASD Condado Real - https://www.facebook.com/IASD.Condado.Real
+IASD Real de Capellania - https://www.facebook.com/IASDRealCapellania
+IASD Vila Industrial - https://www.facebook.com/iasdvilaindustrial
+IASD Parque Real - https://www.facebook.com/iasdparquereall
+Clubes "Águila Real" IASD - https://www.facebook.com/AguilaReal.Iguala
+Iglesia Adventista del Séptimo Día - Real del bosque - https://www.facebook.com/IASD.rdbosque
+
+# Encontradas por discover_facebook_search.py (16-12-2026)
+Radio Adventista 96.5 FM - https://www.facebook.com/ra965sv
+Radio Adventista En Línea - https://www.facebook.com/RadioAdventista7Day
+Radio Adventista - https://www.facebook.com/RadioAdventista.Org
+Radio Adventista Nueva Vida - https://www.facebook.com/RadioAdventistaNuevaVida
+Radio Adventista Chinandega - https://www.facebook.com/RadioAdventistaChinandega
+Rádio Adventista Serra Negra - https://www.facebook.com/radioadventistaserranegra
+Radio Adventista CVB - https://www.facebook.com/radioadventistacvb
+Radio Adventista Cristo Salva - https://www.facebook.com/racs.internacional
+Radio Adventista Online.GT - https://www.facebook.com/LasMargaritasIASD7
+Radio Adventista Elche 88.5FM - https://www.facebook.com/elcheradioadventista
+Radio Adventista Palmar - https://www.facebook.com/radvenpalmar
+Radio Adventista Alicante - https://www.facebook.com/RadioAdventistaAlicante
+Radio Adventista Los Angeles - https://www.facebook.com/radioadventistalosangeles
+Radio Adventista Juigalpa 100.5 FM - https://www.facebook.com/Radioadventistajuigalpa1005
+Radio Adventista Studio 7 - https://www.facebook.com/Radio.Adventista.Studio7
+Radio Adventista de Ovalle - https://www.facebook.com/radioesperanzaovalle
+Radio Adventista en Línea MX - https://www.facebook.com/radioadventistaMX
+Radio Adventista 96.5 FM - https://www.facebook.com/RadioAdventista965Fm
+Radio Adventista El Centinela 100.5 - https://www.facebook.com/radioelcentinela100.5
+Radio Adventista 100.5fm "Esperanza" - https://www.facebook.com/Radio.Adventista.100.5fm.Jinotepe
+Joven Radio Adventista 7 - https://www.facebook.com/jovenradioadventista7
+Radio Adventista Penuel - https://www.facebook.com/RADIOPENUEL
+Radio Adventista MX - https://www.facebook.com/radioadvmx
+Radio Adventista Somotillo - https://www.facebook.com/radioadventistasomotillo
+Radio adventista Cristo VIENE - https://www.facebook.com/RadioAdventistaCRISTOVIENE
+Radio Adventista - https://www.facebook.com/RadioAdventista
+Radio Adventista Waslala - https://www.facebook.com/radioadventistawaslala
+Radio Adventista Estelí - Centinela - https://www.facebook.com/radioadventistaesteli
+Radio Adventista - https://www.facebook.com/Jamixcarlos
+Radio adventista de rosa meirelles - https://www.facebook.com/radioadventistaderosameirelles
+Radio adventista Peniel - https://www.facebook.com/solidaridadvalente
+Radio La Voz Adventista - https://www.facebook.com/RVozAdventis
+Radio Shalom Adventista - https://www.facebook.com/ShalomAdventista
+Radio Mundial Adventista - https://www.facebook.com/awr.360latin
+Radio Internacional Adventista - https://www.facebook.com/InternationalAdventistRadio
+Radio Joven Adventista - https://www.facebook.com/RADIOJA
+Radio Centinela Adventista - https://www.facebook.com/RadioCentinelaAdventista
+Radio Unión Adventista - https://www.facebook.com/radiounionadventista
+RSA Radio Stereo Adventista 106.9 FM - https://www.facebook.com/RSAFM
+Radio Joven Adventista El Salvador - https://www.facebook.com/RadioJA.ElSalvador
+Radio Lavoz Adventista - https://www.facebook.com/radiolavozadventistalike
+Radio Joven Adventista (Colombia) - https://www.facebook.com/RJACOLOMBIA
+Radio-Jóven Adventista - https://www.facebook.com/radiojovenadventista
+Radio Joven Adventista (Guatemala) - https://www.facebook.com/Gladys.AragonCelis
+Radio Joven Adventista (Puerto Rico) - https://www.facebook.com/RJAPR
+Rádio Jovem Adventista (PORTUGUÊS) - https://www.facebook.com/RADIOJOVEMADVENTISTA
+Radio Internacional Adventista - https://www.facebook.com/radioadventistas
+Radio Media Adventista - https://www.facebook.com/Radiomediaadventista
+Adn Adventista Radio - https://www.facebook.com/adnadventista
+Radio y televisión Iglesia Adventista de Lota - https://www.facebook.com/Radioytelevisioniglesiaadventistadelota
+Noche Romantica Radio Joven Adventista - https://www.facebook.com/nocheRomanticaRJA
+Música Adventista - https://www.facebook.com/MuSiCaAdVeN7IsTa
+Radios Adventistas Unidas - En Argentina - https://www.facebook.com/RadiosAdventistasUnidasEnArgentina
+Adventist Music & Sermon TV Channel - https://www.facebook.com/SRZAMBIA
+Bay Island Seventh Day Adventist - https://www.facebook.com/bayislandssdachurch
+Lebanon Seventh Day Adventist Church - https://www.facebook.com/lebanonSDAchurch
+Urdaneta Central Seventh-day Adventist Church - https://www.facebook.com/PauridoSDAChurch
+Metropolitan SDA Church - Sugar Land, Missouri City, Houston, Texas - https://www.facebook.com/metsda.org
+Shalom Spanish Seventh Day Adventist Church - https://www.facebook.com/shalomencristo
+North Bronx Ghana Seventh Day Adventist Church - https://www.facebook.com/northbronxghana.sda
+Immanuel Seventh Day Adventist Church - Apia - https://www.facebook.com/immanuelsdachurch777
+SDA - Adventist Sermons & Hymns - https://www.facebook.com/sermonsandhymns
+Auburn Seventh-Day Adventist Church - https://www.facebook.com/auburnseventhdayadventistchurch
+Massage To The Remnant Adventists Sermon - https://www.facebook.com/ASENNEWS
+Sermones adventistas - https://www.facebook.com/sermonesadventista
+Sermones Adventistas - https://www.facebook.com/luzenelcamino
+Rockingham Seventh-day Adventist Church - https://www.facebook.com/RockinghamSeventhDayAdventistChurch
+Hedland Seventh-day Adventist Church - https://www.facebook.com/Hedland.Sda
+The College Church of Seventh-day Adventists - https://www.facebook.com/collegechurchofsda
+SDA Sermons And Music - https://www.facebook.com/SdaSermonsAndMusic
+University SDA Church - https://www.facebook.com/universitysda
+SDA Fight Club - https://www.facebook.com/SdaFightClub
+Bastrop Seventh Day Adventist Church English/Español - https://www.facebook.com/BastropSDA
+Adventist Missionaries Radio - https://www.facebook.com/AdventistMissionariesRADIO
+Sabbath School of Adventist Church Qatar - https://www.facebook.com/DohaSDAChurchSSTeam
+Sabbath School SDA Mundu Nobo - https://www.facebook.com/SabbathSchoolSDAMunduNobo
+English Sabbath School Class- Begoro SDA - https://www.facebook.com/englishsabbathschoolclass
+San Fernando SDA Church - Sabbath School - https://www.facebook.com/sfsdacss
+Sabbath School Lesson - SDA Church - https://www.facebook.com/SDASabbathSchooLesson
+Children Sabbath School/ Escola Sabatina infantil em Inglês - https://www.facebook.com/EscolaSabatinaIngles
+Adventist Bible Study Guide Artist - https://www.facebook.com/adventistartist
+Seventh Day Adventist Bible Study Guide - https://www.facebook.com/sdastudyguide
+Bible study with Spencerville Adventist Church - https://www.facebook.com/spencervillechurchonline
+Capalaba Seventh-Day Adventist Church - https://www.facebook.com/capalaba.adventist
+Warwick Seventh-Day Adventist Church - https://www.facebook.com/warwicksdachurch
+North Valley Seventh-Day Adventist Church, Columbia Falls, MT - https://www.facebook.com/northvalleysda
+Rowville Seventh Day Adventist Church - https://www.facebook.com/rowvillesda
+New Jerusalem Seventh-day Adventist Church - https://www.facebook.com/newjerusalemsda
+Seaside Seventh-day Adventist Church - https://www.facebook.com/SeasideAdventistChurch
+Emmett Seventh-day Adventist Church - https://www.facebook.com/EmmettSDA
+Adventist youth zimbabwe and South africa - https://www.facebook.com/Nkayislobela
+Adventist Christian Fellowship ATX - https://www.facebook.com/ACF.ATX
+Hill Ave Seventh-day Adventist Church - https://www.facebook.com/HillAveSDA
+Shiloh Bilingual SDA Church - https://www.facebook.com/ShilohBilingualAdventistChurch
+St. Austell Seventh-day Adventist Church - https://www.facebook.com/staustelladventist
+Adventist Health&Relationship Reform - https://www.facebook.com/adventisthealthreform
+Kulim Adventist Education Center - https://www.facebook.com/adventistedu
+Beeville Seventh Day Adventist Church - https://www.facebook.com/SDAChurchBeeville
+Thayer Seventh Day Adventist Church - https://www.facebook.com/ThayerSDAChurch
+Ringwood Seventh-day Adventist Church - https://www.facebook.com/ringwoodsdachurch
+Adventist Campus Ministry - ACM at UNF - https://www.facebook.com/acm.unf
+Adventist Outreach Program - https://www.facebook.com/AdventistOutreachProgram
+Oak Harbor Seventh-day Adventist Church - https://www.facebook.com/oakharborsdachurch
+West Bangor Seventh-day Adventist Church - https://www.facebook.com/WestBangorSDA
+Tenterfield Seventh-day Adventist Church - https://www.facebook.com/TenterfieldSDA
+Dekalb Adventist Church - https://www.facebook.com/dekalbadventist
+Sutton Coldfield Seventh-Day Adventist Church - https://www.facebook.com/SuttonColdfieldSDA
+North Orlando Seventh-day Adventist Church - https://www.facebook.com/northorlandosda
+Lawton Seventh-day Adventist Church - https://www.facebook.com/LawtonSDA
+Carles Seventh-Day Adventist Church - https://www.facebook.com/Carles1952Iloilo
+Beds Adventist Society - https://www.facebook.com/bedsadventistsociety
+Adventists Chat Worldwide - https://www.facebook.com/AdventistsChat
+K A Y R I S E Adventist Youth - https://www.facebook.com/kayriseyouth
+Seventh-Day Adventist Church Larnaca - Cyprus - https://www.facebook.com/sdalarnaca
+Iasd Vista Alegre - https://www.facebook.com/vistaalegreportoseguro
+Iasd do Alegre - https://www.facebook.com/Iasdalegre
+IASD Vista Alegre/RJ - https://www.facebook.com/iasdvistaalegrerj
+IASD Campo Alegre Alagoas - https://www.facebook.com/IasdCampoAlegreAlagoas
+IASD Alegrete RS - https://www.facebook.com/IasdCentralDeAlegrete
+IASD Vista Alegre - https://www.facebook.com/IASDVA
+Igreja Adventista do Sétimo Dia de Miranda MS - https://www.facebook.com/iasd.miranda.ms
+Igreja Adventista do 7º Dia - Lagoa - Portugal - https://www.facebook.com/adventistas.lagoa
+Igreja Adventista do Sétimo Dia de Lagoa De Itaenga - https://www.facebook.com/Iasd.L.IOfficial
+Igreja Adventista Do Sétimo Dia de Lagoa Seca - https://www.facebook.com/iasdlagoaSeca
+Igreja adventista do sétimo dia de lagoa da Areia - https://www.facebook.com/Kassiolimalim
+Igreja adventista do setimo dia Lagoa dos patos - https://www.facebook.com/LagoaDosPatosIASD
+Igreja Adventista Central de Sete Lagoas - MG - https://www.facebook.com/adventistas7l
+Igreja Adventista do Sétimo Dia - Lagoa - https://www.facebook.com/iasdemlagoa
+Igreja Adventista do Sétimo Dia de Lagoa Vermelha - https://www.facebook.com/iasddelagoavermelha
+Igreja Adventista do Sétimo Dia - Movimento de Reforma Sete Lagoas MG - https://www.facebook.com/iasdmrsetelagoas
+Igreja Adventista do Sétimo Dia - Lagos - https://www.facebook.com/iasdlagos
+
+# Encontradas por discover_facebook_search.py (16-12-2026)
+Adventistas do Rosa Linda - Distrito Santa Inês - https://www.facebook.com/iasdrosalinda

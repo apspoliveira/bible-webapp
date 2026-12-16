@@ -54,20 +54,20 @@ export function HomePage() {
             className="group mt-7 flex min-h-14 w-full items-center gap-3 rounded-2xl border border-border bg-surface px-4 py-3 text-left shadow-[0_12px_32px_-20px_rgb(24_33_58/0.4)] transition-colors hover:border-primary/50 sm:px-5"
           >
             <Search className="size-5 shrink-0 text-muted group-hover:text-primary" aria-hidden />
-            <span className="flex-1 text-sm text-muted sm:text-[15px]">Pesquisar passagem ou ferramenta</span>
+            <span className="flex-1 text-sm text-muted sm:text-base">Pesquisar passagem ou ferramenta</span>
             <span className="hidden gap-0.5 sm:flex">
               <Kbd>Ctrl</Kbd>
               <Kbd>K</Kbd>
             </span>
           </button>
-          <div className="mt-4 flex flex-wrap items-center gap-2 text-xs text-muted">
+          <div className="mt-4 flex flex-wrap items-center gap-2 text-sm text-muted">
             <span>Experimente:</span>
             {EXAMPLES.map((ex) => (
               <button
                 key={ex}
                 type="button"
                 onClick={() => palette.open(ex)}
-                className="min-h-11 rounded-full border border-border bg-surface/70 px-4 py-1.5 font-medium sm:min-h-9 text-foreground transition-colors hover:border-primary/40 hover:text-primary"
+                className="min-h-11 rounded-full border border-border bg-surface px-4 py-1.5 font-medium sm:min-h-9 text-foreground transition-colors hover:border-primary/40 hover:text-primary"
               >
                 {ex}
               </button>
@@ -94,7 +94,7 @@ export function HomePage() {
                     {group.label}
                     <ArrowRight className="size-4 -translate-x-1 opacity-0 transition-all group-hover:translate-x-0 group-hover:opacity-100" aria-hidden />
                   </span>
-                  <span className="mt-1 block text-[13px] leading-snug text-muted">{group.summary}</span>
+                  <span className="mt-1 block text-sm leading-snug text-muted">{group.summary}</span>
                 </span>
               </Link>
             </li>
@@ -117,7 +117,7 @@ export function HomePage() {
             />
           </span>
           <div className="min-w-0 flex-1">
-            <span className="block text-xs font-semibold uppercase tracking-[0.12em] text-primary">Escola Sabatina</span>
+            <span className="block text-sm font-semibold uppercase tracking-[0.12em] text-primary">Escola Sabatina</span>
             <h2 id="weekly-lesson-title" className="mt-1 font-serif text-lg font-semibold sm:text-xl">
               Lição desta semana
             </h2>
@@ -132,7 +132,7 @@ export function HomePage() {
       <section aria-labelledby="collections-title" className="mt-10 sm:mt-12">
         <div className="flex flex-wrap items-end justify-between gap-2">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-primary">Explore ao seu ritmo</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.14em] text-primary">Explore ao seu ritmo</p>
             <h2 id="collections-title" className="mt-1 font-serif text-2xl font-semibold">Biblioteca</h2>
           </div>
           <p className="text-sm text-muted">Escolha uma coleção para começar a ler.</p>
@@ -160,7 +160,7 @@ export function HomePage() {
           <details className="group/tools">
             <summary className="flex min-h-11 cursor-pointer list-none items-end justify-between gap-3 [&::-webkit-details-marker]:hidden">
               <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-primary">Referências, dicionários e comentários</p>
+          <p className="text-sm font-semibold uppercase tracking-[0.14em] text-primary">Referências, dicionários e comentários</p>
           <h2 id="tools-title" className="mt-1 font-serif text-2xl font-semibold">
             Ferramentas de estudo
           </h2>
@@ -171,7 +171,7 @@ export function HomePage() {
           <div className="mt-5 grid gap-3 sm:grid-cols-2">
             {tools.map((group) => (
               <div key={group.label} className="rounded-2xl border border-border bg-surface p-4">
-                <h3 className="mb-2 text-xs font-semibold uppercase tracking-wider text-muted">{group.label}</h3>
+                <h3 className="mb-2 text-sm font-semibold uppercase tracking-wider text-muted">{group.label}</h3>
                 <ul className="flex flex-col">
                   {group.items.map((item) => (
                     <li key={item.to}>
@@ -183,8 +183,8 @@ export function HomePage() {
                           <item.icon className="size-4" aria-hidden />
                         </span>
                         <span className="min-w-0">
-                          <span className="block text-[15px] font-medium group-hover:text-primary">{item.title}</span>
-                          <span className="block text-[13px] leading-snug text-muted">{item.description}</span>
+                          <span className="block text-base font-medium group-hover:text-primary">{item.title}</span>
+                          <span className="block text-sm leading-snug text-muted">{item.description}</span>
                         </span>
                       </Link>
                     </li>

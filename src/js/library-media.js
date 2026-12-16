@@ -49,7 +49,7 @@
     title.textContent = item.title || 'Leitor';
     if (item.videoId) {
       var frame = document.createElement('iframe');
-      frame.src = 'https://www.youtube.com/embed/' + encodeURIComponent(item.videoId) + '?start=' + seconds + '&autoplay=1&rel=0';
+      frame.src = 'https://www.youtube.com/embed/' + encodeURIComponent(item.videoId) + '?start=' + seconds + '&autoplay=1&rel=0&mute=0';
       frame.title = item.title || 'Vídeo';
       frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
       frame.allowFullscreen = true;
@@ -155,6 +155,7 @@
     if (options.channel && !options.allOrigins) query += '&channel=' + encodeURIComponent(options.channel);
     if (social) query += '&group=social';
     if (options.type) query += '&type=' + encodeURIComponent(options.type);
+    if (options.youtubeOnly) query += '&platform=youtube';
     container.replaceChildren();
     status.className = 'alert alert-info';
     status.textContent = 'A procurar…';

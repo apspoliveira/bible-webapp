@@ -121,6 +121,7 @@
         { href: 'biblia.html', title: 'Estudar versículo a versículo' },
         { href: 'escola-sabatina.html', title: 'Lição desta semana' },
         { href: 'crossrefs.html', title: 'Explorar referências' },
+        { href: 'verse-list-generator.html', title: 'Gerar listas de versículos' },
         { href: 'tcr-chain.html', title: 'Cadeia Thompson' },
         { href: 'commentary.html', title: 'Comentário adventista' },
         { href: 'commentary-ranking.html', title: 'Versículos mais comentados' }

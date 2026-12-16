@@ -1,0 +1,5 @@
+# Contas do Instagram a importar (importer/instagram.html). Uma por linha: «Nome - endereço do perfil», só o endereço ou só o nome da conta.
+# Linhas com # são comentários. Acrescente à mão ou na página do importador.
+europe4jesus - https://www.instagram.com/europe4jesus/
+gycespanol - https://www.instagram.com/gycespanol/
+littlelightstudios - https://www.instagram.com/littlelightstudios/

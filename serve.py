@@ -128,7 +128,7 @@ YOUTUBE_INDEX = {"stamp": None, "videos": [], "refs": {}}
 # every transcript again
 YOUTUBE_REFERENCE_CACHE = {"file": None, "items": {}}
 YOUTUBE_REF = re.compile(r"\d{1,2}\.\d{1,3}\.\d{1,3}")
-SOCIAL_PLATFORMS = frozenset({"instagram", "whatsapp"})  # shown in their own tab, not among videos and audios
+SOCIAL_PLATFORMS = frozenset({"instagram", "whatsapp", "facebook"})  # shown in their own tab, not among videos and audios
 MAX_NEAR_WINDOW = 6 * 3600  # /youtube-verses?window=: "the whole video"
 TRANSLATION_LOCK = threading.Lock()
 TRANSLATION_CONDITION = threading.Condition(TRANSLATION_LOCK)
@@ -1184,10 +1184,12 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         query = parse_qs(request.query)
         channel, kind = query.get("channel", [""])[0], query.get("type", [""])[0]
         want_social = query.get("group", [""])[0] == "social"
+        youtube_only = query.get("platform", [""])[0] == "youtube"  # YouTube entries have no "platform"
         index = youtube_index(max_age=300)
         passes = []
         for item in index["videos"]:
             passes.append((item.get("platform") in SOCIAL_PLATFORMS) == want_social and
+                          (not youtube_only or not item.get("platform")) and
                           (not channel or item.get("channel") == channel) and
                           (kind not in ("audio", "video") or (item.get("mediaType") or "video") == kind))
         refs = [ref for ref, hits in index["refs"].items() if any(passes[video] for video, _ in hits)]
@@ -1225,6 +1227,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         # social networks (Instagram…) are their own tab: "group=social" asks for them, otherwise they are left out
         want_social = query.get("group", [""])[0] == "social"
         found = {k: v for k, v in found.items() if (index["videos"][k].get("platform") in SOCIAL_PLATFORMS) == want_social}
+        if query.get("platform", [""])[0] == "youtube":  # only YouTube's own videos
+            found = {k: v for k, v in found.items() if not index["videos"][k].get("platform")}
         channel = query.get("channel", [""])[0]  # only the videos of this channel / origin
         if channel:
             found = {k: v for k, v in found.items() if index["videos"][k].get("channel") == channel}
@@ -1537,8 +1541,47 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 self.wfile.write(chunk)
                 remaining -= len(chunk)
 
+    # ---- static files: gzip for text, revalidation with ETag, long cache for the hashed React assets
+    COMPRESSIBLE = ("text/", "application/javascript", "text/javascript", "application/json", "image/svg+xml", "application/xml")
+    GZIP_CACHE = {}
+
+    def send_head(self):
+        self._cache_control = None
+        path = self.translate_path(self.path)
+        if not os.path.isfile(path) or "Range" in self.headers:
+            return super().send_head()
+        info = os.stat(path)
+        etag = '"%x-%x"' % (info.st_mtime_ns, info.st_size)
+        hashed = urlsplit(self.path).path.startswith("/app/assets/")
+        self._cache_control = "public, max-age=31536000, immutable" if hashed else "no-cache"
+        if self.headers.get("If-None-Match") == etag:
+            self.send_response(304)
+            self.send_header("ETag", etag)
+            self.end_headers()
+            return None
+        content_type = self.guess_type(path)
+        wants_gzip = "gzip" in self.headers.get("Accept-Encoding", "") and info.st_size > 1024 and content_type.startswith(self.COMPRESSIBLE)
+        if not wants_gzip:
+            return super().send_head()
+        import gzip
+        import io
+        cached = self.GZIP_CACHE.get(path)
+        if not cached or cached[0] != etag:
+            with open(path, "rb") as source:
+                cached = (etag, gzip.compress(source.read(), compresslevel=6))
+            self.GZIP_CACHE[path] = cached
+        self.send_response(200)
+        self.send_header("Content-Type", content_type)
+        self.send_header("Content-Encoding", "gzip")
+        self.send_header("Vary", "Accept-Encoding")
+        self.send_header("ETag", etag)
+        self.send_header("Last-Modified", self.date_time_string(info.st_mtime))
+        self.send_header("Content-Length", str(len(cached[1])))
+        self.end_headers()
+        return io.BytesIO(cached[1])
+
     def end_headers(self):
-        self.send_header("Cache-Control", "no-store")
+        self.send_header("Cache-Control", getattr(self, "_cache_control", None) or "no-store")
         super().end_headers()
 
 

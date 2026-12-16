@@ -165,6 +165,14 @@ body.theme-night {
   break-inside: avoid;
 }
 
+#markSummary,
+#markArchiveCount {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  white-space: normal;
+  text-align: start;
+}
+
 .verse-number {
   color: #6c757d;
   font-family: system-ui, sans-serif;

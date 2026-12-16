@@ -109,6 +109,10 @@
       <select id="youtubeType" class="form-select mb-3">
         <option value="">vídeo e áudio</option><option value="video">só vídeo</option><option value="audio">só áudio</option>
       </select>
+      <div id="youtubeOnlyField" class="form-check mb-3 d-none">
+        <input id="youtubeOnly" class="form-check-input" type="checkbox">
+        <label class="form-check-label" for="youtubeOnly">Mostrar só os vídeos do YouTube (sem AudioVerse, 3ABN, Amara…)</label>
+      </div>
       <label class="form-label" for="youtubeChannel">Origem (plataforma e canal)</label>
       <select id="youtubeChannel" class="form-select mb-3"></select>
     </div>
@@ -333,15 +337,15 @@
 <script src="src/js/inline-practice.js"></script>
 <script src="src/js/sabbath-school-refs.js"></script>
 <script src="src/js/sabbath-school-bible-search.js?v=2"></script>
-<script src="src/js/sabbath-school-study.js?v=26"></script>
+<script src="src/js/sabbath-school-study.js?v=27"></script>
 <script>
   // the "Praticar estes textos" of each paragraph opens the free practice
   if (window.SabbathStudy && window.FreePracticeLink) {
     window.SabbathStudy.setPractice(function (passages) { window.FreePracticeLink.openPassages(passages, 'Biblioteca'); });
   }
 </script>
-<script src="src/js/study-library.js?v=21"></script>
-<script src="src/js/library-media.js?v=4"></script>
+<script src="src/js/study-library.js?v=22"></script>
+<script src="src/js/library-media.js?v=5"></script>
 <script src="src/js/music-licensed.js"></script>
 </body>
 </html>

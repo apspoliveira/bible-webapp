@@ -1,6 +1,6 @@
 import { Command } from 'cmdk';
 import { Dialog as D } from 'radix-ui';
-import { MessageSquareQuote, Moon, NotebookPen, Search, Sun } from 'lucide-react';
+import { BookOpen, MessageSquareQuote, Moon, NotebookPen, Search, Sun, X } from 'lucide-react';
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { useNavigate } from 'react-router';
 import { loadGroups, type BibleBook } from '@/lib/legacy';
@@ -49,6 +49,8 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
   const [open, setOpen] = useState(false);
   const [search, setSearch] = useState('');
   const [books, setBooks] = useState<BibleBook[] | null>(null);
+  const [loadError, setLoadError] = useState<string | null>(null);
+  const [retry, setRetry] = useState(0);
   const navigate = useNavigate();
   const { theme, toggle } = useTheme();
 
@@ -74,10 +76,17 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
   // Book names are only needed for passage lookup: load them on first open.
   useEffect(() => {
     if (!open || books) return;
+    let active = true;
+    setLoadError(null);
     loadGroups(['bible', 'commentaryBooks'])
-      .then(() => setBooks(window.BIBLE_PT ?? []))
-      .catch(() => setBooks([]));
-  }, [open, books]);
+      .then(() => {
+        if (active && window.BIBLE_PT) setBooks(window.BIBLE_PT);
+      })
+      .catch((error: unknown) => {
+        if (active) setLoadError(error instanceof Error ? error.message : 'Erro ao carregar os dados bíblicos.');
+      });
+    return () => { active = false; };
+  }, [open, books, retry]);
 
   const passage = useMemo(() => (books ? parsePassage(search, books) : null), [search, books]);
 
@@ -98,7 +107,7 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
   const item =
     'flex cursor-pointer items-center gap-3 rounded-lg px-3 py-2.5 text-sm text-foreground data-[selected=true]:bg-primary-soft data-[selected=true]:text-primary [&_svg]:size-4 [&_svg]:shrink-0 [&_svg]:text-muted data-[selected=true]:[&_svg]:text-primary';
   const group =
-    '[&_[cmdk-group-heading]]:px-3 [&_[cmdk-group-heading]]:pb-1.5 [&_[cmdk-group-heading]]:pt-3 [&_[cmdk-group-heading]]:text-xs [&_[cmdk-group-heading]]:font-medium [&_[cmdk-group-heading]]:text-muted';
+    '[&_[cmdk-group-heading]]:px-3 [&_[cmdk-group-heading]]:pb-1.5 [&_[cmdk-group-heading]]:pt-3 [&_[cmdk-group-heading]]:text-sm [&_[cmdk-group-heading]]:font-medium [&_[cmdk-group-heading]]:text-muted';
 
   return (
     <PaletteContext.Provider
@@ -113,7 +122,7 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
       <D.Root open={open} onOpenChange={setOpen}>
         <D.Portal>
           <D.Overlay className="fixed inset-0 z-50 bg-[#0b1020]/40 backdrop-blur-[2px] data-[state=open]:animate-[fade-in_120ms_ease-out]" />
-          <D.Content className="fixed left-1/2 top-[10vh] z-50 w-[calc(100vw-1.5rem)] max-w-xl -translate-x-1/2 overflow-hidden rounded-2xl border border-border bg-surface shadow-2xl shadow-black/25 focus:outline-none data-[state=open]:animate-[pop-in_140ms_ease-out]">
+          <D.Content className="fixed left-1/2 top-[10vh] z-50 w-[calc(100vw-1.5rem)] max-w-xl -translate-x-1/2 overflow-hidden rounded-2xl border border-border bg-surface shadow-2xl shadow-black/25 focus:outline-2 focus:outline-transparent data-[state=open]:animate-[pop-in_140ms_ease-out]">
             <D.Title className="sr-only">Pesquisar</D.Title>
             <D.Description className="sr-only">
               Escreva o nome de uma ferramenta ou uma passagem, por exemplo João 3:16.
@@ -125,17 +134,41 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
                   value={search}
                   onValueChange={setSearch}
                   placeholder="Ferramenta ou passagem, por exemplo João 3:16"
-                  className="h-14 w-full bg-transparent text-[15px] outline-none placeholder:text-muted/80"
+                  className="h-14 w-full bg-transparent text-base outline-2 outline-transparent placeholder:text-muted/80 sm:text-base"
                 />
-                <Kbd>Esc</Kbd>
+                <D.Close className="flex size-11 shrink-0 items-center justify-center rounded-lg text-muted hover:bg-surface-2" aria-label="Fechar pesquisa">
+                  <X className="size-4 sm:hidden" aria-hidden />
+                  <span className="hidden sm:block"><Kbd>Esc</Kbd></span>
+                </D.Close>
               </div>
-              <Command.List className="max-h-[min(60vh,440px)] overflow-y-auto p-2">
+              {!books && (
+                <div role="status" className="border-b border-border px-4 py-3 text-sm text-muted">
+                  {loadError ? (
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <span>Não foi possível carregar as passagens. Pode continuar a pesquisar ferramentas. {loadError}</span>
+                      <button type="button" className="min-h-11 rounded-lg px-2 font-medium text-primary underline" onClick={() => setRetry((n) => n + 1)}>
+                        Tentar novamente
+                      </button>
+                    </div>
+                  ) : 'A carregar passagens bíblicas…'}
+                </div>
+              )}
+              <Command.List className="max-h-[min(60vh,27.5rem)] overflow-y-auto p-2">
                 <Command.Empty className="px-3 py-8 text-center text-sm text-muted">
                   Nada encontrado. Experimente o nome de um livro seguido do capítulo, como «Salmos 23».
                 </Command.Empty>
 
                 {passage && (
                   <Command.Group heading={passageLabel} className={group}>
+                    <Command.Item
+                      value={`${search} estudar ler passagem`}
+                      onSelect={() => go(`/biblia?book=${passage.bookIdx}&chapter=${passage.chapter}` +
+                        (passage.verse ? `&verse=${passage.verse}` : ''))}
+                      className={item}
+                    >
+                      <BookOpen />
+                      Estudar {passageLabel}
+                    </Command.Item>
                     <Command.Item
                       value={`${search} praticar passagem`}
                       onSelect={() =>
@@ -171,13 +204,13 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
                     {g.items.map((it) => (
                       <Command.Item
                         key={it.to}
-                        value={`${it.title} ${it.description} ${it.keywords ?? ''}`}
+                        value={`${it.title} ${it.description} ${it.keywords ?? ''} ${normalize(`${it.title} ${it.description} ${it.keywords ?? ''}`)}`}
                         onSelect={() => go(it.to)}
                         className={item}
                       >
                         <it.icon />
                         <span className="flex-1 truncate">{it.title}</span>
-                        <span className="hidden truncate text-xs text-muted sm:block">{it.description}</span>
+                        <span className="hidden truncate text-sm text-muted sm:block">{it.description}</span>
                       </Command.Item>
                     ))}
                   </Command.Group>

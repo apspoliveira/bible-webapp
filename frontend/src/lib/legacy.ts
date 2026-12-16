@@ -60,6 +60,26 @@ declare global {
     BIBLE_PT?: BibleBook[];
     TSK_REFS?: TskTarget[][][][];
     COMMENTARY_BOOK_IDS?: string[];
+    TCR_TOPICS?: [string, string][];
+    TCR_VERSES?: Record<string, number[]>;
+    NAVE_TOPICS?: [string, string][];
+    TORREY_TOPICS?: [string, string][];
+    EASTON_DICTIONARY?: Record<string, { name: string; text: string }>;
+    EASTON_DICTIONARY_PT?: Record<string, { name: string; text: string }>;
+    SMITH_DICTIONARY?: Record<string, { name: string; text: string }>;
+    ISBE_DICTIONARY?: Record<string, { name: string; text: string }>;
+    VerseList?: { generate(input: string, books: BibleBook[]): string };
+    BibleRefs?: { linkify(text: string): string };
+    CommentaryReferences?: { linkifyContext(text: string, bookIdx: number, chapter: number): string };
+    BibleMemoList?: {
+      count(): number;
+      has(key: string): boolean;
+      remove(key: string): void;
+      makeKey(bookIdx: number, chapter: number, verseStart: number, verseEnd?: number): string;
+      toggle(item: Record<string, unknown>): { saved: boolean };
+      addMany(items: Record<string, unknown>[]): { addedCount: number; total: number };
+      practiceUrl(bookIdx: number, chapter: number, verseStart?: number): string;
+    };
     BibleHighlight?: { computeSpans(words: string[]): (HighlightStyle | null)[] };
     DailyCrossrefsData?: {
       buildRecords(books: BibleBook[], refs: TskTarget[][][][]): { records: TskRecord[]; totalLinks: number };
@@ -83,6 +103,21 @@ declare global {
 const GROUPS = {
   bible: { src: ['/data/bible_pt.js'], global: 'BIBLE_PT' },
   tsk: { src: ['/data/tsk_refs.js'], global: 'TSK_REFS' },
+  crossrefsUtils: { src: ['/src/js/crossrefs-utils.js'], global: 'CrossrefsUtils' },
+  hebrewRefs: { src: ['/data/bdb_refs.js'], global: 'BDB_VERSE_STRONGS' },
+  greekRefs: { src: ['/data/thayer_refs.js'], global: 'THAYER_VERSE_STRONGS' },
+  lxxRefs: { src: ['/data/lxx_refs.js'], global: 'LXX_VERSE_STRONGS' },
+  verseList: { src: ['/src/js/verse-list.js'], global: 'VerseList' },
+  commentaryRefs: { src: ['/src/js/commentary-references.js'], global: 'CommentaryReferences' },
+  refs: { src: ['/src/js/refs.js'], global: 'BibleRefs' },
+  memoList: { src: ['/src/js/memoList.js'], global: 'BibleMemoList' },
+  thompson: { src: ['/data/tcr_refs.js'], global: 'TCR_TOPICS' },
+  nave: { src: ['/data/nave_refs.js'], global: 'NAVE_TOPICS' },
+  torrey: { src: ['/data/torrey_refs.js'], global: 'TORREY_TOPICS' },
+  easton: { src: ['/data/easton.js'], global: 'EASTON_DICTIONARY' },
+  eastonPt: { src: ['/data/easton_pt.js'], global: 'EASTON_DICTIONARY_PT' },
+  smith: { src: ['/data/smith.js'], global: 'SMITH_DICTIONARY' },
+  isbe: { src: ['/data/isbe.js'], global: 'ISBE_DICTIONARY' },
   commentaryBooks: { src: ['/src/js/commentary-books.js'], global: 'COMMENTARY_BOOK_IDS' },
   highlight: { src: ['/data/highlight_words.js', '/src/js/highlight.js'], global: 'BibleHighlight' },
   dailyCrossrefsData: { src: ['/src/js/daily-crossrefs-data.js'], global: 'DailyCrossrefsData' },

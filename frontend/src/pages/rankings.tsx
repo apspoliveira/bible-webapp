@@ -30,7 +30,7 @@ function Rank({ value }: { value: number }) {
   return (
     <span
       className={cn(
-        'tabular inline-flex min-w-9 justify-center rounded-md px-1.5 py-0.5 text-[13px] font-semibold',
+        'tabular inline-flex min-w-9 justify-center rounded-md px-1.5 py-0.5 text-sm font-semibold',
         value <= 10 ? 'bg-accent-soft text-accent-text' : 'text-muted',
       )}
     >
@@ -44,7 +44,7 @@ function Table({ head, children }: { head: ReactNode; children: ReactNode }) {
     <Section className="overflow-hidden">
       <div className="overflow-x-auto">
         <table className="w-full border-collapse text-sm">
-          <thead className="sticky top-0 bg-surface-2/70 text-left text-[13px] text-muted">
+          <thead className="sticky top-0 bg-surface-2 text-left text-sm text-muted">
             <tr className="[&>th]:px-4 [&>th]:py-3 [&>th]:font-medium">{head}</tr>
           </thead>
           <tbody className="divide-y divide-border [&_td]:px-4 [&_td]:py-3 [&_td]:align-top">{children}</tbody>
@@ -74,7 +74,7 @@ function ColoredWords({ text }: { text: string }) {
       {tokens.map((t) => (
         <span
           key={t.i}
-          className="rounded px-1.5 py-px text-[13px] font-medium"
+          className="rounded px-1.5 py-px text-sm font-medium"
           style={{ color: t.style.color, backgroundColor: t.style.backgroundColor }}
         >
           {t.word}
@@ -90,6 +90,7 @@ export function HighlightRankingPage() {
     <Page>
       <PageHeader
         title="Ranking de palavras a cores"
+        parent={{ label: 'Palavras', to: '/marcar' }}
         description="Versículos da Bíblia ACF ordenados pelas palavras destacadas com as mesmas cores da prática de memorização."
       />
       {state.status === 'loading' && <Loading>A analisar as palavras coloridas de toda a Bíblia…</Loading>}
@@ -142,7 +143,7 @@ function HighlightRanking({
           <Stat value={formatNumber(totalDivineOccurrences)} label="ocorrências dos termos de Deus" />
           <Stat value={formatNumber(totalScore)} label="pontos ponderados" />
         </div>
-        <p className="mt-6 border-t border-border pt-4 text-[13px] leading-relaxed text-muted [text-wrap:pretty]">
+        <p className="mt-6 border-t border-border pt-4 text-sm leading-relaxed text-muted [text-wrap:pretty]">
           Cada palavra colorida vale 1 ponto. Cada ocorrência de Jesus, Espírito (com E maiúsculo), Cristo, Senhor ou Deus
           acrescenta 1 ponto, mesmo sem cor; quando também está colorida, vale 2. Escolha um versículo para o praticar.
         </p>
@@ -161,7 +162,7 @@ function HighlightRanking({
           queryPlaceholder="João 3:16"
         />
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <span className="tabular text-[13px] text-muted">{formatNumber(filtered.length)} versículos</span>
+          <span className="tabular text-sm text-muted">{formatNumber(filtered.length)} versículos</span>
           <Button size="sm" onClick={downloadCsv}>
             <Download /> Descarregar CSV
           </Button>
@@ -183,7 +184,7 @@ function HighlightRanking({
             }
           >
             {visible.map((r) => (
-              <tr key={r.reference} className="transition-colors hover:bg-surface-2/50">
+              <tr key={r.reference} className="transition-colors hover:bg-surface-2">
                 <td>
                   <Rank value={r.rank} />
                 </td>
@@ -239,6 +240,7 @@ export function CommentaryRankingPage() {
     <Page>
       <PageHeader
         title="Versículos mais comentados"
+        parent={{ label: 'Estudar', to: '/comentario' }}
         description="Versículos ordenados pelo volume de texto do comentário bíblico adventista. Mede a quantidade de comentário, não a importância do versículo."
         actions={
           <Button asChild variant="secondary" size="sm">
@@ -283,7 +285,7 @@ function CommentaryRanking({ records, books }: { records: CommentaryRecord[]; bo
           <Stat value={formatNumber(totalWords)} label="palavras de comentário" />
           <Stat value={records[0]?.reference ?? 'Nenhum'} label="versículo mais comentado" />
         </div>
-        <p className="mt-6 border-t border-border pt-4 text-[13px] leading-relaxed text-muted [text-wrap:pretty]">
+        <p className="mt-6 border-t border-border pt-4 text-sm leading-relaxed text-muted [text-wrap:pretty]">
           Soma das palavras dos parágrafos extraídos para cada versículo. Os empates ordenam-se pelo número de entradas e
           depois pela ordem bíblica. Só entram comentários numerados por versículo presentes nos dados locais.
         </p>
@@ -302,7 +304,7 @@ function CommentaryRanking({ records, books }: { records: CommentaryRecord[]; bo
           queryPlaceholder="Daniel 8:14"
         />
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <span className="tabular text-[13px] text-muted">{formatNumber(filtered.length)} versículos</span>
+          <span className="tabular text-sm text-muted">{formatNumber(filtered.length)} versículos</span>
           <Button size="sm" onClick={downloadCsv}>
             <Download /> Descarregar CSV
           </Button>
@@ -322,7 +324,7 @@ function CommentaryRanking({ records, books }: { records: CommentaryRecord[]; bo
             }
           >
             {visible.map((r) => (
-              <tr key={`${r.bookId}.${r.chapter}.${r.verse}`} className="transition-colors hover:bg-surface-2/50">
+              <tr key={`${r.bookId}.${r.chapter}.${r.verse}`} className="transition-colors hover:bg-surface-2">
                 <td>
                   <Rank value={r.rank} />
                 </td>
@@ -338,7 +340,7 @@ function CommentaryRanking({ records, books }: { records: CommentaryRecord[]; bo
                 <td>
                   <div className="flex items-center gap-3">
                     <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-surface-2" aria-hidden>
-                      <div className="h-full rounded-full bg-primary/70" style={{ width: `${(r.words / maxWords) * 100}%` }} />
+                      <div className="h-full rounded-full bg-primary" style={{ width: `${(r.words / maxWords) * 100}%` }} />
                     </div>
                     <span className="tabular w-16 text-right font-semibold">{formatNumber(r.words)}</span>
                   </div>

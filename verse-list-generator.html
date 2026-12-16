@@ -27,9 +27,9 @@
   .success-box { background: var(--bs-success-bg-subtle); border: 1px solid var(--bs-success-border-subtle); }
 </style>
 <script src="data/bible_pt.js"></script>
-<script src="src/js/dataloader.js"></script>
-<script src="src/js/refs.js"></script>
-<script src="src/js/commentary-references.js"></script>
+<link rel="stylesheet" href="src/css/app-shell.css">
+<script src="src/js/app-shell.js"></script>
+<script src="src/js/verse-list.js"></script>
 </head>
 <body>
 <main class="container py-4">
@@ -104,18 +104,7 @@
         </div>
       </div>
 
-      <div class="row g-3">
-        <div class="col-12">
-          <label class="form-label" for="expandChaptersCheck">
-            <input class="form-check-input" id="expandChaptersCheck" type="checkbox" checked>
-            Expandir capítulos inteiros (cada versículo numa linha)
-          </label>
-          <div class="form-text">
-            Quando marcado, "João 3" gera três linhas: João 3:1, João 3:2, João 3:3... 
-            Quando desmarcado, gera apenas "João 3".
-          </div>
-        </div>
-      </div>
+      <div id="statusMessage" class="alert mt-2 small mb-0" role="status" style="display: none;"></div>
     </div>
   </section>
 
@@ -136,7 +125,6 @@
         </div>
       </div>
       <div class="output-box" id="outputBox"></div>
-      <div id="statusMessage" class="alert alert-info mt-2 small mb-0" style="display: none;"></div>
     </div>
   </section>
 
@@ -223,7 +211,6 @@
     clearRangesButton: document.getElementById('clearRangesButton'),
     rangesContainer: document.getElementById('rangesContainer'),
     rangesList: document.getElementById('rangesList'),
-    expandChapters: document.getElementById('expandChaptersCheck'),
     resultsSection: document.getElementById('resultsSection'),
     outputBox: document.getElementById('outputBox'),
     resultSummary: document.getElementById('resultSummary'),
@@ -303,16 +290,26 @@
     var endVerse = Number(els.endVerse.value);
 
     if (els.wholeChapter.checked) {
-      return formatReference(bookIdx, chapter, 0, books[bookIdx].chapters[chapter].length - 1);
+      return books[bookIdx].name + ' ' + (chapter + 1) +
+        (endChapter === chapter ? '' : '-' + (endChapter + 1));
     }
-    return formatReference(bookIdx, chapter, verse, endChapter === chapter ? endVerse : books[bookIdx].chapters[endChapter].length - 1);
+    if (endChapter === chapter) return formatReference(bookIdx, chapter, verse, endVerse);
+    return books[bookIdx].name + ' ' + (chapter + 1) + ':' + (verse + 1) +
+      '-' + (endChapter + 1) + ':' + (endVerse + 1);
   }
 
   function addRange() {
     var ref = getReferenceFromForm();
+    try {
+      window.VerseList.generate(ref, books);
+    } catch (error) {
+      showStatus(error.message, 'danger');
+      return;
+    }
     if (ref && selectedRanges.indexOf(ref) === -1) {
       selectedRanges.push(ref);
       renderRanges();
+      showStatus('Intervalo adicionado. Clique em Gerar.', 'success');
     }
   }
 
@@ -329,7 +326,7 @@
       var badge = document.createElement('span');
       badge.className = 'badge bg-primary';
       badge.style.cursor = 'pointer';
-      badge.innerHTML = ref + ' <i class="bi bi-x ms-1"></i>';
+      badge.textContent = ref + ' ×';
       badge.onclick = function () {
         selectedRanges.splice(idx, 1);
         renderRanges();
@@ -341,48 +338,22 @@
   // Parse and generate from quick reference
   function parseAndGenerate() {
     var input = (els.quickRef.value || '').trim();
-    if (!input) {
-      showStatus('Por favor, insira uma referência.', 'warning');
-      return;
-    }
-
-    selectedRanges = [];
-    var parts = input.split(/\s*;\s*/);
-    
-    parts.forEach(function (part) {
-      part = part.trim();
-      if (part) selectedRanges.push(part);
-    });
-
-    generate();
+    generate(selectedRanges.concat(input ? [input] : []));
   }
 
-  function generate() {
-    if (selectedRanges.length === 0) {
+  function generate(ranges) {
+    if (ranges.length === 0) {
       showStatus('Nenhuma referência para gerar.', 'warning');
       return;
     }
-
-    // Format as reference objects for exportReferences
-    var references = [];
-    selectedRanges.forEach(function (ref) {
-      references.push({ reference: ref });
-    });
-
     try {
-      var output = '';
-      if (els.expandChapters.checked && window.CommentaryReferences && window.CommentaryReferences.exportReferences) {
-        output = window.CommentaryReferences.exportReferences(references, [], false);
-      } else {
-        // Just list the references as-is
-        output = selectedRanges.join('\n');
-      }
-      
+      var output = window.VerseList.generate(ranges.join(';'), books);
       currentOutput = output;
-      displayResults(output, selectedRanges.length);
+      displayResults(output, ranges.length);
     } catch (error) {
+      currentOutput = '';
+      els.resultsSection.style.display = 'none';
       showStatus('Erro ao gerar a lista: ' + error.message, 'danger');
-      console.error(error);
     }
   }
 
@@ -426,7 +397,10 @@
 
   // Event listeners
   els.book.addEventListener('change', updateChapters);
-  els.chapter.addEventListener('change', updateVerses);
+  els.chapter.addEventListener('change', function () {
+    els.endChapter.value = els.chapter.value;
+    updateVerses();
+  });
   els.endChapter.addEventListener('change', updateEndVerses);
   els.generateButton.addEventListener('click', parseAndGenerate);
   els.addRangeButton.addEventListener('click', addRange);

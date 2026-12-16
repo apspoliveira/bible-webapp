@@ -10,6 +10,7 @@ import {
   Highlighter,
   House,
   Library,
+  List,
   Link2,
   MessageSquareQuote,
   Music,
@@ -31,6 +32,7 @@ import {
 export const LEGACY_TO_ROUTE: Record<string, string> = {
   'index.html': '/pratica',
   'crossrefs.html': '/referencias',
+  'verse-list-generator.html': '/listas-de-versiculos',
   'daily-crossrefs.html': '/maratona-tsk',
   'tcr-chain.html': '/cadeia-thompson',
   'commentary.html': '/comentario',
@@ -43,7 +45,7 @@ export const LEGACY_TO_ROUTE: Record<string, string> = {
 };
 
 /** Routes whose page is now native React. */
-export const NATIVE_ROUTES = new Set(['/maratona-tsk', '/comentario/mais-comentados', '/palavras/ranking']);
+export const NATIVE_ROUTES = new Set(['/componentes-nyx', '/cadeia-thompson', '/temas-nave-torrey', '/temas-dicionarios', '/temas-biblioteca', '/referencias', '/listas-de-versiculos', '/comentario', '/maratona-tsk', '/comentario/mais-comentados', '/palavras/ranking']);
 
 /** Turns a legacy page URL (any origin-relative form) into an app route. */
 export function routeForLegacyHref(href: string): string | null {
@@ -116,11 +118,39 @@ export const NAV_GROUPS: NavGroup[] = [
         keywords: 'crossrefs cruzadas rede',
       },
       {
+        title: 'Gerar listas de versículos',
+        description: 'Expandir capítulos e intervalos em referências, uma por linha',
+        to: '/listas-de-versiculos',
+        icon: List,
+        keywords: 'lista referencias copiar capitulo intervalo',
+      },
+      {
         title: 'Cadeia Thompson',
         description: 'Seguir os tópicos Thompson em profundidade',
         to: '/cadeia-thompson',
         icon: Link2,
         keywords: 'tcr topicos chain',
+      },
+      {
+        title: 'Temas Nave e Torrey',
+        description: 'Escolher versículos por tema e subtema',
+        to: '/temas-nave-torrey',
+        icon: BookMarked,
+        keywords: 'nave torrey topical bible temas subtemas',
+      },
+      {
+        title: 'Temas dos dicionários',
+        description: 'Entradas do Easton, Smith e ISBE como temas',
+        to: '/temas-dicionarios',
+        icon: BookOpenText,
+        keywords: 'easton smith isbe dicionario enciclopedia',
+      },
+      {
+        title: 'Temas da biblioteca',
+        description: 'Versículos citados por livros, revistas e vídeos',
+        to: '/temas-biblioteca',
+        icon: Library,
+        keywords: 'biblioteca livros revistas videos dissertacoes temas',
       },
     
       {
@@ -240,7 +270,12 @@ export function isActive(item: NavItem, pathname: string, search: string): boole
   if (pathname !== path) return false;
   const want = new URLSearchParams(query).get('collection');
   const have = new URLSearchParams(search).get('collection');
-  return (want ?? null) === (have ?? null);
+  if ((want ?? null) !== (have ?? null)) return false;
+  if (path === '/comentario') {
+    return (new URLSearchParams(query).get('source') === 'andrews') ===
+      (new URLSearchParams(search).get('source') === 'andrews');
+  }
+  return true;
 }
 
 export const BIBLE_ICON = BookOpen;

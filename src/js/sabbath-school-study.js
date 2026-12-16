@@ -1187,16 +1187,16 @@ window.SabbathStudy = (function () {
     });
   }
 
-  function youtubeVerses(keys, limit, hits, windowSeconds, type, group) {
+  function youtubeVerses(keys, limit, hits, windowSeconds, type, group, platform) {
     return fetchJsonLocal('youtube-verses?refs=' + keys.slice(0, 3000).join(',') + '&limit=' + (limit || 30) + '&hits=' + (hits || 12) +
-      (windowSeconds ? '&window=' + windowSeconds : '') + (type ? '&type=' + type : '') + (group ? '&group=' + group : ''));
+      (windowSeconds ? '&window=' + windowSeconds : '') + (type ? '&type=' + type : '') + (group ? '&group=' + group : '') + (platform ? '&platform=' + platform : ''));
   }
 
   // Where an imported transcript comes from: YouTube (videoId) or another
   // platform (AudioVerse, Internet Archive…: platformName, url of its page and
   // media, the playable file, which opens at a moment with #t=<seconds>).
   function platformName(v) { return v.platformName || (v.videoId ? 'YouTube' : 'a fonte'); }
-  function platformIcon(v) { return v.videoId ? 'bi-youtube' : v.platform === 'instagram' ? 'bi-instagram' : v.platform === 'whatsapp' ? 'bi-whatsapp' : v.mediaType === 'video' ? 'bi-camera-video' : 'bi-headphones'; }
+  function platformIcon(v) { return v.videoId ? 'bi-youtube' : v.platform === 'instagram' ? 'bi-instagram' : v.platform === 'whatsapp' ? 'bi-whatsapp' : v.platform === 'facebook' ? 'bi-facebook' : v.mediaType === 'video' ? 'bi-camera-video' : 'bi-headphones'; }
   function pageHref(v) {
     return v.videoId ? 'https://www.youtube.com/watch?v=' + encodeURIComponent(v.videoId) : (v.url || v.media || '#');
   }
@@ -1705,11 +1705,28 @@ window.SabbathStudy = (function () {
       kindBar.appendChild(b);
       return [o[0], b];
     });
+    // with «Vídeo»: leave out the videos of the other platforms (AudioVerse, 3ABN, Amara…) and keep YouTube's
+    var youtubeOnly = false;
+    try { youtubeOnly = localStorage.getItem('ssYoutubeOnly') === '1'; } catch (e) { /* none */ }
+    var onlyBar = el('div', 'ss-seg');
+    var onlyBtn = el('button', 'ss-seg-btn', 'Só YouTube');
+    onlyBtn.type = 'button';
+    onlyBtn.title = 'Mostrar só os vídeos do YouTube';
+    onlyBtn.addEventListener('click', function () {
+      youtubeOnly = !youtubeOnly;
+      try { localStorage.setItem('ssYoutubeOnly', youtubeOnly ? '1' : '0'); } catch (e) { /* ignore */ }
+      markKind();
+      show();
+    });
+    onlyBar.appendChild(onlyBtn);
     function markKind() {
       kindButtons.forEach(function (x) { x[1].classList.toggle('is-on', x[0] === kind); x[1].setAttribute('aria-pressed', String(x[0] === kind)); });
+      onlyBar.hidden = kind !== 'video';
+      onlyBtn.classList.toggle('is-on', youtubeOnly);
+      onlyBtn.setAttribute('aria-pressed', String(youtubeOnly));
     }
     markKind();
-    if (!social) bar.appendChild(kindBar);
+    if (!social) bar.append(kindBar, onlyBar);
     var filterIn = el('input', 'ss-field ss-filter');
     filterIn.type = 'search';
     filterIn.name = 'ss-media-filter';
@@ -1781,7 +1798,7 @@ window.SabbathStudy = (function () {
       function inside(delta) { return delta < 0 ? -delta <= limits.before : delta <= limits.after; }
       head.textContent = 'A procurar nas transcrições…';
       body.replaceChildren(loadingRows('A procurar nas transcrições…', 4));
-      youtubeVerses(Object.keys(own), 50, 50, Math.max(limits.before, limits.after, 1), kind, social ? 'social' : '').then(function (data) {
+      youtubeVerses(Object.keys(own), 50, 50, Math.max(limits.before, limits.after, 1), kind, social ? 'social' : '', !social && kind === 'video' && youtubeOnly ? 'youtube' : '').then(function (data) {
         if (current !== run) return;
         body.replaceChildren();
         data.videos.forEach(function (v) {

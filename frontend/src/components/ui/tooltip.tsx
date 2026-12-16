@@ -11,7 +11,7 @@ export function Tooltip({ content, children, side = 'right' }: { content: ReactN
         <T.Content
           side={side}
           sideOffset={8}
-          className="z-50 rounded-md bg-foreground px-2.5 py-1.5 text-xs font-medium text-background shadow-lg data-[state=delayed-open]:animate-[fade-in_120ms_ease-out]"
+          className="z-50 rounded-md bg-foreground px-2.5 py-1.5 text-sm font-medium text-background shadow-lg data-[state=delayed-open]:animate-[fade-in_120ms_ease-out]"
         >
           {content}
         </T.Content>

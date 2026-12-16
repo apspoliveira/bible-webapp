@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Importar do Instagram</title>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="vendor/bootstrap.min.css">
 </head>
 <body>
 <!-- Opened by the "Guardar do Instagram" bookmark on a post (the address carries what it read after #),
@@ -22,6 +22,46 @@
   </header>
 
   <section id="capturing" class="alert alert-info d-none" role="status"></section>
+
+  <section class="card shadow-sm mb-3"><div class="card-body">
+    <h2 class="h5">Contas inteiras (lista em data/instagram/accounts.txt)</h2>
+    <p class="small text-secondary">Marque as contas da lista (ou acrescente novas) e escolha quantas correm ao mesmo tempo. O servidor lista os posts, do mais recente para o mais antigo, lê a legenda de cada um e guarda só os que citam versículos. Usa a sessão do Firefox (com o Instagram aberto e iniciado) e faz pausas entre posts; se o Instagram pedir para abrandar, para sozinho. Só texto: o áudio dos reels não é transcrito.</p>
+    <div class="d-flex flex-wrap gap-2 mb-2">
+      <input id="slSearch" class="form-control form-control-sm" style="max-width:16rem" type="search" placeholder="Procurar na lista…" aria-label="Procurar na lista">
+      <button id="slAll" class="btn btn-outline-secondary btn-sm" type="button">Selecionar as que se veem</button>
+      <button id="slNone" class="btn btn-outline-secondary btn-sm" type="button">Limpar seleção</button>
+    </div>
+    <p id="slSummary" class="form-text mb-1" role="status"></p>
+    <div id="slRows" class="border rounded mb-3" style="max-height:16rem;overflow-y:auto"></div>
+    <label class="form-label small mb-1" for="accList">Acrescentar à lista (um por linha: nome ou endereço)</label>
+    <div class="d-flex gap-2 mb-3">
+      <textarea id="accList" class="form-control form-control-sm" rows="2" placeholder="europe4jesus"></textarea>
+      <button id="slAdd" class="btn btn-outline-primary btn-sm align-self-start" type="button">Acrescentar</button>
+    </div>
+    <div class="row g-2 align-items-center mb-2">
+      <div class="col-auto"><label class="small text-secondary" for="accParallel">Contas ao mesmo tempo</label></div>
+      <div class="col-auto"><input id="accParallel" class="form-control form-control-sm" type="number" min="1" max="5" value="1" style="width:5rem"></div>
+    </div>
+    <div class="row g-2 align-items-center mb-2">
+      <div class="col-auto"><label class="small text-secondary" for="accLimit">Posts por conta (0 = todos)</label></div>
+      <div class="col-auto"><input id="accLimit" class="form-control form-control-sm" type="number" min="0" max="1000" value="50" style="width:6rem"></div>
+      <div class="col-auto"><label class="small text-secondary" for="accPause">Pausa (s)</label></div>
+      <div class="col-auto"><input id="accPause" class="form-control form-control-sm" type="number" min="2" max="120" value="4" style="width:5rem"></div>
+      <div class="col-auto form-check ms-2">
+        <input id="accNoPause" class="form-check-input" type="checkbox">
+        <label class="form-check-label small" for="accNoPause">Sem pausas (mais rápido; o Instagram pode limitar ou bloquear a conta)</label>
+      </div>
+      <div class="col-auto form-check ms-2">
+        <input id="accOcr" class="form-check-input" type="checkbox" checked>
+        <label class="form-check-label small" for="accOcr">Procurar versículos no texto das imagens (OCR; um pouco mais lento)</label>
+      </div>
+    </div>
+    <div class="d-flex gap-2 mb-2">
+      <button id="accStart" class="btn btn-primary btn-sm" type="button">Guardar as selecionadas</button>
+      <button id="accStop" class="btn btn-outline-danger btn-sm d-none" type="button">Parar</button>
+    </div>
+    <ul id="accStatus" class="list-group small" role="status"></ul>
+  </div></section>
 
   <section class="card shadow-sm mb-3"><div class="card-body">
     <h2 class="h5">1. Favorito para guardar a legenda</h2>
@@ -70,6 +110,8 @@
     <ul id="igLog" class="list-group small"></ul>
   </section>
 </main>
-<script src="js/instagram-capture.js?v=4"></script>
+<script src="js/social-list.js?v=1"></script>
+<script src="js/instagram-capture.js?v=8"></script>
+<script src="js/presence.js?v=1"></script>
 </body>
 </html>

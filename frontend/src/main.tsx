@@ -15,6 +15,15 @@ const TskMarathonPage = lazy(() => import('@/pages/tsk-marathon').then((m) => ({
 const HighlightRankingPage = lazy(() => import('@/pages/rankings').then((m) => ({ default: m.HighlightRankingPage })));
 const CommentaryRankingPage = lazy(() => import('@/pages/rankings').then((m) => ({ default: m.CommentaryRankingPage })));
 
+const ThompsonChainPage = lazy(() => import('@/pages/thompson-chain').then((m) => ({ default: m.ThompsonChainPage })));
+const CrossrefsPage = lazy(() => import('@/pages/crossrefs').then((m) => ({ default: m.CrossrefsPage })));
+const VerseListsPage = lazy(() => import('@/pages/verse-lists').then((m) => ({ default: m.VerseListsPage })));
+const CommentaryPage = lazy(() => import('@/pages/commentary').then((m) => ({ default: m.CommentaryPage })));
+const ThemesNaveTorreyPage = lazy(() => import('@/pages/themes-nave-torrey').then((m) => ({ default: m.ThemesNaveTorreyPage })));
+const ThemesDictionariesPage = lazy(() => import('@/pages/themes-dictionaries').then((m) => ({ default: m.ThemesDictionariesPage })));
+const ThemesLibraryPage = lazy(() => import('@/pages/themes-library').then((m) => ({ default: m.ThemesLibraryPage })));
+const NyxPage = lazy(() => import('@/pages/nyx').then((m) => ({ default: m.NyxPage })));
+
 const page = (node: ReactNode) => <Suspense fallback={<Loading>A abrir…</Loading>}>{node}</Suspense>;
 import './index.css';
 
@@ -38,6 +47,14 @@ const router = createBrowserRouter(
           element: <AppShell />,
           children: [
             { index: true, element: <HomePage /> },
+            { path: 'componentes-nyx', element: page(<NyxPage />) },
+            { path: 'comentario', element: page(<CommentaryPage />) },
+            { path: 'listas-de-versiculos', element: page(<VerseListsPage />) },
+            { path: 'referencias', element: page(<CrossrefsPage />) },
+            { path: 'cadeia-thompson', element: page(<ThompsonChainPage />) },
+            { path: 'temas-nave-torrey', element: page(<ThemesNaveTorreyPage />) },
+            { path: 'temas-dicionarios', element: page(<ThemesDictionariesPage />) },
+            { path: 'temas-biblioteca', element: page(<ThemesLibraryPage />) },
             { path: 'maratona-tsk', element: page(<TskMarathonPage />) },
             { path: 'palavras/ranking', element: page(<HighlightRankingPage />) },
             { path: 'comentario/mais-comentados', element: page(<CommentaryRankingPage />) },

@@ -29,7 +29,7 @@ html[data-bs-theme="dark"] #study-assistant {
 #study-assistant select:focus-visible, #study-assistant textarea:focus-visible,
 #study-assistant a:focus-visible, #study-assistant summary:focus-visible { outline: 2px solid #7998ef; outline-offset: 2px; }
 .sa-launch {
-  display: block; margin-left: auto; padding: 11px 16px; border: 0; border-radius: 999px;
+  display: block; min-height: 44px; margin-left: auto; padding: 11px 16px; border: 0; border-radius: 999px;
   background: #29499f; color: #fff; font-weight: 700 !important;
   box-shadow: 0 8px 26px rgb(15 22 40 / .24);
 }
@@ -70,7 +70,7 @@ html[data-bs-theme="dark"] #study-assistant {
 html.dark .sa-status.sa-error, html[data-theme="dark"] .sa-status.sa-error,
 html[data-bs-theme="dark"] .sa-status.sa-error { color: #ffafb2; }
 @media (max-width: 1023px) {
-  #study-assistant { bottom: calc(70px + env(safe-area-inset-bottom)); }
+  #study-assistant { bottom: calc(66px + env(safe-area-inset-bottom)); }
   #study-assistant.sa-editing .sa-launch,
   body:has(.tab-pane.active #completeBtn:not(:disabled)) #study-assistant .sa-launch,
   body:has(.tab-pane.active #fileCompleteBtn:not(:disabled)) #study-assistant .sa-launch { display: none; }

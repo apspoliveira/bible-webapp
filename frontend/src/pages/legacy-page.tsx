@@ -5,11 +5,17 @@ import { LEGACY_TO_ROUTE, NATIVE_ROUTES, routeForLegacyHref } from '@/lib/routes
 window.__BIBLIA_SHELL__ = true;
 
 /** Legacy pages that still render inside the shell: route -> HTML file. */
-export const LEGACY_PAGES: Record<string, string> = Object.fromEntries(
-  Object.entries(LEGACY_TO_ROUTE)
-    .filter(([, route]) => !NATIVE_ROUTES.has(route))
-    .map(([file, route]) => [route, file]),
-);
+/** Native pages whose legacy version stays reachable (it has features not yet ported). */
+const LEGACY_ALSO: Record<string, string> = { '/referencias-completa': 'crossrefs.html', '/comentario-completo': 'commentary.html' };
+
+export const LEGACY_PAGES: Record<string, string> = {
+  ...Object.fromEntries(
+    Object.entries(LEGACY_TO_ROUTE)
+      .filter(([, route]) => !NATIVE_ROUTES.has(route))
+      .map(([file, route]) => [route, file]),
+  ),
+  ...LEGACY_ALSO,
+};
 
 /**
  * Shows a page that is still implemented in the legacy HTML. The page runs
@@ -54,9 +60,11 @@ export function LegacyPage() {
       }
       if (data?.type !== 'biblia:location' || !data.href) return;
       setLoading(false);
-      const route = routeForLegacyHref(data.href);
-      if (!route) return;
       const url = new URL(data.href);
+      const own = LEGACY_ALSO[location.pathname];
+      // The legacy twin of a native page keeps its own URL.
+      const route = own && url.pathname.endsWith(`/${own}`) ? location.pathname + url.search + url.hash : routeForLegacyHref(data.href);
+      if (!route) return;
       lastFromFrame.current = `${url.pathname}${url.search}${url.hash}`;
       if (data.title) document.title = `${data.title} · Estudo bíblico`;
       const current = `${location.pathname}${location.search}${location.hash}`;
@@ -68,7 +76,7 @@ export function LegacyPage() {
   }, [location.pathname, location.search, location.hash, navigate]);
 
   return (
-    <div className="absolute inset-0">
+    <div className="absolute inset-x-0 top-0 bottom-[58px] lg:bottom-0">
       {loading && (
         <div className="absolute inset-x-0 top-0 z-10 h-0.5 overflow-hidden bg-primary-soft" role="progressbar" aria-label="A carregar a página">
           <div className="h-full w-1/3 animate-[loading-bar_1.1s_ease-in-out_infinite] bg-primary" />

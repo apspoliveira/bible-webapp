@@ -26,7 +26,7 @@ export function DialogContent({
       <D.Overlay className="fixed inset-0 z-50 bg-[#0b1020]/40 backdrop-blur-[2px] data-[state=open]:animate-[fade-in_150ms_ease-out]" />
       <D.Content
         className={cn(
-          'fixed left-1/2 top-[12vh] z-50 w-[calc(100vw-2rem)] max-w-md -translate-x-1/2 rounded-2xl border border-border bg-surface p-6 shadow-2xl shadow-black/20 focus:outline-none data-[state=open]:animate-[pop-in_160ms_ease-out]',
+          'fixed left-1/2 top-[12vh] z-50 w-[calc(100vw-2rem)] max-w-md -translate-x-1/2 rounded-2xl border border-border bg-surface p-6 shadow-2xl shadow-black/20 focus:outline-2 focus:outline-transparent data-[state=open]:animate-[pop-in_160ms_ease-out]',
           className,
         )}
       >

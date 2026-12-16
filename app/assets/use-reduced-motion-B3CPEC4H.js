@@ -1,0 +1,1 @@
+import{n as e,r as t,t as n}from"./reduced-motion-2fDGfAC9.js";import{Ft as r,Rt as i}from"./index-WPqPcfMl.js";var a=i(r(),1);function o(){!e.current&&n();let[r]=(0,a.useState)(t.current);return r}export{o as t};

@@ -2,12 +2,13 @@
 // whenever any listed file's content changes (including the data/*.js
 // bundles after re-running their build scripts) so clients pick up the new
 // version instead of serving stale cached assets forever.
-var CACHE_NAME = 'biblia-app-v186';
+var CACHE_NAME = 'biblia-app-v212';
 
 var ASSETS = [
   './',
   'index.html',
   'crossrefs.html',
+  'verse-list-generator.html',
   'daily-crossrefs.html',
   'commentary-ranking.html',
   'highlight-ranking.html',
@@ -30,6 +31,7 @@ var ASSETS = [
   'crossrefs-utils.js',
   'crossrefs.js',
   'commentary-references.js',
+  'verse-list.js',
   'prophecy-references.js',
   'daily-crossrefs.css',
   'daily-crossrefs-data.js',

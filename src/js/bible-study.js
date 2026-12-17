@@ -93,13 +93,35 @@
       line.dataset.verse = i + 1;
       line.tabIndex = 0;
       line.setAttribute('role', 'button');
+      if (i === 0 && text.length > 100) line.classList.add('bs-dropcap');
       line.appendChild(el('sup', '', i + 1));
       line.appendChild(document.createTextNode(text));
       return line;
     }));
     $('bsMeta').textContent = verses(book, chapter).length + ' versículos · ' + (book < 39 ? 'Antigo' : 'Novo') + ' Testamento';
+    $('bsText').dataset.ch = chapter;
+    renderEnd();
     renderSections(book, chapter);
+    markMemo();
+    closeGrid();
     updateProgress();
+  }
+
+  // the end of the chapter: a quiet card that leads on to the next one
+  function renderEnd() {
+    var old = document.getElementById('bsEnd');
+    if (old) old.remove();
+    var last = book === BIBLE.length - 1 && chapter === BIBLE[book].chapters.length;
+    if (last) return;
+    var nb = book, nc = chapter + 1;
+    if (nc > BIBLE[book].chapters.length) { nb = book + 1; nc = 1; }
+    var card = el('button', 'bs-end');
+    card.id = 'bsEnd';
+    card.type = 'button';
+    card.appendChild(el('span', 'bs-end-eyebrow', 'Fim de ' + NAMES[book] + ' ' + chapter));
+    card.appendChild(el('span', 'bs-end-next', 'Continuar em ' + NAMES[nb] + ' ' + nc + ' →'));
+    card.addEventListener('click', function () { open(nb, nc, 0, 0, true); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    $('bsText').after(card);
   }
 
   // the chapter's sections (perícopes): a heading before each one, and a row of links to them
@@ -157,6 +179,98 @@
       var on = first ? v === first : !!selected && v >= selected.from && v <= selected.to;
       line.classList.toggle('bs-selected', on);
     });
+    updatePick();
+  }
+
+  // ---------- the chosen verses: copy their text or a link to them ----------
+
+  function selectedText() {
+    if (!selected) return '';
+    var lines = [];
+    for (var v = selected.from; v <= selected.to; v++) lines.push((selected.to > selected.from ? v + ' ' : '') + (verses(book, chapter)[v - 1] || ''));
+    var ref = R.formatPassage(passage(book, chapter, selected.from, selected.to), NAMES);
+    return selected.to > selected.from ? lines.join('\n') + '\n— ' + ref : '“' + lines[0] + '” — ' + ref;
+  }
+
+  function selectedLink() {
+    var base = window.parent !== window && window.parent.__BIBLIA_SHELL__ ? '/app/estudar/biblia' : location.pathname;
+    return location.origin + base + '?book=' + book + '&chapter=' + chapter + '&verse=' + selected.from + (selected.to > selected.from ? '&toVerse=' + selected.to : '');
+  }
+
+  function updatePick() {
+    var box = $('bsPick');
+    if (!box) return;
+    box.classList.toggle('d-none', !selected);
+    $('bsCopied').textContent = '';
+    if (selected) $('bsPickLabel').textContent = R.formatPassage(passage(book, chapter, selected.from, selected.to), NAMES);
+  }
+
+  function copy(text, done) {
+    var ok = function () { $('bsCopied').textContent = done; setTimeout(function () { $('bsCopied').textContent = ''; }, 1800); };
+    function legacy() {
+      var area = el('textarea');
+      area.value = text;
+      area.style.position = 'fixed';
+      area.style.opacity = '0';
+      document.body.appendChild(area);
+      area.select();
+      var copied = false;
+      try { copied = document.execCommand('copy'); } catch (e) { /* blocked */ }
+      area.remove();
+      if (copied) ok(); else { $('bsCopied').textContent = 'Não foi possível copiar'; setTimeout(function () { $('bsCopied').textContent = ''; }, 2500); }
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(ok, legacy);
+    else legacy();
+  }
+
+  // verses on the person's memorisation list carry a small bookmark
+  function markMemo() {
+    var api = window.BibleMemoList;
+    if (!api || !api.getAll) return;
+    var items = api.getAll().filter(function (i) { return i.bookIdx === book && i.chapter === chapter; });
+    Array.prototype.forEach.call($('bsText').querySelectorAll('.bs-verse'), function (line) {
+      var v = Number(line.dataset.verse);
+      var on = items.some(function (i) { return v >= i.verseStart && v <= (i.verseEnd || i.verseStart); });
+      var mark = line.querySelector('.bs-memo-mark');
+      if (on && !mark) {
+        mark = el('i', 'bs-memo-mark bi bi-bookmark-star-fill');
+        mark.setAttribute('role', 'img');
+        mark.setAttribute('aria-label', 'Na lista de memorização');
+        mark.title = 'Na lista de memorização';
+        line.appendChild(mark);
+      } else if (!on && mark) mark.remove();
+    });
+  }
+  window.addEventListener('memolistchange', markMemo);
+
+  // ---------- all the chapters of the book, as a grid ----------
+
+  function closeGrid(focus) {
+    var grid = $('bsChapterGrid');
+    if (!grid || grid.classList.contains('d-none')) return;
+    grid.classList.add('d-none');
+    $('bsChapterBtn').setAttribute('aria-expanded', 'false');
+    if (focus) $('bsChapterBtn').focus();
+  }
+
+  function openGrid() {
+    var grid = $('bsChapterGrid');
+    grid.setAttribute('aria-label', 'Capítulos de ' + NAMES[book]);
+    grid.replaceChildren(el('p', 'bs-grid-title', NAMES[book]));
+    var cells = el('div', 'bs-grid-cells');
+    BIBLE[book].chapters.forEach(function (_, i) {
+      var cell = el('button', 'bs-grid-cell' + (i + 1 === chapter ? ' is-current' : ''), i + 1);
+      cell.type = 'button';
+      cell.setAttribute('aria-label', NAMES[book] + ' ' + (i + 1));
+      if (i + 1 === chapter) cell.setAttribute('aria-current', 'true');
+      cell.addEventListener('click', function () { open(book, i + 1, 0, 0, true); });
+      cells.appendChild(cell);
+    });
+    grid.appendChild(cells);
+    grid.classList.remove('d-none');
+    $('bsChapterBtn').setAttribute('aria-expanded', 'true');
+    var now = cells.querySelector('.is-current');
+    if (now) now.focus({ preventScroll: true });
   }
 
   function address() {
@@ -345,7 +459,9 @@ function toolGroups(look, extra, practice) {
   }
 
   function turnVerse(step) {
-    if (selected) open(book, chapter, selected.from + step, 0, false);
+    if (!selected) return;
+    var to = selected.from + step;
+    if (to >= 1 && to <= verses(book, chapter).length) open(book, chapter, to, 0, false);
   }
 
   // Bible references inside the panel open their own study
@@ -422,6 +538,41 @@ function toolGroups(look, extra, practice) {
       clickVerse(Number(line.dataset.verse), ev.shiftKey);
     });
     $('bsText').addEventListener('mousedown', function (ev) { if (ev.shiftKey) ev.preventDefault(); });  // no text selection
+    // a chosen sub-tab slides into view when the row scrolls sideways
+    $('bsPanel').addEventListener('click', function (ev) {
+      var tab = ev.target.closest('.ss-nested .nav-link');
+      if (tab && tab.scrollIntoView) tab.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+    });
+    $('bsCopyText').addEventListener('click', function () { copy(selectedText(), 'Texto copiado ✓'); });
+    $('bsCopyLink').addEventListener('click', function () { copy(selectedLink(), 'Ligação copiada ✓'); });
+    $('bsChapterBtn').addEventListener('click', function () { if ($('bsChapterGrid').classList.contains('d-none')) openGrid(); else closeGrid(true); });
+    document.addEventListener('click', function (ev) {
+      if (!ev.target.closest('#bsChapterGrid, #bsChapterBtn')) closeGrid();
+    });
+    $('bsChapterGrid').addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape') { ev.stopPropagation(); closeGrid(true); }
+    });
+    // the keyboard: arrows walk the verses; N / P turn the verse in the panel; Alt + arrows turn the chapter
+    $('bsText').addEventListener('keydown', function (ev) {
+      var line = ev.target.closest('.bs-verse');
+      if (!line || ev.altKey || ev.ctrlKey || ev.metaKey) return;
+      var all = Array.prototype.slice.call($('bsText').querySelectorAll('.bs-verse'));
+      var at = all.indexOf(line), to = -1;
+      if (ev.key === 'ArrowDown') to = Math.min(all.length - 1, at + 1);
+      else if (ev.key === 'ArrowUp') to = Math.max(0, at - 1);
+      else if (ev.key === 'Home') to = 0;
+      else if (ev.key === 'End') to = all.length - 1;
+      if (to < 0) return;
+      ev.preventDefault();
+      all[to].focus();
+    });
+    document.addEventListener('keydown', function (ev) {
+      var typing = /^(INPUT|SELECT|TEXTAREA)$/.test((ev.target.tagName || '')) || ev.target.isContentEditable;
+      if (ev.altKey && (ev.key === 'ArrowLeft' || ev.key === 'ArrowRight')) { ev.preventDefault(); turnChapter(ev.key === 'ArrowLeft' ? -1 : 1); return; }
+      if (typing || ev.ctrlKey || ev.metaKey || ev.altKey || !selected || stack.length > 1) return;
+      if (ev.key === 'n' || ev.key === 'N') turnVerse(1);
+      else if (ev.key === 'p' || ev.key === 'P') turnVerse(-1);
+    });
     $('bsPrevVerse').addEventListener('click', function () { turnVerse(-1); });
     $('bsNextVerse').addEventListener('click', function () { turnVerse(1); });
     $('bsPanelBack').addEventListener('click', function () { if (stack.length > 1) { stack.pop(); renderPanel(); } });

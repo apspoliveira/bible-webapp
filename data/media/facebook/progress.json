@@ -99,7 +99,7 @@
   "oldest": "2026-08-30"
  },
  "adrangola": {
-  "oldest": "2026-07-27"
+  "oldest": "2020-06-26"
  },
  "Adollecentral": {
   "oldest": "2016-05-18",
@@ -112,18 +112,22 @@
   "finished": true
  },
  "adrahome": {
-  "oldest": "2026-10-01"
+  "oldest": "2021-10-18"
  },
  "ThisIsAdra": {
-  "oldest": "2026-10-07"
+  "oldest": "2015-10-05",
+  "finished": true
  },
  "adravilhena": {
-  "oldest": "2019-03-09"
+  "oldest": "2019-03-09",
+  "finished": true
  },
  "adnadventista": {
-  "oldest": "2021-05-23"
+  "oldest": "2019-05-08",
+  "finished": true
  },
  "arcas.adra": {
-  "oldest": "2017-08-28"
+  "oldest": "2013-11-07",
+  "finished": true
  }
 }

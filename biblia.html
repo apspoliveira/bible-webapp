@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 <link rel="stylesheet" href="src/css/app-shell.css">
 <link rel="stylesheet" href="src/css/sabbath-school.css?v=24">
-<link rel="stylesheet" href="src/css/bible-study.css?v=7">
+<link rel="stylesheet" href="src/css/bible-study.css?v=17">
 <script src="src/js/app-shell.js"></script>
 </head>
 <body>
@@ -48,6 +48,7 @@
       <div class="d-flex flex-wrap align-items-center gap-2">
         <button id="bsPrev" type="button" class="btn btn-outline-secondary btn-sm" aria-label="Capítulo anterior"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
         <h2 id="bsTitle" class="app-display bs-title mb-0"></h2>
+        <button id="bsChapterBtn" type="button" class="bs-chapter-btn" aria-expanded="false" aria-controls="bsChapterGrid" aria-label="Escolher outro capítulo"><i class="bi bi-grid-3x3-gap" aria-hidden="true"></i></button>
         <button id="bsNext" type="button" class="btn btn-outline-secondary btn-sm" aria-label="Capítulo seguinte"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
         <div class="ms-auto d-flex flex-wrap gap-2">
           <button id="bsRange" type="button" class="btn btn-outline-primary btn-sm" aria-pressed="false"><i class="bi bi-text-paragraph" aria-hidden="true"></i> Vários versículos</button>
@@ -55,9 +56,17 @@
         </div>
       </div>
       <p id="bsMeta" class="bs-meta mb-0"></p>
+      <div id="bsPick" class="bs-pick d-none">
+        <span id="bsPickLabel" class="bs-pick-label"></span>
+        <button id="bsCopyText" type="button" class="btn btn-sm ss-soft"><i class="bi bi-clipboard" aria-hidden="true"></i> Copiar texto</button>
+        <button id="bsCopyLink" type="button" class="btn btn-sm ss-soft"><i class="bi bi-link-45deg" aria-hidden="true"></i> Copiar ligação</button>
+        <span id="bsCopied" class="bs-copied" role="status"></span>
+      </div>
+      <div id="bsChapterGrid" class="bs-grid d-none" role="dialog" aria-label="Capítulos"></div>
       <div class="bs-progress" aria-hidden="true"><i></i></div>
       </div>
       <nav id="bsOutline" class="bs-outline d-none" aria-label="Secções do capítulo"></nav>
+      <p class="bs-keys" aria-hidden="true"><kbd>↑</kbd> <kbd>↓</kbd> percorrer · <kbd>Enter</kbd> estudar · <kbd>Shift</kbd>+clique intervalo · <kbd>N</kbd> <kbd>P</kbd> versículo seguinte e anterior · <kbd>Alt</kbd>+<kbd>←</kbd><kbd>→</kbd> capítulo</p>
       <p id="bsHint" class="small text-secondary d-none" role="status"></p>
       <div id="bsText" class="bs-text"></div>
     </div>
@@ -67,7 +76,7 @@
     <button type="button" class="btn btn-outline-secondary btn-sm d-none" id="bsPanelBack" aria-label="Voltar ao texto anterior"><i class="bi bi-arrow-left" aria-hidden="true"></i></button>
     <div class="flex-grow-1">
       <p class="eyebrow mb-0">Texto bíblico</p>
-      <h2 class="offcanvas-title h5 mb-0" id="bsPanelTitle"></h2>
+      <h2 class="offcanvas-title app-display h4 mb-0" id="bsPanelTitle"></h2>
     </div>
     <div class="btn-group btn-group-sm" id="bsVerseNav">
       <button type="button" class="btn btn-outline-secondary" id="bsPrevVerse" title="Versículo anterior" aria-label="Versículo anterior"><i class="bi bi-chevron-up" aria-hidden="true"></i></button>
@@ -102,6 +111,6 @@
 <script src="src/js/sabbath-school-refs.js"></script>
 <script src="src/js/sabbath-school-bible-search.js?v=2"></script>
 <script src="src/js/sabbath-school-study.js?v=35"></script>
-<script src="src/js/bible-study.js?v=10"></script>
+<script src="src/js/bible-study.js?v=16"></script>
 </body>
 </html>

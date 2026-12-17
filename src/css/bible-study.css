@@ -42,7 +42,7 @@ body.bs-painel .eyebrow { display: none; }
 .bs-bar {
   position: sticky; top: 0; z-index: 4;
   margin: 0 -1rem 0.5rem; padding: 0.9rem 1rem 0.6rem;
-  background: color-mix(in srgb, var(--bs-card-bg, var(--bs-body-bg)) 92%, transparent);
+  background: color-mix(in srgb, var(--app-surface, var(--bs-body-bg)) 92%, transparent);
   -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
   border-bottom: 1px solid transparent;
 }
@@ -103,3 +103,157 @@ body.bs-painel .eyebrow { display: none; }
 @media (prefers-reduced-motion: reduce) {
   .bs-verse, .bs-verse::before, .bs-verse::after, .bs-outline-link, #bsPrev, #bsNext { transition: none; }
 }
+
+/* ---- chapter grid, the chosen verses' actions, memorised marks, keyboard hints ---- */
+
+.bs-chapter-btn {
+  display: inline-grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 50%;
+  border: 1px solid var(--bs-border-color); background: transparent; color: var(--bs-secondary-color);
+  transition: color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+.bs-chapter-btn:hover, .bs-chapter-btn[aria-expanded="true"] { color: var(--app-primary); background: rgba(var(--app-primary-rgb), 0.09); transform: rotate(8deg); }
+.bs-chapter-btn:focus-visible { outline: 2px solid var(--app-primary); outline-offset: 2px; }
+.bs-bar { position: sticky; }
+.bs-grid {
+  position: absolute; z-index: 6; left: 1rem; right: 1rem; top: calc(100% + 0.35rem); max-width: 34rem; max-height: 60vh; overflow: auto;
+  padding: 0.9rem; border-radius: 1rem; background: var(--app-surface, var(--bs-body-bg)); border: 1px solid var(--bs-border-color-translucent);
+  box-shadow: 0 24px 48px -20px rgba(24, 33, 58, 0.5);
+  animation: bs-pop 0.22s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+@keyframes bs-pop { from { opacity: 0; transform: translateY(-6px) scale(0.98); } to { opacity: 1; transform: none; } }
+.bs-grid-title { margin: 0 0 0.6rem; font-family: "Fraunces Variable", var(--app-reading-font); font-weight: 600; font-size: 1.05rem; }
+.bs-grid-cells { display: grid; grid-template-columns: repeat(auto-fill, minmax(2.6rem, 1fr)); gap: 0.35rem; }
+.bs-grid-cell {
+  min-height: 2.5rem; border-radius: 0.65rem; border: 1px solid transparent; background: var(--bs-tertiary-bg); color: var(--bs-body-color);
+  font-variant-numeric: tabular-nums; font-weight: 500; transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+}
+.bs-grid-cell:hover { background: rgba(var(--app-primary-rgb), 0.12); color: var(--app-primary); transform: translateY(-1px); }
+.bs-grid-cell.is-current { background: var(--app-primary); color: #fff; font-weight: 700; box-shadow: 0 8px 14px -8px rgba(var(--app-primary-rgb), 0.8); }
+.bs-grid-cell:focus-visible { outline: 2px solid var(--app-primary); outline-offset: 2px; }
+
+.bs-pick { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.5rem; margin-top: 0.55rem; animation: bs-pop 0.25s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.bs-pick-label { font-weight: 600; font-size: 0.875rem; color: var(--app-primary); margin-right: 0.15rem; }
+.bs-copied { font-size: 0.8125rem; color: var(--bs-success-text-emphasis, #2f7a4f); font-weight: 600; min-width: 1px; }
+
+.bs-memo-mark { margin-left: 0.4rem; color: var(--app-accent); font-size: 0.85em; vertical-align: 0.05em; }
+
+.bs-keys { display: none; margin: 0 0 0.6rem; font-size: 0.78rem; color: var(--bs-secondary-color); }
+.bs-keys kbd { padding: 0.05rem 0.35rem; border-radius: 0.35rem; background: var(--bs-tertiary-bg); color: var(--bs-body-color); border: 1px solid var(--bs-border-color); box-shadow: 0 1px 0 var(--bs-border-color); font-size: 0.72rem; font-family: inherit; }
+@media (hover: hover) and (min-width: 900px) { .bs-keys { display: block; } }
+
+[data-bs-theme="dark"] .bs-grid { box-shadow: 0 24px 48px -20px rgba(0, 0, 0, 0.85); }
+[data-bs-theme="dark"] .bs-chapter-btn:hover, [data-bs-theme="dark"] .bs-chapter-btn[aria-expanded="true"] { color: #c4d0ff; }
+[data-bs-theme="dark"] .bs-grid-cell:hover { color: #c4d0ff; }
+[data-bs-theme="dark"] .bs-grid-cell.is-current { color: #0f1628; background: #aebff5; }
+[data-bs-theme="dark"] .bs-pick-label { color: #c4d0ff; }
+@media (prefers-reduced-motion: reduce) { .bs-grid, .bs-pick { animation: none; } .bs-chapter-btn:hover { transform: none; } }
+/* with verses chosen, their actions take the meta line's place: the bar stays short */
+.bs-bar:has(.bs-pick:not(.d-none)) .bs-meta { display: none; }
+.bs-bar .bs-pick { margin-top: 0.4rem; }
+
+/* ---- reading column: hanging verse numbers, drop cap, calmer rhythm ---- */
+.bs-text { font-size: 1.22rem; line-height: 1.75; letter-spacing: 0.002em; padding-top: 0.5rem; text-wrap: pretty; hanging-punctuation: first; }
+.bs-verse { padding: 0.2rem 0.75rem 0.2rem 3rem; margin: 0.05rem 0; border-radius: 0.6rem; }
+.bs-verse sup {
+  position: absolute; left: 0.35rem; top: 1.08rem; width: 2rem; text-align: right; margin: 0;
+  font-size: 0.68rem; font-weight: 600; letter-spacing: 0.04em; color: var(--app-accent-text, var(--app-accent)); opacity: 0.8;
+  font-variant-numeric: tabular-nums; line-height: 1; vertical-align: baseline;
+}
+.bs-verse:hover sup, .bs-verse.bs-selected sup { opacity: 1; }
+.bs-verse.bs-selected {
+  background: linear-gradient(90deg, rgba(var(--app-primary-rgb), 0.1), rgba(var(--app-primary-rgb), 0.03) 70%, transparent);
+  box-shadow: inset 0 0 0 1px rgba(var(--app-primary-rgb), 0.14);
+}
+.bs-section ~ .bs-verse:first-of-type { margin-top: 0; }
+/* the first verse of the chapter opens with a drop cap */
+.bs-verse.bs-dropcap::first-letter {
+  float: left; font-family: "Fraunces Variable", var(--app-reading-font); font-weight: 700; font-size: 3.5em; line-height: 0.82;
+  padding: 0.07em 0.1em 0 0; color: var(--app-accent-text, var(--app-accent)); font-variation-settings: "opsz" 144;
+}
+.bs-section { margin: 1.6rem 0 0.5rem; padding-left: 3rem; display: flex; align-items: baseline; gap: 0.75rem; flex-wrap: wrap; position: relative; }
+.bs-section::after { content: ""; flex: 1 1 3rem; height: 1px; background: linear-gradient(90deg, rgba(var(--app-primary-rgb), 0.25), transparent); align-self: center; order: 3; }
+.bs-section-title { font-family: "Fraunces Variable", var(--app-reading-font); font-weight: 600; font-size: 1.3rem; letter-spacing: -0.005em; margin: 0; }
+.bs-section:first-child { margin-top: 0.6rem; }
+@media (max-width: 575px) {
+  .bs-text { font-size: 1.12rem; line-height: 1.8; }
+  .bs-verse { padding-left: 2.1rem; padding-right: 0.4rem; }
+  .bs-verse sup { left: 0.1rem; width: 1.6rem; }
+  .bs-section { padding-left: 0.5rem; }
+}
+[data-bs-theme="dark"] .bs-verse.bs-selected { background: linear-gradient(90deg, rgba(174,191,245,0.16), rgba(174,191,245,0.04) 70%, transparent); box-shadow: inset 0 0 0 1px rgba(174,191,245,0.2); }
+
+/* ---- chapter watermark, staggered entrance, end-of-chapter card ---- */
+.bs-text::before {
+  content: attr(data-ch); position: absolute; right: 0.5rem; top: -0.6rem; z-index: 0; pointer-events: none; user-select: none;
+  font-family: "Fraunces Variable", var(--app-reading-font); font-weight: 700; font-size: clamp(7rem, 18vw, 12rem); line-height: 1; letter-spacing: -0.04em;
+  color: var(--app-accent); opacity: 0.07; font-variation-settings: "opsz" 144;
+}
+.bs-text > * { position: relative; z-index: 1; }
+@keyframes bs-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.bs-text > .bs-verse:nth-child(-n+14), .bs-text > .bs-section { animation: bs-in 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.bs-text > :nth-child(2) { animation-delay: 40ms; } .bs-text > :nth-child(3) { animation-delay: 80ms; } .bs-text > :nth-child(4) { animation-delay: 120ms; }
+.bs-text > :nth-child(5) { animation-delay: 160ms; } .bs-text > :nth-child(6) { animation-delay: 200ms; } .bs-text > :nth-child(7) { animation-delay: 240ms; }
+.bs-text > :nth-child(n+8) { animation-delay: 280ms; }
+.bs-end {
+  display: flex; flex-direction: column; align-items: center; gap: 0.35rem; width: 100%; max-width: 46rem; margin: 2.2rem 0 1.2rem; padding: 1.6rem 1rem;
+  border: 1px dashed rgba(var(--app-primary-rgb), 0.35); border-radius: 1.1rem; background: transparent; color: var(--bs-body-color);
+  transition: background-color 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
+}
+.bs-end::before { content: "❦"; font-size: 1.5rem; color: var(--app-accent); line-height: 1; }
+.bs-end-eyebrow { font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--bs-secondary-color); }
+.bs-end-next { font-family: "Fraunces Variable", var(--app-reading-font); font-size: 1.4rem; font-weight: 600; color: var(--app-primary); }
+.bs-end:hover { background: rgba(var(--app-primary-rgb), 0.06); border-style: solid; transform: translateY(-2px); }
+.bs-end:focus-visible { outline: 2px solid var(--app-primary); outline-offset: 3px; }
+[data-bs-theme="dark"] .bs-end-next { color: #c4d0ff; }
+@media (prefers-reduced-motion: reduce) { .bs-text > * { animation: none !important; } }
+
+/* ---- the study panel: the chosen verse as a quotation card ---- */
+#bsPanel .offcanvas-header { background: linear-gradient(180deg, var(--app-accent-soft), transparent); border-bottom: 1px solid var(--bs-border-color-translucent); padding-bottom: 0.9rem; }
+#bsPanel .offcanvas-title { letter-spacing: -0.01em; }
+#bsPanel .ss-pericope { font-family: "Fraunces Variable", var(--app-reading-font); font-size: 1.05rem; }
+#bsPanel .ss-compare-verse {
+  position: relative; margin: 0.8rem 0; padding: 1.1rem 1rem 0.6rem 2.6rem; border-radius: 1rem; overflow: hidden;
+  background: var(--app-surface, var(--bs-body-bg)); border: 1px solid var(--bs-border-color-translucent);
+  box-shadow: 0 14px 28px -22px rgba(var(--app-primary-rgb), 0.55);
+  animation: bs-in 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+#bsPanel .ss-compare-verse::before {
+  content: "“"; position: absolute; left: 0.55rem; top: -0.35rem; font-family: "Fraunces Variable", Georgia, serif; font-size: 4.2rem; line-height: 1;
+  font-weight: 700; color: var(--app-accent); opacity: 0.55;
+}
+#bsPanel .ss-compare-verse::after { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: linear-gradient(180deg, var(--app-primary), var(--app-accent)); }
+#bsPanel .ss-acf { font-family: var(--app-reading-font); font-size: 1.12rem; line-height: 1.6; }
+#bsPanel .ss-alt { font-size: 0.9rem; line-height: 1.5; color: var(--bs-secondary-color); }
+#bsPanel .ss-alt-label {
+  display: inline-block; padding: 0.02rem 0.4rem; margin-right: 0.15rem; border-radius: 999px; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.06em;
+  background: rgba(var(--app-primary-rgb), 0.1); color: var(--app-primary);
+}
+#bsPanel .ss-context { opacity: 0.78; border-left: 2px solid var(--bs-border-color); padding-left: 0.75rem; }
+#bsPanel .ss-context-label { letter-spacing: 0.12em; font-weight: 600; }
+[data-bs-theme="dark"] #bsPanel .ss-alt-label { color: #c4d0ff; background: rgba(174, 191, 245, 0.14); }
+[data-bs-theme="dark"] #bsPanel .ss-compare-verse { box-shadow: 0 14px 28px -22px rgba(0, 0, 0, 0.9); }
+@media (prefers-reduced-motion: reduce) { #bsPanel .ss-compare-verse { animation: none; } }
+
+/* ---- study panel tabs: stay in reach, hint at what scrolls, a glowing mark under the active group ---- */
+#bsPanel .ss-blocktabs {
+  position: sticky; top: 0; z-index: 4; margin-top: 0.25rem;
+  background-color: color-mix(in srgb, var(--bs-body-bg) 82%, transparent); backdrop-filter: blur(10px);
+  box-shadow: 0 10px 18px -14px rgba(24, 33, 58, 0.45), inset 0 1px 3px rgba(24, 33, 58, 0.08);
+}
+#bsPanel .ss-blocktabs .nav-link { position: relative; }
+#bsPanel .ss-blocktabs .nav-link.active::after {
+  content: ""; position: absolute; left: 30%; right: 30%; bottom: 2px; height: 2px; border-radius: 2px;
+  background: linear-gradient(90deg, transparent, var(--app-accent), transparent); animation: bs-in 0.3s ease both;
+}
+#bsPanel .ss-subtabs.ss-nested {
+  position: sticky; top: 3.15rem; z-index: 3; background: var(--bs-body-bg);
+  overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity;
+  -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 2.2rem), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 2.2rem), transparent);
+  padding-right: 2rem;
+}
+#bsPanel .ss-subtabs.ss-nested::-webkit-scrollbar { display: none; }
+#bsPanel .ss-subtabs.ss-nested .nav-link { scroll-snap-align: center; white-space: nowrap; }
+#bsPanel .ss-subtabs.ss-nested .nav-link.active { background: linear-gradient(180deg, transparent, rgba(var(--app-primary-rgb), 0.08)); border-radius: 0.5rem 0.5rem 0 0; }
+[data-bs-theme="dark"] #bsPanel .ss-blocktabs { box-shadow: 0 10px 18px -14px rgba(0, 0, 0, 0.8), inset 0 1px 3px rgba(0, 0, 0, 0.45); }
+#bsPanel .ss-blocktabs { background-color: color-mix(in srgb, var(--bs-body-bg) 94%, transparent); box-shadow: 0 -1.2rem 0 var(--bs-body-bg), 0 10px 18px -14px rgba(24, 33, 58, 0.45), inset 0 1px 3px rgba(24, 33, 58, 0.08); }
+[data-bs-theme="dark"] #bsPanel .ss-blocktabs { box-shadow: 0 -1.2rem 0 var(--bs-body-bg), 0 10px 18px -14px rgba(0, 0, 0, 0.8), inset 0 1px 3px rgba(0, 0, 0, 0.45); }

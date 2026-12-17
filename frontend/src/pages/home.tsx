@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react';
 import { ArrowRight, BookOpen, Search, Sparkles } from 'lucide-react';
 import { HomeToday as Today } from '@/components/home-today';
 import { Link } from 'react-router';
@@ -29,19 +30,19 @@ export function HomePage() {
     <div className="mx-auto w-full max-w-7xl px-4 pb-16 pt-5 sm:px-6 lg:px-10 lg:pt-10">
       <section aria-labelledby="home-title" className="home-hero relative overflow-hidden rounded-[1.75rem] border border-border p-6 sm:p-9 lg:p-12">
         <div className="relative z-10 max-w-3xl">
-          <p className="flex items-center gap-2 text-sm font-medium text-primary">
+          <p className="reveal flex items-center gap-2 text-sm font-medium text-primary">
             <Sparkles className="size-4" aria-hidden /> {greeting()}
           </p>
-          <h1 id="home-title" className="mt-3 font-serif text-3xl font-semibold tracking-tight sm:text-4xl">
-            O que vai estudar hoje?
+          <h1 id="home-title" className="display reveal mt-3 text-4xl sm:text-5xl" style={{ '--i': 1 } as CSSProperties}>
+            O que vai <span className="ink-underline">estudar</span> hoje?
           </h1>
-          <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted sm:text-base">
+          <p className="reveal mt-4 max-w-xl text-sm leading-relaxed text-muted sm:text-base" style={{ '--i': 2 } as CSSProperties}>
             Cada versículo com comentário, referências cruzadas, vídeos e livros. Escreva uma passagem ou continue onde ficou.
           </p>
           <button
             type="button"
             onClick={() => palette.open()}
-            className="group mt-7 flex min-h-14 w-full items-center gap-3 rounded-2xl border border-border bg-surface px-4 py-3 text-left shadow-[0_12px_32px_-20px_rgb(24_33_58/0.4)] transition-colors hover:border-primary/50 sm:px-5"
+            className="reveal group mt-7 flex min-h-14 w-full items-center gap-3 rounded-2xl border border-border bg-surface px-4 py-3 text-left shadow-[0_12px_32px_-20px_rgb(24_33_58/0.4)] transition-colors hover:border-primary/50 sm:px-5"
           >
             <Search className="size-5 shrink-0 text-muted group-hover:text-primary" aria-hidden />
             <span className="flex-1 text-sm text-muted sm:text-base">Pesquisar passagem ou ferramenta</span>
@@ -70,18 +71,19 @@ export function HomePage() {
 
       <section aria-label="Áreas da aplicação" className="mt-5 sm:mt-6">
         <ul className="grid grid-cols-2 gap-3 lg:grid-cols-4">
-          {NAV_GROUPS.filter((g) => !g.secondary).map((group) => (
-            <li key={group.label}>
+          {NAV_GROUPS.filter((g) => !g.secondary).map((group, n) => (
+            <li key={group.label} className="reveal" style={{ '--i': n + 3 } as CSSProperties}>
               <Link
                 to={group.to}
                 className="hub-tile group flex h-full flex-col gap-3 rounded-2xl border border-border bg-surface p-4 shadow-sm sm:p-5"
                 data-area={AREA_KEY[group.label]}
+                data-n={["I", "II", "III", "IV"][n]}
               >
                 <span className="hub-icon grid size-11 place-items-center rounded-xl shadow-sm">
                   <group.icon className="size-5" aria-hidden />
                 </span>
                 <span className="min-w-0">
-                  <span className="flex items-center gap-1 font-serif text-lg font-semibold group-hover:text-primary">
+                  <span className="display flex items-center gap-1 text-xl group-hover:text-[var(--area-text)]">
                     {group.label}
                     <ArrowRight className="size-4 -translate-x-1 opacity-0 transition-all group-hover:translate-x-0 group-hover:opacity-100" aria-hidden />
                   </span>
@@ -100,7 +102,7 @@ export function HomePage() {
         </ul>
       </section>
 
-      <section aria-labelledby="weekly-lesson-title" className="mt-5 sm:mt-6">
+      <section aria-labelledby="weekly-lesson-title" className="reveal mt-5 sm:mt-6" style={{ '--i': 7 } as CSSProperties}>
         <Link
           to="/estudar/licao"
           className="group flex items-center gap-4 rounded-2xl border border-border bg-surface p-4 shadow-sm transition-colors hover:border-primary/40 hover:bg-primary-soft sm:p-5"
@@ -115,8 +117,8 @@ export function HomePage() {
             />
           </span>
           <div className="min-w-0 flex-1">
-            <span className="block text-sm font-semibold uppercase tracking-[0.12em] text-primary">Escola Sabatina</span>
-            <h2 id="weekly-lesson-title" className="mt-1 font-serif text-lg font-semibold sm:text-xl">
+            <span className="eyebrow">Escola Sabatina</span>
+            <h2 id="weekly-lesson-title" className="display mt-1.5 text-xl sm:text-2xl">
               Lição desta semana
             </h2>
             <span className="mt-1 block text-sm leading-relaxed text-muted">
@@ -127,11 +129,11 @@ export function HomePage() {
         </Link>
       </section>
 
-      <section aria-labelledby="collections-title" className="mt-10 sm:mt-12">
+      <section aria-labelledby="collections-title" className="reveal mt-10 sm:mt-14" style={{ '--i': 8 } as CSSProperties}>
         <div className="flex flex-wrap items-end justify-between gap-2">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.14em] text-primary">Explore ao seu ritmo</p>
-            <h2 id="collections-title" className="mt-1 font-serif text-2xl font-semibold">Biblioteca</h2>
+            <p className="eyebrow">Explore ao seu ritmo</p>
+            <h2 id="collections-title" className="display mt-2 text-3xl">Biblioteca</h2>
           </div>
           <p className="text-sm text-muted">Escolha uma coleção para começar a ler.</p>
         </div>

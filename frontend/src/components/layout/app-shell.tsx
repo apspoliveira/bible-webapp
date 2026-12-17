@@ -25,7 +25,7 @@ function Brand({ collapsed }: { collapsed?: boolean }) {
         height={32}
         className="size-8 shrink-0 rounded-lg bg-white object-contain p-0.5 shadow-sm"
       />
-      {!collapsed && <span className="font-serif text-lg font-semibold tracking-tight">Estudo bíblico</span>}
+      {!collapsed && <span className="display text-xl leading-tight">Estudo bíblico</span>}
     </Link>
   );
 }
@@ -53,7 +53,7 @@ function NavLink({
       className={cn(
         'group flex min-h-10 items-center gap-3 rounded-lg px-2.5 py-1 text-sm leading-snug transition-colors lg:min-h-[2.125rem]',
         nested && 'min-h-11 gap-2.5 py-1 text-sm lg:min-h-9',
-        active ? 'bg-[var(--area-soft)] font-medium text-[var(--area-text)]' : 'text-foreground/80 hover:bg-surface-2 hover:text-foreground',
+        active ? 'relative bg-[var(--area-soft)] font-medium text-[var(--area-text)] before:absolute before:inset-y-2 before:left-0 before:w-[3px] before:rounded-full before:bg-[var(--area,var(--primary))]' : 'text-foreground/80 hover:bg-surface-2 hover:text-foreground',
         collapsed && 'justify-center px-0',
       )}
     >

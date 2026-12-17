@@ -111,11 +111,11 @@ export function PageHeader({
   actions?: ReactNode;
 }) {
   return (
-    <header className="area-wash -mx-4 mb-8 flex flex-wrap items-end justify-between gap-4 rounded-2xl px-4 py-5">
+    <header className="area-wash reveal -mx-4 mb-8 flex flex-wrap items-end justify-between gap-4 rounded-2xl px-4 py-5">
       <div className="max-w-2xl">
         <Breadcrumbs title={title} />
-        <span className="mb-3 block h-1 w-10 rounded-full bg-gradient-to-r from-[var(--area,var(--primary))] to-accent" aria-hidden />
-        <h1 className="font-serif text-2xl font-semibold tracking-tight">{title}</h1>
+        <span className="ornament mb-3 w-28" aria-hidden><i /></span>
+        <h1 className="display text-3xl">{title}</h1>
         {description && <p className="mt-2 text-base leading-relaxed text-muted">{description}</p>}
       </div>
       {actions && <div className="flex flex-wrap gap-2">{actions}</div>}

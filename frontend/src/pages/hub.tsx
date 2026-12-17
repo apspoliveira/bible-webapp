@@ -3,7 +3,7 @@ import { Link, useLocation } from 'react-router';
 import { Page, PageHeader } from '@/components/page';
 import { NAV_GROUPS, type NavItem } from '@/lib/routes';
 
-const card = 'group flex h-full items-start gap-3 rounded-2xl border border-border bg-surface p-4 shadow-sm transition-colors hover:border-primary/40 hover:bg-primary-soft focus-visible:outline-2 focus-visible:outline-primary';
+const card = 'reveal group relative flex h-full items-start gap-3 overflow-hidden rounded-2xl border border-border bg-surface p-4 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-[color-mix(in_oklab,var(--area,var(--primary))_45%,var(--border))] hover:shadow-[0_18px_30px_-22px_var(--area,var(--primary))] focus-visible:outline-2 focus-visible:outline-primary';
 
 function Arrow() {
   return <ArrowRight className="size-4 -translate-x-1 opacity-0 transition-all group-hover:translate-x-0 group-hover:opacity-100" aria-hidden />;
@@ -24,7 +24,7 @@ export function HubPage() {
         <div className="grid gap-8">
           {sections.map((section) => (
             <section key={section} aria-label={section}>
-              <h2 className="mb-3 text-sm font-semibold text-muted">{section}</h2>
+              <h2 className="eyebrow mb-4">{section}</h2>
               <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
                 {items.filter((i) => i.section === section).map((item) => (
                   <li key={item.to}><ItemCard item={item} /></li>
@@ -41,20 +41,20 @@ export function HubPage() {
     <Page>
       <PageHeader title={group.label} description={group.summary} />
       {/* the page most people want, larger and first */}
-      <Link to={first.to} className={`${card} mb-6 items-center gap-4 p-5 sm:p-6`}>
-        <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-primary text-primary-foreground shadow-sm">
+      <Link to={first.to} className={`${card} area-wash mb-8 items-center gap-5 p-5 sm:p-7`}>
+        <span className="hub-icon grid size-14 shrink-0 place-items-center rounded-2xl shadow-sm">
           <first.icon className="size-6" aria-hidden />
         </span>
         <span className="min-w-0 flex-1">
-          <span className="block text-xs font-semibold uppercase tracking-[0.12em] text-primary">Comece aqui</span>
-          <span className="mt-0.5 flex items-center gap-1 font-serif text-xl font-semibold group-hover:text-primary">
+          <span className="eyebrow">Comece aqui</span>
+          <span className="display mt-1 flex items-center gap-1 text-2xl group-hover:text-[var(--area-text)]">
             {first.title}
             <Arrow />
           </span>
           <span className="mt-1 block text-sm leading-snug text-muted">{first.description}</span>
         </span>
       </Link>
-      {rest.length > 0 && <h2 className="mb-3 text-sm font-semibold text-muted">Mais nesta área</h2>}
+      {rest.length > 0 && <h2 className="eyebrow mb-4">Mais nesta área</h2>}
       <ul className="grid gap-3 sm:grid-cols-2">
         {rest.map((item) => (
           <li key={item.to}><ItemCard item={item} /></li>
@@ -67,9 +67,9 @@ export function HubPage() {
 function ItemCard({ item }: { item: NavItem }) {
   return (
     <Link to={item.to} className={card}>
-      <item.icon className="mt-0.5 size-5 shrink-0 text-primary" aria-hidden />
+      <span className="grid size-9 shrink-0 place-items-center rounded-lg bg-[var(--area-soft,var(--primary-soft))] text-[var(--area-text,var(--primary))]"><item.icon className="size-[18px]" aria-hidden /></span>
       <span className="min-w-0 flex-1">
-        <span className="flex items-center gap-1 font-medium group-hover:text-primary">
+        <span className="flex items-center gap-1 font-medium group-hover:text-[var(--area-text,var(--primary))]">
           {item.title}
           <Arrow />
         </span>

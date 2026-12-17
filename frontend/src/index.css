@@ -1,6 +1,7 @@
 @import "tailwindcss";
 @import "@fontsource-variable/inter";
 @import "@fontsource-variable/literata";
+@import "@fontsource-variable/fraunces/opsz.css";
 @import "@fontsource-variable/atkinson-hyperlegible-next";
 
 /* daisyUI 5: only the components we use are generated. Its own themes are off; the two below (day and night) take the
@@ -239,6 +240,8 @@ html[data-look="contraste"].dark {
   --color-ring: var(--ring);
   --font-sans: var(--ui-font-sans, "Inter Variable", "Segoe UI Variable", system-ui, sans-serif);
   --font-serif: var(--ui-font-serif, "Literata Variable", "Iowan Old Style", Georgia, serif);
+  /* titles: an optical-size serif with ink-trap character, the manuscript's illuminated capitals */
+  --font-display: var(--ui-font-display, "Fraunces Variable", "Literata Variable", "Iowan Old Style", Georgia, serif);
 }
 
 @layer base {
@@ -249,6 +252,17 @@ html[data-look="contraste"].dark {
     @apply bg-background text-foreground font-sans antialiased;
     font-feature-settings: "cv11", "ss01";
   }
+  /* paper grain: a whisper of noise under the cards, only on the page background */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0.5;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .3  0 0 0 0 .2  0 0 0 .09 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+  .dark body::before { opacity: 0.35; filter: invert(1); }
   ::selection {
     background: color-mix(in oklab, var(--primary) 25%, transparent);
   }
@@ -278,10 +292,84 @@ html[data-look="contraste"].dark {
   .area-wash {
     background: linear-gradient(115deg, color-mix(in oklab, var(--area-soft, var(--primary-soft)) 85%, transparent), transparent 70%);
   }
+  /* the home page's hero: gold light from the corner, blue from below, and a fine lattice like an illuminated border */
   .home-hero {
     background:
-      radial-gradient(ellipse at 92% 10%, var(--accent-soft), transparent 42%),
+      radial-gradient(ellipse 60% 70% at 96% 0%, color-mix(in oklab, var(--accent) 22%, transparent), transparent 62%),
+      radial-gradient(ellipse 50% 60% at 0% 100%, color-mix(in oklab, var(--primary) 14%, transparent), transparent 65%),
       linear-gradient(125deg, var(--surface), var(--primary-soft));
+    box-shadow: 0 30px 60px -42px rgb(24 33 58 / 0.55), inset 0 1px 0 rgb(255 255 255 / 0.6);
+  }
+  .home-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.55;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44'><path d='M22 2 42 22 22 42 2 22Z' fill='none' stroke='%23a8791c' stroke-opacity='.16' stroke-width='1'/></svg>");
+    -webkit-mask-image: radial-gradient(ellipse 55% 75% at 100% 0%, #000, transparent 70%);
+    mask-image: radial-gradient(ellipse 55% 75% at 100% 0%, #000, transparent 70%);
+  }
+  .dark .home-hero { box-shadow: 0 30px 60px -42px rgb(0 0 0 / 0.8), inset 0 1px 0 rgb(255 255 255 / 0.05); }
+  /* titles */
+  .display {
+    font-family: var(--font-display);
+    font-optical-sizing: auto;
+    letter-spacing: -0.022em;
+    font-weight: 600;
+  }
+  /* a hand-drawn gold underline under the word that matters */
+  .ink-underline {
+    background-image: linear-gradient(100deg, transparent 0, color-mix(in oklab, var(--accent) 55%, transparent) 4%, color-mix(in oklab, var(--accent) 55%, transparent) 96%, transparent 100%);
+    background-repeat: no-repeat;
+    background-size: 100% 0.16em;
+    background-position: 0 92%;
+    padding-inline: 0.04em;
+  }
+  /* small caps line over a heading, with a rule before it */
+  .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--area-text, var(--primary));
+  }
+  .eyebrow::before {
+    content: "";
+    width: 1.75rem;
+    height: 1px;
+    background: currentColor;
+    opacity: 0.6;
+  }
+  /* rule – diamond – rule */
+  .ornament {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--accent);
+  }
+  .ornament::before, .ornament::after {
+    content: "";
+    height: 1px;
+    flex: 1;
+    background: linear-gradient(90deg, currentColor, transparent);
+    opacity: 0.55;
+  }
+  .ornament::before { flex: 0 0 1.6rem; background: linear-gradient(90deg, transparent, currentColor); }
+  .ornament > i {
+    width: 0.4rem;
+    height: 0.4rem;
+    rotate: 45deg;
+    background: currentColor;
+    border-radius: 1px;
+  }
+  /* the page arrives in order: each block rises a little after the one before */
+  .reveal {
+    animation: rise 0.65s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    animation-delay: calc(var(--i, 0) * 70ms);
   }
   .scripture {
     font-family: var(--font-serif);
@@ -298,13 +386,44 @@ html[data-look="contraste"].dark {
   }
   /* the four areas on the home page: one tone each, taken from the palette */
   .hub-tile {
-    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.22s cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 0.22s ease, border-color 0.22s ease;
   }
+  /* a line of the area's colour along the top that draws itself on hover */
+  .hub-tile::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 3px;
+    background: var(--area, var(--primary));
+    transform: scaleX(0.18);
+    transform-origin: left;
+    transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  /* the area's number, in large faint capitals behind the text */
+  .hub-tile::after {
+    content: attr(data-n);
+    position: absolute;
+    right: 0.9rem;
+    top: 0.2rem;
+    font-family: var(--font-display);
+    font-size: 4.6rem;
+    font-weight: 600;
+    line-height: 1;
+    color: var(--area, var(--primary));
+    opacity: 0.09;
+    pointer-events: none;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+  }
+  .hub-tile > * { position: relative; z-index: 1; }
   .hub-tile:hover {
-    transform: translateY(-2px);
-    border-color: color-mix(in oklab, var(--primary) 40%, var(--border));
-    box-shadow: 0 14px 30px -18px rgb(24 33 58 / 0.45);
+    transform: translateY(-3px);
+    border-color: color-mix(in oklab, var(--area, var(--primary)) 45%, var(--border));
+    box-shadow: 0 22px 36px -22px color-mix(in oklab, var(--area, var(--primary)) 55%, transparent);
   }
+  .hub-tile:hover::before { transform: scaleX(1); }
+  .hub-tile:hover::after { opacity: 0.16; transform: translateY(-2px); }
   /* inside an area, the eyebrow, links in cards and soft panels take the area's tone */
   .area-text { color: var(--area-text); }
   .area-soft { background: var(--area-soft); }
@@ -319,6 +438,10 @@ html[data-look="contraste"].dark {
   }
 }
 
+@keyframes rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
 @keyframes fade-in {
   from { opacity: 0; }
   to { opacity: 1; }

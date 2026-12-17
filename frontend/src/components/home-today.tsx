@@ -74,7 +74,7 @@ export function HomeToday() {
   if (books && !resume.length && !list.length) {
     return (
       <section aria-labelledby="start-title" className="mt-5 rounded-2xl border border-border bg-surface p-4 sm:mt-6 sm:p-5">
-        <h2 id="start-title" className="font-serif text-xl font-semibold">Comece por um versículo</h2>
+        <h2 id="start-title" className="display text-2xl">Comece por um versículo</h2>
         <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
           Abra João 3:16: o texto, as referências, o comentário e os vídeos aparecem juntos. Se o guardar com «Memorizar», volta aqui no dia de o rever.
         </p>
@@ -91,7 +91,7 @@ export function HomeToday() {
   return (
     <div className="mt-5 grid grid-cols-1 gap-4 sm:mt-6 lg:grid-cols-2">
       <section aria-labelledby="resume-title" className="rounded-2xl border border-border bg-surface p-4 sm:p-5">
-        <h2 id="resume-title" className="font-serif text-xl font-semibold">Continuar onde ficou</h2>
+        <h2 id="resume-title" className="display text-2xl">Continuar onde ficou</h2>
         {!books ? (
           <p className="mt-2 text-sm text-muted">A carregar…</p>
         ) : resume.length ? (
@@ -115,7 +115,7 @@ export function HomeToday() {
       </section>
 
       <section aria-labelledby="review-title" className="rounded-2xl border border-border bg-surface p-4 sm:p-5">
-        <h2 id="review-title" className="flex items-center gap-2 font-serif text-xl font-semibold">
+        <h2 id="review-title" className="display flex items-center gap-2 text-2xl">
           <RotateCcw className="size-5 text-accent" aria-hidden /> Para rever hoje{review.length ? ` (${formatNumber(review.length)})` : ''}
         </h2>
         {!books ? (

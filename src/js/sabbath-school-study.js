@@ -597,6 +597,22 @@ window.SabbathStudy = (function () {
       load(wanted).then(function () { wait.remove(); render(); });
     }
 
+    // the original words (Hebrew or Greek) sit under the text; the lexicons load when it is first opened
+    var original = el('details', 'ss-original-fold mt-3');
+    var originalTitle = el('summary', 'small fw-semibold');
+    originalTitle.appendChild(icon('bi-alphabet'));
+    originalTitle.appendChild(document.createTextNode(isOT(p) ? ' Palavras do original (hebraico)' : ' Palavras do original (grego)'));
+    original.appendChild(originalTitle);
+    var originalBody = el('div', 'mt-2');
+    original.appendChild(originalBody);
+    var originalBuilt = false;
+    original.addEventListener('toggle', function () {
+      if (!original.open || originalBuilt) return;
+      originalBuilt = true;
+      buildOriginalTab(originalBody, p);
+    });
+    pane.appendChild(original);
+
     var chapterBtn = btn('Ler o capítulo ' + p.chapter + ' completo', 'bi-book', 'btn btn-sm ss-soft mt-2');
     chapterBtn.addEventListener('click', function () {
       chapterBtn.remove();
@@ -2092,8 +2108,7 @@ window.SabbathStudy = (function () {
     // when there is more than one (the sections open when first needed)
     function section(spec) { return spec; }
     var bible = [
-      { id: 'text', label: 'Texto', icon: 'bi-book', build: function (pane) { buildTextTab(pane, p); } },
-      { id: 'orig', label: 'Original', icon: 'bi-alphabet', build: function (pane) { buildOriginalTab(pane, p); } }
+      { id: 'text', label: 'Texto', icon: 'bi-book', build: function (pane) { buildTextTab(pane, p); } }
     ];
     var explain = [
       { id: 'comm', label: 'Comentário', icon: 'bi-chat-square-text', build: function (pane) { buildCommentaryTab(pane, p, links); } },

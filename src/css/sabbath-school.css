@@ -980,3 +980,44 @@ details.ss-read[open] > :not(summary),
   .ss-subtabs + div > [role="tabpanel"]:not(.d-none) { animation: none; }
   .ss-subtabs.ss-nested .nav-link::after, .ss-blocktabs .nav-link, .ss-blocktabs .nav-link .bi { transition: none; }
 }
+
+/* ---- free practice, everywhere: one quiet green pill, and a writing sheet ---- */
+.btn-outline-success.btn-sm:not(.active) {
+  --bs-btn-color: var(--bs-success-text-emphasis); --bs-btn-border-color: transparent; --bs-btn-bg: var(--bs-success-bg-subtle);
+  --bs-btn-hover-bg: var(--bs-success-border-subtle); --bs-btn-hover-color: var(--bs-success-text-emphasis); --bs-btn-hover-border-color: transparent;
+  --bs-btn-active-bg: var(--bs-success-border-subtle); --bs-btn-active-color: var(--bs-success-text-emphasis);
+  font-weight: 600; border-radius: 999px; padding-left: 0.85rem; padding-right: 0.85rem;
+  transition: background-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+}
+.btn-outline-success.btn-sm:not(.active):hover { transform: translateY(-1px); box-shadow: 0 8px 14px -10px rgba(25, 135, 84, 0.7); }
+.btn-outline-success.btn-sm.active { border-radius: 999px; }
+.ss-ipractice-done.badge { background: var(--bs-success) !important; border-radius: 999px; font-weight: 600; font-size: 0.7rem; padding: 0.25em 0.6em; }
+
+.ss-ipractice {
+  position: relative; padding: 0.85rem 1rem 0.7rem 1.1rem; border-radius: 1rem; overflow: hidden;
+  background: var(--app-surface, var(--bs-body-bg)); border: 1px solid var(--bs-border-color-translucent);
+  box-shadow: 0 18px 32px -26px rgba(25, 135, 84, 0.75);
+}
+.ss-ipractice::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: linear-gradient(180deg, var(--bs-success), var(--app-accent)); }
+.ss-ipractice > .d-flex:first-child { gap: 0.5rem !important; margin-bottom: 0.5rem !important; }
+.ss-ipractice > .d-flex:first-child > span.fw-semibold { font-family: "Fraunces Variable", var(--app-reading-font); font-size: 1rem !important; font-weight: 600 !important; color: var(--bs-success-text-emphasis); }
+.ss-ipractice > .d-flex:first-child label { color: var(--bs-secondary-color); font-size: 0.78rem !important; }
+.ss-ipractice-count { width: 3.4rem; border-radius: 0.5rem; }
+.ss-ipractice-editor {
+  font-family: var(--app-reading-font); font-size: 1.12rem; line-height: 2rem; padding: 0.4rem 0.2rem;
+  border: 0; border-radius: 0.5rem; background-color: transparent;
+  background-image: repeating-linear-gradient(transparent, transparent calc(2rem - 1px), rgba(var(--app-primary-rgb), 0.14) calc(2rem - 1px), rgba(var(--app-primary-rgb), 0.14) 2rem);
+  background-attachment: local;
+}
+.ss-ipractice-editor:focus-visible { box-shadow: none; outline: 0; background-color: rgba(var(--app-primary-rgb), 0.035); }
+.ss-ipractice .alert-success {
+  display: inline-flex; align-items: center; gap: 0.4rem; border: 0; border-radius: 999px; padding: 0.3rem 0.8rem !important; font-weight: 600;
+  background: var(--bs-success-bg-subtle); color: var(--bs-success-text-emphasis); animation: ss-pop 0.3s cubic-bezier(0.2, 0.9, 0.3, 1.3) both;
+}
+.ss-ipractice .alert-success[hidden] { display: none; }
+@keyframes ss-pop { from { opacity: 0; transform: scale(0.9); } to { opacity: 1; transform: none; } }
+.ss-ipractice .btn-link { text-decoration: none; color: var(--bs-secondary-color); }
+.ss-ipractice .btn-link:hover { color: var(--app-primary); text-decoration: underline; }
+[data-bs-theme="dark"] .ss-ipractice { box-shadow: 0 18px 32px -26px rgba(0, 0, 0, 0.9); }
+[data-bs-theme="dark"] .ss-ipractice > .d-flex:first-child > span.fw-semibold { color: #8fd5ae; }
+@media (prefers-reduced-motion: reduce) { .ss-ipractice .alert-success { animation: none; } .btn-outline-success.btn-sm:not(.active):hover { transform: none; } }

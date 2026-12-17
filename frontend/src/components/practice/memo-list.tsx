@@ -81,8 +81,8 @@ export function MemoList({ items, lang, onPractice }: { items: MemoItem[]; lang:
 
       {!items.length && (
         <p className="rounded-2xl border border-dashed border-border p-4 text-sm text-muted">
-          Use <strong>Memorizar</strong> no verso único, ou explore a <Link className="text-primary underline" to="/cadeia-thompson">Cadeia Thompson</Link> e as{' '}
-          <Link className="text-primary underline" to="/referencias">Referências cruzadas</Link> para enviar versículos para aqui.
+          Use <strong>Memorizar</strong> no verso único, ou explore a <Link className="text-primary underline" to="/temas/cadeia-thompson">Cadeia Thompson</Link> e as{' '}
+          <Link className="text-primary underline" to="/estudar/referencias">Referências cruzadas</Link> para enviar versículos para aqui.
         </p>
       )}
       {!!items.length && !shown.length && <p className="text-sm text-muted">Nenhum versículo corresponde ao filtro atual.</p>}

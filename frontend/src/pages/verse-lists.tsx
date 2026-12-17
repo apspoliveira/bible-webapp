@@ -32,7 +32,7 @@ export function VerseListsPage() {
         description="Crie listas de referências bíblicas (uma por linha) a partir de capítulos ou intervalos de versículos."
         actions={
           <Button asChild size="sm">
-            <Link to="/referencias">Referências cruzadas</Link>
+            <Link to="/estudar/referencias">Referências cruzadas</Link>
           </Button>
         }
       />

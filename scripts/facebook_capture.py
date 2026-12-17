@@ -44,9 +44,15 @@ def parse_url(url):
     return kind, re.sub(r"[^A-Za-z0-9_-]", "", str(post))[:60], page, f"{SITE}{parts.path}" + (f"?{parts.query}" if "story_fbid" in parts.query or "fbid" in parts.query or parts.path.endswith("watch/") else "")
 
 
+def cut_after_caption(text):
+    """The post's own text ends at "Ver menos"/"See less"; what follows is the shared link's page (a lesson list, an article)."""
+    return re.split(r"\s*(?:Ver menos|See less)\b", text, maxsplit=1, flags=re.I)[0].strip()
+
+
 def clean_text(text):
     text = re.sub(r"\r\n?", "\n", str(text or "")).strip()
-    text = re.sub(r"\s*(?:Ver mais|See more|Ver menos|See less)\s*$", "", text, flags=re.I)
+    text = cut_after_caption(text)
+    text = re.sub(r"\s*(?:Ver mais|See more)\s*$", "", text, flags=re.I)
     return re.sub(r"[ \t]+", " ", text).strip()
 
 

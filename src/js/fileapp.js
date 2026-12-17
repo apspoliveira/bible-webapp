@@ -566,6 +566,22 @@
     return idx;
   }
 
+  // A verse finished by typing: tell the page (the React page shows a notice and plays a soft sound).
+  // Without a listener the status line says it, so the legacy page is told too.
+  var lastAnnounced = '';
+  function announceVerseDone(reference, allDone) {
+    var key = reference + (allDone ? '|all' : '');
+    if (key === lastAnnounced) return;
+    lastAnnounced = key;
+    var handled = !document.dispatchEvent(new CustomEvent('freepractice:verse-done', {
+      detail: { reference: reference, allDone: allDone }, cancelable: true
+    }));
+    if (!handled) AC.chime(allDone);
+    if (!handled && els.saveStatus) {
+      els.saveStatus.textContent = allDone ? 'Prática concluída: ' + reference + ' era o último.' : reference + ' completo!';
+    }
+  }
+
   // advance: after typing/completing, a finished verse moves the caret to the
   // next line that has a reference, ready to write that verse.
   function updateFileAutocomplete(advance) {
@@ -625,6 +641,7 @@
     if (result && advance && result.complete &&
         !fullText.slice(offset, lineInfo.offsets[lineIndex] + lineInfo.lines[lineIndex].length).trim()) {
       var next = AC.nextOpenLineOffset(fullText, lineIndex, BIBLE_PT, state.lenient);
+      announceVerseDone(verseInfo.bookName + ' ' + refCtx.chapter + ':' + refCtx.verse, next < 0);
       if (next >= 0) {
         AC.setCaretOffset(els.fileEditor, next);
         updateFileAutocomplete(false);
@@ -632,6 +649,7 @@
       }
     }
 
+    if (result && !result.complete) lastAnnounced = '';
     if (result) {
       els.detectedReference.textContent = verseInfo.bookName + ' ' + refCtx.chapter + ':' + refCtx.verse +
         ' — ' + result.committedCount + ' / ' + result.total + ' palavras' +

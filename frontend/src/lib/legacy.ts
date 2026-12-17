@@ -104,6 +104,7 @@ declare global {
       ): { suggestion: string } | null;
       insertGhost(el: HTMLElement, offset: number, suggestion: string): void;
       acceptGhost(el: HTMLElement): boolean;
+      chime(all: boolean): void;
       insertPlainText(text: string): void;
     };
     DataLoader?: { load(id: string): Promise<boolean> };

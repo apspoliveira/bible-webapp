@@ -13,7 +13,13 @@ function greeting() {
   return 'Boa noite';
 }
 
-const EXAMPLES = ['João 3:16', 'Salmos 23', 'Romanos 8:28', 'Daniel 8:14'];
+// each example opens the study of the passage at once (it used to open the search box with the text typed in: two more steps)
+const EXAMPLES = [
+  { label: 'João 3:16', to: '/estudar/biblia?book=42&chapter=3&verse=16' },
+  { label: 'Salmos 23', to: '/estudar/biblia?book=18&chapter=23' },
+  { label: 'Romanos 8:28', to: '/estudar/biblia?book=44&chapter=8&verse=28' },
+  { label: 'Daniel 8:14', to: '/estudar/biblia?book=26&chapter=8&verse=14' },
+];
 
 export function HomePage() {
   const palette = usePalette();
@@ -22,13 +28,13 @@ export function HomePage() {
       <section aria-labelledby="home-title" className="home-hero relative overflow-hidden rounded-[1.75rem] border border-border p-6 sm:p-9 lg:p-12">
         <div className="relative z-10 max-w-3xl">
           <p className="flex items-center gap-2 text-sm font-medium text-primary">
-            <Sparkles className="size-4" aria-hidden /> {greeting()} · Um espaço para estudar
+            <Sparkles className="size-4" aria-hidden /> {greeting()}
           </p>
           <h1 id="home-title" className="mt-3 font-serif text-3xl font-semibold tracking-tight sm:text-4xl">
             O que vai estudar hoje?
           </h1>
           <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted sm:text-base">
-            Encontre uma passagem, explore referências ou continue a sua leitura.
+            Cada versículo com comentário, referências cruzadas, vídeos e livros. Escreva uma passagem ou continue onde ficou.
           </p>
           <button
             type="button"
@@ -43,16 +49,15 @@ export function HomePage() {
             </span>
           </button>
           <div className="mt-4 flex flex-wrap items-center gap-2 text-sm text-muted">
-            <span>Experimente:</span>
+            <span>Abrir já:</span>
             {EXAMPLES.map((ex) => (
-              <button
-                key={ex}
-                type="button"
-                onClick={() => palette.open(ex)}
-                className="min-h-11 rounded-full border border-border bg-surface px-4 py-1.5 font-medium sm:min-h-9 text-foreground transition-colors hover:border-primary/40 hover:text-primary"
+              <Link
+                key={ex.label}
+                to={ex.to}
+                className="inline-flex min-h-11 items-center rounded-full border border-border bg-surface px-4 py-1.5 font-medium sm:min-h-9 text-foreground transition-colors hover:border-primary/40 hover:text-primary"
               >
-                {ex}
-              </button>
+                {ex.label}
+              </Link>
             ))}
           </div>
         </div>
@@ -88,7 +93,7 @@ export function HomePage() {
 
       <section aria-labelledby="weekly-lesson-title" className="mt-5 sm:mt-6">
         <Link
-          to="/escola-sabatina"
+          to="/estudar/licao"
           className="group flex items-center gap-4 rounded-2xl border border-border bg-surface p-4 shadow-sm transition-colors hover:border-primary/40 hover:bg-primary-soft sm:p-5"
         >
           <span className="grid size-14 shrink-0 place-items-center rounded-xl bg-white p-2 shadow-sm sm:size-16">
@@ -122,7 +127,7 @@ export function HomePage() {
           <p className="text-sm text-muted">Escolha uma coleção para começar a ler.</p>
         </div>
         <ul className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-3 xl:grid-cols-4">
-          {COLLECTIONS.filter((c) => c.to !== '/escola-sabatina' && !c.to.endsWith('collection=sabbath')).map((c) => (
+          {COLLECTIONS.filter((c) => c.to !== '/estudar/licao' && !c.to.endsWith('collection=sabbath')).map((c) => (
             <li key={c.to}>
               <Link
                 to={c.to}

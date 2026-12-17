@@ -155,6 +155,7 @@ window.SabbathStudy = (function () {
     var b = btn(text, 'bi-pencil-square', className || 'btn btn-outline-success btn-sm ss-practice-btn');
     b.title = 'Escrever estes versículos de memória aqui mesmo, um por linha (Tab completa as palavras)';
     b.setAttribute('aria-expanded', 'false');
+    if (!lazy && window.InlinePractice) window.InlinePractice.mark(b, window.FreePracticeLink.verseLines(passages));
     b.addEventListener('click', function (ev) {
       ev.preventDefault();
       ev.stopPropagation();

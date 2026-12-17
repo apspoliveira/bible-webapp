@@ -92,6 +92,27 @@ export function readerUrl(collection: CollectionId, id?: string): string {
   return `/biblioteca/ler?${params}`;
 }
 
+/** The options of the library that open in the reader (study-library.js, ?ferramenta=). */
+export type LibraryTool = 'versiculo' | 'texto' | 'exportar' | 'diario' | 'tesouros' | 'meditacao' | 'temas' | 'letras';
+
+export function toolUrl(collection: CollectionId, tool: LibraryTool, channel = ''): string {
+  const params = new URLSearchParams();
+  if (collection) params.set('collection', collection);
+  if (channel) params.set('channel', channel);
+  params.set('ferramenta', tool);
+  return `/biblioteca/ler?${params}`;
+}
+
+/** How many treasures and promises the reader has saved. */
+export function treasureCount(): number {
+  try {
+    const saved: unknown = JSON.parse(localStorage.getItem('studyTreasures.v1') || '[]');
+    return Array.isArray(saved) ? saved.length : 0;
+  } catch {
+    return 0;
+  }
+}
+
 export interface Progress {
   id: string;
   title: string;

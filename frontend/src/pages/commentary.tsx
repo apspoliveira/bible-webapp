@@ -39,10 +39,10 @@ export function CommentaryPage() {
         actions={
           <>
             <Button asChild size="sm">
-              <Link to="/comentario/mais-comentados">Versículos com mais comentário</Link>
+              <Link to="/estudar/comentario/mais-comentados">Versículos com mais comentário</Link>
             </Button>
             <Button asChild size="sm">
-              <Link to="/cadeia-thompson">Cadeia Thompson</Link>
+              <Link to="/temas/cadeia-thompson">Cadeia Thompson</Link>
             </Button>
           </>
         }
@@ -238,7 +238,7 @@ function Reader({ books, ids }: { books: BibleBook[]; ids: string[] }) {
         </div>
         <p className="mt-3 text-sm text-muted">
           Os comentários em inglês são lidos dos ficheiros locais extraídos. A tradução automática local e a marcação de palavras continuam na{' '}
-          <Link className="text-primary underline" to={`/comentario-completo?${params.toString()}`}>
+          <Link className="text-primary underline" to={`/estudar/comentario/completo?${params.toString()}`}>
             versão anterior
           </Link>
           .
@@ -312,7 +312,7 @@ function Reader({ books, ids }: { books: BibleBook[]; ids: string[] }) {
                   <VerseLinks book={c.bookIdx} chapter={c.chapter} verse={c.verse} />
                 </div>
                 {c.bookIdx < ids.length ? (
-                  <Link className="text-sm text-primary underline" to={`/comentario?book=${ids[c.bookIdx]}&chapter=${c.chapter}&verse=${c.verse}${source === 'andrews' ? '&source=andrews' : ''}`}>
+                  <Link className="text-sm text-primary underline" to={`/estudar/comentario?book=${ids[c.bookIdx]}&chapter=${c.chapter}&verse=${c.verse}${source === 'andrews' ? '&source=andrews' : ''}`}>
                     Ver comentário
                   </Link>
                 ) : (

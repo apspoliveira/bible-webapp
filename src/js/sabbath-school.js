@@ -308,6 +308,7 @@
     b.title = 'Escrever ' + (lines.length === 1 ? 'este versículo' : 'estes ' + lines.length + ' versículos') +
       ' de memória aqui mesmo (Tab completa as palavras)';
     b.setAttribute('aria-expanded', 'false');
+    if (window.InlinePractice) window.InlinePractice.mark(b, lines);
     b.addEventListener('click', function () { openFreePractice(passages, b); });
     return b;
   }

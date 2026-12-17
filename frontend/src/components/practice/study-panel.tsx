@@ -14,7 +14,7 @@ export function StudyPanelFrame() {
       const route = routeForLegacyHref(href);
       if (!route) return false;
       // the practice page reads its address when it loads
-      if (route.startsWith('/pratica')) window.location.assign(`/app${route}`);
+      if (route.startsWith('/praticar')) window.location.assign(`/app${route}`);
       else navigate(route);
       return true;
     };

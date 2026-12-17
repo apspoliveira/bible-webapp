@@ -140,6 +140,29 @@ window.BibleAutocomplete = (function () {
     return -1;
   }
 
+  // A soft chime for a finished verse (2 notes) or a finished practice (3 notes). The "Som ao concluir"
+  // switch of the free practice page (localStorage freePracticeSound = off) turns it off everywhere.
+  function chime(all) {
+    try {
+      if (localStorage.getItem('freePracticeSound') === 'off') return;
+      var ctx = new (window.AudioContext || window.webkitAudioContext)();
+      (all ? [523.25, 659.25, 783.99] : [659.25, 783.99]).forEach(function (hz, i) {
+        var osc = ctx.createOscillator();
+        var gain = ctx.createGain();
+        var t = ctx.currentTime + i * 0.14;
+        osc.frequency.value = hz;
+        gain.gain.setValueAtTime(0.0001, t);
+        gain.gain.exponentialRampToValueAtTime(0.12, t + 0.03);
+        gain.gain.exponentialRampToValueAtTime(0.0001, t + 0.5);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(t);
+        osc.stop(t + 0.55);
+      });
+      setTimeout(function () { ctx.close(); }, 1500);
+    } catch (e) { /* no audio: the notice is enough */ }
+  }
+
   // ---------- contenteditable caret/ghost helpers ----------
 
   function getCaretOffset(root) {
@@ -503,6 +526,7 @@ window.BibleAutocomplete = (function () {
     getVerseWords: getVerseWords,
     findReferenceContext: findReferenceContext,
     nextOpenLineOffset: nextOpenLineOffset,
+    chime: chime,
     getCaretOffset: getCaretOffset,
     getRangeAtOffset: getRangeAtOffset,
     setCaretOffset: setCaretOffset,

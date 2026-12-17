@@ -1,10 +1,14 @@
 import { Download, FolderOpen, Pencil, Plus, Shuffle, X } from 'lucide-react';
 import { memo, useEffect } from 'react';
 import { Link } from 'react-router';
+import { toast } from 'sonner';
 import { Section } from '@/components/page';
 import { Button } from '@/components/ui/button';
 import { Checkbox, Input } from '@/components/ui/field';
 import { cn } from '@/lib/utils';
+
+const SOUND_KEY = 'freePracticeSound';
+const soundOn = () => localStorage.getItem(SOUND_KEY) !== 'off';
 
 /**
  * Free practice and .md files. The editor behaviour stays in src/js/fileapp.js (tested, and
@@ -15,6 +19,19 @@ export const FreePractice = memo(function FreePractice({ noWrap }: { noWrap: boo
   useEffect(() => {
     window.FileApp?.init();
     return () => window.FileApp?.destroy();
+  }, []);
+
+  // fileapp.js says when a verse is finished by typing; here it becomes a notice and a chime
+  useEffect(() => {
+    const onDone = (event: Event) => {
+      const { reference, allDone } = (event as CustomEvent<{ reference: string; allDone: boolean }>).detail;
+      event.preventDefault();
+      if (allDone) toast.success('Prática concluída', { description: `${reference} era o último versículo.` });
+      else toast.success(`${reference} completo`);
+      window.BibleAutocomplete?.chime(allDone);  // it respects the "Som ao concluir" switch
+    };
+    document.addEventListener('freepractice:verse-done', onDone);
+    return () => document.removeEventListener('freepractice:verse-done', onDone);
   }, []);
 
   useEffect(() => {
@@ -32,7 +49,7 @@ export const FreePractice = memo(function FreePractice({ noWrap }: { noWrap: boo
             <FolderOpen /> Abrir pasta Bíblia
           </Button>
           <Button asChild variant="ghost">
-            <Link to="/palavras/ranking">Ranking de palavras a cores</Link>
+            <Link to="/estudar/marcar/ranking">Ranking de palavras a cores</Link>
           </Button>
           <Button id="toggleFileBrowserBtn" variant="ghost" className="d-none ml-auto">
             Mostrar lista de ficheiros
@@ -95,11 +112,15 @@ export const FreePractice = memo(function FreePractice({ noWrap }: { noWrap: boo
           </Button>
           <label className="flex items-center gap-2 text-sm">
             Palavras por Tab
-            <Input id="fileWordCountInput" type="number" min={1} max={10} defaultValue={1} className="w-20" />
+            <Input id="fileWordCountInput" name="palavras-por-tab" type="number" inputMode="numeric" autoComplete="off" min={1} max={10} defaultValue={1} className="w-20" />
           </label>
           <label className="flex items-center gap-2 text-sm">
             <Checkbox id="fileLenientCheck" defaultChecked />
             Modo simplificado
+          </label>
+          <label className="flex items-center gap-2 text-sm">
+            <Checkbox defaultChecked={soundOn()} onChange={(e) => localStorage.setItem(SOUND_KEY, e.target.checked ? 'on' : 'off')} />
+            Som ao concluir
           </label>
           <span className="ml-auto flex flex-wrap gap-2">
             <Button id="downloadFileBtn" size="sm" variant="ghost" disabled>

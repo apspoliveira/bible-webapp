@@ -11,13 +11,13 @@ export function VerseLinks({ book, chapter, verse, themes = true }: { book: numb
   return (
     <>
       <Button size="sm" variant="secondary" asChild>
-        <Link to={`/biblia?${query}`}>
+        <Link to={`/estudar/biblia?${query}`}>
           <BookOpen aria-hidden /> Estudar
         </Link>
       </Button>
       {themes && (
         <Button size="sm" variant="secondary" asChild>
-          <Link to={`/cadeia-thompson?${query}`}>
+          <Link to={`/temas/cadeia-thompson?${query}`}>
             <BookMarked aria-hidden /> Temas
           </Link>
         </Button>

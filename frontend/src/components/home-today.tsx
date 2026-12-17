@@ -54,9 +54,9 @@ export function HomeToday() {
   const marathon = stored<{ mastered?: unknown[] }>(TSK_STORAGE_KEY)?.mastered?.length ?? 0;
 
   const resume = [
-    bible && books?.[bible.book] && { to: `/biblia?book=${bible.book}&chapter=${bible.chapter}`, icon: BookOpen, title: 'Ler e estudar', text: `${books[bible.book].name} ${bible.chapter}` },
+    bible && books?.[bible.book] && { to: `/estudar/biblia?book=${bible.book}&chapter=${bible.chapter}`, icon: BookOpen, title: 'Ler e estudar', text: `${books[bible.book].name} ${bible.chapter}` },
     practice && books?.[practice.bookIdx] && {
-      to: `/pratica?book=${practice.bookIdx}&chapter=${practice.chapterIdx + 1}&verse=${practice.verseIdx + 1}`,
+      to: `/praticar?book=${practice.bookIdx}&chapter=${practice.chapterIdx + 1}&verse=${practice.verseIdx + 1}`,
       icon: Pencil,
       title: 'Praticar',
       text: `${books[practice.bookIdx].name} ${practice.chapterIdx + 1}:${practice.verseIdx + 1}`,
@@ -67,8 +67,26 @@ export function HomeToday() {
       title: 'Biblioteca',
       text: r.sectionTitle ? `${r.title} · ${r.sectionTitle}` : r.title,
     })),
-    marathon > 0 && { to: '/maratona-tsk', icon: Zap, title: 'Maratona TSK', text: `${formatNumber(marathon)} passagens memorizadas` },
+    marathon > 0 && { to: '/praticar/maratona-tsk', icon: Zap, title: 'Maratona TSK', text: `${formatNumber(marathon)} passagens memorizadas` },
   ].filter((x): x is Exclude<typeof x, false | null | undefined | 0> => !!x);
+
+  // first visit: nothing read, nothing saved. One next step instead of two empty boxes.
+  if (books && !resume.length && !list.length) {
+    return (
+      <section aria-labelledby="start-title" className="mt-5 rounded-2xl border border-border bg-surface p-4 sm:mt-6 sm:p-5">
+        <h2 id="start-title" className="font-serif text-xl font-semibold">Comece por um versículo</h2>
+        <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
+          Abra João 3:16: o texto, as referências, o comentário e os vídeos aparecem juntos. Se o guardar com «Memorizar», volta aqui no dia de o rever.
+        </p>
+        <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">
+          <Button asChild>
+            <Link to="/estudar/biblia?book=42&chapter=3&verse=16"><BookOpen aria-hidden /> Estudar João 3:16</Link>
+          </Button>
+          <Link className="text-sm font-medium text-primary underline" to="/praticar?book=42&chapter=3&verse=16">Praticar em vez de ler</Link>
+        </div>
+      </section>
+    );
+  }
 
   return (
     <div className="mt-5 grid grid-cols-1 gap-4 sm:mt-6 lg:grid-cols-2">
@@ -92,7 +110,7 @@ export function HomeToday() {
             ))}
           </ul>
         ) : (
-          <p className="mt-2 text-sm text-muted">Ainda não há nada começado. <Link className="font-medium text-primary underline" to="/biblia">Abra a Bíblia</Link> ou <Link className="font-medium text-primary underline" to="/pratica">comece a praticar</Link>.</p>
+          <p className="mt-2 text-sm text-muted">Ainda não há nada começado. <Link className="font-medium text-primary underline" to="/estudar/biblia">Abra a Bíblia</Link> ou <Link className="font-medium text-primary underline" to="/praticar">comece a praticar</Link>.</p>
         )}
       </section>
 
@@ -111,7 +129,7 @@ export function HomeToday() {
                   <span className="block truncate text-sm text-muted">{books[i.bookIdx]?.chapters[i.chapter - 1]?.[i.verseStart - 1]}</span>
                 </span>
                 <Button asChild size="sm">
-                  <Link to={routeForLegacyHref(window.BibleMemoList!.practiceUrl(i.bookIdx, i.chapter, i.verseStart)) ?? '/pratica'}>
+                  <Link to={routeForLegacyHref(window.BibleMemoList!.practiceUrl(i.bookIdx, i.chapter, i.verseStart)) ?? '/praticar'}>
                     <Pencil aria-hidden /> Praticar
                   </Link>
                 </Button>
@@ -119,11 +137,11 @@ export function HomeToday() {
             ))}
           </ul>
         ) : (
-          <p className="mt-2 text-sm text-muted">{list.length ? 'Está tudo revisto por hoje.' : 'A lista de memorização está vazia. Guarde versículos com «Memorizar» (por exemplo nos '}{!list.length && <Link className="font-medium text-primary underline" to="/temas">Temas</Link>}{!list.length && ').'}</p>
+          <p className="mt-2 text-sm text-muted">{list.length ? 'Está tudo revisto por hoje.' : 'Abra um versículo e toque em «Memorizar»: volta aqui no dia de o rever.'}</p>
         )}
         {list.length > 0 && (
           <Button asChild variant="soft" size="sm" className="mt-3">
-            <Link to={routeForLegacyHref('index.html?tab=memo') ?? '/pratica'}>Ver a lista toda ({formatNumber(list.length)})</Link>
+            <Link to={routeForLegacyHref('index.html?tab=memo') ?? '/praticar'}>Ver a lista toda ({formatNumber(list.length)})</Link>
           </Button>
         )}
       </section>

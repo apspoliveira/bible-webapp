@@ -48,7 +48,7 @@ window.FreePracticeLink = (function () {
     var web = /^https?:/.test(location.protocol);
     var inApp = false;
     try { inApp = web && !!(window.__BIBLIA_SHELL__ || (window.top && window.top.__BIBLIA_SHELL__)); } catch (e) { /* other origin */ }
-    var url = inApp ? '/app/pratica?freePractice=import' : (web ? '/' : '') + 'index.html?freePractice=import';
+    var url = inApp ? '/app/praticar?freePractice=import' : (web ? '/' : '') + 'index.html?freePractice=import';
     var win = window.open(url, WINDOW_NAME);
     if (win) win.focus();
     else location.href = url;

@@ -143,7 +143,7 @@ function Themes({ books }: { books: BibleBook[] }) {
           </div>
         )}
         {only?.id === 'thompson' && (
-          <Link to="/cadeia-thompson" className="inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline">
+          <Link to="/temas/cadeia-thompson" className="inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline">
             <Link2 className="size-4" aria-hidden /> Seguir uma cadeia a partir de um versículo
           </Link>
         )}

@@ -90,7 +90,6 @@ export function HighlightRankingPage() {
     <Page>
       <PageHeader
         title="Ranking de palavras a cores"
-        parent={{ label: 'Marcar palavras', to: '/marcar' }}
         description="Versículos da Bíblia ACF ordenados pelas palavras destacadas com as mesmas cores da prática de memorização."
       />
       {state.status === 'loading' && <Loading>A analisar as palavras coloridas de toda a Bíblia…</Loading>}
@@ -190,7 +189,7 @@ function HighlightRanking({
                 </td>
                 <td className="whitespace-nowrap">
                   <Link
-                    to={`/pratica?book=${r.bookIdx}&chapter=${r.chapter}&verse=${r.verse}`}
+                    to={`/praticar?book=${r.bookIdx}&chapter=${r.chapter}&verse=${r.verse}`}
                     className="font-serif font-semibold text-primary underline-offset-4 hover:underline"
                     title="Praticar este versículo"
                   >
@@ -240,11 +239,10 @@ export function CommentaryRankingPage() {
     <Page>
       <PageHeader
         title="Versículos mais comentados"
-        parent={{ label: 'Comentário', to: '/comentario' }}
         description="Versículos ordenados pelo volume de texto do comentário bíblico adventista. Mede a quantidade de comentário, não a importância do versículo."
         actions={
           <Button asChild variant="secondary" size="sm">
-            <Link to="/comentario">
+            <Link to="/estudar/comentario">
               <MessageSquareQuote /> Abrir o comentário
             </Link>
           </Button>
@@ -330,7 +328,7 @@ function CommentaryRanking({ records, books }: { records: CommentaryRecord[]; bo
                 </td>
                 <td className="whitespace-nowrap">
                   <Link
-                    to={`/comentario?book=${encodeURIComponent(r.bookId)}&chapter=${r.chapter}&verse=${r.verse}`}
+                    to={`/estudar/comentario?book=${encodeURIComponent(r.bookId)}&chapter=${r.chapter}&verse=${r.verse}`}
                     className="font-serif font-semibold text-primary underline-offset-4 hover:underline"
                     title="Ler o comentário deste versículo"
                   >

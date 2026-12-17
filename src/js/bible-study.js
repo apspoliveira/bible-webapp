@@ -223,6 +223,7 @@
     var free = iconed(el('button', 'btn btn-outline-success btn-sm'), 'bi-pencil-square', 'Prática livre');
     free.type = 'button';
     free.setAttribute('aria-expanded', 'false');
+    if (window.InlinePractice) window.InlinePractice.mark(free, window.FreePracticeLink.verseLines([p]));
     free.addEventListener('click', function () { practise([p], free); });
     tools.append(link('Explorador (todas as fontes)', links.explorer, 'bi-diagram-3-fill', 'btn btn-primary btn-sm'),
       free, link('Praticar', links.practice, 'bi-pencil'), memoButton(p));

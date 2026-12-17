@@ -1,1 +1,0 @@
-import{Z as e,o as t,r as n}from"./proxy-e8Qp460V.js";import{$t as r,nn as i}from"./index-DYsCGC6k.js";var a=i(r(),1);function o(r){let i=t(()=>e(r)),{isStatic:o}=(0,a.useContext)(n);if(o){let[,e]=(0,a.useState)(r);(0,a.useEffect)(()=>i.on(`change`,e),[])}return i}export{o as t};

@@ -1,10 +1,10 @@
-import { BookOpenText, ChevronRight, Search } from 'lucide-react';
+import { BookMarked, BookOpenText, ChevronRight, FileDown, Moon, Music2, NotebookPen, Search, Sparkles, Star } from 'lucide-react';
 import { useDeferredValue, useEffect, useMemo, useState } from 'react';
 import { Link, Navigate, useLocation, useSearchParams } from 'react-router';
 import { Loading, Notice, Page, PageHeader, Section } from '@/components/page';
 import { Button } from '@/components/ui/button';
 import { Checkbox, Field, SearchInput, Select } from '@/components/ui/field';
-import { collectionOf, COLLECTION_IDS, loadCatalogue, readerUrl, recentReading, type CollectionId, type LibraryItem } from '@/lib/library';
+import { collectionOf, COLLECTION_IDS, loadCatalogue, readerUrl, recentReading, toolUrl, treasureCount, type CollectionId, type LibraryItem, type LibraryTool } from '@/lib/library';
 import { COLLECTIONS, isCatalogueQuery } from '@/lib/routes';
 import { useAsync } from '@/lib/use-async';
 import { cn, formatNumber, normalize } from '@/lib/utils';
@@ -27,17 +27,7 @@ export function LibraryPage() {
   const tab = TABS.find((t) => (new URLSearchParams(t.to.split('?')[1]).get('collection') ?? '') === collection)!;
   return (
     <Page>
-      <PageHeader
-        title={tab.title}
-        description={tab.description}
-        actions={
-          <Button asChild variant="secondary">
-            <Link to={readerUrl(collection)}>
-              <Search /> Pesquisar no texto ou por versículo
-            </Link>
-          </Button>
-        }
-      />
+      <PageHeader title={tab.title} description={tab.description} />
       {/* three kinds of collection; on a phone each row scrolls sideways */}
       <nav aria-label="Coleções" className="mb-6 grid gap-1">
         {SECTIONS.map((section) => (
@@ -64,9 +54,38 @@ export function LibraryPage() {
           </div>
         ))}
       </nav>
+      <Tools collection={collection} channel={params.get('channel') ?? ''} />
       {/* one instance per collection: its own loading and filters */}
       <Catalogue key={collection} collection={collection} />
     </Page>
+  );
+}
+
+/** Everything the reader offers besides opening a book. */
+function Tools({ collection, channel }: { collection: CollectionId; channel: string }) {
+  const treasures = treasureCount();
+  const tools: [LibraryTool, string, typeof Search, boolean?][] = [
+    ['versiculo', 'Procurar por versículo', BookMarked],
+    ['texto', 'Pesquisar no texto', Search],
+    ['exportar', 'Exportar referências (TXT)', FileDown],
+    ['diario', 'Diário espiritual e oração', NotebookPen],
+    ['tesouros', treasures ? `Tesouros e promessas (${formatNumber(treasures)})` : 'Tesouros e promessas', Star],
+    ['meditacao', 'Modo meditação', Moon],
+    ['temas', 'Inspiração diária e temas', Sparkles, collection !== 'prophecy'],
+    ['letras', 'Pesquisar letras (Musixmatch)', Music2, collection !== 'music'],
+  ];
+  return (
+    <nav aria-label="Opções da biblioteca" className="mb-6 flex flex-wrap gap-2">
+      {tools
+        .filter(([, , , hidden]) => !hidden)
+        .map(([tool, label, Icon]) => (
+          <Button key={tool} asChild variant="secondary" size="sm">
+            <Link to={toolUrl(collection, tool, channel)}>
+              <Icon /> {label}
+            </Link>
+          </Button>
+        ))}
+    </nav>
   );
 }
 

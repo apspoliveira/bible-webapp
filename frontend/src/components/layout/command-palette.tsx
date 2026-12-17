@@ -179,7 +179,7 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
                   <Command.Group heading={passageLabel} className={group}>
                     <Command.Item
                       value={`${search} estudar ler passagem`}
-                      onSelect={() => go(`/biblia?book=${passage.bookIdx}&chapter=${passage.chapter}` +
+                      onSelect={() => go(`/estudar/biblia?book=${passage.bookIdx}&chapter=${passage.chapter}` +
                         (passage.verse ? `&verse=${passage.verse}` : ''))}
                       className={item}
                     >
@@ -188,7 +188,7 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
                     </Command.Item>
                     <Command.Item
                       value={`${search} tudo sobre pagina passagem`}
-                      onSelect={() => go(`/passagem?book=${passage.bookIdx}&chapter=${passage.chapter}&verse=${passage.verse ?? 1}&pagina=1`)}
+                      onSelect={() => go(`/estudar/passagem?book=${passage.bookIdx}&chapter=${passage.chapter}&verse=${passage.verse ?? 1}&pagina=1`)}
                       className={item}
                     >
                       <Library />
@@ -198,7 +198,7 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
                       value={`${search} praticar passagem`}
                       onSelect={() =>
                         go(
-                          `/pratica?book=${passage.bookIdx}&chapter=${passage.chapter}&verse=${passage.verse ?? 1}`,
+                          `/praticar?book=${passage.bookIdx}&chapter=${passage.chapter}&verse=${passage.verse ?? 1}`,
                         )
                       }
                       className={item}
@@ -211,7 +211,7 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
                         value={`${search} comentario passagem`}
                         onSelect={() =>
                           go(
-                            `/comentario?book=${encodeURIComponent(commentaryId)}&chapter=${passage.chapter}` +
+                            `/estudar/comentario?book=${encodeURIComponent(commentaryId)}&chapter=${passage.chapter}` +
                               (passage.verse ? `&verse=${passage.verse}` : ''),
                           )
                         }

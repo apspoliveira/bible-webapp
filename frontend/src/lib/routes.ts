@@ -30,23 +30,54 @@ import {
  * keep working while pages migrate one at a time.
  */
 export const LEGACY_TO_ROUTE: Record<string, string> = {
-  'index.html': '/pratica',
-  'crossrefs.html': '/referencias',
-  'verse-list-generator.html': '/listas-de-versiculos',
-  'daily-crossrefs.html': '/maratona-tsk',
-  'tcr-chain.html': '/cadeia-thompson',
-  'commentary.html': '/comentario',
-  'commentary-ranking.html': '/comentario/mais-comentados',
+  'index.html': '/praticar',
+  'crossrefs.html': '/estudar/referencias',
+  'verse-list-generator.html': '/praticar/listas-de-versiculos',
+  'daily-crossrefs.html': '/praticar/maratona-tsk',
+  'tcr-chain.html': '/temas/cadeia-thompson',
+  'commentary.html': '/estudar/comentario',
+  'commentary-ranking.html': '/estudar/comentario/mais-comentados',
   'study-library.html': '/biblioteca',
   // (the catalogue; a link to a book, a passage or a search goes to the reader, see routeForLegacyHref)
-  'escola-sabatina.html': '/escola-sabatina',
-  'biblia.html': '/biblia',
-  'mark-bible.html': '/marcar',
-  'highlight-ranking.html': '/palavras/ranking',
+  'escola-sabatina.html': '/estudar/licao',
+  'biblia.html': '/estudar/biblia',
+  'mark-bible.html': '/estudar/marcar',
+  'highlight-ranking.html': '/estudar/marcar/ranking',
+};
+
+/** Addresses used before the pages were grouped by menu area; each still leads to the page, with its query. */
+/** Readable addresses of the library collections: /biblioteca/<slug> opens /biblioteca?collection=<id>. */
+export const COLLECTION_SLUGS: Record<string, string> = {
+  'escola-sabatina': 'sabbath',
+  profecia: 'prophecy',
+  revistas: 'magazine',
+  dissertacoes: 'dissertation',
+  literatura: 'literature',
+  'videos-e-audios': 'youtube',
+  'redes-sociais': 'social',
+  poesia: 'poetry',
+  musica: 'music',
+};
+
+export const OLD_ROUTES: Record<string, string> = {
+  '/biblia': '/estudar/biblia',
+  '/passagem': '/estudar/passagem',
+  '/escola-sabatina': '/estudar/licao',
+  '/comentario': '/estudar/comentario',
+  '/comentario-completo': '/estudar/comentario/completo',
+  '/comentario/mais-comentados': '/estudar/comentario/mais-comentados',
+  '/referencias': '/estudar/referencias',
+  '/referencias-completa': '/estudar/referencias/completas',
+  '/marcar': '/estudar/marcar',
+  '/palavras/ranking': '/estudar/marcar/ranking',
+  '/cadeia-thompson': '/temas/cadeia-thompson',
+  '/pratica': '/praticar',
+  '/maratona-tsk': '/praticar/maratona-tsk',
+  '/listas-de-versiculos': '/praticar/listas-de-versiculos',
 };
 
 /** Routes whose page is now native React. */
-export const NATIVE_ROUTES = new Set(['/pratica', '/marcar', '/biblioteca', '/componentes-nyx', '/cadeia-thompson', '/temas', '/referencias', '/listas-de-versiculos', '/comentario', '/maratona-tsk', '/comentario/mais-comentados', '/palavras/ranking']);
+export const NATIVE_ROUTES = new Set(['/praticar', '/estudar/marcar', '/biblioteca', '/componentes-nyx', '/temas/cadeia-thompson', '/temas', '/estudar/referencias', '/praticar/listas-de-versiculos', '/estudar/comentario', '/praticar/maratona-tsk', '/estudar/comentario/mais-comentados', '/estudar/marcar/ranking']);
 
 /** True when a library address only picks a collection (or a channel): the catalogue shows those. */
 export function isCatalogueQuery(params: URLSearchParams): boolean {
@@ -65,7 +96,7 @@ export function routeForLegacyHref(href: string): string | null {
   const file = url.pathname.split('/').pop() || 'index.html';
   const route = LEGACY_TO_ROUTE[file.toLowerCase()];
   if (!route) return null;
-  if (route === '/biblia' && url.searchParams.has('pagina')) return '/passagem' + url.search + url.hash;
+  if (route === '/estudar/biblia' && url.searchParams.has('pagina')) return '/estudar/passagem' + url.search + url.hash;
   if (route === '/biblioteca' && !isCatalogueQuery(url.searchParams)) return '/biblioteca/ler' + url.search + url.hash;
   return route + url.search + url.hash;
 }
@@ -111,13 +142,15 @@ export const NAV_GROUPS: NavGroup[] = [
     short: 'Estudar',
     summary: 'A Bíblia versículo a versículo, a lição, referências e comentários',
     icon: BookOpen,
-    to: '/biblia',
+    to: '/estudar',
     items: [
-      { title: 'Estudar versículo a versículo', description: 'Versões, original, referências, comentário, vídeos e livros de cada versículo', to: '/biblia', icon: BookOpen, keywords: 'ler capitulo passagem estudo biblia' },
-      { title: 'Lição desta semana', description: 'Estudo diário da lição, com textos bíblicos e notas', to: '/escola-sabatina', icon: CalendarDays, keywords: 'licao sabbath school trimestre semana' },
-      { title: 'Comentário bíblico', description: 'Comentário Adventista e Andrews, por versículo', to: '/comentario', icon: MessageSquareQuote, keywords: 'sda commentary adventista andrews study bible' },
-      { title: 'Explorar referências', description: 'Rede de referências cruzadas a partir de um versículo', to: '/referencias', icon: GitFork, keywords: 'crossrefs cruzadas rede' },
-      { title: 'Marcar palavras', description: 'Marcações por cor na Bíblia', to: '/marcar', icon: Highlighter, keywords: 'mark cores' },
+      { title: 'Estudar versículo a versículo', description: 'Versões, original, referências, comentário, vídeos e livros de cada versículo', to: '/estudar/biblia', icon: BookOpen, keywords: 'ler capitulo passagem estudo biblia' },
+      { title: 'Lição desta semana', description: 'Estudo diário da lição, com textos bíblicos e notas', to: '/estudar/licao', icon: CalendarDays, keywords: 'licao sabbath school trimestre semana' },
+      { title: 'Comentário bíblico', description: 'Comentário Adventista e Andrews, por versículo', to: '/estudar/comentario', icon: MessageSquareQuote, keywords: 'sda commentary adventista andrews study bible' },
+      { title: 'Explorar referências', description: 'Rede de referências cruzadas a partir de um versículo', to: '/estudar/referencias', icon: GitFork, keywords: 'crossrefs cruzadas rede' },
+      { title: 'Marcar palavras', description: 'Destacar palavras e frases com cores', to: '/estudar/marcar', icon: Highlighter, keywords: 'mark cores' },
+      { title: 'Versículos mais comentados', description: 'Os versículos com mais texto de comentário', to: '/estudar/comentario/mais-comentados', icon: TrendingUp, keywords: 'ranking' },
+      { title: 'Ranking de palavras a cores', description: 'Versículos com mais palavras destacadas', to: '/estudar/marcar/ranking', icon: Palette, keywords: 'highlight cores' },
     ],
   },
   {
@@ -127,17 +160,18 @@ export const NAV_GROUPS: NavGroup[] = [
     to: '/temas',
     items: [
       { title: 'Procurar um tema', description: 'Thompson, Nave, Torrey, dicionários e biblioteca numa só pesquisa', to: '/temas', icon: BookMarked, keywords: 'temas nave torrey dicionario easton smith isbe biblioteca subtemas' },
-      { title: 'Cadeia Thompson', description: 'Seguir os tópicos Thompson em profundidade, a partir de um versículo', to: '/cadeia-thompson', icon: Link2, keywords: 'tcr topicos chain' },
+      { title: 'Cadeia Thompson', description: 'Seguir os tópicos Thompson em profundidade, a partir de um versículo', to: '/temas/cadeia-thompson', icon: Link2, keywords: 'tcr topicos chain' },
     ],
   },
   {
     label: 'Praticar',
-    summary: 'Memorizar versículos e a maratona TSK',
+    summary: 'Memorizar versículos, a maratona TSK e listas de versículos',
     icon: NotebookPen,
-    to: '/pratica',
+    to: '/praticar',
     items: [
-      { title: 'Prática de memorização', description: 'Versículos, ficheiros .md e prática livre', to: '/pratica', icon: NotebookPen, keywords: 'decorar praticar versiculo md memorizar' },
-      { title: 'Maratona TSK', description: 'Catálogo e cartões de referências cruzadas', to: '/maratona-tsk', icon: Zap, keywords: 'cartoes flashcards treasury' },
+      { title: 'Prática de memorização', description: 'Decorar versículos da sua lista, de um ficheiro .md ou à escolha (prática livre)', to: '/praticar', icon: NotebookPen, keywords: 'decorar praticar versiculo md memorizar' },
+      { title: 'Maratona TSK', description: 'Percorrer o Treasury of Scripture Knowledge e memorizar, passagem a passagem', to: '/praticar/maratona-tsk', icon: Zap, keywords: 'cartoes flashcards treasury' },
+      { title: 'Gerar listas de versículos', description: 'Expandir capítulos e intervalos em referências, uma por linha', to: '/praticar/listas-de-versiculos', icon: List, keywords: 'lista referencias copiar capitulo intervalo' },
     ],
   },
   {
@@ -174,23 +208,11 @@ export const NAV_GROUPS: NavGroup[] = [
       { section: 'Cantar', title: 'Letras de músicas', description: 'Letras e referências', to: '/biblioteca?collection=music', icon: Music },
     ],
   },
-  {
-    label: 'Ferramentas',
-    summary: 'Listas de versículos e rankings',
-    icon: List,
-    to: '/listas-de-versiculos',
-    secondary: true,
-    items: [
-      { title: 'Gerar listas de versículos', description: 'Expandir capítulos e intervalos em referências, uma por linha', to: '/listas-de-versiculos', icon: List, keywords: 'lista referencias copiar capitulo intervalo' },
-      { title: 'Versículos mais comentados', description: 'Ranking por volume de comentário', to: '/comentario/mais-comentados', icon: TrendingUp, keywords: 'ranking' },
-      { title: 'Ranking de palavras a cores', description: 'Versículos com mais palavras destacadas', to: '/palavras/ranking', icon: Palette, keywords: 'highlight cores' },
-    ],
-  },
 ];
 
 /** Collections shown as quick links on the home page. */
 export const COLLECTIONS: NavItem[] = NAV_GROUPS.find((g) => g.label === 'Biblioteca')!.items.filter(
-  (item) => item.to.startsWith('/biblioteca') || item.to === '/escola-sabatina',
+  (item) => item.to.startsWith('/biblioteca') || item.to === '/estudar/licao',
 );
 
 export const ALL_ITEMS: NavItem[] = [HOME, ...NAV_GROUPS.flatMap((g) => g.items)];
@@ -212,5 +234,51 @@ export const BOOKMARK_ICON = BookMarked;
 /** The menu group the current page belongs to. */
 export function groupOf(pathname: string, search: string): NavGroup | undefined {
   return NAV_GROUPS.find((g) => g.items.some((item) => isActive(item, pathname, search))) ??
-    NAV_GROUPS.find((g) => g.items.some((item) => item.to.split('?')[0] === pathname));
+    NAV_GROUPS.find((g) => g.items.some((item) => item.to.split('?')[0] === pathname)) ??
+    NAV_GROUPS.find((g) => g.to === pathname);
+}
+
+/** Pages that sit under another page of the menu (their address starts with its address). */
+const PARENT_OF: Record<string, string> = {
+  '/estudar/comentario/mais-comentados': '/estudar/comentario',
+  '/estudar/marcar/ranking': '/estudar/marcar',
+};
+
+export interface Crumb {
+  label: string;
+  /** Absent on the page being shown. */
+  to?: string;
+}
+
+/** Where the page is, from the menu: Início › area › (parent page ›) page. It mirrors the address. */
+export function trailFor(pathname: string, search: string, title: string): Crumb[] {
+  const item = ALL_ITEMS.find((it) => it !== HOME && isActive(it, pathname, search));
+  const group = groupOf(pathname, search);
+  const trail: Crumb[] = [{ label: HOME.title, to: '/' }];
+  if (!item || !group) return [...trail, { label: title }];
+  trail.push({ label: group.label, to: item.to === group.to ? undefined : group.to });
+  const parent = ALL_ITEMS.find((it) => it.to === PARENT_OF[item.to]);
+  if (parent && parent.to !== group.to) trail.push({ label: parent.title, to: parent.to });
+  if (item.to !== group.to) trail.push({ label: title });
+  return trail;
+}
+
+/** "Veja também": the pages that most often come next, besides the neighbours in the same menu area. */
+const RELATED: Record<string, string[]> = {
+  '/estudar/biblia': ['/estudar/comentario', '/estudar/referencias', '/praticar'],
+  '/estudar/comentario': ['/estudar/biblia', '/estudar/comentario/mais-comentados', '/estudar/referencias'],
+  '/estudar/comentario/mais-comentados': ['/estudar/comentario', '/estudar/biblia'],
+  '/estudar/referencias': ['/temas/cadeia-thompson', '/praticar/maratona-tsk', '/praticar/listas-de-versiculos'],
+  '/estudar/marcar': ['/estudar/marcar/ranking', '/praticar'],
+  '/estudar/marcar/ranking': ['/estudar/marcar', '/praticar'],
+  '/temas': ['/temas/cadeia-thompson', '/biblioteca'],
+  '/temas/cadeia-thompson': ['/temas', '/estudar/referencias', '/praticar'],
+  '/praticar': ['/praticar/maratona-tsk', '/praticar/listas-de-versiculos', '/estudar/marcar'],
+  '/praticar/maratona-tsk': ['/praticar', '/estudar/referencias'],
+  '/praticar/listas-de-versiculos': ['/praticar', '/estudar/referencias'],
+  '/biblioteca': ['/temas', '/estudar/comentario'],
+};
+
+export function relatedFor(pathname: string): NavItem[] {
+  return (RELATED[pathname] ?? []).map((to) => ALL_ITEMS.find((it) => it.to === to)).filter((it): it is NavItem => Boolean(it));
 }

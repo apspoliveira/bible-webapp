@@ -6,7 +6,7 @@ window.__BIBLIA_SHELL__ = true;
 
 /** Legacy pages that still render inside the shell: route -> HTML file. */
 /** Native pages whose legacy version stays reachable (it has features not yet ported). */
-const LEGACY_ALSO: Record<string, string> = { '/referencias-completa': 'crossrefs.html', '/comentario-completo': 'commentary.html', '/biblioteca/ler': 'study-library.html', '/passagem': 'biblia.html' };
+const LEGACY_ALSO: Record<string, string> = { '/estudar/referencias/completas': 'crossrefs.html', '/estudar/comentario/completo': 'commentary.html', '/biblioteca/ler': 'study-library.html', '/estudar/passagem': 'biblia.html' };
 
 export const LEGACY_PAGES: Record<string, string> = {
   ...Object.fromEntries(

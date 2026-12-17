@@ -61,7 +61,7 @@ def note_progress(page, **change):
 # Any number of pages may be asked for at once; how many are really open is decided by the free memory.
 PROGRESS_LOCK, ADMISSION = threading.Lock(), threading.Lock()
 RESERVE_MB, READER_MB = 2000, 3000  # left free for the rest of the computer; what one reader grows to
-SPACING = 45  # seconds between two starts, so that the one before has taken its memory before the next is counted
+SPACING = 15  # seconds between two starts, so that the one before has taken its memory before the next is counted
 _last_start = [0.0]
 
 
@@ -79,6 +79,15 @@ def room_for_reader(running, free, since_last):
     return running < max(1, (os.cpu_count() or 4) // 2) and since_last >= SPACING and free >= RESERVE_MB + READER_MB
 
 
+def wait_reason(running, free, since_last):
+    """Why the next page has to wait, for the status line."""
+    if running >= max(1, (os.cpu_count() or 4) // 2):
+        return f"na fila: {running} páginas a ler (máximo)"
+    if since_last < SPACING:
+        return f"na fila: a abrir a próxima página em {int(SPACING - since_last) + 1} s"
+    return f"à espera de memória livre ({free} MB livres, precisa de {RESERVE_MB + READER_MB} MB)"
+
+
 def start_reader(command, runner, account):
     """Starts the reader when there is room for it; None if a stop was asked while waiting."""
     while True:
@@ -86,7 +95,8 @@ def start_reader(command, runner, account):
             if runner is not None and runner.stop_asked:
                 return None
             running = 0 if runner is None else sum(p.poll() is None for p in runner.readers)
-            if room_for_reader(running, available_mb(), time.time() - _last_start[0]):
+            free, since_last = available_mb(), time.time() - _last_start[0]
+            if room_for_reader(running, free, since_last):
                 process = subprocess.Popen(command, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
                                            text=True, encoding="utf-8")
                 _last_start[0] = time.time()
@@ -94,7 +104,7 @@ def start_reader(command, runner, account):
                     runner.readers.add(process)
                     runner.note(account, "a abrir a página…")
                 return process
-        runner.note(account, "à espera de memória para abrir mais uma página")
+        runner.note(account, wait_reason(running, free, since_last))
         time.sleep(2)
 
 

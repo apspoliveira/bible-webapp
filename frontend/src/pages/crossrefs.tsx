@@ -41,7 +41,7 @@ export function CrossrefsPage() {
         description="Percorra as ligações do Treasury of Scripture Knowledge a partir de qualquer versículo."
         actions={
           <Button asChild size="sm">
-            <Link to="/referencias-completa">Outras fontes (comentário, livros, YouTube…)</Link>
+            <Link to="/estudar/referencias/completas">Outras fontes (comentário, livros, YouTube…)</Link>
           </Button>
         }
       />

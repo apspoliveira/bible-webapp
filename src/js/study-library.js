@@ -1326,6 +1326,7 @@
     free.className = 'btn btn-outline-success btn-sm';
     free.type = 'button';
     free.setAttribute('aria-expanded', 'false');
+    if (window.InlinePractice) window.InlinePractice.mark(free, window.FreePracticeLink.verseLines([p]));
     free.addEventListener('click', function () {
       var lines = window.FreePracticeLink.verseLines([p]);
       var openFull = function () { return window.FreePracticeLink.openPassages([p], 'Biblioteca'); };
@@ -2093,6 +2094,21 @@
     if (el) el.addEventListener('input', saveJournalEntry);
   });
   renderTreasures();
+  function showTool(tool) {
+    if (tool === 'meditacao' && !document.body.classList.contains('meditation-mode')) meditationModeBtn.click();
+    var ids = { versiculo: 'referenceControls', texto: 'searchControls', exportar: 'exportVerseReferences',
+      diario: 'devotionalJournalPanel', tesouros: 'treasuresPanel', temas: 'prophecyHub', letras: 'licensedMusic' };
+    var target = document.getElementById(ids[tool] || '');
+    if (!target) return;
+    if (target.tagName === 'DETAILS') target.open = true;
+    // once the book is in, otherwise the text arriving above would move the target away
+    var tries = 0;
+    var timer = setInterval(function () {
+      if (++tries < 40 && !content.childElementCount) return;
+      clearInterval(timer);
+      target.scrollIntoView({ block: 'start' });
+    }, 250);
+  }
   var catalogEndpoint = sabbath ? 'sabbath-lessons' : magazine ? 'magazines' : dissertation ? 'dissertations' : literature ? 'literature' : youtube ? 'youtube' : (poetry || music) ? 'poetry' : 'resource-books';
   // Older service workers cached this dynamic endpoint despite no-store.
   var clearOldYoutubeCache = youtube && window.caches ? caches.keys().then(function (names) {
@@ -2280,7 +2296,12 @@
     }
     if (prophecy || sabbath || youtube) filterBooks();
     initProphecyHub();
+    // ?ferramenta=…: one of the options of the app's catalogue, opened straight away
+    var tool = historyView ? '' : params.get('ferramenta');
+    if (tool === 'versiculo' || tool === 'exportar') mode = 'reference';
+    if (tool === 'texto') mode = 'search';
     loadBook();
+    if (tool) showTool(tool);
   }).catch(function (error) {
     status.className = 'alert alert-danger';
     status.textContent = 'Não foi possível carregar o catálogo local de livros: ' + error.message;

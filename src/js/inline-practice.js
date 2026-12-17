@@ -59,6 +59,27 @@ window.InlinePractice = (function () {
     return idx;
   }
 
+  // Is the saved practice of this list of verses finished? (known without opening the box)
+  function isDone(lines) {
+    var saved = readSaved()[hash(lines.join('\n'))];
+    if (!saved || !saved.t || !window.BIBLE_PT || !AC) return false;
+    return /\d+:\d+/.test(saved.t) && AC.nextOpenLineOffset(saved.t, -1, window.BIBLE_PT, true) < 0;
+  }
+
+  // "✓ Prática concluída" on the button itself, so it is seen before the box is opened.
+  function mark(button, lines) {
+    if (!button || !lines || !lines.length) return;
+    var badge = button.querySelector('.ss-ipractice-done');
+    if (isDone(lines)) {
+      if (!badge) {
+        badge = el('span', 'ss-ipractice-done badge text-bg-success ms-2', '✓ Prática concluída');
+        button.appendChild(badge);
+      }
+    } else if (badge) {
+      badge.remove();
+    }
+  }
+
   // lines: ["Gênesis 6:9", ...]; options.openFull(): opens the full free practice page.
   function create(lines, options) {
     options = options || {};
@@ -92,6 +113,10 @@ window.InlinePractice = (function () {
     var saved = readSaved()[key];
     var initial = saved ? saved.t : lines.map(function (l) { return l + ' '; }).join('\n');
     editor.textContent = initial;
+    var done = el('div', 'alert alert-success py-1 px-2 small mb-1');
+    done.setAttribute('role', 'status');
+    done.hidden = true;
+    box.appendChild(done);
     box.appendChild(editor);
 
     var foot = el('div', 'd-flex flex-wrap align-items-center gap-2 mt-1');
@@ -112,11 +137,24 @@ window.InlinePractice = (function () {
 
     // advance: after typing/completing, a finished verse moves the caret to
     // the next line with a reference (ready to write that verse).
+    var wasAllDone = null;
+    var lastVerse = '';
     function update(advance) {
       AC.removeGhost(editor);
       complete.disabled = true;
       var offset = AC.getCaretOffset(editor);
       var full = text();
+      // the whole practice finished: a notice stays on screen (also when a finished practice is opened again)
+      var allDone = AC.nextOpenLineOffset(full, -1, window.BIBLE_PT || [], true) < 0 && /\d+:\d+/.test(full);
+      if (allDone) {
+        done.textContent = '✓ Prática concluída: todos os versículos estão completos.';
+        done.hidden = false;
+        if (wasAllDone === false) AC.chime(true);
+      } else {
+        if (wasAllDone !== false || !lastVerse) done.hidden = true;
+      }
+      if (wasAllDone !== allDone && options.onState) options.onState();
+      wasAllDone = allDone;
       AC.rebuildHighlightedWindow(editor, full, offset, 100);
       var info = lineOffsets(full);
       var idx = lineAt(info.offsets, offset);
@@ -128,6 +166,14 @@ window.InlinePractice = (function () {
       if (!result) return;
       status.textContent = verse.bookName + ' ' + ref.chapter + ':' + ref.verse + ' — ' + result.committedCount + ' / ' + result.total +
         ' palavras' + (result.complete ? ' (completo!)' : '');
+      if (!result.complete) lastVerse = '';
+      if (advance && result.complete && !allDone && lastVerse !== ref.book + ref.chapter + ':' + ref.verse &&
+          !full.slice(offset, info.offsets[idx] + info.lines[idx].length).trim()) {
+        lastVerse = ref.book + ref.chapter + ':' + ref.verse;
+        done.textContent = '✓ ' + verse.bookName + ' ' + ref.chapter + ':' + ref.verse + ' completo';
+        done.hidden = false;
+        AC.chime(false);
+      }
       if (advance && result.complete && !full.slice(offset, info.offsets[idx] + info.lines[idx].length).trim()) {
         var next = AC.nextOpenLineOffset(full, idx, window.BIBLE_PT || [], true);
         if (next >= 0) {
@@ -195,7 +241,10 @@ window.InlinePractice = (function () {
     });
     restart.addEventListener('click', function () {
       editor.textContent = lines.map(function (l) { return l + ' '; }).join('\n');
+      done.hidden = true;
+      wasAllDone = false;
       save(key, text());
+      if (options.onState) options.onState();
       focusFirst();
     });
 
@@ -228,7 +277,8 @@ window.InlinePractice = (function () {
       button.classList.remove('active');
       return true;
     }
-    var box = create(lines, options);
+    var inner = options || {};
+    var box = create(lines, Object.assign({}, inner, { onState: function () { mark(button, lines); } }));
     button.insertAdjacentElement('afterend', box);
     button.__inlinePractice = box;
     button.setAttribute('aria-expanded', 'true');
@@ -237,5 +287,5 @@ window.InlinePractice = (function () {
     return true;
   }
 
-  return { toggle: toggle, create: create };
+  return { toggle: toggle, create: create, mark: mark, isDone: isDone };
 })();

@@ -21,6 +21,8 @@ const EXAMPLES = [
   { label: 'Daniel 8:14', to: '/estudar/biblia?book=26&chapter=8&verse=14' },
 ];
 
+const SHELF_SECTIONS = ['Ler', 'Ver e ouvir', 'Cantar'];
+
 export function HomePage() {
   const palette = usePalette();
   return (
@@ -85,6 +87,13 @@ export function HomePage() {
                   </span>
                   <span className="mt-1 block text-sm leading-snug text-muted">{group.summary}</span>
                 </span>
+                {/* the pages inside, so the way in is visible before opening the area */}
+                <span className="mt-auto grid min-h-[6.25rem] content-start gap-0.5 border-t border-border pt-3 text-xs text-muted max-sm:hidden">
+                  {group.items.filter((i) => !i.section || i.section === 'Ler').slice(0, 3).map((i) => (
+                    <span key={i.to} className="truncate">{i.title}</span>
+                  ))}
+                  {group.items.length > 3 && <span className="font-medium text-primary">+{group.items.length - 3} mais</span>}
+                </span>
               </Link>
             </li>
           ))}
@@ -126,22 +135,32 @@ export function HomePage() {
           </div>
           <p className="text-sm text-muted">Escolha uma coleção para começar a ler.</p>
         </div>
-        <ul className="mt-5 grid grid-cols-2 gap-2 sm:grid-cols-3 xl:grid-cols-4">
-          {COLLECTIONS.filter((c) => c.to !== '/estudar/licao' && !c.to.endsWith('collection=sabbath')).map((c) => (
-            <li key={c.to}>
-              <Link
-                to={c.to}
-                className="group flex h-full min-h-16 items-center gap-3 rounded-2xl border border-border bg-surface p-3 text-sm font-medium transition-colors hover:border-primary/40 hover:bg-primary-soft hover:text-primary sm:p-4"
-              >
-                <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-accent-soft text-accent">
-                  <c.icon className="size-[18px]" aria-hidden />
-                </span>
-                <span className="min-w-0 flex-1">{c.title}</span>
-                <ArrowRight className="hidden size-4 shrink-0 text-primary opacity-0 transition-opacity group-hover:opacity-100 sm:block" aria-hidden />
-              </Link>
-            </li>
+        <div className="mt-5 grid gap-6 lg:grid-cols-[1.4fr_1fr_1fr]">
+          {SHELF_SECTIONS.map((section) => (
+            <div key={section}>
+              <h3 className="mb-2 text-sm font-semibold text-muted">{section}</h3>
+              <ul className="grid gap-2">
+                {COLLECTIONS.filter((c) => c.section === section && !c.to.endsWith('collection=sabbath')).map((c) => (
+                  <li key={c.to}>
+                    <Link
+                      to={c.to}
+                      className="group flex items-center gap-3 rounded-2xl border border-border bg-surface p-3 transition-colors hover:border-primary/40 hover:bg-primary-soft sm:p-3.5"
+                    >
+                      <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-accent-soft text-accent">
+                        <c.icon className="size-[18px]" aria-hidden />
+                      </span>
+                      <span className="min-w-0 flex-1">
+                        <span className="block text-sm font-medium group-hover:text-primary">{c.title}</span>
+                        <span className="block truncate text-xs text-muted">{c.description}</span>
+                      </span>
+                      <ArrowRight className="hidden size-4 shrink-0 text-primary opacity-0 transition-opacity group-hover:opacity-100 sm:block" aria-hidden />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
           ))}
-        </ul>
+        </div>
       </section>
 
     </div>

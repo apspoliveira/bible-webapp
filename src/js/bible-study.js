@@ -14,7 +14,7 @@
   // ?painel=1: only the study, inside the side panel of the practice pages (studypanel.js)
   var PANEL = new URLSearchParams(location.search).has('painel');
   var FULL = PANEL || new URLSearchParams(location.search).has('pagina');
-  var chosen = { group: 'g-bible', subs: { 'g-bible': 'dicts' } };  // tabs kept from verse to verse in the panel
+  var chosen = { group: 'g-explain', subs: { 'g-explain': 'dicts' } };  // tabs kept from verse to verse in the panel
   var $ = function (id) { return document.getElementById(id); };
 
   var book = 0, chapter = 1;
@@ -217,20 +217,36 @@
     return b;
   }
 
+function toolGroups(look, extra, practice) {
+    var box = document.createElement('div');
+    box.className = 'd-flex flex-column gap-2 mb-3';
+    var top = document.createElement('div');
+    top.className = 'd-flex flex-wrap gap-1';
+    top.append.apply(top, [look].concat(extra));
+    var low = document.createElement('div');
+    low.className = 'd-flex flex-wrap align-items-center gap-1';
+    var label = document.createElement('span');
+    label.className = 'small text-body-secondary me-1';
+    label.textContent = 'Praticar';
+    low.append.apply(low, [label].concat(practice));
+    box.append(top, low);
+    return box;
+  }
+
   function quickTools(p) {
     var links = toolLinks(p);
-    var tools = el('div', 'd-flex flex-wrap gap-1 mb-3');
     var free = iconed(el('button', 'btn btn-outline-success btn-sm'), 'bi-pencil-square', 'Prática livre');
     free.type = 'button';
     free.setAttribute('aria-expanded', 'false');
     if (window.InlinePractice) window.InlinePractice.mark(free, window.FreePracticeLink.verseLines([p]));
     free.addEventListener('click', function () { practise([p], free); });
-    tools.append(link('Explorador (todas as fontes)', links.explorer, 'bi-diagram-3-fill', 'btn btn-primary btn-sm'),
-      free, link('Praticar', links.practice, 'bi-pencil'), memoButton(p));
+    var extra = [];
     if (!FULL || PANEL) {
-      tools.appendChild(link('Página da passagem', 'biblia.html?book=' + p.bookIdx + '&chapter=' + p.chapter + '&verse=' + p.verseStart +
+      extra.push(link('Página da passagem', 'biblia.html?book=' + p.bookIdx + '&chapter=' + p.chapter + '&verse=' + p.verseStart +
         (p.verseEnd > p.verseStart && p.chapterEnd === p.chapter ? '&toVerse=' + p.verseEnd : '') + '&pagina=1', 'bi-arrows-fullscreen'));
     }
+    var tools = toolGroups(link('Explorador (todas as fontes)', links.explorer, 'bi-diagram-3-fill', 'btn btn-primary btn-sm'), extra,
+      [memoButton(p), link('Treinar', links.practice, 'bi-pencil'), free]);
     return tools;
   }
 

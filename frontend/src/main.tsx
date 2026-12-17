@@ -36,8 +36,10 @@ const PREFETCH: Record<string, () => Promise<unknown>> = {
   '/estudar/referencias': () => import('@/pages/crossrefs'),
   '/praticar/listas-de-versiculos': () => import('@/pages/verse-lists'),
   '/estudar/comentario': () => import('@/pages/commentary'),
-  '/temas': () => import('@/pages/themes'),
-  '/praticar': () => import('@/pages/practice'),
+  '/temas/procurar': () => import('@/pages/themes'),
+  '/praticar/memorizar': () => import('@/pages/practice'),
+  '/temas': () => import('@/pages/hub'),
+  '/praticar': () => import('@/pages/hub'),
   '/estudar/marcar': () => import('@/pages/mark-words'),
   '/biblioteca': () => import('@/pages/library'),
   '/estudar': () => import('@/pages/hub'),
@@ -72,7 +74,13 @@ function KeepQuery({ to }: { to: string }) {
 function CollectionRedirect() {
   const { colecao = '' } = useParams();
   const id = COLLECTION_SLUGS[colecao];
-  return <Navigate to={id ? `/biblioteca?collection=${id}` : '/biblioteca'} replace />;
+  return <Navigate to={id !== undefined ? `/biblioteca?collection=${id}` : '/biblioteca'} replace />;
+}
+
+/** The entry page of a menu area, unless the address carries a query: those are links to the tool that used to live here. */
+function HubOrRedirect({ to }: { to: string }) {
+  const { search, hash } = useLocation();
+  return search ? <Navigate to={to + search + hash} replace /> : page(<HubPage />);
 }
 
 function Providers() {
@@ -97,7 +105,8 @@ const router = createBrowserRouter(
             { index: true, element: <HomePage /> },
             { path: 'componentes-nyx', element: page(<NyxPage />) },
             { path: 'estudar', element: page(<HubPage />) },
-            { path: 'praticar', element: page(<PracticePage />) },
+            { path: 'praticar', element: <HubOrRedirect to="/praticar/memorizar" /> },
+            { path: 'praticar/memorizar', element: page(<PracticePage />) },
             { path: 'estudar/marcar', element: page(<MarkWordsPage />) },
             { path: 'biblioteca', element: page(<LibraryPage />) },
             { path: 'biblioteca/:colecao', element: <CollectionRedirect /> },
@@ -105,11 +114,12 @@ const router = createBrowserRouter(
             { path: 'praticar/listas-de-versiculos', element: page(<VerseListsPage />) },
             { path: 'estudar/referencias', element: page(<CrossrefsPage />) },
             { path: 'temas/cadeia-thompson', element: page(<ThompsonChainPage />) },
-            { path: 'temas', element: page(<ThemesPage />) },
+            { path: 'temas', element: <HubOrRedirect to="/temas/procurar" /> },
+            { path: 'temas/procurar', element: page(<ThemesPage />) },
             // the three earlier theme pages live on as filters of the single one
-            { path: 'temas-nave-torrey', element: <Navigate to="/temas?fonte=nave" replace /> },
-            { path: 'temas-dicionarios', element: <Navigate to="/temas?fonte=dicionarios" replace /> },
-            { path: 'temas-biblioteca', element: <Navigate to="/temas?fonte=biblioteca" replace /> },
+            { path: 'temas-nave-torrey', element: <Navigate to="/temas/procurar?fonte=nave" replace /> },
+            { path: 'temas-dicionarios', element: <Navigate to="/temas/procurar?fonte=dicionarios" replace /> },
+            { path: 'temas-biblioteca', element: <Navigate to="/temas/procurar?fonte=biblioteca" replace /> },
             { path: 'praticar/maratona-tsk', element: page(<TskMarathonPage />) },
             { path: 'estudar/marcar/ranking', element: page(<HighlightRankingPage />) },
             { path: 'estudar/comentario/mais-comentados', element: page(<CommentaryRankingPage />) },

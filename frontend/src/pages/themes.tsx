@@ -19,7 +19,7 @@ export function ThemesPage() {
   const base = useAsync(() => loadGroups(['bible', 'refs', 'memoList']).then(() => window.BIBLE_PT as BibleBook[]));
   return (
     <Page>
-      <PageHeader title="Temas" description="Escreva um tema e veja o que há sobre ele nos índices temáticos, nos dicionários e na biblioteca. Marque os que quiser para praticar ou memorizar os versículos." />
+      <PageHeader title="Procurar um tema" description="Escreva um tema e veja o que há sobre ele nos índices temáticos, nos dicionários e na biblioteca. Marque os que quiser para praticar ou memorizar os versículos." />
       {base.status === 'loading' && <Loading>A carregar a Bíblia…</Loading>}
       {base.status === 'error' && <Notice tone="error">{base.error}</Notice>}
       {base.status === 'ready' && <Themes books={base.data} />}

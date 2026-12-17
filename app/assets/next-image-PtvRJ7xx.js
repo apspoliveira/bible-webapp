@@ -1,0 +1,1 @@
+import{Ct as e}from"./index-B7tnZmQv.js";var t=e();function n({src:e,alt:n=``,fill:r,priority:i,unoptimized:a,...o}){let s=typeof e==`string`?e:e?.src;return(0,t.jsx)(`img`,{src:s,alt:n,loading:i?`eager`:`lazy`,...r?{style:{position:`absolute`,inset:0,width:`100%`,height:`100%`,...o.style||{}}}:{},...o})}export{n as t};

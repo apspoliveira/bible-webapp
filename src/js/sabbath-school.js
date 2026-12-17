@@ -354,14 +354,26 @@
     return wrap;
   }
 
+  function toolGroups(look, extra, practice) {
+    var box = document.createElement('div');
+    box.className = 'd-flex flex-column gap-2 mb-3';
+    var top = document.createElement('div');
+    top.className = 'd-flex flex-wrap gap-1';
+    top.append.apply(top, [look].concat(extra));
+    var low = document.createElement('div');
+    low.className = 'd-flex flex-wrap align-items-center gap-1';
+    var label = document.createElement('span');
+    label.className = 'small text-body-secondary me-1';
+    label.textContent = 'Praticar';
+    low.append.apply(low, [label].concat(practice));
+    box.append(top, low);
+    return box;
+  }
+
   function quickTools(p) {
     var links = toolLinks(p);
-    var tools = el('div', 'd-flex flex-wrap gap-1 mb-3');
-    tools.appendChild(link('Explorador (todas as fontes)', links.explorer, 'bi-diagram-3-fill', 'btn btn-primary btn-sm'));
-    tools.appendChild(practiceButton([p]));
-    tools.appendChild(link('Praticar', links.practice, 'bi-pencil'));
-    tools.appendChild(memoButton(p));
-    return tools;
+    return toolGroups(link('Explorador (todas as fontes)', links.explorer, 'bi-diagram-3-fill', 'btn btn-primary btn-sm'), [],
+      [memoButton(p), link('Treinar', links.practice, 'bi-pencil'), practiceButton([p])]);
   }
 
   // entry: { passages, label, attr, dayId }

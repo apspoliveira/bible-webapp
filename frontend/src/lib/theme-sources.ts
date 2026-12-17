@@ -216,7 +216,7 @@ export const LIBRARY_OPTIONS: ThemeSource[] = [
   libraryThemes('ellen-white', 'Ellen G. White', 'Temas-chave dos escritos de Ellen G. White.'),
   libraryThemes('revistas', 'Revistas', 'Temas-chave das revistas adventistas.'),
   libraryThemes('dissertacoes', 'Dissertações', 'Temas-chave das dissertações da Andrews University.'),
-  libraryThemes('escola-sabatina', 'Escola Sabatina', 'Temas-chave das lições da Escola Sabatina.'),
+  libraryThemes('escola-sabatina', 'Arquivo da Escola Sabatina', 'Temas-chave das lições do arquivo da Escola Sabatina.'),
   libraryThemes('youtube', 'Vídeos YouTube', 'Temas-chave falados nos vídeos de canais YouTube.'),
   libraryThemes('audios-videos', 'Áudios e vídeos', 'Temas-chave de 3ABN, AudioVerse, podcasts e Hope Channel.'),
   libraryThemes('facebook', 'Facebook', 'Temas-chave das publicações de páginas do Facebook.'),

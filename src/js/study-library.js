@@ -183,7 +183,7 @@
   if (collection) {
     var collectionLabels = {
       prophecy: { title: 'Espírito de Profecia', all: 'Todos os livros do Espírito de Profecia' },
-      sabbath: { title: 'Escola Sabatina', all: 'Todas as lições da Escola Sabatina' },
+      sabbath: { title: 'Arquivo da Escola Sabatina', all: 'Todas as lições da Escola Sabatina' },
       magazine: { title: 'Revistas', all: 'Todos os números das revistas' },
       dissertation: { title: 'Dissertações', all: 'Todas as dissertações' },
       literature: { title: 'Literatura cristã', all: 'Todos os livros de literatura cristã' },
@@ -1306,9 +1306,24 @@
     });
   }
   // the buttons above the tabs, as in biblia.html: explorer, free practice written here, practice page, memorize
+  function toolGroups(look, extra, practice) {
+    var box = document.createElement('div');
+    box.className = 'd-flex flex-column gap-2 mb-3';
+    var top = document.createElement('div');
+    top.className = 'd-flex flex-wrap gap-1';
+    top.append.apply(top, [look].concat(extra));
+    var low = document.createElement('div');
+    low.className = 'd-flex flex-wrap align-items-center gap-1';
+    var label = document.createElement('span');
+    label.className = 'small text-body-secondary me-1';
+    label.textContent = 'Praticar';
+    low.append.apply(low, [label].concat(practice));
+    box.append(top, low);
+    return box;
+  }
+
   function studyQuickTools(p) {
-    var links = studyLinks(p), tools = document.createElement('div');
-    tools.className = 'd-flex flex-wrap gap-1 mb-3';
+    var links = studyLinks(p);
     function iconed(node, icon, label) {
       var i = document.createElement('i');
       i.className = 'bi ' + icon;
@@ -1348,9 +1363,8 @@
       refreshMemo();
     });
     refreshMemo();
-    tools.append(anchor('Explorador (todas as fontes)', links.explorer, 'bi-diagram-3-fill', 'btn btn-primary btn-sm'), free,
-      anchor('Praticar', links.practice, 'bi-pencil'), memo);
-    return tools;
+    return toolGroups(anchor('Explorador (todas as fontes)', links.explorer, 'bi-diagram-3-fill', 'btn btn-primary btn-sm'), [],
+      [memo, anchor('Treinar', links.practice, 'bi-pencil'), free]);
   }
   function renderStudyPanel() {
     var p = studyStack[studyStack.length - 1];
@@ -1734,7 +1748,7 @@
         ['Livros de estudo', '', /^resource-book-202[1-7]$/],
         ['Dissertações', 'dissertation', /^dissertation-[a-z0-9]+(?:-[a-z0-9]+)*$/],
         ['Revistas', 'magazine', /^magazine-[a-z0-9]+(?:-[a-z0-9]+)*$/],
-        ['Escola Sabatina', 'sabbath', /^sabbath-[a-z0-9]+(?:-[a-z0-9]+)*$/]
+        ['Arquivo da Escola Sabatina', 'sabbath', /^sabbath-[a-z0-9]+(?:-[a-z0-9]+)*$/]
       ].forEach(function (group, index) {
         catalogs[index].forEach(function (item) { add(item, group[0], group[1], group[2]); });
       });

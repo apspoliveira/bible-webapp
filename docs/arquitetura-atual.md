@@ -33,7 +33,7 @@ Início (/)
 ├── Ferramentas (secundário)
 │   ├── Gerar listas de versículos     /listas-de-versiculos (React)
 │   ├── Versículos mais comentados     /comentario/mais-comentados
-│   └── Ranking de palavras a cores    /palavras/ranking
+│   └── Palavras mais marcadas    /palavras/ranking
 ├── /componentes-nyx                   (React; página interna de demonstração, fora do menu)
 └── *                                  404
 ```

@@ -614,8 +614,21 @@ window.SabbathStudy = (function () {
     });
     pane.appendChild(chapterBtn);
     var whole = (BIBLE[p.bookIdx].chapters[p.chapter - 1] || []).length;
-    appendPractice(pane, [{ bookIdx: p.bookIdx, chapter: p.chapter, verseStart: 1, chapterEnd: p.chapter, verseEnd: whole }],
+    // free practice: only the verses of the section (perícope) the verse belongs to, or the whole chapter
+    var practiceRow = el('span', 'd-inline-flex flex-wrap gap-1 align-items-center');
+    pane.appendChild(practiceRow);
+    appendPractice(practiceRow, [{ bookIdx: p.bookIdx, chapter: p.chapter, verseStart: 1, chapterEnd: p.chapter, verseEnd: whole }],
       'Prática livre com o capítulo ' + p.chapter + ' inteiro', 'btn btn-outline-success btn-sm mt-2 ms-1');
+    pericopesFor(p).then(function (found) {
+      found.slice().reverse().forEach(function (x) {
+        var range = pericopeRange(x);
+        // a section that is the whole chapter is already covered by the button above
+        if (range.chapter === p.chapter && range.chapterEnd === p.chapter && range.verseStart <= 1 && range.verseEnd >= whole) return;
+        var label = 'Prática livre só com a perícope ' + R.formatPassage(range, names());
+        var b = practiceBtn([range], label, 'btn btn-outline-success btn-sm mt-2 ms-1');
+        if (b) { b.title = 'Perícope: ' + x.title; practiceRow.insertBefore(b, practiceRow.firstChild); }
+      });
+    });
   }
 
   // Strong's frequencies over the whole Bible (verses containing the word).
@@ -2075,35 +2088,43 @@ window.SabbathStudy = (function () {
   function renderPassage(container, p, options) {
     options = options || {};
     var links = options.links;
-    // four groups, each with its sections inside (the sections open when first needed)
+    // five groups by what the reader wants; the sections inside a group show as a second row only
+    // when there is more than one (the sections open when first needed)
     function section(spec) { return spec; }
     var bible = [
       { id: 'text', label: 'Texto', icon: 'bi-book', build: function (pane) { buildTextTab(pane, p); } },
-      { id: 'orig', label: 'Original', icon: 'bi-alphabet', build: function (pane) { buildOriginalTab(pane, p); } },
+      { id: 'orig', label: 'Original', icon: 'bi-alphabet', build: function (pane) { buildOriginalTab(pane, p); } }
+    ];
+    var explain = [
+      { id: 'comm', label: 'Comentário', icon: 'bi-chat-square-text', build: function (pane) { buildCommentaryTab(pane, p, links); } },
       { id: 'dicts', label: 'Dicionários', icon: 'bi-journal-text', build: function (pane) { buildDictionariesTab(pane, p); } },
       { id: 'topics', label: 'Temas', icon: 'bi-tags', build: function (pane) { buildTopicsTab(pane, p); } }
     ];
     var references = [
-      { id: 'refs', label: 'Referências cruzadas', icon: 'bi-diagram-3', build: function (pane) { buildReferencesTab(pane, p, links); } },
-      { id: 'comm', label: 'Comentário', icon: 'bi-chat-square-text', build: function (pane) { buildCommentaryTab(pane, p, links); } }
+      { id: 'refs', label: 'Referências cruzadas', icon: 'bi-diagram-3', build: function (pane) { buildReferencesTab(pane, p, links); } }
     ];
     var sources = LIBRARY_TABS.map(function (spec) {
       return { id: spec.id, label: spec.label, icon: spec.icon, build: function (pane) { buildCollectionTab(pane, p, spec); } };
     }).concat([
       { id: 'lib', label: 'Todas as coleções', icon: 'bi-bookshelf', build: function (pane) { buildLibraryTab(pane, p, links, options); } }
     ]);
+    // videos and audios, and social posts, stay apart: two sections of the one group
     var media = [
       { id: 'yt', label: 'Vídeos e áudios', icon: 'bi-collection-play', build: function (pane) { buildYoutubeTab(pane, p); } },
       { id: 'social', label: 'Redes sociais', icon: 'bi-share', build: function (pane) { buildYoutubeTab(pane, p, true); } }
     ];
     function group(id, label, icon, sections) {
-      return { id: id, label: label, icon: icon, build: function (pane) { tabs(pane, sections.map(section), 'nested'); } };
+      return { id: id, label: label, icon: icon, build: function (pane) {
+        if (sections.length === 1) sections[0].build(pane);
+        else tabs(pane, sections.map(section), 'nested');
+      } };
     }
     tabs(container, [
       group('g-bible', 'Bíblia', 'bi-book', bible),
+      group('g-explain', 'Explicar', 'bi-chat-square-text', explain),
       group('g-refs', 'Referências', 'bi-diagram-3', references),
       group('g-sources', 'Fontes', 'bi-bookshelf', sources),
-      group('g-media', 'Vídeos, áudios e redes', 'bi-collection-play', media)
+      group('g-media', 'Vídeos', 'bi-collection-play', media)
     ], 'block');
   }
 

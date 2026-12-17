@@ -49,7 +49,7 @@ export const FreePractice = memo(function FreePractice({ noWrap }: { noWrap: boo
             <FolderOpen /> Abrir pasta Bíblia
           </Button>
           <Button asChild variant="ghost">
-            <Link to="/estudar/marcar/ranking">Ranking de palavras a cores</Link>
+            <Link to="/estudar/marcar/ranking">Palavras mais marcadas</Link>
           </Button>
           <Button id="toggleFileBrowserBtn" variant="ghost" className="d-none ml-auto">
             Mostrar lista de ficheiros

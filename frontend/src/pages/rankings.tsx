@@ -89,7 +89,7 @@ export function HighlightRankingPage() {
   return (
     <Page>
       <PageHeader
-        title="Ranking de palavras a cores"
+        title="Palavras mais marcadas"
         description="Versículos da Bíblia ACF ordenados pelas palavras destacadas com as mesmas cores da prática de memorização."
       />
       {state.status === 'loading' && <Loading>A analisar as palavras coloridas de toda a Bíblia…</Loading>}
@@ -189,7 +189,7 @@ function HighlightRanking({
                 </td>
                 <td className="whitespace-nowrap">
                   <Link
-                    to={`/praticar?book=${r.bookIdx}&chapter=${r.chapter}&verse=${r.verse}`}
+                    to={`/praticar/memorizar?book=${r.bookIdx}&chapter=${r.chapter}&verse=${r.verse}`}
                     className="font-serif font-semibold text-primary underline-offset-4 hover:underline"
                     title="Praticar este versículo"
                   >

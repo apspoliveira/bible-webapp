@@ -78,6 +78,17 @@ def norm(w, lang):
     if w.endswith('s') and len(w) > 4 and not w.endswith(('is', 'us')): return w[:-1]
     return w
 
+def singular(w, lang):
+    """The singular of a plural word, ignoring the lexicon exemption in norm()."""
+    if lang == 'eng':
+        if w.endswith('ies') and len(w) > 5: return w[:-3] + 'y'
+        if w.endswith('s') and not w.endswith(('ss', 'us', 'is')) and len(w) > 4: return w[:-1]
+        return w
+    if w.endswith('ões') and len(w) > 5: return w[:-3] + 'ão'
+    if w.endswith('es') and len(w) > 5 and w[-3] in 'rz': return w[:-2]
+    if w.endswith('s') and len(w) > 4 and not w.endswith(('is', 'us')): return w[:-1]
+    return w
+
 def tokens(text, lang):
     stop = STOP[lang]
     out = []
@@ -177,17 +188,29 @@ def pass2(args):
         chosen.append((k, s)); used.update(parts)
         if len(chosen) >= (20 if total > 400 else 6): break
     if not chosen: return None
+    # «horn» and «horns» are one theme: fold a plural into its singular when the singular
+    # is also a word of this shelf, and count each document once
+    def canon(k):
+        return ' '.join(singular(w, lang) if singular(w, lang) in df else w for w in k.split(' '))
+    merged = collections.OrderedDict()
+    for k, s in chosen:
+        c = canon(k)
+        m = merged.setdefault(c, [0, []])
+        m[0] = max(m[0], s); m[1].append(k)
+    chosen = [(c, m[0], m[1]) for c, m in merged.items()]
     # line -> verses
     by_line = collections.defaultdict(set)
     for ref, idxs in d['references'].items():
         for ix in idxs: by_line[ix].add(ref)
     grp = group_of(path, d)
     out = []
-    for k, s in chosen:
-        parts = k.split(' ')
-        hit = [i for i, tl in enumerate(toks) if parts[0] in tl and (len(parts) == 1 or any(tl[j] == parts[0] and j + 1 < len(tl) and tl[j + 1] == parts[1] for j in range(len(tl))))]
+    for k, s, variants in chosen:
+        hit = set()
+        for v in variants:
+            parts = v.split(' ')
+            hit.update(i for i, tl in enumerate(toks) if parts[0] in tl and (len(parts) == 1 or any(tl[j] == parts[0] and j + 1 < len(tl) and tl[j + 1] == parts[1] for j in range(len(tl)))))
         verses = collections.Counter()
-        for i in hit:
+        for i in sorted(hit):
             for j in range(i - 4, i + 5):
                 for r in by_line.get(j, ()): verses[r] += 1
         if verses: out.append((k, s, list(verses.items())))
@@ -235,7 +258,7 @@ def main():
         for (o, lang), kws in agg.items():
             if o != opt: continue
             n_docs = IDF[(opt, lang)][0]
-            need = 1 if n_docs < 30 else 2 if n_docs < 150 else 3
+            need = 2 if n_docs < 150 else 3  # a theme cited by one item is not a way to browse
             ranked = sorted(((k, e) for k, e in kws.items() if e['items'] >= need), key=lambda x: (-x[1]['items'], -x[1]['score']))[:450]
             for k, e in ranked:
                 groups = sorted(e['groups'].items(), key=lambda x: -sum(x[1]['verses'].values()))[:8]

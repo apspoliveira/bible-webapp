@@ -7,6 +7,7 @@ import { Checkbox, Field, SearchInput, Select } from '@/components/ui/field';
 import { collectionOf, COLLECTION_IDS, loadCatalogue, readerUrl, recentReading, toolUrl, treasureCount, type CollectionId, type LibraryItem, type LibraryTool } from '@/lib/library';
 import { COLLECTIONS, isCatalogueQuery } from '@/lib/routes';
 import { useAsync } from '@/lib/use-async';
+import { HubPage } from '@/pages/hub';
 import { cn, formatNumber, normalize } from '@/lib/utils';
 
 const TABS = COLLECTIONS.filter((item) => item.to.startsWith('/biblioteca'));
@@ -21,6 +22,8 @@ const LANGUAGES: Record<string, string> = { por: 'Português', eng: 'Inglês', s
 export function LibraryPage() {
   const [params] = useSearchParams();
   const { search } = useLocation();
+  // no collection chosen: the entry page, with the collections grouped by kind
+  if (!search) return <HubPage />;
   if (!isCatalogueQuery(params)) return <Navigate to={`/biblioteca/ler${search}`} replace />;
   const wanted = params.get('collection') ?? '';
   const collection = (COLLECTION_IDS as readonly string[]).includes(wanted) ? (wanted as CollectionId) : '';

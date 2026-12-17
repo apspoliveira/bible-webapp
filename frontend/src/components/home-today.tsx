@@ -56,7 +56,7 @@ export function HomeToday() {
   const resume = [
     bible && books?.[bible.book] && { to: `/estudar/biblia?book=${bible.book}&chapter=${bible.chapter}`, icon: BookOpen, title: 'Ler e estudar', text: `${books[bible.book].name} ${bible.chapter}` },
     practice && books?.[practice.bookIdx] && {
-      to: `/praticar?book=${practice.bookIdx}&chapter=${practice.chapterIdx + 1}&verse=${practice.verseIdx + 1}`,
+      to: `/praticar/memorizar?book=${practice.bookIdx}&chapter=${practice.chapterIdx + 1}&verse=${practice.verseIdx + 1}`,
       icon: Pencil,
       title: 'Praticar',
       text: `${books[practice.bookIdx].name} ${practice.chapterIdx + 1}:${practice.verseIdx + 1}`,
@@ -82,7 +82,7 @@ export function HomeToday() {
           <Button asChild>
             <Link to="/estudar/biblia?book=42&chapter=3&verse=16"><BookOpen aria-hidden /> Estudar João 3:16</Link>
           </Button>
-          <Link className="text-sm font-medium text-primary underline" to="/praticar?book=42&chapter=3&verse=16">Praticar em vez de ler</Link>
+          <Link className="text-sm font-medium text-primary underline" to="/praticar/memorizar?book=42&chapter=3&verse=16">Praticar em vez de ler</Link>
         </div>
       </section>
     );
@@ -110,7 +110,7 @@ export function HomeToday() {
             ))}
           </ul>
         ) : (
-          <p className="mt-2 text-sm text-muted">Ainda não há nada começado. <Link className="font-medium text-primary underline" to="/estudar/biblia">Abra a Bíblia</Link> ou <Link className="font-medium text-primary underline" to="/praticar">comece a praticar</Link>.</p>
+          <p className="mt-2 text-sm text-muted">Ainda não há nada começado. <Link className="font-medium text-primary underline" to="/estudar/biblia">Abra a Bíblia</Link> ou <Link className="font-medium text-primary underline" to="/praticar/memorizar">comece a praticar</Link>.</p>
         )}
       </section>
 
@@ -129,7 +129,7 @@ export function HomeToday() {
                   <span className="block truncate text-sm text-muted">{books[i.bookIdx]?.chapters[i.chapter - 1]?.[i.verseStart - 1]}</span>
                 </span>
                 <Button asChild size="sm">
-                  <Link to={routeForLegacyHref(window.BibleMemoList!.practiceUrl(i.bookIdx, i.chapter, i.verseStart)) ?? '/praticar'}>
+                  <Link to={routeForLegacyHref(window.BibleMemoList!.practiceUrl(i.bookIdx, i.chapter, i.verseStart)) ?? '/praticar/memorizar'}>
                     <Pencil aria-hidden /> Praticar
                   </Link>
                 </Button>
@@ -141,7 +141,7 @@ export function HomeToday() {
         )}
         {list.length > 0 && (
           <Button asChild variant="soft" size="sm" className="mt-3">
-            <Link to={routeForLegacyHref('index.html?tab=memo') ?? '/praticar'}>Ver a lista toda ({formatNumber(list.length)})</Link>
+            <Link to={routeForLegacyHref('index.html?tab=memo') ?? '/praticar/memorizar'}>Ver a lista toda ({formatNumber(list.length)})</Link>
           </Button>
         )}
       </section>

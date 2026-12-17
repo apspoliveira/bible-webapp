@@ -151,7 +151,7 @@
       icon: 'bi-bookshelf',
       items: [
         { href: 'study-library.html', title: 'Livros de estudo' },
-        { href: 'study-library.html?collection=sabbath', title: 'Escola Sabatina' },
+        { href: 'study-library.html?collection=sabbath', title: 'Arquivo da Escola Sabatina' },
         { href: 'study-library.html?collection=prophecy', title: 'Espírito de Profecia' },
         { href: 'study-library.html?collection=magazine', title: 'Revistas' },
         { href: 'study-library.html?collection=dissertation', title: 'Dissertações' },
@@ -167,7 +167,7 @@
       icon: 'bi-highlighter',
       items: [
         { href: 'mark-bible.html', title: 'Marcar palavras' },
-        { href: 'highlight-ranking.html', title: 'Ranking de palavras a cores' }
+        { href: 'highlight-ranking.html', title: 'Palavras mais marcadas' }
       ]
     }
   ];

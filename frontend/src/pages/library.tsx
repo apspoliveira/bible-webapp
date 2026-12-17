@@ -35,7 +35,7 @@ export function LibraryPage() {
       <nav aria-label="Coleções" className="mb-6 grid gap-1">
         {SECTIONS.map((section) => (
           <div key={section} className="flex items-center gap-2">
-            <span className="w-24 shrink-0 text-sm font-medium text-muted">{section}</span>
+            <span className="w-24 shrink-0 text-xs font-bold uppercase tracking-[0.14em] text-muted">{section}</span>
             <div className="flex min-w-0 gap-1.5 overflow-x-auto py-1 sm:flex-wrap sm:overflow-visible">
               {TABS.filter((t) => t.section === section).map((t) => (
                 <Link
@@ -45,8 +45,8 @@ export function LibraryPage() {
                   ref={t === tab ? (el) => el?.scrollIntoView({ block: 'nearest', inline: 'center' }) : undefined}
                   aria-current={t === tab ? 'page' : undefined}
                   className={cn(
-                    'inline-flex min-h-10 shrink-0 items-center gap-2 rounded-full border px-3.5 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary',
-                    t === tab ? 'border-primary bg-primary-soft text-primary' : 'border-border bg-surface text-muted hover:text-foreground',
+                    'inline-flex min-h-10 shrink-0 items-center gap-2 rounded-full border px-3.5 text-sm font-medium transition-all duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary',
+                    t === tab ? 'border-transparent bg-primary text-primary-foreground shadow-[0_10px_18px_-12px_var(--primary)]' : 'border-border bg-surface text-muted hover:-translate-y-px hover:border-primary/40 hover:text-foreground',
                   )}
                 >
                   <t.icon className="size-4" aria-hidden />

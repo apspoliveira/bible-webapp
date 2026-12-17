@@ -23,3 +23,83 @@ body.bs-painel #bsVerseNav { display: none; }
 body.bs-painel .offcanvas-header { padding: 0.5rem 0.75rem; }
 body.bs-painel .offcanvas-body { padding: 0.5rem 0.75rem; }
 body.bs-painel .eyebrow { display: none; }
+
+/* ---- the page, edited as a book: title, sticky chapter bar, sections, verses that invite a touch ---- */
+
+.bs-hero { position: relative; padding-top: 0.25rem; }
+.bs-eyebrow { display: flex; align-items: center; gap: 0.6rem; letter-spacing: 0.16em; }
+.bs-eyebrow::before { content: ""; width: 1.75rem; height: 1px; background: currentColor; opacity: 0.6; }
+.bs-h1 { font-size: clamp(2rem, 4.4vw, 2.9rem); line-height: 1.05; }
+.bs-lead { color: var(--bs-secondary-color); max-width: 40rem; line-height: 1.55; }
+
+/* the chapter card: raised, with a hairline of gold along the top */
+.bs-page article.card { border-radius: 1.25rem; border-color: var(--bs-border-color-translucent); box-shadow: 0 24px 40px -34px rgba(24, 33, 58, 0.5); overflow: clip; }
+.bs-page article.card::before { content: ""; display: block; height: 3px; background: linear-gradient(90deg, var(--app-accent), var(--app-primary) 55%, transparent); }
+.bs-page article.card .card-body { padding-top: 0; }
+.bs-page section.card { border-radius: 1.1rem; border-color: var(--bs-border-color-translucent); }
+
+/* the chapter bar stays under your eyes while you read, with a progress line */
+.bs-bar {
+  position: sticky; top: 0; z-index: 4;
+  margin: 0 -1rem 0.5rem; padding: 0.9rem 1rem 0.6rem;
+  background: color-mix(in srgb, var(--bs-card-bg, var(--bs-body-bg)) 92%, transparent);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  border-bottom: 1px solid transparent;
+}
+.bs-title { font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.1; }
+.bs-meta { margin-top: 0.3rem; font-size: 0.8125rem; color: var(--bs-secondary-color); letter-spacing: 0.01em; }
+.bs-progress { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--bs-border-color-translucent); }
+.bs-progress i { display: block; height: 100%; transform-origin: left; transform: scaleX(0); background: linear-gradient(90deg, var(--app-accent), var(--app-primary)); }
+#bsPrev, #bsNext { border-radius: 50%; width: 2.25rem; height: 2.25rem; padding: 0; display: inline-grid; place-items: center; transition: transform 0.2s ease, background-color 0.2s ease; }
+#bsPrev:not(:disabled):hover { transform: translateX(-2px); }
+#bsNext:not(:disabled):hover { transform: translateX(2px); }
+
+/* sections of the chapter */
+.bs-outline { display: flex; gap: 0.4rem; overflow-x: auto; padding: 0.15rem 0 0.7rem; scrollbar-width: thin; }
+.bs-outline-link {
+  flex: none; padding: 0.3rem 0.8rem; border-radius: 999px; font-size: 0.8125rem; text-decoration: none; white-space: nowrap;
+  color: var(--bs-secondary-color); background: var(--bs-tertiary-bg); border: 1px solid transparent;
+  transition: color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+.bs-outline-link:hover { color: var(--app-primary); background: rgba(var(--app-primary-rgb), 0.1); transform: translateY(-1px); }
+.bs-section { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.3rem 0.9rem; margin: 1.6rem 0 0.4rem; padding: 0 0.5rem; scroll-margin: 5.5rem; }
+.bs-section:first-child { margin-top: 0.4rem; }
+.bs-section-title { margin: 0; font-family: "Fraunces Variable", var(--app-reading-font); font-optical-sizing: auto; font-size: 1.2rem; font-weight: 600; letter-spacing: -0.01em; color: var(--app-accent-text, var(--app-accent)); }
+.bs-section-title::before { content: "§"; margin-right: 0.45rem; opacity: 0.5; font-weight: 400; }
+.bs-section-go { font-family: var(--bs-body-font-family); font-weight: 600; --bs-btn-padding-y: 0.05rem; --bs-btn-padding-x: 0.5rem; --bs-btn-font-size: 0.78rem; color: var(--app-primary); opacity: 0; transition: opacity 0.2s ease; }
+.bs-section:hover .bs-section-go, .bs-section-go:focus-visible { opacity: 1; }
+@media (hover: none) { .bs-section-go { opacity: 1; } }
+
+/* verses */
+.bs-text { position: relative; }
+.bs-verse { position: relative; transition: background-color 0.18s ease; }
+.bs-verse::before {
+  content: ""; position: absolute; left: 0; top: 0.3rem; bottom: 0.3rem; width: 3px; border-radius: 2px;
+  background: var(--app-accent); transform: scaleY(0); transition: transform 0.22s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.bs-verse:hover::before, .bs-verse:focus-visible::before { transform: scaleY(1); }
+.bs-verse.bs-selected::before { transform: scaleY(1); background: var(--app-primary); }
+.bs-verse sup { font-family: "Fraunces Variable", var(--app-reading-font); font-size: 0.7em; transition: color 0.18s ease; }
+.bs-verse:hover sup { color: var(--app-primary); }
+@media (hover: hover) {
+  .bs-verse::after {
+    content: "Estudar ›"; position: absolute; right: 0.4rem; top: 0.4rem; font: 600 0.72rem/1 var(--bs-body-font-family);
+    color: var(--app-primary); opacity: 0; transform: translateX(-4px); transition: opacity 0.18s ease, transform 0.18s ease; pointer-events: none;
+  }
+  .bs-verse:hover::after { opacity: 0.85; transform: none; }
+}
+.bs-text > .bs-verse:first-of-type { margin-top: 0; }
+
+[data-bs-theme="dark"] .bs-page article.card { box-shadow: 0 24px 40px -34px rgba(0, 0, 0, 0.9); }
+[data-bs-theme="dark"] .bs-section-title { color: #e0b45c; }
+[data-bs-theme="dark"] .bs-outline-link:hover { color: #c4d0ff; }
+[data-bs-theme="dark"] .bs-verse:hover sup { color: #c4d0ff; }
+[data-bs-theme="dark"] .bs-verse::after { color: #c4d0ff; }
+
+@media (max-width: 575.98px) {
+  .bs-bar { margin-inline: -0.75rem; padding-inline: 0.75rem; }
+  .bs-section-go { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bs-verse, .bs-verse::before, .bs-verse::after, .bs-outline-link, #bsPrev, #bsNext { transition: none; }
+}

@@ -7,16 +7,16 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 <link rel="stylesheet" href="src/css/app-shell.css">
-<link rel="stylesheet" href="src/css/sabbath-school.css?v=23">
-<link rel="stylesheet" href="src/css/bible-study.css?v=4">
+<link rel="stylesheet" href="src/css/sabbath-school.css?v=24">
+<link rel="stylesheet" href="src/css/bible-study.css?v=7">
 <script src="src/js/app-shell.js"></script>
 </head>
 <body>
 <main class="container py-4 bs-page">
-  <header class="mb-3">
-    <p class="eyebrow mb-1">Estudo bíblico</p>
-    <h1 class="h2 mb-1">Bíblia</h1>
-    <p class="text-secondary mb-0">Clique num versículo para ver versões, original, referências, temas, dicionários, comentário, vídeos e livros sobre ele.</p>
+  <header class="bs-hero mb-4">
+    <p class="eyebrow bs-eyebrow mb-2">Estudo bíblico</p>
+    <h1 class="app-display bs-h1 mb-2">Bíblia</h1>
+    <p class="bs-lead mb-0">Toque num versículo para abrir o estudo: versões, original, referências, comentário, vídeos e livros.</p>
   </header>
 
   <section class="card shadow-sm mb-3">
@@ -44,15 +44,20 @@
 
   <article class="card shadow-sm">
     <div class="card-body">
-      <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+      <div class="bs-bar">
+      <div class="d-flex flex-wrap align-items-center gap-2">
         <button id="bsPrev" type="button" class="btn btn-outline-secondary btn-sm" aria-label="Capítulo anterior"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
-        <h2 id="bsTitle" class="h4 mb-0"></h2>
+        <h2 id="bsTitle" class="app-display bs-title mb-0"></h2>
         <button id="bsNext" type="button" class="btn btn-outline-secondary btn-sm" aria-label="Capítulo seguinte"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
         <div class="ms-auto d-flex flex-wrap gap-2">
           <button id="bsRange" type="button" class="btn btn-outline-primary btn-sm" aria-pressed="false"><i class="bi bi-text-paragraph" aria-hidden="true"></i> Vários versículos</button>
           <button id="bsWhole" type="button" class="btn btn-outline-primary btn-sm"><i class="bi bi-book" aria-hidden="true"></i> Capítulo inteiro</button>
         </div>
       </div>
+      <p id="bsMeta" class="bs-meta mb-0"></p>
+      <div class="bs-progress" aria-hidden="true"><i></i></div>
+      </div>
+      <nav id="bsOutline" class="bs-outline d-none" aria-label="Secções do capítulo"></nav>
       <p id="bsHint" class="small text-secondary d-none" role="status"></p>
       <div id="bsText" class="bs-text"></div>
     </div>
@@ -96,7 +101,7 @@
 <script src="src/js/local-translation.js?v=3"></script>
 <script src="src/js/sabbath-school-refs.js"></script>
 <script src="src/js/sabbath-school-bible-search.js?v=2"></script>
-<script src="src/js/sabbath-school-study.js?v=34"></script>
-<script src="src/js/bible-study.js?v=9"></script>
+<script src="src/js/sabbath-school-study.js?v=35"></script>
+<script src="src/js/bible-study.js?v=10"></script>
 </body>
 </html>

@@ -3194,6 +3194,13 @@ window.SabbathStudy = (function () {
     passageFromRef: passageFromRef,
     libraryLinks: libraryLinks,
     versesOf: versesOf,
+    // the sections (perícopes) that start in a chapter, in order: { title, range }
+    chapterSections: function (b, c) {
+      return loadPericopes().then(function (list) {
+        return list.filter(function (x) { return Math.floor(x.start / 1000000) - 1 === b && Math.floor(x.start / 1000) % 1000 === c; })
+          .map(function (x) { return { title: x.title, range: pericopeRange(x) }; });
+      });
+    },
     paragraphEngine: paragraphEngine,
     prefetchSuggestions: prefetchSuggestions,
     setSuggestions: setSuggestions,

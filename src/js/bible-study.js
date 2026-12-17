@@ -97,10 +97,62 @@
       line.appendChild(document.createTextNode(text));
       return line;
     }));
+    $('bsMeta').textContent = verses(book, chapter).length + ' versículos · ' + (book < 39 ? 'Antigo' : 'Novo') + ' Testamento';
+    renderSections(book, chapter);
+    updateProgress();
   }
 
+  // the chapter's sections (perícopes): a heading before each one, and a row of links to them
+  var sectionsToken = 0;
+  function renderSections(b, c) {
+    var token = ++sectionsToken, outline = $('bsOutline');
+    outline.classList.add('d-none');
+    outline.replaceChildren();
+    if (!Study.chapterSections) return;
+    Study.chapterSections(b, c).then(function (list) {
+      if (token !== sectionsToken || !list.length) return;
+      var total = verses(b, c).length;
+      list.forEach(function (s, i) {
+        var first = $('bsText').querySelector('[data-verse="' + s.range.verseStart + '"]');
+        if (!first) return;
+        var last = s.range.chapterEnd === c ? s.range.verseEnd : total;
+        var head = el('div', 'bs-section');
+        head.id = 'bs-sec-' + i;
+        var title = el('h3', 'bs-section-title', s.title);
+        var go = el('button', 'bs-section-go btn btn-sm', 'Estudar a secção ›');
+        go.type = 'button';
+        go.setAttribute('aria-label', 'Estudar a secção ' + s.title + ' (versículos ' + s.range.verseStart + ' a ' + last + ')');
+        go.addEventListener('click', function () { open(b, c, s.range.verseStart, last, true); });
+        head.append(title, go);
+        $('bsText').insertBefore(head, first);
+        if (list.length > 1) {
+          var jump = el('a', 'bs-outline-link', s.title);
+          jump.href = '#' + head.id;
+          jump.addEventListener('click', function (ev) { ev.preventDefault(); head.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+          outline.appendChild(jump);
+        }
+      });
+      outline.classList.toggle('d-none', !outline.children.length);
+    });
+  }
+
+  // a thin line in the chapter bar shows how far down the chapter you are
+  var progressFrame = 0;
+  function updateProgress() {
+    cancelAnimationFrame(progressFrame);
+    progressFrame = requestAnimationFrame(function () {
+      var text = $('bsText'), bar = document.querySelector('.bs-progress i');
+      if (!text || !bar) return;
+      var box = text.getBoundingClientRect(), span = box.height - window.innerHeight * 0.6;
+      var done = span > 0 ? Math.min(1, Math.max(0, (window.innerHeight * 0.2 - box.top) / span)) : 0;
+      bar.style.transform = 'scaleX(' + done.toFixed(3) + ')';
+    });
+  }
+  window.addEventListener('scroll', updateProgress, { passive: true });
+  window.addEventListener('resize', updateProgress);
+
   function markSelected(first) {
-    Array.prototype.forEach.call($('bsText').children, function (line) {
+    Array.prototype.forEach.call($('bsText').querySelectorAll('.bs-verse'), function (line) {
       var v = Number(line.dataset.verse);
       var on = first ? v === first : !!selected && v >= selected.from && v <= selected.to;
       line.classList.toggle('bs-selected', on);

@@ -2,7 +2,7 @@
 // whenever any listed file's content changes (including the data/*.js
 // bundles after re-running their build scripts) so clients pick up the new
 // version instead of serving stale cached assets forever.
-var CACHE_NAME = 'biblia-app-v259';
+var CACHE_NAME = 'biblia-app-v263';
 
 var ASSETS = [
   './',
@@ -117,6 +117,7 @@ ASSETS = ASSETS.map(function (asset) {
 });
 ASSETS.push('src/js/app-shell.js', 'src/css/app-shell.css', 'src/css/design-system.css',
   'src/fonts/inter-latin-wght-normal.woff2', 'src/fonts/inter-latin-ext-wght-normal.woff2',
+  'src/fonts/fraunces-latin-opsz-normal.woff2', 'src/fonts/fraunces-latin-ext-opsz-normal.woff2',
   'src/fonts/literata-latin-wght-normal.woff2', 'src/fonts/literata-latin-ext-wght-normal.woff2',
   // React app shell (frontend/ build). Its hashed assets are cached on first use.
   'app/index.html');

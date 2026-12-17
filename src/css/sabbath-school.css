@@ -822,7 +822,8 @@ blockquote.ss-quote-full { margin: .35rem 0; font-size: .92rem; }
 @container (max-width: 560px) {
   .ss-blocktabs {
     display: grid !important;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
     overflow: visible;
   }
   .ss-blocktabs .nav-link {
@@ -892,4 +893,90 @@ details.ss-read[open] > :not(summary),
 @media (prefers-reduced-motion: reduce) {
   details.ss-row, .ss-soft, .ss-practice-main, .ss-seg button { transition: none; }
   details.ss-row:not([open]):hover, .ss-soft:active, .ss-practice-main:active, .ss-seg button:active { transform: none; }
+}
+
+
+/* ---- tabs, one family: the groups are a recessed track with a raised active tab; the sections are
+   underlined, and the underline draws itself in; a tab's content rises in when it opens ---- */
+
+.ss-blocktabs {
+  background: var(--bs-tertiary-bg);
+  border-radius: 1rem;
+  padding: 0.25rem;
+  gap: 0.15rem !important;
+  box-shadow: inset 0 1px 3px rgba(24, 33, 58, 0.1);
+}
+.ss-blocktabs .nav-link {
+  border-radius: 0.8rem;
+  color: var(--bs-secondary-color);
+  font-weight: 500;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.25s ease;
+}
+.ss-blocktabs .nav-link .bi { transition: color 0.2s ease, transform 0.25s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.ss-blocktabs .nav-link:hover:not(.active) {
+  color: var(--bs-emphasis-color);
+  background: color-mix(in srgb, var(--bs-body-bg) 65%, transparent);
+}
+.ss-blocktabs .nav-link.active {
+  background: var(--bs-body-bg) !important;
+  color: var(--app-primary) !important;
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(24, 33, 58, 0.14), 0 8px 16px -10px rgba(24, 33, 58, 0.45);
+}
+.ss-blocktabs .nav-link.active .bi { color: var(--app-accent); transform: scale(1.08); }
+[data-bs-theme="dark"] .ss-blocktabs { box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.45); }
+[data-bs-theme="dark"] .ss-blocktabs .nav-link.active {
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: #c4d0ff !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+.ss-subtabs.ss-nested {
+  border-bottom: 1px solid var(--bs-border-color-translucent);
+  gap: 0.1rem;
+}
+.ss-subtabs.ss-nested .nav-link {
+  position: relative;
+  border: 0 !important;
+  color: var(--bs-secondary-color);
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+.ss-subtabs.ss-nested .nav-link:hover:not(.active) { color: var(--bs-emphasis-color); }
+.ss-subtabs.ss-nested .nav-link.active { color: var(--app-primary) !important; font-weight: 600; }
+[data-bs-theme="dark"] .ss-subtabs.ss-nested .nav-link.active { color: #c4d0ff !important; }
+.ss-subtabs.ss-nested .nav-link::after {
+  content: "";
+  position: absolute;
+  inset: auto 0.45rem -1px 0.45rem;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--app-accent), var(--app-primary));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.32s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.ss-subtabs.ss-nested .nav-link.active::after { transform: scaleX(1); }
+
+.ss-subtabs + div > [role="tabpanel"]:not(.d-none) { animation: ss-rise 0.38s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+@keyframes ss-rise {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* the lesson's days */
+.ss-tabs .nav-link {
+  border-radius: 999px;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.25s ease, border-color 0.2s ease;
+}
+.ss-tabs .nav-link.active {
+  background: var(--app-gradient) !important;
+  border-color: transparent !important;
+  color: #fff !important;
+  box-shadow: 0 8px 16px -10px rgba(43, 75, 168, 0.7);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ss-subtabs + div > [role="tabpanel"]:not(.d-none) { animation: none; }
+  .ss-subtabs.ss-nested .nav-link::after, .ss-blocktabs .nav-link, .ss-blocktabs .nav-link .bi { transition: none; }
 }

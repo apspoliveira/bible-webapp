@@ -115,7 +115,7 @@ function PracticeView() {
       <div className="practice-main min-w-0 flex-1 overflow-y-auto">
         <div className="mx-auto grid w-full max-w-4xl gap-4 px-4 pb-16 pt-5 sm:px-6">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <h1 className="display text-3xl">Prática de memorização</h1>
+            <h1 className="display text-2xl lg:text-3xl">Prática de memorização</h1>
             <div className="flex gap-2">
               <Button id="panelToggle" size="sm" aria-controls="eastonPopup" aria-expanded={false}>
                 <BookOpen /> Estudo

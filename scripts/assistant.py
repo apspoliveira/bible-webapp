@@ -7,6 +7,7 @@ a verse's text, a short phrase from the library); the library's own text is show
 import json
 import os
 import re
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -17,6 +18,44 @@ MODEL_FILE = CONFIG / "gemini.model"
 DEFAULT_MODEL = "gemini-2.5-flash"
 API = os.environ.get("GEMINI_API_BASE", "https://generativelanguage.googleapis.com/v1beta")
 MAX_STEPS = 5
+# The free tier answers 500/502/503/504 when the model is overloaded; that passes in seconds, so wait and try again
+# (and, as a last resort, ask a lighter model) before telling the user.
+BUSY = (500, 502, 503, 504)
+RETRY_WAITS = (1.5, 4.0)
+FALLBACK_MODEL = "gemini-2.5-flash-lite"
+
+
+def _post(model, body):
+    """POSTs `body` to the model and returns the parsed JSON; waits and retries while Google is busy."""
+    key = KEY_FILE.read_text(encoding="utf-8").strip()
+    for name, waits in ((model, RETRY_WAITS), (FALLBACK_MODEL, ())):
+        if name == FALLBACK_MODEL and model == FALLBACK_MODEL:
+            break
+        for attempt in range(len(waits) + 1):
+            request = urllib.request.Request(f"{API}/models/{name}:generateContent", data=body, method="POST", headers={
+                "Content-Type": "application/json", "x-goog-api-key": key})
+            try:
+                with urllib.request.urlopen(request, timeout=60) as response:
+                    return json.loads(response.read().decode("utf-8"))
+            except urllib.error.HTTPError as error:
+                if error.code not in BUSY:
+                    raise
+                last = error
+                if attempt < len(waits):
+                    time.sleep(waits[attempt])
+        else:
+            continue
+    raise last
+
+
+def _http_error(error):
+    if error.code == 429:
+        return AssistantError("Limite do plano gratuito atingido; tente daqui a pouco.")
+    if error.code in (400, 401, 403):
+        return AssistantError("O Gemini recusou o pedido (chave inválida ou sem acesso).")
+    if error.code in BUSY:
+        return AssistantError("O Gemini está sobrecarregado neste momento (HTTP %d). Tentei três vezes; espere um minuto e tente outra vez." % error.code)
+    return AssistantError(f"O Gemini respondeu com erro HTTP {error.code}.")
 
 SYSTEM = ("És o assistente de uma aplicação de estudo bíblico orientada para a prática livre de versículos. "
           "Responde em português europeu, com frases curtas, simples e suaves (no máximo 4 frases). "
@@ -86,17 +125,10 @@ def _call(contents, force=None):
     body = json.dumps({"systemInstruction": {"parts": [{"text": SYSTEM}]}, "contents": contents, "tools": TOOLS,
                        **({"toolConfig": {"functionCallingConfig": {"mode": "ANY", "allowedFunctionNames": [force]}}} if force else {}),
                        "generationConfig": {"temperature": 0.4, "maxOutputTokens": 600}}).encode("utf-8")
-    request = urllib.request.Request(f"{API}/models/{model}:generateContent", data=body, method="POST", headers={
-        "Content-Type": "application/json", "x-goog-api-key": KEY_FILE.read_text(encoding="utf-8").strip()})
     try:
-        with urllib.request.urlopen(request, timeout=60) as response:
-            return json.loads(response.read().decode("utf-8"))
+        return _post(model, body)
     except urllib.error.HTTPError as error:
-        if error.code == 429:
-            raise AssistantError("Limite do plano gratuito atingido; tente daqui a pouco.") from None
-        if error.code in (400, 401, 403):
-            raise AssistantError("O Gemini recusou o pedido (chave inválida ou sem acesso).") from None
-        raise AssistantError(f"O Gemini respondeu com erro HTTP {error.code}.") from None
+        raise _http_error(error) from None
     except (urllib.error.URLError, TimeoutError, OSError):
         raise AssistantError("Não foi possível contactar o Gemini (sem rede?).") from None
 
@@ -169,20 +201,15 @@ def assess(question, passage, model_answer, answer, min_words=0, max_words=0):
                        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
                        "generationConfig": {"temperature": 0.2, "maxOutputTokens": 700,
                                             "responseMimeType": "application/json"}}).encode("utf-8")
-    request = urllib.request.Request(f"{API}/models/{model}:generateContent", data=body, method="POST", headers={
-        "Content-Type": "application/json", "x-goog-api-key": KEY_FILE.read_text(encoding="utf-8").strip()})
     try:
-        with urllib.request.urlopen(request, timeout=60) as response:
-            data = json.loads(response.read().decode("utf-8"))
+        data = _post(model, body)
         result = json.loads("".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"]))
         nota = max(0.0, min(10.0, float(result.get("nota"))))
         lines = lambda key: [str(x)[:300] for x in (result.get(key) or [])[:3]]
         return {"nota": round(nota, 1), "pontos_fortes": lines("pontos_fortes"), "em_falta": lines("em_falta"),
                 "sugestao": str(result.get("sugestao") or "")[:300]}
     except urllib.error.HTTPError as error:
-        if error.code == 429:
-            raise AssistantError("Limite do plano gratuito atingido; tente daqui a pouco.") from None
-        raise AssistantError(f"O Gemini respondeu com erro HTTP {error.code}.") from None
+        raise _http_error(error) from None
     except (urllib.error.URLError, TimeoutError, OSError):
         raise AssistantError("Não foi possível contactar o Gemini (sem rede?).") from None
     except (KeyError, IndexError, TypeError, ValueError):

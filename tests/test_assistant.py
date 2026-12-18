@@ -82,6 +82,40 @@ class AssistantTests(unittest.TestCase):
         self.assertIn("A minha resposta", sent)
         self.assertIn("entre 150 e 200", sent)
 
+    def test_a_busy_gemini_is_retried_and_then_explained(self):
+        import urllib.error
+        assistant.KEY_FILE = assistant.CONFIG.__class__(CONFIG) / "gemini.key"
+        assistant.save_key("z" * 30)
+        waits, sent = [], []
+        real_sleep, real_open = assistant.time.sleep, assistant.urllib.request.urlopen
+        outcomes = [503, 503, "ok"]
+
+        class Reply:
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+            def read(self): return b'{"candidates": [{"content": {"parts": [{"text": "{\\"nota\\": 7, \\"pontos_fortes\\": [], \\"em_falta\\": [], \\"sugestao\\": \\"ok\\"}"}]}}]}'
+
+        def fake(request, timeout=0):
+            sent.append(request.full_url)
+            outcome = outcomes.pop(0) if outcomes else 503
+            if outcome == "ok": return Reply()
+            raise urllib.error.HTTPError(request.full_url, outcome, "busy", {}, None)
+
+        assistant.time.sleep = waits.append
+        assistant.urllib.request.urlopen = fake
+        try:
+            self.assertEqual(assistant.assess("P?", "", "", "R")["nota"], 7.0)  # third try works
+            self.assertEqual(len(sent), 3)
+            outcomes[:] = []  # always busy: three tries, one with the lighter model, then a clear message
+            sent.clear()
+            with self.assertRaises(assistant.AssistantError) as caught:
+                assistant.assess("P?", "", "", "R")
+            self.assertIn("sobrecarregado", str(caught.exception))
+            self.assertEqual(len(sent), 4)
+            self.assertIn(assistant.FALLBACK_MODEL, sent[-1])
+        finally:
+            assistant.time.sleep, assistant.urllib.request.urlopen = real_sleep, real_open
+
 
 if __name__ == "__main__":
     unittest.main()

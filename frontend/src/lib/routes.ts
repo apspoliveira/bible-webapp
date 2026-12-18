@@ -78,7 +78,7 @@ export const OLD_ROUTES: Record<string, string> = {
 };
 
 /** Routes whose page is now native React. */
-export const NATIVE_ROUTES = new Set(['/praticar/memorizar', '/temas/procurar', '/estudar/marcar', '/biblioteca', '/componentes-nyx', '/temas/cadeia-thompson', '/estudar/referencias', '/praticar/listas-de-versiculos', '/estudar/comentario', '/praticar/maratona-tsk', '/estudar/comentario/mais-comentados', '/estudar/marcar/ranking']);
+export const NATIVE_ROUTES = new Set(['/estudar/biblia', '/praticar/memorizar', '/temas/procurar', '/estudar/marcar', '/biblioteca', '/componentes-nyx', '/temas/cadeia-thompson', '/estudar/referencias', '/praticar/listas-de-versiculos', '/estudar/comentario', '/praticar/maratona-tsk', '/praticar/quiz', '/estudar/comentario/mais-comentados', '/estudar/marcar/ranking', '/estudar/licao']);
 
 /** True when a library address only picks a collection (or a channel): the catalogue shows those. */
 export function isCatalogueQuery(params: URLSearchParams): boolean {
@@ -174,6 +174,7 @@ export const NAV_GROUPS: NavGroup[] = [
     items: [
       { title: 'Prática de memorização', description: 'Decorar versículos da sua lista, de um ficheiro .md ou à escolha (prática livre)', to: '/praticar/memorizar', icon: NotebookPen, keywords: 'decorar praticar versiculo md memorizar' },
       { title: 'Maratona TSK', description: 'Percorrer o Treasury of Scripture Knowledge e memorizar, passagem a passagem', to: '/praticar/maratona-tsk', icon: Zap, keywords: 'cartoes flashcards treasury' },
+      { title: 'Quiz do Novo Testamento', description: 'Perguntas de escolha múltipla sobre cada livro, com o versículo que confirma a resposta', to: '/praticar/quiz', icon: GraduationCap, keywords: 'quiz teologia perguntas novo testamento teste' },
       { title: 'Gerar listas de versículos', description: 'Expandir capítulos e intervalos em referências, uma por linha', to: '/praticar/listas-de-versiculos', icon: List, keywords: 'lista referencias copiar capitulo intervalo' },
     ],
   },
@@ -278,6 +279,7 @@ const RELATED: Record<string, string[]> = {
   '/temas/cadeia-thompson': ['/temas/procurar', '/estudar/referencias', '/praticar/memorizar'],
   '/praticar/memorizar': ['/praticar/maratona-tsk', '/praticar/listas-de-versiculos', '/estudar/marcar'],
   '/praticar/maratona-tsk': ['/praticar/memorizar', '/estudar/referencias'],
+  '/praticar/quiz': ['/praticar/memorizar', '/estudar/biblia'],
   '/praticar/listas-de-versiculos': ['/praticar/memorizar', '/estudar/referencias'],
   '/biblioteca': ['/temas/procurar', '/estudar/comentario'],
 };

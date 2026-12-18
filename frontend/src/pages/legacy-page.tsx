@@ -6,7 +6,7 @@ window.__BIBLIA_SHELL__ = true;
 
 /** Legacy pages that still render inside the shell: route -> HTML file. */
 /** Native pages whose legacy version stays reachable (it has features not yet ported). */
-const LEGACY_ALSO: Record<string, string> = { '/estudar/referencias/completas': 'crossrefs.html', '/estudar/comentario/completo': 'commentary.html', '/biblioteca/ler': 'study-library.html', '/estudar/passagem': 'biblia.html' };
+const LEGACY_ALSO: Record<string, string> = { '/estudar/referencias/completas': 'crossrefs.html', '/estudar/comentario/completo': 'commentary.html', '/biblioteca/ler': 'study-library.html' };
 
 export const LEGACY_PAGES: Record<string, string> = {
   ...Object.fromEntries(
@@ -82,10 +82,14 @@ export function LegacyPage() {
           <div className="h-full w-1/3 animate-[loading-bar_1.1s_ease-in-out_infinite] bg-primary" />
         </div>
       )}
+      {/* oxlint-disable-next-line react/iframe-missing-sandbox -- the pages are our own and need scripts and same-origin access; the sandbox is only there to block top navigation */}
       <iframe
         ref={frameRef}
         src={initialSrc}
         title={document.title}
+        // Same-origin legacy pages need scripts, forms, downloads and popups; the sandbox still stops them
+        // from navigating the app window (allow-top-navigation is left out on purpose).
+        sandbox="allow-same-origin allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox allow-downloads allow-modals"
         onLoad={() => setLoading(false)}
         className="block size-full border-0 bg-background"
       />

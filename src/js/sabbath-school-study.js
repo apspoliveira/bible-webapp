@@ -16,6 +16,8 @@ window.SabbathStudy = (function () {
   var MAX_VERSES = 40;        // verses rendered at once in a tab before "show all"
   var MAX_OCCURRENCES = 150;  // concordance lines rendered before "show all"
   var LONG_TEXT = 6000;       // characters; longer dictionary entries fill in when opened
+  // the page may live under /app/…: local data and API addresses start at the site root then
+  var DATA_BASE = window.__DATA_BASE__ || '';
   var practiceHandler = null; // fn(passages): sends verses to the free practice (set by the page)
 
   // ---------- DOM helpers ----------
@@ -231,7 +233,7 @@ window.SabbathStudy = (function () {
   var pericopes = null;
   function loadPericopes() {
     if (!pericopes) {
-      pericopes = fetch('data/pericopes_pt_BSB.tsv').then(function (r) {
+      pericopes = fetch(DATA_BASE + 'data/pericopes_pt_BSB.tsv').then(function (r) {
         if (!r.ok) throw new Error('HTTP ' + r.status);
         return r.text();
       }).then(function (text) {
@@ -925,7 +927,7 @@ window.SabbathStudy = (function () {
   var commentaryDocs = {};
   function commentaryDoc(id) {
     if (!commentaryDocs[id]) {
-      commentaryDocs[id] = fetch('data/commentary/' + encodeURIComponent(id) + '.json', { cache: 'no-cache' }).then(function (r) {
+      commentaryDocs[id] = fetch(DATA_BASE + 'data/commentary/' + encodeURIComponent(id) + '.json', { cache: 'no-cache' }).then(function (r) {
         if (!r.ok) throw new Error('HTTP ' + r.status);
         return r.json();
       }).then(function (data) {
@@ -1211,7 +1213,7 @@ window.SabbathStudy = (function () {
   }
 
   function fetchJsonLocal(url) {
-    return fetch(url, { cache: 'no-cache' }).then(function (r) {
+    return fetch(DATA_BASE + url, { cache: 'no-cache' }).then(function (r) {
       if (!r.ok) throw new Error('HTTP ' + r.status);
       return r.json();
     });
@@ -3165,7 +3167,7 @@ window.SabbathStudy = (function () {
     var q = info.quarter, y = info.year;
     var quarterRe = new RegExp('(q' + q + '\\s*(of\\s*)?' + y + ')|(' + q + '\\s*(st|nd|rd|th|o|a|\u00b0)?\\.?\\s*(quarter|trimestre|trim)\\.?\\s*(de|of)?\\s*' + y + ')');
     var lessonRe = new RegExp('(lesson|licao)\\s*(n\\.?\\s*)?0?' + info.lesson + '(?!\\d)');
-    return fetch('youtube-listings?' + params.toString()).then(function (r) {
+    return fetch(DATA_BASE + 'youtube-listings?' + params.toString()).then(function (r) {
       if (!r.ok) throw new Error('HTTP ' + r.status);
       return r.json();
     }).then(function (videos) {
@@ -3202,12 +3204,20 @@ window.SabbathStudy = (function () {
       });
     },
     paragraphEngine: paragraphEngine,
+    engineWith: engineWith,
+    setWeights: setWeights,
+    defaultWeights: DEFAULT_WEIGHTS,
+    pool: POOL,
+    dayBackground: dayBackground,
+    dayCited: dayCited,
     prefetchSuggestions: prefetchSuggestions,
     setSuggestions: setSuggestions,
     setPractice: function (fn) { practiceHandler = fn; },
     weightsEditor: weightsEditor,
     getWeights: getWeights,
     dayVideos: dayVideos,
+    // verse key "b.c.v" -> { kind: 'cited'|'para'|'tsk', label } for a day { passages, root, label }
+    dayRelations: dayRelations,
     paragraphInfo: function (node, root) {
       var info = paragraphInfo(node);
       if (root) { info.background = dayBackground(root); info.dayCited = dayCited(root); }

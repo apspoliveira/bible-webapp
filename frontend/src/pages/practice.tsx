@@ -23,7 +23,7 @@ function tabFrom(params: URLSearchParams): Tab {
 
 async function prepare() {
   window.__DATA_BASE__ = '/';
-  await loadGroups(['bible', 'eastonPt', 'highlight', 'autocomplete', 'dataLoader', 'memoList', 'commentaryBooks', 'studyPanel', 'verseSuggestions', 'fileApp']);
+  await loadGroups(['bible', 'eastonPt', 'highlight', 'autocomplete', 'dataLoader', 'memoList', 'commentaryBooks', 'verseSuggestions', 'fileApp']);
   const lang = loadPractice().lang;
   if (!(await loadBible(lang))) savePractice({ ...loadPractice(), lang: 'pt' });
 }
@@ -84,7 +84,6 @@ function PracticeView() {
   // the study panel must exist before the verse (a child) asks it to show anything
   useLayoutEffect(() => {
     window.StudyPanel?.hide();
-    window.EastonPopup?.init();
     window.BibleNav = { goTo };
     return () => {
       window.StudyPanel?.hide();

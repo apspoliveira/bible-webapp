@@ -193,7 +193,7 @@
     var onPhone = await translateWithMlKit(text);
     if (onPhone) return onPhone;
     try {
-      var response = await fetch('translate', {
+      var response = await fetch((window.__DATA_BASE__ || '') + 'translate', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ text: text }),

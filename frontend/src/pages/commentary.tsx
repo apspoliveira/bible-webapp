@@ -1,3 +1,4 @@
+import { sanitizeHtml } from '@/lib/sanitize';
 import { VerseLinks } from '@/components/verse-links';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
@@ -48,7 +49,7 @@ export function CommentaryPage() {
         }
       />
       {state.status === 'loading' && <Loading>A carregar…</Loading>}
-      {state.status === 'error' && <Notice tone="error">{state.error}</Notice>}
+      {state.status === 'error' && <Notice tone="error" onRetry={state.retry}>{state.error}</Notice>}
       {state.status === 'ready' && <Reader {...state.data} />}
     </Page>
   );
@@ -162,7 +163,7 @@ function Reader({ books, ids }: { books: BibleBook[]; ids: string[] }) {
             a.setAttribute('href', `#${first}`);
           }
         });
-        return box.innerHTML;
+        return sanitizeHtml(box.innerHTML);
       }),
     );
     return { blocks, cited };

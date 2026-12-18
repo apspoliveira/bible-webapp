@@ -146,3 +146,44 @@ def chat(messages, tools):
             replies.append({"functionResponse": {"name": call.get("name"), "response": {"resultado": result}}})
         contents.append({"role": "user", "parts": replies})
     raise AssistantError("O assistente fez demasiados passos; reformule o pedido.")
+
+
+ASSESS_SYSTEM = ("És um professor de Novo Testamento que corrige respostas escritas de um estudante, em português europeu. "
+                 "Avalia só o conteúdo: está de acordo com o texto bíblico indicado e responde ao que se pede? "
+                 "Sê justo, concreto e breve. Não inventes versículos. Devolve apenas JSON.")
+
+
+def assess(question, passage, model_answer, answer, min_words=0, max_words=0):
+    """Grades a written answer. Returns {nota (0-10), pontos_fortes [..], em_falta [..], sugestao}.
+    Only the question, the passage, the optional model answer and the user's answer are sent to Google."""
+    if not configured():
+        raise AssistantError("Falta a chave do Gemini.")
+    model = MODEL_FILE.read_text(encoding="utf-8").strip() if MODEL_FILE.is_file() else DEFAULT_MODEL
+    limits = f" O trabalho devia ter entre {min_words} e {max_words} palavras." if max_words else ""
+    prompt = (f"Pergunta: {question}\nTexto bíblico: {passage or '(não indicado)'}\n"
+              f"Resposta modelo (pode faltar; outras formulações certas também valem): {model_answer or '(não indicada)'}\n"
+              f"Resposta do estudante: {answer}\n{limits}\n"
+              'Devolve JSON: {"nota": número de 0 a 10, "pontos_fortes": [até 3 frases curtas], '
+              '"em_falta": [até 3 frases curtas, o que faltou ou está errado], "sugestao": "uma frase para melhorar"}')
+    body = json.dumps({"systemInstruction": {"parts": [{"text": ASSESS_SYSTEM}]},
+                       "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                       "generationConfig": {"temperature": 0.2, "maxOutputTokens": 700,
+                                            "responseMimeType": "application/json"}}).encode("utf-8")
+    request = urllib.request.Request(f"{API}/models/{model}:generateContent", data=body, method="POST", headers={
+        "Content-Type": "application/json", "x-goog-api-key": KEY_FILE.read_text(encoding="utf-8").strip()})
+    try:
+        with urllib.request.urlopen(request, timeout=60) as response:
+            data = json.loads(response.read().decode("utf-8"))
+        result = json.loads("".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"]))
+        nota = max(0.0, min(10.0, float(result.get("nota"))))
+        lines = lambda key: [str(x)[:300] for x in (result.get(key) or [])[:3]]
+        return {"nota": round(nota, 1), "pontos_fortes": lines("pontos_fortes"), "em_falta": lines("em_falta"),
+                "sugestao": str(result.get("sugestao") or "")[:300]}
+    except urllib.error.HTTPError as error:
+        if error.code == 429:
+            raise AssistantError("Limite do plano gratuito atingido; tente daqui a pouco.") from None
+        raise AssistantError(f"O Gemini respondeu com erro HTTP {error.code}.") from None
+    except (urllib.error.URLError, TimeoutError, OSError):
+        raise AssistantError("Não foi possível contactar o Gemini (sem rede?).") from None
+    except (KeyError, IndexError, TypeError, ValueError):
+        raise AssistantError("O Gemini devolveu uma avaliação ilegível; tente outra vez.") from None

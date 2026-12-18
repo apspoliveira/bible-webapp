@@ -107,6 +107,7 @@ function Themes({ books }: { books: BibleBook[] }) {
       <Section className="grid gap-4 p-5">
         <div>
           <Label htmlFor="tm-search">Que tema procura?</Label>
+          {/* oxlint-disable-next-line jsx-a11y/no-autofocus -- this page is a search: typing is the first thing to do */}
           <SearchInput id="tm-search" autoFocus value={query} onChange={(e) => change(e.target.value)} placeholder="Ex.: fé, oração, sábado…" />
         </div>
         <div role="group" aria-label="Onde procurar" className="flex flex-wrap items-center gap-2">

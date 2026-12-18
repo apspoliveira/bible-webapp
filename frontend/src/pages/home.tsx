@@ -90,7 +90,7 @@ export function HomePage() {
                   <span className="mt-1 block text-sm leading-snug text-muted">{group.summary}</span>
                 </span>
                 {/* the pages inside, so the way in is visible before opening the area */}
-                <span className="mt-auto grid min-h-[6.25rem] content-start gap-0.5 border-t border-border pt-3 text-xs text-muted max-sm:hidden">
+                <span className="mt-auto grid min-h-[6.25rem] content-start gap-0.5 border-t border-border pt-3 text-sm text-muted max-sm:hidden">
                   {group.items.filter((i) => !i.section || i.section === 'Ler').slice(0, 3).map((i) => (
                     <span key={i.to} className="truncate">{i.title}</span>
                   ))}
@@ -153,7 +153,7 @@ export function HomePage() {
                       </span>
                       <span className="min-w-0 flex-1">
                         <span className="block text-sm font-medium group-hover:text-primary">{c.title}</span>
-                        <span className="block truncate text-xs text-muted">{c.description}</span>
+                        <span className="block truncate text-sm text-muted">{c.description}</span>
                       </span>
                       <ArrowRight className="hidden size-4 shrink-0 text-primary opacity-0 transition-opacity group-hover:opacity-100 sm:block" aria-hidden />
                     </Link>

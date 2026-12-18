@@ -108,7 +108,7 @@ function MarkView() {
 
           <Section className="mark-reading p-4 sm:p-6" aria-labelledby="previewHeading">
             <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-              <h2 id="previewHeading" className="font-serif text-2xl font-semibold" />
+              <h2 id="previewHeading" className="font-serif text-2xl font-semibold">Texto para marcar</h2>
               <div className="flex flex-wrap items-center gap-2">
                 <Button id="keyboardStart" size="sm" variant="ghost" className="sr-only focus:not-sr-only">
                   Ir para o texto (teclado)

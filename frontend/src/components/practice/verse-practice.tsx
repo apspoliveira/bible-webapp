@@ -7,6 +7,7 @@ import { Button } from '@/components/ui/button';
 import { Checkbox, Field, Input, Select } from '@/components/ui/field';
 import { bibleFor, firstChapter, randomRef, stepRef, type Lang, type Practice, type Settings, type VerseRef } from '@/lib/practice';
 import { routeForLegacyHref } from '@/lib/routes';
+import { Progress } from '@/components/ui/progress';
 import { cn } from '@/lib/utils';
 
 const clock = (seconds: number) => `${String(Math.floor(seconds / 60)).padStart(2, '0')}:${String(seconds % 60).padStart(2, '0')}`;
@@ -224,9 +225,7 @@ export function VersePractice({
           })}
         </div>
 
-        <div role="progressbar" aria-label="Progresso da prática" aria-valuemin={0} aria-valuemax={100} aria-valuenow={percent} className="h-2 overflow-hidden rounded-full bg-surface-2">
-          <div className={cn('h-full transition-[width]', percent === 100 ? 'bg-success' : 'bg-primary')} style={{ width: `${percent}%` }} />
-        </div>
+        <Progress label="Progresso da prática" tone={percent === 100 ? 'success' : 'primary'} value={percent} />
 
         <div
           ref={editor}
@@ -235,6 +234,7 @@ export function VersePractice({
           contentEditable
           suppressContentEditableWarning
           role="textbox"
+          tabIndex={0}
           aria-multiline
           aria-label="Escrever o versículo de memória"
           data-placeholder="Escreva o versículo de memória aqui… (Tab completa a palavra)"

@@ -107,12 +107,7 @@ declare global {
       chime(all: boolean): void;
       insertPlainText(text: string): void;
     };
-    DataLoader?: { load(id: string): Promise<boolean> };
-    StudyPanel?: {
-      show(ctx: { bookIdx: number; chapter: number; verse: number; words: string[]; isPt: boolean }, key: string): void;
-      hide(): void;
-    };
-    EastonPopup?: { init(): void; hide(): void };
+    DataLoader?: { isLoaded(id: string): boolean; load(id: string): Promise<boolean>; loadMany(ids: string[]): Promise<boolean>; sizeMb(ids: string[]): number };
     VerseSuggestions?: { topics: { id: string; name: string; verses: [number, number, number][] }[] };
     STUDY_BOOKS?: { id: string; title: string; collection?: string }[];
     LibraryGroups?: {
@@ -166,23 +161,32 @@ const GROUPS = {
   commentaryRankingData: { src: ['/src/js/commentary-ranking-data.js'], global: 'CommentaryRankingData' },
   // practice page (pages/practice.tsx)
   kjv: { src: ['/data/bible_kjv.js'], global: 'BIBLE_KJV' },
+  // Hebrew (BDB) and Greek (Thayer) lexicons: the data first, then the scripts that read it
+  hebrew: { src: ['/data/bdb_lexicon.js', '/data/bdb_refs.js'], global: 'BDB_LEXICON' },
+  greek: { src: ['/data/thayer_lexicon.js', '/data/thayer_refs.js'], global: 'THAYER_LEXICON' },
+  lexiconCode: { src: ['/src/js/bdb.js', '/src/js/thayer.js', '/src/js/concordance.js', '/src/js/local-translation.js', '/src/js/bdbTranslate.js'], global: 'BdbTranslate' },
+  // dictionary and topic lookups (they read the data groups at call time, see src/js/dataloader.js)
+  lookups: { src: ['/src/js/easton.js', '/src/js/dicts.js', '/src/js/topics.js'], global: 'ExtraDicts' },
+  tskCode: { src: ['/src/js/tsk.js'], global: 'TskLookup' },
+  freePracticeLink: { src: ['/src/js/free-practice-link.js'], global: 'FreePracticeLink' },
+  inlinePractice: { src: ['/src/js/inline-practice.js'], global: 'InlinePractice' },
+  bibleMs: { src: ['/data/bible_pt_ms.js'], global: 'BIBLE_PT_MS' },
   autocomplete: { src: ['/src/js/autocomplete.js?v=2'], global: 'BibleAutocomplete' },
   dataLoader: { src: ['/src/js/dataloader.js'], global: 'DataLoader' },
-  studyPanel: {
-    src: ['easton', 'dicts', 'bdb', 'thayer', 'tsk', 'topics', 'refs', 'concordance', 'bdbTranslate', 'eastonPopup', 'studypanel'].map(
-      (name) => `/src/js/${name}.js`,
-    ),
-    global: 'StudyPanel',
-  },
   studyBooks: { src: ['/src/js/study-books.js'], global: 'STUDY_BOOKS' },
   libraryGroups: { src: ['/src/js/library-groups.js'], global: 'LibraryGroups' },
   markArchive: { src: ['/src/js/mark-archive.js'], global: 'BibleMarkArchive' },
   markBible: { src: ['/src/js/mark-bible.js'], global: 'MarkBible' },
   verseSuggestions: { src: ['/src/js/verse-suggestions.js'], global: 'VerseSuggestions' },
+  sabbathRefs: { src: ['/src/js/sabbath-school-refs.js'], global: 'SabbathSchoolRefs' },
+  sabbathStudy: { src: ['/src/js/sabbath-school-bible-search.js?v=2', '/src/js/sabbath-school-study.js?v=38'], global: 'SabbathStudy' },
   fileApp: { src: ['/src/js/fileStorage.js', '/src/js/free-practice-link.js', '/src/js/fileapp.js'], global: 'FileApp' },
 } as const;
 
 export type ScriptGroup = keyof typeof GROUPS;
+
+// The legacy scripts build data and API addresses from this; the app lives under /app/, the data at the root.
+window.__DATA_BASE__ = '/';
 
 const scripts = new Map<string, Promise<void>>();
 

@@ -1,0 +1,1022 @@
+/* Escola Sabatina (escola-sabatina.html) */
+
+.ss-page {
+  max-width: 1080px;
+}
+
+.ss-brandbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.25rem 0 1.25rem;
+}
+
+.ss-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  color: var(--bs-body-color);
+  text-decoration: none;
+}
+
+.ss-brand:hover {
+  color: var(--app-primary);
+}
+
+.ss-brand img {
+  width: 2.8rem;
+  height: 2.8rem;
+  object-fit: cover;
+  border-radius: 0.7rem;
+  background: #fff;
+  box-shadow: var(--app-shadow);
+}
+
+.ss-brand strong,
+.ss-brand small {
+  display: block;
+}
+
+.ss-brand strong {
+  font-size: 0.95rem;
+  line-height: 1.2;
+}
+
+.ss-brand small {
+  margin-top: 0.2rem;
+  color: var(--bs-secondary-color);
+  font-size: 0.78rem;
+}
+
+.ss-brand-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--bs-secondary-color);
+  font-size: 0.82rem;
+}
+
+.ss-header {
+  display: flex;
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  align-items: center;
+}
+
+.ss-hero {
+  min-height: 230px;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  overflow: hidden;
+  border-radius: 1.25rem;
+  background:
+    radial-gradient(ellipse at 92% 10%, rgba(255, 255, 255, 0.16), transparent 34%),
+    linear-gradient(120deg, #183653 0%, #284d70 60%, #416780 100%);
+  color: #fff;
+  box-shadow: 0 1rem 2.5rem rgba(17, 43, 67, 0.16);
+}
+
+.ss-cover {
+  width: 140px;
+  height: 184px;
+  object-fit: cover;
+  border-radius: 0.65rem;
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.28);
+  flex: none;
+}
+
+.ss-hero-copy {
+  max-width: 660px;
+}
+
+.ss-hero .eyebrow {
+  color: #f0cb78;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.ss-hero h1 {
+  color: #fff;
+  font-size: 1.938rem; /* the app's page title size */
+  line-height: 1.15;
+}
+
+.ss-hero-meta {
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 0.95rem;
+}
+
+.ss-control-card {
+  border: 1px solid var(--bs-border-color);
+}
+
+.ss-control-card .card-body {
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+}
+
+.ss-control-card .form-label {
+  color: var(--bs-secondary-color);
+  font-weight: 600;
+}
+
+.ss-actions .btn-primary {
+  --bs-btn-bg: var(--app-primary);
+  --bs-btn-border-color: var(--app-primary);
+}
+
+.ss-tabs-wrap {
+  position: sticky;
+  top: var(--ss-sticky-top, 0px);
+  z-index: 20;
+  background: var(--bs-body-bg);
+  padding: 0.5rem 0;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.ss-tabs {
+  --bs-nav-pills-link-active-bg: var(--app-primary);
+  flex-wrap: nowrap;
+  gap: 0.25rem;
+  white-space: nowrap;
+}
+
+.ss-tabs .nav-link {
+  border: 1px solid var(--bs-border-color);
+  padding: 0.35rem 0.8rem;
+}
+
+.ss-tabs .nav-link.ss-today:not(.active) {
+  border-color: var(--app-accent);
+  box-shadow: inset 0 -3px 0 var(--app-accent);
+}
+
+.ss-read-mark {
+  color: var(--bs-success);
+}
+
+.nav-link.active .ss-read-mark {
+  color: inherit;
+}
+
+.ss-content {
+  font-family: var(--app-reading-font);
+  font-size: 1.12rem;
+  line-height: 1.7;
+}
+
+.ss-content p {
+  margin-bottom: 1rem;
+}
+
+.ss-content blockquote,
+.ss-golden {
+  border-left: 4px solid var(--app-accent);
+  background: var(--app-accent-soft);
+  padding: 0.75rem 1rem;
+  border-radius: 0 var(--app-radius) var(--app-radius) 0;
+  margin: 0 0 1rem;
+}
+
+.ss-golden {
+  font-family: var(--app-reading-font);
+  font-size: 1.2rem;
+}
+
+.ss-content blockquote p:first-child {
+  font-family: var(--bs-body-font-family);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--app-accent);
+  margin-bottom: 0.35rem;
+}
+
+.ss-content a.verse,
+.ss-golden a.verse {
+  color: var(--app-primary);
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+[data-bs-theme="dark"] .ss-content a.verse,
+[data-bs-theme="dark"] .ss-golden a.verse {
+  color: #8cb8e0;
+}
+
+.ss-question {
+  background: var(--app-primary-soft);
+  border-left: 4px solid var(--app-primary);
+  border-radius: 0 var(--app-radius) var(--app-radius) 0;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem !important;
+}
+
+.ss-question code {
+  color: inherit;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 600;
+  white-space: normal;
+}
+
+.ss-answer {
+  font-family: var(--bs-body-font-family);
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.ss-plan .list-group-item {
+  cursor: pointer;
+}
+
+.ss-today-item {
+  border-left: 4px solid var(--app-accent);
+}
+
+.ss-chip {
+  border: 1px solid var(--bs-border-color);
+}
+
+.ss-question-list li a {
+  color: var(--bs-body-color);
+}
+
+.ss-egw .blockquote-footer {
+  margin-top: 0;
+}
+
+.ss-egw blockquote {
+  font-family: var(--app-reading-font);
+  font-size: 1rem;
+  border-left: 3px solid var(--bs-border-color);
+  padding-left: 0.75rem;
+}
+
+.ss-panel {
+  --bs-offcanvas-width: min(820px, 100vw);
+}
+
+.ss-verse-text {
+  font-family: var(--app-reading-font);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.ss-api-text h2 {
+  font-family: var(--bs-body-font-family);
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin: 0.75rem 0 0.25rem;
+}
+
+.ss-verse-text sup {
+  color: var(--app-accent);
+  font-weight: 700;
+}
+
+.ss-verse-text i.added {
+  opacity: 0.75;
+}
+
+.ss-passage {
+  border-top: 1px solid var(--bs-border-color);
+  padding-top: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+@media (max-width: 575.98px) {
+  .ss-page {
+    padding-top: 1rem !important;
+  }
+
+  .ss-brandbar {
+    padding-bottom: 1rem;
+  }
+
+  .ss-brand-note {
+    display: none;
+  }
+
+  .ss-hero {
+    min-height: 0;
+    gap: 1rem;
+    padding: 1.15rem;
+  }
+
+  .ss-cover {
+    width: 82px;
+    height: 110px;
+  }
+
+  .ss-hero .eyebrow {
+    font-size: 0.68rem;
+  }
+
+  .ss-hero-meta {
+    font-size: 0.82rem;
+  }
+}
+
+
+/* ---- deep study (sabbath-school-study.js) ---- */
+
+.ss-subtabs {
+  overflow-x: auto;
+  scrollbar-width: thin;
+  border-bottom: 1px solid var(--bs-border-color);
+  position: sticky;
+  top: -1rem;
+  z-index: 5;
+  background: var(--bs-body-bg);
+  padding-top: 0.25rem;
+}
+
+.ss-subtabs .nav-link {
+  white-space: nowrap;
+}
+
+/* the sections inside a group scroll with it; only the group bar sticks */
+.ss-subtabs.ss-nested {
+  position: static;
+}
+
+.ss-blocktabs {
+  border-bottom: 0;
+}
+
+.ss-entry {
+  border-bottom: 1px solid var(--bs-border-color-translucent);
+  padding: 0.35rem 0;
+}
+
+.ss-entry-name {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.ss-entry-body {
+  padding: 0.35rem 0 0.25rem 1rem;
+}
+
+.ss-res-text {
+  white-space: pre-wrap;
+  font-size: 0.93rem;
+  line-height: 1.55;
+}
+
+.ss-reading,
+.ss-acf {
+  font-family: var(--app-reading-font);
+}
+
+.ss-pericope {
+  font-weight: 600;
+  color: var(--app-accent);
+  margin-bottom: 0.25rem;
+}
+
+.ss-compare-verse {
+  padding: 0.4rem 0;
+  border-bottom: 1px dashed var(--bs-border-color-translucent);
+}
+
+.ss-compare-verse sup,
+.ss-context sup,
+.ss-chapter sup {
+  color: var(--app-accent);
+  font-weight: 700;
+}
+
+.ss-acf {
+  font-size: 1.05rem;
+}
+
+.ss-alt {
+  font-size: 0.9rem;
+  color: var(--bs-secondary-color);
+  padding-left: 1rem;
+}
+
+.ss-alt-label {
+  display: inline-block;
+  min-width: 2.4rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--app-primary);
+}
+
+.ss-context {
+  color: var(--bs-secondary-color);
+  font-size: 0.92rem;
+  font-family: var(--app-reading-font);
+}
+
+.ss-context-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--bs-secondary-color);
+  margin: 0.5rem 0 0.15rem;
+}
+
+.ss-chapter {
+  font-family: var(--app-reading-font);
+}
+
+.ss-in-passage {
+  background: var(--app-accent-soft);
+  border-radius: 0.25rem;
+  padding: 0 0.25rem;
+}
+
+.ss-orig-verse,
+.ss-comm-verse {
+  padding: 0.5rem 0 0.75rem;
+  border-bottom: 1px solid var(--bs-border-color);
+}
+
+.ss-occ-list {
+  max-height: 22rem;
+  overflow-y: auto;
+  font-size: 0.86rem;
+  padding: 0.25rem 0;
+}
+
+.ss-occ-line {
+  padding: 0.15rem 0;
+  border-bottom: 1px dotted var(--bs-border-color-translucent);
+}
+
+.ss-ref-list li {
+  font-size: 0.92rem;
+  margin-bottom: 0.4rem;
+}
+
+.ss-ref-text {
+  color: var(--bs-secondary-color);
+}
+
+.ss-bridge {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--bs-border-color-translucent);
+  font-size: 0.93rem;
+}
+
+.ss-stat {
+  border: 1px solid var(--bs-border-color);
+  border-radius: var(--app-radius);
+  padding: 0.6rem 0.75rem;
+  text-align: center;
+}
+
+.ss-stat-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--app-primary);
+}
+
+.ss-stat-label {
+  font-size: 0.8rem;
+  color: var(--bs-secondary-color);
+}
+
+.ss-deepen {
+  border-top: 1px solid var(--bs-border-color);
+  padding-top: 1rem;
+}
+
+a.ref {
+  color: var(--app-primary);
+  text-decoration: underline dotted;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+[data-bs-theme="dark"] a.ref {
+  color: #8cb8e0;
+}
+
+a.ss-chip.ref {
+  text-decoration: none;
+}
+
+.ref-card {
+  position: fixed;
+  z-index: 2000;
+  width: 340px;
+  max-width: calc(100vw - 16px);
+  max-height: 50vh;
+  overflow-y: auto;
+  padding: 0.6rem 0.75rem;
+  font-size: 0.88rem;
+  background-color: var(--bs-body-bg, #fff);
+  color: var(--bs-body-color, #212529);
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  font-family: var(--app-reading-font);
+}
+
+[data-bs-theme="dark"] .ref-card {
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.ref-card p {
+  margin: 0 0 0.35rem;
+}
+
+.ref-card sup {
+  color: var(--app-accent);
+  font-weight: 600;
+}
+
+.ref-card-title {
+  font-weight: 700;
+  color: var(--app-primary);
+  margin-bottom: 0.3rem;
+}
+
+.ref-card-actions {
+  display: none; /* clicks open the deep study instead */
+}
+
+/* ---- Bible for every paragraph ---- */
+
+.ss-para-bar {
+  border: 1px dashed var(--bs-border-color);
+  border-radius: var(--app-radius);
+  padding: 0.5rem 0.75rem;
+  font-family: var(--bs-body-font-family);
+}
+
+.ss-para-bible {
+  font-family: var(--bs-body-font-family);
+  font-size: 0.92rem;
+  margin: -0.5rem 0 1.25rem;
+  border-left: 3px solid var(--app-accent);
+  padding: 0.25rem 0 0.25rem 0.75rem;
+  background: var(--app-accent-soft);
+  border-radius: 0 var(--app-radius) var(--app-radius) 0;
+}
+
+.ss-para-bible > summary {
+  cursor: pointer;
+  color: var(--app-accent);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.ss-para-list {
+  list-style: none;
+  padding: 0.25rem 0.5rem 0 0;
+  margin: 0;
+}
+
+.ss-para-sentence {
+  font-style: italic;
+  color: var(--bs-secondary-color);
+  font-size: 0.82rem;
+  margin: 0.5rem 0 0.2rem;
+}
+
+.ss-para-item {
+  margin: 0 0 0.45rem 0.75rem;
+}
+
+.ss-para-verse {
+  font-family: var(--app-reading-font);
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+
+.ss-para-verse mark {
+  background: var(--app-primary-soft-2);
+  color: inherit;
+  padding: 0 0.1rem;
+  border-radius: 0.2rem;
+}
+
+.ss-reading-para {
+  padding: 0.4rem 0;
+  border-bottom: 1px dotted var(--bs-border-color-translucent);
+}
+
+@media (max-width: 576px) {
+  .ss-cover {
+    width: 54px;
+    height: 72px;
+  }
+
+  .ss-content {
+    font-size: 1.05rem;
+  }
+}
+
+/* Free practice list and automatic translation */
+.ss-practice-list { min-height: 10rem; white-space: pre; }
+.ss-para-practice { font-size: .8rem; margin: 0 0 .4rem .9rem; }
+.ss-tr-pending { opacity: .65; transition: opacity .2s; }
+.ss-tr-tools { margin: .15rem 0 .5rem; }
+.ss-tr-orig { font-size: .8em; font-weight: normal; color: var(--bs-secondary-color); }
+
+/* Weighted ranking of the paragraph verses */
+.ss-para-metrics { font-size: .75rem; color: var(--bs-secondary-color); margin: .05rem 0 .15rem; }
+.ss-weights summary { cursor: pointer; color: var(--bs-secondary-color); }
+.ss-weight { width: 8.5rem; }
+
+/* Inline free practice box (under a "Prática livre" button) */
+.ss-ipractice {
+  flex: 0 0 100%;
+  width: 100%;
+  margin: .4rem 0 .6rem;
+  padding: .6rem .7rem;
+  border: 1px solid var(--bs-success-border-subtle);
+  border-radius: .5rem;
+  background: var(--bs-success-bg-subtle);
+  text-align: left;
+  font-weight: normal;
+}
+.ss-ipractice-count { width: 4.2rem; }
+.ss-ipractice-editor {
+  min-height: 5rem;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  outline: none;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+.ss-ipractice-editor:focus-visible {
+  outline: 2px solid var(--app-primary);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 0.2rem var(--bs-focus-ring-color);
+}
+.ss-ipractice-editor .ac-ghost { color: #9aa4af; cursor: pointer; }
+.ss-ipractice-editor .word-keyword { border-radius: 3px; padding: 0 3px; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .18); }
+.ss-practice-btn.active, .btn-outline-success.active { color: #fff; }
+
+/* YouTube transcripts */
+.ss-yt { border-top: 1px solid var(--bs-border-color); padding: .6rem 0; }
+.ss-yt:first-child { border-top: 0; }
+.ss-yt-line { margin: .35rem 0 .5rem; }
+.ss-yt-time { font-size: .8rem; font-weight: 600; text-decoration: none; margin-right: .2rem; white-space: nowrap; }
+.ss-yt-text { font-size: .9rem; margin-top: .15rem; }
+.ss-chip-lesson { background: var(--bs-success-bg-subtle) !important; border-color: var(--bs-success-border-subtle) !important; }
+/* verses cited near a clicked text in its videos tab */
+.ss-chip-near { background: var(--bs-secondary-bg-subtle) !important; border-color: var(--bs-secondary-border-subtle) !important; }
+.ss-yt-transcript summary, .ss-yt-full summary { cursor: pointer; }
+
+.ss-yt-verse { font-size: .9rem; margin: .15rem 0 0 .2rem; }
+.ss-yt-ctxline { margin: .25rem 0 0 .2rem; padding-left: .5rem; border-left: 2px solid var(--bs-border-color); }
+.ss-yt-ctxline .ss-yt-time { font-size: .75rem; }
+.ss-yt-ctxline.ss-yt-ctxnow { border-left-color: var(--bs-warning); }
+.ss-yt-ctxline .ss-yt-text { margin-left: 0; padding-left: 0; border-left: 0; }
+.ss-yt-said summary { font-size: .8rem; color: var(--bs-secondary-color); cursor: pointer; margin-left: .2rem; }
+.ss-yt-said .ss-yt-text { margin: .25rem 0 0 .2rem; padding-left: .5rem; border-left: 2px solid var(--bs-border-color); }
+.ss-day-videos { border-top: 1px solid var(--bs-border-color); padding-top: 1rem; }
+
+/* excerpt of a video or audio, 30 s before and after a moment */
+.ss-clip { margin: .4rem 0 .6rem; max-width: 36rem; }
+.ss-clip iframe, .ss-clip video { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: .5rem; background: #000; }
+.ss-clip audio { display: block; width: 100%; }
+.ss-clip-btn { --bs-btn-padding-y: .05rem; --bs-btn-padding-x: .45rem; --bs-btn-font-size: .78rem; }
+.ss-yt-phrase { margin: .15rem 0 .35rem 1rem; padding-left: .5rem; border-left: 2px solid var(--bs-primary); font-style: italic; }
+
+/* ---------------------------------------------------------------------------
+   Videos, audios and social posts for a verse (study panel).
+   Plan: the quote is the hero (set in the reading serif, a gold rule on its left, the time as one clear
+   action); the source is a citation line under it; everything else is quiet and folds away.
+   One bordered list with hairlines between rows, not a pile of separate cards.
+   --------------------------------------------------------------------------- */
+.ss-feed-title { font: 600 1.05rem/1.3 var(--app-reading-font); margin: 0 0 .6rem; text-wrap: balance; }
+.ss-feedbar { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: .4rem; }
+.ss-seg { display: inline-flex; padding: 2px; border-radius: .6rem; background: var(--bs-tertiary-bg); border: 1px solid var(--bs-border-color); }
+.ss-seg-btn { border: 0; background: transparent; color: var(--bs-secondary-color); font-size: .8125rem; font-weight: 500; padding: .25rem .7rem;
+  border-radius: .45rem; cursor: pointer; touch-action: manipulation; transition: background-color .15s, color .15s; }
+.ss-seg-btn:hover { color: var(--bs-body-color); }
+.ss-seg-btn.is-on { background: var(--bs-body-bg); color: var(--app-primary); box-shadow: 0 1px 2px rgba(24, 33, 58, .12); font-weight: 600; }
+.ss-seg-btn:focus-visible, .ss-field:focus-visible, .ss-more:focus-visible, .ss-link-btn:focus-visible { outline: 2px solid var(--app-primary); outline-offset: 2px; }
+.ss-field { height: 2.1rem; padding: 0 .65rem; font-size: .8125rem; color: var(--bs-body-color); background: var(--bs-body-bg);
+  border: 1px solid var(--bs-border-color); border-radius: .6rem; min-width: 0; }
+.ss-field:hover { border-color: var(--bs-secondary-color); }
+.ss-filter { flex: 1 1 100%; order: 3; }
+.ss-sort { flex: 1 1 auto; margin-left: auto; min-width: 0; max-width: 100%; }
+.ss-seg { flex: 0 0 auto; }
+.ss-minutes { width: 5.5rem; }
+.ss-opts { margin: 0 0 .9rem; font-size: .8125rem; color: var(--bs-secondary-color); }
+.ss-opts > summary { cursor: pointer; width: fit-content; padding: .15rem 0; touch-action: manipulation; }
+.ss-opts > summary:hover { color: var(--bs-body-color); }
+.ss-opts-body { margin-top: .4rem; padding: .7rem .8rem; border-radius: .6rem; background: var(--bs-tertiary-bg); line-height: 1.5; }
+.ss-near-filter { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
+.ss-link-btn { border: 0; background: none; padding: 0; color: var(--app-primary); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; font-size: inherit; }
+
+.ss-feed { border: 1px solid var(--bs-border-color); border-radius: .8rem; background: var(--bs-body-bg); overflow: hidden;
+  container-type: inline-size; }
+.ss-feed > .ss-row { border: 0; border-top: 1px solid var(--bs-border-color); border-radius: 0; margin: 0; padding: 0; box-shadow: none; background: transparent; }
+.ss-feed > .ss-row:first-child { border-top: 0; }
+.ss-row[open] { background: color-mix(in oklab, var(--app-accent, #a8791c) 7%, var(--bs-body-bg)); }
+.ss-row > :not(summary) { padding: 0 .9rem; }
+.ss-row > :last-child { padding-bottom: .9rem; }
+.ss-row-head { display: flex; gap: .6rem; align-items: flex-start; padding: .8rem .9rem; cursor: pointer; list-style: none; touch-action: manipulation; }
+.ss-row-head::-webkit-details-marker { display: none; }
+.ss-row-head:hover { background: var(--bs-tertiary-bg); }
+.ss-row-head:focus-visible { outline: 2px solid var(--app-primary); outline-offset: -2px; }
+.ss-row-main { min-width: 0; flex: 1 1 auto; }
+.ss-row-side { display: flex; flex-direction: column; align-items: flex-end; gap: .3rem; flex: 0 0 auto; }
+.ss-row-side::after { content: "\F282"; font-family: bootstrap-icons; font-size: .7rem; color: var(--bs-secondary-color); transition: transform .15s; }
+.ss-row[open] > .ss-row-head > .ss-row-side::after { transform: rotate(180deg); }
+
+.ss-quote { margin: 0; padding-left: .75rem; border-left: 3px solid var(--app-accent, #a8791c); font-family: var(--app-reading-font);
+  font-size: .95rem; line-height: 1.5; text-wrap: pretty; color: var(--bs-emphasis-color); }
+.ss-row[open] .ss-quote-text { display: none; }
+.ss-quote-text { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; margin-top: .1rem; }
+.ss-time-pill.ss-yt-time { display: inline-flex; align-items: center; gap: .25rem; margin: 0 0 .2rem; padding: .1rem .55rem; border-radius: 999px;
+  background: var(--app-primary); color: var(--bs-body-bg) !important; font: 600 .75rem/1.5 var(--bs-body-font-family); text-decoration: none;
+  font-variant-numeric: tabular-nums; transition: background-color .15s; }
+.ss-time-pill.ss-yt-time:hover { background: var(--app-primary-hover); }
+.ss-time-pill.ss-yt-time:focus-visible { outline: 2px solid var(--app-primary); outline-offset: 2px; }
+.ss-row[open] .ss-quote { border-left-color: transparent; padding-left: 0; }
+
+.ss-cite { display: flex; align-items: baseline; gap: .45rem; margin-top: .45rem; font-size: .8125rem; color: var(--bs-secondary-color); min-width: 0; }
+.ss-cite > i { flex: 0 0 auto; font-size: .85rem; transform: translateY(.1rem); }
+.ss-cite-text { min-width: 0; overflow-wrap: anywhere; line-height: 1.4; }
+.ss-cite-title { font-weight: 600; color: var(--bs-body-color); }
+.ss-cite-from { white-space: nowrap; }
+.ss-count { font-size: .72rem; font-weight: 600; color: var(--bs-secondary-color); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ss-tag { font-size: .65rem; font-weight: 700; letter-spacing: .02em; padding: 0 .3rem; border-radius: .3rem; color: var(--bs-secondary-color);
+  border: 1px solid var(--bs-border-color); line-height: 1.2rem; }
+.ss-moments { list-style: none; margin: .1rem 0 .3rem; padding-left: 0; }
+.ss-card-near, .ss-card-more { margin-top: .4rem; font-size: .8125rem; }
+.ss-card-near > summary, .ss-card-more > summary { cursor: pointer; color: var(--bs-secondary-color); touch-action: manipulation; }
+.ss-card-near > summary:hover, .ss-card-more > summary:hover { color: var(--bs-body-color); }
+.ss-chips { display: flex; flex-wrap: wrap; gap: .3rem; margin-top: .4rem; }
+.ss-empty { padding: 1.1rem 1rem; border: 1px dashed var(--bs-border-color); border-radius: .8rem; color: var(--bs-secondary-color); font-size: .875rem; margin: 0; }
+.ss-more { display: block; width: 100%; margin-top: .6rem; padding: .55rem; border: 1px solid var(--bs-border-color); border-radius: .6rem; background: var(--bs-body-bg);
+  color: var(--app-primary); font-size: .8125rem; font-weight: 600; cursor: pointer; touch-action: manipulation; }
+.ss-more:hover { background: var(--bs-tertiary-bg); }
+.ss-more[hidden] { display: none; }
+@media (prefers-reduced-motion: reduce) { .ss-seg-btn, .ss-row-side::after, .ss-time-pill.ss-yt-time { transition: none; } }
+
+/* a book of a collection: same list language as the videos */
+.ss-feed > .ss-book { padding: .9rem; border-top: 1px solid var(--bs-border-color); margin: 0; }
+.ss-feed > .ss-book:first-child { border-top: 0; }
+.ss-book-title { font: 600 .95rem/1.35 var(--bs-body-font-family); margin: 0; overflow-wrap: anywhere; }
+.ss-book-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .1rem .6rem; margin: .2rem 0 .6rem; font-size: .78rem; color: var(--bs-secondary-color); }
+.ss-quote-full .ss-quote-text, blockquote.ss-quote-full { display: block; -webkit-line-clamp: unset; }
+blockquote.ss-quote-full { margin: .35rem 0; font-size: .92rem; }
+.ss-book .ss-yt-line { margin: .7rem 0 0; }
+.ss-book .ss-yt-line > .d-flex { margin-bottom: .1rem; }
+
+/* loading rows, same shape as the results */
+.ss-skel-list { border: 1px solid var(--bs-border-color); border-radius: .8rem; overflow: hidden; }
+.ss-skel-row { padding: .9rem; border-top: 1px solid var(--bs-border-color); display: grid; gap: .5rem; }
+.ss-skel-row:first-child { border-top: 0; }
+.ss-skel { display: block; height: .8rem; border-radius: .4rem;
+  background: linear-gradient(100deg, var(--bs-tertiary-bg) 30%, var(--bs-body-bg) 50%, var(--bs-tertiary-bg) 70%); background-size: 220% 100%;
+  animation: ss-shimmer 1.4s ease-in-out infinite; }
+.ss-skel-pill { width: 4rem; height: 1.2rem; border-radius: 999px; }
+.ss-skel-short { width: 60%; }
+@keyframes ss-shimmer { from { background-position: 120% 0; } to { background-position: -120% 0; } }
+@media (prefers-reduced-motion: reduce) { .ss-skel { animation: none; } }
+
+/* secondary actions: soft fill instead of an outline (less busy), tied to the text colour */
+.ss-practice-btn.btn-outline-success { --bs-btn-color: var(--bs-success-text-emphasis); --bs-btn-border-color: transparent; --bs-btn-bg: var(--bs-success-bg-subtle);
+  --bs-btn-hover-bg: var(--bs-success-border-subtle); --bs-btn-hover-color: var(--bs-success-text-emphasis); --bs-btn-hover-border-color: transparent;
+  --bs-btn-active-bg: var(--bs-success-border-subtle); --bs-btn-active-color: var(--bs-success-text-emphasis); font-weight: 600; }
+
+/* two-part elevation (a tight ambient shadow plus a soft direct one), for things that rise above the page */
+:root { --app-elev-1: 0 1px 2px rgba(24, 33, 58, .08), 0 2px 6px -1px rgba(24, 33, 58, .06);
+  --app-elev-2: 0 2px 4px rgba(24, 33, 58, .07), 0 10px 22px -8px rgba(24, 33, 58, .18); }
+[data-bs-theme="dark"] { --app-elev-1: 0 1px 2px rgba(0, 0, 0, .4), 0 2px 6px -1px rgba(0, 0, 0, .3);
+  --app-elev-2: 0 2px 4px rgba(0, 0, 0, .4), 0 10px 22px -8px rgba(0, 0, 0, .55); }
+.ss-seg-btn.is-on { box-shadow: var(--app-elev-1); }
+.ss-row[open] { box-shadow: inset 3px 0 0 var(--app-accent, #a8791c); }
+
+/* touch: bigger targets (Fitts) where the pointer is a finger */
+@media (pointer: coarse) {
+  .ss-seg-btn { min-height: 2.75rem; padding-inline: .9rem; }
+  .ss-field { height: 2.75rem; font-size: 1rem; }
+  .ss-row-head { padding-block: 1rem; }
+  .ss-more, .ss-opts > summary, .ss-card-near > summary, .ss-card-more > summary { min-height: 2.75rem; display: flex; align-items: center; }
+  .ss-time-pill.ss-yt-time { padding: .35rem .8rem; font-size: .8125rem; }
+}
+.ss-subtabs .nav-link:focus-visible { outline: 2px solid var(--app-primary); outline-offset: -2px; }
+
+/* quiet secondary buttons: soft fill, no outline (Refactoring UI: fewer borders, secondary = less weight) */
+.ss-soft { --bs-btn-color: var(--bs-body-color); --bs-btn-bg: var(--bs-tertiary-bg); --bs-btn-border-color: transparent; --bs-btn-hover-bg: var(--bs-border-color);
+  --bs-btn-hover-color: var(--bs-emphasis-color); --bs-btn-hover-border-color: transparent; --bs-btn-active-bg: var(--bs-border-color); --bs-btn-active-color: var(--bs-emphasis-color);
+  font-weight: 500; }
+.ss-soft-on { --bs-btn-bg: var(--app-accent-soft); --bs-btn-color: var(--app-accent-text); --bs-btn-hover-bg: var(--app-accent-soft); --bs-btn-hover-color: var(--app-accent-text); font-weight: 600; }
+.ss-soft i { opacity: .75; }
+.ss-help { margin-bottom: .6rem; }
+.ss-subtabs.ss-nested + div .ss-feed-title:first-child { margin-top: .2rem; }
+
+/* narrow panel (container width, not the screen's): the four groups share one row (icon over a short label) instead of hiding the last one */
+@container (max-width: 560px) {
+  .ss-blocktabs {
+    display: grid !important;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    overflow: visible;
+  }
+  .ss-blocktabs .nav-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.1rem;
+    padding: 0.4rem 0.15rem !important;
+    font-size: 0.72rem;
+    line-height: 1.15;
+    text-align: center;
+    white-space: normal;
+  }
+  .ss-blocktabs .nav-link .bi { font-size: 1.15rem; margin: 0 !important; }
+}
+
+/* narrow panel: the sections inside a group wrap onto a second line instead of scrolling sideways */
+@media (max-width: 575.98px) {
+  .ss-subtabs.ss-nested {
+    flex-wrap: wrap !important;
+    row-gap: 0;
+  }
+  .ss-subtabs.ss-nested .nav-link { padding: 0.45rem 0.5rem !important; }
+}
+
+/* the nested sections wrap in a narrow panel (container width) as well */
+@container (max-width: 560px) {
+  .ss-subtabs.ss-nested { flex-wrap: wrap !important; row-gap: 0; }
+  .ss-subtabs.ss-nested .nav-link { padding: 0.45rem 0.5rem !important; }
+}
+
+[data-bs-theme="dark"] .ss-book .text-secondary,
+[data-bs-theme="dark"] .ss-feed .text-secondary,
+[data-bs-theme="dark"] .ss-book-meta { color: #b4bdd6 !important; }
+
+/* "Prática primeiro": the practice button leads each book; the reading is a folded detail */
+.ss-switch { display: inline-flex; align-items: center; gap: .5rem; margin: .1rem 0 .5rem; font-size: .85rem; color: var(--bs-secondary-color); cursor: pointer; }
+.ss-practice-main { display: inline-flex; align-items: center; gap: .4rem; margin: .45rem 0 .2rem; font-weight: 600; }
+.ss-read { margin-top: .35rem; }
+.ss-read > summary { cursor: pointer; font-size: .85rem; color: var(--app-primary); padding: .25rem 0; }
+.ss-read > summary:focus-visible { outline: 2px solid var(--app-primary); outline-offset: 2px; border-radius: .25rem; }
+[data-bs-theme="dark"] .ss-practice-main { --bs-btn-bg: #2e7d55; --bs-btn-border-color: #2e7d55; --bs-btn-hover-bg: #378f62; --bs-btn-color: #fff; }
+/* inline practice: "Completar" and the box were dark-on-dark in dark mode */
+[data-bs-theme="dark"] .ss-ipractice .btn-outline-primary,
+[data-bs-theme="dark"] .ss-ipractice .btn-outline-secondary { --bs-btn-color: #b9c8f7; --bs-btn-border-color: #5568a8; }
+
+/* Micro-animation: what opens (a row, the folded reading, the inline practice) eases in instead of popping.
+   Short, only opacity and a few pixels, and off for people who ask for reduced motion. */
+@keyframes ss-ease-in { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+details.ss-row[open] > :not(summary),
+details.ss-read[open] > :not(summary),
+.ss-ipractice { animation: ss-ease-in .18s ease-out; }
+@media (prefers-reduced-motion: reduce) {
+  details.ss-row[open] > :not(summary),
+  details.ss-read[open] > :not(summary),
+  .ss-ipractice { animation: none; }
+}
+
+/* Hover and press layer (taste-skill rule 5, in the quiet version that suits a reading app): an openable row lifts 1-2 px,
+   buttons step on hover and press on click. Only for mouse users (hover: hover) and off with reduced motion. */
+@media (hover: hover) {
+  details.ss-row { transition: transform 150ms cubic-bezier(.2,.8,.2,1), box-shadow 150ms cubic-bezier(.2,.8,.2,1); }
+  details.ss-row:not([open]):hover { transform: translateY(-1px); box-shadow: var(--app-elev-2, 0 4px 14px rgb(24 33 58 / .10)); }
+  .ss-soft, .ss-practice-main, .ss-seg button { transition: background-color 150ms cubic-bezier(.2,.8,.2,1), transform 90ms cubic-bezier(.2,.8,.2,1); }
+}
+.ss-soft:active, .ss-practice-main:active, .ss-seg button:active { transform: scale(.98); }
+@media (prefers-reduced-motion: reduce) {
+  details.ss-row, .ss-soft, .ss-practice-main, .ss-seg button { transition: none; }
+  details.ss-row:not([open]):hover, .ss-soft:active, .ss-practice-main:active, .ss-seg button:active { transform: none; }
+}
+
+
+/* ---- tabs, one family: the groups are a recessed track with a raised active tab; the sections are
+   underlined, and the underline draws itself in; a tab's content rises in when it opens ---- */
+
+.ss-blocktabs {
+  background: var(--bs-tertiary-bg);
+  border-radius: 1rem;
+  padding: 0.25rem;
+  gap: 0.15rem !important;
+  box-shadow: inset 0 1px 3px rgba(24, 33, 58, 0.1);
+}
+.ss-blocktabs .nav-link {
+  border-radius: 0.8rem;
+  color: var(--bs-secondary-color);
+  font-weight: 500;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.25s ease;
+}
+.ss-blocktabs .nav-link .bi { transition: color 0.2s ease, transform 0.25s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.ss-blocktabs .nav-link:hover:not(.active) {
+  color: var(--bs-emphasis-color);
+  background: color-mix(in srgb, var(--bs-body-bg) 65%, transparent);
+}
+.ss-blocktabs .nav-link.active {
+  background: var(--bs-body-bg) !important;
+  color: var(--app-primary) !important;
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(24, 33, 58, 0.14), 0 8px 16px -10px rgba(24, 33, 58, 0.45);
+}
+.ss-blocktabs .nav-link.active .bi { color: var(--app-accent); transform: scale(1.08); }
+[data-bs-theme="dark"] .ss-blocktabs { box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.45); }
+[data-bs-theme="dark"] .ss-blocktabs .nav-link.active {
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: #c4d0ff !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+.ss-subtabs.ss-nested {
+  border-bottom: 1px solid var(--bs-border-color-translucent);
+  gap: 0.1rem;
+}
+.ss-subtabs.ss-nested .nav-link {
+  position: relative;
+  border: 0 !important;
+  color: var(--bs-secondary-color);
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+.ss-subtabs.ss-nested .nav-link:hover:not(.active) { color: var(--bs-emphasis-color); }
+.ss-subtabs.ss-nested .nav-link.active { color: var(--app-primary) !important; font-weight: 600; }
+[data-bs-theme="dark"] .ss-subtabs.ss-nested .nav-link.active { color: #c4d0ff !important; }
+.ss-subtabs.ss-nested .nav-link::after {
+  content: "";
+  position: absolute;
+  inset: auto 0.45rem -1px 0.45rem;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--app-accent), var(--app-primary));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.32s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.ss-subtabs.ss-nested .nav-link.active::after { transform: scaleX(1); }
+
+.ss-subtabs + div > [role="tabpanel"]:not(.d-none) { animation: ss-rise 0.38s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+@keyframes ss-rise {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* the lesson's days */
+.ss-tabs .nav-link {
+  border-radius: 999px;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.25s ease, border-color 0.2s ease;
+}
+.ss-tabs .nav-link.active {
+  background: var(--app-gradient) !important;
+  border-color: transparent !important;
+  color: #fff !important;
+  box-shadow: 0 8px 16px -10px rgba(43, 75, 168, 0.7);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ss-subtabs + div > [role="tabpanel"]:not(.d-none) { animation: none; }
+  .ss-subtabs.ss-nested .nav-link::after, .ss-blocktabs .nav-link, .ss-blocktabs .nav-link .bi { transition: none; }
+}
+
+/* ---- free practice, everywhere: one quiet green pill, and a writing sheet ---- */
+.btn-outline-success.btn-sm:not(.active) {
+  --bs-btn-color: var(--bs-success-text-emphasis); --bs-btn-border-color: transparent; --bs-btn-bg: var(--bs-success-bg-subtle);
+  --bs-btn-hover-bg: var(--bs-success-border-subtle); --bs-btn-hover-color: var(--bs-success-text-emphasis); --bs-btn-hover-border-color: transparent;
+  --bs-btn-active-bg: var(--bs-success-border-subtle); --bs-btn-active-color: var(--bs-success-text-emphasis);
+  transition: background-color 0.18s ease;
+}
+.ss-ipractice-done.badge { background: var(--bs-success) !important; border-radius: 999px; font-weight: 600; font-size: 0.75rem; padding: 0.25em 0.6em; }
+
+.ss-ipractice {
+  position: relative; padding: 0.85rem 1rem 0.7rem 1.1rem; border-radius: 1rem; overflow: hidden;
+  background: var(--app-surface, var(--bs-body-bg)); border: 1px solid var(--bs-border-color);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+.ss-ipractice > .d-flex:first-child { gap: 0.5rem !important; margin-bottom: 0.5rem !important; }
+.ss-ipractice > .d-flex:first-child > span.fw-semibold { font-family: "Fraunces Variable", var(--app-reading-font); font-size: 1rem !important; font-weight: 600 !important; color: var(--bs-success-text-emphasis); }
+.ss-ipractice > .d-flex:first-child label { color: var(--bs-secondary-color); font-size: 0.875rem !important; }
+.ss-ipractice-count { width: 3.4rem; border-radius: 0.5rem; }
+.ss-ipractice-editor {
+  font-family: var(--app-reading-font); font-size: 1.12rem; line-height: 2rem; padding: 0.4rem 0.2rem;
+  border: 0; border-radius: 0.5rem; background-color: transparent;
+  background-image: repeating-linear-gradient(transparent, transparent calc(2rem - 1px), var(--app-line) calc(2rem - 1px), var(--app-line) 2rem);
+  background-attachment: local;
+}
+.ss-ipractice-editor:focus-visible { box-shadow: none; outline: 0; background-color: var(--app-primary-soft); }
+.ss-ipractice .alert-success {
+  display: inline-flex; align-items: center; gap: 0.4rem; border: 0; border-radius: 999px; padding: 0.3rem 0.8rem !important; font-weight: 600;
+  background: var(--bs-success-bg-subtle); color: var(--bs-success-text-emphasis); animation: ss-pop 0.3s cubic-bezier(0.2, 0.9, 0.3, 1.3) both;
+}
+.ss-ipractice .alert-success[hidden] { display: none; }
+@keyframes ss-pop { from { opacity: 0; transform: scale(0.9); } to { opacity: 1; transform: none; } }
+.ss-ipractice .btn-link { text-decoration: none; color: var(--bs-secondary-color); }
+.ss-ipractice .btn-link:hover { color: var(--app-primary); text-decoration: underline; }
+[data-bs-theme="dark"] .ss-ipractice { box-shadow: none; }
+[data-bs-theme="dark"] .ss-ipractice > .d-flex:first-child > span.fw-semibold { color: #8fd5ae; }
+@media (prefers-reduced-motion: reduce) { .ss-ipractice .alert-success { animation: none; } }
+
+@media (pointer: coarse) {
+  .ss-ipractice .btn, .ss-ipractice .btn-link { min-height: 44px; }
+  .ss-ipractice-count { min-height: 44px; }
+}

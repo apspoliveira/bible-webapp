@@ -79,6 +79,12 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
+:root {
+  /* solid tints derived from each look's own primary and surface (never alpha: the colour is knowable, so its contrast can be measured) */
+  --app-primary-soft: color-mix(in srgb, var(--app-primary) 7%, var(--app-surface));
+  --app-primary-soft-2: color-mix(in srgb, var(--app-primary) 13%, var(--app-surface));
+  --app-line: color-mix(in srgb, var(--app-primary) 20%, var(--app-surface));
+}
 :root,
 [data-bs-theme="light"] {
   --app-primary: #2b4ba8;
@@ -119,7 +125,7 @@
   --app-accent: #e0b45c;
   --app-accent-text: #e0b45c;
   --app-accent-soft: rgba(224, 180, 92, 0.14);
-  --app-surface: #172036;
+  --app-surface: #151d33;
   --app-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
   --bs-body-color: #e6e9f2;
   --bs-body-color-rgb: 230, 233, 242;
@@ -322,7 +328,7 @@ html[data-look="pergaminho"] {
 }
 html[data-look="pergaminho"][data-bs-theme="dark"] {
   --app-primary: #e0a070; --app-primary-rgb: 224, 160, 112; --app-primary-hover: #ebb68d;
-  --app-accent: #d9a94a; --app-accent-text: #e0b45c; --app-accent-soft: rgba(224, 180, 92, 0.14); /* the light look's gold would win here (higher specificity): 2.7:1 on the dark paper */
+  --app-accent: #e0b45c; --app-accent-text: #e0b45c; --app-accent-soft: rgba(224, 180, 92, 0.14); /* the light look's gold would win here (higher specificity): 2.7:1 on the dark paper */
   --app-surface: #251d15;
   --bs-body-color: #efe6d4; --bs-body-color-rgb: 239, 230, 212; --bs-emphasis-color: #ffffff;
   --bs-secondary-color: #b8a98f; --bs-body-bg: #1c1610; --bs-body-bg-rgb: 28, 22, 16;
@@ -343,6 +349,24 @@ html[data-look="moderno"][data-bs-theme="dark"] {
   --bs-secondary-color: #a0a8c0; --bs-body-bg: #0b0d14; --bs-body-bg-rgb: 11, 13, 20;
   --bs-tertiary-bg: #1a1e2c; --bs-tertiary-bg-rgb: 26, 30, 44; --bs-border-color: #262b3e;
 }
+html[data-look="ministerio"] {
+  --app-primary: #0f3d7a; --app-primary-rgb: 15, 61, 122; --app-primary-hover: #0a2c5a;
+  --app-accent: #c47f00; --app-accent-text: #8a5200; --app-accent-soft: rgba(196, 127, 0, 0.14);
+  --app-surface: #ffffff;
+  --bs-body-color: #14202e; --bs-body-color-rgb: 20, 32, 46; --bs-emphasis-color: #0a1420;
+  --bs-secondary-color: #4a5870; --bs-body-bg: #ffffff; --bs-body-bg-rgb: 255, 255, 255;
+  --bs-tertiary-bg: #f1f5fb; --bs-tertiary-bg-rgb: 241, 245, 251; --bs-border-color: #d8e0ec;
+}
+html[data-look="ministerio"][data-bs-theme="dark"] {
+  --app-primary: #8db8ff; --app-primary-rgb: 141, 184, 255; --app-primary-hover: #b0cdff;
+  --app-accent: #f0b648; --app-accent-text: #f0b648; --app-accent-soft: rgba(240, 182, 72, 0.14);
+  --app-surface: #111c30;
+  --bs-body-color: #eef3fb; --bs-body-color-rgb: 238, 243, 251; --bs-emphasis-color: #ffffff;
+  --bs-secondary-color: #a9b6cf; --bs-body-bg: #0b1424; --bs-body-bg-rgb: 11, 20, 36;
+  --bs-tertiary-bg: #182640; --bs-tertiary-bg-rgb: 24, 38, 64; --bs-border-color: #25365a;
+}
+html[data-look="ministerio"] .app-display, html[data-look="ministerio"] .bs-title, html[data-look="ministerio"] .bs-section-title,
+html[data-look="ministerio"] .bs-grid-title, html[data-look="ministerio"] .bs-end-next { font-family: var(--bs-body-font-family); font-weight: 800; letter-spacing: -0.02em; }
 html[data-look="contraste"] {
   --app-primary: #0030a0; --app-primary-rgb: 0, 48, 160; --app-primary-hover: #00227a;
   --app-accent: #6b4700; --app-accent-text: #5c3c00; --app-accent-soft: rgba(107, 71, 0, 0.14);

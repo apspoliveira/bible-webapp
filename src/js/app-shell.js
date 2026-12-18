@@ -6,10 +6,19 @@
 
   // "Aspeto" (look and feel): chosen in the React shell, shared through localStorage.
   function applyLook(value) {
-    var ok = ['classico', 'pergaminho', 'moderno', 'legivel', 'contraste'].indexOf(value) >= 0;
+    var ok = ['classico', 'pergaminho', 'moderno', 'ministerio', 'legivel', 'contraste'].indexOf(value) >= 0;
     document.documentElement.setAttribute('data-look', ok ? value : 'classico');
   }
   try { applyLook(localStorage.getItem(LOOK_KEY)); } catch (e) { applyLook('classico'); }
+
+  // «Estilo Bíblia» (switch in the React menu): the older pages follow it too
+  var STYLE_KEY = 'bibliaEstilo';
+  function applyStyle(value) {
+    if (value === 'off') document.documentElement.removeAttribute('data-bible');
+    else document.documentElement.setAttribute('data-bible', '1');
+  }
+  try { applyStyle(localStorage.getItem(STYLE_KEY)); } catch (e) { applyStyle('on'); }
+  window.addEventListener('storage', function (event) { if (event.key === STYLE_KEY) applyStyle(event.newValue); });
   window.addEventListener('storage', function (event) { if (event.key === LOOK_KEY) applyLook(event.newValue); });
 
   // Inside the React app (frontend/), legacy pages run in an iframe. The

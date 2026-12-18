@@ -129,6 +129,9 @@
 }
 
 /* ---- study panel: column (wide) / bottom sheet (narrow) ---- */
+.study-panel[hidden] {
+  display: none !important;
+}
 .study-panel {
   display: flex;
   flex-direction: column;

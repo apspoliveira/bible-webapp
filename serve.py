@@ -789,7 +789,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def do_POST(self):
         request_path = urlsplit(self.path).path
         if request_path not in ("/translate", "/translate-book", "/musixmatch/search", "/musixmatch/lyrics",
-                                "/verse-suggestions", "/phrase-similarity", "/assistant", "/assistant-key"):
+                                "/verse-suggestions", "/phrase-similarity", "/assistant", "/assistant-key", "/assess-answer"):
             self.send_error(404)
             return
         host = self.headers.get("Host", "")
@@ -815,6 +815,21 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             request = json.loads(self.rfile.read(int(length)).decode("utf-8"))
         except (UnicodeDecodeError, json.JSONDecodeError):
             self.translation_response(400, {"error": "JSON inválido."})
+            return
+        if request_path == "/assess-answer":
+            import assistant
+            if not isinstance(request, dict) or not all(isinstance(request.get(k, ""), str) for k in ("question", "passage", "model", "answer")):
+                self.translation_response(400, {"error": "Pedido inválido."})
+                return
+            if len(request.get("answer", "").strip()) < 3:
+                self.translation_response(400, {"error": "Escreva uma resposta primeiro."})
+                return
+            try:
+                self.translation_response(200, assistant.assess(
+                    request.get("question", "")[:1500], request.get("passage", "")[:3000], request.get("model", "")[:1500],
+                    request["answer"][:6000], int(request.get("minWords") or 0), int(request.get("maxWords") or 0)))
+            except assistant.AssistantError as error:
+                self.translation_response(502, {"error": str(error)})
             return
         if request_path in ("/assistant", "/assistant-key"):
             import assistant

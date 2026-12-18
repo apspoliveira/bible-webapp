@@ -155,6 +155,22 @@ html[data-look="moderno"].dark {
   --accent: #5fd0d8; --accent-text: #5fd0d8; --accent-soft: #123338; --ring: rgb(169 155 255 / 0.45);
   --control-border: #a0a8c0;
 }
+/* Ministério: branco limpo, azul institucional e ouro; títulos em letra seca (sem serifa), cantos mais direitos.
+   Contrastes: texto #14202e em #fff 16:1; primário #0f3d7a em #fff 10,9:1; ouro-texto #8a5200 em #fff 6,4:1. */
+html[data-look="ministerio"] {
+  --font-display: var(--ui-font-sans);
+  --background: #ffffff; --surface: #ffffff; --surface-2: #f1f5fb; --foreground: #14202e; --muted: #4a5870;
+  --border: #d8e0ec; --primary: #0f3d7a; --primary-hover: #0a2c5a; --primary-foreground: #ffffff; --primary-soft: #e4edf9;
+  --accent: #c47f00; --accent-text: #8a5200; --accent-soft: #fdf1d9; --ring: rgb(15 61 122 / 0.35);
+  --control-border: #5b6a85;
+}
+html[data-look="ministerio"].dark {
+  --background: #0b1424; --surface: #111c30; --surface-2: #182640; --foreground: #eef3fb; --muted: #a9b6cf;
+  --border: #25365a; --primary: #8db8ff; --primary-hover: #b0cdff; --primary-foreground: #0b1424; --primary-soft: #14305c;
+  --accent: #f0b648; --accent-text: #f0b648; --accent-soft: #33290f; --ring: rgb(141 184 255 / 0.45);
+  --control-border: #a9b6cf;
+}
+html[data-look="ministerio"] .display, html[data-look="ministerio"] h1, html[data-look="ministerio"] h2 { font-weight: 800; letter-spacing: -0.02em; }
 /* Legível: Atkinson Hyperlegible (Braille Institute, desenhada para baixa visão), com a paleta clássica. */
 html[data-look="legivel"] {
   --ui-font-sans: "Atkinson Hyperlegible Next Variable", "Segoe UI", system-ui, sans-serif;
@@ -310,7 +326,7 @@ html[data-look="contraste"].dark {
     -webkit-mask-image: radial-gradient(ellipse 55% 75% at 100% 0%, #000, transparent 70%);
     mask-image: radial-gradient(ellipse 55% 75% at 100% 0%, #000, transparent 70%);
   }
-  .dark .home-hero { box-shadow: 0 30px 60px -42px rgb(0 0 0 / 0.8), inset 0 1px 0 rgb(255 255 255 / 0.05); }
+  .dark .home-hero { box-shadow: none; }
   /* titles */
   .display {
     font-family: var(--font-display);
@@ -502,3 +518,34 @@ html[data-look="contraste"].dark {
 :root[data-read-leading="loose"] :is(.bs-text, #studyContent.study-reader, .ss-content, .reading-text) { line-height: 2.05 !important; }
 :root[data-read-width="narrow"] :is(.bs-text, #studyContent.study-reader, .ss-content, .reading-text) { max-width: 34rem !important; }
 :root[data-read-width="wide"] :is(.bs-text, #studyContent.study-reader, .ss-content, .reading-text) { max-width: none !important; }
+
+/* ---- «Estilo Bíblia» (interruptor no menu; html[data-bible]): fita, filete dourado, folha de papel, títulos de livro ---- */
+@layer components {
+  [data-bible] .nav-ribbon::after {
+    content: ""; position: absolute; right: 0.6rem; top: 0; width: 0.6rem; height: 1.15rem;
+    background: var(--area, var(--primary)); opacity: 0.85;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 72%, 0 100%);
+    animation: ribbon-drop 0.35s cubic-bezier(0.2, 0.8, 0.3, 1) both;
+  }
+  @keyframes ribbon-drop { from { transform: translateY(-0.8rem); opacity: 0; } to { transform: none; opacity: 0.85; } }
+  [data-bible] .bible-leaf { position: relative; background-image: linear-gradient(180deg, color-mix(in srgb, var(--accent, #b8892b) 7%, transparent), transparent 3.2rem); }
+  [data-bible] .bible-leaf::before {
+    content: ""; position: absolute; inset: 4px; border-radius: calc(1rem - 3px); pointer-events: none;
+    border: 1px solid color-mix(in srgb, var(--accent, #b8892b) 26%, transparent);
+  }
+  [data-bible] .bible-leaf > * { position: relative; }
+  /* the page title: a double rule under it, as at the head of a book */
+  [data-bible] .area-wash h1 { position: relative; padding-bottom: 0.7rem; letter-spacing: -0.01em; }
+  [data-bible] .area-wash h1::after {
+    content: ""; position: absolute; left: 0; bottom: 0; width: min(100%, 11rem); height: 5px;
+    border-top: 2px solid var(--accent, #b8892b); border-bottom: 1px solid var(--accent, #b8892b); opacity: 0.55;
+  }
+  [data-bible] .area-wash h1::first-letter { color: var(--accent-text, #85600f); }
+  /* menu group names in small capitals, like running heads */
+  [data-bible] aside nav button, [data-bible] aside nav a[data-group] { letter-spacing: 0.01em; }
+  [data-bible] .eyebrow { font-variant: small-caps; letter-spacing: 0.12em; text-transform: none; font-size: 0.9em; }
+  [data-bible] body::before { opacity: 0.9; }
+  /* decoration only where there is room, and never with reduced motion/effects */
+  @media (max-width: 640px) { body::before, .home-hero::before { display: none; } }
+  @media (prefers-reduced-motion: reduce) { [data-bible] .nav-ribbon::after { animation: none; } }
+}

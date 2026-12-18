@@ -1,1 +1,0 @@
-import{Ft as e,Pt as t,a as n}from"./proxy-dO3PCrM3.js";import{t as r}from"./use-motion-value-CEcHLHtO.js";function i(i,a){let o=r(a()),s=()=>o.set(a());return s(),n(()=>{let n=()=>e.preRender(s,!1,!0),r=i.map(e=>e.on(`change`,n));return s(),()=>{r.forEach(e=>e()),t(s)}}),o}export{i as t};

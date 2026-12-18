@@ -58,8 +58,11 @@ export function NeedFinder({ bible, current, onOpen }: { bible: BibleBook[]; cur
           ))}
         </Select>
       </Field>
-      <p className="my-2 text-sm text-muted">Os versículos já consultados aparecem primeiro. O histórico fica neste navegador.</p>
-      <ul className="grid max-h-[40vh] gap-2 overflow-y-auto">
+      <p role="note" className="my-2 text-sm text-muted">Os versículos já consultados aparecem primeiro. O histórico fica neste navegador.</p>
+      <p role="status" aria-live="polite" className="sr-only">
+        {topicId ? `${verses.length} versículos sugeridos` : ''}
+      </p>
+      <ul aria-label="Versículos sugeridos" className="grid max-h-[40vh] gap-2 overflow-y-auto">
         {verses.map(([bookIdx, chapter, verse]) => {
           const text = bible[bookIdx]?.chapters[chapter - 1]?.[verse - 1];
           if (!text) return null;

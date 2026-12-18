@@ -1,0 +1,131 @@
+/* The lesson text and the boxes the lesson script (sabbath-school-study.js) builds with Bootstrap class names. */
+.ss-answer-box {
+  width: 100%; min-height: 5rem; resize: vertical; margin: 0.4rem 0 1rem;
+  border: 1px solid var(--control-border, var(--border)); border-radius: 0.75rem; background: var(--surface);
+  color: var(--foreground); padding: 0.6rem 0.8rem; font: inherit; line-height: 1.6;
+}
+.ss-answer-box:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+.ss-content a.verse { color: var(--primary); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+.ss-content .ss-question { font-weight: 600; }
+.ss-content blockquote, .ss-golden { border-left: 3px solid var(--accent, var(--primary)); margin: 1rem 0; padding: 0.2rem 0 0.2rem 1rem; font-family: var(--font-serif, Georgia, serif); }
+.ss-content p { margin: 0 0 0.9rem; }
+.ss-content h2, .ss-content h3, .ss-content h4 { font-family: var(--font-serif, Georgia, serif); font-weight: 600; margin: 1.2rem 0 0.5rem; }
+.ss-content code { font: inherit; font-weight: 700; background: none; color: var(--primary); padding: 0; }
+
+/* ---- colours the lesson script's stylesheet (study.css, from the old page) asks for, mapped to the app's ---- */
+:root {
+  --bs-secondary-color: var(--muted);
+  --bs-border-color: var(--border);
+  --bs-border-color-translucent: var(--border);
+  --bs-body-bg: var(--surface);
+  --bs-body-color: var(--foreground);
+  --bs-emphasis-color: var(--foreground);
+  --bs-tertiary-bg: var(--surface-2);
+  --bs-secondary-bg-subtle: var(--surface-2);
+  --bs-secondary-border-subtle: var(--border);
+  --bs-success: var(--success);
+  --bs-success-text-emphasis: var(--success);
+  --bs-success-bg-subtle: var(--success-soft);
+  --bs-success-border-subtle: var(--success-soft);
+  --bs-warning: #b7791f;
+  --bs-primary: var(--primary);
+  --bs-focus-ring-color: var(--ring, rgba(37, 99, 235, 0.3));
+  --bs-body-font-family: inherit;
+  --app-primary: var(--primary);
+  --app-primary-soft: var(--primary-soft);
+  --app-accent: var(--accent, var(--primary));
+  --app-accent-soft: var(--primary-soft);
+  --app-accent-text: var(--primary);
+  --app-reading-font: var(--font-serif, Georgia, serif);
+  --app-radius: 0.75rem;
+  --app-line: var(--border);
+  --app-surface: var(--surface);
+  --app-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+
+/* ---- the few Bootstrap classes the script's output uses (the app has no Bootstrap) ---- */
+.ss-legacy, .ss-content { --ss-gap: 0.25rem; }
+:is(.ss-legacy, .ss-content) .small { font-size: 0.875rem; }
+:is(.ss-legacy, .ss-content) .text-secondary { color: var(--muted); }
+:is(.ss-legacy, .ss-content) .fw-semibold { font-weight: 600; }
+:is(.ss-legacy, .ss-content) .fw-normal { font-weight: 400; }
+:is(.ss-legacy, .ss-content) .d-flex { display: flex; }
+:is(.ss-legacy, .ss-content) .d-inline-flex { display: inline-flex; }
+:is(.ss-legacy, .ss-content) .d-block { display: block; }
+:is(.ss-legacy, .ss-content) .d-none { display: none !important; }
+:is(.ss-legacy, .ss-content) .flex-wrap { flex-wrap: wrap; }
+:is(.ss-legacy, .ss-content) .flex-nowrap { flex-wrap: nowrap; }
+:is(.ss-legacy, .ss-content) .align-items-center { align-items: center; }
+:is(.ss-legacy, .ss-content) .align-items-end { align-items: flex-end; }
+:is(.ss-legacy, .ss-content) .align-self-center { align-self: center; }
+:is(.ss-legacy, .ss-content) .gap-1 { gap: 0.25rem; }
+:is(.ss-legacy, .ss-content) .gap-2 { gap: 0.5rem; }
+:is(.ss-legacy, .ss-content) .gap-3 { gap: 1rem; }
+:is(.ss-legacy, .ss-content) .m-0 { margin: 0; }
+:is(.ss-legacy, .ss-content) .mb-0 { margin-bottom: 0; }
+:is(.ss-legacy, .ss-content) .mb-1 { margin-bottom: 0.25rem; }
+:is(.ss-legacy, .ss-content) .mb-2 { margin-bottom: 0.5rem; }
+:is(.ss-legacy, .ss-content) .mb-3 { margin-bottom: 1rem; }
+:is(.ss-legacy, .ss-content) .mt-1 { margin-top: 0.25rem; }
+:is(.ss-legacy, .ss-content) .mt-2 { margin-top: 0.5rem; }
+:is(.ss-legacy, .ss-content) .mt-3 { margin-top: 1rem; }
+:is(.ss-legacy, .ss-content) .ms-1 { margin-left: 0.25rem; }
+:is(.ss-legacy, .ss-content) .ms-2 { margin-left: 0.5rem; }
+:is(.ss-legacy, .ss-content) .ms-3 { margin-left: 1rem; }
+:is(.ss-legacy, .ss-content) .me-1 { margin-right: 0.25rem; }
+:is(.ss-legacy, .ss-content) .p-0 { padding: 0; }
+:is(.ss-legacy, .ss-content) .px-0 { padding-inline: 0; }
+:is(.ss-legacy, .ss-content) .px-2 { padding-inline: 0.5rem; }
+:is(.ss-legacy, .ss-content) .px-3 { padding-inline: 1rem; }
+:is(.ss-legacy, .ss-content) .py-1 { padding-block: 0.25rem; }
+:is(.ss-legacy, .ss-content) .py-2 { padding-block: 0.5rem; }
+:is(.ss-legacy, .ss-content) .w-auto { width: auto; }
+:is(.ss-legacy, .ss-content) .w-100 { width: 100%; }
+:is(.ss-legacy, .ss-content) .border { border: 1px solid var(--border); }
+:is(.ss-legacy, .ss-content) .border-start { border-left: 3px solid var(--border); padding-left: 0.6rem; }
+:is(.ss-legacy, .ss-content) .text-decoration-none { text-decoration: none; }
+:is(.ss-legacy, .ss-content) .align-baseline { vertical-align: baseline; }
+:is(.ss-legacy, .ss-content) .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+:is(.ss-legacy, .ss-content) .card { border: 1px solid var(--border); border-radius: 0.9rem; background: var(--surface); margin-bottom: 0.75rem; }
+:is(.ss-legacy, .ss-content) .card-body { padding: 0.9rem 1rem; }
+:is(.ss-legacy, .ss-content) .alert { border-radius: 0.75rem; padding: 0.6rem 0.9rem; background: var(--primary-soft); color: var(--foreground); }
+:is(.ss-legacy, .ss-content) .badge { display: inline-block; border-radius: 999px; padding: 0.15rem 0.55rem; font-size: 0.75rem; font-weight: 600; background: var(--surface-2); color: var(--foreground); }
+:is(.ss-legacy, .ss-content) .text-bg-warning { background: #fdf0c7; color: #6b4a00; }
+:is(.ss-legacy, .ss-content) .text-bg-success { background: var(--success-soft); color: var(--success); }
+:is(.ss-legacy, .ss-content) .text-bg-primary { background: var(--primary-soft); color: var(--primary); }
+:is(.ss-legacy, .ss-content) .text-bg-info { background: var(--primary-soft); color: var(--primary); }
+:is(.ss-legacy, .ss-content) .text-bg-secondary, :is(.ss-legacy, .ss-content) .text-bg-light { background: var(--surface-2); color: var(--muted); }
+
+:is(.ss-legacy, .ss-content) .btn {
+  display: inline-flex; align-items: center; gap: 0.35rem; min-height: 2.5rem; padding: 0 0.8rem; border-radius: 0.6rem;
+  border: 1px solid var(--border); background: var(--surface); color: var(--primary); font-size: 0.875rem; font-weight: 500; cursor: pointer; text-decoration: none;
+}
+:is(.ss-legacy, .ss-content) .btn:hover { background: var(--surface-2); }
+:is(.ss-legacy, .ss-content) .btn:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+:is(.ss-legacy, .ss-content) .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+:is(.ss-legacy, .ss-content) .btn-primary { background: var(--primary); color: var(--primary-foreground, #fff); border-color: var(--primary); }
+:is(.ss-legacy, .ss-content) .btn-primary:hover { background: var(--primary-hover, var(--primary)); }
+:is(.ss-legacy, .ss-content) .btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+:is(.ss-legacy, .ss-content) .btn-outline-success { color: var(--success); border-color: var(--success); }
+:is(.ss-legacy, .ss-content) .btn-link { border: 0; background: transparent; min-height: 2rem; padding: 0 0.3rem; color: var(--primary); text-decoration: underline; }
+:is(.ss-legacy, .ss-content) .btn-light { background: var(--surface-2); }
+
+:is(.ss-legacy, .ss-content) .form-control, :is(.ss-legacy, .ss-content) .form-select {
+  min-height: 2.5rem; width: 100%; border: 1px solid var(--control-border, var(--border)); border-radius: 0.5rem; background: var(--surface); color: var(--foreground); padding: 0 0.6rem; font: inherit; font-size: 0.875rem;
+}
+:is(.ss-legacy, .ss-content) .form-label { display: block; margin-bottom: 0.25rem; font-size: 0.875rem; color: var(--muted); }
+:is(.ss-legacy, .ss-content) .form-check { display: flex; align-items: center; gap: 0.5rem; min-height: 2rem; }
+:is(.ss-legacy, .ss-content) .form-check-inline { display: inline-flex; margin-right: 0.75rem; }
+:is(.ss-legacy, .ss-content) .form-check-input { width: 1.1rem; height: 1.1rem; accent-color: var(--primary); }
+:is(.ss-legacy, .ss-content) .list-group { display: grid; margin: 0; padding: 0; list-style: none; border: 1px solid var(--border); border-radius: 0.75rem; overflow: hidden; }
+:is(.ss-legacy, .ss-content) .list-group-item { padding: 0.55rem 0.8rem; border-bottom: 1px solid var(--border); background: var(--surface); }
+:is(.ss-legacy, .ss-content) .list-group-item:last-child { border-bottom: 0; }
+:is(.ss-legacy, .ss-content) .list-group-item-action { cursor: pointer; }
+:is(.ss-legacy, .ss-content) .list-group-item-action:hover { background: var(--surface-2); }
+:is(.ss-legacy, .ss-content) .nav { display: flex; flex-wrap: wrap; gap: 0.25rem; padding: 0; margin: 0 0 0.75rem; list-style: none; border-bottom: 1px solid var(--border); }
+:is(.ss-legacy, .ss-content) .nav-link { min-height: 2.5rem; padding: 0 0.8rem; border: 0; border-bottom: 2px solid transparent; background: transparent; color: var(--muted); cursor: pointer; font: inherit; font-size: 0.9rem; }
+:is(.ss-legacy, .ss-content) .nav-link.active { color: var(--primary); border-bottom-color: var(--primary); font-weight: 600; }
+:is(.ss-legacy, .ss-content) .spinner-border { display: inline-block; width: 1.1rem; height: 1.1rem; border: 2px solid var(--border); border-top-color: var(--primary); border-radius: 50%; animation: ss-spin 0.8s linear infinite; }
+:is(.ss-legacy, .ss-content) .spinner-border-sm { width: 0.9rem; height: 0.9rem; }
+@keyframes ss-spin { to { transform: rotate(360deg); } }

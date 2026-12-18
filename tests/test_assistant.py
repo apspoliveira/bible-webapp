@@ -18,7 +18,10 @@ class FakeGemini(BaseHTTPRequestHandler):
         body = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
         FakeGemini.calls.append((self.headers.get("x-goog-api-key"), body))
         last = body["contents"][-1]
-        if last["role"] == "user" and "functionResponse" not in last["parts"][0]:
+        if "responseMimeType" in body.get("generationConfig", {}):
+            reply = {"candidates": [{"content": {"role": "model", "parts": [{"text": json.dumps(
+                {"nota": 14, "pontos_fortes": ["Citou o texto"], "em_falta": [], "sugestao": "Mais exemplos."})}]}}]}
+        elif last["role"] == "user" and "functionResponse" not in last["parts"][0]:
             reply = {"candidates": [{"content": {"role": "model", "parts": [
                 {"functionCall": {"name": "free_practice", "args": {"references": ["João 3:16"]}}}]}}]}
         else:
@@ -54,6 +57,7 @@ class AssistantTests(unittest.TestCase):
 
     def test_tool_call_is_run_and_the_action_returned(self):
         assistant.KEY_FILE = assistant.CONFIG.__class__(CONFIG) / "gemini.key"
+        FakeGemini.calls.clear()
         assistant.save_key("y" * 30)
         seen = []
 
@@ -66,6 +70,17 @@ class AssistantTests(unittest.TestCase):
         self.assertEqual(result["actions"], [{"type": "practice", "lines": ["João 3:16"]}])
         self.assertEqual(seen, [{"references": ["João 3:16"]}])
         self.assertEqual(FakeGemini.calls[0][0], "y" * 30)  # the key goes in a header, never in the address
+
+    def test_assess_returns_a_clamped_grade_and_sends_the_answer(self):
+        assistant.KEY_FILE = assistant.CONFIG.__class__(CONFIG) / "gemini.key"
+        FakeGemini.calls.clear()
+        assistant.save_key("z" * 30)
+        result = assistant.assess("Pergunta?", "Rm 14:1", "", "A minha resposta", 150, 200)
+        self.assertEqual(result["nota"], 10.0)  # 14 is clamped to the 0-10 scale
+        self.assertEqual(result["pontos_fortes"], ["Citou o texto"])
+        sent = FakeGemini.calls[-1][1]["contents"][0]["parts"][0]["text"]
+        self.assertIn("A minha resposta", sent)
+        self.assertIn("entre 150 e 200", sent)
 
 
 if __name__ == "__main__":

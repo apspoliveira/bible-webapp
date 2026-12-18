@@ -68,8 +68,8 @@ export function verseText(books: BibleBook[], p: Position) {
 }
 
 function referencesInLine(line: string): Ref[] {
-  const box = document.createElement('div');
-  box.innerHTML = window.BibleRefs!.linkify(line);
+  // DOMParser builds an inert document: nothing in the text can run while the links are read.
+  const box = new DOMParser().parseFromString(`<body>${window.BibleRefs!.linkify(line)}</body>`, 'text/html').body;
   const found: Ref[] = [];
   box.querySelectorAll<HTMLAnchorElement>('a.ref').forEach((a) => {
     const [bookIdx, chapter, verseStart, verseEnd] = (a.dataset.ref ?? '').split('.').map(Number);

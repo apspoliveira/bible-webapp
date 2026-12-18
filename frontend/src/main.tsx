@@ -1,3 +1,4 @@
+import { initBibleStyle } from '@/components/layout/appearance';
 import { lazy, StrictMode, Suspense, type ReactNode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { createBrowserRouter, Navigate, Outlet, RouterProvider, useLocation, useParams } from 'react-router';
@@ -18,6 +19,7 @@ const CommentaryRankingPage = lazy(() => import('@/pages/rankings').then((m) => 
 
 const ThompsonChainPage = lazy(() => import('@/pages/thompson-chain').then((m) => ({ default: m.ThompsonChainPage })));
 const CrossrefsPage = lazy(() => import('@/pages/crossrefs').then((m) => ({ default: m.CrossrefsPage })));
+const QuizPage = lazy(() => import('@/pages/quiz').then((m) => ({ default: m.QuizPage })));
 const VerseListsPage = lazy(() => import('@/pages/verse-lists').then((m) => ({ default: m.VerseListsPage })));
 const CommentaryPage = lazy(() => import('@/pages/commentary').then((m) => ({ default: m.CommentaryPage })));
 const ThemesPage = lazy(() => import('@/pages/themes').then((m) => ({ default: m.ThemesPage })));
@@ -25,7 +27,12 @@ const PracticePage = lazy(() => import('@/pages/practice').then((m) => ({ defaul
 const MarkWordsPage = lazy(() => import('@/pages/mark-words').then((m) => ({ default: m.MarkWordsPage })));
 const LibraryPage = lazy(() => import('@/pages/library').then((m) => ({ default: m.LibraryPage })));
 const HubPage = lazy(() => import('@/pages/hub').then((m) => ({ default: m.HubPage })));
-const NyxPage = lazy(() => import('@/pages/nyx').then((m) => ({ default: m.NyxPage })));
+// the component gallery is for development only: in the production build it (and its three.js effects) is left out
+const BiblePage = lazy(() => import('@/pages/bible').then((m) => ({ default: m.BiblePage })));
+const PassagePage = lazy(() => import('@/pages/bible').then((m) => ({ default: m.PassagePage })));
+const LessonPage = lazy(() => import('@/pages/lesson').then((m) => ({ default: m.LessonPage })));
+const PassageStudyPage = lazy(() => import('@/pages/passage-study').then((m) => ({ default: m.PassageStudyPage })));
+const NyxPage = import.meta.env.DEV ? lazy(() => import('@/pages/nyx').then((m) => ({ default: m.NyxPage }))) : null;
 
 // Loading a page's code when the pointer or focus reaches a link to it, so the click opens it at once.
 const PREFETCH: Record<string, () => Promise<unknown>> = {
@@ -35,6 +42,7 @@ const PREFETCH: Record<string, () => Promise<unknown>> = {
   '/temas/cadeia-thompson': () => import('@/pages/thompson-chain'),
   '/estudar/referencias': () => import('@/pages/crossrefs'),
   '/praticar/listas-de-versiculos': () => import('@/pages/verse-lists'),
+  '/praticar/quiz': () => import('@/pages/quiz'),
   '/estudar/comentario': () => import('@/pages/commentary'),
   '/temas/procurar': () => import('@/pages/themes'),
   '/praticar/memorizar': () => import('@/pages/practice'),
@@ -94,6 +102,16 @@ function Providers() {
 }
 
 
+// A tab that was open before an update asks for page files that no longer exist: reload once to get the new version.
+window.addEventListener('vite:preloadError', (event) => {
+  event.preventDefault();
+  if (sessionStorage.getItem('reloaded-for-update') !== '1') {
+    sessionStorage.setItem('reloaded-for-update', '1');
+    window.location.reload();
+  }
+});
+window.addEventListener('load', () => setTimeout(() => sessionStorage.removeItem('reloaded-for-update'), 5000));
+
 const router = createBrowserRouter(
   [
     {
@@ -103,7 +121,11 @@ const router = createBrowserRouter(
           element: <AppShell />,
           children: [
             { index: true, element: <HomePage /> },
-            { path: 'componentes-nyx', element: page(<NyxPage />) },
+            { path: 'estudar/biblia', element: page(<BiblePage />) },
+            { path: 'estudar/passagem', element: page(<PassagePage />) },
+            { path: 'estudar/licao', element: page(<LessonPage />) },
+            { path: 'estudar/estudo', element: page(<PassageStudyPage />) },
+            ...(NyxPage ? [{ path: 'componentes-nyx', element: page(<NyxPage />) }] : []),
             { path: 'estudar', element: page(<HubPage />) },
             { path: 'praticar', element: <HubOrRedirect to="/praticar/memorizar" /> },
             { path: 'praticar/memorizar', element: page(<PracticePage />) },
@@ -121,6 +143,7 @@ const router = createBrowserRouter(
             { path: 'temas-dicionarios', element: <Navigate to="/temas/procurar?fonte=dicionarios" replace /> },
             { path: 'temas-biblioteca', element: <Navigate to="/temas/procurar?fonte=biblioteca" replace /> },
             { path: 'praticar/maratona-tsk', element: page(<TskMarathonPage />) },
+            { path: 'praticar/quiz', element: page(<QuizPage />) },
             { path: 'estudar/marcar/ranking', element: page(<HighlightRankingPage />) },
             { path: 'estudar/comentario/mais-comentados', element: page(<CommentaryRankingPage />) },
             {
@@ -139,6 +162,7 @@ const router = createBrowserRouter(
   { basename: '/app' },
 );
 
+initBibleStyle();
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <ThemeProvider>

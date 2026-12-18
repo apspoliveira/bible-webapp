@@ -6,6 +6,7 @@ const control =
   'h-11 w-full rounded-lg border border-[var(--control-border)] bg-surface px-3 text-sm text-foreground shadow-xs transition-colors placeholder:text-muted/80 hover:border-muted/50 focus-visible:outline-2 focus-visible:outline-transparent focus-visible:border-primary focus-visible:ring-4 focus-visible:ring-ring sm:h-10 disabled:cursor-not-allowed disabled:opacity-50';
 
 export function Label({ className, ...props }: ComponentProps<'label'>) {
+  // oxlint-disable-next-line jsx-a11y/label-has-associated-control -- the caller gives htmlFor or wraps a control
   return <label className={cn('mb-1.5 block text-sm font-medium text-muted', className)} {...props} />;
 }
 
@@ -93,7 +94,7 @@ export function Segmented<T extends string>({
           aria-pressed={tabs ? undefined : value === o.value}
           onClick={() => onChange(o.value)}
           className={cn(
-            'min-h-9 shrink-0 cursor-pointer rounded-lg px-4 text-sm font-medium transition-all duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary',
+            'min-h-11 shrink-0 cursor-pointer rounded-lg px-5 text-base font-medium transition-all duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary',
             value === o.value ? 'bg-surface font-semibold text-primary shadow-[0_1px_2px_rgb(24_33_58/0.16),0_8px_14px_-10px_rgb(24_33_58/0.5)]' : 'text-muted hover:bg-surface/60 hover:text-foreground',
           )}
         >

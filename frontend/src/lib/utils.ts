@@ -26,6 +26,12 @@ export function downloadText(filename: string, content: string, type = 'text/pla
   URL.revokeObjectURL(url);
 }
 
+/** A file name that every system accepts: reserved and control characters become «-», trailing dots and spaces go. */
+export function safeFileName(name: string) {
+  // eslint-disable-next-line no-control-regex -- control characters are exactly what a file name must not contain
+  return name.toLocaleLowerCase('pt-PT').replace(/[<>:"/\\|?*\u0000-\u001f]/g, '-').replace(/[. ]+$/g, '');
+}
+
 export function csvField(value: string | number) {
   return '"' + String(value).replace(/"/g, '""') + '"';
 }

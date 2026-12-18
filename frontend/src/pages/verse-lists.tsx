@@ -37,7 +37,7 @@ export function VerseListsPage() {
         }
       />
       {state.status === 'loading' && <Loading>A carregar…</Loading>}
-      {state.status === 'error' && <Notice tone="error">{state.error}</Notice>}
+      {state.status === 'error' && <Notice tone="error" onRetry={state.retry}>{state.error}</Notice>}
       {state.status === 'ready' && <Generator books={state.data} />}
     </Page>
   );

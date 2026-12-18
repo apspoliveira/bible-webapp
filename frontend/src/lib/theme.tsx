@@ -11,6 +11,7 @@ export const LOOKS = [
   { id: 'classico', label: 'Clássico', hint: 'Azul de manuscrito e ouro' },
   { id: 'pergaminho', label: 'Pergaminho', hint: 'Papel quente, letra com serifa' },
   { id: 'moderno', label: 'Moderno', hint: 'Violeta sobre cinzento frio' },
+  { id: 'ministerio', label: 'Ministério', hint: 'Branco, azul institucional e ouro; títulos em letra seca' },
   { id: 'legivel', label: 'Legível', hint: 'Letra Atkinson Hyperlegible, para baixa visão' },
   { id: 'contraste', label: 'Alto contraste', hint: 'Preto e branco, bordas fortes' },
 ] as const;

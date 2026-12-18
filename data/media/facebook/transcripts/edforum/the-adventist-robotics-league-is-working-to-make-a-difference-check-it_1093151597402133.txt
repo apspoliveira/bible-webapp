@@ -1,0 +1,61 @@
+[00:00:00] The Adventist Robotics League is working to make a difference!
+[00:00:04] Check it out.
+[00:00:05] These STEM initiatives are inspiring women and girls around the globe | Mashable
+[00:00:10] India Bhalla-Ladd, a junior at National Cathedral School, troubleshoots her product, Plantech, during a camp for coding software at Georgetown University for Continuing Studies in Washington, D.C., on Aug.
+[00:00:22] 12, 2015.
+[00:00:23] Credit: Nikki Kahn/The Washington Post via Getty Images
+[00:00:26] Our society is inching toward a future when the phrase "you code like a girl" will be a compliment of the highest order.
+[00:00:34] But there are significant hurdles before we get there.
+[00:00:37] The statistics behind women in STEM (science, technology, engineering and math) are still far from indicating an even playing field.
+[00:00:45] To let girls in, the tech industry is thinking pink.
+[00:00:48] But that isn't enough.
+[00:00:50] According to the U.S.
+[00:00:51] Department of Commerce, female employees fill fewer than 25% of STEM jobs -- even though they make up nearly half of the overall workforce.
+[00:01:00] In the startup world, just 5% of women head up their own companies.
+[00:01:04] And these disheartening numbers haven't changed much in the past decade.
+[00:01:08] It will likely take a combination of political activism and global societal shifts to truly make a difference, but there are glimmers of hope.
+[00:01:17] Promising government initiatives, as well as NGOs, nonprofits, events and startups -- all with the goal of introducing women and girls to STEM fields and futures -- are on the rise.
+[00:01:28] And it's not just an American issue.
+[00:01:30] Young women around the world are banding together and using technology to shatter the glass ceiling.
+[00:01:36] While this isn't nearly a comprehensive list, we've examined some impactful initiatives that are inspiring women to advance within STEM careers across the globe.
+[00:01:46] Global efforts to get our girls interested in STEM
+[00:01:49] Original image has been replaced.
+[00:01:52] Developed nations may have a leg up when it comes to introducing young girls to STEM careers, but often, an antiquated cultural status quo and a lack of governmental support can hinder real progress.
+[00:02:04] In the developing world, even more challenges arise.
+[00:02:07] These regions -- or at least pockets within them -- are attempting to close the gender gap, one line of code at a time.
+[00:02:14] Within the U.S., the White House has pledged not only to broaden the scope of STEM educational opportunities, but also to tackle the gender gap within technical and scientific fields -- as well as encourage other underrepresented groups to pursue STEM careers.
+[00:02:30] Beyond government initiatives, programs like the New York Academy of Sciences' 1000 Girls -- 1000 Futures, The Scientista Foundation and Million Women Mentors are just a few notable efforts making strides.
+[00:02:43] Stats show that #STEM jobs pay women better with women still remain underrepresented #WomeninSTEM #MWMentors pic.twitter.com/LbcrB2PKRG— MillionWomenMentors (@MillionWMentors) November 17, 2015
+[00:02:55] In Canada, nonprofits and programs such as hEr VOLUTION, the Society for Canadian Women in Science and Technology and the Canadian Coalition of Women in Engineering, Science, Trades and Technology (CCWESTT) are attempting to close the gap.
+[00:03:09] According to a 2012 study by the Elsevier Foundation, Brazil ranks first in STEM gender equality, largely due to progressive social policies, including state-funded tuition for young people.
+[00:03:21] Ciência sem Fronteiras, or the Brazil Scientific Mobility Program, is a government initiative to send 75,000 Brazilian students abroad for STEM training and education.
+[00:03:31] The private sector is also expected to fund or contribute to an additional 25,000 scholarships.
+[00:03:37] The UNESCO Bangkok report A Complex Formula: Girls and Women in Science, Technology, Engineering and Mathematics in Asia detailed a few of the challenges facing women in Asia.
+[00:03:48] These include gender stereotypes, social anxiety and a lack of regional female role models in STEM fields.
+[00:03:54] At the time of the 2015 report, only three of 18 countries -- the Philippines, Thailand and Kazakhstan -- had equal or above-proportion representations of female researchers in science, tech and innovation.
+[00:04:07] What share of scientists are women in your country?
+[00:04:10] See the latest data on #WomenInSTEM https://t.co/etSEdKUQR4 pic.twitter.com/hrmfJajSf6— UNESCO Statistics (@UNESCOstat) January 18, 2016
+[00:04:18] But there are a few notable programs within the region that are starting to demonstrate progress.
+[00:04:24] In Singapore, for example, the nonprofit educational organization Destination Imagination provides a challenge-based atmosphere to encourage young girls to flex their creative skills in technical arenas.
+[00:04:37] This series of workshops targets girls ages 10-15, and incorporates STEM-focused challenges such as designing or building vehicles.
+[00:04:45] Next door in Malaysia, the National Association of Women Entrepreneurs of Malaysia (NAWEM) is an NGO that unites female entrepreneurs in the fields of manufacturing, IT, aerospace, engineering and more.
+[00:04:57] The organization fosters both personal growth and business networking connections, and provides members with opportunities to participate in international and community-based conventions, conferences and mentorship events.
+[00:05:11] Indian Girls Code with girls from the Annai Ashram Orphanage learning to code in @Scratch #GirlsWhoCode #Coding pic.twitter.com/QUmNsi8H3y— IndianGirlsCode (@IndianGirlsCode) October 6, 2015
+[00:05:23] Indian Girls Code, a free program in India led by robotics education company Robotix, is inspiring girls to become involved in computer science and technology.
+[00:05:32] It focuses particularly on girls who come from underprivileged backgrounds.
+[00:05:37] The movement is closely tied to the Indian Robotix League, which hosts an annual robotics competition and training event dedicated to young innovators.
+[00:05:46] The first iteration of the Indian Girls Code program was held at an all-girls orphanage in Trichy, and led 25 girls between the ages of 7-12 through a series of workshops, helping them learn to code and create "real-world applications for real-world problems."
+[00:06:02] The UK is another nation struggling with gender equality in STEM.
+[00:06:06] One 2013 study found that, although 42% of mathematics undergraduates are female, only 6% of professors in the field are women.
+[00:06:14] Nordic regions and smaller European countries, meanwhile, sometimes struggle to provide as many opportunities as their wealthier neighbors.
+[00:06:23] The latest report from the Gender Equality Index, which measures gender equality policies across 28 countries in the European Union, found that in the "work" category, women in Slovakia, Croatia, the Czech Republic and Italy ranked significantly low, indicating limited access to equal employment opportunities.
+[00:06:42] The cause of this is largely speculation, but segregated labor markets, societal expectations and family structure might be factors.
+[00:06:50] Nevertheless, there's no shortage of organizations and initiatives attempting to tackle this issue throughout Europe.
+[00:06:57] Experiencing #oculus at the #WISEAwards2015 conference expo #womenintech A photo posted by WISE Campaign (@wise_campaign) on Nov 12, 2015 at 5:08am PST
+[00:07:06] The European Centre for Women and Technology is a partnership of more than 130 organizations that support women in tech from all over Europe.
+[00:07:15] Additionally, the European Ada Awards makes a concerted effort to recognize women in technology, issuing annual awards such as "Digital Girl of the Year," "Digital Woman of the Year" and "Digital Impact Organization of the Year."
+[00:07:29] The WISE campaign is another example of a movement to recognize noteworthy accomplishments by women in science and technology, with the mission of adding another 1 million women to the STEM workforce in the UK.
+[00:07:42] Estonia has produced several events and programs over the past couple of years on a more regional level.
+[00:07:48] Digigirls is a tech-focused event featuring high school students with an interest in IT, and TechSisters is a nonprofit working to inspire women within local communities.
+[00:07:59] The Australian government has made a significant push to get more women invested in STEM education and careers, and has pledged to invest $13 million over the next five years to make it happen.
+[00:08:10] "Diversity underlies innovation." - Pro

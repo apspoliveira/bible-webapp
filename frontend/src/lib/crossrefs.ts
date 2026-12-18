@@ -3,7 +3,61 @@
 // src/js/crossrefs-utils.js, the same module the legacy page uses.
 import type { BibleBook, TskTarget } from '@/lib/legacy';
 
-/* eslint-disable @typescript-eslint/no-explicit-any */
+/** Verse density of coloured words (from src/js/crossrefs-utils.js). */
+export interface ColorDensity {
+  contentWordCount: number;
+  scorePerWord: number;
+  coloredWordsPerWord: number;
+  divineTermsPerWord: number;
+}
+export interface SynonymPair {
+  source: string;
+  target: string;
+}
+interface LexicalMetrics {
+  synonymMatchCount: number;
+  synonymPairs: SynonymPair[];
+  synonymPerWord: number;
+  strongMatchCount: number;
+  strongPerWord: number;
+}
+type StrongSource = Record<string, unknown> | undefined;
+interface StrongSources {
+  hebrew: StrongSource;
+  greek: StrongSource;
+  lxx: StrongSource;
+}
+interface RankingRecord {
+  bookIdx: number;
+  chapter: number;
+  verse: number;
+}
+/** The helpers the older page already uses; the app reuses them through `window.CrossrefsUtils`. */
+export interface CrossrefsUtilsApi {
+  normalizeWeights(weights: unknown): Weights;
+  buildSourceWordSet(texts: unknown[]): Record<string, true>;
+  buildSourceStrongSet(nodes: StartNode[], sources: StrongSources): Record<string, true>;
+  computeVerseDensity(record: RankingRecord, weights: Weights): ColorDensity;
+  compareColorDensity(a: ColorDensity, b: ColorDensity, as: number, bs: number, ast: number, bst: number, weights: Weights): number;
+  computeTargetLexicalMetrics(
+    sourceWords: Record<string, true>, sourceStrongs: Record<string, true>,
+    book: number, chapter: number, verseStart: number, verseEnd: number,
+    books: BibleBook[], sources: StrongSources, weights: Weights,
+  ): LexicalMetrics;
+  computeRelevanceScore(item: CrossRef, weights: Weights): number;
+  effectiveColoredScore(density: ColorDensity, synonymPerWord: number, strongPerWord: number, weights: Weights): number;
+  expandPassagesToNodes(passages: unknown[], books: BibleBook[]): StartNode[];
+  parseMultiplePassages(text: string, books: BibleBook[]): unknown[] | null;
+}
+declare global {
+  interface Window {
+    CrossrefsUtils?: CrossrefsUtilsApi;
+    BDB_VERSE_STRONGS?: StrongSource;
+    THAYER_VERSE_STRONGS?: StrongSource;
+    LXX_VERSE_STRONGS?: StrongSource;
+  }
+}
+
 export interface Weights {
   coloredWord: number;
   divineTerm: number;
@@ -49,9 +103,9 @@ export interface CrossRef {
   from: string;
   outgoingCount: number;
   incomingCount: number;
-  colorDensity: any;
+  colorDensity: ColorDensity | null;
   synonymMatchCount: number;
-  synonymPairs: { source: string; target: string }[];
+  synonymPairs: SynonymPair[];
   synonymPerWord: number;
   strongMatchCount: number;
   strongPerWord: number;
@@ -64,7 +118,11 @@ export interface ExploreResult {
   truncated: boolean;
 }
 
-export const utils = () => (window as any).CrossrefsUtils;
+export const utils = (): CrossrefsUtilsApi => {
+  const api = window.CrossrefsUtils;
+  if (!api) throw new Error('Os auxiliares de referências cruzadas não estão carregados.');
+  return api;
+};
 
 export function formatRef(books: BibleBook[], bookIdx: number, chapter: number, verseStart: number, verseEnd = verseStart) {
   const name = books[bookIdx].name;
@@ -78,14 +136,14 @@ function refText(books: BibleBook[], b: number, c: number, vs: number, ve: numbe
   return lines.join('\n');
 }
 
-let densityCache: { key: string; map: Map<string, any> } | null = null;
+let densityCache: { key: string; map: Map<string, ColorDensity> } | null = null;
 
 export function explore(books: BibleBook[], start: Start, o: Options): ExploreResult {
   const refs = window.TSK_REFS;
   if (!Array.isArray(refs) || !refs.length) throw new Error('Os dados de referências cruzadas não estão disponíveis.');
   const u = utils();
   const w: Weights = u.normalizeWeights(o.weights);
-  const g = window as any;
+  const g = window;
   const strongSources = { hebrew: g.BDB_VERSE_STRONGS, greek: g.THAYER_VERSE_STRONGS, lxx: g.LXX_VERSE_STRONGS };
   const sourceTexts = start.nodes.map((n) => books[n.bookIdx]?.chapters[n.chapter - 1]?.[n.verse - 1]).filter(Boolean);
   const sourceWords = w.synonym > 0 ? u.buildSourceWordSet(sourceTexts) : Object.create(null);
@@ -94,21 +152,22 @@ export function explore(books: BibleBook[], start: Start, o: Options): ExploreRe
 
   const needColor = o.priority === 'colored' || o.sort === 'colored';
   const sourceColored = new Set<string>();
-  let density: Map<string, any> | null = null;
+  let density: Map<string, ColorDensity> | null = null;
   if (needColor) {
     if (!g.HighlightRankingData || !g.BibleHighlight) throw new Error('O ranking de palavras coloridas não está disponível.');
     const wkey = `${w.coloredWord}:${w.divineTerm}`;
     if (!densityCache || densityCache.key !== wkey) {
       const ranking = g.HighlightRankingData.buildRecords(books, g.BibleHighlight);
-      const map = new Map<string, any>();
+      const map = new Map<string, ColorDensity>();
       for (const r of ranking.records) map.set(key(r.bookIdx, r.chapter, r.verse), u.computeVerseDensity(r, w));
       densityCache = { key: wkey, map };
     }
     density = densityCache.map;
-    const norm = (word: string) => (g.BibleHighlight.stripAccents ? g.BibleHighlight.stripAccents(word) : word).toLocaleLowerCase('pt');
+    const highlight = g.BibleHighlight as { stripAccents?: (word: string) => string; computeSpans: (words: string[]) => unknown[] };
+    const norm = (word: string) => (highlight.stripAccents ? highlight.stripAccents(word) : word).toLocaleLowerCase('pt');
     for (const n of start.nodes) {
       const words = (books[n.bookIdx]?.chapters[n.chapter - 1]?.[n.verse - 1] ?? '').split(/\s+/).filter(Boolean);
-      g.BibleHighlight.computeSpans(words).forEach((style: unknown, i: number) => {
+      highlight.computeSpans(words).forEach((style: unknown, i: number) => {
         if (style && words[i]) sourceColored.add(norm(words[i]));
       });
     }
@@ -128,7 +187,7 @@ export function explore(books: BibleBook[], start: Start, o: Options): ExploreRe
     }
     return { contentWordCount: t.contentWordCount / n, scorePerWord: t.scorePerWord / n, coloredWordsPerWord: t.coloredWordsPerWord / n, divineTermsPerWord: t.divineTermsPerWord / n };
   };
-  const cmpDensity = (a: any, b: any, as: number, bs: number, ast: number, bst: number) => u.compareColorDensity(a, b, as, bs, ast, bst, w);
+  const cmpDensity = (a: ColorDensity, b: ColorDensity, as: number, bs: number, ast: number, bst: number) => u.compareColorDensity(a, b, as, bs, ast, bst, w);
 
   const outgoingCache = new Map<string, number>();
   const outgoing = (b: number, c: number, v: number) => {
@@ -157,9 +216,9 @@ export function explore(books: BibleBook[], start: Start, o: Options): ExploreRe
     ref: TskTarget;
     text: string;
     outgoing: number;
-    colorDensity: any;
+    colorDensity: ColorDensity | null;
     synonymMatchCount: number;
-    synonymPairs: any[];
+    synonymPairs: SynonymPair[];
     synonymPerWord: number;
     strongMatchCount: number;
     strongPerWord: number;
@@ -167,7 +226,7 @@ export function explore(books: BibleBook[], start: Start, o: Options): ExploreRe
   }
   const compareConnections = (a: Cand, b: Cand) => {
     if (o.priority === 'colored') {
-      return cmpDensity(a.colorDensity, b.colorDensity, a.synonymPerWord, b.synonymPerWord, a.strongPerWord, b.strongPerWord) ||
+      return (a.colorDensity && b.colorDensity ? cmpDensity(a.colorDensity, b.colorDensity, a.synonymPerWord, b.synonymPerWord, a.strongPerWord, b.strongPerWord) : 0) ||
         a.ref[0] - b.ref[0] || a.ref[1] - b.ref[1] || a.ref[2] - b.ref[2] || a.index - b.index;
     }
     if (o.priority === 'connected') return b.outgoing - a.outgoing || b.strongPerWord - a.strongPerWord || b.synonymPerWord - a.synonymPerWord;
@@ -185,8 +244,14 @@ export function explore(books: BibleBook[], start: Start, o: Options): ExploreRe
   let cursor = 0;
   const bestDepth = new Map<string, number>();
   const processed = new Map<string, number>();
-  const byRef = new Map<string, any>();
-  const results: any[] = [];
+  interface Found {
+    reference: string; text: string; bookIdx: number; chapter: number; verseStart: number; verseEnd: number;
+    outgoingCount: number; colorDensity: ColorDensity | null; synonymMatchCount: number; synonymPairs: SynonymPair[];
+    synonymPerWord: number; strongMatchCount: number; strongPerWord: number; incomingCount: number;
+    incomingSources: Map<string, number>; incomingReferences: { from: string; depth: number }[];
+  }
+  const byRef = new Map<string, Found>();
+  const results: Found[] = [];
   let explored = 0;
   let listed = 0;
   let maxDepth = 0;
@@ -257,7 +322,7 @@ export function explore(books: BibleBook[], start: Start, o: Options): ExploreRe
           strongPerWord: item.strongPerWord,
           incomingCount: 0,
           incomingSources: new Map<string, number>(),
-          incomingReferences: [] as { from: string; depth: number }[],
+          incomingReferences: [],
         };
         byRef.set(reference, entry);
         results.push(entry);

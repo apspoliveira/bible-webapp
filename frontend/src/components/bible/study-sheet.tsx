@@ -1,5 +1,6 @@
 import { ArrowLeft, ChevronDown, ChevronUp, X } from 'lucide-react';
 import { useEffect, useMemo, useRef } from 'react';
+import { SidePanel } from '@/components/study/side-panel';
 import { Button } from '@/components/ui/button';
 import { PassageStudy } from '@/components/study/passage-study';
 import { StudyNavContext } from '@/components/study/ref-text';
@@ -47,7 +48,7 @@ export function StudySheet({
   const single = stack.length === 1 && p.verseStart === p.verseEnd && p.chapter === p.chapterEnd;
   const lastVerse = (books[p.bookIdx]?.chapters[p.chapter - 1] ?? []).length;
   return (
-    <aside aria-label="Estudo do texto bíblico" className="fixed inset-y-0 right-0 z-50 flex w-full flex-col border-l border-border bg-surface shadow-2xl sm:w-[30rem]">
+    <SidePanel>
       <header className="flex items-center gap-2 border-b border-border px-3 py-2">
         {stack.length > 1 && (
           <Button variant="ghost" size="icon" aria-label="Voltar ao texto anterior" onClick={onBack}>
@@ -55,7 +56,7 @@ export function StudySheet({
           </Button>
         )}
         <div className="min-w-0 flex-1">
-          <p className="text-sm text-muted">Texto bíblico</p>
+          <p className="text-base text-muted">Texto bíblico</p>
           <h2 className="truncate font-serif text-xl font-semibold">{formatPassage(p, books)}</h2>
         </div>
         {single && (
@@ -78,6 +79,6 @@ export function StudySheet({
           <PassageStudy key={`${p.bookIdx}.${p.chapter}.${p.verseStart}.${p.chapterEnd}.${p.verseEnd}`} books={books} passage={p} />
         </StudyNavContext.Provider>
       </div>
-    </aside>
+    </SidePanel>
   );
 }

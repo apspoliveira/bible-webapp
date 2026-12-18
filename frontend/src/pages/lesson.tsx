@@ -82,17 +82,6 @@ function Lesson({ books }: { books: BibleBook[] }) {
     const entry = { passages, label, attr, dayId };
     setStack((s) => (nested ? [...s, entry] : [entry]));
   }, []);
-  // body padding so the text is not hidden behind the panel on a wide screen
-  useEffect(() => {
-    const main = document.getElementById('conteudo');
-    if (!main) return;
-    const wide = window.matchMedia('(min-width: 1280px)').matches;
-    main.style.paddingRight = stack.length && wide ? '30rem' : '';
-    return () => {
-      main.style.paddingRight = '';
-    };
-  }, [stack.length]);
-
   const select = useCallback((id: string, focusQuestion?: number | null, scope?: string) => {
     focus.current = focusQuestion ?? null;
     if (id === 'deep') {
@@ -227,7 +216,7 @@ function Lesson({ books }: { books: BibleBook[] }) {
         <StudyNavContext.Provider value={(ref) => { const p = passageFromKey(ref) ?? passageFromRef(ref); if (p && books[p.bookIdx]) open([p], undefined, null, null, stack.length > 0); }}>
         <LessonProvider value={ctx}>
           <nav id="ss-tabs" aria-label="Dias da lição" className="sticky top-0 z-20 -mx-4 mb-4 bg-background/95 px-4 py-2 backdrop-blur">
-            <ul role="tablist" className="flex gap-1.5 overflow-x-auto pb-1">
+            <ul role="tablist" className="flex flex-wrap gap-1.5 pb-1">
               {[
                 { id: 'overview', label: 'Visão geral', icon: <LayoutGrid className="size-4" aria-hidden /> },
                 { id: 'deep', label: 'Estudo exaustivo', icon: <SearchCheck className="size-4" aria-hidden /> },

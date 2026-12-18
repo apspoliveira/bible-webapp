@@ -19,6 +19,7 @@ const CommentaryRankingPage = lazy(() => import('@/pages/rankings').then((m) => 
 
 const ThompsonChainPage = lazy(() => import('@/pages/thompson-chain').then((m) => ({ default: m.ThompsonChainPage })));
 const CrossrefsPage = lazy(() => import('@/pages/crossrefs').then((m) => ({ default: m.CrossrefsPage })));
+const WrittenPage = lazy(() => import('@/pages/written').then((m) => ({ default: m.WrittenPage })));
 const QuizPage = lazy(() => import('@/pages/quiz').then((m) => ({ default: m.QuizPage })));
 const VerseListsPage = lazy(() => import('@/pages/verse-lists').then((m) => ({ default: m.VerseListsPage })));
 const CommentaryPage = lazy(() => import('@/pages/commentary').then((m) => ({ default: m.CommentaryPage })));
@@ -43,6 +44,7 @@ const PREFETCH: Record<string, () => Promise<unknown>> = {
   '/estudar/referencias': () => import('@/pages/crossrefs'),
   '/praticar/listas-de-versiculos': () => import('@/pages/verse-lists'),
   '/praticar/quiz': () => import('@/pages/quiz'),
+  '/praticar/escrever': () => import('@/pages/written'),
   '/estudar/comentario': () => import('@/pages/commentary'),
   '/temas/procurar': () => import('@/pages/themes'),
   '/praticar/memorizar': () => import('@/pages/practice'),
@@ -144,6 +146,7 @@ const router = createBrowserRouter(
             { path: 'temas-biblioteca', element: <Navigate to="/temas/procurar?fonte=biblioteca" replace /> },
             { path: 'praticar/maratona-tsk', element: page(<TskMarathonPage />) },
             { path: 'praticar/quiz', element: page(<QuizPage />) },
+            { path: 'praticar/escrever', element: page(<WrittenPage />) },
             { path: 'estudar/marcar/ranking', element: page(<HighlightRankingPage />) },
             { path: 'estudar/comentario/mais-comentados', element: page(<CommentaryRankingPage />) },
             {

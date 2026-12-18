@@ -18,7 +18,7 @@ export function Occurrences({ strong, item }: { strong: string; item: VerseId })
   const [lines, setLines] = useState<string[] | null>(null);
   return (
     <details
-      className="text-sm"
+      className="text-base"
       onToggle={(event) => {
         if (event.currentTarget.open && !lines) {
           const text = window.StrongConcordance?.renderOccurrences(strong, item.bookIdx, item.chapter, item.verse) ?? '';
@@ -30,12 +30,12 @@ export function Occurrences({ strong, item }: { strong: string; item: VerseId })
       {lines && (
         <div className="mt-1 grid gap-1">
           {lines.slice(0, shown).map((line, i) => (
-            <RefText key={i} text={line} portuguese className="text-sm" />
+            <RefText key={i} text={line} portuguese className="text-base" />
           ))}
           {!lines.length && <p className="text-muted">Sem outras ocorrências.</p>}
           <PracticeFromText text={lines.join('\n')} portuguese label="Prática livre com todas as ocorrências" />
           {shown < lines.length && (
-            <Button variant="ghost" size="sm" className="justify-self-start" onClick={() => setShown((n) => n + LINES)}>
+            <Button variant="ghost" className="justify-self-start" onClick={() => setShown((n) => n + LINES)}>
               Mostrar mais ({lines.length - shown})
             </Button>
           )}
@@ -57,8 +57,8 @@ function VerseOriginal({ books, item }: { books: BibleBook[]; item: VerseId }) {
           {formatPassage(here, books)}
         </StudyLink>
       </h4>
-      <p className="reading-text text-sm text-muted">{verseText(books, item.bookIdx, item.chapter, item.verse)}</p>
-      {!entries.length && <p className="text-sm text-muted">Sem etiquetas de Strong para este versículo.</p>}
+      <p className="reading-text text-base text-muted">{verseText(books, item.bookIdx, item.chapter, item.verse)}</p>
+      {!entries.length && <p className="text-base text-muted">Sem etiquetas de Strong para este versículo.</p>}
       {entries.map((e) => (
         <Entry key={e.strong} name={`${e.name} · ${e.strong}`} badge={`${freq[e.strong] ?? 0}×`}>
           <TranslatedText text={e.text} cacheKey={e.strong} />
@@ -67,7 +67,7 @@ function VerseOriginal({ books, item }: { books: BibleBook[]; item: VerseId }) {
       ))}
       {lxx.length > 0 && (
         <details className="rounded-lg">
-          <summary className="cursor-pointer text-sm font-semibold">Septuaginta (LXX): {lxx.length} palavras gregas</summary>
+          <summary className="cursor-pointer text-base font-semibold">Septuaginta (LXX): {lxx.length} palavras gregas</summary>
           <div className="mt-1 grid gap-1.5">
             {lxx.map((x) => (
               <Entry key={x.strong} name={`${x.strong} · ${x.text.split(/[\n.;]/)[0].slice(0, 60)}`}>
@@ -104,7 +104,7 @@ export function OriginalTab({ books, passage: p }: { books: BibleBook[]; passage
   return (
     <div className="grid gap-2">
       <h3 className="font-serif text-lg font-semibold">{ot ? 'Palavras do original em hebraico' : 'Palavras do original em grego'}</h3>
-      <p className="text-sm text-muted">
+      <p className="text-base text-muted">
         {ot
           ? 'Hebraico: Brown-Driver-Briggs, com a palavra portuguesa correspondente. Abra uma palavra para ver o léxico e todas as ocorrências. A Septuaginta (LXX) mostra as palavras gregas usadas na tradução antiga, ligando o vocabulário do AT ao NT.'
           : 'Grego: léxico de Thayer, com a palavra portuguesa correspondente. Abra uma palavra para ver o léxico e todas as ocorrências.'}
@@ -113,7 +113,7 @@ export function OriginalTab({ books, passage: p }: { books: BibleBook[]; passage
         <VerseOriginal key={`${item.chapter}:${item.verse}`} books={books} item={item} />
       ))}
       {shown < verses.length && (
-        <Button variant="ghost" size="sm" className="justify-self-start" onClick={() => setShown((n) => n + PAGE)}>
+        <Button variant="ghost" className="justify-self-start" onClick={() => setShown((n) => n + PAGE)}>
           Mostrar mais {Math.min(PAGE, verses.length - shown)} de {verses.length - shown}
         </Button>
       )}

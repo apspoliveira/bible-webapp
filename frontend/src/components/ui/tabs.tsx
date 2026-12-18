@@ -42,7 +42,7 @@ export function Tabs({ tabs, variant = 'line', label, defaultId, remember }: { t
             key={tab.id}
             value={tab.id}
             className={cn(
-              'inline-flex min-h-12 shrink-0 cursor-pointer items-center gap-1.5 whitespace-nowrap px-3 text-base font-medium @min-[36rem]:px-4 text-muted transition-colors hover:text-foreground focus-visible:outline-2 focus-visible:outline-primary',
+              'inline-flex min-h-11 shrink-0 cursor-pointer items-center gap-1.5 whitespace-nowrap px-3 text-base font-medium @min-[36rem]:px-4 text-muted transition-colors hover:text-foreground focus-visible:outline-2 focus-visible:outline-primary',
               variant === 'pill' && 'flex-1 justify-center rounded-lg data-[state=active]:bg-surface data-[state=active]:text-primary data-[state=active]:shadow-xs',
               variant === 'line' && '-mb-px border-b-2 border-transparent data-[state=active]:border-primary data-[state=active]:text-primary',
             )}

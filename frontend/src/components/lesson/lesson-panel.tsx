@@ -1,6 +1,7 @@
 import { ArrowLeft, Search, X } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { MemoButton, QuickTools } from '@/components/bible/quick-tools';
+import { SidePanel } from '@/components/study/side-panel';
 import { Button } from '@/components/ui/button';
 import { PassageStudy } from '@/components/study/passage-study';
 import { PracticeButton } from '@/components/study/practice';
@@ -28,13 +29,13 @@ function Versions({ versions }: { versions: { name: string; html: string }[] }) 
   useEffect(() => host.current?.replaceChildren(html), [html]);
   return (
     <div className="mb-3">
-      <div role="group" aria-label="Versão bíblica" className="mb-2 inline-flex overflow-hidden rounded-lg border border-border">
+      <div role="group" aria-label="Versão bíblica" className="mb-3 flex w-full overflow-hidden rounded-xl border border-border">
         {versions.map((v) => (
           <button
             key={v.name}
             type="button"
             aria-pressed={v.name === current.name}
-            className={cn('min-h-9 px-3 text-sm font-medium focus-visible:outline-2 focus-visible:outline-primary', v.name === current.name ? 'bg-primary text-primary-foreground' : 'bg-surface text-primary hover:bg-surface-2')}
+            className={cn('min-h-10 flex-1 cursor-pointer px-4 text-base font-medium focus-visible:outline-2 focus-visible:outline-primary', v.name === current.name ? 'bg-primary text-primary-foreground' : 'bg-surface text-primary hover:bg-surface-2')}
             onClick={() => {
               setName(v.name);
               writeJson(PREFS_KEY, { ...readJson(PREFS_KEY, {}), version: v.name });
@@ -44,7 +45,7 @@ function Versions({ versions }: { versions: { name: string; html: string }[] }) 
           </button>
         ))}
       </div>
-      <div ref={host} className="ss-verse-text reading-text" />
+      <div ref={host} className="ss-verse-text reading-text leading-relaxed" />
     </div>
   );
 }
@@ -88,7 +89,7 @@ export function LessonPanel({
   const origin = { source: 'escola-sabatina', context: tabName };
   const single = entry.passages.length === 1 ? entry.passages[0] : null;
   return (
-    <aside aria-label="Estudo do texto bíblico" className="fixed inset-y-0 right-0 z-50 flex w-full flex-col border-l border-border bg-surface shadow-2xl sm:w-[30rem]">
+    <SidePanel>
       <header className="flex items-center gap-2 border-b border-border px-3 py-2">
         {stack.length > 1 && (
           <Button variant="ghost" size="icon" aria-label="Voltar ao texto anterior" onClick={onBack}>
@@ -96,7 +97,7 @@ export function LessonPanel({
           </Button>
         )}
         <div className="min-w-0 flex-1">
-          <p className="text-sm text-muted">Texto bíblico</p>
+          <p className="text-base text-muted">Texto bíblico</p>
           <h2 className="truncate font-serif text-xl font-semibold">{title}</h2>
         </div>
         <Button variant="ghost" size="icon" aria-label="Fechar" onClick={onClose}>
@@ -123,13 +124,13 @@ export function LessonPanel({
                   <section key={`${p.bookIdx}.${p.chapter}.${p.verseStart}.${p.chapterEnd}.${p.verseEnd}`} className="rounded-xl border border-border p-3">
                     <h3 className="font-semibold">{formatPassage(p, books)}</h3>
                     {!versions.length && first && (
-                      <p className="reading-text mb-2 mt-1 text-sm text-muted">
+                      <p className="reading-text mb-2 mt-1 text-base text-muted">
                         {first}
                         {more ? ' …' : ''}
                       </p>
                     )}
                     <div className="flex flex-wrap items-start gap-1.5">
-                      <Button size="sm" variant="primary" onClick={() => onOpen(p)}>
+                      <Button variant="primary" onClick={() => onOpen(p)}>
                         <Search aria-hidden /> Estudo aprofundado
                       </Button>
                       <PracticeButton passages={[p]} />
@@ -142,6 +143,6 @@ export function LessonPanel({
           )}
         </StudyNavContext.Provider>
       </div>
-    </aside>
+    </SidePanel>
   );
 }

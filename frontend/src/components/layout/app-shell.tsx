@@ -36,7 +36,7 @@ export function AppShell() {
       <Sidebar />
       <div className="flex min-w-0 flex-1 flex-col">
         <MobileTopbar />
-        <main ref={mainRef} tabIndex={-1} id={CONTENT_ID} className="relative min-h-0 flex-1 overflow-y-auto pb-[3.625rem] lg:pb-0">
+        <main ref={mainRef} tabIndex={-1} id={CONTENT_ID} className="relative min-h-0 flex-1 overflow-y-auto pb-[3.625rem] sm:pr-[var(--study-panel,0px)] lg:pb-0">
           <Outlet />
         </main>
         <MobileTabbar />

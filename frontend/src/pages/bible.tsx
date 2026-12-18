@@ -138,17 +138,6 @@ function Reader({ books }: { books: BibleBook[] }) {
     };
   }, [book, chapter]);
 
-  // on a wide screen the panel sits beside the text instead of over it
-  const panelOpen = stack.length > 0;
-  useEffect(() => {
-    const scroller = document.getElementById(CONTENT_ID);
-    if (!panelOpen || !scroller || !window.matchMedia('(min-width: 1024px)').matches) return;
-    scroller.style.paddingRight = '30rem';
-    return () => {
-      scroller.style.paddingRight = '';
-    };
-  }, [panelOpen]);
-
   const go = useCallback(
     (b: number, c: number, from = 0, to = 0, push = true) => {
       setChoosing(null);

@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { BookOpen, Library, MessageSquareText, Network, PlaySquare } from 'lucide-react';
+import { BookOpen, GraduationCap, Library, MessageSquareText, Network, PlaySquare } from 'lucide-react';
 import { Tabs, type TabSpec } from '@/components/ui/tabs';
 import { loadGroups, type BibleBook } from '@/lib/legacy';
 import type { Passage } from '@/lib/passage';
@@ -9,10 +9,11 @@ import { AllCollectionsTab, CollectionTab } from './sources-tab';
 import { COLLECTIONS } from '@/lib/study-library';
 import { ReferencesTab } from './references-tab';
 import { TextTab } from './text-tab';
+import { BeliefsTab, QuizTab, WorksTab, WrittenTab } from './theology-tab';
 
 /**
  * The study of one passage: what src/js/sabbath-school-study.js renderPassage builds, one tab at a time.
- * Five groups (Bíblia, Explicar, Referências, Fontes, Vídeos); a group shows only when it has a tab.
+ * Six groups (Bíblia, Explicar, Referências, Fontes, Vídeos, Teologia); a group shows only when it has a tab.
  * Migrated so far: Bíblia (Texto, Original) Explicar (Comentário, Dicionários, Temas) Referências (TSK), Fontes (collections) and Vídeos (videos, audios, social posts).
  */
 export function PassageStudy({ books, passage, rememberTabs, startAt }: { books: BibleBook[]; passage: Passage; rememberTabs?: string; startAt?: { group: string; sub: Record<string, string> } }) {
@@ -39,7 +40,7 @@ export function PassageStudy({ books, passage, rememberTabs, startAt }: { books:
       label: 'Explicar',
       icon: <MessageSquareText aria-hidden className="size-4" />,
       content: (
-        <Tabs
+        <Tabs compact
           label="Explicar"
           remember={rememberTabs && `${rememberTabs}:g-explain`}
           defaultId={startAt?.sub['g-explain']}
@@ -62,7 +63,7 @@ export function PassageStudy({ books, passage, rememberTabs, startAt }: { books:
       label: 'Fontes',
       icon: <Library aria-hidden className="size-4" />,
       content: (
-        <Tabs
+        <Tabs compact
           label="Fontes"
           remember={rememberTabs && `${rememberTabs}:g-sources`}
           defaultId={startAt?.sub['g-sources']}
@@ -78,7 +79,7 @@ export function PassageStudy({ books, passage, rememberTabs, startAt }: { books:
       label: 'Vídeos',
       icon: <PlaySquare aria-hidden className="size-4" />,
       content: (
-        <Tabs
+        <Tabs compact
           label="Vídeos"
           remember={rememberTabs && `${rememberTabs}:g-media`}
           defaultId={startAt?.sub['g-media']}
@@ -89,8 +90,26 @@ export function PassageStudy({ books, passage, rememberTabs, startAt }: { books:
         />
       ),
     },
+    {
+      id: 'g-theology',
+      label: 'Teologia',
+      icon: <GraduationCap aria-hidden className="size-4" />,
+      content: (
+        <Tabs compact
+          label="Teologia"
+          remember={rememberTabs && `${rememberTabs}:g-theology`}
+          defaultId={startAt?.sub['g-theology']}
+          tabs={[
+            { id: 'beliefs', label: 'Crenças', content: <BeliefsTab books={books} passage={passage} /> },
+            { id: 'quiz', label: 'Quiz', content: <QuizTab books={books} passage={passage} /> },
+            { id: 'written', label: 'Escrever', content: <WrittenTab books={books} passage={passage} /> },
+            { id: 'works', label: 'Obras', content: <WorksTab books={books} passage={passage} /> },
+          ]}
+        />
+      ),
+    },
   ];
   // A single group needs no tab row.
   if (groups.length === 1) return <>{groups[0].content}</>;
-  return <Tabs variant="pill" label="Estudo da passagem" tabs={groups} remember={rememberTabs && `${rememberTabs}:group`} defaultId={startAt?.group} />;
+  return <Tabs compact variant="pill" label="Estudo da passagem" tabs={groups} remember={rememberTabs && `${rememberTabs}:group`} defaultId={startAt?.group} />;
 }

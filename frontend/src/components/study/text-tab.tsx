@@ -22,7 +22,7 @@ function Context({ books, p, from, to, chapter }: { books: BibleBook[]; p: Passa
     const text = verseText(books, p.bookIdx, chapter, v);
     if (text) lines.push(<p key={v} className="my-0.5"><sup className="mr-1 text-muted">{v}</sup>{text}</p>);
   }
-  return <div className="rounded-lg bg-surface-2 px-3 py-2 text-base text-muted">{lines}</div>;
+  return <div className="rounded-lg bg-surface-2 px-3 py-2 text-sm text-muted">{lines}</div>;
 }
 
 /** The «Texto» tab: the passage in Portuguese, other versions beside it, the sections, the verses around it. */
@@ -55,7 +55,7 @@ export function TextTab({ books, passage: p }: { books: BibleBook[]; passage: Pa
   return (
     <div className="grid gap-3">
       {sections.length > 0 && (
-        <ul className="grid gap-1 text-base">
+        <ul className="grid gap-1 text-sm">
           {sections.map((x) => {
             const range = pericopeRange(x);
             return (
@@ -71,7 +71,7 @@ export function TextTab({ books, passage: p }: { books: BibleBook[]; passage: Pa
         </ul>
       )}
 
-      <fieldset className="flex flex-wrap gap-x-4 gap-y-1 text-base">
+      <fieldset className="flex flex-wrap gap-x-4 gap-y-1 text-sm">
         <legend className="sr-only">Versões a comparar</legend>
         {VERSIONS.map((v) => (
           <label key={v.id} className="flex min-h-9 items-center gap-2">
@@ -85,7 +85,7 @@ export function TextTab({ books, passage: p }: { books: BibleBook[]; passage: Pa
       <div className="grid gap-2">
         {before < p.verseStart && (
           <>
-            <p className="text-base font-medium text-muted">Contexto anterior</p>
+            <p className="text-sm font-medium text-muted">Contexto anterior</p>
             <Context books={books} p={p} from={before} to={p.verseStart - 1} chapter={p.chapter} />
           </>
         )}
@@ -98,8 +98,8 @@ export function TextTab({ books, passage: p }: { books: BibleBook[]; passage: Pa
             {VERSIONS.map((v) => {
               const text = on[v.id] ? verseText(window[v.global], item.bookIdx, item.chapter, item.verse) : '';
               return text ? (
-                <p key={v.id} className="mt-1 border-t border-border pt-1 text-base text-muted">
-                  <span className="mr-1.5 rounded bg-surface-2 px-1.5 text-base font-semibold">{v.short}</span>
+                <p key={v.id} className="mt-1 border-t border-border pt-1 text-sm text-muted">
+                  <span className="mr-1.5 rounded bg-surface-2 px-1.5 text-sm font-semibold">{v.short}</span>
                   {text}
                 </p>
               ) : null;
@@ -107,26 +107,28 @@ export function TextTab({ books, passage: p }: { books: BibleBook[]; passage: Pa
           </article>
         ))}
         {shown < verses.length && (
-          <Button variant="ghost" className="justify-self-start" onClick={() => setShown((n) => n + PAGE)}>
+          <Button variant="ghost" size="sm" className="justify-self-start" onClick={() => setShown((n) => n + PAGE)}>
             Mostrar mais {Math.min(PAGE, verses.length - shown)} de {verses.length - shown}
           </Button>
         )}
         {after > p.verseEnd && (
           <>
-            <p className="text-base font-medium text-muted">Contexto seguinte</p>
+            <p className="text-sm font-medium text-muted">Contexto seguinte</p>
             <Context books={books} p={p} from={p.verseEnd + 1} to={after} chapter={p.chapterEnd} />
           </>
         )}
       </div>
 
       <details className="rounded-xl border border-border bg-surface px-3 py-2" onToggle={(event) => event.currentTarget.open && setOriginalOpen(true)}>
-        <summary className="cursor-pointer text-base font-semibold">
+        <summary className="cursor-pointer text-sm font-semibold">
           {isOldTestament(p) ? 'Palavras do original (hebraico)' : 'Palavras do original (grego)'}
         </summary>
         <div className="mt-2">{originalOpen && <OriginalTab books={books} passage={p} />}</div>
       </details>
 
-      <div className="flex flex-wrap gap-2">
+      <details className="rounded-xl border border-border bg-surface px-3 py-2">
+        <summary className="cursor-pointer text-sm font-semibold">Praticar mais do capítulo</summary>
+      <div className="mt-2 flex flex-wrap gap-1.5">
         {sections
           .map((x) => ({ x, range: pericopeRange(x) }))
           .filter(({ range }) => !(range.chapter === p.chapter && range.chapterEnd === p.chapter && range.verseStart <= 1 && range.verseEnd >= chapterVerses.length))
@@ -136,9 +138,10 @@ export function TextTab({ books, passage: p }: { books: BibleBook[]; passage: Pa
           ))}
         <PracticeButton passages={[{ bookIdx: p.bookIdx, chapter: p.chapter, verseStart: 1, chapterEnd: p.chapter, verseEnd: chapterVerses.length }]} label={`Prática livre com o capítulo ${p.chapter} inteiro`} className="" />
       </div>
+      </details>
 
       {!wholeChapter ? (
-        <Button variant="soft" className="justify-self-start" onClick={() => setWholeChapter(true)}>
+        <Button variant="soft" size="sm" className="justify-self-start" onClick={() => setWholeChapter(true)}>
           <BookOpen aria-hidden /> Ler o capítulo {p.chapter} completo
         </Button>
       ) : (

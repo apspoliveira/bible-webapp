@@ -57,7 +57,7 @@ export function PracticeButton({ passages, label = 'Prática livre', className }
     <div className={cn('grid gap-1.5', open && 'basis-full')}>
       <Button
         variant="soft"
-       
+        size="sm"
         className={cn('justify-self-start', className)}
         aria-expanded={open}
         title="Escrever estes versículos de memória aqui mesmo, um por linha (Tab completa as palavras)"
@@ -73,7 +73,7 @@ export function PracticeButton({ passages, label = 'Prática livre', className }
       >
         <PencilLine aria-hidden /> {text}
         {done && (
-          <span className="ml-1 inline-flex items-center gap-1 rounded-full bg-success-soft px-2 text-base font-semibold text-success">
+          <span className="ml-1 inline-flex items-center gap-1 rounded-full bg-success-soft px-2 text-sm font-semibold text-success">
             <CircleCheck aria-hidden className="size-3.5" /> Prática concluída
           </span>
         )}

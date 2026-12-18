@@ -5,8 +5,8 @@ const QUESTION = 'Como uma pessoa é justificada diante de Deus?';
 const MODEL = 'Uma pessoa é justificada diante de Deus gratuitamente pela sua graça através da redenção que está em Cristo Jesus.';
 
 describe('written answers', () => {
-  it('has the 27 books with thousands of questions', async () => {
-    expect(writtenIndex).toHaveLength(27);
+  it('has the 66 books with thousands of questions', async () => {
+    expect(writtenIndex).toHaveLength(66);
     expect(writtenIndex.reduce((n, b) => n + b.count, 0)).toBeGreaterThan(4000);
     const judas = await loadWritten('Judas');
     expect(judas).toHaveLength(writtenIndex.find((b) => b.name === 'Judas')!.count);

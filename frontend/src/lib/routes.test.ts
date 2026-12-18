@@ -66,6 +66,7 @@ describe('navigation helpers', () => {
 
   it('groupOf finds the area of a page, and relatedFor never lists the page itself', () => {
     expect(groupOf('/praticar/maratona-tsk', '')?.label).toBe('Praticar');
+    expect(groupOf('/teologia/quiz', '')?.label).toBe('Teologia');
     for (const item of ALL_ITEMS) expect(relatedFor(item.to).some((r) => r.to === item.to)).toBe(false);
   });
 });

@@ -785,7 +785,17 @@
       renderFileList(els.fileFilter.value);
     });
 
-    els.fileEditor.addEventListener('input', function () {
+    // While an accent/IME composition is open (dead keys, phone keyboards) the editor must not be
+    // rebuilt: replacing the DOM cancels the composition and leaves the provisional letter in the text.
+    var composing = false;
+    els.fileEditor.addEventListener('compositionstart', function () { composing = true; AC.removeGhost(els.fileEditor); });
+    els.fileEditor.addEventListener('compositionend', function () {
+      composing = false;
+      updateFileAutocomplete(true);
+      scheduleSave();
+    });
+    els.fileEditor.addEventListener('input', function (e) {
+      if (composing || e.isComposing) return;
       updateFileAutocomplete(true);
       scheduleSave();
     });
@@ -816,6 +826,7 @@
     });
 
     els.fileEditor.addEventListener('keydown', function (e) {
+      if (e.isComposing || composing) return;
       if (e.key === 'Tab') {
         e.preventDefault();
         acceptSuggestion();

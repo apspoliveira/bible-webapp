@@ -38,8 +38,11 @@ export function SidePanel({ children }: { children: ReactNode }) {
   const scale = saved.scale ?? 1;
 
   // The page keeps at least READABLE px for its text: the panel narrows to leave them and, when even that is not enough
-  // (a small window), the page is left as it is and the panel covers it.
-  const left = document.getElementById(CONTENT_ID)?.getBoundingClientRect().left ?? 0;
+  // (a small window), the page is left as it is and the panel covers it. The page's left edge is measured after layout.
+  const [left, setLeft] = useState(0);
+  useEffect(() => {
+    setLeft(document.getElementById(CONTENT_ID)?.getBoundingClientRect().left ?? 0);
+  }, [max]);
   const room = max - left - READABLE;
   const width = room >= MIN ? Math.min(preferred, room) : preferred;
   const push = wide && room >= MIN;
@@ -65,8 +68,10 @@ export function SidePanel({ children }: { children: ReactNode }) {
 
   const drag = (event: React.PointerEvent<HTMLDivElement>) => {
     event.preventDefault();
+    document.body.style.userSelect = 'none';
     const move = (e: PointerEvent) => keep({ width: Math.round(window.innerWidth - e.clientX) });
     const stop = () => {
+      document.body.style.userSelect = '';
       window.removeEventListener('pointermove', move);
       window.removeEventListener('pointerup', stop);
     };

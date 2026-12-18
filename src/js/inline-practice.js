@@ -199,8 +199,17 @@ window.InlinePractice = (function () {
       if (AC.acceptGhost(editor)) persist();
     }
 
-    editor.addEventListener('input', persist);
+    // While an accent/IME composition is open (dead keys, phone keyboards) the editor must not be
+    // rebuilt: replacing the DOM cancels the composition and leaves the provisional letter in the text.
+    var composing = false;
+    editor.addEventListener('compositionstart', function () { composing = true; AC.removeGhost(editor); });
+    editor.addEventListener('compositionend', function () { composing = false; persist(); });
+    editor.addEventListener('input', function (e) {
+      if (composing || e.isComposing) return;
+      persist();
+    });
     editor.addEventListener('keydown', function (e) {
+      if (e.isComposing || composing) return;
       if (e.key === 'Tab') {
         e.preventDefault();
         accept();

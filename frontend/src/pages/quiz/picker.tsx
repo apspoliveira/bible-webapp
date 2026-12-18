@@ -1,5 +1,5 @@
 import { Check, Shuffle } from 'lucide-react';
-import type { ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import { Section } from '@/components/page';
 import { Button } from '@/components/ui/button';
 import { Progress } from '@/components/ui/progress';
@@ -14,13 +14,17 @@ export const LEVEL_INFO: Record<Level, { label: string; blurb: string }> = {
   course: { label: 'Da disciplina', blurb: 'Os quizzes do seu curso de Introdução ao Novo Testamento (Romanos e Atos), em inglês.' },
 };
 
-/** The New Testament in the order readers know it, so a book is easy to find. */
-const GROUPS: { title: string; books: string[] }[] = [
-  { title: 'Evangelhos', books: ['Mateus', 'Marcos', 'Lucas', 'João'] },
-  { title: 'História da igreja', books: ['Atos'] },
-  { title: 'Cartas de Paulo', books: ['Romanos', '1 Coríntios', '2 Coríntios', 'Gálatas', 'Efésios', 'Filipenses', 'Colossenses', '1 Tessalonicenses', '2 Tessalonicenses', '1 Timóteo', '2 Timóteo', 'Tito', 'Filemom'] },
-  { title: 'Cartas gerais', books: ['Hebreus', 'Tiago', '1 Pedro', '2 Pedro', '1 João', '2 João', '3 João', 'Judas'] },
-  { title: 'Profecia', books: ['Apocalipse'] },
+/** The books in the order readers know them, so a book is easy to find. */
+const GROUPS: { testament: 'antigo' | 'novo'; title: string; books: string[] }[] = [
+  { testament: 'antigo', title: 'Lei (Pentateuco)', books: ['Gênesis', 'Êxodo', 'Levítico', 'Números', 'Deuteronômio'] },
+  { testament: 'antigo', title: 'Livros históricos', books: ['Josué', 'Juízes', 'Rute', '1 Samuel', '2 Samuel', '1 Reis', '2 Reis', '1 Crônicas', '2 Crônicas', 'Esdras', 'Neemias', 'Ester'] },
+  { testament: 'antigo', title: 'Poesia e sabedoria', books: ['Jó', 'Salmos', 'Provérbios', 'Eclesiastes', 'Cânticos'] },
+  { testament: 'antigo', title: 'Profetas', books: ['Isaías', 'Jeremias', 'Lamentações de Jeremias', 'Ezequiel', 'Daniel', 'Oséias', 'Joel', 'Amós', 'Obadias', 'Jonas', 'Miquéias', 'Naum', 'Habacuque', 'Sofonias', 'Ageu', 'Zacarias', 'Malaquias'] },
+  { testament: 'novo', title: 'Evangelhos', books: ['Mateus', 'Marcos', 'Lucas', 'João'] },
+  { testament: 'novo', title: 'História da igreja', books: ['Atos'] },
+  { testament: 'novo', title: 'Cartas de Paulo', books: ['Romanos', '1 Coríntios', '2 Coríntios', 'Gálatas', 'Efésios', 'Filipenses', 'Colossenses', '1 Tessalonicenses', '2 Tessalonicenses', '1 Timóteo', '2 Timóteo', 'Tito', 'Filemom'] },
+  { testament: 'novo', title: 'Cartas gerais', books: ['Hebreus', 'Tiago', '1 Pedro', '2 Pedro', '1 João', '2 João', '3 João', 'Judas'] },
+  { testament: 'novo', title: 'Profecia', books: ['Apocalipse'] },
 ];
 
 interface Props {
@@ -42,6 +46,9 @@ export function Picker({ level, onLevel, totals, books, results, slot, onPick, c
   const played = books.filter((b) => results[slot(b.name)]);
   const average = played.length ? Math.round((played.reduce((n, b) => n + results[slot(b.name)].best / results[slot(b.name)].total, 0) / played.length) * 100) : null;
   const mixed = results[slot('Todos os livros')];
+  const [testament, setTestament] = useState<'antigo' | 'novo'>('novo');
+  const inTestament = (name: string) => GROUPS.some((g) => g.testament === testament && g.books.includes(name));
+  const countOf = (t: 'antigo' | 'novo') => GROUPS.filter((g) => g.testament === t).flatMap((g) => g.books).reduce((n, name) => n + (shown.get(name) ?? 0), 0);
 
   return (
     <div className="grid gap-8">
@@ -49,13 +56,12 @@ export function Picker({ level, onLevel, totals, books, results, slot, onPick, c
         <h2 id="quiz-levels" className="font-serif text-lg font-semibold">
           1. Escolha o nível
         </h2>
-        <div role="radiogroup" aria-labelledby="quiz-levels" className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <div role="group" aria-labelledby="quiz-levels" className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {(Object.keys(LEVEL_INFO) as Level[]).map((value) => (
             <button
               key={value}
               type="button"
-              role="radio"
-              aria-checked={level === value}
+              aria-pressed={level === value}
               onClick={() => onLevel(value)}
               className={cn(
                 'grid cursor-pointer content-start gap-1 rounded-xl border p-4 text-left transition-colors focus-visible:outline-2 focus-visible:outline-primary',
@@ -91,7 +97,18 @@ export function Picker({ level, onLevel, totals, books, results, slot, onPick, c
         </p>
       </section>
 
-      {GROUPS.map((group) => {
+      <div role="group" aria-label="Testamento" className="flex flex-wrap gap-2">
+        {(['antigo', 'novo'] as const).map((t) => (
+          <Button key={t} variant={testament === t ? 'primary' : 'secondary'} aria-pressed={testament === t} onClick={() => setTestament(t)}>
+            {t === 'antigo' ? 'Antigo Testamento' : 'Novo Testamento'} · {formatNumber(countOf(t))}
+          </Button>
+        ))}
+      </div>
+      {!books.some((b) => inTestament(b.name)) && (
+        <p className="text-muted">Este nível ainda não tem perguntas do {testament === 'antigo' ? 'Antigo' : 'Novo'} Testamento. Escolha outro nível ou o outro testamento.</p>
+      )}
+
+      {GROUPS.filter((g) => g.testament === testament).map((group) => {
         const list = group.books.filter((name) => shown.has(name));
         if (!list.length) return null;
         return (

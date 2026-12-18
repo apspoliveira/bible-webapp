@@ -51,31 +51,26 @@ export function MemoButton({ books, passage, origin }: { books: BibleBook[]; pas
 export function QuickTools({ books, passage: p, pageLink = true, origin }: { books: BibleBook[]; passage: Passage; pageLink?: boolean; origin?: { source: string; context: string } }) {
   const at = `book=${p.bookIdx}&chapter=${p.chapter}&verse=${p.verseStart}`;
   return (
-    <div className="mb-3 grid gap-2">
-      <div className="flex flex-wrap gap-1.5">
-        <Button asChild size="sm">
-          <Link to={`/estudar/referencias?${at}&toChapter=${p.chapterEnd}&toVerse=${p.verseEnd}&sources=all`}>
-            <Network aria-hidden /> Explorador (todas as fontes)
+    <div className="mb-3 flex flex-wrap gap-1.5" role="group" aria-label="Ferramentas da passagem">
+      <MemoButton books={books} passage={p} origin={origin} />
+      <Button asChild size="sm" variant="soft">
+        <Link to={`/praticar/memorizar?${at}`}>
+          <Pencil aria-hidden /> Treinar
+        </Link>
+      </Button>
+      <PracticeButton passages={[p]} className="" />
+      <Button asChild size="sm" variant="ghost">
+        <Link to={`/estudar/referencias?${at}&toChapter=${p.chapterEnd}&toVerse=${p.verseEnd}&sources=all`}>
+          <Network aria-hidden /> Todas as fontes
+        </Link>
+      </Button>
+      {pageLink && (
+        <Button asChild size="sm" variant="ghost">
+          <Link to={`/estudar/passagem?${at}${p.verseEnd > p.verseStart && p.chapterEnd === p.chapter ? `&toVerse=${p.verseEnd}` : ''}`}>
+            <Maximize2 aria-hidden /> Abrir página
           </Link>
         </Button>
-        {pageLink && (
-          <Button asChild size="sm" variant="soft">
-            <Link to={`/estudar/passagem?${at}${p.verseEnd > p.verseStart && p.chapterEnd === p.chapter ? `&toVerse=${p.verseEnd}` : ''}`}>
-              <Maximize2 aria-hidden /> Página da passagem
-            </Link>
-          </Button>
-        )}
-      </div>
-      <div className="flex flex-wrap items-start gap-1.5">
-        <span className="py-2 text-sm text-muted">Praticar</span>
-        <MemoButton books={books} passage={p} origin={origin} />
-        <Button asChild size="sm" variant="soft">
-          <Link to={`/praticar/memorizar?${at}`}>
-            <Pencil aria-hidden /> Treinar
-          </Link>
-        </Button>
-        <PracticeButton passages={[p]} className="" />
-      </div>
+      )}
     </div>
   );
 }

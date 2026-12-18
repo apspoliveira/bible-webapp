@@ -20,7 +20,7 @@ export function forgetTabs() {
   remembered.clear();
 }
 
-export function Tabs({ tabs, variant = 'line', label, defaultId, remember }: { tabs: TabSpec[]; variant?: 'pill' | 'line'; label: string; defaultId?: string; remember?: string }) {
+export function Tabs({ tabs, variant = 'line', label, defaultId, remember, compact }: { tabs: TabSpec[]; variant?: 'pill' | 'line'; label: string; defaultId?: string; remember?: string; /** Smaller tabs, in proportion to the text of a side panel. */ compact?: boolean }) {
   const kept = remember ? remembered.get(remember) : undefined;
   const first = kept && tabs.some((t) => t.id === kept) ? kept : (defaultId ?? tabs[0]?.id);
   const [active, setActive] = useState(first);
@@ -35,14 +35,15 @@ export function Tabs({ tabs, variant = 'line', label, defaultId, remember }: { t
     <T.Root value={active} onValueChange={change}>
       <T.List
         aria-label={label}
-        className={cn('@container mb-3 flex gap-1 overflow-x-auto', variant === 'line' && 'border-b border-border', variant === 'pill' && 'rounded-xl bg-surface-2 p-1')}
+        className={cn('@container mb-3 flex gap-1 overflow-x-auto', variant === 'line' && 'border-b border-border', variant === 'pill' && (compact ? 'rounded-lg bg-surface-2 p-0.5' : 'rounded-xl bg-surface-2 p-1'))}
       >
         {tabs.map((tab) => (
           <T.Trigger
             key={tab.id}
             value={tab.id}
             className={cn(
-              'inline-flex min-h-11 shrink-0 cursor-pointer items-center gap-1.5 whitespace-nowrap px-3 text-base font-medium @min-[36rem]:px-4 text-muted transition-colors hover:text-foreground focus-visible:outline-2 focus-visible:outline-primary',
+              compact ? 'min-h-9 px-3 text-sm' : 'min-h-11 px-3 text-base @min-[36rem]:px-4',
+              'inline-flex shrink-0 cursor-pointer items-center gap-1.5 whitespace-nowrap font-medium text-muted transition-colors hover:text-foreground focus-visible:outline-2 focus-visible:outline-primary',
               variant === 'pill' && 'flex-1 justify-center rounded-lg data-[state=active]:bg-surface data-[state=active]:text-primary data-[state=active]:shadow-xs',
               variant === 'line' && '-mb-px border-b-2 border-transparent data-[state=active]:border-primary data-[state=active]:text-primary',
             )}

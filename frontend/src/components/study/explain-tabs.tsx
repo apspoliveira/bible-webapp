@@ -14,7 +14,7 @@ import { RefText, TranslatedText } from './ref-text';
 const PAGE = 40;
 
 function Help({ children }: { children: string }) {
-  return <p className="text-base text-muted">{children}</p>;
+  return <p className="text-sm text-muted">{children}</p>;
 }
 
 /** Temas: Thompson, Nave and Torrey topics that include any verse of the passage. */
@@ -44,7 +44,7 @@ export function TopicsTab({ books, passage: p }: { books: BibleBook[]; passage: 
           return (
             <section key={src.group} className="grid gap-1.5">
               <h4 className="text-base font-semibold">{src.title} ({topics.length})</h4>
-              {!topics.length && <p className="text-base text-muted">Sem temas para este texto.</p>}
+              {!topics.length && <p className="text-sm text-muted">Sem temas para este texto.</p>}
               {topics.map((t) => (
                 <Entry key={t.entry.name} name={t.entry.name} badge={t.count > 1 ? `${t.count} versículos` : undefined}>
                   {t.entry.html ? <RefText text="" html={t.entry.html} /> : <TranslatedText text={t.entry.text} cacheKey={`${src.group}:${t.entry.name}`} />}
@@ -78,16 +78,16 @@ function DictSection({ dict, books, passage: p }: { dict: Dict; books: BibleBook
     <section className="grid gap-1.5" data-dict={dict.id}>
       <div className="flex items-center gap-2">
         <h4 className="text-base font-semibold">{dict.title}</h4>
-        {state === 'ready' && <span className="rounded-full border border-border px-2 text-base text-muted">{entries.length}</span>}
+        {state === 'ready' && <span className="rounded-full border border-border px-2 text-sm text-muted">{entries.length}</span>}
         {!wanted && (
-          <Button variant="soft" onClick={() => setWanted(true)}>
+          <Button variant="soft" size="sm" onClick={() => setWanted(true)}>
             <Download aria-hidden /> Consultar (≈{sizeOf(dict.groups)} MB)
           </Button>
         )}
       </div>
       {state === 'loading' && <Loading>A carregar…</Loading>}
       {state === 'error' && <Notice tone="error">Não foi possível carregar este dicionário.</Notice>}
-      {state === 'ready' && !entries.length && <p className="text-base text-muted">Sem entradas para este texto.</p>}
+      {state === 'ready' && !entries.length && <p className="text-sm text-muted">Sem entradas para este texto.</p>}
       {entries.map((e) => (
         <Entry key={e.name} name={e.name}>
           {dict.lang === 'en' ? <TranslatedText text={e.text} cacheKey={`${dict.id}:${e.name}`} /> : <RefText text={e.text} />}
@@ -149,14 +149,14 @@ export function CommentaryTab({ books, passage: p }: { books: BibleBook[]; passa
           {(doc.entries[v.chapter]?.[v.verse] ?? []).map((entry, i) => (
             <div key={i}>
               <TranslatedText text={(entry.paragraphs ?? []).join('\n\n')} cacheKey={`sdabc:${id}:${v.chapter}:${v.verse}:${i}`} />
-              {entry.source_note && <p className="text-base text-muted">{entry.source_note}</p>}
+              {entry.source_note && <p className="text-sm text-muted">{entry.source_note}</p>}
               <PracticeFromText text={(entry.paragraphs ?? []).join('\n\n')} label="Prática livre com as referências desta nota" />
             </div>
           ))}
         </section>
       ))}
       {shown < withNotes.length && (
-        <Button variant="ghost" className="justify-self-start" onClick={() => setShown((n) => n + PAGE)}>
+        <Button variant="ghost" size="sm" className="justify-self-start" onClick={() => setShown((n) => n + PAGE)}>
           Mostrar mais {Math.min(PAGE, withNotes.length - shown)} de {withNotes.length - shown}
         </Button>
       )}

@@ -76,10 +76,13 @@ export const OLD_ROUTES: Record<string, string> = {
   '/pratica': '/praticar/memorizar',
   '/maratona-tsk': '/praticar/maratona-tsk',
   '/listas-de-versiculos': '/praticar/listas-de-versiculos',
+  // quiz and written answers moved from Praticar to their own area, Teologia
+  '/praticar/quiz': '/teologia/quiz',
+  '/praticar/escrever': '/teologia/escrever',
 };
 
 /** Routes whose page is now native React. */
-export const NATIVE_ROUTES = new Set(['/estudar/biblia', '/praticar/memorizar', '/temas/procurar', '/estudar/marcar', '/biblioteca', '/componentes-nyx', '/temas/cadeia-thompson', '/estudar/referencias', '/praticar/listas-de-versiculos', '/estudar/comentario', '/praticar/maratona-tsk', '/praticar/quiz', '/praticar/escrever', '/estudar/comentario/mais-comentados', '/estudar/marcar/ranking', '/estudar/licao']);
+export const NATIVE_ROUTES = new Set(['/estudar/biblia', '/praticar/memorizar', '/temas/procurar', '/estudar/marcar', '/biblioteca', '/componentes-nyx', '/temas/cadeia-thompson', '/estudar/referencias', '/praticar/listas-de-versiculos', '/estudar/comentario', '/praticar/maratona-tsk', '/teologia/crencas', '/teologia/obras', '/teologia/quiz', '/teologia/escrever', '/estudar/comentario/mais-comentados', '/estudar/marcar/ranking', '/estudar/licao']);
 
 /** True when a library address only picks a collection (or a channel): the catalogue shows those. */
 export function isCatalogueQuery(params: URLSearchParams): boolean {
@@ -131,7 +134,7 @@ export interface NavGroup {
 }
 
 /** The colour of each menu group ([data-area] in index.css): the same on the home page and inside the pages. */
-export const AREA_KEY: Record<string, string> = { 'Ler e estudar': 'estudar', Temas: 'palavras', Praticar: 'memorizar', Biblioteca: 'biblioteca' };
+export const AREA_KEY: Record<string, string> = { 'Ler e estudar': 'estudar', Temas: 'palavras', Praticar: 'memorizar', Teologia: 'teologia', Biblioteca: 'biblioteca' };
 
 export const HOME: NavItem = {
   title: 'Início',
@@ -175,9 +178,19 @@ export const NAV_GROUPS: NavGroup[] = [
     items: [
       { title: 'Prática de memorização', description: 'Decorar versículos da sua lista, de um ficheiro .md ou à escolha (prática livre)', to: '/praticar/memorizar', icon: NotebookPen, keywords: 'decorar praticar versiculo md memorizar' },
       { title: 'Maratona TSK', description: 'Percorrer o Treasury of Scripture Knowledge e memorizar, passagem a passagem', to: '/praticar/maratona-tsk', icon: Zap, keywords: 'cartoes flashcards treasury' },
-      { title: 'Quiz do Novo Testamento', description: 'Perguntas de escolha múltipla sobre cada livro, com o versículo que confirma a resposta', to: '/praticar/quiz', icon: GraduationCap, keywords: 'quiz teologia perguntas novo testamento teste' },
-      { title: 'Respostas escritas', description: 'Responder por escrito a perguntas de cada livro e comparar com a resposta modelo ou pedir avaliação à IA', to: '/praticar/escrever', icon: PenLine, keywords: 'escrever resposta dissertativa redacao ensaio blog avaliar ia perguntas abertas' },
       { title: 'Gerar listas de versículos', description: 'Expandir capítulos e intervalos em referências, uma por linha', to: '/praticar/listas-de-versiculos', icon: List, keywords: 'lista referencias copiar capitulo intervalo' },
+    ],
+  },
+  {
+    label: 'Teologia',
+    summary: 'As 28 crenças, obras de teologia adventista, quiz e respostas escritas sobre cada livro da Bíblia',
+    icon: GraduationCap,
+    to: '/teologia',
+    items: [
+      { title: 'As 28 crenças', description: 'Cada crença da Igreja Adventista com textos-chave para estudar e decorar e as obras da biblioteca sobre o tema', to: '/teologia/crencas', icon: ScrollText, keywords: 'crencas fundamentais doutrinas adventista teologia sabado santuario trindade' },
+      { title: 'Obras de teologia', description: 'Livros, guias de estudo e dissertações de teologia adventista da biblioteca, ligados às crenças', to: '/teologia/obras', icon: Library, keywords: 'livros dissertacoes guias estudo teologia adventista andrews' },
+      { title: 'Quiz bíblico', description: 'Perguntas de escolha múltipla sobre cada livro do Antigo e do Novo Testamento, com o versículo que confirma a resposta', to: '/teologia/quiz', icon: GraduationCap, keywords: 'quiz teologia perguntas antigo novo testamento teste' },
+      { title: 'Escrever e comparar', description: 'Escrever a resposta a uma pergunta sobre um livro e compará-la com a resposta modelo, ou pedir avaliação à IA', to: '/teologia/escrever', icon: PenLine, keywords: 'respostas escritas escrever resposta dissertativa redacao ensaio blog avaliar ia perguntas abertas' },
     ],
   },
   {
@@ -281,8 +294,10 @@ const RELATED: Record<string, string[]> = {
   '/temas/cadeia-thompson': ['/temas/procurar', '/estudar/referencias', '/praticar/memorizar'],
   '/praticar/memorizar': ['/praticar/maratona-tsk', '/praticar/listas-de-versiculos', '/estudar/marcar'],
   '/praticar/maratona-tsk': ['/praticar/memorizar', '/estudar/referencias'],
-  '/praticar/quiz': ['/praticar/escrever', '/praticar/memorizar', '/estudar/biblia'],
-  '/praticar/escrever': ['/praticar/quiz', '/estudar/biblia'],
+  '/teologia/crencas': ['/teologia/obras', '/teologia/quiz', '/praticar/memorizar'],
+  '/teologia/obras': ['/teologia/crencas', '/biblioteca?collection=dissertation'],
+  '/teologia/quiz': ['/teologia/crencas', '/teologia/escrever', '/estudar/biblia'],
+  '/teologia/escrever': ['/teologia/quiz', '/estudar/biblia'],
   '/praticar/listas-de-versiculos': ['/praticar/memorizar', '/estudar/referencias'],
   '/biblioteca': ['/temas/procurar', '/estudar/comentario'],
 };

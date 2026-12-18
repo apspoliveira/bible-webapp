@@ -29,13 +29,13 @@ function Versions({ versions }: { versions: { name: string; html: string }[] }) 
   useEffect(() => host.current?.replaceChildren(html), [html]);
   return (
     <div className="mb-3">
-      <div role="group" aria-label="Versão bíblica" className="mb-3 flex w-full overflow-hidden rounded-xl border border-border">
+      <div role="group" aria-label="Versão bíblica" className="mb-3 flex w-full overflow-hidden rounded-lg border border-border">
         {versions.map((v) => (
           <button
             key={v.name}
             type="button"
             aria-pressed={v.name === current.name}
-            className={cn('min-h-10 flex-1 cursor-pointer px-4 text-base font-medium focus-visible:outline-2 focus-visible:outline-primary', v.name === current.name ? 'bg-primary text-primary-foreground' : 'bg-surface text-primary hover:bg-surface-2')}
+            className={cn('min-h-8 flex-1 cursor-pointer px-3 text-sm font-medium focus-visible:outline-2 focus-visible:outline-primary', v.name === current.name ? 'bg-primary text-primary-foreground' : 'bg-surface text-primary hover:bg-surface-2')}
             onClick={() => {
               setName(v.name);
               writeJson(PREFS_KEY, { ...readJson(PREFS_KEY, {}), version: v.name });
@@ -97,14 +97,14 @@ export function LessonPanel({
           </Button>
         )}
         <div className="min-w-0 flex-1">
-          <p className="text-base text-muted">Texto bíblico</p>
+          <p className="text-sm text-muted">Texto bíblico</p>
           <h2 className="truncate font-serif text-xl font-semibold">{title}</h2>
         </div>
         <Button variant="ghost" size="icon" aria-label="Fechar" onClick={onClose}>
           <X />
         </Button>
       </header>
-      <div ref={body} className="min-h-0 flex-1 overflow-y-auto p-3">
+      <div ref={body} className="min-h-0 flex-1 overflow-y-auto overscroll-contain p-3">
         <StudyNavContext.Provider value={open}>
           {versions.length > 0 && <Versions versions={versions} />}
           {!entry.passages.length && <p className="text-muted">Não foi possível identificar esta referência.</p>}

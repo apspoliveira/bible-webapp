@@ -16,7 +16,7 @@ function Book({ spec, book, books }: { spec: CollectionSpec; book: LibraryBook; 
   return (
     <section className="grid gap-1.5 rounded-xl border border-border bg-surface p-3">
       <h4 className="text-base font-semibold">{english ? <TranslatedText text={book.title} /> : book.title}</h4>
-      <p className="flex flex-wrap items-center gap-2 text-base text-muted">
+      <p className="flex flex-wrap items-center gap-2 text-sm text-muted">
         {book.group && <span>{book.group}</span>}
         <span>{plural(book.lineCount, 'parágrafo', 'parágrafos')}{book.lineCount > book.hits.length ? ` (${book.hits.length} aqui)` : ''}</span>
         {english && <span title="Em inglês, traduzido automaticamente" className="rounded bg-surface-2 px-1.5 font-semibold">EN</span>}
@@ -24,22 +24,22 @@ function Book({ spec, book, books }: { spec: CollectionSpec; book: LibraryBook; 
       </p>
       <PracticeButton passages={refRanges(book.hits.flatMap((h) => h.allRefs ?? []))} label={`Praticar de memória os textos ${spec.self}`} />
       <details open>
-        <summary className="cursor-pointer text-base font-medium">Ler {plural(book.hits.length, 'parágrafo', 'parágrafos')}</summary>
+        <summary className="cursor-pointer text-sm font-medium">Ler {plural(book.hits.length, 'parágrafo', 'parágrafos')}</summary>
         <ul className="mt-2 grid gap-3">
           {book.hits.map((h) => (
             <li key={h.line} className="grid gap-1">
               <div className="flex flex-wrap items-center gap-1.5">
-                {h.section && <span className="text-base font-semibold text-muted">{h.section}</span>}
+                {h.section && <span className="text-sm font-semibold text-muted">{h.section}</span>}
                 {refRanges(h.allRefs ?? [])
                   .filter((r) => books[r.bookIdx])
                   .map((r) => (
-                    <StudyLink key={`${r.bookIdx}.${r.chapter}.${r.verseStart}`} to={`${r.bookIdx}.${r.chapter}.${r.verseStart}.${r.verseEnd}`} className="rounded-full border border-border px-2 text-base text-primary hover:bg-surface-2">
+                    <StudyLink key={`${r.bookIdx}.${r.chapter}.${r.verseStart}`} to={`${r.bookIdx}.${r.chapter}.${r.verseStart}.${r.verseEnd}`} className="rounded-full border border-border px-2 text-sm text-primary hover:bg-surface-2">
                       {formatPassage(r, books)}
                     </StudyLink>
                   ))}
               </div>
-              <blockquote className="border-l-2 border-accent pl-3 text-base">{english ? <TranslatedText text={h.text} /> : <RefText text={h.text} />}</blockquote>
-              <Link className="inline-flex items-center gap-1 text-base text-primary underline" to={bookHref(spec.collection, book.id, h.line)}>
+              <blockquote className="border-l-2 border-accent pl-3 text-sm">{english ? <TranslatedText text={h.text} /> : <RefText text={h.text} />}</blockquote>
+              <Link className="inline-flex items-center gap-1 text-sm text-primary underline" to={bookHref(spec.collection, book.id, h.line)}>
                 <ExternalLink aria-hidden className="size-3.5" /> Abrir no livro
               </Link>
             </li>
@@ -69,7 +69,7 @@ export function CollectionTab({ books, passage: p, spec }: { books: BibleBook[];
   }, [spec.collection, keys]);
 
   const footer = (
-    <Link className="inline-flex items-center gap-1 text-base text-primary underline" to={searchHref(spec.collection, p)}>
+    <Link className="inline-flex items-center gap-1 text-sm text-primary underline" to={searchHref(spec.collection, p)}>
       <Library aria-hidden className="size-4" /> Procurar {formatPassage(verse, books)} na biblioteca completa
     </Link>
   );
@@ -82,7 +82,7 @@ export function CollectionTab({ books, passage: p, spec }: { books: BibleBook[];
     return (
       <div className="grid gap-2">
         <h3 className="font-serif text-lg font-semibold">Nenhum dos {plural(data.imported, spec.one, spec.many)} cita este texto</h3>
-        <p className="text-base text-muted">Experimente um versículo vizinho, ou procure na biblioteca completa.</p>
+        <p className="text-sm text-muted">Experimente um versículo vizinho, ou procure na biblioteca completa.</p>
         {footer}
       </div>
     );
@@ -93,11 +93,11 @@ export function CollectionTab({ books, passage: p, spec }: { books: BibleBook[];
   return (
     <div className="grid gap-3">
       <h3 aria-live="polite" className="font-serif text-lg font-semibold">{title}</h3>
-      <p className="text-base text-muted">Parágrafos de {spec.what} da biblioteca que citam este texto. «Abrir no livro» mostra o parágrafo no seu contexto. Os textos em inglês são traduzidos automaticamente.</p>
+      <p className="text-sm text-muted">Parágrafos de {spec.what} da biblioteca que citam este texto. «Abrir no livro» mostra o parágrafo no seu contexto. Os textos em inglês são traduzidos automaticamente.</p>
       <PracticeButton passages={refRanges(data.books.flatMap((b) => b.hits.flatMap((h) => h.allRefs ?? [])))} label="Prática livre com todos os textos citados nesta aba" />
       {data.books.slice(0, shown).map((b) => <Book key={b.id} spec={spec} book={b} books={books} />)}
       {shown < data.books.length && (
-        <Button variant="ghost" className="justify-self-start" onClick={() => setShown((n) => n + PAGE)}>
+        <Button variant="ghost" size="sm" className="justify-self-start" onClick={() => setShown((n) => n + PAGE)}>
           Mostrar mais {Math.min(PAGE, data.books.length - shown)} ({data.books.length - shown} por ver)
         </Button>
       )}
@@ -122,11 +122,11 @@ export function AllCollectionsTab({ books, passage: p }: { books: BibleBook[]; p
   const one: Passage = { ...p, chapterEnd: p.chapter, verseEnd: p.verseStart };
   return (
     <div className="grid gap-3">
-      <p className="text-base text-muted">Procura {formatPassage(one, books)} em todos os livros de cada coleção da biblioteca.</p>
+      <p className="text-sm text-muted">Procura {formatPassage(one, books)} em todos os livros de cada coleção da biblioteca.</p>
       <ul className="grid gap-1.5">
         {MORE.map((x) => (
           <li key={x.collection}>
-            <Link className="flex min-h-10 items-center gap-2 rounded-lg border border-border bg-surface px-3 text-base hover:bg-surface-2" to={searchHref(x.collection, p)}>
+            <Link className="flex min-h-10 items-center gap-2 rounded-lg border border-border bg-surface px-3 text-sm hover:bg-surface-2" to={searchHref(x.collection, p)}>
               <Library aria-hidden className="size-4 text-primary" /> {x.label}
             </Link>
           </li>
@@ -134,11 +134,11 @@ export function AllCollectionsTab({ books, passage: p }: { books: BibleBook[]; p
       </ul>
       <h4 className="text-base font-semibold">Outras ferramentas</h4>
       <div className="flex flex-wrap gap-2">
-        <Button asChild><Link to={`/estudar/referencias?book=${p.bookIdx}&chapter=${p.chapter}&verse=${p.verseStart}`}>Explorador (todas as fontes)</Link></Button>
-        <Button asChild variant="soft"><Link to="/estudar/comentario">Comentário adventista</Link></Button>
-        <Button asChild variant="soft"><Link to="/temas/cadeia-thompson">Cadeia Thompson</Link></Button>
-        <Button asChild variant="soft"><Link to="/estudar/marcar">Marcar palavras</Link></Button>
-        <Button asChild variant="soft"><Link to="/praticar/memorizar">Praticar de memória</Link></Button>
+        <Button asChild size="sm"><Link to={`/estudar/referencias?book=${p.bookIdx}&chapter=${p.chapter}&verse=${p.verseStart}`}>Explorador (todas as fontes)</Link></Button>
+        <Button asChild size="sm" variant="soft"><Link to="/estudar/comentario">Comentário adventista</Link></Button>
+        <Button asChild size="sm" variant="soft"><Link to="/temas/cadeia-thompson">Cadeia Thompson</Link></Button>
+        <Button asChild size="sm" variant="soft"><Link to="/estudar/marcar">Marcar palavras</Link></Button>
+        <Button asChild size="sm" variant="soft"><Link to="/praticar/memorizar">Praticar de memória</Link></Button>
       </div>
     </div>
   );

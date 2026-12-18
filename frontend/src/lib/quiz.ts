@@ -1,6 +1,7 @@
 import raw from '@/data/quiz-nt.tsv?raw';
 import rawHard from '@/data/quiz-nt-dificil.tsv?raw';
 import rawArc from '@/data/quiz-nt-arc.tsv?raw';
+import rawArcOld from '@/data/quiz-at-arc.tsv?raw';
 import rawCourse from '@/data/quiz-nt-disciplina.tsv?raw';
 import englishIndexJson from '@/data/quiz-en/index.json';
 
@@ -41,10 +42,11 @@ function parseVariable(tsv: string, prefix: string): Question[] {
 }
 
 /**
- * The normal Portuguese bank: the simple questions written for this app (four answers) plus the 435 from RomuloCSR/quiz-biblico-arc1911
- * (GPL-3.0, three answers each, with a "what to learn" note).
+ * The normal Portuguese bank: the simple New Testament questions written for this app (four answers) plus the 1 319 from
+ * RomuloCSR/quiz-biblico-arc1911 (GPL-3.0, three answers each, with a "what to learn" note): 435 of the New Testament and
+ * 884 of the Old (scripts: quiz-at-arc.tsv was built from its perguntas/livros/*.json, one file per book).
  */
-export const QUESTIONS: Question[] = [...parseQuiz(raw), ...parseVariable(rawArc, 'a')];
+export const QUESTIONS: Question[] = [...parseQuiz(raw), ...parseVariable(rawArc, 'a'), ...parseVariable(rawArcOld, 'a')];
 
 /** The harder Portuguese bank (written for this app and checked against the verse text). */
 export const QUESTIONS_HARD: Question[] = parseQuiz(rawHard).map((q) => ({ ...q, id: `d.${q.id}` }));
@@ -58,8 +60,8 @@ export const QUESTIONS_COURSE: Question[] = parseVariable(rawCourse, 'c');
 export type Level = 'normal' | 'hard' | 'english' | 'course';
 
 /**
- * The English bank (10 000 questions): one JSON per book under data/quiz-en, built by scripts/import_quiz_english.py
- * from three CC BY / MIT sources (see the note on the quiz page). Only the chosen book is loaded.
+ * The English bank: one JSON per book under data/quiz-en, built by scripts/import_quiz_english.py (New Testament, from five
+ * sources) and scripts/import_quiz_english_ot.py (Old Testament, from three CC BY / MIT sources) (see the note on the quiz page). Only the chosen book is loaded.
  */
 export const englishIndex: { name: string; file: string; count: number }[] = englishIndexJson;
 const englishFiles = import.meta.glob<{ default: [number, number, string, string, string[], string?][] }>('@/data/quiz-en/[0-9]*.json');

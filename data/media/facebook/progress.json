@@ -197,7 +197,7 @@
   "oldest": "2020-11-20"
  },
  "AdventistFrontierMissionsEurope": {
-  "oldest": "2025-05-09"
+  "oldest": "2025-02-03"
  },
  "AdventistFellowship": {
   "oldest": "2026-08-05"
@@ -207,5 +207,8 @@
  },
  "AdventistHealth": {
   "oldest": "2026-11-23"
+ },
+ "GC.SDA.Archives": {
+  "oldest": "2026-09-08"
  }
 }

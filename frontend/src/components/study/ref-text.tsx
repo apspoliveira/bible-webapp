@@ -92,12 +92,12 @@ export function TranslatedText({ text, cacheKey }: { text: string; cacheKey?: st
     <div>
       <RefText text={showing} />
       {english && translated && (
-        <Button variant="ghost" onClick={() => setOriginal((v) => !v)}>
+        <Button variant="ghost" size="sm" onClick={() => setOriginal((v) => !v)}>
           {original ? 'Ver tradução automática' : 'Ver original'}
         </Button>
       )}
-      {english && !translated && !error && <p className="text-base text-muted">A traduzir…</p>}
-      {english && error && <p className="text-base text-muted">Tradução indisponível; texto em inglês.</p>}
+      {english && !translated && !error && <p className="text-sm text-muted">A traduzir…</p>}
+      {english && error && <p className="text-sm text-muted">Tradução indisponível; texto em inglês.</p>}
     </div>
   );
 }

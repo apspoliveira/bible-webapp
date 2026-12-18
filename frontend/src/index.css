@@ -207,10 +207,12 @@ html[data-look="contraste"].dark {
 [data-area="memorizar"]  { --area: #8e6618; --area-text: #8e6618; --area-soft: #f8f1e2; --area-on: #ffffff; }
 [data-area="biblioteca"] { --area: #2f7a4f; --area-text: #2f7a4f; --area-soft: #e5f5ec; --area-on: #ffffff; }
 [data-area="palavras"]   { --area: #7a4bb0; --area-text: #7a4bb0; --area-soft: #ede6f4; --area-on: #ffffff; }
+[data-area="teologia"]   { --area: #a33a4f; --area-text: #a33a4f; --area-soft: #f8e6ea; --area-on: #ffffff; }
 .dark [data-area="estudar"]    { --area: #8fa6f0; --area-text: #889edd; --area-soft: #18223f; --area-on: #0f1628; }
 .dark [data-area="memorizar"]  { --area: #e0b45c; --area-text: #ddc088; --area-soft: #3f3218; --area-on: #0f1628; }
 .dark [data-area="biblioteca"] { --area: #6cc493; --area-text: #88ddac; --area-soft: #183f29; --area-on: #0f1628; }
 .dark [data-area="palavras"]   { --area: #b088dd; --area-text: #b088dd; --area-soft: #2a1a3d; --area-on: #0f1628; }
+.dark [data-area="teologia"]   { --area: #e88a9b; --area-text: #eba0ae; --area-soft: #3d1a24; --area-on: #0f1628; }
 
 /* Modular type scale: base 16px, ratio 1.25 (Major Third). Steps below the base never go under 14px;
    12px (text-xs) is kept only for short badges, key hints and eyebrows. */
@@ -288,6 +290,10 @@ html[data-look="contraste"].dark {
   }
   h1, h2, h3 {
     text-wrap: balance;
+  }
+  /* sem o atraso do duplo toque nos telemóveis */
+  a, button, summary, input, select, textarea, [role='button'], [role='tab'], [role='radio'] {
+    touch-action: manipulation;
   }
   /* Cor discreta + peso leve falham juntas a legibilidade (wcag-accessibility). */
   .text-muted {

@@ -13,9 +13,14 @@ export interface WrittenQuestion {
   maxWords?: number;
   /** The user's own prompt, kept in this browser. */
   custom?: boolean;
+  /** Set when the question and its model answer are in English (the Portuguese translation does not cover the book). */
+  lang?: 'en';
 }
 
-export const writtenIndex = indexJson as { name: string; file: string; count: number }[];
+export const writtenIndex = indexJson as { name: string; file: string; count: number; lang?: 'en' }[];
+
+/** The first 39 books of the index are the Old Testament. */
+export const OLD_TESTAMENT_BOOKS = 39;
 
 const files = import.meta.glob('@/data/escrita/[0-9]*.json', { import: 'default' }) as Record<string, () => Promise<[number, number, number, string, string][]>>;
 
@@ -26,7 +31,7 @@ export async function loadWritten(book: string | null): Promise<WrittenQuestion[
     wanted.map(async (b) => {
       const load = Object.entries(files).find(([path]) => path.endsWith(`/${b.file}.json`))?.[1];
       const rows = load ? await load() : [];
-      return rows.map(([chapter, verse, lastVerse, text, model], i) => ({ id: `w.${b.file}.${i}`, book: b.name, chapter, verse, lastVerse, text, model }));
+      return rows.map(([chapter, verse, lastVerse, text, model], i) => ({ id: `w.${b.file}.${i}`, book: b.name, chapter, verse, lastVerse, text, model, lang: b.lang }));
     }),
   );
   return lists.flat();

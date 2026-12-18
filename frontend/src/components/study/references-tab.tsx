@@ -18,9 +18,9 @@ function RefList({ entries, counts }: { entries: TskEntry[]; counts?: number[] }
   return (
     <ul className="grid gap-1.5">
       {entries.map((e, i) => (
-        <li key={e.ref.join('.')} className="text-base">
+        <li key={e.ref.join('.')} className="text-sm">
           <StudyLink className="font-medium text-primary underline" to={e.ref.join('.')}>{e.name}</StudyLink>
-          {counts && <span className="ml-1.5 rounded-full bg-accent-soft px-2 text-base font-semibold">{counts[i]}×</span>}
+          {counts && <span className="ml-1.5 rounded-full bg-accent-soft px-2 text-sm font-semibold">{counts[i]}×</span>}
           <span className="text-muted"> — {e.text}</span>
         </li>
       ))}
@@ -49,7 +49,7 @@ export function ReferencesTab({ books, passage: p }: { books: BibleBook[]; passa
 
   return (
     <div className="grid gap-3">
-      <Button asChild className="justify-self-start">
+      <Button asChild size="sm" className="justify-self-start">
         <Link to={explorer}>
           <Network aria-hidden /> Explorador com todas as fontes
         </Link>
@@ -58,7 +58,7 @@ export function ReferencesTab({ books, passage: p }: { books: BibleBook[]; passa
       {state === 'error' && <Notice tone="error">Não foi possível carregar o TSK.</Notice>}
       {state === 'ready' && (
         <>
-          <p className="text-base text-muted">
+          <p className="text-sm text-muted">
             {summary.all.length} referências cruzadas TSK para {verses.length} {verses.length === 1 ? 'versículo' : 'versículos'}.
           </p>
           <PracticeButton passages={summary.all.map(tskPassage)} label="Prática livre com todas as referências TSK" />
@@ -78,7 +78,7 @@ export function ReferencesTab({ books, passage: p }: { books: BibleBook[]; passa
               </Entry>
             ))}
             {shown < verses.length && (
-              <Button variant="ghost" className="justify-self-start" onClick={() => setShown((n) => n + PAGE)}>
+              <Button variant="ghost" size="sm" className="justify-self-start" onClick={() => setShown((n) => n + PAGE)}>
                 Mostrar mais {Math.min(PAGE, verses.length - shown)} de {verses.length - shown}
               </Button>
             )}

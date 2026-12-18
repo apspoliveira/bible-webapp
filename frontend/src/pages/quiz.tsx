@@ -1,10 +1,11 @@
-import { Check, RotateCcw, X } from 'lucide-react';
+import { Check, PanelRight, RotateCcw, X } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Link } from 'react-router';
+import { Link, useSearchParams } from 'react-router';
 import { Loading, Notice, Page, PageHeader, Section } from '@/components/page';
 import { Button } from '@/components/ui/button';
 import { Progress } from '@/components/ui/progress';
 import { VerseLinks } from '@/components/verse-links';
+import { useStudyHost } from '@/components/study/study-host';
 import { loadGroups, type BibleBook } from '@/lib/legacy';
 import { QUESTIONS, QUESTIONS_COURSE, QUESTIONS_HARD, booksWithCounts, englishIndex, loadEnglishQuestions, optionsOf, pick, readResults, saveResult, type Level, type Question, type Result } from '@/lib/quiz';
 import { useAsync } from '@/lib/use-async';
@@ -19,63 +20,76 @@ async function load() {
 
 const MIXED = 'Todos os livros';
 
+const LEVEL_PARAM: Record<Level, string> = { normal: 'normal', hard: 'dificil', english: 'ingles', course: 'disciplina' };
+const levelOf = (param: string | null): Level => (Object.keys(LEVEL_PARAM) as Level[]).find((l) => LEVEL_PARAM[l] === param) ?? 'normal';
+
+/** The level and the book are in the address (?nivel=dificil&livro=Romanos), so a round can be shared and survives a reload. */
 export function QuizPage() {
   const state = useAsync(load);
-  const [book, setBook] = useState<string | null | undefined>(undefined); // undefined: choosing
+  const [params, setParams] = useSearchParams();
+  const level = levelOf(params.get('nivel'));
+  const wanted = params.get('livro');
   const [results, setResults] = useState<Record<string, Result>>(readResults);
-  const [level, setLevel] = useState<Level>('normal');
-  const [pool, setPool] = useState<Question[]>([]);
+  const [pool, setPool] = useState<{ key: string; questions: Question[] } | null>(null);
   const [loading, setLoading] = useState(false);
   const [failed, setFailed] = useState(false);
+  const [attempt, setAttempt] = useState(0);
   const local = level === 'hard' ? QUESTIONS_HARD : level === 'course' ? QUESTIONS_COURSE : QUESTIONS;
   const totals: Record<Level, number> = { normal: QUESTIONS.length, hard: QUESTIONS_HARD.length, course: QUESTIONS_COURSE.length, english: englishIndex.reduce((n, b) => n + b.count, 0) };
   const books = level === 'english' ? englishIndex : booksWithCounts(local);
   const slot = (name: string) => (level === 'english' ? `${name} (inglês)` : level === 'course' ? `${name} (disciplina)` : level === 'hard' ? `${name} (difícil)` : name);
+  // undefined: choosing; null: ten mixed questions; a name: that book (a name that does not exist is ignored)
+  const book: string | null | undefined = wanted === null ? undefined : wanted === 'todos' ? null : books.some((b) => b.name === wanted) ? wanted : undefined;
+  const key = `${level}:${book}`;
 
-  const start = (chosen: string | null) => {
+  const go = (next: { livro?: string }, replace = false) => setParams({ ...(level === 'normal' ? {} : { nivel: LEVEL_PARAM[level] }), ...next }, { replace });
+  const start = (chosen: string | null) => go({ livro: chosen ?? 'todos' });
+
+  // the round's questions: the English bank is split by book, so only what the round needs is loaded
+  useEffect(() => {
+    if (book === undefined || pool?.key === key) return;
     if (level !== 'english') {
-      setPool(local);
-      setBook(chosen);
+      setPool({ key, questions: local });
       return;
     }
-    // the English bank is split by book: only what the round needs is loaded
+    let alive = true;
     setLoading(true);
     setFailed(false);
-    loadEnglishQuestions(chosen)
-      .then((questions) => {
-        setPool(questions);
-        setBook(chosen);
-      })
-      .catch(() => setFailed(true))
-      .finally(() => setLoading(false));
-  };
+    loadEnglishQuestions(book)
+      .then((questions) => alive && setPool({ key, questions }))
+      .catch(() => alive && setFailed(true))
+      .finally(() => alive && setLoading(false));
+    return () => {
+      alive = false;
+    };
+  }, [attempt, book, key, level, local, pool?.key]);
 
   return (
     <Page>
       <PageHeader
-        title="Quiz do Novo Testamento"
-        description="Responda a perguntas de escolha múltipla sobre cada livro. Depois de cada resposta vê o versículo que a confirma."
+        title="Quiz bíblico"
+        description="Responda a perguntas de escolha múltipla sobre cada livro do Antigo e do Novo Testamento. Depois de cada resposta vê o versículo que a confirma."
       />
       {state.status === 'loading' && <Loading>A carregar os dados bíblicos…</Loading>}
       {state.status === 'error' && <Notice tone="error" onRetry={state.retry}>{state.error}</Notice>}
       {state.status === 'ready' &&
-        (book === undefined ? (
+        (book === undefined || pool?.key !== key ? (
           <div className="grid gap-4">
-            <Picker level={level} onLevel={setLevel} totals={totals} books={books} results={results} slot={slot} onPick={start}>
+            <Picker level={level} onLevel={(l) => setParams(l === 'normal' ? {} : { nivel: LEVEL_PARAM[l] }, { replace: true })} totals={totals} books={books} results={results} slot={slot} onPick={start}>
               {level === 'normal' && (
                 <Notice>
-                  Inclui as perguntas do <a className="underline" href="https://github.com/RomuloCSR/quiz-biblico-arc1911">Quiz Bíblico</a> (Almeida ARC-1911, licença GPL-3.0), com notas do que aprender.
+                  Inclui as perguntas do Quiz Bíblico (Almeida ARC-1911, licença GPL-3.0), com notas do que aprender.
                 </Notice>
               )}
               {level === 'english' && (
                 <Notice>
-                  Fontes (inglês): <a className="underline" href="https://huggingface.co/datasets/MushroomGecko/BIBLE">MushroomGecko/BIBLE</a> (CC BY 4.0; perguntas de biblicalelearning.org, algumas geradas por IA e assinaladas),{' '}
-                  <a className="underline" href="https://github.com/cedricwankab-hue/bible-trivia-questions">Bible Academy</a> (CC BY 4.0), <a className="underline" href="https://kingdombiblequiz.com">Kingdom Bible Quiz</a> (gratuito online; não consegui ler os termos de uso), <a className="underline" href="https://goodbibletrivia.org">Good Bible Trivia</a> (uso livre
-                  em igrejas, aulas e casa), e <a className="underline" href="https://github.com/stphnvrra/teyo-bible-quest">teyo-bible-quest</a> (MIT segundo o README). Os versículos aparecem em português; nenhuma é de origem adventista.
+                  Fontes (inglês): MushroomGecko/BIBLE (CC BY 4.0; perguntas de biblicalelearning.org, algumas geradas por IA e assinaladas),{' '}
+                  Bible Academy (CC BY 4.0), Kingdom Bible Quiz (gratuito online; não consegui ler os termos de uso), Good Bible Trivia (uso livre
+                  em igrejas, aulas e casa), e teyo-bible-quest (MIT segundo o README). Os versículos aparecem em português; nenhuma é de origem adventista.
                 </Notice>
               )}
               {loading && <Loading>A carregar as perguntas…</Loading>}
-              {failed && <Notice tone="error" onRetry={() => start(null)}>Não foi possível carregar as perguntas.</Notice>}
+              {failed && <Notice tone="error" onRetry={() => setAttempt((n) => n + 1)}>Não foi possível carregar as perguntas.</Notice>}
             </Picker>
           </div>
         ) : (
@@ -83,10 +97,10 @@ export function QuizPage() {
             key={slot(book ?? MIXED)}
             books={state.data}
             book={book}
-            pool={pool}
+            pool={pool.questions}
             english={level === 'english' || level === 'course'}
             onDone={(score, total) => setResults(saveResult(slot(book ?? MIXED), score, total))}
-            onExit={() => setBook(undefined)}
+            onExit={() => go({})}
           />
         ))}
     </Page>
@@ -98,6 +112,13 @@ function Round({ books, book, pool, english, onDone, onExit }: { books: BibleBoo
   // a new attempt reshuffles questions and answers
   const questions = useMemo(() => (attempt >= 0 ? pick(book, Math.random, pool) : []), [book, attempt, pool]);
   const deck = useMemo(() => questions.map((q) => ({ q, ...optionsOf(q) })), [questions]);
+  const study = useStudyHost(books);
+  const studyQuestion = (q: Question) => {
+    const bookIdx = books.findIndex((b) => b.name === q.book);
+    if (bookIdx < 0) return;
+    const passage = { bookIdx, chapter: q.chapter, verseStart: q.verse, chapterEnd: q.chapter, verseEnd: q.verse };
+    study.open(passage, { kind: 'Pergunta do quiz', title: <span lang={english ? 'en' : undefined}>{q.text}</span>, passages: [passage] });
+  };
   const [index, setIndex] = useState(0);
   const [chosen, setChosen] = useState<number | null>(null);
   const [missed, setMissed] = useState<Question[]>([]);
@@ -145,6 +166,9 @@ function Round({ books, book, pool, english, onDone, onExit }: { books: BibleBoo
                     <span lang={english ? 'en' : undefined}>{q.correct}</span> — {q.book} {q.chapter}:{q.verse}
                   </p>
                   <div className="mt-2 flex flex-wrap gap-2">
+                    <Button size="sm" variant="secondary" onClick={() => studyQuestion(q)}>
+                      <PanelRight aria-hidden /> Estudar no painel
+                    </Button>
                     <VerseLinks book={books.findIndex((b) => b.name === q.book)} chapter={q.chapter} verse={q.verse} themes={false} />
                   </div>
                 </li>
@@ -158,6 +182,7 @@ function Round({ books, book, pool, english, onDone, onExit }: { books: BibleBoo
           </Button>
           <Button onClick={onExit}>Escolher outro livro</Button>
         </div>
+        {study.sheet}
       </Section>
     );
   }
@@ -184,9 +209,14 @@ function Round({ books, book, pool, english, onDone, onExit }: { books: BibleBoo
         <span>
           {book ?? MIXED} · pergunta {index + 1} de {deck.length}
         </span>
-        <Button size="sm" variant="ghost" onClick={onExit}>
+<span className="flex gap-1">
+          <Button size="sm" variant="secondary" onClick={() => studyQuestion(q)}>
+            <PanelRight aria-hidden /> Estudar no painel
+          </Button>
+                  <Button size="sm" variant="ghost" onClick={onExit}>
           Sair
         </Button>
+        </span>
       </div>
       <Progress value={(index / deck.length) * 100} decorative size="sm" />
       <fieldset className="grid gap-3">
@@ -246,6 +276,7 @@ function Round({ books, book, pool, english, onDone, onExit }: { books: BibleBoo
           </div>
         )}
       </div>
+      {study.sheet}
     </Section>
   );
 }

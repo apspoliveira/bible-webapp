@@ -1,5 +1,5 @@
 import { ArrowLeft, ChevronDown, ChevronUp, X } from 'lucide-react';
-import { useEffect, useMemo, useRef } from 'react';
+import { useEffect, useMemo, useRef, type ReactNode } from 'react';
 import { SidePanel } from '@/components/study/side-panel';
 import { Button } from '@/components/ui/button';
 import { PassageStudy } from '@/components/study/passage-study';
@@ -19,6 +19,8 @@ export function StudySheet({
   onBack,
   onClose,
   onTurnVerse,
+  heading = 'Texto bíblico',
+  extra,
 }: {
   books: BibleBook[];
   stack: Passage[];
@@ -26,6 +28,10 @@ export function StudySheet({
   onBack: () => void;
   onClose: () => void;
   onTurnVerse: (step: 1 | -1) => void;
+  /** Small line over the passage name («Texto bíblico» by default). */
+  heading?: string;
+  /** Shown under the title: what the study is for (a question, a belief) and the passages that go with it. */
+  extra?: ReactNode;
 }) {
   const p = stack[stack.length - 1];
   const body = useRef<HTMLDivElement>(null);
@@ -56,7 +62,7 @@ export function StudySheet({
           </Button>
         )}
         <div className="min-w-0 flex-1">
-          <p className="text-base text-muted">Texto bíblico</p>
+          <p className="text-sm text-muted">{heading}</p>
           <h2 className="truncate font-serif text-xl font-semibold">{formatPassage(p, books)}</h2>
         </div>
         {single && (
@@ -73,7 +79,8 @@ export function StudySheet({
           <X />
         </Button>
       </header>
-      <div ref={body} className="min-h-0 flex-1 overflow-y-auto p-3">
+      <div ref={body} className="min-h-0 flex-1 overflow-y-auto overscroll-contain p-3">
+        {extra}
         <StudyNavContext.Provider value={open}>
           <QuickTools books={books} passage={p} />
           <PassageStudy key={`${p.bookIdx}.${p.chapter}.${p.verseStart}.${p.chapterEnd}.${p.verseEnd}`} books={books} passage={p} />

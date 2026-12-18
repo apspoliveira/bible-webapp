@@ -27,7 +27,7 @@ const KIND_ICON = { youtube: PlaySquare, instagram: Share2, facebook: Share2, wh
 function MomentLink({ video, start }: { video: Video; start: number }) {
   const title = (video.videoId ? 'Abrir o vídeo neste momento' : video.media && !noFile(video) ? 'Ouvir a partir deste momento' : 'Abrir a transcrição na página original (sem vídeo para reproduzir aqui)') + (video.approximateTiming ? ' (momento aproximado: a transcrição não tem tempos)' : '');
   return (
-    <a className="inline-flex min-h-8 items-center gap-1 rounded-full bg-primary-soft px-2.5 text-base font-semibold text-primary" href={mediaHref(video, start || 0)} target="_blank" rel="noopener noreferrer" title={title}>
+    <a className="inline-flex min-h-8 items-center gap-1 rounded-full bg-primary-soft px-2.5 text-sm font-semibold text-primary" href={mediaHref(video, start || 0)} target="_blank" rel="noopener noreferrer" title={title}>
       <Play aria-hidden className="size-3.5" /> {video.approximateTiming ? '≈ ' : ''}{clock(start || 0)}
     </a>
   );
@@ -101,7 +101,7 @@ function Clip({ video, start, text }: { video: Video; start: number; text: strin
     <>
       <Button
         variant="soft"
-       
+        size="sm"
         aria-expanded={open}
         title={title}
         onClick={() => {
@@ -128,15 +128,15 @@ function Context({ video, t, index }: { video: Video; t: Transcript; index: numb
     rows.push(
       <div key={l} className={l === index ? 'grid gap-0.5 border-l-2 border-primary pl-2' : 'grid gap-0.5 pl-2 text-muted'}>
         <MomentLink video={video} start={t.starts[l]} />
-        <div className="text-base">{english ? <TranslatedText text={t.lines[l]} /> : t.lines[l]}</div>
+        <div className="text-sm">{english ? <TranslatedText text={t.lines[l]} /> : t.lines[l]}</div>
       </div>,
     );
   }
   return (
     <div className="grid gap-1.5">
-      {first > 0 && <button type="button" className="justify-self-start text-base text-muted underline" onClick={() => setBefore((n) => n + 2)}>+ Parágrafo anterior</button>}
+      {first > 0 && <button type="button" className="justify-self-start text-sm text-muted underline" onClick={() => setBefore((n) => n + 2)}>+ Parágrafo anterior</button>}
       {rows}
-      {last < t.lines.length - 1 && <button type="button" className="justify-self-start text-base text-muted underline" onClick={() => setAfter((n) => n + 2)}>+ Parágrafo seguinte</button>}
+      {last < t.lines.length - 1 && <button type="button" className="justify-self-start text-sm text-muted underline" onClick={() => setAfter((n) => n + 2)}>+ Parágrafo seguinte</button>}
     </div>
   );
 }
@@ -157,7 +157,7 @@ function Said({ video, hit, books, note }: { video: Video; hit: Pick<Hit, 'start
   }, [opened, id]);
   const index = t ? lineOfMoment(t, hit.start) : -1;
   return (
-    <details className="text-base" onToggle={(e) => e.currentTarget.open && setOpened(true)}>
+    <details className="text-sm" onToggle={(e) => e.currentTarget.open && setOpened(true)}>
       <summary className="cursor-pointer">
         O que é dito neste momento{hit.before || hit.after ? ', com o que vem antes e depois' : ''}{english ? ' (traduzido)' : ''}
         {note ? ` ${note}` : ''}
@@ -184,14 +184,14 @@ export function Moment({ video, hit, books, relevant, note, badges }: { video: V
       <div className="flex flex-wrap items-center gap-1.5">
         <MomentLink video={video} start={hit.start} />
         <Clip video={video} start={hit.start} text={hit.text} />
-        {note && <span className="text-base text-muted">{note}</span>}
+        {note && <span className="text-sm text-muted">{note}</span>}
       </div>
       {refs.map((r) => {
         const p = passageFromRef(r)!;
         return (
-          <p key={r} className="text-base">
+          <p key={r} className="text-sm">
             <StudyLink className="font-medium text-primary underline" to={r}>{formatPassage(p, books)}</StudyLink>
-            {badges?.[r] && <span className={`ml-1.5 rounded-full px-2 text-sm font-semibold ${BADGE[badges[r].kind] ?? 'bg-surface-2 text-muted'}`}>{badges[r].label}</span>}
+            {badges?.[r] && <span className={`ml-1.5 rounded-full px-2 text-xs font-semibold ${BADGE[badges[r].kind] ?? 'bg-surface-2 text-muted'}`}>{badges[r].label}</span>}
             <span className="text-muted"> — {verseText(books, p.bookIdx, p.chapter, p.verseStart)}</span>
           </p>
         );
@@ -226,18 +226,18 @@ function VideoRow({ video, own, books }: { video: Video; own: Set<string>; books
     <details className="group rounded-xl border border-border bg-surface">
       <summary className="grid cursor-pointer list-none gap-1 p-3">
         {first?.text && (
-          <blockquote className="text-base">
+          <blockquote className="text-sm">
             {english ? <TranslatedText text={first.text} /> : first.text}
           </blockquote>
         )}
-        <span className="flex flex-wrap items-center gap-2 text-base">
+        <span className="flex flex-wrap items-center gap-2 text-sm">
           <Icon aria-hidden className="size-4 shrink-0 text-muted" />
           <span className="font-medium">{english || /\b(the|of|and)\b/i.test(video.title) ? <TranslatedText text={video.title} /> : video.title}</span>
           <span className="text-muted">{video.channel || platformName(video)}</span>
           {english && <span title="Em inglês, traduzido automaticamente" className="rounded bg-surface-2 px-1.5 font-semibold">EN</span>}
           {video.lineCount > 1 && <span className="rounded-full border border-border px-2 text-muted">{video.lineCount} momentos</span>}
         </span>
-        <span className="text-base text-muted">{originText(video)} · {plural(video.refs.length, 'versículo citado', 'versículos citados')} em {plural(video.lineCount, 'momento', 'momentos')}</span>
+        <span className="text-sm text-muted">{originText(video)} · {plural(video.refs.length, 'versículo citado', 'versículos citados')} em {plural(video.lineCount, 'momento', 'momentos')}</span>
       </summary>
       <div className="grid gap-2 border-t border-border p-3">
         <ul className="grid gap-2">
@@ -248,7 +248,7 @@ function VideoRow({ video, own, books }: { video: Video; own: Set<string>; books
                 <Moment video={video} hit={{ ...h, refs: h.allRefs?.length ? h.allRefs : h.refs }} books={books} relevant={relevant} />
                 {mine.length > 0 && (
                   <details className="ml-3 border-l border-border pl-2">
-                    <summary className="cursor-pointer text-base text-muted">{plural(mine.length, 'passagem citada perto deste momento', 'passagens citadas perto deste momento')}</summary>
+                    <summary className="cursor-pointer text-sm text-muted">{plural(mine.length, 'passagem citada perto deste momento', 'passagens citadas perto deste momento')}</summary>
                     <ul className="mt-1 grid gap-2">
                       {mine.map((o) => <Moment key={o.near.line} video={video} hit={o.near} books={books} relevant={relevant} note={`(${shortClock(o.delta)} ${o.delta < 0 ? 'antes' : 'depois'})`} />)}
                     </ul>
@@ -259,18 +259,18 @@ function VideoRow({ video, own, books }: { video: Video; own: Set<string>; books
           })}
         </ul>
         {video.hits.length > 3 && !showAll && (
-          <Button variant="ghost" className="justify-self-start" onClick={() => setShowAll(true)}>Mais {video.hits.length - 3} {video.hits.length - 3 === 1 ? 'momento' : 'momentos'}</Button>
+          <Button variant="ghost" size="sm" className="justify-self-start" onClick={() => setShowAll(true)}>Mais {video.hits.length - 3} {video.hits.length - 3 === 1 ? 'momento' : 'momentos'}</Button>
         )}
-        {video.lineCount > video.hits.length && <p className="text-base text-muted">+ {video.lineCount - video.hits.length} momentos na transcrição.</p>}
+        {video.lineCount > video.hits.length && <p className="text-sm text-muted">+ {video.lineCount - video.hits.length} momentos na transcrição.</p>}
         {near.length > 0 && (
           <details open={near.length <= 8}>
-            <summary className="cursor-pointer text-base font-medium">{plural(near.length, 'outro versículo citado perto', 'outros versículos citados perto')}</summary>
+            <summary className="cursor-pointer text-sm font-medium">{plural(near.length, 'outro versículo citado perto', 'outros versículos citados perto')}</summary>
             <div className="mt-1 flex flex-wrap gap-1.5">
               {near.map((n) => {
                 const p = passageFromRef(n.ref);
                 if (!p || !books[p.bookIdx]) return null;
                 return (
-                  <StudyLink key={n.ref} to={n.ref} className="rounded-full border border-border px-2 text-base text-primary hover:bg-surface-2" title={n.when ? `citado ${shortClock(n.when)} ${n.when < 0 ? 'antes' : 'depois'}` : 'citado no mesmo momento'}>
+                  <StudyLink key={n.ref} to={n.ref} className="rounded-full border border-border px-2 text-sm text-primary hover:bg-surface-2" title={n.when ? `citado ${shortClock(n.when)} ${n.when < 0 ? 'antes' : 'depois'}` : 'citado no mesmo momento'}>
                     {formatPassage(p, books)}
                   </StudyLink>
                 );
@@ -280,8 +280,8 @@ function VideoRow({ video, own, books }: { video: Video; own: Set<string>; books
         )}
         <div className="flex flex-wrap items-start gap-2">
           <PracticeButton passages={refRanges([...video.refs.filter((r) => own.has(r)), ...near.map((n) => n.ref)])} label="Prática livre com os versículos citados" className="" />
-          <Button asChild variant="soft"><Link to={transcriptHref(video.id)}><FileText aria-hidden /> Ler a transcrição</Link></Button>
-          <Button asChild variant="soft">
+          <Button asChild size="sm" variant="soft"><Link to={transcriptHref(video.id)}><FileText aria-hidden /> Ler a transcrição</Link></Button>
+          <Button asChild size="sm" variant="soft">
             <a href={pageHref(video)} target="_blank" rel="noopener noreferrer" title={video.license ? `Licença: ${video.license}` : undefined}>{watchLabel(video)}</a>
           </Button>
         </div>
@@ -362,7 +362,7 @@ export function MediaTab({ books, passage: p, social = false }: { books: BibleBo
           <>
             <Segmented label="Tipo de conteúdo" value={kind} onChange={(v) => { setKind(v); lsSet('ssMediaKind', v); }} options={[{ value: '', label: 'Todos' }, { value: 'video', label: 'Vídeo' }, { value: 'audio', label: 'Áudio' }]} />
             {kind === 'video' && (
-              <label className="flex min-h-10 items-center gap-2 text-base">
+              <label className="flex min-h-10 items-center gap-2 text-sm">
                 <input type="checkbox" className="size-4" checked={youtubeOnly} onChange={(e) => { setYoutubeOnly(e.target.checked); lsSet('ssYoutubeOnly', e.target.checked ? '1' : '0'); }} /> Só YouTube
               </label>
             )}
@@ -376,7 +376,7 @@ export function MediaTab({ books, passage: p, social = false }: { books: BibleBo
         </Select>
       </div>
 
-      <details className="rounded-lg border border-border px-3 py-2 text-base">
+      <details className="rounded-lg border border-border px-3 py-2 text-sm">
         <summary className="cursor-pointer font-medium">Opções e ajuda</summary>
         <div className="mt-2 grid gap-2">
           <p className="text-muted">
@@ -391,7 +391,7 @@ export function MediaTab({ books, passage: p, social = false }: { books: BibleBo
               <span>min antes e</span>
               <Input className="w-24" type="number" inputMode="decimal" min={0} step={0.5} placeholder="todos" aria-label="Minutos depois do texto clicado (vazio: todo o vídeo)" value={minutes.after ?? ''} onChange={(e) => setMin('after', e.target.value)} />
               <span>min depois</span>
-              <Button variant="ghost" onClick={() => { const m = { before: null, after: null }; saveMinutes(m); setMinutes(m); }}>Todo o vídeo</Button>
+              <Button variant="ghost" size="sm" onClick={() => { const m = { before: null, after: null }; saveMinutes(m); setMinutes(m); }}>Todo o vídeo</Button>
             </div>
           )}
         </div>
@@ -401,21 +401,21 @@ export function MediaTab({ books, passage: p, social = false }: { books: BibleBo
       {data === 'error' && (
         <div className="grid gap-2">
           <Notice tone="info">O servidor local não respondeu. Confirme que o serve.py está a correr e tente de novo.</Notice>
-          <Button variant="soft" className="justify-self-start" onClick={() => setAttempt((n) => n + 1)}>Tentar de novo</Button>
+          <Button variant="soft" size="sm" className="justify-self-start" onClick={() => setAttempt((n) => n + 1)}>Tentar de novo</Button>
         </div>
       )}
       {typeof data === 'object' && !data.videos.length && (
-        <p className="text-base text-muted">
+        <p className="text-sm text-muted">
           {social ? 'Ainda não há posts das redes sociais importados que citem este versículo. Importe mais na app de importação.' : `Há ${(data.imported || 0).toLocaleString('pt-PT')} transcrições importadas, mas nenhuma cita este versículo. Experimente um versículo vizinho.`}
         </p>
       )}
-      {typeof data === 'object' && data.videos.length > 0 && !videos.length && <p className="text-base text-muted">Nenhum resultado com este filtro. Apague o texto para ver todos.</p>}
+      {typeof data === 'object' && data.videos.length > 0 && !videos.length && <p className="text-sm text-muted">Nenhum resultado com este filtro. Apague o texto para ver todos.</p>}
       <PracticeButton passages={refRanges(videos.flatMap((v) => v.hits.flatMap((h) => [...(h.allRefs ?? []), ...h.near.flatMap((n) => n.refs)])))} label="Prática livre com todos os textos citados nesta aba" />
       <div role="list" className="grid gap-2">
         {videos.slice(0, shown).map((v) => <div role="listitem" key={v.id}><VideoRow video={v} own={own} books={books} /></div>)}
       </div>
       {shown < videos.length && (
-        <Button variant="ghost" className="justify-self-start" onClick={() => setShown((n) => n + PAGE)}>
+        <Button variant="ghost" size="sm" className="justify-self-start" onClick={() => setShown((n) => n + PAGE)}>
           Mostrar mais {Math.min(PAGE, videos.length - shown)} ({videos.length - shown} por ver)
         </Button>
       )}

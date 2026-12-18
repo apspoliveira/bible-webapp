@@ -1,8 +1,9 @@
-import { Check, Sparkles } from 'lucide-react';
+import { Check, PanelRight, Sparkles } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { Notice, Section } from '@/components/page';
 import { Button } from '@/components/ui/button';
 import { Progress } from '@/components/ui/progress';
+import { useStudyHost } from '@/components/study/study-host';
 import { VerseLinks } from '@/components/verse-links';
 import type { BibleBook } from '@/lib/legacy';
 import { checkAnswer, countWords, lengthStatus, type WrittenQuestion } from '@/lib/written';
@@ -30,7 +31,8 @@ function passageOf(q: WrittenQuestion, books: BibleBook[]) {
 
 /** One written question: write, check against the model answer, optionally ask the AI, then mark yourself. */
 export function WrittenRound({ q, books, aiReady, last, onMark, onNext }: { q: WrittenQuestion; books: BibleBook[]; aiReady: boolean; last: boolean; onMark: (m: Mark) => void; onNext: () => void }) {
-  const [answer, setAnswer] = useState('');
+  const draftKey = `quiz.written.draft.${q.id}`;
+  const [answer, setAnswer] = useState(() => (q.custom ? (localStorage.getItem(draftKey) ?? '') : ''));
   const [checked, setChecked] = useState(false);
   const [marked, setMarked] = useState<Mark | null>(null);
   const [ai, setAi] = useState<AiResult | null>(null);
@@ -38,6 +40,12 @@ export function WrittenRound({ q, books, aiReady, last, onMark, onNext }: { q: W
   const [aiError, setAiError] = useState('');
   const result = useRef<HTMLDivElement>(null);
   const { idx, verses } = passageOf(q, books);
+  const study = useStudyHost(books);
+  const studyQuestion = () => {
+    if (idx < 0) return;
+    const passage = { bookIdx: idx, chapter: q.chapter, verseStart: q.verse, chapterEnd: q.chapter, verseEnd: Math.max(q.verse, q.lastVerse) };
+    study.open(passage, { kind: 'Pergunta para escrever', title: <span lang={q.lang}>{q.text}</span>, passages: [passage] });
+  };
   const words = countWords(answer);
   const length = lengthStatus(words, q.minWords, q.maxWords);
   const local = q.model ? checkAnswer(answer, q.text, q.model) : null;
@@ -46,6 +54,23 @@ export function WrittenRound({ q, books, aiReady, last, onMark, onNext }: { q: W
   useEffect(() => {
     if (checked) result.current?.focus();
   }, [checked]);
+
+  // a long answer is kept as you type (for your own questions) and the browser warns before losing it
+  useEffect(() => {
+    if (!q.custom) return;
+    try {
+      if (answer && !checked) localStorage.setItem(draftKey, answer);
+      else localStorage.removeItem(draftKey);
+    } catch {
+      /* the draft is simply not kept */
+    }
+  }, [answer, checked, draftKey, q.custom]);
+  useEffect(() => {
+    if (!answer.trim() || checked) return;
+    const warn = (event: BeforeUnloadEvent) => event.preventDefault();
+    window.addEventListener('beforeunload', warn);
+    return () => window.removeEventListener('beforeunload', warn);
+  }, [answer, checked]);
 
   const askAi = async () => {
     setAiState('loading');
@@ -77,7 +102,14 @@ export function WrittenRound({ q, books, aiReady, last, onMark, onNext }: { q: W
         {q.book} {q.chapter}:{q.verse}
         {q.lastVerse > q.verse ? `-${q.lastVerse}` : ''}
       </p>
-      <h2 className="font-serif text-xl font-semibold">{q.text}</h2>
+      <h2 lang={q.lang} className="font-serif text-xl font-semibold">{q.text}</h2>
+      {idx >= 0 && (
+        <div>
+          <Button size="sm" variant="secondary" onClick={studyQuestion}>
+            <PanelRight aria-hidden /> Estudar o texto no painel
+          </Button>
+        </div>
+      )}
       {verses.length > 0 && (
         <details className="rounded-lg border border-border p-3 text-sm">
           <summary className="cursor-pointer font-medium">Ler o texto bíblico</summary>
@@ -100,13 +132,20 @@ export function WrittenRound({ q, books, aiReady, last, onMark, onNext }: { q: W
           value={answer}
           onChange={(e) => setAnswer(e.target.value)}
           readOnly={checked}
+          name="resposta"
+          autoComplete="off"
+          spellCheck
+          lang="pt"
           rows={q.minWords ? 10 : 4}
           className="w-full rounded-lg border border-[var(--control-border)] bg-surface p-3 text-base leading-relaxed focus-visible:border-primary focus-visible:outline-2 focus-visible:outline-transparent focus-visible:ring-4 focus-visible:ring-ring"
         />
-        <p className={cn('mt-1 text-sm', length === 'ok' ? 'text-muted' : 'text-warning')} aria-live="polite">
+        <p className={cn('mt-1 text-sm tabular-nums', length === 'ok' ? 'text-muted' : 'text-warning')}>
           {words} {words === 1 ? 'palavra' : 'palavras'}
           {length === 'short' && ` · faltam ${q.minWords! - words} para o mínimo`}
           {length === 'long' && ` · ${words - q.maxWords!} a mais do que o máximo`}
+          <span role="status" className="sr-only">
+            {length === 'short' ? 'Abaixo do mínimo de palavras' : length === 'long' ? 'Acima do máximo de palavras' : q.minWords ? 'Dentro do limite de palavras' : ''}
+          </span>
         </p>
       </div>
 
@@ -138,7 +177,7 @@ export function WrittenRound({ q, books, aiReady, last, onMark, onNext }: { q: W
           {q.model && (
             <div className="rounded-xl border border-border bg-surface-2 p-4">
               <p className="mb-1 text-sm font-medium text-muted">Resposta modelo (unfoldingWord)</p>
-              <p>{q.model}</p>
+              <p lang={q.lang}>{q.model}</p>
             </div>
           )}
           {!q.model && <Notice>Esta pergunta não tem resposta modelo. Use a avaliação por IA ou releia o texto bíblico.</Notice>}
@@ -201,6 +240,7 @@ export function WrittenRound({ q, books, aiReady, last, onMark, onNext }: { q: W
           </div>
         </div>
       )}
+      {study.sheet}
     </Section>
   );
 }

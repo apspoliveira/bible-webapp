@@ -27,6 +27,8 @@ const ThemesPage = lazy(() => import('@/pages/themes').then((m) => ({ default: m
 const PracticePage = lazy(() => import('@/pages/practice').then((m) => ({ default: m.PracticePage })));
 const MarkWordsPage = lazy(() => import('@/pages/mark-words').then((m) => ({ default: m.MarkWordsPage })));
 const LibraryPage = lazy(() => import('@/pages/library').then((m) => ({ default: m.LibraryPage })));
+const BeliefsPage = lazy(() => import('@/pages/beliefs').then((m) => ({ default: m.BeliefsPage })));
+const TheologyWorksPage = lazy(() => import('@/pages/theology-works').then((m) => ({ default: m.TheologyWorksPage })));
 const HubPage = lazy(() => import('@/pages/hub').then((m) => ({ default: m.HubPage })));
 // the component gallery is for development only: in the production build it (and its three.js effects) is left out
 const BiblePage = lazy(() => import('@/pages/bible').then((m) => ({ default: m.BiblePage })));
@@ -43,13 +45,16 @@ const PREFETCH: Record<string, () => Promise<unknown>> = {
   '/temas/cadeia-thompson': () => import('@/pages/thompson-chain'),
   '/estudar/referencias': () => import('@/pages/crossrefs'),
   '/praticar/listas-de-versiculos': () => import('@/pages/verse-lists'),
-  '/praticar/quiz': () => import('@/pages/quiz'),
-  '/praticar/escrever': () => import('@/pages/written'),
+  '/teologia/quiz': () => import('@/pages/quiz'),
+  '/teologia/escrever': () => import('@/pages/written'),
   '/estudar/comentario': () => import('@/pages/commentary'),
   '/temas/procurar': () => import('@/pages/themes'),
   '/praticar/memorizar': () => import('@/pages/practice'),
   '/temas': () => import('@/pages/hub'),
   '/praticar': () => import('@/pages/hub'),
+  '/teologia': () => import('@/pages/hub'),
+  '/teologia/crencas': () => import('@/pages/beliefs'),
+  '/teologia/obras': () => import('@/pages/theology-works'),
   '/estudar/marcar': () => import('@/pages/mark-words'),
   '/biblioteca': () => import('@/pages/library'),
   '/estudar': () => import('@/pages/hub'),
@@ -145,8 +150,11 @@ const router = createBrowserRouter(
             { path: 'temas-dicionarios', element: <Navigate to="/temas/procurar?fonte=dicionarios" replace /> },
             { path: 'temas-biblioteca', element: <Navigate to="/temas/procurar?fonte=biblioteca" replace /> },
             { path: 'praticar/maratona-tsk', element: page(<TskMarathonPage />) },
-            { path: 'praticar/quiz', element: page(<QuizPage />) },
-            { path: 'praticar/escrever', element: page(<WrittenPage />) },
+            { path: 'teologia', element: page(<HubPage />) },
+            { path: 'teologia/crencas', element: page(<BeliefsPage />) },
+            { path: 'teologia/obras', element: page(<TheologyWorksPage />) },
+            { path: 'teologia/quiz', element: page(<QuizPage />) },
+            { path: 'teologia/escrever', element: page(<WrittenPage />) },
             { path: 'estudar/marcar/ranking', element: page(<HighlightRankingPage />) },
             { path: 'estudar/comentario/mais-comentados', element: page(<CommentaryRankingPage />) },
             {

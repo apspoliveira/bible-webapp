@@ -7,11 +7,11 @@ const seeded = (seed = 1) => () => {
 };
 
 describe('quiz data', () => {
-  it('has the 27 books of the New Testament, each with enough questions', () => {
+  it('has the 66 books, each with enough questions', () => {
     const books = booksWithCounts();
-    expect(books).toHaveLength(27);
-    expect(books[0].name).toBe('Mateus');
-    expect(books[26].name).toBe('Apocalipse');
+    expect(books).toHaveLength(66);
+    const names = books.map((b) => b.name);
+    expect(names).toEqual(expect.arrayContaining(['Gênesis', 'Malaquias', 'Mateus', 'Apocalipse']));
     for (const b of books) expect(b.count).toBeGreaterThanOrEqual(6);
   });
   it('every question has three or four different answers', () => {
@@ -45,9 +45,9 @@ describe('quiz play', () => {
 });
 
 describe('English bank', () => {
-  it('has an index with the 27 books and loads one book with valid questions', async () => {
+  it('has an index with the 66 books and loads one book with valid questions', async () => {
     const { englishIndex, loadEnglishQuestions } = await import('./quiz');
-    expect(englishIndex).toHaveLength(27);
+    expect(englishIndex).toHaveLength(66);
     expect(englishIndex.reduce((n, b) => n + b.count, 0)).toBeGreaterThan(9000);
     const judas = await loadEnglishQuestions('Judas');
     expect(judas).toHaveLength(englishIndex.find((b) => b.name === 'Judas')!.count);
@@ -59,7 +59,7 @@ describe('English bank', () => {
 });
 
 describe('harder Portuguese bank', () => {
-  it('covers the 27 books with at least 8 questions each and four different answers', () => {
+  it('covers the 27 New Testament books with at least 8 questions each and four different answers', () => {
     const books = booksWithCounts(QUESTIONS_HARD);
     expect(books).toHaveLength(27);
     for (const b of books) expect(b.count).toBeGreaterThanOrEqual(8);

@@ -1,12 +1,14 @@
 import { PenLine, Plus, Shuffle, Trash2 } from 'lucide-react';
+import { toast } from 'sonner';
 import { useEffect, useState } from 'react';
+import { useSearchParams } from 'react-router';
 import { Loading, Notice, Page, PageHeader, Section } from '@/components/page';
 import { Button } from '@/components/ui/button';
 import { Field, Input } from '@/components/ui/field';
 import { Progress } from '@/components/ui/progress';
 import { loadGroups, type BibleBook } from '@/lib/legacy';
 import { shuffle } from '@/lib/quiz';
-import { COURSE_PROMPTS, loadWritten, readCustom, readWrittenResults, saveCustom, saveWrittenResult, writtenIndex, type WrittenQuestion, type WrittenResults } from '@/lib/written';
+import { COURSE_PROMPTS, OLD_TESTAMENT_BOOKS, loadWritten, readCustom, readWrittenResults, saveCustom, saveWrittenResult, writtenIndex, type WrittenQuestion, type WrittenResults } from '@/lib/written';
 import { useAsync } from '@/lib/use-async';
 import { WrittenRound } from './written/round';
 
@@ -46,9 +48,22 @@ function MyPrompts({ onStart }: { onStart: (list: WrittenQuestion[]) => void }) 
     setError('');
   };
   const remove = (id: string) => {
+    const gone = mine.find((q) => q.id === id);
     const list = mine.filter((q) => q.id !== id);
     setMine(list);
     saveCustom(list);
+    if (gone) {
+      toast.info('Pergunta apagada.', {
+        action: {
+          label: 'Anular',
+          onClick: () => {
+            const back = [...readCustom(), gone];
+            setMine(back);
+            saveCustom(back);
+          },
+        },
+      });
+    }
   };
 
   return (
@@ -81,17 +96,17 @@ function MyPrompts({ onStart }: { onStart: (list: WrittenQuestion[]) => void }) 
       </ul>
       <Section className="grid gap-3 p-4">
         <Field label="Nova pergunta" htmlFor="new-q">
-          <textarea id="new-q" rows={3} value={text} onChange={(e) => setText(e.target.value)} className="w-full rounded-lg border border-[var(--control-border)] bg-surface p-3 text-sm" />
+          <textarea id="new-q" name="pergunta" autoComplete="off" placeholder="Cole aqui a pergunta do curso…" rows={3} value={text} onChange={(e) => setText(e.target.value)} className="w-full rounded-lg border border-[var(--control-border)] bg-surface p-3 text-sm" />
         </Field>
         <div className="grid gap-3 sm:grid-cols-3">
           <Field label="Texto bíblico (ex.: Romanos 14:1-6)" htmlFor="new-ref">
-            <Input id="new-ref" value={ref} onChange={(e) => setRef(e.target.value)} />
+            <Input id="new-ref" name="texto-biblico" autoComplete="off" spellCheck={false} placeholder="Romanos 14:1-6…" value={ref} onChange={(e) => setRef(e.target.value)} />
           </Field>
           <Field label="Mínimo de palavras (opcional)" htmlFor="new-min">
-            <Input id="new-min" inputMode="numeric" value={min} onChange={(e) => setMin(e.target.value)} />
+            <Input id="new-min" name="minimo" autoComplete="off" inputMode="numeric" placeholder="150…" value={min} onChange={(e) => setMin(e.target.value)} />
           </Field>
           <Field label="Máximo de palavras (opcional)" htmlFor="new-max">
-            <Input id="new-max" inputMode="numeric" value={max} onChange={(e) => setMax(e.target.value)} />
+            <Input id="new-max" name="maximo" autoComplete="off" inputMode="numeric" placeholder="200…" value={max} onChange={(e) => setMax(e.target.value)} />
           </Field>
         </div>
         {error && <Notice tone="error">{error}</Notice>}
@@ -112,28 +127,43 @@ export function WrittenPage() {
   const [marks, setMarks] = useState({ right: 0, almost: 0, wrong: 0 });
   const [results, setResults] = useState<WrittenResults>(readWrittenResults);
   const [loading, setLoading] = useState(false);
+  const [testament, setTestament] = useState<'antigo' | 'novo'>('novo');
 
   useEffect(() => {
-    document.title = 'Respostas escritas · Estudo bíblico';
+    document.title = 'Escrever e comparar · Estudo bíblico';
   }, []);
 
-  const start = async (book: string | null) => {
-    setLoading(true);
-    const all = await loadWritten(book);
-    begin(shuffle(all).slice(0, ROUND));
-    setLoading(false);
-  };
   const begin = (list: WrittenQuestion[]) => {
     setRound(list);
     setIndex(0);
     setMarks({ right: 0, almost: 0, wrong: 0 });
   };
+  // the book is in the address (?livro=Hebreus, or ?livro=todos), so the page can be shared and survives a reload
+  const [params, setParams] = useSearchParams();
+  const wanted = params.get('livro');
+  const start = (book: string | null) => setParams({ livro: book ?? 'todos' });
+  useEffect(() => {
+    if (wanted === null) {
+      setRound(null);
+      return;
+    }
+    let alive = true;
+    setLoading(true);
+    loadWritten(wanted === 'todos' ? null : wanted).then((all) => {
+      if (!alive) return;
+      begin(shuffle(all).slice(0, ROUND));
+      setLoading(false);
+    });
+    return () => {
+      alive = false;
+    };
+  }, [wanted]);
   const finished = round !== null && index >= round.length;
   const total = writtenIndex.reduce((n, b) => n + b.count, 0);
 
   return (
     <Page>
-      <PageHeader title="Respostas escritas" description="Responda por escrito a perguntas sobre cada livro do Novo Testamento e compare com a resposta modelo, ou peça uma avaliação à IA." />
+      <PageHeader title="Escrever e comparar" description="Responda por escrito a perguntas sobre cada livro da Bíblia e compare com a resposta modelo, ou peça uma avaliação à IA." />
       {state.status === 'loading' && <Loading>A carregar…</Loading>}
       {state.status === 'error' && <Notice tone="error">Não foi possível carregar a Bíblia.</Notice>}
       {state.status === 'ready' && round === null && (
@@ -141,7 +171,7 @@ export function WrittenPage() {
           <Section className="flex flex-wrap items-center justify-between gap-3 p-5">
             <div>
               <p className="font-serif text-lg font-semibold">Dez perguntas ao acaso</p>
-              <p className="text-sm text-muted">{total.toLocaleString('pt-PT')} perguntas dos 27 livros, com resposta modelo</p>
+              <p className="text-sm text-muted">{total.toLocaleString('pt-PT')} perguntas dos 66 livros, com resposta modelo</p>
             </div>
             <Button variant="primary" disabled={loading} onClick={() => start(null)}>
               <Shuffle aria-hidden /> Começar
@@ -151,8 +181,15 @@ export function WrittenPage() {
             <h2 id="by-book" className="font-serif text-lg font-semibold">
               Por livro
             </h2>
+            <div role="group" aria-label="Testamento" className="flex flex-wrap gap-2">
+              {(['antigo', 'novo'] as const).map((t) => (
+                <Button key={t} variant={testament === t ? 'primary' : 'secondary'} aria-pressed={testament === t} onClick={() => setTestament(t)}>
+                  {t === 'antigo' ? 'Antigo Testamento' : 'Novo Testamento'}
+                </Button>
+              ))}
+            </div>
             <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-              {writtenIndex.map((b) => {
+              {writtenIndex.filter((_, i) => (i < OLD_TESTAMENT_BOOKS) === (testament === 'antigo')).map((b) => {
                 const r = results[b.name];
                 const done = r ? r.right + r.almost + r.wrong : 0;
                 return (
@@ -162,7 +199,7 @@ export function WrittenPage() {
                       <span className="grid gap-1.5">
                         <Progress value={done ? (r.right / done) * 100 : 0} decorative size="sm" tone="primary" />
                         <span className="text-sm text-muted">
-                          {b.count} perguntas · {done ? `${r.right} certas de ${done} respondidas` : 'por fazer'}
+                          {b.count} perguntas{b.lang === 'en' ? ' (em inglês)' : ''} · {done ? `${r.right} certas de ${done} respondidas` : 'por fazer'}
                         </span>
                       </span>
                     </button>
@@ -173,7 +210,7 @@ export function WrittenPage() {
           </section>
           <MyPrompts onStart={begin} />
           <Notice>
-            Perguntas e respostas modelo: <a className="underline" href="https://github.com/BibleAquifer/UWTranslationQuestions">unfoldingWord Translation Questions</a> em português (CC BY-SA 4.0). A avaliação por IA é opcional e usa a sua chave Gemini.
+            Perguntas e respostas modelo: unfoldingWord Translation Questions em português (CC BY-SA 4.0); onde a tradução portuguesa não chega (a maior parte do Antigo Testamento) vêm em inglês, assinaladas. A avaliação por IA é opcional e usa a sua chave Gemini.
           </Notice>
         </div>
       )}
@@ -196,7 +233,7 @@ export function WrittenPage() {
             onNext={() => setIndex((i) => i + 1)}
           />
           <div>
-            <Button variant="secondary" onClick={() => setRound(null)}>
+            <Button variant="secondary" onClick={() => (wanted === null ? setRound(null) : setParams({}))}>
               Sair
             </Button>
           </div>
@@ -209,7 +246,7 @@ export function WrittenPage() {
             {marks.right} certas, {marks.almost} quase, {marks.wrong} erradas (segundo a sua avaliação).
           </p>
           <div className="flex flex-wrap gap-2">
-            <Button variant="primary" onClick={() => setRound(null)}>
+            <Button variant="primary" onClick={() => (wanted === null ? setRound(null) : setParams({}))}>
               Voltar ao início
             </Button>
           </div>

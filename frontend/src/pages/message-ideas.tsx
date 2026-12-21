@@ -206,12 +206,10 @@ export function MessageIdeasPage() {
               </div>
               {idea.summary ? (
                 <section className="grid gap-1">
-                  <h3 className="font-serif font-semibold">Síntese opcional do Gemini</h3>
+                  <h3 className="font-serif font-semibold">Síntese guardada</h3>
                   <p className="whitespace-pre-wrap text-sm leading-relaxed">{idea.summary}</p>
                 </section>
-              ) : (
-                <p className="text-sm text-muted">Sem síntese Gemini. Consulte a fonte para voltar aos parágrafos originais.</p>
-              )}
+              ) : null}
               <div className="grid gap-2">
                 <label className="font-serif font-semibold" htmlFor={`idea-notes-${idea.id}`}>As minhas notas</label>
                 <textarea

@@ -21,7 +21,7 @@ window.PracticeSourceContext = (function () {
     if (stylesLoaded || document.querySelector('link[data-practice-source-context]')) return;
     var link = document.createElement('link');
     link.rel = 'stylesheet';
-    link.href = '/src/css/practice-source-context.css?v=1';
+    link.href = '/src/css/practice-source-context.css?v=2';
     link.dataset.practiceSourceContext = 'true';
     document.head.appendChild(link);
     stylesLoaded = true;
@@ -33,6 +33,54 @@ window.PracticeSourceContext = (function () {
     return match && books[Number(match[1])]
       ? books[Number(match[1])].name + ' ' + match[2] + ':' + match[3]
       : String(key);
+  }
+
+  function resizeControls(panel) {
+    var layout = panel.parentElement;
+    if (!layout || !layout.classList.contains('ss-ipractice-layout') || panel.previousElementSibling &&
+        panel.previousElementSibling.classList.contains('ss-context-resize')) return;
+    var controls = el('div', 'ss-context-resize');
+    var narrower = button('−', 'ss-context-resize-button');
+    narrower.setAttribute('aria-label', 'Diminuir largura do contexto');
+    var handle = el('div', 'ss-context-resize-handle', '⋮');
+    handle.tabIndex = 0;
+    handle.setAttribute('role', 'separator');
+    handle.setAttribute('aria-label', 'Redimensionar contexto');
+    handle.setAttribute('aria-orientation', 'vertical');
+    handle.setAttribute('aria-valuemin', '15');
+    handle.setAttribute('aria-valuemax', '70');
+    var wider = button('+', 'ss-context-resize-button');
+    wider.setAttribute('aria-label', 'Aumentar largura do contexto');
+    var width = 40;
+    function setWidth(value) {
+      width = Math.max(15, Math.min(70, Math.round(value)));
+      layout.style.setProperty('--practice-context-width', width + '%');
+      handle.setAttribute('aria-valuenow', String(width));
+      handle.setAttribute('aria-valuetext', width + '% da largura');
+    }
+    setWidth(width);
+    narrower.addEventListener('click', function () { setWidth(width - 5); });
+    wider.addEventListener('click', function () { setWidth(width + 5); });
+    handle.addEventListener('keydown', function (event) {
+      if (event.key === 'ArrowLeft') setWidth(width + 5);
+      else if (event.key === 'ArrowRight') setWidth(width - 5);
+      else if (event.key === 'Home') setWidth(15);
+      else if (event.key === 'End') setWidth(70);
+      else return;
+      event.preventDefault();
+    });
+    handle.addEventListener('pointerdown', function (event) {
+      if (event.button !== 0) return;
+      event.preventDefault();
+      handle.setPointerCapture(event.pointerId);
+    });
+    handle.addEventListener('pointermove', function (event) {
+      if (!handle.hasPointerCapture(event.pointerId)) return;
+      var bounds = layout.getBoundingClientRect();
+      if (bounds.width) setWidth((bounds.right - event.clientX) / bounds.width * 100);
+    });
+    controls.append(narrower, handle, wider);
+    layout.insertBefore(controls, panel);
   }
 
   function hide(panel) {
@@ -56,6 +104,7 @@ window.PracticeSourceContext = (function () {
     if (panel.dataset.contextKey === key) return;
     panel.dataset.contextKey = key;
     panel.hidden = false;
+    resizeControls(panel);
     panel.setAttribute('aria-busy', 'true');
     panel.className = 'ss-practice-context';
     panel.replaceChildren(
@@ -73,6 +122,10 @@ window.PracticeSourceContext = (function () {
       });
     }).then(function (data) {
       if (requests.get(panel) !== requestId) return;
+      if (!data.source || data.source.collection !== source.collection ||
+          data.source.id !== source.id || data.reference !== referenceKey) {
+        throw new Error('O contexto recebido não corresponde ao versículo ou documento. Atualize a página e tente novamente.');
+      }
       render(panel, source, data, referenceKey, displayReference);
     }).catch(function (error) {
       if (requests.get(panel) !== requestId) return;

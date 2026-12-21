@@ -148,13 +148,13 @@ window.SabbathStudy = (function () {
 
   // A "Prática livre" button for a list of passages (an array, or a function
   // that returns it at click time). Null when there is nothing to practise.
-  function practiceBtn(passages, label, className) {
+  function practiceBtn(passages, label, className, origin) {
     if (!practiceHandler || !window.FreePracticeLink) return null;
     var lazy = typeof passages === 'function';
     var n = lazy ? 0 : countVerses(passages);
     if (!lazy && !n) return null;
     var text = (label || 'Prática livre') + (n ? ' (' + n + (n === 1 ? ' versículo)' : ' versículos)') : '');
-    var b = btn(text, 'bi-pencil-square', className || 'btn btn-outline-success btn-sm ss-practice-btn');
+    var b = btn(text, 'bi-pencil-square', (className || 'btn btn-outline-success btn-sm ss-practice-btn') + ' free-practice-btn');
     b.title = 'Escrever estes versículos de memória aqui mesmo, um por linha (Tab completa as palavras)';
     b.setAttribute('aria-expanded', 'false');
     if (!lazy && window.InlinePractice) window.InlinePractice.mark(b, window.FreePracticeLink.verseLines(passages));
@@ -162,7 +162,7 @@ window.SabbathStudy = (function () {
       ev.preventDefault();
       ev.stopPropagation();
       var list = lazy ? passages() : passages;
-      if (list && list.length) practiceHandler(list, b);
+      if (list && list.length) practiceHandler(list, b, origin);
     });
     return b;
   }
@@ -1583,7 +1583,7 @@ window.SabbathStudy = (function () {
       var row = el('div', 'd-flex flex-wrap gap-1 mt-1');
       row.appendChild(toolLink('Ler a transcrição', transcriptHref(v.id), 'bi-file-text'));
       row.appendChild(watchLink(v));
-      var pb = practiceBtn(v.refs.map(passageFromRef).filter(Boolean), 'Prática livre com os textos citados');
+      var pb = practiceBtn(v.refs.map(passageFromRef).filter(Boolean), 'Prática livre com os textos citados', null, { collection: 'youtube', id: v.id });
       if (pb) row.appendChild(pb);
       box.appendChild(row);
       return box;
@@ -1675,7 +1675,7 @@ window.SabbathStudy = (function () {
           var row = el('div', 'd-flex flex-wrap gap-1 mt-1');
           row.appendChild(toolLink('Ler a transcrição', transcriptHref(v.id), 'bi-file-text'));
           row.appendChild(watchLink(v));
-          var pb = practiceBtn(v.refs.filter(function (r) { return rel[r]; }).map(passageFromRef).filter(Boolean), 'Prática livre com estes versículos');
+          var pb = practiceBtn(v.refs.filter(function (r) { return rel[r]; }).map(passageFromRef).filter(Boolean), 'Prática livre com estes versículos', null, { collection: 'youtube', id: v.id });
           if (pb) row.appendChild(pb);
           box.appendChild(row);
           body.appendChild(box);
@@ -2008,7 +2008,7 @@ window.SabbathStudy = (function () {
           // only the verses of this text that the video really cites (a single
           // verse cited from a longer passage stays a single verse), then the nearby ones
           var cited = (v.refs || []).filter(function (r) { return own[r]; });
-          var pb = practiceBtn(cited.concat(associated).map(passageFromRef).filter(Boolean), 'Prática livre com os versículos citados');
+          var pb = practiceBtn(cited.concat(associated).map(passageFromRef).filter(Boolean), 'Prática livre com os versículos citados', null, { collection: 'youtube', id: v.id });
           if (pb) row.appendChild(pb);
           box.appendChild(row);
           return box;

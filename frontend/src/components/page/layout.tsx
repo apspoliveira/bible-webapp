@@ -15,7 +15,7 @@ export function Page({ children, className }: { children: ReactNode; className?:
 }
 
 /** Where the page is, from the menu. On a phone only the step above is shown ("← Área"). */
-function Breadcrumbs({ title }: { title: string }) {
+export function Breadcrumbs({ title }: { title: string }) {
   const { pathname, search } = useLocation();
   const trail = trailFor(pathname, search, title);
   if (trail.length < 2) return null;
@@ -29,7 +29,7 @@ function Breadcrumbs({ title }: { title: string }) {
           return (
             <li key={i} className={cn('flex items-center gap-1.5', !last && crumb !== up && 'max-sm:hidden', last && 'max-sm:hidden')} aria-current={last ? 'page' : undefined}>
               {crumb.to ? (
-                <Link to={crumb.to} className="inline-flex min-h-8 items-center gap-1 rounded hover:text-foreground hover:underline focus-visible:outline-2 focus-visible:outline-primary">
+                <Link to={crumb.to} className="inline-flex min-h-8 items-center gap-1 rounded hover:text-foreground hover:underline focus-visible:outline-2 focus-visible:outline-primary max-sm:min-h-11">
                   {crumb === up && <ArrowLeft className="size-4 sm:hidden" aria-hidden />}
                   {crumb.label}
                 </Link>
@@ -83,7 +83,7 @@ function SiteMap() {
             <ul className="grid gap-0.5">
               {group.items.map((item) => (
                 <li key={item.to}>
-                  <Link to={item.to} className="inline-flex min-h-8 items-center rounded text-muted hover:text-foreground hover:underline focus-visible:outline-2 focus-visible:outline-primary">
+                  <Link to={item.to} className="inline-flex min-h-8 items-center rounded text-muted hover:text-foreground hover:underline focus-visible:outline-2 focus-visible:outline-primary max-sm:min-h-11">
                     {item.title}
                   </Link>
                 </li>

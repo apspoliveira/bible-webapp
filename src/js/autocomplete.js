@@ -142,6 +142,74 @@ window.BibleAutocomplete = (function () {
 
   // A soft chime for a finished verse (2 notes) or a finished practice (3 notes). The "Som ao concluir"
   // switch of the free practice page (localStorage freePracticeSound = off) turns it off everywhere.
+  // ---------- click a reference -> memorization list ----------
+
+  var memoBase = (function () {
+    var cs = document.currentScript;
+    return cs && cs.src ? cs.src.replace(/autocomplete\.js.*$/, '') : '';
+  })();
+
+  function loadMemoList(cb) {
+    if (window.BibleMemoList) { cb(window.BibleMemoList); return; }
+    if (!memoBase) return;
+    var el = document.createElement('script');
+    el.src = memoBase + 'memoList.js';
+    el.onload = function () { if (window.BibleMemoList) cb(window.BibleMemoList); };
+    document.head.appendChild(el);
+  }
+
+  // Load the list up front so the first click on a reference finds it ready.
+  loadMemoList(function () {});
+
+  function memoToast(text) {
+    var old = document.querySelector('.ac-memo-toast');
+    if (old) old.remove();
+    var t = document.createElement('div');
+    t.className = 'ac-memo-toast';
+    t.setAttribute('role', 'status');
+    t.textContent = text;
+    t.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:9999;' +
+      'background:#1f2937;color:#fff;padding:8px 14px;border-radius:8px;font:14px system-ui,sans-serif;' +
+      'box-shadow:0 4px 14px rgba(0,0,0,.3)';
+    document.body.appendChild(t);
+    setTimeout(function () { t.remove(); }, 2200);
+  }
+
+  // A verse finished in free practice counts as a review of that verse when it is in the memorization list
+  // (its state goes from «novo» to «a aprender»).
+  function verseDone(bookIdx, chapter, verse) {
+    loadMemoList(function (memo) { memo.recordReviewForVerse(Number(bookIdx), Number(chapter), Number(verse)); });
+  }
+
+  // Click on the reference of a line ("João 3:16") adds that verse to the
+  // memorization list. Returns true when the click was on a reference.
+  function memorizeClickedReference(root, dataset) {
+    var sel = window.getSelection();
+    if (!sel || !sel.rangeCount || !sel.isCollapsed || !root.contains(sel.getRangeAt(0).endContainer)) return false;
+    removeGhost(root); // the grey suggestion is part of textContent and would glue onto the reference
+    var text = stripCaretAnchors(root.textContent);
+    var offset = getCaretOffset(root);
+    var lines = text.split('\n'), start = 0, idx = 0;
+    for (var i = 0; i < lines.length; i++) {
+      if (offset <= start + lines[i].length) { idx = i; break; }
+      start += lines[i].length + 1;
+      idx = i;
+    }
+    var ref = parseReference(lines[idx]);
+    if (!ref || offset - start > ref.matchEnd) return false;
+    var verse = getVerseWords(dataset || window.BIBLE_PT || [], ref.book, ref.chapter, ref.verse);
+    if (!verse) return false;
+    var label = verse.bookName + ' ' + Number(ref.chapter) + ':' + Number(ref.verse);
+    loadMemoList(function (memo) {
+      var r = memo.toggle({
+        bookIdx: verse.bookIdx, chapter: Number(ref.chapter), verseStart: Number(ref.verse),
+        reference: label, source: 'pratica-livre'
+      });
+      memoToast(r.saved ? '✓ ' + label + ' adicionado à lista de memorização' : label + ' removido da lista de memorização');
+    });
+    return true;
+  }
+
   function chime(all) {
     try {
       if (localStorage.getItem('freePracticeSound') === 'off') return;
@@ -527,6 +595,8 @@ window.BibleAutocomplete = (function () {
     findReferenceContext: findReferenceContext,
     nextOpenLineOffset: nextOpenLineOffset,
     chime: chime,
+    memorizeClickedReference: memorizeClickedReference,
+    verseDone: verseDone,
     getCaretOffset: getCaretOffset,
     getRangeAtOffset: getRangeAtOffset,
     setCaretOffset: setCaretOffset,

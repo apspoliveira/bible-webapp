@@ -20,6 +20,19 @@ PDF_DOCUMENT = None
 COMMENTARY_DIR = Path.home() / "Downloads" / "SdaBibleCommentary1980"
 STUDY_BOOK_DIR = Path(__file__).resolve().parent / "data" / "study-books"
 ROOT = Path(__file__).resolve().parent
+STARTED = time.time()
+
+
+def source_changed_at():
+    """Newest change in the server code: later than STARTED means the running server is out of date."""
+    newest = 0.0
+    for path in [Path(__file__), *(ROOT / "scripts").glob("*.py")]:
+        try:
+            newest = max(newest, path.stat().st_mtime)
+        except OSError:
+            pass
+    return newest
+
 from study_book_paths import book_path  # noqa: E402  (one folder per collection)
 RESOURCE_BOOK_CATALOG = STUDY_BOOK_DIR / "resource-books.json"
 MAGAZINE_CATALOG = STUDY_BOOK_DIR / "magazines.json"
@@ -299,6 +312,7 @@ SONG_BOOKS = {
     "poetry-practicapoetica-awake-and-sing",
 }
 LIBRARY_COLLECTIONS = ("prophecy", "study", "magazine", "dissertation", "literature", "poetry", "music")
+PRACTICE_CONTEXT_COLLECTIONS = LIBRARY_COLLECTIONS + ("youtube",)
 LIBRARY_INDEX_LOCK = threading.Lock()
 LIBRARY_INDEX = {}  # collection -> {"stamp", "books", "refs"}
 LIBRARY_REFERENCE_CACHE = {"loaded": False, "items": {}}
@@ -619,6 +633,58 @@ def library_verses(collection, wanted, limit=30, per_book=8):
     return {"collection": collection, "books": books, "total": len(found), "imported": len(index["books"])}
 
 
+def practice_source_context(collection, book_id, reference):
+    """All paragraphs of one installed library book that cite one exact verse."""
+    if collection not in PRACTICE_CONTEXT_COLLECTIONS or not isinstance(book_id, str) or not book_id:
+        raise ValueError("Documento de origem inválido.")
+    if not isinstance(reference, str) or not YOUTUBE_REF.fullmatch(reference):
+        raise ValueError("Referência bíblica inválida.")
+    if collection == "youtube":
+        item = next((entry for entry in youtube_index()["videos"] if entry["id"] == book_id), None)
+    else:
+        item = next((entry for entry in library_catalog(collection) if entry["id"] == book_id), None)
+    if item is None:
+        return None
+    data = read_youtube_item(item) if collection == "youtube" else read_library_book(item)
+    target_lines = data["references"].get(reference, [])
+    if not isinstance(target_lines, list):
+        return {"source": {"collection": collection, "id": book_id, "title": item["title"]},
+                "reference": reference, "paragraphs": []}
+
+    line_refs = {}
+    for ref, numbers in data["references"].items():
+        if YOUTUBE_REF.fullmatch(ref) and isinstance(numbers, list):
+            for number in numbers:
+                if isinstance(number, int):
+                    line_refs.setdefault(number, []).append(ref)
+
+    sections = sorted(
+        (section for section in data.get("sections") or []
+         if isinstance(section, dict) and isinstance(section.get("start"), int)),
+        key=lambda section: section["start"],
+    )
+    paragraphs = []
+    for number in sorted(set(n for n in target_lines if isinstance(n, int))):
+        if not 0 <= number < len(data["lines"]):
+            continue
+        section = ""
+        for candidate in sections:
+            if candidate["start"] > number:
+                break
+            section = str(candidate.get("title") or "")
+        paragraphs.append({
+            "line": number,
+            "section": section,
+            "text": str(data["lines"][number]),
+            "references": sorted(set(line_refs.get(number, []))),
+        })
+    return {
+        "source": {"collection": collection, "id": book_id, "title": item["title"]},
+        "reference": reference,
+        "paragraphs": paragraphs,
+    }
+
+
 def translate_local(text):
     try:
         import argostranslate.translate as argos
@@ -789,7 +855,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def do_POST(self):
         request_path = urlsplit(self.path).path
         if request_path not in ("/translate", "/translate-book", "/musixmatch/search", "/musixmatch/lyrics",
-                                "/verse-suggestions", "/phrase-similarity", "/assistant", "/assistant-key", "/assess-answer"):
+                                "/verse-suggestions", "/phrase-similarity", "/assistant", "/assistant-key",
+                                "/assess-answer", "/practice-context-summary"):
             self.send_error(404)
             return
         host = self.headers.get("Host", "")
@@ -830,6 +897,22 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                     request["answer"][:6000], int(request.get("minWords") or 0), int(request.get("maxWords") or 0)))
             except assistant.AssistantError as error:
                 self.translation_response(502, {"error": str(error)})
+            return
+        if request_path == "/practice-context-summary":
+            import assistant
+            if (not isinstance(request, dict) or not isinstance(request.get("reference"), str) or
+                    not isinstance(request.get("paragraphs"), list)):
+                self.translation_response(400, {"error": "Pedido inválido."})
+                return
+            try:
+                summary = assistant.summarize_source_context(request["reference"], request["paragraphs"])
+            except ValueError as error:
+                self.translation_response(400, {"error": str(error)})
+                return
+            except assistant.AssistantError as error:
+                self.translation_response(502, {"error": str(error)})
+                return
+            self.translation_response(200, {"summary": summary})
             return
         if request_path in ("/assistant", "/assistant-key"):
             import assistant
@@ -928,7 +1011,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def do_GET(self):
         request = urlsplit(self.path)
         if request.path == "/app-health":
-            payload = json.dumps({"service": "biblia-webapp", "version": 10}).encode("utf-8")
+            payload = json.dumps({"service": "biblia-webapp", "version": 10, "startedAt": STARTED, "sourceChangedAt": source_changed_at()}).encode("utf-8")
             self.send_response(200)
             self.send_header("Content-Type", "application/json; charset=utf-8")
             self.send_header("Content-Length", str(len(payload)))
@@ -985,6 +1068,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             return
         if request.path == "/library-verses":
             self.serve_library_verses(request)
+            return
+        if request.path == "/practice-context":
+            self.serve_practice_context(request)
             return
         if request.path == "/youtube-listings":
             self.serve_youtube_listings(request)
@@ -1320,6 +1406,25 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         except ValueError:
             limit, per_book = 30, 8
         self.json_response(library_verses(collection, wanted, limit, per_book))
+
+    def serve_practice_context(self, request):
+        query = parse_qs(request.query)
+        collection = query.get("collection", [""])[0]
+        book_id = query.get("id", [""])[0]
+        reference = query.get("ref", [""])[0]
+        if collection not in PRACTICE_CONTEXT_COLLECTIONS or not book_id or not YOUTUBE_REF.fullmatch(reference):
+            self.translation_response(400, {"error": "Documento de origem ou referência inválidos."})
+            return
+        try:
+            result = practice_source_context(collection, book_id, reference)
+        except (OSError, json.JSONDecodeError, ValueError) as error:
+            self.log_error("Could not read practice source %s/%s: %s", collection, book_id, error)
+            self.translation_response(500, {"error": "Não foi possível ler o documento de origem."})
+            return
+        if result is None:
+            self.translation_response(404, {"error": "Documento de origem não encontrado."})
+            return
+        self.translation_response(200, result)
 
     def serve_youtube_item(self, request):
         """One imported transcript (by `id` or `videoId`): lines, start seconds, references."""

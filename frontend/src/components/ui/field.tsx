@@ -46,7 +46,7 @@ export function Input({ className, ...props }: ComponentProps<'input'>) {
 
 /** Checkbox: one size and one accent everywhere. */
 export function Checkbox({ className, ...props }: Omit<ComponentProps<'input'>, 'type'>) {
-  return <input type="checkbox" className={cn('size-4 shrink-0 cursor-pointer accent-[var(--primary)] disabled:cursor-not-allowed disabled:opacity-50', className)} {...props} />;
+  return <input type="checkbox" className={cn('size-6 shrink-0 cursor-pointer accent-[var(--primary)] disabled:cursor-not-allowed disabled:opacity-50', className)} {...props} />;
 }
 
 /** Segmented control (tabs or a pressed-state toggle): same height scale and radius as the other controls. */

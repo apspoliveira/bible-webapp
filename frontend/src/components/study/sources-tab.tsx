@@ -22,7 +22,11 @@ function Book({ spec, book, books }: { spec: CollectionSpec; book: LibraryBook; 
         {english && <span title="Em inglês, traduzido automaticamente" className="rounded bg-surface-2 px-1.5 font-semibold">EN</span>}
         {book.language === 'spa' && <span title="Em espanhol" className="rounded bg-surface-2 px-1.5 font-semibold">ES</span>}
       </p>
-      <PracticeButton passages={refRanges(book.hits.flatMap((h) => h.allRefs ?? []))} label={`Praticar de memória os textos ${spec.self}`} />
+      <PracticeButton
+        passages={refRanges(book.hits.flatMap((h) => h.allRefs ?? []))}
+        label={`Praticar de memória os textos ${spec.self}`}
+        origin={{ collection: spec.collection, id: book.id }}
+      />
       <details open>
         <summary className="cursor-pointer text-sm font-medium">Ler {plural(book.hits.length, 'parágrafo', 'parágrafos')}</summary>
         <ul className="mt-2 grid gap-3">

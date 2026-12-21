@@ -71,7 +71,7 @@
     r.appendChild(n);
     if (s) {
       var text = s.over ? '' : s.note === 'à espera' ? 'à espera' : 'a ler';
-      var line = (s.seen || 0) + ' vistas · ' + s.saved + ' guardadas · ' + s.silent + ' sem versículos · ' + s.skipped + ' já tinha' + (s.failed ? ' · ' + s.failed + ' com erro' : '');
+      var line = (s.seen || 0) + ' vistas · ' + s.saved + ' guardadas · ' + s.silent + ' descartadas (sem versículos) · ' + s.skipped + ' já tinha' + (s.failed ? ' · ' + s.failed + ' com erro' : '');
       r.appendChild(el('div', 'note small ' + (s.failed ? 'text-danger' : 'text-secondary'), line + ' — ' + (text && s.note.indexOf('a ') !== 0 ? text + ': ' : '') + s.note));
       var bar = el('div', 'progress'), fill = el('div', 'progress-bar' + (s.over ? '' : ' progress-bar-striped progress-bar-animated'));
       fill.style.width = s.over ? '100%' : s.note === 'à espera' ? '0%' : '100%';
@@ -115,7 +115,7 @@
     bar.firstElementChild.style.width = names.length ? Math.round(100 * done / names.length) + '%' : '0%';
     if (names.length) {
       $('accSummary').textContent = (st.running ? 'A importar: ' : (st.message ? st.message + ' ' : '')) + done + ' de ' + names.length + ' ' + MANY + ' tratadas · ' +
-        sum('seen').toLocaleString('pt-PT') + ' publicações vistas · ' + sum('saved').toLocaleString('pt-PT') + ' guardadas · ' + sum('silent').toLocaleString('pt-PT') + ' sem versículos · ' + sum('skipped').toLocaleString('pt-PT') + ' já tinha' +
+        sum('seen').toLocaleString('pt-PT') + ' publicações vistas · ' + sum('saved').toLocaleString('pt-PT') + ' guardadas · ' + sum('silent').toLocaleString('pt-PT') + ' descartadas por não citarem versículos' + (sum('seen') ? ' (' + Math.round(100 * sum('silent') / sum('seen')) + '%)' : '') + ' · ' + sum('skipped').toLocaleString('pt-PT') + ' já tinha' +
         (sum('failed') ? ' · ' + sum('failed') + ' com erro' : '') + '.';
     }
   }

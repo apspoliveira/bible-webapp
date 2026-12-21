@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vários artistas do Spotify</title>
+<link rel="stylesheet" href="vendor/bootstrap.min.css">
+<style>
+  .artist-row { display: flex; flex-wrap: wrap; gap: .25rem .75rem; align-items: center; padding: .5rem .75rem; border-bottom: 1px solid var(--bs-border-color); }
+  .artist-row .name { flex: 1 1 14rem; min-width: 0; }
+  .artist-row .note { flex: 1 0 100%; padding-left: 1.6rem; }
+  .artist-row.running { background: var(--bs-warning-bg-subtle); }
+  .artist-row.finished { opacity: .75; }
+  #artistList { max-height: 60vh; overflow-y: auto; }
+</style>
+</head>
+<body>
+<!-- Server side: scripts/spotify_artist.py (several Chrome at once) + spotify_scrape.mjs. Metadata only: lyrics are never read or saved here. -->
+<main class="container py-4" style="max-width: 56rem">
+  <header class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+    <div>
+      <p class="text-secondary small mb-1">Spotify</p>
+      <h1 class="h3 mb-1">Vários artistas ao mesmo tempo</h1>
+      <p class="text-secondary mb-0">Escolha os artistas e leia o catálogo de todos em simultâneo (álbuns e faixas). As faixas já guardadas contam como já tratadas e não se abrem outra vez.</p>
+    </div>
+    <div class="d-flex gap-2">
+      <a class="btn btn-outline-secondary btn-sm" href="spotify.html">Um artista e as letras</a>
+      <a class="btn btn-outline-secondary btn-sm" href="index.html">Importador</a>
+    </div>
+  </header>
+
+  <section class="card shadow-sm mb-3"><div class="card-body">
+    <div class="row g-2 align-items-end">
+      <div class="col-12 col-md-5"><label class="form-label small mb-0" for="aSearch">Procurar artista</label>
+        <input id="aSearch" class="form-control form-control-sm" type="search" placeholder="nome…"></div>
+      <div class="col-6 col-md-4"><label class="form-label small mb-0" for="aOrder">Ordenar por</label>
+        <select id="aOrder" class="form-select form-select-sm">
+          <option value="state">em curso e por ler primeiro</option><option value="saved">mais faixas</option>
+          <option value="unsaved">menos faixas</option><option value="name">nome</option></select></div>
+      <div class="col-6 col-md-3"><label class="form-label small mb-0" for="aShow">Mostrar</label>
+        <select id="aShow" class="form-select form-select-sm">
+          <option value="">todos</option><option value="new">por ler</option><option value="done">já lidos</option>
+          <option value="picked">selecionados</option><option value="run">desta leitura</option></select></div>
+    </div>
+    <div class="d-flex flex-wrap gap-2 mt-3">
+      <button id="aAll" class="btn btn-outline-secondary btn-sm" type="button">Selecionar os que se veem</button>
+      <button id="aNone" class="btn btn-outline-secondary btn-sm" type="button">Limpar seleção</button>
+      <button id="aRefresh" class="btn btn-outline-secondary btn-sm" type="button">Atualizar números</button>
+    </div>
+    <details class="mt-2 small" open>
+      <summary>Acrescentar artistas (endereço do Spotify, um por linha)</summary>
+      <div class="d-flex gap-2 mt-2">
+        <textarea id="aList" class="form-control form-control-sm" rows="3" placeholder="https://open.spotify.com/intl-pt/artist/7HMkkJU8KMSMpEZ1RA8gvK" aria-label="Artistas a acrescentar"></textarea>
+        <button id="aAdd" class="btn btn-outline-primary btn-sm align-self-start" type="button">Acrescentar</button>
+      </div>
+    </details>
+    <p id="aSummary" class="form-text mb-0 mt-2" role="status"></p>
+  </div></section>
+
+  <section class="card shadow-sm mb-3"><div class="card-body">
+    <div class="d-flex flex-wrap align-items-center gap-3">
+      <button id="aStart" class="btn btn-primary btn-sm" type="button">Ler os artistas selecionados</button>
+      <button id="aStop" class="btn btn-outline-danger btn-sm d-none" type="button">Parar</button>
+      <label class="small text-secondary mb-0" for="aParallel">Artistas ao mesmo tempo (máx. 6)</label>
+      <input id="aParallel" class="form-control form-control-sm" type="number" min="1" max="6" value="3" style="width:5rem">
+      <label class="small text-secondary mb-0" for="aPause">Pausa entre faixas (s)</label>
+      <input id="aPause" class="form-control form-control-sm" type="number" min="0.2" max="30" step="0.2" value="1" style="width:5rem">
+    </div>
+    <div class="progress mt-3 d-none" id="aProgress" role="progressbar" aria-label="Artistas tratados" style="height:.45rem"><div class="progress-bar" style="width:0%"></div></div>
+    <p id="aStatus" class="form-text mb-0 mt-2" role="status">Cada artista abre um Chrome sem janela. Só ficam os dados das faixas (título, álbum, ano, ligação) em <code>data/spotify/</code>; as letras não são lidas nem guardadas. Cada Chrome pesa: com 3 ao mesmo tempo o computador respira bem.</p>
+  </div></section>
+
+  <div id="artistList" class="card shadow-sm mb-3"></div>
+</main>
+<script src="js/stale.js?v=1"></script>
+<script src="js/spotify-artists.js?v=1"></script>
+<script src="js/presence.js?v=1"></script>
+</body>
+</html>

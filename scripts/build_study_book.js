@@ -237,7 +237,7 @@ function buildArticlesBook(id, title, source) {
   if (!source || !LANGUAGES.includes(source.language) || !Array.isArray(source.articles) || !source.articles.length ||
       !source.articles.every(function (item) {
         return item && typeof item.title === 'string' && item.title.trim() && typeof item.url === 'string' &&
-          /^https:\/\//.test(item.url) && Array.isArray(item.paragraphs) && item.paragraphs.length &&
+          (item.url === '' || /^https:\/\//.test(item.url)) && Array.isArray(item.paragraphs) && item.paragraphs.length &&
           item.paragraphs.every(function (text) { return typeof text === 'string' && text.trim(); });
       })) {
     throw new Error('Invalid articles data.');

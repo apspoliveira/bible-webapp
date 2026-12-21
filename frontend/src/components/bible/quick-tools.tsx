@@ -41,7 +41,7 @@ export function MemoButton({ books, passage, origin }: { books: BibleBook[]; pas
   const key = window.BibleMemoList?.makeKey(item.bookIdx, item.chapter, item.verseStart, item.verseEnd) ?? '';
   const saved = useMemoSaved(key);
   return (
-    <Button variant={saved ? 'success' : 'soft'} size="sm" aria-pressed={saved} onClick={() => toggleWithUndo(item, item.reference, () => undefined)}>
+    <Button variant={saved ? 'success' : 'secondary'} size="sm" aria-pressed={saved} onClick={() => toggleWithUndo(item, item.reference, () => undefined)}>
       {saved ? <BookmarkCheck aria-hidden /> : <Bookmark aria-hidden />} {saved ? 'Na lista de memorização' : 'Memorizar'}
     </Button>
   );

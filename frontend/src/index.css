@@ -263,6 +263,15 @@ html[data-look="contraste"].dark {
 }
 
 @layer base {
+  /* touch targets: WCAG 2.5.8 asks for at least 24 px (the browser's own box is 13–16 px) */
+  input[type='checkbox'],
+  input[type='radio'] {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+  input[type='range'] {
+    min-height: 1.5rem;
+  }
   html {
     -webkit-text-size-adjust: 100%;
   }

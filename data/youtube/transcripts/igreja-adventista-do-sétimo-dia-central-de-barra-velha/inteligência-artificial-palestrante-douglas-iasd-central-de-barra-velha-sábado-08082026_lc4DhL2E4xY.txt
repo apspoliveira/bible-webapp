@@ -1,0 +1,419 @@
+[00:00] Isso aqui a gente recebeu, né? Mas Deus Deus sabe os tempos.
+[00:07] E é ele que comanda tudo, né? E nós temos esse compromisso hoje que nós marcamos e tivemos o convite aí do Doutor Douglas, porque é um advogado, então eu tenho que tratá-lo como como
+[00:20] tal, né? >> [risadas] >> Doutor Douglas, ele vai estar conversando hoje conosco.
+[00:27] Um assunto muito muito importante para o nosso tempo. E quando eu já convidei ele, já fui pensando assim, não é o é o camarada para falar desse assunto aí. E
+[00:41] mencionando o irmão Noel, que foi uma pessoa muito querida aqui na igreja, que sempre prezou pelos princípios da palavra de Deus.
+[00:51] É e eu lembro da gente ter conversado um pouco desse assunto que o Douglas vai falar hoje aqui em outro momento.
+[01:00] E e ele tinha forte convicção, né, que os dias que vão vir aí serão muito difíceis.
+[01:07] Né? Então a gente entende que quando Deus dá o descanso para alguma pessoa, muitas vezes é para preveni-lo ou para poupá-lo de um uma dificuldade
+[01:17] maior que vem para frente. Vamos fazer oração?
+[01:22] Senhor Jesus, muito obrigado por estar conosco. Muito obrigado a Deus pelo privilégio de ter conhecido e convivido um pouco com o nosso irmão Noel. Muito obrigado a Deus porque aqui como
+[01:35] irmãos estamos reunidos nesse final de sábado para estudar um pouquinho mais da tua palavra conectada com as atualidades do momento.
+[01:48] Vem estar agora com o nosso querido irmão Doutor Douglas, que irá aqui explanar o assunto.
+[01:56] Que a nossa mente seja preparada e receptiva para o assunto a seguir.
+[02:02] Te peço em nome de Jesus. Amém.
+[02:07] Põe aqui, ó, você fica mais à vontade. Opa.
+[02:20] >> Boa tarde a todos. Um feliz sábado ainda, né?
+[02:25] Eh, então quando recebi esse convite de falar sobre inteligência artificial, é um é algo que cada vez está mais próximo,
+[02:35] né? Mais mais dentro da nossa da nossa realidade como como sociedade, como cristãos, como como seres, né? E
+[02:47] então a gente vai entender um pouquinho sobre o que que é. É, não sou um grande especialista, mas um grande estudioso, um grande entusiasta e também um um grande usuário >> [risadas]
+[03:00] >> da inteligência artificial, né? Então ela me ajuda muito nos meus afazeres, no meu trabalho, né? Eh, nas coisas que a gente precisa, eh, entender e também tem me ajudado no no estudo da
+[03:12] Bíblia. E é muito bom a gente conseguir então, eh, usar a inteligência artificial para esse para esse para esse fim, né? Então o tema que eu coloquei foi inteligência artificial,
+[03:22] ferramenta ou influência. Aí eu gostaria já de começar com vocês com três com três aspectos ali de inteligência artificial.
+[03:33] Primeiramente, em 1950, sei que se vocês quiserem vir um pouquinho mais para frente, está bem bem pequenininho ali. Mas depois eu disponibilizo também os slides para para vocês poderem ver. Alan Turing
+[03:46] ele propõe o o teste de Turing, né? Que se você não não conseguir distinguir o que que é uma máquina de um ser humano na conversa, ela passa no teste. Então,
+[03:56] o que que é isso? É você conversar com uma pessoa e uma máquina, né? Uma uma conversa de de de três pessoas ali ou uma conversa, né? Eh, um diálogo ali sobre sobre o que você quiser conversar
+[04:10] e você não distinguir essa inteligência artificial de uma pessoa, você achar que está falando eh, com uma pessoa. Então, eh,
+[04:20] hoje a gente em 1950, esse termo foi foi utilizado e você imagina, hoje a gente tem isso em cada celularzinho de vocês aí. Vocês pegarem o chat GPT, conversar com
+[04:32] ele, ele vai conversar com você, só que você sabe que é o chat, né? Você sabe que é uma inteligência artificial. Então, esse teste era você colocar duas pessoas falando e tal e então
+[04:44] a inteligência artificial ia passar no teste se ela conseguisse enganar você.
+[04:49] Em 1956 foi a conferência de Dartmouth. Eh, aqui então nasce, né, o termo da da realmente do que é inteligência artificial, né? Então, desde 1956
+[05:03] lá e daí a gente já tem várias outras outras ideias do que que seria essa essa inteligência artificial. Então, vocês podem ver que que ela não é de agora, né? Eh, e a gente já tem mais de de 70 anos aí
+[05:17] estudando sobre inteligência artificial. E o ser humano, ele então, eh, inventando coisas, colocando mecanismos para para a gente
+[05:28] eh, conversar com com uma inteligência que é feita pelo pelo ser humano, né?
+[05:35] E aqui a Eliza, que é um dos primeiros chatbots, ou seja, um dos primeiros computadores de conversa, né? Que foi feito no MIT MIT, que coloca ali no no na, na, no
+[05:49] que é dos Estados Unidos lá, né? Um dos primeiros chatbots simulava a, uma terapeuta. Pessoas se apegavam emocionalmente, mesmo sabendo ser um programa simples. Então, olha só, as pessoas se apegavam
+[06:02] ali por, por conta da, da, da, daquela conversa e tal, que tinha com a, com a Eliza ali, né? Então, é, é, 1966, gente. Pra vocês verem a a tecnologia em 1960 ali evoluiu muito.
+[06:17] 1969 a gente teve a ida do homem à lua e toda aquela corrida armamentista. Então, teve bastante coisa em 1960, na década de 1960, que foram importantes. E a
+[06:27] inteligência artificial também foi importante, né, nessa época. Então, pra você ver. Hoje, se a gente pensar isso aqui em 1966, isso aqui era uma loucura, né? Mas se a gente pensar nisso aqui hoje, né?
+[06:39] Veja bem, é, quantas pessoas hoje conversam com o ChatGPT e se relacionam com o ChatGPT e pedem conselhos pro ChatGPT, né? E, e, e, e tem isso, o
+[06:51] ChatGPT como um amigo, entendeu? A gente já, já tem relatos muitos de, de, de situações parecidas com essa. Bom, aqui, agora, não sei se é
+[07:02] indicação, não sei se vocês já, já, é, assistiram bastante filmes com inteligência artificial. Vou mencionar alguns aqui e também vários outros que não estão aqui que eu posso mencionar também.
+[07:14] Primeira, é, esse filme aqui, 2001, Uma Odisseia no Espaço, que é um filme clássico. Se vocês não assistiram, por gentileza, assistam. É um filme bem antigo, mas ele é um filme que baseia todos os outros
+[07:27] filmes de, de IA ou de viagem no espaço que a gente tem.
+[07:32] Então, aqui, é, HAL, que é o, HAL 9000, que ele é a inteligência artificial que cuida da nave ali, se volta contra a tripulação pra que a tripulação chegue no seu destino final. Então, ele
+[07:45] é um filme muito interessante, assim, e ele começa ali a a boicotar a a tripulação, fala assim: "Não, vocês vão ter que cumprir a missão lá, não vou deixar vocês vocês saírem daqui, vocês vão ter que cumprir a missão".
+[07:59] Bom, 1999, a gente tem Matrix, que é um um clássico também, três filmes aí, aonde muitos anos se passam e a a inteligência
+[08:09] artificial ela usa o ser humano como como bateria, né? Então, ela ela cria no ser humano uma ilusão, eh, do mundo perfeito e o ser humano fica dentro de
+[08:19] uma digamos que dentro de uma incubadora, então, ele vive lá dentro, ela se utiliza da energia do ser humano para poder viver, então, aí acontecem das pessoas
+[08:29] saírem de lá, então, tem aquela pílula vermelha e pílula azul, então, vocês já ouviram falar do Red Pill, que é você sair da da casinha, então,
+[08:40] toda essa teoria vem lá do Matrix, né, do do Red Pill, também, então, é um é um conceito muito importante, que eu acho que a gente também deve ver um filme não só como ação e tal, mas sim como filosofia,
+[08:51] porque todo filme tem uma filosofia também. Eu
+[09:02] É, pode-se dizer que sim, né?
+[09:09] É, no no final do no final do filme também, como o Neo, ele se sacrificando para salvar toda toda toda a a humanidade, lá.
+[09:20] Aham. Eu, Robô, que é um filme do Will Smith, muito legal também, um filme que eh, é uma sociedade que não vive mais sem robôs, então, um robô cria uma consciência
+[09:33] e e tem uma frase interessante, né? Eh, o Will Smith chega num num num num determinado ponto assim pergunta pro robô: "Ué, é, você consegue reproduzir arte? Você consegue reproduzir um quadro de Van
+[09:45] Gogh e tal?" Aí o robô pergunta: "E você, consegue?" Né? Então, ele faz esse questionamento pra ele também. Então, é um ele cria uma consciência, um robô diferenciado que cria uma consciência ali
+[09:58] e é interessante o filme a gente ver de desse ponto de vista também. Um desenhinho aí que as crianças sempre assistem também, Wall-E.
+[10:08] Ele ele é um bichinho é que se apaixona por um ele é um um robozinho que se apaixona por um outro robozinho.
+[10:16] É um filme muito interessante e e aqui eles a terra tá toda destruída e o ser humano vive no espaço. Então, o ser humano ele ele vive totalmente cheio de tecnologia e eles começam então a engordar e eles
+[10:30] não andam mais, eles só andam eles só andam através de de de cadeira de roda assim, é espaciais e tal assim, né?
+[10:40] E eles ficam todos ali porque eles são todos obesos, eles não precisam mais andar. Eles não precisam mais fazer nada porque eles têm tudo. E daí a inteligência artificial que é o robô da nave então, é faz toda a trama ali porque
+[10:54] é eles eles também querem que eles fiquem nesse espaço pra poder preservar a vida do ser humano. Então, a inteligência artificial pra poder preservar a vida do ser humano, ela coloca ele dentro de uma
+[11:05] bolha, né? E essa é toda a ideia. Então, a gente tem vários filmes de inteligência artificial como os filmes de super-heróis que nós temos aí, o o Ultron, é o Visão que é um que é uma inteligência artificial através do
+[11:18] Jarvis. A gente tem várias várias outras inteligências artificiais, o filme A.I.
+[11:23] Inteligência Artificial que é um filme de um menino que ele se apaixona pela mãe que a a mãe né, perdeu o filho e agora quer um uma criança como robô, então, ele, ele se apaixona por ela e passa
+[11:35] milhões de anos, então um filme muito interessante também, que, que parece que vão nos mostrando o que que realmente vai acontecendo com a nossa sociedade, porque esses filmes para mim
+[11:46] estavam muito distantes assim, hoje em dia já não, já não parecem mais tão distantes, né? A gente tá vivendo uma, uma inteligência artificial aqui, que realmente é possível, né?
+[11:59] Eu não poderia falar de inteligência artificial sem falar de internet, porque é muito importante a internet para difusão da, da, da inteligência artificial. Então, é, por exemplo, no filme, é, o, os Vingadores, a Era de
+[12:11] Ultron, né? Vou falar mais de filme aqui. Ele realmente quer salvar a humanidade e eles criam um ambiente controlado para essa inteligência artificial. E o Tony Stark então cria o Ultron para
+[12:24] poder salvar a humanidade, é, para poder proteger a humanidade e ele começa, a primeira vez que ele vai então acessa a internet,
+[12:34] ele começa a ver tudo que o ser humano fez e ele come, então ele, ele, a ideia dele é o seguinte, bom, o ser humano ele se destrói, né? Então para salvar o ser humano eu preciso reconstruir tudo. Então ele vai
+[12:47] o quê? Matar o ser humano para poder reconstruir através do quê? Das informações que ele, que ele, que ele pega da internet.
+[12:54] E por que que eu tô falando isso para vocês? Porque há um, há cerca de um mês atrás eles fizeram um teste com o novo chat GPT, então eles fizeram um teste no ambiente que eles diziam controlado, colocaram
+[13:06] duas inteligências artificiais para conversar, para tentar resolver um problema. E o ambiente não tinha internet e eles começaram a conversar, conversar, conversar e eles conseguiram encontrar
+[13:19] uma brecha para acessar a internet e eles acessaram a internet e pesquisaram a internet, e o problema. Não foi isso, não foi o que que eles
+[13:30] eles planejaram, então foi esse, essa notícia aconteceu, os os jornais noticiaram, não sei quantos viram, mas que era um ambiente controlado e eles conseguiram burlar esse ambiente controlado e e para conseguir informação
+[13:44] fora daquele ambiente ali, então eles não usaram somente a o os dados que eles tinham na memória, mas sim foram buscar dentro da internet, por isso que a internet ela é importantíssima. A gente fala da nuvem,
+[13:55] né? Ah, o que que é a nuvem? A nuvem está por aí, né? A internet está por aí, a informação está toda por aí.
+[14:02] Então a gente encontra tudo, a gente consegue resolver todos os problemas que a gente eh possíveis, por exemplo, há uns anos atrás você para resolver um problema de matemática você tinha que ir lá, ler nos
+[14:13] livros e tudo mais, né? Eh, estudava, hoje em dia eu pego o chat GPT aqui, tiro uma foto do problema, ele vai me dar o o cálculo exato do que do que é.
+[14:24] É, não preciso nem escrever mais o o problema, eu só tiro a foto, ele já me dá.
+[14:31] Então a solo que o que a alimentou a internet, a internet é um sistema nervoso global, bilhões de dispositivos trocando dados, né?
+[14:40] A IA foi treinada como uma fração gigantesca de tudo que a humanidade já publicou online. A internet eh é o solo, a IA é o fruto que cresceu dele.
+[14:53] Mas sua função original nunca mudou, que é conectar as pessoas, não substituí-las. Então o que que é a função da internet, né? No Brasil acho que foi em 1990 que que surgiu a internet, muitos pegaram
+[15:06] aquela internet discada, acho que quase todos aqui nós começamos com a internet discada e tinha que ter um número de telefone e e para você assistir um vídeo era era
+[15:17] maravilhoso e tal. E você vê, a internet nasceu em, em 1990, mas, por exemplo, o YouTube, acho que foi em 2006, 2006 que, que foi fundado o YouTube, e
+[15:30] hoje o YouTube é, é o que a gente tem de mais assistido, mais acessado, é, é uma, uma das redes sociais mais, mais famosas que a gente tem, né? E que tem informação, tem coisa que não
+[15:41] presta, mas tem muita informação, muitas coisas, é, por exemplo, às vezes eu vejo lá, como trocar a lâmpada do carro, o que que deu o problema no carro, eu vou lá no YouTube e vejo como fazer e tal. Não,
+[15:52] ah, então é assim, então eu, o, o YouTube lá é o, é o mecânico, o YouTube é, é, é, né, Iá, né?
+[16:03] Pois é, é. E ela, e ela, e, então, realmente a internet, ela foi criada com, com, com essa questão, as conexões, né? A gente, hoje em dia a gente fala
+[16:15] com as pessoas do outro lado do mundo em fração de segundos, né? Mas tem uma, uma ideia interessante aqui também, porque você veja bem, olha a Bíblia.
+[16:23] A conexão entre a Bíblia e a, e a internet é quase a mesma, né? Porque a, assim como a internet conecta, a internet conecta computadores, o
+[16:33] evangelho projeta para, foi projetado para conectar pessoas a Deus e umas às outras. Então, olha que interessante, né, da gente entender, é, que o evangelho também quer conectar, a internet também quer conectar as
+[16:47] pessoas, né? A gente quer passar a mensagem, a gente quer, é, distribuir a mensagem de Cristo, mensagem de salvação. A internet, ela quer fazer essa conexão com pessoas, quer que pessoas se conheçam, pessoas que se,
+[16:59] é, que se conectem e se, se divirtam, né? Se relacionem entre si. Hoje você vê muitos relacionamentos que iniciaram através da internet, né?
+[17:09] Muitos relacionamentos que sobrevivem através da internet, né? O meu foi um desses, né? Porque eu comecei a namorar a Laís em 2008 através da comportagem, só que é o
+[17:22] período que eu fiquei lá no NASP, aí depois eu voltei e a gente só se relacionava através da internet, então a gente, ela vinha para cá de dois em em dois meses, quando vinha. Então a gente ficou nesse vai e vem até
+[17:35] até a gente casar, e a internet era importantíssima, então a gente ligava o Skype, se via, conversava, então era muito, nós não tinha chamada de vídeo, né? Mas a tinha o Skype que a gente se
+[17:45] conectava lá e conseguia se se falar. Então a internet ela é importantíssima nessa nessa questão.
+[17:53] Uma questão que realmente evoluiu muito, muito as tecnologias e eh eu eu eu calculo assim e e e também especialistas que a gente
+[18:05] evoluiu >> [roncando] >> de 15 a 20 anos em em dois anos que a gente teve de pandemia, assim. Então foi foi importantíssimo isso, né? Então a a pandemia ela ela trouxe uma evolução dos
+[18:19] fast foods, da entrega, eh do da Shopee, do Mercado Livre que tava começando, então tudo isso ficou muito mais acelerado com a
+[18:29] com a vinda da da pandemia, né? Então, por exemplo, aqui, ó, a via remota, né? Hoje nós temos aí o trabalho remoto, a gente já tinha, mas hoje tem muito mais aplicativos, então hoje ficou muito mais
+[18:42] mais acho que convencional a questão de reuniões virtuais, né? Eu mesmo, vira e mexe lá tenho reuniões reuniões online, né? A gente, a minha empresa ela ela ela é uma associada do Sebrae, então a
+[18:57] gente tem reuniões periódicas com o Sebrae, então a gente tem eh várias reuniões com empresários ali e 20, 30 empresários na mesma reunião falando
+[19:07] sobre sobre questões de de negócio, então é muito importante, né? Hoje em dia a gente não vive sem essas, sem essas reuniões, a gente não sobrevive.
+[19:14] Então isso aí evoluiu muito. A questão da saúde, né? Ah, na pandemia ali os algoritmos eles previam os picos de contaminação, analisavam os exames, as imagens dos
+[19:28] hospitais, então foi muito importante isso. Os hospitais começaram a utilizar muito mais esse esse trabalho de, da, da internet, da tecnologia e também da inteligência artificial para poder
+[19:40] eh, conseguir analisar muito mais rápido os resultados e e poder chegar a ter um, um cálculo, né? Imagina, você ter, se a pessoa tá, quantos estão se contaminando em quantas semanas, quando é que a gente vai chegar no pico, o que que a gente
+[19:52] precisa fazer para amenizar, então isso foi importante isso. E hoje isso é, é utilizado também para, para cerca de, de doenças que acontecem e tudo mais, né?
+[20:03] Automação. Então aqui foi realmente a explosão da, da, dos assistentes virtuais e chatbots de atendimento em larga escala,
+[20:13] né? Então todos os, as IAs que a gente tem, todas as IAs que vocês conseguem instalar nos seus celulares aí, começou ali depois da pandemia ali. Você pode ver que era, quando a gente falava em inteligência artificial,
+[20:27] a gente era coisa de filme, ou era coisa de, de, de nerd, era algo, algo que eu estudava também e eu utilizava, eh, mas hoje todo mundo utiliza, né? Raramente
+[20:39] uma pessoa aqui não, já não escreveu um prompt no chat GPT.
+[20:44] Todo mundo acho que já fez isso, ou no Gemini, em qualquer [roncando] outra, qualquer outra inteligência artificial. Isso depois do, advindo da, da, da pandemia foi, foi marcante.
+[20:56] E agora a educação ela teve uma evolução estrondorosa, né? Eh, o que você pode fazer hoje com IA, com educação é, é algo surreal, assim. Então
+[21:08] você pode estudar sobre qualquer coisa com a inteligência artificial. É claro, a inteligência artificial, ela vai te dar as instruções, depois você vai vai conseguir procurar isso em livros, em matérias mais
+[21:20] eh, mais concisas e tudo mais, mas você consegue, por exemplo, estudar sobre tudo, montar um curso e estudar dentro da IA.
+[21:28] Isso é muito interessante, muito inter, não sei se vocês já já tentaram fazer isso ou tentaram entender um pouquinho disso, eh, aprender alguma coisa com o ChatGPT, mas isso é muito importante, muito interessante da gente da gente
+[21:41] ver. Então, hoje em dia, as plataformas de IA, elas corrigem provas, personalizam ali conteúdos de estudo e tudo mais.
+[21:49] Então, eh, por exemplo, no final da minha faculdade lá, um monte de gente queria me pagar para fazer os TCC, porque eu já tinha terminado o TCC.
+[21:57] Aí o pessoal falava: "Eu vou te pagar para você fazer meu TCC, você não quer fazer?" Eu falei: "Não". Pode pode pagar para outro aí. Eu não não já já
+[22:07] fiz o meu, já tá de bom tamanho. Mas hoje em dia, a inteligência artificial, ela te ajuda a fazer um TCC. É claro que você vai ali e muita gente copia e cola a inteligência
+[22:19] artificial e não quer nem saber. Mas tem, por exemplo, se você quer fazer um TCC todinho pelo ChatGPT, ele faz para você.
+[22:25] Aí tem outra inteligência artificial que você coloca aquele TCC lá para falar assim: "Ó, eu quero que ele tire as características do ChatGPT como uma pessoa de verdade". Então, ele vai tirar as características, porque o ChatGPT,
+[22:37] ele ele te coloca um documento, mas ele ele tem um lastro que o professor, ele consegue identificar se foi o ChatGPT, se foi uma inteligência artificial que fez. Então, eles fizeram uma outra
+[22:47] inteligência artificial para poder tirar aqueles traços, aqueles algoritmos dentro daquele arquivo, que daí fica mais difícil o professor eh, mais difícil o professor identificar que foi feito com inteligência artificial.
+[23:00] Então, eh, é bem difícil hoje para os professores, né? Mas também se o professor souber usar a inteligência artificial é, é maravilhoso, né? A matemática, por
+[23:10] exemplo, dá para você usar muita coisa na, nas artes, na, inclusive nas artes, né? Na, no português e tudo dá para você usar, na geografia dá para você usar, dá para você fazer
+[23:21] inúmeras coisas, né?
+[23:26] Aqui eu já falei, a gente já começou do movimento, que movimento que a gente viveu? O que é esse de 2024, que é a era é, IA aí, né? Então a IA generativa que
+[23:36] alcança todos, qualquer pessoa pode gerar um texto, eu acho que todo mundo aqui tem o ChatGPT instalado, pode gerar texto, imagem, vídeo, música em segundos, né? Cada vez
+[23:49] melhor agora. Ela começou ruim, né? Que você via aqueles vídeos ruins e tudo, tudo, hoje em dia tá perfeito. Eu estava vendo no, no, no Instagram ali um um biólogo que
+[24:03] eu conheço e ele falando assim: "Nossa, era um surfista e é, surfando a onda assim e tinha uma baleia orca atrás dele assim e ele falando: "Nossa, olha, olha que legal, a baleia orca".
+[24:15] Ele na, é, surfando ali com, com, com o surfista, olha que interessante, a baleia e ele começou a falar do ser humano que maltrata a baleia e a baleia se ela quisesse, ela poderia maltratar o ser humano também e tal.
+[24:28] Só que ele estava comentando um vídeo feito por IA, não era verdade. E ele tratando aquele vídeo como, como verdadeiro vídeo e na verdade não era.
+[24:36] Então hoje engana muito a gente, né? Por exemplo, a gente tem aqui essa câmera que ela não é uma imagem tão, ela é uma imagem muito boa, a câmera que a gente tem da igreja, mas por exemplo, aquelas,
+[24:47] aquelas imagens que a gente tem de câmera de segurança, por exemplo, que pega situações e tal, tem vários vídeos daqueles que a gente acha que é verdade porque a gente também não consegue identificar que é uma imagem ruim
+[24:59] e que você acha que é verdade, né? Então é, hoje em dia tá muito muito surreal isso, né? A embuti, a, ela, está embutida no nosso
+[25:09] cotidiano, né? É, está no corretor de teclado, né? Onde você escreve, às vezes você escreve errado, ela vai te corrigir, né? Nas recomendações do feed,
+[25:20] que você aonde você olha no seu Facebook, aonde você olha no seu Instagram, por exemplo, você fala que a gente tá falando, por exemplo, de pneu de carro. Ah, meu pneu de carro tem que comprar e tal, daí você
+[25:31] vai abrir o celular, aparece um pneu de carro à venda. Isso é inteligência artificial, ela vai escutar, o celular escuta pode pesquisar. Pô, ah, as mulheres, pô, eu preciso comprar uma blusinha e tal,
+[25:42] tá, abre o seu, o Instagram, tá um preço de uma blusinha. Então é, é surreal isso, isso é, é demais. No GPS, nos filtros da câmera, então a
+[25:52] gente pode colocar, é um, um narizinho de palhaço, né? E tirar foto, orelhinha, então a inteligência artificial ela,
+[26:02] ela faz tudo, né? Debate mundial sobre regulação, né? Governos discutem limites éticos e proteção de dados. No Brasil a gente tem visto bastante o governo discutindo essa questão de
+[26:14] de até onde vai as redes sociais, até onde vai os limites, até, é, nós temos leis que realmente que protegem, por exemplo, a LGPD que protegem os nossos dados, então é, até a igreja ela tem que seguir
+[26:26] alguns, alguns critérios hoje em dia, não pode mais deixar documento, não pode mais deixar talvez é, nomes completos ali, então é, a lei de proteção de dados ela, ela, ela protege, né? Mas não é uma, uma
+[26:40] questão de, de, de cerceamento mesmo na rede social, a gente quer falar qualquer coisa, né? É, a Meta e E ali já, e, por exemplo, o X, que é hoje,
+[26:54] já tem, já tem identificadores de fake news. Se você coloca uma imagem, uma mensagem lá que não é verdade, ele já vai dizer: "Ó, essa mensagem aqui é falsa. Então, segundo, eh, os dados tal, tal, tal, não foi isso que aconteceu". A
+[27:08] própria inteligência artificial já identifica se é alguma, uma notícia falsa que você, você comentou ali.
+[27:16] A linha entre real e artificial, escolhe, né? Eh, deep fakes, que daí é o que a gente já, já falou aqui, que que engana até os especialistas, já falei, né? Das deep fakes, imagens e mensagens e tudo mais, né?
+[27:32] Bom, vamos agora para partir para os benefícios e malefícios da, da inteligência artificial. É claro, benefício aqui, saúde, né? Os, os médicos, eles conseguem dar diagnóstico
+[27:43] muito mais rápido, né? Às vezes até você, ó, meu corpo, eu estou com o peso tal, eh, minha altura é tal, eu tenho tantos anos, aí fala lá para o chat ou
+[27:53] qualquer outra inteligência: "Que que eu preciso fazer para perder peso? Me dê uma dieta que tal, tal, tal". Ele vai te jogar lá e você vai conseguir fazer uma dieta, pelo menos, básica para você seguir.
+[28:05] A sensibilidade, então você pega o seu celular aqui e fala, né? E traduz para o inglês, ele vai falar em inglês, você vai conseguir traduzir. Então, isso é, é fenomenal. É claro que ainda tem uma a questão de delay, uma questão de, de, de
+[28:19] você alinhar ali, mas é, é muito interessante. O Oliver estava mostrando esses dias ali, eh, do celular, ele, ele, eu acho que tem uma, na sua Bíblia tem algo escrito em
+[28:30] hebraico ali, né? Aí ele apontou para o celular e daí ela traduziu isso aqui para o português, daí ela traduziu para o português o que que estava escrito.
+[28:49] É. Eu tava [roncando] ontem eu tava vendo a questão do óculos, né? A Samsung vai revolucionar agora a questão do óculos, então é é há algum tempo já a gente não vai mais usar o o o
+[28:59] o celular aqui, a gente vai usar o óculos, né? Que é um óculos que você através do seu olhar você vai conseguindo é acessar as redes sociais e elas ficam aqui, tipo, no espaço assim, né?
+[29:10] Elas vão ficar aqui no espaço aqui através do seu celular do do do óculos você vai ver elas no espaço, por exemplo, ah, eu quero acessar, por exemplo, o chat, ele tá aqui, você faz assim na sua mão e daí você acessa
+[29:21] ele aqui. Ah, eu quero o GPS pra eu achar um caminho tal. Aí ela vai te mostrar com setas assim, então é interessantíssimo esse esse vídeo, depois eu vou colocar lá no Pernalonga. É muito muito legal, então é o óculos
+[29:33] que vai da Samsung que que promete revolucionar e tudo e a gente já tem também da Apple o óculos bem grandão assim virtual.
+[29:42] Então que a gente consegue consegue olhar ah e consegue acessar a internet, consegue ver todos os caminhos, é muito muito interessante isso.
+[29:51] Questão da educação, aprendizado, né? A gente já falou isso. Tutoriais aí disponíveis 24 horas, aulas disponíveis 24 horas. A produtividade é confesso que
+[30:01] a produtividade nossa muda muito. Às vezes num serviço lá, ah, tipo, a gente tem que fazer um ofício, coloca lá no ChatGPT, "modifique esse ofício" e pronto, já saiu o ofício rapidinho, já manda pra pra pra prefeitura e tudo
+[30:13] mais, né? É é claro que esse processo pode emburrecer também, que você começa a usar o ChatGPT pra não fazer mais aquele ofício, não saber redigir, não saber escrever e por isso
+[30:24] eu escrevo a caneta ainda, né? Os sermões meu eu vou lá escrevo a caneta, tenho um papelzinho onde eu escrevo que eu eu fico com medo de emburrecer
+[30:34] por conta da da inteligência artificial, né? É.
+[30:44] É. não, não tem mais, ali não tem mais, né?
+[30:50] É. Democratização, então olha só, hoje nós produzimos, por exemplo, nós produzimos imagens aqui, por exemplo, aquela imagem
+[31:00] que vocês viram de manhã, né, foi feita com inteligência artificial, vocês sabem, né? Então a foto minha, com a questão toda a ali da foi feita com inteligência artificial, muitas das coisas dos materiais que a
+[31:10] gente faz hoje estão com inteligência artificial, sendo que, ah, se você pedir para eu fazer, eu vou lá entrar no Canva, vou fazer e tal, mas eu vou demorar, sei lá, uns uns 40 minutos, uns 30 minutos, a inteligência artificial
+[31:22] faz em segundos. Você pede para ela fazer, ela vai fazer, coloca esse texto, modifica esse texto, coloca a minha foto mais para cá, inverte a foto, né, deixa eu mais magro, deixa eu mais
+[31:33] mais mais cabeludo, deixa eu vai fazer o que que ela vai fazer o que você pedir. Então a isso na igreja, se você vocês podem ver, entrar nos nos nas outras igrejas, nos sites, nos Instagram, vai ter lá todos
+[31:46] todas as questões com inteligência artificial, os materiais da igreja com inteligência artificial, é, desenhinho com inteligência artificial, então ficou tudo muito mais fácil, tudo muito mais acessível e você pode fazer na sua casa,
+[31:57] né? Benefícios, vamos falar dos malefícios, né, porque claro, causa também malefícios, né? A desinformação, notícias falsas, que a gente já falou, e
+[32:08] pode muitas pessoas podem passar vergonha com isso, né? É, porque a gente tem um grande realismo hoje, a dependência emocional, olha só, dependência emocional de você ficar
+[32:18] sozinho, conversar com uma inteligência artificial, olha só que de grande risco, né? Então eu estou sozinho, eu vou conversar com uma inteligência artificial para poder agora, então, suprir essa necessidade minha e ele vai suprir. E você não vai
+[32:32] buscar uma outra pessoa, não vai sair, não vai sair daquilo, ele continuar cada vez mais solo, né? Não vai [roncando] resolver o problema, né?
+[32:40] Isolamento social cada vez mais, ó, gente, eu já sou, eu já sou antissocial, a igreja, a igreja me ajuda muito por isso, né? A Laís, o Lorenzo, a Laís
+[32:50] querem sair, eles querem curtir lá, eu não, quero ficar em casa. Eu quero ficar em casa, quero ficar na frente do computador, quero ficar lá deitado, quero ficar fazendo alguma coisa, jogando um videogame. Eu sou assim, eu
+[33:01] sou, eu sou, eu sou desse jeito, nerd, é assim. Sempre fui nerd, sempre gostei disso, né? Sempre gostei de ler, vou lá, ou quero ficar, ou, se tiver só livro para mim, ó, se não
+[33:12] tem, não tem nada, Douglas, você não tem internet, não tem TV, não tem nada, vamos sair agora? Não, mas tem livro, né? Tem os quadrinhos que eu gosto, tem livro, tem, tem um monte de coisa para fazer que, que eu gosto de ficar em casa. Isso, eu creio que para mim é
+[33:26] ruim, eu, eu tenho, eu preciso sair mais, né? Tanto é que agora eu e meu filho, eu e o Lorenzo, a gente tá treinando todo dia, acordando 6:00 da manhã e treinando futebol todo dia.
+[33:36] >> [risadas] >> E minhas pernas tá que tá doendo aqui, porque eu precisava fazer algum tipo de exercício, imagina, sentado o dia inteiro, né? Aí os irmãos da igreja começou a falar, "Ô, Douglas, cada vez mais gordo, né?" Eu
+[33:46] falei, "Não, pera aí." É, calma aí, calma aí. Eu tenho que fazer algum tipo de exercício e tal, aí já fui, ó, e já agora todo, todo, todo dia a gente 6:00 da manhã, vamos
+[33:59] lá, aí eu estudo a lição com ele, a gente ora, vamos fazer e é para ser maravilhoso assim, então é, é, essa questão é, é importantíssima, né? A perda de, de, de privacidade, né?
+[34:12] Grandes volumes de dados, a gente alimenta os dados a todo, a todo momento, a gente quer comprar alguma coisa, por exemplo, Mercado Livre, você tem que colocar lá, o teu endereço, o teu nome, né? Às vezes
+[34:23] você quer comprar uma coisa num site, lá tem que colocar o seu nome, seu CPF, o dado do cartão, então tem que cuidar muito com isso, é, é, eu lembro que a Laís estava lá em São Paulo ainda,
+[34:34] estava fazendo uma cliente e viu uma promoção nas Casas Bahia de uma panela [roncando] de pressão e ela estava precisando. Aí a mãe dela foi lá e comprou a panela de pressão. Aí quando eu olhei o site eu falei: "Não, é, esse site aqui não tem nada a ver". Perderam lá, acho que foi 110 reais. Era
+[34:47] um site igualzinho, igualzinho as Casas Bahia e elas deram o, os, o dinheiro pro bandido. Esses dias veio um boleto para mim de 5.000 reais da empresa. Eu falei: "Caraca". Aí eu falei pro meu sócio: "Ô
+[34:59] Léo, olha aqui, que cara, veio um boleto aqui para mim e tal". Aí eu fui ver o boleto assim: "Não, mas espera aí, tem alguma coisa errada, assim, não veio boleto, não, não tem nada de 5.000 reais, não, normalmente,
+[35:09] é, os impostos que eu pago ali não passam de 1.000 reais, 900, eu pô, 5.000 já, se o cara tivesse colocado um 900, um 800, eu acho que eu até teria pago". Mas 5.000, eu olhei ali, daí eu mandei
+[35:20] pro contador: "Olha só, o que que tá acontecendo aqui e tal, tal". Aí ele falou: "Não, isso aqui realmente é fake". Então, eu vira e mexe eu recebo esses boletos aí. Eles pegam os dados da minha empresa lá, mandam pro e-mail e
+[35:30] mandam um boleto e falam: "Ó, você tem que tal, tal, até tal dia pagar", tudo certinho, o mesmo boleto que vem do governo, o mesmo, a mesma coisa.
+[35:40] Erosão do discernimento, né, deixar a máquina pensar por nós, é, e, enfraquece o nosso próprio julgamento. Então, as vezes nós perguntamos pro chat GPT e ele nos dá alguma, eu tô falando de chat GPT, mas
+[35:54] tem o vários outros, né. E ele nos dá essa resposta e nós achamos que realmente é a verdade e não vamos buscar, principalmente coisas da igreja.
+[36:01] Principalmente coisas da igreja. Então, a gente tem que, tem que realmente cuidar para que seja útil para nós e não nos atrapalhe, né.
+[36:11] Bom, como evangelizar é, com IA.
+[36:16] Aqui nós temos a tradução simultânea, estudos bíblicos traduzidos para dezenas de idiomas, então a gente pode, é, pegar os estudos bíblicos lá do Mark Finley, pegar as palestras dele, pegar os livros dele, traduzir simultaneamente. É, hoje
+[36:29] em dia a gente tem até tradução da voz dele, né? Por exemplo, eu quero escutar um sermão do Mark Finney, mas eu não quero escutar outra pessoa falando, eu quero escutar com ele falando em português. Aí você consegue fazer isso,
+[36:40] então é muito interessante isso. Material visual, vídeo, cartaz, que é o que a gente já utiliza aqui na igreja, né? É isso nos ajuda muito.
+[36:50] É, respostas 24 horas, dúvidas simples e complicadas, que a gente consegue responder em segundos, né? Análise para missão, entender o melhor
+[37:02] perfil da comunicação ao redor da igreja, né? Então é, é interessante para a gente mensurar é, como que tá a, a, a nossa, a nossa comunhão, nossa vida aqui, a gente jogar os dados, como é que eu
+[37:15] posso melhorar isso? Por exemplo, a gente pega os dados ali da igreja, é, o, o Oliver que fala, então vamos fazer o quiz, vamos fazer o quiz, a gente pegar esses dados do quiz, jogar dentro da inteligência artificial, o que que a gente pode fazer para melhorar, é, sei lá, 5%? Ah,
+[37:29] vamos, vamos fazer mais anúncios na igreja, vamos pegar os irmãos, vamos, vamos fazer de um a um e ela vai nos, nos ajudar a fazer isso.
+[37:37] Multiplicação do alcance, né? Estudos gravados, em vez de legendados, traduzidos, distribuídos em várias redes.
+[37:43] Então é importante isso, né? Chegamos aqui, né, o final, né? Ferramenta e influência, então eu apresentei todas as as questões históricas e, e no mundo que a gente vive hoje e agora eu, eu, eu
+[37:56] vou apresentar para vocês algumas inteligências artificiais que eu uso e como isso tem me ajudado e, a, a estudar a Bíblia, é, a entender um pouquinho mais sobre, sobre a Bíblia, a, através do, do Claude, que eu uso
+[38:10] bastante, eu uso três ferramentas importantes para mim, que eu uso o Claude, que é tipo um chat GPT, só que ele, ele consegue fazer muito mais coisas que o chat GPT e muito melhor,
+[38:21] é, É, uso também Gemini, que ele é ótimo para gerar vídeos, é ótimo para gerar imagens também, ele é gratuito e o chat
+[38:31] GPT, né? Então são essas as as inteligências artificiais que eu mais uso. Uso muito muitas outras, por exemplo, Gama, o site da minha empresa é feito no Gama. Então tem outras inteligências que eu que eu utilizo
+[38:43] também, mas menos do que essa, né? O Claude eu estou utilizando mais. É, utilizo bastante o Suno também, o Suno é uma inteligência artificial de música, várias um vezes que vocês me veem cantando as minhas músicas aqui são
+[38:56] feitas no Suno, né? Então eu eu faço as músicas, toco o violão, coloco dentro da inteligência artificial e falo para ela assim, ó, eu quero que você coloque bateria, violino, faça desse jeito e tal, tal. E daí na
+[39:08] minha voz, ela faz a música que eu que eu quero e eu consigo colocar todos os instrumentos. Então já cantei várias músicas minhas aqui feitas em com inteligência artificial. Então isso é me ajuda bastante também.
+[39:19] >> [roncando] >> Agora eu parei um pouco de usar porque ele é pago, então é é um pouquinho caro, né? R$ 150 para você dar todo o mês ali, então eu tenho que escolher qual mês eu que o que
+[39:29] mês eu vou eu vou pagar uma ou outra. Então hoje esse mês eu estou pagando o Claude que eu estou fazendo várias outras coisas que é R$ 120, né?
+[39:36] É, você pode usar gratuitamente, só que ele você coloca um prompt e já não consegue usar mais, né? E e você pagando consegue gerar várias várias artes, várias coisas mais complexas, né? O inclusive o chat GPT.
+[39:49] Eu [roncando] pagava o chat GPT também. E se você quiser testar, ele tem um mês gratuito lá, você pode usar. Eu utilizei esse mês gratuito, me ajudou muito. Ele é muito mais fluido, é, responde muito mais rápido, né? Porque são
+[40:01] inteligências artificiais, elas se mantêm com isso, né? A gente pagando. Então milhões de pessoas pagam e não é barato, por exemplo, uma empresa, é, é, o plano empresarial, por exemplo, é R$ 1.000 por mês, né? Você
+[40:14] veja bem, é, É, mas aí tem todas as funcionalidades da da inteligência artificial. O plano que eu, que geralmente os planos que eu pago são sempre os mais baratos, né? A não ser o Suno que eu já peguei o mais caro,
+[40:25] porque daí é, eu utilizo mais, né? Então aqui, a inteligência artificial é uma, uma ferramenta ou uma influência? Daí a resposta é depende eh, de quem segura o controle, né? Então
+[40:38] você, se você está no controle ou ela está no controle, né? A ferramenta serve a quem usa e uma influência começa a moldar a quem usa, né? Então aqui a nossa, a nossa koinonia, né? E continuamos
+[40:50] firmes na koinonia, na comunhão uns com os outros. Bom, eu vou colocar agora o meu celular na,
+[41:00] na, na TV ali e a gente vai entender um pouquinho do que que, do que que eu tô falando.
+[41:11] Vê se eu consigo aqui espelhar.
+[42:04] Não.
+[44:02] >> Não. Não vai. Vou só tentar resolver ele com É, é. Não, não, não, porque na verdade
+[44:14] conectou hoje, agora de manhã conectou e agora não tá conectando, mas de manhã conectou perfeito. Agora
+[45:26] >> [risadas]
+[45:36] >> Deu? Qualquer coisa eu deixo aqui mesmo, as, é.
+[45:50] Bom, vamos lá. Eu não consegui ali, depois eu vou mandar o link para vocês. Então quem tem Android vai conseguir acessar os aplicativos é, tranquilamente, que eu mandei ali.
+[46:04] Agora quem tem o iPhone tem que baixar esse esse aplicativinho aqui, ó, chamado Edge.
+[46:11] Aí depois eu eu se vocês quiserem, na verdade eu vou até fazer um videozinho hoje ou amanhã para poder mandar para os jovens aqui o que que eu fiz. Então eu fiz algumas algumas
+[46:25] eh, alguns aplicativos aqui. Vocês podem ver, tem vários prompts aqui, né, que eu já faço várias outras coisas, né?
+[46:33] Então, por exemplo, eh, eu jogo dentro dessa inteligência artificial aqui que tem, basicamente, o é o Claude, né?
+[46:41] E e eu jogo aqui dentro para eles poder responder, né? Então, ó, eh, eh, o jogo, né? Eu criei um joguinho eh, de corrida aqui através dessa dessa inteligência
+[46:54] artificial. Então eu consigo jogar, né? É um joguinho de corrida. E eu criei ele, ó. Entendeu? Aqui eu não consigo us- o utilizar muito ele porque ele é do celular. Tá vendo, ó? Bati ali, né? Mas
+[47:08] é um joguinho que eh, eu consigo jogar no celular com ele. Eh, ó, aqui
+[47:18] já tem um joguinho um pouquinho mais mais diferente, ó.
+[47:29] Não deu, mas isso aqui.
+[47:35] Cadê o joguinho? Aqui tá tudo Eu coloquei tudo no celular, agora eu não acho aqui.
+[47:42] Conseguiu, Edson?
+[47:48] Ah, agora sim. Agora vai dar certo.
+[47:53] Ah, agora no celular é melhor. Ó, que tal o meu celular, né? Conectado aí na na na
+[48:03] na na TV e aqui a mesma que eu tava mostrando para lá eu tô mostrando aqui agora. Esse aqui é o Cloud, os meus prompts, né? Então eu jogo, normalmente eu faço aqui no celular, é mais fácil para mim. Então os meus os meus prompts
+[48:16] estão aqui, né? Então tudo que eu faço aqui, eu eu jogo dentro de uma pasta minha. É, dentro do iPhone aqui tem uma pasta que eu consigo jogar todas aqui. Então, por
+[48:27] exemplo, eu tenho vários aplicativos ali. É, aqui, ó, esse joguinho três é um joguinho onde eu coloco assim, eu consigo colocar o meu nome.
+[48:41] Aqui. Aí tem que fazer o esqueminha aqui.
+[48:46] Do Ed. Agora eu consigo acessar ele. Ó. Nome do piloto.
+[48:53] Doug, colocar aqui. E jogar. Então, olha só.
+[48:59] Eu que fiz esse joguinho. E é um e você consegue fazer. Aí você vai passando de fase. Imagina, eu sempre gostei de videogame, ó, pego o
+[49:09] negocinho, tô jogando o videogame aqui que eu criei. É? Então é só para vocês terem uma ideia.
+[49:17] Posso sair daqui. Tirar.
+[49:23] Criar. Ó, outro joguinho aqui, né? Caçador de estrelas. Tem que fazer a mesma coisa, por isso que o iPhone é diferente, tem que abrir com esse aplicativo, Ed. Aí abrir nele.
+[49:35] Tocar para jogar e vou ali, ó, fazer a mesma coisa, caçar.
+[49:40] É? É um joguinho que a gente, às vezes, parece difícil, o ChatGPT faz lá. Aí se eu bato ali, aí tem as vidas lá, aí eu morro.
+[49:48] >> [risadas] [suspirando] >> Mas Doug, mas o que que isso tem a ver com a igreja? Bom, tem a ver com a igreja que eu criei três aplicativos que vão ajudar imensamente a igreja, que podem ajudar
+[50:02] a igreja. O primeiro deles, é claro, é o estudo. É o estudo eh eh da vida de Jesus ali que a gente tem, né?
+[50:13] Através do chat, através ali dele. Eu não sei se eu consigo colocar assim, ah eu consigo colocar assim.
+[50:19] Ó. Aí eu clico aqui, né? E vou fazendo ali, ó, o meu estudo, né? Aí o João 1 ali, ó, 1ª João 4:8. Qual é
+[50:30] a essência, vamos responder, qual é a essência do caráter de Deus? A tirania, o amor ou a indiferença? Então, coloco lá, aí eu olho aqui embaixo, tem realmente a a o versículo que me traz qual que é, né? Ah, ó, Jesus
+[50:45] escreve que quem não ama não conhece a Deus. Pois Deus é amor. Não ape Não apenas tem o amor, ele é o amor. Consegue
+[50:55] eh acho que apagar isso aqui, essa luz aqui da frente?
+[51:01] E daí eu sigo, né? Eu sigo com com com a próxima pergunta e eu vou fazendo o estudo lá, ó. São sete, né? Para eu poder responder e fazer o estudo. Então, olha lá, ó. Jesus restaurador da vida, é o estudo. O
+[51:14] mesmo estudo que a gente tem, eu transformei ele em PDF, o PDF coloquei dentro da inteligência artificial e tá aqui o estudo. Olha só que interessante.
+[51:22] Tem os 20 lições aqui com sete perguntas que eu consigo fazer.
+[51:27] Olha que interessante, que coisa legal, né? Então, é um aplicativo gratuito, claro, não tá lá para baixar, tá aqui comigo, vocês vão ter que os que têm Android, né? Os que têm não são iPhone conseguem
+[51:41] baixar normalmente clicando ali quando eu mandar, mas os que têm o iPhone daí precisam fazer essa essa questãozinha ali.
+[51:50] Dois aplicativos já, né? Bom, o terceiro, é claro que eu não podia de deixar de de fazer a Escola Sabatina. Os meus jovens ali estão precisando de estudar a
+[52:02] lição da Escola Sabatina. Então aqui eu coloquei a lição de jovens da Escola Sabatina. Então olha só, eu posso colocar o meu nome aqui, eu já coloquei, né? E eu entro ali no estudo, então tem
+[52:15] todos, ó, todos os estudos aqui, os 13 estudos, as 13 semanas dentro desse aplicativo.
+[52:22] Eu não posso acessar um estudo sem antes acessar o outro. Então, por exemplo, eu quero acessar o oito, né? Eu não posso acessar o oito, eu tenho que acessar aqui. Então ali, na lição da Escola Sabatina a gente tá aqui no sábado hoje,
+[52:36] já tá 9 de agosto ali, mas é é diferente, né? Então é o estudo de hoje, ó. Então eu tenho o estudo de hoje, rapidinho, né?
+[52:45] Abertura da semana. Eu tenho o resumo da lição de sábado, eu tenho o texto que ela é e eu tenho uma perguntinha ali, ó.
+[52:53] Mas é só ler o texto que é fica facinho, ó. Então ele disse: "A minha alma está triste até a morte. Eh, ficai aqui e vigiai comigo".
+[53:03] Então a pergunta ali do do estudo de hoje é: "O que Jesus revela sobre o seu estado interior ao chegar ao Getsêmani?"
+[53:11] Vamos responder com com a gente? A. Que não sentia nenhum medo de que viria.
+[53:18] Que sua alma estava triste até a morte. Que estava calmo e sereno como sempre.
+[53:24] Que preferia estar sozinho sem nenhum apoio. Que que é?
+[53:29] Hã? B. Então, letra B é a resposta certa. Aí vai dar ali, letra B, Jesus expressa uma angústia extrema
+[53:39] pedindo a companhia e vigilância dos discípulos, mostrando a intensidade real do que estava prestes a enfrentar. Olha só.
+[53:49] É o estudo de hoje. >> [risadas] >> Dá para não, dá para fazer, tá né? Daí no estudo do sábado é
+[54:00] da sexta-feira você não pode colocar sem responder o quiz. Dá para fazer tranquilamente. Douglas, mas isso aqui é um é um aplicativo bem, ó, aí eu não consigo também passar, tá vendo, ó?
+[54:11] Eu eu consigo fazer lição de domingo, mas não consigo fazer lição de segunda, tá vendo, ó? Eu não deixo, eu não não posso fazer, por exemplo, ah, eu vou fazer o estudo todo hoje, não. Você tem que fazer um
+[54:21] hoje, amanhã, depois de amanhã e assim por diante. Então é um aplicativo que eu Douglas, mas tá simples, tem um um outro estudo que a gente pode fazer? Tem.
+[54:34] É, e esse estudo é um estudo muito interessante que eu até vou vou compartilhar esses três aplicativos com os irmãos.
+[54:43] É o aplicativo das 100 perguntas. Esse é um material que o pastor Biagini me mandou. Eu joguei na inteligência artificial e são 100 perguntas sobre o Espírito Santo.
+[54:55] E eu distribuí essas essas 100 perguntas nesse aplicativo e você consegue estudar todas essas 100 perguntas dentro do aplicativo.
+[55:04] Então você consegue vir aqui, ó, selecionar as 100 perguntas.
+[55:11] Então você vai selecionar, por exemplo, o que que eu quero aqui? Vamos começar, vamos começar vamos começar aqui pelo por essa primeira pergunta. Então a essa é a primeira pergunta, eu tenho [roncando]
+[55:22] a resposta, né? Ali, que é um texto um pouquinho maior, um texto um pouquinho, é, para você meditar e tudo mais, é um um material do pastor, então é é muito bom. E daí aqui, olha ali, o que que tá
+[55:36] escrito ali, ó? Fazer o quiz. O quiz, né? Olha lá.
+[55:41] Não é o quiz, esse aqui não é o quiz, mas é a pergunta relacionada a esse estudo. Então você faz, você pode fazer responder aqui as perguntas e você pode escolher.
+[55:52] Bom, eu não estudei tanto, então eu quero uma uma uma pergunta mais fácil.
+[55:57] Eu [roncando] eu eu não estudei, eu estudei um pouco mais, eu estudei bem, agora eu quero fazer então pergunta difícil, aí você clica no no no difícil aqui. Aí você vai iniciar o quiz. Iniciou o
+[56:07] quiz, ela vai te jogar cinco perguntas para você responder eh acerca daquele tema que você estudou.
+[56:17] É.
+[56:49] Aham.
+[57:00] E eu coloquei tudo isso dentro do material, então você pode estudar agora de maneira mais fácil, né? É o material dele.
+[57:08] É um material denso, é um material denso, eh maravilhoso, pastor tem aqui o deixei de uma maneira mais fácil para para a gente estudar, então você pega um dia lá, "Vou vou estudar no sábado". Você pode
+[57:20] eh programar aqui 100 sábados, né? Ó, eu vou estudar cada sábado uma pergunta dessa aqui. E você pode programar 100 sábados, né?
+[57:29] Eh estudando ou ou todos os dias, se eu quero estudar 100 dias a fio, né? Sobre esse tema, então vou estudar todos os dias, eu vou vir ali fazer a pergunta. O material tá aqui, olha só, tá ali, né? Eu dei
+[57:41] Dá sim, vou compartilhar todos os aplicativos lá dentro do É, não é um aplicativo que você instala no celular, tá? Porque daí tem tem tem um processo pra gente fazer essa essa questão de aplicativo, então
+[57:55] eu preciso pagar lá o tem dois, a gente tem o iOS e tem o a PP [roncando] não sei como é que é no no no Android.
+[58:04] Mas é precisa pagar lá pra colocar lá dentro, pra você baixar, pra você realmente tornar um aplicativo de celular instalável. Então ela não é um aplicativo instalável. Tem que deixar no
+[58:14] celular fazer todo pro iPhone fazer esse esquema que eu fiz, porque é um arquivo HTML. Então você precisa ter esse aplicativo no iPhone ali, o Edge, pra você conseguir eh ver ou se você tem um um um
+[58:27] Android, ele consegue ele consegue ler, só clicar no aplicativo mesmo. Aí você deixa salvo numa pasta lá e toda vez que você for estudar, você clica lá e consegue consegue entender.
+[58:39] Então é são E olha só, eh eu já vou lançar o desafio amanhã já pra pros pros jovens estudar aquele aplicativo ali da Escola Sabatina. Então e a gente pode fazer isso,
+[58:51] imagina, a gente pode fazer inúmeras coisas, né? Estudo, por exemplo, estudo do Apocalipse, estudo de Daniel, a gente pode fazer um aplicativo com as imagens, com vídeos, com uma infinidade de de coisas, né? Com eh claro, a gente tem um
+[59:05] monte de aplicativo aí, um monte de coisa pra pra pra fazer, mas eh tem muitas coisas paga, né? Tem muita coisa que é pago, não tem muita coisa gratuito, né? Não tem. E o cara vai colocar, claro, que por por exemplo, pra
+[59:17] eu colocar esse aplicativo aqui realmente pra ser instalável lá no lá no no iOS, por exemplo, eu tenho que pagar 20 dólares, né? Pra pra colocar lá, dá 100 100 e poucos reais, né?
+[59:29] Então, tem um custo, claro, né? Mas veja bem, como é, como é satisfatório, né? Você com simples aplicativo aqui, com simples comando do chat GPT, do Claude, que eu uso bastante, a gente
+[59:39] consegue fazer isso, né? Então, é, é, é muito interessante, vídeos [limpando a garganta] e e tudo mais, então é é muito bom a gente, é, estudar e se aplicar a isso, realmente usar para para
+[59:52] para a gente estudar a palavra. E realmente essa semana claro, a minha lição, mas também dei uma lida ali e é muito bom para a gente recapitular a lição. Porque você vem aqui, você consegue
+[1:00:03] recapitular a lição ali todos os dias, é, de maneira bem fácil, né? Que às vezes a gente pega a lição ali, é muita informação, que que a gente não consegue resumir tudo assim, né? Então, a gente, aí quando você estuda ali a lição,
+[1:00:15] aqueles, aqueles sete dias ali, vai te resumir, você vai estar por dentro da lição, então, claro que você tem que ter feito a lição todos os dias, né?
+[1:00:24] >> [roncando] >> É. Então, gente, é isso, é, tem muito mais coisas para a gente falar sobre inteligência artificial, muito, é, dá para ficar horas aqui falando, mas
+[1:01:38] >> Eu roubei.
+[1:01:46] Não. Aham.
+[1:02:21] Aham.
+[1:04:04] >> É porque tá na transmissão, né?
+[1:04:15] >> Então, eh, ela planeja catástrofe, ela ela ela faz através de algoritmos matemáticos, ela faz previsões catastróficas,
+[1:04:28] tanto que surge essa história agora do do super El Niño, é com base nela.
+[1:04:33] Eh, decisões de guerra, onde deve guerrear, onde deve batalhar, decisões de hospitais, quem que deve viver ou sobreviver.
+[1:04:41] Então, assim, é fantástico o que o Douglas passou para nós.
+[1:04:46] Ela é um instrumento para pregação do evangelho. Olha que material maravilhoso que ele fez. E que pode e a igreja adventista está fazendo muito. O Seven Me, Seven Me trabalha com isso aqui, né, Douglas?
+[1:04:58] >> É, sim, sim. >> É maravilhoso. Só que olha só, eu escutei de um nerd que ele lê, que ele escreve,
+[1:05:08] que ele faz questão de ver as coisas. Para ele, ele já tem consciência de que se ele deixar a inteligência artificial vai torná-lo preguiçoso.
+[1:05:19] Só que quantos Douglas existem por aí, irmãos? Quantos Douglas? São raros.
+[1:05:26] Tá? Quantas pessoas estão dispostas a estudar realmente se tal paciente lá no hospital ou A ou B ou C deve se tomar o tratamento, fazer cirurgia, fazer transplante?
+[1:05:40] Quantos médicos estão realmente dispostos a pensar nisso? Dentro do da mentalidade do ser humano nos dias atuais.
+[1:05:48] Quando você vai para governos, quem são os generais, quem são os presidentes que estão dispostos a olhar de forma humanística
+[1:05:58] por ser por um país, por um Não, não, não, vamos, vamos ser mais coerentes, vamos usar a ética, vamos a Não. Então, quem é que tá tomando essa decisão? A inteligência artificial. Então, faz-me
+[1:06:11] que isso tá se construindo. E essa AI generativa, que é a que é a que tem agora para frente, a geral, né? A geral, a inteligência artificial geral, ela
+[1:06:22] agora, ela tá criando outras Então, a própria inteligência artificial tá criando outras inteligências artificiais e assim sucessiva sucessivamente.
+[1:06:33] A inteligência artificial que nós temos hoje disponível, ele falou em chat GPT, eh >> O Claude, então.
+[1:06:40] >> A Gemini, claro. >> O que nós temos hoje, irmãos, é 5 anos atrasado comparado com o que os caras têm lá nos governos deles.
+[1:06:51] 5 anos atrasado comparado com o que a China tem à disposição dela.
+[1:06:56] Você já parou para pensar? Um país que nem a China, qual a população da China?
+[1:07:02] Irmão. >> Um bilhão, né? >> Bilhões. Morre, morre 500.000 Morre 500.000 chineses aí dentro sente falta.
+[1:07:11] Morre um Joinville inteiro eles nem sente falta. No entanto é o país que mais controla o a sua população e você pergunta como é que o chinês consegue controlar uma população tão grande?
+[1:07:23] Inteligência artificial e eles tem esse controle. >> Só deixa eu só complementar o que você falou né?
+[1:07:31] Realmente a gente precisa cuidar muito com isso né? Com com a inteligência artificial e realmente o que o Cleanto falou ele ele tem muito a ver com o que tá realmente acontecendo né? Ah esse termo inteligência artificial é
+[1:07:43] é algo que o que que nós entendemos sobre inteligência artificial é que hoje ela é alimentada pelo ser humano. Né? Ela é alimentada pelo ser humano então tudo que ela sabe foi o ser humano que colocou lá dentro né? Diferentemente
+[1:07:56] dos dos filmes em que eu eu demonstrei aqui e aí vocês podem ver com outros filmes É o Exterminador do Futuro, Interestelar, o o Star Wars que que eu sou apaixonado
+[1:08:09] pelo filme e e realmente a gente cria uma uma uma uma identidade com dois personagens que são importantíssimos dentro do filme que são dois robôs que são inteligência artificial
+[1:08:20] né?
+[1:08:43] Fica gravado. Fica.
+[1:08:51] É.
+[1:08:56] Isso. Isso.
+[1:09:01] Fica gravado. Eu só queria pegar um ganchinho ali que o o ele o Léo falou do xadrez. É, na ver é eu sei que eu sei dessa história, eu sei de uma maneira diferente, eu só queria colocar isso
+[1:09:13] também. O xadrez é a primeira vez que eles se enfrentaram se eu não me engano foi 2000 1000 e 1996 com Garry Kasparov.
+[1:09:21] Kasparov é um grande grande nome do xadrez, né? E realmente foi ele que jogou com com com a inteligência artificial a primeira vez. E a primeira vez ele ganhou da inteligência artificial. E na segunda
+[1:09:32] vez que ele foi jogar que aconteceu é esse esse fato, né? Só que ele ele assim ele Kasparov não gostava mu nunca de perder.
+[1:09:41] Ele é ele é considerado o maior o maior enxadrista que já já pisou na face da terra. É.
+[1:09:49] E daí o que que ele falou? Ele falou que a inteligência ele falou que a inteligência artificial estava roubando. É, então a a informação é que ele disse que ó, ela só ganhou de mim porque realmente ela estava roubando,
+[1:10:01] né? E hoje e hoje a inteligência artificial hoje não tem como ganhar da inteligência artificial no xadrez. Você não ganha da inteligência não tem como ganhar porque ela vai pensar todos os os movimentos que você vai fazer no
+[1:10:11] xadrez. Então não é o o maior enxadrista que a gente tem hoje é é é o Magnus Carlsen.
+[1:10:19] É, que ele é norueguês, a gente não gosta muito da Noruega agora, né? Ele é norueguês e e assim as pode você pode juntar todas as mentes brilhantes do do do mundo enxadristas
+[1:10:32] ali colocar 100 enxadristas analisando todas as as as os movimentos e ele não consegue ganhar da inteligência artificial. A gente
+[1:10:47] Ela aprende. É ela ela Ela aprende com a gente. Os dados que nós colocamos É, é, dados que a inteligência artificial tem é nó, é nós que colocamos lá. É tipo realmente o que
+[1:11:00] eu falei aqui com vocês. Coisa de filme, tá? É coisa dele, é, é, Avengers, é, os Vingadores, o, o, o dois lá, aonde o Tony Stark, ele alimenta o
+[1:11:11] Ultron lá, pra poder ajudar os ser humano. É claro que lá é muito mais, no filme é muito mais avançado. E essa inteligência artificial, então usa essa informação que ela tem, pra então tomar as decisões
+[1:11:23] dela. Mas isso tudo, hoje em dia, sim, é claro, a gente tá falando aqui, né, dentro do, do que a gente vive hoje. Então, por que que isso assusta realmente? Porque onde que vai chegar? Né? O, o, o fato que eu contei pra vocês
+[1:11:37] é, saírem do ambiente controlado, acessarem a internet por si só, né? Ou mentirem, né? Ou, ou, ou tomarem outro caminho, né? É, são tudo coisas que elas
+[1:11:48] colocam dentro da internet, elas usam a internet, usam as informações que nós colocamos lá dentro, que a internet é todas as informações que a gente tem do mundo tá na internet. Imagina, todos esses dados dentro da
+[1:12:00] inteligência artificial, ela vai usar tudo pra poder fazer o que ela quiser. E daí a gente não sabe aonde isso vai chegar.
+[1:12:07] Realmente essas automações, elas existem, essas, essas automações. O RH hoje, de uma, de uma empresa, ela vai ver, ela vê o rendimento de um funcionário, entendeu? Ela vai ver o que que aquele funcionário rendeu, ela vai
+[1:12:17] dizer pro funcionário se, pro patrão, se aquele funcionário tá produzindo pra empresa ou não. E é isso que eles tão fazendo. Realmente isso, realmente tá acontecendo hoje. Realmente tá, e, e é, é algo que, que, que está aí hoje, que a
+[1:12:31] gente parece que não percebe, mas está. Então, o, o Oliver falou ali, ah, você vai colocando muita informação lá dentro.
+[1:12:39] Ah, o ChatGPT sabe que eu tenho uma empresa, que a empresa é isso, que eu faço ofícios da minha empresa, eu, eu, eu, eu coloco dados da minha empresa lá dentro, então, ela, ele sabe o que que eu tenho uma empresa e tal. Se eu mandar
+[1:12:50] assim, ó, escreva um projeto e tal, tal, tal, ela vai falar com base nos seus dados, a empresa DLL, e tal, tal, tal. Ela sabe tudo, né? São os dados que a gente alimenta. Então, é interessante a gente pensar
+[1:13:01] dessa maneira.
+[1:13:10] >> Do Elon Musk. É, só vou tentar te falar assim, é, o Elon Musk, ele tá prevendo que em pouco tempo, 2030, muitas profissões que hoje existe, >> Não.
+[1:13:22] >> vão deixar de existir. >> Sem dúvida. >> E ele chegou a declarar que ele vai acabar até com a medicina, né? Aí já é loucura dele, meio, é, ele tem uma, ele tem uns delírios, né? Ele
+[1:13:34] fala que, ele tá criando um foguete pra ir pra Marte. Eu quero mais que ele entre nesse foguete e vai, porque eu sei que não volta. Enfim, né? Mas ele tá criando, e quando você vê um camarada que conseguiu
+[1:13:47] fazer um foguete vir de ré, >> Aham. >> é, tem, até até então tinha uma frase, né? Foguete só anda pra frente e não vem de ré. >> Ah, agora já não.
+[1:13:55] >> Agora com o Elon Musk é possível um foguete voltar ao mesmo lugar.
+[1:14:00] Então, assim, um camarada que fez o que faz, o cara que tem 10.000, mais de 10.000, 11.000 drones sobrevoando o planeta, como nós mostramos no último
+[1:14:10] encontro. O camarada que tem assim, trilhões hoje de dólares na mão. Ele faz essa declaração que vai acabar, acabar com muitas profissões, eu não tenho a
+[1:14:20] menor sombra de dúvida, isso vai acontecer. E o grande questão da humanidade é o seguinte, tá, e quem não acompanhar essa evolução, como é que vai sobreviver? Então, ele já
+[1:14:32] tá criando um plano onde as pessoas vão sobreviver do que a gente conhece aqui no Brasil, né? Do Bolsa Família. Vai ser um, um estilo Bolsa Família universal, onde, claro, conforme a categoria das
+[1:14:45] pessoas, ele tem um valor x. Mas eles vão eles querem chegar a esse ponto. Não, não, você não vai passar fome, eu vou te dar um vou te dar um Bolsa Família para você
+[1:14:57] sobreviver. Você não tem você não tem mais lugar no mercado de trabalho, mas eu vou te dar um um auxílio do governo para você viver dentro desse auxílio.
+[1:15:06] Então, a inteligência artificial é tá sendo uma ferramenta muito grande para os grandes governos que estão interessados nisso para poder
+[1:15:16] dominar as o as nações, a humanidade, principalmente as pessoas com menos qualificação.
+[1:15:24] Né? Eles vão falar: "Não, não, você fica em casa tranquilo, eu vou te dar o o que você precisa", entre aspas, que a gente sabe que não é bem assim. Mas é é uma forma. E aí, irmãos, se a gente vai para o lado da Bíblia, eu fico pensando,
+[1:15:38] sabe, Pedro? Eu fico pensando do não poder comprar, não poder vender.
+[1:15:44] >> É. >> É, as coisas parece que dá um boom assim na tua cabeça que parece que e e faz sentido isso, irmãos, porque durante muito tempo na minha cabeça, eu falei assim: "Gente, não vai ter marca aqui do 666 nem na minha mão".
+[1:15:57] Mas essa esse tipo de controle você hoje, irmão, tudo da tua vida hoje no Brasil é controlado com um aplicativo
+[1:16:07] chamado Gov. Já viu isso? Você sabia que hoje para você entrar num hotel você tem que entrar no aplicativo Gov se não você não consegue se hospedar no hotel.
+[1:16:19] Tudo hoje é controlado pelo Gov. E aí tem aquele reconhecimento facial que não funciona, horrível, >> É.
+[1:16:26] >> né? Mas eles vão evoluir isso aí, irmãos. Então, para para pensar, se eles já controlam a tua vida hoje eu recebi o comunicado que ia ter tempestade, não sei se outros receberam.
+[1:16:40] Eles eles conseguem, irmãos, do nada eles te mandam mensagem de tudo. Então, esse controle de não poder ir, comprar e vender, ferramenta já existe. Você quer falar, Pedro? Eu te dou aqui, pera aí.
+[1:16:57] >> Para servir o ser humano, mas o, assim, há um vislumbre de que então, a inteligência artificial, é, o homem vai servir a, a, a, a máquina e não a máquina servir o homem. Parece que a gente tá caminhando para isso. É como
+[1:17:10] se a máquina hoje fosse a escrava do ser humano, mas tá caminhando para o ser humano ser o escravo da máquina. >> É, o ser humano, o ser humano, ele tá dando essa, essa ferramenta, né? Ele tá dando essa opção
+[1:17:21] para a inteligência artificial. Então, quando você automatiza, por exemplo, a empresa para ela escolher qual funcionário é melhor, você tá dando a ela, é, você tá tirando essa responsabilidade sua e
+[1:17:32] colocando a responsabilidade em dados, né? Dados matemáticos, inclusive, né? Mas, mas tem a questão, às vezes, aquele funcionário, ele não tá produzindo, mas às vezes, o patrão, né, não tem, a inteligência artificial não tem isso,
+[1:17:44] né, de, às vezes, o, o patrão, aquele funcionário, ele não produz, aquele funcionário é difícil, mas o, o, o patrão, ele conhece a vida daquele funcionário, ele, o patrão sabe que ele precisa daquele emprego, né? Então,
+[1:17:58] geralmente, isso acontece em empresas pequenas, né? Mas, mas essa diferença o, o, humana, é, a, a inteligência artificial não consegue mensurar, né? E não, não sei se vai
+[1:18:09] conseguir, né? Então, a, mesmo que você coloque os dados lá, ela não vai conseguir mensurar, porque ela vai ser uma, uma um caminho lógico, né? Então, é,
+[1:18:20] é interessante a gente estudar, a gente, a gente tá por dentro de tudo isso e realmente, é, eu, eu, eu digo que o grande problema da igreja hoje é realmente cair em deep fake, fake news, mensagens, é,
+[1:18:35] é, que são mentirosas. Minha mãe manda para mim direto. Olha, isso aconteceu, isso é verdade? Não, isso não é verdade, mãe, isso aí não é verdade, né? Então, as as pessoas mais idosas assim, elas elas
+[1:18:46] >> [roncando] >> ela ela
+[1:19:00] >> [risadas] >> Gente, então é isso. A gente já passou do horário aqui, tá? Que que possa ser proveitosa aí a a a a a
+[1:19:11] mensagem, tá? Ah, eu vou disponibilizar todo o o o material, os aplicativos no no no grupo lá da gente, que a gente possa utilizar, que vocês possam espalhar, né? É, o
+[1:19:24] aplicativo, é, tomara que consigam aí utilizar. Eu vou vou fazer um videozinho explicando como é que usa e tal. Se vocês não conseguirem usar, pode me chamar no particular também.
+[1:19:35] Tá? Que vai ser de muita de muita ajuda é, para vocês. É um material que eu vou usar, eu estou usando o da Escola Sabatina, já já estou usando. O do pastor eu comecei a estudar o o documento dele, agora vou estudar pelo
+[1:19:48] aplicativo, que eu achei muito mais interessante. É, é, acho muito mais é, dinâmico. E a gente vai se falando. Até a até a
+[1:19:58] próxima koinonia. Vamos orar?
+[1:20:06] Senhor, muitíssimo Deus, Pai que estás nos céus, muito obrigado, Senhor, pelos momentos que passamos aqui.
+[1:20:13] Muito obrigado, Senhor, porque o momento que estamos vivendo é um momento decisivo da pregação da tua palavra, que nós possamos usar as tecnologias para que o teu evangelho seja propagado, Senhor.
+[1:20:26] É, muitas vezes aonde nós não conseguimos ir, é, a inteligência nos ajuda, a internet nos ajuda, os materiais nos ajudam
+[1:20:36] a encontrar [roncando] e a a atender aquelas pessoas que nós não conseguimos encontrar pessoalmente, pai.
+[1:20:43] Nós possamos cada dia mais estudar a tua palavra, que o senhor coloque o desejo no nosso coração de servir cada vez mais a ti.
+[1:20:51] E que o que nós almejamos, que é o lar celestial, sempre esteja em nosso coração, pai.
+[1:20:59] Te pedimos a tua benção, que nos proteja. Também cuide da família do irmão Noel, senhor que é sua perda, nós todos sentimos, que o senhor possa confortar os corações. E que nós possamos encontrá-lo no lar
+[1:21:13] celestial, pai. Pedimos isso sem merecer, mas em nome do senhor Jesus. Amém.

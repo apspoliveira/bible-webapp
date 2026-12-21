@@ -210,5 +210,59 @@
  },
  "GC.SDA.Archives": {
   "oldest": "2026-09-08"
+ },
+ "adventistasacrs": {
+  "oldest": "2026-03-20"
+ },
+ "adventistasbatistao": {
+  "oldest": "2017-05-03",
+  "finished": true
+ },
+ "IASDBoulevard": {
+  "oldest": "2013-11-02",
+  "finished": true
+ },
+ "adventistascentraldemacapa": {
+  "oldest": "2018-06-16"
+ },
+ "adventistasburitizalmacapa": {
+  "oldest": "2020-03-22",
+  "finished": true
+ },
+ "adventistasceara": {
+  "oldest": "2018-09-13"
+ },
+ "adventistascaboverde": {
+  "finished": true
+ },
+ "adventistasbrasiloficial": {
+  "oldest": "2026-08-15"
+ },
+ "amigosadventistasmundial": {
+  "oldest": "2026-11-26"
+ },
+ "igrejaadventistaaveiro": {
+  "oldest": "2026-10-14"
+ },
+ "iasdcascais": {
+  "oldest": "2018-11-17"
+ },
+ "iasdvilasantoantonio": {
+  "oldest": "2018-03-17"
+ },
+ "iasdsantamariadafeira": {
+  "oldest": "2026-07-22"
+ },
+ "iasddeitaipu": {
+  "oldest": "2026-12-09"
+ },
+ "iasdleiria": {
+  "oldest": "2026-09-26"
+ },
+ "iasdcoimbra": {
+  "finished": true
+ },
+ "iasdespinho": {
+  "oldest": "2026-10-30"
  }
 }

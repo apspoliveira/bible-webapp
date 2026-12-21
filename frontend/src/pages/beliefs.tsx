@@ -16,7 +16,7 @@ async function load() {
   return window.BIBLE_PT as BibleBook[];
 }
 
-const COLLECTION: Record<LibraryKind, string> = { study: 'study', dissertation: 'dissertation', prophecy: 'prophecy' };
+const COLLECTION: Record<LibraryKind, string> = { study: 'study', dissertation: 'dissertation', prophecy: 'prophecy', literature: 'literature' };
 
 function BeliefCard({ belief, books, study }: { belief: Belief; books: BibleBook[]; study: ReturnType<typeof useStudyHost> }) {
   const refs = useMemo(() => beliefPassages(books, belief), [belief, books]);
@@ -53,7 +53,7 @@ function BeliefCard({ belief, books, study }: { belief: Belief; books: BibleBook
             <ul className="grid gap-1.5 text-sm">
               {belief.library.map((work) => (
                 <li key={work.id} className="flex flex-wrap items-start justify-between gap-2">
-                  <Link className="inline-flex min-w-0 items-start gap-2 text-primary underline-offset-2 hover:underline" to={bookHref(COLLECTION[work.kind], work.id, 1)}>
+                  <Link className="inline-flex min-h-6 min-w-0 items-start gap-2 text-primary underline-offset-2 hover:underline" to={bookHref(COLLECTION[work.kind], work.id, 1)}>
                     <BookOpen className="mt-0.5 size-4 shrink-0" aria-hidden />
                     <span lang={work.en ? 'en' : undefined}>{work.title}</span>
                   </Link>

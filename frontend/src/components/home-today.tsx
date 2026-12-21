@@ -82,7 +82,7 @@ export function HomeToday() {
           <Button asChild>
             <Link to="/estudar/biblia?book=42&chapter=3&verse=16"><BookOpen aria-hidden /> Estudar João 3:16</Link>
           </Button>
-          <Link className="text-sm font-medium text-primary underline" to="/praticar/memorizar?book=42&chapter=3&verse=16">Praticar em vez de ler</Link>
+          <Link className="inline-flex min-h-6 items-center text-sm font-medium text-primary underline" to="/praticar/memorizar?book=42&chapter=3&verse=16">Praticar em vez de ler</Link>
         </div>
       </section>
     );

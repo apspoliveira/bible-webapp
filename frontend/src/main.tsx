@@ -21,6 +21,8 @@ const ThompsonChainPage = lazy(() => import('@/pages/thompson-chain').then((m) =
 const CrossrefsPage = lazy(() => import('@/pages/crossrefs').then((m) => ({ default: m.CrossrefsPage })));
 const WrittenPage = lazy(() => import('@/pages/written').then((m) => ({ default: m.WrittenPage })));
 const QuizPage = lazy(() => import('@/pages/quiz').then((m) => ({ default: m.QuizPage })));
+const MemorizeDayPage = lazy(() => import('@/pages/memorize-day').then((m) => ({ default: m.MemorizeDayPage })));
+const SongLyricsPage = lazy(() => import('@/pages/song-lyrics').then((m) => ({ default: m.SongLyricsPage })));
 const VerseListsPage = lazy(() => import('@/pages/verse-lists').then((m) => ({ default: m.VerseListsPage })));
 const CommentaryPage = lazy(() => import('@/pages/commentary').then((m) => ({ default: m.CommentaryPage })));
 const ThemesPage = lazy(() => import('@/pages/themes').then((m) => ({ default: m.ThemesPage })));
@@ -28,7 +30,11 @@ const PracticePage = lazy(() => import('@/pages/practice').then((m) => ({ defaul
 const MarkWordsPage = lazy(() => import('@/pages/mark-words').then((m) => ({ default: m.MarkWordsPage })));
 const LibraryPage = lazy(() => import('@/pages/library').then((m) => ({ default: m.LibraryPage })));
 const BeliefsPage = lazy(() => import('@/pages/beliefs').then((m) => ({ default: m.BeliefsPage })));
+const EschatologyPage = lazy(() => import('@/pages/eschatology').then((m) => ({ default: m.EschatologyPage })));
+const ThreeAngelsPage = lazy(() => import('@/pages/three-angels').then((m) => ({ default: m.ThreeAngelsPage })));
+const TheologyLibraryPage = lazy(() => import('@/pages/theology-library').then((m) => ({ default: m.TheologyLibraryPage })));
 const TheologyWorksPage = lazy(() => import('@/pages/theology-works').then((m) => ({ default: m.TheologyWorksPage })));
+const MessageIdeasPage = lazy(() => import('@/pages/message-ideas').then((m) => ({ default: m.MessageIdeasPage })));
 const HubPage = lazy(() => import('@/pages/hub').then((m) => ({ default: m.HubPage })));
 // the component gallery is for development only: in the production build it (and its three.js effects) is left out
 const BiblePage = lazy(() => import('@/pages/bible').then((m) => ({ default: m.BiblePage })));
@@ -47,14 +53,19 @@ const PREFETCH: Record<string, () => Promise<unknown>> = {
   '/praticar/listas-de-versiculos': () => import('@/pages/verse-lists'),
   '/teologia/quiz': () => import('@/pages/quiz'),
   '/teologia/escrever': () => import('@/pages/written'),
+  '/teologia/mensagens': () => import('@/pages/message-ideas'),
   '/estudar/comentario': () => import('@/pages/commentary'),
   '/temas/procurar': () => import('@/pages/themes'),
   '/praticar/memorizar': () => import('@/pages/practice'),
+  '/praticar/dia': () => import('@/pages/memorize-day'),
   '/temas': () => import('@/pages/hub'),
   '/praticar': () => import('@/pages/hub'),
   '/teologia': () => import('@/pages/hub'),
   '/teologia/crencas': () => import('@/pages/beliefs'),
   '/teologia/obras': () => import('@/pages/theology-works'),
+  '/teologia/biblioteca': () => import('@/pages/theology-library'),
+  '/teologia/escatologia': () => import('@/pages/eschatology'),
+  '/teologia/tres-anjos': () => import('@/pages/three-angels'),
   '/estudar/marcar': () => import('@/pages/mark-words'),
   '/biblioteca': () => import('@/pages/library'),
   '/estudar': () => import('@/pages/hub'),
@@ -136,6 +147,8 @@ const router = createBrowserRouter(
             { path: 'estudar', element: page(<HubPage />) },
             { path: 'praticar', element: <HubOrRedirect to="/praticar/memorizar" /> },
             { path: 'praticar/memorizar', element: page(<PracticePage />) },
+            { path: 'biblioteca/letras', element: page(<SongLyricsPage />) },
+            { path: 'praticar/dia', element: page(<MemorizeDayPage />) },
             { path: 'estudar/marcar', element: page(<MarkWordsPage />) },
             { path: 'biblioteca', element: page(<LibraryPage />) },
             { path: 'biblioteca/:colecao', element: <CollectionRedirect /> },
@@ -153,8 +166,12 @@ const router = createBrowserRouter(
             { path: 'teologia', element: page(<HubPage />) },
             { path: 'teologia/crencas', element: page(<BeliefsPage />) },
             { path: 'teologia/obras', element: page(<TheologyWorksPage />) },
+            { path: 'teologia/biblioteca', element: page(<TheologyLibraryPage />) },
+            { path: 'teologia/escatologia', element: page(<EschatologyPage />) },
+            { path: 'teologia/tres-anjos', element: page(<ThreeAngelsPage />) },
             { path: 'teologia/quiz', element: page(<QuizPage />) },
             { path: 'teologia/escrever', element: page(<WrittenPage />) },
+            { path: 'teologia/mensagens', element: page(<MessageIdeasPage />) },
             { path: 'estudar/marcar/ranking', element: page(<HighlightRankingPage />) },
             { path: 'estudar/comentario/mais-comentados', element: page(<CommentaryRankingPage />) },
             {

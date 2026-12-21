@@ -12,6 +12,8 @@ export const buttonVariants = cva(
         secondary: 'bg-surface text-foreground border border-border hover:bg-surface-2',
         ghost: 'text-foreground hover:bg-surface-2',
         soft: 'bg-primary-soft text-primary hover:brightness-95',
+        // free practice: one gold look wherever it appears, so it is found at a glance
+        practice: 'bg-accent text-[#1c1608] font-semibold shadow-sm hover:brightness-110', // dark text: white on the gold is only 3.6:1
         success: 'bg-success text-white hover:opacity-90 dark:text-background',
         danger: 'text-danger border border-danger/30 hover:bg-danger-soft',
       },

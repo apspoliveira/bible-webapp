@@ -85,6 +85,13 @@ window.InlinePractice = (function () {
     options = options || {};
     var key = hash(lines.join('\n'));
     var box = el('div', 'ss-ipractice');
+    var layout = el('div', 'ss-ipractice-layout');
+    var workspace = el('div', 'ss-ipractice-workspace');
+    var contextPanel = options.source ? el('aside', 'ss-practice-context') : null;
+    if (contextPanel) {
+      contextPanel.setAttribute('aria-label', 'Contexto do documento de origem');
+      contextPanel.hidden = true;
+    }
     var bar = el('div', 'd-flex flex-wrap align-items-center gap-2 mb-1');
     bar.appendChild(el('span', 'small fw-semibold', 'Prática livre · ' + lines.length + (lines.length === 1 ? ' versículo' : ' versículos')));
     var label = el('label', 'small mb-0 ms-auto', 'Palavras por Tab');
@@ -102,7 +109,7 @@ window.InlinePractice = (function () {
     complete.disabled = true;
     complete.title = 'Completar a sugestão (o mesmo que Tab)';
     bar.appendChild(complete);
-    box.appendChild(bar);
+    workspace.appendChild(bar);
 
     var editor = el('div', 'form-control editable-area ss-ipractice-editor');
     editor.contentEditable = 'true';
@@ -116,8 +123,8 @@ window.InlinePractice = (function () {
     var done = el('div', 'alert alert-success py-1 px-2 small mb-1');
     done.setAttribute('role', 'status');
     done.hidden = true;
-    box.appendChild(done);
-    box.appendChild(editor);
+    workspace.appendChild(done);
+    workspace.appendChild(editor);
 
     var foot = el('div', 'd-flex flex-wrap align-items-center gap-2 mt-1');
     var status = el('span', 'small text-secondary me-auto', 'Escreva o versículo à frente de cada referência; Tab completa a palavra seguinte.');
@@ -131,7 +138,10 @@ window.InlinePractice = (function () {
       full.addEventListener('click', function () { options.openFull(); });
       foot.appendChild(full);
     }
-    box.appendChild(foot);
+    workspace.appendChild(foot);
+    layout.appendChild(workspace);
+    if (contextPanel) layout.appendChild(contextPanel);
+    box.appendChild(layout);
 
     function text() { return AC.stripCaretAnchors(editor.textContent); }
 
@@ -159,9 +169,25 @@ window.InlinePractice = (function () {
       var info = lineOffsets(full);
       var idx = lineAt(info.offsets, offset);
       var ref = AC.findReferenceContext(info.lines, idx);
-      if (!ref) { status.textContent = 'Coloque o cursor à frente de uma referência.'; return; }
+      if (!ref) {
+        status.textContent = 'Coloque o cursor à frente de uma referência.';
+        if (window.PracticeSourceContext) window.PracticeSourceContext.hide(contextPanel);
+        return;
+      }
       var verse = AC.getVerseWords(window.BIBLE_PT || [], ref.book, ref.chapter, ref.verse);
-      if (!verse) { status.textContent = 'Referência não encontrada: ' + ref.book + ' ' + ref.chapter + ':' + ref.verse; return; }
+      if (!verse) {
+        status.textContent = 'Referência não encontrada: ' + ref.book + ' ' + ref.chapter + ':' + ref.verse;
+        if (window.PracticeSourceContext) window.PracticeSourceContext.hide(contextPanel);
+        return;
+      }
+      if (window.PracticeSourceContext) {
+        window.PracticeSourceContext.update(
+          contextPanel,
+          options.source,
+          verse.bookIdx + '.' + ref.chapter + '.' + ref.verse,
+          verse.bookName + ' ' + ref.chapter + ':' + ref.verse
+        );
+      }
       var result = AC.computeSuggestion(full, offset, { words: verse.words, anchorOffset: info.offsets[idx] + ref.matchEnd }, true, Number(count.value) || 1);
       if (!result) return;
       status.textContent = verse.bookName + ' ' + ref.chapter + ':' + ref.verse + ' — ' + result.committedCount + ' / ' + result.total +
@@ -170,6 +196,7 @@ window.InlinePractice = (function () {
       if (advance && result.complete && !allDone && lastVerse !== ref.book + ref.chapter + ':' + ref.verse &&
           !full.slice(offset, info.offsets[idx] + info.lines[idx].length).trim()) {
         lastVerse = ref.book + ref.chapter + ':' + ref.verse;
+        AC.verseDone(verse.bookIdx, ref.chapter, ref.verse);
         done.textContent = '✓ ' + verse.bookName + ' ' + ref.chapter + ':' + ref.verse + ' completo';
         done.hidden = false;
         AC.chime(false);
@@ -234,7 +261,7 @@ window.InlinePractice = (function () {
     });
     editor.addEventListener('click', function (e) {
       if (e.target.classList.contains('ac-ghost')) accept();
-      else update();
+      else { AC.memorizeClickedReference(editor, window.BIBLE_PT); update(); }
     });
     editor.addEventListener('keyup', function (e) {
       if (['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'Home', 'End'].indexOf(e.key) !== -1) update();

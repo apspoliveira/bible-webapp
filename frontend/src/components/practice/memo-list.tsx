@@ -4,6 +4,7 @@ import { Link } from 'react-router';
 import { Section } from '@/components/page';
 import { Button } from '@/components/ui/button';
 import { Input, SearchInput, Select } from '@/components/ui/field';
+import { countByStatus, STATUS_LABEL, STATUS_STYLE, statusOf } from '@/lib/memo-status';
 import { bibleFor, type Lang } from '@/lib/practice';
 import { cn } from '@/lib/utils';
 
@@ -39,10 +40,10 @@ export function MemoList({ items, lang, onPractice }: { items: MemoItem[]; lang:
   const needle = query.trim().toLowerCase();
   const shown = items.filter(
     (item) =>
-      (filter === 'all' || (filter === 'mastered') === item.mastered) &&
+      (filter === 'all' || (filter === 'pending' ? !item.mastered : statusOf(item) === filter)) &&
       (!needle || [item.reference, item.note, item.context, textOf(item)].some((s) => s?.toLowerCase().includes(needle))),
   );
-  const mastered = items.filter((i) => i.mastered).length;
+  const counts = countByStatus(items);
 
   const review = (random: boolean) => {
     const pool = shown.length ? shown : items;
@@ -59,7 +60,9 @@ export function MemoList({ items, lang, onPractice }: { items: MemoItem[]; lang:
         <SearchInput value={query} onChange={(e) => setQuery(e.target.value)} aria-label="Filtrar a lista" placeholder="Referência, texto ou nota…" />
         <Select value={filter} onChange={(e) => setFilter(e.target.value)} aria-label="Filtrar estado">
           <option value="all">Todos os versículos</option>
-          <option value="learning">Em prática (por gravar)</option>
+          <option value="pending">Por gravar (novos e a aprender)</option>
+          <option value="new">Novos</option>
+          <option value="learning">A aprender</option>
           <option value="mastered">Gravados na mente</option>
         </Select>
         <div className="flex gap-2">
@@ -69,13 +72,16 @@ export function MemoList({ items, lang, onPractice }: { items: MemoItem[]; lang:
           <Button disabled={!items.length} onClick={() => review(true)}>
             <Shuffle /> Aleatório
           </Button>
+          <Button asChild variant="practice" title="Sete técnicas e um plano de revisões para saber a lista toda num dia">
+            <Link to="/praticar/dia">Decorar num dia</Link>
+          </Button>
         </div>
         </div>
       </Section>
 
       <p className="text-sm text-muted">
         {items.length
-          ? `${items.length} versículo(s) guardado(s) · ${mastered} gravado(s) na mente · ${items.length - mastered} em prática`
+          ? `${items.length} versículo(s) · ${counts.new} novo(s) · ${counts.learning} a aprender · ${counts.mastered} gravado(s) na mente`
           : 'Ainda não guardou versículos para memorização.'}
       </p>
 
@@ -93,6 +99,7 @@ export function MemoList({ items, lang, onPractice }: { items: MemoItem[]; lang:
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex flex-wrap items-center gap-2">
                 <strong className="font-serif text-primary">{item.reference}</strong>
+                <span className={cn('rounded-full px-2 py-0.5 text-xs font-semibold', STATUS_STYLE[statusOf(item)])}>{STATUS_LABEL[statusOf(item)]}</span>
                 <span className="rounded-full bg-surface-2 px-2 py-0.5 text-xs text-muted">{SOURCES[item.source] ?? 'Prática bíblica'}</span>
                 {item.context && <span className="text-sm text-muted">{item.context}</span>}
               </div>

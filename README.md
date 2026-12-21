@@ -674,6 +674,21 @@ sites só autorizam usar o conteúdo como referência (`Content-Signal:
 use=reference` no robots.txt) e não expõem os comentários. Os poemas do
 Adventist Record são poucos e estão misturados com notícias.
 
+#### Músicas de um artista do Spotify (importador)
+
+A página `spotify.html` do importador (porta 8792) recebe o endereço de um artista
+(`open.spotify.com/…/artist/…`). Um Chrome sem janela, sem conta nem chave do Spotify,
+abre a página do artista, depois cada álbum e cada faixa, e guarda em
+`data/spotify/<artista>.json` só os **dados das faixas** (título, artista, álbum, ano
+e ligação). Pode parar e continuar; o que já foi lido é mantido. A discografia aparece
+à medida que a página desce, por isso artistas com muitos lançamentos podem precisar
+de uma segunda leitura.
+
+**As letras não são lidas nem guardadas.** A licença da Musixmatch (ver acima) não
+permite descarregar em massa, guardar em cache nem indexar. «Ver letra» consulta uma
+faixa de cada vez na Musixmatch, com a chave e a licença descritas acima, mostra os
+créditos e a ligação, e o texto desaparece ao fechar ou mudar de faixa.
+
 ### Livros em PDFs de capturas de ecrã
 
 Os livros identificados com «OCR» foram reconhecidos localmente a partir de

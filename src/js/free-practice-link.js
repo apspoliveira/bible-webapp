@@ -35,11 +35,44 @@ window.FreePracticeLink = (function () {
     return lines;
   }
 
-  function open(lines, tabName) {
+  function verseKeys(passages) {
+    var keys = [];
+    var seen = Object.create(null);
+    (passages || []).forEach(function (p) {
+      var book = p && bible()[p.bookIdx];
+      if (!book) return;
+      var chapterEnd = p.chapterEnd || p.chapter;
+      for (var c = p.chapter; c <= chapterEnd; c++) {
+        var verses = book.chapters[c - 1] || [];
+        var from = c === p.chapter ? p.verseStart : 1;
+        var to = c === chapterEnd ? Math.min(p.verseEnd || from, verses.length) : verses.length;
+        for (var v = from; v <= to; v++) {
+          var key = p.bookIdx + '.' + c + '.' + v;
+          if (!seen[key]) { seen[key] = 1; keys.push(key); }
+        }
+      }
+    });
+    return keys;
+  }
+
+  function cleanOrigin(origin) {
+    if (!origin || typeof origin !== 'object' ||
+        !/^[a-z0-9][a-z0-9_-]{0,39}$/i.test(origin.collection || '') ||
+        !/^[a-z0-9][a-z0-9._-]{0,199}$/i.test(origin.id || '')) return null;
+    var references = Array.isArray(origin.references)
+      ? origin.references.filter(function (ref) { return typeof ref === 'string' && /^\d+\.\d+\.\d+$/.test(ref); }).slice(0, 3000)
+      : [];
+    return { collection: origin.collection, id: origin.id, references: references };
+  }
+
+  function open(lines, tabName, origin) {
     lines = (lines || []).filter(Boolean);
     if (!lines.length) return false;
     try {
-      localStorage.setItem(IMPORT_KEY, JSON.stringify({ tab: tabName || 'Prática livre', lines: lines, at: Date.now() }));
+      var data = { tab: tabName || 'Prática livre', lines: lines, at: Date.now() };
+      var source = cleanOrigin(origin);
+      if (source) data.origin = source;
+      localStorage.setItem(IMPORT_KEY, JSON.stringify(data));
     } catch (e) {
       window.alert('Não foi possível passar os versículos para a prática livre: ' + e.message);
       return false;
@@ -55,8 +88,10 @@ window.FreePracticeLink = (function () {
     return true;
   }
 
-  function openPassages(passages, tabName) {
-    return open(verseLines(passages), tabName);
+  function openPassages(passages, tabName, origin) {
+    var source = cleanOrigin(origin);
+    if (source) source.references = verseKeys(passages);
+    return open(verseLines(passages), tabName, source);
   }
 
   // Used by index.html: returns {tab, lines} once, then forgets it.
@@ -66,7 +101,11 @@ window.FreePracticeLink = (function () {
       localStorage.removeItem(IMPORT_KEY);
       var data = raw ? JSON.parse(raw) : null;
       if (!data || !Array.isArray(data.lines)) return null;
-      return { tab: String(data.tab || 'Prática livre'), lines: data.lines.map(String) };
+      return {
+        tab: String(data.tab || 'Prática livre'),
+        lines: data.lines.map(String),
+        origin: cleanOrigin(data.origin)
+      };
     } catch (e) {
       return null;
     }
@@ -85,6 +124,7 @@ window.FreePracticeLink = (function () {
   return {
     IMPORT_KEY: IMPORT_KEY,
     verseLines: verseLines,
+    verseKeys: verseKeys,
     open: open,
     openPassages: openPassages,
     take: take,

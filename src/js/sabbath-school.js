@@ -294,17 +294,17 @@
 
   // With the button that asked for it: a practice box opens (or closes) right
   // under the button; without a button, the full free practice page opens.
-  function openFreePractice(passages, button) {
-    var openFull = function () { return window.FreePracticeLink.openPassages(passages, practiceTabName()); };
+  function openFreePractice(passages, button, origin) {
+    var openFull = function () { return window.FreePracticeLink.openPassages(passages, practiceTabName(), origin); };
     if (button && window.InlinePractice) {
-      return window.InlinePractice.toggle(button, window.FreePracticeLink.verseLines(passages), { openFull: openFull });
+      return window.InlinePractice.toggle(button, window.FreePracticeLink.verseLines(passages), { openFull: openFull, source: origin });
     }
     return openFull();
   }
 
   function practiceButton(passages, label, className) {
     var lines = window.FreePracticeLink.verseLines(passages);
-    var b = button(label || 'Prática livre', 'bi-pencil-square', className || 'btn btn-outline-success btn-sm');
+    var b = button(label || 'Prática livre', 'bi-pencil-square', (className || 'btn btn-outline-success btn-sm') + ' free-practice-btn');
     b.title = 'Escrever ' + (lines.length === 1 ? 'este versículo' : 'estes ' + lines.length + ' versículos') +
       ' de memória aqui mesmo (Tab completa as palavras)';
     b.setAttribute('aria-expanded', 'false');

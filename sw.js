@@ -2,7 +2,7 @@
 // whenever any listed file's content changes (including the data/*.js
 // bundles after re-running their build scripts) so clients pick up the new
 // version instead of serving stale cached assets forever.
-var CACHE_NAME = 'biblia-app-v314';
+var CACHE_NAME = 'biblia-app-v334';
 
 var ASSETS = [
   './',
@@ -26,7 +26,10 @@ var ASSETS = [
   'sabbath-school-study.js',
   'sabbath-school-bible-search.js',
   'free-practice-link.js',
+  'message-ideas-store.js',
+  'practice-source-context.js',
   'inline-practice.js',
+  'practice-source-context.css',
   'crossrefs.css',
   'crossrefs-utils.js',
   'crossrefs.js',

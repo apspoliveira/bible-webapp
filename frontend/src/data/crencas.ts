@@ -3,7 +3,7 @@
  * https://www.adventist.org/beliefs/): number, title, one line in our own words, and the key texts taken from the references the
  * church gives for each belief. `library` points at works already in this app's library.
  */
-export type LibraryKind = 'study' | 'dissertation' | 'prophecy';
+export type LibraryKind = 'study' | 'dissertation' | 'prophecy' | 'literature';
 
 export interface LibraryWork {
   kind: LibraryKind;
@@ -28,6 +28,7 @@ export const BELIEF_GROUPS = ['Deus', 'O ser humano', 'A salvação', 'A igreja'
 const jtl = (n: number, title: string): LibraryWork => ({ kind: 'study', id: `lib-en-jtl${n}`, title: `My Journey to Life ${n} – ${title}`, en: true });
 const dis = (n: number, title: string): LibraryWork => ({ kind: 'dissertation', id: `dissertation-${n}`, title, en: true });
 const guide = (id: string, title: string): LibraryWork => ({ kind: 'study', id: `lib-en-${id}`, title, en: true });
+const lit = (n: number, title: string): LibraryWork => ({ kind: 'literature', id: `literature-gutenberg-${n}`, title, en: true });
 const book = (id: string, title: string): LibraryWork => ({ kind: 'study', id, title, en: true });
 
 export const BELIEFS: Belief[] = [
@@ -54,7 +55,7 @@ export const BELIEFS: Belief[] = [
     library: [jtl(13, 'The Nature of Humanity'), dis(170, 'Seventh-day Adventists and Original Sin: a Study of the Early Development of the Seventh-day Adventist Understanding of the Effect of Adam\'s Sin')] },
   { n: 8, title: 'O grande conflito', group: 'O ser humano', summary: 'Toda a humanidade está num conflito entre Cristo e Satanás sobre o caráter de Deus; a cruz o decide.',
     texts: ['Apocalipse 12:7-9', 'Isaías 14:12-14', 'Ezequiel 28:12-18', 'Romanos 8:19-22', 'Hebreus 1:14'],
-    library: [jtl(15, 'The Great Controversy'), guide('gc-sg', 'The Great Controversy – Study Guide'), dis(42, 'Cosmic Conflict as a Hermeneutical Framework for Mission Theology in the Old Testament'), dis(41, 'A Study of Warfare Theodicy in the Writings of Ellen G. White and Gregory A. Boyd')] },
+    library: [jtl(15, 'The Great Controversy'), guide('gc-sg', 'The Great Controversy – Study Guide'), dis(42, 'Cosmic Conflict as a Hermeneutical Framework for Mission Theology in the Old Testament'), dis(41, 'A Study of Warfare Theodicy in the Writings of Ellen G. White and Gregory A. Boyd'), lit(25833, 'The Great Controversy Between Christ and Satan (Ellen G. White, 1888)')] },
   { n: 9, title: 'Vida, morte e ressurreição de Cristo', group: 'A salvação', summary: 'Pela vida perfeita e pela morte de Jesus na cruz, Deus proveu a expiação pelo pecado; a ressurreição garante a vitória.',
     texts: ['João 3:16', 'Isaías 53:4-6', '1 Coríntios 15:3-4', '2 Coríntios 5:19-21', 'Colossenses 2:15'],
     library: [jtl(2, 'Savior'), guide('da-sg', 'The Desire of Ages – Study Guide'), dis(117, 'A Comparative Study of the Concept of Atonement in the Writings of John R. W. Stott and Ellen G. White')] },
@@ -69,7 +70,7 @@ export const BELIEFS: Belief[] = [
     library: [jtl(23, 'The Church')] },
   { n: 13, title: 'O remanescente e sua missão', group: 'A igreja', summary: 'Nos últimos dias, um remanescente guarda os mandamentos e a fé de Jesus e proclama as mensagens dos três anjos.',
     texts: ['Apocalipse 12:17', 'Apocalipse 14:6-12', 'Apocalipse 18:1-4', '2 Pedro 3:10-14'],
-    library: [jtl(22, 'The Remnant'), { kind: 'prophecy', id: 'egw-a-igreja-remanescente', title: 'A igreja remanescente' }, dis(100, 'The Remnant Motif in the Context of Judgment and Salvation in the Book of Jeremiah'), dis(1787, '"You Must Prophesy Again": The Mission of God\'s People in Revelation 10-14')] },
+    library: [jtl(22, 'The Remnant'), { kind: 'prophecy', id: 'egw-a-igreja-remanescente', title: 'A igreja remanescente' }, dis(100, 'The Remnant Motif in the Context of Judgment and Salvation in the Book of Jeremiah'), dis(1787, '"You Must Prophesy Again": The Mission of God\'s People in Revelation 10-14'), lit(61394, 'Life Incidents: the Great Advent Movement and the Three Angels (James White)'), lit(73721, 'Sketches of the Christian life and public labors of William Miller (James White)')] },
   { n: 14, title: 'Unidade no corpo de Cristo', group: 'A igreja', summary: 'A igreja é um só corpo, de todas as nações, línguas e povos, unida em Cristo.',
     texts: ['Romanos 12:4-5', '1 Coríntios 12:12-14', 'Efésios 4:1-6', 'Gálatas 3:27-29', 'João 17:20-23'],
     library: [jtl(24, 'Unity'), book('body-of-christ-pdf', 'The Body of Christ'), dis(1584, 'The Unity of the Church and Church Authority: a Comparative Study of the Views and Practice of Alexander Campbell and Ellen G. White')] },
@@ -90,7 +91,7 @@ export const BELIEFS: Belief[] = [
     library: [jtl(18, 'God\'s Law'), dis(105, 'The Spirit of the Lord and Obedience to God\'s Law: an Exegetical, Intertextual, and Theological Study of Ezekiel 36:27'), dis(1782, 'The Body of Christ and the Law: A Comparative Study of Romans 7:4 and Galatians 2:19')] },
   { n: 20, title: 'O sábado', group: 'A vida cristã', summary: 'O sétimo dia é o memorial da criação e da redenção e um sinal da santificação, dia de descanso e de comunhão.',
     texts: ['Gênesis 2:1-3', 'Êxodo 20:8-11', 'Isaías 58:13-14', 'Lucas 4:16', 'Hebreus 4:1-11'],
-    library: [jtl(5, 'Sabbath'), dis(51, 'The Sabbath in the Pentateuch: an Exegetical and Theological Study'), dis(1868, 'Continuity and Development in the Eschatological Sabbath: Themes in Seventh-day Adventist Thought (1842–2020)')] },
+    library: [jtl(5, 'Sabbath'), dis(51, 'The Sabbath in the Pentateuch: an Exegetical and Theological Study'), dis(1868, 'Continuity and Development in the Eschatological Sabbath: Themes in Seventh-day Adventist Thought (1842–2020)'), lit(68714, 'History of the Sabbath and first day of the week (J. N. Andrews)'), lit(55818, 'Testimony of the Fathers of the First Three Centuries Concerning the Sabbath and First Day (J. N. Andrews)'), lit(61071, 'The Constitutional Amendment: the Sunday, the Sabbath, the Change (W. H. Littlejohn)')] },
   { n: 21, title: 'Mordomia', group: 'A vida cristã', summary: 'Tudo o que temos é de Deus: administramos tempo, talentos, bens e o corpo, e devolvemos dízimos e ofertas.',
     texts: ['Gênesis 1:26-28', '1 Crônicas 29:14', 'Malaquias 3:8-12', 'Mateus 23:23', '2 Coríntios 8:1-15'],
     library: [jtl(25, 'Stewardship'), guide('cs-sg', 'Counsels on Stewardship – Study Guide')] },
@@ -102,13 +103,13 @@ export const BELIEFS: Belief[] = [
     library: [jtl(14, 'Marriage'), book('divorce-remarriage', 'Divorce and Remarriage'), guide('ah-sg', 'The Adventist Home – Study Guide')] },
   { n: 24, title: 'O ministério de Cristo no santuário celestial', group: 'Os últimos acontecimentos', summary: 'Cristo ministra como sumo sacerdote no santuário celestial; desde 1844 decorre o juízo que antecede a sua vinda.',
     texts: ['Hebreus 8:1-5', 'Hebreus 9:11-28', 'Daniel 7:9-27', 'Daniel 8:13-14', 'Apocalipse 14:6-7'],
-    library: [jtl(4, 'Sanctuary'), book('secrets-of-daniel-pdf', 'Secrets of Daniel'), dis(4, 'The Doctrine of the Sanctuary in the Seventh-day Adventist Church: Three Approaches'), dis(155, 'The Sanctuary and the Three Angels\' Messages 1844-1863: Integrating Factors in the Development of Seventh-day Adventist Doctrines'), dis(1742, 'Function and Nature of the Heavenly Sanctuary/Temple and its Earthly Counterparts in the New Testament'), dis(33, 'The Heavenly Sanctuary/Temple Motif in the Hebrew Bible'), dis(120, 'An Investigation of the Chronology of Daniel 9:24-27')] },
+    library: [jtl(4, 'Sanctuary'), book('secrets-of-daniel-pdf', 'Secrets of Daniel'), dis(4, 'The Doctrine of the Sanctuary in the Seventh-day Adventist Church: Three Approaches'), dis(155, 'The Sanctuary and the Three Angels\' Messages 1844-1863: Integrating Factors in the Development of Seventh-day Adventist Doctrines'), dis(1742, 'Function and Nature of the Heavenly Sanctuary/Temple and its Earthly Counterparts in the New Testament'), dis(33, 'The Heavenly Sanctuary/Temple Motif in the Hebrew Bible'), dis(120, 'An Investigation of the Chronology of Daniel 9:24-27'), lit(16878, 'Observations upon the Prophecies of Daniel, and the Apocalypse of St. John (Isaac Newton)')] },
   { n: 25, title: 'A segunda vinda de Cristo', group: 'Os últimos acontecimentos', summary: 'A volta de Cristo é literal, pessoal, visível e mundial: a esperança abençoada da igreja.',
     texts: ['Tito 2:13', 'João 14:1-3', 'Atos 1:9-11', 'Mateus 24:14', '1 Tessalonicenses 4:13-18'],
     library: [jtl(6, 'Second Coming'), guide('lde-sg', 'Last Day Events – Study Guide'), book('symposium-revelation-1', 'Symposium on Revelation – Book 1'), dis(109, 'The Nearness and the Delay of the Parousia in the Writings of Ellen G. White')] },
   { n: 26, title: 'A morte e a ressurreição', group: 'Os últimos acontecimentos', summary: 'A morte é um sono inconsciente até à ressurreição; só Deus tem a imortalidade e a dá aos salvos.',
     texts: ['Romanos 6:23', '1 Timóteo 6:15-16', 'Eclesiastes 9:5-6', 'João 11:11-14', '1 Tessalonicenses 4:13-17'],
-    library: [jtl(7, 'State of the Dead'), dis(53, 'The Nature, Function, and Purpose of the Term Sheol in the Torah, Prophets, and Writings'), dis(148, 'Resurrection in Daniel 12 and its Contribution to the Theology of the Book of Daniel')] },
+    library: [jtl(7, 'State of the Dead'), dis(53, 'The Nature, Function, and Purpose of the Term Sheol in the Torah, Prophets, and Writings'), dis(148, 'Resurrection in Daniel 12 and its Contribution to the Theology of the Book of Daniel'), lit(54373, 'The state of the dead and the destiny of the wicked (Uriah Smith)'), lit(27197, 'Modern Spiritualism (Uriah Smith)')] },
   { n: 27, title: 'O milênio e o fim do pecado', group: 'Os últimos acontecimentos', summary: 'Durante mil anos os salvos reinam com Cristo no céu; no fim, o pecado e os pecadores são destruídos.',
     texts: ['Apocalipse 20:1-10', '1 Coríntios 6:2-3', 'Jeremias 4:23-26', 'Malaquias 4:1', 'Apocalipse 21:1-5'],
     library: [jtl(27, 'The Millennium'), dis(58, 'An Investigation of Dispensational Premillennialism: an Analysis and Evaluation of the Eschatology of John F. Walvoord')] },

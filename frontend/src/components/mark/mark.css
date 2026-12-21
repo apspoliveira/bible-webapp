@@ -29,14 +29,14 @@
 }
 
 .pericope-source {
-  color: #707780;
+  color: var(--muted);
   font-size: .84rem;
   margin-bottom: 1rem;
 }
 
 .pericope-heading {
   border-left: 4px solid #c59b43;
-  color: #4c412d;
+  color: var(--foreground);
   font-family: system-ui, sans-serif;
   font-size: 1rem;
   font-weight: 650;
@@ -46,7 +46,7 @@
 }
 
 .pericope-range {
-  color: #78818a;
+  color: var(--muted);
   font-size: .78em;
   font-weight: 400;
 }
@@ -97,7 +97,7 @@
 }
 
 .verse-number {
-  color: #6c757d;
+  color: var(--muted);
   font-family: system-ui, sans-serif;
   font-size: .72em;
   margin-right: .4em;

@@ -1,4 +1,5 @@
 import { CONTENT_ID } from '@/lib/scroll';
+import { useStaleServerNotice } from '@/lib/stale-server';
 import { useEffect, useRef } from 'react';
 import { Outlet, useLocation } from 'react-router';
 import { Toaster } from 'sonner';
@@ -10,6 +11,7 @@ import { MobileTabbar, MobileTopbar } from './mobile';
 // each area of the app has its own tone (src/index.css, [data-area]); the home page has none
 
 export function AppShell() {
+  useStaleServerNotice();
   const { pathname, search } = useLocation();
   const { theme } = useTheme();
   const mainRef = useRef<HTMLElement>(null);

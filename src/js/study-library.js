@@ -1295,12 +1295,19 @@
       practice: window.BibleMemoList ? window.BibleMemoList.practiceUrl(p.bookIdx, p.chapter, p.verseStart) : 'index.html?' + at
     };
   }
+  function libraryPracticeSource() {
+    var params = new URLSearchParams(window.location.search);
+    var id = params.get('studyBook');
+    return id ? { collection: params.get('collection') || 'study', id: id } : null;
+  }
+
   // "Prática livre" buttons of the study tabs: written here, in the panel; the link inside opens the full page
   if (window.SabbathStudy && window.SabbathStudy.setPractice) {
-    window.SabbathStudy.setPractice(function (passages, button) {
-      var openFull = function () { return window.FreePracticeLink.openPassages(passages, 'Biblioteca'); };
+    window.SabbathStudy.setPractice(function (passages, button, origin) {
+      var source = origin || libraryPracticeSource();
+      var openFull = function () { return window.FreePracticeLink.openPassages(passages, 'Biblioteca', source); };
       if (button && window.InlinePractice) {
-        return window.InlinePractice.toggle(button, window.FreePracticeLink.verseLines(passages), { openFull: openFull });
+        return window.InlinePractice.toggle(button, window.FreePracticeLink.verseLines(passages), { openFull: openFull, source: source });
       }
       return openFull();
     });
@@ -1338,14 +1345,15 @@
       return iconed(a, icon, label);
     }
     var free = iconed(document.createElement('button'), 'bi-pencil-square', 'Prática livre');
-    free.className = 'btn btn-outline-success btn-sm';
+    free.className = 'btn btn-outline-success btn-sm free-practice-btn';
     free.type = 'button';
     free.setAttribute('aria-expanded', 'false');
     if (window.InlinePractice) window.InlinePractice.mark(free, window.FreePracticeLink.verseLines([p]));
     free.addEventListener('click', function () {
       var lines = window.FreePracticeLink.verseLines([p]);
-      var openFull = function () { return window.FreePracticeLink.openPassages([p], 'Biblioteca'); };
-      if (window.InlinePractice) window.InlinePractice.toggle(free, lines, { openFull: openFull }); else openFull();
+      var source = libraryPracticeSource();
+      var openFull = function () { return window.FreePracticeLink.openPassages([p], 'Biblioteca', source); };
+      if (window.InlinePractice) window.InlinePractice.toggle(free, lines, { openFull: openFull, source: source }); else openFull();
     });
     var memo = document.createElement('button');
     memo.type = 'button';

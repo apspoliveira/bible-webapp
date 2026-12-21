@@ -23,7 +23,8 @@
     savePromise: null,
     switching: false,
     caretOffset: 0,
-    downloadReference: null
+    downloadReference: null,
+    sourceOrigin: null
   };
 
   var els = {};
@@ -95,6 +96,7 @@
     els.detectedReference = $('detectedReference');
     els.keywordPreview = $('keywordPreview');
     els.saveStatus = $('saveStatus');
+    els.practiceContext = $('practiceSourceContext');
     els.fileEditor = $('fileEditor');
     els.fileCompleteBtn = $('fileCompleteBtn');
     els.fileLenientCheck = $('fileLenientCheck');
@@ -273,6 +275,11 @@
       var text = normalizeNewlines(rawText);
 
       state.currentFile = entry;
+      state.sourceOrigin = null;
+      if (entry.backend === 'free' && entry.id) {
+        var sourceTab = state.freeTabs.find(function (tab) { return tab.id === entry.id; });
+        state.sourceOrigin = sourceTab && sourceTab.origin || null;
+      }
       // Keep the raw text here so the first save after any edit writes the
       // normalized line endings back.
       state.lastSavedText = rawText;
@@ -460,6 +467,12 @@
       setSaveStatus('Erro ao limpar a prática livre: ' + e.message, true);
       return;
     }
+    var tab = state.freeTabs.find(function (item) { return item.id === state.currentFile.id; });
+    if (tab) {
+      delete tab.origin;
+      saveFreeTabsState();
+    }
+    state.sourceOrigin = null;
     state.lastSavedText = '';
     els.fileEditor.textContent = '';
     els.fileEditor.focus();
@@ -569,10 +582,11 @@
   // A verse finished by typing: tell the page (the React page shows a notice and plays a soft sound).
   // Without a listener the status line says it, so the legacy page is told too.
   var lastAnnounced = '';
-  function announceVerseDone(reference, allDone) {
+  function announceVerseDone(reference, allDone, ids) {
     var key = reference + (allDone ? '|all' : '');
     if (key === lastAnnounced) return;
     lastAnnounced = key;
+    if (ids) AC.verseDone(ids.book, ids.chapter, ids.verse);
     var handled = !document.dispatchEvent(new CustomEvent('freepractice:verse-done', {
       detail: { reference: reference, allDone: allDone }, cancelable: true
     }));
@@ -611,6 +625,7 @@
     if (!refCtx) {
       els.detectedReference.textContent = 'Sem referência bíblica reconhecida na linha atual.';
       els.keywordPreview.innerHTML = '';
+      if (window.PracticeSourceContext) window.PracticeSourceContext.hide(els.practiceContext);
       if (window.StudyPanel) window.StudyPanel.hide();
       return;
     }
@@ -619,8 +634,17 @@
     if (!verseInfo) {
       els.detectedReference.textContent = 'Referência "' + refCtx.book + ' ' + refCtx.chapter + ':' + refCtx.verse + '" não encontrada no texto bíblico.';
       els.keywordPreview.innerHTML = '';
+      if (window.PracticeSourceContext) window.PracticeSourceContext.hide(els.practiceContext);
       if (window.StudyPanel) window.StudyPanel.hide();
       return;
+    }
+    if (window.PracticeSourceContext) {
+      window.PracticeSourceContext.update(
+        els.practiceContext,
+        state.sourceOrigin,
+        verseInfo.bookIdx + '.' + refCtx.chapter + '.' + refCtx.verse,
+        verseInfo.bookName + ' ' + refCtx.chapter + ':' + refCtx.verse
+      );
     }
 
     state.downloadReference = {
@@ -641,7 +665,7 @@
     if (result && advance && result.complete &&
         !fullText.slice(offset, lineInfo.offsets[lineIndex] + lineInfo.lines[lineIndex].length).trim()) {
       var next = AC.nextOpenLineOffset(fullText, lineIndex, BIBLE_PT, state.lenient);
-      announceVerseDone(verseInfo.bookName + ' ' + refCtx.chapter + ':' + refCtx.verse, next < 0);
+      announceVerseDone(verseInfo.bookName + ' ' + refCtx.chapter + ':' + refCtx.verse, next < 0, { book: verseInfo.bookIdx, chapter: refCtx.chapter, verse: refCtx.verse });
       if (next >= 0) {
         AC.setCaretOffset(els.fileEditor, next);
         updateFileAutocomplete(false);
@@ -845,6 +869,7 @@
           acceptSuggestion();
           return;
         }
+        if (evt === 'click') AC.memorizeClickedReference(els.fileEditor, window.BIBLE_PT);
         if (evt === 'keyup' && ['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'Home', 'End'].indexOf(e.key) === -1) return;
         updateFileAutocomplete();
       });
@@ -908,6 +933,15 @@
     if (!tab) {
       tab = { id: 'tab-' + Date.now() + '-' + (state.freeTabs.length + 1), name: data.tab };
       state.freeTabs.push(tab);
+    }
+    if (data.origin) {
+      if (!tab.origin) {
+        tab.origin = data.origin;
+      } else if (tab.origin.collection === data.origin.collection && tab.origin.id === data.origin.id) {
+        tab.origin.references = Array.from(new Set((tab.origin.references || []).concat(data.origin.references || [])));
+      } else {
+        tab.origin = null;
+      }
     }
     state.activeFreeTabId = tab.id;
     saveFreeTabsState();

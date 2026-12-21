@@ -4,6 +4,7 @@ import tempfile
 import threading
 import unittest
 from http.server import BaseHTTPRequestHandler, HTTPServer
+from unittest.mock import patch
 
 CONFIG = tempfile.mkdtemp()
 os.environ["BIBLE_WEBAPP_CONFIG"] = CONFIG
@@ -81,6 +82,29 @@ class AssistantTests(unittest.TestCase):
         sent = FakeGemini.calls[-1][1]["contents"][0]["parts"][0]["text"]
         self.assertIn("A minha resposta", sent)
         self.assertIn("entre 150 e 200", sent)
+
+    def test_context_summary_sends_only_the_selected_reference_and_paragraphs(self):
+        assistant.KEY_FILE = assistant.CONFIG.__class__(CONFIG) / "gemini.key"
+        assistant.save_key("c" * 30)
+        reply = {"candidates": [{"content": {"parts": [{"text": "Síntese do excerto."}]}}]}
+        with patch.object(assistant, "_post", return_value=reply) as post:
+            result = assistant.summarize_source_context("40.3.16", ["Primeiro excerto.", "Segundo excerto."])
+        self.assertEqual(result, "Síntese do excerto.")
+        sent = json.loads(post.call_args.args[1])
+        prompt = sent["contents"][0]["parts"][0]["text"]
+        self.assertIn("40.3.16", prompt)
+        self.assertIn("Primeiro excerto.", prompt)
+        self.assertIn("Segundo excerto.", prompt)
+        self.assertNotIn("outro documento", prompt)
+        self.assertNotIn("tools", sent)
+
+    def test_context_summary_rejects_oversized_source_text(self):
+        assistant.KEY_FILE = assistant.CONFIG.__class__(CONFIG) / "gemini.key"
+        assistant.save_key("c" * 30)
+        with patch.object(assistant, "_post") as post:
+            with self.assertRaisesRegex(ValueError, "demasiados excertos"):
+                assistant.summarize_source_context("40.3.16", ["x" * 24001])
+        post.assert_not_called()
 
     def test_a_busy_gemini_is_retried_and_then_explained(self):
         import urllib.error

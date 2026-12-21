@@ -23,7 +23,7 @@ function tabFrom(params: URLSearchParams): Tab {
 
 async function prepare() {
   window.__DATA_BASE__ = '/';
-  await loadGroups(['bible', 'eastonPt', 'highlight', 'autocomplete', 'dataLoader', 'memoList', 'commentaryBooks', 'verseSuggestions', 'fileApp']);
+  await loadGroups(['bible', 'eastonPt', 'highlight', 'autocomplete', 'dataLoader', 'memoList', 'commentaryBooks', 'verseSuggestions', 'practiceSourceContext', 'fileApp']);
   const lang = loadPractice().lang;
   if (!(await loadBible(lang))) savePractice({ ...loadPractice(), lang: 'pt' });
 }

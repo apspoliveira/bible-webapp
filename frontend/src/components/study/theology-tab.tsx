@@ -13,7 +13,7 @@ import { Entry } from './entry';
 type Props = { books: BibleBook[]; passage: Passage };
 
 const SHOWN = 6;
-const COLLECTION = { study: 'study', dissertation: 'dissertation', prophecy: 'prophecy' } as const;
+const COLLECTION = { study: 'study', dissertation: 'dissertation', prophecy: 'prophecy', literature: 'literature' } as const;
 
 /** Teologia › Crenças: the beliefs of the church that cite this passage, each leading to its page. */
 export function BeliefsTab({ passage }: Props) {

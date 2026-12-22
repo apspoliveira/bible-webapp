@@ -18,6 +18,7 @@ import musixmatch
 PDF_PATH = Path.home() / "Downloads" / "en_DA.pdf"
 PDF_DOCUMENT = None
 COMMENTARY_DIR = Path.home() / "Downloads" / "SdaBibleCommentary1980"
+DATA_DIR = Path(__file__).resolve().parent / "data"
 STUDY_BOOK_DIR = Path(__file__).resolve().parent / "data" / "study-books"
 ROOT = Path(__file__).resolve().parent
 STARTED = time.time()
@@ -439,6 +440,47 @@ def library_index(collection):
                 pass
         LIBRARY_INDEX[collection] = {"stamp": stamp, "books": books, "refs": refs}
         return LIBRARY_INDEX[collection]
+
+
+VERSE_RANKING_SOURCES = ("prophecy", "study", "magazine", "dissertation", "literature", "poetry", "music",
+                         "video", "audio", "social", "sabbath", "commentary", "theology", "nave", "torrey", "tcr", "tsk")
+VERSE_RANKING_CACHE = {}
+
+
+def verse_ranking_counts(source):
+    """{"b.c.v": [items, mentions]} of one source (cached while its catalogue/files do not change)."""
+    import verse_ranking
+    if source in LIBRARY_COLLECTIONS:
+        index = library_index(source)
+        stamp = id(index)
+        build = lambda: verse_ranking.from_book_refs(index["books"], index["refs"])
+    elif source in ("video", "audio", "social"):
+        index = youtube_index(max_age=300)
+        stamp = id(index["refs"])
+        social = source == "social"
+        keep = lambda item: (item.get("platform") in SOCIAL_PLATFORMS) == social and (
+            social or (item.get("mediaType") or "video") == source)
+        build = lambda: verse_ranking.from_videos(index["videos"], index["refs"], keep)
+    elif source == "sabbath":
+        stamp = SABBATH_CATALOG.stat().st_mtime_ns
+        build = lambda: verse_ranking.from_sabbath(book_path, _catalog_list(SABBATH_CATALOG, "books"))
+    elif source == "commentary":
+        stamp = max(p.stat().st_mtime_ns for p in (DATA_DIR / "commentary").glob("*.json"))
+        def build():
+            bible = json.loads((DATA_DIR / "bible_pt.json").read_text(encoding="utf-8-sig"))
+            return verse_ranking.from_commentary(DATA_DIR / "commentary", [[len(c) for c in b["chapters"]] for b in bible])
+    else:
+        files = {"theology": DATA_DIR / "study-books" / "theology-index.json", "nave": DATA_DIR / "nave_refs.js",
+                 "torrey": DATA_DIR / "torrey_refs.js", "tcr": DATA_DIR / "tcr_refs.js", "tsk": DATA_DIR / "tsk_refs.js"}
+        stamp = files[source].stat().st_mtime_ns
+        build = {"theology": verse_ranking.from_theology, "tsk": verse_ranking.from_tsk}.get(
+            source) or (lambda: verse_ranking.from_topic_file(source, source.upper()))
+    cached = VERSE_RANKING_CACHE.get(source)
+    if cached and cached[0] == stamp:
+        return cached[1]
+    counts = build()
+    VERSE_RANKING_CACHE[source] = (stamp, counts)
+    return counts
 
 
 # Extra verse suggestions for paragraphs (meaning + verses cited together in
@@ -1069,6 +1111,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         if request.path == "/library-verses":
             self.serve_library_verses(request)
             return
+        if request.path == "/verse-ranking":
+            self.serve_verse_ranking(request)
+            return
         if request.path == "/practice-context":
             self.serve_practice_context(request)
             return
@@ -1278,6 +1323,25 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.send_header("Content-Length", str(len(payload)))
         self.end_headers()
         self.wfile.write(payload)
+
+    def serve_verse_ranking(self, request):
+        """The verses most cited in one source of the app (`source`, see VERSE_RANKING_SOURCES): [{ref, items, mentions}], best first.
+        `items` = different works/videos/topics that cite the verse; `mentions` = how many times."""
+        query = parse_qs(request.query)
+        source = query.get("source", [""])[0]
+        by_mentions = query.get("sort", [""])[0] == "mentions"
+        if source not in VERSE_RANKING_SOURCES:
+            self.json_response({"error": "Fonte desconhecida."}, 400)
+            return
+        try:
+            counts = verse_ranking_counts(source)
+        except (OSError, ValueError, KeyError) as error:
+            self.json_response({"error": "Não foi possível calcular: " + str(error)[:120]}, 500)
+            return
+        order = (lambda kv: (-kv[1][1], -kv[1][0], kv[0])) if by_mentions else (lambda kv: (-kv[1][0], -kv[1][1], kv[0]))
+        rows = sorted(counts.items(), key=order)[:1500]
+        self.json_response({"source": source, "total": len(counts),
+                            "verses": [{"ref": ref, "items": n[0], "mentions": n[1]} for ref, n in rows]})
 
     def serve_youtube_refs(self, request):
         """Every verse ("b.c.v") cited in the videos of a scope: `channel` (one origin), `type` (audio/video),

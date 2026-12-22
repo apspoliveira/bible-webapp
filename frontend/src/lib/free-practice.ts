@@ -29,7 +29,7 @@ export interface PracticeSource {
 
 /** The Bible, the autocomplete and the two scripts the box needs (in this order: the box reads the autocomplete when it loads). */
 export function loadPractice(): Promise<void> {
-  return loadGroups(['bible', 'autocomplete', 'freePracticeLink', 'practiceSourceContext', 'inlinePractice']);
+  return loadGroups(['bible', 'highlight', 'autocomplete', 'freePracticeLink', 'practiceSourceContext', 'inlinePractice']);
 }
 
 /** One line («João 3:16») per verse of the passages, in order, no repeats. Empty until the scripts load. */

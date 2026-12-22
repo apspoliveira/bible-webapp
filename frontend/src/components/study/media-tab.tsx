@@ -365,7 +365,7 @@ export function MediaTab({ books, passage: p, social = false }: { books: BibleBo
       <div className="flex flex-wrap items-end gap-2">
         {!social && (
           <>
-            <Segmented label="Tipo de conteúdo" value={kind} onChange={(v) => { setKind(v); lsSet('ssMediaKind', v); }} options={[{ value: '', label: 'Todos' }, { value: 'video', label: 'Vídeo' }, { value: 'audio', label: 'Áudio' }]} />
+            <Segmented compact label="Tipo de conteúdo" value={kind} onChange={(v) => { setKind(v); lsSet('ssMediaKind', v); }} options={[{ value: '', label: 'Todos' }, { value: 'video', label: 'Vídeo' }, { value: 'audio', label: 'Áudio' }]} />
             {kind === 'video' && (
               <label className="flex min-h-10 items-center gap-2 text-sm">
                 <input type="checkbox" className="size-4" checked={youtubeOnly} onChange={(e) => { setYoutubeOnly(e.target.checked); lsSet('ssYoutubeOnly', e.target.checked ? '1' : '0'); }} /> Só YouTube

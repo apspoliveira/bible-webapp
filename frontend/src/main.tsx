@@ -14,6 +14,7 @@ import { Loading } from '@/components/page';
 
 // Heavier pages load on demand, so the home page opens quickly.
 const TskMarathonPage = lazy(() => import('@/pages/tsk-marathon').then((m) => ({ default: m.TskMarathonPage })));
+const NgramsPage = lazy(() => import('@/pages/ngrams').then((m) => ({ default: m.NgramsPage })));
 const HighlightRankingPage = lazy(() => import('@/pages/rankings').then((m) => ({ default: m.HighlightRankingPage })));
 const CommentaryRankingPage = lazy(() => import('@/pages/rankings').then((m) => ({ default: m.CommentaryRankingPage })));
 
@@ -172,6 +173,7 @@ const router = createBrowserRouter(
             { path: 'teologia/quiz', element: page(<QuizPage />) },
             { path: 'teologia/escrever', element: page(<WrittenPage />) },
             { path: 'teologia/mensagens', element: page(<MessageIdeasPage />) },
+            { path: 'estudar/palavras-frequentes', element: page(<NgramsPage />) },
             { path: 'estudar/marcar/ranking', element: page(<HighlightRankingPage />) },
             { path: 'estudar/comentario/mais-comentados', element: page(<CommentaryRankingPage />) },
             {

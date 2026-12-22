@@ -57,7 +57,9 @@ export function Segmented<T extends string>({
   label,
   role = 'group',
   panelId,
+  compact,
 }: {
+  compact?: boolean;
   value: T;
   onChange: (value: T) => void;
   options: { value: T; label: string }[];
@@ -82,7 +84,7 @@ export function Segmented<T extends string>({
     (e.currentTarget.querySelectorAll('[role=tab]')[n] as HTMLElement | undefined)?.focus();
   };
   return (
-    <div role={role} aria-label={label} onKeyDown={onKeyDown} className="inline-flex w-fit max-w-full overflow-x-auto rounded-xl border border-[var(--control-border)] bg-surface-2 p-1 shadow-[inset_0_1px_3px_rgb(24_33_58/0.12)]">
+    <div role={role} aria-label={label} onKeyDown={onKeyDown} className={cn(compact ? 'p-0.5' : 'p-1', "inline-flex w-fit max-w-full overflow-x-auto rounded-xl border border-[var(--control-border)] bg-surface-2 shadow-[inset_0_1px_3px_rgb(24_33_58/0.12)]")}>
       {options.map((o) => (
         <button
           key={o.value}
@@ -94,7 +96,7 @@ export function Segmented<T extends string>({
           aria-pressed={tabs ? undefined : value === o.value}
           onClick={() => onChange(o.value)}
           className={cn(
-            'min-h-11 shrink-0 cursor-pointer rounded-lg px-5 text-base font-medium transition-all duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary',
+            compact ? 'min-h-8 shrink-0 cursor-pointer rounded-md px-3 text-sm font-medium transition-all duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary' : 'min-h-11 shrink-0 cursor-pointer rounded-lg px-5 text-base font-medium transition-all duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary',
             value === o.value ? 'bg-surface font-semibold text-primary shadow-[0_1px_2px_rgb(24_33_58/0.16),0_8px_14px_-10px_rgb(24_33_58/0.5)]' : 'text-muted hover:bg-surface/60 hover:text-foreground',
           )}
         >

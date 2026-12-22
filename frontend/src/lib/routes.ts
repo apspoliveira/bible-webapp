@@ -22,6 +22,7 @@ import {
   Share2,
   ScrollText,
   TrendingUp,
+  Hash,
   Zap,
 } from 'lucide-react';
 
@@ -82,7 +83,7 @@ export const OLD_ROUTES: Record<string, string> = {
 };
 
 /** Routes whose page is now native React. */
-export const NATIVE_ROUTES = new Set(['/estudar/biblia', '/praticar/memorizar', '/praticar/dia', '/biblioteca/letras', '/temas/procurar', '/estudar/marcar', '/biblioteca', '/componentes-nyx', '/temas/cadeia-thompson', '/estudar/referencias', '/praticar/listas-de-versiculos', '/estudar/comentario', '/praticar/maratona-tsk', '/teologia/crencas', '/teologia/obras', '/teologia/biblioteca', '/teologia/escatologia', '/teologia/tres-anjos', '/teologia/quiz', '/teologia/escrever', '/teologia/mensagens', '/estudar/comentario/mais-comentados', '/estudar/marcar/ranking', '/estudar/licao']);
+export const NATIVE_ROUTES = new Set(['/estudar/biblia', '/praticar/memorizar', '/praticar/dia', '/biblioteca/letras', '/temas/procurar', '/estudar/marcar', '/biblioteca', '/componentes-nyx', '/temas/cadeia-thompson', '/estudar/referencias', '/praticar/listas-de-versiculos', '/estudar/comentario', '/praticar/maratona-tsk', '/teologia/crencas', '/teologia/obras', '/teologia/biblioteca', '/teologia/escatologia', '/teologia/tres-anjos', '/teologia/quiz', '/teologia/escrever', '/teologia/mensagens', '/estudar/comentario/mais-comentados', '/estudar/marcar/ranking', '/estudar/palavras-frequentes', '/estudar/licao']);
 
 /** True when a library address only picks a collection (or a channel): the catalogue shows those. */
 export function isCatalogueQuery(params: URLSearchParams): boolean {
@@ -156,7 +157,8 @@ export const NAV_GROUPS: NavGroup[] = [
       { title: 'Comentário bíblico', description: 'Comentário Adventista e Andrews, por versículo', to: '/estudar/comentario', icon: MessageSquareQuote, keywords: 'sda commentary adventista andrews study bible' },
       { title: 'Explorar referências', description: 'Rede de referências cruzadas a partir de um versículo', to: '/estudar/referencias', icon: GitFork, keywords: 'crossrefs cruzadas rede' },
       { title: 'Marcar palavras', description: 'Destacar palavras e frases com cores', to: '/estudar/marcar', icon: Highlighter, keywords: 'mark cores' },
-      { title: 'Versículos mais comentados', description: 'Os versículos com mais texto de comentário', to: '/estudar/comentario/mais-comentados', icon: TrendingUp, keywords: 'ranking' },
+      { title: 'Versículos mais comentados', description: 'Os mais comentados e os mais citados em cada parte da app (livros, vídeos, temas…)', to: '/estudar/comentario/mais-comentados', icon: TrendingUp, keywords: 'ranking citados frequentes videos livros revistas dicionarios temas' },
+      { title: 'Palavras e expressões mais usadas', description: 'Palavras, pares e trios de palavras mais frequentes em cada fonte ou em todas', to: '/estudar/palavras-frequentes', icon: Hash, keywords: 'ngram bigram trigram frequencia palavras expressoes vocabulario' },
       { title: 'Palavras mais marcadas', description: 'Versículos com mais palavras destacadas', to: '/estudar/marcar/ranking', icon: Palette, keywords: 'highlight cores' },
     ],
   },
@@ -266,6 +268,7 @@ export function groupOf(pathname: string, search: string): NavGroup | undefined 
 /** Pages that sit under another page of the menu (their address starts with its address). */
 const PARENT_OF: Record<string, string> = {
   '/estudar/comentario/mais-comentados': '/estudar/comentario',
+  '/estudar/palavras-frequentes': '/estudar',
   '/estudar/marcar/ranking': '/estudar/marcar',
 };
 
@@ -292,7 +295,8 @@ export function trailFor(pathname: string, search: string, title: string): Crumb
 const RELATED: Record<string, string[]> = {
   '/estudar/biblia': ['/estudar/comentario', '/estudar/referencias', '/praticar/memorizar'],
   '/estudar/comentario': ['/estudar/biblia', '/estudar/comentario/mais-comentados', '/estudar/referencias'],
-  '/estudar/comentario/mais-comentados': ['/estudar/comentario', '/estudar/biblia'],
+  '/estudar/comentario/mais-comentados': ['/estudar/comentario', '/estudar/palavras-frequentes', '/estudar/biblia'],
+  '/estudar/palavras-frequentes': ['/estudar/comentario/mais-comentados', '/estudar/biblia'],
   '/estudar/referencias': ['/temas/cadeia-thompson', '/praticar/maratona-tsk', '/praticar/listas-de-versiculos'],
   '/estudar/marcar': ['/estudar/marcar/ranking', '/praticar/memorizar'],
   '/estudar/marcar/ranking': ['/estudar/marcar', '/praticar/memorizar'],

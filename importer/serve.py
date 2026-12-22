@@ -33,8 +33,9 @@ def source_changed_at():
 
 POSTS = ("/presence", "/transcript-save", "/transcript-skip", "/transcript-fetch", "/transcript-list", "/transcript-run", "/transcript-run-stop", "/live-start", "/live-stop", "/live-clock",
          "/article-save", "/article-queue-add", "/article-discover", "/article-fetch", "/article-skip", "/article-run", "/article-run-stop",
-         "/instagram-save", "/instagram-transcribe", "/instagram-account-run", "/instagram-account-stop", "/instagram-account-status", "/whatsapp-save", "/facebook-save", "/facebook-account-run", "/facebook-account-stop", "/facebook-account-status", "/social-list", "/spotify-artist-run", "/spotify-artist-stop", "/spotify-list", "/spotify-artist-status", "/spotify-artist", "/spotify-saved", "/spotify-lyrics", "/spotify-lyric-save", "/spotify-lyric-get")
-BIG_POSTS = ("/transcript-save", "/transcript-run", "/article-run", "/article-save", "/article-queue-add", "/instagram-save", "/whatsapp-save", "/facebook-save", "/facebook-account-run", "/instagram-account-run", "/social-list", "/spotify-lyric-save")
+         "/instagram-save", "/instagram-transcribe", "/instagram-account-run", "/instagram-account-stop", "/instagram-account-status", "/whatsapp-save", "/facebook-save", "/facebook-account-run", "/facebook-account-stop", "/facebook-account-status", "/social-list", "/spotify-artist-run", "/spotify-artist-stop", "/spotify-list", "/spotify-artist-status", "/spotify-artist", "/spotify-saved", "/spotify-lyrics", "/spotify-lyric-save", "/spotify-lyric-get",
+         "/academia-run", "/academia-stop")
+BIG_POSTS = ("/transcript-save", "/transcript-run", "/article-run", "/article-save", "/article-queue-add", "/instagram-save", "/whatsapp-save", "/facebook-save", "/facebook-account-run", "/instagram-account-run", "/social-list", "/spotify-lyric-save", "/academia-run")
 
 
 def verse_filter_NoVerses():
@@ -98,6 +99,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             self.live(path, request)
         elif path.startswith("/article-"):
             self.article(path, request)
+        elif path.startswith("/academia-"):
+            self.academia(path, request)
         elif path.startswith("/instagram-"):
             self.instagram(path, request)
         elif path == "/social-list":
@@ -110,6 +113,23 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             self.whatsapp(request)
         else:
             self.transcript(path, request)
+
+    def academia(self, path, request):
+        import academia_importer
+        try:
+            if path == "/academia-run":
+                result = academia_importer.RUNNER.start(request.get("ids"), request.get("mode"),
+                                                        str(request.get("folder") or ""))
+            else:
+                result = academia_importer.RUNNER.stop()
+        except ValueError as error:
+            self.json_response({"error": str(error)}, 400)
+            return
+        except OSError as error:
+            self.log_error("Academia import failed: %s", error)
+            self.json_response({"error": str(error)}, 500)
+            return
+        self.json_response(result)
 
     def spotify(self, path, request):
         """The catalogue of a Spotify artist (public page, no account) is saved as metadata only. Lyrics are shown one
@@ -356,6 +376,18 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         request = urlsplit(self.path)
         if request.path == "/app-health":
             self.json_response({"service": "biblia-importer", "version": 1, "startedAt": STARTED, "sourceChangedAt": source_changed_at()})
+        elif request.path == "/academia-list":
+            if not self.local_host():
+                self.json_response({"error": "Servidor local não autorizado."}, 403)
+                return
+            import academia_importer
+            try:
+                result = academia_importer.RUNNER.listing()
+                result["defaultFolder"] = str(Path.home() / "Transferências")
+                self.json_response(result)
+            except (OSError, ValueError) as error:
+                self.log_error("Academia listing failed: %s", error)
+                self.json_response({"error": str(error)}, 500)
         elif request.path == "/live-status":
             import live_transcribe
             since = parse_qs(request.query).get("since", ["0"])[0]

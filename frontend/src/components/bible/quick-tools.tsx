@@ -1,4 +1,4 @@
-import { Bookmark, BookmarkCheck, Maximize2, Network, Pencil } from 'lucide-react';
+import { Bookmark, BookmarkCheck, Maximize2, Moon, Network, Pencil } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router';
 import { Button } from '@/components/ui/button';
@@ -56,6 +56,11 @@ export function QuickTools({ books, passage: p, pageLink = true, origin }: { boo
       <Button asChild size="sm" variant="soft">
         <Link to={`/praticar/memorizar?${at}`}>
           <Pencil aria-hidden /> Treinar
+        </Link>
+      </Button>
+      <Button asChild size="sm" variant="soft">
+        <Link to={`/praticar/meditar?ref=${p.bookIdx}.${p.chapter}.${p.verseStart}`} title="Escrever o versículo em várias voltas, com ênfase, paráfrase e oração">
+          <Moon aria-hidden /> Meditar
         </Link>
       </Button>
       <PracticeButton passages={[p]} className="" />

@@ -192,6 +192,9 @@ export function VersePractice({
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="font-serif text-2xl font-semibold text-primary">{reference}</h2>
           <div className="flex flex-wrap items-center gap-2">
+            <Button asChild variant="ghost" size="sm">
+              <Link to={`/praticar/meditar?ref=${bookIdx}.${chapterIdx + 1}.${verseIdx + 1}`}>Meditar neste versículo</Link>
+            </Button>
             {commentaryBook && (
               <Button asChild variant="ghost" size="sm">
                 <Link to={routeForLegacyHref(`commentary.html?book=${commentaryBook}&chapter=${chapterIdx + 1}&verse=${verseIdx + 1}`)!}>Comentário do versículo</Link>

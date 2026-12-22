@@ -1,8 +1,9 @@
-import { useDeferredValue, useMemo, useState } from 'react';
+import { useDeferredValue, useMemo } from 'react';
 import { Loading, Notice, Page, PageHeader, Pagination, Section, Stat } from '@/components/page';
 import { Checkbox, Field, Segmented, Select } from '@/components/ui/field';
 import { Progress } from '@/components/ui/progress';
 import { Input } from '@/components/ui/field';
+import { usePageState } from '@/lib/page-state';
 import { useAsync } from '@/lib/use-async';
 import { formatNumber } from '@/lib/utils';
 import { Rank, Table, usePaged } from './rankings/shared';
@@ -49,7 +50,7 @@ async function load(source: string): Promise<Data> {
 }
 
 export function NgramsPage() {
-  const [source, setSource] = useState('general');
+  const [source, setSource] = usePageState('ngrams-source', 'general');
   return (
     <Page>
       <PageHeader title="Palavras e expressões mais usadas" description="As palavras, os pares e os trios de palavras que mais se repetem em cada parte da app, ou em todas juntas." />
@@ -80,10 +81,11 @@ function Source({ source, label }: { source: string; label: string }) {
 
 function Lists({ data, label }: { data: Data; label: string }) {
   const langs = Object.keys(data).sort((a, b) => data[b].tokens - data[a].tokens);
-  const [lang, setLang] = useState(langs[0]);
-  const [n, setN] = useState<'1' | '2' | '3'>('2');
-  const [common, setCommon] = useState(false);
-  const [query, setQuery] = useState('');
+  const [langSaved, setLang] = usePageState('ngrams-lang', langs[0]);
+  const lang = data[langSaved] ? langSaved : langs[0];
+  const [n, setN] = usePageState<'1' | '2' | '3'>('ngrams-n', '2');
+  const [common, setCommon] = usePageState('ngrams-common', false);
+  const [query, setQuery] = usePageState('ngrams-query', '');
   const deferred = useDeferredValue(query).trim().toLowerCase();
   const entry = data[lang];
   const rows = useMemo(() => {

@@ -1,9 +1,10 @@
 import { Select } from '@/components/ui/field';
-import { useDeferredValue, useMemo, useState } from 'react';
+import { useDeferredValue, useMemo } from 'react';
 import { Loading, Notice, Pagination, Section, Stat, VerseFilters, type BookOption } from '@/components/page';
 import { StudyLink } from '@/components/study/ref-text';
 import { Progress } from '@/components/ui/progress';
 import { loadGroups } from '@/lib/legacy';
+import { usePageState } from '@/lib/page-state';
 import { useAsync } from '@/lib/use-async';
 import { formatNumber } from '@/lib/utils';
 import { Rank, Table, usePaged } from './shared';
@@ -63,7 +64,7 @@ async function loadCitations(source: string, sort: string) {
 }
 
 export function CitationRanking({ source }: { source: CitationSource }) {
-  const [sort, setSort] = useState<'items' | 'mentions'>('items');
+  const [sort, setSort] = usePageState<'items' | 'mentions'>('ranking-sort', 'items');
   return (
     <div className="flex flex-col gap-6">
       <label className="flex max-w-md flex-col gap-1 text-sm font-medium">
@@ -86,9 +87,9 @@ function Loaded({ source, sort }: { source: CitationSource; sort: 'items' | 'men
 }
 
 function Ranking({ source, sort, rows, books, total }: { source: CitationSource; sort: 'items' | 'mentions'; rows: Row[]; books: BookOption[]; total: number }) {
-  const [book, setBook] = useState('all');
-  const [chapter, setChapter] = useState('all');
-  const [query, setQuery] = useState('');
+  const [book, setBook] = usePageState('ranking-book', 'all');
+  const [chapter, setChapter] = usePageState('ranking-chapter', 'all');
+  const [query, setQuery] = usePageState('ranking-query', '');
   const deferred = useDeferredValue(query).trim().toLowerCase();
   const filtered = useMemo(
     () =>

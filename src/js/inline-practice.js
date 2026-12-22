@@ -138,6 +138,22 @@ window.InlinePractice = (function () {
       full.addEventListener('click', function () { options.openFull(); });
       foot.appendChild(full);
     }
+    // Meditar: the guided page where this verse is typed again in several rounds (frontend/src/pages/meditate.tsx)
+    var currentRef = '';
+    var meditate = el('button', 'btn btn-link btn-sm p-0', 'Meditar neste versículo');
+    meditate.type = 'button';
+    meditate.title = 'Escrever este versículo em várias voltas, com ênfase, paráfrase e oração';
+    meditate.addEventListener('click', function () {
+      var target = currentRef;
+      if (!target) {  // the cursor is not on a verse yet: the first reference of the practice
+        var first = AC.findReferenceContext(lineOffsets(text()).lines, 0);
+        var firstVerse = first && AC.getVerseWords(window.BIBLE_PT || [], first.book, first.chapter, first.verse);
+        if (firstVerse) target = firstVerse.bookIdx + '.' + first.chapter + '.' + first.verse;
+      }
+      var url = '/app/praticar/meditar' + (target ? '?ref=' + target : '');
+      (window.top || window).location.assign(url);
+    });
+    foot.appendChild(meditate);
     workspace.appendChild(foot);
     layout.appendChild(workspace);
     if (contextPanel) layout.appendChild(contextPanel);
@@ -180,6 +196,7 @@ window.InlinePractice = (function () {
         if (window.PracticeSourceContext) window.PracticeSourceContext.hide(contextPanel);
         return;
       }
+      currentRef = verse.bookIdx + '.' + ref.chapter + '.' + ref.verse;
       if (window.PracticeSourceContext) {
         window.PracticeSourceContext.update(
           contextPanel,

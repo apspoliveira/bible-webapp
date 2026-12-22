@@ -1,6 +1,7 @@
 import { CircleCheck, PencilLine, Play, Shuffle, Trash2 } from 'lucide-react';
 import { useState } from 'react';
 import { Link } from 'react-router';
+import { dueToday, nextReviewLabel } from '@/lib/spaced';
 import { Section } from '@/components/page';
 import { Button } from '@/components/ui/button';
 import { Input, SearchInput, Select } from '@/components/ui/field';
@@ -25,7 +26,8 @@ export interface MemoItem {
 
 const SOURCES: Record<string, string> = { tcr: 'Cadeia Thompson', crossrefs: 'Referências cruzadas', 'study-books': 'Livros de estudo' };
 
-export function MemoList({ items, lang, onPractice }: { items: MemoItem[]; lang: Lang; onPractice: (item: MemoItem) => void }) {
+export function MemoList({ items, lang, onPractice, onStartReview }: { items: MemoItem[]; lang: Lang; onPractice: (item: MemoItem) => void; onStartReview: () => void }) {
+  const due = dueToday(items);
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState('all');
 
@@ -55,6 +57,22 @@ export function MemoList({ items, lang, onPractice }: { items: MemoItem[]; lang:
 
   return (
     <div className="grid gap-4">
+      <Section className="flex flex-wrap items-center justify-between gap-3 border-primary/40 p-4">
+        <div>
+          <h2 className="font-semibold">Revisão de hoje</h2>
+          <p className="text-sm text-muted">
+            {due.length
+              ? `${due.length} versículo(s) para rever hoje. Cada revisão feita adia o versículo: 1, 3, 7, 14, 30, 60 e 120 dias.`
+              : items.length
+                ? 'Nada para rever hoje. Volte amanhã, ou pratique à vontade.'
+                : 'Guarde versículos para a revisão aparecer aqui.'}
+          </p>
+        </div>
+        <Button variant="primary" disabled={!due.length} onClick={onStartReview}>
+          <Play /> Começar a revisão de hoje
+        </Button>
+      </Section>
+
       <Section className="@container p-4">
         <div className="grid gap-3 @2xl:grid-cols-[minmax(0,2fr)_minmax(0,1.3fr)_auto] @2xl:items-center">
         <SearchInput value={query} onChange={(e) => setQuery(e.target.value)} aria-label="Filtrar a lista" placeholder="Referência, texto ou nota…" />
@@ -127,6 +145,7 @@ export function MemoList({ items, lang, onPractice }: { items: MemoItem[]; lang:
               <span className="text-sm whitespace-nowrap text-muted">
                 {item.reviewCount === 1 ? 'Revisto 1 vez' : `Revisto ${item.reviewCount || 0} vezes`}
                 {item.lastReviewedAt ? ` · último: ${new Date(item.lastReviewedAt).toLocaleDateString('pt-PT')}` : ''}
+                {nextReviewLabel(item) ? ` · ${nextReviewLabel(item)}` : ''}
               </span>
             </div>
           </li>

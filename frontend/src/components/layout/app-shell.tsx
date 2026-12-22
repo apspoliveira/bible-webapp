@@ -1,7 +1,8 @@
 import { CONTENT_ID } from '@/lib/scroll';
 import { useStaleServerNotice } from '@/lib/stale-server';
-import { useEffect, useRef } from 'react';
-import { Outlet, useLocation } from 'react-router';
+import { useEffect, useLayoutEffect, useRef } from 'react';
+import { Outlet, useLocation, useNavigationType } from 'react-router';
+import { restoreScroll, saveScroll } from '@/lib/page-state';
 import { Toaster } from 'sonner';
 import { AREA_KEY, ALL_ITEMS, HOME, groupOf, isActive } from '@/lib/routes';
 import { useTheme } from '@/lib/theme';
@@ -16,6 +17,23 @@ export function AppShell() {
   const { theme } = useTheme();
   const mainRef = useRef<HTMLElement>(null);
   const firstRoute = useRef(true);
+  const { key } = useLocation();
+  const navigationType = useNavigationType();
+  const lastKey = useRef(key);
+
+  // «Voltar» returns to the screen as it was: remember where each history entry was scrolled, put it back on POP
+  useEffect(() => {
+    const onScroll = () => saveScroll(lastKey.current);
+    document.addEventListener('scroll', onScroll, { capture: true, passive: true });
+    return () => document.removeEventListener('scroll', onScroll, { capture: true });
+  }, []);
+  useLayoutEffect(() => {
+    lastKey.current = key; // before the browser reports the scroll the new page caused
+  }, [key]);
+  useEffect(() => {
+    if (navigationType === 'POP') return restoreScroll(key);
+    document.getElementById(CONTENT_ID)?.scrollTo({ top: 0 });
+  }, [key, navigationType]);
 
   useEffect(() => {
     const item = ALL_ITEMS.find((it) => isActive(it, pathname, search));

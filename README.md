@@ -674,6 +674,18 @@ sites só autorizam usar o conteúdo como referência (`Content-Signal:
 use=reference` no robots.txt) e não expõem os comentários. Os poemas do
 Adventist Record são poucos e estão misturados com notícias.
 
+#### Artigos da Academia.edu (importador)
+
+Em `academia.html` (porta 8792), selecione artigos da lista recolhida e tente
+descargas públicas ou indique uma pasta local com PDFs ou DOCX já descarregados.
+Os ficheiros locais têm de corresponder de forma inequívoca ao título ou
+identificador da lista. Importe apenas obras que esteja autorizado a guardar.
+A lista pode estar incompleta. O importador para perante autenticação, CAPTCHA
+ou limitação e não guarda credenciais. A ausência de acesso ou um ficheiro
+ilegível não significa que o artigo não cite versículos. Só os documentos com
+referências efetivamente indexadas entram na biblioteca; o progresso fica em
+`data/academia/import-progress-v2.json`.
+
 #### Músicas de um artista do Spotify (importador)
 
 A página `spotify.html` do importador (porta 8792) recebe o endereço de um artista

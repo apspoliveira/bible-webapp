@@ -22,6 +22,7 @@ import {
   Share2,
   ScrollText,
   TrendingUp,
+  Moon,
   Hash,
   Zap,
 } from 'lucide-react';
@@ -83,7 +84,7 @@ export const OLD_ROUTES: Record<string, string> = {
 };
 
 /** Routes whose page is now native React. */
-export const NATIVE_ROUTES = new Set(['/estudar/biblia', '/praticar/memorizar', '/praticar/dia', '/biblioteca/letras', '/temas/procurar', '/estudar/marcar', '/biblioteca', '/componentes-nyx', '/temas/cadeia-thompson', '/estudar/referencias', '/praticar/listas-de-versiculos', '/estudar/comentario', '/praticar/maratona-tsk', '/teologia/crencas', '/teologia/obras', '/teologia/biblioteca', '/teologia/escatologia', '/teologia/tres-anjos', '/teologia/quiz', '/teologia/escrever', '/teologia/mensagens', '/estudar/comentario/mais-comentados', '/estudar/marcar/ranking', '/estudar/palavras-frequentes', '/estudar/licao']);
+export const NATIVE_ROUTES = new Set(['/estudar/biblia', '/praticar/memorizar', '/praticar/meditar', '/praticar/dia', '/biblioteca/letras', '/temas/procurar', '/estudar/marcar', '/biblioteca', '/componentes-nyx', '/temas/cadeia-thompson', '/estudar/referencias', '/praticar/listas-de-versiculos', '/estudar/comentario', '/praticar/maratona-tsk', '/teologia/crencas', '/teologia/obras', '/teologia/biblioteca', '/teologia/escatologia', '/teologia/tres-anjos', '/teologia/quiz', '/teologia/escrever', '/teologia/mensagens', '/estudar/comentario/mais-comentados', '/estudar/marcar/ranking', '/estudar/palavras-frequentes', '/estudar/licao']);
 
 /** True when a library address only picks a collection (or a channel): the catalogue shows those. */
 export function isCatalogueQuery(params: URLSearchParams): boolean {
@@ -178,6 +179,7 @@ export const NAV_GROUPS: NavGroup[] = [
     icon: NotebookPen,
     to: '/praticar',
     items: [
+      { title: 'Meditar um versículo', description: 'Escrever um versículo palavra a palavra em várias voltas, com ênfase, paráfrase e oração', to: '/praticar/meditar', icon: Moon, keywords: 'meditar meditacao lectio divina enfase parafrase oracao decorar versiculo' },
       { title: 'Prática de memorização', description: 'Decorar versículos da sua lista, de um ficheiro .md ou à escolha (prática livre)', to: '/praticar/memorizar', icon: NotebookPen, keywords: 'decorar praticar versiculo md memorizar' },
       { title: 'Decorar num dia', description: 'Sete técnicas e recordação espaçada para saber toda a lista de memorização num dia', to: '/praticar/dia', icon: NotebookPen, keywords: 'decorar memorizar tecnicas espacada lacunas letras palacio dia plano' },
       { title: 'Maratona TSK', description: 'Percorrer o Treasury of Scripture Knowledge e memorizar, passagem a passagem', to: '/praticar/maratona-tsk', icon: Zap, keywords: 'cartoes flashcards treasury' },
@@ -304,6 +306,7 @@ const RELATED: Record<string, string[]> = {
   '/temas/cadeia-thompson': ['/temas/procurar', '/estudar/referencias', '/praticar/memorizar'],
   '/praticar/memorizar': ['/praticar/dia', '/praticar/maratona-tsk', '/estudar/marcar'],
   '/praticar/dia': ['/praticar/memorizar', '/praticar/maratona-tsk', '/estudar/marcar'],
+  '/praticar/meditar': ['/praticar/memorizar', '/estudar/biblia'],
   '/praticar/maratona-tsk': ['/praticar/memorizar', '/estudar/referencias'],
   '/teologia/crencas': ['/teologia/escatologia', '/teologia/tres-anjos', '/teologia/obras', '/teologia/quiz', '/praticar/memorizar'],
   '/teologia/tres-anjos': ['/teologia/crencas#crenca-13', '/teologia/escatologia', '/estudar/biblia'],

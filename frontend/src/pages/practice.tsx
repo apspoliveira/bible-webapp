@@ -1,8 +1,9 @@
 import { BookOpen, Settings2 } from 'lucide-react';
-import { useCallback, useEffect, useLayoutEffect, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router';
 import { Loading, Notice } from '@/components/page';
 import { FreePractice } from '@/components/practice/free-practice';
+import { MeditateTab } from '@/components/practice/meditate-tab';
 import { MemoList, type MemoItem } from '@/components/practice/memo-list';
 import { StudyPanelFrame } from '@/components/practice/study-panel';
 import { VersePractice } from '@/components/practice/verse-practice';
@@ -10,13 +11,15 @@ import { Button } from '@/components/ui/button';
 import { Checkbox, Field, Segmented, Select } from '@/components/ui/field';
 import { FONTS, useAppearance } from '@/lib/editor-appearance';
 import { loadGroups } from '@/lib/legacy';
+import { dueToday } from '@/lib/spaced';
 import { bibleFor, clampRef, loadBible, loadPractice, savePractice, type Lang, type Practice, type VerseRef } from '@/lib/practice';
 import '@/components/practice/practice.css';
 
-type Tab = 'verse' | 'file' | 'memo';
+type Tab = 'verse' | 'file' | 'memo' | 'meditate';
 
 function tabFrom(params: URLSearchParams): Tab {
   if (params.get('tab') === 'memo') return 'memo';
+  if (params.get('tab') === 'meditate') return 'meditate';
   if (params.get('tab') === 'file' || params.get('freePractice') === 'import') return 'file';
   return 'verse';
 }
@@ -58,6 +61,11 @@ function PracticeView() {
   const [tab, setTab] = useState<Tab>(() => tabFrom(params));
   const [memo, setMemo] = useState<MemoItem[]>(() => window.BibleMemoList!.getAll() as MemoItem[]);
   const { appearance, update, style } = useAppearance();
+  const [meditateSeen, setMeditateSeen] = useState(false);
+  const [reviewing, setReviewing] = useState(false);
+  useEffect(() => {
+    if (tab === 'meditate') setMeditateSeen(true);
+  }, [tab]);
 
   useEffect(() => savePractice(practice), [practice]);
 
@@ -71,6 +79,26 @@ function PracticeView() {
       return { ...p, lang, ...clampRef(bibleFor(lang), { bookIdx, chapterIdx: chapter - 1, verseIdx: verse - 1 }) };
     });
   }, []);
+
+  // the review of the day: the verses due today, one after the other; a verse leaves the list as soon as its review is recorded
+  const due = dueToday(memo);
+  const here = window.BibleMemoList!.makeKey(practice.bookIdx, practice.chapterIdx + 1, practice.verseIdx + 1, practice.verseIdx + 1);
+  const nextDue = due.find((item) => item.key !== here) ?? due[0];
+  // keyboard only: once the verse is reviewed (it leaves today's list) the next one opens by itself and its editor takes the focus
+  const wasDue = useRef(false);
+  useEffect(() => {
+    const isDue = due.some((item) => item.key === here);
+    const justReviewed = wasDue.current && !isDue;
+    wasDue.current = isDue;
+    if (!reviewing || !justReviewed || !due.length) return;
+    const timer = setTimeout(() => goTo(due[0].bookIdx, due[0].chapter, due[0].verseStart), 1200);
+    return () => clearTimeout(timer);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [due.length, here, reviewing]);
+  const startReview = () => {
+    setReviewing(true);
+    if (due[0]) goTo(due[0].bookIdx, due[0].chapter, due[0].verseStart);
+  };
 
   // a link followed while the page is already open
   useEffect(() => {
@@ -154,6 +182,20 @@ function PracticeView() {
             </div>
           </div>
 
+          {reviewing && (
+            <div role="status" className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-primary/40 bg-primary-soft px-4 py-2">
+              <span className="text-sm font-medium">{due.length ? `Revisão de hoje: ${due.length} por rever · ao completar o versículo, o próximo abre sozinho` : '✓ Revisão de hoje concluída'}</span>
+              <span className="flex gap-2">
+                {nextDue && (
+                  <Button size="sm" variant="primary" onClick={() => goTo(nextDue.bookIdx, nextDue.chapter, nextDue.verseStart)}>
+                    Próximo versículo
+                  </Button>
+                )}
+                <Button size="sm" onClick={() => setReviewing(false)}>Terminar</Button>
+              </span>
+            </div>
+          )}
+
           <Segmented
             role="tablist"
             label="Modo de prática"
@@ -162,7 +204,8 @@ function PracticeView() {
             options={[
               { value: 'verse', label: 'Verso único' },
               { value: 'file', label: 'Prática livre' },
-              { value: 'memo', label: `Memorização (${memo.length})` },
+              { value: 'meditate', label: 'Meditar' },
+              { value: 'memo', label: due.length ? `Memorização (${memo.length} · ${due.length} hoje)` : `Memorização (${memo.length})` },
             ]}
           />
 
@@ -177,11 +220,16 @@ function PracticeView() {
               onSettings={(patch) => setPractice((p) => ({ ...p, ...patch }))}
             />
           </div>
+          {(tab === 'meditate' || meditateSeen) && (
+            <div hidden={tab !== 'meditate'}>
+              <MeditateTab practice={practice} onChooseVerse={() => changeTab('verse')} />
+            </div>
+          )}
           <div hidden={tab !== 'file'}>
             <FreePractice noWrap={appearance.noWrap} />
           </div>
           <div hidden={tab !== 'memo'}>
-            <MemoList items={memo} lang={practice.lang} onPractice={(item) => goTo(item.bookIdx, item.chapter, item.verseStart)} />
+            <MemoList items={memo} lang={practice.lang} onPractice={(item) => goTo(item.bookIdx, item.chapter, item.verseStart)} onStartReview={startReview} />
           </div>
         </div>
       </div>

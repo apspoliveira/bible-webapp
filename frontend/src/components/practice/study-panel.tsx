@@ -40,7 +40,8 @@ function useResize(panel: React.RefObject<HTMLElement | null>) {
     const max = kind === 'w' ? window.innerWidth * 0.7 : window.innerHeight * 0.8;
     const min = kind === 'w' ? 280 : 120;
     const value = Math.round(Math.max(min, Math.min(max, px)));
-    document.documentElement.style.setProperty(kind === 'w' ? '--panel-w' : '--sheet-h', `${value}px`);
+    // on the .practice element itself: practice.css defines the variable there, which would shadow a value set on <html>
+    (document.querySelector<HTMLElement>('.practice') ?? document.documentElement).style.setProperty(kind === 'w' ? '--panel-w' : '--sheet-h', `${value}px`);
     return value;
   }, []);
   const save = (kind: 'w' | 'h', px: number) => {

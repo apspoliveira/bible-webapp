@@ -20,14 +20,14 @@ export async function loadMeditateData() {
 type Result = TypeResult & { run: number };
 
 /** The steppers of an exercise: a number with − and +. */
-function Stepper({ name, shown, value, min, max, onChange }: { name: string; shown: string; value: number; min: number; max: number; onChange: (v: number) => void }) {
+function Stepper({ name, shown, value, min, max, onChange, hint = 'Alt+↑/↓' }: { hint?: string; name: string; shown: string; value: number; min: number; max: number; onChange: (v: number) => void }) {
   return (
     <div className="flex flex-wrap items-center gap-2 text-sm">
       <span className="text-muted">{name}</span>
       <Button size="sm" aria-label="Menos" disabled={value <= min} onClick={() => onChange(value - 1)}>−</Button>
       <span className="tabular min-w-10 text-center font-semibold">{shown}</span>
       <Button size="sm" aria-label="Mais" disabled={value >= max} onClick={() => onChange(value + 1)}>+</Button>
-      <span className="text-muted">(Alt+↑/↓)</span>
+      <span className="text-muted">({hint})</span>
     </div>
   );
 }
@@ -70,9 +70,10 @@ export function MeditateFlow({ lang, at, text }: { lang: Lang; at: { bookIdx: nu
       else if (e.key === 'ArrowLeft') setTab(KINDS[Math.max(0, index - 1)].id);
       else if (e.key === 'ArrowUp' || e.key === 'ArrowDown') {
         const up = e.key === 'ArrowUp' ? 1 : -1;
-        if (tab === 'parecidos') setSimilarIdx(Math.min(Math.max(0, similarCount - 1), Math.max(0, similarIdx + up)));
-        else if (param) setValue(value + up * param.step);
+        if (param) setValue(value + up * param.step);
         else return;
+      } else if ((e.key === 'PageUp' || e.key === 'PageDown') && tab === 'parecidos') {
+        setSimilarIdx(Math.min(Math.max(0, similarCount - 1), Math.max(0, similarIdx + (e.key === 'PageDown' ? 1 : -1))));
       } else return;
       e.preventDefault();
     };
@@ -134,7 +135,7 @@ export function MeditateFlow({ lang, at, text }: { lang: Lang; at: { bookIdx: nu
       )}
 
       {tab === 'parecidos' && (
-        <Similarity lang={lang} at={at} index={similarIdx} onIndex={setSimilarIdx} onCount={setSimilarCount} passed={passed.parecidos} onDone={(r) => setPassed((p) => ({ ...p, parecidos: { ...r, run: similarIdx } }))} />
+        <Similarity lang={lang} at={at} tabWords={value} onTabWords={setValue} index={similarIdx} onIndex={setSimilarIdx} onCount={setSimilarCount} passed={passed.parecidos} onDone={(r) => setPassed((p) => ({ ...p, parecidos: { ...r, run: similarIdx } }))} />
       )}
 
       {tab === 'resumo' && (
@@ -172,7 +173,7 @@ export function MeditateFlow({ lang, at, text }: { lang: Lang; at: { bookIdx: nu
 }
 
 /** Verses with Strong's words and synonyms in common with this one; one at a time, written from the first letters. */
-function Similarity({ lang, at, index, onIndex, onCount, passed, onDone }: { lang: Lang; at: { bookIdx: number; chapterIdx: number; verseIdx: number }; index: number; onIndex: (n: number) => void; onCount: (n: number) => void; passed?: Result; onDone: (r: TypeResult) => void }) {
+function Similarity({ lang, at, tabWords, onTabWords, index, onIndex, onCount, passed, onDone }: { lang: Lang; at: { bookIdx: number; chapterIdx: number; verseIdx: number }; tabWords: number; onTabWords: (n: number) => void; index: number; onIndex: (n: number) => void; onCount: (n: number) => void; passed?: Result; onDone: (r: TypeResult) => void }) {
   const state = useAsync(async () => {
     await loadGroups(['crossrefsUtils', 'greekRefs', 'hebrewRefs']);
     const bible = bibleFor(lang);
@@ -192,7 +193,8 @@ function Similarity({ lang, at, index, onIndex, onCount, passed, onDone }: { lan
   const verse = verseWords(bible[b]?.chapters[c - 1]?.[v - 1] ?? '');
   return (
     <div className="grid gap-3">
-      <Stepper name="Versículo parecido" shown={`${i + 1} de ${list.length}`} value={i} min={0} max={list.length - 1} onChange={(n) => onIndex(n)} />
+      <Stepper name="Palavras por Tab" shown={String(tabWords)} value={tabWords} min={1} max={16} onChange={onTabWords} hint="Alt+↑/↓" />
+      <Stepper name="Versículo parecido" shown={`${i + 1} de ${list.length}`} value={i} min={0} max={list.length - 1} onChange={(n) => onIndex(n)} hint="Alt+PgUp/PgDn" />
       <div>
         <p className="font-serif font-semibold text-primary">{bible[b].name} {c}:{v}</p>
         <p className="text-sm text-muted">
@@ -200,8 +202,8 @@ function Similarity({ lang, at, index, onIndex, onCount, passed, onDone }: { lan
           {current.synonyms.length > 0 && ` · sinónimos: ${current.synonyms.slice(0, 4).map(([x, y]) => `${x} ≈ ${y}`).join(', ')}`}
         </p>
       </div>
-      <TypeVerse key={`${b}.${c}.${v}`} words={verse} mode="initials" onDone={onDone} />
-      {passed && <p className="text-sm text-success">✓ Já escreveu um parecido. Alt+↑/↓ muda de versículo.</p>}
+      <TypeVerse key={`${b}.${c}.${v}:${tabWords}`} words={verse} mode="initials" tabWords={tabWords} onDone={onDone} />
+      {passed && <p className="text-sm text-success">✓ Já escreveu um parecido. Alt+PgDn passa ao seguinte.</p>}
     </div>
   );
 }

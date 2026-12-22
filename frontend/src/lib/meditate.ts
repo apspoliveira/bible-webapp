@@ -89,7 +89,7 @@ export const KINDS: { id: Kind; label: string; why: string }[] = [
   { id: 'soiniciais', label: 'Só iniciais', why: 'Escreva apenas a primeira letra de cada palavra, de memória: é o jeito mais rápido de percorrer o versículo inteiro.' },
   { id: 'inverso', label: 'Ao contrário', why: 'Escreva as palavras da última para a primeira. Obriga a ver cada palavra por si, fora do ritmo habitual.' },
   { id: 'memoria', label: 'De memória', why: 'Sem nada à vista. «Dica» mostra uma letra de cada vez.' },
-  { id: 'parecidos', label: 'Parecidos', why: 'Versículos com palavras Strong e sinónimos em comum com este. Escreva-os com as primeiras letras à vista.' },
+  { id: 'parecidos', label: 'Parecidos', why: 'Versículos com palavras Strong e sinónimos em comum com este. Complete-os com Tab (várias palavras de cada vez) e escrevendo, com as primeiras letras à vista.' },
   { id: 'resumo', label: 'Resumo', why: 'O que fez em cada separador. Guarde a meditação: conta como uma revisão na lista de memorização.' },
 ];
 
@@ -120,6 +120,8 @@ export function paramOf(id: Kind, list: string[]): Param | undefined {
       return { name: 'Palavras por Tab', min: 1, max: Math.max(1, list.length), step: 1, def: 1, show: (v) => String(v) };
     case 'tabletras':
       return { name: 'Letras por Tab', min: 1, max: longest, step: 1, def: 1, show: (v) => String(v) };
+    case 'parecidos':
+      return { name: 'Palavras por Tab', min: 1, max: 16, step: 1, def: 2, show: (v) => String(v) };
     case 'inverso':
       return { name: 'À vista', min: 0, max: 2, step: 1, def: 1, show: (v) => ['as palavras todas', 'as primeiras letras', 'nada'][v] };
     default:

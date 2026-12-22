@@ -8,6 +8,7 @@ import { MediaTab } from './media-tab';
 import { AllCollectionsTab, CollectionTab } from './sources-tab';
 import { COLLECTIONS } from '@/lib/study-library';
 import { ReferencesTab } from './references-tab';
+import { SimilarTab } from './similar-tab';
 import { TextTab } from './text-tab';
 import { BeliefsTab, QuizTab, WorksTab, WrittenTab } from './theology-tab';
 
@@ -56,7 +57,17 @@ export function PassageStudy({ books, passage, rememberTabs, startAt }: { books:
       id: 'g-refs',
       label: 'Referências',
       icon: <Network aria-hidden className="size-4" />,
-      content: <ReferencesTab books={books} passage={passage} />,
+      content: (
+        <Tabs compact
+          label="Referências"
+          remember={rememberTabs && `${rememberTabs}:g-refs`}
+          defaultId={startAt?.sub['g-refs']}
+          tabs={[
+            { id: 'tsk', label: 'Cruzadas (TSK)', content: <ReferencesTab books={books} passage={passage} /> },
+            { id: 'similar', label: 'Parecidos', content: <SimilarTab books={books} passage={passage} /> },
+          ]}
+        />
+      ),
     },
     {
       id: 'g-sources',

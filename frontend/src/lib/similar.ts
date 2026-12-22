@@ -25,7 +25,7 @@ function documentFrequency(table: NonNullable<StrongTable>, stop: (code: string)
 }
 
 /** The verses that share most Strong's words with this one (rare words weigh more, long verses are not favoured): `max` of them, best first. */
-export function similarByStrong(table: StrongTable, book: number, chapter: number, verse: number, stop: (code: string) => boolean, max = 40): Similar[] {
+export function similarByStrong(table: StrongTable, book: number, chapter: number, verse: number, stop: (code: string) => boolean, max = 40, only?: number): Similar[] {
   if (!table) return [];
   const mine = new Set(codesOf(table, book, chapter - 1, verse - 1, stop));
   if (mine.size === 0) return [];
@@ -33,7 +33,7 @@ export function similarByStrong(table: StrongTable, book: number, chapter: numbe
   const total = [...df.values()].length ? Math.max(...df.values()) * 4 : 1;
   const out: Similar[] = [];
   table.forEach((bk, b) =>
-    bk?.forEach((ch, c) =>
+    (only === undefined || only === b) && bk?.forEach((ch, c) =>
       ch?.forEach((_, v) => {
         if (b === book && c === chapter - 1 && v === verse - 1) return;
         const codes = codesOf(table, b, c, v, stop);
@@ -54,10 +54,10 @@ export interface Lexical {
 }
 
 /** The `max` verses closest to this one by Strong's words in common and by synonyms in common (the cross references are not used). */
-export function similarVerses(books: BibleBook[], table: StrongTable, lex: Lexical, book: number, chapter: number, verse: number, max = 5): Similar[] {
+export function similarVerses(books: BibleBook[], table: StrongTable, lex: Lexical, book: number, chapter: number, verse: number, max = 5, only?: number): Similar[] {
   const mineText = books[book]?.chapters[chapter - 1]?.[verse - 1] ?? '';
   const words = lex.buildSourceWordSet([mineText]);
-  return similarByStrong(table, book, chapter, verse, lex.isStrongStopWord, 60)
+  return similarByStrong(table, book, chapter, verse, lex.isStrongStopWord, Math.max(60, max * 2), only)
     .map((s) => {
       const text = books[s.ref[0]]?.chapters[s.ref[1] - 1]?.[s.ref[2] - 1] ?? '';
       const found = lex.findSynonymMatches(words, text);

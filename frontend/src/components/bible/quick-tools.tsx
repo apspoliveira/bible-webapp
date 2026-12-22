@@ -1,7 +1,9 @@
 import { Bookmark, BookmarkCheck, Maximize2, Moon, Network, Pencil } from 'lucide-react';
 import { useEffect, useState } from 'react';
-import { Link } from 'react-router';
+import { Link, useLocation } from 'react-router';
 import { Button } from '@/components/ui/button';
+import { InlineMeditate } from '@/components/study/inline-meditate';
+import { InlineTrain } from '@/components/study/inline-train';
 import { PracticeButton } from '@/components/study/practice';
 import type { BibleBook } from '@/lib/legacy';
 import { toggleWithUndo } from '@/lib/memo-undo';
@@ -50,19 +52,28 @@ export function MemoButton({ books, passage, origin }: { books: BibleBook[]; pas
 /** What can be done with a passage at a glance: all sources, memorise, train, practise, open as a page. */
 export function QuickTools({ books, passage: p, pageLink = true, origin }: { books: BibleBook[]; passage: Passage; pageLink?: boolean; origin?: { source: string; context: string } }) {
   const at = `book=${p.bookIdx}&chapter=${p.chapter}&verse=${p.verseStart}`;
+  const [tool, setTool] = useState<'train' | 'meditate' | null>(null);
+  const onMeditatePage = useLocation().pathname.endsWith('/praticar/meditar');
+  const toggle = (next: 'train' | 'meditate') => setTool((cur) => (cur === next ? null : next));
+  const key = `${p.bookIdx}.${p.chapter}.${p.verseStart}`;
+  // a tool belongs to one verse: another verse closes it
+  const [forKey, setForKey] = useState(key);
+  if (forKey !== key) {
+    setForKey(key);
+    setTool(null);
+  }
   return (
+    <>
     <div className="mb-3 flex flex-wrap gap-1.5" role="group" aria-label="Ferramentas da passagem">
       <MemoButton books={books} passage={p} origin={origin} />
-      <Button asChild size="sm" variant="soft">
-        <Link to={`/praticar/memorizar?${at}`}>
-          <Pencil aria-hidden /> Treinar
-        </Link>
+      <Button size="sm" variant={tool === 'train' ? 'primary' : 'soft'} aria-pressed={tool === 'train'} onClick={() => toggle('train')}>
+        <Pencil aria-hidden /> Treinar
       </Button>
-      <Button asChild size="sm" variant="soft">
-        <Link to={`/praticar/meditar?ref=${p.bookIdx}.${p.chapter}.${p.verseStart}`} title="Escrever o versículo em várias voltas, com ênfase, paráfrase e oração">
+      {!onMeditatePage && (
+        <Button size="sm" variant={tool === 'meditate' ? 'primary' : 'soft'} aria-pressed={tool === 'meditate'} onClick={() => toggle('meditate')} title="Exercícios de escrita do versículo, um por separador">
           <Moon aria-hidden /> Meditar
-        </Link>
-      </Button>
+        </Button>
+      )}
       <PracticeButton passages={[p]} className="" />
       <Button asChild size="sm" variant="ghost">
         <Link to={`/estudar/referencias?${at}&toChapter=${p.chapterEnd}&toVerse=${p.verseEnd}&sources=all`}>
@@ -77,5 +88,8 @@ export function QuickTools({ books, passage: p, pageLink = true, origin }: { boo
         </Button>
       )}
     </div>
+    {tool === 'train' && <InlineTrain books={books} passage={p} />}
+    {tool === 'meditate' && <InlineMeditate books={books} passage={p} />}
+    </>
   );
 }

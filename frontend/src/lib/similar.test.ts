@@ -14,3 +14,11 @@ describe('similarByStrong', () => {
     expect(similarByStrong(table, 0, 1, 1, (c) => c === 'G1')).toEqual([]);
   });
 });
+
+describe('similarByStrong by book', () => {
+  it('keeps only the chosen book', () => {
+    const two = [table[0], [[['G1', 'G2']]]];
+    expect(similarByStrong(two, 0, 1, 1, () => false, 40, 1).map((s) => s.ref[0])).toEqual([1]);
+    expect(similarByStrong(two, 0, 1, 1, () => false, 40, 0).every((s) => s.ref[0] === 0)).toBe(true);
+  });
+});

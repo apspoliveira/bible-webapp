@@ -2,7 +2,7 @@ import { CONTENT_ID } from '@/lib/scroll';
 import { useStaleServerNotice } from '@/lib/stale-server';
 import { useEffect, useLayoutEffect, useRef } from 'react';
 import { Outlet, useLocation, useNavigationType } from 'react-router';
-import { restoreScroll, saveScroll } from '@/lib/page-state';
+import { restorePanelScroll, restoreScroll, saveScroll } from '@/lib/page-state';
 import { Toaster } from 'sonner';
 import { AREA_KEY, ALL_ITEMS, HOME, groupOf, isActive } from '@/lib/routes';
 import { useTheme } from '@/lib/theme';
@@ -30,9 +30,16 @@ export function AppShell() {
   useLayoutEffect(() => {
     lastKey.current = key; // before the browser reports the scroll the new page caused
   }, [key]);
+  const cancelRestore = useRef<() => void>(undefined);
   useEffect(() => {
-    if (navigationType === 'POP') return restoreScroll(key);
+    // a page that rewrites its own address (replace) must not stop a restore that is under way
+    if (navigationType !== 'REPLACE') cancelRestore.current?.();
+    if (navigationType === 'POP') {
+      cancelRestore.current = restoreScroll(key);
+      return;
+    }
     document.getElementById(CONTENT_ID)?.scrollTo({ top: 0 });
+    if (navigationType === 'PUSH' && !window.location.search) cancelRestore.current = restorePanelScroll();
   }, [key, navigationType]);
 
   useEffect(() => {

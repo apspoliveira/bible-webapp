@@ -8,7 +8,7 @@ import { KINDS, paramOf, planOf, readMeditations, saveMeditation, verseWords, ty
 import { seedOf } from '@/lib/memorize';
 import { usePageState } from '@/lib/page-state';
 import { bibleFor, type Lang } from '@/lib/practice';
-import { similarVerses, type Lexical, type Similar } from '@/lib/similar';
+import { fetchNear, similarVerses, type Lexical, type Similar } from '@/lib/similar';
 import { cn } from '@/lib/utils';
 import { useAsync } from '@/lib/use-async';
 
@@ -179,13 +179,15 @@ function Similarity({ lang, at, tabWords, onTabWords, index, onIndex, onCount, p
     const bible = bibleFor(lang);
     const lex = window.CrossrefsUtils as unknown as Lexical;
     const table = (at.bookIdx < 39 ? window.BDB_VERSE_STRONGS : window.THAYER_VERSE_STRONGS) as unknown as Parameters<typeof similarVerses>[1];
-    return similarVerses(bible, table, lex, at.bookIdx, at.chapterIdx + 1, at.verseIdx + 1, 5);
+    const here: [number, number, number] = [at.bookIdx, at.chapterIdx + 1, at.verseIdx + 1];
+    const near = await fetchNear(here);
+    return similarVerses(bible, table, lex, at.bookIdx, at.chapterIdx + 1, at.verseIdx + 1, 5, undefined, near ?? {});
   });
   const list: Similar[] = state.status === 'ready' ? state.data : [];
   useEffect(() => onCount(list.length), [list.length, onCount]);
   if (state.status === 'loading') return <p className="text-sm text-muted">A procurar versículos com palavras em comum…</p>;
   if (state.status === 'error') return <p className="text-sm text-danger">{state.error}</p>;
-  if (!list.length) return <p className="text-sm text-muted">Não há versículos com palavras Strong em comum suficientes com este.</p>;
+  if (!list.length) return <p className="text-sm text-muted">Nenhuma fonte adventista cita este versículo perto de outro (ou o servidor precisa de ser reiniciado).</p>;
   const bible = bibleFor(lang);
   const current = list[Math.min(index, list.length - 1)];
   const i = Math.min(index, list.length - 1);

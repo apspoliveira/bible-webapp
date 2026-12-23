@@ -21,7 +21,7 @@
     main.container { max-width: 1200px; }
     #readerLayout { display: grid; grid-template-columns: 19rem minmax(0, 1fr); gap: 1rem; align-items: start; }
     #readerSide { position: sticky; top: .5rem; }
-    #readerSide #studySection { height: calc(100vh - 17rem); min-height: 12rem; }
+    #readerSide #tocList { max-height: calc(100vh - 11rem); }
     #readerLayout:has(#readerControls.d-none), body.lib-study-open #readerLayout { display: block; }
     body.lib-study-open #readerSide { position: static; }
   }
@@ -44,6 +44,16 @@
     #readerToolbar .ms-auto { margin-left: 0 !important; }
     #readerToolbar #readerPosition { font-size: .85rem; }
   }
+  /* contents: whole titles, the current one marked */
+  #tocList { position: relative; max-height: 50vh; min-height: 8rem; overflow-y: auto; margin: 0 -.5rem; }
+  .toc-item { display: block; width: 100%; text-align: left; border: 0; background: none; color: inherit; font-size: .9rem; line-height: 1.35; padding: .4rem .5rem; border-radius: .5rem; }
+  .toc-item:hover { background: var(--bs-secondary-bg); }
+  .toc-item[aria-current] { background: var(--bs-primary-bg-subtle); color: var(--bs-primary-text-emphasis); font-weight: 600; }
+  .toc-part { margin-top: .5rem; font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; color: var(--bs-secondary-color); }
+  /* one row: where you are and the two arrows on the left, the tools on the right */
+  #readerLayout.one-part :is(#chapterPrevious, #chapterNext, #bottomChapterPrevious, #bottomChapterNext) { display: none; }
+  #readerToolbar #readerPosition { font-size: .9rem; white-space: nowrap; }
+  #readerTools:not([open]) { display: none; }
   /* searching has no contents column and no chapter buttons */
   #readerLayout:has(#readerControls.d-none) :is(#readerSide, .reader-only) { display: none !important; }
 </style>
@@ -237,10 +247,10 @@
   <section id="readerControls" class="card shadow-sm mb-3"><div class="card-body">
     <details id="tocPanel" open>
       <summary class="fw-semibold mb-2" style="cursor: pointer;">Índice do livro</summary>
-    <label class="form-label" for="tocFilter">Encontrar capítulo ou secção</label>
+    <label class="visually-hidden" for="tocFilter">Encontrar capítulo ou secção</label>
     <input id="tocFilter" class="form-control mb-2" type="search" placeholder="Filtrar pelo título ou número…">
-    <label class="form-label" for="studySection">Capítulos e secções do livro</label>
-    <select id="studySection" class="form-select" size="7" aria-describedby="tocStatus"></select>
+    <select id="studySection" class="d-none" tabindex="-1" aria-hidden="true"></select>
+    <nav id="tocList" aria-label="Capítulos e secções do livro"></nav>
     <p id="tocStatus" class="form-text mb-0" role="status" aria-live="polite"></p>
     </details>
   </div></section>
@@ -254,10 +264,12 @@
       <button id="chapterNext" class="btn btn-outline-secondary btn-sm" type="button">Capítulo seguinte</button>
       <button id="audioReadBtn" class="btn btn-outline-primary btn-sm ms-auto" type="button" aria-pressed="false">Ouvir leitura</button>
       <button id="saveChapterTreasureBtn" class="btn btn-outline-warning btn-sm" type="button">Guardar nos Tesouros</button>
+      <button id="readerOptionsBtn" class="btn btn-outline-secondary btn-sm" type="button" aria-expanded="false" aria-controls="readerTools"><i class="bi bi-sliders" aria-hidden="true"></i> Opções de leitura</button>
     </div>
   <details id="readerTools" class="card shadow-sm mb-3">
-    <summary class="card-body py-2 fw-semibold" style="cursor: pointer;">Marcar palavras e traduzir</summary>
-    <div class="card-body pt-0">
+    <summary class="visually-hidden">Opções de leitura</summary>
+    <div class="card-body">
+  <div id="paraBibleBar" class="ss-para-bar mb-3 d-none"></div>
   <div id="wordMarkTools"></div>
     <div class="form-check mb-0">
       <input id="autoTranslate" class="form-check-input" type="checkbox">
@@ -295,7 +307,6 @@
       <h2 id="studyHeading" class="h5"></h2>
       <p id="studyMeta" class="small text-secondary mb-0 d-none"></p>
     </header>
-    <div id="paraBibleBar" class="ss-para-bar mb-3 d-none"></div>
     <div id="studyContent"></div>
     <nav id="readerBottomNav" class="d-none flex-wrap align-items-center gap-2 mt-3" aria-label="Navegação da leitura">
       <button id="bottomChapterPrevious" class="btn btn-outline-secondary btn-sm" type="button">Capítulo anterior</button>
@@ -383,7 +394,7 @@
 <script src="src/js/autocomplete.js"></script>
 <script src="src/js/message-ideas-store.js?v=1"></script>
 <script src="src/js/practice-source-context.js?v=4"></script>
-<script src="src/js/inline-practice.js?v=7"></script>
+<script src="src/js/inline-practice.js?v=9"></script>
 <script src="src/js/sabbath-school-refs.js"></script>
 <script src="src/js/sabbath-school-bible-search.js?v=2"></script>
 <script src="src/js/sabbath-school-study.js?v=40"></script>
@@ -394,7 +405,7 @@
   }
 </script>
 <script src="src/js/library-groups.js"></script>
-<script src="src/js/study-library.js?v=35"></script>
+<script src="src/js/study-library.js?v=36"></script>
 <script src="src/js/library-media.js?v=6"></script>
 <script src="src/js/music-licensed.js"></script>
 <script>

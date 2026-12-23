@@ -12,6 +12,7 @@ import { Checkbox, Field, Segmented, Select } from '@/components/ui/field';
 import { FONTS, useAppearance } from '@/lib/editor-appearance';
 import { loadGroups } from '@/lib/legacy';
 import { dueToday } from '@/lib/spaced';
+import { usePageState } from '@/lib/page-state';
 import { bibleFor, clampRef, loadBible, loadPractice, savePractice, type Lang, type Practice, type VerseRef } from '@/lib/practice';
 import '@/components/practice/practice.css';
 
@@ -54,11 +55,13 @@ function refFrom(params: URLSearchParams): VerseRef | null {
 
 function PracticeView() {
   const [params, setParams] = useSearchParams();
+  // the verse of this history entry: «Voltar» comes to the verse that was being practised, not to the one in the address
+  const [entryRef, setEntryRef] = usePageState<VerseRef | null>('practice-ref', () => refFrom(params));
   const [practice, setPractice] = useState<Practice>(() => {
     const saved = loadPractice();
-    return { ...saved, ...clampRef(bibleFor(saved.lang), refFrom(params) ?? saved) };
+    return { ...saved, ...clampRef(bibleFor(saved.lang), entryRef ?? saved) };
   });
-  const [tab, setTab] = useState<Tab>(() => tabFrom(params));
+  const [tab, setTab] = usePageState<Tab>('practice-tab', () => tabFrom(params));
   const [memo, setMemo] = useState<MemoItem[]>(() => window.BibleMemoList!.getAll() as MemoItem[]);
   const { appearance, update, style } = useAppearance();
   const [meditateSeen, setMeditateSeen] = useState(false);
@@ -68,6 +71,7 @@ function PracticeView() {
   }, [tab]);
 
   useEffect(() => savePractice(practice), [practice]);
+  useEffect(() => setEntryRef({ bookIdx: practice.bookIdx, chapterIdx: practice.chapterIdx, verseIdx: practice.verseIdx }), [practice.bookIdx, practice.chapterIdx, practice.verseIdx, setEntryRef]);
 
   const setVerse = useCallback((ref: VerseRef) => setPractice((p) => ({ ...p, ...clampRef(bibleFor(p.lang), ref) })), []);
 
@@ -78,7 +82,7 @@ function PracticeView() {
       const lang: Lang = p.lang === 'en' ? 'pt' : p.lang;
       return { ...p, lang, ...clampRef(bibleFor(lang), { bookIdx, chapterIdx: chapter - 1, verseIdx: verse - 1 }) };
     });
-  }, []);
+  }, [setTab]);
 
   // the review of the day: the verses due today, one after the other; a verse leaves the list as soon as its review is recorded
   const due = dueToday(memo);
@@ -101,13 +105,16 @@ function PracticeView() {
   };
 
   // a link followed while the page is already open
+  const followed = useRef(params);
   useEffect(() => {
+    if (followed.current === params) return; // on arrival the state above already read the address
+    followed.current = params;
     const ref = refFrom(params);
     if (ref) {
       setVerse(ref);
       setTab('verse');
     } else if (params.get('tab')) setTab(tabFrom(params));
-  }, [params, setVerse]);
+  }, [params, setVerse, setTab]);
 
   // the study panel must exist before the verse (a child) asks it to show anything
   useLayoutEffect(() => {

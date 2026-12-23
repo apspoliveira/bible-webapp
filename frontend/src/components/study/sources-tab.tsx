@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Loading, Notice } from '@/components/page';
 import { loadGroups, type BibleBook } from '@/lib/legacy';
 import { formatPassage, versesOf, type Passage } from '@/lib/passage';
-import { bookHref, fetchLibraryVerses, plural, refRanges, searchHref, verseKeys, type CollectionSpec, type LibraryBook, type LibraryVerses } from '@/lib/study-library';
+import { bookHref, bySubstance, fetchLibraryVerses, plural, hitSubstance, refRanges, searchHref, verseKeys, type CollectionSpec, type LibraryBook, type LibraryVerses } from '@/lib/study-library';
 import { PracticeButton } from './practice';
 import { RefText, StudyLink, TranslatedText } from './ref-text';
 
@@ -14,7 +14,7 @@ const PAGE = 10;
 function Book({ spec, book, books }: { spec: CollectionSpec; book: LibraryBook; books: BibleBook[] }) {
   const english = book.language === 'eng';
   return (
-    <section className="grid gap-1.5 rounded-xl border border-border bg-surface p-3">
+    <section className="grid min-w-0 gap-1.5 rounded-xl border border-border bg-surface p-3 [overflow-wrap:anywhere]">
       <h4 className="text-base font-semibold">{english ? <TranslatedText text={book.title} /> : book.title}</h4>
       <p className="flex flex-wrap items-center gap-2 text-sm text-muted">
         {book.group && <span>{book.group}</span>}
@@ -23,6 +23,7 @@ function Book({ spec, book, books }: { spec: CollectionSpec; book: LibraryBook; 
         {book.language === 'spa' && <span title="Em espanhol" className="rounded bg-surface-2 px-1.5 font-semibold">ES</span>}
       </p>
       <PracticeButton
+        quiet
         passages={refRanges(book.hits.flatMap((h) => h.allRefs ?? []))}
         label={`Praticar de memória os textos ${spec.self}`}
         origin={{ collection: spec.collection, id: book.id }}
@@ -62,7 +63,7 @@ export function CollectionTab({ books, passage: p, spec }: { books: BibleBook[];
   const keys = useMemo(() => verseKeys(versesOf(books, p)), [books, p]);
   useEffect(() => {
     let alive = true;
-    loadGroups(['lexiconCode']).catch(() => undefined); // for the automatic translation of English books
+    loadGroups(['lexiconCode', 'kjv']).catch(() => undefined); // for the automatic translation of English books
     fetchLibraryVerses(spec.collection, keys).then(
       (d) => alive && setData(d),
       () => alive && setData('error'),
@@ -99,7 +100,7 @@ export function CollectionTab({ books, passage: p, spec }: { books: BibleBook[];
       <h3 aria-live="polite" className="font-serif text-lg font-semibold">{title}</h3>
       <p className="text-sm text-muted">Parágrafos de {spec.what} da biblioteca que citam este texto. «Abrir no livro» mostra o parágrafo no seu contexto. Os textos em inglês são traduzidos automaticamente.</p>
       <PracticeButton passages={refRanges(data.books.flatMap((b) => b.hits.flatMap((h) => h.allRefs ?? [])))} label="Prática livre com todos os textos citados nesta aba" />
-      {data.books.slice(0, shown).map((b) => <Book key={b.id} spec={spec} book={b} books={books} />)}
+      {bySubstance(data.books, (hit) => hitSubstance(books, p, hit)).slice(0, shown).map((b) => <Book key={b.id} spec={spec} book={b} books={books} />)}
       {shown < data.books.length && (
         <Button variant="ghost" size="sm" className="justify-self-start" onClick={() => setShown((n) => n + PAGE)}>
           Mostrar mais {Math.min(PAGE, data.books.length - shown)} ({data.books.length - shown} por ver)

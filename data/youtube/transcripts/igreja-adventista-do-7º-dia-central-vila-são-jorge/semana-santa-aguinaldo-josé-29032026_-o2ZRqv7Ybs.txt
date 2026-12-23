@@ -1,0 +1,488 @@
+[00:00] Ceu sua paixão revelou que existe um Deus
+[00:10] vencedor.
+[00:21] Amém. Até o final da semana a gente aprende. Amém.
+[00:26] Isso nos pequenos grupos também. Uma
+[00:39] boa noite a todos. >> Que todos sejam bem-vindos à primeira noite de programação, né, da Semana Santa. que estes dias não seja só apenas
+[00:51] uma repetição, mas oportunidade, né, de renovação da nossa fé em Cristo Jesus. >> Amém.
+[01:02] >> Oremos, >> irmãos. Oremos. Pai querido, eh diante daqui da tua presença, te peço que o Senhor derrame a
+[01:13] plenitude do teu espírito na tua casa, nos teus filhos.
+[01:18] abençoe esse sermão, abençoe quem não pôde vir, Pai, que o Senhor cuide de cada um, que eles possam também receber a presença do Teu Santo Espírito nas
+[01:28] suas casas, pai. e que possamos eh com amor, sabedoria, receber tudo aquilo que
+[01:39] for pregado aqui, Pai, para que possamos ir para nossas casas cheias do teu Santo Espírito e na certeza que estamos debaixo da tua graça, Pai. É isso que eu
+[01:50] te peço e agradeço. Esteja também com Agnaldo, que ele não fale de si mesmo, fale cheio do teu Santo Espírito, ó Deus. Por isso que eu te peço, agradeço em nome de Jesus. Amém. Eu
+[02:06] acho que era melhor ter esse microfone. Aqui tá baixo.
+[02:52] Boa noite, irmãos. >> Boa noite. >> Chegou um momento agora que muita gente gosta, né?
+[02:57] >> Quem não gosta de ganhar, aprende. >> Quem não gosta de ganhar presente? >> Nessa noite maravilhosa, vamos começar dando prêmio, né?
+[03:03] E aqueles que tiver o número até 70, vamos começar aí que nós saamos daqui não só com o poder do Espírito Santo, mas um brinde para celebrar a semana
+[03:14] santa, né? >> Ol até 70.
+[03:35] 61 >> a idade de junhor.
+[03:41] >> 60 70 >> 70 até 60 >> é até 60.
+[03:50] >> Ah, então Dina, >> alguém não recebeu >> aqui, ó. Ô Amanda, tem alguém pessoas aqui que vão querer
+[04:02] >> eu não recebi. >> Levante a mão quem não recebeu.
+[04:09] Até 70, né? >> É até 60.
+[04:20] >> Escapou. Essa idade 64
+[04:31] >> 60 para baixo. Baixo, >> tá, Dina? De 60 para baixo.
+[04:48] >> Zero até 60.
+[04:58] Opa, calibre 38. >> 38.
+[05:11] Ean, fica à vontade.
+[05:24] >> Mais um. Dina. Próximo.
+[05:34] >> A idade de Cristo. >> 33 >> 33. Dou-lhe uma.
+[05:40] Pode, dou-lhe duas. Roda ali. Ninguém não.
+[05:47] Roda, roda, roda o Globo. >> Três.
+[05:56] >> Olha, 27. >> A idade do Iraio. >> A idade é minha, né?
+[06:05] >> 27. >> Alexandre pegou agora. >> Pegou agora. Vai.
+[06:14] Acabou de >> Ele acabou de acabou de pegar agora aqui, ó.
+[06:23] >> Pega aí. Olha qualquer um.
+[06:29] >> Olha só. >> Próximo. >> Próximo.
+[06:43] Mais um. >> Próximo >> 41.
+[06:53] >> Sal.
+[07:04] Se demorar vou mandar rodar. Pode escolher.
+[07:18] >> Vamos sortear o, né? O último, próximo. >> Mais um pão.
+[07:26] 24. >> 24.
+[07:31] >> Homilton. >> Humilton. Faz bem para cela hoje, mano. Legal.
+[07:48] Pode >> amor. Boa noite, irmão.
+[08:56] A >> e a >> boa noite, igreja. Boa noite. >> Bção. Que maravilha estarmos aqui para
+[09:10] louvarmos ao Senhor. Para você que não me conhece, meu nome é Aíton. Sou da Ponta da Praia, da igreja da Ponta da Praia em Santos e vim aqui louvar o Senhor. Se você souber, cante comigo. Foi o seu amor.
+[09:55] Sentia solidão. Só via os meus problemas.
+[10:04] Não via a solução.
+[10:09] Eu vi alguém chegando, não pude conhecer.
+[10:18] me disse com carinho, eu só vim para te dizer.
+[10:30] Foi o seu amor que me salvou.
+[10:39] Eu não sabia onde você me ensinou.
+[10:49] O meu coração mudou, Jesus me transformou.
+[10:58] Foi o seu amor que me salvou.
+[11:07] Olhei para aquele homem, então eu me lembrei
+[11:21] daquele rosto triste que um dia eu ajudei.
+[11:30] Fiquei emocionado, com vontade de chorar.
+[11:39] Ao ver o homem que eu salvei, Deus mandou para me salvar.
+[11:51] Foi o seu amor que me salvou. Cte comigo.
+[12:00] Eu não sabia onde você me ensinou.
+[12:10] O meu coração mudou. Jesus me transformou.
+[12:19] Foi o seu amor que me salvou.
+[12:28] Um dia um homem veio aqui morrer para nos salvar.
+[12:38] Se eu quiser o seu poder, preciso ter o amor.
+[12:48] Seu amor foi o seu amor que me salvou. Eu
+[13:04] não sabia onde Jesus me ensinou.
+[13:13] O meu coração mudou. Jesus me transformou.
+[13:25] Foi o seu amor. Foi o seu amor.
+[13:34] Foi o seu amor que me salvou.
+[13:54] Amen.
+[14:23] Nós Vamos. Som >> nós vamos cantar de novo a música tema pra gente aprender, tá? É culpa do do Júnior.
+[14:32] >> Vamos ficar em pé, por favor.
+[14:38] >> Som tá muito alto. >> Som. Som.
+[15:00] Som. Som.
+[15:25] inexplicável amor, o criador do universo veio aqui morrer
+[15:37] uma cruz. Entre espinhos e corruéis,
+[15:47] ele venceu revelando perdão.
+[15:54] Ele é Jesus, o filho de Deus. Por seu amor
+[16:04] céu se abriu.
+[16:11] Ele é Jesus, o meu libertador.
+[16:20] Sua paixão revelou que existe um Deus vencedor.
+[16:37] Ele prometeu que virá para trazer vida eterna.
+[16:46] Por quem a vida deu a cruz, foi por amor que morreu por você.
+[16:59] Ele venceu a batalha final.
+[17:06] Ele é Jesus, o filho de Deus. Por seu amor,
+[17:16] céu se abriu.
+[17:24] >> Ele é Jesus, o meu libertador.
+[17:33] Sua paixão revelou. que existe um Deus vencedor.
+[17:43] Hoje ainda seus braços abertos estão te esperando.
+[17:55] Ele é Jesus, o filho de Deus. Por seu amor o cé céu se abriu.
+[18:13] Ele é Jesus, o meu libertador.
+[18:22] Sua paixão revelou que o amor já venceu. Sua paixão revelou que existe um Deus
+[18:37] vencedor.
+[18:46] >> Amém. Amém.
+[19:04] Querido Deus, nosso Pai eterno, querido Deus, nosso Senhor Jesus Cristo e querido Deus,
+[19:14] Senhor, nos dado essa oportunidade, Senhor, de estarmos aqui na tua casa de oração Espírito
+[19:25] >> amém. >> Obrigado Deus maravilhoso. Obrigado Espírito Santo. Brasil
+[19:38] tem alguns irmãos nossos que não estão presentes, Senhor. A nossa irmã, a nossa irmã Cásia, que ela está enferma, mas o Senhor já está cuidando dela.
+[19:51] >> Amém. e muitos outros, Senhor, que também não puderam vir, mas nós sabemos que o Espírito Santo está atuando na vida deles. Muitíssimo obrigado, Senhor.
+[20:02] Pai, nós sabemos que o céu está festejando porque teus filhos estão aqui no melhor lugar do mundo. E Senhor, nós pedimos porção dobrada do Espírito Santo
+[20:15] em cada um de nós e também no nosso irmão orador, nosso irmão Agnaldo. Que o Espírito Santo atue, que nós possamos receber o que
+[20:27] viemos buscar aqui. E é por Jesus que pedimos e desde já te agradecemos, Senhor. Amém. >> Alexandre, passa para nós, por favor.
+[20:39] Nós teremos um vídeo agora. E depois o nosso irmão Agnaldo irá passar a mensagem.
+[20:48] >> Ao redor da cruz, cada personagem é um espelho de como a humanidade responde a Jesus.
+[21:03] A cruz é o centro, o palco do maior drama da história.
+[21:16] O drama da paixão escrito com amor e com sangue.
+[21:27] O céu silencia. O coração de Deus se parte.
+[21:34] O inocente morre pelos culpados.
+[21:39] O inferno pensa ter vencido. Mas então o túmulo se abre. A vida
+[21:50] vence a morte para sempre.
+[21:59] Semana Santa, 2026, o drama da paixão.
+[22:07] convite para viver essa história, porque você é o motivo da cruz, o drama da paixão,
+[22:19] a história que mudou o destino da humanidade.
+[22:41] Qual o microfone aqui? >> Esse aqui o primeiro.
+[22:49] Alô. Alô. Testando e não alô, alô, alô, alô.
+[23:06] >> Alô, alô. Testando, testando, testando. Alô, alô, alô. Dá para você colocar
+[23:16] aquela voz de homem assim bem? Você consegue aí, Alex?
+[23:22] Me ajuda aí. Vai. Alô, alô, alô.
+[23:28] Tá melhorando, né? Tá. Você tá gostando, Lindomar?
+[23:34] Tá. Então, tá. Se lindomar a prova, então.
+[23:43] Alô. Alô. Tá bom. Eu acho que tá bom assim. Tá bom. Irmãos, boa noite.
+[23:52] >> É bom estarmos aqui mais uma vez para estudarmos a palavra do Senhor.
+[23:57] Uma boa noite também aqueles que nos assistem pela internet. Eu quero dar um abraço especial para minha filha que está me assistindo lá em lá de São José dos Campos.
+[24:10] Tô ficando, tô ficando importante, não é? É. É, beijão, filho.
+[24:18] Pois é, gente, o personagem de hoje é Judas, o Iscariote.
+[24:25] OK? E o título, olha que título interessante, o beijo da morte.
+[24:32] Pesado, né? O beijo da morte. Quem era Judas?
+[24:39] se sabe muito pouco sobre ele. Bíblia fala muito pouco. De onde ele vê, só fala o nome dele e o nome do pai, que é o ele era, o nome do pai dele era Simão.
+[24:51] E ele veio da Judeia, era o único discípulo dos 12. Judas era o único discípulo de de Jesus que era da Judeia. Os outros era praticamente nós
+[25:05] chamaríamos hoje de periferia, né? é de lugares mais simples.
+[25:11] Portanto, então que ele tinha certo uma, sabe, um certo destaque entre os discípulos, né? A procedência dele era era uma procedência boa e os discípulos
+[25:24] reconheciam reconheciam isso. A história de Judas, ela apresenta um triste fim de uma vida que poderia ser
+[25:34] honrado, honrada por Deus. Houvesse Judas morrido antes da sua última viagem a Jerusalém, teria sido considerado digno de um lugar entre os
+[25:49] 12 discípulos e cuja falta muito se faria sentir.
+[25:57] Interessante isso, não é? Bem interessante. Eh, Judas realmente mostra quem ele é, na verdade, na última semana de Jesus aqui na Terra e também
+[26:10] da vida dele, infelizmente, né? Até então ele se parecia bastante com os outros 12. Havia, porém, um desígnio em ser seu
+[26:22] caráter exposto perante o mundo. Seria uma advertência para todos quantos, como ele traíssem sagrados depósitos.
+[26:35] Inclusive, e a assim, o desvio de Judas eh faz lembrar o desvio de Satanás. Satanás, ele vivia lá com Deus diante do
+[26:52] trono. Eh, tudo bem, pastor? Pastor chegou.
+[26:58] Quer vir aqui, pastor? Não. Claro que não, né? E Satanás vivia junto do trono, junto de Deus. Era o quarto do universo, né? assim que a gente sabe. E
+[27:12] no entanto acabou se desviando. E Judas teve 3 anos e meio pertinho de Jesus também se se desviou. Por isso aqui fala o eh
+[27:27] sagrados depósitos. Esses homens tinham tudo para dar certo, tanto Satanás como Judas. Mas, infelizmente isso não aconteceu. Judas ele tinha naturalmente
+[27:42] grande amor ao dinheiro, mas não fora o o bastante corrupto para praticar um ato como trair Jesus. alimentara o mau espírito de avareza até
+[27:58] que se tornara motivo dominante da sua vida, tornando-se escravo de um vício, entregando-se a Satanás para ser impelido a toda extensão
+[28:13] do pecado. Ou seja, a queda de Judas, né, não foi assim algo derrente, né? Foi um processo.
+[28:28] Infelizmente ele foi alimentando, alimentando, alimentando e acabou acontecendo. O que que aconteceu? Olha, Judas se uni aos
+[28:39] discípulos quando as multidões seguiam a Cristo. Ele tive a oportunidade de seguir Jesus dese desde esse momento. Vejam só o que aconteceu na vida de
+[28:51] Judas. Os ensinos de Jesus lhe tocavam o coração.
+[28:56] Ele não era insensível aos sermões, aos ensinos de Jesus.
+[29:03] Judas via os doentes, os coxos, os cegos, aglomerasse em torno de Jesus, vindo de vários lugares ali daquele da de de onde Jesus estava, de aldeias e
+[29:16] cidades vizinhas. Ele testemunhava as poderosas obras do Salvador na cura dos enfermos, na expulsão dos
+[29:26] demônios, na ressurreição de mortos, experimentava em si mesmo o testemunho do poder de Cristo. Ele mesmo sentia isso e reconhecia serem
+[29:41] seus ensinos superiores a tudo quanto ouvira anteriormente.
+[29:49] Ele via que Jesus era um mestre diferente de todos os outros que ele havia conhecido. Realmente, né, sem igual, né, ele amava o grande mestre e
+[30:01] anelava estar com ele. tivera desejo de ser transformado no caráter e na vida e esperava experimentar isso mediante a sua ligação
+[30:16] com Jesus. É isso mesmo. Jesus, porém, como é que ele respondia? Ele não repelira Judas. Não conhecia
+[30:32] Judas desde o começo. Tanto é que a gente sabe que a gente já nos é ensinado que Judas não foi escolhido, ele se escolheu, né? Ele se ofereceu para ser
+[30:45] uns dos discípulos. Jesus sabia que não ia dar certo, mas ele e por ele ser um homem assim inteligente e com de várias habilidades e conhecido pelos
+[30:56] discípulos, então pela influência dele, Jesus falou: "Tudo bem, vamos lá".
+[31:02] Mas uma certa feita, Jesus disse e e Judas ouviu que as raposas têm os seus covis, mas o filho do homem não tem nem onde reclinar a cabeça. Ou seja, ele
+[31:15] tava dizendo que segui-lo por satisfação própria, por desejo, por uma eh algum
+[31:26] algum benefício próprio, falar isso, dificilmente você vai conseguir comigo.
+[31:34] Pois é. Eh, Jesus dera-lhe lugar entre os 12.
+[31:43] É. E sabe qual era a função de Jesus? Qual era o cargo de Jesus entre eles?
+[31:50] Ele era o tesoureiro. Eu falei o quê?
+[31:55] >> Jesus. Qual era Judas, né? Qual era o cargo de Judas com com Jesus? Ele era tesoureiro.
+[32:08] É interessante isso, né? Jesus sabia que Judas roubava. Sabia?
+[32:19] E por que que ele tava ali? Por que que Jesus deu esse cargo para ele?
+[32:24] Que coisa, né? É para justamente ele vencer o seu problema, sabe? Mas seria hoje nós falaríamos assim, que é colocar a raposa para tomar conta do galinheiro, né? Que
+[32:40] coisa, não? Jesus sabia que ele tinha essa tendência mesmo assim, mas ele era muito bom em organização, ele era bom na em gestão,
+[32:53] sabe? E ele era um homem inteligente. Ele não era assim simples. Ele tinha muitas habilidades. Eh, outra coisa que Jesus fez com ele,
+[33:05] confiou-lhe a obra de evangelista e lhe concedeu poder para curar os doentes e expulsar os demônios.
+[33:20] Mateus, capítulo 10, verso 8. Mateus 10 verso 8.
+[33:29] Leiam comigo.
+[33:38] Todos acharam Mateus 10 verso 8.
+[33:45] Quando Jesus instrui os dozes para a primeira, todo mundo achou?
+[33:58] Eh, eles instruindo os 12 paraa primeira comissão evangélica, né?
+[34:03] Ele falou para eles assim no oito: "Curai enfermos, ressuscitai mortos, purificai leprosos, expeli demônios, de graça recebestes
+[34:16] e de graça dai." E Judas estava entre os 12. E você pergunta, ele recebeu esses poderes? Com certeza
+[34:27] Jesus concedeu a ele também. E a pergunta então é: o que houve com Judas?
+[34:36] Porque diante de tudo isso, como é que um homem pode se desviar e fazer o que ele fez? Tenho aqui a resposta.
+[34:46] Judas não chegou ao ponto de render-se totalmente a Cristo.
+[34:53] Não renunciou às suas ambições terrenas, nem o seu amor ao dinheiro.
+[35:03] Percebe? Ele foi, andou com Jesus, mas tinha reservas.
+[35:16] A declaração de Jesus em São João, no capítulo capítulo 18 versos 36.
+[35:25] João 18 verso 36.
+[35:32] Aqui Jesus fala para Pilatos isso, mas ele tinha falado isso outras vezes e essas palavras irritava Judas. São João, capítulo 18 versos 36 diz
+[35:45] assim: "Respondeu Jesus: O meu reino não é deste mundo. Se o meu reino fosse deste mundo, os
+[35:55] meus ministros se empenhariam por mim, para que não fosse eu entrego aos judeus, mas agora o meu reino não é daqui." Ele falava isso com frequência e
+[36:06] isso eh deixava Judas bem irritado. Outra passagem tá nesse mesmo livro, no capítulo 6,
+[36:17] capítulo 6 e o verso 53. Agora de João
+[36:29] 6:53 de João.
+[36:34] Todos acharam? Respondeu-lhe Jesus: "Em verdade, em verdade vos digo, se não comerdes a carne do filho do homem e não beberdes o
+[36:45] seu sangue, não tendes vida em vós mesmo." Quando Jesus falava essas coisas, Judas entendeu que
+[36:56] o a proposta dele não era uma proposta terrena.
+[37:02] O que ele oferecia era bens espirituais, não terrenos.
+[37:08] E nisso ele não estava muito preocupado, não. Então essa esse não era realmente a sua prioridade.
+[37:17] Todavia, Judas não fazia oposição aberta.
+[37:22] Lembra alguma coisa? Nem parecia duvidar das lições do Salvador. Até o tempo em casa de Simão, São João capítulo 12,
+[37:32] mesmo livro agora, capítulo 12 e o versos 4.
+[37:39] Capítulo 12, versos 4. Na casa de Simão, quando Maria Madalena quebra o vaso de alabastro e aquele perfume toma toda a casa.
+[37:54] Eh, Judas falou assim: "Mas Judas Iscariot seus discípulos, o que estava para traí-lo, disse: "Por que não se vendeu esse perfume por 300 denários e não se
+[38:09] deu aos pobres?"
+[38:14] A repreensão de Jesus vem no verso 7 e 8.
+[38:20] Jesus, entretanto, disse: "Deixai-a que ela guarde isto para o dia em que me embalsamarem, porque os pobres sempre os tvosco,
+[38:32] mas a mim nem sempre me me entendes, né? Ou me tereis", né?
+[38:41] Ele tava dando essa resposta diretamente a quem? E ele ficou bem irritado, irmãos. aquele dia em diante. Então aí
+[38:52] aí ele começou então mostrar quem era realmente esse discípulo, não é? O evangelista Lucas e Mateus, eles enfatizaram a ganância dele em Mateus 26
+[39:08] a 16. Vamos lá para Mateus agora. Mateus 26 14.
+[39:18] a 16. Mateus 26 14 a 16. Todos acharam?
+[39:29] >> Todos. Então vamos ler.
+[39:34] Então uns dos 12 chamados Judas Iscariotes, indo ter com os principais sacerdotes, propôs eh
+[39:45] propôs que me quereis dar e eu voulo entregarei? Ele perguntou. E pagaram-lhe 30 moedas de prata. E
+[39:56] desse momento em diante buscava a ele uma boa ocasião para entregar Jesus.
+[40:03] Quanto é que ele tava cobrando por esse serviço mesmo?
+[40:08] 30 moedas de prata. A Bíblia fala que eles era um preço pago por um escravo. Em Êxodo, no capítulo 21 32 explica,
+[40:20] irmãos, que esse preço era pago para um escravo morto.
+[40:26] Por exemplo, um um boi foi e matou o escravo do vizinho do do outro que era de outro dono, era do do dono do boi. Então, o dono do boi tinha que pagar,
+[40:37] indenizar o dono do escravo com 30 moedas de prata. E eu fiquei curioso, falei: "Puxa vida, quanto é que seria isso hoje?" Aí eu fui no Google
+[40:52] e alguns comentaristas falam que mais ou menos hoje seria $.000, pouquinho, né? Passando isso para reais, o reais, o
+[41:06] real hoje tá R$ 5,26, daria 15.000 780 15.780.
+[41:19] Preço pago que Judas cobrou para entregar para entregar Jesus. Ridículo, né?
+[41:28] O evangelista João destaca que Judas age sobre uma influência externa. Vamos descobrir quem é eles. João capítulo 6. João capítulo 6 verso 70 e 71.
+[41:51] João capítulo 6 70 71. Todos acharam?
+[41:59] Replicou-lhe Jesus: "Não vos escolhi em número de 12. Contudo, um de vós é o quê?" Tá diabo. Referia ele a quem? Judas, filho de Simão, Iscariotes.
+[42:16] Porque era quem estava para traí-lo, sendo um dos 12. Vamos ler agora João
+[42:26] mesmo, esse mesmo livro no capítulo 13 e o verso 27.
+[42:36] 137. Todos acharam. Amém.
+[42:41] Diz lá assim: "E pois o bocado imediatamente e após o bocado, imediatamente entrou nele Satanás. Então disse Jesus: "O que
+[42:55] pretendes fazer? Faz-o".
+[43:01] Isso aqui aconteceu na ceia. Jesus falou claramente: "Olha, um vai me trair". E alguém perguntou: "Quem é Senhor?"
+[43:10] Ele falou: "Aquele que colocar a mão comigo, na mão, no bocado comigo". E exata aconteceu exatamente isso.
+[43:24] E Jesus então olhou para ele e disse: "O que você tiver que fazer, faz o depressa." Naquele momento, ele rompeu com Jesus. É por isso que a
+[43:34] Bíblia fala que que aconteceu? Imediatamente entrou nele quem?
+[43:42] irreversível, não tinha mais jeito e não tinha mais como retornar. E ele saiu e foi fazer exatamente
+[43:54] o que o diabo queria. Que coisa, não, irmãos?
+[43:59] Impressionante, não é? Pois é.
+[44:06] O combinado, qual era o combinado? Mateus, capítulo 26.
+[44:13] Capítulo 26,
+[44:27] 47 até o 49. O que que ele havia combinado com os sacerdotes? Todo mundo achou? São Mateus 26
+[44:39] 47 até o 49.
+[44:44] Falava ele ainda e quem era Jesus estava falando, viu, irmãos? Eis que chegou Judas, um dos 12, e com ele grande eh turba com espadas e porretes, vinda da
+[44:59] parte dos principais sacerdotes e dos anciãos do povo. Ora, o traidor lhe tinha dado esse sinal: "Quele a quem eu beijar
+[45:10] é é esse. Prendei-o." E logo aproximando-se de Jesus lhe disse: "Salve mestre! Eu que fez o quê? Beijo da morte, né?
+[45:26] Eu fiquei imaginando, irmão, tava lendo isso hoje à tarde, eu fiquei imaginando a cena, né? Mas que sinismo, não?
+[45:35] Eles sabiam onde Jesus se reunia com os discípulos. E por que esse cuidado? Para saber o homem certo? Porque era escuro, né? E de repente alguém se passaria pelo
+[45:46] pelo por Jesus, eles levariam um homem errado. Qual a garantia de prender o homem certo?
+[45:55] Por isso era um sinal. Eu vou chegar perto dele e vou dar um beijo. E sabe o que vocês têm que fazer? O combinado era esse, ó. Pode prender que é esse
+[46:11] verso 50, capítulo 26 e o verso 50 agora, irmãos. E logo
+[46:24] aproximando de Jesus, já li, né? Jesus, porém, lhe disse, como é que Jesus chamou ele?
+[46:32] para que vieste? Nisto aproximando-se eles, deitaram as mãos de Jesus em Jesus e e o prenderam.
+[46:45] Eh, um psiquiatra, não sei se eu vou lembrar o nome dele agora, ele era ateu, se converteu ao cristianismo. Por quê? Porque ele fez um estudo, eu esqueci o
+[46:57] nome dele, como cure. Augusto Curi, né? Augusto. Augusto Curi. Ele começou a fazer um trabalho, né? Ele era ateu e começou a fazer um trabalho para provar sobre assim de grandes
+[47:10] homens e grandes pensadores. E ele cita o nome de vários deles e entre eles estava Jesus. Mas a intenção dele
+[47:20] era provar que Jesus realmente sabe, no máximo foi um homem inteligente.
+[47:27] E ele ficou tão impressionado com Jesus que ele se converteu ao cristianismo. E uma das coisas que ele cita nas palestras que ele dá é justamente dizendo: "Um homem que consegue chamar de amigo o seu traidor
+[47:43] não dá para se descrever. Ele tá muito, ele não pode ser humano como nós, né?
+[47:50] Que coisa, né? E realmente quando Juda se aproxima dele, ele recebe o beijo e pergunta: "Amigo, por que que você tá fazendo isso
+[48:02] comigo?" Né? Eh, em São Mateus 27 agora 3 a 5,
+[48:12] que estamos partindo para uma das horas mais tristes, né?
+[48:17] Capítulo 27 versos 3 a 5 diz assim que eles fizeram o julgamento com Jesus. E Judas, ele tinha esperança que Jesus,
+[48:31] porque aconteceram algumas vezes de de eles quiserem eh prenderem Jesus, Jesus sair simplesmente andando. E dessa vez Judas tinha uma certa
+[48:41] esperança que isso acontecesse e que o povo então por fim aclamasse Jesus como o rei dos judeus. Ele tinha, no fundo, ele tinha essa essa esperança
+[48:54] e ele queria fazer isso também de modo próprio, não esperando que Deus agisse, mas não aconteceu. E quando o julgamento
+[49:05] começou a andar e cada vez a passos largos, né, para que Jesus fosse condenado à morte, aí ele se desespera. E aqui no capítulo 27, o verso 3, diz
+[49:19] assim: "Então Judas, o que o traiu, vendo que Jesus fora condenado, tocado de remorço, devolveu as 30 moedas de prata aos principais sacerdotes, aos
+[49:33] anciãos, dizendo: "Pequei, traindo sangue inocente".
+[49:40] Eles, porém, responderam: "O que nos importa? Isso é contigo, problema seu. Então, Judas, atirando para o santuário as moedas de prata, retirou-se, retirou-se foi o quê,
+[49:54] irmãos? Que pena, né? Uma cena horrível, viu? Cena horrível,
+[50:04] sabe? Vou começar a descrever aqui porque é muito feio mesmo, muito feio. Eh, quem viu, quem passou, era o caminho que Jesus percorria,
+[50:16] né, até ir, até para ir até Pilatos. E realmente foi muito, muito feio.
+[50:24] Jesus sabia que Judas não se arrependera.
+[50:29] A impressão que dá é que sim, né? Jesus sabia que sua confissão era tirada a força de uma pessoa que se sentia culpada por um
+[50:42] terrível sentimento de condenação e expectativa de juízo, mas não sentia profundo e quebrantador pesar por ter traído o Imaculado
+[50:57] Filho de Deus. O que ele sentiu não foi arrependimento, tem outro nome,
+[51:07] chama-se remorço. E uma pessoa que tem esse sentimento, se realmente ele consegue se desvencilhar-se daquela situação e se
+[51:19] tem outra oportunidade faz outra vez.
+[51:27] Pois é, o coração dividido de Judas o levou a trair o Salvador.
+[51:34] Em Primeira Coríntios, capítulo 11, verso 28, Paulo, a primeira parte fala assim: "Examinai, pois o homem
+[51:48] a si mesmo". Tem reserva, irmãos? Você tá dividido
+[51:58] entre lá e aqui. Você já fez a duas a sua decisão?
+[52:06] Eu não tô dizendo perfeição, ninguém mais não é isso não. Mas é aquela decisão firme ao lado de Jesus ou ainda, como disse o profeta Elias, né? Você
+[52:17] está cocheando entre dois caminhos.
+[52:23] Infelizmente, esse não entregar-se totalmente levou Judas a fazer uma coisa que depois, infelizmente, não foi nada boa
+[52:34] para ele. Que Deus te abençoe e a mim também. Amém. É você ou pastor Arão agora aqui?
+[52:49] Eu
+[53:08] estava ali acompanhando enquando ouvia a mensagem, fica ficava pensando até que que ponto nós somos parecidos com Judas, né?
+[53:21] ouvimos tantas coisas. Eu acabei de pregar esse sermão lá na cidade náutica e disse paraas pessoas, a gente precisa fazer diferente, fazer diferença.
+[53:35] A história de Judas é pra gente refletir, né, que a gente deve ser muito diferente, não só andar com Jesus, mas permitir que Jesus entre e ande dentro de nós e nos
+[53:51] transforme. Esse é um momento muito especial. Nós vamos ter o batismo, mas antes do batismo, nós queremos apresentar a pequena Roberta, não é? a mamãe Ana Nascimento e o papai o
+[54:05] Everton, né? Nós queremos apresentar a Roberta. Eu queria convidá-los, né? Eu não sei se tem também. É, tem um primo também, tem os
+[54:17] familiares, pode vir. Tá bom. Outro dia estava fazendo uma apresentação numa igreja, eu não sabia. Eu chamei toda a família, falei: "Vem toda a família". Eu
+[54:28] não sabia de verdade. Acontece que a avó não foi chamada e parece que havia alguma dificuldade de relacionamento entre eles e eu não
+[54:38] sabia. Depois que eu apresentei lá tudo, aí alguém falou: "Pastor, o senhor sabe que a avó ficou lá?" Eu falei: "Não, nem sei quem que é a avó." Eh, e aí
+[54:49] depois me falaram que tinha alguma coisa. Então eu agora aprendi uma coisa. Então vem toda a família, vó, tio, neto, todo mundo que estiver aí, né?
+[54:58] Só, só é esse mesmo só, né? Eu queria convidar, queridos, eh vocês aqui em especial para lermos um texto da Bíblia muito conhecido da
+[55:10] igreja e para vocês agora também. Provérbios capítulo 22 verso 6.
+[55:17] Queria dizer aquilo que eu disse na outra apresentação.
+[55:25] Nossos filhos devem ser apresentados ao Senhor, não só neste dia, né, mas cada dia. E cada dia em casa a gente apresenta para o Senhor quando estudamos a Bíblia, a lição.
+[55:36] Mas que fique para vocês e para nós este verso. Ensine a criança no caminho em que deve andar.
+[55:44] E ainda quando for velho não se desviará dele. A Bíblia apresenta duas situações. Primeiro quando criança e depois como quando já está numa idade
+[55:57] avançada. Porque ela não apresenta então a juventude. Porque na juventude a gente quer apreciar a vida, quer fugir dos caminhos do Senhor. E cabe a nós pais como criança, quando criança ensiná-las
+[56:11] no caminho do Senhor. E a melhor maneira de ensiná-los é nós vivendo no mesmo caminho. Que realmente a Roberta esteja sempre
+[56:21] nas mãos do Senhor e que possa seguir neste caminho junto com vocês. As lutas são grandes, mas Deus dá o poder pra gente poder ter esse momento especial.
+[56:34] Nós vamos agora, eh, aconteceu comigo a semana passada, fui apresentar essa criança e a criança não queria vir no meu colo.
+[56:44] E eu fiquei ali fazendo aquele marabalismo, né, brincando com a criança, dando o microfone, fazendo de tudo e a criança não vinha. estava na na
+[56:54] no colo de uma outra senhora e a senhora, acho que é a avó, falou assim: "Pastor, ela não vai". Eu tentei mais uma vez, não é? Porque a gente quando
+[57:04] pega no colo, fala: "É pra gentana para Jesus". Mas a criança não veio. E eu não queria mostrar nada, né? Assim, porque se a criança não quer vir também não,
+[57:14] né? Que que eu vou fazer? Não é? Não vou pegar ali tratar com delicadeza, né?
+[57:21] Aí eu orei no colo da avó mesmo, né? Eu sei que a Roberta tá aí dormindo, né? Eu vou deixar ela no colo do pai. Se eu for pegá-la, talvez ela vai acordar. Tá bom.
+[57:34] Pode acordar. Não, pode. Ela ela está bastante tranquila aqui, né? Vou tentar aqui. Então, vamos fazer. Segura para mim.
+[58:10] Vamos, vamos orar. Nosso querido Deus, colocamos a Roberta em teu teus colos de amor, em teus braços que são de misericórdia, de
+[58:22] dedicação e de salvação. Que junto com ela esteja a família, que todos possam se preparar paraa vida eterna. Que essa apresentação seja apresentação de um lar que quer estar no céu contigo. Abençoe a todos e que a
+[58:37] Roberta cresça nos teus caminhos, fazendo a tua vontade. >> Amém. Oramos e colocamos este lado em tuas mãos, em nome de Jesus. Amém.
+[59:00] A igreja sempre dá um um certificado, tá bom? para que fique marcado esse momento e que Alberto esteja sempre nos nos braços do Senhor. Deus abençoe. Sabe que
+[59:11] aqui nós somos uma família, tá bom? E queremos ver vocês não só aqui, mas em breve todos juntos no Reino dos Céus. Que Deus abençoe.
+[59:34] Então vou fazer o peço para lá e o tempo se trocar.
+[59:39] um pouquinho só sair um pouquinho.
+[59:44] A não entendi ainda. Não entendi ainda
+[59:55] a chave da minha moto tá ali. Pera dele. Tá no primeiro aí, isso
+[1:00:08] igreja, agora nós vamos fazer o voto batal com a Ana e com o Éeverton. Ana e Everton, vocês poderem vir aqui, por favor? Ô, o Éeverton não, o Caio. O Everton é o próximo, pela graça de Deus. Caio, vem cá.
+[1:00:25] Eles vão confirmar porque eles já fizeram esse voto batal, né, num estudo que eu tive com eles lá. E aqui eles vão confirmar com a igreja.
+[1:00:40] Caio e Ana, vocês aceitam a Bíblia toda com a inspirada palavra de Deus?
+[1:00:47] >> Amém. Aceita o ensino bíblico da trindade de que Deus é uma unidade de três pessoas coetna: Pai, Filho e Espírito Santo.
+[1:00:59] Amém. Aceita Jesus Cristo como seu único salvador pessoal e o Senhor da sua vida. Amém.
+[1:01:10] Aceita, Caio. Nós vamos ensinar você. Apesar que o Caio é um menino muito inteligente e eu vou falar aqui, Caio, porque logo
+[1:01:20] logo você vai trabalhar e Deus eh Deus é dono de tudo e pode tudo, né?
+[1:01:28] Só que ele deixa uma tarefa para nós aqui na terra, cuidar da casa dele.
+[1:01:34] A luz, a água tem gasto. Então Deus, ele não pede que você pegue seu dinheiro todo e dê. Ele pede apenas que você ajude a manter a casa dele. Então, tem
+[1:01:46] um tem uma um termo aqui que diz: "Aceita devolver fielmente, voluntar voluntariamente
+[1:01:57] o dízimo e a oferta de acordo com o ensino bíblico." Amém. O Caio já já conhece essas coisas, né? caiu. Decide obedecer todos os mandamentos de
+[1:02:10] Deus, inclusive o sábado. Amém.
+[1:02:16] Aceita o ensino bíblico do batismo por imersão. Imersão, Caio, é morrer pecado e voltar pra vida eterna. E voluntariamente decide ser batizado e
+[1:02:31] batizada. Amém. Agora, Caio e Ana, isso aqui não é só para vocês, não é para todos que aceitaram a Jesus. Aceita preparar-se como discípulo e se
+[1:02:47] dispõe a discipular pessoas para a breve vinda do nosso Senhor Jesus Cristo, participando ativamente da pregação do Evangelho. Amém. Amém. Então, eh, nós
+[1:03:02] vamos receber uma mensagem musical agora do nosso irmão, até o pastor vir aqui.
+[1:03:08] Depois a gente vai lá, o nosso irmão vem orar aqui e a gente vai lá para o batismo. Amém, igreja. Amém. Pela aceitação desse nosso irmão
+[1:03:20] aqui como membro da igreja central de Vila São Jorge. Amém. Vamos dar uma sal.
+[1:03:27] Amém. Ai, todos teus irmãos, Ana e Caio. Amém.
+[1:03:34] Que decisão maravilhosa, viu? Deus abençoe vocês. Que possamos também fazer essa decisão hoje de nos entregarmos a Jesus, entregar nossos pensamentos, nosso coração. E é sobre isso que vamos cantar nesse momento.
+[1:03:56] do áudio.
+[1:04:15] Preciso me entregar, Senhor.
+[1:04:21] Preciso a ti me entregar.
+[1:04:28] Preciso ouvir tua voz a me falar.
+[1:04:40] Não tenho nada a te oferecer.
+[1:04:46] Somente um coração impuro e pecador,
+[1:04:58] mas aqui estou. Me aceita, Senhor.
+[1:05:10] Toma os meus pensamentos, meus dons e meus bens.
+[1:05:20] Toma o meu coração, toma o meu coração e tudo que ele tem.
+[1:05:34] Renova, Senhor, meu viver.
+[1:05:40] Derrama em mim teu amor.
+[1:05:47] Quero para sempre servir-te por onde for.
+[1:06:05] Preciso me entregar, Senhor.
+[1:06:11] Preciso a ti me entregar.
+[1:06:17] Preciso ouvir tua voz me falar.
+[1:06:29] Não tenho nada a te oferecer.
+[1:06:36] Somente um coração impuro e pecador,
+[1:06:48] mas aqui estou. Me aceita, Senhor.
+[1:07:00] Toma os meus pensamentos, meus dons e meus bens.
+[1:07:10] Toma o meu coração. Diga, toma o meu coração de tudo que ele tem.
+[1:07:24] Renova, Senhor, meu viver.
+[1:07:30] Derrama em mim teu amor.
+[1:07:36] Quero para sempre servir-te por onde for.
+[1:07:49] Quero para sempre ser vigir por onde for.
+[1:08:02] Quero para sempre ser vestir por onde for.
+[1:08:25] Amém.
+[1:08:32] Fazer mensagem pelo mundo que você fez. Você não tá tá OK. Já chegou falar
+[1:08:46] o pastor, gente. Vamos ficar em pé então para agradecer a Deus pelo estudo dessa noite.
+[1:08:56] Oremos. Bom pai que estás nos céus, obrigado, pai querido, por esses ensinamentos tão bons que temos na tua palavra, Senhor.
+[1:09:07] Infelizmente não é um ensinamento que nos traz alegria, Pai. mas nos faz refletir. E nós te pedimos, Senhor, que o Teu
+[1:09:17] Santo Espírito nos ajude nessa reflexão e que nós possamos tomar a decisão certa, Senhor. >> Obrigado por tudo. Abençoa esse batismo
+[1:09:28] que vai ser feito agora para tua honra e a tua glória. E te agradecemos no doce nome do Senhor Jesus. Amém, Senhor. Amém. Rafa, tu acompanha eles na Rafa.
+[1:09:43] Rafael, tu acompanha eles lá atrás? Vem cá, agora você o Rafael vai acompanhar você.
+[1:09:59] Че?
+[1:10:56] A Bíblia diz assim que alegria no céu por um pecador que se arrepende.
+[1:11:03] E aqui nós temos uma família. Hoje o Caio, a irmã Ana, mas em breve também o papai, né?
+[1:11:12] >> Amém. >> Louvado seja Deus.
+[1:11:17] A gente diz assim: "Nós queremos ver a nossa família no céu, eu e a minha casa serviremos ao Senhor." E a gente tem que orar, a gente tem que estudar a palavra e permitir que a palavra nos transforme.
+[1:11:31] E hoje estamos vendo o testemunho do Caio, esse menino, né, que está aqui dizendo: "Vale a pena servir ao Senhor nessa idade". Onde estariam as crianças nessa idade
+[1:11:45] hoje? Agora, não é? Na verdade, eles estão por aí aproveitando a vida. Alguns nessa idade já estão nas drogas, não é? Alguns
+[1:12:00] estão aí aproveitando essa vida, mas Caio, a sua decisão é muito importante, porque você está dizendo: "Jesus é o mais importante em minha vida".
+[1:12:10] >> Você vai ter muitos desafios, né? Por isso, Caio, eu digo para você, estude a Bíblia, ore, tá bom? Mesmo quando você não tiver vontade, né?
+[1:12:21] Estude a Bíblia, palavra. Ele é da classe dos adolescentes, né? Né?
+[1:12:27] Adolescente, participe da sala, tá bom? Se você não tiver a lição, eu acredito que ele tenha, mas se não tiver atuante, é adolescente, tá bom? Qualquer
+[1:12:38] coisa que precisar, você me diga que eu trago para você, tá bom?
+[1:12:43] Mas que você possa cada dia estar buscando ao Senhor Jesus, então pela sua fé, pela sua dedicação e porque hoje você quer se entregar, veja,
+[1:12:53] publicamente a Jesus, você quer escrever o seu nome no livro da vida.
+[1:12:59] Eu, como ministro do Evangelho, neste momento, te batizo em nome do Pai, do Filho e do Espírito Santo. E a igreja diz: >> Amém. Deixa deixar.
+[1:13:12] >> Pode subir, pai. Pode vir com a Alberta. Louvado seja o nome do Senhor. Você pode e deve ficar bem pertinho para ver seu filho se entregando ao Senhor. Tá bom?
+[1:13:41] Amém.
+[1:13:53] Ô, Caio, Caio, espera aí, a gente vai te abraçar. Calma, vai. Não, >> aqui está a mãe do Caio, irmã Ana.
+[1:14:08] As primeiras vezes que eu olhei pra irmã ali na classe bíblica ali, eu vi, a irmã está com as suas lutas, desafios, mas sempre está ali perseverando, né,
+[1:14:19] irmã? Deus te abençoe. O seu nome é o nome de uma pessoa muito especial na Bíblia.
+[1:14:28] Ana orou por seu filho. A outra Ana, né, queria ver Jesus.
+[1:14:34] Que você também, como a Ana, a da Bíblia, seja uma mulher de fé, dê o seu testemunho para que o seu esposo possa em breve
+[1:14:45] estar aqui também. Eu sei que no seu coração você quer isso.
+[1:14:51] Então, por que você decide hoje fazer de Jesus a pessoa mais importante? Você quer andar nos caminhos do Senhor. Você tem estudado a palavra.
+[1:15:01] Você também como Caio, quer ter o seu nome escrito no livro da vida neste momento, pelo poder de Deus, para que você tenha seja uma nova criatura.
+[1:15:12] Eu, como ministro do evangelho te batizo em nome do Pai, do Filho e do Espírito Santo. Que Deus te abençoe.
+[1:15:43] Amém.
+[1:16:04] Deixa ele passar.
+[1:16:11] Olha o marido lá. Tem que ser molhar.
+[1:16:17] Tu ajuda ele lá. Ajuda ele.
+[1:16:28] Obrigado, irmão. Pode se sentar. Tá bom. Eu era pastor de uma igreja chamado Itapevi. Aqueles que andam muito de carro,
+[1:16:38] sabe que quando você pega a rodovia Castelo Branco, você passa ali Osasco, Carapicuíba, Barueri, Jandira, Itapevi, não é? Eu era pastor lá.
+[1:16:51] Aí fiz um batismo como este e lá estava o Saulo. O Saulo era uma pessoa que fora criado na igreja, mas um dia ele se afastou.
+[1:17:04] E como sempre nos batismos quando termina a gente faz um apelo. Eu olhei lá no fundo estava o sal.
+[1:17:15] Eu não costumo assim muito chamar o nome. Às vezes eu chamo, né? Porque cada pessoa, né, às vezes a pessoa não gosta, né? Eu tenho aprendido a respeitar as individualidade. Não é fácil, né? Às vezes a gente aqui quer
+[1:17:29] fazer para que, né? Se vier muita gente, o pastor tem poder, né? Se vier pouco, ele é fraco, né? E eu digo assim: "Não, Senhor, Senhor, me me oriente."
+[1:17:38] Mas eu fiz um apelo pro Saulo. O Saulo, ele trabalhava num posto de gasolina, mas o Saulo não veio à frente naquele momento.
+[1:17:50] Eu orei por ele, a mãe e o pai eram pioneiros da igreja, mas Saulo havia se afastado. Quando foi no outro dia, por
+[1:18:01] coincidência, eu passei no posto e coloquei gasolina, né? no carro.
+[1:18:06] E o Saulo veio e disse: "Pastor, eu preciso falar com você".
+[1:18:11] Falei: "Tá bom, Saul, ontem você fez o apelo, eu tava querendo ir à frente, fiquei naquela luta. Eu conheço o evangelho, eu
+[1:18:22] eu sei de tudo sobre os caminhos de Deus, mas eu não fui, pastor. Parece que tinha alguma coisa que me segurava.
+[1:18:34] E eu disse: "Saulo, não tem problema. Na verdade, o inimigo dele não quer nunca que a gente decida ao lado do Senhor. Aquilo que você sentiu ali, aquela mão
+[1:18:46] segurando era o inimigo, porque ele não quer que a gente se entregue ao Senhor. Mas tá bom, você está tendo oportunidade.
+[1:18:57] No próximo você se entrega. você já conhece, então eu não preciso falar muita coisa para você. Eu vou estar orando para você. Vou estar
+[1:19:08] orando por você para que você se entregue. E quando foi a minha surpresa no próximo batismo ele se entregou. Amém.
+[1:19:15] >> É maravilhoso. Não é a gente que fala, não é poder da palavra, não é eloquência, não é nem um jeito, é o poder do Espírito Santo.
+[1:19:25] >> Ontem no batismo eu orei aqui por você que precisa se entregar e orei também
+[1:19:35] por você que já é batizado. Também tem que fazer uma entrega, a entrega para nos envolvermos na missão. Mas hoje eu quero orar por aqueles que
+[1:19:46] estão no vale da decisão. Nós temos várias pessoas que estão assim decidido ontem quando terminamos, eu não estou vendo aqui, mas
+[1:19:56] a Letícia, né, falou conosco, ela e a filha estão se preparando pro batismo.
+[1:20:01] >> Amém. >> Tenho mandado todos os dias mensagem para Sueli. Não, não estou vendo. Acho que não está aqui, né? Também está se preparando. E outras pessoas mais.
+[1:20:14] Sabe, esse momento é um momento muito especial e que a gente precisa orar muito a Deus para que as pessoas se decidam ao lado
+[1:20:25] do Senhor. Eu queria orar por essas pessoas hoje.
+[1:20:30] Talvez estejam aqui. Eu vejo que algumas delas não estão, mas esta oração vai chegar até essas pessoas.
+[1:20:38] >> Amém. >> Para que elas possam se entregar. Nós estamos fazendo um trabalho hoje. Para você ter uma ideia, um grupo foi, não sei como chama, eu ia falar jangada, não é jangada, né?
+[1:20:51] >> Remada. Remada, jangada, né? Tudo no mar lá, né? Então, tudo parecido. E lá aparecia algumas pessoas, né? Porque o nosso trabalho é cumprir a missão, né?
+[1:21:03] Você faz um jogo de vôlei, aparece alguém para brincar e a igreja, eu me lembro quando nós estudávamos a Bíblia, lembra,
+[1:21:13] né? Esse irmão que cantou aqui, estudei a Bíblia com ele, foi maravilhoso poder ver hoje ele cantando, louvando a Deus. Eu ainda quero insistir com você para
+[1:21:26] que você possa se entregar a Jesus, possa ser um missionário.
+[1:21:32] Ainda continua orando para aquele que estava ontem de amarelo, mas hoje tá de azul, o, né? Olha, orando ainda
+[1:21:44] pela Monalisa, né? E outros mais que precisam se entregar.
+[1:21:50] Ontem conversei com Danilo, o filho da Lucy, né? Falei: "Danilo, não brinca não, o tempo está chegando. Conheci vocês pequeno, pastor, eu quero ir na
+[1:22:01] Campau. E fiz uma proposta para ele. Vamos se batizar na Campau, já que você é jovem, né? Eh, quer dizer, eu falei para ele amanhã, depois de amanhã é o
+[1:22:12] último dia para se inscrever na Campau, mas se entrega e você vamos orar. Nós vamos encerrar, né, eh, fazendo essa oração. Não sei se vai ter
+[1:22:23] alguma coisa mais. Não, você preparou, >> preparou. Pode ser, >> pode ser.
+[1:22:32] É, nós queremos fazer uma nova etapa aqui na na igreja.
+[1:22:37] >> Eh, nós queremos entregar os os certificados, o, né, os todo o kit do batismo, né, porque a gente não quer ficar devendo. Eu tô devendo muita coisa
+[1:22:48] e eu tenho que pagar até as contas do pastor João que não entregou, né? Hoje um pessoal que se batizou ali da casa e aqui falou: "Pastor, cadê meu
+[1:22:58] certificado?" Aí digo assim: "Mas rapaz, eu nem te conheço direito." Aí falou assim: "Eu me batizei ali e tal dia". Falei: "Eu então vamos vamos fazer". O irmão Francisco, né? Está aí, o irmão Francisco, né? Tá aqui, ó. Irmão
+[1:23:11] Francisco. Vem cá, irmão Francisco. Também temos eh a Ana, né? E o Caio, né?
+[1:23:19] Tá aqui o Caio. A mãe está chegando. Eu sei, irmãos, que a gente às vezes quer sair de pressa da igreja, né? Sei que eu fiquei hoje o dia inteiro também. Eu tô
+[1:23:29] cansado. Sabe aquele aquele verso que diz assim: "Do pó vieste, ao pó voltará. Eu tô só o pó
+[1:23:39] e eu vou descansar agora". Alguém disse para meio do dia, "Pastor, o senhor não dorme. Eu acordo muito cedo para orar por vocês. 4 horas tô acordado, mas eu descanso. Eu chego ali no colchão e durmo em paz.
+[1:23:54] É tão bom, irmão Francisco, né? Temos ainda a Débora, né?
+[1:24:05] Francisco, meu querido, você tem alguém que e você queira, eu até já tô vendo, né, você dizer que entregue o seu kit batismal. Tem alguém que você tem
+[1:24:16] especial aqui? O Gil. Vem cá, meu irmão Gil.
+[1:24:23] >> Surpresa, né, Gisele? Poxa.
+[1:24:31] Ô Gisele, tira uma foto dele.
+[1:24:38] O Jil vai chegar lá. Ele vai chegar e o certificado entrar para você, >> Gil, meu querido. Agora vira ali que Gil querem tirar uma foto de vocês dois.
+[1:24:50] Olá.
+[1:24:57] espiritual, né?
+[1:25:02] >> Tem >> esse certificado, tá?
+[1:25:12] Depois Caio e Ana, por favor, vocês poderiam vir aqui receber também certificado?
+[1:25:20] Ana, você tem alguém especial que você gostaria de receber em mãos esse certificado? Tem um marido aí.
+[1:25:28] >> Amém. >> Adriana, esse é o certificado. >> Então, tr, deixa eu pegar qual o certificado. Esse certificado eu tenho o meu desde
+[1:25:38] quando eu batizei e eu sempre tô olhando para ele. Isso aqui é uma lembrança de que Deus revelou isso através do teu batismo. Tá bom? Que Deus te abençoe e
+[1:25:48] te use. Ó lá, deixa olhar
+[1:25:59] esa aí que o seu vai falar para vocês. E o kit? E o kit batesmão. Adriana não tá escolhe uma pessoa que você ama para entregar teu marido. Everton, vem cá,
+[1:26:09] por favor. Everton >> é tá acostumado o Everton a >> fica vai tirar foto do lado da tua esp
+[1:26:29] >> Ana você fica aqui senão o cara não vai aguentar fica Caio mesma coisa você Caio se você tem alguém especial que você gostaria que entregasse para o certificado. Olha, vem cá, meu
+[1:26:41] querido, vem entregar pro teu >> ele que >> ele que entrega para ti, cara. Ó, vem aqui, ó.
+[1:26:56] >> E da mesma forma o certificado, o kit também você escolhe alguém para entregar para você.
+[1:27:04] >> O pai, >> vem cá, Everton.
+[1:27:10] O o Everton tá preparado, homem forte. Vem cá, Everton, por favor.
+[1:27:18] Eu gostaria que os anciãos viessem aqui, Milton, doníice e donara, dar um abraço nessa turma aqui que e o Milton tem um dizer que ele fala com
+[1:27:33] perfeição aqui para vocês.
+[1:27:44] Milton, vem fazer o que você tanto gosta de fazer pra igreja.
+[1:27:50] Então, hoje nós temos três, três novos membros aqui da comunidade da igreja adventista do sétimo dia de Vila São Jorge. E a gente diz assim: "Sejam
+[1:28:03] bem-vindos". >> Sejam bem-vindos. >> Sejam bem-vindos à Igreja Adventista de Vila São Jorge.
+[1:28:11] >> Sejam bem-vindos à Igreja Adventista de Vila São Jorge. >> Que Deus abençoe vocês. >> Amém. Pastor, faz oração para dizer.
+[1:28:20] >> Vamos levantar paraa oração. Escute a minha oração. Atenda que eu vou falar. Nós vamos orar. Lá embaixo tem eles prepararam alguma coisa, tá bom? Eu
+[1:28:31] vou orar também pelo alimento. Já vai, já vai para lá, tá bom? Porque ontem ficaram me esperando. Não espera o pastor não, já vou orar agora, né? Já vai lá embaixo e já pega e já participa lá, tá bom? Não vai embora correndo lá
+[1:28:42] porque porque prepararam com carinho pra gente, tá bom? Uma surpresa, sabe? Eu sei o que que é, mas não vou falar. Você vai lá e e experimenta, tá bom? Vamos orar. Louvamos o teu nome, querido Deus, por essa festa.
+[1:28:56] Que possamos cada dia mais nos apegarmos ao Senhor e elevarmos o teu evangelho para que mais pessoas possam se entregar a ti.
+[1:29:06] >> Amém. >> Cuide desses queridos irmãos que tomaram a decisão ao teu lado. Que eles perceberem até o fim. que nós todos juntos possamos ser missionários, levando a palavra a outros, para que em
+[1:29:20] breve, quando Jesus voltar, muitos e muitos estejam no céu desfrutando das delícias preparadas para cada um de nós. >> Abençoe-nos agora ao sairmos. Abençoa o
+[1:29:31] alimento que vamos tomar. Oramos em nome de Jesus. Amém.
+[1:30:20] Neste bom lugar, eu encontrei a paz que tanto procurei.
+[1:30:32] Este bom lugar, os meus anseios e temores eu deixei.
+[1:30:44] Santo e bom lugar, onde a esperança e a fé são renovadas.
+[1:30:57] O melhor lugar, a casa do eterno Deus
+[1:31:08] que ao sair deste santo lugar, vem a tua mão
+[1:31:18] abençoar teus passos, minha vida. para que eu seja para uma luz
+[1:31:32] para revelar Jesus.
+[1:31:44] M.

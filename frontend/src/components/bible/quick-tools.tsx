@@ -1,4 +1,5 @@
-import { Bookmark, BookmarkCheck, Maximize2, Moon, Network, Pencil } from 'lucide-react';
+import { Bookmark, BookmarkCheck, Ellipsis, Maximize2, Moon, Network, Pencil, X } from 'lucide-react';
+import { DropdownMenu } from 'radix-ui';
 import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router';
 import { Button } from '@/components/ui/button';
@@ -7,6 +8,7 @@ import { InlineTrain } from '@/components/study/inline-train';
 import { PracticeButton } from '@/components/study/practice';
 import type { BibleBook } from '@/lib/legacy';
 import { toggleWithUndo } from '@/lib/memo-undo';
+import { usePageState } from '@/lib/page-state';
 import { formatPassage, type Passage } from '@/lib/passage';
 
 /** The passage as an item of the memorisation list (a single-chapter passage; a longer one stops at the chapter's end). */
@@ -38,56 +40,71 @@ function useMemoSaved(key: string): boolean {
 }
 
 /** «Memorizar» / «Na lista de memorização» for one passage. */
-export function MemoButton({ books, passage, origin }: { books: BibleBook[]; passage: Passage; /** Where the verse was found (kept with the item of the list). */ origin?: { source: string; context: string } }) {
+export function MemoButton({ books, passage, origin, short }: { books: BibleBook[]; passage: Passage; /** Where the verse was found (kept with the item of the list). */ origin?: { source: string; context: string }; /** «Na lista», for a narrow row. */ short?: boolean }) {
   const item = memoItemOf(books, passage, origin);
   const key = window.BibleMemoList?.makeKey(item.bookIdx, item.chapter, item.verseStart, item.verseEnd) ?? '';
   const saved = useMemoSaved(key);
   return (
     <Button variant={saved ? 'success' : 'secondary'} size="sm" aria-pressed={saved} onClick={() => toggleWithUndo(item, item.reference, () => undefined)}>
-      {saved ? <BookmarkCheck aria-hidden /> : <Bookmark aria-hidden />} {saved ? 'Na lista de memorização' : 'Memorizar'}
+      {saved ? <BookmarkCheck aria-hidden /> : <Bookmark aria-hidden />} {saved ? (short ? 'Na lista' : 'Na lista de memorização') : 'Memorizar'}
     </Button>
   );
 }
 
-/** What can be done with a passage at a glance: all sources, memorise, train, practise, open as a page. */
+const ITEM = 'flex min-h-10 cursor-pointer items-center gap-2 rounded-md px-2.5 text-sm outline-none select-none data-[highlighted]:bg-surface-2 [&_svg]:size-4 [&_svg]:text-primary';
+
+/** What can be done with a passage: memorise and practise in sight, the rest (train, meditate, all sources, page) in a menu. */
 export function QuickTools({ books, passage: p, pageLink = true, origin }: { books: BibleBook[]; passage: Passage; pageLink?: boolean; origin?: { source: string; context: string } }) {
   const at = `book=${p.bookIdx}&chapter=${p.chapter}&verse=${p.verseStart}`;
-  const [tool, setTool] = useState<'train' | 'meditate' | null>(null);
   const onMeditatePage = useLocation().pathname.endsWith('/praticar/meditar');
-  const toggle = (next: 'train' | 'meditate') => setTool((cur) => (cur === next ? null : next));
   const key = `${p.bookIdx}.${p.chapter}.${p.verseStart}`;
   // a tool belongs to one verse: another verse closes it
-  const [forKey, setForKey] = useState(key);
-  if (forKey !== key) {
-    setForKey(key);
-    setTool(null);
-  }
+  const [chosen, setChosen] = usePageState<{ key: string; tool: 'train' | 'meditate' | null }>('panel-tool', { key, tool: null }, true);
+  const tool = chosen.key === key ? chosen.tool : null;
+  const setTool = (next: 'train' | 'meditate' | null) => setChosen({ key, tool: next });
+  const toggle = (next: 'train' | 'meditate') => setTool(tool === next ? null : next);
   return (
     <>
-    <div className="mb-3 flex flex-wrap gap-1.5" role="group" aria-label="Ferramentas da passagem">
-      <MemoButton books={books} passage={p} origin={origin} />
-      <Button size="sm" variant={tool === 'train' ? 'primary' : 'soft'} aria-pressed={tool === 'train'} onClick={() => toggle('train')}>
-        <Pencil aria-hidden /> Treinar
-      </Button>
-      {!onMeditatePage && (
-        <Button size="sm" variant={tool === 'meditate' ? 'primary' : 'soft'} aria-pressed={tool === 'meditate'} onClick={() => toggle('meditate')} title="Exercícios de escrita do versículo, um por separador">
-          <Moon aria-hidden /> Meditar
-        </Button>
-      )}
-      <PracticeButton passages={[p]} className="" />
-      <Button asChild size="sm" variant="ghost">
-        <Link to={`/estudar/referencias?${at}&toChapter=${p.chapterEnd}&toVerse=${p.verseEnd}&sources=all`}>
-          <Network aria-hidden /> Todas as fontes
-        </Link>
-      </Button>
-      {pageLink && (
-        <Button asChild size="sm" variant="ghost">
-          <Link to={`/estudar/passagem?${at}${p.verseEnd > p.verseStart && p.chapterEnd === p.chapter ? `&toVerse=${p.verseEnd}` : ''}`}>
-            <Maximize2 aria-hidden /> Abrir página
-          </Link>
-        </Button>
-      )}
+    <div className="mb-3 flex flex-wrap items-start gap-1.5" role="group" aria-label="Ferramentas da passagem">
+      <MemoButton books={books} passage={p} origin={origin} short />
+      <PracticeButton passages={[p]} className="" short />
+      <DropdownMenu.Root>
+        <DropdownMenu.Trigger asChild>
+          <Button size="sm" variant="ghost" className="px-2.5" aria-label="Mais ferramentas" title="Mais ferramentas">
+            <Ellipsis aria-hidden />
+          </Button>
+        </DropdownMenu.Trigger>
+        <DropdownMenu.Portal>
+          <DropdownMenu.Content align="end" sideOffset={4} className="z-[100] min-w-52 rounded-lg border border-border bg-surface p-1 text-foreground shadow-lg">
+            <DropdownMenu.Item className={ITEM} onSelect={() => toggle('train')}>
+              <Pencil aria-hidden /> {tool === 'train' ? 'Fechar treino' : 'Treinar'}
+            </DropdownMenu.Item>
+            {!onMeditatePage && (
+              <DropdownMenu.Item className={ITEM} onSelect={() => toggle('meditate')}>
+                <Moon aria-hidden /> {tool === 'meditate' ? 'Fechar meditação' : 'Meditar'}
+              </DropdownMenu.Item>
+            )}
+            <DropdownMenu.Item asChild className={ITEM}>
+              <Link to={`/estudar/referencias?${at}&toChapter=${p.chapterEnd}&toVerse=${p.verseEnd}&sources=all`}>
+                <Network aria-hidden /> Todas as fontes
+              </Link>
+            </DropdownMenu.Item>
+            {pageLink && (
+              <DropdownMenu.Item asChild className={ITEM}>
+                <Link to={`/estudar/passagem?${at}${p.verseEnd > p.verseStart && p.chapterEnd === p.chapter ? `&toVerse=${p.verseEnd}` : ''}`}>
+                  <Maximize2 aria-hidden /> Abrir página
+                </Link>
+              </DropdownMenu.Item>
+            )}
+          </DropdownMenu.Content>
+        </DropdownMenu.Portal>
+      </DropdownMenu.Root>
     </div>
+    {tool && (
+      <Button size="sm" variant="ghost" className="mb-1" onClick={() => setTool(null)}>
+        <X aria-hidden /> {tool === 'train' ? 'Fechar treino' : 'Fechar meditação'}
+      </Button>
+    )}
     {tool === 'train' && <InlineTrain books={books} passage={p} />}
     {tool === 'meditate' && <InlineMeditate books={books} passage={p} />}
     </>

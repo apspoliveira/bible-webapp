@@ -217,7 +217,7 @@ export const NAV_GROUPS: NavGroup[] = [
         icon: BookOpenText,
         keywords: 'ellen white egw',
       },
-      { section: 'Ler', title: 'Revistas', description: 'Revistas e periódicos', to: '/biblioteca?collection=magazine', icon: Newspaper },
+      { section: 'Ler', title: 'Revistas', description: 'Artigos por tema ou por número', to: '/biblioteca?collection=magazine', icon: Newspaper, keywords: 'indice artigos temas periodicos' },
       {
         section: 'Ler', title: 'Dissertações',
         description: 'Teses e trabalhos académicos',

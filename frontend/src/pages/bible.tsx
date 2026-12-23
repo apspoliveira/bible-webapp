@@ -6,6 +6,7 @@ import { QuickTools } from '@/components/bible/quick-tools';
 import { StudySheet } from '@/components/bible/study-sheet';
 import { PassageStudy } from '@/components/study/passage-study';
 import { StudyNavContext } from '@/components/study/ref-text';
+import { usePageState } from '@/lib/page-state';
 import '@/components/bible/bible.css';
 import { Loading, Notice, Page, PageHeader } from '@/components/page';
 import { Button } from '@/components/ui/button';
@@ -115,7 +116,18 @@ function Reader({ books }: { books: BibleBook[] }) {
 
   // the passages opened from inside the panel, on top of the chosen verses (reset when the chosen verses change)
   const selKey = selected ? `${book}.${chapter}.${selected.from}.${selected.to}` : '';
-  const [nest, setNest] = useState<{ key: string; list: Passage[] }>({ key: '', list: [] });
+  const [nest, setNest] = usePageState<{ key: string; list: Passage[] }>('bible-nest', { key: '', list: [] }, true);
+  // through the menu the address is bare: the passage that was being studied there comes back, with its panel
+  const [lastQuery, setLastQuery] = usePageState('bible-query', '', true);
+  const wanted = useRef(params.size ? '' : lastQuery);
+  useEffect(() => {
+    if (wanted.current && !params.size) {
+      setParams(new URLSearchParams(wanted.current), { replace: true });
+      return;
+    }
+    wanted.current = '';
+    setLastQuery(params.toString());
+  }, [params, setParams, setLastQuery]);
   const stack: Passage[] = selected ? [selectionPassage(book, chapter, selected), ...(nest.key === selKey ? nest.list : [])] : [];
 
   useEffect(() => {
@@ -409,7 +421,7 @@ function PassageBody({ books, params }: { books: BibleBook[]; params: URLSearchP
       />
       <StudyNavContext.Provider value={nav}>
         <QuickTools books={books} passage={current} pageLink={false} />
-        <PassageStudy key={`${current.bookIdx}.${current.chapter}.${current.verseStart}.${current.verseEnd}`} books={books} passage={current} />
+        <PassageStudy key={`${current.bookIdx}.${current.chapter}.${current.verseStart}.${current.verseEnd}`} books={books} passage={current} rememberTabs="page" />
       </StudyNavContext.Provider>
     </>
   );

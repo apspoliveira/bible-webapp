@@ -537,6 +537,25 @@ def similar_verses(lang, key, n, only=None):
     return [(keys[i], float(scores[i])) for i in top if scores[i] > -1.0]
 
 
+NEAR_DATA = {}
+NEAR_LOCK = threading.Lock()
+
+
+def near_refs(b, c, v):
+    """{"b.c.v": [Adventist sources, works]} citing each verse close to this one (scripts/near_verses.py)."""
+    import numpy as np
+    import near_verses
+    path = Path(__file__).parent / "data" / "models" / "near-verses.npz"
+    with NEAR_LOCK:
+        stamp = path.stat().st_mtime_ns
+        if NEAR_DATA.get("stamp") != stamp:
+            with np.load(path) as stored:
+                NEAR_DATA.update(data={key: stored[key] for key in stored.files}, stamp=stamp)
+        data = NEAR_DATA["data"]
+    found = near_verses.near(data, near_verses.code(b, c, v))
+    return {f"{k // 1_000_000}.{k // 1000 % 1000}.{k % 1000}": n for k, n in found.items()}
+
+
 PHRASE_EMBEDDER = None
 BIBLE_PT_NAMES = None
 
@@ -1136,6 +1155,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         if request.path == "/verse-ranking":
             self.serve_verse_ranking(request)
             return
+        if request.path == "/near-verses":
+            self.serve_near_verses(request)
+            return
         if request.path == "/similar-verses":
             self.serve_similar_verses(request)
             return
@@ -1348,6 +1370,17 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.send_header("Content-Length", str(len(payload)))
         self.end_headers()
         self.wfile.write(payload)
+
+    def serve_near_verses(self, request):
+        """{"refs": {"b.c.v": [Adventist sources, works]}}: how many cite each verse close to `ref` = "b.c.v"."""
+        ref = parse_qs(request.query).get("ref", [""])[0]
+        if not re.fullmatch(r"\d{1,2}\.\d{1,3}\.\d{1,3}", ref):
+            self.json_response({"error": "Pedido inválido."}, 400)
+            return
+        try:
+            self.json_response({"refs": near_refs(*map(int, ref.split(".")))})
+        except (OSError, ValueError, KeyError) as error:
+            self.json_response({"error": "Falta o índice (scripts/near_verses.py): " + str(error)[:120]}, 500)
 
     def serve_similar_verses(self, request):
         """Verses close in meaning to one verse (`ref` = "b.c.v"; `lang` pt|kjv; `n` up to 100; `book` limits to one book):

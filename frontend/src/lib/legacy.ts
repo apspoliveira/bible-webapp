@@ -200,7 +200,7 @@ const GROUPS = {
     global: 'PracticeSourceContext',
   },
   inlinePractice: {
-    src: ['/src/js/message-ideas-store.js?v=1', '/src/js/practice-source-context.js?v=4', '/src/js/inline-practice.js?v=7'],
+    src: ['/src/js/message-ideas-store.js?v=1', '/src/js/practice-source-context.js?v=4', '/src/js/inline-practice.js?v=9'],
     global: 'InlinePractice',
   },
   bibleMs: { src: ['/data/bible_pt_ms.js'], global: 'BIBLE_PT_MS' },
@@ -213,7 +213,7 @@ const GROUPS = {
   verseSuggestions: { src: ['/src/js/verse-suggestions.js'], global: 'VerseSuggestions' },
   sabbathRefs: { src: ['/src/js/sabbath-school-refs.js'], global: 'SabbathSchoolRefs' },
   sabbathStudy: { src: ['/src/js/sabbath-school-bible-search.js?v=2', '/src/js/sabbath-school-study.js?v=40'], global: 'SabbathStudy' },
-  fileApp: { src: ['/src/js/fileStorage.js', '/src/js/free-practice-link.js', '/src/js/fileapp.js'], global: 'FileApp' },
+  fileApp: { src: ['/src/js/fileStorage.js', '/src/js/free-practice-link.js', '/src/js/fileapp.js?v=2'], global: 'FileApp' },
 } as const;
 
 export type ScriptGroup = keyof typeof GROUPS;

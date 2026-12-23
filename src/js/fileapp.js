@@ -819,7 +819,7 @@
       scheduleSave();
     });
     els.fileEditor.addEventListener('input', function (e) {
-      if (composing || e.isComposing) return;
+      if (composing || accepting || e.isComposing) return;
       updateFileAutocomplete(true);
       scheduleSave();
     });
@@ -836,8 +836,13 @@
       scheduleSave();
     });
 
+    // «input» fires while the browser is still inserting the words: process the text once, afterwards.
+    var accepting = false;
     function acceptSuggestion() {
-      if (AC.acceptGhost(els.fileEditor)) {
+      accepting = true;
+      var accepted = AC.acceptGhost(els.fileEditor);
+      accepting = false;
+      if (accepted) {
         updateFileAutocomplete(true);
         scheduleSave();
       }

@@ -4,6 +4,7 @@ import { useSearchParams } from 'react-router';
 import { DayView } from '@/components/lesson/day-view';
 import { DeepStudy } from '@/components/lesson/deep-study';
 import { LessonPanel, type PanelEntry } from '@/components/lesson/lesson-panel';
+import { usePageState } from '@/lib/page-state';
 import { LessonProvider, useStudy, type LessonCtx } from '@/components/lesson/lesson-context';
 import { openFreePractice } from '@/components/lesson/legacy-study';
 import { Overview } from '@/components/lesson/overview';
@@ -77,11 +78,11 @@ function Lesson({ books }: { books: BibleBook[] }) {
   }, [lesson, days, books]);
 
   // ---- the study panel
-  const [stack, setStack] = useState<PanelEntry[]>([]);
+  const [stack, setStack] = usePageState<PanelEntry[]>('lesson-stack', [], true);
   const open = useCallback((passages: Passage[], label?: string, attr?: string | null, dayId?: string | null, nested?: boolean) => {
     const entry = { passages, label, attr, dayId };
     setStack((s) => (nested ? [...s, entry] : [entry]));
-  }, []);
+  }, [setStack]);
   const select = useCallback((id: string, focusQuestion?: number | null, scope?: string) => {
     focus.current = focusQuestion ?? null;
     if (id === 'deep') {

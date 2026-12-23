@@ -345,6 +345,11 @@
     return 0;
   }
 
+  // Notes left by the PDF/capture extraction («Página do PDF 3», «[Sem texto extraível nesta página.]»):
+  // they stay in the data (the line numbers depend on them) but are never shown to the reader.
+  var PAGE_NOTE = /^\s*(Página do PDF \d+|\[Sem texto (extraível nesta página|reconhecido nesta captura)\.\]|Page \d+( of \d+)?|\[\s*pg\s*\d+\s*\])\s*$/i;
+  function isPageNote(text) { return PAGE_NOTE.test(String(text || '')); }
+
   function excerptContext(source, line, extraBefore, extraAfter) {
     var lines = [line];
     var sectionStart = extraBefore > 0 ? 0 : source.sections[sectionForLine(source, line)].start;
@@ -353,10 +358,7 @@
     var beforeLimit = 3 + (extraBefore || 0);
     var afterLimit = 3 + (extraAfter || 0);
     function isContentLine(index) {
-      return source.lines[index].trim() &&
-        !/^Página do PDF \d+$/.test(source.lines[index]) &&
-        source.lines[index] !== '[Sem texto extraível nesta página.]' &&
-        source.lines[index] !== '[Sem texto reconhecido nesta captura.]';
+      return source.lines[index].trim() && !isPageNote(source.lines[index]);
     }
     var hasMoreBefore = false;
     var hasMoreAfter = false;
@@ -505,7 +507,7 @@
     var sec = source.sections[idx];
     var start = sec ? sec.start : 0;
     var end = idx + 1 < source.sections.length ? source.sections[idx + 1].start : source.lines.length;
-    var sectionText = source.lines.slice(start, end).join('\n').trim();
+    var sectionText = source.lines.slice(start, end).filter(function (l) { return !isPageNote(l); }).join('\n').trim();
     if (!sectionText) throw new Error('Esta secção não tem texto para traduzir.');
     var clipped = sectionText.slice(0, 12000);
     var translated = await window.LocalTranslation.translateText(clipped, signal);
@@ -525,7 +527,7 @@
     }
 
     var source = data;
-    var text = source.lines.join('\n');
+    var text = source.lines.filter(function (l) { return !isPageNote(l); }).join('\n');
     if (!text.trim()) {
       bookTranslationStatus.className = 'alert alert-danger mt-2 mb-0';
       bookTranslationStatus.textContent = 'Este livro não contém texto para traduzir.';
@@ -901,9 +903,40 @@
       if (matchesQuery) matches++;
       section.options[idx].hidden = !matchesQuery && idx !== activeIdx;
     });
-    tocStatus.textContent = matches + ' de ' + data.sections.length + ' capítulos ou secções' +
-      (query && section.options[activeIdx] && !normalizeSearch(data.sections[activeIdx].title).includes(query)
+    tocStatus.textContent = !query ? '' : matches + ' de ' + data.sections.length + ' capítulos ou secções' +
+      (section.options[activeIdx] && !normalizeSearch(data.sections[activeIdx].title).includes(query)
         ? ' · a secção atual permanece visível' : '') + '.';
+    renderTocList(activeIdx);
+  }
+
+  function renderTocList(activeIdx) {
+    var list = document.getElementById('tocList');
+    var keep = list.scrollTop;
+    list.replaceChildren();
+    data.sections.forEach(function (item, idx) {
+      if (section.options[idx].hidden) return;
+      var row = document.createElement('button');
+      row.type = 'button';
+      row.className = 'toc-item' + (/^(Se[cç][aã]o|Parte)\s+\d+/i.test(item.title) ? ' toc-part' : '');
+      if (idx === activeIdx) row.setAttribute('aria-current', 'true');
+      row.textContent = item.title;
+      row.addEventListener('click', function () {
+        section.value = String(idx);
+        section.dispatchEvent(new Event('change'));
+        document.getElementById('studyHeading').scrollIntoView({ block: 'nearest' });
+      });
+      list.appendChild(row);
+    });
+    list.scrollTop = keep;
+    // the current chapter in sight, without moving the page
+    var current = list.querySelector('[aria-current]');
+    if (current && (current.offsetTop < list.scrollTop || current.offsetTop + current.offsetHeight > list.scrollTop + list.clientHeight)) {
+      list.scrollTop = current.offsetTop - list.clientHeight / 3;
+    }
+  }
+
+  function sameTitle(line, title) {
+    return normalizeSearch(String(line).trim()) === normalizeSearch(String(title).trim());
   }
 
   function filterBooks() {
@@ -1460,14 +1493,6 @@
     warning.classList.toggle('d-none', !ocrSources.length);
     if (ocrSources.length) {
       warning.textContent = 'Os livros assinalados como OCR foram extraídos de capturas: podem conter erros, texto em falta e referências não reconhecidas. Não garantem o livro completo.';
-      if (mode === 'reader' && data.ocr.emptyPages.length) {
-        warning.textContent += ' Capturas sem texto reconhecido: ' + data.ocr.emptyPages.join(', ') + '.';
-      }
-    }
-    if (mode === 'reader' && data.pdf && data.pdf.emptyPages.length) {
-      warning.classList.remove('d-none');
-      warning.textContent = 'Páginas do PDF sem texto extraível: ' + data.pdf.emptyPages.join(', ') +
-        '. Imagens e formatação não são incluídas.';
     }
     var heading = document.getElementById('studyHeading');
     var pager = document.getElementById('resultPager');
@@ -1484,7 +1509,9 @@
       var lineRefs = citedByLine(data);
       for (var n = from; n < Math.min(from + pageSize, end); n++) {
         if (readerPage === 0 && n === start && isBylineLine(data, n)) continue; // shown under the title
-        if (!String(data.lines[n] || '').trim()) continue;
+        if (!String(data.lines[n] || '').trim() || isPageNote(data.lines[n])) continue;
+        // the chapter's own title at its start is already the heading above
+        if (readerPage === 0 && !items.length && sameTitle(data.lines[n], data.sections[index].title)) continue;
         var block = document.createElement('div');
         var subheading = isHeadingLine(data.lines[n]) && !(lineRefs[n] || []).length;
         block.className = subheading ? 'study-block study-subheading' : 'study-block';
@@ -1498,8 +1525,12 @@
       paragraphBible(items);
       saveReadingProgress();
       renderToc();
-      document.getElementById('readerPosition').textContent = 'Parte ' + (readerPage + 1) + ' de ' + count +
-        ' · Cap. ' + (index + 1) + '/' + data.sections.length;
+      document.getElementById('readerPosition').textContent = (count > 1 ? 'Parte ' + (readerPage + 1) + ' de ' + count + ' · ' : '') +
+        'Cap. ' + (index + 1) + '/' + data.sections.length;
+      // with one part the arrows move by chapter; with several, the chapter jumps are shown beside them
+      document.getElementById('readerLayout').classList.toggle('one-part', count === 1);
+      ['readerPrevious', 'bottomReaderPrevious'].forEach(function (id) { document.getElementById(id).textContent = count === 1 ? '‹ Anterior' : 'Parte anterior'; });
+      ['readerNext', 'bottomReaderNext'].forEach(function (id) { document.getElementById(id).textContent = count === 1 ? 'Seguinte ›' : 'Parte seguinte'; });
       document.getElementById('readerPrevious').disabled = index === 0 && readerPage === 0;
       document.getElementById('readerNext').disabled = index >= data.sections.length - 1 && readerPage >= count - 1;
       chapterPrevious.disabled = index === 0;
@@ -1529,7 +1560,7 @@
       targets.forEach(function (source) {
         for (var i = 0; i < source.lines.length; i++) {
           var lineText = source.lines[i];
-          if (lineText && normalizeSearch(lineText).indexOf(normalizedQuery) !== -1) {
+          if (lineText && !isPageNote(lineText) && normalizeSearch(lineText).indexOf(normalizedQuery) !== -1) {
             textMatches.push({ source: source, line: i });
           }
         }
@@ -1976,6 +2007,10 @@
     if (event.key === 'bibleMemoList.v1') refreshMemoButton();
   });
   readerMode.addEventListener('click', function () { switchMode('reader'); });
+  var optionsButton = document.getElementById('readerOptionsBtn');
+  var readerTools = document.getElementById('readerTools');
+  optionsButton.addEventListener('click', function () { readerTools.open = !readerTools.open; });
+  readerTools.addEventListener('toggle', function () { optionsButton.setAttribute('aria-expanded', String(readerTools.open)); });
   referenceMode.addEventListener('click', function () { resultPage = 0; switchMode('reference'); });
   searchMode.addEventListener('click', function () { resultPage = 0; switchMode('search'); });
   tocFilter.addEventListener('input', renderToc);

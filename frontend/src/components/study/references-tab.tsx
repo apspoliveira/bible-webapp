@@ -18,7 +18,7 @@ function RefList({ entries, counts }: { entries: TskEntry[]; counts?: number[] }
   return (
     <ul className="grid gap-1.5">
       {entries.map((e, i) => (
-        <li key={e.ref.join('.')} className="text-sm">
+        <li key={e.ref.join('.')} className="line-clamp-3 text-sm">
           <StudyLink className="font-medium text-primary underline" to={e.ref.join('.')}>{e.name}</StudyLink>
           {counts && <span className="ml-1.5 rounded-full bg-accent-soft px-2 text-sm font-semibold">{counts[i]}×</span>}
           <span className="text-muted"> — {e.text}</span>
@@ -66,7 +66,7 @@ export function ReferencesTab({ books, passage: p }: { books: BibleBook[]; passa
             <section className="grid gap-1.5">
               <h4 className="text-base font-semibold">Mais citadas nesta passagem</h4>
               <RefList entries={summary.strong.slice(0, 25).map((x) => x.entry)} counts={summary.strong.slice(0, 25).map((x) => x.count)} />
-              <PracticeButton passages={summary.strong.slice(0, 25).map((x) => tskPassage(x.entry))} label="Prática livre com as mais citadas" />
+              <PracticeButton quiet passages={summary.strong.slice(0, 25).map((x) => tskPassage(x.entry))} label="Prática livre com as mais citadas" />
             </section>
           )}
           <section className="grid gap-1.5">
@@ -74,7 +74,7 @@ export function ReferencesTab({ books, passage: p }: { books: BibleBook[]; passa
             {verses.slice(0, shown).map((v, i) => (
               <Entry key={`${v.chapter}:${v.verse}`} defaultOpen={verses.length <= 3} name={`v. ${multi ? `${v.chapter}:` : ''}${v.verse} — ${perVerse[i].length} referências`}>
                 <RefList entries={perVerse[i]} />
-                <PracticeButton passages={perVerse[i].map(tskPassage)} label="Prática livre com as referências deste versículo" />
+                <PracticeButton quiet passages={perVerse[i].map(tskPassage)} label="Prática livre com as referências deste versículo" />
               </Entry>
             ))}
             {shown < verses.length && (

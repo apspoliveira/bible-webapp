@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { similarByStrong } from './similar';
+import { likeVerses, rankSimilar, similarByStrong, similarVerses, type Lexical } from './similar';
 
 // one book, one chapter, four verses
 const table = [[[['G1', 'G2', 'G9'], ['G1', 'G2', 'G3'], ['G9', 'G7'], ['G1', 'G9', 'G9', 'G5', 'G6', 'G8']]]];
@@ -20,5 +20,45 @@ describe('similarByStrong by book', () => {
     const two = [table[0], [[['G1', 'G2']]]];
     expect(similarByStrong(two, 0, 1, 1, () => false, 40, 1).map((s) => s.ref[0])).toEqual([1]);
     expect(similarByStrong(two, 0, 1, 1, () => false, 40, 0).every((s) => s.ref[0] === 0)).toBe(true);
+  });
+});
+
+describe('similarByStrong by testament', () => {
+  it('splits the Bible after Malachi', () => {
+    const whole = Array.from({ length: 40 }, (_, b) => (b === 0 || b === 38 || b === 39 ? [[['G1', 'G2'], ['G1', 'G2']]] : []));
+    const found = (only: 'ot' | 'nt') => similarByStrong(whole, 0, 1, 1, () => false, 40, only).map((s) => s.ref[0]);
+    expect([...new Set(found('ot'))].sort((a, b) => a - b)).toEqual([0, 38]);
+    expect([...new Set(found('nt'))]).toEqual([39]);
+  });
+});
+
+describe('similarVerses', () => {
+  const lex: Lexical = {
+    buildSourceWordSet: (texts) => Object.fromEntries(texts.join(' ').split(' ').map((w) => [w, true as const])),
+    findSynonymMatches: () => ({ count: 0, pairs: [] }),
+    isStrongStopWord: () => false,
+  };
+  it('puts the verse with the same rare words in the translation first, plural or singular', () => {
+    const books = [{ name: 'A', chapters: [['misericordias transgressao deus', 'deus trigo', 'deus misericordia transgressoes', 'x', 'y', 'z']] }];
+    const same = [[[['G1', 'G2'], ['G1', 'G2'], ['G1', 'G2']]]];
+    expect(similarVerses(books, same, lex, 0, 1, 1).map((s) => s.ref[2])).toEqual([3, 2]);
+    // only verses an Adventist source cites close by; words weigh half, sources and works a quarter each
+    expect(similarVerses(books, same, lex, 0, 1, 1, 5, undefined, { '0.1.4': [1, 1], '0.1.3': [0, 90] }).map((s) => s.ref[2])).toEqual([4]);
+    expect(similarVerses(books, same, lex, 0, 1, 1, 5, undefined, { '0.1.2': [50, 900], '0.1.3': [1, 1] }).map((s) => [s.ref[2], s.sources, s.works])).toEqual([[2, 50, 900], [3, 1, 1]]);
+  });
+  it('orders by one thing alone, without asking for an Adventist source', () => {
+    const books = [{ name: 'A', chapters: [['misericordia deus', 'trigo', 'deus misericordia', 'x', 'y']] }];
+    const same = [[[['G1', 'G2'], [], ['G1', 'G2']]]];
+    const found = likeVerses(books, same, lex, 0, 1, 1, undefined, { '0.1.2': [3, 1], '0.1.4': [1, 8], '0.1.5': [0, 9] });
+    const verses = (by: Parameters<typeof rankSimilar>[1]) => rankSimilar(found, by, 5).map((s) => s.ref[2]);
+    expect(verses('words')).toEqual([3]);
+    expect(verses('sources')).toEqual([2, 4]);
+    expect(verses('works')).toEqual([5, 4, 2]);
+    expect(verses('all').sort()).toEqual([2, 4]);
+  });
+  it('does not count words that only measure', () => {
+    const books = [{ name: 'A', chapters: [['multidão misericordias', 'multidão estrelas', 'misericordias']] }];
+    const codes = [[[['H7230', 'H430', 'H1'], ['H7230', 'H430'], ['H430', 'H1']]]];
+    expect(similarVerses(books, codes, lex, 0, 1, 1).map((s) => s.ref[2])).toEqual([3]);
   });
 });

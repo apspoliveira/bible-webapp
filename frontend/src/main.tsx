@@ -153,6 +153,7 @@ const router = createBrowserRouter(
             { path: 'praticar/dia', element: page(<MemorizeDayPage />) },
             { path: 'estudar/marcar', element: page(<MarkWordsPage />) },
             { path: 'biblioteca', element: page(<LibraryPage />) },
+            { path: 'biblioteca/revistas', element: <Navigate to="/biblioteca?collection=magazine" replace /> },
             { path: 'biblioteca/:colecao', element: <CollectionRedirect /> },
             { path: 'estudar/comentario', element: page(<CommentaryPage />) },
             { path: 'praticar/listas-de-versiculos', element: page(<VerseListsPage />) },

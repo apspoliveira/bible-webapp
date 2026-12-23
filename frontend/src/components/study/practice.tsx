@@ -11,10 +11,14 @@ import './practice.css';
  * as the practice page: one verse per line, Tab completes). Nothing shows when there is nothing to practise.
  * `passages` may be a function: it is read when the button is pressed (a list that is costly to build).
  */
-export function PracticeButton({ passages, label = 'Prática livre', className, origin }: {
+export function PracticeButton({ passages, label = 'Prática livre', className, origin, short, quiet }: {
   passages: Passage[] | (() => Passage[]);
   label?: string;
   className?: string;
+  /** Leave out «(1 versículo)», for a narrow row. */
+  short?: boolean;
+  /** One of many in a list: a text link, so it does not compete with what is being read. */
+  quiet?: boolean;
   origin?: Pick<PracticeSource, 'collection' | 'id'>;
 }) {
   const lazy = typeof passages === 'function';
@@ -64,13 +68,14 @@ export function PracticeButton({ passages, label = 'Prática livre', className, 
 
   if (ready && !lazy && !lines.length) return null;
   const n = lines.length;
-  const text = `${label}${n ? ` (${n} ${n === 1 ? 'versículo' : 'versículos'})` : ''}`;
+  const text = `${label}${n && !(short && n === 1) ? ` (${n} ${n === 1 ? 'versículo' : 'versículos'})` : ''}`;
   return (
-    <div className={cn('grid gap-1.5', open && 'basis-full')}>
+    <div className={cn('grid min-w-0 gap-1.5', open && 'basis-full')}>
       <Button
-        variant="practice"
+        variant={quiet ? 'ghost' : 'practice'}
         size="sm"
-        className={cn('justify-self-start', className)}
+        // a long label wraps instead of widening a narrow panel
+        className={cn('h-auto min-h-11 max-w-full shrink justify-self-start whitespace-normal py-1.5 text-left sm:h-auto sm:min-h-8', quiet && '-mx-2 px-2 text-primary', className)}
         aria-expanded={open}
         title="Escrever estes versículos de memória aqui mesmo, um por linha (Tab completa as palavras)"
         disabled={!ready}

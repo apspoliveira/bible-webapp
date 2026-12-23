@@ -180,6 +180,7 @@
   var requestNumber = 0;
   var mode = 'reader';
   var readerPage = 0;
+  var shownSection = -1;
   var resultPage = 0;
   var bookTranslationController = null;
   var bookTranslationGeneration = 0;
@@ -983,11 +984,32 @@
     window.speechSynthesis.speak(utter);
   }
 
+  // a section with nothing to read (a part divider: only its title): the reader goes past it
+  function isDivider(index) {
+    var item = data.sections[index];
+    var end = index + 1 < data.sections.length ? data.sections[index + 1].start : data.lines.length;
+    for (var n = item.start; n < end; n++) {
+      var text = String(data.lines[n] || '').trim();
+      if (text && !isPageNote(text) && !isBylineLine(data, n) && !sameTitle(text, item.title)) return false;
+    }
+    return true;
+  }
+
+  // a book never read opens at its first chapter, not at the title page (which stays in the contents)
+  function openFirstChapter() {
+    var first = data.sections.findIndex(function (item) { return /^(cap[ií]tulo|chapter)\s+(1|i|um|one)(?![\wÀ-ÿ])/i.test(item.title.trim()); });
+    if (first > 0) section.value = String(first);
+  }
+
   function restoreReadingProgress(bookId) {
     try {
       var saved = JSON.parse(window.localStorage.getItem(PROGRESS_KEY) || '{}');
       var entry = saved && saved[bookId];
-      if (!entry || !data || !Array.isArray(data.sections)) return false;
+      if (!data || !Array.isArray(data.sections)) return false;
+      if (!entry || (!Number(entry.section) && !Number(entry.page))) {
+        openFirstChapter();
+        return false;
+      }
       var secIdx = Math.max(0, Math.min(data.sections.length - 1, Number(entry.section) || 0));
       section.value = String(secIdx);
       var start = data.sections[secIdx].start;
@@ -1071,9 +1093,18 @@
     book.value = id;
   }
 
+  // reading a chosen book: one line (book and «Menu») above the text; the rest is behind the menu
+  var bookChosen = params.has('studyBook') && !params.get('ferramenta');
+  var menuBtn = document.getElementById('readerMenuBtn');
+  menuBtn.addEventListener('click', function () {
+    menuBtn.setAttribute('aria-expanded', String(document.body.classList.toggle('lib-menu')));
+  });
+  book.addEventListener('change', function () { bookChosen = true; });
+
   function switchMode(next) {
     mode = next;
     var reading = mode === 'reader';
+    document.body.classList.toggle('lib-compact', reading && bookChosen);
     var refMode = mode === 'reference';
     var searching = mode === 'search';
     readerMode.className = 'btn ' + (reading ? 'btn-primary' : 'btn-outline-primary');
@@ -1607,12 +1638,26 @@
     if (mode === 'reader') {
       pager.classList.add('d-none');
       var index = Number(section.value);
+      if (readerPage === 0 && isDivider(index)) {
+        // forwards, unless we came back from the chapter after it
+        var step = shownSection === index + 1 && index > 0 ? -1 : 1;
+        var next = index;
+        while (data.sections[next + step] && isDivider(next)) next += step;
+        if (!isDivider(next)) {
+          index = next;
+          section.value = String(index);
+        }
+      }
+      shownSection = index;
       var start = data.sections[index].start;
       var end = index + 1 < data.sections.length ? data.sections[index + 1].start : data.lines.length;
       var count = Math.max(1, Math.ceil((end - start) / pageSize));
       var from = start + readerPage * pageSize;
       readerHeader(index, readerPage === 0 ? start : -1);
+      // the divider skipped before this chapter is named above it
+      if (index > 0 && isDivider(index - 1)) document.getElementById('studyEyebrow').textContent += ' · ' + data.sections[index - 1].title;
       content.classList.add('study-reader');
+      content.lang = data.language === 'eng' ? 'en' : 'pt'; // for hyphenation
       var items = [];
       var lineRefs = citedByLine(data);
       for (var n = from; n < Math.min(from + pageSize, end); n++) {
@@ -2236,6 +2281,13 @@
       meditationModeBtn.setAttribute('aria-pressed', String(active));
       meditationModeBtn.textContent = active ? 'Sair do Modo Meditação' : 'Modo Meditação';
       try { window.localStorage.setItem(MEDITATION_KEY, String(active)); } catch (e) { /* ignore */ }
+    });
+  }
+  var meditationExit = document.getElementById('meditationExit');
+  if (meditationExit && meditationModeBtn) {
+    meditationExit.addEventListener('click', function () { meditationModeBtn.click(); });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && document.body.classList.contains('meditation-mode')) meditationModeBtn.click();
     });
   }
   if (audioReadBtn) audioReadBtn.addEventListener('click', toggleAudioReading);

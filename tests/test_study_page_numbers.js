@@ -23,3 +23,7 @@ test('what is left of a leader in a table of contents goes too', () => {
   const book = clean({ lines: ['Em Antioquia . 110 Capítulo 17 — Arautos . . . . . . 118 Capítulo 20 — A Cruz xvi . . . . . . 142'] });
   assert.deepStrictEqual(book.lines, ['Em Antioquia\nCapítulo 17 — Arautos\nCapítulo 20 — A Cruz']);
 });
+
+test('spaces left inside curly quotes are closed', () => {
+  assert.deepStrictEqual(clean({ lines: ['aos “ principados”, serão. ” “E lhes'] }).lines, ['aos “principados”, serão.” “E lhes']);
+});

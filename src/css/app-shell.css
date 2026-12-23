@@ -865,3 +865,34 @@ a:focus-visible {
   color: var(--app-accent, #a8711b);
   margin: 1.75rem 0 0.75rem !important;
 }
+
+/* Tipografia da leitura dos livros: linha de ~65 letras, letra maior, hifenização e parágrafos sem palavras sozinhas */
+#studyContent.study-reader {
+  font-size: clamp(1.15rem, 1.07rem + 0.35vw, 1.28rem);
+  line-height: 1.75;
+  max-width: 34em;
+  font-kerning: normal;
+  font-optical-sizing: auto;
+  font-variant-numeric: oldstyle-nums;
+}
+#studyContent.study-reader .study-block > p {
+  margin-bottom: 0.9em !important;
+  text-wrap: pretty;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  hyphenate-limit-chars: 7 3 3;
+  overflow-wrap: break-word;
+}
+.study-title {
+  font-weight: 600;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+#studyContent.study-reader .study-subheading > p {
+  line-height: 1.4;
+  text-wrap: balance;
+  hyphens: manual;
+  margin: 2.2em 0 0.9em !important;
+}
+#studyContent.study-reader .study-block:first-child > p { margin-top: 0 !important; }
+#studyContent.study-reader .ref { white-space: nowrap; } /* «Is 56:7» stays on one line */

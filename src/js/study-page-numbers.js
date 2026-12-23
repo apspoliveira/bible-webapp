@@ -38,6 +38,8 @@
     }
     headers.forEach(function (header) { if (seen[header[1]] > 1) lines[header[0]] = ''; });
     for (var n = 0; n < lines.length; n++) {
+      // the extraction often leaves a space inside curly quotes: «“ principados», «serão. ”»
+      lines[n] = lines[n].replace(/([“‘])[ \t]+/g, '$1').replace(/[ \t]+([”])/g, '$1');
       // a number alone on its line is only a page number in a book made of pages
       if (paged && ALONE.test(lines[n])) lines[n] = '';
       else {

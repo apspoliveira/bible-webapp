@@ -4,7 +4,7 @@ import { Loading, Notice } from '@/components/page';
 import { Tabs } from '@/components/ui/tabs';
 import { loadGroups, type BibleBook } from '@/lib/legacy';
 import { versesOf, type Passage, type VerseId } from '@/lib/passage';
-import { fetchNear, likeVerses, rankSimilar, type By, type Lexical, type Near, type Only, type Similar } from '@/lib/similar';
+import { fetchMeaning, fetchNear, likeByIdea, likeByNounsAndVerbs, likeVerses, rankSimilar, type By, type Idea, type Lexical, type Near, type Only, type Similar, type TopicIndex } from '@/lib/similar';
 import { PracticeButton } from './practice';
 import { StudyLink } from './ref-text';
 
@@ -41,6 +41,54 @@ export function useSimilarPool(books: BibleBook[], verse: VerseId | undefined, o
   return { pool, near, loading: !loaded || found?.key !== verseKey, failed, verseKey };
 }
 
+/** «Nomes e verbos»: by the Strong's codes of nouns and verbs alone. The list of those codes loads when it is opened. */
+function NounVerbList({ books, verse, only, about, none }: { books: BibleBook[]; verse: VerseId; only?: Only; about: string; none: string }) {
+  const [codes, setCodes] = useState<Set<string>>();
+  useEffect(() => {
+    let alive = true;
+    void import('@/data/strong-noun-verb.json').then((m) => alive && setCodes(new Set(m.default)));
+    return () => {
+      alive = false;
+    };
+  }, []);
+  const pool = useMemo(() => {
+    if (!codes || !window.CrossrefsUtils) return [];
+    const table = (verse.bookIdx < 39 ? window.BDB_VERSE_STRONGS : window.THAYER_VERSE_STRONGS) as unknown as Parameters<typeof likeByNounsAndVerbs>[0];
+    const lex = window.CrossrefsUtils as unknown as Lexical;
+    return likeByNounsAndVerbs(table, codes, (code) => lex.isStrongStopWord(code), verse.bookIdx, verse.chapter, verse.verse, MAX, only);
+  }, [codes, verse, only]);
+  if (!codes) return <Loading>A procurar nomes e verbos em comum…</Loading>;
+  return <SimilarList books={books} pool={pool} by="words" about={about} none={none} />;
+}
+
+/** «Mesma ideia»: topics, meaning and co-citation together (likeByIdea). Its data loads when it is opened. */
+function IdeaList({ books, verse, only, near, about, none }: { books: BibleBook[]; verse: VerseId; only?: Only; near: Near | null; about: string; none: string }) {
+  const [data, setData] = useState<{ indexes: TopicIndex[]; meaning: string[][] }>();
+  useEffect(() => {
+    let alive = true;
+    const topics = loadGroups(['nave', 'torrey', 'thompson']).then(
+      () => {
+        const w = window as unknown as Record<string, unknown>;
+        return ['NAVE', 'TORREY', 'TCR'].map((p) => ({ topics: w[`${p}_TOPICS`], verses: w[`${p}_VERSES`] }) as TopicIndex).filter((i) => i.topics && i.verses);
+      },
+      () => [],
+    );
+    void Promise.all([topics, fetchMeaning([verse.bookIdx, verse.chapter, verse.verse], only)]).then(([indexes, meaning]) => alive && setData({ indexes, meaning }));
+    return () => {
+      alive = false;
+    };
+  }, [verse, only]);
+  const pool = useMemo(() => (data ? likeByIdea(data.indexes, data.meaning, near ?? undefined, verse.bookIdx, verse.chapter, verse.verse, MAX, only) : []), [data, near, verse, only]);
+  if (!data) return <Loading>A procurar a mesma ideia…</Loading>;
+  return (
+    <div className="grid gap-3">
+      {data.indexes.length === 0 && <Notice tone="error">Não foi possível carregar os índices de temas: a lista não os conta.</Notice>}
+      {data.meaning.length === 0 && <Notice tone="error">Não foi possível comparar o significado (servidor): a lista não o conta.</Notice>}
+      <SimilarList books={books} pool={pool} by="ready" about={about} none={none} />
+    </div>
+  );
+}
+
 const TABS: { id: By; label: string; about: (name: string) => string; none: string }[] = [
   {
     id: 'all',
@@ -70,9 +118,10 @@ const TABS: { id: By; label: string; about: (name: string) => string; none: stri
 
 const count = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 
-function SimilarList({ books, pool, by, about, none }: { books: BibleBook[]; pool: Similar[]; by: By; about: string; none: string }) {
+/** `by` «ready»: the pool is already in order. */
+function SimilarList({ books, pool, by, about, none }: { books: BibleBook[]; pool: (Similar | Idea)[]; by: By | 'ready'; about: string; none: string }) {
   const [shown, setShown] = useState(PAGE);
-  const list = useMemo(() => rankSimilar(pool, by, MAX), [pool, by]);
+  const list: (Similar | Idea)[] = useMemo(() => (by === 'ready' ? pool : rankSimilar(pool, by, MAX)), [pool, by]);
   const textOf = (r: [number, number, number]) => books[r[0]]?.chapters[r[1] - 1]?.[r[2] - 1] ?? '';
   return (
     <div className="grid gap-3">
@@ -92,8 +141,10 @@ function SimilarList({ books, pool, by, about, none }: { books: BibleBook[]; poo
                 <span className="text-muted"> — {textOf(s.ref)}</span>
                 <span className="block text-xs text-muted">
                   {[
-                    s.sources !== undefined && count(s.sources, 'fonte adventista', 'fontes adventistas'),
-                    s.works !== undefined && count(s.works, 'obra', 'obras'),
+                    'themes' in s && s.themes.length > 0 && `tema: ${s.themes.slice(0, 3).join(', ')}`,
+                    'meaning' in s && s.meaning !== undefined && `sentido próximo (${s.meaning}.º)`,
+                    s.sources !== undefined && (s.sources > 0 || !('themes' in s)) && count(s.sources, 'fonte adventista', 'fontes adventistas'),
+                    s.works !== undefined && !('themes' in s) && count(s.works, 'obra', 'obras'),
                     s.strong.length > 0 && `Strong: ${s.strong.slice(0, 6).join(', ')}`,
                     s.synonyms.length > 0 && `sinónimos: ${s.synonyms.slice(0, 4).map(([a, b]) => `${a} ≈ ${b}`).join(', ')}`,
                   ].filter(Boolean).join(' · ')}
@@ -147,11 +198,42 @@ export function SimilarTab({ books, passage: p }: { books: BibleBook[]; passage:
         variant="pill"
         label="Ordenar os parecidos"
         remember="similar"
-        tabs={TABS.map(({ id, label, about, none }) => ({
-          id,
-          label,
-          content: <SimilarList key={`${verseKey}.${only}`} books={books} pool={pool} by={id} about={about(name)} none={`${none}${where}.`} />,
-        }))}
+        tabs={[
+          {
+            id: 'ideia',
+            label: 'Mesma ideia',
+            content: (
+              <IdeaList
+                key={`${verseKey}.${only}`}
+                books={books}
+                verse={verse}
+                only={only}
+                near={near}
+                about={`Versículos com a mesma ideia de ${name}: pelo menos duas destas três coisas concordam — um tema em comum (índices de Nave, Torrey e Thompson, em inglês), sentido próximo e serem citados junto por fontes adventistas. No máximo três do mesmo capítulo.`}
+                none={`Nenhum versículo em que dois critérios concordem${where}.`}
+              />
+            ),
+          },
+          ...TABS.map(({ id, label, about, none }) => ({
+            id: id as string,
+            label,
+            content: <SimilarList key={`${verseKey}.${only}`} books={books} pool={pool} by={id} about={about(name)} none={`${none}${where}.`} />,
+          })),
+          {
+            id: 'nomes-verbos',
+            label: 'Nomes e verbos',
+            content: (
+              <NounVerbList
+                key={`${verseKey}.${only}`}
+                books={books}
+                verse={verse}
+                only={only}
+                about={`Só as palavras originais (Strong) que são nomes ou verbos em ${name}; as raras pesam mais. Não conta a tradução nem as fontes. Compara dentro do mesmo Testamento, porque o hebraico e o grego têm códigos diferentes.`}
+                none={`Nenhum versículo com os mesmos nomes e verbos${where}.`}
+              />
+            ),
+          },
+        ]}
       />
     </div>
   );

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { likeVerses, rankSimilar, similarByStrong, similarVerses, type Lexical } from './similar';
+import { likeByNounsAndVerbs, likeVerses, rankSimilar, similarByStrong, similarVerses, type Lexical, likeByIdea } from './similar';
 
 // one book, one chapter, four verses
 const table = [[[['G1', 'G2', 'G9'], ['G1', 'G2', 'G3'], ['G9', 'G7'], ['G1', 'G9', 'G9', 'G5', 'G6', 'G8']]]];
@@ -66,5 +66,33 @@ describe('similarVerses', () => {
     const books = [{ name: 'A', chapters: [['multidão misericordias', 'multidão estrelas', 'misericordias']] }];
     const codes = [[[['H7230', 'H430', 'H1'], ['H7230', 'H430'], ['H430', 'H1']]]];
     expect(similarVerses(books, codes, lex, 0, 1, 1).map((s) => s.ref[2])).toEqual([3]);
+  });
+});
+
+describe('likeByNounsAndVerbs', () => {
+  const none = () => false;
+  it('counts only the nouns and verbs', () => {
+    const codes = [[[['H1', 'H2', 'H3'], ['H1', 'H2'], ['H3', 'H9'], ['H1', 'H9']]]];
+    expect(likeByNounsAndVerbs(codes, new Set(['H1', 'H2']), none, 0, 1, 1).map((s) => s.ref[2])).toEqual([2]);
+    // one noun in the verse: that one is enough
+    expect(likeByNounsAndVerbs(codes, new Set(['H3']), none, 0, 1, 1).map((s) => s.ref[2])).toEqual([3]);
+  });
+});
+
+describe('likeByIdea', () => {
+  const index = {
+    topics: [['Confession', ''], ['Sheep', '']] as [string, string][],
+    verses: { '0.1.1': [0], '0.1.2': [0], '0.1.3': [0], '0.1.4': [0], '0.1.5': [0], '0.2.1': [0], '1.1.1': [1] },
+  };
+  const near = { '0.1.2': [3, 3], '0.1.3': [2, 2], '0.1.4': [1, 1], '0.1.5': [1, 1], '1.1.1': [9, 9] } as Record<string, [number, number]>;
+
+  it('needs two criteria and limits the same chapter', () => {
+    const found = likeByIdea([index], [['0.2.1', '2.1.1']], near, 0, 1, 1);
+    expect(found.map((s) => s.ref.join('.')).sort()).toEqual(['0.1.2', '0.1.3', '0.1.4', '0.2.1']);
+    expect(found.find((s) => s.ref.join('.') === '0.2.1')).toMatchObject({ themes: ['Confession'], meaning: 1 });
+  });
+
+  it('keeps to the scope', () => {
+    expect(likeByIdea([index], [['0.2.1']], near, 0, 1, 1, 100, 1)).toEqual([]);
   });
 });

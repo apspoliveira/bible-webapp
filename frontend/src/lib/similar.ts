@@ -64,6 +64,7 @@ export function similarByStrong(table: StrongTable, book: number, chapter: numbe
   if (!table) return [];
   const mine = new Set(codesOf(table, book, chapter - 1, verse - 1, stop));
   if (mine.size === 0) return [];
+  const needed = Math.min(2, mine.size);
   const df = documentFrequency(table, stop);
   const total = [...df.values()].length ? Math.max(...df.values()) * 4 : 1;
   const out: Similar[] = [];
@@ -73,7 +74,7 @@ export function similarByStrong(table: StrongTable, book: number, chapter: numbe
         if (b === book && c === chapter - 1 && v === verse - 1) return;
         const codes = codesOf(table, b, c, v, stop);
         const shared = codes.filter((code) => mine.has(code));
-        if (shared.length < 2) return;
+        if (shared.length < needed) return;
         const weight = shared.reduce((t, code) => t + worth(total, df.get(code) ?? 1), 0);
         out.push({ ref: [b, c + 1, v + 1], strong: shared, synonyms: [], score: weight / Math.sqrt(codes.length) });
       }),
@@ -178,7 +179,116 @@ export function rankSimilar(found: Similar[], by: By, max: number): Similar[] {
   return best(counted.map((s) => ({ ...s, score: (WEIGHT.words * s.score) / mostWords + WEIGHT.sources * share(s.sources!, mostSources) + WEIGHT.works * share(s.works!, mostWorks) })));
 }
 
+/**
+ * Verses that share the Strong's codes of this one's nouns and verbs, and nothing else counts (no translation words,
+ * synonyms, sources or works). A verse with a single noun or verb needs only that one. Words that only measure are out.
+ */
+export function likeByNounsAndVerbs(table: StrongTable, nounsAndVerbs: Set<string>, isStop: (code: string) => boolean, book: number, chapter: number, verse: number, max = 100, only?: Only): Similar[] {
+  return similarByStrong(table, book, chapter, verse, (code) => !nounsAndVerbs.has(code) || isStop(code) || MEASURE_CODES.has(code), max, only);
+}
+
 /** The `max` verses closest to this one: with `near`, the global order; without it, by words alone. */
 export function similarVerses(books: BibleBook[], table: StrongTable, lex: Lexical, book: number, chapter: number, verse: number, max = 5, only?: Only, near?: Near): Similar[] {
   return rankSimilar(likeVerses(books, table, lex, book, chapter, verse, only, near), near ? 'all' : 'words', max);
+}
+
+/** A topical index: the topics of each verse ("b.c.v" → topic ids) and their names. */
+export interface TopicIndex {
+  topics: [name: string, text: string][];
+  verses: Record<string, number[]>;
+}
+
+export interface Idea extends Similar {
+  /** topics shared with the verse, the most specific first */
+  themes: string[];
+  /** 1 = the closest in meaning; undefined = not among the closest */
+  meaning?: number;
+}
+
+/** A topic listing more verses than this («God», «Jesus, The Christ») says nothing about the idea of any of them. */
+const BROAD = 800;
+/** At most this many from the studied verse's own chapter, so that the list is not only that chapter. */
+const SAME_CHAPTER = 3;
+
+const sizes = new WeakMap<TopicIndex, Map<number, number>>();
+function topicSizes(index: TopicIndex) {
+  let found = sizes.get(index);
+  if (found) return found;
+  found = new Map();
+  for (const ids of Object.values(index.verses)) for (const id of new Set(ids)) found.set(id, (found.get(id) ?? 0) + 1);
+  sizes.set(index, found);
+  return found;
+}
+
+/**
+ * «Mesma ideia»: verses on which at least two of these agree — a specific topic in common (topical indexes), closeness of
+ * meaning (`meaning`: lists of "b.c.v", closest first, one per Bible) and being cited together by Adventist sources.
+ */
+export function likeByIdea(indexes: TopicIndex[], meaning: string[][], near: Near | undefined, book: number, chapter: number, verse: number, max = 100, only?: Only): Idea[] {
+  const self = `${book}.${chapter}.${verse}`;
+
+  const theme = new Map<string, { score: number; names: [string, number][] }>();
+  for (const index of indexes) {
+    const size = topicSizes(index);
+    const mine = new Map<number, number>();
+    for (const id of index.verses[self] ?? []) {
+      const n = size.get(id) ?? 1;
+      if (n <= BROAD) mine.set(id, Math.log(Object.keys(index.verses).length / n + 1));
+    }
+    if (mine.size === 0) continue;
+    for (const [key, ids] of Object.entries(index.verses))
+      for (const id of new Set(ids)) {
+        const value = mine.get(id);
+        if (value === undefined) continue;
+        const found = theme.get(key) ?? { score: 0, names: [] };
+        found.score += value;
+        found.names.push([index.topics[id][0], value]);
+        theme.set(key, found);
+      }
+  }
+
+  const sense = new Map<string, number>();
+  for (const list of meaning) list.forEach((key, i) => sense.set(key, (sense.get(key) ?? 0) + (1 - i / list.length) / meaning.length));
+
+  const keys = new Set([...theme.keys(), ...sense.keys(), ...Object.keys(near ?? {})]);
+  keys.delete(self);
+  const mostTheme = Math.max(1e-9, ...[...theme].filter(([key]) => key !== self).map(([, t]) => t.score));
+  const mostSources = Math.max(1, ...Object.values(near ?? {}).map(([sources]) => sources));
+  const byMeaning = [...sense.keys()].filter((key) => key !== self).sort((a, b) => sense.get(b)! - sense.get(a)!);
+  const place = new Map(byMeaning.map((key, i) => [key, i + 1]));
+
+  const out: Idea[] = [];
+  for (const key of keys) {
+    const ref = key.split('.').map(Number) as [number, number, number];
+    if (!inScope(only, ref[0])) continue;
+    const t = theme.get(key);
+    const m = sense.get(key);
+    const [sources, works] = near?.[key] ?? [0, 0];
+    if ([t, m, sources || undefined].filter((x) => x !== undefined).length < 2) continue;
+    const score = (t?.score ?? 0) / mostTheme + (m ?? 0) + Math.log(1 + sources) / Math.log(1 + mostSources);
+    const themes = [...new Set((t?.names ?? []).sort((a, b) => b[1] - a[1]).map(([name]) => name))];
+    out.push({ ref, strong: [], synonyms: [], score, themes, meaning: place.get(key), sources: near ? sources : undefined, works: near ? works : undefined });
+  }
+
+  let sameChapter = 0;
+  return out
+    .sort((a, b) => b.score - a.score)
+    .filter((s) => s.ref[0] !== book || s.ref[1] !== chapter || ++sameChapter <= SAME_CHAPTER)
+    .slice(0, max);
+}
+
+/** The verses closest in meaning to one, in each Bible (server's verse vectors). A Bible that fails is left out. */
+export async function fetchMeaning(ref: [number, number, number], only?: Only): Promise<string[][]> {
+  const limit = typeof only === 'number' ? `&book=${only}` : '';
+  const lists = await Promise.all(
+    ['pt', 'kjv'].map(async (lang) => {
+      try {
+        const response = await fetch(`/similar-verses?ref=${ref.join('.')}&lang=${lang}&n=100${limit}`);
+        return response.ok ? ((await response.json()) as { verses: { ref: string }[] }).verses.map((v) => v.ref) : [];
+      } catch {
+        return [];
+      }
+    }),
+  );
+  return lists.filter((l) => l.length > 0);
 }

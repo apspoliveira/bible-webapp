@@ -24,7 +24,7 @@ import {
   TrendingUp,
   Moon,
   Hash,
-  Zap,
+  Zap, HardDriveDownload
 } from 'lucide-react';
 
 /**
@@ -246,7 +246,10 @@ export const COLLECTIONS: NavItem[] = NAV_GROUPS.find((g) => g.label === 'Biblio
   (item) => item.to.startsWith('/biblioteca') || item.to === '/estudar/licao',
 );
 
-export const ALL_ITEMS: NavItem[] = [HOME, ...NAV_GROUPS.flatMap((g) => g.items)];
+/** Not a study page: at the foot of the menu, beside the appearance, and in the search. */
+export const BACKUP: NavItem = { title: 'Cópia de segurança', description: 'Exportar e repor os dados guardados neste navegador', to: '/copia-de-seguranca', icon: HardDriveDownload, keywords: 'backup exportar importar dados restaurar' };
+
+export const ALL_ITEMS: NavItem[] = [HOME, BACKUP, ...NAV_GROUPS.flatMap((g) => g.items)];
 
 /** Is `item` the page currently shown? Collections compare the query too. */
 export function isActive(item: NavItem, pathname: string, search: string): boolean {

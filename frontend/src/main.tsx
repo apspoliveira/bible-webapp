@@ -35,6 +35,7 @@ const BeliefsPage = lazy(() => import('@/pages/beliefs').then((m) => ({ default:
 const EschatologyPage = lazy(() => import('@/pages/eschatology').then((m) => ({ default: m.EschatologyPage })));
 const TheologyLibraryPage = lazy(() => import('@/pages/theology-library').then((m) => ({ default: m.TheologyLibraryPage })));
 const MessageIdeasPage = lazy(() => import('@/pages/message-ideas').then((m) => ({ default: m.MessageIdeasPage })));
+const BackupPage = lazy(() => import('@/pages/backup').then((m) => ({ default: m.BackupPage })));
 const HubPage = lazy(() => import('@/pages/hub').then((m) => ({ default: m.HubPage })));
 // the component gallery is for development only: in the production build it (and its three.js effects) is left out
 const BiblePage = lazy(() => import('@/pages/bible').then((m) => ({ default: m.BiblePage })));
@@ -138,6 +139,7 @@ const router = createBrowserRouter(
           element: <AppShell />,
           children: [
             { index: true, element: <HomePage /> },
+            { path: 'copia-de-seguranca', element: page(<BackupPage />) },
             { path: 'estudar/biblia', element: page(<BiblePage />) },
             { path: 'estudar/passagem', element: page(<PassagePage />) },
             { path: 'estudar/licao', element: page(<LessonPage />) },

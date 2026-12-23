@@ -200,7 +200,7 @@ const GROUPS = {
     global: 'PracticeSourceContext',
   },
   inlinePractice: {
-    src: ['/src/js/message-ideas-store.js?v=1', '/src/js/practice-source-context.js?v=4', '/src/js/inline-practice.js?v=9'],
+    src: ['/src/js/message-ideas-store.js?v=1', '/src/js/practice-source-context.js?v=4', '/src/js/inline-practice.js?v=10'],
     global: 'InlinePractice',
   },
   bibleMs: { src: ['/data/bible_pt_ms.js'], global: 'BIBLE_PT_MS' },

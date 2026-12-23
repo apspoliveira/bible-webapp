@@ -81,10 +81,14 @@ export const OLD_ROUTES: Record<string, string> = {
   // quiz and written answers moved from Praticar to their own area, Teologia
   '/praticar/quiz': '/teologia/quiz',
   '/praticar/escrever': '/teologia/escrever',
+  // «Obras de teologia» is now part of the theological library
+  '/teologia/obras': '/teologia/biblioteca',
+  // the three angels are a tab of the eschatology page
+  '/teologia/tres-anjos': '/teologia/escatologia?ver=tres-anjos',
 };
 
 /** Routes whose page is now native React. */
-export const NATIVE_ROUTES = new Set(['/estudar/biblia', '/praticar/memorizar', '/praticar/meditar', '/praticar/dia', '/biblioteca/letras', '/temas/procurar', '/estudar/marcar', '/biblioteca', '/componentes-nyx', '/temas/cadeia-thompson', '/estudar/referencias', '/praticar/listas-de-versiculos', '/estudar/comentario', '/praticar/maratona-tsk', '/teologia/crencas', '/teologia/obras', '/teologia/biblioteca', '/teologia/escatologia', '/teologia/tres-anjos', '/teologia/quiz', '/teologia/escrever', '/teologia/mensagens', '/estudar/comentario/mais-comentados', '/estudar/marcar/ranking', '/estudar/palavras-frequentes', '/estudar/licao']);
+export const NATIVE_ROUTES = new Set(['/estudar/biblia', '/praticar/memorizar', '/praticar/meditar', '/praticar/dia', '/biblioteca/letras', '/temas/procurar', '/estudar/marcar', '/biblioteca', '/componentes-nyx', '/temas/cadeia-thompson', '/estudar/referencias', '/praticar/listas-de-versiculos', '/estudar/comentario', '/praticar/maratona-tsk', '/teologia/crencas', '/teologia/biblioteca', '/teologia/escatologia', '/teologia/quiz', '/teologia/escrever', '/teologia/mensagens', '/estudar/comentario/mais-comentados', '/estudar/marcar/ranking', '/estudar/palavras-frequentes', '/estudar/licao']);
 
 /** True when a library address only picks a collection (or a channel): the catalogue shows those. */
 export function isCatalogueQuery(params: URLSearchParams): boolean {
@@ -193,10 +197,8 @@ export const NAV_GROUPS: NavGroup[] = [
     to: '/teologia',
     items: [
       { title: 'As 28 crenças', description: 'Cada crença da Igreja Adventista com textos-chave para estudar e decorar e as obras da biblioteca sobre o tema', to: '/teologia/crencas', icon: ScrollText, keywords: 'crencas fundamentais doutrinas adventista teologia sabado santuario trindade' },
-      { title: 'Escatologia adventista', description: 'As últimas coisas: Daniel, juízo, segunda vinda, milénio e nova terra, com textos e obras da biblioteca', to: '/teologia/escatologia', icon: ScrollText, keywords: 'escatologia profecia daniel apocalipse 1844 segunda vinda milenio nova terra juizo investigativo ultimos acontecimentos' },
-      { title: 'Mensagens dos três anjos', description: 'Apocalipse 14:6-12: o evangelho eterno, Babilónia e a besta, o remanescente, com textos e obras da biblioteca', to: '/teologia/tres-anjos', icon: ScrollText, keywords: 'tres anjos mensagens apocalipse 14 babilonia besta marca remanescente evangelho eterno sabado juizo' },
-      { title: 'Biblioteca teológica', description: 'Todas as obras de teologia da biblioteca por tema: Ellen G. White, dissertações, pioneiros e clássicos', to: '/teologia/biblioteca', icon: Library, keywords: 'biblioteca teologica indice temas obras livros dissertacoes ellen white pioneiros classicos organizado' },
-      { title: 'Obras de teologia', description: 'Livros, guias de estudo e dissertações de teologia adventista da biblioteca, ligados às crenças', to: '/teologia/obras', icon: Library, keywords: 'livros dissertacoes guias estudo teologia adventista andrews' },
+      { title: 'Escatologia adventista', description: 'Daniel, juízo, segunda vinda, milénio, nova terra e as mensagens dos três anjos, com textos e obras da biblioteca', to: '/teologia/escatologia', icon: ScrollText, keywords: 'escatologia profecia daniel apocalipse 1844 segunda vinda milenio nova terra juizo investigativo ultimos acontecimentos tres anjos mensagens apocalipse 14 babilonia besta marca remanescente' },
+      { title: 'Biblioteca teológica', description: 'Obras e revistas de teologia por tema e por crença: Ellen G. White, dissertações, pioneiros e clássicos', to: '/teologia/biblioteca', icon: Library, keywords: 'biblioteca teologica indice temas obras livros dissertacoes ellen white pioneiros classicos organizado obras de teologia revistas auss jats ministry guias estudo andrews' },
       { title: 'Quiz bíblico', description: 'Perguntas de escolha múltipla sobre cada livro do Antigo e do Novo Testamento, com o versículo que confirma a resposta', to: '/teologia/quiz', icon: GraduationCap, keywords: 'quiz teologia perguntas antigo novo testamento teste' },
       { title: 'Escrever e comparar', description: 'Escrever a resposta a uma pergunta sobre um livro e compará-la com a resposta modelo, ou pedir avaliação à IA', to: '/teologia/escrever', icon: PenLine, keywords: 'respostas escritas escrever resposta dissertativa redacao ensaio blog avaliar ia perguntas abertas' },
       { title: 'Ideias de mensagens', description: 'Guardar fontes e sínteses, acrescentar as suas notas e preparar mensagens próprias', to: '/teologia/mensagens', icon: NotebookPen, keywords: 'mensagens sermões ideias notas fontes rascunhos' },
@@ -308,14 +310,12 @@ const RELATED: Record<string, string[]> = {
   '/praticar/dia': ['/praticar/memorizar', '/praticar/maratona-tsk', '/estudar/marcar'],
   '/praticar/meditar': ['/praticar/memorizar', '/estudar/biblia'],
   '/praticar/maratona-tsk': ['/praticar/memorizar', '/estudar/referencias'],
-  '/teologia/crencas': ['/teologia/escatologia', '/teologia/tres-anjos', '/teologia/obras', '/teologia/quiz', '/praticar/memorizar'],
-  '/teologia/tres-anjos': ['/teologia/crencas#crenca-13', '/teologia/escatologia', '/estudar/biblia'],
-  '/teologia/escatologia': ['/teologia/tres-anjos', '/teologia/crencas#crenca-24', '/teologia/obras', '/estudar/biblia'],
-  '/teologia/biblioteca': ['/teologia/obras', '/teologia/crencas', '/biblioteca'],
-  '/teologia/obras': ['/teologia/biblioteca', '/teologia/crencas', '/biblioteca?collection=dissertation'],
+  '/teologia/crencas': ['/teologia/escatologia', '/teologia/biblioteca', '/teologia/quiz', '/praticar/memorizar'],
+  '/teologia/escatologia': ['/teologia/crencas#crenca-13', '/teologia/crencas#crenca-24', '/teologia/biblioteca', '/estudar/biblia'],
+  '/teologia/biblioteca': ['/teologia/crencas', '/biblioteca?collection=dissertation', '/biblioteca'],
   '/teologia/quiz': ['/teologia/crencas', '/teologia/escrever', '/estudar/biblia'],
   '/teologia/escrever': ['/teologia/quiz', '/estudar/biblia'],
-  '/teologia/mensagens': ['/teologia/biblioteca', '/teologia/escrever', '/teologia/obras'],
+  '/teologia/mensagens': ['/teologia/biblioteca', '/teologia/escrever'],
   '/praticar/listas-de-versiculos': ['/praticar/memorizar', '/estudar/referencias'],
   '/biblioteca': ['/temas/procurar', '/estudar/comentario'],
   '/biblioteca/letras': ['/biblioteca', '/praticar/memorizar'],

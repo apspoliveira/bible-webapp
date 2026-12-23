@@ -31,12 +31,12 @@ export async function fetchNear(ref: [number, number, number]): Promise<Near | n
 export const WEIGHT = { words: 0.5, sources: 0.25, works: 0.25 };
 
 /**
- * Words that only measure («a multidão das tuas misericórdias»): what counts is what is measured, so they are not a
- * likeness. Hebrew: rov, rab, rabah, hamon, mispar, meod, me'at, gadol, godel. Greek: plethos, polys, pleion, perisseia, perisseuo,
+ * Words that only measure («a multidão das tuas misericórdias») or only say when («para sempre», «nunca»): what counts is
+ * what is measured or what happens, so they are not a likeness. Hebrew: rov, rab, rabah, hamon, mispar, meod, me'at, gadol, godel. Greek: plethos, polys, pleion, perisseia, perisseuo,
  * tosoutos, arithmos, megas, megethos.
  */
 const MEASURE_CODES = new Set(['H7230', 'H7227', 'H7235', 'H1995', 'H4557', 'H3966', 'H4592', 'G4128', 'G4183', 'G4119', 'G4050', 'G4052', 'G5118', 'G706', 'H1419', 'H1433', 'G3173', 'G3174']);
-const MEASURE_WORDS = new Set(['multidao', 'abundancia', 'grandeza', 'quantidade', 'numero', 'plenitude', 'medida', 'muito', 'muita', 'pouco', 'pouca', 'tanto', 'tanta', 'grande', 'grandemente']);
+const MEASURE_WORDS = new Set(['sempre', 'nunca', 'jamais', 'eternamente', 'continuamente', 'ainda', 'agora', 'entao', 'hoje', 'multidao', 'abundancia', 'grandeza', 'quantidade', 'numero', 'plenitude', 'medida', 'muito', 'muita', 'pouco', 'pouca', 'tanto', 'tanta', 'grande', 'grandemente']);
 const plain = (word: string) => singular(word.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''));
 
 const dfCache = new WeakMap<object, Map<string, number>>();

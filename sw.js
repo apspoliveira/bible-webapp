@@ -2,7 +2,7 @@
 // whenever any listed file's content changes (including the data/*.js
 // bundles after re-running their build scripts) so clients pick up the new
 // version instead of serving stale cached assets forever.
-var CACHE_NAME = 'biblia-app-v373';
+var CACHE_NAME = 'biblia-app-v383';
 
 var ASSETS = [
   './',
@@ -57,6 +57,7 @@ var ASSETS = [
   'study-book-paths.js',
   'study-reference-options.js',
   'study-verse-export.js',
+  'study-page-numbers.js',
   'study-return.js',
   'local-translation.js',
   'mark-bible.css',

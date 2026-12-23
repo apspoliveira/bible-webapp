@@ -54,6 +54,13 @@
   #readerLayout.one-part :is(#chapterPrevious, #chapterNext, #bottomChapterPrevious, #bottomChapterNext) { display: none; }
   #readerToolbar #readerPosition { font-size: .9rem; white-space: nowrap; }
   #readerTools:not([open]) { display: none; }
+  #saveQuoteBtn { position: fixed; z-index: 1080; }
+  /* writing in the notebook keeps the text readable beside it; the contents give up their column */
+  @media (min-width: 900px) {
+    body.lib-notebook-open main.container { margin: 0; width: calc(100% - 400px); max-width: calc(100% - 400px); }
+    body.lib-notebook-open #readerLayout { display: block; }
+    body.lib-notebook-open #readerSide { display: none; }
+  }
   /* searching has no contents column and no chapter buttons */
   #readerLayout:has(#readerControls.d-none) :is(#readerSide, .reader-only) { display: none !important; }
 </style>
@@ -264,6 +271,7 @@
       <button id="chapterNext" class="btn btn-outline-secondary btn-sm" type="button">Capítulo seguinte</button>
       <button id="audioReadBtn" class="btn btn-outline-primary btn-sm ms-auto" type="button" aria-pressed="false">Ouvir leitura</button>
       <button id="saveChapterTreasureBtn" class="btn btn-outline-warning btn-sm" type="button">Guardar nos Tesouros</button>
+      <button id="notebookBtn" class="btn btn-outline-secondary btn-sm" type="button" aria-controls="notebookPanel"><i class="bi bi-journal-text" aria-hidden="true"></i> Caderno <span id="notebookCount"></span></button>
       <button id="readerOptionsBtn" class="btn btn-outline-secondary btn-sm" type="button" aria-expanded="false" aria-controls="readerTools"><i class="bi bi-sliders" aria-hidden="true"></i> Opções de leitura</button>
     </div>
   <details id="readerTools" class="card shadow-sm mb-3">
@@ -308,6 +316,7 @@
       <p id="studyMeta" class="small text-secondary mb-0 d-none"></p>
     </header>
     <div id="studyContent"></div>
+    <button id="chapterNoteBtn" class="reader-only btn btn-outline-primary w-100 mt-3" type="button" aria-controls="notebookPanel">✎ Anotar o que aprendi neste capítulo</button>
     <nav id="readerBottomNav" class="d-none flex-wrap align-items-center gap-2 mt-3" aria-label="Navegação da leitura">
       <button id="bottomChapterPrevious" class="btn btn-outline-secondary btn-sm" type="button">Capítulo anterior</button>
       <button id="bottomReaderPrevious" class="btn btn-outline-secondary btn-sm" type="button">Parte anterior</button>
@@ -323,33 +332,29 @@
   </div></section>
   </div>
   </div>
-  <section class="card shadow-sm mb-3"><div class="card-body">
-    <details id="devotionalJournalPanel">
-      <summary class="fw-semibold" style="cursor: pointer;">Diário Espiritual e Oração (capítulo/passagem atual)</summary>
-      <div class="pt-3">
-        <div class="mb-2">
-          <label class="form-label small mb-1" for="journalGodInput">Que atributo de Deus vejo aqui?</label>
-          <textarea id="journalGodInput" class="form-control form-control-sm" rows="2" placeholder="Caráter, amor, fidelidade, justiça de Deus…"></textarea>
-        </div>
-        <div class="mb-2">
-          <label class="form-label small mb-1" for="journalPromiseInput">Que promessa ou chamado há para a minha vida hoje?</label>
-          <textarea id="journalPromiseInput" class="form-control form-control-sm" rows="2" placeholder="Promessa a crer ou passo prático de obediência…"></textarea>
-        </div>
-        <div class="mb-2">
-          <label class="form-label small mb-1" for="journalPrayerInput">Oração / Compromisso</label>
-          <textarea id="journalPrayerInput" class="form-control form-control-sm" rows="2" placeholder="Escreva a sua oração…"></textarea>
-        </div>
-        <div id="journalStatus" class="small text-secondary"></div>
-      </div>
-    </details>
-  </div></section>
-  <section class="card shadow-sm mb-3"><div class="card-body">
-    <details id="treasuresPanel">
-      <summary class="fw-semibold" style="cursor: pointer;">Tesouros e Promessas guardados (<span id="treasuresCount">0</span>)</summary>
-      <div id="treasuresList" class="pt-3"></div>
-    </details>
-  </div></section>
 </main>
+<div class="offcanvas offcanvas-end" tabindex="-1" id="notebookPanel" aria-labelledby="notebookTitle" data-bs-scroll="true" data-bs-backdrop="false">
+  <div class="offcanvas-header">
+    <h2 class="offcanvas-title h5 mb-0" id="notebookTitle">O meu caderno</h2>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fechar"></button>
+  </div>
+  <div class="offcanvas-body">
+    <h3 class="h6 mb-1">Neste capítulo</h3>
+    <p id="notebookChapter" class="small text-secondary mb-3"></p>
+    <label class="form-label small fw-semibold mb-1" for="journalGodInput">O que vejo de Deus aqui?</label>
+    <textarea id="journalGodInput" class="form-control mb-3" rows="3" placeholder="Caráter, amor, fidelidade, justiça…"></textarea>
+    <label class="form-label small fw-semibold mb-1" for="journalPromiseInput">Que promessa ou chamado há para mim?</label>
+    <textarea id="journalPromiseInput" class="form-control mb-3" rows="3" placeholder="Promessa a crer ou passo de obediência…"></textarea>
+    <label class="form-label small fw-semibold mb-1" for="journalPrayerInput">Oração</label>
+    <textarea id="journalPrayerInput" class="form-control mb-3" rows="3" placeholder="Escreva a sua oração…"></textarea>
+    <div id="journalStatus" class="small text-secondary mb-4" role="status"></div>
+    <h3 class="h6 border-top pt-3">Frases e passagens guardadas (<span id="treasuresCount">0</span>)</h3>
+    <div id="treasuresList" class="mb-4"></div>
+    <h3 class="h6 border-top pt-3">Notas de outros capítulos</h3>
+    <div id="journalList"></div>
+  </div>
+</div>
+<button id="saveQuoteBtn" type="button" class="btn btn-warning btn-sm shadow d-none">☆ Guardar frase</button>
 <div class="offcanvas offcanvas-end ss-panel" tabindex="-1" id="libStudyPanel" aria-labelledby="libStudyTitle" data-bs-scroll="true" data-bs-backdrop="false">
   <div class="offcanvas-header gap-2">
     <button type="button" class="btn btn-outline-secondary btn-sm d-none" id="libStudyBack" aria-label="Voltar ao texto anterior"><i class="bi bi-arrow-left" aria-hidden="true"></i></button>
@@ -405,7 +410,8 @@
   }
 </script>
 <script src="src/js/library-groups.js"></script>
-<script src="src/js/study-library.js?v=36"></script>
+<script src="src/js/study-page-numbers.js?v=1"></script>
+<script src="src/js/study-library.js?v=38"></script>
 <script src="src/js/library-media.js?v=6"></script>
 <script src="src/js/music-licensed.js"></script>
 <script>

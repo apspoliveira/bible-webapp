@@ -129,7 +129,7 @@ export function WorksTab({ passage }: Props) {
       ) : (
         <Notice>Nenhuma crença cita este texto, por isso não há obras ligadas a ele aqui. Procure nas coleções do separador «Fontes».</Notice>
       )}
-      <Link className="text-sm text-primary underline" to="/teologia/obras">
+      <Link className="text-sm text-primary underline" to="/teologia/biblioteca">
         Todas as obras de teologia
       </Link>
     </div>

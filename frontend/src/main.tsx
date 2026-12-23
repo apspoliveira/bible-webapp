@@ -33,9 +33,7 @@ const MarkWordsPage = lazy(() => import('@/pages/mark-words').then((m) => ({ def
 const LibraryPage = lazy(() => import('@/pages/library').then((m) => ({ default: m.LibraryPage })));
 const BeliefsPage = lazy(() => import('@/pages/beliefs').then((m) => ({ default: m.BeliefsPage })));
 const EschatologyPage = lazy(() => import('@/pages/eschatology').then((m) => ({ default: m.EschatologyPage })));
-const ThreeAngelsPage = lazy(() => import('@/pages/three-angels').then((m) => ({ default: m.ThreeAngelsPage })));
 const TheologyLibraryPage = lazy(() => import('@/pages/theology-library').then((m) => ({ default: m.TheologyLibraryPage })));
-const TheologyWorksPage = lazy(() => import('@/pages/theology-works').then((m) => ({ default: m.TheologyWorksPage })));
 const MessageIdeasPage = lazy(() => import('@/pages/message-ideas').then((m) => ({ default: m.MessageIdeasPage })));
 const HubPage = lazy(() => import('@/pages/hub').then((m) => ({ default: m.HubPage })));
 // the component gallery is for development only: in the production build it (and its three.js effects) is left out
@@ -64,10 +62,8 @@ const PREFETCH: Record<string, () => Promise<unknown>> = {
   '/praticar': () => import('@/pages/hub'),
   '/teologia': () => import('@/pages/hub'),
   '/teologia/crencas': () => import('@/pages/beliefs'),
-  '/teologia/obras': () => import('@/pages/theology-works'),
   '/teologia/biblioteca': () => import('@/pages/theology-library'),
   '/teologia/escatologia': () => import('@/pages/eschatology'),
-  '/teologia/tres-anjos': () => import('@/pages/three-angels'),
   '/estudar/marcar': () => import('@/pages/mark-words'),
   '/biblioteca': () => import('@/pages/library'),
   '/estudar': () => import('@/pages/hub'),
@@ -95,7 +91,8 @@ applyReading();
 /** Redirect to another route, keeping the query and the hash. */
 function KeepQuery({ to }: { to: string }) {
   const { search, hash } = useLocation();
-  return <Navigate to={to + search + hash} replace />;
+  // a target that already has a query gets the incoming one added to it
+  return <Navigate to={to + (to.includes('?') ? search.replace('?', '&') : search) + hash} replace />;
 }
 
 /** /biblioteca/<coleção> → the catalogue of that collection; an unknown name falls back to the whole library. */
@@ -168,10 +165,8 @@ const router = createBrowserRouter(
             { path: 'praticar/maratona-tsk', element: page(<TskMarathonPage />) },
             { path: 'teologia', element: page(<HubPage />) },
             { path: 'teologia/crencas', element: page(<BeliefsPage />) },
-            { path: 'teologia/obras', element: page(<TheologyWorksPage />) },
             { path: 'teologia/biblioteca', element: page(<TheologyLibraryPage />) },
             { path: 'teologia/escatologia', element: page(<EschatologyPage />) },
-            { path: 'teologia/tres-anjos', element: page(<ThreeAngelsPage />) },
             { path: 'teologia/quiz', element: page(<QuizPage />) },
             { path: 'teologia/escrever', element: page(<WrittenPage />) },
             { path: 'teologia/mensagens', element: page(<MessageIdeasPage />) },

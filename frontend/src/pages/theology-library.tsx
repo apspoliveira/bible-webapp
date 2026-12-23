@@ -1,12 +1,17 @@
-import { BookOpen } from 'lucide-react';
+import { BookOpen, PanelRight } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import { Loading, Notice, Page, PageHeader, Section } from '@/components/page';
 import { PracticeButton } from '@/components/study/practice';
+import { useStudyHost } from '@/components/study/study-host';
+import { Journals } from '@/components/theology/journals';
 import { Button } from '@/components/ui/button';
-import { Field, Select, SearchInput } from '@/components/ui/field';
+import { Field, Segmented, Select, SearchInput } from '@/components/ui/field';
+import { BELIEFS } from '@/data/crencas';
+import { loadGroups, type BibleBook } from '@/lib/legacy';
 import type { Passage } from '@/lib/passage';
 import { bookHref } from '@/lib/study-library';
+import { beliefPassages } from '@/lib/theology';
 import { useAsync } from '@/lib/use-async';
 import { cn } from '@/lib/utils';
 
@@ -46,15 +51,19 @@ const ABOUT: Record<string, { note: string; to?: { label: string; href: string }
   salvacao: { note: 'Graça, fé, justificação, conversão e o evangelho.', to: { label: 'Crenças 9 a 11', href: '/teologia/crencas' } },
   sabado: { note: 'O sábado, o quarto mandamento e a lei de Deus.', to: { label: 'Crença 20', href: '/teologia/crencas' } },
   santuario: { note: 'O santuário, o sacerdócio de Cristo e o juízo desde 1844.', to: { label: 'Crença 24', href: '/teologia/crencas' } },
-  profecia: { note: 'Daniel, o Apocalipse e a interpretação das profecias.', to: { label: 'Os três anjos', href: '/teologia/tres-anjos' } },
+  profecia: { note: 'Daniel, o Apocalipse e a interpretação das profecias.', to: { label: 'Os três anjos', href: '/teologia/escatologia?ver=tres-anjos' } },
   escatologia: { note: 'Segunda vinda, ressurreição, estado dos mortos, milénio e nova terra.', to: { label: 'Escatologia', href: '/teologia/escatologia' } },
   igreja: { note: 'A igreja, o remanescente, a missão e o ministério.', to: { label: 'Crenças 12 a 17', href: '/teologia/crencas' } },
   historia: { note: 'Miller, os pioneiros e a história do movimento adventista.' },
   vida: { note: 'Vida cristã, família, educação, saúde e mordomia.' },
   conselhos: { note: 'Testemunhos, cartas e manuscritos de Ellen G. White.' },
   devocional: { note: 'Clássicos cristãos e devoção.' },
-  estudos: { note: 'Dissertações e estudos sobre exegese, teologia e missão.', to: { label: 'Obras de teologia', href: '/teologia/obras' } },
+  estudos: { note: 'Dissertações e estudos sobre exegese, teologia e missão.' },
 };
+
+/** The works the 28 beliefs point to, with the numbers of the beliefs each one serves. */
+const BELIEF_WORKS = new Map<string, number[]>();
+for (const belief of BELIEFS) for (const work of belief.library) BELIEF_WORKS.set(work.id, [...(BELIEF_WORKS.get(work.id) ?? []), belief.n]);
 
 const KINDS: { id: string; label: string; match: (i: Item) => boolean }[] = [
   { id: 'egw', label: 'Ellen G. White', match: (i) => i.c === 'prophecy' },
@@ -64,7 +73,9 @@ const KINDS: { id: string; label: string; match: (i: Item) => boolean }[] = [
   { id: 'meus', label: 'Os meus livros e artigos (PDF próprios)', match: (i) => i.o === 'meu' },
   { id: 'study', label: 'Livros e guias de estudo', match: (i) => i.c === 'study' },
 ];
-const PAGE = 40;
+/** A filter only: these works also belong to one of the groups above. */
+const LINKED = { id: 'crencas', label: 'Ligadas às 28 crenças', match: (i: Item) => BELIEF_WORKS.has(i.i) };
+const PAGE = 20;
 const LIST_VERSES = 20;
 
 function passageOf(key: string): Passage {
@@ -79,15 +90,16 @@ function topVerses(items: Item[], limit: number): Passage[] {
   return [...count.entries()].sort((a, b) => b[1] - a[1]).slice(0, limit).map(([key]) => passageOf(key));
 }
 
-async function load(): Promise<Index> {
-  const response = await fetch('/data/study-books/theology-index.json');
+async function load(): Promise<{ index: Index; books: BibleBook[] }> {
+  const [response] = await Promise.all([fetch('/data/study-books/theology-index.json'), loadGroups(['bible'])]);
   if (!response.ok) throw new Error('theology-index.json ' + response.status);
-  return (await response.json()) as Index;
+  return { index: (await response.json()) as Index, books: window.BIBLE_PT as BibleBook[] };
 }
 
 const norm = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
-function Browser({ data }: { data: Index }) {
+function Browser({ data, books }: { data: Index; books: BibleBook[] }) {
+  const study = useStudyHost(books);
   const [params, setParams] = useSearchParams();
   const topic = params.get('tema') ?? '';
   const kind = params.get('tipo') ?? '';
@@ -114,30 +126,51 @@ function Browser({ data }: { data: Index }) {
   const subs = data.subtopics.filter((x) => x.topic === topic);
   const rows = useMemo(() => {
     const q = norm(query.trim());
-    const wanted = KINDS.find((k) => k.id === kind);
+    const wanted = [...KINDS, LINKED].find((k) => k.id === kind);
     return data.items.filter((i) => (!topic || i.ks.includes(topic)) && (!sub || i.s.includes(sub)) && (!wanted || wanted.match(i)) && (!lang || i.l === lang) && (!q || norm(i.t + ' ' + i.a).includes(q)));
   }, [data, topic, sub, kind, lang, query]);
+  // «Estudar os textos»: the key texts of the beliefs the work serves, to study in the side panel
+  const studyWork = (item: Item) => {
+    const linked = BELIEFS.filter((b) => BELIEF_WORKS.get(item.i)?.includes(b.n));
+    const passages = linked.flatMap((b) => beliefPassages(books, b).map((r) => r.passage));
+    if (!passages.length) return;
+    study.open(passages[0], { kind: 'Obra de teologia', title: <><span lang={item.l === 'eng' ? 'en' : 'pt'}>{item.t}</span>: textos das crenças {linked.map((b) => `${b.n}. ${b.title}`).join('; ')}.</>, passages });
+  };
   const about = topic ? ABOUT[topic] : undefined;
   const byKind = KINDS.map((k) => ({ ...k, items: rows.filter(k.match) })).filter((k) => k.items.length);
   // the first `shown` rows in the order of the groups
   let left = shown;
   return (
     <div className="grid gap-6">
-      <nav aria-label="Temas" className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-        <button type="button" aria-pressed={!topic} onClick={() => setMany({ tema: '', sub: '' })} className={cn('min-h-11 rounded-lg border p-3 text-left text-sm', !topic ? 'border-primary bg-primary-soft' : 'border-border hover:bg-surface')}>
-          <span className="font-semibold">Todos os temas</span> <span className="text-muted">· {data.items.length}</span>
-        </button>
-        {data.topics.map((t) => (
-          <button key={t.id} type="button" aria-pressed={topic === t.id} onClick={() => setMany({ tema: t.id, sub: '' })} className={cn('min-h-11 rounded-lg border p-3 text-left text-sm', topic === t.id ? 'border-primary bg-primary-soft' : 'border-border hover:bg-surface')}>
-            <span className="font-semibold">{t.label}</span> <span className="text-muted">· {t.count}</span>
-            <span className="block text-xs text-muted">{ABOUT[t.id]?.note}</span>
-          </button>
-        ))}
-      </nav>
-      {about?.to && (
-        <Notice>
-          Este tema tem página própria: <Link className="inline-flex min-h-6 items-center underline" to={about.to.href}>{about.to.label}</Link>.
-        </Notice>
+      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <Field label="Procurar por título ou autor" htmlFor="tl-q">
+          <SearchInput id="tl-q" value={query} onChange={(e) => { setQuery(e.target.value); setShown(PAGE); }} placeholder="Ex.: sábado, Daniel, Andrews" />
+        </Field>
+        <Field label="Tema" htmlFor="tl-topic">
+          <Select id="tl-topic" value={topic} onChange={(e) => setMany({ tema: e.target.value, sub: '' })}>
+            <option value="">Todos os temas ({data.items.length})</option>
+            {data.topics.map((t) => <option key={t.id} value={t.id}>{t.label} ({t.count})</option>)}
+          </Select>
+        </Field>
+        <Field label="Tipo" htmlFor="tl-kind">
+          <Select id="tl-kind" value={kind} onChange={(e) => set('tipo', e.target.value)}>
+            <option value="">Todos os tipos</option>
+            {[...KINDS, LINKED].map((k) => <option key={k.id} value={k.id}>{k.label}</option>)}
+          </Select>
+        </Field>
+        <Field label="Língua" htmlFor="tl-lang">
+          <Select id="tl-lang" value={lang} onChange={(e) => set('lingua', e.target.value)}>
+            <option value="">Todas</option>
+            <option value="por">Português</option>
+            <option value="eng">Inglês</option>
+          </Select>
+        </Field>
+      </div>
+      {about && (
+        <p className="text-sm text-muted">
+          {about.note}
+          {about.to && <> Este tema tem página própria: <Link className="inline-flex min-h-6 items-center text-primary underline" to={about.to.href}>{about.to.label}</Link>.</>}
+        </p>
       )}
       {topic && subs.length > 0 && (
         <nav aria-label="Subtemas" className="flex flex-wrap gap-2">
@@ -151,24 +184,6 @@ function Browser({ data }: { data: Index }) {
           ))}
         </nav>
       )}
-      <div className="grid gap-3 sm:grid-cols-3">
-        <Field label="Procurar por título ou autor" htmlFor="tl-q">
-          <SearchInput id="tl-q" value={query} onChange={(e) => { setQuery(e.target.value); setShown(PAGE); }} placeholder="Ex.: sábado, Daniel, Andrews" />
-        </Field>
-        <Field label="Tipo" htmlFor="tl-kind">
-          <Select id="tl-kind" value={kind} onChange={(e) => set('tipo', e.target.value)}>
-            <option value="">Todos os tipos</option>
-            {KINDS.map((k) => <option key={k.id} value={k.id}>{k.label}</option>)}
-          </Select>
-        </Field>
-        <Field label="Língua" htmlFor="tl-lang">
-          <Select id="tl-lang" value={lang} onChange={(e) => set('lingua', e.target.value)}>
-            <option value="">Todas</option>
-            <option value="por">Português</option>
-            <option value="eng">Inglês</option>
-          </Select>
-        </Field>
-      </div>
       <div className="flex flex-wrap items-center gap-3">
         <p role="status" className="text-sm text-muted">{rows.length} {rows.length === 1 ? 'obra' : 'obras'}</p>
         <PracticeButton passages={() => topVerses(rows, LIST_VERSES)} label="Praticar os versículos mais citados nesta lista" />
@@ -189,6 +204,22 @@ function Browser({ data }: { data: Index }) {
                       <span lang={i.l === 'eng' ? 'en' : 'pt'}>{i.t}</span>
                     </Link>
                     {i.v.length > 0 && <PracticeButton passages={i.v.map(passageOf)} label="Praticar" origin={{ collection: i.c, id: i.i }} />}
+                    {BELIEF_WORKS.has(i.i) && (
+                      <span className="flex w-full flex-wrap items-center gap-2 text-sm text-muted">
+                        <span>
+                          {BELIEF_WORKS.get(i.i)!.length === 1 ? 'Crença ' : 'Crenças '}
+                          {BELIEF_WORKS.get(i.i)!.map((n, at) => (
+                            <span key={n}>
+                              {at > 0 && ', '}
+                              <Link className="underline" to={`/teologia/crencas#crenca-${n}`}>{n}</Link>
+                            </span>
+                          ))}
+                        </span>
+                        <Button size="sm" variant="ghost" onClick={() => studyWork(i)}>
+                          <PanelRight aria-hidden /> Estudar os textos
+                        </Button>
+                      </span>
+                    )}
                     <span className="w-full text-sm text-muted">
                       {i.a && i.c !== 'prophecy' ? `${i.a} · ` : ''}
                       {i.l === 'por' ? 'português' : 'inglês'}
@@ -205,9 +236,9 @@ function Browser({ data }: { data: Index }) {
       {rows.length > shown && <Button variant="secondary" onClick={() => setShown((n) => n + PAGE)}>Mostrar mais ({rows.length - shown} em falta)</Button>}
       {rows.length === 0 && <Notice>Nenhuma obra com estes filtros.</Notice>}
       <p className="text-sm text-muted">
-        As revistas (AUSS, JATS, Perspective Digest, Ministry e outras) estão em <Link className="inline-flex min-h-6 items-center underline" to="/teologia/obras">Obras de teologia</Link>. As lições da Escola Sabatina estão em{' '}
-        <Link className="inline-flex min-h-6 items-center underline" to="/biblioteca?collection=sabbath">Biblioteca</Link>.
+        As lições da Escola Sabatina estão em <Link className="inline-flex min-h-6 items-center underline" to="/biblioteca?collection=sabbath">Biblioteca</Link>.
       </p>
+      {study.sheet}
     </div>
   );
 }
@@ -215,15 +246,19 @@ function Browser({ data }: { data: Index }) {
 /** Every theological work of the library, sorted by topic (built by scripts/build_theology_index.py). */
 export function TheologyLibraryPage() {
   const state = useAsync(load);
+  const [params, setParams] = useSearchParams();
+  const journals = params.get('ver') === 'revistas';
   useEffect(() => {
     document.title = 'Biblioteca teológica · Estudo bíblico';
   }, []);
   return (
     <Page>
-      <PageHeader title="Biblioteca teológica" description="Todas as obras de teologia da biblioteca por tema e subtema. Em cada obra e em cada lista pode praticar os versículos mais citados, sem ler." />
-      {state.status === 'loading' && <Loading>A carregar o índice…</Loading>}
-      {state.status === 'error' && <Notice tone="error" onRetry={state.retry}>{state.error}</Notice>}
-      {state.status === 'ready' && <Browser data={state.data} />}
+      <PageHeader title="Biblioteca teológica" description="Livros, dissertações e revistas de teologia, por tema e ligados às crenças. Em cada obra e em cada lista pode praticar os versículos mais citados, sem ler." />
+      <Segmented label="O que ver" value={journals ? 'revistas' : 'obras'} onChange={(v) => setParams(v === 'revistas' ? { ver: v } : {}, { replace: true })} options={[{ value: 'obras', label: 'Obras' }, { value: 'revistas', label: 'Revistas' }]} />
+      {journals && <div className="mt-4"><Journals /></div>}
+      {!journals && state.status === 'loading' && <Loading>A carregar o índice…</Loading>}
+      {!journals && state.status === 'error' && <Notice tone="error" onRetry={state.retry}>{state.error}</Notice>}
+      {!journals && state.status === 'ready' && <div className="mt-4"><Browser data={state.data.index} books={state.data.books} /></div>}
     </Page>
   );
 }

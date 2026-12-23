@@ -47,32 +47,6 @@ window.InlinePractice = (function () {
     } catch (e) { /* storage full: the text stays on screen */ }
   }
 
-  // Temporary diagnosis of «words appear, go grey and come back»: what happened in the box, in order, in this
-  // browser. Nothing is sent anywhere; «Copiar registo» puts it on the clipboard.
-  var trace = [];
-  var started = Date.now();
-  function note(editor, what) {
-    var copy = editor.cloneNode(true);
-    var ghost = copy.querySelector('.ac-ghost');
-    var grey = ghost ? ghost.textContent : '';
-    Array.prototype.forEach.call(copy.querySelectorAll('.ac-ghost'), function (g) { g.remove(); });
-    var text = AC.stripCaretAnchors(copy.textContent);
-    var caret = AC.getCaretOffset(editor);
-    trace.push((Date.now() - started) + ' ' + what + ' | ' + JSON.stringify(text.slice(Math.max(0, caret - 50), caret)) +
-      ' cinzento=' + JSON.stringify(grey.slice(0, 30)) + ' total=' + text.length);
-    if (trace.length > 400) trace.shift();
-  }
-
-  function watch(editor) {
-    note(editor, 'CAIXA CRIADA');
-    ['keydown', 'keyup', 'beforeinput', 'input', 'compositionstart', 'compositionend', 'pointerdown', 'click', 'focus', 'blur'].forEach(function (type) {
-      editor.addEventListener(type, function (e) {
-        note(editor, type + ' ' + (e.key || e.inputType || e.data || '') + (e.isComposing ? ' (composição)' : ''));
-      }, true);
-    });
-    new MutationObserver(function () { note(editor, 'alteração'); }).observe(editor, { childList: true, characterData: true, subtree: true });
-  }
-
   function lineOffsets(text) {
     var lines = text.split('\n'), offsets = [], acc = 0;
     for (var i = 0; i < lines.length; i++) { offsets.push(acc); acc += lines[i].length + 1; }
@@ -146,7 +120,6 @@ window.InlinePractice = (function () {
     var saved = readSaved()[key];
     var initial = saved ? saved.t : lines.map(function (l) { return l + ' '; }).join('\n');
     editor.textContent = initial;
-    watch(editor);
     var done = el('div', 'alert alert-success py-1 px-2 small mb-1');
     done.setAttribute('role', 'status');
     done.hidden = true;
@@ -159,17 +132,6 @@ window.InlinePractice = (function () {
     var restart = el('button', 'btn btn-link btn-sm p-0', 'Recomeçar');
     restart.type = 'button';
     foot.appendChild(restart);
-    var report = el('button', 'btn btn-link btn-sm p-0', 'Copiar registo do erro');
-    report.type = 'button';
-    report.addEventListener('click', function () {
-      var out = [navigator.userAgent, 'palavras por Tab: ' + count.value].concat(trace).join('\n');
-      var copied = function () { status.textContent = 'Registo copiado: cole-o na conversa.'; };
-      // no clipboard (address other than localhost): show it to be copied by hand
-      var manual = function () { window.prompt('Copie o registo (Ctrl+C):', out); };
-      if (navigator.clipboard) navigator.clipboard.writeText(out).then(copied, manual);
-      else manual();
-    });
-    foot.appendChild(report);
     if (options.openFull) {
       var full = el('button', 'btn btn-link btn-sm p-0', 'Abrir na página de prática livre');
       full.type = 'button';

@@ -56,6 +56,12 @@ describe('similarVerses', () => {
     expect(verses('works')).toEqual([5, 4, 2]);
     expect(verses('all').sort()).toEqual([2, 4]);
   });
+  it('does not count words that only say when: «sempre» alone is not a likeness', () => {
+    const books = [{ name: 'A', chapters: [['meu pecado sempre', 'louvor para sempre', 'pecado']] }];
+    const none = [[[[], [], []]]];
+    const found = likeVerses(books, none, lex, 0, 1, 1, undefined, { '0.1.2': [0, 1], '0.1.3': [0, 1] });
+    expect(rankSimilar(found, 'words', 5).map((s) => s.ref[2])).toEqual([3]);
+  });
   it('does not count words that only measure', () => {
     const books = [{ name: 'A', chapters: [['multidão misericordias', 'multidão estrelas', 'misericordias']] }];
     const codes = [[[['H7230', 'H430', 'H1'], ['H7230', 'H430'], ['H430', 'H1']]]];

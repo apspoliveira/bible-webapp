@@ -11,7 +11,7 @@ import './practice.css';
  * as the practice page: one verse per line, Tab completes). Nothing shows when there is nothing to practise.
  * `passages` may be a function: it is read when the button is pressed (a list that is costly to build).
  */
-export function PracticeButton({ passages, label = 'Prática livre', className, origin, short, quiet }: {
+export function PracticeButton({ passages, label = 'Prática livre', className, origin, short, quiet, onDone }: {
   passages: Passage[] | (() => Passage[]);
   label?: string;
   className?: string;
@@ -19,6 +19,8 @@ export function PracticeButton({ passages, label = 'Prática livre', className, 
   short?: boolean;
   /** One of many in a list: a text link, so it does not compete with what is being read. */
   quiet?: boolean;
+  /** Called when these verses are all typed (also when they already were as the button appears). */
+  onDone?: () => void;
   origin?: Pick<PracticeSource, 'collection' | 'id'>;
 }) {
   const lazy = typeof passages === 'function';
@@ -49,6 +51,10 @@ export function PracticeButton({ passages, label = 'Prática livre', className, 
   const done = doneStatus?.key === key
     ? doneStatus.done
     : ready && lines.length > 0 && window.InlinePractice!.isDone(lines);
+
+  useEffect(() => {
+    if (done) onDone?.();
+  }, [done, onDone]);
 
   // The box is the legacy editor: built outside React, mounted in this slot while open.
   // oxlint-disable react/exhaustive-effect-dependencies, react-hooks/exhaustive-deps -- `key` and `sourceKey` identify the captured content

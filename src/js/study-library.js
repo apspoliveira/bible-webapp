@@ -49,6 +49,58 @@
   var contextExpansion = Object.create(null);
   var audioSpeaking = false;
 
+  var notebookElement = document.getElementById('notebookPanel');
+  var notebookPanel = window.bootstrap.Offcanvas.getOrCreateInstance(notebookElement);
+  var saveQuoteBtn = document.getElementById('saveQuoteBtn');
+  var quote = null;   // the text selected in the book, ready to be saved
+  notebookElement.addEventListener('show.bs.offcanvas', function () { document.body.classList.add('lib-notebook-open'); });
+  notebookElement.addEventListener('hide.bs.offcanvas', function () { document.body.classList.remove('lib-notebook-open'); });
+
+  function openNotebook(write) {
+    if (studyPanel) studyPanel.hide();
+    renderTreasures();
+    renderJournalList();
+    notebookElement.addEventListener('shown.bs.offcanvas', function () {
+      if (write) journalGodInput.focus();
+    }, { once: true });
+    notebookPanel.show();
+  }
+  document.getElementById('notebookBtn').addEventListener('click', function () { openNotebook(false); });
+  document.getElementById('chapterNoteBtn').addEventListener('click', function () { openNotebook(true); });
+
+  document.addEventListener('selectionchange', function () {
+    var sel = window.getSelection();
+    var node = sel && sel.rangeCount && !sel.isCollapsed ? sel.getRangeAt(0).startContainer : null;
+    var block = node && (node.nodeType === 1 ? node : node.parentElement).closest('#studyContent .study-block');
+    var text = block ? sel.toString().replace(/\s+/g, ' ').trim() : '';
+    var line = block ? Number(String(block.firstChild.id).split('-').pop()) : NaN;
+    if (text.length < 8 || !data || !Number.isInteger(line)) {
+      quote = null;
+      saveQuoteBtn.classList.add('d-none');
+      return;
+    }
+    quote = { text: text.slice(0, 600), line: line };
+    var rect = sel.getRangeAt(0).getBoundingClientRect();
+    saveQuoteBtn.classList.remove('d-none');
+    saveQuoteBtn.textContent = '☆ Guardar frase';
+    // under the selection: phones put their own menu above it
+    saveQuoteBtn.style.top = Math.max(8, Math.min(window.innerHeight - 44, rect.bottom + 8)) + 'px';
+    saveQuoteBtn.style.left = Math.max(8, Math.min(window.innerWidth - 160, rect.left)) + 'px';
+  });
+  saveQuoteBtn.addEventListener('pointerdown', function (e) { e.preventDefault(); });  // keeps the selection
+  saveQuoteBtn.addEventListener('click', function () {
+    if (!quote) return;
+    var key = data.id + ':quote:' + quote.line + ':' + quote.text;
+    if (!hasTreasure(key)) {
+      toggleTreasure({
+        key: key, bookId: data.id, bookTitle: data.title,
+        sectionTitle: data.sections[sectionForLine(data, quote.line)].title,
+        line: quote.line, excerpt: quote.text
+      });
+    }
+    saveQuoteBtn.textContent = '★ Guardada no caderno';
+  });
+
   var PROPHECY_AXES = [
     {
       title: 'Contemplar a Cristo e a Salvação',
@@ -630,9 +682,9 @@
       journalGodInput.value = entry.god || '';
       journalPromiseInput.value = entry.promise || '';
       journalPrayerInput.value = entry.prayer || '';
-      journalStatus.textContent = entry.updatedAt
-        ? 'Última nota guardada neste capítulo.'
-        : 'Escreva aqui as suas reflexões e orações para este capítulo.';
+      journalStatus.textContent = entry.updatedAt ? 'Guardada em ' + new Date(entry.updatedAt).toLocaleDateString('pt-PT') + '.' : 'Guarda-se sozinha enquanto escreve.';
+      document.getElementById('notebookChapter').textContent = data ? data.title + ' — ' + data.sections[Number(section.value) || 0].title : '';
+      renderJournalList();
     } catch (e) {
       journalStatus.textContent = '';
     }
@@ -643,17 +695,103 @@
     try {
       var all = JSON.parse(window.localStorage.getItem(JOURNAL_KEY) || '{}');
       if (!all || typeof all !== 'object' || Array.isArray(all)) all = {};
-      all[currentJournalKey()] = {
+      var entry = {
         god: journalGodInput.value,
         promise: journalPromiseInput.value,
         prayer: journalPrayerInput.value,
+        bookTitle: data ? data.title : '',
+        sectionTitle: data ? data.sections[Number(section.value) || 0].title : '',
         updatedAt: Date.now()
       };
+      // an emptied note leaves the notebook
+      if ((entry.god + entry.promise + entry.prayer).trim()) all[currentJournalKey()] = entry;
+      else delete all[currentJournalKey()];
       window.localStorage.setItem(JOURNAL_KEY, JSON.stringify(all));
-      journalStatus.textContent = 'Guardado no diário espiritual.';
+      journalStatus.textContent = 'Guardado.';
+      updateNotebookCount();
     } catch (e) {
       journalStatus.textContent = 'Não foi possível guardar a nota: ' + e.message;
     }
+  }
+
+  function readJournal() {
+    try { return JSON.parse(window.localStorage.getItem(JOURNAL_KEY) || '{}') || {}; } catch (e) { return {}; }
+  }
+
+  function updateNotebookCount() {
+    var n = readTreasures().length + Object.keys(readJournal()).length;
+    document.getElementById('notebookCount').textContent = n ? '(' + n + ')' : '';
+  }
+
+  // one saved thing: where it is from, its text, and what can be done with it
+  function notebookRow(title, text, onOpen, onRemove) {
+    var row = document.createElement('div');
+    row.className = 'border-bottom pb-2 mb-2';
+    var head = document.createElement('strong');
+    head.className = 'small d-block';
+    head.textContent = title;
+    var body = document.createElement('p');
+    body.className = 'small mb-1';
+    body.style.whiteSpace = 'pre-wrap';
+    body.textContent = text;
+    var actions = document.createElement('div');
+    actions.className = 'd-flex gap-3';
+    function action(label, extra, run) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'btn btn-link btn-sm p-0 ' + extra;
+      b.textContent = label;
+      b.addEventListener('click', function () { run(b); });
+      actions.appendChild(b);
+    }
+    action('Abrir', '', onOpen);
+    if (navigator.clipboard) action('Copiar', '', function (b) {
+      navigator.clipboard.writeText('«' + text + '» — ' + title).then(function () { b.textContent = 'Copiado'; });
+    });
+    action('Remover', 'text-danger', onRemove);
+    row.append(head, body, actions);
+    return row;
+  }
+
+  function openSaved(bookId, lineOf) {
+    var catItem = catalogue.find(function (c) { return c.id === bookId; });
+    if (!catItem) { journalStatus.textContent = 'Este livro é de outra coleção: abra-a para chegar lá.'; return; }
+    fetchBook(catItem).then(function (loaded) {
+      notebookPanel.hide();
+      openContext(loaded, lineOf(loaded));
+    });
+  }
+
+  function renderJournalList() {
+    var list = document.getElementById('journalList');
+    var all = readJournal(), current = currentJournalKey();
+    var keys = Object.keys(all).filter(function (k) { return k !== current; })
+      .sort(function (a, b) { return all[b].updatedAt - all[a].updatedAt; });
+    list.replaceChildren();
+    updateNotebookCount();
+    if (!keys.length) {
+      var empty = document.createElement('p');
+      empty.className = 'small text-secondary';
+      empty.textContent = 'O que anotar noutros capítulos aparece aqui.';
+      list.appendChild(empty);
+      return;
+    }
+    keys.forEach(function (key) {
+      var entry = all[key], cut = key.lastIndexOf(':'), bookId = key.slice(0, cut), index = Number(key.slice(cut + 1)) || 0;
+      // notes written before titles were saved
+      var cat = catalogue.find(function (c) { return c.id === bookId; });
+      var title = (entry.bookTitle || (cat ? cat.title : bookId)) + ' — ' + (entry.sectionTitle || 'capítulo ' + (index + 1));
+      var text = [entry.god, entry.promise, entry.prayer].filter(function (t) { return t && t.trim(); }).join('\n');
+      list.appendChild(notebookRow(title, text, function () {
+        openSaved(bookId, function (loaded) { return loaded.sections[index].start; });
+      }, function () {
+        if (!window.confirm('Apagar esta nota?')) return;
+        var latest = readJournal();
+        delete latest[key];
+        window.localStorage.setItem(JOURNAL_KEY, JSON.stringify(latest));
+        renderJournalList();
+      }));
+    });
   }
 
   function readTreasures() {
@@ -700,49 +838,18 @@
     var items = readTreasures();
     treasuresCount.textContent = String(items.length);
     treasuresList.replaceChildren();
+    updateNotebookCount();
     if (!items.length) {
       var empty = document.createElement('p');
-      empty.className = 'small text-secondary mb-0';
-      empty.textContent = 'Ainda não guardou nenhuma passagem nos Tesouros.';
+      empty.className = 'small text-secondary';
+      empty.textContent = 'Selecione uma frase no texto e toque em «Guardar frase».';
       treasuresList.appendChild(empty);
       return;
     }
     items.forEach(function (item) {
-      var row = document.createElement('div');
-      row.className = 'border-bottom pb-2 mb-2';
-      var header = document.createElement('div');
-      header.className = 'd-flex justify-content-between align-items-baseline gap-2';
-      var title = document.createElement('strong');
-      title.className = 'small';
-      title.textContent = item.bookTitle + ' — ' + item.sectionTitle;
-      var btns = document.createElement('div');
-      btns.className = 'd-flex gap-2';
-      var openBtn = document.createElement('button');
-      openBtn.type = 'button';
-      openBtn.className = 'btn btn-link btn-sm p-0';
-      openBtn.textContent = 'Abrir';
-      openBtn.addEventListener('click', function () {
-        var catItem = catalogue.find(function (c) { return c.id === item.bookId; });
-        if (!catItem) return;
-        fetchBook(catItem).then(function (loaded) {
-          openContext(loaded, item.line);
-        });
-      });
-      var delBtn = document.createElement('button');
-      delBtn.type = 'button';
-      delBtn.className = 'btn btn-link btn-sm p-0 text-danger';
-      delBtn.textContent = 'Remover';
-      delBtn.addEventListener('click', function () { toggleTreasure(item); });
-      btns.appendChild(openBtn);
-      btns.appendChild(delBtn);
-      header.appendChild(title);
-      header.appendChild(btns);
-      var excerpt = document.createElement('p');
-      excerpt.className = 'small mb-0 mt-1 text-secondary';
-      excerpt.textContent = item.excerpt;
-      row.appendChild(header);
-      row.appendChild(excerpt);
-      treasuresList.appendChild(row);
+      treasuresList.appendChild(notebookRow(item.bookTitle + ' — ' + item.sectionTitle, item.excerpt, function () {
+        openSaved(item.bookId, function () { return item.line; });
+      }, function () { toggleTreasure(item); }));
     });
   }
 
@@ -1428,6 +1535,7 @@
     if (!nested) studyStack = [];
     studyStack.push(p);
     renderStudyPanel();
+    notebookPanel.hide();
     if (!studyPanel) studyPanel = window.bootstrap.Offcanvas.getOrCreateInstance(studyPanelElement);
     studyPanel.show();
   }
@@ -1720,7 +1828,7 @@
   function fetchBook(item) {
     if (loadedBooks[item.id]) return Promise.resolve(loadedBooks[item.id]);
     return fetchStudyJson(item).then(function (loaded) {
-        loadedBooks[item.id] = validateStudyBook(loaded, item);
+        loadedBooks[item.id] = window.StudyPageNumbers.clean(validateStudyBook(loaded, item));
         return loadedBooks[item.id];
       }).catch(function (error) {
         throw new Error('Não foi possível carregar «' + item.title + '»: ' + error.message + '. Consulte o README.');
@@ -2154,7 +2262,8 @@
   function showTool(tool) {
     if (tool === 'meditacao' && !document.body.classList.contains('meditation-mode')) meditationModeBtn.click();
     var ids = { versiculo: 'referenceControls', texto: 'searchControls', exportar: 'exportVerseReferences',
-      diario: 'devotionalJournalPanel', tesouros: 'treasuresPanel', temas: 'prophecyHub', letras: 'licensedMusic' };
+      temas: 'prophecyHub', letras: 'licensedMusic' };
+    if (tool === 'diario' || tool === 'tesouros') return openNotebook(false);
     var target = document.getElementById(ids[tool] || '');
     if (!target) return;
     if (target.tagName === 'DETAILS') target.open = true;

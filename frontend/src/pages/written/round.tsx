@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Notice, Section } from '@/components/page';
 import { Button } from '@/components/ui/button';
 import { Progress } from '@/components/ui/progress';
+import { PracticeButton } from '@/components/study/practice';
 import { useStudyHost } from '@/components/study/study-host';
 import { VerseLinks } from '@/components/verse-links';
 import type { BibleBook } from '@/lib/legacy';
@@ -104,7 +105,8 @@ export function WrittenRound({ q, books, aiReady, last, onMark, onNext }: { q: W
       </p>
       <h2 lang={q.lang} className="font-serif text-xl font-semibold">{q.text}</h2>
       {idx >= 0 && (
-        <div>
+        <div className="flex flex-wrap items-start gap-2">
+          <PracticeButton key={q.id} passages={[{ bookIdx: idx, chapter: q.chapter, verseStart: q.verse, chapterEnd: q.chapter, verseEnd: Math.max(q.verse, q.lastVerse) }]} />
           <Button size="sm" variant="secondary" onClick={studyQuestion}>
             <PanelRight aria-hidden /> Estudar o texto no painel
           </Button>

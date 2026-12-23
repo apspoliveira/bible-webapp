@@ -1,6 +1,7 @@
 import { BookOpen, PanelRight } from 'lucide-react';
 import { Link } from 'react-router';
 import { Notice, Section } from '@/components/page';
+import { PracticeButton } from '@/components/study/practice';
 import { useStudyHost } from '@/components/study/study-host';
 import { Button } from '@/components/ui/button';
 import type { EschatologyTopic, Reading, Source } from '@/data/escatologia';
@@ -14,11 +15,13 @@ function TopicCard({ topic, books, onStudy }: { topic: EschatologyTopic; books: 
     <Section className="grid gap-3 p-4">
       <h2 id={topic.id} className="font-serif text-xl font-semibold scroll-mt-20">{topic.title}</h2>
       {topic.body.map((p) => <p key={p} className="text-sm leading-relaxed">{p}</p>)}
-      <p className="text-sm text-muted">
-        Textos: {topic.texts.join(' · ')}
-      </p>
+      {found.length < topic.texts.length && <p className="text-sm text-muted">Textos: {topic.texts.join(' · ')}</p>}
       {found.length > 0 && (
-        <div>
+        <div className="flex flex-wrap items-start gap-2">
+          {/* one button for each text: a whole topic is too much to type at once */}
+          {found.map((r) => (
+            <PracticeButton key={r.text} passages={[r.passage]} label={r.text} short />
+          ))}
           <Button size="sm" variant="secondary" onClick={() => onStudy(topic)}>
             <PanelRight aria-hidden /> Estudar os textos
           </Button>
@@ -73,7 +76,7 @@ export function TopicsView({ books, data }: { books: BibleBook[]; data: TopicsDa
           Procure nas revistas (AUSS, JATS, Perspective Digest, Ministry) pelos versículos de cada tema, ou veja as dissertações.
         </p>
         <Link className="inline-flex min-h-6 items-center text-primary underline" to="/biblioteca?collection=dissertation">Todas as dissertações</Link>
-        <Link className="inline-flex min-h-6 items-center text-primary underline" to="/teologia/obras">Obras e revistas de teologia</Link>
+        <Link className="inline-flex min-h-6 items-center text-primary underline" to="/teologia/biblioteca">Obras e revistas de teologia</Link>
         <Link className="inline-flex min-h-6 items-center text-primary underline" to="/teologia/crencas">{data.beliefs}</Link>
       </section>
       <section aria-label="Fontes" className="grid gap-1 text-sm">

@@ -515,6 +515,28 @@ def verse_suggestions(paragraphs, language):
     return [SUGGESTION_CACHE[key] for key in keys]
 
 
+VERSE_VECTORS = {}
+
+
+def similar_verses(lang, key, n, only=None):
+    """The `n` verses whose meaning vectors are closest to verse `key` (b, c, v) -> [((b, c, v), cosine)]."""
+    import numpy as np
+    if lang not in VERSE_VECTORS:
+        base = Path(__file__).parent / "data" / "models"
+        vectors = np.load(base / f"verses-{lang}.npy").astype(np.float32)
+        keys = [tuple(k) for k in json.loads((base / f"verses-{lang}.keys.json").read_text(encoding="utf-8"))]
+        VERSE_VECTORS[lang] = (vectors, keys, {k: i for i, k in enumerate(keys)}, np.array([k[0] for k in keys]))
+    vectors, keys, index, books = VERSE_VECTORS[lang]
+    if key not in index:
+        return []
+    scores = vectors @ vectors[index[key]]
+    scores[index[key]] = -2.0
+    if only is not None:
+        scores = np.where(books == only, scores, -2.0)
+    top = np.argsort(-scores)[:n]
+    return [(keys[i], float(scores[i])) for i in top if scores[i] > -1.0]
+
+
 PHRASE_EMBEDDER = None
 BIBLE_PT_NAMES = None
 
@@ -1114,6 +1136,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         if request.path == "/verse-ranking":
             self.serve_verse_ranking(request)
             return
+        if request.path == "/similar-verses":
+            self.serve_similar_verses(request)
+            return
         if request.path == "/practice-context":
             self.serve_practice_context(request)
             return
@@ -1323,6 +1348,28 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.send_header("Content-Length", str(len(payload)))
         self.end_headers()
         self.wfile.write(payload)
+
+    def serve_similar_verses(self, request):
+        """Verses close in meaning to one verse (`ref` = "b.c.v"; `lang` pt|kjv; `n` up to 100; `book` limits to one book):
+        [{ref, score}], best first. Uses the verse vectors of scripts/verse_embeddings.py (no model is run)."""
+        query = parse_qs(request.query)
+        lang = query.get("lang", ["pt"])[0]
+        try:
+            b, c, v = [int(x) for x in query.get("ref", [""])[0].split(".")]
+            n = min(100, max(1, int(query.get("n", ["100"])[0])))
+            only = int(query["book"][0]) if query.get("book", [""])[0] != "" else None
+        except (ValueError, IndexError):
+            self.json_response({"error": "Pedido inválido."}, 400)
+            return
+        if lang not in ("pt", "kjv"):
+            self.json_response({"error": "Língua desconhecida."}, 400)
+            return
+        try:
+            found = similar_verses(lang, (b, c, v), n, only)
+        except (OSError, ValueError, ImportError) as error:
+            self.json_response({"error": "Não foi possível calcular: " + str(error)[:120]}, 500)
+            return
+        self.json_response({"verses": [{"ref": f"{k[0]}.{k[1]}.{k[2]}", "score": round(sc, 4)} for k, sc in found]})
 
     def serve_verse_ranking(self, request):
         """The verses most cited in one source of the app (`source`, see VERSE_RANKING_SOURCES): [{ref, items, mentions}], best first.

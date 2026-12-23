@@ -4,12 +4,12 @@ import { Link } from 'react-router';
 import { Button } from '@/components/ui/button';
 import { loadGroups, type BibleBook } from '@/lib/legacy';
 import { verseText, versesOf, type Passage } from '@/lib/passage';
-import { rankSimilar } from '@/lib/similar';
 import { commentaryDoc } from '@/lib/study-data';
 import { COLLECTIONS, bookHref, bySubstance, fetchCounts, fetchLibraryVerses, plural, hitSubstance, verseKeys, type LibraryBook } from '@/lib/study-library';
 import { applyWindow, fetchVideos, filterAndSort, limitsOf, originText, readMinutes, transcriptHref, type VideoResults } from '@/lib/study-media';
 import { RefText, StudyLink, TranslatedText } from './ref-text';
-import { useSimilarPool } from './similar-tab';
+import { PracticeButton } from './practice';
+import { useIdea, useSimilarPool } from './similar-tab';
 
 const TOP = 3;
 /** Words of its own a paragraph needs to say something about the verse. */
@@ -61,16 +61,16 @@ function Comment({ passage: p, books, onOpen }: { books: BibleBook[]; passage: P
 
 function Similar({ books, passage: p, onOpen }: { books: BibleBook[]; passage: Passage; onOpen: Open }) {
   const verse = useMemo(() => versesOf(books, p)[0], [books, p]);
-  const { pool, near, loading, failed } = useSimilarPool(books, verse);
-  const list = useMemo(() => rankSimilar(pool, 'all', TOP), [pool]);
+  const { near, loading } = useSimilarPool(books, verse);
+  const { data, pool } = useIdea(verse, undefined, near);
+  // here only other chapters: the neighbours are one arrow away
+  const list = pool.filter((s) => s.ref[0] !== verse.bookIdx || s.ref[1] !== verse.chapter).slice(0, TOP);
   return (
-    <Block title="Versículos parecidos" more="Ver todos os parecidos" onMore={() => onOpen('g-links', 'similar')}>
-      {failed || (!loading && !near) ? (
-        <Nothing>Não foi possível procurar.</Nothing>
-      ) : loading ? (
+    <Block title="Mesma ideia" more="Ver todos os parecidos" onMore={() => onOpen('g-links', 'similar')}>
+      {loading || !data ? (
         <Waiting />
       ) : !list.length ? (
-        <Nothing>Nenhuma fonte adventista cita este versículo perto de outro.</Nothing>
+        <Nothing>Nenhum versículo em que dois critérios concordem.</Nothing>
       ) : (
         <ul className="grid gap-1.5">
           {list.map((s) => (
@@ -192,6 +192,7 @@ export function SummaryTab({ books, passage, onOpen }: { books: BibleBook[]; pas
             </span>
           ))}
         </p>
+        <PracticeButton className="justify-self-start" passages={[passage]} short />
       </Block>
       <Comment books={books} passage={passage} onOpen={onOpen} />
       {later && <Similar books={books} passage={passage} onOpen={onOpen} />}

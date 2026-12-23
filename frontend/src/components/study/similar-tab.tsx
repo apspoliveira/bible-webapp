@@ -61,10 +61,12 @@ function NounVerbList({ books, verse, only, about, none }: { books: BibleBook[];
   return <SimilarList books={books} pool={pool} by="words" about={about} none={none} />;
 }
 
-/** «Mesma ideia»: topics, meaning and co-citation together (likeByIdea). Its data loads when it is opened. */
-function IdeaList({ books, verse, only, near, about, none }: { books: BibleBook[]; verse: VerseId; only?: Only; near: Near | null; about: string; none: string }) {
-  const [data, setData] = useState<{ indexes: TopicIndex[]; meaning: string[][] }>();
+/** The «Mesma ideia» list of a verse (likeByIdea); `data` is undefined while its indexes and the meaning load. */
+export function useIdea(verse: VerseId | undefined, only: Only | undefined, near: Near | null) {
+  const key = verse ? `${verse.bookIdx}.${verse.chapter}.${verse.verse}.${only}` : '';
+  const [found, setFound] = useState<{ key: string; indexes: TopicIndex[]; meaning: string[][] }>();
   useEffect(() => {
+    if (!verse) return;
     let alive = true;
     const topics = loadGroups(['nave', 'torrey', 'thompson']).then(
       () => {
@@ -73,12 +75,19 @@ function IdeaList({ books, verse, only, near, about, none }: { books: BibleBook[
       },
       () => [],
     );
-    void Promise.all([topics, fetchMeaning([verse.bookIdx, verse.chapter, verse.verse], only)]).then(([indexes, meaning]) => alive && setData({ indexes, meaning }));
+    void Promise.all([topics, fetchMeaning([verse.bookIdx, verse.chapter, verse.verse], only)]).then(([indexes, meaning]) => alive && setFound({ key, indexes, meaning }));
     return () => {
       alive = false;
     };
-  }, [verse, only]);
-  const pool = useMemo(() => (data ? likeByIdea(data.indexes, data.meaning, near ?? undefined, verse.bookIdx, verse.chapter, verse.verse, MAX, only) : []), [data, near, verse, only]);
+  }, [key, verse, only]);
+  const data = found?.key === key ? found : undefined;
+  const pool = useMemo(() => (data && verse ? likeByIdea(data.indexes, data.meaning, near ?? undefined, verse.bookIdx, verse.chapter, verse.verse, MAX, only) : []), [data, near, verse, only]);
+  return { data, pool };
+}
+
+/** «Mesma ideia»: topics, meaning and co-citation together (likeByIdea). Its data loads when it is opened. */
+function IdeaList({ books, verse, only, near, about, none }: { books: BibleBook[]; verse: VerseId; only?: Only; near: Near | null; about: string; none: string }) {
+  const { data, pool } = useIdea(verse, only, near);
   if (!data) return <Loading>A procurar a mesma ideia…</Loading>;
   return (
     <div className="grid gap-3">

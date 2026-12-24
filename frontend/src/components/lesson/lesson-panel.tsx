@@ -130,10 +130,10 @@ export function LessonPanel({
                       </p>
                     )}
                     <div className="flex flex-wrap items-start gap-1.5">
-                      <Button variant="primary" onClick={() => onOpen(p)}>
-                        <Search aria-hidden /> Estudo aprofundado
+                      <Button size="sm" onClick={() => onOpen(p)}>
+                        <Search aria-hidden /> Estudar
                       </Button>
-                      <PracticeButton passages={[p]} />
+                      <PracticeButton passages={[p]} label="Praticar" noCount />
                       <MemoButton books={books} passage={p} origin={origin} />
                     </div>
                   </section>

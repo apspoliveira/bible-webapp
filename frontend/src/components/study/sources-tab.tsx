@@ -119,7 +119,7 @@ const MORE: { collection: string; label: string }[] = [
   { collection: 'literature', label: 'Literatura cristã' },
   { collection: 'youtube', label: 'Vídeos e áudios (transcrições do YouTube, AudioVerse, 3ABN, Amara, podcasts e Internet Archive)' },
   { collection: 'poetry', label: 'Poesia e hinos' },
-  { collection: 'music', label: 'Letras de músicas' },
+  { collection: 'music', label: 'Hinários' },
 ];
 
 /** «Todas as coleções»: the verse searched in each collection of the reader, and the other tools of the app. */

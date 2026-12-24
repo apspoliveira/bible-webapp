@@ -990,7 +990,7 @@ window.SabbathStudy = (function () {
       { collection: 'literature', label: 'Literatura cristã', href: 'study-library.html?collection=literature' + q, icon: 'bi-journal-bookmark' },
       { collection: 'youtube', label: 'Vídeos e áudios (transcrições do YouTube, AudioVerse, 3ABN, Amara, podcasts e Internet Archive)', href: 'study-library.html?collection=youtube' + q, icon: 'bi-collection-play' },
       { collection: 'poetry', label: 'Poesia e hinos', href: 'study-library.html?collection=poetry' + q, icon: 'bi-feather' },
-      { collection: 'music', label: 'Letras de músicas', href: 'study-library.html?collection=music' + q, icon: 'bi-music-note-list' }
+      { collection: 'music', label: 'Hinários', href: 'study-library.html?collection=music' + q, icon: 'bi-music-note-list' }
     ];
   }
 
@@ -1006,7 +1006,7 @@ window.SabbathStudy = (function () {
     { id: 'diss', collection: 'dissertation', label: 'Dissertações', icon: 'bi-mortarboard', what: 'dissertações', one: 'dissertação', many: 'dissertações', self: 'desta dissertação' },
     { id: 'lit', collection: 'literature', label: 'Literatura cristã', icon: 'bi-journal-bookmark', what: 'livros de literatura cristã', one: 'livro', many: 'livros', self: 'deste livro' },
     { id: 'poetry', collection: 'poetry', label: 'Poesia e hinos', icon: 'bi-feather', what: 'livros de poesia', one: 'livro', many: 'livros', self: 'deste livro' },
-    { id: 'music', collection: 'music', label: 'Letras de músicas', icon: 'bi-music-note-list', what: 'letras de hinários e músicas', one: 'hinário', many: 'hinários', self: 'deste hinário' }
+    { id: 'music', collection: 'music', label: 'Hinários', icon: 'bi-music-note-list', what: 'letras de hinários', one: 'hinário', many: 'hinários', self: 'deste hinário' }
   ];
 
   // "b.c.v" keys -> passages, consecutive verses of a chapter joined (João 9:1-41, not 41 chips)

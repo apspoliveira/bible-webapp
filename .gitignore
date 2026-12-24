@@ -18,3 +18,8 @@ data/youtube/playlists-state.json
 
 # Tesseract language data for reading text in post images (scripts/image_text.py)
 data/tessdata/
+
+# Song lyrics imported from lrclib.net (scripts/lrclib.py): they belong to their authors, only the artist list is kept
+data/lrclib/*
+!data/lrclib/artists.txt
+!data/lrclib/artists-christian.txt

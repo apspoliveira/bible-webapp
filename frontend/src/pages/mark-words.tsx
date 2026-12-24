@@ -35,6 +35,21 @@ export function MarkWordsPage() {
   return ready ? <MarkView /> : <Loading>A carregar a Bíblia…</Loading>;
 }
 
+const PREFS_KEY = 'bibleMarkUiPrefs.v1';
+
+/** ?book=&chapter=&verse= (from «Com este versículo»): the engine opens at the chapter kept in its preferences. */
+function openFromAddress(): number {
+  const params = new URLSearchParams(window.location.search);
+  if (!params.has('book')) return 0;
+  try {
+    const prefs = JSON.parse(localStorage.getItem(PREFS_KEY) || '{}') as object;
+    localStorage.setItem(PREFS_KEY, JSON.stringify({ ...prefs, book: Number(params.get('book')), chapter: Number(params.get('chapter') || 1) - 1 }));
+  } catch {
+    return 0;
+  }
+  return Number(params.get('verse')) || 0;
+}
+
 /**
  * The marking itself (words, selection, keyboard, archive, printing) is src/js/mark-bible.js,
  * shared with the legacy page: it finds these ids and fills them. This view has no state, so
@@ -45,7 +60,9 @@ function MarkView() {
 
   useEffect(() => {
     document.body.classList.add('marking');
+    const verse = openFromAddress();
     const unmount = window.MarkBible!.mount(root.current!);
+    if (verse) root.current!.querySelector(`.word[data-verse="${verse - 1}"]`)?.closest('.verse')?.scrollIntoView({ block: 'center' });
     return () => {
       unmount();
       document.body.classList.remove('marking');

@@ -23,7 +23,7 @@ export const CITATION_GROUPS: { label: string; sources: CitationSource[] }[] = [
       { id: 'sabbath', label: 'Escola Sabatina', unit: 'livros de lições' },
       { id: 'literature', label: 'Literatura cristã', unit: 'obras' },
       { id: 'poetry', label: 'Poesia', unit: 'livros' },
-      { id: 'music', label: 'Letras de músicas', unit: 'livros' },
+      { id: 'music', label: 'Hinários', unit: 'livros' },
     ],
   },
   {

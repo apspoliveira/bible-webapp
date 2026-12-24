@@ -184,6 +184,12 @@ window.PracticeSourceContext = (function () {
       }
     });
     actions.appendChild(saveButton);
+    var study = el('a', 'ss-context-link', 'Juntar ao meu estudo');
+    study.href = '/app/estudar/meu-estudo?juntar=' + encodeURIComponent(title + ' · ' + (displayReference || formatReference(referenceKey))) +
+      '&link=' + encodeURIComponent('/biblioteca/ler?' + (source.collection === 'study' ? '' : 'collection=' + encodeURIComponent(source.collection) + '&') +
+        'studyBook=' + encodeURIComponent(source.id) + '&sourceLine=' + (paragraphs.length ? paragraphs[0].line : 0));
+    study.target = '_top';
+    actions.appendChild(study);
     actions.appendChild(saveStatus);
     var link = el('a', 'ss-context-link', 'Abrir Ideias de mensagens');
     link.href = '/app/teologia/mensagens';

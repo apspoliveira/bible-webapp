@@ -88,7 +88,7 @@ export const OLD_ROUTES: Record<string, string> = {
 };
 
 /** Routes whose page is now native React. */
-export const NATIVE_ROUTES = new Set(['/estudar/biblia', '/praticar/memorizar', '/praticar/meditar', '/praticar/dia', '/biblioteca/letras', '/temas/procurar', '/estudar/marcar', '/biblioteca', '/componentes-nyx', '/temas/cadeia-thompson', '/estudar/referencias', '/praticar/listas-de-versiculos', '/estudar/comentario', '/praticar/maratona-tsk', '/teologia/crencas', '/teologia/biblioteca', '/teologia/escatologia', '/teologia/quiz', '/teologia/escrever', '/teologia/mensagens', '/estudar/comentario/mais-comentados', '/estudar/marcar/ranking', '/estudar/palavras-frequentes', '/estudar/licao']);
+export const NATIVE_ROUTES = new Set(['/estudar/biblia', '/praticar/memorizar', '/praticar/meditar', '/praticar/dia', '/biblioteca/letras', '/temas/procurar', '/estudar/marcar', '/biblioteca', '/componentes-nyx', '/temas/cadeia-thompson', '/estudar/referencias', '/praticar/listas-de-versiculos', '/estudar/comentario', '/praticar/maratona-tsk', '/teologia/crencas', '/teologia/biblioteca', '/teologia/escatologia', '/teologia/quiz', '/teologia/escrever', '/teologia/mensagens', '/estudar/comentario/mais-comentados', '/estudar/marcar/ranking', '/estudar/palavras-frequentes', '/estudar/licao', '/estudar/meu-estudo']);
 
 /** True when a library address only picks a collection (or a channel): the catalogue shows those. */
 export function isCatalogueQuery(params: URLSearchParams): boolean {
@@ -159,6 +159,7 @@ export const NAV_GROUPS: NavGroup[] = [
     items: [
       { title: 'Estudar versículo a versículo', description: 'Versões, original, referências, comentário, vídeos e livros de cada versículo', to: '/estudar/biblia', icon: BookOpen, keywords: 'ler capitulo passagem estudo biblia' },
       { title: 'Lição desta semana', description: 'Estudo diário da lição, com textos bíblicos e notas', to: '/estudar/licao', icon: CalendarDays, keywords: 'licao sabbath school trimestre semana' },
+      { title: 'O meu estudo', description: 'Temas seus, com versículos, notas, sermões e livros, resumo e notas de rodapé', to: '/estudar/meu-estudo', icon: NotebookPen, keywords: 'caderno temas notas sermoes rodape resumo pessoal' },
       { title: 'Comentário bíblico', description: 'Comentário Adventista e Andrews, por versículo', to: '/estudar/comentario', icon: MessageSquareQuote, keywords: 'sda commentary adventista andrews study bible' },
       { title: 'Explorar referências', description: 'Rede de referências cruzadas a partir de um versículo', to: '/estudar/referencias', icon: GitFork, keywords: 'crossrefs cruzadas rede' },
       { title: 'Marcar palavras', description: 'Destacar palavras e frases com cores', to: '/estudar/marcar', icon: Highlighter, keywords: 'mark cores' },
@@ -235,8 +236,8 @@ export const NAV_GROUPS: NavGroup[] = [
       { section: 'Ver e ouvir', title: 'Vídeos e áudios', description: 'Sermões, podcasts e transcrições', to: '/biblioteca?collection=youtube', icon: PlaySquare },
       { section: 'Ver e ouvir', title: 'Redes sociais', description: 'Posts e reels que citam a Bíblia', to: '/biblioteca?collection=social', icon: Share2, keywords: 'instagram facebook posts reels' },
       { section: 'Cantar', title: 'Poesia', description: 'Poemas e hinos', to: '/biblioteca?collection=poetry', icon: Feather },
-      { section: 'Cantar', title: 'As minhas letras', description: 'Letras que guardou no importador, para ler com calma', to: '/biblioteca/letras', icon: Music, keywords: 'letras musicas spotify cantar guardadas' },
-      { section: 'Cantar', title: 'Letras de músicas', description: 'Letras e referências', to: '/biblioteca?collection=music', icon: Music },
+      { section: 'Cantar', title: 'Letras de músicas', description: 'Por cantor ou grupo, para ler com calma', to: '/biblioteca/letras', icon: Music, keywords: 'letras musicas spotify cantar guardadas' },
+      { section: 'Cantar', title: 'Hinários', description: 'Hinos com as referências bíblicas', to: '/biblioteca?collection=music', icon: Music },
     ],
   },
 ];
@@ -302,6 +303,7 @@ export function trailFor(pathname: string, search: string, title: string): Crumb
 const RELATED: Record<string, string[]> = {
   '/estudar/biblia': ['/estudar/comentario', '/estudar/referencias', '/praticar/memorizar'],
   '/estudar/comentario': ['/estudar/biblia', '/estudar/comentario/mais-comentados', '/estudar/referencias'],
+  '/estudar/meu-estudo': ['/estudar/biblia', '/estudar/licao', '/teologia/mensagens'],
   '/estudar/comentario/mais-comentados': ['/estudar/comentario', '/estudar/palavras-frequentes', '/estudar/biblia'],
   '/estudar/palavras-frequentes': ['/estudar/comentario/mais-comentados', '/estudar/biblia'],
   '/estudar/referencias': ['/temas/cadeia-thompson', '/praticar/maratona-tsk', '/praticar/listas-de-versiculos'],

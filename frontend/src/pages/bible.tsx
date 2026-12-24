@@ -2,7 +2,8 @@ import { BookmarkCheck, BookOpen, ChevronLeft, ChevronRight, ClipboardCopy, Grid
 import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent, type KeyboardEvent, type MouseEvent } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import { toast } from 'sonner';
-import { QuickTools } from '@/components/bible/quick-tools';
+import { QuickTools, useCommentaryIds } from '@/components/bible/quick-tools';
+import { NextSteps } from '@/components/study/next-steps';
 import { StudySheet } from '@/components/bible/study-sheet';
 import { PassageStudy } from '@/components/study/passage-study';
 import { StudyNavContext } from '@/components/study/ref-text';
@@ -112,6 +113,7 @@ function Reader({ books }: { books: BibleBook[] }) {
   const [typed, setTyped] = useState('');
   const [sections, setSections] = useState<Pericope[]>([]);
   const memo = useMemoVerses(book, chapter);
+  const commentaryIds = useCommentaryIds();
   const progress = useReadingProgress(textRef, [book, chapter]);
 
   // the passages opened from inside the panel, on top of the chosen verses (reset when the chosen verses change)
@@ -345,6 +347,8 @@ function Reader({ books }: { books: BibleBook[] }) {
             );
           })}
         </div>
+
+        <NextSteps books={books} bookIdx={book} chapter={chapter} commentary={commentaryIds?.[book]} />
 
         {nextChapter && (
           <Button variant="soft" className="mt-6 h-auto w-full flex-col py-3" onClick={() => { go(nextChapter.book, nextChapter.chapter); scrollContentToTop(); }}>

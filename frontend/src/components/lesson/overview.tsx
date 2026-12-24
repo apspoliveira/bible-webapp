@@ -4,8 +4,9 @@ import { Link } from 'react-router';
 import { MemoButton } from '@/components/bible/quick-tools';
 import { Button } from '@/components/ui/button';
 import { PracticeButton } from '@/components/study/practice';
+import type { BibleBook } from '@/lib/legacy';
 import { formatPassage, type Passage } from '@/lib/passage';
-import { answerKey, dayRoot, passagesOfLinks, refs, shortDay, verseCountOf, type DayInfo } from '@/lib/sabbath';
+import { answerKey, dayRoot, passagesOfLinks, refs, shortDay, verseCountOf, type DayInfo, type DayRead } from '@/lib/sabbath';
 import { Mounted } from './legacy-study';
 import { useLessonCtx } from './lesson-context';
 import { Note } from './day-view';
@@ -23,6 +24,19 @@ function Card({ title, icon, children }: { title: string; icon: ReactNode; child
 
 const ORIGIN = (title: string) => ({ source: 'escola-sabatina', context: `Escola Sabatina — ${title}` });
 
+/** The lesson's memory verse: the quotation of the first day, with its link and passage. */
+export function goldenOf(day: DayRead, books: BibleBook[]) {
+  const quote = dayRoot(day).querySelector('blockquote');
+  if (!quote) return null;
+  const node = quote.cloneNode(true) as HTMLElement;
+  const label = node.querySelector('p');
+  if (label && /verso\s+áureo/i.test(label.textContent ?? '')) label.remove();
+  node.className = 'ss-golden';
+  const link = quote.querySelector<HTMLAnchorElement>('a.verse');
+  const passage = link ? refs().parseVerseAttr(link.getAttribute('verse') ?? '', verseCountOf(books), link.textContent ?? '')[0] : undefined;
+  return { node, passage, attr: link?.getAttribute('verse') ?? null };
+}
+
 export function Overview({ infos }: { infos: Record<string, DayInfo> }) {
   const ctx = useLessonCtx();
   const { books, data, days, study, quarterly } = ctx;
@@ -31,15 +45,7 @@ export function Overview({ infos }: { infos: Record<string, DayInfo> }) {
   const firstId = data.days[0]?.id;
   const golden = useMemo(() => {
     const day = firstId ? days[firstId] : null;
-    const quote = day ? dayRoot(day).querySelector('blockquote') : null;
-    if (!quote) return null;
-    const node = quote.cloneNode(true) as HTMLElement;
-    const label = node.querySelector('p');
-    if (label && /verso\s+áureo/i.test(label.textContent ?? '')) label.remove();
-    node.className = 'ss-golden';
-    const link = quote.querySelector<HTMLAnchorElement>('a.verse');
-    const passage = link ? R.parseVerseAttr(link.getAttribute('verse') ?? '', verseCountOf(books), link.textContent ?? '')[0] : undefined;
-    return { node, passage, attr: link?.getAttribute('verse') ?? null };
+    return day ? goldenOf(day, books) : null;
     // oxlint-disable-next-line react/exhaustive-effect-dependencies
   }, [firstId && days[firstId], books]);
   const onGolden = useCallback(

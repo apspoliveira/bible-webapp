@@ -27,7 +27,7 @@ const SOURCES: { label: string; items: { id: string; label: string }[] }[] = [
       { id: 'dissertation', label: 'Dissertações' },
       { id: 'literature', label: 'Literatura cristã' },
       { id: 'poetry', label: 'Poesia' },
-      { id: 'music', label: 'Letras de músicas' },
+      { id: 'music', label: 'Hinários' },
     ],
   },
   {

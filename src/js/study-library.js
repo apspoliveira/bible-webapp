@@ -243,7 +243,7 @@
       youtube: { title: 'Vídeos e áudios', all: 'Todos os itens desta origem' },
       social: { title: 'Redes sociais', all: 'Todos os itens desta origem' },
       poetry: { title: 'Poesia', all: 'Todos os livros de poesia' },
-      music: { title: 'Letras de músicas', all: 'Todos os hinários' }
+      music: { title: 'Hinários', all: 'Todos os hinários' }
     }[collection];
     document.title = collectionLabels.title;
     document.getElementById('studyPageTitle').textContent = collectionLabels.title;

@@ -21,7 +21,7 @@ export const COLLECTIONS: CollectionSpec[] = [
   { id: 'diss', collection: 'dissertation', label: 'Dissertações', what: 'dissertações', one: 'dissertação', many: 'dissertações', self: 'desta dissertação' },
   { id: 'lit', collection: 'literature', label: 'Literatura cristã', what: 'livros de literatura cristã', one: 'livro', many: 'livros', self: 'deste livro' },
   { id: 'poetry', collection: 'poetry', label: 'Poesia e hinos', what: 'livros de poesia', one: 'livro', many: 'livros', self: 'deste livro' },
-  { id: 'music', collection: 'music', label: 'Letras de músicas', what: 'letras de hinários e músicas', one: 'hinário', many: 'hinários', self: 'deste hinário' },
+  { id: 'music', collection: 'music', label: 'Hinários', what: 'letras de hinários', one: 'hinário', many: 'hinários', self: 'deste hinário' },
 ];
 
 export interface LibraryHit {

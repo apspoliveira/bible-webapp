@@ -11,20 +11,46 @@ interface Song {
   title: string;
   album: string;
   year: string;
+  /** Folder of its .txt file: /data/<source>/lyrics/<artist>/<id>.txt. */
+  folder: string;
 }
 interface Artist {
   id: string;
   name: string;
   songs: Song[];
+  /** Set by the LRCLIB import; artists saved by hand have none. */
+  group?: string;
 }
 
-/** The lyrics saved from the importer (spotify.html → «Letra minha»): data/spotify/index.json and data/spotify/lyrics/<artist>/<song>.txt. */
-async function load(): Promise<Artist[]> {
-  const response = await fetch('/data/spotify/index.json', { cache: 'no-store' });
+/** The lyrics saved from the importer (spotify.html → «Letra minha») and those of scripts/lrclib.py: data/<source>/index.json. */
+const SOURCES = ['spotify', 'lrclib'];
+
+const GROUPS = [
+  { label: 'Adventistas', has: (a: Artist) => a.group === 'adventist' },
+  { label: 'Outros cristãos', has: (a: Artist) => a.group === 'christian' },
+  { label: 'Guardadas por mim', has: (a: Artist) => !a.group },
+];
+
+async function loadSource(source: string): Promise<Artist[]> {
+  const response = await fetch(`/data/${source}/index.json`, { cache: 'no-store' });
   if (response.status === 404) return [];
   if (!response.ok) throw new Error('Não foi possível ler a lista de letras (erro ' + response.status + ').');
   const data = (await response.json()) as { artists?: Artist[] };
-  return Array.isArray(data.artists) ? data.artists : [];
+  return (Array.isArray(data.artists) ? data.artists : []).map((a) => ({
+    ...a,
+    songs: a.songs.map((s) => ({ ...s, folder: `/data/${source}/lyrics/${a.id}` })),
+  }));
+}
+
+/** One entry per artist, even when both sources have it. */
+async function load(): Promise<Artist[]> {
+  const byName = new Map<string, Artist>();
+  for (const artist of (await Promise.all(SOURCES.map(loadSource))).flat()) {
+    const key = normalize(artist.name);
+    const known = byName.get(key);
+    byName.set(key, known ? { ...known, group: known.group ?? artist.group, songs: [...known.songs, ...artist.songs] } : artist);
+  }
+  return [...byName.values()].sort((a, b) => a.name.localeCompare(b.name, 'pt'));
 }
 
 export function SongLyricsPage() {
@@ -32,8 +58,8 @@ export function SongLyricsPage() {
   return (
     <Page>
       <PageHeader
-        title="As minhas letras"
-        description="Letras de músicas que guardou no importador (Spotify → «Letra minha»), para ler aqui com calma."
+        title="Letras de músicas"
+        description="Letras guardadas no importador (Spotify → «Letra minha») e importadas do LRCLIB, para ler aqui com calma."
       />
       {state.status === 'loading' && <Loading>A carregar…</Loading>}
       {state.status === 'error' && <Notice tone="error" onRetry={state.retry}>{state.error}</Notice>}
@@ -63,7 +89,14 @@ function Reader({ artists }: { artists: Artist[] }) {
       <Section className="flex flex-col gap-3 p-4 lg:max-h-[75vh] lg:overflow-y-auto">
         {artists.length > 1 && (
           <Select aria-label="Artista" value={artist.id} onChange={(e) => { setArtistId(e.target.value); setSongId(null); }}>
-            {artists.map((a) => <option key={a.id} value={a.id}>{a.name} ({a.songs.length})</option>)}
+            {GROUPS.map((g) => {
+              const list = artists.filter(g.has);
+              return list.length ? (
+                <optgroup key={g.label} label={g.label}>
+                  {list.map((a) => <option key={a.id} value={a.id}>{a.name} ({a.songs.length})</option>)}
+                </optgroup>
+              ) : null;
+            })}
           </Select>
         )}
         <SearchInput aria-label="Procurar música" placeholder="Procurar música…" value={query} onChange={(e) => setQuery(e.target.value)} />
@@ -100,7 +133,7 @@ function Reader({ artists }: { artists: Artist[] }) {
 
 function Lyric({ artist, song, size, setSize }: { artist: Artist; song: Song; size: number; setSize: (n: number) => void }) {
   const state = useAsync(async () => {
-    const response = await fetch(`/data/spotify/lyrics/${artist.id}/${song.id}.txt`, { cache: 'no-store' });
+    const response = await fetch(`${song.folder}/${song.id}.txt`, { cache: 'no-store' });
     if (!response.ok) throw new Error('Não foi possível ler esta letra (erro ' + response.status + ').');
     return response.text();
   });

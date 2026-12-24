@@ -13,6 +13,7 @@ import {
   type Hit, type Minutes, type MediaSort, type Transcript, type Video, type VideoResults,
 } from '@/lib/study-media';
 import { plural, refRanges, verseKeys } from '@/lib/study-library';
+import { AddToStudy } from '@/components/study/add-to-study';
 import { PracticeButton } from './practice';
 import { StudyLink, TranslatedText } from './ref-text';
 
@@ -289,6 +290,7 @@ function VideoRow({ video, own, books }: { video: Video; own: Set<string>; books
           <Button asChild size="sm" variant="soft">
             <a href={pageHref(video)} target="_blank" rel="noopener noreferrer" title={video.license ? `Licença: ${video.license}` : undefined}>{watchLabel(video)}</a>
           </Button>
+          <AddToStudy item={{ kind: 'source', title: video.title, href: transcriptHref(video.id) }} />
         </div>
       </div>
     </details>

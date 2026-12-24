@@ -11,12 +11,14 @@ import './practice.css';
  * as the practice page: one verse per line, Tab completes). Nothing shows when there is nothing to practise.
  * `passages` may be a function: it is read when the button is pressed (a list that is costly to build).
  */
-export function PracticeButton({ passages, label = 'Prática livre', className, origin, short, quiet, onDone }: {
+export function PracticeButton({ passages, label = 'Prática livre', className, origin, short, quiet, onDone, noCount }: {
   passages: Passage[] | (() => Passage[]);
   label?: string;
   className?: string;
   /** Leave out «(1 versículo)», for a narrow row. */
   short?: boolean;
+  /** Never say how many verses: the reference beside the button already does. */
+  noCount?: boolean;
   /** One of many in a list: a text link, so it does not compete with what is being read. */
   quiet?: boolean;
   /** Called when these verses are all typed (also when they already were as the button appears). */
@@ -74,7 +76,7 @@ export function PracticeButton({ passages, label = 'Prática livre', className, 
 
   if (ready && !lazy && !lines.length) return null;
   const n = lines.length;
-  const text = `${label}${n && !(short && n === 1) ? ` (${n} ${n === 1 ? 'versículo' : 'versículos'})` : ''}`;
+  const text = `${label}${n && !noCount && !(short && n === 1) ? ` (${n} ${n === 1 ? 'versículo' : 'versículos'})` : ''}`;
   return (
     <div className={cn('grid min-w-0 gap-1.5', open && 'basis-full')}>
       <Button

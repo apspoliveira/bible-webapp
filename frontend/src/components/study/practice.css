@@ -22,14 +22,14 @@
 .ss-ipractice .btn:disabled { opacity: 0.5; cursor: not-allowed; }
 .ss-ipractice .btn-link { border: 0; background: transparent; color: var(--muted); padding: 0 0.2rem; }
 .ss-ipractice .btn-link:hover { color: var(--primary); text-decoration: underline; }
-.ss-ipractice-editor {
+.ss-ipractice .ss-ipractice-editor {
   min-height: 5rem; white-space: pre-wrap; word-wrap: break-word; outline: none;
-  font-family: var(--font-serif, Georgia, serif); font-size: 1.12rem; line-height: 2rem; padding: 0.4rem 0.2rem;
+  font-family: var(--font-serif, Georgia, serif); font-size: var(--ip-size, 18px); line-height: calc(var(--ip-size, 18px) * 1.8); padding: 0.4rem 0.2rem;
   border: 0; border-radius: 0.5rem; background-color: transparent;
-  background-image: repeating-linear-gradient(transparent, transparent calc(2rem - 1px), var(--border) calc(2rem - 1px), var(--border) 2rem);
+  background-image: repeating-linear-gradient(transparent, transparent calc(var(--ip-size, 18px) * 1.8 - 1px), var(--border) calc(var(--ip-size, 18px) * 1.8 - 1px), var(--border) calc(var(--ip-size, 18px) * 1.8));
   background-attachment: local;
 }
-.ss-ipractice-editor:focus-visible { background-color: var(--primary-soft); outline: 2px solid var(--primary); outline-offset: 2px; }
+.ss-ipractice .ss-ipractice-editor:focus-visible { background-color: var(--primary-soft); outline: 2px solid var(--primary); outline-offset: 2px; }
 .ss-ipractice-editor .ac-ghost { color: var(--muted); cursor: pointer; }
 .ss-ipractice-editor .word-keyword { border-radius: 3px; padding: 0 3px; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.18); }
 .ss-ipractice .alert-success {

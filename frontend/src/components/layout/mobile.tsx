@@ -4,7 +4,8 @@ import { House, Menu, Search, Sparkles, X } from 'lucide-react';
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router';
 import { Button } from '@/components/ui/button';
-import { ALL_ITEMS, HOME, NAV_GROUPS, groupOf, isActive, type NavItem } from '@/lib/routes';
+import { ALL_ITEMS, HOME, groupOf, isActive, type NavItem } from '@/lib/routes';
+import { useNavGroups } from '@/lib/simple-mode';
 import { cn } from '@/lib/utils';
 import { usePalette } from './command-palette';
 import { Brand } from './nav-parts';
@@ -57,18 +58,18 @@ export function MobileTopbar() {
   );
 }
 
-const TABS: NavItem[] = [
-  HOME,
-  ...NAV_GROUPS.filter((g) => !g.secondary).map((g) => ({ title: g.label, description: g.summary, to: g.to, icon: g.icon })),
-];
-
 export function MobileTabbar() {
+  const groups = useNavGroups();
+  const TABS: NavItem[] = [
+    HOME,
+    ...groups.filter((g) => !g.secondary).map((g) => ({ title: g.label, description: g.summary, to: g.to, icon: g.icon })),
+  ];
   const { pathname, search } = useLocation();
   const current = groupOf(pathname, search)?.label;
   return (
     <nav
       aria-label="Navegação rápida"
-      className="grid shrink-0 grid-cols-5 border-t border-border bg-background pb-[env(safe-area-inset-bottom)] lg:hidden"
+      className="grid shrink-0 grid-flow-col auto-cols-fr border-t border-border bg-background pb-[env(safe-area-inset-bottom)] lg:hidden"
     >
       {TABS.map((tab) => {
         const active = tab.to === '/' ? pathname === '/' : tab.title === current;
@@ -84,7 +85,7 @@ export function MobileTabbar() {
             )}
           >
             <Icon className="size-5" strokeWidth={active ? 2.25 : 1.75} aria-hidden />
-            {NAV_GROUPS.find((g) => g.label === tab.title)?.short ?? tab.title}
+            {groups.find((g) => g.label === tab.title)?.short ?? tab.title}
           </Link>
         );
       })}

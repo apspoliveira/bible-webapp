@@ -1,10 +1,12 @@
 import type { CSSProperties } from 'react';
-import { ArrowRight, BookOpen, Search, Sparkles } from 'lucide-react';
+import { ArrowRight, BookOpen, CalendarDays, Library, NotebookPen, Search, Sparkles } from 'lucide-react';
 import { HomeToday as Today } from '@/components/home-today';
 import { Link } from 'react-router';
 import { usePalette } from '@/components/layout/command-palette';
 import { Kbd } from '@/components/ui/kbd';
+import { SimpleModeSwitch } from '@/components/layout/simple-switch';
 import { AREA_KEY, COLLECTIONS, NAV_GROUPS } from '@/lib/routes';
+import { useSimpleMode } from '@/lib/simple-mode';
 
 function greeting() {
   const hour = new Date().getHours();
@@ -24,7 +26,61 @@ const EXAMPLES = [
 
 const SHELF_SECTIONS = ['Ler', 'Ver e ouvir', 'Cantar'];
 
+// the simple home: four big ways in and the search box, nothing else
+const SIMPLE_TILES = [
+  { to: '/estudar/licao', title: 'Lição desta semana', text: 'Estudo diário da Escola Sabatina', icon: CalendarDays },
+  { to: '/estudar/biblia', title: 'Ler a Bíblia', text: 'Versículo a versículo, com comentário', icon: BookOpen },
+  { to: '/praticar/memorizar', title: 'Memorizar', text: 'Escrever versículos de memória', icon: NotebookPen },
+  { to: '/biblioteca', title: 'Biblioteca', text: 'Livros, revistas e Espírito de Profecia', icon: Library },
+];
+
+function SimpleHome() {
+  const palette = usePalette();
+  return (
+    <div className="mx-auto w-full max-w-3xl px-4 pb-16 pt-6 sm:px-6 lg:pt-12">
+      <p className="text-base font-medium text-primary">{greeting()}</p>
+      <h1 className="display mt-2 text-4xl sm:text-5xl">O que quer fazer hoje?</h1>
+      <ul className="mt-8 grid gap-3 sm:grid-cols-2">
+        {SIMPLE_TILES.map((t) => (
+          <li key={t.to}>
+            <Link to={t.to} className="group flex min-h-24 items-center gap-4 rounded-2xl border border-border bg-surface p-4 transition-colors hover:border-primary/50 hover:bg-primary-soft focus-visible:outline-2 focus-visible:outline-primary">
+              <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-primary-soft text-primary">
+                <t.icon className="size-6" aria-hidden />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block text-xl font-semibold">{t.title}</span>
+                <span className="block text-base text-muted">{t.text}</span>
+              </span>
+              <ArrowRight className="size-5 shrink-0 text-primary" aria-hidden />
+            </Link>
+          </li>
+        ))}
+      </ul>
+      <button
+        type="button"
+        onClick={() => palette.open()}
+        className="mt-6 flex min-h-14 w-full items-center gap-3 rounded-2xl border border-border bg-surface px-4 py-3 text-left transition-colors hover:border-primary/50"
+      >
+        <Search className="size-5 shrink-0 text-muted" aria-hidden />
+        <span className="flex-1 text-base text-muted">Procurar uma passagem, tema ou livro</span>
+      </button>
+      <div className="mt-8">
+        <Today />
+      </div>
+      <div className="mt-8 max-w-xs">
+        <SimpleModeSwitch />
+      </div>
+    </div>
+  );
+}
+
 export function HomePage() {
+  const [simple] = useSimpleMode();
+  if (simple) return <SimpleHome />;
+  return <FullHome />;
+}
+
+function FullHome() {
   const palette = usePalette();
   return (
     <div className="mx-auto w-full max-w-7xl px-4 pb-16 pt-5 sm:px-6 lg:px-10 lg:pt-10">

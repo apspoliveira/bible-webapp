@@ -1,4 +1,5 @@
 import { initBibleStyle } from '@/components/layout/appearance';
+import { initSimpleMode } from '@/lib/simple-mode';
 import { lazy, StrictMode, Suspense, type ReactNode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { createBrowserRouter, Navigate, Outlet, RouterProvider, useLocation, useParams } from 'react-router';
@@ -174,6 +175,7 @@ const router = createBrowserRouter(
 );
 
 initBibleStyle();
+initSimpleMode();
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <ThemeProvider>

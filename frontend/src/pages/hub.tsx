@@ -1,7 +1,8 @@
 import { ArrowRight } from 'lucide-react';
 import { Link, useLocation } from 'react-router';
 import { Page, PageHeader } from '@/components/page';
-import { NAV_GROUPS, type NavItem } from '@/lib/routes';
+import { type NavItem } from '@/lib/routes';
+import { useNavGroups } from '@/lib/simple-mode';
 
 const card = 'reveal group relative flex h-full items-start gap-3 overflow-hidden rounded-2xl border border-border bg-surface p-4 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-[color-mix(in_oklab,var(--area,var(--primary))_45%,var(--border))] hover:shadow-[0_18px_30px_-22px_var(--area,var(--primary))] focus-visible:outline-2 focus-visible:outline-primary';
 
@@ -12,7 +13,8 @@ function Arrow() {
 /** The front page of a menu area: where to start, then the rest of its pages. */
 export function HubPage() {
   const { pathname } = useLocation();
-  const group = NAV_GROUPS.find((g) => g.to === pathname);
+  const groups = useNavGroups();
+  const group = groups.find((g) => g.to === pathname);
   if (!group) return null;
   const items = group.items as NavItem[];
   const sections = [...new Set(items.map((i) => i.section).filter((x): x is string => Boolean(x)))];

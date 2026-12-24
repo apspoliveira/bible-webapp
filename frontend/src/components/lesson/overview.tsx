@@ -5,7 +5,7 @@ import { MemoButton } from '@/components/bible/quick-tools';
 import { Button } from '@/components/ui/button';
 import { PracticeButton } from '@/components/study/practice';
 import { formatPassage, type Passage } from '@/lib/passage';
-import { answerKey, dayRoot, passagesOfLinks, refs, shortDay, verseCountOf, type DayInfo } from '@/lib/sabbath';
+import { answerKey, dayRoot, passagesOfLinks, refs, dayLabel, isExtraDay, shortDay, verseCountOf, type DayInfo } from '@/lib/sabbath';
 import { Mounted } from './legacy-study';
 import { useLessonCtx } from './lesson-context';
 import { Note } from './day-view';
@@ -101,7 +101,7 @@ export function Overview({ infos }: { infos: Record<string, DayInfo> }) {
                   <span className="min-w-0 flex-1">
                     <span className="block font-medium">{d.title}</span>
                     <span className="block text-sm text-muted">
-                      {R.weekdayLabel(d.date)} {shortDay(d.date).split(' ')[1]}
+                      {isExtraDay(d) ? 'Material de apoio' : `${R.weekdayLabel(d.date)} ${shortDay(d.date).split(' ')[1]}`}
                       {today ? ' · hoje' : ''}
                       {total ? ` · ${answered}/${total} perguntas` : ''}
                     </span>
@@ -133,7 +133,7 @@ export function Overview({ infos }: { infos: Record<string, DayInfo> }) {
               return (
                 <div key={d.id}>
                   <h3 className="mb-1.5 text-sm font-semibold text-muted">
-                    {shortDay(d.date)} — {d.title}
+                    {dayLabel(d)} — {d.title}
                   </h3>
                   <div className="flex flex-wrap items-start gap-1.5">
                     {unique.map((p) => (
@@ -164,7 +164,7 @@ export function Overview({ infos }: { infos: Record<string, DayInfo> }) {
                     <button type="button" className={`text-left underline-offset-2 hover:underline focus-visible:outline-2 focus-visible:outline-primary ${done ? '' : 'font-semibold'}`} onClick={() => ctx.select(d.id, i)}>
                       {q}
                     </button>
-                    <span className="text-sm text-muted"> ({shortDay(d.date)}{done ? ' · respondida' : ''})</span>
+                    <span className="text-sm text-muted"> ({dayLabel(d)}{done ? ' · respondida' : ''})</span>
                   </li>
                 );
               }),
@@ -182,7 +182,7 @@ export function Overview({ infos }: { infos: Record<string, DayInfo> }) {
                 <figcaption className="mt-1 pl-3 text-sm text-muted">
                   {q.book}, {q.pages} ·{' '}
                   <button type="button" className="underline underline-offset-2" onClick={() => ctx.select(q.day.id)}>
-                    {shortDay(q.day.date)}
+                    {dayLabel(q.day)}
                   </button>
                 </figcaption>
               </figure>

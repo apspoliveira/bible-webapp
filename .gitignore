@@ -9,8 +9,9 @@ data/commentary/
 data/study-books/
 data/magazines/
 
-# React frontend (source in frontend/, build committed in app/)
-frontend/node_modules/
+# Dependencies of any front end (frontend/, angular-frontend/, ...) and the Angular build cache
+node_modules/
+.angular/
 
 # Local model and vectors for the verse suggestions (scripts/verse_embeddings.py, build_cocitation.py)
 data/models/

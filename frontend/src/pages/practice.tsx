@@ -1,5 +1,5 @@
-import { BookOpen, Settings2 } from 'lucide-react';
-import { useCallback, useEffect, useLayoutEffect, useState } from 'react';
+import { BookOpen, Maximize2, Minimize2, Settings2, ZoomIn, ZoomOut } from 'lucide-react';
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router';
 import { Loading, Notice } from '@/components/page';
 import { FreePractice } from '@/components/practice/free-practice';
@@ -9,6 +9,7 @@ import { VersePractice } from '@/components/practice/verse-practice';
 import { Button } from '@/components/ui/button';
 import { Checkbox, Field, Segmented, Select } from '@/components/ui/field';
 import { FONTS, useAppearance } from '@/lib/editor-appearance';
+import { cn } from '@/lib/utils';
 import { loadGroups } from '@/lib/legacy';
 import { bibleFor, clampRef, loadBible, loadPractice, savePractice, type Lang, type Practice, type VerseRef } from '@/lib/practice';
 import '@/components/practice/practice.css';
@@ -58,6 +59,18 @@ function PracticeView() {
   const [tab, setTab] = useState<Tab>(() => tabFrom(params));
   const [memo, setMemo] = useState<MemoItem[]>(() => window.BibleMemoList!.getAll() as MemoItem[]);
   const { appearance, update, style } = useAppearance();
+  // the whole practice page (either tab) in full screen
+  const root = useRef<HTMLDivElement>(null);
+  const [fullscreen, setFullscreen] = useState(false);
+  useEffect(() => {
+    const sync = () => setFullscreen(document.fullscreenElement === root.current);
+    document.addEventListener('fullscreenchange', sync);
+    return () => document.removeEventListener('fullscreenchange', sync);
+  }, []);
+  const toggleFullscreen = () => {
+    if (document.fullscreenElement) void document.exitFullscreen();
+    else void root.current?.requestFullscreen?.().catch(() => undefined);
+  };
 
   useEffect(() => savePractice(practice), [practice]);
 
@@ -110,12 +123,22 @@ function PracticeView() {
   };
 
   return (
-    <div className="practice absolute inset-x-0 top-0 bottom-[58px] flex lg:bottom-0" style={style}>
+    <div ref={root} className="practice absolute inset-x-0 top-0 bottom-[58px] flex bg-background lg:bottom-0" style={style}>
       <div className="practice-main min-w-0 flex-1 overflow-y-auto">
-        <div className="mx-auto grid w-full max-w-4xl gap-4 px-4 pb-16 pt-5 sm:px-6">
+        <div className={cn("mx-auto grid w-full gap-4 px-4 pb-16 pt-5 sm:px-6", tab === "file" ? "max-w-none" : "max-w-4xl")}>
           <div className="flex flex-wrap items-center justify-between gap-3">
             <h1 className="display text-2xl lg:text-3xl">Prática de memorização</h1>
-            <div className="flex gap-2">
+            <div className="flex flex-wrap items-center gap-2">
+              <Button size="sm" aria-label="Diminuir a letra" title="Diminuir a letra" disabled={appearance.fontSize <= 8} onClick={() => update({ fontSize: Math.max(8, appearance.fontSize - 1) })}>
+                <ZoomOut />
+              </Button>
+              <span className="min-w-10 text-center text-sm text-muted" aria-live="polite">{appearance.fontSize}px</span>
+              <Button size="sm" aria-label="Aumentar a letra" title="Aumentar a letra" disabled={appearance.fontSize >= 40} onClick={() => update({ fontSize: Math.min(40, appearance.fontSize + 1) })}>
+                <ZoomIn />
+              </Button>
+              <Button size="sm" aria-pressed={fullscreen} onClick={toggleFullscreen}>
+                {fullscreen ? <Minimize2 /> : <Maximize2 />} {fullscreen ? 'Reduzir' : 'Ecrã inteiro'}
+              </Button>
               <Button id="panelToggle" size="sm" aria-controls="eastonPopup" aria-expanded={false}>
                 <BookOpen /> Estudo
               </Button>
@@ -135,7 +158,7 @@ function PracticeView() {
                   </Field>
                   <label className="text-sm text-muted">
                     Tamanho {appearance.fontSize}px
-                    <input type="range" min={12} max={40} value={appearance.fontSize} onChange={(e) => update({ fontSize: +e.target.value })} className="w-full accent-[var(--primary)]" />
+                    <input type="range" min={8} max={40} value={appearance.fontSize} onChange={(e) => update({ fontSize: +e.target.value })} className="w-full accent-[var(--primary)]" />
                   </label>
                   <label className="text-sm text-muted">
                     Entrelinha {appearance.lineHeight}

@@ -555,3 +555,13 @@ html[data-look="contraste"].dark {
   @media (max-width: 640px) { body::before, .home-hero::before { display: none; } }
   @media (prefers-reduced-motion: reduce) { [data-bible] .nav-ribbon::after { animation: none; } }
 }
+
+/* ---- «Modo simples» (html[data-simple], on by default): bigger letter, no ornament, secondary controls folded away ---- */
+html[data-simple] { font-size: 112.5%; }
+html[data-simple] .adv-only { display: none !important; }
+html[data-simple] body::before,
+html[data-simple] .home-hero::before,
+html[data-simple] .nav-ribbon::after,
+html[data-simple] .bible-leaf::before,
+html[data-simple] .area-wash h1::after { display: none; }
+html[data-simple] .eyebrow { text-transform: none; letter-spacing: 0; font-variant: normal; font-size: 0.95em; }

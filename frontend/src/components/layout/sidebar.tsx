@@ -4,10 +4,12 @@ import { useEffect, useState } from 'react';
 import { useLocation } from 'react-router';
 import { Button } from '@/components/ui/button';
 import { Tooltip } from '@/components/ui/tooltip';
-import { HOME, NAV_GROUPS, groupOf } from '@/lib/routes';
+import { HOME, groupOf } from '@/lib/routes';
+import { useNavGroups } from '@/lib/simple-mode';
 import { cn } from '@/lib/utils';
 import { Brand, NavLink, SearchButton } from './nav-parts';
 import { AssistantButton } from './appearance';
+import { SimpleModeSwitch } from './simple-switch';
 
 export const COLLAPSE_KEY = 'bibliaSidebarCollapsed';
 const OPEN_KEY = 'bibliaMenuOpen';
@@ -24,6 +26,7 @@ export function readOpen(): string[] | null {
 /** Sections by what one wants to do (read and study, themes, practise, library) and then the occasional tools; the one of the current page is open, the others fold. */
 export function SidebarNav({ collapsed, onNavigate }: { collapsed?: boolean; onNavigate?: () => void }) {
   const { pathname, search } = useLocation();
+  const groups = useNavGroups();
   const current = groupOf(pathname, search)?.label;
   const [open, setOpen] = useState<string[]>(() => readOpen() ?? [current ?? 'Ler e estudar']);
 
@@ -47,7 +50,7 @@ export function SidebarNav({ collapsed, onNavigate }: { collapsed?: boolean; onN
     return (
       <nav aria-label="Navegação principal" className="flex flex-col items-center gap-1">
         <NavLink item={HOME} collapsed onNavigate={onNavigate} />
-        {NAV_GROUPS.map((group) => (
+        {groups.map((group) => (
           <NavLink
             key={group.label}
             collapsed
@@ -64,7 +67,7 @@ export function SidebarNav({ collapsed, onNavigate }: { collapsed?: boolean; onN
     <nav aria-label="Navegação principal" className="flex flex-col gap-1">
       <NavLink item={HOME} onNavigate={onNavigate} />
       <div className="my-1.5 h-px bg-border" aria-hidden />
-      {NAV_GROUPS.map((group) => {
+      {groups.map((group) => {
         const isOpen = open.includes(group.label);
         const panelId = 'menu-' + group.label.replace(/\s+/g, '-');
         return (
@@ -106,6 +109,8 @@ export function SidebarNav({ collapsed, onNavigate }: { collapsed?: boolean; onN
           </div>
         );
       })}
+      <div className="my-1.5 h-px bg-border" aria-hidden />
+      <SimpleModeSwitch />
     </nav>
   );
 }
@@ -158,6 +163,7 @@ export function Sidebar() {
       <div className={cn('border-t border-border p-3', collapsed && 'flex justify-center p-2')}>
         <AssistantButton collapsed={collapsed} />
         <AppearanceButton collapsed={collapsed} />
+        {collapsed && <SimpleModeSwitch collapsed />}
       </div>
     </aside>
   );

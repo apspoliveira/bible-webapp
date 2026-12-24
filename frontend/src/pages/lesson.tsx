@@ -18,7 +18,7 @@ import { passageFromKey, passageFromRef, type Passage } from '@/lib/passage';
 import { useAsync } from '@/lib/use-async';
 import { cn } from '@/lib/utils';
 import {
-  download, exportMarkdown, formatDateRange, groupQuarterlies, infoOf, PREFS_KEY, readJson, refs, shortDay, writeJson, type DayInfo,
+  download, exportMarkdown, formatDateRange, groupQuarterlies, infoOf, PREFS_KEY, readJson, refs, dayLabel, writeJson, type DayInfo,
 } from '@/lib/sabbath';
 
 async function load() {
@@ -133,6 +133,65 @@ function Lesson({ books }: { books: BibleBook[] }) {
   const pdf = lesson?.pdfs?.[0]?.src && /^https:\/\//.test(lesson.pdfs[0].src) ? lesson.pdfs[0].src : null;
   const tabName = l ? `Escola Sabatina · Lição ${Number(l.id)}` : 'Escola Sabatina';
 
+  const editionField = (
+  <Field label="Edição e trimestre" htmlFor="ss-quarterly">
+    <Select
+      id="ss-quarterly"
+      disabled={!state.index || !state.quarterId}
+      value={state.quarterId ?? ''}
+      onChange={(e) => {
+        writeJson(PREFS_KEY, { ...readJson(PREFS_KEY, {}), edition: e.target.value.slice(7) });
+        wantedDay.current = null;
+        setActive('');
+        pickQuarter(e.target.value);
+      }}
+    >
+      {groupQuarterlies(state.index ?? []).map((g) => (
+        <optgroup key={g.label} label={g.label}>
+          {g.items.map((item) => (
+            <option key={item.id} value={item.id}>
+              {item.quarterly_group?.name ? `${item.quarterly_group.name} — ` : ''}{item.title} ({item.human_date})
+            </option>
+          ))}
+        </optgroup>
+      ))}
+    </Select>
+  </Field>
+  );
+  const lessonField = (
+  <Field label="Lição" htmlFor="ss-lesson">
+    <Select
+      id="ss-lesson"
+      disabled={!quarterly || !state.lessonId}
+      value={state.lessonId ?? ''}
+      onChange={(e) => {
+        wantedDay.current = 'overview';
+        pickLesson(e.target.value);
+      }}
+    >
+      {(quarterly?.lessons ?? []).map((item) => (
+        <option key={item.id} value={item.id}>
+          {Number(item.id)}. {item.title} ({item.start_date.slice(0, 5)})
+        </option>
+      ))}
+    </Select>
+  </Field>
+  );
+  const actions = (
+  <div className="flex flex-wrap gap-2">
+    {pdf && (
+      <Button asChild size="md">
+        <a href={pdf} target="_blank" rel="noopener noreferrer">
+          <FileText aria-hidden /> PDF
+        </a>
+      </Button>
+    )}
+    <Button variant="primary" disabled={!lesson || state.loadingDays} onClick={onExport}>
+      <Download aria-hidden /> Exportar estudo
+    </Button>
+  </div>
+  );
+
   return (
     <>
       <header className="area-wash reveal -mx-4 mb-6 flex items-center gap-4 rounded-2xl px-4 py-5">
@@ -146,58 +205,9 @@ function Lesson({ books }: { books: BibleBook[] }) {
 
       <section aria-label="Escolher lição e acompanhar progresso" className="mb-4 rounded-2xl border border-border bg-surface p-4">
         <div className="grid gap-3 md:grid-cols-[5fr_4fr_auto] md:items-end">
-          <Field label="Edição e trimestre" htmlFor="ss-quarterly">
-            <Select
-              id="ss-quarterly"
-              disabled={!state.index || !state.quarterId}
-              value={state.quarterId ?? ''}
-              onChange={(e) => {
-                writeJson(PREFS_KEY, { ...readJson(PREFS_KEY, {}), edition: e.target.value.slice(7) });
-                wantedDay.current = null;
-                setActive('');
-                pickQuarter(e.target.value);
-              }}
-            >
-              {groupQuarterlies(state.index ?? []).map((g) => (
-                <optgroup key={g.label} label={g.label}>
-                  {g.items.map((item) => (
-                    <option key={item.id} value={item.id}>
-                      {item.quarterly_group?.name ? `${item.quarterly_group.name} — ` : ''}{item.title} ({item.human_date})
-                    </option>
-                  ))}
-                </optgroup>
-              ))}
-            </Select>
-          </Field>
-          <Field label="Lição" htmlFor="ss-lesson">
-            <Select
-              id="ss-lesson"
-              disabled={!quarterly || !state.lessonId}
-              value={state.lessonId ?? ''}
-              onChange={(e) => {
-                wantedDay.current = 'overview';
-                pickLesson(e.target.value);
-              }}
-            >
-              {(quarterly?.lessons ?? []).map((item) => (
-                <option key={item.id} value={item.id}>
-                  {Number(item.id)}. {item.title} ({item.start_date.slice(0, 5)})
-                </option>
-              ))}
-            </Select>
-          </Field>
-          <div className="flex flex-wrap gap-2">
-            {pdf && (
-              <Button asChild size="md">
-                <a href={pdf} target="_blank" rel="noopener noreferrer">
-                  <FileText aria-hidden /> PDF
-                </a>
-              </Button>
-            )}
-            <Button variant="primary" disabled={!lesson || state.loadingDays} onClick={onExport}>
-              <Download aria-hidden /> Exportar estudo
-            </Button>
-          </div>
+          <div className="adv-only">{editionField}</div>
+          {lessonField}
+          <div className="adv-only">{actions}</div>
         </div>
         <div className="mt-4" aria-live="polite">
           <div className="mb-1 flex justify-between gap-3 text-sm text-muted">
@@ -220,9 +230,9 @@ function Lesson({ books }: { books: BibleBook[] }) {
               {[
                 { id: 'overview', label: 'Visão geral', icon: <LayoutGrid className="size-4" aria-hidden /> },
                 { id: 'deep', label: 'Estudo exaustivo', icon: <SearchCheck className="size-4" aria-hidden /> },
-                ...lesson!.days.map((d) => ({ id: d.id, label: shortDay(d.date), title: d.title, today: R.sameDay(d.date), read: !!study.read[d.id] })),
+                ...lesson!.days.map((d) => ({ id: d.id, label: dayLabel(d), title: d.title, today: R.sameDay(d.date), read: !!study.read[d.id] })),
               ].map((t) => (
-                <li key={t.id} role="presentation">
+                <li key={t.id} role="presentation" className={t.id === 'deep' ? 'adv-only' : undefined}>
                   <button
                     type="button"
                     role="tab"

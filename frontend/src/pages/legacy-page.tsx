@@ -89,7 +89,7 @@ export function LegacyPage() {
         title={document.title}
         // Same-origin legacy pages need scripts, forms, downloads and popups; the sandbox still stops them
         // from navigating the app window (allow-top-navigation is left out on purpose).
-        sandbox="allow-same-origin allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox allow-downloads allow-modals"
+        allow="fullscreen" sandbox="allow-same-origin allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox allow-downloads allow-modals"
         onLoad={() => setLoading(false)}
         className="block size-full border-0 bg-background"
       />

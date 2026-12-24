@@ -1433,6 +1433,37 @@
     openStudyPanel(p, true);
   }, true);
 
+  // Free practice of the paragraphs on screen: the same editor as the Bible's, fed with this book's text
+  // (a one-book dataset: «Título cap:parágrafo», the chapter being the section, the paragraph its place in it).
+  function bookPractice(bar, source, sectionIndex, lineNumbers) {
+    bar.replaceChildren();
+    var inPractice = window.InlinePractice;
+    if (!inPractice) return;
+    var start = source.sections[sectionIndex].start;
+    var name = String(source.title || '').replace(/[^A-Za-zÀ-ÿ ]+/g, ' ').replace(/\s+/g, ' ').trim() || 'Livro';
+    var paragraphs = [];
+    var lines = [];
+    lineNumbers.forEach(function (n) {
+      var text = String(source.lines[n] || '').replace(/\s+/g, ' ').trim();
+      if (text.split(' ').length < 4 || /^Página do PDF \d+$/.test(text)) return;
+      paragraphs[n - start] = text;
+      lines.push(name + ' ' + (sectionIndex + 1) + ':' + (n - start + 1));
+    });
+    if (!lines.length) return;
+    var chapters = [];
+    chapters[sectionIndex] = Array.from(paragraphs, function (text) { return text || ''; });
+    var button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'btn btn-outline-primary btn-sm';
+    button.setAttribute('aria-expanded', 'false');
+    button.textContent = 'Prática livre desta parte (' + lines.length + (lines.length === 1 ? ' parágrafo' : ' parágrafos') + ')';
+    button.title = 'Escrever de memória os parágrafos desta parte, um por linha (Tab completa as palavras)';
+    var options = { dataset: [{ name: name, chapters: chapters }], unit: ['parágrafo', 'parágrafos'] };
+    button.addEventListener('click', function () { inPractice.toggle(button, lines, options); });
+    bar.appendChild(button);
+    inPractice.mark(button, lines, options.dataset);
+  }
+
   function render() {
     if (!data) return;
     paraRun++;
@@ -1473,6 +1504,10 @@
       readerHeader(index, readerPage === 0 ? start : -1);
       content.classList.add('study-reader');
       var items = [];
+      var practiceBar = document.createElement('div');
+      practiceBar.className = 'mb-3';
+      content.appendChild(practiceBar);
+      var practiceLines = [];
       var lineRefs = citedByLine(data);
       for (var n = from; n < Math.min(from + pageSize, end); n++) {
         if (readerPage === 0 && n === start && isBylineLine(data, n)) continue; // shown under the title
@@ -1485,8 +1520,12 @@
         var translation = document.createElement('div');
         block.appendChild(translation);
         addLineTranslation(translation, data, n);
-        if (!subheading) items.push({ node: translation, para: block.firstChild, text: data.lines[n], cited: lineRefs[n] || [] });
+        if (!subheading) {
+          items.push({ node: translation, para: block.firstChild, text: data.lines[n], cited: lineRefs[n] || [] });
+          practiceLines.push(n);
+        }
       }
+      bookPractice(practiceBar, data, index, practiceLines);
       paragraphBible(items);
       saveReadingProgress();
       renderToc();

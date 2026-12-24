@@ -1,7 +1,8 @@
 import { ArrowLeft } from 'lucide-react';
 import { Link, useLocation } from 'react-router';
 import { type ReactNode } from 'react';
-import { NAV_GROUPS, relatedFor, trailFor } from '@/lib/routes';
+import { relatedFor, trailFor } from '@/lib/routes';
+import { useNavGroups } from '@/lib/simple-mode';
 import { cn } from '@/lib/utils';
 
 export function Page({ children, className }: { children: ReactNode; className?: string }) {
@@ -72,10 +73,11 @@ function Related() {
 
 /** The menu again, in columns, at the end of each page: every page is a click away from where you stopped. */
 function SiteMap() {
+  const groups = useNavGroups();
   return (
     <footer className="mt-16 border-t border-border pt-8">
       <nav aria-label="Mapa da aplicação" className="grid grid-cols-2 gap-x-6 gap-y-8 text-sm sm:grid-cols-3 lg:grid-cols-4">
-        {NAV_GROUPS.map((group) => (
+        {groups.map((group) => (
           <div key={group.label} className={group.items.length > 6 ? 'col-span-2 sm:col-span-1' : undefined}>
             <h2 className="mb-2 font-medium text-foreground">
               <Link to={group.to} className="hover:underline focus-visible:outline-2 focus-visible:outline-primary">{group.label}</Link>

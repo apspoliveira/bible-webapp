@@ -116,19 +116,39 @@ export function useLesson(initial: { quarterly: string | null; lesson: string | 
       if (mine !== token.current) return;
       patch({ lesson });
       const ids = (lesson.days ?? []).map((d) => d.id);
+      // the teacher comments are not in every edition (Portugal's has none) nor yet in every week: use the Brazilian Portuguese
+      // ones, else the English ones (marked as such), added once they arrive
+      if (!lesson.days?.some((d) => d.id === 'teacher-comments')) {
+        const index = lesson.lesson.index;
+        const quarter = (quarterRef.current ?? "").slice(0, 7); // "2026-04-pt" → "2026-04": the other languages have no edition suffix
+        void (async () => {
+          for (const lang of [LANG, 'en']) {
+            const path = `${lang}/quarterlies/${quarter}/lessons/${lessonId}/index.json`;
+            if (path === `${LANG}/quarterlies/${quarterRef.current}/lessons/${lessonId}/index.json`) continue;
+            const extra = await fetchApi<LessonData>(path).then((r) => r.data.days?.find((d) => d.id === 'teacher-comments'), () => undefined);
+            if (mine !== token.current) return;
+            if (!extra) continue;
+            const day = lang === 'en' ? { ...extra, title: `${extra.title} (em inglês)` } : extra;
+            setState((st) => (st.lesson?.lesson.index === index && !st.lesson.days.some((d) => d.id === day.id) ? { ...st, lesson: { ...st.lesson, days: [...st.lesson.days, day] } } : st));
+            await loadDay(day.path?.replace(/\/days\/[^/]+$/, '') ?? lesson.lesson.path, day.id, mine);
+            return;
+          }
+        })();
+      }
+      const base = (id: string) => lesson.days.find((d) => d.id === id)?.path?.replace(/\/days\/[^/]+$/, '') ?? lesson.lesson.path;
       const open = first.current();
       const order = open && ids.includes(open) ? [open, ...ids.filter((id) => id !== open)] : ids;
       const failed: string[] = [];
       let done = 0;
       for (const id of order) {
-        if (!(await loadDay(lesson.lesson.path, id, mine))) failed.push(id);
+        if (!(await loadDay(base(id), id, mine))) failed.push(id);
         if (mine !== token.current) return;
         patch({ status: ++done < order.length ? { tone: 'info', text: `A obter os dias da lição… (${done}/${order.length})` } : null });
       }
       // the API resets connections now and then: a second round for the failed days after a short pause
       if (failed.length) {
         await delay(3000);
-        for (const id of failed) await loadDay(lesson.lesson.path, id, mine);
+        for (const id of failed) await loadDay(base(id), id, mine);
         if (mine !== token.current) return;
       }
       setState((s) => {
@@ -145,7 +165,7 @@ export function useLesson(initial: { quarterly: string | null; lesson: string | 
 
   const retryDay = useCallback(
     (id: string) => {
-      const path = state.lesson?.lesson.path;
+      const path = state.lesson?.days.find((d) => d.id === id)?.path?.replace(/\/days\/[^/]+$/, '') ?? state.lesson?.lesson.path;
       if (!path) return;
       setState((s) => {
         const { [id]: _gone, ...errors } = s.dayErrors;

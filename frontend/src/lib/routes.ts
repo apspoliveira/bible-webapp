@@ -117,6 +117,8 @@ export interface NavItem {
   keywords?: string;
   /** Small heading in the menu and catalogue, over the items that share it. */
   section?: string;
+  /** Shown in the simple mode (the default); the rest only in the full one. */
+  essential?: boolean;
 }
 
 export interface NavGroup {
@@ -151,9 +153,9 @@ export const NAV_GROUPS: NavGroup[] = [
     icon: BookOpen,
     to: '/estudar',
     items: [
-      { title: 'Estudar versículo a versículo', description: 'Versões, original, referências, comentário, vídeos e livros de cada versículo', to: '/estudar/biblia', icon: BookOpen, keywords: 'ler capitulo passagem estudo biblia' },
-      { title: 'Lição desta semana', description: 'Estudo diário da lição, com textos bíblicos e notas', to: '/estudar/licao', icon: CalendarDays, keywords: 'licao sabbath school trimestre semana' },
-      { title: 'Comentário bíblico', description: 'Comentário Adventista e Andrews, por versículo', to: '/estudar/comentario', icon: MessageSquareQuote, keywords: 'sda commentary adventista andrews study bible' },
+      { essential: true, title: 'Estudar versículo a versículo', description: 'Versões, original, referências, comentário, vídeos e livros de cada versículo', to: '/estudar/biblia', icon: BookOpen, keywords: 'ler capitulo passagem estudo biblia' },
+      { essential: true, title: 'Lição desta semana', description: 'Estudo diário da lição, com textos bíblicos e notas', to: '/estudar/licao', icon: CalendarDays, keywords: 'licao sabbath school trimestre semana' },
+      { essential: true, title: 'Comentário bíblico', description: 'Comentário Adventista e Andrews, por versículo', to: '/estudar/comentario', icon: MessageSquareQuote, keywords: 'sda commentary adventista andrews study bible' },
       { title: 'Explorar referências', description: 'Rede de referências cruzadas a partir de um versículo', to: '/estudar/referencias', icon: GitFork, keywords: 'crossrefs cruzadas rede' },
       { title: 'Marcar palavras', description: 'Destacar palavras e frases com cores', to: '/estudar/marcar', icon: Highlighter, keywords: 'mark cores' },
       { title: 'Versículos mais comentados', description: 'Os versículos com mais texto de comentário', to: '/estudar/comentario/mais-comentados', icon: TrendingUp, keywords: 'ranking' },
@@ -166,7 +168,7 @@ export const NAV_GROUPS: NavGroup[] = [
     icon: BookMarked,
     to: '/temas',
     items: [
-      { title: 'Procurar um tema', description: 'Thompson, Nave, Torrey, dicionários e biblioteca numa só pesquisa', to: '/temas/procurar', icon: BookMarked, keywords: 'temas nave torrey dicionario easton smith isbe biblioteca subtemas' },
+      { essential: true, title: 'Procurar um tema', description: 'Thompson, Nave, Torrey, dicionários e biblioteca numa só pesquisa', to: '/temas/procurar', icon: BookMarked, keywords: 'temas nave torrey dicionario easton smith isbe biblioteca subtemas' },
       { title: 'Cadeia Thompson', description: 'Seguir os tópicos Thompson em profundidade, a partir de um versículo', to: '/temas/cadeia-thompson', icon: Link2, keywords: 'tcr topicos chain' },
     ],
   },
@@ -176,7 +178,7 @@ export const NAV_GROUPS: NavGroup[] = [
     icon: NotebookPen,
     to: '/praticar',
     items: [
-      { title: 'Prática de memorização', description: 'Decorar versículos da sua lista, de um ficheiro .md ou à escolha (prática livre)', to: '/praticar/memorizar', icon: NotebookPen, keywords: 'decorar praticar versiculo md memorizar' },
+      { essential: true, title: 'Prática de memorização', description: 'Decorar versículos da sua lista, de um ficheiro .md ou à escolha (prática livre)', to: '/praticar/memorizar', icon: NotebookPen, keywords: 'decorar praticar versiculo md memorizar' },
       { title: 'Maratona TSK', description: 'Percorrer o Treasury of Scripture Knowledge e memorizar, passagem a passagem', to: '/praticar/maratona-tsk', icon: Zap, keywords: 'cartoes flashcards treasury' },
       { title: 'Gerar listas de versículos', description: 'Expandir capítulos e intervalos em referências, uma por linha', to: '/praticar/listas-de-versiculos', icon: List, keywords: 'lista referencias copiar capitulo intervalo' },
     ],
@@ -187,7 +189,7 @@ export const NAV_GROUPS: NavGroup[] = [
     icon: GraduationCap,
     to: '/teologia',
     items: [
-      { title: 'As 28 crenças', description: 'Cada crença da Igreja Adventista com textos-chave para estudar e decorar e as obras da biblioteca sobre o tema', to: '/teologia/crencas', icon: ScrollText, keywords: 'crencas fundamentais doutrinas adventista teologia sabado santuario trindade' },
+      { essential: true, title: 'As 28 crenças', description: 'Cada crença da Igreja Adventista com textos-chave para estudar e decorar e as obras da biblioteca sobre o tema', to: '/teologia/crencas', icon: ScrollText, keywords: 'crencas fundamentais doutrinas adventista teologia sabado santuario trindade' },
       { title: 'Obras de teologia', description: 'Livros, guias de estudo e dissertações de teologia adventista da biblioteca, ligados às crenças', to: '/teologia/obras', icon: Library, keywords: 'livros dissertacoes guias estudo teologia adventista andrews' },
       { title: 'Quiz bíblico', description: 'Perguntas de escolha múltipla sobre cada livro do Antigo e do Novo Testamento, com o versículo que confirma a resposta', to: '/teologia/quiz', icon: GraduationCap, keywords: 'quiz teologia perguntas antigo novo testamento teste' },
       { title: 'Escrever e comparar', description: 'Escrever a resposta a uma pergunta sobre um livro e compará-la com a resposta modelo, ou pedir avaliação à IA', to: '/teologia/escrever', icon: PenLine, keywords: 'respostas escritas escrever resposta dissertativa redacao ensaio blog avaliar ia perguntas abertas' },
@@ -199,10 +201,10 @@ export const NAV_GROUPS: NavGroup[] = [
     icon: Library,
     to: '/biblioteca',
     items: [
-      { section: 'Ler', title: 'Livros de estudo', description: 'Livros e guias de estudo', to: '/biblioteca?collection=', icon: Library },
+      { section: 'Ler', essential: true, title: 'Livros de estudo', description: 'Livros e guias de estudo', to: '/biblioteca?collection=', icon: Library },
       { section: 'Ler', title: 'Arquivo da Escola Sabatina', description: 'Todos os trimestres, de 1996 a 2026', to: '/biblioteca?collection=sabbath', icon: BookOpen, keywords: 'lições sabbath school trimestres' },
       {
-        section: 'Ler', title: 'Espírito de Profecia',
+        section: 'Ler', essential: true, title: 'Espírito de Profecia',
         description: 'Obras de Ellen G. White',
         to: '/biblioteca?collection=prophecy',
         icon: BookOpenText,

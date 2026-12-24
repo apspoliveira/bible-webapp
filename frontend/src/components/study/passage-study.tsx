@@ -7,6 +7,7 @@ import { CommentaryTab, DictionariesTab, TopicsTab } from './explain-tabs';
 import { MediaTab } from './media-tab';
 import { AllCollectionsTab, CollectionTab } from './sources-tab';
 import { COLLECTIONS } from '@/lib/study-library';
+import { useSimpleMode } from '@/lib/simple-mode';
 import { ReferencesTab } from './references-tab';
 import { TextTab } from './text-tab';
 import { BeliefsTab, QuizTab, WorksTab, WrittenTab } from './theology-tab';
@@ -18,6 +19,7 @@ import { BeliefsTab, QuizTab, WorksTab, WrittenTab } from './theology-tab';
  */
 export function PassageStudy({ books, passage, rememberTabs, startAt }: { books: BibleBook[]; passage: Passage; rememberTabs?: string; startAt?: { group: string; sub: Record<string, string> } }) {
   // the scripts that find references, keep the memorisation list and look words up (the page may not have loaded them)
+  const [simple] = useSimpleMode();
   const [ready, setReady] = useState(() => !!window.BibleRefs && !!window.BibleMemoList && !!window.ExtraDicts);
   useEffect(() => {
     if (ready) return;
@@ -109,7 +111,10 @@ export function PassageStudy({ books, passage, rememberTabs, startAt }: { books:
       ),
     },
   ];
+  // the simple mode keeps the text, its explanation and the cross-references; the sources, videos and theology come back in the full one
+  const shown = simple ? groups.filter((g) => ['g-bible', 'g-explain', 'g-refs'].includes(g.id)) : groups;
   // A single group needs no tab row.
-  if (groups.length === 1) return <>{groups[0].content}</>;
-  return <Tabs compact variant="pill" label="Estudo da passagem" tabs={groups} remember={rememberTabs && `${rememberTabs}:group`} defaultId={startAt?.group} />;
+  if (shown.length === 1) return <>{shown[0].content}</>;
+  const start = startAt?.group && shown.some((g) => g.id === startAt.group) ? startAt.group : undefined;
+  return <Tabs compact variant="pill" label="Estudo da passagem" tabs={shown} remember={rememberTabs && `${rememberTabs}:group`} defaultId={start} />;
 }

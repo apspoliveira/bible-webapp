@@ -6,7 +6,7 @@ import { Checkbox } from '@/components/ui/field';
 import { Notice } from '@/components/page';
 import { PracticeButton } from '@/components/study/practice';
 import { passageFromKey, passageFromRef } from '@/lib/passage';
-import { answerKey, dayRoot, passagesOfLinks, questionsOf, readJson, refs, shortDay, verseCountOf, writeJson, PREFS_KEY } from '@/lib/sabbath';
+import { answerKey, dayRoot, passagesOfLinks, questionsOf, readJson, refs, dayLabel, verseCountOf, writeJson, PREFS_KEY } from '@/lib/sabbath';
 import { DayVideos } from './day-videos';
 import { Mounted } from './legacy-study';
 import { ParagraphPortals, useParagraphBible, WeightsEditor } from './paragraph-bible';
@@ -192,7 +192,7 @@ export function DayView({ dayId, onParagraphEngine }: { dayId: string; onParagra
         <p className="mb-2 mt-1 text-sm text-muted">
           Transcrições importadas (YouTube, AudioVerse, 3ABN, Amara, podcasts, Internet Archive) que citam os textos deste dia (verde), os textos encontrados para os seus parágrafos (amarelo) ou as suas referências TSK (azul). ▶ abre o vídeo ou o áudio nesse momento.
         </p>
-        <DayVideos books={books} label={shortDay(meta.date)} passages={cited} root={dom.root} />
+        <DayVideos books={books} label={dayLabel(meta)} passages={cited} root={dom.root} />
       </section>
 
       <section className="mt-6">
@@ -214,7 +214,7 @@ export function DayView({ dayId, onParagraphEngine }: { dayId: string; onParagra
         <div className="flex gap-2">
           {pos > 0 && (
             <Button size="sm" onClick={() => ctx.select(data.days[pos - 1].id)}>
-              <ChevronLeft aria-hidden /> {shortDay(data.days[pos - 1].date)}
+              <ChevronLeft aria-hidden /> {dayLabel(data.days[pos - 1])}
             </Button>
           )}
           {pos < data.days.length - 1 && (
@@ -227,7 +227,7 @@ export function DayView({ dayId, onParagraphEngine }: { dayId: string; onParagra
                 ctx.select(data.days[pos + 1].id);
               }}
             >
-              {shortDay(data.days[pos + 1].date)} <ChevronRight aria-hidden />
+              {dayLabel(data.days[pos + 1])} <ChevronRight aria-hidden />
             </Button>
           )}
         </div>

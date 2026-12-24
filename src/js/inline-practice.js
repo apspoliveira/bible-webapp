@@ -60,17 +60,18 @@ window.InlinePractice = (function () {
   }
 
   // Is the saved practice of this list of verses finished? (known without opening the box)
-  function isDone(lines) {
+  function isDone(lines, dataset) {
     var saved = readSaved()[hash(lines.join('\n'))];
-    if (!saved || !saved.t || !window.BIBLE_PT || !AC) return false;
-    return /\d+:\d+/.test(saved.t) && AC.nextOpenLineOffset(saved.t, -1, window.BIBLE_PT, true) < 0;
+    dataset = dataset || window.BIBLE_PT;
+    if (!saved || !saved.t || !dataset || !AC) return false;
+    return /\d+:\d+/.test(saved.t) && AC.nextOpenLineOffset(saved.t, -1, dataset, true) < 0;
   }
 
   // "✓ Prática concluída" on the button itself, so it is seen before the box is opened.
-  function mark(button, lines) {
+  function mark(button, lines, dataset) {
     if (!button || !lines || !lines.length) return;
     var badge = button.querySelector('.ss-ipractice-done');
-    if (isDone(lines)) {
+    if (isDone(lines, dataset)) {
       if (!badge) {
         badge = el('span', 'ss-ipractice-done badge text-bg-success ms-2', '✓ Prática concluída');
         button.appendChild(badge);
@@ -83,10 +84,13 @@ window.InlinePractice = (function () {
   // lines: ["Gênesis 6:9", ...]; options.openFull(): opens the full free practice page.
   function create(lines, options) {
     options = options || {};
+    // the texts to type: the Bible by default, or {dataset, unit} for any other text (a book's paragraphs: «Livro cap:parágrafo»)
+    var dataset = options.dataset || window.BIBLE_PT || [];
+    var unit = options.unit || ['versículo', 'versículos'];
     var key = hash(lines.join('\n'));
     var box = el('div', 'ss-ipractice');
     var bar = el('div', 'd-flex flex-wrap align-items-center gap-2 mb-1');
-    bar.appendChild(el('span', 'small fw-semibold', 'Prática livre · ' + lines.length + (lines.length === 1 ? ' versículo' : ' versículos')));
+    bar.appendChild(el('span', 'small fw-semibold', 'Prática livre · ' + lines.length + (lines.length === 1 ? unit[0] : unit[1])));
     var label = el('label', 'small mb-0 ms-auto', 'Palavras por Tab');
     var count = el('input', 'form-control form-control-sm ss-ipractice-count');
     count.type = 'number';
@@ -109,7 +113,7 @@ window.InlinePractice = (function () {
     editor.spellcheck = false;
     editor.setAttribute('role', 'textbox');
     editor.setAttribute('aria-multiline', 'true');
-    editor.setAttribute('aria-label', 'Prática livre: escreva cada versículo à frente da sua referência');
+    editor.setAttribute('aria-label', 'Prática livre: escreva cada ' + unit[0] + ' à frente da sua referência');
     var saved = readSaved()[key];
     var initial = saved ? saved.t : lines.map(function (l) { return l + ' '; }).join('\n');
     editor.textContent = initial;
@@ -119,8 +123,81 @@ window.InlinePractice = (function () {
     box.appendChild(done);
     box.appendChild(editor);
 
+    // Letter size (shared with the practice page's appearance settings) and full screen: in every box, wherever it shows.
+    var SETTINGS_KEY = 'bibleEditorAppearance';
+    function readSize() {
+      try { var n = Number(JSON.parse(localStorage.getItem(SETTINGS_KEY) || '{}').fontSize); return n >= 8 && n <= 40 ? n : 17; } catch (e) { return 17; }
+    }
+    function saveSize(n) {
+      try { var o = JSON.parse(localStorage.getItem(SETTINGS_KEY) || '{}'); o.fontSize = n; localStorage.setItem(SETTINGS_KEY, JSON.stringify(o)); } catch (e) { /* ignore */ }
+    }
+    var size = readSize();
+    var smaller = el('button', 'btn btn-outline-secondary btn-sm', 'A−');
+    var bigger = el('button', 'btn btn-outline-secondary btn-sm', 'A+');
+    var sizeLabel = el('span', 'small text-secondary');
+    var fullButton = el('button', 'btn btn-outline-secondary btn-sm', 'Ecrã inteiro');
+    [smaller, bigger, fullButton].forEach(function (b) { b.type = 'button'; });
+    smaller.title = 'Diminuir a letra';
+    smaller.setAttribute('aria-label', 'Diminuir a letra');
+    bigger.title = 'Aumentar a letra';
+    bigger.setAttribute('aria-label', 'Aumentar a letra');
+    fullButton.setAttribute('aria-pressed', 'false');
+    function applySize() {
+      box.style.setProperty('--ip-size', size + 'px');
+      editor.style.fontSize = size + 'px';
+      editor.style.lineHeight = (size * 1.8) + 'px';
+      sizeLabel.textContent = size + 'px';
+      smaller.disabled = size <= 8;
+      bigger.disabled = size >= 40;
+    }
+    smaller.addEventListener('click', function () { size = Math.max(8, size - 1); saveSize(size); applySize(); });
+    bigger.addEventListener('click', function () { size = Math.min(40, size + 1); saveSize(size); applySize(); });
+    applySize();
+
+    var isFull = false;
+    var usedNative = false;
+    function onKey(e) { if (e.key === 'Escape' && !usedNative) setFull(false); }
+    function onNativeChange() {
+      if (!box.isConnected) { setFull(false); return; }
+      if (isFull && usedNative && document.fullscreenElement !== box) setFull(false);
+    }
+    function setFull(on) {
+      if (on === isFull) return;
+      isFull = on;
+      var st = box.style;
+      if (on) {
+        var bg = window.getComputedStyle(document.body).backgroundColor;
+        if (!bg || bg === 'rgba(0, 0, 0, 0)') bg = '#fff';
+        st.position = 'fixed'; st.top = '0'; st.right = '0'; st.bottom = '0'; st.left = '0'; st.zIndex = '2000';
+        st.overflowY = 'auto'; st.borderRadius = '0'; st.background = bg; st.maxWidth = 'none'; st.padding = '1rem 1.5rem';
+        editor.style.minHeight = 'calc(100vh - 12rem)';
+        document.addEventListener('keydown', onKey);
+        document.addEventListener('fullscreenchange', onNativeChange);
+        usedNative = false;
+        // the real full screen when the browser allows it (also out of a panel that moves); else this overlay is enough
+        try {
+          var asked = box.requestFullscreen && box.requestFullscreen();
+          if (asked && asked.then) asked.then(function () { usedNative = true; }, function () { /* overlay only */ });
+        } catch (e) { /* overlay only */ }
+      } else {
+        ['position', 'top', 'right', 'bottom', 'left', 'zIndex', 'overflowY', 'borderRadius', 'background', 'maxWidth', 'padding'].forEach(function (p) { st[p] = ''; });
+        editor.style.minHeight = '';
+        document.removeEventListener('keydown', onKey);
+        document.removeEventListener('fullscreenchange', onNativeChange);
+        if (document.fullscreenElement === box && document.exitFullscreen) document.exitFullscreen();
+        usedNative = false;
+      }
+      fullButton.textContent = on ? 'Reduzir (Esc)' : 'Ecrã inteiro';
+      fullButton.setAttribute('aria-pressed', String(on));
+    }
+    fullButton.addEventListener('click', function () { setFull(!isFull); });
+    bar.appendChild(smaller);
+    bar.appendChild(sizeLabel);
+    bar.appendChild(bigger);
+    bar.appendChild(fullButton);
+
     var foot = el('div', 'd-flex flex-wrap align-items-center gap-2 mt-1');
-    var status = el('span', 'small text-secondary me-auto', 'Escreva o versículo à frente de cada referência; Tab completa a palavra seguinte.');
+    var status = el('span', 'small text-secondary me-auto', 'Escreva o ' + unit[0] + ' à frente de cada referência; Tab completa a palavra seguinte.');
     foot.appendChild(status);
     var restart = el('button', 'btn btn-link btn-sm p-0', 'Recomeçar');
     restart.type = 'button';
@@ -145,9 +222,9 @@ window.InlinePractice = (function () {
       var offset = AC.getCaretOffset(editor);
       var full = text();
       // the whole practice finished: a notice stays on screen (also when a finished practice is opened again)
-      var allDone = AC.nextOpenLineOffset(full, -1, window.BIBLE_PT || [], true) < 0 && /\d+:\d+/.test(full);
+      var allDone = AC.nextOpenLineOffset(full, -1, dataset, true) < 0 && /\d+:\d+/.test(full);
       if (allDone) {
-        done.textContent = '✓ Prática concluída: todos os versículos estão completos.';
+        done.textContent = '✓ Prática concluída: todos os ' + unit[1] + ' estão completos.';
         done.hidden = false;
         if (wasAllDone === false) AC.chime(true);
       } else {
@@ -160,7 +237,7 @@ window.InlinePractice = (function () {
       var idx = lineAt(info.offsets, offset);
       var ref = AC.findReferenceContext(info.lines, idx);
       if (!ref) { status.textContent = 'Coloque o cursor à frente de uma referência.'; return; }
-      var verse = AC.getVerseWords(window.BIBLE_PT || [], ref.book, ref.chapter, ref.verse);
+      var verse = AC.getVerseWords(dataset, ref.book, ref.chapter, ref.verse);
       if (!verse) { status.textContent = 'Referência não encontrada: ' + ref.book + ' ' + ref.chapter + ':' + ref.verse; return; }
       var result = AC.computeSuggestion(full, offset, { words: verse.words, anchorOffset: info.offsets[idx] + ref.matchEnd }, true, Number(count.value) || 1);
       if (!result) return;
@@ -175,7 +252,7 @@ window.InlinePractice = (function () {
         AC.chime(false);
       }
       if (advance && result.complete && !full.slice(offset, info.offsets[idx] + info.lines[idx].length).trim()) {
-        var next = AC.nextOpenLineOffset(full, idx, window.BIBLE_PT || [], true);
+        var next = AC.nextOpenLineOffset(full, idx, dataset, true);
         if (next >= 0) {
           AC.setCaretOffset(editor, next);
           update(false);
@@ -287,7 +364,7 @@ window.InlinePractice = (function () {
       return true;
     }
     var inner = options || {};
-    var box = create(lines, Object.assign({}, inner, { onState: function () { mark(button, lines); } }));
+    var box = create(lines, Object.assign({}, inner, { onState: function () { mark(button, lines, inner.dataset); } }));
     button.insertAdjacentElement('afterend', box);
     button.__inlinePractice = box;
     button.setAttribute('aria-expanded', 'true');

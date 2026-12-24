@@ -29,6 +29,8 @@ export interface QuarterlyData {
   lessons: LessonRef[];
 }
 export interface DayRef {
+  /** where the API keeps the day (the English teacher comments live under another language). */
+  path?: string;
   id: string;
   title: string;
   date: string;
@@ -149,6 +151,13 @@ const MONTHS = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', '
 export function shortDay(date: string): string {
   const d = refs().parseDate(date);
   return d ? `${d.getDate()} ${MONTHS[d.getMonth()]}` : date;
+}
+/** The API adds days that are not weekdays (id "teacher-comments", dated like the Friday): they get a name, not a repeated date. */
+export function isExtraDay(day: { id: string }): boolean {
+  return !/^\d+$/.test(day.id);
+}
+export function dayLabel(day: { id: string; date: string }): string {
+  return day.id === "teacher-comments" ? "Professor" : shortDay(day.date);
 }
 export function formatDateRange(start: string, end: string): string {
   const a = refs().parseDate(start);

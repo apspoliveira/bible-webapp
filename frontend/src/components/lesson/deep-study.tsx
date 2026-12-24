@@ -6,7 +6,7 @@ import { Loading, Notice } from '@/components/page';
 import type { BibleBook } from '@/lib/legacy';
 import { loadLexicons } from '@/lib/lexicon';
 import { versesOf } from '@/lib/passage';
-import { dayRoot, passagesOfLinks, shortDay, verseLinksOf } from '@/lib/sabbath';
+import { dayRoot, passagesOfLinks, dayLabel, verseLinksOf } from '@/lib/sabbath';
 import { loadData, sizeOf } from '@/lib/study-data';
 import { verseKeys } from '@/lib/study-library';
 import { lessonVideos } from './legacy-study';
@@ -28,7 +28,7 @@ export function DeepStudy({ books, scope: initialScope, autoRun, tabName }: { bo
         // The lesson's prose without the Bible references themselves, so that book names ("Juízes 4:4") don't count as glossary terms.
         const prose = root.cloneNode(true) as HTMLElement;
         verseLinksOf(prose).forEach((a) => a.remove());
-        return { id: d.id, label: shortDay(d.date), title: d.title, text: prose.textContent ?? '', passages, root };
+        return { id: d.id, label: dayLabel(d), title: d.title, text: prose.textContent ?? '', passages, root };
       }),
     // oxlint-disable-next-line react/exhaustive-effect-dependencies -- rebuilt when a day arrives
     [loaded.length, books, data],

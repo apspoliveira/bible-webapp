@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useLocation, useNavigate } from 'react-router';
-import { LEGACY_TO_ROUTE, NATIVE_ROUTES, routeForLegacyHref } from '@/lib/routes';
+import { Breadcrumbs } from '@/components/page';
+import { ALL_ITEMS, LEGACY_TO_ROUTE, NATIVE_ROUTES, routeForLegacyHref } from '@/lib/routes';
 
 window.__BIBLIA_SHELL__ = true;
 
@@ -76,7 +77,12 @@ export function LegacyPage() {
   }, [location.pathname, location.search, location.hash, navigate]);
 
   return (
-    <div className="absolute inset-x-0 top-0 bottom-[58px] lg:bottom-0">
+    <div className="absolute inset-x-0 top-0 bottom-[58px] flex flex-col lg:bottom-0">
+      {/* the same «where am I» line as the native pages, outside the frame */}
+      <div className="shrink-0 border-b border-border bg-background px-4 pt-2 sm:px-6 lg:px-10">
+        <Breadcrumbs title={ALL_ITEMS.find((it) => it.to === location.pathname)?.title ?? 'Página'} />
+      </div>
+      <div className="relative min-h-0 flex-1">
       {loading && (
         <div className="absolute inset-x-0 top-0 z-10 h-0.5 overflow-hidden bg-primary-soft" role="progressbar" aria-label="A carregar a página">
           <div className="h-full w-1/3 animate-[loading-bar_1.1s_ease-in-out_infinite] bg-primary" />
@@ -93,6 +99,7 @@ export function LegacyPage() {
         onLoad={() => setLoading(false)}
         className="block size-full border-0 bg-background"
       />
+      </div>
     </div>
   );
 }

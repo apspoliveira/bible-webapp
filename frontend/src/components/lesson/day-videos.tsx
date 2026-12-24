@@ -94,7 +94,11 @@ export function DayVideos({ books, label, passages, root, limit = 5, moments = 5
                   {watchLabel(v)}
                 </a>
               </Button>
-              <PracticeButton passages={v.refs.filter((r) => rel[r]).map(passageFromRef).filter((p): p is Passage => !!p)} label="Prática livre com estes versículos" />
+              <PracticeButton
+                passages={v.refs.filter((r) => rel[r]).map(passageFromRef).filter((p): p is Passage => !!p)}
+                label="Prática livre com estes versículos"
+                origin={{ collection: 'youtube', id: v.id }}
+              />
             </div>
           </section>
         );

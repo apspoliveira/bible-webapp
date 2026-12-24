@@ -1,13 +1,14 @@
-import { Check, PanelRight, RotateCcw, X } from 'lucide-react';
+import { Check, History, PanelRight, RotateCcw, X } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import { Loading, Notice, Page, PageHeader, Section } from '@/components/page';
 import { Button } from '@/components/ui/button';
 import { Progress } from '@/components/ui/progress';
+import { PracticeButton } from '@/components/study/practice';
 import { VerseLinks } from '@/components/verse-links';
 import { useStudyHost } from '@/components/study/study-host';
 import { loadGroups, type BibleBook } from '@/lib/legacy';
-import { QUESTIONS, QUESTIONS_COURSE, QUESTIONS_HARD, booksWithCounts, englishIndex, loadEnglishQuestions, optionsOf, pick, readResults, saveResult, type Level, type Question, type Result } from '@/lib/quiz';
+import { QUESTIONS, QUESTIONS_COURSE, QUESTIONS_HARD, booksWithCounts, englishIndex, loadEnglishQuestions, missedQuestions, optionsOf, pick, readResults, recordAnswer, saveResult, type Level, type Question, type Result } from '@/lib/quiz';
 import { useAsync } from '@/lib/use-async';
 import { cn } from '@/lib/utils';
 import { Picker } from './quiz/picker';
@@ -19,6 +20,8 @@ async function load() {
 
 
 const MIXED = 'Todos os livros';
+/** ?livro=erradas: the round made of the questions answered wrong before. */
+const REVIEW = 'erradas';
 
 const LEVEL_PARAM: Record<Level, string> = { normal: 'normal', hard: 'dificil', english: 'ingles', course: 'disciplina' };
 const levelOf = (param: string | null): Level => (Object.keys(LEVEL_PARAM) as Level[]).find((l) => LEVEL_PARAM[l] === param) ?? 'normal';
@@ -72,9 +75,11 @@ export function QuizPage() {
       />
       {state.status === 'loading' && <Loading>A carregar os dados bíblicos…</Loading>}
       {state.status === 'error' && <Notice tone="error" onRetry={state.retry}>{state.error}</Notice>}
-      {state.status === 'ready' &&
+      {state.status === 'ready' && wanted === REVIEW && <Review books={state.data} onExit={() => go({})} />}
+      {state.status === 'ready' && wanted !== REVIEW &&
         (book === undefined || pool?.key !== key ? (
           <div className="grid gap-4">
+            <MissedCard onStart={() => go({ livro: REVIEW })} />
             <Picker level={level} onLevel={(l) => setParams(l === 'normal' ? {} : { nivel: LEVEL_PARAM[l] }, { replace: true })} totals={totals} books={books} results={results} slot={slot} onPick={start}>
               {level === 'normal' && (
                 <Notice>
@@ -107,7 +112,33 @@ export function QuizPage() {
   );
 }
 
-function Round({ books, book, pool, english, onDone, onExit }: { books: BibleBook[]; book: string | null; pool: Question[]; english: boolean; onDone: (score: number, total: number) => void; onExit: () => void }) {
+function MissedCard({ onStart }: { onStart: () => void }) {
+  const [{ saved, due }] = useState(() => missedQuestions());
+  if (!saved) return null;
+  return (
+    <Section className="flex flex-wrap items-center justify-between gap-3 p-4">
+      <div>
+        <h2 className="font-serif text-lg font-semibold">As que errei</h2>
+        <p className="text-sm text-muted">
+          {due ? `${due} para rever hoje` : 'Nenhuma é para hoje; pode revê-las já'}
+          {saved > due && ` · ${saved} guardadas`}
+        </p>
+      </div>
+      <Button variant={due ? 'primary' : 'secondary'} onClick={onStart}>
+        <History aria-hidden /> Rever as que errei
+      </Button>
+    </Section>
+  );
+}
+
+function Review({ books, onExit }: { books: BibleBook[]; onExit: () => void }) {
+  // taken once: answering changes what is saved, not the round in progress
+  const [{ questions }] = useState(() => missedQuestions());
+  if (!questions.length) return <Notice>Não há perguntas erradas guardadas. <Button size="sm" onClick={onExit}>Escolher um livro</Button></Notice>;
+  return <Round books={books} book={null} title="As que errei" pool={questions} english={false} onDone={() => {}} onExit={onExit} />;
+}
+
+function Round({ books, book, title, pool, english, onDone, onExit }: { books: BibleBook[]; book: string | null; title?: string; pool: Question[]; english: boolean; onDone: (score: number, total: number) => void; onExit: () => void }) {
   const [attempt, setAttempt] = useState(0);
   // a new attempt reshuffles questions and answers
   const questions = useMemo(() => (attempt >= 0 ? pick(book, Math.random, pool) : []), [book, attempt, pool]);
@@ -166,6 +197,7 @@ function Round({ books, book, pool, english, onDone, onExit }: { books: BibleBoo
                     <span lang={english ? 'en' : undefined}>{q.correct}</span> — {q.book} {q.chapter}:{q.verse}
                   </p>
                   <div className="mt-2 flex flex-wrap gap-2">
+                    <PracticeButton passages={() => [{ bookIdx: books.findIndex((b) => b.name === q.book), chapter: q.chapter, verseStart: q.verse, chapterEnd: q.chapter, verseEnd: q.verse }]} />
                     <Button size="sm" variant="secondary" onClick={() => studyQuestion(q)}>
                       <PanelRight aria-hidden /> Estudar no painel
                     </Button>
@@ -188,6 +220,7 @@ function Round({ books, book, pool, english, onDone, onExit }: { books: BibleBoo
   }
 
   const { q, options, answer } = deck[index];
+  const foreign = english || q.en;
   const bookIdx = books.findIndex((b) => b.name === q.book);
   const verseText = books[bookIdx]?.chapters[q.chapter - 1]?.[q.verse - 1];
   const answered = chosen !== null;
@@ -197,6 +230,7 @@ function Round({ books, book, pool, english, onDone, onExit }: { books: BibleBoo
     if (answered) return;
     setChosen(i);
     if (i !== answer) setMissed((m) => [...m, q]);
+    recordAnswer(english ? { ...q, en: true } : q, i === answer);
   };
   const next = () => {
     setIndex((n) => n + 1);
@@ -207,7 +241,7 @@ function Round({ books, book, pool, english, onDone, onExit }: { books: BibleBoo
     <Section className="grid gap-4 p-5">
       <div className="flex items-center justify-between gap-3 text-sm text-muted">
         <span>
-          {book ?? MIXED} · pergunta {index + 1} de {deck.length}
+          {title ?? book ?? MIXED} · pergunta {index + 1} de {deck.length}
         </span>
 <span className="flex gap-1">
           <Button size="sm" variant="secondary" onClick={() => studyQuestion(q)}>
@@ -220,7 +254,7 @@ function Round({ books, book, pool, english, onDone, onExit }: { books: BibleBoo
       </div>
       <Progress value={(index / deck.length) * 100} decorative size="sm" />
       <fieldset className="grid gap-3">
-        <legend lang={english ? 'en' : undefined} className="mb-2 font-serif text-xl font-semibold leading-snug">{q.text}</legend>
+        <legend lang={foreign ? 'en' : undefined} className="mb-2 font-serif text-xl font-semibold leading-snug">{q.text}</legend>
         {options.map((option, i) => {
           const isRight = answered && i === answer;
           const isWrong = answered && i === chosen && !right;
@@ -242,7 +276,7 @@ function Round({ books, book, pool, english, onDone, onExit }: { books: BibleBoo
               <span aria-hidden className="grid size-7 shrink-0 place-items-center rounded-full border border-current text-sm">
                 {isRight ? <Check className="size-4" /> : isWrong ? <X className="size-4" /> : String.fromCharCode(97 + i)}
               </span>
-              <span lang={english ? 'en' : undefined}>{option}</span>
+              <span lang={foreign ? 'en' : undefined}>{option}</span>
               {isRight && <span className="sr-only"> (resposta certa)</span>}
               {isWrong && <span className="sr-only"> (a sua resposta, errada)</span>}
             </button>
@@ -253,7 +287,7 @@ function Round({ books, book, pool, english, onDone, onExit }: { books: BibleBoo
         {answered && (
           <div className="grid gap-3 rounded-xl bg-primary-soft p-4">
             <p className="font-semibold">
-              {right ? 'Certo!' : <>Errado. A resposta certa é: <span lang={english ? 'en' : undefined}>{q.correct}</span></>}
+              {right ? 'Certo!' : <>Errado. A resposta certa é: <span lang={foreign ? 'en' : undefined}>{q.correct}</span></>}
             </p>
             {q.note && <p className="text-sm">{q.note}</p>}
             {verseText && (
@@ -264,6 +298,7 @@ function Round({ books, book, pool, english, onDone, onExit }: { books: BibleBoo
                 {verseText}
               </p>
             )}
+            {bookIdx >= 0 && <PracticeButton key={q.id} passages={[{ bookIdx, chapter: q.chapter, verseStart: q.verse, chapterEnd: q.chapter, verseEnd: q.verse }]} short />}
             <div className="flex flex-wrap items-center gap-2">
               <Button ref={nextButton} variant="primary" onClick={next}>
                 {index + 1 < deck.length ? 'Próxima pergunta' : 'Ver resultado'}

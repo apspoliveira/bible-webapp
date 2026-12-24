@@ -1040,3 +1040,13 @@ details.ss-read[open] > :not(summary),
 @container (max-width: 560px) {
   .ss-blocktabs .nav-link { min-height: 3.25rem; font-size: 0.875rem; }
 }
+
+/* "Prática livre": the same gold button everywhere in the app (React: Button variant="practice") */
+.btn.free-practice-btn {
+  --bs-btn-color: #1c1608; --bs-btn-bg: var(--app-accent, #a8791c); --bs-btn-border-color: var(--app-accent, #a8791c);
+  --bs-btn-hover-color: #1c1608; --bs-btn-hover-bg: var(--app-accent, #a8791c); --bs-btn-hover-border-color: var(--app-accent, #a8791c);
+  --bs-btn-active-color: #1c1608; --bs-btn-active-bg: var(--app-accent, #a8791c); --bs-btn-active-border-color: var(--app-accent, #a8791c);
+  font-weight: 600;
+}
+.btn.free-practice-btn:hover { filter: brightness(1.1); }
+.btn.free-practice-btn .ss-ipractice-done { color: #fff; }

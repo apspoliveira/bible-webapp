@@ -10,19 +10,26 @@ declare global {
   interface Window {
     FreePracticeLink?: {
       verseLines(passages: Passage[]): string[];
-      openPassages(passages: Passage[], tabName?: string): boolean;
+      verseKeys(passages: Passage[]): string[];
+      openPassages(passages: Passage[], tabName?: string, origin?: PracticeSource): boolean;
     };
     InlinePractice?: {
-      create(lines: string[], options: { openFull?: () => void; onState?: () => void }): PracticeBox;
+      create(lines: string[], options: { openFull?: () => void; onState?: () => void; source?: PracticeSource }): PracticeBox;
       isDone(lines: string[]): boolean;
-      toggle(button: HTMLElement, lines: string[], options: { openFull?: () => void }): unknown;
+      toggle(button: HTMLElement, lines: string[], options: { openFull?: () => void; source?: PracticeSource }): unknown;
     };
   }
 }
 
+export interface PracticeSource {
+  collection: string;
+  id: string;
+  references?: string[];
+}
+
 /** The Bible, the autocomplete and the two scripts the box needs (in this order: the box reads the autocomplete when it loads). */
 export function loadPractice(): Promise<void> {
-  return loadGroups(['bible', 'autocomplete', 'freePracticeLink', 'inlinePractice']);
+  return loadGroups(['bible', 'highlight', 'autocomplete', 'freePracticeLink', 'practiceSourceContext', 'inlinePractice']);
 }
 
 /** One line («João 3:16») per verse of the passages, in order, no repeats. Empty until the scripts load. */

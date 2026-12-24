@@ -1,5 +1,6 @@
+// @vitest-environment jsdom
 import { describe, expect, it } from 'vitest';
-import { QUESTIONS, QUESTIONS_COURSE, QUESTIONS_HARD, booksWithCounts, optionsOf, parseQuiz, pick, shuffle } from './quiz';
+import { QUESTIONS, QUESTIONS_COURSE, QUESTIONS_HARD, booksWithCounts, missedQuestions, optionsOf, parseQuiz, pick, recordAnswer, shuffle } from './quiz';
 
 const seeded = (seed = 1) => () => {
   seed = (seed * 16807) % 2147483647;
@@ -75,5 +76,24 @@ describe('course bank', () => {
       expect(q.wrong.length, q.id).toBeGreaterThanOrEqual(1);
       expect(optionsOf(q).options, q.id).toHaveLength(1 + q.wrong.length);
     }
+  });
+});
+
+describe('perguntas erradas', () => {
+  const q = QUESTIONS[0];
+  const DAY = 86_400_000;
+  const start = new Date(2026, 0, 1, 12).getTime();
+
+  it('voltam ao fim de 1, 3 e 7 dias e saem à terceira resposta certa', () => {
+    localStorage.clear();
+    recordAnswer(q, false, start);
+    expect(missedQuestions(start)).toMatchObject({ saved: 1, due: 0 });
+    expect(missedQuestions(start + DAY).due).toBe(1);
+    recordAnswer(q, true, start); // cedo demais: não conta
+    recordAnswer(q, true, start + DAY);
+    expect(missedQuestions(start + 3 * DAY).due).toBe(0);
+    recordAnswer(q, true, start + 4 * DAY);
+    recordAnswer(q, true, start + 11 * DAY);
+    expect(missedQuestions(start + 11 * DAY).saved).toBe(0);
   });
 });

@@ -1,6 +1,6 @@
 import { Download, MessageSquareQuote } from 'lucide-react';
 import { useDeferredValue, useMemo, useState } from 'react';
-import { Link } from 'react-router';
+import { Link, useSearchParams } from 'react-router';
 import { toast } from 'sonner';
 import { Loading, Notice, Page, PageHeader, Pagination, Section, Stat, VerseFilters, type BookOption } from '@/components/page';
 import { Button } from '@/components/ui/button';
@@ -8,7 +8,9 @@ import { loadGroups, type CommentaryRecord } from '@/lib/legacy';
 import { useAsync } from '@/lib/use-async';
 import { Progress } from '@/components/ui/progress';
 import { csvField, downloadText, formatNumber } from '@/lib/utils';
+import { Select } from '@/components/ui/field';
 import { Rank, Table, usePaged } from './shared';
+import { CITATION_GROUPS, CitationRanking } from './citation-ranking';
 
 async function loadCommentaryRanking() {
   await loadGroups(['bible', 'commentaryBooks', 'commentaryRankingData']);
@@ -26,12 +28,19 @@ async function loadCommentaryRanking() {
 }
 
 export function CommentaryRankingPage() {
+  const [params, setParams] = useSearchParams();
   const state = useAsync(loadCommentaryRanking);
+  const sources = CITATION_GROUPS.flatMap((g) => g.sources);
+  const source = sources.find((s) => s.id === params.get('fonte'));
   return (
     <Page>
       <PageHeader
-        title="Versículos mais comentados"
-        description="Versículos ordenados pelo volume de texto do comentário bíblico adventista. Mede a quantidade de comentário, não a importância do versículo."
+        title={source ? `Versículos mais citados · ${source.label}` : 'Versículos mais comentados'}
+        description={
+          source
+            ? 'Os versículos que aparecem em mais obras, vídeos ou temas desta parte da app.'
+            : 'Versículos ordenados pelo volume de texto do comentário bíblico adventista. Mede a quantidade de comentário, não a importância do versículo.'
+        }
         actions={
           <Button asChild variant="secondary" size="sm">
             <Link to="/estudar/comentario">
@@ -40,9 +49,33 @@ export function CommentaryRankingPage() {
           </Button>
         }
       />
-      {state.status === 'loading' && <Loading>A carregar o índice de comentários…</Loading>}
-      {state.status === 'error' && <Notice tone="error" onRetry={state.retry}>{state.error}</Notice>}
-      {state.status === 'ready' && <CommentaryRanking {...state.data} />}
+      <label className="flex max-w-md flex-col gap-1 text-sm font-medium">
+        Fonte dos versículos
+        <Select
+          value={source?.id ?? ''}
+          onChange={(e) => setParams(e.target.value ? { fonte: e.target.value } : {}, { replace: true })}
+        >
+          <option value="">Comentário bíblico (texto)</option>
+          {CITATION_GROUPS.map((g) => (
+            <optgroup key={g.label} label={g.label}>
+              {g.sources.map((s) => (
+                <option key={s.id} value={s.id}>
+                  {s.label}
+                </option>
+              ))}
+            </optgroup>
+          ))}
+        </Select>
+      </label>
+      {source ? (
+        <CitationRanking key={source.id} source={source} />
+      ) : (
+        <>
+          {state.status === 'loading' && <Loading>A carregar o índice de comentários…</Loading>}
+          {state.status === 'error' && <Notice tone="error" onRetry={state.retry}>{state.error}</Notice>}
+          {state.status === 'ready' && <CommentaryRanking {...state.data} />}
+        </>
+      )}
     </Page>
   );
 }

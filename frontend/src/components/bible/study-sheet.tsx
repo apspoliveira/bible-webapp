@@ -79,11 +79,11 @@ export function StudySheet({
           <X />
         </Button>
       </header>
-      <div ref={body} className="min-h-0 flex-1 overflow-y-auto overscroll-contain p-3">
+      <div ref={body} data-keep-scroll="sheet" className="min-h-0 flex-1 overflow-y-auto overscroll-contain p-3">
         {extra}
         <StudyNavContext.Provider value={open}>
           <QuickTools books={books} passage={p} />
-          <PassageStudy key={`${p.bookIdx}.${p.chapter}.${p.verseStart}.${p.chapterEnd}.${p.verseEnd}`} books={books} passage={p} />
+          <PassageStudy key={`${p.bookIdx}.${p.chapter}.${p.verseStart}.${p.chapterEnd}.${p.verseEnd}`} books={books} passage={p} rememberTabs={stack.length === 1 ? 'sheet' : `sheet:${stack.length}`} />
         </StudyNavContext.Provider>
       </div>
     </SidePanel>

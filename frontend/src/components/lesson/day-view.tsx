@@ -7,7 +7,9 @@ import { Notice } from '@/components/page';
 import { PracticeButton } from '@/components/study/practice';
 import { passageFromKey, passageFromRef } from '@/lib/passage';
 import { answerKey, dayRoot, passagesOfLinks, questionsOf, readJson, refs, dayLabel, verseCountOf, writeJson, PREFS_KEY } from '@/lib/sabbath';
+import { NextSteps } from '@/components/study/next-steps';
 import { DayVideos } from './day-videos';
+import { goldenOf } from './overview';
 import { Mounted } from './legacy-study';
 import { ParagraphPortals, useParagraphBible, WeightsEditor } from './paragraph-bible';
 import { useLessonCtx } from './lesson-context';
@@ -100,6 +102,15 @@ export function DayView({ dayId, onParagraphEngine }: { dayId: string; onParagra
 
   const cited = useMemo(() => (dom ? passagesOfLinks(dom.root, books) : []), [dom, books]);
 
+  // the book the day quotes most (for its quiz), and the memory verse of the week (in the first day)
+  const mainBook = useMemo(() => {
+    const count = new Map<number, number>();
+    for (const p of cited) count.set(p.bookIdx, (count.get(p.bookIdx) ?? 0) + 1);
+    return [...count].sort((a, b) => b[1] - a[1])[0]?.[0];
+  }, [cited]);
+  const first = days[data.days[0]?.id];
+  const golden = useMemo(() => (first ? goldenOf(first, books)?.passage : undefined), [first, books]);
+
   const onClick = useCallback(
     (event: MouseEvent) => {
       const target = event.target as HTMLElement;
@@ -181,7 +192,6 @@ export function DayView({ dayId, onParagraphEngine }: { dayId: string; onParagra
           <Button variant="soft" size="sm" onClick={() => ctx.select('deep', null, dayId)}>
             <Search aria-hidden /> Estudo exaustivo deste dia
           </Button>
-          {cited.length > 0 && <PracticeButton passages={cited} label="Prática livre com os textos deste dia" />}
         </div>
       </div>
 
@@ -206,6 +216,10 @@ export function DayView({ dayId, onParagraphEngine }: { dayId: string; onParagra
           onSave={(v) => ctx.saveNote(dayId, v)}
         />
       </section>
+
+      <NextSteps books={books} bookIdx={mainBook} memoryVerse={golden}>
+        {cited.length > 0 && <PracticeButton passages={cited} label="Praticar os textos do dia" />}
+      </NextSteps>
 
       <footer className="mt-5 flex flex-wrap items-center justify-between gap-3">
         <label className="inline-flex min-h-10 items-center gap-2 text-sm font-medium">

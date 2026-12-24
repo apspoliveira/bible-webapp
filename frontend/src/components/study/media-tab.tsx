@@ -13,6 +13,7 @@ import {
   type Hit, type Minutes, type MediaSort, type Transcript, type Video, type VideoResults,
 } from '@/lib/study-media';
 import { plural, refRanges, verseKeys } from '@/lib/study-library';
+import { AddToStudy } from '@/components/study/add-to-study';
 import { PracticeButton } from './practice';
 import { StudyLink, TranslatedText } from './ref-text';
 
@@ -27,7 +28,7 @@ const KIND_ICON = { youtube: PlaySquare, instagram: Share2, facebook: Share2, wh
 function MomentLink({ video, start }: { video: Video; start: number }) {
   const title = (video.videoId ? 'Abrir o vídeo neste momento' : video.media && !noFile(video) ? 'Ouvir a partir deste momento' : 'Abrir a transcrição na página original (sem vídeo para reproduzir aqui)') + (video.approximateTiming ? ' (momento aproximado: a transcrição não tem tempos)' : '');
   return (
-    <a className="inline-flex min-h-8 items-center gap-1 rounded-full bg-primary-soft px-2.5 text-sm font-semibold text-primary" href={mediaHref(video, start || 0)} target="_blank" rel="noopener noreferrer" title={title}>
+    <a className="inline-flex min-h-8 items-center gap-1 rounded-full bg-primary px-3 text-sm font-semibold text-primary-foreground hover:bg-primary-hover" href={mediaHref(video, start || 0)} target="_blank" rel="noopener noreferrer" title={title}>
       <Play aria-hidden className="size-3.5" /> {video.approximateTiming ? '≈ ' : ''}{clock(start || 0)}
     </a>
   );
@@ -100,7 +101,7 @@ function Clip({ video, start, text }: { video: Video; start: number; text: strin
   return (
     <>
       <Button
-        variant="soft"
+        variant="secondary"
         size="sm"
         aria-expanded={open}
         title={title}
@@ -126,7 +127,7 @@ function Context({ video, t, index }: { video: Video; t: Transcript; index: numb
   const rows = [];
   for (let l = first; l <= last; l++) {
     rows.push(
-      <div key={l} className={l === index ? 'grid gap-0.5 border-l-2 border-primary pl-2' : 'grid gap-0.5 pl-2 text-muted'}>
+      <div key={l} className={l === index ? 'grid gap-0.5 rounded-md bg-surface p-2 font-medium' : 'grid gap-0.5 pl-2 text-muted'}>
         <MomentLink video={video} start={t.starts[l]} />
         <div className="text-sm">{english ? <TranslatedText text={t.lines[l]} /> : t.lines[l]}</div>
       </div>,
@@ -158,7 +159,7 @@ function Said({ video, hit, books, note }: { video: Video; hit: Pick<Hit, 'start
   const index = t ? lineOfMoment(t, hit.start) : -1;
   return (
     <details className="text-sm" onToggle={(e) => e.currentTarget.open && setOpened(true)}>
-      <summary className="cursor-pointer">
+      <summary className="cursor-pointer font-medium text-primary hover:underline">
         O que é dito neste momento{hit.before || hit.after ? ', com o que vem antes e depois' : ''}{english ? ' (traduzido)' : ''}
         {note ? ` ${note}` : ''}
       </summary>
@@ -180,7 +181,7 @@ export function Moment({ video, hit, books, relevant, note, badges }: { video: V
   const refs = hit.refs.filter((r) => (!relevant || relevant.has(r)) && passageFromRef(r) && books[passageFromRef(r)!.bookIdx]);
   if (!refs.length) return null;
   return (
-    <li className="grid gap-1.5 rounded-lg bg-surface-2 p-2">
+    <li className="grid gap-2 rounded-lg border border-border border-l-4 border-l-primary bg-surface-2 p-3">
       <div className="flex flex-wrap items-center gap-1.5">
         <MomentLink video={video} start={hit.start} />
         <Clip video={video} start={hit.start} text={hit.text} />
@@ -189,10 +190,10 @@ export function Moment({ video, hit, books, relevant, note, badges }: { video: V
       {refs.map((r) => {
         const p = passageFromRef(r)!;
         return (
-          <p key={r} className="text-sm">
-            <StudyLink className="font-medium text-primary underline" to={r}>{formatPassage(p, books)}</StudyLink>
+          <p key={r} className="rounded-md border-l-2 border-accent bg-surface px-2.5 py-1.5 text-sm">
+            <StudyLink className="font-semibold text-primary underline" to={r}>{formatPassage(p, books)}</StudyLink>
             {badges?.[r] && <span className={`ml-1.5 rounded-full px-2 text-xs font-semibold ${BADGE[badges[r].kind] ?? 'bg-surface-2 text-muted'}`}>{badges[r].label}</span>}
-            <span className="text-muted"> — {verseText(books, p.bookIdx, p.chapter, p.verseStart)}</span>
+            <span className="font-serif text-foreground"> — {verseText(books, p.bookIdx, p.chapter, p.verseStart)}</span>
           </p>
         );
       })}
@@ -247,8 +248,8 @@ function VideoRow({ video, own, books }: { video: Video; own: Set<string>; books
               <div key={h.line} className="grid gap-1.5">
                 <Moment video={video} hit={{ ...h, refs: h.allRefs?.length ? h.allRefs : h.refs }} books={books} relevant={relevant} />
                 {mine.length > 0 && (
-                  <details className="ml-3 border-l border-border pl-2">
-                    <summary className="cursor-pointer text-sm text-muted">{plural(mine.length, 'passagem citada perto deste momento', 'passagens citadas perto deste momento')}</summary>
+                  <details className="ml-4 border-l-2 border-accent pl-3">
+                    <summary className="cursor-pointer text-sm font-medium text-accent-text hover:underline">{plural(mine.length, 'passagem citada perto deste momento', 'passagens citadas perto deste momento')}</summary>
                     <ul className="mt-1 grid gap-2">
                       {mine.map((o) => <Moment key={o.near.line} video={video} hit={o.near} books={books} relevant={relevant} note={`(${shortClock(o.delta)} ${o.delta < 0 ? 'antes' : 'depois'})`} />)}
                     </ul>
@@ -264,13 +265,13 @@ function VideoRow({ video, own, books }: { video: Video; own: Set<string>; books
         {video.lineCount > video.hits.length && <p className="text-sm text-muted">+ {video.lineCount - video.hits.length} momentos na transcrição.</p>}
         {near.length > 0 && (
           <details open={near.length <= 8}>
-            <summary className="cursor-pointer text-sm font-medium">{plural(near.length, 'outro versículo citado perto', 'outros versículos citados perto')}</summary>
+            <summary className="cursor-pointer text-sm font-semibold text-accent-text hover:underline">{plural(near.length, 'outro versículo citado perto', 'outros versículos citados perto')}</summary>
             <div className="mt-1 flex flex-wrap gap-1.5">
               {near.map((n) => {
                 const p = passageFromRef(n.ref);
                 if (!p || !books[p.bookIdx]) return null;
                 return (
-                  <StudyLink key={n.ref} to={n.ref} className="rounded-full border border-border px-2 text-sm text-primary hover:bg-surface-2" title={n.when ? `citado ${shortClock(n.when)} ${n.when < 0 ? 'antes' : 'depois'}` : 'citado no mesmo momento'}>
+                  <StudyLink key={n.ref} to={n.ref} className="rounded-full bg-primary-soft px-2.5 py-0.5 text-sm font-medium text-primary hover:brightness-95" title={n.when ? `citado ${shortClock(n.when)} ${n.when < 0 ? 'antes' : 'depois'}` : 'citado no mesmo momento'}>
                     {formatPassage(p, books)}
                   </StudyLink>
                 );
@@ -279,11 +280,17 @@ function VideoRow({ video, own, books }: { video: Video; own: Set<string>; books
           </details>
         )}
         <div className="flex flex-wrap items-start gap-2">
-          <PracticeButton passages={refRanges([...video.refs.filter((r) => own.has(r)), ...near.map((n) => n.ref)])} label="Prática livre com os versículos citados" className="" />
+          <PracticeButton
+            passages={refRanges([...video.refs.filter((r) => own.has(r)), ...near.map((n) => n.ref)])}
+            label="Prática livre com os versículos citados"
+            className=""
+            origin={{ collection: 'youtube', id: video.id }}
+          />
           <Button asChild size="sm" variant="soft"><Link to={transcriptHref(video.id)}><FileText aria-hidden /> Ler a transcrição</Link></Button>
           <Button asChild size="sm" variant="soft">
             <a href={pageHref(video)} target="_blank" rel="noopener noreferrer" title={video.license ? `Licença: ${video.license}` : undefined}>{watchLabel(video)}</a>
           </Button>
+          <AddToStudy item={{ kind: 'source', title: video.title, href: transcriptHref(video.id) }} />
         </div>
       </div>
     </details>
@@ -360,7 +367,7 @@ export function MediaTab({ books, passage: p, social = false }: { books: BibleBo
       <div className="flex flex-wrap items-end gap-2">
         {!social && (
           <>
-            <Segmented label="Tipo de conteúdo" value={kind} onChange={(v) => { setKind(v); lsSet('ssMediaKind', v); }} options={[{ value: '', label: 'Todos' }, { value: 'video', label: 'Vídeo' }, { value: 'audio', label: 'Áudio' }]} />
+            <Segmented compact label="Tipo de conteúdo" value={kind} onChange={(v) => { setKind(v); lsSet('ssMediaKind', v); }} options={[{ value: '', label: 'Todos' }, { value: 'video', label: 'Vídeo' }, { value: 'audio', label: 'Áudio' }]} />
             {kind === 'video' && (
               <label className="flex min-h-10 items-center gap-2 text-sm">
                 <input type="checkbox" className="size-4" checked={youtubeOnly} onChange={(e) => { setYoutubeOnly(e.target.checked); lsSet('ssYoutubeOnly', e.target.checked ? '1' : '0'); }} /> Só YouTube

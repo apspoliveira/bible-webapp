@@ -1,4 +1,5 @@
 import { sanitizeHtml } from '@/lib/sanitize';
+import { QuickTools } from '@/components/bible/quick-tools';
 import { VerseLinks } from '@/components/verse-links';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
@@ -26,7 +27,7 @@ const NO_TEXT = (andrews: boolean) =>
   andrews ? 'O texto desta página ainda não foi revisto e não está disponível.' : 'Esta página não contém texto extraível; imagens não foram incluídas.';
 
 async function load() {
-  await loadGroups(['bible', 'refs', 'commentaryBooks', 'commentaryRefs']);
+  await loadGroups(['memoList', 'bible', 'refs', 'commentaryBooks', 'commentaryRefs']);
   return { books: window.BIBLE_PT as BibleBook[], ids: window.COMMENTARY_BOOK_IDS as string[] };
 }
 
@@ -264,6 +265,9 @@ function Reader({ books, ids }: { books: BibleBook[]; ids: string[] }) {
             {books[bookIdx].name} {chapter}:{verse} (ACF)
           </h2>
           <p className="reading-text mt-2 text-base leading-relaxed">{books[bookIdx].chapters[chapter - 1][verse - 1]}</p>
+          <div className="mt-3">
+            <QuickTools books={books} passage={{ bookIdx, chapter, verseStart: verse, chapterEnd: chapter, verseEnd: verse }} commentaryLink={false} origin={{ source: 'comentario', context: 'Comentário bíblico' }} />
+          </div>
           <Link className="mt-2 inline-block text-sm text-primary underline" to={routeForLegacyHref(`study-library.html?bibleBook=${bookIdx}&chapter=${chapter}&verse=${verse}`) ?? '/biblioteca'}>
             Procurar este versículo nos livros de estudo
           </Link>

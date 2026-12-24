@@ -98,36 +98,54 @@ class Runner:
     # ------------------------------------------------------------------ the slots
 
     def _next(self):
-        """(channel id, video) for the next free video, or None when every channel is finished."""
-        with self.lock:
-            attempts = 0
-            while self.order and attempts <= len(self.order):
-                attempts += 1
-                cid = self.order[self.turn % len(self.order)]
-                self.turn += 1
-                channel = self.channels[cid]
-                buffer = channel["buffer"]
-                while True:
+        """(channel id, video) for the next free video, or None when every channel is finished.
+        The listing of a channel (slow: it reads the whole catalogue) is read WITHOUT the lock,
+        so the other slots and status() are never held up by it."""
+        while True:
+            with self.lock:
+                load = None
+                attempts = 0
+                while self.order and attempts <= len(self.order):
+                    attempts += 1
+                    cid = self.order[self.turn % len(self.order)]
+                    self.turn += 1
+                    channel = self.channels[cid]
+                    buffer = channel["buffer"]
                     while buffer and (buffer[0]["videoId"] in self.tried or buffer[0].get("noCaptions")):
                         buffer.popleft()
-                    if buffer or channel["loaded"]:
+                    if buffer:
+                        video = buffer.popleft()
+                        self.tried.add(video["videoId"])
+                        return cid, video
+                    if not channel["loaded"]:
+                        if channel.get("loading"):
+                            continue  # another slot is reading this channel's listing: try the next one
+                        channel["loading"] = True
+                        load = (cid, channel)
                         break
-                    try:
-                        found = self.queue(cid, limit=60, lang=self.lang)
-                    except Exception:  # unreadable listing: nothing to do for this channel
-                        found = {"next": []}
-                    buffer.extend(found.get("next") or [])
-                    channel["loaded"] = not buffer or len(found.get("next") or []) < 60
-                    if not buffer:
-                        break
-                if buffer:
-                    video = buffer.popleft()
-                    self.tried.add(video["videoId"])
-                    return cid, video
-                channel["over"] = True
-                self.order = [x for x in self.order if x != cid]
-                self.turn = max(0, self.turn - 1)
-        return None
+                    channel["over"] = True
+                    self.order = [x for x in self.order if x != cid]
+                    self.turn = max(0, self.turn - 1)
+                if load is None:
+                    if self.order and any(self.channels[c].get("loading") for c in self.order):
+                        pass  # only channels being read are left: wait for them below
+                    else:
+                        return None
+            if load is None:
+                if self.stop_asked:
+                    return None
+                time.sleep(0.2)
+                continue
+            cid, channel = load
+            try:
+                found = self.queue(cid, limit=60, lang=self.lang)  # no lock held here
+            except Exception:  # unreadable listing: nothing to do for this channel
+                found = {"next": []}
+            with self.lock:
+                got = found.get("next") or []
+                channel["buffer"].extend(got)
+                channel["loaded"] = not channel["buffer"] or len(got) < 60
+                channel["loading"] = False
 
     def _sleep(self, seconds):
         end = time.time() + seconds

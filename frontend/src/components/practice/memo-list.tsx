@@ -1,9 +1,11 @@
 import { CircleCheck, PencilLine, Play, Shuffle, Trash2 } from 'lucide-react';
 import { useState } from 'react';
 import { Link } from 'react-router';
+import { dueToday, nextReviewLabel } from '@/lib/spaced';
 import { Section } from '@/components/page';
 import { Button } from '@/components/ui/button';
 import { Input, SearchInput, Select } from '@/components/ui/field';
+import { countByStatus, STATUS_LABEL, STATUS_STYLE, statusOf } from '@/lib/memo-status';
 import { bibleFor, type Lang } from '@/lib/practice';
 import { cn } from '@/lib/utils';
 
@@ -24,7 +26,8 @@ export interface MemoItem {
 
 const SOURCES: Record<string, string> = { tcr: 'Cadeia Thompson', crossrefs: 'Referências cruzadas', 'study-books': 'Livros de estudo' };
 
-export function MemoList({ items, lang, onPractice }: { items: MemoItem[]; lang: Lang; onPractice: (item: MemoItem) => void }) {
+export function MemoList({ items, lang, onPractice, onStartReview }: { items: MemoItem[]; lang: Lang; onPractice: (item: MemoItem) => void; onStartReview: () => void }) {
+  const due = dueToday(items);
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState('all');
 
@@ -39,10 +42,10 @@ export function MemoList({ items, lang, onPractice }: { items: MemoItem[]; lang:
   const needle = query.trim().toLowerCase();
   const shown = items.filter(
     (item) =>
-      (filter === 'all' || (filter === 'mastered') === item.mastered) &&
+      (filter === 'all' || (filter === 'pending' ? !item.mastered : statusOf(item) === filter)) &&
       (!needle || [item.reference, item.note, item.context, textOf(item)].some((s) => s?.toLowerCase().includes(needle))),
   );
-  const mastered = items.filter((i) => i.mastered).length;
+  const counts = countByStatus(items);
 
   const review = (random: boolean) => {
     const pool = shown.length ? shown : items;
@@ -54,12 +57,30 @@ export function MemoList({ items, lang, onPractice }: { items: MemoItem[]; lang:
 
   return (
     <div className="grid gap-4">
+      <Section className="flex flex-wrap items-center justify-between gap-3 border-primary/40 p-4">
+        <div>
+          <h2 className="font-semibold">Revisão de hoje</h2>
+          <p className="text-sm text-muted">
+            {due.length
+              ? `${due.length} versículo(s) para rever hoje. Cada revisão feita adia o versículo: 1, 3, 7, 14, 30, 60 e 120 dias.`
+              : items.length
+                ? 'Nada para rever hoje. Volte amanhã, ou pratique à vontade.'
+                : 'Guarde versículos para a revisão aparecer aqui.'}
+          </p>
+        </div>
+        <Button variant="primary" disabled={!due.length} onClick={onStartReview}>
+          <Play /> Começar a revisão de hoje
+        </Button>
+      </Section>
+
       <Section className="@container p-4">
         <div className="grid gap-3 @2xl:grid-cols-[minmax(0,2fr)_minmax(0,1.3fr)_auto] @2xl:items-center">
         <SearchInput value={query} onChange={(e) => setQuery(e.target.value)} aria-label="Filtrar a lista" placeholder="Referência, texto ou nota…" />
         <Select value={filter} onChange={(e) => setFilter(e.target.value)} aria-label="Filtrar estado">
           <option value="all">Todos os versículos</option>
-          <option value="learning">Em prática (por gravar)</option>
+          <option value="pending">Por gravar (novos e a aprender)</option>
+          <option value="new">Novos</option>
+          <option value="learning">A aprender</option>
           <option value="mastered">Gravados na mente</option>
         </Select>
         <div className="flex gap-2">
@@ -69,13 +90,16 @@ export function MemoList({ items, lang, onPractice }: { items: MemoItem[]; lang:
           <Button disabled={!items.length} onClick={() => review(true)}>
             <Shuffle /> Aleatório
           </Button>
+          <Button asChild variant="practice" title="Sete técnicas e um plano de revisões para saber a lista toda num dia">
+            <Link to="/praticar/dia">Decorar num dia</Link>
+          </Button>
         </div>
         </div>
       </Section>
 
       <p className="text-sm text-muted">
         {items.length
-          ? `${items.length} versículo(s) guardado(s) · ${mastered} gravado(s) na mente · ${items.length - mastered} em prática`
+          ? `${items.length} versículo(s) · ${counts.new} novo(s) · ${counts.learning} a aprender · ${counts.mastered} gravado(s) na mente`
           : 'Ainda não guardou versículos para memorização.'}
       </p>
 
@@ -93,6 +117,7 @@ export function MemoList({ items, lang, onPractice }: { items: MemoItem[]; lang:
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex flex-wrap items-center gap-2">
                 <strong className="font-serif text-primary">{item.reference}</strong>
+                <span className={cn('rounded-full px-2 py-0.5 text-xs font-semibold', STATUS_STYLE[statusOf(item)])}>{STATUS_LABEL[statusOf(item)]}</span>
                 <span className="rounded-full bg-surface-2 px-2 py-0.5 text-xs text-muted">{SOURCES[item.source] ?? 'Prática bíblica'}</span>
                 {item.context && <span className="text-sm text-muted">{item.context}</span>}
               </div>
@@ -120,6 +145,7 @@ export function MemoList({ items, lang, onPractice }: { items: MemoItem[]; lang:
               <span className="text-sm whitespace-nowrap text-muted">
                 {item.reviewCount === 1 ? 'Revisto 1 vez' : `Revisto ${item.reviewCount || 0} vezes`}
                 {item.lastReviewedAt ? ` · último: ${new Date(item.lastReviewedAt).toLocaleDateString('pt-PT')}` : ''}
+                {nextReviewLabel(item) ? ` · ${nextReviewLabel(item)}` : ''}
               </span>
             </div>
           </li>

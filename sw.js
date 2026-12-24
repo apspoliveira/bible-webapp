@@ -2,7 +2,7 @@
 // whenever any listed file's content changes (including the data/*.js
 // bundles after re-running their build scripts) so clients pick up the new
 // version instead of serving stale cached assets forever.
-var CACHE_NAME = 'biblia-app-v314';
+var CACHE_NAME = 'biblia-app-v395';
 
 var ASSETS = [
   './',
@@ -26,7 +26,10 @@ var ASSETS = [
   'sabbath-school-study.js',
   'sabbath-school-bible-search.js',
   'free-practice-link.js',
+  'message-ideas-store.js',
+  'practice-source-context.js',
   'inline-practice.js',
+  'practice-source-context.css',
   'crossrefs.css',
   'crossrefs-utils.js',
   'crossrefs.js',
@@ -54,6 +57,7 @@ var ASSETS = [
   'study-book-paths.js',
   'study-reference-options.js',
   'study-verse-export.js',
+  'study-page-numbers.js',
   'study-return.js',
   'local-translation.js',
   'mark-bible.css',
@@ -159,7 +163,8 @@ self.addEventListener('fetch', function (event) {
        url.pathname === '/resource-books' || url.pathname === '/magazines' ||
        url.pathname === '/dissertations' || url.pathname === '/literature' || url.pathname === '/youtube' || url.pathname === '/poetry' ||
        url.pathname === '/youtube-listings' || url.pathname === '/youtube-verses' || url.pathname === '/youtube-item' ||
-       url.pathname === '/library-verses' || url.pathname === '/transcript-sources' || url.pathname === '/transcript-queue' || url.pathname === '/transcript-text' || url.pathname === '/live-status')) {
+       url.pathname === '/library-verses' || url.pathname === '/practice-context' ||
+       url.pathname === '/transcript-sources' || url.pathname === '/transcript-queue' || url.pathname === '/transcript-text' || url.pathname === '/live-status')) {
     return;
   }
 

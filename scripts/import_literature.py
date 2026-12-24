@@ -85,6 +85,11 @@ CLASSICS = [
     (23038, "S. D. Gordon", "eng"), (28416, "A. B. Simpson", "eng"),
     (130, "G. K. Chesterton", "eng"), (470, "G. K. Chesterton", "eng"),
     (25141, "A. W. Tozer", "eng"),
+    # Adventist pioneers (public domain): the state of the dead, prophecy, the Sabbath, the advent movement, righteousness by faith
+    (54373, "Uriah Smith", "eng"), (12364, "Uriah Smith", "eng"), (27197, "Uriah Smith", "eng"),
+    (63636, "E. J. Waggoner", "eng"), (68714, "J. N. Andrews", "eng"), (55818, "J. N. Andrews", "eng"),
+    (73721, "James White", "eng"), (61394, "James White", "eng"), (61071, "W. H. Littlejohn", "eng"),
+    (25833, "Ellen G. White", "eng"), (16878, "Isaac Newton", "eng"),
 ]
 
 

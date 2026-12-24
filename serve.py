@@ -18,8 +18,22 @@ import musixmatch
 PDF_PATH = Path.home() / "Downloads" / "en_DA.pdf"
 PDF_DOCUMENT = None
 COMMENTARY_DIR = Path.home() / "Downloads" / "SdaBibleCommentary1980"
+DATA_DIR = Path(__file__).resolve().parent / "data"
 STUDY_BOOK_DIR = Path(__file__).resolve().parent / "data" / "study-books"
 ROOT = Path(__file__).resolve().parent
+STARTED = time.time()
+
+
+def source_changed_at():
+    """Newest change in the server code: later than STARTED means the running server is out of date."""
+    newest = 0.0
+    for path in [Path(__file__), *(ROOT / "scripts").glob("*.py")]:
+        try:
+            newest = max(newest, path.stat().st_mtime)
+        except OSError:
+            pass
+    return newest
+
 from study_book_paths import book_path  # noqa: E402  (one folder per collection)
 RESOURCE_BOOK_CATALOG = STUDY_BOOK_DIR / "resource-books.json"
 MAGAZINE_CATALOG = STUDY_BOOK_DIR / "magazines.json"
@@ -299,6 +313,7 @@ SONG_BOOKS = {
     "poetry-practicapoetica-awake-and-sing",
 }
 LIBRARY_COLLECTIONS = ("prophecy", "study", "magazine", "dissertation", "literature", "poetry", "music")
+PRACTICE_CONTEXT_COLLECTIONS = LIBRARY_COLLECTIONS + ("youtube",)
 LIBRARY_INDEX_LOCK = threading.Lock()
 LIBRARY_INDEX = {}  # collection -> {"stamp", "books", "refs"}
 LIBRARY_REFERENCE_CACHE = {"loaded": False, "items": {}}
@@ -427,6 +442,47 @@ def library_index(collection):
         return LIBRARY_INDEX[collection]
 
 
+VERSE_RANKING_SOURCES = ("prophecy", "study", "magazine", "dissertation", "literature", "poetry", "music",
+                         "video", "audio", "social", "sabbath", "commentary", "theology", "nave", "torrey", "tcr", "tsk")
+VERSE_RANKING_CACHE = {}
+
+
+def verse_ranking_counts(source):
+    """{"b.c.v": [items, mentions]} of one source (cached while its catalogue/files do not change)."""
+    import verse_ranking
+    if source in LIBRARY_COLLECTIONS:
+        index = library_index(source)
+        stamp = id(index)
+        build = lambda: verse_ranking.from_book_refs(index["books"], index["refs"])
+    elif source in ("video", "audio", "social"):
+        index = youtube_index(max_age=300)
+        stamp = id(index["refs"])
+        social = source == "social"
+        keep = lambda item: (item.get("platform") in SOCIAL_PLATFORMS) == social and (
+            social or (item.get("mediaType") or "video") == source)
+        build = lambda: verse_ranking.from_videos(index["videos"], index["refs"], keep)
+    elif source == "sabbath":
+        stamp = SABBATH_CATALOG.stat().st_mtime_ns
+        build = lambda: verse_ranking.from_sabbath(book_path, _catalog_list(SABBATH_CATALOG, "books"))
+    elif source == "commentary":
+        stamp = max(p.stat().st_mtime_ns for p in (DATA_DIR / "commentary").glob("*.json"))
+        def build():
+            bible = json.loads((DATA_DIR / "bible_pt.json").read_text(encoding="utf-8-sig"))
+            return verse_ranking.from_commentary(DATA_DIR / "commentary", [[len(c) for c in b["chapters"]] for b in bible])
+    else:
+        files = {"theology": DATA_DIR / "study-books" / "theology-index.json", "nave": DATA_DIR / "nave_refs.js",
+                 "torrey": DATA_DIR / "torrey_refs.js", "tcr": DATA_DIR / "tcr_refs.js", "tsk": DATA_DIR / "tsk_refs.js"}
+        stamp = files[source].stat().st_mtime_ns
+        build = {"theology": verse_ranking.from_theology, "tsk": verse_ranking.from_tsk}.get(
+            source) or (lambda: verse_ranking.from_topic_file(source, source.upper()))
+    cached = VERSE_RANKING_CACHE.get(source)
+    if cached and cached[0] == stamp:
+        return cached[1]
+    counts = build()
+    VERSE_RANKING_CACHE[source] = (stamp, counts)
+    return counts
+
+
 # Extra verse suggestions for paragraphs (meaning + verses cited together in
 # the library): scripts/verse_embeddings.py. The model loads on first use.
 SUGGESTER = None
@@ -457,6 +513,47 @@ def verse_suggestions(paragraphs, language):
         for i, result in zip(missing, found):
             SUGGESTION_CACHE[keys[i]] = result
     return [SUGGESTION_CACHE[key] for key in keys]
+
+
+VERSE_VECTORS = {}
+
+
+def similar_verses(lang, key, n, only=None):
+    """The `n` verses whose meaning vectors are closest to verse `key` (b, c, v) -> [((b, c, v), cosine)]."""
+    import numpy as np
+    if lang not in VERSE_VECTORS:
+        base = Path(__file__).parent / "data" / "models"
+        vectors = np.load(base / f"verses-{lang}.npy").astype(np.float32)
+        keys = [tuple(k) for k in json.loads((base / f"verses-{lang}.keys.json").read_text(encoding="utf-8"))]
+        VERSE_VECTORS[lang] = (vectors, keys, {k: i for i, k in enumerate(keys)}, np.array([k[0] for k in keys]))
+    vectors, keys, index, books = VERSE_VECTORS[lang]
+    if key not in index:
+        return []
+    scores = vectors @ vectors[index[key]]
+    scores[index[key]] = -2.0
+    if only is not None:
+        scores = np.where(books == only, scores, -2.0)
+    top = np.argsort(-scores)[:n]
+    return [(keys[i], float(scores[i])) for i in top if scores[i] > -1.0]
+
+
+NEAR_DATA = {}
+NEAR_LOCK = threading.Lock()
+
+
+def near_refs(b, c, v):
+    """{"b.c.v": [Adventist sources, works]} citing each verse close to this one (scripts/near_verses.py)."""
+    import numpy as np
+    import near_verses
+    path = Path(__file__).parent / "data" / "models" / "near-verses.npz"
+    with NEAR_LOCK:
+        stamp = path.stat().st_mtime_ns
+        if NEAR_DATA.get("stamp") != stamp:
+            with np.load(path) as stored:
+                NEAR_DATA.update(data={key: stored[key] for key in stored.files}, stamp=stamp)
+        data = NEAR_DATA["data"]
+    found = near_verses.near(data, near_verses.code(b, c, v))
+    return {f"{k // 1_000_000}.{k // 1000 % 1000}.{k % 1000}": n for k, n in found.items()}
 
 
 PHRASE_EMBEDDER = None
@@ -617,6 +714,58 @@ def library_verses(collection, wanted, limit=30, per_book=8):
                       "language": data.get("language") or item.get("language") or "",
                       "refs": entry["refs"], "lineCount": len(entry["lines"]), "hits": hits})
     return {"collection": collection, "books": books, "total": len(found), "imported": len(index["books"])}
+
+
+def practice_source_context(collection, book_id, reference):
+    """All paragraphs of one installed library book that cite one exact verse."""
+    if collection not in PRACTICE_CONTEXT_COLLECTIONS or not isinstance(book_id, str) or not book_id:
+        raise ValueError("Documento de origem inválido.")
+    if not isinstance(reference, str) or not YOUTUBE_REF.fullmatch(reference):
+        raise ValueError("Referência bíblica inválida.")
+    if collection == "youtube":
+        item = next((entry for entry in youtube_index()["videos"] if entry["id"] == book_id), None)
+    else:
+        item = next((entry for entry in library_catalog(collection) if entry["id"] == book_id), None)
+    if item is None:
+        return None
+    data = read_youtube_item(item) if collection == "youtube" else read_library_book(item)
+    target_lines = data["references"].get(reference, [])
+    if not isinstance(target_lines, list):
+        return {"source": {"collection": collection, "id": book_id, "title": item["title"]},
+                "reference": reference, "paragraphs": []}
+
+    line_refs = {}
+    for ref, numbers in data["references"].items():
+        if YOUTUBE_REF.fullmatch(ref) and isinstance(numbers, list):
+            for number in numbers:
+                if isinstance(number, int):
+                    line_refs.setdefault(number, []).append(ref)
+
+    sections = sorted(
+        (section for section in data.get("sections") or []
+         if isinstance(section, dict) and isinstance(section.get("start"), int)),
+        key=lambda section: section["start"],
+    )
+    paragraphs = []
+    for number in sorted(set(n for n in target_lines if isinstance(n, int))):
+        if not 0 <= number < len(data["lines"]):
+            continue
+        section = ""
+        for candidate in sections:
+            if candidate["start"] > number:
+                break
+            section = str(candidate.get("title") or "")
+        paragraphs.append({
+            "line": number,
+            "section": section,
+            "text": str(data["lines"][number]),
+            "references": sorted(set(line_refs.get(number, []))),
+        })
+    return {
+        "source": {"collection": collection, "id": book_id, "title": item["title"]},
+        "reference": reference,
+        "paragraphs": paragraphs,
+    }
 
 
 def translate_local(text):
@@ -789,7 +938,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def do_POST(self):
         request_path = urlsplit(self.path).path
         if request_path not in ("/translate", "/translate-book", "/musixmatch/search", "/musixmatch/lyrics",
-                                "/verse-suggestions", "/phrase-similarity", "/assistant", "/assistant-key", "/assess-answer"):
+                                "/verse-suggestions", "/phrase-similarity", "/assistant", "/assistant-key",
+                                "/assess-answer", "/practice-context-summary"):
             self.send_error(404)
             return
         host = self.headers.get("Host", "")
@@ -830,6 +980,22 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                     request["answer"][:6000], int(request.get("minWords") or 0), int(request.get("maxWords") or 0)))
             except assistant.AssistantError as error:
                 self.translation_response(502, {"error": str(error)})
+            return
+        if request_path == "/practice-context-summary":
+            import assistant
+            if (not isinstance(request, dict) or not isinstance(request.get("reference"), str) or
+                    not isinstance(request.get("paragraphs"), list)):
+                self.translation_response(400, {"error": "Pedido inválido."})
+                return
+            try:
+                summary = assistant.summarize_source_context(request["reference"], request["paragraphs"])
+            except ValueError as error:
+                self.translation_response(400, {"error": str(error)})
+                return
+            except assistant.AssistantError as error:
+                self.translation_response(502, {"error": str(error)})
+                return
+            self.translation_response(200, {"summary": summary})
             return
         if request_path in ("/assistant", "/assistant-key"):
             import assistant
@@ -928,7 +1094,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def do_GET(self):
         request = urlsplit(self.path)
         if request.path == "/app-health":
-            payload = json.dumps({"service": "biblia-webapp", "version": 10}).encode("utf-8")
+            payload = json.dumps({"service": "biblia-webapp", "version": 10, "startedAt": STARTED, "sourceChangedAt": source_changed_at()}).encode("utf-8")
             self.send_response(200)
             self.send_header("Content-Type", "application/json; charset=utf-8")
             self.send_header("Content-Length", str(len(payload)))
@@ -985,6 +1151,18 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             return
         if request.path == "/library-verses":
             self.serve_library_verses(request)
+            return
+        if request.path == "/verse-ranking":
+            self.serve_verse_ranking(request)
+            return
+        if request.path == "/near-verses":
+            self.serve_near_verses(request)
+            return
+        if request.path == "/similar-verses":
+            self.serve_similar_verses(request)
+            return
+        if request.path == "/practice-context":
+            self.serve_practice_context(request)
             return
         if request.path == "/youtube-listings":
             self.serve_youtube_listings(request)
@@ -1193,6 +1371,58 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(payload)
 
+    def serve_near_verses(self, request):
+        """{"refs": {"b.c.v": [Adventist sources, works]}}: how many cite each verse close to `ref` = "b.c.v"."""
+        ref = parse_qs(request.query).get("ref", [""])[0]
+        if not re.fullmatch(r"\d{1,2}\.\d{1,3}\.\d{1,3}", ref):
+            self.json_response({"error": "Pedido inválido."}, 400)
+            return
+        try:
+            self.json_response({"refs": near_refs(*map(int, ref.split(".")))})
+        except (OSError, ValueError, KeyError) as error:
+            self.json_response({"error": "Falta o índice (scripts/near_verses.py): " + str(error)[:120]}, 500)
+
+    def serve_similar_verses(self, request):
+        """Verses close in meaning to one verse (`ref` = "b.c.v"; `lang` pt|kjv; `n` up to 100; `book` limits to one book):
+        [{ref, score}], best first. Uses the verse vectors of scripts/verse_embeddings.py (no model is run)."""
+        query = parse_qs(request.query)
+        lang = query.get("lang", ["pt"])[0]
+        try:
+            b, c, v = [int(x) for x in query.get("ref", [""])[0].split(".")]
+            n = min(100, max(1, int(query.get("n", ["100"])[0])))
+            only = int(query["book"][0]) if query.get("book", [""])[0] != "" else None
+        except (ValueError, IndexError):
+            self.json_response({"error": "Pedido inválido."}, 400)
+            return
+        if lang not in ("pt", "kjv"):
+            self.json_response({"error": "Língua desconhecida."}, 400)
+            return
+        try:
+            found = similar_verses(lang, (b, c, v), n, only)
+        except (OSError, ValueError, ImportError) as error:
+            self.json_response({"error": "Não foi possível calcular: " + str(error)[:120]}, 500)
+            return
+        self.json_response({"verses": [{"ref": f"{k[0]}.{k[1]}.{k[2]}", "score": round(sc, 4)} for k, sc in found]})
+
+    def serve_verse_ranking(self, request):
+        """The verses most cited in one source of the app (`source`, see VERSE_RANKING_SOURCES): [{ref, items, mentions}], best first.
+        `items` = different works/videos/topics that cite the verse; `mentions` = how many times."""
+        query = parse_qs(request.query)
+        source = query.get("source", [""])[0]
+        by_mentions = query.get("sort", [""])[0] == "mentions"
+        if source not in VERSE_RANKING_SOURCES:
+            self.json_response({"error": "Fonte desconhecida."}, 400)
+            return
+        try:
+            counts = verse_ranking_counts(source)
+        except (OSError, ValueError, KeyError) as error:
+            self.json_response({"error": "Não foi possível calcular: " + str(error)[:120]}, 500)
+            return
+        order = (lambda kv: (-kv[1][1], -kv[1][0], kv[0])) if by_mentions else (lambda kv: (-kv[1][0], -kv[1][1], kv[0]))
+        rows = sorted(counts.items(), key=order)[:1500]
+        self.json_response({"source": source, "total": len(counts),
+                            "verses": [{"ref": ref, "items": n[0], "mentions": n[1]} for ref, n in rows]})
+
     def serve_youtube_refs(self, request):
         """Every verse ("b.c.v") cited in the videos of a scope: `channel` (one origin), `type` (audio/video),
         `group=social` (posts of social networks; otherwise they are left out). Feeds the verse selectors."""
@@ -1320,6 +1550,25 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         except ValueError:
             limit, per_book = 30, 8
         self.json_response(library_verses(collection, wanted, limit, per_book))
+
+    def serve_practice_context(self, request):
+        query = parse_qs(request.query)
+        collection = query.get("collection", [""])[0]
+        book_id = query.get("id", [""])[0]
+        reference = query.get("ref", [""])[0]
+        if collection not in PRACTICE_CONTEXT_COLLECTIONS or not book_id or not YOUTUBE_REF.fullmatch(reference):
+            self.translation_response(400, {"error": "Documento de origem ou referência inválidos."})
+            return
+        try:
+            result = practice_source_context(collection, book_id, reference)
+        except (OSError, json.JSONDecodeError, ValueError) as error:
+            self.log_error("Could not read practice source %s/%s: %s", collection, book_id, error)
+            self.translation_response(500, {"error": "Não foi possível ler o documento de origem."})
+            return
+        if result is None:
+            self.translation_response(404, {"error": "Documento de origem não encontrado."})
+            return
+        self.translation_response(200, result)
 
     def serve_youtube_item(self, request):
         """One imported transcript (by `id` or `videoId`): lines, start seconds, references."""

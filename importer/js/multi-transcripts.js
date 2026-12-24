@@ -61,11 +61,18 @@
       '</label>');
   }
 
+  var limit = 150; // thousands of rows made every refresh slow: the rest is one click away
   function render() {
-    var list = shown();
-    $('channelList').innerHTML = list.length ? list.map(rowHtml).join('') : '<p class="text-secondary p-3 mb-0">Nenhum canal para mostrar.</p>';
+    var list = shown(), more = list.length - limit;
+    $('channelList').innerHTML = list.length ? list.slice(0, limit).map(rowHtml).join('') +
+      (more > 0 ? '<div class="p-3 text-center"><button type="button" class="btn btn-sm btn-outline-secondary" data-more="1">Mostrar mais ' + Math.min(more, 300) + ' (faltam ' + more.toLocaleString('pt-PT') + ')</button></div>' : '')
+      : '<p class="text-secondary p-3 mb-0">Nenhum canal para mostrar.</p>';
     summary();
   }
+  $('channelList').addEventListener('click', function (event) {
+    if (event.target.getAttribute && event.target.getAttribute('data-more')) { limit += 300; render(); }
+  });
+  ['cFilter', 'cOrder', 'cRegion', 'cLang'].forEach(function (id) { $(id).addEventListener('input', function () { limit = 150; }); });
 
   function summary() {
     var total = 0, finished = 0, picked = 0, pickedLeft = 0, toList = 0, unlistedAll = 0;

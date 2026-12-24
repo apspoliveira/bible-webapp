@@ -89,6 +89,13 @@ window.InlinePractice = (function () {
     var unit = options.unit || ['versículo', 'versículos'];
     var key = hash(lines.join('\n'));
     var box = el('div', 'ss-ipractice');
+    var layout = el('div', 'ss-ipractice-layout');
+    var workspace = el('div', 'ss-ipractice-workspace');
+    var contextPanel = options.source ? el('aside', 'ss-practice-context') : null;
+    if (contextPanel) {
+      contextPanel.setAttribute('aria-label', 'Contexto do documento de origem');
+      contextPanel.hidden = true;
+    }
     var bar = el('div', 'd-flex flex-wrap align-items-center gap-2 mb-1');
     bar.appendChild(el('span', 'small fw-semibold', 'Prática livre · ' + lines.length + (lines.length === 1 ? unit[0] : unit[1])));
     var label = el('label', 'small mb-0 ms-auto', 'Palavras por Tab');
@@ -106,7 +113,7 @@ window.InlinePractice = (function () {
     complete.disabled = true;
     complete.title = 'Completar a sugestão (o mesmo que Tab)';
     bar.appendChild(complete);
-    box.appendChild(bar);
+    workspace.appendChild(bar);
 
     var editor = el('div', 'form-control editable-area ss-ipractice-editor');
     editor.contentEditable = 'true';
@@ -120,8 +127,8 @@ window.InlinePractice = (function () {
     var done = el('div', 'alert alert-success py-1 px-2 small mb-1');
     done.setAttribute('role', 'status');
     done.hidden = true;
-    box.appendChild(done);
-    box.appendChild(editor);
+    workspace.appendChild(done);
+    workspace.appendChild(editor);
 
     // Letter size (shared with the practice page's appearance settings) and full screen: in every box, wherever it shows.
     var SETTINGS_KEY = 'bibleEditorAppearance';
@@ -208,7 +215,27 @@ window.InlinePractice = (function () {
       full.addEventListener('click', function () { options.openFull(); });
       foot.appendChild(full);
     }
-    box.appendChild(foot);
+    // Meditar: the guided page where this verse is typed again in several rounds (frontend/src/pages/meditate.tsx)
+    var currentRef = '';
+    var meditate = el('button', 'btn btn-link btn-sm p-0', 'Meditar neste versículo');
+    meditate.type = 'button';
+    meditate.title = 'Escrever este versículo em várias voltas, com ênfase, paráfrase e oração';
+    meditate.addEventListener('click', function () {
+      var target = currentRef;
+      if (!target) {  // the cursor is not on a verse yet: the first reference of the practice
+        var first = AC.findReferenceContext(lineOffsets(text()).lines, 0);
+        var firstVerse = first && AC.getVerseWords(dataset, first.book, first.chapter, first.verse);
+        if (firstVerse) target = firstVerse.bookIdx + '.' + first.chapter + '.' + first.verse;
+      }
+      var url = '/app/praticar/meditar' + (target ? '?ref=' + target : '');
+      (window.top || window).location.assign(url);
+    });
+    // only a verse can be meditated on (not the paragraph of a book)
+    if (!options.dataset) foot.appendChild(meditate);
+    workspace.appendChild(foot);
+    layout.appendChild(workspace);
+    if (contextPanel) layout.appendChild(contextPanel);
+    box.appendChild(layout);
 
     function text() { return AC.stripCaretAnchors(editor.textContent); }
 
@@ -236,9 +263,26 @@ window.InlinePractice = (function () {
       var info = lineOffsets(full);
       var idx = lineAt(info.offsets, offset);
       var ref = AC.findReferenceContext(info.lines, idx);
-      if (!ref) { status.textContent = 'Coloque o cursor à frente de uma referência.'; return; }
+      if (!ref) {
+        status.textContent = 'Coloque o cursor à frente de uma referência.';
+        if (window.PracticeSourceContext) window.PracticeSourceContext.hide(contextPanel);
+        return;
+      }
       var verse = AC.getVerseWords(dataset, ref.book, ref.chapter, ref.verse);
-      if (!verse) { status.textContent = 'Referência não encontrada: ' + ref.book + ' ' + ref.chapter + ':' + ref.verse; return; }
+      if (!verse) {
+        status.textContent = 'Referência não encontrada: ' + ref.book + ' ' + ref.chapter + ':' + ref.verse;
+        if (window.PracticeSourceContext) window.PracticeSourceContext.hide(contextPanel);
+        return;
+      }
+      currentRef = verse.bookIdx + '.' + ref.chapter + '.' + ref.verse;
+      if (window.PracticeSourceContext) {
+        window.PracticeSourceContext.update(
+          contextPanel,
+          options.source,
+          verse.bookIdx + '.' + ref.chapter + '.' + ref.verse,
+          verse.bookName + ' ' + ref.chapter + ':' + ref.verse
+        );
+      }
       var result = AC.computeSuggestion(full, offset, { words: verse.words, anchorOffset: info.offsets[idx] + ref.matchEnd }, true, Number(count.value) || 1);
       if (!result) return;
       status.textContent = verse.bookName + ' ' + ref.chapter + ':' + ref.verse + ' — ' + result.committedCount + ' / ' + result.total +
@@ -247,6 +291,7 @@ window.InlinePractice = (function () {
       if (advance && result.complete && !allDone && lastVerse !== ref.book + ref.chapter + ':' + ref.verse &&
           !full.slice(offset, info.offsets[idx] + info.lines[idx].length).trim()) {
         lastVerse = ref.book + ref.chapter + ':' + ref.verse;
+        AC.verseDone(verse.bookIdx, ref.chapter, ref.verse);
         done.textContent = '✓ ' + verse.bookName + ' ' + ref.chapter + ':' + ref.verse + ' completo';
         done.hidden = false;
         AC.chime(false);
@@ -272,8 +317,14 @@ window.InlinePractice = (function () {
       update(true);
     }
 
+    // The inserted words fire «input» while the browser is still inserting them: rebuilding the editor at
+    // that moment is fragile, so it is ignored and the text is processed once, after the insertion.
+    var accepting = false;
     function accept() {
-      if (AC.acceptGhost(editor)) persist();
+      accepting = true;
+      var accepted = AC.acceptGhost(editor);
+      accepting = false;
+      if (accepted) persist();
     }
 
     // While an accent/IME composition is open (dead keys, phone keyboards) the editor must not be
@@ -282,7 +333,7 @@ window.InlinePractice = (function () {
     editor.addEventListener('compositionstart', function () { composing = true; AC.removeGhost(editor); });
     editor.addEventListener('compositionend', function () { composing = false; persist(); });
     editor.addEventListener('input', function (e) {
-      if (composing || e.isComposing) return;
+      if (composing || accepting || e.isComposing) return;
       persist();
     });
     editor.addEventListener('keydown', function (e) {
@@ -311,7 +362,7 @@ window.InlinePractice = (function () {
     });
     editor.addEventListener('click', function (e) {
       if (e.target.classList.contains('ac-ghost')) accept();
-      else update();
+      else if (!options.dataset) { AC.memorizeClickedReference(editor, window.BIBLE_PT); update(); }
     });
     editor.addEventListener('keyup', function (e) {
       if (['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'Home', 'End'].indexOf(e.key) !== -1) update();

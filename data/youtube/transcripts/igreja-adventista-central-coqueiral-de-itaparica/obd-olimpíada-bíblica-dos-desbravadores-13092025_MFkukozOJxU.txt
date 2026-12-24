@@ -1,0 +1,1007 @@
+[01:33] Guardarei no coração sua lei.
+[01:39] Eu vou anunciar que Cristo irá voltar. Enfim para o céu nos levará.
+[01:47] Por sua graça serei puro bondoso e leal. Irei aonde ele mandar.
+[01:56] [Música] loucos por Jesus, nós somos todos salvos pela cruz, juntos iremos ao mundo anunciar que em breve nosso rei
+[02:09] voltará. Esadores, loucos por Jesus, nós somos todos salvos pela cruzemos
+[02:21] ao mundo anunciar que em breve nosso rei voltará.
+[02:26] [Aplausos] [Música] Loucos pois Jesus nós somos todos pela juntos iremos.
+[02:39] Vamosar que em breve nosso rei voltar para todos Jesus somos todos salvos pela tu
+[02:54] como nós em breve o nosso reará [Música]
+[03:07] eu Oh. [Aplausos] [Música] [Aplausos]
+[03:18] Ah.
+[03:38] [Música] Anda com Jesus grande aventura vive com
+[03:50] es adrenalina pura con Cristo todo puede acontecer.
+[03:56] [Música] me ofrece, pero mi corazón tem necessit [Música]
+[04:06] para vivir feliz.
+[04:11] que eu soi um conquistador [Música] e Dios me voy.
+[04:23] [Música] vivir con fé, passionando
+[04:33] [Música] rumbo al cielo voi, levando luz al mundo
+[04:44] e vi la avventura.
+[04:54] Aventura. [Música] Anda com Jesus. Grande aventura. Vivir con es adrenalina pura. Con Cristo todo
+[05:11] puede acontecer.
+[05:16] El mundo me ofrece placer, pero mi corazón te necesitar, Jesus para vivir feliz.
+[05:29] Eu soi um conquistador e onde Dios Deus me envie. [Música]
+[05:43] vivir con [Música] servir a lei cumprendo fielmente la missione marciando
+[05:57] voi al mundo voi vivir la aventura.
+[06:15] [Música] ser conquistador, caminar ao lado del Senhor, hablar de su amor
+[06:30] hasta vê-lo regressar, ser um conquistador, caminar a lá. Senhor,
+[06:42] >> tal fazer um curso gratuito de Python?
+[06:53] >> Boa tarde. >> E aí, tão animados pra última etapa?
+[06:59] Vou perguntar de novo. Estão animados pra última etapa? Uh, muito animados.
+[07:04] Nós vamos começar agora a nossa programação. Vamos começar pro pelo louvor para ver se vocês se animam e depois eu vou perguntar de novo. Vocês estão animados e a gente vai conversar melhor, tá bom? Antes de começarmos o
+[07:15] louvor, vamos ficar de pé, fazer uma oração essa essa tarde de sábado, todo mundo feliz, com saúde, alguns molhados, outros nem tanto.
+[07:28] Oremos. Querido Deus, amado Pai, muito obrigada, Senhor, porque em tão boas circunstâncias nós estamos aqui, clubes amigos reunidos para aprender mais sobre
+[07:38] ti, para mostrar nossas habilidades, aquilo que nós estudamos. Pedimos que o Senhor se faça presente, ajudando aqueles que estudaram, fazendo com que lembremos do que foi estudado, do que foi passado, mas que tudo que for feito
+[07:51] aqui seja para tua honra e para tua glória. Esteja agora neste momento de louvor que nós vamos cantar com entusiasmo, cantando sobre quem tu és e sobre quem nós somos também. Senhor, nos abençoe ilumine este louvor em nome de
+[08:03] Jesus. Amém.
+[08:14] Para começar nosso m de louvor, vamos cantar a música Cheque na
+[08:24] [Música] dia de juízo em Israel.
+[08:37] [Música] O povo se reúne em comunhão.
+[08:49] O sacrifício é feito em louvor. [Música] E o sacerdote faz uma oração.
+[09:06] Eu quero receber a unção rendida aos teus pés do trono de adoração.
+[09:15] Derrama sobre mim os teus dons. Eu quero adorar e receber teu perdão.
+[09:24] Eu quero receber a tua chegar.
+[09:33] [Música] Entrego minhas mãos para te servir.
+[09:45] Entrego o meu viver para te amar. [Aplausos] Renova o meu pensar e o meu agir.
+[10:03] Renova o meu querer para te adorar. Eu quero receber a unção rendido aos teus pés do trono de adoração.
+[10:20] Derrama sobre mim os teus dons. Eu quero adorar e receber teu perdão.
+[10:29] Eu quero receber a tua chegar.
+[10:36] Eu [Música] quero receber a unção em ti aos teus pés no trono de adoração.
+[10:51] Derrama sobre mim os teus dons. Eu quero adorar e receber teu perdão.
+[11:00] Eu quero receber a tua chequinar. Eu quero receber a unção rendida aos teus pés do trono de adoração.
+[11:17] Derrama sobre mim os teus dons. Eu quero adorar e receber teu perdão.
+[11:26] Eu quero receber a tua chequidade.
+[11:32] [Música] [Aplausos] [Música] Quero receber, Senhor.
+[11:45] >> Amém. Agora eu convido a todos os gravadores se colocarem de pé para cantarmos o hino Eu Sou Feliz. Eu quero todo mundo bem animado, hein, gente.
+[11:57] Não. Eu
+[12:14] [Música] sou feliz Porque Jesus é muito bom
+[12:28] comigo. Eu sou feliz porque ele é meu amigo. Eu sou feliz porque Jesus é muito bom comigo. Eu sou feliz porque ele é meu amigo. Quero ficar tranquilo. Se
+[12:42] tudo aqui tremer, não vou me preocupar se o vento balançar. Jesus é meu amigo e me dá proteção. Por isso eu sou feliz e canto essa canção.
+[13:09] Hej. [Música]
+[13:20] Tá muito desanimada a igreja, hein? Eu sou feliz porque Jesus é muito bom comigo. Eu sou feliz porque ele é meu
+[13:32] amigo. Eu sou feliz porque Jesus é muito bom comigo. Eu sou feliz porque ele é meu amigo. Eu quero ler histórias que falem de Jesus e conhecê-lo assim a cada
+[13:47] dia mais e conversar com ele, abrir meu coração. Por isso eu sou feliz e canto essa canção. Lá
+[14:03] lá.
+[14:09] He laла.
+[14:21] L lá lá lá lá. Hei, >> hei.
+[14:27] >> Amém. Vamos aguardar os momentos que se segue.
+[14:32] Acabou, gente.
+[14:52] O negócio lá. Não. Ah, >> mandei.
+[15:01] >> Boa tarde. >> Boa tarde. >> Como é que vocês estão? Preparados pra final da OBD distrital,
+[15:11] hein? Ninguém tá preparado? Ah, então vou vou levar as medalhas tudo de volta. Ninguém tá preparado, Calebe? Preparado, Caleb?
+[15:24] Ó, Caleb falou que tá preparado. Alice, Alice, ó, Alice tá preparada.
+[15:31] Eh, só vou terminar de fazer um negocinho aqui. A gente já vai começar, mas já vamos preparar aqui o pessoal.
+[15:43] Vamos chamar oratória, Rogério.
+[15:48] Oratória, né? Vamos chamar a oratória, >> tá? Tá, tá. Eh, pessoal, aí é o pessoal da mídia ali tá mandando o link agora aí
+[16:05] pro pro grupo do distrito. E aí, quem quiser mandar pros pais aí para eles poderem assistir, eles já vão estar mandando aí no grupo do distrito.
+[16:21] Eh, vou chamar aqui primeiro os dois gravadores para fazer os ideais.
+[16:28] Eh, vem, João Vitor. Quer não tá com vergonha?
+[16:34] Vem, Pedro. Vem, Pedro, para quebrar o gelo da oratória. Preciso de mais uma. Eu quero. Preciso de um daqui, desse clube aqui. Hã,
+[16:47] vem, Alice. Vem, Alice.
+[16:53] Alguém dos herdeiros aí do universo, cadê? Hã, >> ó, eu eu vou apontar, hein? É, já veio, viu?
+[17:05] E cadê Marechal? Quero um aqui. Vem, Cane, se despedir do uniforme CAC, né, Kailane?
+[17:30] lei lei eh >> tem como para mim >> que você quer para mim fazer voto.
+[17:41] >> Voto. Tom >> não. Wi é só é só chamar o Windowo.
+[17:46] precisa faz a oração.
+[17:55] Atenção >> atenção dos bravadores. Posição para o voto.
+[18:04] Voto. >> Não, calma, calma.
+[18:09] >> Ah, tá. Adição de gravador. >> Adição dos gravadores de pé. dois.
+[18:17] >> Isso. Agora >> é posição para o voto. >> Voto. >> Pela graça de Deus serei puro, bondoso, real. Guardarei a lei doador. Serei servo de Deus e amigo de todos.
+[18:31] >> Descansar a posição. >> A lei.
+[18:36] >> A lei de gravador, observar a devoção matinal. Cumprir fielmente a parte que me corresponde, cuidar do meu corpo, manter a
+[18:46] consciência limpa, sera obediente, andar com reverência na casa de Deus, ter sempre o cântico no coração, ir aonde Deus mandar.
+[18:59] Agora entoaremos o hino dos desbravadores.
+[19:08] [Música] Nós somos os desbravadores,
+[19:30] os servos do rei e os reis. Sempre avante assim marchamos fiéis as suas leis. Devemos ao mundo anunciar
+[19:48] as novas da salvação que Cristo virá.
+[19:57] para o ladão.
+[20:02] Nós somos os desbravadores, os servos do rei dos reis.
+[20:12] Sempre avante assimamos fiéis à suas leis.
+[20:21] Devemos ao mundo anunciar. As novas da salvação é Cristo virá entre [Música]
+[20:44] Agora vamos cvar nossas frondas para falarmos com o nosso Deus. Oremos.
+[20:49] Querido Deus, amado Pai, mais uma vez estamos aqui na tua casa, meu Deus, para mais uma Olimpíada Bíblica dos Servadores. Mas que tudo que fizermos aqui, meu Pai, não seja por uma simples competição, mas que seja para o
+[21:00] engrandecimento do teu nome. >> Que qualquer coisa que aprendemos aqui possamos levar para toda a nossa vida. Esteja conosco em toda a programação. E é isso que eu te peço em nome de Jesus. Amém.
+[21:11] >> Amém.
+[21:21] Rogerinho
+[21:35] com oratório. >> Pessoal das perguntas do ano bíblico, três por clube, caneta e uma Bíblia apenas. Pessoal da oratória, alguém quer ser voluntário para ser o
+[21:47] primeiro da oratória? >> Alguém quer ser voluntário? Steferson Caik. Vai ser Alice hoje. É você? Continua, né? Alguém quer ser voluntário
+[21:57] de ser o primeiro? Senão vou ter que fazer sorteio aqui.
+[22:09] É só que é por causa daquele ditado. Os primeiros serão os últimos. Aí ninguém quer ser o primeiro para não ser o último. Ol lá, hein, gente. Vamos fazer o sorteio aqui. Então,
+[22:25] >> vou perguntar aqui pra Sara, ela não sabe ainda. É na ordem alfabética de um a quatro. Fala >> três.
+[22:31] >> Três. Um, estrelas do mar. Dois, guerreiros da fé. Três, huchal. Então, na ordem alfabética é o marechal, que é o três. Quatro.
+[22:43] Qual é o qu? Não, perchal é o quatro. O três é o >> herdeiros. >> Herdeiros, GH, né? Herdeiros. Então, herdeiros, Marechal, estrelas e HU. Nesta ordem aí, tá bom? Aí fica a mesma
+[22:55] ordem pro verso decorado também para facilitar. Valeu. Obrigado, Sara.
+[23:00] Entenderam aí a ordem? Então, o primeiro vai ser herdeiros do universo Steferson, que já está ali pronto. Vocês vão ficar no cantinho de vocês em silêncio.
+[23:10] Procurem os cantinhos aqui. Você vão ficar bem no meio aqui vocês. Então vocês fiquem mais para cá. Aí, aí. E o clube
+[23:22] 2 3. Quem que tá faltando aqui? >> Ah, tá.
+[23:34] Hú, vocês fica mais naquele cantinho lá para dar um espaço pro guerreiros ficar aqui do lado da bandeira aqui, pertinho da bandeira. Obrigado, gente.
+[23:44] Aí quando der o tempo, vocês tm 10 minutos, tá? Pessoal das perguntas tem 10 minutos e os jurados vão começar a marcar aqui.
+[23:54] Alguém vai marcar o tempo para mim lá dele. >> OK.
+[24:02] pode deixar >> você seria o segundo, né?
+[24:08] >> As perguntas não, o dele aqui é cinco, mas o tempo dele vai ser marcado, aí você já tem a nota pronta, tá? Se ele falar de 3 a 5 minutos, a nota é 10. Se ele falar entre 3 a 5 minutos, se ele falar menos de 3 minutos, cada jurado
+[24:19] tira um ponto. Você falou mais de 5 minutos, cada jurado tira um ponto. Mais de seis, dois pontos. Mais de sete, três pontos. Ok?
+[24:29] Então, hoje o tema deles é amizades que edificam versus amizades perigosas. Um tema fácil, né? Tema bom. Tranquilo. Temaquilo.
+[24:39] >> Tranquilo, né? Vocês prontos para conversar? Todos prontos aí? Uma Bíblia. Rodrigo tá entregando ali uma caneta, uma Bíblia apenas.
+[24:51] Aí vocês procurem falar baixinho entre vocês, tá bom? pro coleguinha não ouvi a resposta não dar resposta pro pessoal do lado.
+[25:00] Tá tudo ano bíblico de vocês até o ano bíblico do dia de ontem. O dia do BD mesmo só vai entrar na próxima, na próxima etapa para ninguém falar que não deu tempo de ler, né?
+[25:14] Pronto. Aí Steferson, Clube Herdeiros do Universo. Quem quiser colocar o nome dele aí já?
+[25:31] Rogerinho, pode começar já então? Pera aí, pera aí.
+[25:53] Boa tarde, desbravadores. >> Boa tarde. >> Tudo bem com vocês? Então gente, como Roger já falou, eu sou Steferson e eu sou do Clube Herdeiros Universo. E o tema escolhido para oratória hoje foi
+[26:04] amizades que edificam e amizades perigosas. Vocês já perceberam como uma amizade pode mudar todo o nosso dia? Basta apenas algumas palavras de incentivo, alguns elogios para nós ficarmos todos animados ou pelo
+[26:17] contrário, uma má influência para nos colocar em situações de risco. As amizades são como estradas. Algumas vão nos conduzir cada vez mais perto de
+[26:27] Jesus, outras vão nos afastar dele. E na Bíblia está escrito: "Não vos enganeis, pois as más conversações corrompem os bons costumes." Isso significa que mesmo
+[26:39] que nós tenhamos bons princípios, tenhamos bons costumes, a influência negativa de más companhias pode nos desviar totalmente desses caminhos. Por outro lado, Provérbios afirma: "O amigo ama em todo tempo e na angústia nasce o
+[26:54] irmão". Esse é o verdadeiro exemplo de uma amizade que edifica, uma amizade que nos fortalece e que nos sustenta. Helen White, no livro Mensagens aos jovens nos
+[27:04] orienta dizendo bem assim: "Escolham para amigos aqueles que amam a Deus e que temem a ele. A companhia dos tais nos exercerá uma influência
+[27:14] enobrecedora." Ou seja, todos os nossos amigos, as nossas companhias podem ser tanto instrumentos de bênção quanto instrumentos de queda. Depende muito de quem nós vamos escolher para estar do
+[27:25] nosso lado e para poder nos acompanhar na nossa vida. E eu conheço uma história que eu gosto muito e que eu também gostaria de contar elas para vocês.
+[27:34] Acontece que certo dia dois jovens foram convidados para poder plantar algumas árvores em um sítio. O primeiro jovem se preocupou bastante, plantou suas árvores
+[27:44] próximo do rio, onde tinha sombra e o solo era muito fértil. Já o segundo jovem, sem se preocupar muito, plantou suas árvores no meio do campo, onde a terra era seca, tinha muito sol e o solo não era nem um pouco fértil. Passaram-se
+[27:57] alguns anos e as árvores daquele primeiro jovem se tornaram fortes, grandes e frutíferas. Já as árvores do segundo ficaram fracas e quase sem vida.
+[28:08] Assim também funciona nossas amizades. Se elas forem plantadas em um solo bom, elas vão nos fortalecer e vão nos fazer crescer. Mas se forem mal escolhidas,
+[28:18] elas vão nos deixar fracos e quase sem frutos. E como desbravadores, a gente precisa entender até onde vai o nosso limite de comprometimento com as nossas amizades. Nós devemos amá-los, devemos respeitá-los e ajudá-los, mas nunca
+[28:32] permitir que eles nos conduzam até o erro. Até porque a verdadeira amizade é aquela que vai nos aproximar de Jesus, que vai nos inspirar a sermos pessoas
+[28:42] melhores e que vai nos ajudar a nos mantermos firmes na fé. Em mais um de seus livros, Enen White comenta sobre esse assunto que é muito importante para as nossas vidas, dizendo assim: "Caso escolham companheiros que temam ao
+[28:55] Senhor, a influência induzirá a verdade, ao dever e à santidade. Uma vida verdadeiramente cristã é uma força para o bem. Por outro lado, porém, os que se
+[29:06] acompanham com homens e mulheres de moral duvidosa ou de maus costumes e princípios, dentro em breve estarão andando nos mesmos caminhos. Por isso fica um desafio para todos nós. Vamos procurar pra gente amizades que nos
+[29:20] edificam, amizades que nos aproximem cada vez mais perto do céu e que nos tornem herdeiros do universo junto com Cristo. Até porque, desbravador, a
+[29:30] melhor amizade que nós podemos ter em nossas vidas é a amizade com Jesus. Que Deus possa nos abençoar nessa tarde. Amém.
+[29:52] Parabéns, Stefano. Saudação para ele. Já deram aí saudação, né? Eu percebi qual tempo? >> 3:44. Pode dar nota 10 no quesito tempo,
+[30:02] tá? OK. Aí o outro seria o Caik que está ali fazendo a as perguntas bíblico, né?
+[30:08] respondendo.
+[30:14] Pedro, Pedro, pode ser agora. Pedro, cadê o Pedro?
+[30:19] >> Hã?
+[30:26] >> Vem, Pedro. Então, o Pedro do Estrelas do Mar tá fazendo a estreia dele aqui na oratória.
+[30:34] E que Deus abençoe você também, Pedro. Pode colocar o nome do Pedro aí. Tranquilo. Vai, quem tá marcando o tempo é ali, ô Caio, ó. Quando ele marcar o três, você pode terminar a partir dali. Não termine
+[30:45] antes do três, nem depois do cinco. Tá bom? E as perguntas aí, OK? Pessoal, já temos o quantos minutos das perguntas, Rodrigo? Já tem quantos minutos das perguntas? >> São 10.
+[30:58] Lembrando que critério desempate, quem terminar primeiro, se houver empate, fica na frente. OK. Prontinho. Ah, você vai marcar o tempo aí também, né? Então, Deus te abençoe, Pedro.
+[31:09] Bom, pode começar então. >> Faltam 5 minutos para >> Boa tarde. >> Eh, como o Rogerinho disse, meu nome é Pedro, eu sou do Lucilos do Mar. Eh, hoje vou falar um pouco para vocês sobre
+[31:24] amizades que edificam e amizades perigosas.
+[31:29] Eh, amizades que edificam seria aquelas amizades que levam para Deus que apoi na fé, que são fiéis e verdadeiras. Um exemplo de amizades que edificam é de
+[31:42] David Jonathan, que se encontra em Primeiro Samuel 18 de 1 a 4. É uma amizade marcada por amor, lealdade e apoio em momentos difíceis. Outro
+[31:56] exemplo de amizade que eles ficam seria Rute e Noemi. Em Rute 1:16, fidelidade e cuidado, muitos que resultam em bênçãos de Deus. A a Bíblia diz que anda com
+[32:12] sábios e será sábio. Se encontra em Provérbios 13:20.
+[32:18] O algumas das características das amizades que edificam são: após um momento de dor, eh, motivam a andar na sua cidade, sinceridade, fiel e cheio de
+[32:32] amor. Agora vou falar um pouco sobre amizades perigosas. O que seriam amizades perigosas? Amizade perigosas seria amizades que afastam do caminho de Deus, enfurecia o pecado e muitas vezes trai e
+[32:48] destrói. Um exemplo é sanção. Sansão e Dalila. A passagem de sanção e Dalila se encontra em Juí 16, uma relação de de interesse,
+[33:02] traição que levou sanção à ruína. Outro exemplo é Amó e Jonadabe. A passagem de Amó e Jonadab se encontra em segundo Samuel de 13 de 3 a 5. É maus conselhos
+[33:17] que que resultaram em tragédias. Outro exemplo é de Pedro Negado Jesus ao ceder à apreensão de más companhias. Se encontra em Lucas 22 de 54 a 62.
+[33:33] Outros exemplos das amizades perigosas são que a face da presença de Deus influencia para escolhas erradas, enfraquece a fé e destrói o caráter.
+[33:47] Eh, todos nós sabemos que devemos escolher bem os nossos amigos. Precisamos de pessoas que edifiquem e nos ajudem a andar com Cristo. E acima
+[33:59] de tudo, precisamos lembrar que Jesus é o melhor amigo, fiel, verdadeiro e que nunca nos abandona.
+[34:22] Eh, para terminar, eu só vou fazer uma oração. Oremos. Senhor meu Deus, senhor meu Pai, muito obrigado por estar aqui nesse momento. Senhor, eu te peço todos
+[34:32] osadores que estão aqui, que o Senhor nos ajude a escolher amigos que edificam. Que o Senhor não ajude a gente a escolher amizades perigosas que levam
+[34:44] a gente à ruína. Em nome do teu filho amado Jesus. Amém.
+[34:52] >> Saudação para Pedro. Estreia dele. 3 minutos e 18. Quesito tempo. Podem dar 10 pontos para ele. Ok. E nós vamos ter o terceiro agora, seria Alice. Um minuto. Vamos esperar acabar aqui a
+[35:05] as perguntas para Alice >> vir falar aqui. Falta um minuto para as perguntas, OK? As perguntas estão bem fáceis. Essas não fui eu que fiz, não, tá? Quando eu treino a lavina, eu não faço
+[35:18] as perguntas. E aí, eh, não sei quem quem fez, mas parece que estão fáceis.
+[35:25] Ficaram mais fáceis. Cadê as perguntas, Rodrigo? falar para eles.
+[35:30] Deixa eu ver as perguntas aqui. >> Pera aí, deixa eu tirar foto. Você vai atrapalhar.
+[35:38] >> Lá então, ó. O que o salmista pede que seja derramada em sua cabeça. Olha que facíimo. Complete o verso bíblico.
+[35:50] Mil poderão cair ao seu lado, pontinhos, pontinhos, mas nada o atingirá.
+[35:57] A segunda, a terceira. Em Eclesiastes somos orientados a lembrar do criador em determinada época da vida. Cite essa fase da vida. Quando é que somos
+[36:09] aconselhados a lembrar do criador? Eh, a quarta. Mas ele foi transpassado pela causa das por causa das nossas transgressões. Foi esmagado por causa
+[36:20] das nossas iniquidades. O castigo que nos trouxe a paz estava sobre ele. E pelas suas feridas fomos curados. a quem esse texto se refere.
+[36:29] Quinta. Foram jogados na fornalha de fogo ardente, identificar o nome de de todos eles. Todas fáceis, né? Com qual idade Zedequias se tornou rei? Essa tá
+[36:41] mais difícil. Sete. Tragam o dízimo todo ao depósito do templo. Em que livro da Bíblia está escrito esse verso?
+[36:52] Mais ou menos essa. Oitava. Que inseto atacou a árvore que fazia sombra para Jonas?
+[37:01] Aí quando for corrigido, lembra que tem duas traduções, tá? Quem fizer por uma Bíblia vai tá de um jeito, de outra vai tá outro outro nome.
+[37:09] Nona. Qual a nacionalidade do rei Dario e qual a sua idade quando se tornou rei de Babilônia? Acabou o tempo, não temos critério de
+[37:21] desempate. Todo mundo terminou depois. E a última. Quantos pães e peixes foram haviam inicialmente na segunda multiplicação feita por Jesus? Quantos pães e quantos peixes haviam na segunda multiplicação? Na primeira eram sete,
+[37:35] né? Eram cinco pães e três peixinhos. E agora? Agora sim, sete pães aqui. A resposta tá escrito aqui é alguns peixinhos. Eu não sei quantos quero, né?
+[37:46] Mas vamos ver depois lá na Bíblia. Prontinho todos aí. Saudação para vocês.
+[37:54] Acho que fala que é verme. >> Fala tá protestando que não fala o nome do bicho. Depois vou ver se não fala o nome do bicho. Acho que foi um verme. Outros falam que foi gafanhoto, loucusta,
+[38:08] alguma coisa aí. Mas que fala assim, vou ver sua Bíblia se não fala. Não é possível que a sua Bíblia não fala. Aí a resposta tá aqui, ó. Lagarta também. As respostas estão aqui, ó.
+[38:20] do salmista, né? O que que ele pede para colocar na cabeça dele? Óleo, ungindo a cabeça com óleo. Salmo 23. Muito fácil, né? A outra, quantos poderão cair ao seu
+[38:30] lado? 10.000 à sua direita. Não fala. Vamos ver se não fala.
+[38:35] >> Jonas 4:6. Jonas 4:7. >> A resposta tá em Jonas 4:7.
+[38:41] >> Aqui. Jonas 4:7. Mas Deus enviou um bicho no dia. >> Se vocês escreverem um bicho, tá certo. >> Eu escrevi, eu escrevi, não fala o nome do inseto, mas tá escrito bicho. >> Isso. Então tá certo. Eles olharam na
+[38:54] Bíblia lá que não falo o nome do inseto, mas tá escrito um bicho. Então tá certo. Um bicho também tá certo. Eh, o na a época que deve buscar a a Deus, qual é a época? na sua >> mocidade, na sua juventude, qualquer da
+[39:08] vai tá certo. E aquele texto Isaías 53 que ele foi traspassado se refere a quem? A Jesus. Muito fácil, né? Usado em em na Santa Ceia. A quinta lá, quem foi
+[39:20] jogado na fornalha? Sadraque, Mesaque, Aednego. Quantos anos Zedequi se tornou rei? 21 anos. Essa foi mais difícil. Onde está escrito sobre trazer os
+[39:30] dízimos e as ofertas? E qual livro? Só o livro. Quem sabe? Qual o livro que fala sobre trazer os dízimos e as ofertas?
+[39:37] >> Malaquias. E a outra aqui, o o bicho seria lagarta, bicho verme. Tem uns uns livros que falam verme, né? A a nona de onde que
+[39:50] Dario era rei? Ele era rei da média média pérsia ou medo e tinha 62 anos quando começou a reinar. E a outra, sete pães e alguns peixinhos. Tava certo?
+[40:00] Sete pães e alguns peixinhos. Não fala a quantidade de peixes, né? Se alguma Bíblia falar, a gente vai conferir lá se tem uma Bíblia que fala quantos peixes que eram, mas acho que não. Não fala. Então, saudação para
+[40:10] todos os participantes. E agora o quebra-cabeça bíblico. Três por clube.
+[40:16] Três por clube, quebra-cabeça bíblico. Mesma posição. E vamos ali está no quebra cabeça. Então, Cai tá no quebra cabeça. Cadê Caik? Cai tá no
+[40:26] quebra-cabeça. Tá também.
+[40:35] Eles estão querendo escapar, olha só.
+[40:40] Eh, então não vamos fazer o quebra-cabeça, não. Vamos fazer a primeira oratória. É você que é a próxima ou é o é o Cai. Então venha Cai para poder os jurados, enquanto faz o quebra-cabeça, os jurados vão fazer o
+[40:50] acerto deles, tá bom? Da oratória. Então vamos ouvir Caik do Marechal Deodoro. Coloquem aí. >> É Cai com K com Y, né, Ca?
+[41:02] Cí que também é é final sua, né? Ano que vem, uniforme branco, tal. Então, aproveita aí sua oportunidade. Deus abençoe aí.
+[41:10] Vamos começar.
+[41:34] Boa tarde, meus amigos. >> Boa tarde. >> Vocês estão bem? Espero que sim.
+[41:42] Como nas duas últimas OBDs desse ano, o tema de hoje também é sobre amizade. E como desbravadores, nós temos o chamado de ser amigos e companheiros um dos
+[41:52] outros, mas o comprometimento de um desbravador com seus amigos deve ser equilibrado e salvável, permitindo o crescimento mútuo e também
+[42:02] o a manutenção da nossa própria integridade.
+[42:07] Sendo assim, devemos estabelecer limites ao fazermos amizades para acabar não comprometendo a nossa fé e os nossos valores em nome de uma amizade.
+[42:18] É fundamental encontrar um equilíbrio entre a lealdade e a responsabilidade para saber quais amizades nós vamos cultivar.
+[42:28] Boas amizades são aquelas que que nos ajudam e tem uma diferença entre a amizade ruim e a boa. Um amigo genuíno é aquele que respeita e
+[42:41] aceita as diferenças e também nos ajuda a crescer espiritualmente.
+[42:52] Aquele que podemos compartilhar nossas conquistas e também nossa alegria e nossa tristeza. e que é nosso companheiro e nosso conselheiro.
+[43:02] Então, eh, é aquele que te inspira e te impulsiona para a frente para crescer na sua fé. Em contrapartida, existem amizades que
+[43:14] são ruins e tóxicas. Nesse tipo de amizade, eh, um amigo ruim, ele pode se te se te afastar dos seus valores e dos seus propósitos. E no
+[43:25] momento de dificuldade, esse amigo talvez não vai te oferecer o apoio e o conforto necessário e até pode te abandonar.
+[43:36] Lemos em Provérbios que quem anda com o sábio será sábio, mas o companheiro dos insensatos se tornará mal. Sabiam que as pessoas que estão
+[43:47] próximas da gente são as que mais influenciam no nosso jeito de ser e nos nossos hábitos? A amizade, ela é uma relação voluntária
+[43:57] e um e de reciprocidade, onde o amigo deve ser um porto seguro e um conselheiro e um companheiro nas horas difíceis.
+[44:09] E a Bíblia nos diz que a amizade ela é um tesouro valioso, onde é um presente de Deus que nos entrega proteção e apoio e
+[44:21] entre outros atributos. Então, um bom amigo é aquele que te ajuda no crescimento e é fundamental escolhermos amigos que compartilham os mesmos valores que o nosso. E dessa
+[44:34] forma a gente vai conseguir crescer mais espiritualmente.
+[44:39] Sendo assim, escolher amizades que edificam e nos aproximam de Deus é fundamental para nosso crescimento espiritual.
+[44:48] E amizades saudáveis podem ser uma fonte de força para a nossa fé.
+[44:54] Portanto, é fundamental termos amigos que compartilham os valores cristãos e que nos ajudam no nosso crescimento e também eh que compartilham e seguem os
+[45:06] ensinamentos de Cristo. A Bíblia ela nos ensina muito sobre a amizade e um dos nossos, um dos nossos melhores exemplos, não, o nosso melhor
+[45:17] exemplo de melhor amigo é Jesus. Devemos aprender com Jesus a amar sem esperar nada em troca, a servir, a acolher e também a criar laços eternos
+[45:29] com pessoas boas. Meus amigos, um bom amigo, ele vai te ajudar a cada dia a ser melhor e também através de mensagens, falas e palavras.
+[45:42] Devemos eh valorizar aquelas amizades que nos ajudam. E afinal de contas, tem alguma amizade, tem algum uma motivação melhor
+[45:52] do que ter boas pessoas perto de você? E eu encerro com o versículo de Provérbios 18:24, que diz assim: "O homem de muitos amigos deve mostrar-se amigável, mas há
+[46:04] um amigo mais chegado do que o irmão". Amém. >> Saudação aí. >> Saudação Caik. Parabéns.
+[46:15] E agora >> 431 >> 4 e >> 31 >> 4:31 dentro do tempo. Podem dar 10 pontos para ele. Os três jurados podem dar 10. Deixa apresentar os jurados aqui. Irmão Gil fica em pé. A igreja de
+[46:26] Ceral já conhece melhor, é um grande fotógrafo, tá? Quem quiser tirar boas fotos, só chamar o Gil aí. >> A Sara que está aqui, fica em pé, Sara.
+[46:35] A Sara, ela, o currículo dela é de campeã de obedezão Tupi, enquanto ela foi desbravadora. E o Jeffrey que foi desbravador no Rio São Paulo do Espírito Santo e tá hoje com a camisa da Rio Fluminense, é o
+[46:47] esposo dela, né? E também tá colaborando e já foram jurados em outra OBD nossa, então já tem experiência. E vamos aproveitar então chamar a Alice que está querendo falar. Vem, me chama logo. Me chama então vem aqui, Alice.
+[47:01] Ó, tem até musiquinha para você entrar, Alice. Ó, aumenta o volume aí.
+[47:07] Aí já deu até uma animada, não foi, Alice? Então, Deus Deus te abençoe também. E quando ele começar a marcar o tempo, você começa a falar, tá bom, Alice? Tudo bem?
+[47:19] >> Feliz sábado, desbravadores. >> Boa tarde. O tema da oratória de hoje vem com o título Amizades que edificames amizades perigosas. Desde cedo sentimos
+[47:32] a necessidade de termos amigos, porque Deus nos criou para vivermos em comunidades, para cuidarmos uns dos outros. Mas a Bíblia nos alerta para
+[47:42] escolher bem as nossas amizades, porque elas vão influenciar diretamente com a nossa vida. Em Provérbios 13:20 diz: "Aquele que
+[47:53] anda com sábio se tornará sábio, mas o companheiro do tolo acabará mal."
+[47:58] Esse texto nos mostra que as amizades muitas vezes podem nos influenciar para o bem, mas também muitas vezes pode nos influenciar para o mal. Quando eu falo
+[48:08] influenciar, eu falo em vários tipos. E um dos tipos é nos afastar de Deus ou nos aproximar de Deus. Um do primeiro ponto da oratória é
+[48:19] limites do comprometimento. Todos nós devemos ter limites e também devemos ter comprometimento. Ter amizade não significa fazer tudo que
+[48:29] o outro quer, não significa imitar tudo que o outro faz. Se o meu amigo me chama para fazer coisas erradas, me incentiva a fazer coisas erradas, eu devo ter
+[48:40] coragem para dizer não. Porque um verdadeiro amigo, ele um verdadeiro amigo, ele eh respeita os meus valores. E nós trabadores somos somos luzes do
+[48:55] mundo e não podemos deixar apagar pelas trevas.
+[49:02] O segundo ponto da oratória é os tipos de amizade.
+[49:09] Existe dois tipos de amizade. O primeiro tipo é O primeiro tipo é a amizade boa. A amizade boa é aquela que está conosco,
+[49:19] que nos apoia, que ora conosco, que nos momentos difícil está conosco. Mas a amizade ruim é aquela que nos leva, nos coloca em perigo, que nos
+[49:35] que nos desculpa, que nos coloca em perigo, que nos afasta de Deus e que nos leva à desobediência. Nós devemos escolher amigos que nos
+[49:45] edificam. E o terceiro ponto é amizades que edificam.
+[49:51] Nós precisamos escolher amizades que edificam, amizades que nos incentivam a ir à igreja, amizades que nos incentivam a ler a Bíblia, amizades que nos incentivam a participação na igreja.
+[50:06] Porque porque quando escolhemos essas amizades, não estamos beneficiando a a nós mesmos, não só a nós mesmos, estamos ajudando os outros no caminho da, estamos
+[50:21] beneficiando os outros no caminho da salvação e precisamos escolher esses amigos. Eh, a conclusão que eu quero chegar é
+[50:31] que nós precisamos escolher amigos que edificam. E também lá em João 15:15 está escrito: "Já não vos chamo servo, mas
+[50:42] tenho vos chamados amigos. Porque Jesus não chama eles os discípulos, mas de servos, porque
+[50:52] o servo, ele não sabe o que o seu senhor faz. Mas o amigo ele sabe eh,
+[51:04] e é isso. Amém.
+[51:17] Saudações para Alice. Parabéns, Alice. Alice vem melhorando, hein? Alice tá se preparando para ser a grande vencedora.
+[51:36] O tempo e pouco.
+[51:46] >> Pode sentar aqui. Os jurados vão fazer o fechamento da oratória. Enquanto isso, vamos ter aqui o quebra-cabeça bíblico. Olha, esse quebra-cabeça tá muito bom, hein? Esse foi eu que fiz. Vamos lá, gente. Três. Quero ver quem vai
+[51:59] descobrir o segredo do quebra-cabeça. Quebra quebra-cabeça tem um segredo, tá?
+[52:05] Três por clube, caneta sem Bíblia >> e muita esperteza, muito. Vocês têm que ser sagaz para poder descobrir o segredo
+[52:17] do quebra-cabeça. >> Como >> uma carita só para botar o nome deles.
+[52:26] Vão receber uma folha com alguns papeizinhos. São 18 papeizinhos, tá? São nove papéis escrito F de falso, nove escrito V de verdadeiro
+[52:37] e um monte de afirmativas. 18 afirmativas. Exatamente.
+[52:44] E aí um segredinho de alguma coisa que vocês conhecem muito bem, mas se quem não quem não for esperto não vai perceber que tem um segredo ali. E eu não vou falar qual é o segredo, né? Se eu falar não é segredo, né? Alice
+[52:56] não posso contar não. Você tem que olhar e descobrir lá.
+[53:02] Então, todos prontos, vai entregar as folhinhas e lembra que você tem que deixar um espaço no meio para poder montar. Deixa um espaço no meio para vocês montarem. Vamos fazer assim. Você fica de costa
+[53:14] para ela aqui. Você aqui de costa. De costa para ele e você de costa para ela. Assim.
+[53:21] Chega mais para cá. Aqui. Mais para cá. Você aqui. Aí. Mais.
+[53:27] Um espacinho meio aqui. Isso. Vamos lá.
+[53:34] Os três grupos prontos. Depois nós vamos começar com os versos decorados na mesma ordem que foi, tá? O primeiro vai ser o representante do Guerreiros do HU. Depois Marechal, né? CL vai ser a segunda.
+[53:51] Vai tá nada. Ah, pera aí. Vai ser não, é porque eles vão ter, enquanto vocês fazem aqui, eles estão fechando a oratória ainda. É por isso. Em vez de decorado é rapidinho. Pronto.
+[54:06] Pronto, Rodrigo. Vamos dar 7 minutos porque são 18 perguntas, tá bom? 18 afirmativas. 7 minutos
+[54:18] tempo. É, tá bom, né?
+[54:23] Vamos lá então. Valendo. Tirem papel. Tem que ter 18. Tem que ter uma folha base e mais 18. Nove falso, nove verdadeiro.
+[54:36] Lembrando, critério desempate, quem terminar primeiro ganha. Depois tem um critério desempate que é uma sequência aí que tá lá no no gabarito dizendo qual que é, se houver mais, se continuar empatando, né?
+[54:53] Tá certo? Aí confere a isso em 9F, 9V.
+[55:01] E os números estão todos embaralhados para poder ajudar vocês a usarem a mente.
+[55:10] Cadê o papel? Você tem o papel da para falar pra igreja aqui? Tem não, né? Cadê tio Rodrigo? Ah, eu tenho ele aqui no celular. Acho que eu tenho aqui. Tem o quebra-cabeça aí?
+[55:23] [Música] Porque enquanto eles fazem, né, as pessoas da igreja vão estar podendo
+[55:38] OBD é muito bom. Eu lembro que eu tava falando com a Lavinha hoje que tinha uma década atrás aí que os meninos participavam da OBD, não disse na época da Sara, se era assim, as meninas faziam penteado especial, né? ficava naquela
+[55:52] todas bonitas, se preparavam bem também para que sei lá, acho que é porque na hora da premiação tem que tá bonito lá na frente, né? E a semana toda tensa
+[56:02] preparando.
+[56:08] >> Vou falar as afirmativas, tá?
+[56:13] Afirmativa 14. O nome original de Azarias era Abed Nego.
+[56:19] Tá fácil? Não sei. Afirmativa dois. Zofá era um dos três amigos de Jó. Afirmativa 7. Salmo 46:1 diz: "1000
+[56:31] caião ao teu lado, 10.000 a tu à tua direita, mas tu não serás atingido."
+[56:36] Olha, até saiu na na nas perguntas, né? É porque eu não fiz as perguntas, eu fiz o quebra-cabeça, então a gente não se comunicou.
+[56:42] Número 16. O profeta Jonas era filho de Amitai.
+[56:47] Afirmativa 12. Na profecia de Joel 2:28 diz que os velhos terão visões e os jovens sonharão.
+[56:57] Afirmativa quatro. Bem-aventurados os puros de coração, pois obterão misericórdia. Afirmativa nove.
+[57:09] Os capítulos 3 e 4 de Provérbios falam sobre a sabedoria.
+[57:15] Que que vocês estão achando? Tão achando fácil? Quem tá aí assistindo aí que tá tá mais ou menos? Tem umas coisas que tá fácil, outras mais ou menos, né? Mas quem fez ano bíblico sabe.
+[57:28] Afirmativa 11. Bem-aventurados os pacificadores, porque serão chamados filhos de Deus. Afirmativa 18.
+[57:38] Os pais de Jesus, ao voltarem do Egito, foram morar em Nazaré.
+[57:45] Afirmativa um. As roupas de João Batista eram feitas de pelos de ovelha.
+[57:52] Afirmativa três. Na parábola do semeador, a segunda parte das sementes caiu em terreno pedregoso. E Sara, que você tá achando? Tá fácil?
+[58:06] Para quem faz? Tá fácil, né? Então vamos fazer on bíblico. Ó a diretoria, incentivar os meninos a fazer ono bíblico, por além de da OBD também ajuda a fazer as classes progressivas deles, né? Aí os cartões vão sendo cumpridos
+[58:17] automaticamente à medida que vão fazendo. Já se passaram, faltam 3 minutos.
+[58:25] Continuando aqui, aqui a resposta do outro lá, né? ou não, pelo menos o livro tá aqui. Malaquias 4:8 diz que os homens estavam roubando a
+[58:36] Deus nos dízimos e no tempo dedicado à oração.
+[58:42] Era afirmativa 10, né? Afirma. Afirmativa 17. Jonas deveria ir a Nínive, mas foi a Tarses e pegou o navio para Jobe.
+[58:52] Afirmativa seis. Na segunda tentação de Jesus, o inimigo falou para ele transformar pedras em pães.
+[59:03] Afirmativa 13. Jesus disse que nem Salomão em todo o seu esplendor se vestiu como a orquídea do campo.
+[59:16] Afirmativa oito. A mãe dos filhos de Zebedeu pediu que Jesus no seu reino os colocasse um à sua direita e outro à sua esquerda.
+[59:29] Afirmativa 15. Na transfiguração, os discípulos viram Jesus, Moisés e Enoque. E a afirmativa cinco, Daniel não foi
+[59:40] jogado na fornalha de fogo ardente. Aí nós temos aqui, ó, não sei se dá pro pessoal também que tá em casa ver. Não consegue não, Ju. Dá para ver não, né?
+[59:52] Nós temos dois quadros, cada um com nove quadros menores dentro, né? Para eles preencherem. Terminou aqui o HU. Atenção, Rodrigo vai tirar foto.
+[1:00:03] Terminou também o Guerreiro da Fé. Rodrigo vai tirar foto. Pera aí. Você pode se levantar e aguardar.
+[1:00:12] Deixa eu ver. Eu acho que uma tá certo. Vou ver o resto aqui, né?
+[1:00:19] Tira foto.
+[1:00:25] Tem o nome de vocês aí. Tem, né? Ei, já parou aqui. Já acabou? Ah, não, acabou o tempo. Não, desculpa. Acabou, né? Falta um minuto. Desculpa.
+[1:00:34] É só o critério desempate que tá ali para colar.
+[1:00:47] O gabarito tá aqui atrás, não tá? Mas já corrige aqui mesmo. Cadê a careta?
+[1:00:54] Você tem uma careta aí? Mais uma. Vamos corrigir aqui logo.
+[1:01:31] Acabou o tempo. Pode parar. errado e certo. Vai certinho. Só acabar o tempo agora. Vicar. Acabou o tempo.
+[1:01:41] Já estamos fazendo a correção online aqui. Opa.
+[1:01:48] [Música] Errado. Errado. Errado. Certo. Errado. Errado. Certo, certo, certo,
+[1:02:00] certo, errado. Certo, certo.
+[1:02:06] Isso aí. Quem não viu lá, você termina lá. Então, é o, era o jogo da velha.
+[1:02:13] Vocês acertassem as quantidades em um a vertical ganhava o verdadeiro lado direito. E no outro na transversal era o falso que ganhava. Tinha dois quadros
+[1:02:24] formando dois jogos da velha. Se você botasse o falso verdadeiro no lugar certo, conseguia ganhar o jogo da velha. Descobriram que era isso, meninos?
+[1:02:34] Perceberam que era um jogo da velha, pelo menos. E agora vamos ter então os versos decorados, começando pelo herdeiros do universo.
+[1:02:53] [Música] Valentina, como é que você tá, Valentina? Tranquila aqui. Você quer ficar? Ó, Valentina, eh, quem apresenta o verso decorado fica de costas, mas não é falta de educação
+[1:03:07] nem nada, é porque para não atrapalhar a concentração. Se vocês verem vocês, eles perdem a concentração no que vão falar, tá? OK.
+[1:03:14] Tá terminando aí. Deixa ela recolher ali. Aí a Valentina vai falar. Tranquila, Valentina, tá, né? Isso aí. >> Só uma informação, pessoal do Marechal, a letra passa de baixo. >> Ah, tá.
+[1:03:33] Muito bem, então já tenho mais ou menos o resultado ali dessa aí. Ah, sim. Só esperar o Ah, tá, tá vindo lá Sara e o Jeffrey, nossos jurados.
+[1:03:45] O tempo é é são 4 minutos, correto? Aí quando você for parar ou quando terminar o tempo, se você for até o final, a gente vai falar, tá bom? Deus te abençoe. Pode ficar de costa aqui bem bonita. Isso.
+[1:03:59] Deixa eu chamar quem tá tendo tempo.
+[1:04:11] >> Aí você atento, você falou muito rápido, tá? E ela é a Valentina. Valentina. Valentina Deus do universo.
+[1:04:32] >> Lance o seu pão sobre as águas e depois de muitos dias você tornará a encontrá-lo. Repara o que você tenha com sete, até mesmo com oito.
+[1:04:43] Pois você não sabe que desgraça poderá cair sobre a terra. Quando as nuvens estão cheias de água, derramaram chuva sobre a terra. Que uma árvore caia para
+[1:04:56] o sul, quer para o norte. No lugar em que cair ficará.
+[1:05:02] Quem observar o vento não plantará. Quem quem olhar para as nuvens não não colherá.
+[1:05:16] Assim como você não conhece o caminho do vento e nem como o corpo é formado. No ventre de uma mulher também não é compreendido as obras de Deus, o criador
+[1:05:30] de todas as coisas. Plante de manhã a sua semente. Mesmo que tard, não deixe suas mãos ficarem à toa, pois você,
+[1:05:44] pois você não sabe se está ou aquela produzir, ou se as duas ou se as duas virão igualmente boas.
+[1:06:12] A luz agradável é bom ver o sol. Por mais que o homem viva, deva desfrutar sua vida toda. Lembre-se, lembre-se, porém,
+[1:06:41] Lembre-se, nos dias de treva, pois serão muitos. Tudo o que acontecerá, não.
+[1:06:47] Tudo o que está por vir não faz sentido.
+[1:07:02] Lembre-se, jovem da sua mocidade. Seja feliz ou seu coração nos dias da sua juventude. Siga aonde seu coração andar, até aonde
+[1:07:14] seus olhos alcançar.
+[1:07:20] Mas saiba que por todas as coisas que fazer, Deus o trará a julgamento.
+[1:07:26] Afaste toda, afaste do seu coração toda a ansiedade e acabe com o sofrimento de seu corpo. Pois a juventude
+[1:07:40] é o vigor, é passageiro. Lembre-se do seu criador nos dias da sua juventude, antes que antes que chega aos dias
+[1:07:52] difíceis, antes que se aproxime os anos em que você dirá:
+[1:08:02] "Eu não tenho satisfação neles antes que começará o sol e a luz, a lua e as estrelas.
+[1:08:14] E as nuvens voltam depois da chuva.
+[1:08:22] Quando os guardas da casa
+[1:08:35] salvação, saudação pra Valentina. Foi muito bem. Muito bem, Valentina.
+[1:08:42] Próximo, >> Marechal. >> Bora, Clane.
+[1:08:52] >> Microfone, >> Júnior. >> Vai trocar
+[1:09:04] o tempo total. >> É, ela fez 4 minutos.
+[1:09:11] Quantos minutos?
+[1:09:20] >> Zero aí, zero aí o cronômetro. Eh, vamos fazer silêncio paraa Cane começar.
+[1:09:36] Lança o seu pão sobre as águas e depois de muitos dias você tornará a encontrá-lo. Repara que você tem com sete, até mesmo com oito, pois você não sabe que desgraça poderá cair sobre a terra. Assim, as nuvens, quando estão
+[1:09:47] cheias de água, derramam chuva sobre a terra. Quer uma árvore caia para o sul, que é para o norte, no lugar em que cair ficará.
+[1:09:55] Quem observa o vento não plantará, e quem olha para as nuvens não colherá. Assim como você não conhece o caminho do vento, nem como o corpo fumado no vento de uma mulher, também não pode compreender as obras de Deus, o criador
+[1:10:05] de todas as coisas. Plante de manhã a sua semente. E mesmo entadecer, não deixe as suas mãos secarem à toa, pois você não sabe o que acontecerá, se esta ou aquela produzirá, ou se as duas serão igualmente boas. A luz é agradável. É
+[1:10:18] bom ver o sol. Por mais que o homem viva, deve desfrutar sua vida toda. Lembre-se, porém, dos dias de trevas, pois serão muitos. Tudo que está para vir não faz sentido. Alegre-se, jovem na sua mocidade. Seja feliz o seu coração
+[1:10:31] nos dias da sua juventude. Siga por onde o seu coração mandar, até onde a sua vista alcançar. Mas saiba que por todas essas coisas, Deus o trará a julgamento.
+[1:10:40] Afaste do seu coração a ansiedade e acabe com o sofrimento do seu corpo, pois a juventude e o vigor são passageiros. Lembre-se do seu criador nos dias da sua juventude, antes que cheguem os dias difíceis e se aproximem
+[1:10:51] os anos em que você dirá: "Não tenho satisfação neles antes que se escureçam o sol e a luz, a lua e as estrelas e as nuvens voltem depois da chuva. Quando os
+[1:11:01] guardas da casa tremerem e os homens fortes andarem curvados e pararem os moedores por serem poucos, quando as portas das ruas se fecharem e diminuir o som da moagem, quando o
+[1:11:17] barulho das aves o fizer despertar, mas o som de as outras canções lhe parecer fraco. Quando você tiver medo do escuro e dos perigos das ruas, quando florir a amendoeira, o gafanhoto foram peso e o desejo já não se despertar. Então o
+[1:11:31] homem se vai para o seu lar eterno e os planteadores já vagueiam pelas ruas.
+[1:11:37] Sim. Lembre-se dele antes que se rompa o cordão de prata ou se quebra a taça de ouro ou o cântaro. Antes que o cântaro se despadeça junto à fonte, a roda se
+[1:11:48] quebra junto ao poço e o pó volte à terra de onde veio. E o espírito volte a Deus que o deu. Tudo sem sentido. Sem sentido, diz o mestre. Nada faz sentido.
+[1:11:56] Nada faz sentido. Além de ser sábio, o mestre ensinou ao em conhecimento ao povo. Ele escutou, examinou e colecionou os muitos provérbios. procurou também
+[1:12:07] encontar as palavras certas e o que escreveu era reto e verdadeiro. As palavras dos sábios são como aguilhões e a coleção dos seus gitos como pregos bem bem fixados, provenientes do único pastor. Cuidado, meu filho, nada
+[1:12:21] crescente a eles. Não há limites na produção de livros e estudar demais deixa exausto o corpo. Agora que já se ouviu tudo, aqui está a conclusão. Tema a Deus e obedece a seus mandamentos, pois isso é essencial para o homem.
+[1:12:35] Pois Deus trará julgamento a todas essas coisas, inclusive o que está escondido, seja bom, seja mal.
+[1:12:45] Qual, qual foi o tempo aí? Saudação para Clane. >> 304. O tempo máximo era 4 minutos. Ela conseguiu falar dentro do tempo aí.
+[1:12:52] Parabéns, Clane. E quem é agora?
+[1:12:59] Marechal. Agora estrelas do mar. Agatha. Vamos lá, Ágata, a segunda participação da Ágata, né, lá no no versos decorados. Vamos ver como é
+[1:13:11] que a Ágata vai se sair aqui hoje. >> É sua.
+[1:13:17] >> Ah, é no resto de Ah, é, na outra vez não foi ela não.
+[1:13:26] >> Ágata, você vai ficar de costa. Quando você começar, eles vão começar a marcar seu tempo, tá bom? Fique tranquila. Pass >> como >> pode >> pode ficar tranquilo aí.
+[1:13:40] Vai fazer uma oração silenciosa pode também. >> Som. >> Pronto. >> Bom, fica tranquilo, tá? Que Deus te abençoe. Falei essa sala. Eu não sei
+[1:13:53] se ela começar.
+[1:14:03] >> Lance seu pão sobre as águas e depois de muitos dias tornar você tornará a encontrá-lo. Repara o que tem, o que você tem com sete ou até mesmo com oito, pois você não sabe a desgraça que poderá cair sobre a terra.
+[1:14:17] Quando as nuvens estão cheias de água, derramam Quando as nuvens estão cheias de água, derramam chuva sobre a terra. Quer uma árvore caia para o sul, quer
+[1:14:27] para o norte, no lugar onde cair, ficará.
+[1:14:32] Quem observa o vento não plantará, e quem olha as nuvens não colherá. Assim como você não conhece o caminho do
+[1:14:42] vento, nem como nem como o corpo é formado no ventre de uma mulher, também não pode compreender as obras de Deus,
+[1:14:53] o criador de todas as coisas. Plante de
+[1:15:04] Ai meu Deus do céu. Plante de manhã a sua Plante de manhã a sua semente. E mesmo ao entar descer, não deixe suas mãos ficarem à toa.
+[1:15:19] Não deixe suas mãos ficarem à toa, pois você não sabe o que acontecerá, se esta ou aquela produzirá. ou se as duas serão igualmente boas.
+[1:15:30] A luz é agradável. É bom ver o sol. Por mais que o homem viva, deve desfrutar de sua vida toda. Lembre-se, porém, dos dias de trevas,
+[1:15:41] pois serão muitos. Tudo que está por vir, tudo tudo que está por vir não faz sentido. Alegre-se, jovem na sua
+[1:15:52] mocidade. Seja feliz. Seja feliz o seu coração em todos os dias de sua juventude.
+[1:16:03] Siga por onde o seu siga por onde o seu coração mandar.
+[1:16:11] até onde sua viscançar.
+[1:16:24] Mas lembre, mas saiba que por todas as coisas Deus trará julgamento. Afase de seu coração, afaste de seu
+[1:16:34] coração ansiedade e acabe com o sofrimento de seu corpo, pois a juventude e o vigor são
+[1:16:44] passageiros. Saudação para Ágata, >> estreando, hein?
+[1:16:54] >> 2:40. >> Próximo agora, representante do Guerreiro da Fé. É o Guerreiro da Fé.
+[1:17:02] Quem é? É ele ali, ó. O irmão da Alice. >> Olha, Alice. Que que você acha?
+[1:17:08] >> Vai conseguir. >> Vai conseguir. Aí isso aí, viu? A irmã deu força aqui, viu? E o clube, >> cadê o clube? O guerreiro da fé.
+[1:17:16] Aí, ó. Aí, muito bem, viu? Você tá aqui na sua igreja, né? O clube tá em casa.
+[1:17:21] Tranquilo. Prontinho. Então, é o Artur. Artur, guerreiros da fé.
+[1:17:32] Você pode ficar de costas. Quando você for começar, ser eles vão começar a marcar o tempo quando ele começar. OK. Cronômetro certinho aí.
+[1:17:41] Tá na posição. >> Tranquilo. Então, Artur, Deus te abençoe aí. faço o melhor do que você se preparou aí, tá?
+[1:17:58] >> Lance seu pão sobre as águas e depois de muitos dias vocêará encontrá-lo. Reparte que você tem com sete e até mesmo com oito, pois você não sabe que desgraça poderá cair sobre a terra. Quando uma nuvem saria de água, derrama chuva sobre
+[1:18:13] a terra. Quer uma árvore caia para o sul, quer para o norte, onde cair, no lugar que cair ficará.
+[1:18:25] Quem observa o vento não plantará. Quem olha para as nuvens não colherá. Plante pela manhã a sua semente. E mesmo até descer, não
+[1:18:36] deixe suas mãos ficarem à toa, pois você não sabe o que acontecerá, se essa ou aquela produzirá ou se as duas serão igualmente boas.
+[1:18:46] A luz é agradável, é bom ver o sol. Por mais queem viva, deve desarrar sua vida toda.
+[1:18:57] Lembre-se, porém, dos dias de trevas, pois serão muitos.
+[1:19:09] Tudo que está para vir nada, não faz sentido. Seja feliz, seja eh alegre-se, jovem, pois na sua juventude, na sua mocidade, seja feliz o
+[1:19:24] seu coração na sua juventude. Sega por onde seu coração mandar, até onde sua vista alcançar. Mas saiba que por todas essas coisas,
+[1:19:37] Deus o trará o julgamento. parte do seu coração, a ansiedade e
+[1:19:49] tira e tira toda a tristeza do seu corpo, pois a juventude
+[1:20:01] e o vigor são passageiros. Lembre-se do Senhor no dia da sua mocidade, pois
+[1:20:14] pois pois dias difíceis
+[1:20:31] até mesmo dias difíceis. E
+[1:20:41] lembre-se do Senhor no dia das cidades, até nos dias difíceis e até nos
+[1:20:51] E lembre-se nos anos que você dirá.
+[1:21:01] Nele não ten não tenho satisfação nele. E esse escureça o sol e a luz, a lua e
+[1:21:11] as estrelas, e as nuvens venham depois das chuvas.
+[1:21:18] E quando os guardas da tua casa tremerem e os homens fortes caminharem,
+[1:21:44] caminhar em baixa, curvar. adas e pararem os moedores por serem poucos e aqueles que olham pela janela enxergar embaçado e quando
+[1:22:00] fecharem as portas >> saudação. Parabéns. Parabéns pro Artur. [Música] Bom, agora vamos
+[1:22:13] os jurados podem agora eh fechar esse essa parte aí.
+[1:22:30] >> Vamos lá, então. Corrida bíblica então. Três por clube, 10 a 12 anos. Olha, não temos faísca nem fumaça. Então Alice tá rindo ali, ó. Foi Alice que criou a última vez. Não foi Alice? >> Foi você, né? Vamos ver hoje, hein?
+[1:22:47] >> Quem ajuda a tirar o o púlpito daqui? Ele é ele aguenta. Ele é forte, né?
+[1:22:53] >> Vamos lá, então. Três por clube de 10 a 12 anos. Não pode ter mais do que 12 anos, a menos que fez 13 anos antes de 30 de junho.
+[1:23:05] Eh, vamos colocar intercalados os clubes aqui, tá? Não fique dois no mesmo clube junto, não. >> Ág foi bem também, tô lembrando. Foi segundo ou terceiro, não foi, Águata? >> Ó, pessoal, dá um sinal para quem tá
+[1:23:17] vendo lá pela televisão vocês, ó lá, dá um sinal. Tem gente lá, ó. Parente de vocês, pessoal da igreja em casa, mas faz um sorriso bem bonito para lá para
+[1:23:28] >> misturando aí. Tá certo. Tá intercalado. É tio tio Aroldo que vai fazer.
+[1:23:35] Aroldo. Então, Aroldo vai fazer aqui. Vamos pedir aqui. Eh, o Elisney tá aí. Olisley, faz o favor. O Alisney.
+[1:23:45] >> É o Elisley tá ali atrás. >> Ó, o irmão dele é que eu tô precisando aqui do pessoal fazer o vara aqui, ó.
+[1:23:54] que sempre dá dúvida, né, na velocidade pessoal desse menino aqui.
+[1:24:04] Então, olnei aqui hoje não veio o rômbulo não, né? Tá aí não, Rômbulo.
+[1:24:12] O Snake aqui. Deixa eu ver outro outro lado de lá, João Vitor. Lado de lá.
+[1:24:19] >> Arudo tá aí também. Naruto vai fazer?
+[1:24:24] >> E aí? >> Ah, você vai selvar. Quem vai fazer? >> Você >> é oisney. Então faz oi.
+[1:24:30] Oley faz aqui, faz favor. Vamos botar para fazer. É o SGC da AS. Vamos botar o nosso, né? O homem da lá da associação. >> Tá travando muito, hein?
+[1:24:39] >> Deixa eu, deixa eu, deixa eu pegar mais um aqui para Então, o Aroldo já tá ali. Então, fica o Caio aqui. Pronto. Dois V. >> Muito bem. Vamos lá então.
+[1:24:50] >> Bíblia apóstolos. Vamos aí o confere na Bíblia. Afinal na regra diz que não pode ter marcação. Muito bem. Vamos lá então.
+[1:25:02] Vou ficar aqui de ladinho para deixar o VAR olhar aí vocês, hein.
+[1:25:13] >> Muito bem. Classifica nove, hein. Vamos lá. Primeiro verso, Isaías 18:4.
+[1:25:21] Isaías 18 4.
+[1:25:27] >> Muito bem, Ágata, Bíblia fechada. Segundo verso.
+[1:25:37] Apocalipse 127. Apocalipse 127.
+[1:25:48] Vá, vá, chega aí, junta lá, junta lá, vê lá. Chega no consenso. Eu só tô lendo.
+[1:25:56] >> Vai lá.
+[1:26:01] >> OK. Então, Alice. >> Muito bem. Terceiro verso. É isso aí. Não adianta só dar o passo, é dar o passo e >> lê.
+[1:26:14] Bíblias fechadas.
+[1:26:28] Josué 18:5. Josué 18:5.
+[1:26:46] Certa resposta. Vitória.
+[1:26:51] Próximo verso. Rute 310. Rute 310.
+[1:27:04] >> Certa resposta. Aí tem sangue, hein?
+[1:27:13] Muito bem. Vamos lá. Ainda temos vagas ainda.
+[1:27:19] Ellastes 10:10. Elesiastes 10.
+[1:27:31] Certa resposta. Muito bem. Junta pro meio. Isso. Vamos lá. Não desista.
+[1:27:39] Persista. Próximo verso. Só pular para lá pro final.
+[1:27:46] Isto.
+[1:27:51] Filipenses 214. Filipenses 2 14.
+[1:28:02] >> Certa resposta.
+[1:28:07] Bíblias fechadas, mais três versos aqui, hein? Três vagas ainda. Segundo Tessalonicenses
+[1:28:17] 23. Segunda carta aos Tessalonicenses 23.
+[1:28:58] Eu posso repetir? Regulamento diz duas.
+[1:29:13] >> Fecha a Bíblia todo mundo aí. Tira o dedo, hein? De novo, hein? Ó, segundo Tessalonicenses 2 3.
+[1:29:30] >> Certa resposta que olhar, né? Às vezes a confunde.
+[1:29:37] Bíblias fechadas.
+[1:29:42] Concentra. Olha para mim. Não. Ouça só minha voz. Jeremias 3619.
+[1:29:51] Jeremias 36 19.
+[1:30:04] >> Certa resposta. Vem para cá, pro meio os três. Vem mais pro meio. Isso. Pronto. É a última, hein?
+[1:30:13] Atenção.
+[1:30:18] Primeira Crônicas 27:32.
+[1:30:24] Primeira Crônicas 27 32.
+[1:30:54] 42 Certa resposta. Saudação.
+[1:31:08] Vamos os nove pra frente. Aí já se mistura para não ficar do mesmo clube.
+[1:31:13] Mistura, mistura. Vamos lá então. Certo. Aí. Pronto.
+[1:31:27] >> Isso aí na linha. Muito bem. >> Muito bem.
+[1:31:33] Então eu só falo duas vezes, OK? Vamos lá.
+[1:31:40] Atos 23:5. Atos 235.
+[1:31:51] >> Davi ponto. Muito bem. Bíblias fechadas.
+[1:31:59] Hebreus 12. 12. Hebreus 12.
+[1:32:08] >> Certa resposta, Rafaela.
+[1:32:14] Cadê José? Tá aí. José tá aí. Cadê José? Para ver isso aí.
+[1:32:20] Bíblias fechadas. Primeiro Samuel 1:23.
+[1:32:27] Primeiro Samuel 1:23.
+[1:32:35] Não disseram o quê?
+[1:32:41] >> Davi. Davi. Muito bem. Isso aí. Leu errado, já dá o passo ler.
+[1:32:55] Quatro. Vamos lá. Deuteronômio 2310.
+[1:33:02] Deuteronômio 231.
+[1:33:15] >> Certa resposta. Débora.
+[1:33:20] Fala alto, Débora. Fica com vergonha. Não achou. Já lê voz para cima.
+[1:33:26] Bíblias fechadas. Êxodo 3113. Êxodo 3113.
+[1:33:39] >> Certa resposta, Davi.
+[1:33:44] Respira. Calma. Vamos lá.
+[1:33:51] Filemon 13. Filemon 113
+[1:34:01] gostaria de mantê-lo >> certa resposta. Rafaela precisava nem desse um, né? Quantos capítulos tem Fileemon?
+[1:34:11] Um só. Vamos lá. Bíblias fechadas. Gálatas 4:19.
+[1:34:18] Gálatas 4:19. Eu fiz de novo.
+[1:34:33] >> É, você se junta aí, um fala um fala outro, vocês chegam em consenso. Eu vi uma, mas eu não sou vá.
+[1:34:42] >> Tá ali, ó. OK, Débora. Beleza,
+[1:34:52] fechou as Bíblias. Juízes 9:15.
+[1:34:58] Juízes 9:15.
+[1:35:05] >> E diz a você querem realmente um vem. Vocês vam.
+[1:35:12] >> Tá certo. Mas deixa só ver que que que fala ali os quem?
+[1:35:17] O espinheiro. Ela falou os índios. Eu falei até fiquei sand, mas tá certo.
+[1:35:23] Muito bem, Rafaela. Falei: "Minha versão tá bem diferente aqui. Ilhas fechadas.
+[1:35:31] Jeremias 46:25. Jeremias 46:25.
+[1:35:41] >> Certo, Débora.
+[1:35:46] Ixi, tá feio ali. Eh, deixa só os três aí que só tenho três versos mais. Fica aí, Débora, Rafael e
+[1:35:59] Davi, pros demais. Saudação. >> Muito bem,
+[1:36:12] vamos seguindo. Ester 55.
+[1:36:18] Ester 55.
+[1:36:23] >> E o rei >> certa, Rafaela.
+[1:36:29] Muito bem.
+[1:36:34] Calmou.
+[1:36:40] >> Próximo verso. Levítico 18:30.
+[1:36:45] Levítico 1830.
+[1:36:58] Certo, Davi. Saudação para Débora.
+[1:37:04] >> Fica os dois aí, hein. Último verso.
+[1:37:11] >> Sem pressão.
+[1:37:20] Concentro. Abacuk. 2 12 Abacu 2 12
+[1:37:40] >> certa resposta. Muito bem. Saudação para todos.
+[1:38:00] Muito bem, vamos lá aumentar o nível do 13 a 15. Corrida bíblica até três por clube.
+[1:38:15] Já vai se aproxegando, se separando.
+[1:38:34] Vamos agora, hein? [Música]
+[1:38:49] É, é o efeito. Faz fumaça isso aí. Cadê o restante? Não, vamos. Tá vindo aí, Kaike.
+[1:39:01] Muito bem, [Música] Ariane. Chega um pouquinho para lá. Isto [Música]
+[1:39:11] fechou estrelas. OK.
+[1:39:17] H, guerreiros. Marechal. Então, vamos lá. 3 6 9. Hum, que legal.
+[1:39:27] Não preciso nem fazer seletivo. Ó, já tá valendo. Pode anotando os pontos.
+[1:39:34] OK. Já vamos começar. Não vai ter seletivo. Só tem nove. Sempre classifica nove. Vamos lá então. Valendo já.
+[1:39:44] Daniel 220. Daniel 220.
+[1:39:50] Seja bem-vindo. >> Certa vitória.
+[1:39:55] Maria Vitória na área aí, ó. Muito bem. Bíblias fechadas.
+[1:40:04] Efésios 4:13. Efésios 4:13.
+[1:40:10] Certa resposta aqui. Não dá nem para repetir duas vezes. Cronometrou e depois eu quero ver lá no VAR, lá no YouTube quanto tempo foi, hein? Muito bem, Rafaela.
+[1:40:23] Jonas 1:17. Jonas 1:17. >> Certo, Lavinia. Eita, cansamos quente,
+[1:40:33] hein? Respira, alonga os dedos. Segundo carta aos Tessalonicenses 11:19.
+[1:40:44] Segundo Tessalonicenses 1:19.
+[1:40:50] >> Fecha aí que tá errado aqui. Deixa, não conta. Bíblias fechadas.
+[1:40:57] Romanos 6:9. Romanos 6.
+[1:41:04] >> Rafaela tem que ficar esperto.
+[1:41:13] Segundo Crônicas 19:4. Segundo Crônicas 194.
+[1:41:20] >> Certo, Lavinia, eu que preciso respirar.
+[1:41:29] Marcos 11:29. Marcos 11:29.
+[1:41:34] Que isso? Certa resposta.
+[1:41:47] Hebreus 5:13. Hebreus 5:13.
+[1:41:55] >> Certo, Rafaela?
+[1:42:03] Segundo Coríntios 5:20. Segundo Coríntios 5 20.
+[1:42:13] >> Rafaela
+[1:42:23] Oséias 34. Oséias 3:4.
+[1:42:31] >> Por os filhos de Israel, >> certo? Resposta. Lavinia.
+[1:42:45] Gálatas 4:27. Gálatas 4:27.
+[1:42:51] Está escrito alegra-te. É isso aí, Rafaela. Seu tá diferente.
+[1:43:01] >> Tá certo. Só começa diferente da Rafa. Rafa, muito bem. Fechou a Bíblia. Juízes 19:10.
+[1:43:12] Juízes 19 10.
+[1:43:18] >> Certa resposta.
+[1:43:32] Atos 23. Atos 23.
+[1:43:37] >> Então Paulo lhe disse: Deus te >> certa resposta.
+[1:43:46] Apocalipse 3 6. Apocalipse 36.
+[1:43:54] >> Certo. Resposta. Vai ficar assim. Um lá e um cá. Vamos lá.
+[1:44:03] Jó 351. Jó 351.
+[1:44:11] >> Começou primeiro você. vitória.
+[1:44:18] Fechou a Bíblia.
+[1:44:23] Terceiro João 18. Terceiro João 18.
+[1:44:30] >> Certa resposta.
+[1:44:37] Ezequiel 232. Ezequiel 20. Bendiz o Senhor Jeová.
+[1:44:46] >> Certa a resposta. Lavinia começou primeiro. Certo. Não deixa na mão não.
+[1:45:07] Segunda Tessalonicenses 19. Segundo Tessalonicenses 19.
+[1:45:16] >> Certa resposta, Rafaela.
+[1:45:27] Lucas 148. Lucas 14 Vine. Fechamos. Saudação para todos.
+[1:45:45] Até pulei, Lucas. Eu sei que é dado confusão certa.
+[1:46:03] >> Não, não. É só botar. É só quem for primeiro. Você bota 10.
+[1:46:19] Vamos lá, então. Vamos ficar em pé um pouquinho, gente.
+[1:46:24] Deixa eu ver aqui agora os clubes trazendo os bandeirinhos das unidades. Clube Estrelas do Mar, dois bandeirins, duas unidades. OK.
+[1:46:34] Clube Guerreiros da Fé, >> dois bandeirinhos, duas unidades, pontuação máxima. Clube Herdeiros do Universo. Esses tem que trazer muito
+[1:46:45] bandeirinho, né? Lá cinco. Parabéns. E o Clube Marechal Deodoro da Fonseca, as unidades mais antigas da nossa região, tá gente? do nosso distrito e
+[1:46:56] uma das mais antigas da região. Muito bem, parabéns. Todos os clubes então alcançaram a pontuação dos bandeirins. Pode marcar aqui a pontuação máxima. E agora visitantes de 10 a 15 anos que não são desbravador ainda.
+[1:47:11] Vamos lá então. Começando então na ordem pelo Estrelas do Mar. Ordem alfabética. Estrelas do mar trouxe alguém? Só o Cristian.
+[1:47:21] Agora vamos pro guerreiros da fé. Não, >> não trouxe. Traz seus coleguinhas Alice da idade, de 10 a 15 anos. Vamos ser desbravador, vão lá assistir. Ó, cadê a
+[1:47:31] Stephanie? A Stephanie não está aqui hoje. Vou contar a história da Stephanie. A Stephan tá até na revista Líder Desbravador. Ela foi uma desbravadora que ela começou
+[1:47:41] a vir no clube sendo convidada para pontuar pro clube ganhar pontos como desbravadora e agora ela tá na diretoria do clube, fez a carreira dela como desbravadora todinha e tá na diretoria do clube batizada da igreja. Então,
+[1:47:52] gente, é a dica aí, ó. A pessoa vem para cá e já volta para entrar no clube. Na outra, na outra OBD já é do desbravador, né? Já nem pontua mais. Muito bem.
+[1:48:01] Então, foi aqui agora o herdeiro do universo. Temos um aqui, ó. Aê, como é que é seu nome? >> Ronaldo.
+[1:48:12] >> Ah, Kauan. Muito bem. Saudação para ele, Kauan. E ali nós temos >> Lucas. Saudação pro Lucas também. Dois pontos para o herdeiros do universo e
+[1:48:23] Marechal Deodoro não trouxe. Então, Lucas e Cauan, parabéns. Vocês vieram aqui, são convidados a participar do Clube Herdeiros do Universo, OK? Vocês devem morar lá perto, né? E eu lembro também que a Rafaela também era, não era
+[1:48:36] assim, ô Aroldo, a Rafaela também era assim, não era? Pontuava como visitante, eu lembro um monte de vez visitante, aí entrou no clube. Isso aí. Saudação pra Rafaela. Então, muito boa na corrida hoje, hein, Rafaela?
+[1:48:49] É ela e o irmão dela, né? Cadê Nei? Como é que falava o nome do irmão dela?
+[1:48:54] >> José. >> Não, mas como é que ele falava? Ele tinha um jeito de falar diferente. >> José.
+[1:48:59] >> José. Ele falava assim. Eu não sei por não, mas é é uma tradição. Vamos então ter um louvor aqui. Faz favor. Clube, o pessoal do louvor. Cadê ministério do louvor aí? João Vittor. Quem é que tava fazendo louvor aqui com a gente? Alice
+[1:49:11] tava. Quem é que tava no louvor? Amém. >> Vamos ficar em pé, fazer um louvor e em seguida batalha bíblica. Então, pessoal da batalha já vão aquecendo.
+[1:49:22] Primeiro louvor, depois a batalha bíblica.
+[1:49:29] Batalha bíblica são até três por clube.
+[1:49:43] >> Precisando de homem. Vai, vai ganhar pontos pro seu clube. Vai.
+[1:49:48] >> Vamos colocar de pé, galera. Vamos ficar em pé. Vamos acamar os ânimos.
+[1:49:53] Vamos dar uma respirada, um ar puro. >> Vamos cantar um pouquinho a música Somos Desbravadores.
+[1:50:15] >> Quero todo mundo bem animado, hein, galera. Vamos cantar com coração aberto.
+[1:50:26] [Música] Há uma missão a cumprir nesse mundo
+[1:50:47] agitado. >> Há muitas pessoas sozinhas precisando de amparo.
+[1:50:59] Há uma mensagem a levar a todos que querem encontrar perder a razão e toda emoção do viver. [Música]
+[1:51:15] Nosso general nos chamou para a grande batalha.
+[1:51:23] >> Com a Bíblia na mão e os nossos espírito no coração.
+[1:51:29] [Música] >> Devemos a todos pregar que Cristo em breve viver virá. Não devo atender. Tu devem saber da
+[1:51:43] verdade. Somos destravadores, servos de Deus. Nós somos
+[1:51:54] somos destravadores, herdeiros do reino de luz.
+[1:52:02] Somos puros bondosos leais. Iremos onde Deus nos mandar e amigos de todos seremos até Cristo voltar.
+[1:52:19] Nosso general nos chamou para a grande batalha.
+[1:52:27] Com a Bíblia na mão e Santo Espírito no coração.
+[1:52:35] Devemos a todos pregar e Cristo em breve virá.
+[1:52:43] Não há tempo a perder. Os devem saber a verdade.
+[1:52:50] Somos desbravadores. Servos de Deus. Nós somos somos desbravadores
+[1:53:00] [Música] do reino de luz.
+[1:53:06] Somos puros bondosos leais. Iremos onde Deus nos mandar e amigos de todos seremos até Cristo voltar.
+[1:53:22] Somos desbravadores, servos de Deus. Nós somos somos desbravadores, herdeiros do reino de luz.
+[1:53:38] Somos puros bondosos leais. Iremos Deus nos mandar e amigos de todos
+[1:53:49] seremos pé Cristo voltar.
+[1:53:54] E amigos de todos seremos. Amigos de todos seremos amigos de todos seremos até Cristo voltar.
+[1:54:12] Somos de trabalho >> podem se assentar.
+[1:54:46] Vamos agora batalha bíblica.
+[1:55:07] Vamos lá, desbravadores da batalha bíblica. toma seus poços
+[1:55:19] >> lá na lá
+[1:55:39] numeração >> é o que vale
+[1:55:58] Tem tem quantas só mais um.
+[1:56:06] >> Então vamos lá. Todos prontos? Todos apostos? Todos sabem, sabem as regras, né? Todo mundo aqui já cansado de participar da batalha. Nós vamos fazer o seguinte, eu vou colocar vocês aqui embaixo para não
+[1:56:19] ficar tão longe e a gente ganhar tempo, tá? Vocês podem ficar aqui, ó, nessa primeira. Cuidado aí para não cairem. Não precisa vocês me verem, basta vocês
+[1:56:31] ouvirem, tá? A numeração que a gente vai falar pros jurados, vocês já sabem que não é a numeração que vocês decoraram. Então, para evitar que vocês decorem por
+[1:56:41] número. E nós temos uma sequência de de perguntas, né? As cinco primeiras perguntas. Quando a gente terminar as cinco primeiras, se você não respondeu
+[1:56:54] nenhuma, aí você vai ser convidado a sentar e os demais continuam e a pontuação vai se somando, tá? Sabe dá o passo, vai no jurado, responde os
+[1:57:07] jurados. Você foi uma vez num jurado, na próxima você vai em outro jurado, tá bom? Se você não sabe, é melhor você ficar quietinho, porque se você for e responder errado, você não ganha o ponto e perde um ponto. Ah, mas eu não tenho
+[1:57:22] ponto nenhum. Você vai ficar com menos um pra hora que você tiver cobrir esse menos um que você deixou lá devendo, viu? Cuidado para não sair aqui ninguém devendo. Tá bom? Tranquilo.
+[1:57:34] Hoje é sábado, a gente não vai cobrar, mas aí fica pra próxima obede, tudo pronto aí? Pronto. Então vamos lá. Primeira
+[1:57:46] pergunta aqui. Tá meio complicado para vocês passarem aqui, né? Cuidado com os fios aqui. Tá com a caixa de som.
+[1:58:00] Pronto. Vamos lá. Assim, quando vocês responderem, só subam pro lugar de vocês depois de computar lá a pontuação, tá bom? Então,
+[1:58:11] não subam antes de computar a pontuação. Primeira pergunta, quem eh pergunta número 25, quem reinava e qual o reino dos tempos
+[1:58:25] de Neemias?
+[1:58:31] Quem deu o passo não volta mais. Tem que responder agora. Tá >> um de cada vez. Calma aí, calma aí. Não volta não.
+[1:58:54] >> É, deixa eu escrever o nome de vocês primeiro.
+[1:59:03] >> Jonatas já tá escrito. >> Rafaela.
+[1:59:09] Seu nome? >> Maria Eduarda.
+[1:59:16] >> Débora Maria Eduardo. OK. Falou direitinho, né?
+[1:59:22] Beleza. Mais eh os que João já colocou, João V.
+[1:59:27] >> Beleza. Débora também >> foi sete aí também. >> Sete também. Beleza. Então duas
+[1:59:40] marcações aqui para não ter problema.
+[1:59:45] Pergunta número 33. Qual foi a reação de Sambalate ao saber que o muro de Jerusalém estava sendo edificado?
+[2:00:05] Eduardo. OK. Eduardo. OK. >> Só um minutinho. Eduardo.
+[2:00:16] >> Isso. >> João Vitor, >> Jonathan.
+[2:00:26] >> Débora. E tem duas Rafaelas aqui.
+[2:00:32] Tem Rafaela aqui. >> É, então tem que identificar >> quem falou agora. Foi qual Rafaela? >> Estrelas.
+[2:00:38] >> Estrelas. >> A primeira vez queela >> foi a Rafaela da Estrelas também. >> Você não ainda não?
+[2:00:43] >> Ainda não. Então beleza. Só coloca aí para não confundir.
+[2:00:48] Vamos lá. Pergunta número 26.
+[2:00:54] Que pergunta fez o rei ao ver que Neemias estava triste?
+[2:01:00] Que pergunta fez o rei ao ver que Neemias estava triste? Podem ir.
+[2:01:09] >> Ariane, >> Calebe, Ariane, Rafaela,
+[2:01:20] >> João V. João Vitor >> Débora.
+[2:01:30] Pergunta número 57.
+[2:01:35] Quem eram os levitas que explicaram a lei para o povo?
+[2:01:41] Quem eram os levitas que explicaram a lei para o povo?
+[2:02:08] OK.
+[2:02:43] Senhor, >> pergunta número 51. É a última pergunta. Aqueles que não
+[2:02:54] responderem vão poder se assentar. Pergunta número 51.
+[2:03:00] Qual a instrução de Neemias a Anani e Ananias?
+[2:03:06] Qual a instrução de Neemias a Anani e Ananias?
+[2:03:41] razão. João >> Caleb. A Mariane tá
+[2:03:55] >> Ariane. Então ficam aqui. >> Foi Jonathan, Calebe, Ariane, João Vitor,
+[2:04:05] Rafaela de Estrelas, Maria Eduarda, Débora e Eduardo.
+[2:04:11] o restante saudação JA para vocês. Tá bom?
+[2:04:18] Muito bem. Sai um pouquinho dos fios aí, ó. Vem mais para cá, ó, que aí vocês vão saindo dessa esse monte de fio aí. Beleza? Continua marcando a pontuação
+[2:04:28] normalmente, tá? Pergunta número 53.
+[2:04:35] Quem eram os líderes dos israelitas que voltaram para Jerusalém e Judá? Quem eram os líderes dos israelitas que voltaram de Jerusalém e Judá?
+[2:04:48] Quem foi foi, quem não foi, não vai mais.
+[2:06:55] Não tirar aqui.
+[2:07:02] Pergunta número nove.
+[2:07:09] Que pedido fizeram Neemias, Esdras e os levitas para o povo que estava chorando?
+[2:07:17] Que pedido fizeram Nemias, Esdres e os levitas para o povo que estava chorando?
+[2:07:35] Pode >> João Vitor.
+[2:07:55] Vamos lá. Pergunta número 19. >> Ah, desculpa.
+[2:08:31] Desbravadores, eh, dei um passo e fica aqui embaixo esperando, tá bom? Só para lembrá-los. Se tiver ocupado que o jurado, mas você fica aqui embaixo esperando, tá? Sua vez. Vamos lá. Pergunta número 13.
+[2:08:45] Na oração de confissão do povo, encontram-se algumas das grandes bênçãos recebidas por Israel no tempo de Moisés, sítias conforme Neemias 9:20 e 21.
+[2:09:00] Pronto, não vai mais ninguém.
+[2:09:08] Vai, João, vai aqui mesmo.
+[2:09:19] 13 >> é 13.
+[2:09:28] >> Rafaela tambémou.
+[2:09:33] Foi, >> foi, >> já, já foi.
+[2:09:53] Pergunta número 19. Que advertência apresentou Neemias baseado na vida de Salomão? Que advertência apresentou Neemias
+[2:10:03] baseado na vida de Salomão? Pronto, quem não foi não vai mais,
+[2:10:19] >> Rafa.
+[2:10:37] OK.
+[2:10:43] Pergunta número 23. Resuma a oração de Neemias. Resuma a oração de Neemias. Não vai
+[2:10:55] mais. Quem não foi.
+[2:11:02] >> Isso. Aguarda aí vocês dois. Pergunta 23.
+[2:11:26] Ariane, >> Maria Eduarda, >> Ariane. Maria Eduarda.
+[2:11:44] Tiram
+[2:11:57] >> lá. Pergunta número 16. Onde habitaram os netinins e quem presidia sobre eles?
+[2:12:11] >> Onde habitaram os netinins e quem presidia sobre eles?
+[2:12:19] >> Pera aí, pera aí. Débora, Calebe, Maria Eduarda, João, >> Rafaela,
+[2:12:30] >> Ariane, Jonathan foi também a C não foi. Ah, então se desceu depois não vai.
+[2:12:41] Maria Eduarda >> já foi. Vamos lá, mais uma.
+[2:12:50] Pergunta número nove. Que pedido fizeram Neemias, Esdras e os levitas para o povo que estava chorando? >> Ah, desculpe.
+[2:13:02] >> Pergunta número oito. Qual é a reação do povo ao ouvir a leitura da lei? Qual a reação do povo
+[2:13:14] ao ouvir a leitura da lei? Oito. Número oito.
+[2:13:20] >> Calebe. >> Jonathan >> Ariane,
+[2:13:31] >> João Vitor, Rafaela,
+[2:13:41] Débora.
+[2:14:06] Vamos lá, mais uma pergunta.
+[2:14:17] Pergunta número 18.
+[2:14:25] Que ordem deu Nemias para que cessasse o comércio aos sábados em Jerusalém?
+[2:14:32] Que ordem deu Neemias para que cessasse o comércio aos sábados em Jerusalém?
+[2:14:40] Quem não foi não vai mais. Rafaela,
+[2:14:50] >> João.
+[2:15:31] Débora.
+[2:15:36] >> Só um minutinho, só fechar aqui a conta.
+[2:16:15] Pessoal, pode sentar. Obrigado vocês. Até a próxima.
+[2:16:31] Vamos ver não.
+[2:17:04] Não, Maria não, Maria Eduard.
+[2:17:12] >> Não, mas Maria Eduardo só tinha quatro. É, né? Você som >> é vermelho. >> É vermelho.
+[2:17:32] Se você vai fazer arena. >> Arena.
+[2:17:53] Então vamos lá agora a competição mais inclusiva que nós temos, que todos podem participar é a Arena. Quem ganhou Arena da última vez? Eu lembro a filha do Juliano. Cadê ela? Tá aí hoje? Não, >> não veio hoje. Olha, então vocês não têm
+[2:18:07] essa concorrência, tá gente? Vamos distribuir os escudos.
+[2:18:13] E quem não for participar, vem aqui na frente para me ajudar. Só quem por acaso não quer participar, né?
+[2:18:22] Vamos lá. Eu vou fazer as perguntas, vou dar a opção C e D, né? Que nossas letras não são A e B, são C e D. E aí você responde colocando
+[2:18:46] a Cátia vai mostrar aqui. A Cátia vai ser o nosso modelo vivo. Como é que você tem que fazer? Vocês são de costa, tá? De costa de costa.
+[2:18:53] >> Aí eu vou fazer a pergunta pra Kátia. Ela vai mostrar assim, ó. OK? Aí, ó, ela botou a opção C, só que é na palma da mão pra frente, OK? De forma que ninguém
+[2:19:04] olhe por aqui e veja, certo? Desse jeito aí. Tudo bem? Se e não se não sente, tá?
+[2:19:10] Quando a gente falar para sentar, vocês sentem. Como é que a história ali você bolou um negócio aí diferente, não foi? Sobre isso aqui?
+[2:19:18] >> Alguém que falou um negócio sobre sentar ou não? Para poder ficar mais fácil saber quem acertou e quem errou. Tinha um negócio diferente aí, mas vamos lá. Todos já pegaram seu sua seu escudo?
+[2:19:35] >> Tem a B. >> É C e D só. >> Mas pode ser a B também. Quem botar A é C. E quem botar >> tem aí?
+[2:19:46] >> Troca. Então quem tá com AB, vamos trocar. Quem tá com escudo A e B, trocar aqui, ó. Quem tá com A e B, troca aqui. Vem aqui na frente e troca. Eu vou vou eliminar esse AB, por favor. Gente, joga fora
+[2:19:58] esse AB que só tem CD aqui. >> O Cristian tem os olhos de água. Você vai enxergar tudo aí, Cristian? >> Daqui eu enxergo tranquilo.
+[2:20:06] >> Ó, daqui ele enxerga tudo. Então, >> Cristian é evangelista da AS, tá gente? Tá fazendo inaugurando inaugurar o grupo de coqueral de Soteco, que pertence ao
+[2:20:16] distrito de Coqueal de Taparquicas. já foi inaugurado, já tá funcionando normalmente. Você quiser visitar, dá uma passadinha lá para dar uma força, né?
+[2:20:26] >> Prontinho. Então agora todos vão participar. Eu quero que fique em pé. Tem pressa, Rodrigo? Tem ela impressa. Arena tá impressa.
+[2:20:35] Essa fica melhor.
+[2:20:58] Vamos lá. Primeira pergunta, hein? Fica em pé todos de pé. Um, dois.
+[2:21:03] Aí, ó, também a arena serve para isso, para vocês ficarem pé, esticar um pouquinho, né, que fica. E já estamos no final 5:38.
+[2:21:10] Tá bem rápido hoje, hein? Daqui a pouco é premiação.
+[2:21:16] Vamos lá. Primeira, quem perdeu seus 10 filhos de uma vez quando a casa que estavam reunidos caiu? Letra C, Jó. Letra Dado,
+[2:21:30] Ló. >> Quem perdeu seus 10 filhos quando a casa caiu? Letra C. Jó, letra D de dado, Ló. Então, quem botou letra, quem botou a
+[2:21:43] letra D? Quem botou a letra D? Aqui que errou. A resposta certa é letra C. >> É o J, gente.
+[2:21:54] >> Como que você, >> como que você sabe >> a resposta certa em letra maiúscula? Ataque.
+[2:21:59] >> Letra alta. >> Como assim letra alta? >> Caixa alta. Falar caixa alta. >> Ataque. Ataque. Tá aqui com caixa alta.
+[2:22:05] >> Isso. Tá bom. >> Só dois erraram. Vamos continuar então. Essas ess >> essa primeira é só para animar as pessoas.
+[2:22:15] Vamos lá. Fiscais vão olhando aí, tá? Vão olhando aí direitinho. Fiscais >> ach com a mão pro outro não ver quem tá atrás. Ó aqui, ó. Mostra para eles.
+[2:22:26] >> Faz assim para quem tá atrás. Você não quer saber, >> tá? OK. >> Segunda, na casa de qual dos filhos estavam reunidos os filhos de Jó quando morreram? Ele estava na casa de qual dos
+[2:22:38] filhos? Letra C, do filho primogênito, que é o mais velho, ou letra D, do filho caçula, o mais novo. Ele estava reunidos na na casa de qual dos filhos? Quando
+[2:22:49] houve aquele, né, aquele terremoto que matou todo mundo? Letra C, primogênito.
+[2:22:54] Letra D, caçula. Agora algumas pessoas erraram, então lá.
+[2:22:59] Quem botou letra C acertou.
+[2:23:07] >> Foi na casa do primogênito.
+[2:23:20] Terceira pergunta. João Vitor, João Víor, faz favor, fica aqui atrás para me ajudar a ver quem tá errando. >> É, já, já.
+[2:23:29] >> Terceira. O capítulo 6 de Daniel relata letra A, >> Sadraque, Mesque, Abednego na fornalha
+[2:23:41] >> ou letra, letra C, no caso, ou letra D, >> Daniel na cova dos leões.
+[2:23:46] >> Então, Daniel capítulo 6 relata letra C. Adrque, Mesque e Abedo na fornalha ou letra D, Daniel na cova dos leões. >> Essa é pegadinha, hein?
+[2:24:01] >> Quê? Não pode olhar na Bíblia não. Claro que não.
+[2:24:06] >> Então, quem colocou letra D acertou. Muito bem. A Cátia acertou. É Daniel na cova dos leões. A fornalha é lá no começo.
+[2:24:21] >> Era agora outra pegadinha ou não, né? Vamos ver se é
+[2:24:32] outra pergunta. Número quatro. Eu tô prevendo que na 14ª ninguém. Na segunda multiplicação dos pães, Jesus multiplicou também peixes. Letra C, sim.
+[2:24:45] Letra D, não. Na segunda multiplicação dos pães, duas vezes ele multiplicou pão. Na primeira ele multiplicou pão e peixe. E na segunda ele multiplicou peixe também. Letra C. Letra D não. Quem botou letra C acertou.
+[2:25:02] Foi pão e peixe novo.
+[2:25:08] >> Falei. É, quem ficou atento aí, tem um monte de pergunta que se repetiu nas modalidades, né?
+[2:25:30] Número cinco. Vamos lá. Tem muita gente na luta ainda.
+[2:25:35] Vamos lá, hein? Número cinco. Onde aconteceu a história da rainha Ester?
+[2:25:43] Ester. Letra C, Nínive. Letra D, Pérsia.
+[2:25:50] A história de Ester se passou lá na cidade de letra C, Nínive ou letra D, Pérsia.
+[2:25:59] >> Quem botou letra D, Pérsia, acertou. Letra D, Pérsia, não foi Níniiv. Nínive foi Jonas.
+[2:26:26] Vamos lá. Aqui capítulo número seis. O capítulo 53 de Isaías descreve. O capítulo 53 de Isaías descreve o quê? Letra C, sofrimento e
+[2:26:40] redenção do servo. Ou letra D, nascimento de Jesus em Belém. Profeta Isaías, no capítulo 53. Ó, teve aqui hoje esses esse capítulo foi falado
+[2:26:51] aqui, hein? >> Letra C, ele descreve sofrimento e redenção do servo. Ou letra D, nascimento de Jesus em Belém.
+[2:27:00] >> Resposta correta. Letra C. Sofrimento e redenção do servo.
+[2:27:06] Quem errou, devolva. maioria aqui, >> maioria aqui errou. Vai lá, pode apontar quem quem não tá entregando. Entrega aí. Quem errou, entrega. Gente, >> tem gente segurando para levantar só na hora da resposta, hein.
+[2:27:20] >> Vamos vir pra frente agora. Quem tá lá atrás pode vir aqui na frente fica mais fácil. Vem aqui pra frente.
+[2:27:27] Fica mais pra frente aqui, pessoal. Venham quem ainda está participando, né?
+[2:27:32] >> Mariana, Maria, vem. Não, lá >> lá embaixo aqui de frente para nós. De frente para nós ainda. >> Aí embaixo mesmo.
+[2:27:38] >> Aí embaixo de frente para nós. A última pergunta. Pera aí um pouquinho. Vou te dar a próxima respalão. Pera aí. Calma.
+[2:27:46] >> Você tá participando? Ah, já foi eliminado. >> Maioria caiu nessa. >> Eu nem comecei.
+[2:27:52] >> Muito bem. Todos que estão ainda. Desce para cima nós desce. >> Mas tem que ficar de costa pra igreja.
+[2:28:02] É verdade. >> Não, porque lá fala ficar de frente pra igreja, o pessoal lá fala. Não, não vai não.
+[2:28:09] Eles mostram assim. >> Tá bom. Dá para ver aqui, né? Porque eles não sabem. >> É, teoricamente sim.
+[2:28:15] >> Verdade. >> Vamos lá. Olha só, >> fala só a pergunta. Número sete. >> No livro de Jonas, o No livro de Jonas, o rei de Net proclamam jejum. >> Letra C. para os homens e também para os
+[2:28:30] animais ou letra D, para todos, homens, mulheres, crianças, servos e escravos. Então lá, pergunta sete. No livro de
+[2:28:43] Jonas, o rei de Níve proclama o jejum. Letra C, para os homens e também para os animais? Ou letra D, para todos, homens, mulheres, crianças, servos e escravos?
+[2:28:55] >> Pode trocar, >> pode, pode trocar. pensando >> C para os homens e também para os animais.
+[2:29:06] >> Letra D, só para os humanos, homens, mulheres, crianças, servos e escravos.
+[2:29:13] >> Muito bem. Quem botou a letra D, que foi a maioria, errou. >> Os animais estavam nesse jejum. Até os animais tiveram que jejuar para salvar a cidade.
+[2:29:27] >> Ficaram poucos. >> Tem guerreiros aqui, ó. >> Só os guerreiros, ó. Parabéns. >> Essa derrubou todo mundo. E essa é pergunta sete ainda. Então agora, agora ele que vai fazer essa pergunta aqui.
+[2:29:39] Vem cá. >> Ele vai fazer essa pergunta aqui. Deixa ver aqui. >> Não quer fazer não. >> Eu >> então aqui mais uma.
+[2:29:47] Em Malaquias 4 é dito que qual profeta seria enviado antes que o que viesse o grande e terrível dia do Senhor. >> Letra C seria o profeta Daniel ou letra
+[2:29:59] D seria o profeta Elias? Malaquias fala que antes que viesse o grande terrível dia do Senhor seria enviado um profeta. Qual seria ele?
+[2:30:08] Letra C, Daniel. Letra D, Elias.
+[2:30:18] Pode. 1 2 3 e valendo. Letra C. Daniel, letra D, Elias.
+[2:30:25] >> Deixa ela pensar. Ih. >> Opa. Letra D. Elias. Certo.
+[2:30:32] >> Uh. >> Onde você acertou os quatro? >> Mudou na última hora. >> Tá bom. Tem mais.
+[2:30:38] >> Tem mais aqui agora. Nove. >> A nove >> na G. Já na genealogia de Jesus é mencionado que personagem do livro de Josué, >> que personagem de Josué faz parte da
+[2:30:50] genealogia de Jesus. Letra C, Raabe, letra D, Josué. Letra C, Raabe, letra D, Josué. Estava na genealogia de Jesus, né? Quando fala descendente é fulano de
+[2:31:05] fulano. Fal >> letra C, Raab, letra D, Josué.
+[2:31:10] >> Vamos levanta. Letra C, Raab, letra D, Josué.
+[2:31:17] >> Quem botou letra D, Josué, errou. Letra C, acertou. Mas vamos deixar os dois continuar aqui. Os dois erraram e os dois são desbravadores. Nós temos um prêmio para um desbravador que ganhar, né?
+[2:31:26] >> Vocês empataram errando. >> Vocês empataram no erro. >> Tá certo. >> Vamos lá. Então, foi transmissão de pensamento entre eles. Botaram a pergunta errada. Vamos lá. Agora é a 10.
+[2:31:38] >> Para onde foram os pais de Jesus fugindo do rei Herodes? Letra C para o Egito ou letra D para Nazaré. Quando os pais de Jesus fugiram de de lá de Jerusalém, fugiram de Herodes, eles foram para que local? O
+[2:31:52] anjo mandou eles fugir? Vai para esse local. Letra D, Egito e letra Letra C, Egito ou letra D, Nazaré? C, Egito, D, Nazaré. É só eles aqui, tá, gente?
+[2:32:04] >> Para onde que eles foram? Ó, >> letra C para o Egito, letra D para Nazaré. Para onde foram os pais de Jesus? Resposta correta, letra C. Egito.
+[2:32:13] Então, vencedora de adultos. >> Venceu como adulto. Mas continua que não acabou ainda não. Eit >> não acabou ainda não. Vamos continuar.
+[2:32:22] >> Acabou >> não. Você acabou as três aqui, ó. Vai ser o vencedor geral e vencedor antes. Na realidade ela já fo vencedor geral.
+[2:32:30] Quiseres erraram uma. Ela já venceu. Eles >> é você pode sentar. Você quiser continuar pode também, mas você já é vencedora. Vamos lá. Vai dar
+[2:32:41] por esse aqui. Vai pro 12. >> Pergunta número 12. Os pobres do espírito são bem-aventurados por quê? >> Pobre do espírito é bem-aventurado por quê? Pode continuar se quiser. Letra C, porque verão a Deus ou letra D? Porque
+[2:32:55] deles é o reino dos céus? Bem-aventurado os pobres de espírito.
+[2:33:01] Por quê? Letra C. Verão a Deus. Letra D, porque deles é o reino dos céus. >> Alguém ganhou, né? >> Ganhou. E quem ganhou? F quem falou a letra D. Débora. D de Débora. Saudação para ela. Rodrigo vai te dar o brinde.
+[2:33:16] >> Rodrigo vai te dar. Pode pegar o brinde lá com o Rodrigo. >> Cadê Rodrigo? As medalhas. A premiação já tem aí. Cadê o brinde?
+[2:33:25] Rodrigo, >> pessoal do louvor vem aqui pra gente poder já ter a premiação. Já estamos terminando ali para entregar a premiação. Nós vamos dar a premiação,
+[2:33:36] vamos dar o resultado de hoje, mas a premiação é do ano. Então, por exemplo, hoje alguém foi campeão na oratória, mas se essa pessoa não foi campeão nas
+[2:33:46] outras duas, então ele não é o campeão do ano que vai se classificar pra final da região Tupi, que vai ser dia 1eo de novembro. Se preparem, diretores,
+[2:33:57] desbravadores. Primeiro de novembro, é final da região Tupi. Nós somos o distrito de Coqueiral de Itaparica é quatro vezes campeão. Vamos chegar a tentar o penta. OK. Glória. >> Nós estamos já quase alcançando
+[2:34:12] Cobilândia. Cobilândia ganhou seis. >> Então, se a gente ganhar mais duas, a gente alcança a Cobilândia. Vamos continuar nessa pegada aí. Tá certo, distrito? Temos muitos, muitos talentos aqui em nosso meio.
+[2:34:27] Vamos fazer um louvor. Louvor. Cadê o pessoal do louvor? Ariane, vem. Vem. Quem mais vem fazer o louvor?
+[2:34:37] >> Cadê? Vem aqui, Laurinha, Vitória, >> Juninho, vem. Vamos lá. Vamos fazer um louvor para poder te
+[2:34:50] aguardar o resultado.
+[2:34:55] Vai cantar aquele assim: Vitória, vitória, em nome do Senhor. Vamos lá.
+[2:35:02] >> Vitória que vai cantar. >> Qual música vai?
+[2:35:31] Quantos pontos aí vão sendo computados? A gente vai cantar um louvor agora.
+[2:35:37] A gente que escolhe ou >> ah, teu poder. Vamos cantar aí teu poder. Bem animado. Quem tiver coreografias, vamos animar aí para atrapalhar aqui o pessoal contar os pontos.
+[2:35:53] Teu poder. [Música] >> Queremos te pedir, Senhor, teu poder.
+[2:36:06] Teu poder. Só há um meio de vencer. Teu poder,
+[2:36:18] teu poder, o teu poder que vem lá do alto, o teu poder
+[2:36:30] para vencer o mal. Em teu poder está nossa esperança.
+[2:36:42] Concede o teu poder. >> Muito bom. Mas eu acredito que pode ser melhor. Vamos lá. >> Estamos tão cansados, Pai.
+[2:36:56] Dá poder, nos dá poder.
+[2:37:04] >> Revive o nosso coração.
+[2:37:09] Dá poder, nos dá poder. Alegria >> no teu poder. E vem lá do alto
+[2:37:21] o teu poder para vencer o mal.
+[2:37:28] Em teu poder está nossa esperança.
+[2:37:35] Concede o teu poder.
+[2:37:43] >> O teu poder que vem lá do alto, o teu poder para vencer o mal.
+[2:37:56] Em teu poder esta nossa esperança.
+[2:38:04] Concede o teu poder.
+[2:38:10] Concede o teu poder.
+[2:38:18] >> Ninguém vai ganhar sair. Ninguém. Ninguém vai ganhar sair. Cantaram desanimado demais. Gente, que é o povo da alegria. Nós
+[2:38:28] somos adventistas, desbravadores. Vamos cantar mais uma. E eu quero pedir para vocês ficarem em pé agora. Acabou a preguiça. Vamos cantar mais uma aí.
+[2:38:38] Produção, pode colocar aí uma bem animada para essa galera acordar. Povo tá cansado.
+[2:38:49] Descansar aí, ó. Vamos lá. Essa é mais animada ainda, hein?
+[2:38:58] [Música] >> Cadê as palmas?
+[2:39:10] >> Não quero viver pensando no amanhã.
+[2:39:16] Eu quero ser feliz.
+[2:39:21] Dias vem e vão, não irei temer. Pode confiar em ti.
+[2:39:32] Se o futuro incerto é, basta olhar com os olhos da fé
+[2:39:42] [Música] >> e descansar nos braços do Pai.
+[2:39:47] >> Descansar. Confiando em tua proteção, descansar >> me entregar em tuas mã descansar. Sei que cuidarás de mim, Senhor.
+[2:40:05] Encita-me a descansar. >> Muito bem. Tá bem melhor agora, hein?
+[2:40:14] [Música] Cada passo que eu der, seja onde estiver, pregar a ti.
+[2:40:27] Cada decisão vou depor em tuas mãos e esperar.
+[2:40:34] [Música] Se das aves Deus cuida, sei que tenho muito mais valor.
+[2:40:50] >> Posso esperar e descansar nos braços do Pai. Descansar, >> confiando em tua proteção. Descansar
+[2:41:03] >> como me entregar em tuas mãos. Descansar. Sei que cuidarás de mim, Senhor.
+[2:41:14] Ensina a descansar.
+[2:41:19] Só em teus braços encontro paz para repousar.
+[2:41:29] Mesmo que os temores me vençam, vou descansar >> bem forte agora, hein? Confiando em tua proteção,
+[2:41:46] vou me entregar em suas mãos. Sei que cuidarás de mim, Senhor.
+[2:41:57] Ensina-me a descansar.
+[2:42:04] >> Amém. Que alegria, hein? Agora a gente vai continuar aqui, não com os louvores, mas com a participação de todos. >> A sair para todo mundo aí depois lá
+[2:42:14] fora. Não sei se tem, mas eu acredito que a fé move montanhas. Amém.
+[2:42:27] เฮ
+[2:42:54] [Música] e
+[2:43:33] [Música] Então vamos lá, gente, começar, hein?
+[2:43:47] Ó, primeiro eu vou dar o resultado da etapa de hoje.
+[2:43:54] Aí depois eu vou dar o resultado de todas as etapas, premiando com a medalha os melhores das três etapas.
+[2:44:27] Então vamos lá, hein? Vamos começar com as perguntas do ano bíblico. Perguntas do ano bíblico, hein?
+[2:44:38] em primeiro lugar. [Música] Tô esperto. Quer queria ver se vocês estavam espertos. Em quarto lugar, nas perguntas do ano
+[2:44:52] bíblico. Lavíia, Davi e Rafaela, estrelas do mar, em quarto lugar.
+[2:45:06] Em terceiro lugar, em terceiro lugar, Caik, Cilane e Maria Eduarda.
+[2:45:18] Marechal Deodoro. [Música] Em segundo lugar, [Música] Débora, João Vittor e Artur, Guerreiros da Fé.
+[2:45:32] E em primeiríssimo lugar, Maria Vitória, Laura e Calebe.
+[2:45:39] [Música] Parabéns, parabéns a todos. Ó, deu um monte de reviravolta aqui nessa última etapa, hein?
+[2:45:50] Vamos lá agora. Quebra a cabeça. Em quarto lugar, o Ana, Ana Clara e Ana Luía. Herdeiros do universo. Saudação, gente.
+[2:46:06] Em terceiro lugar, Alice, João Vittor e Pedro Lucas, Guerreiros da Fé. [Música] Em segundo lugar,
+[2:46:20] quem será? Segundo lugar, segundo lugar, Eduardo, Cane e Maria.
+[2:46:28] Marechal Deodoro. E em primeiro lugar, Caio Mateus e Ariane. [Música]
+[2:46:40] Corrida bíblica de 10 a 12.
+[2:46:47] De a 12. Aqui teve um monte de quarto lugar, então eu não vou falar os quartos lugares. Vai começar pelo terceiro aqui, hein?
+[2:47:00] Em terceiro lugar, Débora, Guerreiros da Fé.
+[2:47:10] Em segundo lugar, Davi Estrelas do Mar. E em primeiríssimo lugar, Rafaela, herdeiros do universo. Parabéns,
+[2:47:23] Rafaela. Tomando o lugar do seu irmão. Isso aí.
+[2:47:30] Agora vamos lá. Corrida 13 a 15, as feras.
+[2:47:37] Vamos lá, hein? Em terceiro lugar, Maria Vitória. Maria Vitória.
+[2:47:46] Em segundo lugar, quem será?
+[2:47:52] Rafaela. Tem certeza? Rafaela Estrelas do Mar. Em primeiríssimo lugar, Lavinia. Estrelas do mar também.
+[2:48:06] Vamos lá, hein? Batalha. bíblica. Agora sim, hein?
+[2:48:14] Em terceiro lugar, Débora, Guerreiros da Fé. Em segundo lugar,
+[2:48:25] João Vitor, Guerreiros da Fé. E em primeiro lugar, Rafaela Estrelas do Mar.
+[2:48:38] [Música] Pera aí,
+[2:48:50] tem tem o outro segundo lugar aqui esquecendo mesmo. É o Calebe. É porque eu tá, o Calebe, a gente tá tão acostumado falar primeiro, só que ele
+[2:49:01] pela primeira vez ele errou uma pergunta, ele e João erraram praticamente a mesma pergunta. Na mesma pergunta combinaram, eles combinaram. Desculpa, Calebe.
+[2:49:15] [Música] Agora, hein? Verso decorado, hein?
+[2:49:23] [Música] Verso decorado.
+[2:49:30] Em quarto lugar ficou Agatha. Parabéns, Ágat.
+[2:49:38] Estreante, mas falou bem.
+[2:49:43] Em terceiro lugar, Artur Guerreiros da Fé.
+[2:49:51] Em segundo lugar, [Música] Valentina [Música] Herdeiros do universo. Parabéns, Valentina.
+[2:50:02] [Música] Tem que falar o primeiro. Hã, ela tá se despedindo, tá se aposentando
+[2:50:12] aí agora, ó. Quem tá ficando tem que assumir o trono, hein? Em primeiríssimo lugar, como sempre, Cailani
+[2:50:25] Marechal Deodoro.
+[2:50:30] Vamos lá agora, hein? Agora, hein?
+[2:50:36] Oratória, [Música] participação. Pedro, parabéns, Pedro. Estrelas do Mar
+[2:50:46] estreou. E agora vai começar porque tem tem gente aposentando aí também. Tem gente aposentando aqui.
+[2:50:56] Em terceiro lugar, parabéns, Alice.
+[2:51:02] Parabéns, Alice. Continua, continua. É o seu primeiro ano.
+[2:51:11] Em segundo lugar, [Música] em segundo lugar, Caik Marechal Deodoro.
+[2:51:25] E em primeiro lugar, Steferson Herdeiros do Universo.
+[2:51:36] [Música] Vamos lá agora, hein?
+[2:51:45] Vamos lá. pontuação. Olha, teve reviravoltas no final, mas todos estão de parabéns.
+[2:51:57] Tinha gente tava em primeiro, foi para segundo, terceiro, foi para quarto, voltou, subiu, desceu. Mas vamos lá, hein?
+[2:52:06] Em quarto lugar com 94 pontos. Marechal Deodoro da Fonseca.
+[2:52:19] Saudação, Marechal. É. Ah, não, desculpa. Vamos lá. Eu falei do geral, mas vou falar de hoje.
+[2:52:32] De hoje? De hoje, o quarto lugar não é o marechal. [Música] Em quarto lugar de hoje,
+[2:52:42] guerreiros da fé. com 24 pontos.
+[2:52:48] Em terceiro lugar, Marechal com 27.
+[2:52:58] E em segundo lugar, aí eu que eu falei que teve a revira volta que eu olhei aqui, hein? Em segundo lugar,
+[2:53:09] Estrela do Mar, 50 pontos. E em primeiríssimo lugar, herdeiros do universo 52. [Música]
+[2:53:22] Foi a foi a etapa mais acerrada de todas, que foi a diferença só de dois pontos, [Música]
+[2:53:33] tá? Vou falar aqui final.
+[2:53:39] [Música] Então, eh, pera aí, deixa eu ver aqui. [Música]
+[2:54:07] Só um minutinho, gente. [Música]
+[2:54:42] [Música] É, eu queria chamar aqui os diretores, cada diretor do clube aqui agora. Haroldo, Josiane,
+[2:54:57] Caio, Caio e Júnior. Cadê Júnior?
+[2:55:03] Ah, tá aqui. Júnior, vem cá, Júnior. Júnior
+[2:55:17] eu. [Música] Eh,
+[2:55:28] aqui estão os diretores representando as diretorias do clube, dos clubes, né? Eu queria que vocês dessem os parabéns para cada um deles
+[2:55:41] e para vocês também que são diretoria, que ajudam eles aqui a a botar essa galera aí para trabalhar, para competir saudavelmente.
+[2:55:54] Vou chamar o Rogerinho aqui, Rogério, e a gente vai entregar uma medalha para cada diretor. E essa medalha
+[2:56:04] se estende a todas as diretorias, entendeu? Aí essa medalha para levar lá pro clube de vocês, para homenagear cada diretoria de vocês. Pode tirar a foto
+[2:56:22] aí. Medalha aqui pro Caio, diretor. A medalha aqui pro nosso diretor Júnior Guerreiro da Fé. [Música]
+[2:56:49] Pera aí.
+[2:57:02] [Música] Vai lá, vai lá, vai lá.
+[2:57:11] [Música] Pessoal,
+[2:57:36] [Música] agora nós vamos chamar os melhores das três etapas, hein? Hein?
+[2:57:47] Sempre começando pro terceiro lugar. Deixa eu ver aqui.
+[2:58:06] Vamos lá, hein? Terceiro lugar nas três etapas, na modalidade quebra-cabeça.
+[2:58:19] Cail, [Música] Maria e Eduardo.
+[2:58:26] Marechal Deodoro da Fonseca. Melhores, os terceiros melhores.
+[2:58:35] Segundo lugar, João Vitor, Alice e Pedro Lucas, Guerreiros da Fé. Vai lá, Júnior, pega lá as medalhas lá de sua galera. E em primeiro lugar, Estrelas do Mar,
+[2:58:50] Caio, Mateus e Ariane. Ariane.
+[2:58:58] Vamos lá. Perguntas do ano bíblico, hein? Perguntas do ano bíblico.
+[2:59:22] Tá dormindo a mídia de estrela.
+[2:59:27] Vamos lá, hein? Perguntas do ano bíblico em terceiro lugar, Calebe, Maria Vitória e Laura, herdeiros do universo.
+[2:59:42] Em segundo lugar, Alice, João, Vittor e Artur, guerreiros da Fé. E em primeiríssimo lugar, Lavinia,
+[2:59:55] Mateus e Caio. Estrelas do mar.
+[3:00:01] >> Isso é geral. Geral, gente. É o geral.
+[3:00:09] >> Batalha bíblica. Se prepare, hein? Se prepare aí que [Música] teve até empate, né?
+[3:00:19] Teve até empate aqui. A sorte que tá que veio medalha a mais.
+[3:00:25] Já tava meio que previsto. [Música]
+[3:00:51] Vamos lá, hein? Batalha bíblica em terceiro lugar.
+[3:00:58] Guerreiros da fé. Débora.
+[3:01:07] [Música] Em segundo lugar, Estrelas do Mar,
+[3:01:17] Rafaela. [Música] E teve um empate aqui, guerreiros da fé e herdeiros do universo.
+[3:01:30] João Vitor. [Música]
+[3:01:49] [Música] Ah, tá.
+[3:01:57] [Música] Vamos lá.
+[3:02:09] Oratória. [Música] Oratória, hein? Em terceiro lugar, geral Davi Estrelas do Mar.
+[3:02:30] Em segundo lugar, vai ser fácil adivinhar, né? Quando eu falar que ele vai se aposentar. Caik Marechal Deodoro.
+[3:02:44] E aí? E aí, Pris? Primeiríssimo. Acho que Stefan tem mais um ano, né? Stefson aposentar também. Então vem outro aposentado em primeiro lugar.
+[3:02:55] Steferson. [Música] Aí, ó, mais uma notícia boa pro pessoal da oratória. Aposentou dois logo de uma
+[3:03:07] vez. [Música] Verso decorado. É isso aí.
+[3:03:22] A missão de vocês, ó. Ó, caí que tem que tem que formar um lá para começar.
+[3:03:28] Stefan, se for uma etapa ou outra ainda já preparar alguém. Verso decorado, hein? Em terceiro lugar,
+[3:03:40] quem será, hein? Guerreiros da fé. Artur em segundo lugar. [Música]
+[3:03:55] Herdeiros do universo. Valentina, parabéns, Valentina.
+[3:04:02] E em primeiro lugar se aposentando também Cane,
+[3:04:25] [Música] hein?
+[3:04:30] Corrida bíblica >> 13 a 15.
+[3:04:36] >> 13 a 15. Em terceiro lugar, Maria Vitória, herdeiros do universo.
+[3:04:48] Em segundo lugar, quem será? Geral.
+[3:04:55] Estrela é do Estrelas do Mar. Quem será?
+[3:05:00] Rafaela. E em primeiríssimo lugar, Lavinia.
+[3:05:07] [Música] Aqui assim, um ano é uma, outro ano é outro. Um ano é uma, outro ano é outra.
+[3:05:18] Vamos lá, hein? Corrida 10 a 12.
+[3:05:24] Tã tã. Vamos lá, hein? [Música]
+[3:05:40] [Música] Vamos lá, hein?
+[3:05:45] Em terceiro lugar, Débora. [Música] Em segundo lugar, quem será? Deixa eu ver se eu vejo
+[3:06:01] em segundo lugar. Você, Pedro? Não é você não. Tá do seu lado, Alice, Guerreiros da Fé. Parabéns, Alice. E em primeiríssimo lugar,
+[3:06:15] tomando o lugar do irmão dela, Rafaela, Herdeiros do Universo.
+[3:06:21] [Música] Rafa. Rafaela.
+[3:06:47] sobrando 114. [Música] Arena é só diversão. Arena é só para
+[3:07:09] ganhar tempo. [Música] Vamos lá, hein? [Música]
+[3:07:20] Geral, hein? Eu já tinha falado, né? Falei errado aqui que é um monte de número, mas em quarto lugar, parabéns ao Marechal, 94 pontos.
+[3:07:35] Em terceiro lugar, tã tã, quem será, hein? Terceiro lugar com 122 pontos.
+[3:07:51] Em terceiro lugar, Guerreiros da Fé, parabéns.
+[3:07:58] Em segundo lugar, com 143 pontos, herdeiros do universo. E em primeiríssimo lugar com 181
+[3:08:13] Estrelas do Mar. Bicampeonato aí para os Estrelas do Mar.
+[3:08:18] Parabéns, parabéns, parabéns, estrelas, parabéns, herdeiros, parabéns, guerreiros, parabéns, Marechal.
+[3:08:29] Eh, que Deus possa abençoar a todos vocês, que vocês continuem eh nessa trajetória. A Olimpíada Bíblica
+[3:08:43] só é mais ativa aqui na nossa região. As outras regiões são bem mais devagar, mas graças a Deus a nossa
+[3:08:55] região com apoio dos diretores, das diretorias, das igrejas, aí você tem essa galera aí, ó, com um monte de medalha. Tem tem um ali que tá
+[3:09:05] com três, não tá nem cabendo mais. Que Deus possa abençoar.
+[3:09:11] Eh, vamos tirar a foto geral aqui com todos, com todos.
+[3:09:16] [Música] Vamos, vamos.
+[3:12:37] Pode rir, gente, pode rir. Sorria. Você está sendo filmado.
+[3:13:24] Parabéns a todos. Procure o seu diretor e a sua diretora para garantir
+[3:16:28] เฮ

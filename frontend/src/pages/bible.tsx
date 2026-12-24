@@ -2,10 +2,12 @@ import { BookmarkCheck, BookOpen, ChevronLeft, ChevronRight, ClipboardCopy, Grid
 import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent, type KeyboardEvent, type MouseEvent } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import { toast } from 'sonner';
-import { QuickTools } from '@/components/bible/quick-tools';
+import { QuickTools, useCommentaryIds } from '@/components/bible/quick-tools';
+import { NextSteps } from '@/components/study/next-steps';
 import { StudySheet } from '@/components/bible/study-sheet';
 import { PassageStudy } from '@/components/study/passage-study';
 import { StudyNavContext } from '@/components/study/ref-text';
+import { usePageState } from '@/lib/page-state';
 import '@/components/bible/bible.css';
 import { Loading, Notice, Page, PageHeader } from '@/components/page';
 import { Button } from '@/components/ui/button';
@@ -111,11 +113,23 @@ function Reader({ books }: { books: BibleBook[] }) {
   const [typed, setTyped] = useState('');
   const [sections, setSections] = useState<Pericope[]>([]);
   const memo = useMemoVerses(book, chapter);
+  const commentaryIds = useCommentaryIds();
   const progress = useReadingProgress(textRef, [book, chapter]);
 
   // the passages opened from inside the panel, on top of the chosen verses (reset when the chosen verses change)
   const selKey = selected ? `${book}.${chapter}.${selected.from}.${selected.to}` : '';
-  const [nest, setNest] = useState<{ key: string; list: Passage[] }>({ key: '', list: [] });
+  const [nest, setNest] = usePageState<{ key: string; list: Passage[] }>('bible-nest', { key: '', list: [] }, true);
+  // through the menu the address is bare: the passage that was being studied there comes back, with its panel
+  const [lastQuery, setLastQuery] = usePageState('bible-query', '', true);
+  const wanted = useRef(params.size ? '' : lastQuery);
+  useEffect(() => {
+    if (wanted.current && !params.size) {
+      setParams(new URLSearchParams(wanted.current), { replace: true });
+      return;
+    }
+    wanted.current = '';
+    setLastQuery(params.toString());
+  }, [params, setParams, setLastQuery]);
   const stack: Passage[] = selected ? [selectionPassage(book, chapter, selected), ...(nest.key === selKey ? nest.list : [])] : [];
 
   useEffect(() => {
@@ -334,6 +348,8 @@ function Reader({ books }: { books: BibleBook[] }) {
           })}
         </div>
 
+        <NextSteps books={books} bookIdx={book} chapter={chapter} commentary={commentaryIds?.[book]} />
+
         {nextChapter && (
           <Button variant="soft" className="mt-6 h-auto w-full flex-col py-3" onClick={() => { go(nextChapter.book, nextChapter.chapter); scrollContentToTop(); }}>
             <span className="text-sm text-muted">Fim de {title}</span>
@@ -409,7 +425,7 @@ function PassageBody({ books, params }: { books: BibleBook[]; params: URLSearchP
       />
       <StudyNavContext.Provider value={nav}>
         <QuickTools books={books} passage={current} pageLink={false} />
-        <PassageStudy key={`${current.bookIdx}.${current.chapter}.${current.verseStart}.${current.verseEnd}`} books={books} passage={current} />
+        <PassageStudy key={`${current.bookIdx}.${current.chapter}.${current.verseStart}.${current.verseEnd}`} books={books} passage={current} rememberTabs="page" />
       </StudyNavContext.Provider>
     </>
   );

@@ -1,4 +1,5 @@
 import { useEffect, useRef, type ReactNode } from 'react';
+import type { PracticeSource } from '@/lib/free-practice';
 import type { Passage } from '@/lib/passage';
 import { fetchApi } from '@/lib/sabbath';
 import './study.css';
@@ -22,7 +23,7 @@ export interface SabbathStudyApi {
   dayRelations(day: { root: HTMLElement; passages: Passage[]; label: string }): Promise<Record<string, { kind: 'cited' | 'para' | 'tsk'; label: string }>>;
   renderLesson(container: HTMLElement, input: Record<string, unknown>): void;
   findVideos(input: { lesson: number; quarter: number; year: number; titles: string[] }): Promise<unknown>;
-  setPractice(fn: (passages: Passage[], button?: HTMLElement) => unknown): void;
+  setPractice(fn: (passages: Passage[], button?: HTMLElement, origin?: PracticeSource) => unknown): void;
 }
 declare global {
   interface Window {
@@ -79,10 +80,10 @@ export async function lessonVideos(quarterId: string, lessonId: string, ptTitle:
 
 /** Free practice from a button: the box opens under it; with no button, the full practice page opens. */
 export function openFreePractice(tabName: string) {
-  return (passages: Passage[], button?: HTMLElement) => {
+  return (passages: Passage[], button?: HTMLElement, origin?: PracticeSource) => {
     const link = window.FreePracticeLink;
-    const openFull = () => link?.openPassages(passages, tabName);
-    if (button && window.InlinePractice && link) return window.InlinePractice.toggle(button, link.verseLines(passages), { openFull });
+    const openFull = () => link?.openPassages(passages, tabName, origin);
+    if (button && window.InlinePractice && link) return window.InlinePractice.toggle(button, link.verseLines(passages), { openFull, source: origin });
     return openFull();
   };
 }

@@ -22,7 +22,9 @@ import {
   Share2,
   ScrollText,
   TrendingUp,
-  Zap,
+  Moon,
+  Hash,
+  Zap, HardDriveDownload
 } from 'lucide-react';
 
 /**
@@ -79,10 +81,14 @@ export const OLD_ROUTES: Record<string, string> = {
   // quiz and written answers moved from Praticar to their own area, Teologia
   '/praticar/quiz': '/teologia/quiz',
   '/praticar/escrever': '/teologia/escrever',
+  // «Obras de teologia» is now part of the theological library
+  '/teologia/obras': '/teologia/biblioteca',
+  // the three angels are a tab of the eschatology page
+  '/teologia/tres-anjos': '/teologia/escatologia?ver=tres-anjos',
 };
 
 /** Routes whose page is now native React. */
-export const NATIVE_ROUTES = new Set(['/estudar/biblia', '/praticar/memorizar', '/temas/procurar', '/estudar/marcar', '/biblioteca', '/componentes-nyx', '/temas/cadeia-thompson', '/estudar/referencias', '/praticar/listas-de-versiculos', '/estudar/comentario', '/praticar/maratona-tsk', '/teologia/crencas', '/teologia/obras', '/teologia/quiz', '/teologia/escrever', '/estudar/comentario/mais-comentados', '/estudar/marcar/ranking', '/estudar/licao']);
+export const NATIVE_ROUTES = new Set(['/estudar/biblia', '/praticar/memorizar', '/praticar/meditar', '/praticar/dia', '/biblioteca/letras', '/temas/procurar', '/estudar/marcar', '/biblioteca', '/componentes-nyx', '/temas/cadeia-thompson', '/estudar/referencias', '/praticar/listas-de-versiculos', '/estudar/comentario', '/praticar/maratona-tsk', '/teologia/crencas', '/teologia/biblioteca', '/teologia/escatologia', '/teologia/quiz', '/teologia/escrever', '/teologia/mensagens', '/estudar/comentario/mais-comentados', '/estudar/marcar/ranking', '/estudar/palavras-frequentes', '/estudar/licao', '/estudar/meu-estudo']);
 
 /** True when a library address only picks a collection (or a channel): the catalogue shows those. */
 export function isCatalogueQuery(params: URLSearchParams): boolean {
@@ -155,10 +161,12 @@ export const NAV_GROUPS: NavGroup[] = [
     items: [
       { essential: true, title: 'Estudar versículo a versículo', description: 'Versões, original, referências, comentário, vídeos e livros de cada versículo', to: '/estudar/biblia', icon: BookOpen, keywords: 'ler capitulo passagem estudo biblia' },
       { essential: true, title: 'Lição desta semana', description: 'Estudo diário da lição, com textos bíblicos e notas', to: '/estudar/licao', icon: CalendarDays, keywords: 'licao sabbath school trimestre semana' },
+      { essential: true, title: 'O meu estudo', description: 'Temas seus, com versículos, notas, sermões e livros, resumo e notas de rodapé', to: '/estudar/meu-estudo', icon: NotebookPen, keywords: 'caderno temas notas sermoes rodape resumo pessoal' },
       { essential: true, title: 'Comentário bíblico', description: 'Comentário Adventista e Andrews, por versículo', to: '/estudar/comentario', icon: MessageSquareQuote, keywords: 'sda commentary adventista andrews study bible' },
       { title: 'Explorar referências', description: 'Rede de referências cruzadas a partir de um versículo', to: '/estudar/referencias', icon: GitFork, keywords: 'crossrefs cruzadas rede' },
       { title: 'Marcar palavras', description: 'Destacar palavras e frases com cores', to: '/estudar/marcar', icon: Highlighter, keywords: 'mark cores' },
-      { title: 'Versículos mais comentados', description: 'Os versículos com mais texto de comentário', to: '/estudar/comentario/mais-comentados', icon: TrendingUp, keywords: 'ranking' },
+      { title: 'Versículos mais comentados', description: 'Os mais comentados e os mais citados em cada parte da app (livros, vídeos, temas…)', to: '/estudar/comentario/mais-comentados', icon: TrendingUp, keywords: 'ranking citados frequentes videos livros revistas dicionarios temas' },
+      { title: 'Palavras e expressões mais usadas', description: 'Palavras, pares e trios de palavras mais frequentes em cada fonte ou em todas', to: '/estudar/palavras-frequentes', icon: Hash, keywords: 'ngram bigram trigram frequencia palavras expressoes vocabulario' },
       { title: 'Palavras mais marcadas', description: 'Versículos com mais palavras destacadas', to: '/estudar/marcar/ranking', icon: Palette, keywords: 'highlight cores' },
     ],
   },
@@ -178,7 +186,9 @@ export const NAV_GROUPS: NavGroup[] = [
     icon: NotebookPen,
     to: '/praticar',
     items: [
+      { title: 'Meditar um versículo', description: 'Escrever um versículo palavra a palavra em várias voltas, com ênfase, paráfrase e oração', to: '/praticar/meditar', icon: Moon, keywords: 'meditar meditacao lectio divina enfase parafrase oracao decorar versiculo' },
       { essential: true, title: 'Prática de memorização', description: 'Decorar versículos da sua lista, de um ficheiro .md ou à escolha (prática livre)', to: '/praticar/memorizar', icon: NotebookPen, keywords: 'decorar praticar versiculo md memorizar' },
+      { title: 'Decorar num dia', description: 'Sete técnicas e recordação espaçada para saber toda a lista de memorização num dia', to: '/praticar/dia', icon: NotebookPen, keywords: 'decorar memorizar tecnicas espacada lacunas letras palacio dia plano' },
       { title: 'Maratona TSK', description: 'Percorrer o Treasury of Scripture Knowledge e memorizar, passagem a passagem', to: '/praticar/maratona-tsk', icon: Zap, keywords: 'cartoes flashcards treasury' },
       { title: 'Gerar listas de versículos', description: 'Expandir capítulos e intervalos em referências, uma por linha', to: '/praticar/listas-de-versiculos', icon: List, keywords: 'lista referencias copiar capitulo intervalo' },
     ],
@@ -190,9 +200,11 @@ export const NAV_GROUPS: NavGroup[] = [
     to: '/teologia',
     items: [
       { essential: true, title: 'As 28 crenças', description: 'Cada crença da Igreja Adventista com textos-chave para estudar e decorar e as obras da biblioteca sobre o tema', to: '/teologia/crencas', icon: ScrollText, keywords: 'crencas fundamentais doutrinas adventista teologia sabado santuario trindade' },
-      { title: 'Obras de teologia', description: 'Livros, guias de estudo e dissertações de teologia adventista da biblioteca, ligados às crenças', to: '/teologia/obras', icon: Library, keywords: 'livros dissertacoes guias estudo teologia adventista andrews' },
+      { title: 'Escatologia adventista', description: 'Daniel, juízo, segunda vinda, milénio, nova terra e as mensagens dos três anjos, com textos e obras da biblioteca', to: '/teologia/escatologia', icon: ScrollText, keywords: 'escatologia profecia daniel apocalipse 1844 segunda vinda milenio nova terra juizo investigativo ultimos acontecimentos tres anjos mensagens apocalipse 14 babilonia besta marca remanescente' },
+      { title: 'Biblioteca teológica', description: 'Obras e revistas de teologia por tema e por crença: Ellen G. White, dissertações, pioneiros e clássicos', to: '/teologia/biblioteca', icon: Library, keywords: 'biblioteca teologica indice temas obras livros dissertacoes ellen white pioneiros classicos organizado obras de teologia revistas auss jats ministry guias estudo andrews' },
       { title: 'Quiz bíblico', description: 'Perguntas de escolha múltipla sobre cada livro do Antigo e do Novo Testamento, com o versículo que confirma a resposta', to: '/teologia/quiz', icon: GraduationCap, keywords: 'quiz teologia perguntas antigo novo testamento teste' },
       { title: 'Escrever e comparar', description: 'Escrever a resposta a uma pergunta sobre um livro e compará-la com a resposta modelo, ou pedir avaliação à IA', to: '/teologia/escrever', icon: PenLine, keywords: 'respostas escritas escrever resposta dissertativa redacao ensaio blog avaliar ia perguntas abertas' },
+      { title: 'Ideias de mensagens', description: 'Guardar fontes e sínteses, acrescentar as suas notas e preparar mensagens próprias', to: '/teologia/mensagens', icon: NotebookPen, keywords: 'mensagens sermões ideias notas fontes rascunhos' },
     ],
   },
   {
@@ -210,7 +222,7 @@ export const NAV_GROUPS: NavGroup[] = [
         icon: BookOpenText,
         keywords: 'ellen white egw',
       },
-      { section: 'Ler', title: 'Revistas', description: 'Revistas e periódicos', to: '/biblioteca?collection=magazine', icon: Newspaper },
+      { section: 'Ler', title: 'Revistas', description: 'Artigos por tema ou por número', to: '/biblioteca?collection=magazine', icon: Newspaper, keywords: 'indice artigos temas periodicos' },
       {
         section: 'Ler', title: 'Dissertações',
         description: 'Teses e trabalhos académicos',
@@ -226,7 +238,8 @@ export const NAV_GROUPS: NavGroup[] = [
       { section: 'Ver e ouvir', title: 'Vídeos e áudios', description: 'Sermões, podcasts e transcrições', to: '/biblioteca?collection=youtube', icon: PlaySquare },
       { section: 'Ver e ouvir', title: 'Redes sociais', description: 'Posts e reels que citam a Bíblia', to: '/biblioteca?collection=social', icon: Share2, keywords: 'instagram facebook posts reels' },
       { section: 'Cantar', title: 'Poesia', description: 'Poemas e hinos', to: '/biblioteca?collection=poetry', icon: Feather },
-      { section: 'Cantar', title: 'Letras de músicas', description: 'Letras e referências', to: '/biblioteca?collection=music', icon: Music },
+      { section: 'Cantar', title: 'Letras de músicas', description: 'Por cantor ou grupo, para ler com calma', to: '/biblioteca/letras', icon: Music, keywords: 'letras musicas spotify cantar guardadas' },
+      { section: 'Cantar', title: 'Hinários', description: 'Hinos com as referências bíblicas', to: '/biblioteca?collection=music', icon: Music },
     ],
   },
 ];
@@ -236,7 +249,10 @@ export const COLLECTIONS: NavItem[] = NAV_GROUPS.find((g) => g.label === 'Biblio
   (item) => item.to.startsWith('/biblioteca') || item.to === '/estudar/licao',
 );
 
-export const ALL_ITEMS: NavItem[] = [HOME, ...NAV_GROUPS.flatMap((g) => g.items)];
+/** Not a study page: at the foot of the menu, beside the appearance, and in the search. */
+export const BACKUP: NavItem = { title: 'Cópia de segurança', description: 'Exportar e repor os dados guardados neste navegador', to: '/copia-de-seguranca', icon: HardDriveDownload, keywords: 'backup exportar importar dados restaurar' };
+
+export const ALL_ITEMS: NavItem[] = [HOME, BACKUP, ...NAV_GROUPS.flatMap((g) => g.items)];
 
 /** Is `item` the page currently shown? Collections compare the query too. */
 export function isActive(item: NavItem, pathname: string, search: string): boolean {
@@ -262,6 +278,7 @@ export function groupOf(pathname: string, search: string): NavGroup | undefined 
 /** Pages that sit under another page of the menu (their address starts with its address). */
 const PARENT_OF: Record<string, string> = {
   '/estudar/comentario/mais-comentados': '/estudar/comentario',
+  '/estudar/palavras-frequentes': '/estudar',
   '/estudar/marcar/ranking': '/estudar/marcar',
 };
 
@@ -288,20 +305,27 @@ export function trailFor(pathname: string, search: string, title: string): Crumb
 const RELATED: Record<string, string[]> = {
   '/estudar/biblia': ['/estudar/comentario', '/estudar/referencias', '/praticar/memorizar'],
   '/estudar/comentario': ['/estudar/biblia', '/estudar/comentario/mais-comentados', '/estudar/referencias'],
-  '/estudar/comentario/mais-comentados': ['/estudar/comentario', '/estudar/biblia'],
+  '/estudar/meu-estudo': ['/estudar/biblia', '/estudar/licao', '/teologia/mensagens'],
+  '/estudar/comentario/mais-comentados': ['/estudar/comentario', '/estudar/palavras-frequentes', '/estudar/biblia'],
+  '/estudar/palavras-frequentes': ['/estudar/comentario/mais-comentados', '/estudar/biblia'],
   '/estudar/referencias': ['/temas/cadeia-thompson', '/praticar/maratona-tsk', '/praticar/listas-de-versiculos'],
   '/estudar/marcar': ['/estudar/marcar/ranking', '/praticar/memorizar'],
   '/estudar/marcar/ranking': ['/estudar/marcar', '/praticar/memorizar'],
   '/temas/procurar': ['/temas/cadeia-thompson', '/biblioteca?collection='],
   '/temas/cadeia-thompson': ['/temas/procurar', '/estudar/referencias', '/praticar/memorizar'],
-  '/praticar/memorizar': ['/praticar/maratona-tsk', '/praticar/listas-de-versiculos', '/estudar/marcar'],
+  '/praticar/memorizar': ['/praticar/dia', '/praticar/maratona-tsk', '/estudar/marcar'],
+  '/praticar/dia': ['/praticar/memorizar', '/praticar/maratona-tsk', '/estudar/marcar'],
+  '/praticar/meditar': ['/praticar/memorizar', '/estudar/biblia'],
   '/praticar/maratona-tsk': ['/praticar/memorizar', '/estudar/referencias'],
-  '/teologia/crencas': ['/teologia/obras', '/teologia/quiz', '/praticar/memorizar'],
-  '/teologia/obras': ['/teologia/crencas', '/biblioteca?collection=dissertation'],
+  '/teologia/crencas': ['/teologia/escatologia', '/teologia/biblioteca', '/teologia/quiz', '/praticar/memorizar'],
+  '/teologia/escatologia': ['/teologia/crencas#crenca-13', '/teologia/crencas#crenca-24', '/teologia/biblioteca', '/estudar/biblia'],
+  '/teologia/biblioteca': ['/teologia/crencas', '/biblioteca?collection=dissertation', '/biblioteca'],
   '/teologia/quiz': ['/teologia/crencas', '/teologia/escrever', '/estudar/biblia'],
   '/teologia/escrever': ['/teologia/quiz', '/estudar/biblia'],
+  '/teologia/mensagens': ['/teologia/biblioteca', '/teologia/escrever'],
   '/praticar/listas-de-versiculos': ['/praticar/memorizar', '/estudar/referencias'],
   '/biblioteca': ['/temas/procurar', '/estudar/comentario'],
+  '/biblioteca/letras': ['/biblioteca', '/praticar/memorizar'],
 };
 
 export function relatedFor(pathname: string): NavItem[] {

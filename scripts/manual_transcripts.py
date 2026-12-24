@@ -255,7 +255,22 @@ def region_of(name, titles=()):
     return ""
 
 
+PROGRESS_CACHE = {}
+
+
 def progress(lang="three"):
+    """progress_uncached() kept for a few seconds: the channels page asks again every few seconds and each answer
+    walks 13,000 channels."""
+    now = time.monotonic()
+    cached = PROGRESS_CACHE.get(lang)
+    if cached and now - cached[0] < 5:
+        return cached[1]
+    result = progress_uncached(lang)
+    PROGRESS_CACHE[lang] = (time.monotonic(), result)
+    return result
+
+
+def progress_uncached(lang="three"):
     """For each channel listing: how many of its videos are finished. Finished = transcribed (in the library or
     saved), without captions on YouTube, citing no verse, or skipped: none of them will be tried again."""
     done, skipped = done_ids()

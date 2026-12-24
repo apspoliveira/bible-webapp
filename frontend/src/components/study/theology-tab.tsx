@@ -13,7 +13,7 @@ import { Entry } from './entry';
 type Props = { books: BibleBook[]; passage: Passage };
 
 const SHOWN = 6;
-const COLLECTION = { study: 'study', dissertation: 'dissertation', prophecy: 'prophecy' } as const;
+const COLLECTION = { study: 'study', dissertation: 'dissertation', prophecy: 'prophecy', literature: 'literature' } as const;
 
 /** Teologia › Crenças: the beliefs of the church that cite this passage, each leading to its page. */
 export function BeliefsTab({ passage }: Props) {
@@ -129,7 +129,7 @@ export function WorksTab({ passage }: Props) {
       ) : (
         <Notice>Nenhuma crença cita este texto, por isso não há obras ligadas a ele aqui. Procure nas coleções do separador «Fontes».</Notice>
       )}
-      <Link className="text-sm text-primary underline" to="/teologia/obras">
+      <Link className="text-sm text-primary underline" to="/teologia/biblioteca">
         Todas as obras de teologia
       </Link>
     </div>

@@ -1,7 +1,8 @@
-import { useCallback, useMemo, useState, type ReactNode } from 'react';
+import { useCallback, useMemo, type ReactNode } from 'react';
 import { StudySheet } from '@/components/bible/study-sheet';
 import { Button } from '@/components/ui/button';
 import type { BibleBook } from '@/lib/legacy';
+import { useKeptState } from '@/lib/page-state';
 import { formatPassage, type Passage } from '@/lib/passage';
 
 /** What a study of the side panel is for: a question, a belief, a book of the library; and the passages that go with it. */
@@ -18,9 +19,9 @@ export interface StudyTopic {
  * Render `sheet` once in the page.
  */
 export function useStudyHost(books: BibleBook[]) {
-  const [state, setState] = useState<{ stack: Passage[]; topic?: StudyTopic } | null>(null);
-  const open = useCallback((passage: Passage, topic?: StudyTopic) => setState({ stack: [passage], topic }), []);
-  const close = useCallback(() => setState(null), []);
+  const [state, setState] = useKeptState<{ stack: Passage[]; topic?: StudyTopic } | null>('study-host', null);
+  const open = useCallback((passage: Passage, topic?: StudyTopic) => setState({ stack: [passage], topic }), [setState]);
+  const close = useCallback(() => setState(null), [setState]);
 
   const sheet = useMemo(() => {
     if (!state) return null;
@@ -67,7 +68,7 @@ export function useStudyHost(books: BibleBook[]) {
         onTurnVerse={turnVerse}
       />
     );
-  }, [state, books, close]);
+  }, [state, books, close, setState]);
 
   return { open, close, sheet };
 }

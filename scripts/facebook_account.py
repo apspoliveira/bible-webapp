@@ -153,7 +153,7 @@ class FacebookRunner(base.Runner):
     """The pages are kept as typed (name or address) and shown by their short name."""
 
     max_posts = 100000  # «all» really is all
-    max_parallel = 100  # as many as asked; start_reader() only opens the next when there is memory for it
+    max_parallel = 12  # more readers than this starve the importer (one process, one GIL): status stops answering
     read_images = False  # only the text of the post (and of the pages it links to), never the pictures
 
     def __init__(self, **kwargs):

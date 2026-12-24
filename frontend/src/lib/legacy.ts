@@ -54,6 +54,17 @@ export interface CommentaryRecord {
   rank: number;
 }
 
+export interface MessageIdea {
+  id: string;
+  title: string;
+  reference: string;
+  source: { collection: string; id: string; title: string; line: number };
+  summary: string;
+  notes: string;
+  createdAt: number;
+  updatedAt: number;
+}
+
 declare global {
   interface Window {
     __BIBLIA_SHELL__?: boolean;
@@ -74,6 +85,7 @@ declare global {
     BibleMemoList?: {
       getAll(): unknown[];
       toggleMastered(key: string): void;
+      recordReviewByKey(key: string): unknown;
       updateNote(key: string, note: string): void;
       recordReviewForVerse(bookIdx: number, chapter: number, verse: number): number;
       count(): number;
@@ -116,6 +128,18 @@ declare global {
     };
     MarkBible?: { mount(root: HTMLElement): () => void };
     FileApp?: { init(): void; destroy(): void };
+    MessageIdeasStore?: {
+      list(): MessageIdea[];
+      addSource(input: {
+        reference: string;
+        source: { collection: string; id: string; title: string; line: number };
+        summary?: string;
+      }): MessageIdea;
+      update(id: string, changes: { title?: string; notes?: string }): MessageIdea;
+      remove(id: string): void;
+      exportBackup(): string;
+      importBackup(text: string): MessageIdea[];
+    };
     BibleHighlight?: { computeSpans(words: string[]): (HighlightStyle | null)[] };
     DailyCrossrefsData?: {
       buildRecords(books: BibleBook[], refs: TskTarget[][][][]): { records: TskRecord[]; totalLinks: number };
@@ -133,6 +157,7 @@ declare global {
       filter(rows: CommentaryRecord[], bookId: string, chapter: string, query: string): CommentaryRecord[];
     };
   }
+
 }
 
 /** Script groups, in load order; a group is ready when its global exists. */
@@ -169,9 +194,17 @@ const GROUPS = {
   lookups: { src: ['/src/js/easton.js', '/src/js/dicts.js', '/src/js/topics.js'], global: 'ExtraDicts' },
   tskCode: { src: ['/src/js/tsk.js'], global: 'TskLookup' },
   freePracticeLink: { src: ['/src/js/free-practice-link.js'], global: 'FreePracticeLink' },
-  inlinePractice: { src: ['/src/js/inline-practice.js'], global: 'InlinePractice' },
+  messageIdeasStore: { src: ['/src/js/message-ideas-store.js?v=1'], global: 'MessageIdeasStore' },
+  practiceSourceContext: {
+    src: ['/src/js/message-ideas-store.js?v=1', '/src/js/practice-source-context.js?v=5'],
+    global: 'PracticeSourceContext',
+  },
+  inlinePractice: {
+    src: ['/src/js/message-ideas-store.js?v=1', '/src/js/practice-source-context.js?v=5', '/src/js/inline-practice.js?v=10'],
+    global: 'InlinePractice',
+  },
   bibleMs: { src: ['/data/bible_pt_ms.js'], global: 'BIBLE_PT_MS' },
-  autocomplete: { src: ['/src/js/autocomplete.js?v=2'], global: 'BibleAutocomplete' },
+  autocomplete: { src: ['/src/js/autocomplete.js?v=7'], global: 'BibleAutocomplete' },
   dataLoader: { src: ['/src/js/dataloader.js'], global: 'DataLoader' },
   studyBooks: { src: ['/src/js/study-books.js'], global: 'STUDY_BOOKS' },
   libraryGroups: { src: ['/src/js/library-groups.js'], global: 'LibraryGroups' },
@@ -179,8 +212,8 @@ const GROUPS = {
   markBible: { src: ['/src/js/mark-bible.js'], global: 'MarkBible' },
   verseSuggestions: { src: ['/src/js/verse-suggestions.js'], global: 'VerseSuggestions' },
   sabbathRefs: { src: ['/src/js/sabbath-school-refs.js'], global: 'SabbathSchoolRefs' },
-  sabbathStudy: { src: ['/src/js/sabbath-school-bible-search.js?v=2', '/src/js/sabbath-school-study.js?v=38'], global: 'SabbathStudy' },
-  fileApp: { src: ['/src/js/fileStorage.js', '/src/js/free-practice-link.js', '/src/js/fileapp.js'], global: 'FileApp' },
+  sabbathStudy: { src: ['/src/js/sabbath-school-bible-search.js?v=2', '/src/js/sabbath-school-study.js?v=40'], global: 'SabbathStudy' },
+  fileApp: { src: ['/src/js/fileStorage.js', '/src/js/free-practice-link.js', '/src/js/fileapp.js?v=2'], global: 'FileApp' },
 } as const;
 
 export type ScriptGroup = keyof typeof GROUPS;

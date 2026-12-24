@@ -15,6 +15,9 @@ import { Loading } from '@/components/page';
 
 // Heavier pages load on demand, so the home page opens quickly.
 const TskMarathonPage = lazy(() => import('@/pages/tsk-marathon').then((m) => ({ default: m.TskMarathonPage })));
+const MyStudyPage = lazy(() => import('@/pages/my-study').then((m) => ({ default: m.MyStudyPage })));
+const MeditatePage = lazy(() => import('@/pages/meditate').then((m) => ({ default: m.MeditatePage })));
+const NgramsPage = lazy(() => import('@/pages/ngrams').then((m) => ({ default: m.NgramsPage })));
 const HighlightRankingPage = lazy(() => import('@/pages/rankings').then((m) => ({ default: m.HighlightRankingPage })));
 const CommentaryRankingPage = lazy(() => import('@/pages/rankings').then((m) => ({ default: m.CommentaryRankingPage })));
 
@@ -22,6 +25,8 @@ const ThompsonChainPage = lazy(() => import('@/pages/thompson-chain').then((m) =
 const CrossrefsPage = lazy(() => import('@/pages/crossrefs').then((m) => ({ default: m.CrossrefsPage })));
 const WrittenPage = lazy(() => import('@/pages/written').then((m) => ({ default: m.WrittenPage })));
 const QuizPage = lazy(() => import('@/pages/quiz').then((m) => ({ default: m.QuizPage })));
+const MemorizeDayPage = lazy(() => import('@/pages/memorize-day').then((m) => ({ default: m.MemorizeDayPage })));
+const SongLyricsPage = lazy(() => import('@/pages/song-lyrics').then((m) => ({ default: m.SongLyricsPage })));
 const VerseListsPage = lazy(() => import('@/pages/verse-lists').then((m) => ({ default: m.VerseListsPage })));
 const CommentaryPage = lazy(() => import('@/pages/commentary').then((m) => ({ default: m.CommentaryPage })));
 const ThemesPage = lazy(() => import('@/pages/themes').then((m) => ({ default: m.ThemesPage })));
@@ -29,7 +34,10 @@ const PracticePage = lazy(() => import('@/pages/practice').then((m) => ({ defaul
 const MarkWordsPage = lazy(() => import('@/pages/mark-words').then((m) => ({ default: m.MarkWordsPage })));
 const LibraryPage = lazy(() => import('@/pages/library').then((m) => ({ default: m.LibraryPage })));
 const BeliefsPage = lazy(() => import('@/pages/beliefs').then((m) => ({ default: m.BeliefsPage })));
-const TheologyWorksPage = lazy(() => import('@/pages/theology-works').then((m) => ({ default: m.TheologyWorksPage })));
+const EschatologyPage = lazy(() => import('@/pages/eschatology').then((m) => ({ default: m.EschatologyPage })));
+const TheologyLibraryPage = lazy(() => import('@/pages/theology-library').then((m) => ({ default: m.TheologyLibraryPage })));
+const MessageIdeasPage = lazy(() => import('@/pages/message-ideas').then((m) => ({ default: m.MessageIdeasPage })));
+const BackupPage = lazy(() => import('@/pages/backup').then((m) => ({ default: m.BackupPage })));
 const HubPage = lazy(() => import('@/pages/hub').then((m) => ({ default: m.HubPage })));
 // the component gallery is for development only: in the production build it (and its three.js effects) is left out
 const BiblePage = lazy(() => import('@/pages/bible').then((m) => ({ default: m.BiblePage })));
@@ -48,14 +56,17 @@ const PREFETCH: Record<string, () => Promise<unknown>> = {
   '/praticar/listas-de-versiculos': () => import('@/pages/verse-lists'),
   '/teologia/quiz': () => import('@/pages/quiz'),
   '/teologia/escrever': () => import('@/pages/written'),
+  '/teologia/mensagens': () => import('@/pages/message-ideas'),
   '/estudar/comentario': () => import('@/pages/commentary'),
   '/temas/procurar': () => import('@/pages/themes'),
   '/praticar/memorizar': () => import('@/pages/practice'),
+  '/praticar/dia': () => import('@/pages/memorize-day'),
   '/temas': () => import('@/pages/hub'),
   '/praticar': () => import('@/pages/hub'),
   '/teologia': () => import('@/pages/hub'),
   '/teologia/crencas': () => import('@/pages/beliefs'),
-  '/teologia/obras': () => import('@/pages/theology-works'),
+  '/teologia/biblioteca': () => import('@/pages/theology-library'),
+  '/teologia/escatologia': () => import('@/pages/eschatology'),
   '/estudar/marcar': () => import('@/pages/mark-words'),
   '/biblioteca': () => import('@/pages/library'),
   '/estudar': () => import('@/pages/hub'),
@@ -83,7 +94,8 @@ applyReading();
 /** Redirect to another route, keeping the query and the hash. */
 function KeepQuery({ to }: { to: string }) {
   const { search, hash } = useLocation();
-  return <Navigate to={to + search + hash} replace />;
+  // a target that already has a query gets the incoming one added to it
+  return <Navigate to={to + (to.includes('?') ? search.replace('?', '&') : search) + hash} replace />;
 }
 
 /** /biblioteca/<coleção> → the catalogue of that collection; an unknown name falls back to the whole library. */
@@ -129,6 +141,7 @@ const router = createBrowserRouter(
           element: <AppShell />,
           children: [
             { index: true, element: <HomePage /> },
+            { path: 'copia-de-seguranca', element: page(<BackupPage />) },
             { path: 'estudar/biblia', element: page(<BiblePage />) },
             { path: 'estudar/passagem', element: page(<PassagePage />) },
             { path: 'estudar/licao', element: page(<LessonPage />) },
@@ -137,8 +150,11 @@ const router = createBrowserRouter(
             { path: 'estudar', element: page(<HubPage />) },
             { path: 'praticar', element: <HubOrRedirect to="/praticar/memorizar" /> },
             { path: 'praticar/memorizar', element: page(<PracticePage />) },
+            { path: 'biblioteca/letras', element: page(<SongLyricsPage />) },
+            { path: 'praticar/dia', element: page(<MemorizeDayPage />) },
             { path: 'estudar/marcar', element: page(<MarkWordsPage />) },
             { path: 'biblioteca', element: page(<LibraryPage />) },
+            { path: 'biblioteca/revistas', element: <Navigate to="/biblioteca?collection=magazine" replace /> },
             { path: 'biblioteca/:colecao', element: <CollectionRedirect /> },
             { path: 'estudar/comentario', element: page(<CommentaryPage />) },
             { path: 'praticar/listas-de-versiculos', element: page(<VerseListsPage />) },
@@ -153,9 +169,14 @@ const router = createBrowserRouter(
             { path: 'praticar/maratona-tsk', element: page(<TskMarathonPage />) },
             { path: 'teologia', element: page(<HubPage />) },
             { path: 'teologia/crencas', element: page(<BeliefsPage />) },
-            { path: 'teologia/obras', element: page(<TheologyWorksPage />) },
+            { path: 'teologia/biblioteca', element: page(<TheologyLibraryPage />) },
+            { path: 'teologia/escatologia', element: page(<EschatologyPage />) },
             { path: 'teologia/quiz', element: page(<QuizPage />) },
             { path: 'teologia/escrever', element: page(<WrittenPage />) },
+            { path: 'estudar/meu-estudo', element: page(<MyStudyPage />) },
+            { path: 'teologia/mensagens', element: page(<MessageIdeasPage />) },
+            { path: 'praticar/meditar', element: page(<MeditatePage />) },
+            { path: 'estudar/palavras-frequentes', element: page(<NgramsPage />) },
             { path: 'estudar/marcar/ranking', element: page(<HighlightRankingPage />) },
             { path: 'estudar/comentario/mais-comentados', element: page(<CommentaryRankingPage />) },
             {

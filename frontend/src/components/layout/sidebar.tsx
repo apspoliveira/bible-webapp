@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import { useLocation } from 'react-router';
 import { Button } from '@/components/ui/button';
 import { Tooltip } from '@/components/ui/tooltip';
-import { HOME, groupOf } from '@/lib/routes';
+import { BACKUP, HOME, groupOf } from '@/lib/routes';
 import { useNavGroups } from '@/lib/simple-mode';
 import { cn } from '@/lib/utils';
 import { Brand, NavLink, SearchButton } from './nav-parts';
@@ -161,6 +161,7 @@ export function Sidebar() {
         <SidebarNav collapsed={collapsed} />
       </div>
       <div className={cn('border-t border-border p-3', collapsed && 'flex justify-center p-2')}>
+        <NavLink item={BACKUP} collapsed={collapsed} />
         <AssistantButton collapsed={collapsed} />
         <AppearanceButton collapsed={collapsed} />
         {collapsed && <SimpleModeSwitch collapsed />}

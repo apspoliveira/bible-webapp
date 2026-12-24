@@ -104,14 +104,14 @@ export function LessonPanel({
           <X />
         </Button>
       </header>
-      <div ref={body} className="min-h-0 flex-1 overflow-y-auto overscroll-contain p-3">
+      <div ref={body} data-keep-scroll="lesson" className="min-h-0 flex-1 overflow-y-auto overscroll-contain p-3">
         <StudyNavContext.Provider value={open}>
           {versions.length > 0 && <Versions versions={versions} />}
           {!entry.passages.length && <p className="text-muted">Não foi possível identificar esta referência.</p>}
           {single && (
             <>
               <QuickTools books={books} passage={single} origin={origin} />
-              <PassageStudy key={`${single.bookIdx}.${single.chapter}.${single.verseStart}.${single.chapterEnd}.${single.verseEnd}`} books={books} passage={single} />
+              <PassageStudy key={`${single.bookIdx}.${single.chapter}.${single.verseStart}.${single.chapterEnd}.${single.verseEnd}`} books={books} passage={single} rememberTabs={stack.length === 1 ? 'lesson' : `lesson:${stack.length}`} />
             </>
           )}
           {entry.passages.length > 1 && (
@@ -130,10 +130,10 @@ export function LessonPanel({
                       </p>
                     )}
                     <div className="flex flex-wrap items-start gap-1.5">
-                      <Button variant="primary" onClick={() => onOpen(p)}>
-                        <Search aria-hidden /> Estudo aprofundado
+                      <Button size="sm" onClick={() => onOpen(p)}>
+                        <Search aria-hidden /> Estudar
                       </Button>
-                      <PracticeButton passages={[p]} />
+                      <PracticeButton passages={[p]} label="Praticar" noCount />
                       <MemoButton books={books} passage={p} origin={origin} />
                     </div>
                   </section>

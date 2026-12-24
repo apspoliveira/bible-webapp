@@ -7,8 +7,8 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
 <link rel="stylesheet" href="src/css/crossrefs.css?v=3">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-<link rel="stylesheet" href="src/css/app-shell.css?v=6">
-<link rel="stylesheet" href="src/css/sabbath-school.css?v=28">
+<link rel="stylesheet" href="src/css/app-shell.css?v=8">
+<link rel="stylesheet" href="src/css/sabbath-school.css?v=29">
 <script src="src/js/app-shell.js"></script>
 <style>
   /* on a wide screen the page stays readable (and clickable) next to the study panel */
@@ -21,12 +21,39 @@
     main.container { max-width: 1200px; }
     #readerLayout { display: grid; grid-template-columns: 19rem minmax(0, 1fr); gap: 1rem; align-items: start; }
     #readerSide { position: sticky; top: .5rem; }
-    #readerSide #studySection { height: calc(100vh - 17rem); min-height: 12rem; }
+    #readerSide #tocList { max-height: calc(100vh - 11rem); }
     #readerLayout:has(#readerControls.d-none), body.lib-study-open #readerLayout { display: block; }
     body.lib-study-open #readerSide { position: static; }
   }
-  body.meditation-mode #readerLayout { display: block; }
-  body.meditation-mode #readerSide { display: none; }
+  /* reading a book: the book and «Menu» on one line; headings, collections, modes and warnings are behind the menu */
+  #readerMenuField { display: none; }
+  body.lib-compact #readerMenuField { display: block; }
+  body.lib-compact:not(.lib-menu) :is(main > header, #prophecyHub, #modeButtons, #mediaOrigin, #youtubeChannelField, #studyOcrWarning, #bookFilterField, #studyBookLabel) { display: none !important; }
+  body.lib-compact:not(.lib-menu) main.container { padding-top: .75rem !important; }
+  body.lib-compact:not(.lib-menu) .card:has(> .card-body > #bookPicker) { background: none; border: 0; box-shadow: none; margin-bottom: .5rem !important; }
+  body.lib-compact:not(.lib-menu) .card-body:has(> #bookPicker) { display: block; padding: 0; }
+  body.lib-compact:not(.lib-menu) #bookPicker { margin-bottom: 0 !important; }
+  body.lib-compact:not(.lib-menu) #readerToolbar :is(#audioReadBtn, #saveChapterTreasureBtn, #notebookBtn, #readerOptionsBtn) { display: none !important; }
+  body.lib-compact:not(.lib-menu) #readerToolbar { justify-content: center; margin-bottom: .5rem !important; }
+  /* meditation: the title, the text and the two arrows; nothing else */
+  body.meditation-mode :is(#appTopbar, #appTabbar, #study-assistant, #saveQuoteBtn) { display: none !important; }
+  body.meditation-mode main.container { max-width: 42rem !important; }
+  body.meditation-mode main.container > :not(#readerLayout, #studyStatus) { display: none !important; }
+  body.meditation-mode #readerLayout { display: block !important; }
+  body.meditation-mode #readerMain > :not(.card:last-of-type), body.meditation-mode #readerSide { display: none !important; }
+  body.meditation-mode #readerMain > .card:last-of-type { border: 0; box-shadow: none !important; background: none; }
+  body.meditation-mode :is(#studyEyebrow, #studyMeta, #chapterNoteBtn, #resultPager) { display: none !important; }
+  body.meditation-mode #studyContent .study-block > :not(p) { display: none !important; }
+  body.meditation-mode #studyContent.study-reader { font-size: clamp(1.22rem, 1.1rem + 0.5vw, 1.4rem); line-height: 1.85; }
+  /* the arrows stay at the bottom of the window however long the chapter is */
+  body.meditation-mode #readerBottomNav { position: fixed; z-index: 1080; left: 0; right: 0; bottom: 0; margin: 0 !important; justify-content: center; padding: .6rem .5rem calc(.6rem + env(safe-area-inset-bottom)); background: var(--bs-body-bg); border-top: 1px solid var(--bs-border-color); }
+  body.meditation-mode { padding-bottom: 7rem !important; }
+  body.meditation-mode #readerBottomNav :is(#bottomChapterPrevious, #bottomChapterNext) { font-size: 0; }
+  body.meditation-mode #bottomChapterPrevious::after { content: "‹ Anterior"; font-size: .875rem; }
+  body.meditation-mode #bottomChapterNext::after { content: "Seguinte ›"; font-size: .875rem; }
+  #meditationExit { display: none; position: fixed; top: .5rem; right: .5rem; z-index: 1085; opacity: .6; }
+  #meditationExit:hover, #meditationExit:focus-visible { opacity: 1; }
+  body.meditation-mode #meditationExit { display: block; }
   body.lib-reading main.container { padding-top: .75rem !important; }
   body.lib-reading header { margin-bottom: .5rem !important; }
   body.lib-reading :is(header .eyebrow, #studyPageIntro, #bookFilterField, #studyBookLabel) { display: none !important; }
@@ -44,11 +71,29 @@
     #readerToolbar .ms-auto { margin-left: 0 !important; }
     #readerToolbar #readerPosition { font-size: .85rem; }
   }
+  /* contents: whole titles, the current one marked */
+  #tocList { position: relative; max-height: 50vh; min-height: 8rem; overflow-y: auto; margin: 0 -.5rem; }
+  .toc-item { display: block; width: 100%; text-align: left; border: 0; background: none; color: inherit; font-size: .9rem; line-height: 1.35; padding: .4rem .5rem; border-radius: .5rem; }
+  .toc-item:hover { background: var(--bs-secondary-bg); }
+  .toc-item[aria-current] { background: var(--bs-primary-bg-subtle); color: var(--bs-primary-text-emphasis); font-weight: 600; }
+  .toc-part { margin-top: .5rem; font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; color: var(--bs-secondary-color); }
+  /* one row: where you are and the two arrows on the left, the tools on the right */
+  #readerLayout.one-part :is(#chapterPrevious, #chapterNext, #bottomChapterPrevious, #bottomChapterNext) { display: none; }
+  #readerToolbar #readerPosition { font-size: .9rem; white-space: nowrap; }
+  #readerTools:not([open]) { display: none; }
+  #saveQuoteBtn { position: fixed; z-index: 1080; }
+  /* writing in the notebook keeps the text readable beside it; the contents give up their column */
+  @media (min-width: 900px) {
+    body.lib-notebook-open main.container { margin: 0; width: calc(100% - 400px); max-width: calc(100% - 400px); }
+    body.lib-notebook-open #readerLayout { display: block; }
+    body.lib-notebook-open #readerSide { display: none; }
+  }
   /* searching has no contents column and no chapter buttons */
   #readerLayout:has(#readerControls.d-none) :is(#readerSide, .reader-only) { display: none !important; }
 </style>
 </head>
 <body>
+<button id="meditationExit" class="btn btn-outline-secondary btn-sm" type="button" title="Sair do Modo Meditação (Esc)">✕ Sair</button>
 <main class="container py-4">
   <header class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
     <div>
@@ -65,7 +110,7 @@
       <a id="literatureCollection" class="btn btn-outline-secondary btn-sm" href="study-library.html?collection=literature">Literatura cristã</a>
       <a id="youtubeCollection" class="btn btn-outline-secondary btn-sm" href="study-library.html?collection=youtube">Vídeos e áudios</a>
       <a id="poetryCollection" class="btn btn-outline-secondary btn-sm" href="study-library.html?collection=poetry">Poesia</a>
-      <a id="musicCollection" class="btn btn-outline-secondary btn-sm" href="study-library.html?collection=music">Letras de músicas</a>
+      <a id="musicCollection" class="btn btn-outline-secondary btn-sm" href="study-library.html?collection=music">Hinários</a>
       <button id="meditationModeBtn" class="btn btn-outline-dark btn-sm" type="button" aria-pressed="false">Modo Meditação</button>
       <a class="btn btn-outline-secondary btn-sm" href="index.html">Prática bíblica</a>
     </div>
@@ -152,9 +197,12 @@
         <input id="bookFilter" class="form-control" type="search" placeholder="Pesquisar pelo título…">
         <div id="bookFilterStatus" class="form-text" role="status" aria-live="polite"></div>
       </div>
-      <div class="col-md">
+      <div class="col">
         <label id="studyBookLabel" class="form-label" for="studyBook">Livro de estudo</label>
         <select id="studyBook" class="form-select"></select>
+      </div>
+      <div id="readerMenuField" class="col-auto align-self-end">
+        <button id="readerMenuBtn" class="btn btn-outline-secondary" type="button" aria-expanded="false"><i class="bi bi-three-dots" aria-hidden="true"></i> Mais</button>
       </div>
     </div>
     <div id="mediaOrigin" class="small text-secondary mb-3 d-none"></div>
@@ -237,10 +285,10 @@
   <section id="readerControls" class="card shadow-sm mb-3"><div class="card-body">
     <details id="tocPanel" open>
       <summary class="fw-semibold mb-2" style="cursor: pointer;">Índice do livro</summary>
-    <label class="form-label" for="tocFilter">Encontrar capítulo ou secção</label>
+    <label class="visually-hidden" for="tocFilter">Encontrar capítulo ou secção</label>
     <input id="tocFilter" class="form-control mb-2" type="search" placeholder="Filtrar pelo título ou número…">
-    <label class="form-label" for="studySection">Capítulos e secções do livro</label>
-    <select id="studySection" class="form-select" size="7" aria-describedby="tocStatus"></select>
+    <select id="studySection" class="d-none" tabindex="-1" aria-hidden="true"></select>
+    <nav id="tocList" aria-label="Capítulos e secções do livro"></nav>
     <p id="tocStatus" class="form-text mb-0" role="status" aria-live="polite"></p>
     </details>
   </div></section>
@@ -254,10 +302,13 @@
       <button id="chapterNext" class="btn btn-outline-secondary btn-sm" type="button">Capítulo seguinte</button>
       <button id="audioReadBtn" class="btn btn-outline-primary btn-sm ms-auto" type="button" aria-pressed="false">Ouvir leitura</button>
       <button id="saveChapterTreasureBtn" class="btn btn-outline-warning btn-sm" type="button">Guardar nos Tesouros</button>
+      <button id="notebookBtn" class="btn btn-outline-secondary btn-sm" type="button" aria-controls="notebookPanel"><i class="bi bi-journal-text" aria-hidden="true"></i> Caderno <span id="notebookCount"></span></button>
+      <button id="readerOptionsBtn" class="btn btn-outline-secondary btn-sm" type="button" aria-expanded="false" aria-controls="readerTools"><i class="bi bi-sliders" aria-hidden="true"></i> Opções de leitura</button>
     </div>
   <details id="readerTools" class="card shadow-sm mb-3">
-    <summary class="card-body py-2 fw-semibold" style="cursor: pointer;">Marcar palavras e traduzir</summary>
-    <div class="card-body pt-0">
+    <summary class="visually-hidden">Opções de leitura</summary>
+    <div class="card-body">
+  <div id="paraBibleBar" class="ss-para-bar mb-3 d-none"></div>
   <div id="wordMarkTools"></div>
     <div class="form-check mb-0">
       <input id="autoTranslate" class="form-check-input" type="checkbox">
@@ -295,8 +346,8 @@
       <h2 id="studyHeading" class="h5"></h2>
       <p id="studyMeta" class="small text-secondary mb-0 d-none"></p>
     </header>
-    <div id="paraBibleBar" class="ss-para-bar mb-3 d-none"></div>
     <div id="studyContent"></div>
+    <button id="chapterNoteBtn" class="reader-only btn btn-outline-primary w-100 mt-3" type="button" aria-controls="notebookPanel">✎ Anotar o que aprendi neste capítulo</button>
     <nav id="readerBottomNav" class="d-none flex-wrap align-items-center gap-2 mt-3" aria-label="Navegação da leitura">
       <button id="bottomChapterPrevious" class="btn btn-outline-secondary btn-sm" type="button">Capítulo anterior</button>
       <button id="bottomReaderPrevious" class="btn btn-outline-secondary btn-sm" type="button">Parte anterior</button>
@@ -312,33 +363,29 @@
   </div></section>
   </div>
   </div>
-  <section class="card shadow-sm mb-3"><div class="card-body">
-    <details id="devotionalJournalPanel">
-      <summary class="fw-semibold" style="cursor: pointer;">Diário Espiritual e Oração (capítulo/passagem atual)</summary>
-      <div class="pt-3">
-        <div class="mb-2">
-          <label class="form-label small mb-1" for="journalGodInput">Que atributo de Deus vejo aqui?</label>
-          <textarea id="journalGodInput" class="form-control form-control-sm" rows="2" placeholder="Caráter, amor, fidelidade, justiça de Deus…"></textarea>
-        </div>
-        <div class="mb-2">
-          <label class="form-label small mb-1" for="journalPromiseInput">Que promessa ou chamado há para a minha vida hoje?</label>
-          <textarea id="journalPromiseInput" class="form-control form-control-sm" rows="2" placeholder="Promessa a crer ou passo prático de obediência…"></textarea>
-        </div>
-        <div class="mb-2">
-          <label class="form-label small mb-1" for="journalPrayerInput">Oração / Compromisso</label>
-          <textarea id="journalPrayerInput" class="form-control form-control-sm" rows="2" placeholder="Escreva a sua oração…"></textarea>
-        </div>
-        <div id="journalStatus" class="small text-secondary"></div>
-      </div>
-    </details>
-  </div></section>
-  <section class="card shadow-sm mb-3"><div class="card-body">
-    <details id="treasuresPanel">
-      <summary class="fw-semibold" style="cursor: pointer;">Tesouros e Promessas guardados (<span id="treasuresCount">0</span>)</summary>
-      <div id="treasuresList" class="pt-3"></div>
-    </details>
-  </div></section>
 </main>
+<div class="offcanvas offcanvas-end" tabindex="-1" id="notebookPanel" aria-labelledby="notebookTitle" data-bs-scroll="true" data-bs-backdrop="false">
+  <div class="offcanvas-header">
+    <h2 class="offcanvas-title h5 mb-0" id="notebookTitle">O meu caderno</h2>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fechar"></button>
+  </div>
+  <div class="offcanvas-body">
+    <h3 class="h6 mb-1">Neste capítulo</h3>
+    <p id="notebookChapter" class="small text-secondary mb-3"></p>
+    <label class="form-label small fw-semibold mb-1" for="journalGodInput">O que vejo de Deus aqui?</label>
+    <textarea id="journalGodInput" class="form-control mb-3" rows="3" placeholder="Caráter, amor, fidelidade, justiça…"></textarea>
+    <label class="form-label small fw-semibold mb-1" for="journalPromiseInput">Que promessa ou chamado há para mim?</label>
+    <textarea id="journalPromiseInput" class="form-control mb-3" rows="3" placeholder="Promessa a crer ou passo de obediência…"></textarea>
+    <label class="form-label small fw-semibold mb-1" for="journalPrayerInput">Oração</label>
+    <textarea id="journalPrayerInput" class="form-control mb-3" rows="3" placeholder="Escreva a sua oração…"></textarea>
+    <div id="journalStatus" class="small text-secondary mb-4" role="status"></div>
+    <h3 class="h6 border-top pt-3">Frases e passagens guardadas (<span id="treasuresCount">0</span>)</h3>
+    <div id="treasuresList" class="mb-4"></div>
+    <h3 class="h6 border-top pt-3">Notas de outros capítulos</h3>
+    <div id="journalList"></div>
+  </div>
+</div>
+<button id="saveQuoteBtn" type="button" class="btn btn-warning btn-sm shadow d-none">☆ Guardar frase</button>
 <div class="offcanvas offcanvas-end ss-panel" tabindex="-1" id="libStudyPanel" aria-labelledby="libStudyTitle" data-bs-scroll="true" data-bs-backdrop="false">
   <div class="offcanvas-header gap-2">
     <button type="button" class="btn btn-outline-secondary btn-sm d-none" id="libStudyBack" aria-label="Voltar ao texto anterior"><i class="bi bi-arrow-left" aria-hidden="true"></i></button>
@@ -381,10 +428,12 @@
 <script src="src/js/crossrefs-utils.js"></script>
 <script src="src/js/free-practice-link.js"></script>
 <script src="src/js/autocomplete.js"></script>
-<script src="src/js/inline-practice.js?v=4"></script>
+<script src="src/js/message-ideas-store.js?v=1"></script>
+<script src="src/js/practice-source-context.js?v=5"></script>
+<script src="src/js/inline-practice.js?v=10"></script>
 <script src="src/js/sabbath-school-refs.js"></script>
 <script src="src/js/sabbath-school-bible-search.js?v=2"></script>
-<script src="src/js/sabbath-school-study.js?v=38"></script>
+<script src="src/js/sabbath-school-study.js?v=40"></script>
 <script>
   // the "Praticar estes textos" of each paragraph opens the free practice
   if (window.SabbathStudy && window.FreePracticeLink) {
@@ -392,7 +441,8 @@
   }
 </script>
 <script src="src/js/library-groups.js"></script>
-<script src="src/js/study-library.js?v=34"></script>
+<script src="src/js/study-page-numbers.js?v=2"></script>
+<script src="src/js/study-library.js?v=42"></script>
 <script src="src/js/library-media.js?v=6"></script>
 <script src="src/js/music-licensed.js"></script>
 <script>

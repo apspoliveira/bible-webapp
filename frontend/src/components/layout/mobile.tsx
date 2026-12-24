@@ -4,11 +4,11 @@ import { House, Menu, Search, Sparkles, X } from 'lucide-react';
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router';
 import { Button } from '@/components/ui/button';
-import { ALL_ITEMS, HOME, groupOf, isActive, type NavItem } from '@/lib/routes';
+import { ALL_ITEMS, BACKUP, HOME, groupOf, isActive, type NavItem } from '@/lib/routes';
 import { useNavGroups } from '@/lib/simple-mode';
 import { cn } from '@/lib/utils';
 import { usePalette } from './command-palette';
-import { Brand } from './nav-parts';
+import { Brand, NavLink } from './nav-parts';
 import { openAssistant } from './appearance';
 import { SidebarNav } from './sidebar';
 
@@ -41,6 +41,7 @@ export function MobileTopbar() {
             </div>
             <div className="min-h-0 flex-1 overflow-y-auto px-3 pb-6">
               <SidebarNav onNavigate={() => setOpen(false)} />
+              <NavLink item={BACKUP} onNavigate={() => setOpen(false)} />
             </div>
           </D.Content>
         </D.Portal>

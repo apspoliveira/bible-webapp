@@ -401,7 +401,7 @@ function toolGroups(look, extra, practice) {
 
   function quickTools(p) {
     var links = toolLinks(p);
-    var free = iconed(el('button', 'btn btn-outline-success btn-sm'), 'bi-pencil-square', 'Prática livre');
+    var free = iconed(el('button', 'btn btn-outline-success btn-sm free-practice-btn'), 'bi-pencil-square', 'Prática livre');
     free.type = 'button';
     free.setAttribute('aria-expanded', 'false');
     if (window.InlinePractice) window.InlinePractice.mark(free, window.FreePracticeLink.verseLines([p]));

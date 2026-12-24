@@ -5,7 +5,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState, t
 import { useNavigate } from 'react-router';
 import { loadGroups, type BibleBook } from '@/lib/legacy';
 import { searchTitles, type TitleHit } from '@/lib/library';
-import { HOME, NAV_GROUPS } from '@/lib/routes';
+import { BACKUP, HOME, NAV_GROUPS } from '@/lib/routes';
 import { useTheme } from '@/lib/theme';
 import { normalize } from '@/lib/utils';
 import { Kbd } from '@/components/ui/kbd';
@@ -224,7 +224,7 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
                   </Command.Group>
                 )}
 
-                {[{ label: 'Geral', items: [HOME] }, ...NAV_GROUPS].map((g) => (
+                {[{ label: 'Geral', items: [HOME, BACKUP] }, ...NAV_GROUPS].map((g) => (
                   <Command.Group key={g.label} heading={g.label} className={group}>
                     {g.items.map((it) => (
                       <Command.Item

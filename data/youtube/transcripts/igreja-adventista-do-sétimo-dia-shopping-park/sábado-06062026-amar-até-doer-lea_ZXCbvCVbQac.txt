@@ -1,0 +1,623 @@
+[00:58] >> Olá, este é o momento Vida e Saúde. Eu sou o Peter Gouveia, apresentador do programa Vida e Saúde da TV Novo Tempo. Você já parou para pensar na qualidade
+[01:09] do ar que você respira no seu dia a dia? Muitas pessoas passam grande parte do tempo em ambientes fechados [música] e pode soar alarmante, mas nesses locais o ar pode chegar a ser até cinco vezes mais mais poluído do que o ar externo,
+[01:24] acumulando dióxido de carbono, poeira, vapores de produtos de limpeza e outras partículas invisíveis. Alguns cuidados ajudam o ar dentro de
+[01:35] casa a ser renovado sempre. Uma boa estratégia é a ventilação cruzada. >> [música] >> Abrir as janelas ou portas em lados opostos da casa cria uma corrente de ar
+[01:46] que empurra o ar carregado para fora e traz o ar fresco para dentro.
+[01:51] Também é bem útil estabelecer uma rotina de arejamento logo pela manhã, deixando as janelas abertas por aproximadamente 15 ou 30 minutos, mesmo nos dias mais frios. Você pode abrir apenas pequenas frestas opostas.
+[02:05] Também é importante ventilar o ambiente logo depois de cozinhar ou usar produtos de limpeza, sprays [música] ou tintas, já que essas atividades liberam
+[02:15] substâncias que permanecem suspensas no ar. Vasos de [música] plantas dentro de casa, como a jiboia, a espada de São Jorge ou o lírio da paz, [música] ajudam a filtrar poluentes e a
+[02:27] umidificar o ambiente. E os ventiladores e ar condicionados precisam de limpeza frequentemente para evitar que [música] se espalhe poeira e
+[02:37] mofo. Poeira acumulada em tapetes, cortinas, estofados pode concentrar ácaros, pelos de animais e até mofo, arrasando a
+[02:48] qualidade do ar em casa. Então, manter esses itens limpos e permitir que o ar circule regularmente ajuda a reduzir problemas.
+[02:58] Além disso, ambientes bem ventilados também diminuem o risco de transmissão de doenças respiratórias, porque os vírus presentes no ar ficam menos concentrados quando o ambiente recebe ar fresco constantemente.
+[03:24] >> Bom dia, igreja. Bom sábado.
+[03:32] Vamos cantar a música Enquanto Eu Viver.
+[03:37] Vamos nos colocar em pé, porque vocês estão muito desanimados, muito tristes, querendo dormir. Vamos? Em pé?
+[03:58] >> Enquanto [canto][música] eu viver Teu nome [canto] louvarei >> [música] >> Nada me impedirá de sempre adorar [canto][música]
+[04:11] Senhor, os meus lábios dirão que tu és Senhor, o mundo verá [canto] teu poder Céus e terras irão te adorar meu Deus,
+[04:25] [música] teu nome [canto] exaltará Sejas [canto][música] louvado Senhor e meu Deus, tu és [canto] a glória e teu é
+[04:38] o poder, >> [música] >> não haverá outro rei, outro Deus com tanto [canto] amor, Deus vencedor, meu Senhor [música] e meu rei, [canto]
+[04:50] o Deus que sempre me salvará, >> [música] >> o Deus que [canto] sabe quem sou, ele sempre me amará >> [música] [canto]
+[05:09] >> Tu és [canto] o salvador [música] Teu sempre [canto] é o louvor Meus lábios [música] cantarão em teu louvor salvador, [canto]
+[05:24] as vitórias que eu alcançar aqui irão [canto][música] me lembrar quem tu és, pois vitórias sem [canto] ti não
+[05:35] existirão, és o Deus que jamais [música] perderá Sejas [canto] louvado Senhor e meu Deus, tu és a e
+[05:49] teu é o poder [canto] poder. Não haverá outro rei e outro Deus >> [canto][música] >> com tanto amor.
+[05:57] Deus vencedor, meu Senhor [música] e meu rei, o Deus [canto] que sempre me salvará.
+[06:06] O Deus que sabe [canto] quem sou, ele sempre me amará.
+[06:13] >> [música] >> Seja [canto] louvado o Senhor e meu Deus, tu és >> [canto] >> a glória e teu é o poder. >> [música] >> Não haverá outro rei
+[06:25] e outro [canto] Deus com tanto amor. >> [música] >> Deus vencedor, meu Senhor e meu >> [canto] >> rei, o Deus que sempre me salvará.
+[06:36] >> [música] >> O Deus que sabe >> [canto] >> quem sou, ele sempre me amará.
+[06:42] >> [música] >> O Deus que sabe quem [canto] sou, ele sempre me amará. >> [música]
+[07:06] >> Agora vocês podem se assentar e vamos cantar o hino Brilhar por Ti.
+[07:29] >> [música] >> Às vezes [canto] parece que ser um cristão não é fácil [canto]
+[07:39] em meio à escuridão. Ainda mais pensar [canto] que não é minha luz, mas a união [música] com Deus
+[07:50] que o brilho produz.
+[07:55] >> [música] >> Às vezes parece [música][canto] difícil entender que o cristão é exemplo
+[08:07] [música] mesmo sem o querer >> [canto] >> e por isso mesmo eu preciso orar >> [canto] >> para que [música] Deus me ilumine
+[08:17] e assim eu possa brilhar.
+[08:22] Senhor, [canto][música] eu quero brilhar por ti quando o mundo [canto][música] se apagar.
+[08:32] Eu quero [canto][música] que através da minha vida alguém possa [canto] te enxergar.
+[08:41] Faz com que mesmo sem palavras >> [música] [canto] >> eu fale do teu amor.
+[08:51] >> [música] >> Eu quero [canto] brilhar por ti, brilhar onde quer que [canto] eu vou.
+[08:59] >> [música] >> Às vezes eu temo [canto] que vou fracassar,
+[09:12] >> [música] >> pois eu sei que eu continuo [canto] a errar, >> [música] >> mas a minha luz parece [canto] extinguir-se.
+[09:21] >> [música] >> Meu Deus, me dá forças para prosseguir.
+[09:28] >> [música] [música] >> Não importa [canto] o quanto eu tente me
+[09:38] esforçar, eu só posso [canto][música] vencer se ele me ajudar. E é quando [canto] percebo que o meu esforço [música] é vão,
+[09:49] o que devo [canto] fazer? >> [música] >> É segurar sua mão.
+[09:56] >> [música] >> Senhor, [canto] eu quero brilhar >> [música] [canto] >> quando o mundo se apagar. >> [música]
+[10:07] >> Eu quero [canto] que através da minha vida alguém possa [canto] te enxergar. [música] Fazendo com que mesmo sem palavras [canto][música]
+[10:21] eu fale do que eu amo. >> [canto] [música] >> Eu quero brilhar >> [canto] >> por ti, brilhar onde [música] quer que eu for.
+[10:38] >> [música] >> Senhor, [canto] eu quero brilhar por ti >> [música] >> quando o mundo se >> [canto] >> apagar.
+[10:50] Eu quero que [música] através >> [canto] >> da minha vida alguém possa [música][canto] te enxergar. Fazendo com que
+[11:02] mesmo [canto] sem palavras >> [música] >> eu fale do que eu amo.
+[11:09] >> [música] >> Eu quero brilhar >> [canto] >> por ti, brilhar onde quer que eu for. >> [música]
+[11:20] >> Eu quero brilhar >> [canto][música] >> por ti, brilhar onde quer [canto] que >> [música] >> eu for.
+[11:37] >> Neste momento convido os irmãos a ficarem em pé para louvarmos o hino Ele vai agir.
+[12:05] >> O meu Deus [canto] é especialista em [música] [canto] fazer milagres,
+[12:15] fez o coxo [música] caminhar, fez o cego [canto] >> [música] >> enxergar, o mar acalmou
+[12:27] [canto] ao seu mandar. [música] É esse Deus que está [canto] aqui [música] e ele vai cuidar [canto]
+[12:38] de mim. >> [música] >> Ele [canto] vai agir.
+[12:46] Ele vai agir. >> [canto][música] >> Não sei quando, não sei [canto][música] como, mas
+[12:57] sei que ele vai >> [canto] >> agir. Não sei [música] quando, não [canto] sei como, mas sei
+[13:08] que ele vai agir. >> [música]
+[13:27] [música] >> O >> O meu [canto] Deus é especialista >> [canto] >> em
+[13:37] causas perdidas. Quando [música] eu quase >> [canto] >> desisti, >> [música] >> me abraçou
+[13:47] >> [canto] >> e disse assim: "Filho, eu estou aqui e [canto] hoje vou >> [música] >> cuidar
+[13:58] de ti. >> [canto] >> Para sempre vou >> [música] >> cuidar de ti".
+[14:06] Ele [música] vai [canto] agir.
+[14:11] Ele vai [música][canto] agir. Não sei como.
+[14:18] Não [canto] sei como, >> [música] >> mas sei que ele vai agir. Eu não [música] sei como.
+[14:28] Não sei [canto] como, mas sei que ele [canto] vai agir.
+[14:35] >> [música] >> Eu confio. [canto] >> [música] >> Eu confio. [canto]
+[14:49] Eu [música] confio.
+[14:55] Que ele vai [canto][música] agir. Eu confio.
+[15:02] >> [canto] [música] >> Eu confio.
+[15:07] >> [canto] >> Eu confio.
+[15:13] >> [música] >> Ele [canto] vai agir.
+[15:18] >> [música] [canto] >> Ele vai agir.
+[15:24] >> [música] >> Ele [canto] vai agir.
+[15:32] >> [música] >> Ele [canto] vai agir. Não sei quando, [canto][música] não sei como, mas sei [canto]
+[15:45] que ele vai agir. Não [canto] sei quando, não sei como, [música] mas sei que ele [canto]
+[15:56] vai agir.
+[16:08] >> [música] >> Amém, que Deus seja louvado.
+[16:38] >> Nós agradecemos a presença de cada um aqui. Seja bem-vindo, que Deus possa abençoar ricamente.
+[16:45] Nesse instante nós gostaríamos de convidá-los a todos aqueles que tiverem condições de se ajoelhar diante do nosso Deus, assim o façamos.
+[17:00] Querido e amável Deus, diante da tua presença, em nome do teu filho Jesus, >> [roncando] >> nós te agradecemos, Senhor, pela oportunidade que tu nos concedes de estarmos na tua casa,
+[17:11] em tão boa circunstância, apresentarmos o nosso corpo, a nossa vida diante de ti como um sacrifício santo e agradável.
+[17:21] Nós pedimos, Senhor, que venha abençoar cada um dos teus filhos aqui presentes, cada família representada. E que teu Espírito Santo esteja conosco.
+[17:30] Nós pedimos que venha nos tomarmos nas tuas mãos neste dia, abençoando a mensageira que tu escolheu para falar da tua palavra hoje.
+[17:40] E que nós possamos estar com os nossos ouvidos atentos para ouvirmos a tua palavra e guardarmos no nosso coração. Que esse culto seja de realmente um
+[17:50] culto de elevarmos a nossa vida, nos entregamos totalmente nas tuas mãos.
+[17:56] E neste momento nós prostamos, te adoramos em espírito e verdade.
+[18:01] E te agradecemos em nome do Senhor Jesus. Amém, Senhor.
+[18:24] >> [música] >> Chegou a hora de adorar [canto] ao Senhor.
+[18:31] >> [música] >> Chegou a hora de ouvir do seu amor.
+[18:36] Lindas [música] histórias que vem me ensinar a sempre [música] em Deus confiar. [canto] Chegou a hora de adorar ao [canto][música] Senhor.
+[18:49] Chegou a hora de ouvir do seu amor. Venha, amiguinho, comigo sentar e vamos
+[19:06] >> Oi, crianças. Quem respondeu só foi a Valéria? Só a Valéria falou oi para mim? Por que que vocês estão de mal comigo? Vou falar de novo. Oi, crianças.
+[19:18] Bom dia. Feliz sábado. Eu estou tão feliz hoje. Tem mais alguém feliz aqui?
+[19:27] Sim? E por que que vocês estão felizes?
+[19:33] Amém, glória a Deus. Hoje é que dia mesmo? Gabriel.
+[19:38] Hoje é que dia, Gabriel? Dia de? Dia do Senhor. Amém, gente. Hoje não é Hoje não é só sábado, hoje é o dia do
+[19:48] Senhor. E eu estou feliz porque Sabe quem é esse Senhor? Onde que ele está mesmo esse Senhor, gente? Hã?
+[19:56] No céu? Só no céu? E não onde mais que o Senhor está? Hã? Ah, no coração. No coração de todos nós,
+[20:07] no coração de todas as crianças. E sabe qual é o título da nossa historinha de hoje? Olha aqui, quem sabe ler? Crianças. Será por que que o título é
+[20:17] criança? Eu não sei. Nós vamos descobrir agora, combinado? Mas vocês têm que ficar quietinhos e prestar atenção, tá bom?
+[20:25] Tia Patrícia vai ler uma historinha pequenininha aqui da Bíblia e depois eu vou fazer pergunta. Quem souber responder mais vai ganhar um prêmio.
+[20:34] Combinado? Combinado? Então vamos lá então. Diz assim na Bíblia, ó. Então trouxeram algumas crianças até
+[20:44] Jesus. Olha, levaram as crianças até Jesus para que Jesus abençoasse as criancinhas. Olha que maravilha, gente. Se nós formos
+[20:55] até Jesus, o que é que acontece? Ele nos abençoa. Por isso que nós estamos aqui hoje para receber as bênçãos do nosso Deus. Mas olha mais o que que aconteceu?
+[21:07] Mas os discípulos os repreendiam.
+[21:12] Os discípulos não gostaram muito não. Que as crianças ficassem perto de Jesus não. Será por que gente? Será por que que os discípulos não queriam que elas ficassem perto de Jesus?
+[21:23] Porque as crianças ficavam correndo para lá e para cá. E os discípulos falaram: "Não, Jesus está aqui ocupado, tem que falar para esse monte de gente grande e essas crianças vem para cá e fica
+[21:34] correndo para lá e para cá, para lá e para cá e não deixa as pessoas prestar atenção na mensagem". E será como é que Jesus falou com eles gente? Será se é isso mesmo? As criancinhas não podem vir no colo de
+[21:47] Jesus? Será se é isso mesmo? Vamos ver aqui o que que Jesus falou. Aí Jesus falou assim ó.
+[21:55] É. Então trouxeram algumas crianças a Jesus para que ele as abençoasse, mas os discípulos os repreendiam. Jesus porém vendo isto ficou muito triste e indignado.
+[22:09] E disse-lhes: "Deixe que os pequeninos venham até mim, não os impeça porque dos tais é o reino dos céus". O que?
+[22:21] Que que Jesus falou mesmo gente? O que? O reino dos céus é de quem? O reino dos céus é de quem?
+[22:30] Ué, mas olha o que que Jesus falou aqui. Eu vou ler de novo acho que vocês não prestaram atenção. "Deixe que os pequeninos venham a mim e não os impeçam porque dos tais é o reino de Deus".
+[22:42] De quem é o reino? Gente, olha o que que Jesus falou.
+[22:49] Que o reino dos céus é das crianças. O coração de vocês se alegraram agora?
+[22:56] Por que? O reino dos céus é das crianças. Olha que benção. Mas Jesus continua falando aqui. Vamos ver o que é que ele falou? Então,
+[23:07] em verdade lhes digo, quem não recebeu o reino de Deus como uma criança, de maneira nenhuma vai entrar nele. Então, tomando as crianças nos braços e
+[23:21] impondo-lhes as mãos, as abençoava. Olha o que é que Jesus falou, gente?
+[23:27] Olha aqui para mim. Gabriel, ele disse que quem não for como uma criança, não vai entrar no reino do céu.
+[23:36] Mas como que as crianças são? Como que vocês são?
+[23:41] Vocês são teimosos? Não, misericórdia. Não, não, não, não, não. Teimosos não. Vocês são o quê, gente?
+[23:50] Vocês são obedientes. Vocês amam com todo o coração.
+[23:56] Vocês pedem desculpa quando vocês erram. Vocês se arrependem. Olha que gracinha!
+[24:04] Sabe? Gente, lá em casa, né, Isis? A Isis faz as coisas erradas, aí a vovó briga com ela e ela fala assim: "Vovó, você me desculpa"?
+[24:14] Né? Nem que ela vai fazer depois de novo, né? Mas ela sempre pede desculpa.
+[24:19] E nós devemos ser assim, como as crianças. Nós erramos todos os dias, mas sabe o que é que acontece? Nós temos sempre que confessar os nossos pecados a
+[24:29] Deus, a pedir de Deus perdão pelos nossos pecados. Sabe por quê, crianças? Porque Jesus falou sabe o quê? Que aqueles que não for como uma criança, não vai entrar no reino do céu.
+[24:42] E sabe quem foi que criou todos vocês, todos nós? Quem foi? Deus. Pai, mas nós somos tão diferentes.
+[24:50] A Valéria tem o cabelo caracolado. O Gabriel tem o cabelo liso.
+[24:56] Né? Eu tenho uma coisinha mais escura, vocês são mais clarinhos.
+[25:01] Pai, mas um só Deus criou todas as crianças? Será? Que que vocês acham?
+[25:08] Que que vocês acham, gente? Hã? Sim, gente, Deus criou todas as crianças, a de cabelo loiro, a de cabelo preto, aquela que tem uma coisinha mais clara, a que tem a coisinha mais escura,
+[25:21] a que tem um dente que já arrancou o dentinho, a que ainda nem arrancou o dentinho ainda. Deus ama, é, já arrancou, né? Deus ama todas as crianças. E diz que todas as crianças vão entrar
+[25:34] na onde? Se elas permanecerem bondosas e o?
+[25:41] Olha aqui o que que está falando aqui, eu vou ler para vocês aqui, ó, para vocês não esquecerem, presta atenção. Olha aqui.
+[25:49] As crianças não carregam orgulho no coração, elas se arrependem, elas se humilham e pedem desculpas aos outros com maior facilidade.
+[26:00] E uma criança boa de coração em tudo, ela mostra o amor de Deus. Olha o que que Jesus disse? Que uma criança boa de coração em tudo,
+[26:13] ela mostra o amor de Deus para as pessoas. Quem é bom de coração aqui? Quem é bom de coração? Levanta a mão assim, quem é bom de coração? Amém. Então nós vamos orar agora, mas antes,
+[26:26] olha aqui, ó. Antes nós vamos recolher as nossas ofertinhas, né? Para que que é a ofertinha mesmo, gente? Todo dia eu me esqueço para que que é. Para que?
+[26:40] Amém, glória a Deus, para levar Jesus a outras pessoas, né? Então vamos lá?
+[26:53] Ofertinha. não gastei à toa, >> [música][canto] >> dei para Jesus.
+[27:00] >> Ó, que coisa boa, adorar [canto] para Jesus.
+[27:05] >> É um privilégio. >> Construir igrejas e fazer colégios.
+[27:19] >> Vamos orar agora, então? Como é que faz para orar mesmo?
+[27:27] E o olhinho fica como? Ah. Querido Jesus, muito obrigado porque o Senhor nos ama, porque o Senhor nos criou
+[27:43] e o Senhor disse que o reino dos céus são das crianças, das crianças bondosas
+[27:54] e obedientes. Então, Senhor, nos ajude a ser bondosos
+[28:04] e a ser obedientes, porque queremos ir morar no céu com o Senhor.
+[28:14] Obrigado porque o Senhor tem nos dado tudo o que precisamos. Que o Senhor use
+[28:25] esta ofertinha para levar o teu amor a todas as crianças. Em nome de Jesus,
+[28:38] amém. Muito bem.
+[28:45] >> [música] [canto] [música]
+[29:14] [música][canto]
+[29:26] >> Eu orei pelo meu esposo durante 14 [música] anos, mas 14 anos também foi o tempo que Deus esperou por mim.
+[29:34] >> Ali eu entendi que Deus fazia tudo por mim. Por que não se entregar [música] a Deus, esse Deus tão maravilhoso?
+[29:45] >> Depois de toda aquela situação que nós passamos, eh, o que eu podia fazer era orar.
+[30:00] >> Provai e vede, histórias de fé e fidelidade.
+[30:05] Pagar para ver.
+[30:10] >> A minha história com Deus e com a igreja adventista começou num bar. Você acredita?
+[30:22] Eu tinha 11 anos de idade quando o vizinho da minha família, que era adventista, >> [música] >> entrou num bar e encontrou meu pai bebendo. Eles começaram a conversar e ele falou de Jesus para o meu pai. Nós começamos a estudar a Bíblia com ele
+[30:35] e nossa família se batizou. Daí eu fui morar no lar de meninas da Golden Cross em Ortolândia. Eu estudei na escola adventista de São Paulo quatro anos e depois no IAP no Paraná, Maringá.
+[30:49] Eu voltei para Minas e fiquei fora da igreja durante 14 anos.
+[30:54] Mas a semente que foi plantada no meu coração de menina, ela criou raízes.
+[31:02] Em 2007 eu conheci o Sérgio e a gente se casou. Sem mais nem menos, eu comecei a sonhar que estava voltando para o colégio interno.
+[31:09] >> [música] >> Esses sonhos se repetiam diariamente. Daí eu disse: "Amor, acho que Deus está me chamando para voltar para a igreja".
+[31:15] E convidei ele, falei: "Bem, vamos comigo para você me dar força". Então ele foi comigo, nós achamos a igreja, assistimos o culto, mas depois eu não tive forças para voltar.
+[31:26] >> A minha história de compromisso com Deus começa numa delegacia. Fui acusado de uma coisa que eu não fiz.
+[31:35] >> Nessa [música] época eu já tinha voltado para a igreja e eu estava participando de uma vigília de oração. >> [música] >> Quando eu recebi a ligação do meu cunhado, ele me disse que eu precisava do dinheiro para pagar a fiança. Mas se a fiança não fosse paga naquela
+[31:47] noite, o Sérgio seria transferido para a penitenciária e ficaria 40 dias sem comunicação. Naquele momento eu fiquei desesperada e eu ouvi uma voz que dizia para mim: "Liga para a Neusa que ela tem esse
+[31:59] dinheiro lá". Eu liguei e expliquei a situação para ela e ela disse que eu podia buscar o dinheiro. Eu consegui pagar a fiança [música] e voltei para casa com o Sérgio.
+[32:11] No dia seguinte, quando eu fui devolver o dinheiro, ela me falou que ela ia aquele dia estava separado para ela pagar um funcionário e era exatamente a quantia que eu precisava. >> Ali eu entendi que Deus fazia tudo por
+[32:23] mim. E eu pensei: "Por que não se entregar a Deus, esse Deus tão maravilhoso, glorioso?"
+[32:31] Hoje eu sou um servo de Deus.
+[32:37] >> Quando tudo isso aconteceu, eu estava muito envolvida com as coisas da igreja e acabei deixando meu esposo em segundo plano.
+[32:46] Então eu fiz um propósito com Deus de orar durante 40 dias. E na metade [música] da desse propósito de oração, Deus falou para mim que eu estava agindo errado,
+[32:56] que eu precisava incluir o meu esposo em todas as programações da igreja que eu fosse participar. Quando eu terminei o meu propósito de oração, eu recebi [música] o convite do pastor Paulo para fazer a parte da
+[33:07] equipe distrital de mordomia. Pois [música] bem, eu disse ao pastor que eu aceitava, mas com uma condição, que o meu esposo fizesse parte da equipe.
+[33:16] Pastor Paulo disse, falou assim: "Ó, irmã, não é costume nosso da igreja colocar um membro que não é batizado para participar de nenhum [música] cargo da igreja, principalmente de mordomia". Mas ele falou assim: "Ó, vamos pagar
+[33:27] para ver. Vamos colocar o Sérgio e aí vamos ver o que que vai acontecer".
+[33:35] O meu marido já era [música] adventista há muito tempo. O batismo foi tanta confirmação da decisão [música] do Sérgio de ser discípulo de Cristo como a
+[33:45] confirmação de que Deus ouve e atende as nossas orações.
+[33:52] Eu orei pelo meu esposo durante 14 anos, mas 14 anos também [música] foi o tempo que Deus esperou por mim.
+[34:03] Nunca desista de orar pelas pessoas que você ama, mas também [música] traga sua família para trabalhar para Deus, porque para nós é um privilégio estarmos na presença de Deus e trabalhar para Ele.
+[34:18] Nós adoramos um Deus bondoso. Provai e vede.
+[34:24] >> Agora chegou a hora de adorarmos juntos através dos dízimos e ofertas.
+[34:45] >> [música]
+[34:56] >> Por amor deponho [música][canto] aos seus pés minha gratidão
+[35:08] meu louvor [música] a ti eu renderei de todo o coração.
+[35:18] >> [música] >> Meus talentos, minha oração minha [música] fé, meu louvor
+[35:33] graças dou pois tudo vem de ti, >> [música] >> Jesus mantenha >> [canto] >> em nós
+[35:45] vem >> [música] >> a ti ofertar meu viver, >> [música] >> meu coração
+[35:57] devolver >> [música][canto] >> o que pertence a ti, Senhor. [música][canto]
+[36:10] Mereço >> [música] >> sem eu merecer peço a Deus >> [canto] >> o teu perdão
+[36:22] tua paz, o teu amor em salvar.
+[36:45] >> Bom dia, igreja. Feliz sábado a todos.
+[36:50] Oremos. Senhor Jesus, nós te louvamos, te agradecemos pela oportunidade de estarmos na tua casa e te pedimos, ó Deus, nesse momento, que traga as tuas bênçãos para todas as
+[37:06] pessoas que contribuíram para o mover da tua casa. Abençoa todas as pessoas que
+[37:16] deram suas ofertas, trazer os seus dízimos, que nunca venha a faltar. Em nome de Jesus nós te pedimos. Amém.
+[37:51] >> Feliz sábado, igreja. Nesse momento eu convido vocês, pode colocar, a adorar juntamente comigo.
+[37:59] Essa música é uma oração e somente o nosso Deus, ele é o único de receber toda adoração, toda honra e toda glória. Então eu convido você a juntamente [música] comigo adorarmos a esse Deus.
+[38:10] Pode pôr no telão, por favor.
+[38:20] O único que é digno [música] de receber [canto] a honra e a glória, a [música] força e [canto] o poder.
+[38:38] Ao [canto] eterno e imortal, invisível, [canto] mas [música] real, ministramos [canto] o louvor.
+[38:51] >> [música] >> Ao único que é digno [canto] [música] de receber
+[39:02] a [música] honra [canto] e a glória, a força e o poder.
+[39:08] >> [canto] [música] >> Ao eterno e imortal, [canto] invisível, mas [música] real,
+[39:21] ministramos [canto] o louvor.
+[39:27] Coroamos a ti, [canto] ó rei Jesus. [música] Coroamos
+[39:40] a ti, [canto] ó rei Jesus. >> [música] >> Adoramos [canto] o teu nome, [música] nos rendemos aos teus [canto] pés,
+[39:55] consagramos todo [música] [canto] o nosso ser a ti. >> [música] >> Ao único [canto] que é digno
+[40:08] de receber. [música] Só ele é digno. A honra [canto] e a glória, a força [música] e o poder.
+[40:18] >> [canto] >> Ao rei todo poderoso, >> [música] >> ao rei eterno, [canto] imortal, invisível, mas real >> [música]
+[40:30] >> a ele [canto] ministramos o novo. Adore comigo. Coroamos
+[40:42] a ti, ó rei. Coroamos a ti.
+[40:54] Adoramos [música] esse nome. Adoramos [canto] o teu nome, nos rendemos aos teus pés,
+[41:04] >> [canto] >> consagramos [música] todo o nosso ser [canto] a ti.
+[41:12] E nós o coroamos. [música] Coroamos >> [canto] >> a ti, ó rei Jesus.
+[41:21] Coroamos a ti, [canto] ó rei Jesus. [música]
+[41:31] Adoramos o teu nome, nos rendemos aos teus [canto] pés.
+[41:44] Consagramos [canto] todo [música] o nosso ser a ti. Eu consagro [canto] todo o meu ser
+[41:57] a >> [canto] >> ti. >> [música] >> Amém.
+[42:58] >> Muito grata a Deus por esta oportunidade que Ele me concedeu de estar na casa do Senhor nesta manhã e ainda mais feliz porque hoje nós
+[43:08] estamos iniciando a nossa semana de evangelismo do mini E ali está o nosso tema da semana vida que eleva e tudo que eu desejo é que
+[43:19] Deus Ele possa elevar a minha e a sua vida, mas isso só vai acontecer se você vier e participar conosco durante toda essa semana. Deus Ele quer falar a
+[43:31] pessoas, Deus não quer falar para bancos vazios, Deus quer falar para pessoas e Ele diz: "Eu preparei o caminho, agora tudo que te resta fazer é andar por
+[43:41] Ele". Eu quero convidar aqui a nossa mensageira, a nossa irmã Leia.
+[43:48] Quero que saiba irmã Leia que é um prazer para nós recebê-la aqui, né, e tê-la como mensageira do Senhor. A irmã Leia aceitou o nosso convite para trazer
+[43:59] a mensagem durante toda a semana, mas devido a alguns acontecimentos ela irá poder estar conosco somente hoje e amanhã, Mas não é por isso que a nossa semana de evangelismo irá deixar de acontecer,
+[44:13] porque afinal de contas o Senhor tem mensageiras em todos os lugares e eu tenho certeza que aqui mesmo dentro desta igreja o Senhor levantará grandes mulheres dispostas a testemunhar da sua graça e do seu amor.
+[44:30] Que Deus a use, irmã Léia. >> Um bom dia. Um feliz sábado.
+[44:39] Eu conheço alguns. Obrigada. E eu sou igual a Jeane, assim, eu ando bastante.
+[44:46] É. Eu conheço alguns rostos, né? Eu vim poucas vezes aqui.
+[44:53] Com meu esposo, acho que o umas três ou quatro vezes.
+[44:59] No dia da apresentação do pastor Wilker. A irmã me convidou para compartilhar da palavra de Deus. Durante toda a semana.
+[45:09] Mas sabem que o homem faz planos, mas quem cuida de tudo é Deus, né? Estava tudo certo para eu fazer toda a
+[45:21] semana. Mas na terça-feira meu esposo foi nomeado a evangelista lá na MS. Na Associação Mineira Sul.
+[45:31] Então na segunda-feira nós já estamos indo procurar casa. Né? Porque o novo pastor tem que ir para nossa casa, então.
+[45:41] Nós vamos Nós vamos na segunda-feira. Né? Na terça-feira nós temos que estar lá na na Associação Mineira Sul.
+[45:51] Eu, desde terça-feira que eu choro, né? É, eu eu já eu sei, eu me adapto muito rápido. Muito rápido. Qualquer lugar que eu vou,
+[46:04] mas a gente deixa, o nosso coração fica dividido, né? Porque nós deixamos amigos, nós deixamos pessoas que a gente acaba compartilhando a nossa vida, né? Então são pessoas que também
+[46:17] fazem parte do nosso dia a dia.
+[46:22] E ao ouvir durante eu vindo para casa, para casa não, de casa para a igreja,
+[46:32] eu fiquei pensando para quem eu iria falar hoje, né? E geralmente é bom pregar assim, que eu consigo ver quem,
+[46:45] alguns eu conheço, mas eu gostaria de quem são os amigos que nos visitam?
+[46:50] Os amigos não adventistas que são, que não são batizados, que vem aqui para adorar a Deus, mas vem para, porque um amigo trouxe.
+[47:03] Posso ver? Posso? Quem é um amigo que está nos visitando hoje? Queridos, o evangelismo do Ministério da
+[47:13] Mulher, só a palavra já diz, evangelismo.
+[47:20] Isso significa que nós temos que evangelizar.
+[47:25] Eu não tô dizendo que como igreja nós não precisamos receber a palavra de Deus. Mas evangelizar é você trazer alguém que você ama. Alguém que se afastou dos caminhos do
+[47:37] Senhor. Alguém que você tem orado, sabe as cinco pessoas que você tem orado, que você colocou naqueles papéis, que em todas as
+[47:48] reuniões de treinamentos, o evangelismo, sabe essas pessoas?
+[47:54] São são que precisam estar aqui durante toda esta semana.
+[47:59] Eu não estou dizendo que você não precisa estar aqui, você e mais uma e mais duas e mais três. Porque é isso.
+[48:08] Essa é a proposta do evangelizar. Queridos, eu gostaria que vocês entendessem que não é uma semana de oração, não.
+[48:18] Não é. Essa semana é uma semana de pregação do evangelho. É para re resgatar pessoas, é para que você traga pessoas para terem um encontro com Cristo Jesus.
+[48:33] É para isso que está ali no calendário da igreja, de toda união, de toda divisão. Essa semana de evangelismo do Ministério da Mulher. Você está entendendo?
+[48:44] Então, a partir de amanhã, convide alguém.
+[48:50] Se a pessoa falar assim: "Eu amo os irmãos da igreja central Sabem por quê? Porque eles se comprometem com as pessoas, eles dizem: "Olha, eu vou passar lá. O culto é às 19:30, 7:10,
+[49:04] 7:15 eu passo na tua casa". Quando nós estávamos em Betim, o nosso carro era cheio de era eu e as crianças, nós íamos a pé para a igreja, mas o nosso carro ia cheio porque o meu esposo ia buscá-los.
+[49:19] Vocês entenderam que esta semana é de evangelizar?
+[49:24] Porque nós precisamos compartilhar do que nós já sabemos.
+[49:31] Eu gostaria de que vocês abrissem as vossas Bíblias no livro de Lucas, o Evangelho de Lucas, capítulo 7.
+[49:45] Lucas, capítulo 7. Amém?
+[49:53] E o verso 36.
+[49:59] Você pode abrir o seu celular na sua Bíblia.
+[50:04] Você pode abrir a sua Bíblia e ler junto com o seu amigo, o seu irmão que está ao lado. Quando eu cheguei na igreja Adventista aos 10 anos de idade,
+[50:17] eu me encantei pela igreja porque os meninos da igreja, eles sabiam a Bíblia e os versos de cor e eu falei: "Eu quero ser igual".
+[50:29] Eu só tinha 10 anos de de idade. Fui numa igrejinha lá em frente ao Rio Madeira, lá no Amazonas. Enquanto vocês abrem a Bíblia, eu nasci
+[50:41] na floresta amazônica. No meio da selva amazônica.
+[50:47] Num lago chamado, num rio chamado Paranã do Ariá.
+[50:54] E eu jamais imaginei que Deus me faria casar com um homem que se torna, eu nunca mais imaginei casar com um pastor.
+[51:04] Mas eu jamais imaginei que Deus me levaria a um outro país, que eu aprenderia a falar a falar outro idioma,
+[51:14] que eu poderia pregar em várias igrejas, em vários estados. Eu conheço mais, eu nem conheço as cidades próximas onde eu nasci.
+[51:27] Isso tá dizendo que Deus pode fazer coisas incríveis na vida de alguém.
+[51:34] Amém? Encontraram? O verso é o 36. Fechem os vossos olhos e vamos falar com
+[51:44] Deus. E deixem que o Espírito Santo fale ao nosso ouvido, mas também ao nosso coração.
+[51:53] Querido Deus e maravilhoso Pai, honrado, glorificado e exaltado seja o teu nome.
+[51:59] Aqui este Senhor está a tua igreja nesta manhã de sábado para te adorar, para prestar culto de adoração a ti. E neste momento, Senhor, nós estamos com
+[52:11] a palavra aberta para que o Senhor fale conosco.
+[52:16] E para que nós possamos sair daqui renovados pelo poder do teu Santo Espírito. Em nome de Jesus, amém.
+[52:27] A pecadora. A pecadora que ungiu os pés de Jesus. O verso 36. Convidou um dos fariseus para que fosse jantar com ele. Ele quem?
+[52:42] Jesus entrando na casa do fariseu, tomou o lugar à mesa. E eis que uma mulher da cidade, chamada como?
+[52:51] Como igreja? Uma mulher da cidade chamada pecadora, sabendo que ele estava à mesa na casa do fariseu,
+[53:01] levou um vaso de alabastro com unguento.
+[53:07] E estando por trás, aos seus pés, chorando, regava-os com suas lágrimas e enxugava com seus próprios cabelos. E beijava-lhe os pés e ungia com
+[53:23] unguento. Ao ver isto, o fariseu que o convidara disse consigo mesmo: "Se este fora profeta,
+[53:34] bem saberia quem e qual é a mulher que lhe tocou, porque é pecadora. Dirigiu-se Jesus ao fariseu e lhe disse:
+[53:46] "Simão, uma coisa tenho a dizer". Ele respondeu: "Dize-me, mestre".
+[53:54] "Certo credor tinha dois devedores. Um lhe devia Um lhe devia 500 denários e outro 50. Não tendo nenhum dos dois com que pagar,
+[54:09] perdoou-lhes ambos. Qual deles, portanto, amará mais?"
+[54:15] Respondeu-lhe Simão: "Suponho que aquele a quem perdoou mais". Replicou-lhe: "Julgaste bem". E voltando-se para a mulher,
+[54:31] disse a Simão: "Vês esta mulher? Entrei em tua casa e não me deste água para os meus pés. Esta, porém, regou os meus pés com
+[54:43] lágrimas e enxugou com seus próprios cabelos. Não me deste ósculo.
+[54:51] Ela, entretanto, desde que entrei, não cessa de beijar-me os pés.
+[54:58] O verso 46. Não me ungiste a cabeça com óleo, mas ela está com bálsamo.
+[55:08] Mas perdi perdi. Verso 46. Não me ungiste minha cabeça com óleo, mas esta com bálsamo ungiu os pés.
+[55:18] E o verso 47. Por isso te digo: "Perdoados lhe são os seus muitos pecados, porque ela muito amou.
+[55:29] Mas aquele a quem pouco se perdoa, pouco ama".
+[55:35] Então disse à mulher: "Perdoados são os seus pecados".
+[55:40] Os que estavam com ele à mesa começaram a dizer entre si: "Quem é este que até perdoa pecados"? Mas Jesus disse à mulher:
+[55:52] "A tua fé te salvou. Vá em paz". Amém?
+[55:58] >> Amém. >> Amém por isso, mas eu quero que nós vamos ficar com versículo 40 e 47.
+[56:07] "Por isso te digo: perdoados são os seus muitos pecados, porque ela muito amou. >> [risadas] >> Mas aquele quem pouco se perdoa, pouco se ama".
+[56:20] Perdão.
+[56:27] Uma palavra pequena, mas com grande significado.
+[56:36] Você tem facilidade de pedir perdão? Quem tem facilidade de pedir perdão?
+[56:43] Quem tem? Queridos, eu não tenho facilidade de pedir perdão.
+[56:50] Eu não tenho. Eu oro tanto: "Senhor, me ajuda". Mas também quando eu perdoo, eu esqueço.
+[57:02] E eu preciso trabalhar isso. Por isso nós somos seres humanos imperfeitos e nós precisamos trabalhar. É difícil eu me ofender.
+[57:13] E também é muito difícil eu discutir com alguém.
+[57:19] Às vezes, eu não me exalto. Muito raro.
+[57:26] Do jeito que vocês me veem entrar, sentar ao lado do meu esposo, isso sou eu.
+[57:32] Vocês nunca vão ver "Oi, tudo bem?" Esse é o Jean.
+[57:38] Que chega, cumprimenta todo mundo, mas é dele. Eu sou Eu sou assim.
+[57:46] Tranquila. Mas se tocam nos meus filhos e falam da minha mãe,
+[58:00] a gente muda de situação. Ou quando falam da minha igreja e que não conhecem minha igreja.
+[58:09] Tem vezes que dá Ontem eu tava vendo um podcast e ouvi algumas mensagens que deu vontade de entrar no celular e pegar esse aqui.
+[58:18] Nem Nem buscou a conhecer. Você é assim também?
+[58:24] Às vezes nós queremos defender a igreja, nós queremos defender a Jesus.
+[58:30] Ele não precisa de defesa. Se nós o testemunharmos com as nossas vidas, Jesus não precisa de defesa.
+[58:42] Amar até doer. Você já amou até doer? Amar dói?
+[58:49] Irmã Irmãos, amar dói? Sim?
+[58:55] Me diga, qual foi a dor profunda que você sentiu por amor?
+[59:02] Qual foi? Você já amou até doer? Queridos, o amor mais dolorido, eu eu
+[59:13] creio e o único, o que foi cuspido na cara, o que levou grandes chicotadas, o que foi
+[59:24] julgado, o que foi pregado na cruz.
+[59:30] O que disseram: "Tu não é Deus?" "Tu não é o filho de Deus?
+[59:35] Salva-te a nós e a ti mesmo." Esse Esse amor foi dolorido. E não foi só por uma pessoa.
+[59:46] Foi por mim e por você, nós pecadores. E por isso que Lucas 7:47 fala: "Por isso afirmo a você que muitos
+[59:58] pecados dela foram perdoados porque ela muito amou. Mas aquele a quem pouco se perdoa, pouco ama." Jesus
+[1:00:08] Ele está à mesa e ele chega lá na casa de Simão. Um religioso de coração fechado, num jantar,
+[1:00:18] seguia as regras sociais, tudo perfeito. De Simão não se sabia muita coisa, sabia que ele era um religioso e como religiosos nós tratamos de cuidar muito
+[1:00:31] bem da nossa vida religiosa, é ou não é?
+[1:00:37] Sabe, nós cuidamos tão bem que nós dizemos para os nossos filhos, pelo menos eu falo isso falo isso para os meus filhos e falava desde bem pequenos: "Olha, cuidado com o que você fala, cuidado com o que você
+[1:00:50] ouve, cuidado com o que você come, cuidado." Cuidado com quem você vai andar e cuidado com o que você vai fazer.
+[1:01:02] Porque as pessoas nunca vão dizer: "Olha, foi o Gustavo que fez." Eles vão dizer assim: "Olha, foi o filho da Léia, foi o filho do pastor Jean, foi o filho." Não é, é ou não é? É ou não é, igreja?
+[1:01:15] Eles vão falar isso. E para Deus, para Jesus, ele não vai dizer, deixa eu eu lem, eu vou citar alguns nomes porque eu não conheço
+[1:01:25] muitos. Então, perdão Soraya, mas eu te vou te usar.
+[1:01:31] Soraya, quem é a Soraya? A Soraya não é cristã, não é filha de Deus? E por que que ela faz isso?
+[1:01:38] Queridos, eles nunca vão dizer, a Soraya fez isso, ele vai dizer, a crente, é adventista do sétimo dia, é a filha de Jesus.
+[1:01:49] É ou não é? E ali tava Simão. Perante a sociedade, um homem
+[1:01:59] 10. Porque ninguém conhecia o coração de Simão. Ele convidou a Jesus para ir a sua casa e as pessoas seletivas, os seus amigos. Você só come com quem é seu amigo. Você
+[1:02:15] convida alguém que você não conhece para ir a sua casa? Não. Não conhece. Eu vou abrir um parênteses aqui. E é por isso que nós só convidamos para o evangelismo, para quem, quem é
+[1:02:28] nosso amigo, que nós temos a liberdade de poder dizer, não, 7:10, 7:15, eu passo na tua casa. Fecho parênteses.
+[1:02:38] >> [roncando] >> E ali tá Simão na sua casa. Mas aí de repente
+[1:02:48] entra uma mulher que não foi convidada. E ela entra em silêncio, mas de repente sente-se um cheiro muito forte
+[1:03:03] de um perfume. E ela entra chorando, abraça Jesus pelos, por trás, chora, molha os pés de Jesus com lágrimas e seca-lhe com os cabelos longos.
+[1:03:19] >> [suspirando] >> E eu fico imaginando essa cena. E eu fico imaginando o Simão olhando para aquela cena e disse assim: "Ai, quem? Se ele soubesse quem é essa mulher".
+[1:03:34] E Jesus olha para Simão, não só vendo, mas ouvindo todos os seus pensamentos e o que passava no coração de Simão.
+[1:03:47] E aí Deus, Jesus conta a história que eu acabei de ler.
+[1:03:57] Jesus responde em voz alta e explode e expõe o orgulho de Simão. E aí ele conta a história.
+[1:04:11] Aquela pequena história das duas pessoas que deviam, um 50, outro 500,
+[1:04:21] que eu acabei de ler. Sabe, Simão estava com a casa linda,
+[1:04:34] limpa, cheia de comida, mas vazio.
+[1:04:41] Maria saiu cheia do que nunca teve, uma nova identidade com Cristo. Sabe, queridos, quando nós conhecemos a
+[1:04:51] Cristo, quando nós somos perdoados, porque Deus falou para ela que perdoados são os seus pecados, nós somos transformados, nós somos novas pessoas
+[1:05:01] em Cristo Jesus. A vida passada já não mais importava para ela.
+[1:05:09] Aí E temos na igreja uma doutrina de salvação.
+[1:05:15] O amor não é apenas o caminho até a salvação. É a evidência máxima de que já aconteceu.
+[1:05:23] Porque pela graça vocês são salvos mediante a fé. Isto não vem de vocês, é dom de Deus. Não de obras.
+[1:05:32] Para que ninguém se glorie. Efésios capítulo dois e versos oito e nove.
+[1:05:41] Deixa eu fazer uma pergunta para vocês.
+[1:05:46] Nós estando nos preparando para o céu, pois teremos novo coração?
+[1:05:55] Ou nós já temos um novo coração aqui para irmos para o céu?
+[1:06:02] Queridos, nós precisamos ter um novo coração aqui agora para irmos para o céu. Quem quer ir para o céu?
+[1:06:10] Mas quem quer morrer para ir para o céu? Você quer morrer?
+[1:06:17] Queridos, todos nós queremos ir para o céu, mas nós temos medo da morte.
+[1:06:23] É ou não é? Você tá Se alguém chegar para você, olha, você vai morrer agora porque você vai morrer para o céu, você vai dizer que não. No final de semana passada, Jean foi
+[1:06:34] fazer um batismo em Monte Carmelo. A 40 km dali, numa fazenda.
+[1:06:41] Logo após nós fomos para Patrocínio. Jean tava muito cansado, tem aquele pare e siga. E tava ali um tempão o caminhão e Jean cochilou. Eu disse, nossa, eu dormi, né? Eu disse, não, pode dormir, quando
+[1:06:53] seguir eu te chamo. Fomos para Patrocínio e teve um culto muito bom ali
+[1:07:03] na igreja. Ele disse, nós não vamos voltar hoje.
+[1:07:08] Nós vamos dormir em Patrocínio porque eu estou muito cansado". E eu falei: "Olha, nós não precisamos chegar muito tarde porque eu trabalho à tarde". Ele disse: "Não, a gente sai umas 9:00, dá tempo de
+[1:07:19] dá tempo". Aí nós saímos umas 9:40 e pegamos a estrada. E viemos embora, conversando, cantando.
+[1:07:29] De repente, me sai um louco cortando os caminhões.
+[1:07:35] 100 m da nossa frente, ele não consegue jogar. Eu falei: "Agora que eu vou morrer". Milésimos de segundo eu pensei só nos meus três filhos. Pedi perdão por todos os meus pecados.
+[1:07:47] Ele jogou muito rápido para o acostamento, mas o meu coração parece que saiu pela boca. Eu tremia. Eu tremia e chorava.
+[1:07:57] E Jean olhou para mim e falou assim: "Nem de branca você está igual a um papel". Ele falou: "Ele que se cuide, porque eu é que não vou sair daqui". Porque para nossa esquerda tinha vários
+[1:08:09] caminhões. E aí nós viemos nós viemos conversando.
+[1:08:14] A gente quer ir para o céu, mas não quer morrer, né? Não agora.
+[1:08:19] Queridos, nós queremos nós queremos ir para o céu, mas nós não estamos preparados para morrer.
+[1:08:29] Porque muitas vezes nós estamos tão distantes da nossa realidade de estar em comunhão com Deus que nós não queremos morrer.
+[1:08:37] Só que às vezes nós queremos nós não somos como uma como esta mulher pecadora. Que dá tudo.
+[1:08:47] Que deu tudo que ela tinha para receber uma só palavra do amor de Jesus: Perdoados estão os teus
+[1:08:59] pecados. Foi isso que ela saiu dali radiante porque os pecados daquela mulher eu imagino que seja eram imensos que
+[1:09:09] pesavam as suas costas, os seus pensamentos e o seu coração.
+[1:09:14] E quando ela ouve do Salvador perdoados estão os os teus pecados, ela estava livre porque nós somos livres quando nós somos perdoados por Cristo Jesus.
+[1:09:27] Nós somos livres, queridos, nós somos livres. Nós não somos prisioneiros deste mundo. Nós não somos prisioneiros de Satanás porque nós já entregamos o nosso
+[1:09:38] coração a Jesus quando nós passamos pelas águas do batismo.
+[1:09:44] Queridos, eu acredito que você também quer tirar outras pessoas das garras de Satanás para trazer aqui
+[1:09:57] para passar por por uma transformação, para ouvir-te Cristo Jesus perdoados estão os teus pecados.
+[1:10:08] E foi isso que aquela mulher se sentiu.
+[1:10:14] Sabe, aqui contam uma história que diz o seguinte: Era véspera de Natal. Uma terra marcada pela guerra, uma jovem, uma jovem senhora rejeitada por todos caminhava sem rumo.
+[1:10:30] O bebê estava a ponto de nascer, mas nenhuma casa acolheu.
+[1:10:37] Sem teto, sem roupas, ela deu à luz sobre uma ponte.
+[1:10:42] E de repente ela tira sua roupa, tira a sua jaqueta, tira o seu bebê, tira a sua saia e envolve o bebê. E pela manhã um missionário encontra o
+[1:10:55] bebê salvo pelo amor sacrificial de uma mãe. Anos depois, ao conhecer sua história, o menino tirou suas roupas diante do mesmo rio e orou:
+[1:11:07] "Senhor, ajuda-me a entender quanto frio mamãe sentiu por mim". Será que já oramos assim?
+[1:11:17] "Senhor, ajuda-me a entender quanto amor custou a minha salvação?"
+[1:11:24] Hoje o céu se chama para amar assim até doer.
+[1:11:30] Até quebrar, até transformar.
+[1:11:39] Sabe, queridos, amor é o vaso que se quebra para perfumar o mundo.
+[1:11:47] A mulher da história não foi convidada.
+[1:11:52] Ela apenas entrou. Não falou, apenas adorou. Não foi aceita pelos homens, mas foi acolhida por Cristo. Ela não levou um argumento, ela levou um
+[1:12:07] frasco e quebrou tudo aos pés de Jesus.
+[1:12:13] Os muitos pecados dela foram perdoados porque ela muito amou.
+[1:12:19] Simão ofereceu o julgamento, Maria ofereceu perfume.
+[1:12:24] Jesus não a escolheu, o religioso da casa escolheu o coração forasteiro quebrado. Porque o céu prefere o aroma do
+[1:12:36] arrependimento do que o som da arrogância. É isso.
+[1:12:46] Queridos, e o amor é fruto, não é fábrica.
+[1:12:56] É fruto e é fruto do espírito. Você não ama obrigado.
+[1:13:04] Você ama obrigado? Quem casou obrigado?
+[1:13:09] Quem casou obrigado, gente? Assim, olha, você vai casar, você Obrigado, quando você casa obrigado, você planeja uma festa de casamento com antecedência? Um salão, você compra um vestido de
+[1:13:22] noiva, você faz todos os preparativos, você convida as pessoas que irão estar ali com você. Isso é obrigado? É obrigado, igreja? Não.
+[1:13:35] Você faz isso, você faz um grande investimento por amor.
+[1:13:40] >> [choro] >> Você só investe em algo quando tem amor. Não há nada que nos faça amar tanto
+[1:13:52] quanto orar por alguém. Escreveu o William Levy. Às vezes a gente não sente nada.
+[1:14:02] Mas a oração acende o que está apagado. Você crê nisso?
+[1:14:09] Telma Brenda começou orando por um pequeno grupo. Seu coração já se despertava para fazer algo maior por
+[1:14:19] Jesus. Só que ela ela não pregava, ela não cantava, ela só orava.
+[1:14:28] E orava com tanto amor e tanto desejo de um dia fazer mais por Jesus que começou a florescer. Enfrentou desafios, acreditou no poder
+[1:14:40] de Deus e superou suas a sua timidez. Hoje ela Ela o Ministério da Mulher da Igreja Adventista do Estado de São Paulo com mais de 2.000 congregações.
+[1:14:52] Seu trabalho é inspirador e tudo começou com uma oração.
+[1:15:01] Sabe, essa mulher aqui de 1,51 que eu falei que nasceu lá na selva amazônica?
+[1:15:13] Eu tenho mais oito irmãos.
+[1:15:18] Eu não tenho mais pai, eu não tenho mais mãe. Eu me batizei, eu conheci a Igreja Adventista aos 10 anos de idade e me batizei aos 16.
+[1:15:30] E não foi fácil, queridos, não foi fácil.
+[1:15:35] Por que é que eu vou falar isso? Porque eu vou falar de perdão. Ao me batizar e eu não me batizei com o primeiro estudo.
+[1:15:46] Eu estudei vários estudos.
+[1:15:51] Lá no Amazonas tem um festival chamado fol- folclore.
+[1:15:56] Um festival folclórico. De boi bumbá. Garantido e Caprichoso. E meu coração assim, se eu ouvir Obrigada, irmão.
+[1:16:08] Se eu ouvir as toadas de boi que são chamadas de toadas.
+[1:16:16] E não tem nada, e não tem nada Como é que eu falo? As roupas são muito decentes. Por que tá falando de um folclore da
+[1:16:27] região. Gente, eu ia em todos as festas folclóricas. Todas.
+[1:16:37] E enquanto eu estudava a Bíblia eu passei anos indo na escola, na Igreja adventista, eu ia todos os sábados, eu ia, eu cantava, eu fazia, ensaiava no
+[1:16:47] coral, domingo eu tava na missa. Por uma única razão.
+[1:16:52] A minha família era católica. E a minha mãe falava assim: "Cuidado com esses crentes". E eu fui morar na casa de quem? Dos crentes.
+[1:17:01] Dos 16, dos 16 anos aos meus 22 anos, eu morei na casa do ancião da igreja.
+[1:17:09] Eu trabalhava ali com eles. E até que o Espírito Santo falou e falou, olhou na minha cabeça, falei: "Eu preciso me batizar".
+[1:17:18] No dia que eu me batizei, eu me batizei no rio.
+[1:17:24] E eu acho que Satanás também não queria que eu batizasse não, porque eu caí de bicicleta. Nossa, que eu voei pelo guidom, que eu ralei o joelho inteiro, mas batizei assim mesmo.
+[1:17:35] E aí chegou dezembro, porque eu tinha que contar pra minha mãe que eu tinha me batizado. Só que os fofoqueiros já sabe, sabe que que é dar notícia?
+[1:17:46] E minha mãe, eu cheguei em casa, minha mãe recebeu muito bem, minha mãe muito brava. Meu pai era tranquilo.
+[1:17:54] Quando no fim do dia, minha mãe me colocou de joelho assim, ao pé da cama, e falou assim: "Eu soube que agora tu é crente?"
+[1:18:04] Falei: "Sim". Nossa, mas minha mãe, ó, falou e falou e falou.
+[1:18:12] E o meu pai deitado na rede, meu pai não falava nada.
+[1:18:17] Minha mãe me proibiu de falar com os meus irmãos, dos meus irmãos se aproximarem de mim.
+[1:18:25] E me proibiu também de, e eu tinha que voltar, né? Porque eu morava, eu, minha mãe morava no interior e eu morava na cidade, eu tinha que voltar pra estudar e pra trabalhar. Ela disse: "Você que se vire como é que você vai
+[1:18:35] voltar". E eu só lembrava dos textos bíblicos.
+[1:18:44] Eu não falava, mas eu pensava. Minha mãe falou assim: "Eu prefiro um cachorro aqui dentro de casa do que a tua presença. O que você
+[1:18:54] prefere? A minha benção ou o seu Deus?" E vocês acham que eu ia responder para minha mãe? Nunca. Mas aqui no meu coração gritava com toda a força: "Jamais você me Porque eu sei que um dia ela vai se
+[1:19:08] arrepender. E eu voltei para Nova Linda, chorando.
+[1:19:16] E eu saí do Amazonas em 2001, meu pai já havia falecido em maio de 2000 e 2001 eu vim para Minas.
+[1:19:25] A primeira cidade que eu fui morar foi Muriaé. Morei um ano e um ano e seis meses em Juiz de Fora.
+[1:19:35] Eu vim com o portão. Eu e o meu filho. Antes de eu conhecer Jean. Deus nunca deixou faltar nada.
+[1:19:46] Nunca. Eu nunca pedi um uma lata de leite a ninguém, porque Deus me deu tudo. Eu pagava o meu aluguel, eu pagava a escola
+[1:19:56] para o meu filho, roupa, tudo. Até que eu conheci Jean.
+[1:20:01] 2014. 2012. 2009. Jean queria fazer teologia. Eu falei: "Não, não vai agora não".
+[1:20:13] Ele foi com o portão. 2013 ele Aí a empresa que ele trabalhava faliu.
+[1:20:21] Faliu. Eu disse: "Como assim? Estava Acabou, não tem mais nada". E ele decidiu com o portão.
+[1:20:29] Ele disse: "Agora eu vou fazer teologia". Eu disse: "Agora eu deixo sair". Ele disse: "Nem se você fica com as crianças"? Eu disse: "Vai em paz".
+[1:20:39] E ele foi. Fomos para a Argentina. Para a Universidade Adventista del Plata.
+[1:20:48] 2014 nós voltamos. Meu filho mais velho foi para Manaus e foi na casa da minha mãe.
+[1:20:58] E ele ele falava assim: "Vó, eu vou estudar minha lição, hein? Eu vou estudar minha lição e eu vou ler em voz alta. A senhora quer ouvir"?
+[1:21:06] Ele estudava: "Vó, eu vou tocar violão, eu vou cantar aqui. A senhora quer me ouvir"? A minha mãe não tinha uma visão de um lado.
+[1:21:15] Ela falava assim: "Pode ler para essa velha cega, para sua vó cega"? A minha mãe falava assim com ele. E ele chama até hoje: "Nossa, que saudade da minha velha cega". >> [roncando]
+[1:21:27] >> E nós voltamos em 2014 para Sergipe, Alagoas. E ele falou: "Mãe, eu fui lá na minha vó".
+[1:21:34] E eu liguei para minha mãe. A primeira palavra quando ela atendeu, alô, a primeira coisa que ela me falou Deixa eu beber água.
+[1:21:54] Foi dizer: "Você me perdoa"?
+[1:22:03] Quer dizer, eu chorei demais da conta naquele telefone.
+[1:22:08] Falei: "Mãe, eu vou lhe perdoar do quê"?
+[1:22:13] "Do quê que eu vou lhe perdoar"? Porque eu já nem mais esquecia, eu já nem mais lembrava do que Eu lembro, claro, né? Mas eu não guardei raiva no meu coração.
+[1:22:22] Jamais, até porque era minha mãe. E até porque também eu sabia que não era minha mãe que estava ali falando. Porque Satanás usa as pessoas que nós
+[1:22:33] mais amamos para nos tirar dos caminhos do Senhor. É ou não é?
+[1:22:40] E minha mãe se derramou em prantos.
+[1:22:45] E ela falou o seguinte: "Filha, como que educado é o teu filho". Disse eu: "Senhor, muito obrigada".
+[1:22:55] "O teu filho é muito educado. Me toma a benção, lê a Bíblia para mim, aonde ele vai ele fala: 'Vó, eu tô indo ali, já volto'.
+[1:23:04] Eu tô indo na casa do meu tio, eu tô voltando, não fica preocupada".
+[1:23:11] Aí eu pude entender que a educação que eu dei para o meu filho nos caminhos do Senhor fez a grande diferença na vida da minha mãe.
+[1:23:22] Perdão. Queridos, às vezes você não precisa confrontar alguém que te ofende porque você está servindo a Jesus. Porque na verdade Jesus tá fazendo um
+[1:23:34] trabalho incrível na vida da pessoa. Mas também durante todos os anos que eu estava em Minas
+[1:23:45] eu orava por minha mãe. Aí nós fomos para a Argentina, voltamos, né?
+[1:23:52] E eu falei: "Eu preciso ver a minha mãe". Aí a Gean falou assim: "Olha, 2021 a gente vai". Eu falei: "Mãe, a senhora não quer vir em Minas"? Ela: "Você tá doida.
+[1:24:03] Eu vou de barco, mas eu não vou de avião é nunca. Vou morrer nas altura". Falei: "Mãe, é tão mais fácil a senhora vir".
+[1:24:15] E 2021 a Gean comprou a passagem. Eu falei: "Mãe, olha, em julho, dia 20 de julho, eu tô aí na sua casa. Você vem lá assim: "Mãe, peguei a
+[1:24:27] tirei a Aí. Tô chegando aí dia 20 de julho. Eu, Gean e as crianças. Dia 21 de fevereiro de 2021, minha mãe
+[1:24:37] falece. A minha mãe morre no Covid. Eu não pude mais dar o abraço a minha mãe pessoalmente. Mas eu tive a grande oportunidade de
+[1:24:48] todos os dias, enquanto ela estava acamada, eu ler a palavra de Deus para ela e orar com ela.
+[1:24:57] E dizer: "Mãe, a senhora precisa entregar o seu coração a Jesus. Mãe, mãe, pe eh eh pede perdão". Gean eu orou com ela.
+[1:25:10] E ela disse: "Filha, eu não consigo mais falar, eu tô muito cansada".
+[1:25:16] Mas eu tenho certeza que no grande dia, no dia da ressurreição, eu poderei ver a minha mãe. Até porque não é que ela se tornou
+[1:25:30] adventista, até porque na igreja que ela vivia, ela fazia por amor.
+[1:25:36] Não era por interesse, mas era por amor que ela ajudava as pessoas.
+[1:25:42] Na casa da minha mãe, o que ela tinha, ela compartilhava.
+[1:25:48] Era o amor que ela tinha pelas pessoas.
+[1:25:53] E ouvir da minha mãe: "Você me perdoa?"
+[1:25:59] E eu não tive como não dizer: "Mãe, me perdoa também".
+[1:26:05] Porque lá no norte, responder para uma mãe era na uma chinelada na certa. Eu tinha muito respeito.
+[1:26:23] E as pessoas têm muito respeito pelos pais lá no Amazonas, muito.
+[1:26:30] O perdão ele libera, ele transforma e ele liberta.
+[1:26:37] Quando você ora por alguém, mesmo a pessoa não sabendo, a vida dela é transformada.
+[1:26:47] As pessoas são libertas por uma oração.
+[1:26:53] A irmã Domingas, aos 57 anos de idade, foi alfabetizada por alguém que amava as pessoas. Ela aprendeu a ler, a se apaixonar pelas
+[1:27:04] letras. Em sua sabedoria, o Senhor põe os que estão à procura da verdade em contato com pessoas que são de bom
+[1:27:15] coração e que querem apresentar a verdadeira salvação para elas.
+[1:27:21] Não importa o seu trabalho, mas se você gosta de ajudar, faça-o.
+[1:27:27] Às vezes algumas pessoas dizem: "Eu não sei dar estudos bíblicos". Queridos, dê o seu melhor. Qual é o seu melhor?
+[1:27:35] É um sorriso? Dê. Dê. Você sabe fazer uma boa comida para dar a alguém que necessita de
+[1:27:47] Você tem um bom ouvido para ouvir? Porque tem pessoas que estão necessida, necessida, necessitadas só de ouvir uma, só de ouvir. Não precisa nem falar nada, mas dê o seu ouvido para que ela
+[1:28:03] fale e o seu coração seja quebrantado.
+[1:28:09] Tem pessoas que são restauradas porque você fez a diferença na vida delas. Eu tenho uma amiga chamada Cleoneida e
+[1:28:19] Flávio. Flávio e Cleoneida.
+[1:28:24] Antes de Jean batizar, Flávio levava Jean para cima e para baixo para estudar estudos bíblicos, porque Flávio é apaixonado por evangelismo e por isso que Jean é assim. Só que a Cleoneida em 2019, ela tinha um
+[1:28:37] câncer de mama. E ela mandou um vídeo cortando o cabelo.
+[1:28:43] Eu chorava, Jean chorava. Mas ela [roncando] foi curada.
+[1:28:48] Em fevereiro deste ano, ela disse: "Jean, você ora por mim, porque eu tô muito mal, eu tô com uma tosse, eu achava que era só uma tosse, mas eu fui aos médicos e eu
+[1:29:03] tiraram 2 L de de água do meu pulmão e eu tô com câncer. O câncer voltou e já tá com em vários lugares". Nessa terça-feira, quando a filha dela,
+[1:29:14] o esposo da filha dela é faz parte do grupo de evangelismo lá na Mineira Sul. E quando o pastor colocou que Jean tinha
+[1:29:25] sido nomeado para Mineira Sul, ela me ligou e falou assim: "Eu nem acredito. Eu nem acredito que vocês estão vindo
+[1:29:35] para cá. Eu até sarei". Ela disse: "Eu acho que eu até eu eu tô tão feliz, mas tão feliz que vocês estão vindo para Mineira Sul, que eh eu o meu
+[1:29:45] cansaço foi embora. Você tá vendo? Eu tô falando isso, sabe por quê? Porque você faz diferença na vida de alguém".
+[1:29:54] Queridos, uma boa amizade faz uma diferença enorme.
+[1:30:00] Se você acha que você não faz nada, a sua amizade pode restaurar a saúde de alguém.
+[1:30:10] E ontem ela ligou assim: "Jean, não, ela é assim, quando ela tá bem, ela ligou: "Léa, tá tudo bem? O Jean tá por aí?"
+[1:30:20] Falei: "Jean tá viajando". Aí ela disse: "Nossa, eu queria tanto falar com o Jean". Ela disse: "Quando o trem aperta", ela disse: "Léa, o pastor Jean tá aí?" Disse: "Ih, na ilha do Não".
+[1:30:30] >> [roncando] >> Nós fazemos a diferença, queridos, na vida de alguém. Você é a luz para alguém.
+[1:30:38] Você é o caminho para alguém que está à beira do abismo.
+[1:30:44] E às vezes as pessoas só precisam de uma mão para serem puxadas. Uma mão.
+[1:30:56] A mão para aquela mulher pecadora foi ouvir de Jesus: "Perdoados estão os teus pecados".
+[1:31:04] Quem você conhece? Quem é que você conhece que está necessitado de ouvir de Jesus: "Filha, perdoados estão os teus pecados".
+[1:31:19] E é isso, nós não estamos aqui por acaso. Lembra da música que da música que foi cantada aqui, que Jesus é especialista? Sim, ele é assim, ele é especialista em re em transformar, em perdoar, em restaurar, em quebrar o que
+[1:31:34] não serve para fazer uma nova pessoa em Cristo Jesus.
+[1:31:41] Ele é especialista em modificar o coração. Ele é especialista em transformar o velho no novo.
+[1:31:54] Ele é especialista em moldar o caráter de alguém para levar outras pessoas a Cristo Jesus.
+[1:32:12] Amar Amar não é uma emoção, queridos.
+[1:32:17] Não é. Amar é uma decisão que transforma em ação. É a única linguagem que o céu fala fluentemente. É a única.
+[1:32:30] Amar. É a única linguagem que nós precisamos falar diretamente, porque é a linguagem do céu.
+[1:32:39] O amor.
+[1:32:44] Simão deu um banquete e ficou, sabe aonde?
+[1:32:50] No anonimato. Maria deu um perfume e será lembrada para sempre. Afinal, quem ama deixa marcas que o
+[1:33:00] tempo não apaga. Então, você pode viver guardando o frasco O que você prefere?
+[1:33:10] Guardar o frasco ou quebrá-lo para que as pessoas possam sentir o perfume que você exala.
+[1:33:22] O perfume da graça. Pois guardar é seguro. Quebrar é ter fé.
+[1:33:31] Sou apenas um é E assim guardar conserva quebrar transforma.
+[1:33:40] Quebrar quem você era no passado faz uma grande diferença.
+[1:33:47] Amada Teresa de Calcutá imortalizou esta frase: Sou apenas um lápis na mão de Deus. Ele faz o pensamento.
+[1:33:57] Ele faz a escrita. O lápis só precisa se deixar usar. Você está disposto a ser esse lápis?
+[1:34:07] A deixar que o amor escreva uma nova história por meio de você?
+[1:34:12] Você está disposto? Você está disposta? Querida, você tem, queridos, vocês têm uma semana uma semana para trazer aqui
+[1:34:22] as pessoas. Eu vou te dizer uma coisa muito simples, mas significativa. Quando você convidar alguém, quando você entrar em contato com alguém não fala que você guarda o sábado, não
+[1:34:36] fala que você não toma café, não não fala que você não come carne de porco, não fala. Fala de Jesus.
+[1:34:46] Porque ele é o centro de tudo. As outras coisas vêm aos poucos.
+[1:34:55] Queridos, quando eu fui à igreja adventista, eu tava da maneira do que eu era.
+[1:35:02] Eles me amaram. A família do irmão José Ferreira me amaram. São 12 irmãos.
+[1:35:10] Alguns da igreja, outros não, mas eles me amaram. A igreja me recebeu como eu era.
+[1:35:17] E tá aqui eu hoje.
+[1:35:23] Você não sabe qual é a dimensão que o Espírito Santo pode fazer na vida das pessoas. Nós temos uma música?
+[1:35:35] Você não sabe qual é a dimensão que o Espírito Santo trabalha.
+[1:35:42] Enquanto enquanto a Bruna vai cantar, eu gostaria que você ficasse em atitude de oração
+[1:35:52] e pensasse aí quem você vai trazer para esta semana.
+[1:35:58] Depois que ela terminar, nós vamos orar.
+[1:36:21] >> [música]
+[1:36:31] >> Sonda-me, [música] Senhor, e me conhece.
+[1:36:39] Quebranta o meu [canto] coração.
+[1:36:47] Transforma-me conforme a tua [canto] palavra.
+[1:36:55] E enche-me até que em mim se ache só a ti.
+[1:37:01] E então, [música] usa-me, Senhor.
+[1:37:12] >> [música] >> Usa-me [canto] como farol que brilha na noite, como ponte sobre as águas,
+[1:37:25] como abrigo [canto] no deserto, como flecha que acerta o alvo. Quero ser usado da maneira que te agrade, [canto]
+[1:37:40] em qualquer hora e em qualquer lugar. Eis aqui a minha vida, [canto] usa-me,
+[1:37:50] Senhor, usa-me. >> [canto] >> Sonda-me, Senhor, e me conheces.
+[1:38:03] Cante comigo. Quebranta [canto] o meu. Esse é o seu desejo? Peça para Deus te transformar.
+[1:38:12] Transforma-me conforme a tua [canto] palavra.
+[1:38:20] E enche-me até que em mim se ache só ti. E então, [canto][música] peça para o Senhor te transformar e te usar.
+[1:38:32] >> [música] >> E nós estamos aqui e nós clamamos para que Deus possa nos transformar e nos usar.
+[1:38:40] >> [música] >> Como? Como [canto] varão que brilha à noite, como ponte sobre as águas, como
+[1:38:51] como >> [canto] >> flecha que acerta o alvo, quero ser usado da maneira
+[1:39:03] que te agrade em qualquer hora e em qualquer lugar. Eis aqui a minha vida,
+[1:39:13] usa-me, Senhor, usa-me.
+[1:39:22] Sonda-me, quebranta-me, [canto] transforma-me, [canto]
+[1:39:33] enche-me e usa-me. [música] >> [canto] >> Se lance aos pés de Cristo. [música] Quebre o seu perfume, assim como aquela
+[1:39:47] mulher. Clame agora. Nós precisamos do Senhor. Nós precisamos ser transformados. >> [música] >> Eu sonda-me. [canto]
+[1:39:59] Usa-me. >> [música] >> Sonda-me, Senhor. >> [grito] >> Transforma-me. [canto]
+[1:40:12] Enche-me. [canto] Eu usa-me.
+[1:40:19] >> [música] [canto] >> Sonda-me, Senhor.
+[1:40:27] Transforma-me. >> [canto] >> Enche-me. Eu >> [música] >> usa-me. [canto]
+[1:40:39] Senhor. Como um farol que brilha à noite, como ponte sobre [canto] as águas, como um abrigo no deserto, como
+[1:40:55] flecha que acerta o alvo, quero ser [canto] usado da maneira que te agrade, em qualquer hora e em qualquer lugar. Eis aqui a
+[1:41:11] [canto] minha vida, usa-me, Senhor.
+[1:41:18] Usa-me. >> [canto] [música] >> Sonda-me.
+[1:41:25] Quebranta-me. [canto] [música] Transforma-me. [canto] Enche-me. Eu
+[1:41:38] usa-me. [canto] sonda-me, >> [música] >> quebra-me, >> [canto] >> transforma-me,
+[1:41:53] enche-me, ilumina-me, Senhor,
+[1:42:04] ilumina-me, [canto] Senhor. [canto]
+[1:42:14] >> [música] [música] >> Hoje Jesus está sentado à mesa,
+[1:42:28] esperando corações que se quebrem diante dele. Não importa o seu passado, o importante é que você vai entregar.
+[1:42:39] Não há transformação sem entrega. Ore por alguém nesta semana.
+[1:42:45] Envie uma mensagem para a pessoa que você quer ver no céu.
+[1:42:50] Faça um gesto e diga a verdade. Dê um passo. O céu está pronto para ser derramado sobre vidas que estão necessitadas
+[1:43:03] de uma palavra só. Perdoados estão os teus pecados.
+[1:43:11] Queridos, não deixem, não deixem as pessoas de lado durante esta semana. Traga-os.
+[1:43:17] Que tal quebrar o vaso agora e entregar a sua vida ao Senhor?
+[1:43:22] Deixe que o perfume da graça de Jesus tome conta da sua vida e que ele transborde em amor, preenchendo a sua casa,
+[1:43:32] a sua igreja Sua missão E a sua fé Que Deus nos abençoe
+[1:43:42] Que Deus Nos leve para os nossos lares Na companhia dos Seus santos anjos E que possamos lembrar
+[1:43:54] Que perdoados estão os nossos pecados Amém Que Deus nos abençoe Eu vou estar porta para cumprimentá-los
+[1:44:04] e eu os espero amanhã Às 19:30 é isso?
+[1:44:11] Às 19:30 eu estarei aqui com vocês E será um prazer recebê-los E será um prazer maior ainda Cumprimentar os amigos que vocês o
+[1:44:22] trarão amanhã Estarei à porta para abençoá-los, oramos? Querido Deus e maravilhoso pai Obrigada senhor porque eu tenho certeza que através das músicas
+[1:44:33] Através dos louvores o senhor falou ao teu povo Mas também através da tua palavra que foi lida O senhor falou muito aos nossos corações Obrigada senhor por tuas palavras dita
+[1:44:48] Ao teu povo perdoados estão os teus pecados Muito obrigada senhor Porque o senhor não vê
+[1:44:58] Quem nós somos Não vê as nossas atitudes O senhor vê o nosso coração Assim como viu Davi Ó senhor Toma o meu coração e os dos meus irmãos
+[1:45:12] nesta manhã Em nome de Jesus, amém, amém
+[1:45:35] >> Preciso de [canto] ti.
+[1:45:42] Preciso do >> [canto] >> teu perdão.
+[1:45:49] Preciso de ti.
+[1:45:56] Quebranta meu coração.

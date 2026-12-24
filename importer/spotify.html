@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Letras a partir do Spotify</title>
+<link rel="stylesheet" href="vendor/bootstrap.min.css">
+<style>
+  .track-row { display: flex; gap: .5rem; align-items: center; padding: .5rem .75rem; border-bottom: 1px solid var(--bs-border-color); }
+  .track-row .name { flex: 1 1 auto; min-width: 0; }
+  .track-row.open { background: var(--bs-warning-bg-subtle); }
+  .lyric { white-space: pre-wrap; font-family: Georgia, serif; line-height: 1.6; }
+</style>
+</head>
+<body>
+<!-- The server side is scripts/spotify_artist.py + spotify_scrape.mjs (catalogue, no account) and scripts/musixmatch.py (lyrics, one song at a time). -->
+<main class="container py-4" style="max-width: 52rem">
+  <header class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+    <div>
+      <h1 class="h3 mb-1">Músicas de um artista do Spotify</h1>
+      <p class="text-secondary mb-0">Cole o endereço de um artista: um Chrome sem janela lê os álbuns e as faixas, sem conta nem chave do Spotify.</p>
+    </div>
+    <div class="d-flex gap-2"><a class="btn btn-outline-secondary btn-sm" href="spotify-artistas.html">Vários artistas</a><a class="btn btn-outline-secondary btn-sm" href="index.html">Importador</a></div>
+  </header>
+
+  <section class="card shadow-sm mb-3"><div class="card-body">
+    <form id="spForm" class="d-flex flex-wrap gap-2">
+      <label class="visually-hidden" for="spLink">Endereço do artista no Spotify</label>
+      <input id="spLink" class="form-control flex-grow-1" type="url" required placeholder="https://open.spotify.com/intl-pt/artist/…" style="min-width:16rem">
+      <button id="spStart" class="btn btn-primary" type="submit">Ler o artista</button>
+      <button id="spStop" class="btn btn-outline-danger d-none" type="button">Parar</button>
+    </form>
+    <div class="d-flex flex-wrap align-items-center gap-2 mt-2">
+      <label class="small text-secondary mb-0" for="spPause">Pausa entre faixas (s)</label>
+      <input id="spPause" class="form-control form-control-sm" type="number" min="0.2" max="30" step="0.2" value="1" style="width:5rem">
+      <label class="small text-secondary mb-0 ms-2" for="spSaved">Já lidos</label>
+      <select id="spSaved" class="form-select form-select-sm" style="width:auto"><option value="">—</option></select>
+    </div>
+    <p id="spStatus" class="form-text mb-0 mt-2" role="status">Abre cada álbum e cada faixa e guarda o título, o álbum, o ano e a ligação em <code>data/spotify/</code>. Pode parar e continuar mais tarde.</p>
+  </div></section>
+
+  <div class="alert alert-secondary small" role="note">
+    Da leitura do artista ficam <strong>dados das faixas</strong> (título, álbum, ano, ligação). «Letra (Musixmatch)» consulta a Musixmatch, uma faixa de cada vez (precisa da chave com licença no servidor), e o texto desaparece ao fechar: <strong>essas letras não se guardam</strong>.
+    «Procurar na web» abre a pesquisa da letra no navegador. Em «Letra minha» pode escrever, colar ou carregar de um ficheiro <code>.txt</code> a letra de uma faixa e guardá-la em <code>data/spotify/lyrics/</code>. Guarde só letras que pode usar (as suas, de domínio público ou com autorização).
+  </div>
+
+  <div id="spTracks" class="card shadow-sm mb-3 d-none"></div>
+
+  <section id="spLyric" class="card shadow-sm mb-3 d-none" aria-live="polite"><div class="card-body">
+    <div class="d-flex justify-content-between align-items-start gap-2">
+      <div><h2 id="spLyricTitle" class="h5 mb-0"></h2><p id="spLyricMatch" class="small text-secondary mb-2"></p></div>
+      <button id="spClose" class="btn btn-outline-secondary btn-sm" type="button">Fechar</button>
+    </div>
+    <div id="spLyricText" class="lyric"></div>
+    <p id="spLyricCopyright" class="small text-secondary mt-3 mb-1"></p>
+    <p class="small mb-0"><a id="spLyricSource" href="#" target="_blank" rel="noopener noreferrer">Ver na Musixmatch</a></p>
+    <img id="spTracking" alt="" width="1" height="1" hidden>
+  </div></section>
+</main>
+<script src="js/stale.js?v=1"></script>
+<script src="js/spotify-lyrics.js?v=5"></script>
+<script src="js/presence.js?v=1"></script>
+</body>
+</html>

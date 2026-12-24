@@ -46,6 +46,22 @@ test('dynamic collection catalogues bypass stale service worker cache', function
   }
 });
 
+test('practice context requests bypass cache regardless of source or verse', function () {
+  const handle = fetchHandler();
+  for (const query of [
+    '?collection=prophecy&id=book-1&ref=42.1.1',
+    '?collection=prophecy&id=book-1&ref=65.7.2',
+    '?collection=prophecy&id=book-2&ref=65.7.2',
+  ]) {
+    let response;
+    handle({
+      request: { method: 'GET', url: 'http://localhost:8791/practice-context' + query },
+      respondWith: function (value) { response = value; }
+    });
+    assert.equal(response, undefined, query + ' should use the network');
+  }
+});
+
 test('ordinary static resources still use the cache', async function () {
   const handle = fetchHandler();
   let response;

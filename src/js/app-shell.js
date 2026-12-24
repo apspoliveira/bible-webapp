@@ -168,7 +168,7 @@
         { href: 'study-library.html?collection=youtube', title: 'Vídeos e áudios' },
         { href: 'study-library.html?collection=social', title: 'Redes sociais' },
         { href: 'study-library.html?collection=poetry', title: 'Poesia' },
-        { href: 'study-library.html?collection=music', title: 'Letras de músicas' }
+        { href: 'study-library.html?collection=music', title: 'Hinários' }
       ]
     },
     {

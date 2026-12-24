@@ -5,13 +5,12 @@ import { Button } from '@/components/ui/button';
 import { PassageStudy } from '@/components/study/passage-study';
 import { StudyNavContext } from '@/components/study/ref-text';
 import type { BibleBook } from '@/lib/legacy';
+import { usePageState } from '@/lib/page-state';
 import { formatPassage, passageFromKey, passageFromRef, type Passage } from '@/lib/passage';
 
 const DISABLED_KEY = 'eastonPopupDisabled';
 const SIZE_KEY = { w: 'studyPanelWidth', h: 'studyPanelHeight' } as const;
 const MOBILE = '(max-width: 991.98px)';
-// the tabs kept from verse to verse: the explanations, the dictionaries
-const START = { group: 'g-explain', sub: { 'g-explain': 'dicts' } };
 
 interface Wanted {
   bookIdx: number;
@@ -40,7 +39,8 @@ function useResize(panel: React.RefObject<HTMLElement | null>) {
     const max = kind === 'w' ? window.innerWidth * 0.7 : window.innerHeight * 0.8;
     const min = kind === 'w' ? 280 : 120;
     const value = Math.round(Math.max(min, Math.min(max, px)));
-    document.documentElement.style.setProperty(kind === 'w' ? '--panel-w' : '--sheet-h', `${value}px`);
+    // on the .practice element itself: practice.css defines the variable there, which would shadow a value set on <html>
+    (document.querySelector<HTMLElement>('.practice') ?? document.documentElement).style.setProperty(kind === 'w' ? '--panel-w' : '--sheet-h', `${value}px`);
     return value;
   }, []);
   const save = (kind: 'w' | 'h', px: number) => {
@@ -99,11 +99,13 @@ function useResize(panel: React.RefObject<HTMLElement | null>) {
 export function StudyPanelFrame() {
   const [wanted, setWanted] = useState<Wanted | null>(null);
   const [open, setOpen] = useState(false);
-  const [nest, setNest] = useState<{ key: string; list: Passage[] }>({ key: '', list: [] });
+  const [nest, setNest] = usePageState<{ key: string; list: Passage[] }>('panel-nest', { key: '', list: [] }, true);
+  // closed for a verse, opened on a phone: «Voltar» finds the panel as it was left
+  const [view, setView] = usePageState<{ dismissed: string | null; phoneOpened: boolean }>('panel-view', { dismissed: null, phoneOpened: false }, true);
   const panel = useRef<HTMLElement>(null);
   const keyRef = useRef('');
-  const dismissed = useRef<string | null>(null);
-  const phoneOpened = useRef(false);
+  const dismissed = useRef<string | null>(view.dismissed);
+  const phoneOpened = useRef(view.phoneOpened);
   const resize = useResize(panel);
   const books = window.BIBLE_PT as BibleBook[] | undefined;
 
@@ -117,6 +119,7 @@ export function StudyPanelFrame() {
     setOpen(!window.matchMedia(MOBILE).matches || phoneOpened.current);
   }, []);
   const hide = useCallback(() => setOpen(false), []);
+  const keepView = useCallback(() => setView({ dismissed: dismissed.current, phoneOpened: phoneOpened.current }), [setView]);
 
   // before any effect of the page: the editors ask for the panel as soon as they show a verse
   useLayoutEffect(() => {
@@ -133,16 +136,18 @@ export function StudyPanelFrame() {
       if (open) {
         dismissed.current = keyRef.current || 'x';
         setOpen(false);
+        keepView();
       } else if (wanted) {
         dismissed.current = null;
         phoneOpened.current = true;
         setOpen(true);
+        keepView();
       }
     };
     button?.setAttribute('aria-expanded', String(open));
     button?.addEventListener('click', click);
     return () => button?.removeEventListener('click', click);
-  }, [open, wanted]);
+  }, [open, wanted, keepView]);
   useEffect(() => {
     document.body.classList.toggle('panel-open', open);
     return () => document.body.classList.remove('panel-open');
@@ -157,7 +162,7 @@ export function StudyPanelFrame() {
       const next = passageFromKey(ref) ?? passageFromRef(ref);
       if (next && books?.[next.bookIdx]) setNest((n) => ({ key, list: [...(n.key === key ? n.list : []), next] }));
     },
-    [books, key],
+    [books, key, setNest],
   );
 
   return (
@@ -179,16 +184,17 @@ export function StudyPanelFrame() {
           onClick={() => {
             dismissed.current = keyRef.current || 'x';
             setOpen(false);
+            keepView();
           }}
         >
           <X />
         </Button>
       </div>
-      <div id="eastonPopupBody" className="min-h-0 flex-1 overflow-y-auto p-3">
+      <div id="eastonPopupBody" data-keep-scroll="panel" className="min-h-0 flex-1 overflow-y-auto p-3">
         {open && current && books && (
           <StudyNavContext.Provider value={openRef}>
             <QuickTools books={books} passage={current} />
-            <PassageStudy key={`${current.bookIdx}.${current.chapter}.${current.verseStart}.${current.chapterEnd}.${current.verseEnd}`} books={books} passage={current} rememberTabs={stack.length === 1 ? 'panel' : undefined} startAt={stack.length === 1 ? START : undefined} />
+            <PassageStudy key={`${current.bookIdx}.${current.chapter}.${current.verseStart}.${current.chapterEnd}.${current.verseEnd}`} books={books} passage={current} rememberTabs={stack.length === 1 ? 'panel' : `panel:${stack.length}`} />
           </StudyNavContext.Provider>
         )}
       </div>

@@ -82,7 +82,7 @@ export function Shelves({ collection, items }: { collection: CollectionId; items
 
   return (
     <div className="grid gap-6">
-      <ContinueReading />
+      <ContinueReading collection={collection} />
 
       {!items.length ? (
         <Notice>Ainda não há nada importado nesta coleção.</Notice>
@@ -157,8 +157,9 @@ export function Shelves({ collection, items }: { collection: CollectionId; items
   );
 }
 
-function ContinueReading() {
-  const recent = useMemo(() => recentReading(), []);
+/** What was being read in this collection. */
+function ContinueReading({ collection }: { collection: CollectionId }) {
+  const recent = useMemo(() => recentReading().filter((r) => collectionOf(r.id) === collection), [collection]);
   if (!recent.length) return null;
   return (
     <section aria-labelledby="continue-reading">
